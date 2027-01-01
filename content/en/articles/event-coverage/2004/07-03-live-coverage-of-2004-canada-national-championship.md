@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/56/42/56421c5edd49500e151b9ab1e507eb6775267f555fae98ba27bf53099dfce84d.jpg)
 
+<div class="drop-cap">
+
 Three years ago, these two players were "young stars on the rise". After proving themselves, they've become mainstays of the Canadian pro scene. They've already rumbled this weekend, facing each other in the first constructed portion yesterday, with Evans emerging the victor. He needled Boileau about a suspect play in an attempt to get a mental edge, but Boileau would have none of it.
+
+</div>
 
 "So, why are you still getting Feature Matches?" - Louis Boileau
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: be54b437ba41bd97a818702f7408a9e20f3c62b4ebd636707085e26a24faddf8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello everyone. I'm Ryan Miller, senior game designer here at Wizards and a good friend of Josh Brauer's.
+
+</div>
 
 If you're not sure who I'm talking about, let me fill you in. Weeks ago, we started leaking bits of story in the form of various letters, journal entries and other in-world correspondences leading up to the release of *Innistrad*. Some of you may have even received a postcard in the mail with the mysterious "twitter.com/brauerjosh" URL on it.
 

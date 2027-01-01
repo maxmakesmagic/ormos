@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 14
 ---
+<div class="drop-cap">
+
 Outside may be gray and rainy, but that hasn't stopped 1183 players from descending on Kitakyushu's West Japan General Exhibition Center for a weekend of close-quarter spell combat. The show is being put on by Shop-Fireball, owned by debonair archmage, part-time cowboy, and Hall of Fame hopeful Tsuyoshi Ikeda. All his preparation and hard work have paid off, with attendance far exceeding expectations, but he'll be on the sidelines this weekend. So much the better for those legends who are competing, including Hall of Famers Shuuhei Nakamura and Yuuya Watanabe, as well as former World Champion Makihito Mihara and former Player of the Year Shouta Yasooka.
+
+</div>
 
 As we wind down Standard heading into the big rotation, it's hard to be sure of anything. After the release of *M14* it seemed like the pros had agreed that Standard was solved. Jund was top dog, followed by Blue-White-Red control and Bant Hexproof. Success would come from tweaks within that framework and an accurate metagame prediction. Then Brian Kibler showed up with his take on Gruul and conventional wisdom was blown to smithereens. Nor was it a flash in the pan; Wenzel Krautmann steered it to a Grand Prix championship at Warsaw. Will its influence extend to the Japanese metagame? Will we see another unexpected breakout, like Big Green-Black, or Sacrificial Humans? Who will hoist the trophy Sunday night? Stay tuned this weekend to find out!
 

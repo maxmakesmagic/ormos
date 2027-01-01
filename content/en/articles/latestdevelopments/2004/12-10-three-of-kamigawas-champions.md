@@ -260,7 +260,11 @@ render_recovery:
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/19/da/19da1f43c4e04ce33e5cbf6406d16885cc99419e011b88e6b62306223a17409f.jpg"><br><i>The expression says it all…</i></td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 This week, for a bit of lighter fare, I'll be looking at the development of a few of the more unique legendary creatures from the *Champions of Kamigawa* set. Making a set full of legends presented a few unique problems, most of which revolved around perceived power level of individual cards. We didn't want to make lame-feeling legends like Chandler and Daughter of Autumn from *Homelands*, or Tobias Andrion and Sivitri Scarzam from *Legends*, but we didn't want to have to make all the legends in the set powerful just by undercosting them.
+
+</div>
 
 Each legend needed to have something unique and cool about him or her—something that felt important and special. For a few, like Isamaru and Kodama of the North Tree, that specialness is evident mostly in how cheap their mana costs are compared to other creatures of their size. But you can only use that trick a few times, so for most of the others we wanted to come up with interesting abilities that we could cost more or less normally, yet would still feel amazing. Here are the stories of three such cards.
 

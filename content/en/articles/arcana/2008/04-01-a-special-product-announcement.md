@@ -848,7 +848,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 It’s bad enough you had to walk the plank, but then you died five times before hitting the water! How could such a thing happen?
+
+</div>
 
 It must be September 19, 2008!
 

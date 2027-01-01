@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Death's Shadow decks keeping grabbing my attention, mainly because of how cool the namesake card is. Earlier, [I took a look at a Modern](/en/articles/daily-deck/2013/08-20-plunge-into-shadows) [Death's Shadow](https://web.archive.org/web/20131128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow) list, but today we've graduated to using the full twenty years of **Magic** cards, instead of the decade Modern spans. 
+
+</div>
 
 ![Death's Shadow](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Death%27s+Shadow)
 

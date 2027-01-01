@@ -50,7 +50,11 @@ archive_source:
   sha256: 55303ae06aebf4278aebfbd33d7d75fbe636800ed3a5cb39ca85cc7bfa98a8b1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Have you updated your decks to include the new cards from *Gatecrash* yet? Did you make all-new decks instead? See what kinds of Modern decks people played in the PTQs just before *Gatecrash* released for ideas of what you might be up against! And find a PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#dgm)! Good luck; have fun! 
+
+</div>
 
 *   **Pro Tour *Dragon's Maze* Qualifier Season (Modern)**
 

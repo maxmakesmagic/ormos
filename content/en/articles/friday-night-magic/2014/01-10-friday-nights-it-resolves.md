@@ -64,7 +64,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The Friday Nights crew make their resolutions for the new year, ready to tackle them in all their **Magic** glory. But who will stay strong in the face of doubt?
+
+</div>
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23fridaynightsmtg) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun)
 

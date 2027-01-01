@@ -750,7 +750,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 In the days leading up to the unveiling of *Fifth Dawn* it seemed like I kept having the same conversation with everyone I know who works at Wizards. I was in San Diego doing event coverage for the Pro Tour where there was a rare Aaron Forsythe sighting. I congratulated Aaron on his move to R&D and the recent success of his pet card Sylvan Scrying. The topic turned to *Fifth Dawn* and Aaron asked me what I thought about the set. I explained that I was scrupulously avoiding the set spoiler so I could attend the prerelease with as little foreknowledge as possible of the new card. 
+
+</div>
 
 Aaron smiled and rubbed his hands together, "I think ***you're*** going to really like it." 
 

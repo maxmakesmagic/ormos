@@ -87,7 +87,11 @@ render_recovery:
   - Tuktuk Scrapper
   occurrences: 5
 ---
+<div class="drop-cap">
+
 I've been involved with **Magic** one way or another since I was eleven years old. Until a little over three years ago, that involvement looked much like most people's. As a child, I mostly played on kitchen tables, although my occasional forays into local tournaments gave me a taste of what was to come. Later, I began to consistently draft twice a week at the closest store. That led to traveling for Pro Tour Qualifiers, then for Grand Prix, and finally for Pro Tours.
+
+</div>
 
 The break in this pattern happened when I walked into the Wizards office building. Now, I go there to work, and then I mostly leave and do things that don't have anything to do with **Magic**. This is what life is like for many of us who work at Wizards.
 

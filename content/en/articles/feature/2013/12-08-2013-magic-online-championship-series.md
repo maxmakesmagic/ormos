@@ -60,7 +60,11 @@ render_recovery:
 ---
 Updated November 18, 2013: There will be two Player of the Year events in 2013. [New information has been posted in the Announcements](https://web.archive.org/web/20131208000000/http://community.wizards.com/content/blog/3954481).
 
+<div class="drop-cap">
+
 Are you good enough to defeat some of the best players in **Magic** and be crowned the 2013 **Magic Online** Champion? The 2013 **Magic Online** Championship Series is full of fun, prizes, and of course, the ultimate goal to claim one of the sixteen invitations to the 2013 **Magic Online** Championship where you will battle for your share of a prize pool of $116,000 USD.
+
+</div>
 
 The sixteen 2013 **Magic Online** Championship finalists will include:
 

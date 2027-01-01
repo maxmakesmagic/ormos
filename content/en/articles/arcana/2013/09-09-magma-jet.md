@@ -77,7 +77,11 @@ render_recovery:
   - Magma Jet
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Last week it was revealed that we are reprinting Magma Jet in *Theros*, and there was much rejoicing. Not only because the card is back (and boy do I love casting Magma Jet) but also because of the gorgeous new art by Maciej Kuciara.
+
+</div>
 
 ![](http://media.wizards.com/images/magic/tcg/products/ths/obasdfkjw8324lz/tmCCTRI2YFo_EN_LR.jpg) 
 

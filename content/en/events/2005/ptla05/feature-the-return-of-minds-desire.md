@@ -75,7 +75,11 @@ render_recovery:
   - Shrapnel Blast
   occurrences: 46
 ---
+<div class="drop-cap">
+
 Some cards never die. Offer to let someone flip over lots of cards and play them for free and players sense the potential for unfairness miles away. Throw in the fact that Mind's Desire can't be countered (even if it can be Stifled) and it gets even better.
+
+</div>
 
 ![Mind's Desire](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Mind%27s%20Desire&options=)
 

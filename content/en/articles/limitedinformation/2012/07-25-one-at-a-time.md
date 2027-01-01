@@ -76,7 +76,11 @@ archive_source:
   sha256: 3f40d4ab6b708f1800d3c7e78641ee4488eb5d496d53fbb446c7d0c67f3fb6d7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Exalted is a frequently misunderstood mechanic. No, you probably won't have to think very hard before deciding how to attack if you have a bunch of exalted creatures and a [Vampire Nighthawk](https://web.archive.org/web/20120725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Nighthawk), a [Tormented Soul](https://web.archive.org/web/20120725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormented+Soul), or an [Arctic Aven](https://web.archive.org/web/20120725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arctic+Aven).
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/li205_aven.jpg)
 

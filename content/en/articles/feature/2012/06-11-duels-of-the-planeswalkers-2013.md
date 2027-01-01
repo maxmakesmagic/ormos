@@ -76,7 +76,11 @@ archive_source:
   sha256: e587d5351c173ee21678f1b8e35d8a4e4328eac001318d0eb2a74c7f978d6e08
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hi! I'm Max McCall. I've worked on the digital side of **Magic** R&D for a little over a year now, and **Duels of the Planeswalkers** 2013 was one of my first projects when I got to Wizards. Now I finally get to talk to everyone about it! And there's a lot to say: **Duels** is more awesome than two grocery bags stuffed full of awesome and duct-taped together. Let's get started!
+
+</div>
 
 ### Planechase
 

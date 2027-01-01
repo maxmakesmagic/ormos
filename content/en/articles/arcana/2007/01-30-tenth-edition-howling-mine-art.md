@@ -96,7 +96,11 @@ archive_source:
   sha256: 71289a7b7fad85fb193c494b2870558dbd82fd76d037b0fa54fefd2195516c4a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 T*enth Edition* (expansion symbol: a big ol’ X) is coming this summer, a Core Set filled to the brim with cards [you chose](/en/articles/selecting10e/2006/08-23-selecting-tenth-edition-wrap-up)*and* with some special goodies hand-picked by R&D.
+
+</div>
 
 If you recall, one card returning in *Tenth* is Howling Mine, that classic card-drawer eternally begging to have its symmetry broken. You selected Ralph Horsley’s sketch for the art of the card, and the final art is done! Here, Ralph takes you through the process of creating the new Howling Mine art, in his own words.
 

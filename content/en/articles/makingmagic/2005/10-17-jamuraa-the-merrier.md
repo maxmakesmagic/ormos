@@ -90,7 +90,11 @@ render_recovery: []
 
 *(This article originally ran on **magicthegathering.com** on April 14, 2003.)*
 
-Welcometo *Mirage* Week! This week we’ll be exploring the first set of what I like to call the Silver Age of **Magic**. (The Golden Age of **Magic**, in my opinion, was Alpha through *Alliances* while the Bronze Age starts with *Invasion*.) Why is this the start of the Silver Age? Because *Mirage* was the changing of the guard in R&D. Bill Rose, Mike Elliott, William Jockusch and I all entered R&D just as several of the older R&D members (Dave Pettey, Jim Lin, Skaff Elias, Joel Mick, Charlie Catino) were leaving or moving up to other positions. All of us worked together on the development of *Alliances*, but *Mirage* was solely in the hands of the “new guys.”
+<div class="drop-cap">
+
+Welcome to *Mirage* Week! This week we’ll be exploring the first set of what I like to call the Silver Age of **Magic**. (The Golden Age of **Magic**, in my opinion, was Alpha through *Alliances* while the Bronze Age starts with *Invasion*.) Why is this the start of the Silver Age? Because *Mirage* was the changing of the guard in R&D. Bill Rose, Mike Elliott, William Jockusch and I all entered R&D just as several of the older R&D members (Dave Pettey, Jim Lin, Skaff Elias, Joel Mick, Charlie Catino) were leaving or moving up to other positions. All of us worked together on the development of *Alliances*, but *Mirage* was solely in the hands of the “new guys.”
+
+</div>
 
 For today’s column I thought I’d flip through my *Mirage* godbook much as someone flips through a photo album. As I come across cards that spur a story, I felt I’d tell it. Some will be design stories. Some development stories. And other stories will simply show what R&D was like back in the winter of 1996.
 

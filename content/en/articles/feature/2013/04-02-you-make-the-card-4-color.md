@@ -60,7 +60,11 @@ archive_source:
   sha256: 742e0f14d69bb648dcca2c6a3961975eae75c374fddc3b4de858fe56838bfdc6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to You Make the Card, where you, the **Magic**-playing public, get to work together to design a **Magic** card! [Last week](/en/articles/makingmagic/2013/03-25-you-make-the-card-4-enchantment), we revealed that we are making an enchantment card and that the next vote would be about what color the card should be. We gave you all a week to talk about what the best colors were. People have been advocating rules-defining white enchantments, disruptive blue enchantments, powerful black enchantments, chaos-inducing red enchantments, and green enchantments that grow over time. 
+
+</div>
 
 Robby ("MTG Color Pie") Rothe has been consistently vocal in the YMTC process, and in [this article](http://mtgcolorpie.com/2013/03/29/you-make-the-card-4-round-3-choose-the-color/) he lays out the role enchantments have played in each color. Those of you looking for a quick guide to what sorts enchantments we've made in the past will find this to be just the thing. I honestly don't know how I'm going to vote yet, but I hope you do, because the polls open today! 
 

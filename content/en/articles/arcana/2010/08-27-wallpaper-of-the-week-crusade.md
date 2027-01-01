@@ -67,7 +67,11 @@ render_recovery:
   - Crusade
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Howard Lyon's Crusade artwork from *[Elspeth vs. Tezzeret](https://web.archive.org/web/20130701212454/https://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/elspethvstezzeret)*, which goes on sale on September 3. Enjoy.
+
+</div>
 
   
 

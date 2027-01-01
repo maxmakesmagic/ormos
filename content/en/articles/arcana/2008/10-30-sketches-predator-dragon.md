@@ -70,7 +70,11 @@ archive_source:
   sha256: f13802f6d6eb640db4be3f90edcd3604a188c1cf7e41beecd6a62c80c389381c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to another edition of Sketches! Today we're looking at one of the rulers of the skies of Jund: [Predator Dragon](https://web.archive.org/web/20081030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predator+Dragon)!
+
+</div>
 
 ### Artist Portfolio
 

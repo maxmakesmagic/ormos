@@ -96,7 +96,11 @@ render_recovery:
   - Spinning Darkness
   occurrences: 35
 ---
+<div class="drop-cap">
+
 After the recent bannings, Pauper has slowed down a bit, which I like. It's still a fast format, with monocolored aggressive decks claiming their fair share of territory, but at least now there is more room for decidedly midrange decks such as this. Before, decks like this couldn't really compete with the more broken Cloudpost or Temporal Fissure decks, even though they did see some play. Now, I think that playing a midrange deck could just be a smart idea, especially if the deck has good matchups against the aggro decks you predict will be popular. 
+
+</div>
 
  ![Gray Merchant of Asphodel](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Gray%20Merchant%20of%20Asphodel&options=) 
 

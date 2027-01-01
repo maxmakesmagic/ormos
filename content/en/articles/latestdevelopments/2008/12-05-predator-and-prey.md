@@ -76,7 +76,11 @@ archive_source:
   sha256: b5f65150ee92db7e9f9f0b120216446a0caebf1be527f94039c70d3cd07aca2b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In this article I'm going to go over some of the back story of Jund. I will talk about how it changed its major mechanic twice during development and reveal some of the comments we made to shed some light on why we did what we did. 
+
+</div>
 
 Before I do that, though, I want to give a little back story on some of the people who helped design and develop Jund. I was digging around for information on some of the R&D members and I happened upon their character sheets. I thought I would share them with you. Before I do I want to make it clear that this information is real, or at least was when it was recorded, and not just a silly but genius excuse for me to make fun of my co-workers ....
 

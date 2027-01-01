@@ -127,7 +127,11 @@ render_recovery:
 
  
 
+<div class="drop-cap">
+
 The Booster Draft portion of the tournament is already well underway, but there's a little bit of information still left over from yesterday. That is, last thing last night we showed you the [three pools that Jan van der Vegt, Thoralf Severin, and Fredrik Persson turned into 9-0 decks](/en/articles/event-coverage/2013/06-08-coverage-of-grand-prix-gothenburg-day-1). Did you take a look at those? Build your own decks? If not, I highly recommend you do that first.
+
+</div>
 
 Got your decks ready? Then it's now time to reveal what the three players actually build:
 
@@ -565,7 +569,11 @@ Then, for the final game of the match, Summersberger's mana troubles increased e
 
  
 
+<div class="drop-cap">
+
 In this all-German feature match, one duel was decided by color screw and another by mulligans. In the third game, Andre Müller's five-color deck malfunctioned, with a double mulligan leading to a chumpblocker by turn five as his only spell, while Max Schultze's green-white-red deck couldn't come up with a source of red mana in the second game, leaving [Ruination Wurm](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruination+Wurm) and [Foundry Champion](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foundry+Champion) stranded in his hand and leaving Schultze helpless as Müller's [Ripscale Predator](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ripscale+Predator) and [Tenement Crasher](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tenement+Crasher) finished the job in short order.
+
+</div>
 
 ![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration//mtg/images/daily/events/gpgot13/fm10-2-mueller.jpg)  
 *Andre Müller* 
@@ -623,7 +631,11 @@ In the end, Bergstöm didn't have the removal, and Estratti took the match sever
 
  
 
+<div class="drop-cap">
+
 What tournament **Magic** player doesn't dream of representing his or her country at the World **Magic** Cup (WMC)? For each country, the WMC team consists of the winner of the three WMC Qualifiers and the top player based on Professional Points in the 2012-2013 Season.
+
+</div>
 
 For Sweden, this year's WMC team consists of Joel Larsson, Elias Watsfeldt, Olle Rade, and Joakim Aberg. Hastags #ggrestoftheworld and #theworldtrembles have already been used to describe this team on Twitter.
 
@@ -696,7 +708,11 @@ The Swedish WMC team still has almost 2 months to get ready for the World **Magi
 
  
 
+<div class="drop-cap">
+
 Yesterday, Jan van der Vegt went 9-0 in the Sealed portion. Now, it was time for Booster Draft. Jan, a competitor at this year's **Magic Online** Championships Series, had done a ton of *Dragon's Maze*-*Gatecrash*-*Return to Ravnica* drafts in preparation. Many of those drafts were streamed live on his Twitch channel dzyl.
+
+</div>
 
 Jan hails from the Netherlands. Two out of the previous Grands Prix in Gothenburg were won by Dutch players: Jos Schreurs in 2001 and Jelger Wiegersma in 2003. If Jan would be able to 3-0 this draft, then he would be in prime position to make it into the Top 8, and keep the dream alive of becoming the third Dutch Grand Prix Gothenburg champion. Let's get to his draft!
 
@@ -811,7 +827,11 @@ Moving into the second draft with an 11-1 record, Jan is still in an excellent p
 
  
 
+<div class="drop-cap">
+
 We get to play with cards from *Return to Ravnica*, *Gatecrash*, and *Dragon's Maze* this weekend. There are plenty of interesting card interactions to be found across those sets. As the draft strategies evolve and players get a better grasp of the format, many competitors are trying to take advantage of combos. Throughout this weekend, I saw, overheard, and learned about many of them. Here are some of my favorite ones.
+
+</div>
 
 <table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Greenside Watcher" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Greenside+Watcher"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Verdant Haven" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Verdant+Haven"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
@@ -897,7 +917,11 @@ Double the Swine, double the fun. Double strike plus bloodrush leads to a ton of
 
  
 
+<div class="drop-cap">
+
 Going into the second draft of the day, with a score of 11-1 so far, Thoralf Severin potentially only needed one more win to clinch a Top 8 berth. Would he be able to draft a deck able to do that?
+
+</div>
 
 Well, at least things went off to a good start with a first pick of [Unflinching Courage](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unflinching+Courage) over [Armed & Dangerous](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armed+%2F%2F+Dangerous) and not much else. For his second pick, however, there was no Selesnya, green, or white option except for [Steeple Roc](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steeple+Roc). Grudgingly, Severin settled for [Zhur-Taa Druid](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zhur-Taa+Druid), passing among others [Carnage Gladiator](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnage+Gladiator) and [Azorius Guildgate](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Guildgate). Next, he passed [Selesnya Cluestone](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Cluestone), [Boros Mastiff](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Mastiff), and [Gruul Guildgate](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gruul+Guildgate) to pick up [Give & Take](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Give+%2F%2F+Take), followed by [Battering Krasis](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battering+Krasis) as his fourth pick.
 
@@ -926,7 +950,11 @@ Overall, he ended up with enough playables in red and green so as to keep white 
 
  
 
+<div class="drop-cap">
+
 The number of different color combinations that is seeing play today is mind-blowing. It didn't use to be that way: In triple *Return to Ravnica* and triple *Gatecrash* draft, we only had five Guilds to choose from, and the fast nature of those formats often pushed players towards streamlined 2-color beatdown decks. However, now that *Dragon's Maze* has entered to format, Limited decks are looking differently. There's just so much depth, and many players have drafted a 4-color deck today.
+
+</div>
 
 While the multicolored nature of this block is a lot of fun, it also raises a problem: How to name the 4-color decks? We have apt names available for the 2-color decks and some of the 3-color decks: Golgari, Azorius, Jund, etcetera. But how about the 4-color decks?
 

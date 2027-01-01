@@ -68,7 +68,11 @@ archive_source:
   sha256: 5cd22f206358982f79bab7a8e9facdef147a5559a00be77eba0944b8912a1157
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Where were you two Saturdays ago?
+
+</div>
 
 If you were one of hundreds of lucky planeswalkers, you were at the Sights of Zendikar party at the Penny Arcade Expo—or, as most people called it, the **Magic** party at PAX.
 

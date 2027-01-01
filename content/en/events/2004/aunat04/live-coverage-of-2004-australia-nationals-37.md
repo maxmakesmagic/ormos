@@ -74,7 +74,13 @@ render_recovery:
   - Darksteel Citadel
   occurrences: 30
 ---
-![](https://i.ormos.uk/11/70/1170f7df3a95c1c9d7b2d1b53ac827e5e2ef58de855963f82912ffeb125a709a.jpg) Greg Romans and Chris Nadebaum are both regulars to the Nationals scene, as both have previous Top 8s finishes. Greg's was way back in 1997 while Chris recorded his in 2003, so it's literally the old man against the young man.
+![](https://i.ormos.uk/11/70/1170f7df3a95c1c9d7b2d1b53ac827e5e2ef58de855963f82912ffeb125a709a.jpg)
+
+<div class="drop-cap">
+
+Greg Romans and Chris Nadebaum are both regulars to the Nationals scene, as both have previous Top 8s finishes. Greg's was way back in 1997 while Chris recorded his in 2003, so it's literally the old man against the young man.
+
+</div>
 
 Greg had toyed with his pet Deathcloud deck for the last month after finishing one ranking position outside the invited players and was determined to grind in, but to no avail. In a last-ditch attempt to play at Nationals, he switched to a friend's Ravager deck for the final grinder and rode it all the way into the Top 8. 
 

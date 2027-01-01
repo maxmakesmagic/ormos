@@ -257,7 +257,11 @@ render_recovery:
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Urza's Bauble" src="https://i.ormos.uk/11/2f/112f3d869f3018aba598b208072dfa3d73567fa3ff6a5b7eed27d9776cde3e09.jpg">&#10;          </a>&#10;        </div>&#10;      </div>&#10;      <br>&#10;      <i>The original cog!</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Magicthegathering.com has been throwing around a lot of combo terms lately, cogs and engines and whatnot. I first used cogs early on in my deck building years, back when *Ice Age* had just been released. I wanted to make a Tim deck. For those of you unfamiliar with who or what Tim is, it really has nothing to do with the 'Timmy' you hear so much about. Tim refers to the card Prodigal Sorcerer – a beloved card for many. When *Ice Age* came out it produced a second Tim in the form of Zuran Spellcaster. While that gave me 8 Tims, I wanted my deck to be composed entirely of Tims, so I needed about 20 or so more. This is where cogs came in…you see, *Ice Age* introduced Barbed Sextant (better known as Chromatic Sphere) and Urza's Bauble (the classic cog), along with many other spells called cantrips that did something inconsequential and then drew a card (eventually). By filling my deck with cogs I effectively made it smaller than a 60 card deck. The belief was that a 60 card deck with 4 Urza's Baubles might as well be 56 cards.
+
+</div>
 
 Today's deck uses a similar concept but in a more machine like fashion for machine week. Cogs are great for running through your deck, and engines are great for turning events into effects. This is how Bad Eggs was formed. This deck is actually an older deck that I am revisiting for this week. It is legal on ***Magic** Online* Extended, but not standard. Either way it isn't really a tournament powerhouse. It is more to illustrate a point and maybe have a little fun with your opponents, since you will be defeating them with really bad cards…Nate Heiss style. I forget exactly where the roots of this deck come from, but I believe it was the English – only they could manage to make a combo deck that was Red and Green.
 

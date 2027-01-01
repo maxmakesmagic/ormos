@@ -76,7 +76,11 @@ archive_source:
   sha256: 06e1b9e659d7a50edac083d63567c5daf3156e42679fb5c4ca587d46554572fe
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Summer is drawing to a close, so that means it's time to hit the books. For this class, that means the Comprehensive Rules and the other documents that make up the library of Magic rules knowledge. Several of you may have attended Saturday School before--and for the curious, we have an extensive history of lessons from Rune Horvik in the [Saturday School Archive](/en/articles/saturdayschool). Starting today, I will be your new teacher. My name is Carter. 
+
+</div>
 
 This series is called Saturday School for a reason. Your objective is to study and grow strong (to steal a classic phrase from The Dojo), and my objective is to help you do just that. This column focuses on helping people familiarize themselves with the rules. Many of the questions might seem basic, but they keep getting asked so that means there's more learning to be done. There will be both basic and intricate questions for all the hungry minds out there.
 

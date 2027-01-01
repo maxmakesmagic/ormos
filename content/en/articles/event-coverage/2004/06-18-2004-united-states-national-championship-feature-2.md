@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Mitchell Tamblyn](https://i.ormos.uk/8e/b4/8eb44f2baf60ba3099aeee660734d592a7f4a2f46605ba3ce73c21d97653a5ec.jpg)
 
+<div class="drop-cap">
+
 Mitchell Tamblyn is a seventeen-year-old Magic player from Phoenix, Arizona. He finished in the top 8 at Grand Prix: Oakland earlier this year, and came in 13th at Pro Tour: San Diego in May. He 3-0'd the first Constructed portion of Nationals this year, which, by his own estimation, is a miracle, since he considers himself a Limited Specialist.
+
+</div>
 
 Mitchell: "When I sat down, I planned to force White… if it had been before *Fifth Dawn*, I probably would have gone Green with the [Fangren Hunter](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fangren+Hunter), but I figured people have started drafting Green again, since Sunburst seems pretty decent in the last pack.
 

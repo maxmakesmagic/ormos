@@ -117,7 +117,11 @@ render_recovery:
   reason: The archived link runs JavaScript. The preview kept its text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When Phage killed Ixidor's love, Ixidor created the ultimate instrument of revenge: **Akroma, Angel of Wrath**, a terrifying angel who bore the face of his slain lover.
+
+</div>
 
 Akroma was such an influential figure in the *Onslaught* Block storyline that she appeared in many different pieces of art in those sets. See if you can identify the card depicted by its art, below. Click once for a hint—click a second time for the answer.
 

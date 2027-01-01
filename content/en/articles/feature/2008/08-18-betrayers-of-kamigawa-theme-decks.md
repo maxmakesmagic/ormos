@@ -64,7 +64,11 @@ render_recovery: []
 
 <h3 id="deck1"><img src="https://i.ormos.uk/7f/0d/7f0dfba0b8113046cd6b65f2aa1c1979d3a42af79a404fbd5111c626528826ec.jpg" alt="">Dark Devotion</h3>
 
+<div class="drop-cap">
+
 The “Dark Devotion” deck depends on powerful Demon Spirits, called oni, and the Ogres that worship them. The key to success with the deck is getting both Ogres and Demons into play at the same time. Their combined size and strength should be too much for your opponents to deal with.
+
+</div>
 
 Ogres are pretty big creatures by themselves, but many of them get even better when you have a Demon in play. Villainous Ogre becomes a 3/2 regenerating attacker that will be very hard for your opponents to stop. A charged-up Bloodthirsty Ogre can tap to take out an enemy creature every turn if one of its oni masters is around. If you have Ogres but haven’t drawn a Demon, why not make your own? Oni Possession makes any creature it enchants into a big bad Demon, so all your special abilities that need a Demon in play will suddenly turn on.
 
@@ -90,7 +94,11 @@ To improve the “Dark Devotion” deck, try adding more Demons to make sure you
 
 <h3 id="deck2"><img src="https://i.ormos.uk/de/bc/debc1f28cabea9177d262f61db788cbd98728c53fc3928d95384200c59fb64a7.jpg" alt="">Ninjutsu</h3>
 
+<div class="drop-cap">
+
 The “Ninjutsu” deck focuses on the coolest creature type of all—Ninja. Ever wanted to draw extra cards every turn? Bounce every creature your opponents play right back to their hands? With Ninja at your command, you can do all that and more. Get your creatures past your opponents’ defenses early and often so that you can use the ninjutsu ability to maximum effect.
+
+</div>
 
 Ideally, your first few turns will go like this: Start with a cheap creature like Teardrop Kami or Soratami Cloudskater. If your opponent doesn’t play a creature early on, use the ninjutsu ability to put Ninja of the Deep Hours into play as soon as possible and start drawing extra cards. Play out more cheap creatures, and then if your opponent musters a potential blocker, sneak in a Mistblade Shinobi using a flier or other unblocked attacker and return your opponent’s creature to his or her hand. While your Ninja are going on the offensive, you can hide behind good blockers like River Kaijin, Kaijin of the Vanishing Touch, and Tomorrow, Azami’s Familiar. All those creatures work wonders at slowing enemy attacks.
 
@@ -114,7 +122,11 @@ To improve the “Ninjutsu” deck, add more one-mana creatures like Teardrop Ka
 
 <h3 id="deck3"><img src="https://i.ormos.uk/e0/9e/e09eddfcbb7e8eaec6f3e78e01d4f9443acf4e8264fe627b40334e9d00d5cc80.jpg" alt="">Rats&#x27; Nest</h3>
 
+<div class="drop-cap">
+
 Beware the Rats of Takenuma! The quick creatures of the "Rats' Nest" deck will gnaw away your opponents' life totals while its powerful discard and destruction spells tear apart any defenses. With eleven creatures that cost one or two mana, you're sure to get off to a fast start. If your opponent gets some blockers out, you have Horobi's Whisper and Befoul to blow them away and keep attacking. And just as your opponents are getting ready to play their most powerful, expensive spells, you can play Three Tragedies or use your Nezumi Bone-Reader to make them discard their hands and leave them with nothing. With no options and no hope, the opposition should quickly fall to your growing Rat horde.
+
+</div>
 
 The deceptively simple 2/1 Nezumi Cutthroat is a great card in this deck. The Cutthroat has fear and can't block, so it stays out of most fights with other creatures, but this Rat can deal a lot of damage to your opponent in a hurry. Enchanting it with Midnight Covenant can increase the hurt considerably. If you have a Ninja in your hand, an unblocked Cutthroat also provides the perfect conduit for its ninjutsu ability.
 
@@ -138,7 +150,11 @@ To improve this deck, look for spells that help Rats. The *Champions of Kamigawa
 
 <h3 id="deck4"><img src="https://i.ormos.uk/76/96/76964d9822d9595ac8221df6e81c41b3040516ad502d246cc02ef88ece5fe1af.jpg" alt="">Spiritcraft</h3>
 
+<div class="drop-cap">
+
 Permanents with "spiritcraft" have abilities that trigger "whenever you play a Spirit or Arcane spell." Since nearly every nonland card in the "Spiritcraft" deck is either a Spirit or an Arcane spell, nearly every spell you play has the potential to generate two, three, or even more bonus effects for free! With all these crazy abilities at your disposal, a properly timed Arcane spell can send your opponent's head—and creatures—spinning.
+
+</div>
 
 Most of the time, you'll want to play your Spirit creatures before you attack so that your other creatures will benefit from those spiritcraft abilities before combat. The best time to use your Arcane instants, however, is right after your opponent blocks (or right after you block). Say you attack with Horizon Seed, Kami of the Hunt, and Scaled Hulk. After your opponent blocks, you play Blessed Breath. Because each of your three spiritcraft creatures generates a bonus effect, not only will you give a creature protection from a color, but Kami of the Hunt gets +1/+1 and the Hulk gets +2/+2, plus you'll get to regenerate a creature. Not bad for playing one simple spell! Better yet, if you then play *another* Arcane spell, you get all those extra effects again! Since your opponents can't be sure how many Arcane cards you have in your hand, they'll never know exactly how to handle your creatures.
 

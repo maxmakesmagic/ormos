@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Welcome, laboratorians! Today is a very special edition of from the lab. [Three weeks ago](/en/articles/from-the-lab/2014/04-16-pick-a-number), I asked you all to vote for a non-**Magic** topic and promised to write an article and build some decks around the winning idea. Here are the results.
+
+</div>
 
 <table><thead><tr><th colspan="3"><b>Non-Magic Topics of Interest </b></th>&#10;		</tr></thead><tbody><tr><td>Girls</td>&#10;			<td>1053</td>&#10;			<td>22.5%</td>&#10;		</tr><tr><td>Why I'm So Darn Sexy</td>&#10;			<td>968</td>&#10;			<td>20.7%</td>&#10;		</tr><tr><td>Dinosaurs</td>&#10;			<td>615</td>&#10;			<td>13.1%</td>&#10;		</tr><tr><td>Science Fiction</td>&#10;			<td>530</td>&#10;			<td>11.3%</td>&#10;		</tr><tr><td>The Most Dangerous Things I've Ever Done</td>&#10;			<td>426</td>&#10;			<td>9.1%</td>&#10;		</tr><tr><td>Why I Play Games</td>&#10;			<td>226</td>&#10;			<td>4.8%</td>&#10;		</tr><tr><td>College</td>&#10;			<td>215</td>&#10;			<td>4.6%</td>&#10;		</tr><tr><td>College</td>&#10;			<td>148</td>&#10;			<td>3.2%</td>&#10;		</tr><tr><td>High School</td>&#10;			<td>138</td>&#10;			<td>2.9%</td>&#10;		</tr><tr><td>Movies</td>&#10;			<td>130</td>&#10;			<td>2.8%</td>&#10;		</tr><tr><td>Sports</td>&#10;			<td>81</td>&#10;			<td>1.7%</td>&#10;		</tr><tr><td>Cars</td>&#10;			<td>66</td>&#10;			<td>1.4%</td>&#10;		</tr><tr><td>Travel</td>&#10;			<td>55</td>&#10;			<td>1.2%</td>&#10;		</tr><tr><td>Family</td>&#10;			<td>36</td>&#10;			<td>0.8%</td>&#10;		</tr><tr><td><b>Total</b></td>&#10;			<td><b>4687</b></td>&#10;			<td><b>100.0%</b></td>&#10;		</tr></tbody></table>
 

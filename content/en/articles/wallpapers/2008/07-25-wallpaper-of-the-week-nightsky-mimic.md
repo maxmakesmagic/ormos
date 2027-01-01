@@ -59,7 +59,11 @@ archive_source:
   sha256: 45e2b8cd8eaecd0804b6e6bff601675805957b42fbf284955356f7a61c0ac4c4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Franz Vohwinkel's **[Nightsky Mimic](https://web.archive.org/web/20080725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightsky+Mimic)** from the *Eventide* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/a7/02/a70283f8447a59ee6445bcdc2c8d84710a677815985c33778a69fced290b49b0.jpg)
 

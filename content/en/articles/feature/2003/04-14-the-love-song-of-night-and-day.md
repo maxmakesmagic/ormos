@@ -84,7 +84,11 @@ archive_source:
   sha256: 8d110911c7557667a5e40e7d082023842f72a5bea5b4a034ec06a443ed7df70b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The [Ask Wizards](/en/articles/feature/2003/04-01-ask-wizards-april-2003) mailbox is bombarded each week with questions about the flavor and setting of **Magic**. Most of the questions are about the current expansions… why Akroma looks the way she does, or why Soldiers have no mouths. But one older topic that seems to generate a lot of mail is "The Love Song of Night and Day."
+
+</div>
 
 "Is 'The Love Song of Night and Day' a real poem? Is it printed anywhere?" the questions ask. And fine questions those are. After all, the title is attributed to the flavor text of seventeen cards in the *Mirage* and *Visions* expansions.
 

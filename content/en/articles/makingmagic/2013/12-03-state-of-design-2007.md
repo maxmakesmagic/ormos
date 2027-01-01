@@ -78,7 +78,11 @@ archive_source:
   sha256: 49a471abf929f0c315319b478e45af050f4d0da388acb7d8ae205cd63fa6d3c9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Woo hoo, I'm in the big box! Hi mom. Wondering where the feature article is for today? Have no fear. It'll be here on Thursday bigger and better than ever. I wouldn't miss it, as we're showing off something that in my college town (that would be Boston for those that don't remember minutia like that) we'd refer to as "wicked awesome." But that's Thursday. Let's focus on today.
+
+</div>
 
 When I became Head Designer I started a tradition of writing a column each year dedicated to talking about where I see the current design of the game and discussing what plan I have for the future. For the non-American readers, this idea is based on a yearly speech the U.S. President makes called the State of the Union address. This is my third State of Design column. The [first one](/en/articles/makingmagic/2005/08-29-state-of-design-2005) was right before *Ravnica* block, and [the second](/en/articles/greatdesignersearch/2006/08-21-state-of-design-2006) was last year just before *Time Spiral* block. As *Lorwyn* Block (and "Jelly" Block) is on the horizon, I felt it was time to drag out my podium and write my yearly column.
 

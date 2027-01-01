@@ -88,7 +88,11 @@ archive_source:
   sha256: cafe7364fe154a3b87e1efa50f413a75feb7deb187638478bede31d6054c8042
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I sat in front of my computer for a good 45 minutes before deciding to write for today what I had planned to write about next week. I think once you're done reading it you'll understand why I drew such a blank. Sometimes, when you have corn stuck in your teeth, you just can't concentrate on clipping your fingernails. I have had a bit of info stuck in my craw like corn from Satan's cob, and today I am busting out the floss.
+
+</div>
 
 Consider these questions:
 

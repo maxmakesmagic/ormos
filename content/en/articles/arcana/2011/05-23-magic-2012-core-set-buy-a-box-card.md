@@ -71,7 +71,11 @@ archive_source:
   sha256: 97a69378cda963f7086667ac55cb0a083271ae97513a23e8b36c82e642a77ba0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You might have heard of the "buy-a-box" card that we mention each time there's a new set. It's a free alternate-art premium card that's given to the first twenty people to buy a Booster Box at participating locations. And if you hadn't, you have now! The Buy-a-Box card for the ***Magic** 2012* Core Set is Chandra's Phoenix, and it looks like this!
+
+</div>
 
 ![Chandra's Phoenix](https://i.ormos.uk/11/fe/11fe0f7e6db0cc61266fd8b03af6126c956a8e4797bfe269286700dd98edd657.jpg)\
 

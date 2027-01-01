@@ -43,7 +43,11 @@ archive_source:
   sha256: e79d4abbbdabbe405d51a99bdbc2f73406848e5564134b9bc4f311f9f1688ede
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Every year at US Nationals, hundreds of players show up on Thursday to try their hand at the "meatgrinders", a series of single elimination tournaments that each qualify four lucky individuals. This year there were a full seven of these tournaments, four Constructed and three Limited, with the first one beginning at 9 AM and the last one at the stroke of midnight.
+
+</div>
 
 There have been many high-profile players who have qualified in the Grinders in the past. Eugene Harvey made the National team in 2001 after winning the first Grinder of the day. Craig Wescoe, Jon Finkel, Bryce Currence, and Ben Stark are all name players who have emerged victorious from at least one of these grueling tournaments.
 

@@ -70,7 +70,11 @@ archive_source:
   sha256: 604047d1552403afc997412ef83a1eba2d001163e03d20cf3a8df40e79c48bc4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Nils Hamm's [Sewer Shambler](https://web.archive.org/web/20121128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sewer+Shambler) from [*Return to Ravnica*](https://web.archive.org/web/20121128000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/returntoravnica) . Enjoy.
+
+</div>
 
 There are other Golgari wallpapers you might not have seen! Check out the [Golgari Fan Kit](https://web.archive.org/web/20121128000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/guilds/golgari) for wallpapers of [Korozda Guildmage](https://web.archive.org/web/20121128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Korozda+Guildmage); [Rites of Reaping](https://web.archive.org/web/20121128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rites+of+Reaping); and [Jarad, Lord of the Golgari](https://web.archive.org/web/20121128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jarad%2C+Lord+of+the+Golgari)!
 

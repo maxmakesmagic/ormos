@@ -61,7 +61,11 @@ render_recovery: []
 ---
 ### Dennis Stone vs. Gabriel Nassif
 
+<div class="drop-cap">
+
 Belgium's Dennis Stone might be relatively new to the Pro Tour, but he's made the most of it. Debuting at Austin, he went on to finish 42nd at Worlds in Rome. Already off to a 6-0 start here in San Diego, Stone has his sights set on a Sunday berth.
+
+</div>
 
 ![](https://i.ormos.uk/cf/e3/cfe37888cc87538f19cf6671ed3d8373d84edcc1dad4e779de8d1099d92a38c5.jpg)*Dennis Stone is a rookie to watch, aaaaaaand there's that creepy doll again.*  
 

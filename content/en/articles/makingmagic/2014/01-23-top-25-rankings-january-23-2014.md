@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 62f78285210b5e31a5c25109af63f230dc05aa3ef1e3eba7f054d116916cf35c
 ---
+<div class="drop-cap">
+
 The **Magic** Top 25 Pro Rankings are back in full swing here in 2014, and another Pro-packed weekend has seen plenty of movement in the table, so let's get to it. 
+
+</div>
 
 [Sacramento, California](/en/events/2014/gpsac14/martell-displays-mastery-of-theros-in-sacramento), hosted close to 1,900 players, all trying to navigate their way through *Theros* Sealed Deck, before the remaining hopefuls faced six more rounds of *Theros* Booster Draft on Day Two. With No. 1 Ben Stark analyzing all the action from the commentary booth, there was a chance for several of his rivals to close the gap. Among them was [Pro Tour *Gatecrash*](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour) Champion Tom Martell, who came into the weekend with 16 Pro Points this season, despite a relatively light travel schedule. As Day Two progressed, many of the most recognizable names fell by the wayside, but Martell kept on trucking. As the Top 8 were announced, it was clear that Martell had the edge on experience over all his rivals for the title. This was his fifth Grand Prix Top 8, and only Aaron Lewis of the other seven had seen final-table action before. 
 

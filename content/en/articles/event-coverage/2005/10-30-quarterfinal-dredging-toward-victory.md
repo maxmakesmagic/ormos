@@ -43,7 +43,11 @@ archive_source:
   sha256: c4a52d988d09164f1689dabf952d1901b51faf84a5aa9e350a8419e175b2ec99
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ryuichi Arita did not get the matchup he was looking for. Kenji Tsumura's elegant [Dredge](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dredge)atog deck has many strong answers for Arita's threats, along with a [Life](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life) from the Loam card-advantage engine that is almost impossible for Arita to stop. His deck got him this far, but facing down not only [Psychatog](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) and counters but [Pernicious Deed](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed) and [Putrefy](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrefy) as well, with [Isochron Scepter](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter) and [Chrome Mox](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox), and taking home three games was going to be even harder.
+
+</div>
 
 ![](https://i.ormos.uk/db/dc/dbdcae61436060ef9883d5c5ef6fb4bcec3860209e2a034464e6e95c2d250116.jpg)*Two powerful Japanese players battled for the right to move on to the semifinals.*
 

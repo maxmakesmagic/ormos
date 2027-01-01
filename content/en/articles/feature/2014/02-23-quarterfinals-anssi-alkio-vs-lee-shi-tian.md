@@ -70,7 +70,11 @@ archive_source:
   sha256: daffa88b1ec29cb895a63f94459f04d62ea9476ad48375e8be9502276168399e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Though they share the same colors, the two decks featured in this Quarterfinals match could not be any different. Finland's Anssi Alkio made his way to his first Top 8 on the back of a 9-0-1 record in the Modern rounds of the tournament, choosing to run an updated version of U/R Twin, a very potent combo deck capable of an immense amount of disruption, as well as the potential for an explosive final turn. Opposite him is Lee Shi Tian from Hong Kong playing an innovative UR [Blood Moon](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)-based control deck called Blue Moon. The deck is designed to take advantage of most Modern decks' reliance on nonbasic lands for their mana base.
+
+</div>
 
 ![](https://i.ormos.uk/57/0b/570b2efaa99ef070bd444c86bc61a4ea0dcce399be7e984c90271ad084655466.jpg)
 

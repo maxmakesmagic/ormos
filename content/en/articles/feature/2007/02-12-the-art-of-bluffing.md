@@ -84,7 +84,11 @@ archive_source:
   sha256: b66775f201d8f6d510e310c51cf505c2ba02d2745ea23d8cfde72b8481516103
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Greetings to all faithful readers of magicthegathering.com.
+
+</div>
 
 ![cursed_scroll](https://i.ormos.uk/c6/ca/c6ca566b3de9d58dc6844431ec42b2989e4d9deb010b36854c9d2cc3512fb742.jpg) This is the first time I've written for the official web site of the card game I have loved and played for 8 years, and trust me, I feel honored to do so. I love the people who play Magic, I love the changes these magical cards have made for me, and most importantly, I love the art of writing strategy-based articles to share with the people in the community. The theme for this week is Bluff Week, which is probably the main reason why I am writing here. I have some experience in this subject, and for those of you who are not aware, I'd encourage you to watch the video coverage from [Pro Tour – Nagoya 2005](/en/articles/event-coverage/undated/komuro-finishes-the-rochester-2) (Quarterfinals, Part II) of the [quarterfinals match](/en/articles/event-coverage/2005/01-30-live-coverage-of-2005-pro-tour-nagoya-4) between me and Frank Karsten. I hope you all can feel the thrill and excitement of bluffing. As for bluffing, I have my rule of Five Ws, and here they are.
 

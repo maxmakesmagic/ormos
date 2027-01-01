@@ -1609,7 +1609,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Extended first: The week's Top 8 finishes...
+
+</div>
 
 [![](https://i.ormos.uk/6d/94/6d9454a7d12c1c62f49afa4e9ab527e2367c0fa0931c82549482816bd6c69c23.jpg)](/en/events/2008/hollywood08ptq/pro-tourhollywood-qualifying-season-top-8-decklists-64)
 

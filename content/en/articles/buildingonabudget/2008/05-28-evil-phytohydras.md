@@ -93,7 +93,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Greetings, my poppets! Have I gotten here through some gateway or parallel dimension? Am I a rampaging Id to Ben's normally in-check Ego? And what is this "evil" anyhow? Am I evil just because I've drugged Ben, lathed him up in the finest of honey, and thrown him in a closet with crazed, starving weasels? No! I call that a public service for the greater good of **Magic**, it is!
+
+</div>
 
 <table><tbody><tr><td><b>Do you want to see pictures of drugged Ben, doused in honey, being eaten alive by starving, crazed weasels?</b> Evil Ben, you have named the one thing I wanted to see before I died!How could you do that to poor, non-evil Ben, you fiend?</td>&#10;		</tr></tbody></table>
 

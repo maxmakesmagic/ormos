@@ -1142,7 +1142,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I was very excited to learn that **magicthegathering.com** Editor and Magical Academic Ted Knutson had decided that this week would be Catnip Week. My imaginary pet tabby, Cringer II, was even more thrilled. What catnip had to do with slinging cardboard spells was unclear, but I had enough faith in Ted that I let it pass without comment. It wasn't until my first draft was rejected on the grounds that it was written in hairballs and had nothing to do with **Magic** that I realized something was up. Apparently, the hallucinogenic ramblings of a fictitious feline are not suitable content for this website. Who knew? Eventually, we figured out the whole Catnip / Cantrip thing. It was all just a big misunderstanding. 
+
+</div>
 
 With that said, welcome to Cantrip Week! For those who don't know, “cantrip” is **Magic** slang for “bathroom break.” It's also slang for those minor spells that feature the most excellent text, “Draw a card.” For our purposes today, I'll be using the second definition.
 

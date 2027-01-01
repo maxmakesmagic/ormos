@@ -100,7 +100,11 @@ render_recovery:
   - Stone Rain
   occurrences: 37
 ---
+<div class="drop-cap">
+
 Big-mana Post decks have posted fine finishes in a variety of formats. The deck's key cards—Cloudpost and Glimmerpost—are both commons, which let the.zzz pilot this EightPost deck to a 3-1 finish in a Pauper Daily Event on **Magic Online**.
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>the.zzz's EightPost</h2>

@@ -93,7 +93,11 @@ render_recovery:
   - Human Frailty
   occurrences: 28
 ---
+<div class="drop-cap">
+
 If you have been reading Daily Decks recently, you know that we [have not shied away](/en/articles/daily-deck/2012/07-05-teysa-tokens) [from dipping our toes](/en/articles/daily-deck/2012/07-13-token-artist) [into the pool](/en/articles/daily-deck/2012/07-16-die-hard-to-a-vengeance) that is [white-black](/en/articles/daily-deck/2012/08-02-lingering-pox). This week, we have a more traditional approach to the story that black and white typically tell. While we have recently seen things like infect, black and white more traditionally tell a story of life and death. What better way to show that off than with the newest in a line of powerful reanimation strategies in Standard?
+
+</div>
 
  ![Liliana of the Veil](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Liliana%20of%20the%20Veil&options=) 
 

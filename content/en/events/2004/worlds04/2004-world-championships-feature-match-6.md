@@ -87,7 +87,13 @@ render_recovery:
   - Stifle
   occurrences: 56
 ---
-![](https://i.ormos.uk/26/08/2608f17c5d823f4fbec81af0c9837c6e9ddd5c794b4730aef08fdf15f88c2e8d.jpg) Anton Jonsson has made two Top 8's this year but both have come from limited Pro Tours. He placed in the Top 3 of Swedish Nationals so he is representing Sweden along with teammates Carl Thille and Simon Carlsson. Heading into round 4, they were 2-1, 1-2 and 0-3, respectively, so they need some wins to keep themselves in the Team Competition.
+![](https://i.ormos.uk/26/08/2608f17c5d823f4fbec81af0c9837c6e9ddd5c794b4730aef08fdf15f88c2e8d.jpg)
+
+<div class="drop-cap">
+
+Anton Jonsson has made two Top 8's this year but both have come from limited Pro Tours. He placed in the Top 3 of Swedish Nationals so he is representing Sweden along with teammates Carl Thille and Simon Carlsson. Heading into round 4, they were 2-1, 1-2 and 0-3, respectively, so they need some wins to keep themselves in the Team Competition.
+
+</div>
 
 Jonsson played Goblins with Skullclamp at Swedish Nationals but decided on white-blue control because of the good matchups it has versus Affinity and Goblins. Jonsson knows that Jin Okamoto was playing Tooth and Nail, which Anton felt was a bad matchup. For the first game he didn't have enough hard counters to stop the Tooth and Nail from resolving and he decided not to include much in the way of sideboard answers either.
 

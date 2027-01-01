@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ## Ben Lundquist vs. Ben Zoz
 
+<div class="drop-cap">
+
 Up-and-comer Ben Lundquist used his 'Tron to defeat Alex Sittner in the quarterfinals, while Zoz used [Persecute](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Persecute) to annihilate Tim Aten's hand and move one step closer to the title of 2006 National Champion.
+
+</div>
 
 With 15 Pro Tour points and counting, Lundquist has staked his claim as a contender for the Rookie of the Year title. But in order to represent Team USA, he'll have to get through Ben Zoz, who's been there, done that, and would like nothing more than be there, do that once again.
 

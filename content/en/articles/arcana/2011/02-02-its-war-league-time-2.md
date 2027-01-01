@@ -62,7 +62,11 @@ render_recovery: []
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;            <hr>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;      <h3> Starting February 4, 2011</h3>&#10;&#10;&#10;&#10;&#10;&#10;<div id="storelocatorsearchbox1567886052">&#10;    <img src="https://i.ormos.uk/89/88/89880afc17b67cf3336e773b09744e5cc870cac0995abb1caf6595d812315413.png">&#10;    <div>Find a War League Near You!</div>&#10;    <div>Find a War League Near You!</div>&#10;    <img src="https://i.ormos.uk/aa/2d/aa2d856b8b1852be77c7f1ab5a2a8d77bb1a0a6905da307d9b4e020d21db0d65.png">&#10;    <div id="storelocatorinput1567886052">&#10;        &#10;        <div id="storelocatorsearchbutton1567886052"></div>&#10;    </div>&#10;</div>&#10;&#10;&#10;&#10;<div>&#10;&#10;</div><hr></td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 The war between the Phyrexians and the Mirrans is [coming to your store](/en/events/2011/warleague-mbs/mirrodin-besieged-war-league) in the form of the War League. Everyone's going to pick a side, and then every match everyone plays will help establish your store as either Phyrexian or Mirran turf. Soon (or possibly already) there's going to be a chart like this up on the wall:
+
+</div>
 
   
 

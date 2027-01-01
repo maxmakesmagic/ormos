@@ -63,7 +63,11 @@ archive_source:
   sha256: 1ec32ed0e7a392398139b5cd21117e58e5187aa9f259f48d01a53b4b7c4c1bf8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 [Yesterday](/en/articles/arcana/2007/08-22-onslaught-environment-skirk-ridge) we looked at the Skirk Ridge, the area of Otaria dominated by goblins. Today we look at Otaria's Wirewood Forest and its elvish denizens.
+
+</div>
 
 The look of Wirewood is defined by its tall, thin, light-barked birch trees. The backgrounds of many green *Onslaught* block cards show their trunks lined up shoulder to shoulder.
 

@@ -70,7 +70,11 @@ archive_source:
   sha256: 2f1adb9a1799836a151534d6e3df66e17868669b1a9754aeb5b80ed37f96591d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 At Gen Con 2009, *From the Vault: Exiled* went on sale. As you can perhaps imagine, it was a hot ticket. People started lining up the day before. So because we didn't want people to be stuck in line all that time, we handed out tickets at 9:00 AM to the people in line so that they'd be able to come back later and get their product.
+
+</div>
 
 Except instead of tickets, we used, well, **Magic** cards. Specifically, *From the Vault: Dragons* cards that didn’t meet our quality control standards. Observe!
 

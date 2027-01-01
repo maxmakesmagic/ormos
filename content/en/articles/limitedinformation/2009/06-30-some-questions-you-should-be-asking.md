@@ -86,7 +86,11 @@ render_recovery: []
 
 ![](https://i.ormos.uk/73/4b/734b256016fa4c3a8c6bbb208ee65631e962e2e80f4347e3c5229970d04ac1be.jpg)  
 
+<div class="drop-cap">
+
 I'm sure you both hear and ask yourself questions like these all the time when you play limited. Why am I sure? Because every one of these questions need to be answered in order for your game (or draft, or deck construction) to progress.
+
+</div>
 
 But these types of questions don't actually mean anything.
 

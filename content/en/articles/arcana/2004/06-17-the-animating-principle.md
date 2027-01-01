@@ -176,7 +176,11 @@ render_recovery:
 
 ![Karn's Touch animates a Darksteel Forge](https://i.ormos.uk/fa/70/fa70fc36539b23e789fbdf6e4bec8961d4df2cea2b1cbba370164d42f7114c7a.jpg)
 
+<div class="drop-cap">
+
 Imagine a 7/7 Altar of Shadows slithering toward you, or an indestructible, 9/9 Darksteel Forge wrenching itself free of its foundation and crashing into combat. If you like that sort of thing, we've got some spells for you.
+
+</div>
 
 Planeswalkers have been animating enormous artifacts since the time of the *Limited Edition Alpha* set, and the current *Mirrodin* block hasn't slowed them down any. Want an old-school combo? Enchant Aladdin's Lamp with Animate Artifact and swing for 10. Want some more animated-artifact goodness? Check out these tricky transmogrifying spells, old and new: 
 

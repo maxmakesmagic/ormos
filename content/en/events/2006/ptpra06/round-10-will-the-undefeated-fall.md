@@ -310,7 +310,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Coming into this round Rasmus Sibast of Denmark is still undefeated, having run three consecutive tables so far to find himself at a very comfortable 9-0 with just two drafts left. Right behind him is Olivier Ruel of France, at 8-1.
+
+</div>
 
 ### Game 1
 

@@ -404,7 +404,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 We return to our column, already in progress.
+
+</div>
 
 [Last week's column](/en/articles/singlecardstrategies/2004/10-27-kiki-jiki-mirror-breaker) was a fun one – Scott Johns managed to get me to change topics in midstream by suggesting I write about Kiki-Jiki, Mirror Breaker and my very fun deck from this year's Wisconsin State Championship tournament. I've never really been one to shy away from fun requests, so I happily acquiesced. Of course, I had had another column in mind before that…
 

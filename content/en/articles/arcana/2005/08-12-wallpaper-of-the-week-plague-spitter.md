@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Chippy's **Plague Spitter** from the *Invasion* set. Enjoy.
+
+</div>
 
   
 

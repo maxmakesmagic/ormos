@@ -118,7 +118,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 *Lorwyn's* greater elementals are ethereal manifestations of concepts or dreams in the form of a surreal combination of animal elements. The art descriptions given to the artists for these cards got across this idea in bizarre style. 
+
+</div>
 
 > *This large creature is an elemental of undoing and forgetting. How to represent it is up to you. One idea is to show a creature with a many-legged giant newt or lizard body, and the face of tawny frogmouth (an owl with an unusually large mouth). The creature's large mouth is the source of the weirdness in this case, with blue light and vapor coming from it, and a fog like that from dry ice around its feet. At its hind end the creature seems to be dissipating into its own fog, as though slipping out of reality.*
 

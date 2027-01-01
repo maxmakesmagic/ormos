@@ -60,7 +60,11 @@ archive_source:
   sha256: b02deaf84e9acb28c4dbe89fa7a552db9e356130f91e243059100c3bcb8ea158
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Gruul, of all of Ravnica's varied guilds, never lost touch with the wilderness. Today we take a look inside the style guide for *Guildpact* to see how they use all kinds of packbeasts and monsters for distinctively Gruul purposes.
+
+</div>
 
 A style guide is a document of text and reference illustrations used to guide artists who work on a **Magic** set. The concept illustrations shown in this Arcana are all by *Guildpact's* lead conceptual artist, D. Alexander Gregory.
 

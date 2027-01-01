@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
+<div class="drop-cap">
+
 What happens when you have a format with almost no counterspells and little efficient removal?
+
+</div>
 
 Timmy runs wild!
 

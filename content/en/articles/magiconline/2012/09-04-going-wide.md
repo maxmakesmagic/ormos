@@ -68,7 +68,11 @@ archive_source:
   sha256: 6baa4580410b65746097aa74933eaea73b236631b04dca327dda3f1a5ee307b2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Greetings, **Magic Online** players! For those of you who took part in the Sneak Peek of the **Magic Online** beta client in July, thank you—and special thanks to those who took the time to send us feedback, whether [in email](http://wizards.custhelp.com/), [on Twitter](/en/articles/magiconline/2009/08-25-coming-soon-to-magic-online), [on the forums](https://web.archive.org/web/20120904000000/http://community.wizards.com/go/forum/view/75846/135046/Magic_Online_General), or through surveys. Input from our players is incredibly valuable as we work toward making the new **Magic Online** available.
+
+</div>
 
 The **Magic Online Beta Client:** Recent Changes at a Glance  
 

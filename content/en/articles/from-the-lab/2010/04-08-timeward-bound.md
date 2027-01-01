@@ -139,7 +139,11 @@ render_recovery:
   - Sprouting Vines
   occurrences: 81
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab! Today marks yet another day in the *Rise of the Eldrazi* preview span. Already we've seen many crazy quirks and interesting themes, whether it be the titanic Eldrazi themselves in all their annihilating and colorlessness, or the tripartite text boxes of the "levelers." Other cool themes that I can pick out from the slowly growing Visual Spoiler include a definite slant towards defenders and an emphasis on Auras, particularly of the totem armor variety. Of course, if you've been paying attention to these weeks of previews, you probably don't need reminders of these major themes.
+
+</div>
 
 However, there is one keyword that I haven't mentioned yet. It's an interesting one, being the latest in a long line of keywords specific to instants and sorceries. I speak, of course, of rebound. And no, I'm not talking about Dwight Howard's greatest skill when I speak of "rebounding" (although in both instances, Magic is involved).
 

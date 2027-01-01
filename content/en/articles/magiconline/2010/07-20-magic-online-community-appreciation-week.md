@@ -68,7 +68,11 @@ archive_source:
   sha256: 6ea7f41af0ee86e03cac81134ad83cef05f4f3914c6a39d1e5259ff9dd980f84
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We just want to say congratulations on your [2010 Community Cup win](https://web.archive.org/web/20100720000000/https://magic.wizards.com/en/events/coverage/community-team-captures-cup) once again! Players who contributed to the Community Cup strategy threads will be receiving their *Mirrodin* Block draft set shortly and the Community Cup *Mirrodin* Block Draft Queues will start on Friday, July 23. 
+
+</div>
 
 For those of you who were not able participate in the Community Cup threads, don't fret...we have decided to make this whole week Community Appreciation Week! Beginning after the downtime Wednesday, July 21, we will have a bunch of events planned just for you.
 

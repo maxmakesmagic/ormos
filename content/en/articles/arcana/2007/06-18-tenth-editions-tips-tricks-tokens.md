@@ -78,7 +78,11 @@ archive_source:
   sha256: a0e6670f1727298bab885b574b5f728adc08c026eefe58fb75e7a70a297c8430
 render_recovery: []
 ---
+<div class="drop-cap">
+
 At [**Magic** Game Day](/en/events/2007/07gameday/magic-the-gathering-worldwide-game-day) you'll see that there are sixteen thin, rectangular objects inside every *Tenth Edition* booster pack: fifteen **Magic** cards, and a bonus card.
+
+</div>
 
 ![](https://i.ormos.uk/0d/6c/0d6c4e05ba5d38c9fafa5d3cfd360148cfbf0ac61e110bff5682e54915c8fa6e.jpg)
 

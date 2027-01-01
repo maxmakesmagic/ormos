@@ -182,7 +182,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 As Anton Jonsson and Antoine Ruel were walking over to the feature match table, they chatted about their matchup. Anton was smiling grimly, knowing he was about to face an anti-control deck metagamed to the teeth against the black-white-green control deck he and his beach house cohorts were sporting. Anton sat down and immediately extended his hand to offer an intentional draw. The smile on Anton's face clearly conveyed how well he knew his opponent would be declining.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/8b/7d/8b7d42a7ad2eabc6783c5705776fc88cf4eaf2c1421af3737590d72fdf48d339.jpg"><br><i>Two of Europe's finest met in Round 2</i></td></tr></tbody></table>
 

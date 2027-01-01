@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 014b33303a93e28259ffcefb6f517058b25c681208e1702609d723131d6cbb43
 ---
+<div class="drop-cap">
+
 When you take a houseplant home from the garden center—bear with me here—you don't just plop it in the ground straight away. The first thing you do is *hurt* it a little by gently breaking up its roots. You intentionally disturb the in-grown root patterns caused by the shape of its plastic container—destructively, but with love—to prepare the plant for new growth. 
+
+</div>
 
 There's a lesson here. When you leave something to develop exactly the way it formed before, it can stagnate and settle into stiff, infertile patterns. Over time, tradition can begin to leech out of itself the very nutrients that made it valuable; precedent can become parasitism. So sometimes the best thing to do when faced with an established pattern is to gently break it up.
 

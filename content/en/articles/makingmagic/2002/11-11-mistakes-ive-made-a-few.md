@@ -84,7 +84,11 @@ archive_source:
   sha256: f2cd3882183fa8b5a8136d2bdca0fa0bc8f5dbfe3cf2c280f1dd48a8d55d18ca
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week I thought I’d let you in on a big designer secret. We make mistakes. Lots and lots of mistakes. For every success, I’d say we make twenty cards that fail miserably. Many of those cards are caught during design itself. And luckily there’s an entire development team there to catch the ones we miss. But even the developers can’t catch them all. That means that plenty of our mistakes make it to print. I’m willing to bet that you all have played with many of them. Some of which you may not even have been aware were mistakes.
+
+</div>
 
 In our defense, mistakes are a crucial part of the creative process. Part of innovation is exploring virgin areas of design space. New problems are hard to identify as you can’t use past history to catch them. This week I thought I’d take a look at a number of cards I’ve designed that I feel are mistakes. I’m not upset that I made the cards on this list. Hell, many of them I’m proud of. And if I could turn back time, most of them I’d do again.
 

@@ -318,7 +318,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Neither of these teams could have been happy to see the other team sit down adjacent to them at the draft table. On top of individual skill, both teams had practiced the format in particular. Players at this level remember what they passed and what got passed to them, building a picture of what's out there and what they are going to be facing. In a string of unlikely corner cases this match, as one team came up with a particular threat, the other team came up with The Most Perfect Answer anyone could possibly have against it. In fact, this happened not once, but three times.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/08/d9/08d9982dca4c0bee765e8c7fb4c7e9de52b349425a173286313a348bdc7a3dce.jpg"><br><i>Hall of Famer Jon Finkel and perennial black cloud Josh Ravitz square off against Frank 'The Fanatic' Karsten and countryman Roel van Heeswijk.</i></td></tr></tbody></table>
 

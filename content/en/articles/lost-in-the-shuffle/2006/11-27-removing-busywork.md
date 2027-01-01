@@ -88,7 +88,11 @@ archive_source:
   sha256: bb02e7e7a9aaf57647c6fae34714c9b493a1dd6d4b31363d27a5a7190fc93ad6
 render_recovery: []
 ---
-RecentlyI started teaching a class at the University of Washington. I knew I didn't want to teach a class in game design, since I don't trust myself to understand what I do when I design games, and certainly don't trust my ability to communicate it. So I decided instead to teach a class on the History of Games. As my notes began filling with dates that particular game forms were invented and how they spread, I began to suspect that this topic would be of interest to few people. It was the analogue of a history class that just taught names and dates – what I needed to do to bring the material alive was understand the reasons the history of games evolved the way it did – the characteristics of games, people, and cultures that drive game history. This was too big a topic for me to tackle in the short term, so I retreated to a class on the general characteristics of games, perhaps to return to the grand topic at some future date.
+<div class="drop-cap">
+
+Recently I started teaching a class at the University of Washington. I knew I didn't want to teach a class in game design, since I don't trust myself to understand what I do when I design games, and certainly don't trust my ability to communicate it. So I decided instead to teach a class on the History of Games. As my notes began filling with dates that particular game forms were invented and how they spread, I began to suspect that this topic would be of interest to few people. It was the analogue of a history class that just taught names and dates – what I needed to do to bring the material alive was understand the reasons the history of games evolved the way it did – the characteristics of games, people, and cultures that drive game history. This was too big a topic for me to tackle in the short term, so I retreated to a class on the general characteristics of games, perhaps to return to the grand topic at some future date.
+
+</div>
 
 ![](https://i.ormos.uk/32/81/32815f46ef200a90b9e0a6c7997a9b495929aeacd3fd977b0ba26fd9bf38c5d0.jpg)
 

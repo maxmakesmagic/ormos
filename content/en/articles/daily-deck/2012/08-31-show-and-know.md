@@ -105,7 +105,11 @@ render_recovery:
   - Viridian Shaman
   occurrences: 51
 ---
+<div class="drop-cap">
+
 I don't know if any name has officially been given to today's deck, but I hope that one sticks! Last weekend, while nearly 1,900 players were slinging Rancors and Unsummons over in Boston, a pair of Constructed tournaments were going on in Denver. We have showed you a Standard deck [already this week](/en/articles/daily-deck/2012/08-29-mile-high-midrange), but I figured it was time to show some love to Legacy as well. With the release of ***Magic** 2013*, the format got a new tool to work with that has been generating a lot of buzz.
+
+</div>
 
  ![Omniscience](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Omniscience&options=) 
 

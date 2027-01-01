@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Tapping and untapping creatures is the number one way to go infinite in Magic. With tons of ways to tap creatures to do things, and ways to do things to untap creatures, some of them are bound to sync up and form an infinite loop. Therefore, I'm always looking out for new tap and untap abilities, and *Born of the Gods* has a pretty interesting one.
+
+</div>
 
 ### Eater of the Deck
 

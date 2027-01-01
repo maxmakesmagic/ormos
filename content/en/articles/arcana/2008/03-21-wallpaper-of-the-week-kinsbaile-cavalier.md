@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Wayne Reynolds's **Kinsbaile Cavalier** from the *Morningtide* set. Enjoy.
+
+</div>
 
   
 

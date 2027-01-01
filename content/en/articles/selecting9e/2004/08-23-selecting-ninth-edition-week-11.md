@@ -136,7 +136,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 We're in the eleventh week of [Selecting *Ninth Edition*](/en/articles/selecting9e/2004/06-13-selecting-ninth-edition), and soon we’ll be all done. If you haven’t jumped in to vote yet, your chances are running out! Last week’s card vote was the duel of discard, pitting Blackmail against Addle. 
+
+</div>
 
 ![](https://i.ormos.uk/0d/8e/0d8e0bd08186ea537a749c62f474fa62283d1659f8dc2909a6c32eae546fe53d.jpg)  
 **Blackmail takes it in a close one!**  

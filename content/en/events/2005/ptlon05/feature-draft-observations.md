@@ -70,7 +70,11 @@ render_recovery:
   - Okiba-Gang Shinobi
   occurrences: 24
 ---
+<div class="drop-cap">
+
 By now we hope you've thoroughly reviewed the Top 8 draft with our new [Draft Viewer](https://web.archive.org/web/20130702132610/http://gatherer.wizards.com/magic/draftools/draftviewer2.asp?draftid=7_10_2005_3_34_53_0) and come to your own conclusions about the picks. Our coverage team was lurking behind the players during the Top 8 draft and here are some of their observations:
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/d9/0d/d90dd139e6edb647344a8cb13354f58a116d4b81d9b1cca8d3a1107f886111cc.jpg"></div><div><i>Geoffrey Siron had reason to be excited after the draft.</i></div></td></tr></tbody></table>
 

@@ -72,7 +72,11 @@ render_recovery:
 ---
 ### Sebastian Thaler vs. Matej Zatlkaj
 
+<div class="drop-cap">
+
 Germany is home not only to the Pro Tour this weekend, but also to some of the greatest players to have ever played the game. As Sunday action heats up, only one German is left to defend his homeland for the title of Pro Tour champion. That man is former Rookie of the Year Sebastian Thaler. Looking to rain on his parade is Slovak player Matej Zatalkaj. He's had a meteoric rise this weekend and would be all too happy to keep the title of Pro Tour–Berlin champion for himself.
+
+</div>
 
 ### Game 1
 

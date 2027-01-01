@@ -64,7 +64,11 @@ render_recovery: []
 
 <h3 id="deck1"><img src="https://i.ormos.uk/cb/35/cb354f56644e41ace5c62c7763be913eabdbe789b7e0679270836512c9b97ef1.jpg" alt="">Elves</h3>
 
+<div class="drop-cap">
+
 Goblins are impulsive, reckless, and have no long-term plans. Elves, on the other hand, are cool-headed, wise, and resourceful. Play smart, and you’ll win.
+
+</div>
 
 Your first order of business is simple: Survive the assault! The Goblins will blitz you with a combination of fast attackers and quick damage-dealing spells, hoping to end the game as soon as goblinly possible. Just hang on. Lead with your less important Elves and let them absorb the burn spells. Then play the Elves that will swing the game around. Don’t be afraid to block and trade creatures in combat. Use your [Giant Growth](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth)s to keep your Elves alive. Weather the assault and the Goblins will run out of steam.
 
@@ -88,7 +92,11 @@ Once the attack stops, you start taking over the game. Draw extra cards with [Ha
 
 <h3 id="deck2"><img src="https://i.ormos.uk/43/14/43147e703862d57f384c8c63d8f1eda7794201d91dbf4b710d0f29aafc1efedf.jpg" alt="">Goblins</h3>
 
+<div class="drop-cap">
+
 Elves are stodgy, timid, and always looking toward the future. Goblins, on the other hand, are fierce, fearless, and live for the moment. Play passionately, and you’ll win.
+
+</div>
 
 You’re faster than the Elves, so the plan is simple: Attack! If the Elves manage to amass an army, they’ll be very difficult to fight through—so don’t let that happen. Keep constant pressure on the Elves, force them into bad blocks, and use your damage-dealing spells and abilities to pick off key players like [Timberwatch Elf](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timberwatch+Elf). If they never get a chance to breathe, they’ll never stabilize the battlefield. You’ll roll over them like a ball of burning mud rolling down a greased-up hill.
 

@@ -102,7 +102,11 @@ MOPR June Event Promo
 
 [![](https://i.ormos.uk/f2/93/f293f31b0bb769bcdbbc1014c6b0b54b1c17d750847a942e4551edba1e49f23b.jpg)](https://web.archive.org/web/20140604000000/https://accounts.onlinegaming.wizards.com/) 
 
-T he upcoming series of MOCS Appreciation events mark the debut of Digital Event Coordinators (DEC) – a new layer of event managers to keep an eye on top-tier **Magic Online** tournaments. With extensive experience running events at all levels of Organized Play, from Friday Night **Magic** to the Pro Tour, the DEC team will be there to support your **Magic Online** top-tier tournament experience!
+<div class="drop-cap">
+
+The upcoming series of MOCS Appreciation events mark the debut of Digital Event Coordinators (DEC) – a new layer of event managers to keep an eye on top-tier **Magic Online** tournaments. With extensive experience running events at all levels of Organized Play, from Friday Night **Magic** to the Pro Tour, the DEC team will be there to support your **Magic Online** top-tier tournament experience!
+
+</div>
 
 Meet your DEC Team: 
 

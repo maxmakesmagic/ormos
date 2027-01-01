@@ -71,7 +71,11 @@ archive_source:
   sha256: 905018980a2919d6485404fc6aac5b6920ba353116b633e084384b637d45be39
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It is time! Time, specifically, to get in the mood for the ***Magic** 2012* Core Set preview season! It officially starts on Monday, which means today is when we post the [***Magic** 2012* Minisite](https://web.archive.org/web/20110622000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2012). Hooray! It's got the Mechanics article (which you may have read already, but some people probably haven't), a new wallpaper every week, complete product information, and, of course, the constantly updated Card Image Gallery, which contains every card that's been officially previewed anywhere.
+
+</div>
 
 [![](https://i.ormos.uk/d6/c7/d6c7822c721838780a876a2692b1ca1d1199aa90ffb8b3f8e0b88faf97bed89a.jpg)](https://web.archive.org/web/20110622000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2012)\
 

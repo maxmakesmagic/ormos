@@ -136,7 +136,11 @@ render_recovery:
   - Search for Tomorrow
   occurrences: 109
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab. After weeks of stewing in the creative faculties of Wizards, [***Magic** 2013* is finally available](https://web.archive.org/web/20120709000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&set=+[%22Magic+2013%22]). As a core set, it delivers on a previously established path: providing exciting new cards and returning old favorites as well. Overall, it's a sturdy set for newcomers to this great game.
+
+</div>
 
 ![](https://i.ormos.uk/91/81/9181348d40ea2b53c7e5e23ff1660294ebe1f62b4a8982fb496440e11940cea5.jpg) 
 

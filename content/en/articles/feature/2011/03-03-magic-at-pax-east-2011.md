@@ -68,7 +68,11 @@ archive_source:
   sha256: 5c2fa64d638ffa753d23118a994a3b1829bc1ae0d2ca30469905cf1a6f09120a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Wizards of the Coast returns to Boston as an official tabletop sponsor for PAX East on March 11-13. Stop by booth 648 for demos of **Magic: The Gathering**, *Archenemy*, **Duels of the Planeswalkers**, and an exciting PC demo of something so new we can't even talk about it here ... yet. 
+
+</div>
 
 ![](https://i.ormos.uk/2d/32/2d327a6c95f8ddd2b4f440f444c315b1ebe7684042391c95ecd85b286c18de03.jpg)
 

@@ -49,7 +49,11 @@ archive_source:
   template: drupal
   sha256: d5239e897f265059cdb8a523dd88640f17343bd364c185a804b1c25d8be07934
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Scott M. Fischer's Kiora, the Crashing Wave from the *Born of the Gods*. Enjoy. 
+
+</div>
 
   
 

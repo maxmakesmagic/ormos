@@ -82,7 +82,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hollywood's breakout star of 2008? Try Charles Gindy. The American made his Pro Tour Top 8 debut last weekend at [Pro Tour–Hollywood](/en/events/2008/pthol08/gindy-puts-name-in-lights) and walked away a champion.
+
+</div>
 
 Gindy defeated Jan Ruess of Germany [in three games](/en/events/2008/pthol08/finals-gindy-puts-name-in-lights) to take home the title and the $40,000 first prize. Mixing in the tribal theme of *Lorwyn* with a few well-placed Garruk Wildspeakers and Tarmogoyfs, Gindy's Black-green Elves deck got the better of Ruess's Merfolk.
 

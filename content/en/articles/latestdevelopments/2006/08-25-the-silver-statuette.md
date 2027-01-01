@@ -108,7 +108,11 @@ render_recovery:
   - Weird Harvest
   occurrences: 1
 ---
+<div class="drop-cap">
+
 A few weeks ago, I was handed a lovely silver statuette by Bill Rose, VP of R&D.
+
+</div>
 
 I had been at a corporate “all-hands” meeting earlier in the day during which our CEO, Loren Greenwood, announced which of our products had won Origins Awards this year, including *Ravnica: City of Guilds* taking of the Collectible Card Game Expansion of the Year award. I was sitting next to creative director Brady Dommermuth at the meeting, and we exchanged fist pounds as a nod to all the work we had done on that particular card set. It was nice to see.
 

@@ -1679,7 +1679,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Woahhhhh! *Planar Chaos* is crazy! [Black Wraths](https://web.archive.org/web/20070102212025/http://www.wizards.com/default.asp?x=magic/expansion/planarchaos)! [Green Balls Lightning](/en/articles/makingmagic/2007/01-08-chaos-theory)! [Some kinda flaming dudes with pickaxes](https://i.ormos.uk/2d/5d/2d5d58458c97a53844b2eea01ca5e4e03992dc3fb65d09f3fc125739c88938b7.jpg)! 
+
+</div>
 
 Looks like things will be getting hectic. Remember when seeing white Akroma was a big deal? Now we have [Burning Cinder Fury Crimson Chaos Akroma (with morph!)](/en/articles/feature/2007/01-08-order-and-planar-chaos) That pre-release is going to be wild. Too bad it's *two whole weeks* away.
 

@@ -78,7 +78,11 @@ render_recovery: []
 
   
 
+<div class="drop-cap">
+
 Patrick plays his second Mountain, drops an [Ash Zealot](https://web.archive.org/web/20140526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ash+Zealot), and screams into the red zone. 
+
+</div>
 
 Abigail looks at her hand and the [Doom Blade](https://web.archive.org/web/20140526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) in it. She led on a [Watery Grave](https://web.archive.org/web/20140526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watery+Grave) and can put that [Ash Zealot](https://web.archive.org/web/20140526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ash+Zealot) into the grave*yard*... But just nods instead. 
 

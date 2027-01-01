@@ -71,7 +71,11 @@ archive_source:
   sha256: 5fe9ebee880cebb81bb4813320643b7f67cd9bb279ba99d11ef3023001518b22
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A "cycle" means a slightly different thing in *Lorwyn* as it has in past sets. There are some five-card cycles around the color wheel, certainly, but many of the cycles are eight-card cycles across the *tribes*.
+
+</div>
 
 Today we take a look at one of these eight-card tribe cycles: the cycle of multicolor tribe legends.
 

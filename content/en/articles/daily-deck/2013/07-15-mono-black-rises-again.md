@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Mono-Black control is one of **Magic**'s enduring archetypes, and with the release of every single set, masses of people try to build it (and some succeed; take a look at [Conley Woods's deck](/en/events/2013/ptgtc13/video-feature-mono-black-deck-tech-with-conley-woods) from [PT *Gatecrash*](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour) earlier this year). 
+
+</div>
 
 In a recent **Magic Online** PTQ, F0ZEFY finished in 10th place with this take on Mono-Black, although it does touch green for a few powerful additions. This deck has a lot of what you'd expect from an eighteen-Swamp deck: [Mutilate](https://web.archive.org/web/20130715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutilate), a mass of creature removal, and black-intensive threats like [Geralf's Messenger](https://web.archive.org/web/20130715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geralf%27s+Messenger), but it also has a nice engine in [Disciple of Bolas](https://web.archive.org/web/20130715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+Bolas) plus [Thragtusk](https://web.archive.org/web/20130715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thragtusk) and Messenger. 
 

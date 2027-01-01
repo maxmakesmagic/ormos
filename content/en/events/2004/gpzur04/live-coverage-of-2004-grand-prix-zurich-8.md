@@ -82,7 +82,13 @@ render_recovery:
   - Thoughtcast
   occurrences: 51
 ---
-![](https://i.ormos.uk/a0/db/a0dbacaff36def4dc603bf9126c74330533f73995b147ef97d5fe283455976a0.jpg) After both dispatching their quarterfinals in an easy 2-0 sweep these two competitors found themselves two wins away from the GP Zurich title. Mattio was definitely playing the most interesting deck in the top 8. It's a Blue/Green deck he designed himself that tries to abuse Crystal Shard and various come into play abilities. His targets are Viridian Shaman, Solemn Simulacrum, Triskelion and the ever present Eternal Witness. He backs all that up with Condescends and Thirst for Knowledge to create what could well be the best control deck in the format. So far it's been working out quite well as Mattio managed to go an astonishing 13-0-1 in the swiss before winning his quarterfinals. It seems like Frank's Affinity deck has his work cut out for him.
+![](https://i.ormos.uk/a0/db/a0dbacaff36def4dc603bf9126c74330533f73995b147ef97d5fe283455976a0.jpg)
+
+<div class="drop-cap">
+
+After both dispatching their quarterfinals in an easy 2-0 sweep these two competitors found themselves two wins away from the GP Zurich title. Mattio was definitely playing the most interesting deck in the top 8. It's a Blue/Green deck he designed himself that tries to abuse Crystal Shard and various come into play abilities. His targets are Viridian Shaman, Solemn Simulacrum, Triskelion and the ever present Eternal Witness. He backs all that up with Condescends and Thirst for Knowledge to create what could well be the best control deck in the format. So far it's been working out quite well as Mattio managed to go an astonishing 13-0-1 in the swiss before winning his quarterfinals. It seems like Frank's Affinity deck has his work cut out for him.
+
+</div>
 
 ### Game 1
 

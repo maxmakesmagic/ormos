@@ -160,7 +160,11 @@ render_recovery:
   - Unsummon
   occurrences: 135
 ---
+<div class="drop-cap">
+
 Are you thirsty for more gaming? I'm not talking *blood*thirst—our theme of choice elsewhere this week—but a gnawing hunger to gather some allies and get your **Magic** on. You can certainly find your local [Wizards Play Network](/en/articles/event-coverage/undated/wizards-play-network) location, jump into [Friday Night **Magic**](/en/articles/event-coverage/undated/friday-night-magic-6), or plot a course to the next [Grand Prix](/en/events/2002/welcome/grand-prix). There are many, many ways to play **Magic** without putting in the effort to find brand new players: just head where those in the know already know to go.
+
+</div>
 
 But for your average Tuesday night or Thursday lunch, heading to a store or event may not be an option. In fact, you often *won't* find gatherings every time it's convenient for you. Playing more **Magic** requires something beyond just showing up where the cards are: sharing the game with new players makes all the difference.
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: a5bb3d98c48288afaff797d240709af694344acf5faec85968e9e6cb0c0671dd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Contemporary Dominaria has been ravaged by Yawgmoth's forces and by the impact of the false god Karona. Many of the Dominarian creatures that survived these catastrophes find themselves transformed by the toxic environment left in their wake.
+
+</div>
 
 Goblins are no exception-in fact, because they generally lack the (*ahem*) presence of mind to manufacture protection against the elements, they tend to feel more of the brunt of the environment's toxicity than other survivors. In these excerpts from the *Time Spiral* style guide, you can see the look and feel the creative team wanted for goblins: desiccated, but also lean, scrappy, and characteristically enraged.
 

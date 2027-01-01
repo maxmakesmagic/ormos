@@ -94,7 +94,11 @@ render_recovery:
   - Rod of Ruin
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to another edition of Sketches! Today we dive back into *Worldwake,* only to meet something rising out of the deep!
+
+</div>
 
   
   

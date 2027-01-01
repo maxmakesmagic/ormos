@@ -87,7 +87,11 @@ Enjoy!
 Kelly Digges  
  Daily MTG Editor, **magicthegathering.com**
 
+<div class="drop-cap">
+
 The only thing standing between you and the priceless treasures of Zendikar is fellow planeswalker Nissa Revane.
+
+</div>
 
 ![](https://i.ormos.uk/08/1b/081b6373c3cb937cb0716b8f05bf0ea7fe2cf47b800468061853e9f28b8b5556.jpg)  
 

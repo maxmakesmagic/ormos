@@ -68,7 +68,11 @@ archive_source:
   sha256: fd3c3fb2e361b00b62c38dad33c72ea0662b7a16b0a5077201e849ce560a1c39
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hi there! My name's Dave Marsee, the user experience (or "UX") designer for the **Magic Online** Beta Client. This project has been a labor of love ever since I joined the **Magic Online** design team two years ago. Being a UX designer means my job is to make sure that you, the players, are having the best possible experience while playing.
+
+</div>
 
 I love this game. I play **Magic** just about every day—if not with my kids around the kitchen table, then on the iPad edition of **Duels of the Planeswalkers** 2013, in internal Wizards of the Coast leagues (tied for 2nd in *Return to Ravnica*), or in the weekly learn-to-play classes I teach here in the building. I even went 2–1 in the [Community Cup](https://web.archive.org/web/20121220000000/https://magic.wizards.com/en/events/coverage/community-team-learns-sorrow-defeat), beating the great Conley Woods! (GG, CW.) We live and breathe this stuff.
 

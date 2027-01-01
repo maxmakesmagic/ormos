@@ -68,7 +68,11 @@ archive_source:
   sha256: 07bf239c80c9b1eb2daf5cf156e7455ccac42322fa93733a4d3066dd8346e18a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last weekend, Kyle Boggemes beat out 1,700+ other players to win in Standard at [Grand Prix Cincinnati](/en/events/2014/gpcin14/boggemes-breaks-through-in-bearcat-country). Across the Atlantic, Aniol Alcaraz bested No. 1 ranked Jérémy Dezani in the finals at [Grand Prix Vienna](/en/events/2014/gpvie14/aniol-alcaraz-wins-vienna). Congratulations, Kyle and Aniol, who will be going to Pro Tour ***Magic** 2015* in Portland this August. You can join them by winning a Pro Tour Qualifier! The M15 PTQ season is Sealed Deck. Find a PTQ near you with [this handy link](https://web.archive.org/web/20140328000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/protour/qualifierlist#m15). Good luck; have fun!
+
+</div>
 
  
 

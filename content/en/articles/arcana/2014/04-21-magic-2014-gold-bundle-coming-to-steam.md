@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/4a/2f/4a2f19d9d7175254830a8d9e0d9dc0765bcfad645594d067115fa9ba3af445b5.png)
 
+<div class="drop-cap">
+
 This week we're launching our ***Magic** 2014—Duels of the Planeswalkers* bundles on Steam for anyone wants to grab the game before the launch of ***Magic** 2015—Duels of the Planeswalkers*.
+
+</div>
 
 Here are the items you'll be able to find:
 

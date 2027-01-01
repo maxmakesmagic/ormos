@@ -84,7 +84,11 @@ archive_source:
   sha256: 8965efc6a8682f9b54a0d977320dc38a535a5083776844ae16fcedf481be72e8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Greetings **Magic Online** players.
+
+</div>
 
 With several major projects scheduled for delivery in 2014, including the **Magic Online** Wide Beta rollout and Leagues, as well as [Vintage Masters](https://web.archive.org/web/20140521201816/http://www.wizards.com/magic/magazine/article.aspx?x=mtg_daily_other_10212013_vintagemasters) and our normal card-set release schedule, we're excited about what the year has in store.
 

@@ -366,7 +366,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Paulo Vitor and Willy Edel hail from Brazil and have been playing together for quite some time. You might remember their finals appearance at Pro Tour-Charleston last year, which helped secure their 11 combined Pro Levels for this season. Julien Nuijten and Kamiel Cornelissen are no slouches either, with multiple Top 8s and a World Championship under their belts. They're in San Diego from the Netherlands and have been teaming together since the World Championships this past year.
+
+</div>
 
 Before the match started, Julien got some minor heckling from onlooker Quentin Martin, who teased him about the number of Pro Tour Top 8s he has (one), but the youngster pointed out he actually *won* that Pro Tour.
 

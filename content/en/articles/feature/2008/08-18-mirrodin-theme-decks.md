@@ -111,7 +111,11 @@ render_recovery: []
 
 <h3 id="deck1"><img src="https://i.ormos.uk/12/6b/126b7cb49018aab1bd6afb14c80b3ae882984ecd463a23bc07756cc40c0c4ae8.jpg" alt="">Bait and Bludgeon</h3>
 
+<div class="drop-cap">
+
 The "Bait & Bludgeon" deck shows your opponents the value of affinity, one of the new *Mirrodin* mechanics. Cards with affinity for artifacts cost {1} less to play for each artifact you control. Affinity doesn't affect the colored mana required, but with enough artifacts in play, you'll pay close to nothing for your affinity spells.
+
+</div>
 
 The cornerstone of the "Bait & Bludgeon" deck is its mana acceleration, which lets you play spells quicker than the usual one land per turn would. [Talisman of Dominance](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talisman+of+Dominance), [Leaden Myr](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaden+Myr), and [Silver Myr](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Myr) fill this role nicely. With a deck full of affinity spells, the mana acceleration doesn't stop there. Every artifact you get on the table often acts like an extra land regardless of what else it does. The most efficient artifacts to play are the artifact lands. Not only can you tap them for mana, but they also reduce the cost of your affinity spells.
 
@@ -166,7 +170,11 @@ Once your arsenal of artifacts is on the table, it's time to drop some killer cr
 
 <h3 id="deck2"><img src="https://i.ormos.uk/24/1d/241d04391b45907b81b313fcedd60822b6202dc89903e0560396ba4913b042ca.jpg" alt="">Little Bashers</h3>
 
+<div class="drop-cap">
+
 The "Little Bashers" deck may look like a typical white weenie deck, but the *Mirrodin* expansion's Equipment adds a new dimension to this classic deck type. "Little Bashers" gives you plenty of weapons to make your forces more deadly. To win with this deck, you play creatures, arm them to the teeth, and press the attack. Because an Equipment stays in play when the equipped creature is destroyed, your arsenal will grow even if the size of your army stays the same.
+
+</div>
 
 One piece of Equipment is especially deadly when you have lots of creatures. [Viridian Longbow](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Longbow) lets you to tap the equipped creature to deal 1 damage to a target. You can tap the equipped creature, and then pay the Longbow's equip cost to pass it to another untapped creature you control. As long as you have mana to pay the equip cost, you can keep passing the Longbow from creature to creature, tapping each for 1 damage as you go.
 
@@ -218,7 +226,11 @@ The *Mirrodin* set has lots of creatures that get bonuses when equipped. [Skyhun
 
 <h3 id="deck3"><img src="https://i.ormos.uk/60/42/604293d5f66a8c28ab16788b161cbbe23a2b85f1507ff984bdf27b6a405ce296.jpg" alt="">Wicked Big</h3>
 
+<div class="drop-cap">
+
 The *Mirrodin* set is rich with artifacts, and the green mages are out to crush them all. As always, green wants you to beat down your opponents with huge creatures, but if you can smash some artifacts along the way, all the better.
+
+</div>
 
 The "Wicked Big" deck strives to preserve nature against the contamination of artifice. Lots of cards in the deck destroy artifacts outright, such as [Deconstruct](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deconstruct), [Creeping Mold](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Mold), and [Viridian Shaman](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Shaman). Add in the many creatures that have protection from artifacts and you're packing a ton of artifact-unfriendliness. Use your creatures with protection from artifacts to block your opponents' attacking artifact creatures and to break though defenders.
 
@@ -269,7 +281,11 @@ Once you have lots of mana available, start churning out your heavy hitters. If 
 
 <h3 id="deck4"><img src="https://i.ormos.uk/c2/a3/c2a3314a8263abc6b47ef1cbd8e12c50bdd91593b6adee29d40c81a3ec819f3a.jpg" alt="">Sacrificial Bam</h3>
 
+<div class="drop-cap">
+
 The "Sacrificial Bam" deck appeals to your self-destructive side - it encourages you to smash your own artifacts. The deck is filled with artifacts that sacrifice themselves for some cool effect, cards that get very happy when you feed them artifacts, and even ways to get those abused artifacts back from the graveyard.
+
+</div>
 
 The most obvious way to "spend" artifacts in this deck is to feed them to your creatures. [Krark-Clan Grunt](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Grunt) gets +1/+0 and first strike when you sacrifice an artifact to it, and Atog gets an impressive +2/+2 each time it has a crunchy snack. [Rust Elemental](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rust+Elemental) is a cheap 4/4 flier that eats an artifact during each of your upkeeps. Looking for something with an even bigger appetite? [Megatog](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megatog) gets a whopping +3/+3 for each tasty artifact morsel you feed it, plus trample. With the number of artifacts in "Sacrificial Bam," just one [Megatog](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megatog) attack can mean sudden death for your opponent's chances.
 

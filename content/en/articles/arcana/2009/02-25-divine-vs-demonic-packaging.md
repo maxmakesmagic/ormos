@@ -68,7 +68,11 @@ archive_source:
   sha256: b8b952cf199934567f04fbc1647b45dbb6c021b6aa6c2cdd11d43f2c2c4479b9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We're only a couple of months away from the release of *Duel Decks: Divine vs. Demonic*!
+
+</div>
 
 As you no doubt remember from [our announcement last December](/en/articles/arcana/2008/12-10-announcing-duel-decks-divine-vs-demonic-2), it's coming out on April 10. We didn't show you the box back then. That was so we could show it to you now!
 

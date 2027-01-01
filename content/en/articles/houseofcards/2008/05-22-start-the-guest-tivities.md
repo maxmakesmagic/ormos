@@ -782,7 +782,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome back to yet another House of Cards on yet another Thursday, which is right in the middle of yet another week. I could go on with dozens of unnecessary yets, but then I'd have the Yeti family crime gang after me, something I'd like to avoid. Just the other day I caught Stalking Yeti in his famous pastime of, um, stalking. In any case, today's column will be filled with plenty of tasty selections for Johnnys around the Internet. Ahead lies synergy, strategy, and an infinit-
+
+</div>
 
 Eh? What's that? You were expecting someone else? Biggish, and likely to be found in a cold environment? Well, I've no idea who you're talking about. I just hope the Yetis didn't get to him.
 

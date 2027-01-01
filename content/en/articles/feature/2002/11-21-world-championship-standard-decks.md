@@ -1205,7 +1205,11 @@ render_recovery:
   - editor@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's that time of year again. The time when the most iconic Standard decks from the World Championships are made immortal not just in the memories of **Magic** aficionados or by dusty links in cyberspace, but by ready-to-play commemorative decks specially printed by our friends in Renton, Washington. The World Championship Standard decks are chosen not simply for their efficacies of performance, but to showcase the various colors, strategies, and diversity of cards that were available at the 2002 Worlds. You can pick up one or all of the 2002 World Championship decks at your favorite gaming store and sling spells like the best players in the world.
+
+</div>
 
 ### Carlos Romão
 

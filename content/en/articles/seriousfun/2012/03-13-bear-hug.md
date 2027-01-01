@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 For those of you who haven't yet met me, I'm a big guy. While I'm not as tall as the indomitable **DailyMTG.com** Content Manager Trick Jarrett, and easily a head span shorter than Rules Manager Matt Tabak, I am sufficiently sized to administer a specific type of embrace to close friends: a bear hug. Wrapping my arms about friends, picking them off the ground, and happily shaking them in the air is the surest sign of deep, personal appreciation I have for someone.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/sf/sf186_raz.jpg)*Big guys give big hugs.*
 

@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Greetings from Kobe, Japan!
+
+</div>
 
 As you are reading this, the penultimate Pro event of the 2006 season should be getting into full swing. The format for Pro Tour-Kobe is *Time Spiral* Booster Draft. The Top 8 of the current PTQ season for Pro Tour-Geneva is also *Time Spiral* draft and I had a chance to get into one of those PTQs last weekend. The plan was to … you know … win the whole thing and then report back on the draft for this week’s column. I picked up my second loss – locking me out of Top 8 contention – and I begrudgingly interviewed the winner in my stead. 
 

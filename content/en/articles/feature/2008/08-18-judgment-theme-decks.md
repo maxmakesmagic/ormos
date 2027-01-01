@@ -64,7 +64,11 @@ render_recovery: []
 
 <h3 id="deck1"><img src="https://i.ormos.uk/6e/da/6eda08eed382a3f3b8a327eb23dc420b652e818a77be20c8982b08569df90d2d.jpg" alt="">Air Razers</h3>
 
+<div class="drop-cap">
+
 The "Air Razers" deck has a simple philosophy: Whatever it can't fly over, it burns out of the way. The deck comes equipped with fliers, fliers, and more fliers, plus a healthy amount of red direct damage. This deck wins quickly and viciously.
+
+</div>
 
 Your basic strategy is to use your mana at the start of the game to put out creatures with flying, even if you're taking some early damage. You'll need to get your Aven air force up and running as soon as possible. Then use your burn spells to clear a path for your fliers or to deal those last few points of damage to your opponent. Blue card-drawing spells like Concentrate and Flash of Insight will refill your hand and get you to your good cards faster.
 
@@ -94,7 +98,11 @@ Have fun flying the not-so-friendly skies!
 
 <h3 id="deck2"><img src="https://i.ormos.uk/00/a0/00a074bff8dfef6fefd2772da81af9f795f72b942f65e856032bba246e23ff1d.jpg" alt="">Inundation</h3>
 
+<div class="drop-cap">
+
 Cheap white creatures and more cheap white creatures have always been a winning combination, and the "Inundation" deck is no exception to the rule. You should play your creatures as quickly as possible and attack early and often. With this deck, you have to play aggressively. Attack when you can, defend when you must. You may lose a creature or two when you attack, but keep up the assault as long as you can deal damage to your opponent. The first to deal 20 damage wins, and this deck does that faster than most.
+
+</div>
 
 Even if your opponent manages to set up a defense, this deck still has some effective weapons. Creatures with flying can often get through for the last few points of damage, and protection from creatures makes Beloved Chaplain and Commander Eesha impossible to block. Battle Screech gives you lots of 1/1 flying Birds in a hurry. After you play it once, you can tap your two new Birds and another creature to play it again with flashback. And with the enchantment Unquestioned Authority, you can give your best creature protection from creatures and draw a card in the process.
 
@@ -120,7 +128,11 @@ Most decks that rely on small creatures have problems with cards that can get ri
 
 <h3 id="deck3"><img src="https://i.ormos.uk/00/6d/006dfd502726de7c8a5b1b7e2ee87f1cc5b920b1eab54dde48d02c99c5b19c26.jpg" alt="">Painflow</h3>
 
+<div class="drop-cap">
+
 If you like big, fat monsters, then this is the deck for you. Ten cards in the "Painflow" deck provide 5/5 or 6/6 creatures. Thriss, Nantuko Primus can even give a buddy +5/+5 for a turn. Give a creature with trample a boost and stomp your opponent into a bloody pulp. Crush of Wurms can put three 6/6 Wurms into play - the most power and toughness ever produced at one time by a single card - twice! After a few behemoths get into play, it'll be time to show off your victory dance.
+
+</div>
 
 The deck may not explode out of the gates, but your goal at the beginning of the game is just to get lands into play. Don't worry if you take a little early damage. Spend your mana putting out Werebears and fetching lands with Deep Reconnaissance. Here's a nice trick for the early game: You can play Diligent Farmhand and then wait to use its ability until it blocks an attacking creature. You'll slow your opponent's assault and get set up for your own at the same time. After you get six lands into play, the fatties will just keep coming out.
 
@@ -148,7 +160,11 @@ You could add mountains and some direct damage spells to the "Painflow" deck to 
 
 <h3 id="deck4"><img src="https://i.ormos.uk/fd/cf/fdcf5e68fd2e46628e6dd6f925a3e8ac37e06adb3f721d0220d03f07f25b9248.jpg" alt="">Spectral Slam</h3>
 
+<div class="drop-cap">
+
 Do you hate losing your creatures in combat? Does the thought of a single direct damage spell sweeping away the troops you spent so long building up keep you awake at night? Then the *Judgment* set has the creatures for you! Meet the Phantoms, a new race of creatures with built-in damage prevention abilities. Their ghostly powers will have your opponents fleeing in fear.
+
+</div>
 
 While you're playing the "Spectral Slam" deck, you need to dump everything in your hand onto the table as quickly as you can and then keep attacking. But the key to the deck's long-term success will be keeping your Phantoms around after they run out of +1/+1 counters. If you can boost their toughness with cards like Mirari's Wake and Blessed Orator, the Phantoms are practically indestructible. Creature enchantments like Strength of Isolation and Seton's Desire give a Phantom the extra power it needs to keep attacking. And Elephant Guide is simply amazing. Even if your opponent manages to destroy the creature it's enchanting, you'll still have a 3/3 Elephant token.
 

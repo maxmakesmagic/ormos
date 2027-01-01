@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## A look at the artists of Magic's future.
 
+<div class="drop-cap">
+
 Oh my goodness, where to start. There is so much flavorful goodness in *Future Sight* that it resembles the menu from the Cheesecake Factory. If you have not been to this restaurant before, its menu is about 30 pages long, replete with tasty dishes from all around the multiverse—er... world—and, of course, a fat selection of sweet, sweet cheesecake. If you go there when you're really hungry, it's almost like torture. You almost have to pick a page at random and not look at the rest, or you'll starve to death by the time you make a decision. *Future Sight* is just like that. Where do you start?
+
+</div>
 
 I wanted to talk about cool names, thought-provoking flavor text, hidden gems, home runs, and the many flavors of the future, but there's just not enough hours in the day to write it all or for you to read it all. So I picked a page at random. I decided to narrow down the wide selection of delicious items to just artwork. Then I narrowed down that artwork to just "timeshifted" cards. Then I narrowed further to just timeshifted cards from the New Kids on the Block. No, Jordan, Jonathan, Joe, Donnie, and Danny are not **Magic** artists. I like to think they are not artists at all, but rather the unfortunate product of someone's evil pact with the devil. No, the new kids I am speaking of are the large host of artists that broke into **Magic** in *Future Sight*.
 

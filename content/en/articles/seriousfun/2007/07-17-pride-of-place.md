@@ -1792,7 +1792,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 You know, if I was going to hold a reader challenge, you'd think it would be for a card I could actually spell. But no; no matter how many times I've typed the words "Nacatl War-Pride," I can't do it correctly to save my life. It's "Naclatl," or "Nacalt," or something else entirely. Only my faithful editor Kelly Digges saves me from looking far more foolish than I actually am. 
+
+</div>
 
 <figure class="card-frame"><a><img alt="Nacatl War-Pride" src="https://i.ormos.uk/83/f9/83f949d467a0194cdae92f6e3c4b2067bacb535befa74770bf4c970725f22f89.jpg"></a></figure>
 

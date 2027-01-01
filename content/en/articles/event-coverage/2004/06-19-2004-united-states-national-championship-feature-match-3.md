@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Alex Shvartsman](https://i.ormos.uk/c8/97/c897c12336c472a0995f220c29f23929603479cbaa450741ac515c889964c607.jpg)
 
+<div class="drop-cap">
+
 Shvartsman should be the only undefeated player, but he got a match loss for improper deck registration. He was quick to point out with a laugh that it's happened to him about twice per season throughout the years. Apparently, it's not something that will keep him up tonight, as everyone at his pod is envious of the deck he ended up with. It contains two [Trinket Mage](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage)s with [Leonin Bola](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Bola) and [Skullclamp](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp), in addition to plenty of efficient fliers and [Blinding Beam](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Beam).
+
+</div>
 
 Bill Stead- "Alex's deck is the best one I've ever passed. Seriously, the best deck I've *ever* passed."
 

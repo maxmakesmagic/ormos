@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/95/0e/950e65cefe7965086364f4d85fcee2f4e387e334662a6a3c7c4de15bec0a09ed.jpg)*Tomi, showing his sullen side. This cracks them up at the comedy clubs.*
 
+<div class="drop-cap">
+
 Of all the people that I have watched draft, I think that I like watching Tomi the most. Articulate and thoughtful, he is more likely than most to think outside the box and find the best option in any situation. If there is ever a good person to learn the potential of cards from in draft, Tomi is your man.
+
+</div>
 
 One of the pros in the current Magic renaissance brought on by the introduction of the Hall of Fame, Tomi is eligible this year to get in, and looking to put up some extra top-level performances to show that he is still the man. Having made Top 8 in the last Limited Pro Tour, and currently being 3-0, he is definitely in with a good shot of proving himself worthy of membership to Magic's most exclusive club.
 

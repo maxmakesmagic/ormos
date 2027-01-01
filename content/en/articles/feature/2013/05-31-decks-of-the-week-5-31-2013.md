@@ -60,7 +60,11 @@ archive_source:
   sha256: 887f094b0ad886bc742be6f89d697ff26ef68959e4164c98b8db000d46d79653
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last weekend, Andres Martinez won [Grand Prix Guadalajara](https://web.archive.org/web/20130531000000/https://magic.wizards.com/en/events/coverage/martinez-salvages-victory-guadalajara), keeping the trophy in Mexico, with a Golgari Reanimator deck (which you can see at the link below). *Dragon's Maze* Standard is now in effect, and if you want to do well at a PTQ, it behooves you to keep up on the metagame. Check out these decks from recent PTQs and GP Guadalajara and find a PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#theros)! Good luck; have fun! 
+
+</div>
 
 *   **Grand Prix Guadalajara (Standard)**
 

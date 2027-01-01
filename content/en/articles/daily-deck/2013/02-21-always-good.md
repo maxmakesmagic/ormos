@@ -94,7 +94,11 @@ render_recovery:
   - Staff of Nin
   occurrences: 37
 ---
+<div class="drop-cap">
+
 I write all the decks for each week during the previous week. Right now, I'm on a plane on my way to [Pro Tour Gatecrash](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour) in Montreal.
+
+</div>
 
 Earlier this week, [Zac Hill](https://web.archive.org/web/20130518231358/http://www.wizards.com/magic/magazine/archive.aspx?author=zac%20hill) helped us prepare and suggested a deck that contained one main-deck Appetite for Brains. In the Facebook message where he suggested it, he wrote "(Always good!)" after the card in the decklist. Appetite for Brains is basically the definition of a card that isn't always good, but his point was that it's a card you're happy to have one of against most decks in Standard right now. Still, while his point was clear, the statement was amusingly inaccurate, and something the house joked about a lot in the following days. 
 

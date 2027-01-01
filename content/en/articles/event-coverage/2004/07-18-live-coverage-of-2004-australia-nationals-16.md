@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/66/53/6653d65ad543d93a6d3dc5ff044739c14bc551adf1dffef5e0f23c2ccc68458c.jpg)
 
+<div class="drop-cap">
+
 Ben Seck has come to the feature match area equipped with a nice earflap hunting hat. He says that's the key for him, keeping him on his toes and that it makes him feel like a character from Fargo. Chris Allen on the other hand says that it's no big deal as he's played Satoshi before, a player famous for his hats. Allen reflects for a moment, "Hey wait…. he beat me… maybe it was the hat".
+
+</div>
 
 Allen lost the die roll and Seck elects to play first. Fully aware of the ramifications of being a feature match Allen chooses to flip the play mat.
 

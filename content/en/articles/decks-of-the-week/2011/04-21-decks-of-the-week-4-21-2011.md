@@ -52,7 +52,11 @@ render_recovery: []
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;&#10;&#10;&#10;&#10;&#10;<div id="storelocatorsearchbox51723101">&#10;    <img src="https://i.ormos.uk/93/46/9346973541b25f3db8096dae125643ea10b8648bb6fb2125858c1db22d8149a3.png">&#10;    <div>Find a National Qualifier Near You!</div>&#10;    <div>Find a National Qualifier Near You!</div>&#10;    <img src="https://i.ormos.uk/aa/2d/aa2d856b8b1852be77c7f1ab5a2a8d77bb1a0a6905da307d9b4e020d21db0d65.png">&#10;    <div id="storelocatorinput51723101">&#10;        &#10;        <div id="storelocatorsearchbutton51723101"></div>&#10;    </div>&#10;</div>&#10;&#10;&#10;&#10;<div>&#10;&#10;</div></td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;&#10;&#10;&#10;&#10;&#10;<div id="storelocatorsearchbox464716697">&#10;    <img src="https://i.ormos.uk/08/18/08185f1c0bcea1779a3d0307df423ad529c2d56a33bf60e17f7fd2daaa0c479d.png">&#10;    <div>Find a Qualifier Near You!</div>&#10;    <div>Find a Qualifier Near You!</div>&#10;    <img src="https://i.ormos.uk/aa/2d/aa2d856b8b1852be77c7f1ab5a2a8d77bb1a0a6905da307d9b4e020d21db0d65.png">&#10;    <div id="storelocatorinput464716697">&#10;        &#10;        <div id="storelocatorsearchbutton464716697"></div>&#10;    </div>&#10;</div>&#10;&#10;&#10;&#10;<div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 More than one hundred players punched their tickets to National Championships last weekend across the United States and Canada by playing in Regional National Qualifiers. But that's not the end of the story…National Qualifiers in WPN locations are happening all over North America this weekend and next, so check out Standard lists below, scout the metagame, and build your deck to battle for your invitation to Nationals. If you have eyes on Pro Tour Philadelphia, you can also find worldwide Standard qualifiers for that by using the event locator to the right.
+
+</div>
 
 *   **National Qualifiers (Standard)**
 

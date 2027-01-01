@@ -81,7 +81,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/e8/fe/e8fe6a09638252b7d837f868ac0d9b99198955a5b0d455736507bf139fa645c6.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Olle Råde, long famous for his flowing blond hair, switches strategies, attempting to blind Gabriel Nassif.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Two big names met in Round 5, ready to add some impressive **Magic** to their impressive resumes. Olle Rade was in the first Hall of Fame class, and came back to dish out his best with a storm deck based not around Dragonstorm, but Ignite Memories instead. Gabriel Nassif needs no big introduction either: He is a man whose next Sunday appearance should be due any event now. Both players were on a 3-1 record coming into this match.
+
+</div>
 
 ### Game 1
 

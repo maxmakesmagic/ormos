@@ -264,7 +264,11 @@ render_recovery:
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/86/0d/860d72e06d7b735c148d156872b23e86cfbea39158b9224acb93ac4048dfc350.jpg"><br><i>Neither Herold nor Hron had tasted the Top 8 of a Pro Tour before.</i></td></tr></tbody></table>
 
+<div class="drop-cap">
+
 The final round before the cut to the Top 8, this match pits Mike Hron of the U.S. against Jim Herold of Germany. At 10-2-1, Herold boasts the better record of the two, but was hoping for a pairing against one of the other players looking for a draw. While a loss might still get him into the final day of play, a draw or win would guarantee his slot. For Hron things were more difficult, as he'd need to win here to even have the chance.
+
+</div>
 
 Fortunately for both of them, as this match started word came that all of the other players had actually decided to play their final matches. With nobody else taking intentional draws this round, it meant Hron winning might be even more likely for both to still make it in, so the atmosphere was definitely intense as both players psychologically rolled up their sleeves and got down to business.
 

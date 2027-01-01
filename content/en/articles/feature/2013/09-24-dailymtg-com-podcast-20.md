@@ -67,7 +67,11 @@ render_recovery:
   - DailyMTGCast@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Trick, Tifa, and Gavin are joined by **Magic** rules manager Matt Tabak to discuss *Theros*’s new mechanics and more.
+
+</div>
 
 **[Episode 20 - *Theros* Mechanics with Matt Tabak](https://media.ormos.uk/ef/e2/efe2b91a946e55fa78d89346fedec792d449ca763ae195698e6a3d836db44902.mp3)** - *(28:34)* (9.81 MB)
 

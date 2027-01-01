@@ -68,7 +68,11 @@ archive_source:
   sha256: bc9af217da5604abb9601706a3efe884d2e4d47d37a15a288e444e46177dd93b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 On Monday, August 3rd at 9:00 am PDT, *Magic 2010* goes on sale in the Magic Online store.
+
+</div>
 
 NOTE: *Magic 2010* becomes legal in ALL constructed formats following the July 29 downtime. 
 

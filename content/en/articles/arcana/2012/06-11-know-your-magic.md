@@ -76,4 +76,8 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 *Duels of the Planeswalkers 2013* releases **June 20th** depending on your platform and geo-region. With that coming up, check this awesome video out!
+
+</div>

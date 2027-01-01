@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/1e/4c/1e4c74fcaa2e3e51c51284c40ce28205b75f55a3b90a3120d2d8e8cd180f2184.jpg)
 
+<div class="drop-cap">
+
 There are **Magic** events at most big gaming conventions. And PAX Prime is practically right in Wizards of the Coast's backyard! So here's what's going on:
+
+</div>
 
 ### The 2012 Magic Players Championship
 

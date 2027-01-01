@@ -84,7 +84,11 @@ archive_source:
   sha256: d4781dafb5b4213107570c3bafe39e7380dbad153c6d3a9ed3fa8a4f76111d3a
 render_recovery: []
 ---
-Welcomeback to the interview. (For those that missed the [first half](/en/articles/makingmagic/2003/03-10-inquiring-minds-want-to-know-part-1), I'm doing an interview in which all the questions come from my readers.) Take a seat and we'll continue.
+<div class="drop-cap">
+
+Welcome back to the interview. (For those that missed the [first half](/en/articles/makingmagic/2003/03-10-inquiring-minds-want-to-know-part-1), I'm doing an interview in which all the questions come from my readers.) Take a seat and we'll continue.
+
+</div>
 
 **Jensen Bohren:** Do you believe there is room for another magazine like *The Duelist* on the shelves? Will the market support it?
 

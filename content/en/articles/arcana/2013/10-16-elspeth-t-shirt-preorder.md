@@ -67,7 +67,11 @@ render_recovery:
   - Elspeth, Sun's Champion
   occurrences: 1
 ---
+<div class="drop-cap">
+
 From now until Friday, October 18, you can preorder this sweet [limited-edition Elspeth t-shirt](http://www.mtgmerch.com/elspeth-tee.html): 
+
+</div>
 
 ![](https://i.ormos.uk/0d/25/0d25c1bfc0e31e76323774534fd6aadbfb353a3a4bd3c67934639c18ea1ffd73.jpg)
 

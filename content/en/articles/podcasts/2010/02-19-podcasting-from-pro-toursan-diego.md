@@ -69,7 +69,11 @@ render_recovery:
   - Ajani Goldmane
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Let Pro Tour Statisician Richard Hagon be your guide through [Pro Tour–San Diego](/en/events/2010/ptsd10/gortzen-goes-all-the-way-in-san-diego), the first Pro Tour of the 2010 season. If you're not a regular reader of event coverage, this is a great starting place to learn the top players and storylines that have shaped this season. With exclusive player interviews, analysis of deckbuilding strategies, explanations of formats and the PT season, and much more, it's a cornucopia of information. 
+
+</div>
 
 **PRO TOUR–SAN DIEGO** 
 

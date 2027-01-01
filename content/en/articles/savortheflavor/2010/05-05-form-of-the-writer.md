@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 2f7951b60d9fe1ce3f12b30c589175f39cf37c217ab3b85ff5a4ccc3336419eb
 ---
+<div class="drop-cap">
+
 Everybody in Ramp;D wears a lot of hats, changing roles as needed for the sake of the—
+
+</div>
 
   
 

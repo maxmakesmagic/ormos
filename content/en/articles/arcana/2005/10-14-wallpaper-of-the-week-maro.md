@@ -83,7 +83,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is the *Mirage* (and *Ninth Edition*) classic, **Maro** by Stuart Griffin. Enjoy.
+
+</div>
 
   
 

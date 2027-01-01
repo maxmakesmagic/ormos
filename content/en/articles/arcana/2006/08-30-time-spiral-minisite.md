@@ -71,7 +71,11 @@ archive_source:
   sha256: 739c469760dac45b8b7068cf182cfcf22563f52f39baac0cf5b20489a1b53de2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Wednesday shall now be referred to as “*Time Spiral* Minisite Update Day.”
+
+</div>
 
 “What’s a minisite,” you ask? Where have you been for the last two years of **Magic** releases, exactly?
 

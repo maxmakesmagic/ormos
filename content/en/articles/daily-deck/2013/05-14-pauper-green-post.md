@@ -94,7 +94,11 @@ render_recovery:
   - Serene Heart
   occurrences: 35
 ---
+<div class="drop-cap">
+
 Aggressive mono-green decks and Cloudpost decks have both been very popular in Pauper, but BUEDEVIL has combined the two into an aggressive mono-green ramp/land destruction Cloudpost deck. 
+
+</div>
 
  ![Cloudpost](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Cloudpost&options=) 
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: 86632880499e246554ab47f640aec5665b7120e3544b21d7d038186d0967dccd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Greg Staples' **[Dralnu, Lich Lord](https://web.archive.org/web/20061117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dralnu%2C+Lich+Lord)** from the *Time Spiral* set. Enjoy.
+
+</div>
 
 ![](http://archive.wizards.com/global/images/mtgcom_arcana_2009_pic1_en.jpg)
 

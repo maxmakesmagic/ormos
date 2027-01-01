@@ -921,7 +921,11 @@ render_recovery:
   - Tree of Tales
   occurrences: 1
 ---
+<div class="drop-cap">
+
 What do these decks have in common? Look closely:
+
+</div>
 
   
   

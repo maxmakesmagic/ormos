@@ -49,7 +49,11 @@ render_recovery: []
 
 [Team Belgium vs. Team France (Unified Standard)](https://web.archive.org/web/20130804000000/http://magic.wizards.com/en/articles/archive/event-coverage/quaterfinals-ghost-chance-2013-08-04)
 
+<div class="drop-cap">
+
 There was a kind of nervous energy to both teams as they made their way to the table. They double-checked sideboards, shuffled relentlessly, and eagerly awaited the starting announcement. New Zealand Captain Walker Macmurdo would be coaching for his team, and Kristian Janda would coach for Team Czech Republic. Good lucks were exchanged, and they were off.
+
+</div>
 
 ### Michal Mendl (GR Beats) vs. Digby Carter (UWR Flash)
 

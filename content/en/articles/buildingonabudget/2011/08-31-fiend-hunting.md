@@ -68,7 +68,11 @@ archive_source:
   sha256: 3d8d21208fe9523a4f7a9b36ecbd9c2df0c1e2c8cbdfd10178f8ba9b91010251
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the first week of *Innistrad* previews here on **DailyMTG.com**! Stay tuned for all the exciting new preview cards being revealed each day.
+
+</div>
 
 I remember when *Visions* came out. All the other mages at school were excited about cards like [Archangel](https://web.archive.org/web/20110831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel) and [Relentless Assault](https://web.archive.org/web/20110831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relentless+Assault). I had more devious plans, though. [Nekrataal](https://web.archive.org/web/20110831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nekrataal) looked like a really good card to me. All the kids at school played with cards like [Crash of Rhinos](https://web.archive.org/web/20110831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crash+of+Rhinos). I remember trying to explain why it was so good to my schoolmates: "You kill a creature and end up with a creature. It's like you're playing a creature and a [Terror](https://web.archive.org/web/20110831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) in the same card."
 

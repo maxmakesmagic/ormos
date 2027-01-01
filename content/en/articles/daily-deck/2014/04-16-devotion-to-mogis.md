@@ -106,7 +106,11 @@ render_recovery:
   - Chandra, Pyromaster
   occurrences: 36
 ---
+<div class="drop-cap">
+
 Even though there is no Mogis in this decklist, I think it would do Mogis proud. On one hand, we've got the pure aggression that red is famous for, although this red deck goes a little larger than most. On the other hand, we've got black's disruption in the form of Duress, Slaughter Games, and Rakdos's Return, with some removal thrown in for spice. 
+
+</div>
 
  ![Fanatic of Mogis](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Fanatic%20of%20Mogis&options=) 
 

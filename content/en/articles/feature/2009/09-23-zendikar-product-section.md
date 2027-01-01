@@ -71,7 +71,11 @@ archive_source:
   sha256: a6575ec97b52c115192a645d3fd025a86ae423d9e0ea25b5f184818d32e482f3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The [*Zendikar* Prerelease](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3) is this weekend! Only a few scant days away! And the [Product Section](https://web.archive.org/web/20100127103111/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/zendikar) has its final update today! There's a new puzzle, a new wallpaper, and a new setting preview: *The World of Zendikar*! And the Visual Spoiler, an archive of all preview cards that have been officially released. Watch the Visual Spoiler and the Product Section intently, because it's going to be updated frequently as we count down to the [*Zendikar* Prerelease](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3). Which is on September 26-27.
+
+</div>
 
 [![](http://www.wizards.com/mtg/images/daily/features/feature54a_ss.jpg)](https://web.archive.org/web/20100127103111/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/zendikar)
 

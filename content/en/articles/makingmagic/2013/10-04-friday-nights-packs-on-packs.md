@@ -60,7 +60,11 @@ archive_source:
   sha256: fc443af47d5a15ab263cf8f479643e80e7a7c28f65807697c9c46522636bb21b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The LoadingReadyRun crew crack *Theros* packs, discuss pronunciation, and throw down with godly weapons. And pants.
+
+</div>
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23FridayNightsMTG) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun)
 

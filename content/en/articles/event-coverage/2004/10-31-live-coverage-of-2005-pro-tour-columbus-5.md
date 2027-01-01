@@ -43,7 +43,11 @@ archive_source:
   sha256: 60e8fc02eb7f98e4f38dc895488a027efd208bc578a4fa4f4339d0d61af6b7dd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Masashi Oiso comprises a big part of one of the stories of this Pro Tour. Lead by their young superstar, the Japanese dominated the top of the standings this weekend, placing three players in the Top 8 and a fourth in ninth place. Oiso has now made four final Sundays in his relatively brief career, including back-to-back Top 8s in Extended Pro Tours. ![](https://i.ormos.uk/01/9b/019b69a9d360f411728ace98a2c5f59b35ae1ec97875d28efdc97b059cdda93f.jpg)*Olivier Ruel, left, and Masashi Oiso*
+
+</div>
 
 Sitting across from Masashi is Olivier Ruel, another stellar Magician who is appearing in his third Pro Tour Sunday to go along with his nine Grand Prix Top 8s.
 

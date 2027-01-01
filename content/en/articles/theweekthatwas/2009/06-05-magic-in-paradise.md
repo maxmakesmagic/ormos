@@ -88,7 +88,11 @@ render_recovery:
   - Mulldrifter
   occurrences: 8
 ---
+<div class="drop-cap">
+
 Almost sixteen years ago, while being violently shaken by a would-be **Magic** consumer, I had no idea that encounter would lead me to circle the globe a couple times over, writing about, talking about, and playing **Magic**. It was 1994 and I was working for a chain of Comic stores in New York. Superman had recently passed away (and returned fourfold), Batman was using a walker, and Image comics was carving out territory previously occupied by only Marvel and DC. I was organizing in-store events for a wide range of comic book creators, and it was my first experience managing big crowds—little did I know I would soon be putting that experience to good and frequent use. That summer people began drifting over to the store, which carried a narrow line of gaming merchandise, after disappointing trips to other local stores. They were looking for **Magic** cards—Beta had just sold out apparently—and there were none to be found. I had no idea what people were looking for at first but when one crazed customer grabbed my by the shoulders, literally shaking me, mad with what I have come to know as **Magic** withdrawal.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Ancestral Recall" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Ancestral%20Recall&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Mox Pearl" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Mox%20Pearl&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

@@ -50,7 +50,11 @@ archive_source:
   sha256: 5922702571f0c3bb061818a82069c7c8e6262c63a721de305a2622064a361879
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week we're celebrating the holidays and bringing you both the Naughty and the Nice parts of the Holiday Card from Greg Staples. Enjoy. 
+
+</div>
 
 ![](https://i.ormos.uk/2b/8d/2b8d38b661722be9c6e7bb1146b03900a8eae3a8756266fe5aa4bfcb9f497989.jpg) 
 

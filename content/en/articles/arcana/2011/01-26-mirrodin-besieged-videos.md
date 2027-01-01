@@ -63,7 +63,11 @@ archive_source:
   sha256: f72e6d98c8aef799e2f1bca780ec624c9cbec4a0748cab00a74c87a3655aae52
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As we may have mentioned, the [*Mirrodin Besieged*](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) prerelease is this weekend. So here's something you might like to know. The entire *Mirrodin Besieged* set is in the [Visual Spoiler](https://web.archive.org/web/20110126000000/http://archive.wizards.com/magic/tcg/Article.aspx?x=mtg/tcg/mirrodinbesieged/spoiler) right now. That's important, so I'm going to repeat it.
+
+</div>
 
 **The entire *Mirrodin Besieged* set is in the [Visual Spoiler](https://web.archive.org/web/20110126000000/http://archive.wizards.com/magic/tcg/Article.aspx?x=mtg/tcg/mirrodinbesieged/spoiler) right now.**
 

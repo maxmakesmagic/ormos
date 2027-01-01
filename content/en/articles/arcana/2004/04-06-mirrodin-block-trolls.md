@@ -60,7 +60,11 @@ archive_source:
   sha256: 9c32f25072f5624a07cd86b2d9c4dd7d92259cc6181ddafb9cae924ef9c0d635
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Every creature on the plane of Mirrodin is infused with metal. [Goblin Striker](https://web.archive.org/web/20040406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Goblin%2BStriker) have spikes of iron. [Neurok Transmuter](https://web.archive.org/web/20040406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Neurok%2BTransmuter) are part quicksilver. 
+
+</div>
 
 And the bodies of trolls are shot through with copper.
 

@@ -130,7 +130,11 @@ render_recovery:
     card text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to the *Lorwyn* Block edition of the [Lexicon](https://web.archive.org/web/20081002181222/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/fullarchive), in which we explore the meanings of some of the more obscure words we use in the names of those cards. While many offbeat names in **Magic** (like “grubfellows”) are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration.
+
+</div>
 
 * * *
 

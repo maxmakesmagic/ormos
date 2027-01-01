@@ -64,7 +64,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The [LoadingReadyRun](http://loadingreadyrun.com/) crew brings us their latest episode of Friday Nights! In this episode, the crew prepare for their ***Magic** 2014* Prerelease. 
+
+</div>
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23FridayNightsMTG) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun)
 

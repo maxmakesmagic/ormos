@@ -60,7 +60,11 @@ archive_source:
   sha256: 8fc043e470859236398d8459735df8e854178a6586f8d693f553b51822c8ab80
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Symbology is a powerful thing. That's why the mana symbols work to represent not only colors but in many cases the idea of what represents each color of **Magic**. The sun is often seen as purity and the light it produces banishes shadow so there is this idea of truth, all things commonly tied to white. The water droplet for blue mana can be seen to represent tranquility (the card of the same name not withstanding) such as the calmness of a flat lake, often tied to meditation, etc. I could go on for every color but instead I want to draw your eye to an uncommon from ***Magic** 2014*.
+
+</div>
 
 Here's a look at the notes that artist [Franz Vohwinkel](https://web.archive.org/web/20130807000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Franz%20Vohwinkel%22%5D) had to work with from our creative team:
 

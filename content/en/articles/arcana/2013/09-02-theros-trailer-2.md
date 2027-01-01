@@ -52,7 +52,11 @@ archive_source:
   sha256: 1f421b8182faac3aae835a68093d7f9d78e62bff8d009d78836fd83f8fd43824
 render_recovery: []
 ---
+<div class="drop-cap">
+
 For those of you who didn't see it yet, here is the *Theros* trailer we revealed at the PAX Prime event this past weekend. Enjoy!
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: 58bc58de6efbb3794cd9d6a5285f730504b819182cea35166f74253e1157bbae
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Dutch chose to kick off, continuing their strategy of forcing their opponents to settle into their colors first so the Dutch could react to those and get favorable matchups. (I know, it sounds counterintuitive, but that's how it works.) In this draft, the Dutch strategy seemed to work to perfection, since it ended up forcing the Japanese to shift their own proactive strategy to the exact opposite of what it had been.
+
+</div>
 
 ![](https://i.ormos.uk/c9/46/c946f66bf187272b2cb128853cac2157cbf145b3a603328c3d60d4a783f9e895.jpg)*The Dutch and Japanese National Teams gather around the draft table for a rematch.*
 

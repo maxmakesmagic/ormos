@@ -99,7 +99,11 @@ render_recovery:
   - Unburial Rites
   occurrences: 24
 ---
+<div class="drop-cap">
+
 For almost as long as I have been playing **Magic** I have had a star-crossed love affair with animating the dead. I have always loved the idea of using other zones beside your hand and library as a source of cards and what better zone to go looking for bodies than a graveyard? 
+
+</div>
 
 Animate Dead was one of the first spells that caught my attention—over the likes of Ancestral Recall and Mox Pearl—in that very first *Unlimited* starter deck that I bought. I just wanted to kill my opponent's creatures and bring them back under my control. I remember hoping against hope that I would find a fourth Forest in my multicolored pile of cards so I could gain control of a Force of Nature. Keep in mind that we were just playing with a pile of cards we owned at this point, so just taking 8 was not even a consideration. Shivan Dragon was the most feared creature in our playgroup and getting to not only kill an opposing Dragon but then reanimating it? It was living the dream. 
 

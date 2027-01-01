@@ -43,7 +43,11 @@ archive_source:
   sha256: 8d1a4e445a0699d075fbddaca6ebba041131b42f38c12c47c1d7486d2889333e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Jeff Garza sat down complaining about how he had to play against another [Mind's Desire](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire) deck. He felt that [Mind's Desire](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire) was his worst matchup. Little did he know that Nick West wasn't playing Desire at all but instead was running Scepter Control. This was both players' first Pro Tour and they both were now playing for Top 8. West said he had already beat six Reanimator decks on the weekend -- two of the Cephalid Breakfast variety and four traditional Reanimator decks. Apparently, Isochron Control was the right choice for this metagame.
+
+</div>
 
 ![Isochron Scepter](https://i.ormos.uk/7a/9d/7a9d0d5e555bb3e0a560a3e6ed386f35580bf87639faa747636bc73d368923a8.jpg)
 

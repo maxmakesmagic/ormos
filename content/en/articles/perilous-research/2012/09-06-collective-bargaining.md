@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Hello and welcome to the first week of *Return to Ravnica* previews here on **DailyMTG.com**. Today, I'm excited to share one of the most high-impact enchantments I've seen in some time.
+
+</div>
 
 I never considered myself a Selesnya mage, but this card is enough to inspire a change of heart. We'll get right back into Standard analysis once we're done discussing the preview card. Last week, Delver posted some absurdly strong numbers. Has Delver's dominance of Standard waned? Scroll down for the latest **Magic Online** metagame analysis.
 

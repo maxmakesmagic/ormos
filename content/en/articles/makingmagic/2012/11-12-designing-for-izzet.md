@@ -84,7 +84,11 @@ archive_source:
   sha256: 7cb510e0d440329cf2e0eac8f7a6b82b2b617caff414ea2a52fae970c902ba07
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Izzet Week. This is the third of our guild theme weeks for *Return to Ravnica* block. ([Selesnya Week](https://web.archive.org/web/20121112000000/https://magic.wizards.com/en/node/656456) was a month back and [Azorius Week](/en/articles/makingmagic/2012/10-29-designing-for-azorius) was two weeks ago.) This is the second time we've done guild theme weeks. The first was back during the original Ravnica block. For those theme weeks, I talked about the color philosophy of all the guild color pairs. (You can see all my guild columns [here](https://web.archive.org/web/20131105013418/http://www.wizards.com/magic/magazine/features.aspx?tag=color%20pie).) This time, I'm examining each color pair from the eyes of design. What does it take to design blue and red together specifically, as well as to design for the Izzet guild?
+
+</div>
 
 ![](https://i.ormos.uk/eb/57/eb577fb33419cf9857d4674e816d846003eaa97b415186fb73170bcc124c279d.jpg)
 

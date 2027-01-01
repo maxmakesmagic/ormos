@@ -75,7 +75,11 @@ render_recovery: []
 
  
 
+<div class="drop-cap">
+
 Ever wondered what it takes to create a new Magic: The Gathering card set? Join Magic Head Designer Mark Rosewater and *Born of the Gods* Lead Developer Tom LaPille for a live streaming Q&A session between 3:00 and 4:00 p.m. Pacific Time today! Community Manager Sean Gibbons will ask questions he’s gathered from around the Magic community concerning *Born of the Gods* (on store shelves February 7)!
+
+</div>
 
 The Q&A will stream live on the official Magic: The Gathering channel on [Twitch.tv](http://twitch.tv/magic). Follow our channel now and get notified the moment the stream goes live!
 

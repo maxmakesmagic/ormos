@@ -75,7 +75,11 @@ render_recovery: []
 
 [![Penny Arcade's Child's Play charity](https://i.ormos.uk/06/c9/06c9ae5c0709a3a09592e872c1208adf5b51cb8df04d334cfe9326a3861627db.jpg)](https://web.archive.org/web/20041125000000/http://www.wizards.com/leaving.asp?url=http://www.childsplaycharity.org&origin=mtgcom_arcana_699)
 
+<div class="drop-cap">
+
 [Child's Play](https://web.archive.org/web/20041125000000/http://www.wizards.com/leaving.asp?url=http://www.childsplaycharity.org&origin=mtgcom_arcana_699) is a charity organized by the guys behind the Penny Arcade online comic. Last year, gamers from around the world pitched in and donated over $250,000 in cash and toys to the Seattle Children's Hospital. This year Child's Play is expanding to help children's hospitals across the United States, and Wizards of the Coast is offering two chances to tour its facility and hang out with WotC R&D members as part of the Child's Play [fundraiser dinner auction](https://web.archive.org/web/20041125000000/http://www.wizards.com/leaving.asp?url=http://www.acteva.com/booking.cfm?bevaid=77032&origin=mtgcom_arcana_699). The dinner auction will be held Thursday, December 9th in Bellevue, Washington. 
+
+</div>
 
 The details on the two tours:
 

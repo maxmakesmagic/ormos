@@ -1110,7 +1110,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 One thing that always gets my head wagging left / right / left again, my jaw dropping a little bit, my eyes rolling, whatever, is hearing comments or reading posts that say something like "that deck looks too slow" in reference to a new control deck (usually board control or library manipulation), presumably in regard to its immediate offense. Many times I see something very different, different and quick, and usually *aware* in a way that is not being recognized. I'd say "I don't know what they mean," but the fact of the matter is, these posters themselves seem not to know what they mean, making speed comments about decks that can play 4/4s on turn three, or close very quickly with Maro-class threats after they've grasped the tiniest bit of tempo... They just don't necessarily open up on Savannah Lions or win on the third turn with Ignite Memories. That said, the reason I think, that I may experience any disconnect when the speed of a control deck is called into question is that I look at certain cards and I see Jay Garrick zipping across Keystone City...
+
+</div>
 
 ...Where he promptly splats against one of the Shade's well-positioned solid shadows.
 

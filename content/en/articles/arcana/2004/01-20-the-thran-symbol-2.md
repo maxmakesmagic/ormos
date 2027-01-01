@@ -60,7 +60,11 @@ archive_source:
   sha256: a4aaf3fd852c2f0158f845695702e22514d1106a62321a3c39d0696fbbfd7428
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Thran, an extinct race to which the Phyrexians belonged before they became half-mechanical monstrosities, once ruled Dominaria. They created powerful artifacts long before the times of *Mirrodin* or the *Urza Saga* block, and crafted ornate designs into their creations.
+
+</div>
 
 Buried in a **Magic** artist's style guide from the *Urza's Saga* days is this tidbit about the Thran: the Thran symbol, an icon representing the Thran culture and technology (see the symbol at right). This symbol is depicted in a few **Magic** cards; for example, see the art of *Urza's Legacy's* [Thran War Machine](https://web.archive.org/web/20040120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thran+War+Machine) and *Urza's Saga's* [Thran Quarry](https://web.archive.org/web/20040120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thran+Quarry), below.
 

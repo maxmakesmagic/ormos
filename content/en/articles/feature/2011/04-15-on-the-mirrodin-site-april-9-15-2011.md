@@ -60,7 +60,11 @@ archive_source:
   sha256: e30444a86d3af7bea0137597373b755aa255fea43726d96b1077f3db2e9c0fa1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to "On the Mirrodin Site," where we show off some of the recent highlights from the [Mirrodin Site](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/). Here's the new stuff from this week.
+
+</div>
 
 ### Mirran Faction
 

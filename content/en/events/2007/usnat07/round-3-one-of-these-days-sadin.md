@@ -74,7 +74,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/11/5b/115b8fbe47da137ab40610e1cb83a2451f280f909194a4b054994b5b038e2016.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ben Rubin and Steve Sadin in the heat of battle.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Before the match had started, Steve revealed that he and his opponent Ben Rubin had been sitting next to each other during the first round and each knew which deck the other was playing. Steve was running his second choice deck for the weekend after a freak accident kept him from playing the red-green list he had planned on. After lending it to a friend for the Grinders, they had miscommunicated about its return. Each had gotten into their car to leave for the night content the other was in possession of the deck. What neither realized was that one of them had set the deck on the roof of the car prior to leaving, assuming the other would retrieve it. Instead, both left it there, and it is now on the highway somewhere, blowing in the wind.
+
+</div>
 
 Sadin was the Grand Prix-Columbus champion earlier this year, while Ben Rubin has a slightly more storied resume. A two-time Masters Champion and former member of the U.S. Nationals team, his lifetime earnings playing professional **Magic** are $155,525.
 

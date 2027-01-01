@@ -76,7 +76,11 @@ archive_source:
   sha256: 205e1d91bfb47d8acdbcb90cf9a1f34166356979049ed548b1f9bcd39128dad9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's been awhile since we've been able to talk about actual game play here in the column. Thankfully, Pro Tour–Kuala Lumpur is just around the corner and *Morningtide* packs have been plentiful, with many players from my local playgroup winning packs at the Prerelease. Combine that with multiple local players preparing for Kuala Lumpur and the fact that you only need one pack of the new set per player to draft and the drafts have been firing nearly every evening. There have been opportunities to wade into *Morningtide*—and for me to roll up my sleeves on the format while getting back to playing **Magic**. 
+
+</div>
 
 *Lorwyn-Lorwyn-Morningtide* draft is the format of [Pro Tour–Kuala Lumpur](/en/events/2007/kualalumpur08/pro-tourkuala-lumpur-2008) in just two weeks and this seemed like as good a time as any to peek ahead at how the new cards play with existing set and which cards will be fought over at the top tables.
 

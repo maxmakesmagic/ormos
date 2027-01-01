@@ -99,7 +99,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 About three or four times a year I have mailbag columns where I answer letters from my readers. In those columns I talk about the different responses I receive to my various columns. But those letters are only part of my mail. I also get a steady stream of letters with non-column themes. This week, I thought I would take a look at those. And from my love of David Letterman, I thought I would do so with a Top Ten List. (Although I should point out that my list isn't all that funny.)
+
+</div>
 
 Below are the top ten non-column related topics that I receive:
 

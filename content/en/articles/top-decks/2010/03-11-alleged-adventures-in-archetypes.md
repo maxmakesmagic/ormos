@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
+<div class="drop-cap">
+
 Chaos. I can only assume our adventuresome high school student of an Extended metagame was bitten by a radioactive spider. How else can we explain the explosive variation—essentially mutation—spreading throughout the PTQ field? 
+
+</div>
 
 ![](https://i.ormos.uk/fa/9a/fa9a0e05d844548ae777d3597853e8ede6b8efc6697711287cbf7279a9065e78.jpg)  
 

@@ -111,7 +111,11 @@ render_recovery:
   - Vesuvan Shapeshifter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The morph mechanic came back in a big way in *Time Spiral*. Many morph creatures have a visual cue in their art that represents the mysteriously uniform “morph shell” from which the morph creature emerges. It’s that spider-shaped creature shell represented in *Onslaught’s* expansion symbol (![](https://i.ormos.uk/a8/4a/a84a50bb06c8db6280a931bb651b3c3820d648c7050b234b118ecae8c171256d.gif)).
+
+</div>
 
 ![](https://i.ormos.uk/f7/95/f79537a3837c368bf806418fd1f56f5986373e6a7477b04defa1ba043ac49a8f.jpg)\
 *[Break Open](https://web.archive.org/web/20061024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Break+Open) art by Alex Horley-Orlandelli – [Fatal Mutation](https://web.archive.org/web/20061024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatal+Mutation) art by Heather Hudson*

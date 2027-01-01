@@ -334,7 +334,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 With so much getting added to the Extended format since its last premier-level event, it's no surprise that there are new decks popping up left and right. Sometimes, like the new [French](/en/events/2006/worlds06/deck-tech-take-a-walk-on-the-sunny-side) Second Sunrise deck it's a whole new archetype. Other times it's just a key tweak or adjustment to an existing deck that takes it in a whole new direction. And while Goblins are nothing new to any format, the list below takes much of the normal Goblin core and adds a combo frosting that gives it the ability to pull off some truly phenomenal plays with the flexibility to break through table positions that would have more traditional goblin decks conceding rather than defeating. 
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Dirty Kitty - Extended</h2>

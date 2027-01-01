@@ -82,7 +82,11 @@ render_recovery: []
 
  
 
+<div class="drop-cap">
+
 How does my wing of the R&D department, the **Magic** creative team, get involved in top-down design? For us, it's a two-step process:
+
+</div>
 
  
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 531ff9357b2b55255f89eaef9236df38a2c57ed5042df7813b42e4e0d7ab4fe7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The inquisitor towered over Brenalt, her face impassive and stern. "Explain to me how you survived, Soldier." The threat hung plain and heavy in her voice. If his story did not satisfy the inquisitor, Brenalt would never rise from his hospital bed.
+
+</div>
 
 The young soldier's wounds were serious—several deep cuts and gouges, two broken ribs, and a fractured shield-arm. But despite the pain he was in and the obvious threat to his life, Brenalt seemed calm, almost serene.
 

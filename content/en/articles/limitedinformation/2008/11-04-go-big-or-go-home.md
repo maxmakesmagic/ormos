@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Last week we [took a look](https://web.archive.org/web/20081104000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/10) at the following pack and I asked you what you would take.
+
+</div>
 
 [Agony Warp](https://web.archive.org/web/20081104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agony+Warp)  
 [Bloodpyre Elemental](https://web.archive.org/web/20081104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodpyre+Elemental)  

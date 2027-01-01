@@ -118,7 +118,11 @@ render_recovery:
   - Kitchen Finks
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Ouphes have been aroung **Magic** for years. They first appeared in *Ice Age,* although the Grand Creature Type Update rewrote them farther into the past. Let's take a look at how the humble Ouphe has changed through the years.
+
+</div>
 
  ![Brown_Ouphe_640](https://i.ormos.uk/51/06/5106d93ff29397a75ac1e6bf218bca91ea10ed0058a464ec72210b18e67c270c.jpg)  
  *Brown Ouphe art by Daniel Gelon* 

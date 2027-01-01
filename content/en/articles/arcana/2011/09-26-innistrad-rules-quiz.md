@@ -97,7 +97,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to the *Innistrad* Rules Quiz, where players like you get to show off your knowledge of some of *Innistrad*'s scarier rules questions. If this isn't too terrifying, let's get started:
+
+</div>
 
   
 

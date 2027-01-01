@@ -68,7 +68,11 @@ archive_source:
   sha256: 5cbdbad1edad6defd1f1d33f8c3a8cb98ae1026eec04e86bb96ab5525d39730c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There's just one more weekend for players in North America to qualify for their national championships. Wizards Play Network locations around the United States and Canada are running 1-slot qualifiers April 30 and May 1 for those final slots so check out the Standard deck lists below for the latest ideas on winning archetypes. The Standard PTQ season for Philadelphia is also under way, offering even more deck ideas for the most popular **Magic** format.
+
+</div>
 
 *   **National Qualifiers (Standard)**
 

@@ -1941,7 +1941,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 It's the first ever Swimming with Sharks year in review!
+
+</div>
 
 Over the course of the past twelve months we have seen numerous great players navigating a wide palette of impressive decks. For this, the last column of 2007, I decided to review the top *twelve* decks of the year, one deck a month, scouring the Swimming with Sharks archives from January to December. Let's take a walk down Memory Lapse Lane, shall we?
 

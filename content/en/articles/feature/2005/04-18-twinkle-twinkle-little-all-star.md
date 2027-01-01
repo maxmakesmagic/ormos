@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/68/b7/68b7f09b5bda563c13948cc1fb7972d015a698785b982da353c94d823676d09f.jpg)
 
+<div class="drop-cap">
+
 On May 17-20 at the Electronic Entertainment Expo in Los Angeles, California, we will be holding the [9th Annual *Magic* Invitational](https://web.archive.org/web/20050418000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/mi05/voting). Now that the field is set, it's time to update everyone on a few different aspects of the event. For starters, let's begin with this year's attendees:
+
+</div>
 
 ![](https://i.ormos.uk/85/25/8525144b89cece618e9ac908ddff0b3d587580bb0874b5fb956d0550e472e125.jpg)  
 *A view inside E3, a riot of sensory overload.*

@@ -91,7 +91,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Royal Assassin" src="https://i.ormos.uk/6d/de/6dde86cb8aca44d49c63713630c62e5358d5d40f1873336898dbeb2bbc725bf9.jpg"></a></figure>
 
+<div class="drop-cap">
+
 Time *Spiral's* [Assassinate](https://web.archive.org/web/20070725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assassinate) card was obviously modeled and named after the ability of [Royal Assassin](https://web.archive.org/web/20070725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Royal+Assassin)—destroying a tapped creature.
+
+</div>
 
 Now with the two cards both in *Tenth Edition* together, you can see how close the connection was. The victim in the art of [Assassinate](https://web.archive.org/web/20070725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assassinate) was designed to represent a victim of Mark Zug's *Eighth Edition* [Royal Assassin](https://web.archive.org/web/20070725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Royal+Assassin) in particular.
 

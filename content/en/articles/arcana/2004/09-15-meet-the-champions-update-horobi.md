@@ -73,6 +73,10 @@ render_recovery: []
 ---
 [![Click to read the next story](https://i.ormos.uk/60/e4/60e4c190abc0a3188074af27b1f5ac0752a5fec898f4e2ae41b5a0153641c440.jpg)](https://web.archive.org/web/20080415035705/http://www.wizards.com/default.asp?x=magic/chk/horobi)
 
+<div class="drop-cap">
+
 Ready for another story about the heroes of Kamigawa? Check out the [*Champions of Kamigawa* site](https://web.archive.org/web/20080422233625/http://www.wizards.com/magic/displayexpansion.asp?set=chk&page=1) for an update in the "Meet the Champions" area.
+
+</div>
 
 This week's story is "**[Security](https://web.archive.org/web/20080415035705/http://www.wizards.com/default.asp?x=magic/chk/horobi)**" by Gwendolyn Kestrel. It's the story of how a nezumi community survives the haunting of the powerful kami known as Horobi. Enjoy.

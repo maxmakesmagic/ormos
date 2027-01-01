@@ -70,7 +70,13 @@ render_recovery:
   - Promise of Power
   occurrences: 14
 ---
-![](https://i.ormos.uk/a5/5c/a55cfe4de07e8cbaeaa1951e8c50b29a26e32ddc72621a735fceaf888a82dff0.jpg) Tuomo Niemenan wore the expression of a man who couldn't help but feel he was making a mistake. He was shuffling up a mono-black Death Cloud deck, but it seemed like his heart wasn't in it. His opponent, Ben Stark, was his usual bundle of nervous energy. He was playing Affinity.
+![](https://i.ormos.uk/a5/5c/a55cfe4de07e8cbaeaa1951e8c50b29a26e32ddc72621a735fceaf888a82dff0.jpg)
+
+<div class="drop-cap">
+
+Tuomo Niemenan wore the expression of a man who couldn't help but feel he was making a mistake. He was shuffling up a mono-black Death Cloud deck, but it seemed like his heart wasn't in it. His opponent, Ben Stark, was his usual bundle of nervous energy. He was playing Affinity.
+
+</div>
 
 Stark won the roll and led with Vault of Whispers and Ornithopter. He answered Niemenan's swamp with a Seat of the Synod, Arcbound Ravager and Frogmite. Niemenan made another swamp and a Talisman. Stark had barely begun. He untapped, played Glimmervoid, Skullclamp, then a one-mana Enforcer and a free one. He Clamped up his Ornithopter and ate it for cards, then swung in for five after eating a land.
 

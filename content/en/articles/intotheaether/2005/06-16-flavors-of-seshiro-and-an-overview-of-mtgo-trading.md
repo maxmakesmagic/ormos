@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Let's start things off with the results from last week's polls:
+
+</div>
 
  
 

@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Bwahahah! By entering my column this week, you have doomed yourself to be subject to my evil plans! These include, among other nefarious plots, three decks of **Magic** that are based around adversaries, foes, and other antagonists. And of course, what kind of so called *Archenemy* Week wouldn't have some discussion on the latest multiplayer format? 
+
+</div>
 
 [*Archenemy*](https://web.archive.org/web/20100617000000/https://magic.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/archenemy/productinfo) will be released tomorrow, and I for one am excited. After the smash success of [*Planechase*](https://web.archive.org/web/20100617000000/https://magic.wizards.com/magic/TCG/ProductArticle.aspx?x=mtg/tcg/planechase/productinfo), I was pumped when I learned another unique multiplayer format was being developed. Last time, [I covered an awesome game of *Planechase*](https://web.archive.org/web/20100617000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ftl/54) that I played with some members of Ramp;D. No such luck this time, but hopefully if I attend the [Release Event](https://web.archive.org/web/20100617000000/https://magic.wizards.com/magic/tcg/events.aspx?x=mtg/event/archenemy-facts), I'll have some fun stories for next week!
 

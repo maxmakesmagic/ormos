@@ -60,7 +60,11 @@ archive_source:
   sha256: e26d868fd2ab1ff1e43c5de3edc34c3296ee4bcdd6ae56a2272725828d61617e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to You Make the Card, the series where YOU, the players of **Magic**: TheGathering, work together to design a **Magic** card, to appear in an upcoming set. Earlier this week, we voted on the Top 4 rules text submissions. Today, it's down to the last two! Which one will win? 
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td colspan="3">&#10;      <b>Consuming Contract vs. Blood in the Watering Can </b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Consuming Contract</td>&#10;    <td>15504</td>&#10;    <td>28.5%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Blood in the Watering Can</td>&#10;    <td>38977</td>&#10;    <td>71.5%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>Total</b>&#10;    </td>&#10;    <td>&#10;      <b>54481</b>&#10;    </td>&#10;    <td>&#10;      <b>100.0%</b>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

@@ -92,7 +92,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Congratulations to everyone who did well at [Regionals](https://web.archive.org/web/20080613000000/https://magic.wizards.com/en/events/coverage/2008-regionals) this past weekend. [Runes of the Deus](https://web.archive.org/web/20080613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runes+of+the+Deus) and [Power of Fire](https://web.archive.org/web/20080613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+of+Fire) were very good to me at New Jersey Regionals and I ended up going 4-2 against some tough competition. No tech here though since I am talking about Limited. For the Constructed portion I was done at the end of round four playing with mono-green [Overrun](https://web.archive.org/web/20080613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun) Elves and ended up doing some pick-up drafts with a similarly scrubbed out group of friends while we rooted on our friends who were still in the thick of things.
+
+</div>
 
 Julian Levin and I played identical decks—based on the Dutch Elf deck from [Pro Tour–Hollywood](https://web.archive.org/web/20080613000000/https://magic.wizards.com/en/events/coverage/gindy-puts-name-lights)—and he managed to hold out several rounds longer than I did before picking up that second loss which meant that there was nothing more than packs in his future. Of our small group of players who tested together the last person standing from that group was Matt Ferrando with his token-generating black deck featuring the new [Fling](https://web.archive.org/web/20080613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling), [Rite of Consumption](https://web.archive.org/web/20080613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Consumption).
 

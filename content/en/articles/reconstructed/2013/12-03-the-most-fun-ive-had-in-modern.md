@@ -264,7 +264,11 @@ render_recovery:
   - Lead the Stampede
   occurrences: 371
 ---
+<div class="drop-cap">
+
 Every now and then, a deck just reaches out and grabs you.
+
+</div>
 
 When that happens, you may want to consult a psychiatrist. Decks are inanimate objects, after all. But, if you can confirm that it did actually happen, you should definitely investigate further.
 

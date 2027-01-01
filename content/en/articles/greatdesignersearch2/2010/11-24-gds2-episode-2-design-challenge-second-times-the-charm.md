@@ -79,7 +79,11 @@ archive_source:
   sha256: e9f99f3c1649ea6d53587c9eaa280c8b2a06c3a2c36fdbb8b7f188b9488d1780
 render_recovery: []
 ---
+<div class="drop-cap">
+
 So you've created some commons. The second Design Challenge is going to follow exactly what **Magic** design does when we finish designing commons—we design more commons! As Aaron likes to say, "You don't get to paint the ceiling of the Sistine Chapel until you've finished putting in the floor."
+
+</div>
 
 The twist is that last time we let you choose what color to design. This week we're choosing the color for you. And yes, we're very deliberate in what color each of you got. (Hint: it wasn't the easy one to do.) Here are your assignments:
 

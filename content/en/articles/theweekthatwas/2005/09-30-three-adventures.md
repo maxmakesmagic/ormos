@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 By all accounts the *Ravnica* Prerelease weekend was a smashing success. Tournament organizers reported big spikes in attendance (as well as medium Johnies and smallish Timmies) all over the world. Players seem excited – I know my local draft mailing list has been buzzing with activity – and the early word seems to be extremely positive from both a Limited and Constructed perspective.
+
+</div>
 
 <table><tbody><tr><td><br><i>Finish in the top three at a release event and this is yours.</i> </td>&#10;		</tr></tbody></table>
 

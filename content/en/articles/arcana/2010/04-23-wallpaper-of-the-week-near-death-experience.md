@@ -67,7 +67,11 @@ render_recovery:
   - Near-Death Experience
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's wallpaper feature Dan Scott's Near-Death Experience artwork from *Rise of the Eldrazi*. Enjoy.
+
+</div>
 
   
 

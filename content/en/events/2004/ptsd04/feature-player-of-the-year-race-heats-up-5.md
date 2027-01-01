@@ -54,7 +54,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Rounding the halfway point of this Pro Tour season, as mentioned in the Day One Wrap-Up Video, we're enjoying one of the closest races in the game's history. Two players neck-and-neck at nearly sixty points, and then behind them a logjam at the forty-point mark. And with three Pro Tours to go, it's still very much anyone's game. That's because this year, Wizards is rotating things so that the Pro Tour Year will coincide with the Calendar year, and as a by-product there's one more Pro Tour counting toward end-of-the-year point totals. Between this event, Pro Tour Seattle (teams) and then World Championships in San Francisco, it'll take more than one big performance to take home top honors.
+
+</div>
 
 Right now, here's how things stand:
 

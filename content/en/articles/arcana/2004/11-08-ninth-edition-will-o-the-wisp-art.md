@@ -79,7 +79,11 @@ render_recovery:
   - Will-o'-the-Wisp
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Today we reveal the finished piece for the last sketch on which you voted during the [Selecting *Ninth Edition*](/en/articles/selecting9e/2004/09-20-selecting-ninth-edition-wrap-up) promotion. You selected Rob Alexander's sketch for [Will-o'-the-Wisp](https://web.archive.org/web/20041108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Will-o%27-the-Wisp) in *Ninth*.
+
+</div>
 
 First, a look back at that sketch:
 

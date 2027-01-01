@@ -68,7 +68,11 @@ archive_source:
   template: drupal
   sha256: b1af92e70bec5f66eaf5870811e405f9492db9a363af851052e18d7f827c21b3
 ---
+<div class="drop-cap">
+
 I love wackiness in **Magic**—big decks full of different cards, awesomely improbable interactions in multiplayer games, and, of course, variant formats and *other* ways to play. [Two weeks ago](/en/articles/seriousfun/2010/10-12-van-guarding-in-the-future) I showed off some *Vanguard* love, and I've certainly managed to mention [EDH](/en/articles/seriousfun/2008/11-18-general-mayhem) often enough. But there's got to be more out there, right?
+
+</div>
 
 Our very own seriously fun, and secret vampire, editor Kelly Digges cooked up his own homebrew way to play: [Respawn **Magic**](/en/articles/seriousfun/2009/02-24-play-it-again). I suggest you give it a try if you haven't seen it before. Of course, I'm biased about these sorts of things.
 

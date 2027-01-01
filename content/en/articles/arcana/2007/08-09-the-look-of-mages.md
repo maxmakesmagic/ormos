@@ -134,7 +134,11 @@ render_recovery:
     card text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Magic revolves around mages. **Magic** has wizards, shamans, clerics, druids, sorcerers, spellshapers, pyromancers, necromancers, cryomancers, ovinomancers, battlemages, task mages, guildmages, augermages, seers, sages, artificers, adepts, maguses, witches, thaumaturgists, illusionists, lobotomists, elementalists, hypnotists, and straight-up mages.
+
+</div>
 
 The topic of what mages *look* like could span many, many articles. But suffice it to say that a wizard in **Magic** doesn't have to be a shriveled white dude with a long beard and a pointy hat. In fact, in **Magic**, those are far outnumbered by dynamic, powerful mages of all shapes and sizes.
 

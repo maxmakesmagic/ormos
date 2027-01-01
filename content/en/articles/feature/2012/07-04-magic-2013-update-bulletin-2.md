@@ -68,7 +68,11 @@ archive_source:
   sha256: 2596ade7902bf9899c8a8e43828c7160ad69c5291994842735c292b7d9d8e615
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The ***Magic 2013*** core set, fifteenth of its name, will soon be upon us. Exalted is back, there are a few new Planeswalkers, and magical things from all over the Multiverse are waiting for their place in your favorite decks. And it's time once again to polish some older cards and tweak the Comprehensive Rules.
+
+</div>
 
 Unlike some previous core sets, ***Magic 2013*** doesn't bring with it any revolutionary upheavals. But still, Oracle and the rules aren't quite perfect yet, so the joyous work continues. Maybe you're not impressed with the number of changes now, but as they say up north: Ravnica is coming.
 

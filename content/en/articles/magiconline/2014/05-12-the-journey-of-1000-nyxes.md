@@ -80,7 +80,11 @@ render_recovery: []
 
 [Download ********Magic**** Online****](https://web.archive.org/web/20140512000000/https://accounts.onlinegaming.wizards.com/) 
 
+<div class="drop-cap">
+
 I'm back! [Last time](https://web.archive.org/web/20140512000000/https://magic.wizards.com/en/articles/archive/born-digital-gods-2014-06-04-0) I told you all about implementing *Born of the Gods* on **Magic Online**. Today I’m going to take you through the *Journey Into Nyx* process, which made substantial strides for **Magic Online**.
+
+</div>
 
 *Journey Into Nyx* is my favorite child when it comes to sets I’ve helped implement on **Magic Online**. To remind you of what I do, I create the handoff document from R&D to the technology team for each set release. This document, called the “set spec,” details how new cards and mechanics should work—not just from a rules perspective, but also in terms of user experience and interface presentation.
 

@@ -101,7 +101,11 @@ render_recovery:
   - Lord of the Pit
   occurrences: 19
 ---
+<div class="drop-cap">
+
 Welcome back to our series of feature articles previewing the amazing new art coming in *Tenth Edition* which, in the process, also lets you discover many of the cards in the set well before its release. First off, here are the answers from [last week's article](/en/articles/feature/2007/06-11-countdown-to-tenth-edition):
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>1.</td>&#10;    <td>&#10;      <a>Overgrowth</a>&#10;    </td>&#10;    <td>2.</td>&#10;    <td>&#10;      <a>Icatian Priest</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>3.</td>&#10;    <td>&#10;      <a>Loxodon Mystic</a>&#10;    </td>&#10;    <td>4.</td>&#10;    <td>&#10;      <a>Llanowar Sentinel</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>5.</td>&#10;    <td>&#10;      <a>Nekrataal</a>&#10;    </td>&#10;    <td>6.</td>&#10;    <td>&#10;      <a>Legacy Weapon</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>7.</td>&#10;    <td>&#10;      <a>Persuasion</a>&#10;    </td>&#10;    <td>8.</td>&#10;    <td>&#10;      <a>Might of Oaks</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>9.</td>&#10;    <td>&#10;      <a>Loyal Sentry</a>&#10;    </td>&#10;    <td>10.</td>&#10;    <td>&#10;      <a>Incinerate</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>11.</td>&#10;    <td>&#10;      <a>Joiner Adept</a>&#10;    </td>&#10;    <td>12.</td>&#10;    <td>&#10;      <a>Manabarbs</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>13.</td>&#10;    <td>&#10;      <a>Hurkyl's Recall</a>&#10;    </td>&#10;    <td>14.</td>&#10;    <td>&#10;      <a>Kamahl, Pit Fighter</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>16.</td>&#10;    <td>&#10;      <a>Knight of Dusk</a>&#10;    </td>&#10;    <td>17.</td>&#10;    <td>&#10;      <a>Nomad Mythmaker</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>18.</td>&#10;    <td>&#10;      <a>Puppeteer</a>&#10;    </td>&#10;    <td>19.</td>&#10;    <td>&#10;      <a>Paladin <i>en</i>-Vec</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>20.</td>&#10;    <td>&#10;      <a>Lord of the Pit</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

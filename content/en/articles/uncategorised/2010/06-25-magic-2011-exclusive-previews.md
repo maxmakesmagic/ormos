@@ -50,7 +50,11 @@ archive_source:
   sha256: dc5aa6c3dcc5fb13a0480e9a01452dda05c1e26cb38e462bdb35238d9da6b815
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Previews for the ***Magic** 2011* core set are in full swing! You can already find lots of cards, both new and reprinted, in the [Visual Spoiler](https://web.archive.org/web/20101017235235/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/magic2011/spoiler) on the [M11 mini-site](https://web.archive.org/web/20101017232014/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/magic2011).
+
+</div>
 
 What's that you say? You're hungry for more? Well, good news! Tonight there's a plethora of cool new cards popping up all over the **Magic** web, and we're here to point you toward some of them.
 

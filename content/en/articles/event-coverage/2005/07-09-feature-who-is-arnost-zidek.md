@@ -43,7 +43,11 @@ archive_source:
   sha256: 4a0a556fe478be9b500aa612c5b4b53082f6412e83527fbc90c39fae8a81cd02
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Arnost Zidek of the Czech Republic started the day at the bottom of [the list of players](https://web.archive.org/web/20050709000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/ptlon05/player2), but that's only because it was sorted alphabetically. One of only three undefeated players coming into Day Two, he went on to 3-0 his third table as well, putting him at a commanding 27 points of 27 points possible after Round 9. The thing is, nobody seems to know who this guys is. So, after the fourth draft, I pulled him aside for a few minutes to find out for myself. ![](https://i.ormos.uk/81/dc/81dc4dd3b665975aced238f01f7f1c6c5d4d5680e31305269b6192c30b4df18a.jpg)*Zidek powered his way to an undefeated start into Saturday.*
+
+</div>
 
 First off, this isn't his first Pro Tour appearance. He qualified for the World Championships in 2002 through Czech Nationals. Though he didn't make money on his first shot at the tour, he certainly wasn't done. Zidek can claim the impressive feat of having finished in the Top 8 at Grand Prix Paris in '04, the event that broke the record for largest GP ever, with a staggering 1,592 players! Also a *Kamigawa* Block draft event, this one was back when *Champions* was new.
 

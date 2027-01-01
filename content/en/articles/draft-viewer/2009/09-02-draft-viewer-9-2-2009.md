@@ -57,7 +57,11 @@ archive_source:
   sha256: a3ab5ec0ffadd3a402510b8304709a20c7ab28a7d945bfc9740ce165fc402edd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to the Draft Viewer! Today, we've got the Top 8 draft from Season 5 of the **Magic Online** Championship Series! The complete coverage is [here](https://web.archive.org/web/20100324193231/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/eventcoverage/mocs2009s5), or you can dive straight into the Draft Viewer. Enjoy.
+
+</div>
 
   
 

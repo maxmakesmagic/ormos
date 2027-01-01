@@ -95,7 +95,11 @@ render_recovery:
   - Augur of Bolas
   occurrences: 21
 ---
+<div class="drop-cap">
+
 Sometimes it feels like there is a Hydra with X in its casting cost in every **Magic** set, yet time and time again they fail to crack the starting line-up in Standard. What is not to like about flexible fatties that have all sorts of special abilities while letting you use all your mana? [Just look back at some of the candidates](https://web.archive.org/web/20130913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&subtype=+[%22Hydra%22]&mana=+~[X]&format=+[%22Modern%22]) that have not emerged with a starting job over the past few Standard seasons. 
+
+</div>
 
 ![](https://i.ormos.uk/1b/55/1b55e5d5ced1cc12166ed94b54b9841b73f8462757063f07617dc5ea30c767a8.jpg) 
 

@@ -305,7 +305,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Going into Grand Prix Kansas City, many players had Melira-Pod on their mind as the Modern deck that should be on everyone's radar. As the weekend and tournament has come to a close, it was Seth Manfield who reminded players about why Melira, Sylvok Outcast and her motley crew of misfits should not be taken lightly. 
+
+</div>
 
 Manfield's Melira-Pod deck conquered one opponent after another all weekend. Its ability to assemble an unbeatable sequence of creatures, along with Birthing Pod's general utility to find the right creature for the right job, served him well time and time again. It was in the Semifinals against Robert Berni, playing Splinter Twin, that the toolbox aspect of Manfield's deck let him find the right tool for the job in Spellskite, stopping Berni's Splinter Twin combo cold and giving Manfield enough time to assemble a victory. 
 

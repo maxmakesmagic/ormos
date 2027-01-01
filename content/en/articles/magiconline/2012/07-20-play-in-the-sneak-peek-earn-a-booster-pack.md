@@ -68,7 +68,11 @@ archive_source:
   sha256: 5e3eb86a12c535f202a64c957e75081c77a501de22b54d0d670ef943fcb7e105
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Greetings **Magic** Players!
+
+</div>
 
 The new [**Magic Online** Sneak Peek](/en/articles/magiconline/2012/07-16-magic-online-sneak-peek-available-now) is in full swing and we are gathering a lot of great feedback. For all players who have tried out the new **Magic Online** beta client, we hope you are enjoying your time during the Sneak Peek and we thank you for your participation so far.
 

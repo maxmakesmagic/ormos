@@ -886,7 +886,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Players who have been slugging it out in competitive **Magic** tournaments for only the past couple of years probably don't see as pronounced a difference between what we consider "control" decks and what we term "beatdown" decks as long time sharks like myself. Superb creature cards like Psychatog, Morphling, and most recently, Keiga, the Tide Star and Meloku the Clouded Mirror, as good as they are, are still just creatures, suped up Wild Mongrels and death defying Leonin Skyhunters that just fit better in sit-there decks than the more aggressive versions that populate aggressive decks. As with any other creatures, they are expected, can be countered, and die with frustrating frequency. But part the mists of history, and you will find a very different character to control decks and their kill cards; it is to that time that we go today.
+
+</div>
 
 Though not particularly germane to our topic today, it seems appropriate at this point to give props to the first of **Magic's** great control decks:
 

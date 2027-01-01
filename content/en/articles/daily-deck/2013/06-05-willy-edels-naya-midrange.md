@@ -104,7 +104,11 @@ render_recovery:
   - Zealous Conscripts
   occurrences: 35
 ---
+<div class="drop-cap">
+
 Longtime pro player Willy Edel has written in Portuguese in the past to support his Brazilian **Magic** Community. Recently, he was generous enough to write a detailed and excellent article on Naya in Standard, an archetype he's been working on for a long time and finished 2nd in [Grand Prix Guadalajara](/en/events/2013/gpgua13/martinez-salvages-victory-in-guadalajara) with. 
+
+</div>
 
  ![Domri Rade](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Domri%20Rade&options=) 
 

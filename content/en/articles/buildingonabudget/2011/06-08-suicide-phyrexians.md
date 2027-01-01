@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When evaluating new cards, it's often difficult to put a card into context. *New Phyrexia* introduces a pair of creatures that remind me a lot of one of my favorite instants ever printed, [Hatred](https://web.archive.org/web/20110608000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hatred). [Immolating Souleater](https://web.archive.org/web/20110608000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Immolating+Souleater) and [Moltensteel Dragon](https://web.archive.org/web/20110608000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moltensteel+Dragon) allow us to trade life for power. This is a lot more powerful than it might seem on the surface. Both creatures represent a lethal swing on their own when used in conjunction with [Tainted Strike](https://web.archive.org/web/20110608000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tainted+Strike), [Fling](https://web.archive.org/web/20110608000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling), or [Assault Strobe](https://web.archive.org/web/20110608000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assault+Strobe). [Tainted Strike](https://web.archive.org/web/20110608000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tainted+Strike) is especially nice because it lets us ignore obnoxious life-gain spells.
+
+</div>
 
 ![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/daily/boab/boab146_moltensteel.jpg)
 

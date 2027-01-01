@@ -76,7 +76,11 @@ archive_source:
   sha256: 3cb5d79ab97575b179d7419b626f377f6d6e5565295d875cc21b47b2f0ab5ce3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Taste the Magic is a place where you'll find a lot of talk about **Magic's** flavor, be it art, story, card naming or whatever. Today, we're going to twist the format just a tad. Instead of talking about **Magic** flavor, we're going to talk about talking about **Magic** flavor. Yes, I know that sounds a bit weird, but there is a phenomenon that takes place when people talk about **Magic** that I think deserves a little discussion. The reason Taste the Magic is the place for this is that this phenomenon takes place most often when **Magic** fans discuss **Magic** art.
+
+</div>
 
 ![](https://i.ormos.uk/52/10/5210822b1c527c07022a93df0129f5c21f5593555c99c7e268e477a45228795a.jpg)
 

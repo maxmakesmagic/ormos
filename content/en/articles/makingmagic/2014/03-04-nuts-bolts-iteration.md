@@ -84,7 +84,11 @@ archive_source:
   sha256: d4363256e36c78f8aa418e522206ef4886e6e454b6e23fa32e18027309f82cb0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Once a year, I write a Nuts & Bolts article. This series is aimed at players who are interested in making their own custom sets. This is the sixth article in the series. To keep it interesting for everyone else, I also use it to show how we make sets so you can get a behind-the-scenes look at how design happens at a very granular level. Before I begin, let me recap the last five Nuts & Bolts articles:
+
+</div>
 
 **[Nuts & Bolts #1: Card Codes](/en/articles/makingmagic/2009/01-12-nuts-bolts-card-codes)** : The very first article was all about the card codes we use to track the cards in a card file. It's minutiae but important to the task at hand.
 

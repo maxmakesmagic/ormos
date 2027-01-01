@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Welcome back to the Lab once again, to newcomers and old Johnnies alike! This week we've got another of those bland non-theme weeks. I always struggle to come up with a miniature theme of my own during these weeks. Sometimes I'll randomly pull something interesting from a hat and chat about that for a while, wait until I cross the line with a joke, and then awkwardly transition to the rest of the column. Other times, like today, I'll fall back on discussing the weather. 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/ftl/ftl116_weather.jpg)  
 

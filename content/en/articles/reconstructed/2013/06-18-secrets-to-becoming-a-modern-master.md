@@ -117,7 +117,11 @@ render_recovery:
   - Treetop Village
   occurrences: 66
 ---
+<div class="drop-cap">
+
 Modern is my favorite Constructed format right now. 
+
+</div>
 
   
   

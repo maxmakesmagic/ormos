@@ -62,7 +62,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/41/ec/41eca202de4e516b06754ce34fd4d4dcf551260fd3dedaf603f6585fafc3bbf2.jpg)
 
+<div class="drop-cap">
+
 Two major **Magic** events are looming on the immediate horizon. On the weekend of March 26th & 27th there will be Grand Prix tournaments in both Birmingham, England and Columbus, Ohio in the USA. The tournaments will each be Limited format using *Mirrodin/Darksteel* Sealed Deck cutting to *Mirrodin/Darksteel* booster draft. Oh yeah…each tournament will feature a total cash prize payout of $25,000!
+
+</div>
 
 I travel all around the world doing event coverage for [**magicthegathering.com**](https://web.archive.org/web/20040319000000/https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93amsterdam-standard-qualifier-season-top-8-decklists)—in fact I will be in Columbus doing just that—and I am always struck by the common misperceptions about Grand Prix tournaments that many players have. The most common one seems to be that many players think you need to qualify for these tournaments. 
 

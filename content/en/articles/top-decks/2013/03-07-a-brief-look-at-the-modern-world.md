@@ -212,7 +212,11 @@ render_recovery:
   - Second Sunrise
   occurrences: 336
 ---
+<div class="drop-cap">
+
 With all of Top Decks's focus on various Standard events—Opens, Grand Prix, and even the odd [Pro Tour](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour)—it can sometimes slip a body's mind that there is [a PTQ season](/en/articles/event-coverage/undated/magic-the-gathering-pro-tour-qualifiers-2) going on... and its format is Modern! 
+
+</div>
 
 Modern is a potentially huge and diverse format. Its breadth of sets gives it a wide variety of viable strategies, from mono-burn to mono-lifegain; it has control decks, other control decks, still other control decks... and beatdown decks. Modern presents combo decks with Deceiver Exarchs; combo decks with Deceiver Exarchs + Birthing Pod; and combo decks with no Deceiver Exarchs at all, like Eggs or Storm. 
 

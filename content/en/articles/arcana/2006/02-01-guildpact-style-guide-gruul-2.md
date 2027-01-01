@@ -114,7 +114,13 @@ render_recovery:
   - Killer Instinct
   occurrences: 2
 ---
-![Gruul warrior](https://i.ormos.uk/b5/7a/b57ac497ec69d48eb10ad82338c8aa5f74d04dbb04e5290618b5ac2cdc597288.jpg) The Gruul, of all of Ravnica's varied guilds, never lost touch with the wilderness. Today we take a look inside the style guide for *Guildpact* to see how they use all kinds of packbeasts and monsters for distinctively Gruul purposes.
+![Gruul warrior](https://i.ormos.uk/b5/7a/b57ac497ec69d48eb10ad82338c8aa5f74d04dbb04e5290618b5ac2cdc597288.jpg)
+
+<div class="drop-cap">
+
+The Gruul, of all of Ravnica's varied guilds, never lost touch with the wilderness. Today we take a look inside the style guide for *Guildpact* to see how they use all kinds of packbeasts and monsters for distinctively Gruul purposes.
+
+</div>
 
 A style guide is a document of text and reference illustrations used to guide artists who work on a **Magic** set. The concept illustrations shown in this Arcana are all by *Guildpact's* lead conceptual artist, D. Alexander Gregory.
 

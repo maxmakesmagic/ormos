@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/ee/17/ee174a4c0a8e12281875727c9f37df7898097a54408aa5d6f04570f2e5801311.jpg)
 
+<div class="drop-cap">
+
 Im Viertelfinale treffen hier zwei deutsche Amateure aufeinander, die sich somit über doppeltes Preisgeld freuen können. Der Sieger dieser Partie trifft entweder auf Hannes Scholz oder Reinhard Blech, so dass ein deutscher Finalist bereits garantiert ist!
+
+</div>
 
 Das Spiel findet in lockerer Atmosphäre statt. Beide Spieler freuen sich über das, was sie bereits erreicht haben, insbesondere über die Qualifikation für Amsterdam.
 

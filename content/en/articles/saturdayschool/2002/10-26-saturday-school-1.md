@@ -72,7 +72,11 @@ archive_source:
   sha256: 22d20528044f66e7b1b48813621a038a00eafff7eb0833d08003bf5f6be60d96
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the first installment of our new weekly feature here on MagicTheGathering.com, "Saturday School."
+
+</div>
 
 "Saturday School" is all about the rules of the game, specifically, rules questions that our readers have. To answer them, we've recruited Rune Horvik of Oslo, Norway. Besides being a certified level 4 judge, Rune is also the NetRep for the DCI Judge Mailing List and the Organized Play Manager for Norway, Denmark, and Iceland. So he knows his stuff!
 

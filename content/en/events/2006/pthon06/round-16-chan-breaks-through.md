@@ -214,7 +214,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 When Olivier Ruel was asked earlier Saturday who the best players never to make a Pro Tour Top 8 were, he gave four answers: Japan's Masahiko Morita, the Netherlands' Rogier Maaten, Belgium's Bernardo da Costal Cabral, and Portugal's Tiago Chan.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Exhaustion" src="https://i.ormos.uk/c1/fe/c1fe2e03e2412715254c2c5067126493b601304a9eaa6392507b5513b6ed4c51.jpg"></a></figure>
 

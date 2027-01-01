@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 This past weekend was when the world at large received its first chance at handling *Scars of Mirrodin*. I had the privilege to play at two different Prerelease Events since I'm getting more and more excited to head to *any***Magic** event, big or small.
+
+</div>
 
 I hope you had a chance to visit one of your local Phyrexian corruption points Prerelease Events or, at the very least, took a look at making plans for this weekend's Launch Parties. It doesn't matter if it's ten or two hundred players: these shindigs are always bursting with awesomeness (like the promotional [Wurmcoil Engine](https://web.archive.org/web/20100928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine) you could have received for participation).
 

@@ -92,7 +92,11 @@ archive_source:
   sha256: 1c0df97a8b11db5a3d4960c85d54dbb6470d99db4b0f2ed355155f55760993d2
 render_recovery: []
 ---
-Welcometo *Weatherlight* Week! Or is that [Skyship Weatherlight](https://web.archive.org/web/20071203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Skyship%2BWeatherlight) Week? It's all of the above. This week is dedicated to everything Weatherlight, be it the expansion, the ship, the card, or the Saga. For my column today I am going to focus on the latter. You see, I was very involved in the creation of the *Weatherlight* Saga and today I thought I'd give you a designer's behind the scenes of how it all came together. Yes, normally I talk about card design, but today I thought it would be interesting to explore what it takes to make a story.
+<div class="drop-cap">
+
+Welcome to *Weatherlight* Week! Or is that [Skyship Weatherlight](https://web.archive.org/web/20071203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Skyship%2BWeatherlight) Week? It's all of the above. This week is dedicated to everything Weatherlight, be it the expansion, the ship, the card, or the Saga. For my column today I am going to focus on the latter. You see, I was very involved in the creation of the *Weatherlight* Saga and today I thought I'd give you a designer's behind the scenes of how it all came together. Yes, normally I talk about card design, but today I thought it would be interesting to explore what it takes to make a story.
+
+</div>
 
 ### Howdy Partner
 

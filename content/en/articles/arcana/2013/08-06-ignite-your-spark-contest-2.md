@@ -60,7 +60,11 @@ archive_source:
   sha256: c20a72da35aa381a216132c1cd5966ea3e0be21ba67197406910f2a5aa2d5f49
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A little over a month ago we launched the [Ignite Your Spark Contest](/en/articles/feature/2013/06-28-chandra-contest), which challenges fans to submit a photo of themselves auditioning to become the Planeswalker of their choice. The grand-prize winner will receive a trip to the PAX of his or her choice in 2014 and select a WPN store of his or her choice to win a pizza party. The contest isn't over yet (entries close September 5), but we have some pretty awesome submissions so far. We'd like to take a moment to share some of the great entries to help inspire you when you enter your own image. 
+
+</div>
 
 ![](https://i.ormos.uk/06/a3/06a3666875d1f39c783e1ff119facc90460052d84d236d266eb62942d0e4ffd9.png)  
 ![](https://i.ormos.uk/5c/76/5c76077504e155faae398ba61d4a7466ea6d86cb6b7b6c1d984dca367012dc35.png)  

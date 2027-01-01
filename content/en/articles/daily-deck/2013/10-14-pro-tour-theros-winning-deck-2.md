@@ -85,7 +85,11 @@ render_recovery:
   - Wall of Frost
   occurrences: 22
 ---
+<div class="drop-cap">
+
 Congratulations to Jeremy Dezani on winning Pro Tour *Theros*!
+
+</div>
 
   
   

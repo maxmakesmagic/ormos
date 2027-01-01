@@ -100,7 +100,11 @@ render_recovery:
   - seriousfun@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
  **Important, Smooky Context:** 
+
+</div>
 
 When my daughter was four or five, she had a great word to describe the darker side of Halloween. Whenever she saw an image of a witch or skeleton or something else spooky, she'd mispronounce the word and dub it "smooky."
 

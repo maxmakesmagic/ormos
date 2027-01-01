@@ -60,7 +60,11 @@ archive_source:
   sha256: 2492ac5fdb4389cfd6fd340a103df6ecd6290d95afc72e7fc601020e1cf01d4d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let Pro Tour Statisician Richard Hagon be your guide through [Pro Tour–Amsterdam](/en/events/2010/ptams10/rietzl-sweeps-to-victory-in-amsterdam), the third Pro Tour of the 2010 season. If you're not a regular reader of event coverage, this is a great starting place to learn the top players and storylines that have shaped this season. With exclusive player interviews, analysis of deckbuilding strategies, explanations of formats and the PT season, and much more, it's a cornucopia of information. 
+
+</div>
 
 **PRO TOUR–AMSTERDAM** 
 

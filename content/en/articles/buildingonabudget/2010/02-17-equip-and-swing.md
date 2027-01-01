@@ -122,7 +122,11 @@ render_recovery:
   - Deathmark
   occurrences: 235
 ---
+<div class="drop-cap">
+
 Last week, I discussed [an aggressive Esper deck](/en/articles/buildingonabudget/2010/02-10-from-the-vault-awesome) featuring one of my favorite cards from *Worldwake*, Lodestone Golem. This week I would like to work on a deck that features a number of incredible cards from *Worldwake*.
+
+</div>
 
 ![](https://i.ormos.uk/6c/b6/6cb61a349fd1106f5f5d59448b28a502aa177efaf28489deeac94fc007da4b0f.jpg) 
 

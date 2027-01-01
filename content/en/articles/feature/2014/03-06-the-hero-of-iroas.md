@@ -108,7 +108,11 @@ archive_source:
   sha256: a789d6dab1757f737c535d426bd4b945925af97abcd54fb789ad96c8f3b65782
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In fairness, the giant had just been awakened. Still, not everyone would be able to bring down a brute twice the size of a city temple, even if it was in a stupor, so I guess I am a hero. That's not to say I'm the greatest hero or would even be remembered once I fell, but I would not turn away being called "Aesrias, the hero." I am stronger than others of my age and have always been able to easily master all manner of weapons, although for challenge I prefer to use my own fists in combat.
+
+</div>
 
 But I boast too much. In truth I am one of many who are blessed with the might of Iroas, children of devout parents to whom the God of Victory has given the strength to serve and protect the people. Everyone always said I was born a hero.
 

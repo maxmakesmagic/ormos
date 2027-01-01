@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 9
 ---
+<div class="drop-cap">
+
 Boat emerged at the top of the standings as the only team to go 6-0 through the Sealed deck portion of Pro Tour-Atlanta. Frederico Bastos, Tiago Chan and Rui Mariani, all from Portugal, defeated Paul Jordan LOL in the final round to clinch the 6-0 start. Les baltringues de Ludipia finished in second place at the end of the day with a 5-0-1 record. Here are the three decks that they played to an undefeated finish.
+
+</div>
 
 <section class="archive-deck" data-deck id="frederico_bastos">
 <h2>Frederico Bastos</h2>

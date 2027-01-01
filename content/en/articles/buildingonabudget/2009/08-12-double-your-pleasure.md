@@ -123,7 +123,11 @@ render_recovery:
   - Great Sable Stag
   occurrences: 202
 ---
+<div class="drop-cap">
+
 Hello, and welcome to another edition of Building on a Budget. Many of you probably already know that Obsidian Battle-Axe is one of my favorite cards in Standard. I haven't had the chance to sleeve up my Axes recently, but that's probably just because a certain key piece of information had eluded me for the past few months.
+
+</div>
 
 ![](https://i.ormos.uk/c1/84/c184f2693bf73269497d75a50906bdbf93e9910377e85a70c132fceddbaf20ef.jpg) 
 

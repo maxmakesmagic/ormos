@@ -122,7 +122,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Ravnica's green-white guild, the Selesnya Conclave, combines white's passion for order and peace with green's connection to the natural world. This combination gets expressed in the guild's visual identity, as can be seen in the *Ravnica* style guide (a style guide is a document of text and reference illustrations used to guide artists that work on a **Magic** set) and in the art of cards from the set. 
+
+</div>
 
 The glint of hand-forged armor, reflecting white's military themes, can be seen adorning traditionally forest-living creatures such as centaurs and elves.
 

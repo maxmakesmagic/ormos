@@ -76,7 +76,11 @@ archive_source:
   sha256: 453d1c29ce942502dd7c8ce067ae369ee79fb4c1778e22424c82cd93b8783616
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In my Prerelease feature article going up Monday, I mildly groused about not getting to do a traditional preview card in my weekly column. My weekly column tends to lend itself more toward news, results, and occasionally a juicy rumor or two. It does not usually create a hospitable environment to talk about the new cards in an appropriate fashion.
+
+</div>
 
 Emphasis on ‘usually’…
 

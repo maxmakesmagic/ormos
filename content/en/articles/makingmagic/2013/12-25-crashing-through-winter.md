@@ -76,7 +76,11 @@ archive_source:
   sha256: 494db0f99b59cf8e6b1968520aaf0e4b0da82c3f0b89ddd45c28772811e243a9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As a holiday treat for all of you, we wanted to share the new Planeswalker appearing in *Born of the Gods*. Players have been asking for a version of Kiora on a card since her introduction in *Duels of the Planeswalkers*. 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/jhaklasi882/kj876db12s_feat279_card.jpg)  
 

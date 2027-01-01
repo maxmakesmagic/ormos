@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 3dbb65b2f5829f3d4eea75e4e912f3c497245904669f9a09c8fd2b1030bdf278
 ---
+<div class="drop-cap">
+
 It's a strange time for the mages of Alara. As the war between the shards proceeds on all fronts, the study of magic deepens rapidly. New revelations have bred new magical specialties. Mages' new insight into their enemies has honed their spellcraft into tailor-made, shard-hating weaponry.
+
+</div>
 
 ![](https://i.ormos.uk/b4/f1/b4f115bc502bd9df7150ef218e04c54c9d428132897434d4735f17ec33be604c.jpg)
 

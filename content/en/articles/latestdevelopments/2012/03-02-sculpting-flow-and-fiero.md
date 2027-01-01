@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: cd7615ce358494389bdb819690be4986bde6ce87b3e75221eff3e018204118b0
 ---
+<div class="drop-cap">
+
 Occasionally, at some kind of conference or expo or gathering or what-have-you, somebody asks me to take off my goofy **Magic**-developer-dragon hat (you should check it out sometime?it's sorta like Mickey's in Fantasia, only "edgier," in accordance with our style guide) and speak in broader strokes about game design as an intellectual discipline. Today, I want to do something similar.
+
+</div>
 
 Often here at DailyMTG.com, we talk about the process of making **Magic**. But we don't really say very much about game design more broadly. In truth, though, the field of game design is *exploding*. Recently I spoke at a high school career fair?*study hard, eat your vitamins, topdeck savagely*?and was absolutely floored to see the results of the survey where the principal asked the kids what they wanted to be when they grew up. Answer number one? Doctor, sure. Saving lives, yeah yeah yeah. But just below that?
 

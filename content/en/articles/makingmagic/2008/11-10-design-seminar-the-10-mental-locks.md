@@ -77,7 +77,11 @@ archive_source:
 ---
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%5Bcard%5D)](https://web.archive.org/web/20081110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%5Bcard%5D)
 
+<div class="drop-cap">
+
 One day Aaron Forsythe (Ramp;D's Director of **Magic**, my boss and longtime [Latest Developments columnist](https://web.archive.org/web/20081110000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Aaron%20Forsythe)) called me into his office to talk about **Magic** design. What was I doing to help advance the state of **Magic** design skills in Ramp;D? I explained the current system, which basically allows me to flag Ramp;D members (and even some non-Ramp;D members at Wizards) who I felt had potential and put them on **Magic** design teams where they could learn by doing. While Aaron thought that design teams were the best place to learn **Magic** design, he felt that it was a very slow system for teaching. He had an idea for how we could speed things along. How would I feel, he asked, about teaching biweekly seminars on **Magic** design?
+
+</div>
 
 I thought it sounded like a great idea, so many months ago, I began the seminars. Attendance was voluntary, but the class list was limited to members of Ramp;D plus any other Wizards employee who had ever worked on a **Magic** design team. The seminars were each two hours long, and I was free to teach whatever I felt was relevant. Today's column is based on one of those seminars. If I get positive response, I'll share other seminar topics in the future. 
 

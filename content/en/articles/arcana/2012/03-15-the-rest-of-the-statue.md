@@ -76,7 +76,11 @@ render_recovery:
   - Requiem Angel
   occurrences: 5
 ---
+<div class="drop-cap">
+
 The art for Increasing Devotion shows soldiers rallying around a statue of an angel.
+
+</div>
 
   
 

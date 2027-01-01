@@ -86,7 +86,11 @@ render_recovery:
   - Grotag Thrasher
   occurrences: 3
 ---
+<div class="drop-cap">
+
 For the goblins of *Worldwake*, riding Zendikar's wild creatures is a risky business. Take a look at Goblin Roughrider:
+
+</div>
 
 ![](https://i.ormos.uk/39/c1/39c1da57ffa2589ba1a4c2625c677a0b77b35d7651386efe26c81f4457d6ba55.jpg) 
 

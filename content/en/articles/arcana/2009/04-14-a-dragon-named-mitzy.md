@@ -71,7 +71,11 @@ archive_source:
   sha256: f4e3cf0238a6ae826cded922b3d11fd885b33e6a6fe32e26632756e8e146a162
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We've mentioned the [Shivan Dragon](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon) statue we've got on the fourth floor, right? It looks like this:
+
+</div>
 
 ![](https://i.ormos.uk/45/01/4501bdac8d4da0ffd177d826a82e3f7a37d625a25f157d731b02531665887909.jpg)\
 

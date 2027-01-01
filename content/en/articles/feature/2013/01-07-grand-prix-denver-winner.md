@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Congratulations to Vidianto Wijaya, your Grand Prix Denver champion. You can find complete coverage of [Grand Prix Denver](https://web.archive.org/web/20130107000000/https://magic.wizards.com/en/events/coverage/wijaya-slices-through-competition) on the official event coverage page. 
+
+</div>
 
 <section class="archive-deck" data-deck id="vidianto_wijaya">
 <h2>Vidianto Wijaya</h2>

@@ -88,7 +88,11 @@ render_recovery: []
 
 [Download ******Magic** Online****](https://web.archive.org/web/20140106000000/https://accounts.onlinegaming.wizards.com/) 
 
+<div class="drop-cap">
+
 Welcome to another article about ****Magic** Online** design! I tend to talk about specific ****Magic** Online** features, like last month’s [article about blue text](/en/articles/makingmagic/2013/12-19-text-me-maybe). Today I want to take a more general look at digital design, with specific ****Magic** Online** examples thrown in. 
+
+</div>
 
 I call it “designing for the 99%.” 
 

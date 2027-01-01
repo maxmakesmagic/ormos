@@ -63,7 +63,11 @@ archive_source:
   sha256: c6a25fe449b76d6f70968140d884b039e08a9a24a6c2f3816710f9cf5347c592
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time for a [*Morningtide* Minisite](https://web.archive.org/web/20080503094145/http://www.wizards.com/default.asp?x=magic/morningtide/home) update!
+
+</div>
 
 Continue to explore *Morningtide* with the new "Seeds of a Plan" piece, which tells the story of Colfenor and Rhys. Got a hankering for some puzzles? We've got both a jigsaw-style puzzle (with a wallpaper reward) and an all-new acrostic by Mark Gottlieb! And of course, the card previews are updated every day!
 

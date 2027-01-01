@@ -76,7 +76,11 @@ archive_source:
   sha256: 408f9389009baabcfae5b0253e5cd3bd5623bb1ee7dd4164afbc52c452788c1e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 After a scant few rotations of our globe, *Scars of Mirrodin* [Prereleases](http://tukwizweb08.onlinegaming.local/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts) will begin. *Scars of Mirrodin* cards are scheduled to show up in [Gatherer](https://web.archive.org/web/20100922000000/http://gatherer.wizards.com/) this very day. Mirrodin's time draws near.
+
+</div>
 
 So it's time to arm yourself. And I don't mean with adventuring gear and grappling hooks—that's so *last year*.
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: d3b37058d8fe759d9d6905280bbc5e5cec51a2d82466d0a08311fc12830f1b49
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It has been another big week for movement in the **Magic** Top 25 Pro Rankings, so let's dive in! First, a new entry. Just in time for Grand Prix Toronto this weekend, Canada has a second ranked player. Joining No. 25 Jon Stern is [Pro Tour *Avacyn Restored*](https://web.archive.org/web/20131128000000/https://magic.wizards.com/en/events/coverage/ptars12) champion Alexander Hayne. He enters the chart at No. 21, thanks to his outstanding victory in team play at [Grand Prix Kyoto](https://web.archive.org/web/20131128000000/https://magic.wizards.com/en/events/coverage/triple-h-conquers-kyoto) last weekend. Joined by [Pro Tour Geneva](/en/articles/event-coverage/undated/hrons-victory-years-in-the-making) champion Mike Hron and Limited standout Rich Hoaen, the "Triple H" teammates dominated the weekend and were worthy winners in a tournament stacked with super-teams. 
+
+</div>
 
 Meanwhile, at [Grand Prix Albuquerque](/en/articles/event-coverage/undated/owen-runs-it-back), Owen Turtenwald was creating a bit of **Magic** history, by winning back-to-back Grand Prix. His victory moves him from No. 16 to No. 12, with a Top 10 berth well within his sights. He'll be at GP Toronto this weekend, looking to complete an unprecedented "three-peat," an achievement that would be all the more astonishing thanks to the fact that it would come in three completely separate formats. 
 

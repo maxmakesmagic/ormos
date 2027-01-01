@@ -68,7 +68,11 @@ archive_source:
   sha256: 9aaaa7213400f8ecfe35fda6988f554a5c4ac46461ea66e1334cff0c1a358d75
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Want to earn a one-round bye at your [World **Magic** Cup Qualifier](https://web.archive.org/web/20140606000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/worldmagiccup/qualifiers)? Win a World **Magic** Cup Qualifier Trial and you'll be one win closer to representing your country at the World **Magic** Cup!
+
+</div>
 
 World **Magic** Cup Qualifier Trials will be run on the day before World **Magic** Cup Qualifiers. Find a [WMCQ near you](https://web.archive.org/web/20140606000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/worldmagiccup/qualifierlist) and contact your local organizer for specific schedule information. Trials will be single-elimination Standard-format events with a minimum of sixteen players per event, and no more than ten trials may be run for each WMCQ. The winner of a trial receives an invitation to the World **Magic** Cup Qualifier running that weekend and a one-round bye at that event. If the winner is already invited to the WMCQ, he or she still receives the one-round bye. Other prizes will be awarded at the organizer's discretion.
 

@@ -79,7 +79,11 @@ archive_source:
   sha256: a9f591a53ed69d9b5c823794d245623b81e9ed6d6ec202e77d313e539f24f3e3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here's the logo for [*Unhinged*](/en/articles/makingmagic/2004/04-05-unhinged-or-no), the upcoming non-tournament-legal set in the tradition of *Unglued*. *Unhinged* hits stores on November 19th, 2004, and there will be *Unhinged* [release events](https://web.archive.org/web/20121015135055/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/asksearchablearchive) on November 20th.
+
+</div>
 
 ![Unhinged logo](https://i.ormos.uk/98/22/9822b7add2bccb93b6409f96076b41c6a96ab9e7d82014c2d3166b9741208a05.jpg)
 

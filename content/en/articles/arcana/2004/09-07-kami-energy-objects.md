@@ -78,7 +78,11 @@ archive_source:
   sha256: 05cd4e1e4edcd35b5ab411cb1cffead24b706cbe788e4148ff729e3fd8df1889
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In **Magic** art director Jeremy Cranford's feature article [this week](/en/articles/feature/2004/09-06-behind-the-scenes-creating-the-world-of-kamigawa), he mentions the term "energy objects" when describing the look of spirit creatures in the Kamigawa block.
+
+</div>
 
 > *"\[Kamigawa's concept artists\] came up with an idea that when a spirit manifested into our world they would be a bit unstable, creating strange **energy objects** orbiting around itself. ... It was a great visual cue and we ran with it."*
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: 4ffe44eadec0b5dd43ae662a0b092ad4111aae1f6d495aa3e6adf58b65dc6fe0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 One cool thing about artists is that they have a seemingly psychic link to one another. When charged with illustrating or writing about characters, creatures, and places they almost unerringly come to the same ingenious results! Take a look at these four **Magic** card illustrations- each one depicting the dastardly morph-master Ixidor.
+
+</div>
 
 ![](https://i.ormos.uk/fb/c9/fbc9230403f9e7b2cf5efc4d7247efc69e4ca4c8ac8384dca8a2b168c5dd5b4c.jpg)
 

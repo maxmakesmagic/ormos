@@ -1496,7 +1496,11 @@ render_recovery:
   - Soaring Seacliff
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome back to the Draft Viewer! Today we've got another triple-*Zendikar* draft from a Premier Event Top 8. Enjoy!
+
+</div>
 
   
 

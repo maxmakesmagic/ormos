@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 2dc17ea87a8a5f57cbdc573b4766e1d90f9515249bacee1224f3a3e2fd135ce6
 ---
+<div class="drop-cap">
+
 There comes a moment in every draft when you choose your own destiny. You make a pick that firmly sets you down the road towards your final deck. You might not realize how critical that pick will end up being when you make it, or you might be making a deliberate decision to send your draft in a specific direction.
+
+</div>
 
 Your choice might pay off in spades as you get passed a bunch of bombs and removal spells... or you might end up with a barely playable three-color deck because your didn't read any of the signals that were being sent to you, and you wound up fighting relentlessly to pull together a deck out the scraps that your neighbors passed you.
 

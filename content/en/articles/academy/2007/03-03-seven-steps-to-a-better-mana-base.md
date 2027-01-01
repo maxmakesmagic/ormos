@@ -86,7 +86,11 @@ archive_source:
   sha256: 4137321c0c34c97f6547975c75600b9e9ccc31e1b1d8cf8e290641ab7ed4d510
 render_recovery: []
 ---
+<div class="drop-cap">
+
 **Hello, and welcome to Magic Academy!** This week we'll lay out some steps for building a mana base using the principles laid out in Introduction to Mana Base, [Part 1](/en/articles/academy/2007/02-17-introduction-to-mana-base-4) and [Part 2](https://web.archive.org/web/20070303000000/https://magic.wizards.com/en/node/705201).
+
+</div>
 
 ![Overgrowth](https://i.ormos.uk/31/f4/31f46d4a0e1cceee3f4e23e5d8160d4170367563b579e0bb7c705e644708bf73.jpg)
 

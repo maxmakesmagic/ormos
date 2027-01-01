@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
+<div class="drop-cap">
+
 Hello and welcome back to Online Tech! Today I will go over the online *Time Spiral* Block Constructed metagame. Also—in line with the current Sealed Deck week—I will talk about online league play. But first, I will feature the special 3x prize events that have been held in recent weekends. Scott Larabee wanted to try out something with these Classic, Prismatic, and Singleton events by dropping the entry fee to 4 tix. The attendance has been decent (50-70 players), so it should be interesting to give these formats some short exposure and to see what decks came out on top.
+
+</div>
 
 ### Classic 3x, # 985756, Sunday June 24, 70 players
 

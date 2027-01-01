@@ -950,7 +950,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello and welcome back to Online Tech! This week we'll take a further look at *Time Spiral* Block Constructed. While everyone seems to be caught up in breaking the Protean Hulk plus Flash combo for the upcoming [Legacy Grand Prix](/en/events/2007/columbus07/grand-prixcolumbus), it might be easy to overlook that there is another Grand Prix next weekend as well. It is held in a [Strasbourg](/en/events/2007/strasbourg07/tournament-information-side-events-entertainment-travel-information-contact)—a central location in Europe, so I would expect a huge turnout—and the format is Block Constructed (without *Future Sight*). So today I will give you the latest information on the online metagame of that format, and then I will offer some rogue decks ideas for those of you who like creative combos.
+
+</div>
 
 First, let's check out the decks that have risen to the *Time Spiral* Block Premier Event Top 8s in the last two weeks. I didn't get all the events of the week of April 30 since my laptop died (fortunately it's fixed again). But we did have a huge 4x Premier Event last weekend to make up for that, and I included the Top 16 of that event in my metagame calculations as well (I gave those decks the same amount of points as a 5th-8th place deck would get). 
 

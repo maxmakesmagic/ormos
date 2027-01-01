@@ -60,7 +60,11 @@ archive_source:
   sha256: 4aa01cf794ef70a7d7d66487306abf165e6abd64e71ced145adc410905c23984
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Congratulations to Wenzel Krautmann, winner of [Grand Prix Warsaw](https://web.archive.org/web/20130816000000/https://magic.wizards.com/en/events/coverage/wenzel-wins-warsaw) last weekend! GP Warsaw featured the Standard format, which was also the PTQ format for Pro Tour *Theros* qualifying season. We just wrapped up that season, but we still have plenty of great Standard decks coming in. Expect to see those over the next few weeks even as we ramp up into the Limited-format PTQ season for Pro Tour *Born of the Gods*. If you plan on going to a PTQ this season, find one near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#theros). Good luck; have fun! 
+
+</div>
 
 *   **Grand Prix Warsaw (Standard)**
 

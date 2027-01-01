@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: ad22a95440be5920d7c40aa71b557484c613c1e5200a5f51878a6c593de3682e
 ---
+<div class="drop-cap">
+
 Given my long-standing fascination with a certain blue cantrip from *Judgement* it should come as no surprise that I got to preview the card Thought Scour. Just look at the decks I have been drafting lately with [Mulch](https://web.archive.org/web/20120120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulch) and flashback cards and you can see where it fits in perfectly for that strategy—so perfectly that I have even been playing a version of that deck in Standard. Thought Scour will slot perfectly into that deck and...
+
+</div>
 
 ...wait, what?
 

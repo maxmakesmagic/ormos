@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Last weekend was an event coverage double bill with two Grand Prix tournaments taking place on two different continents. The first was in Europe, featuring the identical Block Constructed format to the one that was used at Pro Tour–Yokohama. While Block is going to be the format for the upcoming PTQ season, [Grand Prix–Strasbourg](https://web.archive.org/web/20070525000000/https://magic.wizards.com/en/events/coverage/saitou-seizes-strasbourg) had little bearing on the qualifiers since we won't know what the impact of having *Future Sight* grafted onto the format will be until the bandages are unwrapped on the PTQ Top 8 decklist page in several weeks. 
+
+</div>
 
 ![Flash](https://i.ormos.uk/68/c9/68c9b6cece0766d4758858883b46de41380754254ecef18b48a3c8bfc492e665.jpg)
 

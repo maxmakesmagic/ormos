@@ -70,7 +70,11 @@ archive_source:
   sha256: b668fcae16150c42a21752b3c71ffbfc0676bfebf00dfadb8218d1af485509c0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's a little early in the *Alara Reborn* previews to be looking at sketches, but, well, Thought Hemorrhage just looks so *cool*. And we've been looking at it since it appeared on the [*Alara Reborn* Visual Spoiler](https://web.archive.org/web/20100117093742/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/alarareborn/spoiler) last Wednesday. So why wait?
+
+</div>
 
 ### Art Description
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: e3c249e90b5abc3696ae88159d4b725e06794c8024dc677f47e0085d640e8c9b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Pro Tour-London winner Geoffrey Siron tried for the coin-in-hand game against Ben Caumes at the start of the round, to which Ben gave him the full look up and down, before going straight for the hand with the coin in.
+
+</div>
 
 "Good read."
 

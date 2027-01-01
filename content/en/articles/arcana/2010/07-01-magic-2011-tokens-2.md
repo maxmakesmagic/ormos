@@ -68,7 +68,11 @@ archive_source:
   sha256: fff8a68ace7a2002a427691c70f8da03a1ba6d25165dfe03e14b1e9bec306041
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Are you wondering what the ***Magic** 2011* tokens look like? If you're not, who needs you? Get lost! Come back when you're willing to play along a little.
+
+</div>
 
 Sorry. Didn't mean to lash out like that. Let's be friends again. Here, look at these cool tokens.
 

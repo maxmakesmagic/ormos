@@ -824,7 +824,11 @@ render_recovery:
 
 ### And the Winner by a Nose is...
 
+<div class="drop-cap">
+
 Well, first let me just say that I've really enjoyed playing all four of the finalists' decks. Picking “the best” of four very different decks is tough, especially since this contest hit before most people had the opportunity to playtest, tweak and tune. The decks I received were in various stages of development, from raw first passes to a few that had received a little developmental work. All of the top 4 decks contained flaws that became readily apparent as I playtested, but I played them all enough to experience games that unfolded the way their designer intended. Some decks required a lot of test games to get to that point. Case in point was this one, which ended up my runner-up:
+
+</div>
 
 <section class="archive-deck" data-deck id="runner-up_greater_genju_of_the_good_g_by_nosferatustuff">
 <h2>Runner-Up!: Greater Genju of the Good (G^3) by NosferatuStuff</h2>

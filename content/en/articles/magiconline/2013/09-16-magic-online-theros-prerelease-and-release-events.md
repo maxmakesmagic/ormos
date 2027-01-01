@@ -86,7 +86,11 @@ render_recovery: []
 *   **Redemption Guarantee:** October 31, 2015
 *   **Redemption Cutoff:** November 2, 2016
 
+<div class="drop-cap">
+
 The time has come to stand among heroes!
+
+</div>
 
 **Magic Online** *Theros* Prerelease events begin on October 4, 2013, at 10:00 AM PDT and will run through the weekend. When Prerelease events conclude on Monday morning, October 7, at 10:00 AM, *Theros* will go on sale in the **Magic Online** Store. *Theros* Release Event queues (Sealed Deck and Draft) will begin at the same time the set goes on sale so players won’t have to wait before jumping into a draft!
 

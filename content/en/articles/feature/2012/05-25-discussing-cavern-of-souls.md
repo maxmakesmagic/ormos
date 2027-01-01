@@ -68,7 +68,11 @@ archive_source:
   sha256: 53655c9ff1221a66f62abc967879391ac010cc605df9fe404c4bb0bcb0c2973b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Perhaps you've heard conversation lately about a ruling involving [Cavern of Souls](https://web.archive.org/web/20120525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+of+Souls). Why don't I start with the current ruling and what you need to know, and then I'll step back and talk about some of the thinking behind these actions.
+
+</div>
 
 ![Cavern of Souls](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cavern+of+Souls)
 

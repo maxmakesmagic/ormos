@@ -60,7 +60,11 @@ archive_source:
   sha256: bcb35659400035da9f92e336556fc576d471685b4d989fdf93cb6c82c5dc582f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This weekend more than 4,500 players battled on Saturday in the largest **Magic** tournament ever and what may be confirmed as the largest TCG tournament ever. You can read the full coverage from this weekend on [the coverage archives](https://web.archive.org/web/20130624000000/https://magic.wizards.com/en/events/coverage/oliver-modern-master-las-vegas), or head over to the [Twitch.tv archives](http://www.twitch.tv/magic/videos) to watch the video coverage from this weekend.
+
+</div>
 
 As of this writing, no winner has been crowned yet. So, to whoever does win... well done!
 

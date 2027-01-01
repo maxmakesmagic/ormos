@@ -165,7 +165,11 @@ render_recovery:
   - Nicol Bolas, Planeswalker
   occurrences: 102
 ---
+<div class="drop-cap">
+
 You know, here on Daily Decks, we tend to showcase a lot of the crazy and the kooky. Maybe it's just what I enjoy as a player, or maybe those decks just really are cooler, but we must remember that **Magic** is a game where ultimately, you can win or lose. And sometimes, oftentimes, the best way to end up with a W next to your name is to cut the frills and get down to business. Luckily for us, though, there are a few formats out there where getting down to business is anything but!
+
+</div>
 
 With ***Magic** 2013* officially out, I wanted to feature a Commander list that showcased some of the new cards and Cassidy McAuliffe once again delivered with the following take on [a Grixis Commander list](http://www.starcitygames.com/magic/commander/24489-dear-azami-nicol-bolas-staple-puller.html). Now, of the many reasons to play blue, black, and red in your Commander list, the coolest might be that you get to have an awesome Dragon-turned-Planeswalker to lead your troops into battle. Sure, there are other options as well, but Nicol Bolas definitely gets the nostalgia flowing! Once you get to look at the list, though, you see a lot of neat yet powerful cards, which is a signature of Commander.
 

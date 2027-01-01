@@ -91,7 +91,11 @@ render_recovery:
   - Hey look, a ninja!
   occurrences: 1
 ---
-Welcometo *Betrayers of Kamigawa* Preview Week, Week One (of two)! And I get the honor as always to share with you the very first *Betrayers* preview card. And it's even a ninja. I guess that's the first piece of news about *Betrayers*. **Magic** now has ninjas. How did that come to be and why weren't they in *Champions*? I'll get to all of that, but first let me get the preview card out of the way. This is my first week back after my three week break (while I love writing this column, it is nice every once in a while to not have to write it every week), so the last thing I want to do is piss off my readers. (I have plenty of time to do that in future weeks.)
+<div class="drop-cap">
+
+Welcome to *Betrayers of Kamigawa* Preview Week, Week One (of two)! And I get the honor as always to share with you the very first *Betrayers* preview card. And it's even a ninja. I guess that's the first piece of news about *Betrayers*. **Magic** now has ninjas. How did that come to be and why weren't they in *Champions*? I'll get to all of that, but first let me get the preview card out of the way. This is my first week back after my three week break (while I love writing this column, it is nice every once in a while to not have to write it every week), so the last thing I want to do is piss off my readers. (I have plenty of time to do that in future weeks.)
+
+</div>
 
 So here's my planned schedule for today's column: First, I'll show the preview card. Then, I will hold a small question and answer panel. Sound good? Okay, on with the preview. There's not much to say before I show you the card, so I'll just have to lead off with “Hey look, a ninja!”
 

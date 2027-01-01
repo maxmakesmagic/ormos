@@ -75,7 +75,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 It's time to learn what's in the ***Magic** 2013* Intro Packs! That's correct! The time is *right now*! They'll be on sale at your [local **Magic** store](https://web.archive.org/web/20120703000000/http://locator.wizards.com/) as soon as ***Magic** 2013* goes on sale on July 13, 2012. The ready-to-play 60-card decks now come with two booster packs. The MSRP will be $14.99 for each one.
+
+</div>
 
 ### Path to Victory
 

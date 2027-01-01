@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 For Feedback Week I decided to solicit specific questions from Twitter (BTW, you can follow YT @[fivewithflores](http://twitter.com/fivewithflores) ... no pressure!).
+
+</div>
 
 Following are my responses to most of the questions I got. Enjoy!
 

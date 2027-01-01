@@ -60,7 +60,11 @@ archive_source:
   sha256: 64b56fbd283d320b9a917dabcadaf4ad486c641d4530474433ddbd52ac8014fa
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's *Planechase* week, which we are interpreting to mean "anything to do with Planeswalkers is fair game". So we're going to jump in [Time Machine](https://web.archive.org/web/20090903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Time%2BMachine) and shoot back to the days of *Apocalypse*! How many of the planeswalkers on the Planeswalker's cards can you name? (And no looking at the flavor text!)
+
+</div>
 
 <table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Planeswalker's Mirth" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Planeswalker%27s+Mirth"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div id="div1c">&#10;			<div>&#10;			<div><img alt="Diversionary Tactics" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Diversionary+Tactics"></div>&#10;			</div>&#10;			</div>&#10;			</td>&#10;		</tr><tr><td colspan="2">&#10;			<div id="div1a">It's Commodore Guff, seen here on the right side of <a href="https://web.archive.org/web/20090903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diversionary+Tactics">Diversionary Tactics</a>!</div>&#10;			</td>&#10;		</tr></tbody></table>
 

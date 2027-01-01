@@ -62,7 +62,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/bd/05/bd05f8e3b9bddf348ed9edd115c31d45d7edf0ce2bc5fadc57b16fa8ff07e3bc.jpg)
 
+<div class="drop-cap">
+
 The five shards of Alara were separate worlds for centuries, each one with only three colors of mana. They evolved independently: Bant, an orderly, sunlit kingdom; Esper, a hegemony of wizards and sphinxes; Grixis, an undead-infested hellscape; Jund, a primordial hunting-ground ruled by dragons; Naya, a lush jungle paradise. 
+
+</div>
 
 But now they have merged into one plane, and the new Alara flows with all five colors of mana once more. Waves of raw power crash across the former planar boundaries, bringing long-forgotten magics to all the shards and mingling them in unprecedented ways. And as the boundaries between the shards dissolve, the cultures clash—and war ensues.
 

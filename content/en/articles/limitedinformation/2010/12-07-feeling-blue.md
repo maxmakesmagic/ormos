@@ -131,7 +131,11 @@ render_recovery:
   - Alpha Tyrranax
   occurrences: 92
 ---
+<div class="drop-cap">
+
 When you are playing in the Top 8 of a Pro Tour Qualifier, it is do or die time. A second place finish at a PTQ is still a very strong showing and should instill you with a lot of confidence and a sense of accomplishment (especially given how big today's PTQs are). But when you sit down for your Top 8 draft, you need to go for the gold, not the silver. A second place finish will be rewarded with a set of steak knives and a year-long supply of Rice-A-Roni (or in some, exceedingly rare cases, a bunch of booster packs), whereas a first place finish will be rewarded with a free flight to Paris during Valentine's Day weekend and an invitation to play in the first Pro Tour of the 2011 season—where the best players in the world will be able to compete for tens of thousands of dollars in prizes. 
+
+</div>
 
 Pretty sexy first prize, right?
 

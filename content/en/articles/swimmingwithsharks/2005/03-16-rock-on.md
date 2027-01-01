@@ -79,7 +79,11 @@ render_recovery:
 ---
 <table><tbody><tr><td><a href="/en/articles/event-coverage/undated/nova-burns-brightest-in-atlanta-2"><img alt="PT Atlanta Champions Nova (Gab Tsang, David Rood, Gabriel Nassif)" src="https://i.ormos.uk/04/12/0412a21c01b1914691dfe98315f7b57e098cfbdcaa3c5872d1c0cc6c130305c8.jpg"></a><br><i>PT Atlanta Champions Nova<br>&#10;			(Gab Tsang, David Rood, Gabriel Nassif)</i></td>&#10;		</tr></tbody></table>
 
+<div class="drop-cap">
+
 The Pro Tour was this past weekend. For those of you who didn't follow the coverage, you can check out the smiling faces of victorious Nova [here](/en/articles/event-coverage/undated/nova-burns-brightest-in-atlanta-2). Anyone who has ever wanted to hear the dulcet tones of yours truly's voice rather than merely imagining them narrate such classics as "Finding the Tinker Deck", "The Old Switcheroo", or "Mental Magic: Proactive Flashback" rather than simply imagining the said can do so at the above link as well; like at PT Columbus, I did the Sunday webcast coverage with Randy Buehler. The Top 4 was an exciting one where Gabriel Nassif, **Magic**'s reigning Player of the Year, graduated from "best player never to win a Pro Tour" to... well... Let's just say that the now-bareheaded Yellow Hat just lost one of his many nicknames.
+
+</div>
 
 The side effect of a Pro Tour weekend is that, because many players on the team that brings you Swimming with Sharks spent said weekend grinding out event coverage, we have a smaller pool of deck lists to examine for this week. The weekend of March 12 gives us data on only three Top 8s so far (though I'm guessing that many more will be updated on the [decklists page](/en/articles/event-coverage/undated/pro-tourphiladelphia-qualifying-season-extended-top-8-decklists) by the time this article goes to print). From that limited information, I can only say "Rock On":
 

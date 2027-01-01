@@ -108,7 +108,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/59/6a/596a5d45027b371bca424273c2fb51b4ef2365c3463fdcb808bb2f49979a9a13.jpg)
 
+<div class="drop-cap">
+
 Welcome to the inaugural installment of **Taste the Magic**. Before I get into what this column is all about, we are going to perform a little…taste test. I am going to give you a sampling of two card games. Enjoy these two snippets of play from Game A and Game B, and then we will discuss what we have consumed and decide which one is more delicious. Feel free to stop eating the one that doesn’t please your palette- it will leave more room for the good stuff.
+
+</div>
 
 **Game A**
 

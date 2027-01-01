@@ -60,7 +60,11 @@ archive_source:
   sha256: 5e2fa40429ea872d8106bfe6680f24388301f51cf216ada5c14c76f7ab982fd1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As gamers can attest, customer support for online games can vary greatly depending on the title, but nearly gone are the days of quick in-game support at 2 a.m. from a live person who is knowledgeable about the game and has the tools to address many issues that players encounter.
+
+</div>
 
 I say "nearly gone" because, in **Magic Online**, those days are still here, and they're going strong through the efforts of the game support team. If you have a problem in **Magic Online**, there's a person on duty to assist—whether by email, phone, or in-game chat.
 

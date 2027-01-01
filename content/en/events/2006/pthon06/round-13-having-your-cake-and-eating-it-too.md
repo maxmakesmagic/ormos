@@ -75,7 +75,11 @@ render_recovery:
   - Distress
   occurrences: 30
 ---
+<div class="drop-cap">
+
 The Pro Tour is 10 years old, happy birthday the Pro Tour! What's the best way to celebrate anyone's brithday? With cake, obviously! At the start of the 13th round, the announcement was made that there would be cake for the competitors once they had finished their match. Gabe Walls promptly thrust out his hand to his opponent, Masashi Oiso.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/d3/5c/d35c2de010d260737324ad6946e2e4da44322b6f2901d375d97c8723aa9acfd1.jpg"></div><div><i>Masashi Oiso smiles, for he knows cake is on the horizon</i></div></td></tr></tbody></table>
 

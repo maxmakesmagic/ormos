@@ -43,7 +43,11 @@ archive_source:
   sha256: 164cb05173090687c06b92b0455035805187590f8b7cb2631b47723bb733f5f5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Though these players are coming from Pod 1, it's hardly smiles all around. With both players having gone 0-2 so far this draft, it's time to see who's getting the label of biggest loser from the winner's table. Matt Abrams is a member of the Taking Back Sunday squad (see BDM's "[Continental Drift](/en/articles/theweekthatwas/2005/05-06-continental-drift)" if that name's new to you). In addition to Abrams, that group also has Tim Aten and Adam Chambers at 8-3 and still looking to make the final day. Meanwhile, Craig Edwards is wearing the venerable colors of Your Move Games and looking to score another Sunday for the boys of the black and red. ![](https://i.ormos.uk/42/78/42785fa9592f7e9bb3d989a82802ee35c305b794c3b5bffa3cfa5a4777fa48de.jpg)*Craig Edwards, channeling his inner Humpherys.*
+
+</div>
 
 As is so often the tradition in the loser's bracket match, the shuffling period was filled with stories of how good their opponents' decks were. Both players commiserated over their various misfortunes, and then it was time to get down to business.
 

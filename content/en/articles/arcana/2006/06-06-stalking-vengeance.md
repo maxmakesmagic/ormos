@@ -60,7 +60,11 @@ archive_source:
   sha256: ab205d4a1cf42991a0c7a25ddd8f05cbce53f1ed888e177575e84e9a914acfb8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Red doesn't take slights well—what color does? But red repays insults in a different way from the other colors. It's not like white's sense of community that drives it to [Shelter](https://web.archive.org/web/20060606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shelter) its brethren or [Promise of Bunrei](https://web.archive.org/web/20060606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Promise%2Bof%2BBunrei). It's not like black's single-minded [Zombify](https://web.archive.org/web/20060606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Zombify) that punishes you long after life's last breath. When you mess with red, you see its temper flare. You get a reaction founded in a gut-level sense of—not justice exactly—but something like schoolyard bully ethics. You push me, you *know* I'm going to push you back—and harder.
+
+</div>
 
 Take *Dissension's* [Stalking Vengeance](https://web.archive.org/web/20060606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stalking+Vengeance), for example. Here's the art description provided to artist Anthony S. Waters:
 

@@ -92,7 +92,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>Duels of the Planeswalkers 2013</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>Curious to learn more about <b>Duels of the Planeswalkers</b> 2013? Then be sure to <a href="/en/articles/feature/2012/06-11-duels-of-the-planeswalkers-2013">check out this article</a> by <b>Magic</b> R&amp;D member Max McCall to know what to expect when you buy <b>Duels</b> 2013 for your PC, iPad, Xbox, or Playstation 3.</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
  **Duels of the Planeswalkers** 2013 will hit screens on June 20, and it will offer you an opportunity to play with a number of cards (including the extremely powerful Sublime Archangel) weeks before physical copies of them reach your hands during the ***Magic** 2013* Prereleases on July 7–8.
+
+</div>
 
 But while Sublime Archangel is likely to make its presence felt in Constructed formats, the fact that it's a mythic rare means it won't come up all too often in ***Magic** 2013* Booster Drafts or Sealed Deck events.
 

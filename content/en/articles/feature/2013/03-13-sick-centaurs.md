@@ -60,7 +60,11 @@ archive_source:
   sha256: b361b55b1a8525a90206e04f87ad8f86fd74f24c194006b08792cd2b234a2b85
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This is Nils Hamm's [Illness in the Ranks](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illness+in+the+Ranks) from *Gatecrash*.
+
+</div>
 
 ![](https://i.ormos.uk/04/ac/04ac796388b95366fc53d3467074666f650bcb34ec0bc7b0b4c25ae2d9c0755f.jpg)
 

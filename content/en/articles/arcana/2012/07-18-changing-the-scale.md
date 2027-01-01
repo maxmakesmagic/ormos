@@ -75,7 +75,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 2
 ---
+<div class="drop-cap">
+
 When Tomasz Jedruszek was assigned the card [Ranger's Path](https://web.archive.org/web/20120718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=275699) for ***Magic** 2013*, here's what he was given as the description:
+
+</div>
 
 > Color: Green spell
 > 

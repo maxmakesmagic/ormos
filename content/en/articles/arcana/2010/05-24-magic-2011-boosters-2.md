@@ -68,7 +68,11 @@ archive_source:
   sha256: 8055e6f2b182b2adc2db65d1c56fe3ff525d36f433b100c911a991e266c34dc8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ahoy! You may not realize this, but ***Magic** 2011* is right around the corner. Before you know it, you'll be able to buy it in booster packs. Booster packs that look like this!
+
+</div>
 
 ![](https://i.ormos.uk/7b/3f/7b3f28a6c3c087454e009dc94aa80a48d5a3fa931d87e1e8911dd5cd963c3e11.jpg) 
 

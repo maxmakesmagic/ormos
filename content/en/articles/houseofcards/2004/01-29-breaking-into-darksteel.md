@@ -750,7 +750,11 @@ render_recovery:
 ---
 ### Different ways to win
 
+<div class="drop-cap">
+
 Let me let you in on a little secret: I am *not* ready for *Darksteel*. I have a file with half a dozen bizarre *Mirrodin*-based decks that I never got to write about before the best-of weeks at the end of the year. After coming back from break, *Darksteel* previews hijacked my brain for three weeks. And now the full set is out, and there's no going back. Well, there may be a little going back. A dip in the pool of the forgotten, a frolic in the meadow of memory, a moonwalk down the path of What Was… whoa, slipped into poetry mode for a sec. Where was I? 
+
+</div>
 
 ### Found Dreams
 

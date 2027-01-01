@@ -68,7 +68,11 @@ archive_source:
   sha256: 06d3b49ec410b7da22fb4a45ab13421afe9a881fdc9534e0d22b2095b5027e12
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As a large set, *Avacyn Restored* has 244 cards. And it's got five different images that adorn its booster packs. Let's take a look at them!
+
+</div>
 
   
 

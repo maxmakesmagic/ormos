@@ -76,7 +76,11 @@ archive_source:
   sha256: f2c79222f8711c750693bc2ec9cff11336021b926f6cb51c00674bcb837de52e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Want to see the new client for **Magic Online**? The [Sneak Peek](/en/articles/feature/2012/07-12-download-magic-online) started yesterday and runs through July 25. Because this is a new game client, and doesn't touch the servers or game rules engine, players running the current client can play against players running the beta client. This Sneak Peek is your chance to check out our progress and tell us what you think while we are still in development! A short survey will be available so you can share your feedback. Please take the time to do so, as your involvement will help shape the future of **Magic Online**. There will be longer tests later this year, but we wanted to get it in front of everybody. For more details, check out [last week's Feature Article](/en/articles/magiconline/2012/07-12-meet-the-new-magic-online).
+
+</div>
 
 [![](https://i.ormos.uk/2d/2c/2d2cd758b24accd91f0020ad353c6bf1a8bbf517531b3ff2af08da39b7a82ea3.jpg)](https://i.ormos.uk/e7/b2/e7b27e22c2a6ef1530d6bd2b1e76bcb17445883587d8434896f755af71f15640.png)
 

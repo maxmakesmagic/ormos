@@ -108,7 +108,11 @@ archive_source:
   sha256: 0b3b5705442c88dc403dc0c400767cab6280c8bbaa86ae809180c2a9dd5f7ef8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 From time to time, people write to me suggesting ideas for an article. If I think they have merit, I put them on what I call my "short list" (the quotations are because the short list is anything but short these days). One topic that's been on my short list for many years is a column about writing columns. I've been the author of Making Magic since 2002 and I wrote multiple columns as well as many articles in *The Duelist* for many years before that, so it's definitely something I've had some experience with.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/mm/2014/mm_wk11_291_cardart_frazzlededitor.jpg)
 

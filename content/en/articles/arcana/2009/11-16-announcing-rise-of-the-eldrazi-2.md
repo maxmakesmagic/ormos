@@ -68,7 +68,11 @@ archive_source:
   sha256: d07bcdd8e6ac465b57134d3c803d83f8a607db1969ba93b6b0a765627168236f
 render_recovery: []
 ---
+<div class="drop-cap">
+
  **Magic**'s April 2010 large set, code-named "Prosper," is called *Rise of the Eldrazi*. 
+
+</div>
 
   
 

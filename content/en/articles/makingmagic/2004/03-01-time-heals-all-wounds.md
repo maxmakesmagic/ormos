@@ -90,7 +90,11 @@ render_recovery: []
 
 ![Cursed Scroll](https://i.ormos.uk/5a/fd/5afd8465282899b127d488b6283da9dc59f13fc68dfe36969dd0eabbe923c6d5.jpg)
 
-Thereare many cool things about working in R&D. But for Aaron Forsythe nothing was as fun as finally having an opportunity to get a real “behind-the-scenes” peek. He had spent all his spare hours during his first month scouring the Multiverse, **Magic's** extensive database, for comments from the designers and developers. And the results were quite humorous. Some fundamentally “broken” cards were barely discussed while other clunkers had pages of notes.
+<div class="drop-cap">
+
+There are many cool things about working in R&D. But for Aaron Forsythe nothing was as fun as finally having an opportunity to get a real “behind-the-scenes” peek. He had spent all his spare hours during his first month scouring the Multiverse, **Magic's** extensive database, for comments from the designers and developers. And the results were quite humorous. Some fundamentally “broken” cards were barely discussed while other clunkers had pages of notes.
+
+</div>
 
 One day while searching through *Tempest*, Aaron stumbled across [Cursed Scroll](https://web.archive.org/web/20040301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll). In the comments field, he found the following:
 

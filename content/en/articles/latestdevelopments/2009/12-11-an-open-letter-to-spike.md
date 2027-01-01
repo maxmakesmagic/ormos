@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 8f6cce4346ad52ca7f32552aa13b8ebf709d21eb2b396ec31d4586d059a3a3c1
 ---
+<div class="drop-cap">
+
 Dear Spike, 
+
+</div>
 
 I love being a **Magic** developer, but my job is really hard. And you're why. 
 

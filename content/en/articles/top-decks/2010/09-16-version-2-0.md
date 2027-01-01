@@ -74,7 +74,11 @@ archive_source:
   template: drupal
   sha256: e8753fcc0c7425e3f8fd3676b853c27f3be23d68d80211d000bbca802c8e5c9b
 ---
+<div class="drop-cap">
+
 Once upon a time, peeling back the pages more than ten years distant, there was released a summer set called *Urza's Destiny*. 
+
+</div>
 
 *Urza's Destiny* was the third chapter in a powerful block defined by very powerful cards. This was a block of [Time Spiral](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Spiral)s and [Tinker](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker)s, of [Memory Jar](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Jar)s and [Morphling](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morphling)s. To be noticed at a time like this, you had to boast at *least* a [Wildfire](https://web.archive.org/web/20100916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildfire), or make a ton of mana starting on turn two ... At this stage every kind of deck was firing on every piston of imagination and potential.
 

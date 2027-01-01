@@ -79,7 +79,11 @@ archive_source:
   sha256: 283a44cea3f04d34bb7ad1f938fca66128c8eb40af4ab3b0530616968d7f2123
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We [promised](/en/articles/arcana/2005/03-03-ninth-edition-theme-deck-1) more *Ninth Edition* goodies, so here you go.
+
+</div>
 
 As with the [*Eighth Edition*](https://web.archive.org/web/20090603114056/https://www.wizards.com/Magic/TCG/Article.aspx?x=magic/expansion/8e) of **Magic's** Core Set, *Ninth Edition* features five pre-constructed theme decks, one for each color. 
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: a5fb34e69c1bc582663ecf44becd437dbb07f6dfd667c69921d37d7d73d11e02
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In this Quarter final Sam and John both express regret that they couldn't both be on the national team together, as they are probably the best known of the remaining players.
+
+</div>
 
 This match heavily favours John, Sam's deck is not set up at all against [Tooth and Nail](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) deck as he believes it can't beat Krark Clan Iron Works. Basically if John gets a Dark Steel Colossus into play, Sam has no spells which can remove it. Sam has very few ways with which to stop these cards get into play and it is very hard for him to race.
 

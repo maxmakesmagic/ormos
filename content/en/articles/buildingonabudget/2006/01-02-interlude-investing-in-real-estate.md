@@ -86,7 +86,11 @@ render_recovery:
 ---
 Of all of my Building on a Budget articles so far, this one has the most controversial message and continues to stir conversation. The argument I lay out here outlines a belief that I've held for a long, long time... Perhaps as long as I've been writing articles. It was cathartic to put this idea into print, and I even wrote it several weeks early because my wife was nine months pregnant at the time and I knew this wasn't an article I wanted to write on massive sleep deprivation. I imagine that I have a few other deeply held beliefs on the topic of budget deckbuilding that will demand to become their own articles eventually, but I'll let them bubble to the surface like this one did.
 
+<div class="drop-cap">
+
 *Ninth Edition* officially has me stirred up. It is unequivocally my favorite Core Set ever, and I'm someone who's been hard on Core Set card choices. I'm completely excited about it and what it's going to do to Standard. Start the cheers! Rah rah shisboombah! Yaaaay *9th*!
+
+</div>
 
 In addition, I'm surprised to find that *9th Edition* has uncovered a deep conviction I have about **Magic**, and one that's sure to be controversial in this column. For a long time I thought maybe I would just keep my mouth shut, but the more I thought about it the more I felt this was a message all budget deck builders needed to hear. 
 

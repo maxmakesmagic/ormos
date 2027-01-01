@@ -78,7 +78,11 @@ render_recovery: []
 ---
 *This article originally appeared in* The Duelist *#20, July 1997. It is presented here in its entirety.*
 
+<div class="drop-cap">
+
 To most **Magic** players, card development is a big mystery. Everyone knows that someone makes the cards, but few know how it all happens. As the lead designer on *Tempest*, I'll take this opportunity to walk through both design and development in order to explain how a **Magic** expansion is created.
+
+</div>
 
 ### In the Beginning
 

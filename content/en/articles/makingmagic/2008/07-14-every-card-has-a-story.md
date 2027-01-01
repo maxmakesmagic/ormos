@@ -84,7 +84,11 @@ archive_source:
   sha256: faae61a69227544ac5653d761b76acbf0421b03e2ab18340bf3f8be71e6ad44c
 render_recovery: []
 ---
-Thereare lots and lots of stories that happen during a set's design. Some of them fit into larger stories I want to tell, but many of them don't. Today's column is a smattering of those many small stories that might not find a home in any other column. I just looked through the Player's Guide and grabbed whatever stories came to my head. Here is some of what happened during *Eventide* design.
+<div class="drop-cap">
+
+There are lots and lots of stories that happen during a set's design. Some of them fit into larger stories I want to tell, but many of them don't. Today's column is a smattering of those many small stories that might not find a home in any other column. I just looked through the Player's Guide and grabbed whatever stories came to my head. Here is some of what happened during *Eventide* design.
+
+</div>
 
 [Antler Skulkin](https://web.archive.org/web/20080714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Antler%2BSkulkin)**[Antler Skulkin](https://web.archive.org/web/20080714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Antler+Skulkin)**
 

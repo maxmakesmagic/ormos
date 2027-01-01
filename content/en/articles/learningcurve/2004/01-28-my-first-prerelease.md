@@ -1415,7 +1415,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This weekend marked the first time that I was able to play in a Prerelease event in over a year since I began rounding the Learning Curve each week. As each new set was released over the past year I would have the opportunity to either see the full spoiler as I prepared for the preview articles or to opt only to see the cards I was going to be writing about. If that's all there was to it I would always choose the former option but, of course, it's not that simple. 
+
+</div>
 
 Choosing to see the full spoiler also meant I would not be able to play in the prerelease tournament for that set. Despite enjoying prerelease tournaments I could not resist the inside info and I opted out of the prereleases from *Legions* on through *Mirrodin*. I still attended the tournaments although I could not play. I would draft with my friends later on in the day after they won or traded for packs. The early part of the day was spent envying the players who were opening up packs of the new set for the first time. 
 

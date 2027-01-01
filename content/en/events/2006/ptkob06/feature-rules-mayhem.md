@@ -346,7 +346,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 When you've got as many mechanics running around as *Time Spiral* does, there are bound to be some whacky rules interactions, and bringing back effects from the far past only exaggerates things. We here at the Pro Tour aren't only here to entertain, we're here to educate. So follow through on these examples and you'll definitely learn a trick or two for your next game.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Momentary Blink" src="https://i.ormos.uk/6f/1f/6f1f2a530ebf5e8d0c97702d4471d34f50eed93abfdea58720bceef521745e75.jpg"></a></figure>
 

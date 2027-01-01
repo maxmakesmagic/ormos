@@ -71,7 +71,11 @@ archive_source:
   sha256: 4fa1f6630d81437ce587eaeb51a0d01ae48e31b89e03ac71853f43a52b4481e2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The "favors" of ***Magic** 2012* ([Divine Favor](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divine+Favor) and [Dark Favor](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Favor)) have parallel abilities. Although they both boost power and toughness, one focuses on offense and one focuses on defense.
+
+</div>
 
 <table><tbody><tr><td><div><div><img alt="Divine Favor" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Divine+Favor"></div></div></td><td><div><div><img alt="Dark Favor" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Dark+Favor"></div></div></td></tr></tbody></table>
 

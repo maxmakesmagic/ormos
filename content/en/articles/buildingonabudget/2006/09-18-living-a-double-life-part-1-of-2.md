@@ -597,7 +597,11 @@ render_recovery:
 
 > *Does this look budget to you? I count twenty-four rares, most of which cost the same as recharging my diamond-encrusted batteries. One Wrath of God sells for ten to twelve tickets. Hew-mans, bow now before your new idol. BoaB has spoken!*
 
+<div class="drop-cap">
+
 Yes, yes, it's true. I confess – every now and then I feel the urge to pick up a deck that might not be anywhere near the definition of budget. This particular deck was one that I did indeed play at several Friday Night **Magic** events at the StarCityGames.com store, back when Standard ran from *Mirrodin* through *Betrayers of Kamigawa*. It wasn't *the* most competitive Standard deck, but it was a lot of fun to play.
+
+</div>
 
 Here's the 411 – the goal of the deck is to pad your life total by using Pulse of the Fields and Beacon of Immortality. Pristine Angel plays both offense and defense – it is capable of stopping most creatures that were Standard legal at the time. Journeyer's Kite acts as a mana-fixer, a card-drawing mechanism, a shuffling mechanism for Sensei's Divining Top, and a way to thin lands out of the deck for Goblin Charbelcher. Wayfarer's Bauble provides early acceleration and late shuffling/deck thinning. The control suite of Wrath of God, Terror, Shining Shoal and Goblin Charbelcher take out creatures on the board, while Cranial Extraction takes out threats from your opponent's deck (this deck hated facing Hokori!). The win conditions? They number three:
 

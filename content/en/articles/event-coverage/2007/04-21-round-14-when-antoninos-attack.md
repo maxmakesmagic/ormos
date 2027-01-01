@@ -43,7 +43,11 @@ archive_source:
   sha256: 3a48bd80d0d9d5ff388057a69b48167274e75ed01dce71163aa85ff7963ee785
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Masashi Oiso and his opponent each came into this round fighting for Top 8 here in Yokohama. Oiso has been away from the game for a little while to concentrate on his schooling but has experience of the Sunday spotlight already. His opponent, José Luis Echeverria Paredes of Chile, is the only one from his country here this weekend and is pushing for his first final day. 
+
+</div>
 
 ### Game 1
 

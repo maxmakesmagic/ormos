@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 M**agic** is a collectible game. Whether you're trying to get every copy of a specific card you can find, filling out storage with complete sets, or heading to a Grand Prix to have an artist sign cards, building out the stash of cards you own is a challenge. It takes time, effort, patience, luck, and investment. 
+
+</div>
 
 It's easy to forget that after spending years [gathering the cards I like into a handy box for deck building](/en/articles/seriousfun/2012/09-04-game-breaker) that there was ever a time I'd have to scrape, scour, and dredge enough for a deck. The human brain loves to take shortcuts, and mine often bypasses looking at lots of cards for "What's in the box?" 
 

@@ -214,7 +214,11 @@ render_recovery:
   - Treasure Hunt
   occurrences: 182
 ---
+<div class="drop-cap">
+
 You're here for a *Return to Ravnica* preview card. You're here to get a glimpse into the awesome of the future. You're here for change overwhelming.
+
+</div>
 
 Welcome. The revolution will be digitized:
 

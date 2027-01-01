@@ -63,7 +63,11 @@ render_recovery:
   - Frostwielder
   occurrences: 20
 ---
+<div class="drop-cap">
+
 Just as Anton Jonsson and Nicolai Herzog were considered to be the masters of *Mirrodin* Block, Shu Komuro is quickly building his resume as the master of *Champions* Block Limited. A little over a month after winning Pro Tour-Nagoya, he has brought his team, Gatas Brilhantes within a round of Top 4. His teammate, Ichirou Shimura, had great success with team S.A.I. before joining Gatas Brilhantes. S.A.I. made it to the Top 4 at the last Team Pro Tour in Seattle before losing to www.shop-Fireball.com2. The last team member, Tomohide Sasagawa, has made two Grand Prix Top 4s in Team Limited.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/22/79/227957039411fb54dea56849293a5b9872052248314f3230da8f64383ffd440b.jpg"></div><div><i>Nassif, left, and Shimura were ready for a titanic battle.</i></div></td></tr></tbody></table>
 

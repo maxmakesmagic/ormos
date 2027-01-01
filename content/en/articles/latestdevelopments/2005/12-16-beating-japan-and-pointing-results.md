@@ -1301,7 +1301,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/09/43/0943d9c8c541adb14ff7fe6cc3f4dfdd0f6303e203eacc3cb57f9616802d5fe0.jpg)
 
+<div class="drop-cap">
+
 [Worlds](/en/events/2005/worlds05/worlds-2005-japans-crowning-achievement) was a fantastic tournament from my standpoint. The participants really seemed to enjoy all the formats, and I heard essentially no complaints about anything (compared to the beatings I endured in previous years with regards to cards like Skullclamp, Cranial Plating, and Umezawa's Jitte). Standard was diverse, with green-white finally making its presence felt, and Extended has proven itself to be remarkably interesting considering it lost several years worth of cards in the last rotation.
+
+</div>
 
 Anyway, the big story coming out of Worlds has been the dominance of Japanese **Magic**. They ran the table at the event, winning the individual title, the team title, and the Player of the Year crown. The only major title that eluded them was Rookie of the Year, something they've won multiple times in the past. Well, I just want to let you know that they didn't win *everything* that week.
 

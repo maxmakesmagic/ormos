@@ -94,7 +94,11 @@ render_recovery:
   - _____
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Send your rules questions to Level Four Judge John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20051112000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20051112000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 This weekend is the launch of in-store sanctioned two-headed giant play. There are special events being held all over featuring a promotional [Underworld Dreams](https://web.archive.org/web/20051112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Dreams) in foil with original art. Make sure to read [Matt Vienneau's excellent strategy article](/en/articles/feature/2005/11-07-dont-get-left-behind-two-heads-are-more-fun-than-one) on the format, then check out the details [here](https://web.archive.org/web/20051112000000/http://archive.wizards.com/default.asp?x=mtgcom/events/2hg), or--if you're reading this column early--give your local store a call and see if they're hosting an event. Now, on to the questions…
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: c1ebbbf83b2b9da2332b0976c0c54006dc89e0a8510dadfca509afa8e72289be
 render_recovery: []
 ---
+<div class="drop-cap">
+
 At this weekend's event, there is plenty to keep the players occupied. Aside from the main event and the Darksteel pre-release, Arnie Swekel is here to sign cards, and display some of his work. Artist appearances are especially popular in Japan, where lines to get signatures often become massive. Don't expect Arnie to be overwhelmed though, as he's had a bit of experience at Asian Grand Prix events. "This is my third Grand Prix…I've done one in Taiwan, one in Fukuoka, and now Okayama. I love coming here. The food is great, the people are genuine, and it's definitely a fun place to be."
+
+</div>
 
 Even before the event had started, Arnie had most of his pieces set up, and was ready to start signing an hour before he was scheduled to. For him, these events aren't just about his art or meeting Magic players in another country because he's a gamer too. Magic provides a bit of a vacation from his current work, which is helping to design Quake 4. "I'm making video games now. I've been stuck and immersed in first-person shooters that I've gotten so sick of them. I'm playing them for a living now." Interestingly, a lot of the work he's done with Magic has lent itself to designing video games. "It's pretty much the same thing. They give me a concept where I have to create creatures, vehicles or weapons. I just pull them out of nothing and just create something odd, aesthetic and interesting that people will find kind of cool." And what should we expect from this game he's invested so much time into? "It's going to be the next big thing. When it comes out, it's going to revolutionize video games in general. It's so cinematic and wonderful. It's going to sweep the world." 
 

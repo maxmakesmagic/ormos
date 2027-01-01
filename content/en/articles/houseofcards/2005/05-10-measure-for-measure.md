@@ -518,7 +518,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 People sure did like the Donate-Illusions of Grandeur combo. It's an evil pair: a card that will kill you and the means to give that card to your opponent. Pass the ticking time bomb. Well, what if both halves of that combo were on the same card? Of course, it'd be way too simple if it were an immediate game-winner, so the loss of 20 life would have to be softened by, say, a factor of 0.4. And if you can donate it, then I suppose your opponent can donate it back to you as well. Yup. We can do that.
+
+</div>
 
 ![](https://i.ormos.uk/6d/44/6d44374c74cafb16629881548684d2aff576c75cb16db7954badc939b762183b.jpg)
 

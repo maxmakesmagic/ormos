@@ -90,7 +90,11 @@ render_recovery:
   - Rumbling Slum
   occurrences: 64
 ---
+<div class="drop-cap">
+
 Raaala Pumba is a group of young Brazilian players who have surprised many with their outstanding performance here this weekend. Lead by Paulo Vitor, who is coming off a string of near-misses finishes at the last two Pro Tours, they have taken down some very big names on their way to a Sunday appearance.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/b9/1b/b91b7d27b46c29ffa43178c21caacaddbe1985a5165151340b5bb2536099aa5b.jpg"></div><div><i>Chris and Gadiel consult, part of the freedom allowed in Team Constructed.</i></div></td></tr></tbody></table>
 

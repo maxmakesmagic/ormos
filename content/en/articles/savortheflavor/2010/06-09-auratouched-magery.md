@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: c4825c54d818b9e655ec4f9a2da38b5f0aa9b11d06feeb171c8690c30e7818c9
 ---
+<div class="drop-cap">
+
 Special thanks to Adam Lee for taking over for me last week. I was either:
+
+</div>
 
   
 

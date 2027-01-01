@@ -82,7 +82,11 @@ render_recovery:
   - Arcbound Slith
   occurrences: 32
 ---
+<div class="drop-cap">
+
 Before the first game the two players discussed positions in the draft and who did what and why. Chris Nadebaum spoke of how he screwed a few people in his first draft by taking white in the first pack, despite there being very good white and cutting it off for the rest of the draft. Alex Brown was reasonably happy with how his draft went and said that he was happy with how the people around him had drafted.
+
+</div>
 
 ### Game 1
 

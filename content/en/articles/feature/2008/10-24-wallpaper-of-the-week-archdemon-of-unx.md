@@ -60,7 +60,11 @@ archive_source:
   sha256: 2908ddff35cbdcdb5b831c8f22bec075939daf2904ba90cea7d4d5fdff0bd73f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Dave Allsop's **Archdemon of Unx** from the *Shards of Alara* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/e2/cd/e2cd51bb847f44c2b6e21aa0f1ad82c2551be4288e967e3952c55cdda58bc463.jpg)
 

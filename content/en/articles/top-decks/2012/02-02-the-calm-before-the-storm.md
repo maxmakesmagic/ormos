@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 This past weekend was the *Dark Ascension* Prerelease, so... kind of a lull week for competitive Constructed. Coming up next is Pro Tour *Dark Ascension* (in paradise, no less!), but we'll get to some of what you will see and hear as the best of the best brawl, you know, next week.
+
+</div>
 
 In the interim, we are going to use this week as kind of a multi-format catch-up to go over more cool Modern decks, as well as some Standard we didn't get a chance to talk about over the back-to-back weeks of holiday re-runs and consecutive *Dark Ascension* previews.
 

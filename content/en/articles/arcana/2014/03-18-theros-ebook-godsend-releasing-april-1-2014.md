@@ -68,7 +68,11 @@ archive_source:
   sha256: 5da75de8d24784b599a82ad53cb672bea611561fa46b78be6ca0ef13332686d4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This is no joke, we're releasing the first part of the *Theros* story in eBook novella form on April 1, 2014, rather than the previously announced date of April 22, 2014!
+
+</div>
 
 > *On Theros, Elspeth hopes the gods will keep her safe from the evils of the Multiverse. But the powerful planeswalker comes to the attention of the sun god, Heliod, who believes she is destined to be his champion. As the gods quarrel with each other, Elspeth must face a massive hydra that was unleashed from the realm of the gods.*
 

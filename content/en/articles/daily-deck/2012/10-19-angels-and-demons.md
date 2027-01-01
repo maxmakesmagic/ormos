@@ -102,7 +102,11 @@ render_recovery:
   - Slaughter Games
   occurrences: 40
 ---
+<div class="drop-cap">
+
 Ever since *Innistrad* was released, graveyard strategies have naturally risen in popularity. One of the most iconic graveyard strategies of all time is that of Reanimator. The idea behind Reanimator is to drop a large and usually difficult to cast creature into the graveyard. From that point, they look to cheat the creature into play using something along the lines of Zombify or Rise from the Grave. *Innistrad* introduced Unburial Rites, which is not only a Zombify effect, but also works extra well with the strategy due to its castability from the graveyard. 
+
+</div>
 
  ![Angel of Serenity](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Angel%20of%20Serenity&options=) 
 

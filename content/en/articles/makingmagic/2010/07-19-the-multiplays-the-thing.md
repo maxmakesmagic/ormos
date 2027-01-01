@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 4a60d7258c8cf4831c20f1e8884a74c6171a9433435dafc865cc6d427dda2275
 ---
+<div class="drop-cap">
+
 Welcome to Multiplayer Week. This week we'll be exploring the wonderful world of **Magic** outside the safe confines of two-player play. It turns out there's a lot of ways to play **Magic** and some of them involve—gasp—lots of other people. In the last few years, Ramp;D has been creating products specifically to cater to the multiplayer crowd with such products as [*Planechase*](https://web.archive.org/web/20100719000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/planechase/productinfo), [*Archenemy*](https://web.archive.org/web/20100719000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/archenemy/productinfo), and future exciting, but not yet announced things. 
+
+</div>
 
 While the design of these products are interesting stories, I've decided instead to write about how we try to imbue everyday **Magic** sets with something for the multiplayer crowd. What follows are numerous things we can do or be aware of to try and make cards in our normal tournament-legal sets more multiplayer friendly.
 

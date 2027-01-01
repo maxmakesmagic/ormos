@@ -137,7 +137,11 @@ render_recovery:
   - Stranglehold
   occurrences: 96
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab. After a bizarre week of previews for a bizarre release, I'm finally ready to dive into the thick of the bizarre cards of [***Magic: The Gathering** Commander*](https://web.archive.org/web/20130728050637/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/commander/productinfo). These cards were designed and developed specifically for play in hundred-card singleton decks, which makes it all the more fun to yank those rules and build silly 60-card decks around them. 
+
+</div>
 
 Some of these cards are so tinged by the scent of multiplayer that they have quite unusual translations to the two-player game. Ruhan of the Fomori, for example, is huge for its cost and yet loses its drawback in a duel. It's more of a drawforward, then.
 

@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Ah, Valentine's Day week! A time when young lovers' minds turn to thoughts of... gleaming white fangs and flying through a moonlit night. *Blood! Blood! Blood!*
+
+</div>
 
 Vampires in February bring to mind an old Stephen King short story “One for the Road” from *Night Shift*. It's a sequel of sorts to the terrifying *Salem's Lot.* There's a blizzard, and vampires floating across the top of the snow, people getting bitten and embraced by the undead... Yeah, I know I've revealed myself to be a bit of a King fan recently. I've got a copy of *Cell* right here beside me, ready to be cracked open. The dead of winter can be downright creepy if you let it get to you.
 

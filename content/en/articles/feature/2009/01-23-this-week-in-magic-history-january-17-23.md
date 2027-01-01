@@ -64,7 +64,11 @@ render_recovery: []
 
 [![](https://i.ormos.uk/c7/3d/c73da08fd1acc5487e958189d5ac63b234ea8893b2933adf083f70d8ec69bb67.jpg)](https://web.archive.org/web/20090123000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/ptchi03)
 
+<div class="drop-cap">
+
 The format for [2003 Pro Tour–Chicago](https://web.archive.org/web/20090123000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/ptchi03) was *Onslaught* Rochester draft, and the Top 8 was stacked. Kai had to personally defeat William Jensen, Jon Finkel and Nicolai Herzog for the win, while standouts Eugene Harvey and Bram Snepvangers were taken care of on the other side of the bracket.
+
+</div>
 
 Going in to the event, Kai felt that *Onslaught* Rochester was too random, saying "If you are at a table with 7 other competent players, it just comes down to choosing of colors and then distributing the cards. Nobody hate-drafts until they have enough cards for their own deck, and that's it." The talent at the top of the Pro Tour suggested otherwise!
 

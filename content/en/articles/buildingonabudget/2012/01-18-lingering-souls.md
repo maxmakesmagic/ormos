@@ -124,7 +124,11 @@ render_recovery:
   - Lingering Souls
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to the second week of *Dark Ascension* previews here on **DailyMTG.com**. There are many powerful spells in *Dark Ascension*, but today's preview card might be one of—if not *the*—most aggressively costed cards in the set. Tokens have been popular to some degree for the past few years. It began with a black-red deck that Stuart Wright built for Pro Tour Hollywood. The power of Bitterblossom and Spectral Procession were enough to make White-Black Tokens the most powerful deck in Standard just one year later. Various token strategies have seen success since then. In today's Standard and Modern formats, token-driven decks are some of the most powerful decks available.
+
+</div>
 
 Spectral Procession is the most efficient token-producing spell ever printed. If you're doing it right, then you acquire three separate flying bodies for just three mana. The card is backbreaking in most instances where it resolves. Usually, combined with Glorious Anthem effects, opponents are forced to have some type of board sweeper or they quickly die to the flying army. Today's card will likely be compared to Spectral Procession. Many will say it is better, many will say it is worse. The truth is, it's very good, perhaps too good, and I'm guessing it turns out to be better.
 

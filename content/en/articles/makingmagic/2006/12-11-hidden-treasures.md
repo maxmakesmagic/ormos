@@ -76,7 +76,11 @@ archive_source:
   sha256: eaac7fdf7f51988ed8b90314a539d46e1c71313dc95df3374f2e711362c42d3f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Easter Egg Week! I guess I should begin by explaining what we mean by the term “Easter egg.” The term started as a definition of the colored and decorated eggs that are used to celebrate the Christian holiday of Easter. Why an egg? Because the egg has long been a symbol of birth and rebirth (long before the start of Christian religion, by the way). It was incorporated into Easter as it symbolically matched the holiday’s recognition of the resurrection of Jesus Christ.
+
+</div>
 
 ![Triassic_Egg](https://i.ormos.uk/70/fb/70fb072bcabf8c107646747f1f67e77c52269d33109e93abb801e197d7f0ae0b.jpg)
 

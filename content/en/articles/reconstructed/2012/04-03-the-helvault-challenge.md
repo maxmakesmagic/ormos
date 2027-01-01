@@ -188,7 +188,11 @@ render_recovery:
   - Worldslayer
   occurrences: 389
 ---
+<div class="drop-cap">
+
 Welcome back to ReConstructed!
+
+</div>
 
   
 

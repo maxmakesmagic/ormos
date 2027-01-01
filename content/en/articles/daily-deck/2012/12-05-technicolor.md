@@ -114,7 +114,11 @@ render_recovery:
   - Tragic Slip
   occurrences: 51
 ---
+<div class="drop-cap">
+
 Last week, I wrote about [a deck I played](/en/articles/daily-deck/2012/12-03-buy-one-get-one-free) in [Grand Prix San Antonio](/en/events/2012/gpsan12/lytles-zombies-big-in-texas) that was a solid four colors. At the time, I thought I was pushing the boundaries on what mana bases in Standard could look like. Even at four colors, with one being a splash, I found myself running into occasional mana issues. You can imagine, then, what it would take to get a five-color mana base working! Ali Aintrazi managed just that, though, and saw it piloted by Mark Nestico to a Top 8 finish in the TCGPlayer 5k in Indianapolis.
+
+</div>
 
  ![Chromatic Lantern](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Chromatic%20Lantern&options=) 
 

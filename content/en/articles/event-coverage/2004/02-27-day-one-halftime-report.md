@@ -43,7 +43,11 @@ archive_source:
   sha256: 8315e1f2425478fb3cf4b860eb57a3233172884c4cedd6b9fa261c96ddd03043
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Halfway through day one a quick perusal of the top tables revealed a more varied metagame than was originally anticipated. Many players were griping prior to the tournament about a two deck field. The pundits put the metagame on Affinity and Red-Green anti-Affinity. While there are a fair amount of both the predicted archetypes a couple of other decks were joining them at the top of the standings.
+
+</div>
 
 A number of players were sporting mono-red decks that ramped up to [Arc-Slogger](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc-Slogger) and [Furnace Dragon](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furnace+Dragon). Dubbed Big Red the deck has an assortment of possible builds. Some were sporting [Trinisphere](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinisphere) to slow down the Affinity decks while others had [Damping Matrix](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damping+Matrix) to shut down [Skullclamp](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) and [Arcbound Ravager](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager).
 

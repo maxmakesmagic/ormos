@@ -52,6 +52,10 @@ archive_source:
   sha256: f218951461cf6d54f04188cd4d149d49742f8ec6952b88457376ae3844c7ec8e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You've seen the common [Replica cycle](https://web.archive.org/web/20031103000000/http://archive.wizards.com/default.asp?x=magic/cardlist/mirrodin&tablefilter=replica) in *Mirrodin*; you've read Randy's [discussion](/en/articles/latestdevelopments/2003/10-03-artifacts-and-color) over their colored activations; you've seen them [in action](/en/events/2003/gpkc03/finals-antonio-de-rosa-vs-nate-heiss) at the top tables of *Mirrodin* limited tournaments. But each one of these useful artifact creatures went through major or minor tweaking during design and development. Take a look at these playtest versions of this cycle - we think you'll be pleased with the agressive ways they turned out. (Click each playtest card to see the finished *Mirrodin* version.)
+
+</div>
 
 <table><tbody><tr><td><a href="https://web.archive.org/web/20031103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Soldier%2BReplica">Soldier Replica</a></td>&#10;			<td><a href="https://web.archive.org/web/20031103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Wizard%2BReplica">Wizard Replica</a></td>&#10;		</tr><tr><td colspan="2"><a href="https://web.archive.org/web/20031103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Nim%2BReplica">Nim Replica</a></td>&#10;		</tr><tr><td><a href="https://web.archive.org/web/20031103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Goblin%2BReplica">Goblin Replica</a></td>&#10;			<td><a href="https://web.archive.org/web/20031103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Elf%2BReplica">Elf Replica</a></td>&#10;		</tr></tbody></table>

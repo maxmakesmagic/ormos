@@ -84,7 +84,11 @@ render_recovery:
   - Flames of the Firebrand
   occurrences: 15
 ---
+<div class="drop-cap">
+
 Little-known California-based **Magic** player Neal Oliver was the last person standing at the end of the 4,500-person slugfest that was [Grand Prix Las Vegas](/en/events/2013/gpveg13/oliver-is-the-modern-master-in-las-vegas). He emerged from the Swiss rounds in the low hundreds of the standings but clawed his way up throughout the Draft rounds. He went from 114th to 10th at the end of the first draft and was the 2nd seed when the Top 8 started. In the elimination rounds, his Auriok Salvagers deck earned him by far the best result in his **Magic** career and an invitation to Dublin. 
+
+</div>
 
 ![](https://i.ormos.uk/1d/00/1d00be3025be468219634867550de2dfed87b255efdc6a9282eb451c77d0d50d.jpg) 
 

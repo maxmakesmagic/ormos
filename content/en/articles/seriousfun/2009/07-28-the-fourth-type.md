@@ -92,7 +92,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I spent this past weekend covering **Magic** Weekend in Kansas City for this very web site. While coverage dynamos Bill Stark and Brian David-Marshall got the scoop on U.S. Nationals, I cruised around the hall, covering all of the other things going on this weekend. You can check out the coverage [here](https://web.archive.org/web/20090728000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat09/welcome) if you're interested.
+
+</div>
 
 In addition to all the cool stuff going on officially, big **Magic** events are a great place to meet people and play some pick-up games. On Friday, a guy named Aaron (whose last name I never caught) introduced himself to me and asked me if I'd ever thought of covering Type 4, the crazy, infinite-mana format where anything can happen. I said I had, but I'd never gotten the chance to play it, and he invited me to play some Type 4 with him and some friends Sunday evening. In!
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: a59438003ac172a3285c52fc24d30131fe42a5a0e1df199d89b5f0ab8be7e6ce
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As you may already know, I tend to wear many hats when it comes to my **Magic**al duties. Along with this column, I also produce [a podcast](http://lrcast.com/), do [a weekly draft video](http://www.twitch.tv/marshall_lr), and do coverage at Grand Prix and Pro Tours. It's a hectic and rewarding lifestyle, and I love it. When it comes to doing coverage, the Pro Tour is the pinnacle—the best players, big prizes on the line, and history waiting to be made.
+
+</div>
 
 I love bringing you all the action from the commentary booth during these events, as I feel like an everyday **Magic** fan who happens to get the best seat in the house. I've never been afraid to ask questions and I use that tendency to ask the questions that I think the viewers at home would want to know.
 

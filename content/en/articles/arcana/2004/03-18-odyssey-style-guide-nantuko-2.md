@@ -76,7 +76,11 @@ archive_source:
   sha256: bbf1a37d7ddeb8467bd98ab6cd7d659992557cbc85739bbb3f8f1a3a6ebf8f27
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Nantuko are a race of wise, mantis-like creatures from the *Odyssey* block. Spiritually close to nature, they are druids by profession. Today's Magic Arcana takes a behind-the-scenes look at the Nantuko chapter of the *Odyssey* style guide, to see what the artist illustrating these Insect Druids saw when the cards were still being designed.
+
+</div>
 
 ![Nantuko cards](https://i.ormos.uk/0a/89/0a89c8d1450750fbe063361cf81481ee9d72836dbe3997af3f79bb54f0717b48.jpg) 
 

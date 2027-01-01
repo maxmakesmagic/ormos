@@ -274,7 +274,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/bf/7e/bf7ed824aab28bcf10cd7d0b30b42acd568287be7bb8c5db18d02b1413e22a37.jpg)
 
+<div class="drop-cap">
+
 One of the coolest new mechanics to come out of *Champions of Kamigawa* is the Honden cycle. These legendary shrines all have mediocre abilities attached for their mana cost when you have just one out, but once you get to start combining their powers they become stronger. 
+
+</div>
 
 *Much* stronger.
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: b6bd400f64047f37536ee640750e1c977a3c69d85d18c866cb10f4024b73bcf4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Time to get back to business, something I am eager to do. Today is all examples, all the time. If it has to do with playing against mass removal, it's making the cut. The experiment is to comment on situations with incomplete information, noting what things would be most likely to effect my decision. Here goes, starting with what will hopefully be the last time I'll ever need to mention a certain card:
+
+</div>
 
 **Q**: I'm playing a Green/White weenie deck. I have two [Watchwolf](https://web.archive.org/web/20060228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watchwolf)s, a [Savannah Lions](https://web.archive.org/web/20060228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions), and a [Birds of Paradise](https://web.archive.org/web/20060228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) in play along with a [Glorious Anthem](https://web.archive.org/web/20060228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorious+Anthem), a Forest and 3 Plains. I have another [Savannah Lions](https://web.archive.org/web/20060228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions), and [Glorious Anthem](https://web.archive.org/web/20060228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorious+Anthem) in my hand along with a [Ghostway](https://web.archive.org/web/20060228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostway). My opponent has 3 Plains and no other permanents in play. I'm pretty sure that my opponent is going to cast a [Wrath of God](https://web.archive.org/web/20060228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) next turn and I need to choose what to do. Should I cast the Lion and the Anthem to do a potential 16 damage or save my mana and Lion and cast Ghostway on my next turn?  
  --Derek Arnold

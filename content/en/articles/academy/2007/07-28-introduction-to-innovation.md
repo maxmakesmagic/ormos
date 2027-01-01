@@ -216,7 +216,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Stroke of Genius" src="https://i.ormos.uk/52/e4/52e492546963fdc888e462c20cf55a4d2fbfc7d9829ed3bc6914c32c0c4ecfbf.jpg"></a></figure>
 
+<div class="drop-cap">
+
 Hello **and welcome to Magic Academy!** This week we'll be looking at common approaches to invigorating familiar strategies.
+
+</div>
 
 A recurring theme in **Magic** is innovation. Whenever a new format is introduced (Limited *or* Constructed), players scramble to make sense of it. At first the most simple, obvious, and traditional strategies emerge. Players take strategy cues and card values from previous formats and re-apply them to a new crop of cards, mainly exploiting the ones that are most blatantly powerful. Sometimes a new combo or synergy will be discovered, but only first appears in an unrefined form. 
 

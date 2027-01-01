@@ -60,7 +60,11 @@ archive_source:
   sha256: a27b09afea48574bdbcb89ed202cd0736b5a98654e36be4aab12e8459b83e766
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here's a look into the different promos you can get by taking part in events at your local game store.
+
+</div>
 
 Prerelease
 

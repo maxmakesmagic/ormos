@@ -81,7 +81,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 While we here at **DailyMTG.com** took the last couple of weeks "off" to start bringing out peeks and teasers toward the awesomeness that is—that will be—*Dark Ascension*, the competitive **Magic** world beyond the walls of Renton, WA, got Pro Tour *Avacyn Restored* qualifiers into full swing.
+
+</div>
 
 This season is Modern, the still-relatively-new, bigger-than-Extended home of old favorites and new combinations both. Modern resembles Standard in some ways (one of the top decks, for instance, is essentially a Standard transplant), Legacy in others (you can do anything you want, super cool, within the bounds of your mana base), but is ultimately an animal unto itself. Its size—the sheer number of cards available—gives Modern speed. The coexistence of *Zendikar* (and its [Arid Mesa](https://web.archive.org/web/20120126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arid+Mesa)s) and *Ravnica* block (and its [Breeding Pool](https://web.archive.org/web/20120126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breeding+Pool)s) plow for Modern mana bases a wide road, ranging from single-color control decks to five-color decks touching hither and thither for all manner of flashbacks and splashes.
 

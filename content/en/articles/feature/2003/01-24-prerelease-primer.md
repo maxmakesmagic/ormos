@@ -84,7 +84,11 @@ archive_source:
   sha256: 9cdf5e45980a96cee7a6217e92b8a585715485c96c67cd483fa111f07609227b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 For the past three weeks, this site has featured a series of previews for the upcoming *Legions* expansion. Rather than discussing when the product goes on sale in retail outlets the authors invariably referred to the upcoming prerelease tournaments being held worldwide this coming weekend. Clearly we all assumed that each and every one of you has this weekend blocked out in your day planner for a weekend of prerelease fun.
+
+</div>
 
 [](https://web.archive.org/web/20030124000000/http://archive.wizards.com/default.asp?x=events/magic/prereleases)
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 6d467cc4d54578819d1aef242fd7ac14cdeb3a8ee9198bcdf8e57ff55ba39c29
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Before I get started with the main article, I want to clear up some things from [last week](/en/articles/onlineandenjoyingit/2004/05-18-an-introduction). A look at the forums shows that a lot of people misunderstood some things I said and that there is some confusion about what this whole column is for. So here goes:
+
+</div>
 
 1\. I am not an employee of Wizards of the Coast. I'm not here to put forward some corporate line, or to be MTGO's apologist, and I'm certainly not going to say anything I don't believe.
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: ec81de7f8897f19eea02edea6d92994364f796ea1887b4eba344a650d7be4f24
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Ryan Yee's [Command Tower](/en/articles/feature/2011/05-25-magic-the-gathering-commander-card-image-gallery) from [***Magic: The Gathering** Commander*](https://web.archive.org/web/20110610000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/commander/productinfo). Command Tower is in all five of the decks being released on June 17, with [Launch Parties](/en/articles/event-coverage/undated/magic-the-gathering-commander-launch-parties) going on all weekend. All the way to Monday in some locations! Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

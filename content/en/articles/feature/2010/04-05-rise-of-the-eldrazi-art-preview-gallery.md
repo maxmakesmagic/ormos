@@ -71,6 +71,10 @@ archive_source:
   sha256: f1a8d6fdcab39d1f1ede0f00e02196b5486af13ab20656cfd7c73ae4add483bb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the *Rise of the Eldrazi* art preview gallery! Click the buttons below to browse through art from the new set and concept art from the *Rise of the Eldrazi* style guide, including a look at the changes in Zendikar's hedrons and the unique brood lineage spawned by each of the three Eldrazi titans.
+
+</div>
 
 ![feature85 nbybfyigafsdf](/flash/a8e10d0e0ce54ffca4cd871c06afd2c42f87ab06fcdb16b913b78e1e88e41d47)

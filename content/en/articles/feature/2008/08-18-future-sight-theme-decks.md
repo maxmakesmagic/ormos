@@ -66,7 +66,11 @@ render_recovery: []
 
 <h3 id="deck1"><img src="https://i.ormos.uk/96/26/9626827337ecbda3ef24c89c10d1f49bfd2580d9669df9c2db9899c56d50f18d.jpg" alt="">Fate Blaster</h3>
 
+<div class="drop-cap">
+
 The “Fate Blaster” deck is designed to let you get ahead of yourself. That’s because you’ll have your head in the future, molding fate to your whims.
+
+</div>
 
 This deck is packed with scry effects, from [Mystic Speculation](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Speculation) to [Riddle of Lightning](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riddle+of+Lightning) to [Cryptic Annelid](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Annelid). Keep manipulating the top of your deck, and you’ll keep drawing the cards you need. [Magus of the Future](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Future) will ramp your magical meddling into overdrive, as you’ll be able to play cards right off the top of your deck, before you even get to draw them! If your scry cards don’t help you find the Magus fast enough, [Vedalken Aethermage](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Aethermage)’s wizardcycling ability will pull it right into your hand.
 
@@ -91,7 +95,11 @@ But why stop there? Fool around with your opponent’s fate, too, by using [Spin
 
 <h3 id="deck2"><img src="https://i.ormos.uk/3c/c5/3cc526ac31cb383f43e1c0d9f23b9a47ce284e2bfa03be6fad5538b3244fad0d.jpg" alt="">Future Shock</h3>
 
+<div class="drop-cap">
+
 Worried that in the future, peace will be declared across the multiverse? Have no fear! As the “Future Shock” deck proves, tomorrow’s **Magic** games will be filled with as many fierce beasts, warriors, and brutes slavering for a fight as you could hope for—and you get a sneak peek! That’s because this deck contains nothing but basic lands and *Future Sight* “timeshifted” cards.
+
+</div>
 
 The strategy is simple: Play impressive creatures and attack. The key is to get a jump on your opponent by bringing the beatdown before it can be handled. [Edge of Autumn](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Edge+of+Autumn) and [Grinning Ignus](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grinning+Ignus) both give you a mana boost so you can play your bigger creatures faster. Even better, [Centaur Omenreader](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Omenreader) reduces the cost you pay for your creatures as long as it’s tapped—and attacking with it is a great way to tap it!
 
@@ -116,7 +124,11 @@ If your opponent tries to put up a fight, [Ghostfire](https://web.archive.org/we
 
 <h3 id="deck3"><img src="https://i.ormos.uk/65/26/65263c834eb10b43d016462d87589cb8c9feddf90cc4e39752b3c076c3d81caa.jpg" alt="">Rebels Unite</h3>
 
+<div class="drop-cap">
+
 Explore your rebellious side! With the “Rebels Unite” deck, you’ll take command of a ragtag group of scrappy fighters that are always willing to rally to the cause. Their ambush tactics will help you win the day.
+
+</div>
 
 Rebels like [Amrou Scout](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amrou+Scout) let you search your deck for a Rebel card and put it directly into play. [Ramosian Revivalist](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ramosian+Revivalist) does the same, but for a Rebel in your graveyard. Whenever you have the choice, recruit a Rebel this way rather than playing one from your hand—it’s like drawing and playing an extra card! Do that enough times over the course of the game and your opponent won’t be able to keep up. Plus, you get to choose the Rebel that would help you the most. Don’t forget that [Bound in Silence](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bound+in+Silence) is a Rebel Aura!
 
@@ -141,7 +153,11 @@ Your deadliest ally is [Magus of the Abyss](https://web.archive.org/web/20080818
 
 <h3 id="deck4"><img src="https://i.ormos.uk/96/39/96397ce31b79a1964bc9797c45fccd7cdaf547c5bb2e77e023d79f6a68608091.jpg" alt="">Suspended Sentence</h3>
 
+<div class="drop-cap">
+
 Ever wished you could control time? While playing the “Suspended Sentence” deck, you’ll use suspend, vanishing, and cards that manipulate time counters to knock the timestream on its ear!
+
+</div>
 
 The most important card in the deck is [Paradox Haze](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paradox+Haze). Giving yourself two upkeeps a turn means you’ll pull time counters off your suspended cards twice as fast. This is especially good for your [Reality Strobe](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Strobe) and [Festering March](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+March), which re-suspend themselves each time you play them.
 

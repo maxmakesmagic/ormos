@@ -80,8 +80,12 @@ render_recovery:
   - Carven Caryatid
   occurrences: 35
 ---
+<div class="drop-cap">
+
 Stein: "So, win and in, eh? Is that the hope?"  
  Walls: "Well, unless you'd like to look out for your country and concede."
+
+</div>
 
 Sam Stein is with Hand in Hand, a versatile creature deck based on the power of the Orzhov. Gabe Walls brings green-white Ghazi-Glare featuring hordes of little green men and one giant white dragon. Both players were on the Top 8 bubble here, with Stein looking to secure a wobbly claim to 8th place on tiebreakers and Walls needing a win.
 

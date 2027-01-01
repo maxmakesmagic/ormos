@@ -123,7 +123,11 @@ render_recovery:
   - Mulldrifter
   occurrences: 118
 ---
+<div class="drop-cap">
+
 This coming weekend is the first of two consecutive Standard PTQs in Edison, New Jersey. I am currently thinking about playing a Jund Mannequin deck of the style that Conley Woods brought to the US National Championships. 
+
+</div>
 
 ![](https://i.ormos.uk/91/51/91518038ba915f87b241633813503d705b216c338ab82dc1a7fda7c6058296cb.jpg) 
 

@@ -97,7 +97,11 @@ render_recovery:
 
 <table><tbody><tr><td><img alt="Dissension style guide image" src="https://i.ormos.uk/8b/21/8b210d9b52fc22aee8faa9c87faebc17961fda5778c997ac42290bd88eed91d3.jpg" title="Dissension style guide image"><br><i>Dissension style guide image</i></td></tr></tbody></table>
 
+<div class="drop-cap">
+
 The Rakdos guildhall, Rix Maadi (if you can call the lava-dripping, skull-covered, palatial, undercity lair of a demonlord merely a "guildhall"), took its look from the Rakdos section of the *Dissension* style guide. You wouldn't want to live there -- and you wouldn't want to visit, either. A den of gleeful atrocities? Hellscape of torturous incomprehensibility? Bad vacation spot!
+
+</div>
 
   
   

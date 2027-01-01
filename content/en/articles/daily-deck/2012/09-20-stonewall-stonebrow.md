@@ -154,7 +154,11 @@ render_recovery:
   - Whirlwind
   occurrences: 88
 ---
+<div class="drop-cap">
+
 Every—or should I say, most—Thursday here at Daily Decks, we like to take a look into the world of Commander. Despite being a relatively young format compared to Legacy or Standard, there is a huge following for it and therefore there is a lot of information to be had. One trend that we have seen recently are commanders who are played mostly for their color scheme or raw power level, but who might not be the most cohesive with the overall strategy. While this is a fine approach some of the time, building around your commander also has a lot of merit to it, so today I wanted to focus on just that.
+
+</div>
 
  ![Stonebrow, Krosan Hero](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Stonebrow,%20Krosan%20Hero&options=) 
 

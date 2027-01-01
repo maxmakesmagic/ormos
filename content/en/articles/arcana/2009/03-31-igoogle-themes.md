@@ -71,7 +71,11 @@ archive_source:
   sha256: 0b8784225a6f30539afc22da68711c4520f3e61f23eca973895d75b425d17668
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Google just launched its gaming themes for iGoogle, and **Magic: The Gathering** is one of the 25 featured games! You can see the cool stuff [right here](http://www.google.com/help/ig/gaming/#mtg).
+
+</div>
 
 ![](https://i.ormos.uk/5c/8a/5c8aca0465ec3d21d3a6404d76ea1ca0dd0d4337a4296f6c635d0cd85bc3d2f3.jpg)\
 

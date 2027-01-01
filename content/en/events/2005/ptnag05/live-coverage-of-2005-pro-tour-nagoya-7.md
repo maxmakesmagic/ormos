@@ -1550,7 +1550,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Even though Pro Tour–Nagoya marked the last Rochester Draft format to be used at a premier Magic event, here's a quick look at the strategies each player used in the Top 8 draft.  
+
+</div>
   
 
 <section class="archive-deck" data-deck>

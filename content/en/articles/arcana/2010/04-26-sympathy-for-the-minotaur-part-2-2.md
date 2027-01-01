@@ -60,7 +60,11 @@ archive_source:
   sha256: 9359ccd897c70276e2c0be987fbb6e7c36c5e16bdfc83871cba9b94fafebc23a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Power struggles shift control back and forth from good to evil, worlds literally collide, and the Multiverse rolls on. That is, for everyone except the minotaur.
+
+</div>
 
 Here we see the mighty Tahngarth's punch being caught, Steven Seagal style, by none other than Gerrard. Karn sits idly by, clearly not a fan of any minotaur.
 

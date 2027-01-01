@@ -67,7 +67,11 @@ render_recovery:
   - Viridian Shaman
   occurrences: 37
 ---
+<div class="drop-cap">
+
 The pressure's off me now… the plan was to go 1-2 in constructed then 6-0 the drafts.'
+
+</div>
 
 'I've got to work out if John was running the bluff - I saw him playing a green white deck in the hotel yesterday. I'm just playing the most fun deck in the format. Again'
 

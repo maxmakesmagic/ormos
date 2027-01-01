@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
+<div class="drop-cap">
+
 Normally here is where I'd open with something broad and warm like "Welcome to 2011!" but today isn't totally about the future *per se*, but how the past can create it. More specifically: how *you* are creating the future in the past, or something else as confusing as a late 80s or early 90s time travel adventure.
+
+</div>
 
 The aptly named [The End of 2010 Deck Contest](/en/articles/seriousfun/2010/11-16-third-eye-blind) was your chance to cash in and show off the different ways to play for fun. While I try my best to bring you a few new decks to consider, it's the deep diversity and breadth of creative crossings that get sent to me that I think are more interesting. So without further ado here are some winners and honorable mentions that you readers sent in for yourselves!
 

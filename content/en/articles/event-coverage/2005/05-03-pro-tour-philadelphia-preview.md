@@ -43,7 +43,11 @@ archive_source:
   sha256: 8cbad4092650cf40d9f0cb6e7b8b38bac55def4e414a1137b910182e558ba63a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Pro Tour pulls into the 30th Street Station in Philadelphia this Thursday, but before the first card is played, it's time to get the lowdown on the stories, players, cards, and decks you should watch for all weekend, from the LCQ to the finals webcast.
+
+</div>
 
 The format for the Pro Tour is *Kamigawa* Block Constructed, which means that players this weekend will all be wielding decks made up from only cards contained in the *Champions of Kamigawa* and *Betrayers of Kamigawa* expansions. This will be the first Block Constructed event for this set of cards and it will send out ripples that affect players looking to partake in other Constructed events for the next year-and-a-half. 
 

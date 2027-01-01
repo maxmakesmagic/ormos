@@ -82,7 +82,11 @@ render_recovery:
   - Myr Battlesphere
   occurrences: 25
 ---
+<div class="drop-cap">
+
 Here in the United States the Wizards offices are closed as we celebrate the 4th of July, our independence day.
+
+</div>
 
 In American notation we write the date of July 4 as 7/4, which also happens to be a somewhat reasonable power/toughness. Let's see what a Gatherer search yields...
 

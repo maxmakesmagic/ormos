@@ -86,7 +86,11 @@ render_recovery:
   - Slim Djinn
   occurrences: 5
 ---
+<div class="drop-cap">
+
 The color-counting djinns from *Invasion* were based on creatures designed for the never-printed *Unglued 2*. This cycle of *Unglued 2* djinns were a bit of templating away from being ready for print -- they already had punny djinn names, art by Edward P. Beard, Jr., and in some cases flavor text! In honor of *Invasion* Week, today we present the full text and art of these proto-*Invasion* cards. (Click each djinn's card name to see the *Invasion* card it inspired.)
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <p>&#10;        <b>&#10;          <a>Cotton Djinn</a>&#10;        </b>&#10;        <br> 4W<br> Creature — Djinn<br> W: Cotton Djinn gains first strike until end of turn.<br> Cotton Djinn gets +2/+2 as long as white is the most common color among the permanents in play. If white is tied with another color for most common color, Cotton Djinn still gets +2/+2.<br><i> “Now hold on just a cotton-pickin’ minute...”<br> —Eli Whitney</i><br>3/3</p>&#10;    </td>&#10;    <td>&#10;      <img alt="Art by Edward P. Beard, Jr." src="https://i.ormos.uk/c9/ed/c9ed538533f010e3888d19efd5fc0546ea7a9b22fe386b75715e931dbf25f2e6.jpg">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

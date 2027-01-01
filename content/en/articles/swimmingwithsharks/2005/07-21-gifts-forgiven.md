@@ -478,7 +478,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 For the past couple of weeks, the *Kamigawa* Block Constructed PTQs have been dominated by one card: Umezawa's Jitte.
+
+</div>
 
 At [Pro Tour Philadelphia](/en/events/2005/ptphi05/szleifer-seizes-sunday), Jitte was considered the glue that held the format together, the sole weapon that allowed beatdown decks to hang with the powerful long games of the ubiquitous polychromatic green strategies, power decks all armed with card advantage engines and consistent mana acceleration, ranging from Legendary Snakes to Sway of the Stars. Since the Pro Tour, Jitte has risen from merely popular limiting factor to *the* defining card of the format. Aggressive decks -- primarily White Weenie and Black Hand -- have headlined the leading tables; just look at last week's Top 8 tallies and Blue Envelope counts. Even the nominally controlling decks, such as TOGIT-style Three-color Control or certain defense-oriented versions of Black Hand have given Jitte a nod. Certainly attaching the format's leading Equipment to an Orochi Sustainer can give late game life to a card that might not otherwise be valuable after an extended bout of attrition, but in certain Kagemaro-sporting Black Hand decks, the Jitte played Unforge in the absence of Terashi's Grasp as often as it was used as a threat card.
 

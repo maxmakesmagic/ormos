@@ -79,7 +79,11 @@ archive_source:
   sha256: c531a7a0dd989345948d9e6a5940ad19be116939f9d58579307be290238d6a55
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You've probably seen the five [rings of ***Magic** 2013*](https://web.archive.org/web/20120807000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&set=%7C%5B%22Magic+2013%22%5D&name=+%5Bring%5D+%5Bof%5D), and you've also probably noticed that each of them its own distinctive style. But did you know that all five were illustrated by the same person? And here they are now, for your observational pleasure!
+
+</div>
 
 ![](https://i.ormos.uk/d6/a6/d6a654519a40b67bc85d8e9f0c879cdfb9f1bb04f2f6a33d54f2eb53b5aadf04.jpg)
 

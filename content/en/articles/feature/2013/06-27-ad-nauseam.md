@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Modern is home to a number of bizarre combo decks, some of which are far more intuitive than others. One of the more abstract decks is the [Ad Nauseam](https://web.archive.org/web/20130627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ad+Nauseam) combo deck. Like [Splinter Twin](https://web.archive.org/web/20130627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin), this is basically a two-card combo deck where you win when you play both cards together—but that deck can be explained by a simple loop that results in attacking with an arbitrarily large number of creatures, or "[Infinity Faeries](http://www.youtube.com/watch?v=zHJgjz5_DIs&safe=active)," an easily understandable concept. With this deck, the goal is to play either [Angel's Grace](https://web.archive.org/web/20130627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel%27s+Grace) or [Phyrexian Unlife](https://web.archive.org/web/20130627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Unlife), which allows you to keep playing after losing all your life, then draw your entire library with [Ad Nauseam](https://web.archive.org/web/20130627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ad+Nauseam), then discard most of your hand to the flashback on [Conflagrate](https://web.archive.org/web/20130627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conflagrate) after casting it the first time for 0 to get it into your graveyard to kill the opponent—slightly more convoluted, but no less effective. 
+
+</div>
 
 ![Ad Nauseam](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ad+Nauseam)
 

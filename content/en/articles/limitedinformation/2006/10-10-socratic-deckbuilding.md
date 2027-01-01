@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Welcome back to Limited Information. This week is going to be a mite different than the original plan. The initial subject was a continuation of racing strategies from the *Time Spiral* perspective. That topic is still in the works, but it isn't quite ready for publication.
+
+</div>
 
 So instead, this week will be focusing on something especially relevant to the beginning of a new format. To ease into the subject matter and provide some extra relevance for the PTQ-attending audience, let's begin with a *Time Spiral* sealed pool.
 

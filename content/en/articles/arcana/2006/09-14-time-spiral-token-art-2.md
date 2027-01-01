@@ -87,7 +87,11 @@ render_recovery:
   - Ready to earn your Dominarian citizenship?
   occurrences: 3
 ---
+<div class="drop-cap">
+
 On [Monday](/en/articles/arcana/2006/09-11-time-spiral-token-art-1) we looked at the art commissioned for a few *Time Spiral* tokens for ***Magic** Online*. Today we dig a bit deeper into that token art. We should let you know that we’re still just scratching the surface of the amount of new art commissioned for tokens.
+
+</div>
 
 Today’s tokens represent a slightly odder group of creature types from last time. As you’ll see at the [prerelease](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3), *Time Spiral* is bursting at the seams with its menagerie of creatures.
 

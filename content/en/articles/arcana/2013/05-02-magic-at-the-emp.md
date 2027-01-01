@@ -68,7 +68,11 @@ archive_source:
   sha256: 830ac1c4c88c2d1ff8dbb274971d6ea89ddab91244d51d5b0770038587bc16f4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last Friday, a new exhibit opened at Seattle's [EMP Museum](http://www.empmuseum.org/), the "[Fantasy: Worlds of Myth and Magic](http://empmuseum.org/at-the-museum/current-exhibits/fantasy-worlds-of-myth-and-magic.aspx)," of which Wizards of the Coast is a supporting sponsor. With props from a number of well-known fantasy worlds such as Middle Earth, Oz, Hogwarts, and Westeros, we were very excited to have art from **Magic** included in this exhibit.
+
+</div>
 
 ![](https://i.ormos.uk/19/c1/19c130e077569785fa3a937f20d66cb1cbfdb7279f69bd2150928479a005fefe.jpg) 
 

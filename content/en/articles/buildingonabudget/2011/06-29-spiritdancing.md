@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Standard is about to undergo some serious changes. [Jace, the Mind Sculptor](https://web.archive.org/web/20110629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) and [Stoneforge Mystic](https://web.archive.org/web/20110629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) will be banned as of July 1, and ***Magic** 2012* will become legal shortly thereafter. Today, I'd like to talk about some of the M12 cards that have already been announced and discuss their place in my latest Standard brew. I'd also like to discuss a few cards that are already Standard legal that may have been overlooked in the Caw-Blade metagame.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/boab/boab149_korSpiritdancer.jpg)  
 

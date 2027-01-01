@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 What do you want to hear first: a story about human kindness and national pride or look at a decidedly unkind preview card that will be appearing in **Duels of the Planeswalkers** 2013 as well as ***Magic** 2013*?
+
+</div>
 
 ![](https://i.ormos.uk/45/25/4525d3a973972e5cf6b7234abcc0b4fe34edc016185848c7b2a9d55b67c74f8c.jpg)
 

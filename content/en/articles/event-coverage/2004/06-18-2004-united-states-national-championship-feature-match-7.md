@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Tom Guevin](https://i.ormos.uk/35/33/3533f29eb84ade188d77fcb58fa2c70b5c4ebb9ac28011451180c1cdeddb6508.jpg)
 
+<div class="drop-cap">
+
 Jordan Berkowitz and Tom Guevin are two of the more "colorful" players on the Pro Tour currently. They were once teammates as part of the YMG conglomerate, but it seems that relationship is at least temporarily over.
+
+</div>
 
 As the players shuffled they compared their tales of woe that had brought both of them to a 1-1 record. Berkowitz shook his head, saying, "I mulliganed to four in Game 3 and still almost won." Guevin responded in his usual style. "Was he a good player though? My opponent was certainly not."
 

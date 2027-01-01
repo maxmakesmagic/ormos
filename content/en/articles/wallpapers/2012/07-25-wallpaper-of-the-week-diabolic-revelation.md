@@ -70,7 +70,11 @@ archive_source:
   sha256: 664d9e28cffaaed9c87018ebe9fc813c171730a648cf93a1e1fa8825b70c5ddd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**, now on Wednesday! This week's wallpaper features Raymond Swanland's [Diabolic Revelation](https://web.archive.org/web/20120725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic+Revelation) from the [***Magic** 2013*](https://web.archive.org/web/20120725000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2013) set. Enjoy.
+
+</div>
 
 [![Diabolic Revelation](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/activity/da1023_thumb.jpg)](https://i.ormos.uk/1b/46/1b46c6f5640e16ff4df0368e2ebcdecb1d12821488e6fd0bb107a90106af387f.jpg)
 

@@ -794,7 +794,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Zephyr Spirit" src="https://i.ormos.uk/34/1e/341eedc71b1e9e33fab77042e8fd2899fa167019a453bb69c8b82f976cb48ad8.jpg"></a></figure>
 
+<div class="drop-cap">
+
 Greetings deckbuilders, cult members, and other assorted Johnnies! I can't believe I've already been here for five weeks. I haven't been anywhere for five weeks, except for that one stint in juvie that I'd just as soon forget about. Thanks for reminding me, self. You must be getting sick of me by now, with my unnatural affection for really bad cards. If you aren't, then you might be after this article is done. That's what we in the business call “foreshadowing.” That's the business that we in the business call “Dictionary Sales.”
+
+</div>
 
 Before I get to what I will generously refer to as the “meat” of the article, I'd like to take a second to address some comments people have made in the forums and in my email about how I more-or-less stick to building decks around cards available online. There are a few reasons for this. One, I am extraordinarily lazy. To illustrate, as I write this article, I'm eating a comically large submarine sandwich while lying on a hammock. Put simply, ***Magic** Online* is by far the easiest way to find an opponent two hours before my deadline. Two, I want to try out all the shiny new cards, and playing Standard Online is the most fun way for me to do this. And three, when I go on a thirty-two game losing streak with my Infectious Host deck, no one can see me crying.
 

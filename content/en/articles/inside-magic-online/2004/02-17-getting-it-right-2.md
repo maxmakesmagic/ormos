@@ -73,7 +73,11 @@ render_recovery:
 ---
 ### Current issues and the big picture
 
+<div class="drop-cap">
+
 There are several issues I know the ***Magic** Online* community is concerned about. First, you need to know exactly where we are in regards to repairing the game.
+
+</div>
 
 ![](https://i.ormos.uk/2b/65/2b65047e29c8353bb42d3e66a889c4fc995363e7fdb2110e49d0267374e944f2.jpg)
 

@@ -78,7 +78,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It has been two whole weeks and I am still not sure I have fully recuperated from the marathon of Worlds Week in Amsterdam. Not complaining, mind you; it was an amazing week of **Magic** that had plenty of memorable moments, including one that went right onto the all-time playlist, and even more memorable players. 
+
+</div>
 
 One of the personal highlights for me was getting the opportunity to do sideline interviews, which is one of the few aspects of coverage I have never experienced before. Ever since we added that component to coverage, I have been a gnat buzzing in the ear of Sheldon and Rashad, asking questions on top of their own questions, until finally someone got the hint and gave me a chance to ask the questions directly AND fill out my coverage bingo card.
 

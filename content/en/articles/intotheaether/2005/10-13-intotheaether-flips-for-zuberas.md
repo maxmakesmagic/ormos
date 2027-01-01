@@ -808,7 +808,11 @@ render_recovery:
 
 ### Natural Selection: Civil War!
 
+<div class="drop-cap">
+
 For Week Five of Natural Selection, Ith turned each kingdom on itself, matching us against players within our own kingdom. I had to play eMRaistlin, who it turns out lives in France, and we had a bit of a time catching up to one another. I was certainly curious to see how the Zubera deck he built would play; Zuberas have always intrigued me, but I never got past the noodlin' stage with the little spirits. 
+
+</div>
 
 I have to admit to having the initial feeling that my Bringer tribe would overpower his deck in the long run. Unfortunately for me, neither of our games got to the “long run.” Phyrexian Altar helped provide a sacrifice outlet while providing the colors of needed mana. Plunge into Darkness is perfect, allowing the deck to dig deep, gain life and sacrifice multiple Zuberas. 
 

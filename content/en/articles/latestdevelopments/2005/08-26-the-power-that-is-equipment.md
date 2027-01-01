@@ -84,7 +84,11 @@ archive_source:
   sha256: eba3e8a27987d412b14d75a33f54e6ba54ea1ac41683e97c2507ae89fc81612d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I actually want to start out with the poll question first this week:
+
+</div>
 
 **What best describes your personal experience playing with or against Equipment so far?**It is a lot of fun and very interesting.I'm generally okay with Equipment.It has its ups and downs.It is kind of annoying to deal with.I don't like what it does to games at all.I don't really play with or against it very often.
 

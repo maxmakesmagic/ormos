@@ -78,7 +78,11 @@ archive_source:
   sha256: b55251d4275ec36c4207c5b269a35e969fd85b0eb6040db28e2ce3b99535834b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We have good news for PC users: [*Duels of the Planeswalkers*](https://web.archive.org/web/20100616000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/digital/duelsoftheplaneswalkers.aspx) is now available for PC Users via Steam! All you have to do to play *Duels of the Planeswalkers* on your PC is to go to [Steam](http://www.steampowered.com/) and set up an account. 
+
+</div>
 
 Not enough of an enticement? Well, what if we were to throw in a foil promo card?
 

@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 8499f4d93dc2017f3130a0561c67d0478f4a3f2794e4a1e9ccd194f2981866d5
 ---
+<div class="drop-cap">
+
 Unlike a lot of people, I don't have a regular "**Magic** night" or a group of friends I always get together with—the weekly Wednesday gathering I mentioned at one point only ended up actually meeting two or three times running, which rather stretches the meaning of "weekly." Partly that's because I'm lucky enough to know lots of people who play, and a regular night couldn't possibly accommodate all of them. Partly, of course, it's because we all lead busy lives, something I'm sure many of you can relate to.
+
+</div>
 
 ![](https://i.ormos.uk/de/0b/de0b9b49a9014705fb54ee9cfcf01014f0288714ea15b4ad8de66bb596d52b9b.jpg)
 

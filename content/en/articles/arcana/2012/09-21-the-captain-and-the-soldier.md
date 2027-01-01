@@ -79,7 +79,11 @@ archive_source:
   sha256: 6d155a4e26ff38d064f53116fd9ee08e8b68f45d0997d07dbe56306f1ff81ac2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Earlier this week, we looked at [the *Return to Ravnica* tokens](/en/articles/arcana/2012/09-18-return-to-ravnica-tokens) along with some of the cards that create them. For example, Precinct Captain makes this Soldier token:
+
+</div>
 
   
 

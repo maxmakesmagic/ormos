@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Fabiano had a perfect 3-0 record coming into round 4. Clavette did not have as great a start – he was 2-1, but got paired up against the undefeated Fabiano. It was a rare match at the NAC where neither deck featured [Arcbound Ravager](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)s, but this was one such matchup. Fabiano played a monored Goblins deck, while his opponent brought a [March of the Machines](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=March+of+the+Machines) Blue-White build to the table.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/nac04/aFabiano.jpg)*Gerard Fabiano*The matchup is pretty bad for [March of the Machines](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=March+of+the+Machines) in the first game, but improves significantly after sideboarding.
 

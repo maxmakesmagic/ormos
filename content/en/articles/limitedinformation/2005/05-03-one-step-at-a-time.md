@@ -78,7 +78,11 @@ archive_source:
   sha256: d6f88f7e03aca68e29b82d965d13e331139f389779d3059a706bf33a7918eb26
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello again, and welcome once more to your weekly dose of Limited Information. As most of you are probably aware, I had a brief hiatus recently and during my month off I have to confess I didn't even do so much as look at a magical card, never mind actually play a game. 
+
+</div>
 
 Fortunately for me, there weren't any really significant developments in that time. We haven't had a Limited Pro Tour and we haven't had a new set come out either (although I hear rumours that the *Saviors of Kamigawa* previews aren't that far away now). Everyone has more or less come to grips with the addition of *Betrayers* to our *Champions* drafts and figuring out how the various archetypes have changed. Despite that, the time off from **Magic** had left me feeling a little rusty and I figured I should probably get straight back on the horse, so to speak.
 

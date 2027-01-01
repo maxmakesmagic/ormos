@@ -282,7 +282,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Congratulations to Jun Young Park, winner of Grand Prix Minneapolis 2014! The collective gasp from the crowd said it all, as Park flipped the Scapeshift onto the table, fresh off the top of his deck. He had burnt through two Serum Visions looking for the game-winning sorcery, but had come up completely empty. Facing down against Canadian Andrew Huska's Jund and its 6/7 Tarmogoyf, Park appeared lost. Yet when it mattered most, Park's Scapeshift deck came through. He had overcome adversity all throughout the Top 8, having to fight through a wave of burn, a cascade of Tectonic Edges, and a Liliana vise grip to take home the title. The Final match against Huska was the toughest of all, and it took all three games and every possible turn and card for him to pull it off. 
+
+</div>
 
 Park traveled to Minneapolis alongside the rest of the Asian superteam Team MTG Mint Card, and they stood at the sidelines cheering him on as they watched. With Pro Tour *Journey into Nyx* coming up next weekend, this Grand Prix served as a perfect way for them to make the trip to the United States and get acclimated to the time change before having to buckle down and practice for the Pro Tour. They weren't the only team to show up in force, as most of Team ChannelFireball also made the trip, each member looking for points they desperately needed heading into the home stretch. 
 

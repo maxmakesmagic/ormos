@@ -75,7 +75,11 @@ render_recovery:
   - Swamp
   occurrences: 9
 ---
+<div class="drop-cap">
+
 Here's Takenuma, the new planar card previewed in [Tuesday's Serious Fun](/en/articles/seriousfun/2012/05-22-pretty-little-liars).
+
+</div>
 
   
 

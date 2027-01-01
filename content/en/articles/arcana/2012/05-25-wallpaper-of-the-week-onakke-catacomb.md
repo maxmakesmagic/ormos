@@ -71,7 +71,11 @@ archive_source:
   sha256: 4806d55727dc5b9f41c0d1999d01db291d44950ebcc869d0abb348baea91b3c0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Nic Klein's Onakke Catacomb from the [*Planechase* (2012 Edition)](https://web.archive.org/web/20120525000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/planechase2012/productinfo) set. Enjoy.
+
+</div>
 
 [![Onakke Catacomb](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/980_thumb.jpg)](https://i.ormos.uk/b3/e3/b3e3b21f3805346a0ddb70bbb4aa9de123bd287a81c9cb144f8e26500c510f5d.jpg)
 

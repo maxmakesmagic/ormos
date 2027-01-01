@@ -68,7 +68,11 @@ archive_source:
   sha256: f15a844e96cc4692b75d4243c60a2f1cada901344eaf66bf8bd5515ff216d37a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Yesterday, we looked at [Mana Maze Solitaire](/en/articles/arcana/2012/08-28-mana-maze-solitaire), a solitaire variant of **Magic** developed by Mark Rosewater in 1995. Today, we have a puzzle based on those rules!
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1047_puzzle.jpg)
 

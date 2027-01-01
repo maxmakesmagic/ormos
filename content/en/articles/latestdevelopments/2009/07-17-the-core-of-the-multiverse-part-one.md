@@ -76,7 +76,11 @@ archive_source:
   sha256: 9e5ac34ae605c49952dd0ed63a178b2c0e0e3c7e37e39429822b87d0785e8154
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Now that you've had the chance to play ***Magic** 2010* at the Prerelease this past weekend, it's time for me to show you some of what went into its construction. To do that, we'll dive into Multiverse, the internal database we use to collaborate when we make **Magic** cards. There are too many comments I found interesting to do in one article, so I'll be splitting it across two. Let's go!
+
+</div>
 
 ### Siege Mastodon
 

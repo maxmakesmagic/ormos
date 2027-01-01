@@ -84,7 +84,11 @@ render_recovery: []
 
 ### Looking forward
 
+<div class="drop-cap">
+
 First off, I’ll start by thanking Dan for the warm welcome and all the hard work over the years. Your passion for gaming and ***Magic** Online* specifically is unmatched and will be missed. Good luck and Go Browns!
+
+</div>
 
 ### Introductions please...
 

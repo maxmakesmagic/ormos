@@ -69,7 +69,11 @@ Welcome to [Pro Tour–San Diego](/en/events/2010/ptsd10/gortzen-goes-all-the-wa
 
     *by Toby Elliott*
 
+<div class="drop-cap">
+
 The judge community is a global phenomenon, with judges around the world ensuring smooth and consistent tournaments wherever you might choose to throw down with some **Magic** cards. In order to keep this running, the program has a set of administrators, International (Level 4) and Professional (Level 5) judges, dedicated to running the program. These judges are among the most recognizable—you may have seen them in the burgundy Head Judge shirts at a Pro Tour or Grand Prix, or walking the floor at your local Pro Tour Qualifier—and they act as consultants to the DCI in determining policy, building the community and working with the players in education and outreach.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/3c/be/3cbe0c154d28e921f4fafad82f0b2baa0568dd89d846cd65cd2ea2782c6f031c.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Newly minted Level 5 David Vogin</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
@@ -99,7 +103,11 @@ David has consistently outperformed expectations, and this promotion represents 
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/eb/2e/eb2e0b949567321b5d82d7bb3f80860a4ba0a00abcc74ac04391640d42a9b72a.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ali Aintrazi of Charlotte, NC</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 The Pro Tour regularly brings you the biggest names in **Magic**, but in order to become a Gabriel Nassif or Luis Scott-Vargas, you have to show up to your very first Pro Tour. For many players that means a quick, cold washout in the wake of superior players with more experience and more rides at the rodeo. But at each event you have those rookies who show up to the big dance and manage to hold their own. This is the story of two of those players.
+
+</div>
 
 Ali Aintrazi lives in Charlotte, North Carolina. A **Magic** player for four years, he qualified for San Diego, his first Pro Tour, through both total rating and a Pro Tour Qualifier win. It took him about a year chasing the PTQ slot to finally take one home. "I Top 8 a lot, but it's really hard to get first."
 
@@ -131,7 +139,11 @@ For Ali Aintrazi and Jeff Chen, their Pro Tour stories have just begun. To start
 
     *by Nate Price*
 
+<div class="drop-cap">
+
 I don't care if Monday's blue. Tuesday's gray and Wednesday, too. Thursday? I don't care about you.
+
+</div>
 
 It's Friday. I'm in love.
 

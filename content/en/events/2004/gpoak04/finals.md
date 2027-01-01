@@ -73,7 +73,11 @@ render_recovery:
   - Loxodon Warhammer
   occurrences: 21
 ---
+<div class="drop-cap">
+
 Dave Humpherys, Upper deck Entertainment's newest Magic-culled employee, was looking to supplement his earnings a bit this tournament and get his company's logo some exposure. Ken Ho was on a roll, having taken down fellow Californian Ian Spaulding in the semifinals with his mono-black machine.
+
+</div>
 
 ### Game 1
 

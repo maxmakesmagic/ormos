@@ -87,7 +87,11 @@ render_recovery:
 ---
 *"Well, you can have your opponent start at 20 or 10."* – Brian Kowal
 
+<div class="drop-cap">
+
 Last weekend I made my way down to Richmond, Virginia to take on all challengers at the StarCityGames.com Regional Prerelease (big thanks to Head Judge Nicholas Sabin for running an excellent event!). I showed up as a staunch defender of the Mirrans. 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/li128_rally.jpg)  
 

@@ -67,7 +67,11 @@ render_recovery:
   - Furnace Celebration
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Let Pro Tour Statisician Richard Hagon be your guide through the [2010 World Championships](/en/events/2010/worlds10/theres-no-jace-like-guillaume), the final Pro Tour of the 2010 season. If you're not a regular reader of event coverage, this is a great starting place to learn the top players and storylines that have shaped this season. With exclusive player interviews, analysis of deckbuilding strategies, explanations of formats and the PT season, and much more, it's a cornucopia of information. 
+
+</div>
 
 **2010 WORLD CHAMPIONSHIPS** 
 

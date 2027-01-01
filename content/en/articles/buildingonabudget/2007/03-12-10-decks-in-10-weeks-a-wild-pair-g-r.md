@@ -1114,7 +1114,11 @@ render_recovery:
 
 <table><tbody><tr><td><li>10 Decks in 10 Weeks! Each week, I evolve a 2-Color Standard-legal deck that costs 30 tickets or less. At the beginning of the next week, I keep all of the cards of one of the two colors, and then switch to a different color combination!</li>&#10;<li>Week 1: G/W - The Two Ladies</li>&#10;<li><b>Week 2: G/R - A Wild Pair</b></li>&#10;<li>Week 3: R/U - The Chronicler</li>&#10;<li>Week 4: U/B - Grim Outlook</li>&#10;<li>Week 5: B/W - Rescue Me</li>&#10;<li>Week 6: W/U - A Blink In Time</li>&#10;<li>Week 7: W/R - ???</li>&#10;<li>Week 8: R/B - ???</li>&#10;<li>Week 9: B/G - ???</li>&#10;<li>Week 10: G/U - ???</li>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Welcome back to 10 Decks in 10 Weeks! For those who are just joining us, we're in week 2 of a 10-week experiment. Each week, I build a Standard-legal two-color deck based around a certain card or concept. At the start of the next article, I keep all of the cards from one of the colors and build a new deck incorporating the cards from the previous week and adding cards of another color. [Last week's deck](/en/articles/buildingonabudget/2007/03-05-10-decks-in-10-weeks-the-two-ladies-g-w) was a white-green Enchantress deck featuring Auratog, and this week's deck is a green-red Wild Pair deck! Before we get started, let me throw out a little bit of news.
+
+</div>
 
 ![](https://i.ormos.uk/ce/17/ce17ed7b2d1ea108ad0cbe796ed4fb7347dd80e06614d364ebdd1a73e145830a.jpg)
 

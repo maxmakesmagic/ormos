@@ -68,7 +68,11 @@ archive_source:
   sha256: 5e787294c265c21211387604c1c1920550911e4dcfb8dc4da421cc5fd14fc0b7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With Pro Tour *Gatecrash* happening on February 15-17 in Montreal, Quebec, Canada, it's time to start thinking about what decks are going to do well. The constructed format is Standard, so how will *Gatecrash* affect decks?
+
+</div>
 
 Well, even if you don't have an invitation to the Pro Tour, you can still show how good you are at predicting the Standard environment. Because [Fantasy Pro Tour *Gatecrash*](http://apps.facebook.com/magicfantasyprotour/) is open and ready for action!
 

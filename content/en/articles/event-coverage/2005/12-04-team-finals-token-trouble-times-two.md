@@ -43,7 +43,11 @@ archive_source:
   sha256: 258ecc2306697d1403d6ce985f2be5547fbee728213cd5b8edae02caf1d4dd94
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Before the match began, I asked Jon Sonne what he thought his team's chances are in the finals.
+
+</div>
 
 "I think they out-opened us a little bit, but other than that it went as we expected," Sonne said. "We both had the same plans that we used in the Swiss."
 

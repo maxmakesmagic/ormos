@@ -84,7 +84,11 @@ archive_source:
   sha256: 5d9e1a32a141f23a488f1a13051161a5cba9653e386da62724e58710ae16339a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Next week begins the official previews for *Dissension*, the latest and greatest **Magic: The Gathering** set. In my article that week—and for the next several weeks, I'm sure—I'll be talking about that set's cards and the development (and occasionally design) decisions that went into their creation.
+
+</div>
 
 But before heading off on that final leg of our *Ravnica* journey, I thought it would be a good idea to take a detour far, far back into **Magic's** past and talk with someone that was doing a job similar to my own over a dozen years ago.
 

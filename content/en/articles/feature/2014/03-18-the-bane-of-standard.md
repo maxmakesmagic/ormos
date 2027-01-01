@@ -75,7 +75,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 If you've been playing Mono-Black Devotion in Standard, chances are you've been getting beaten up by RG Monsters lately. As it turns out, [Xenagos, God of Revels](https://web.archive.org/web/20140318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+God+of+Revels) is incredibly powerful. Thankfully, the good people on **Magic Online** have found an answer—[Lifebane Zombie](https://web.archive.org/web/20140318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie). 
+
+</div>
 
 ![Lifebane Zombie](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lifebane+Zombie)
 

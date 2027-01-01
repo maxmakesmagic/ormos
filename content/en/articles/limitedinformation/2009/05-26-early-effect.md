@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 You're playing in a **Magic Online** 8-4 draft and you've constructed the following deck:
+
+</div>
 
   
   

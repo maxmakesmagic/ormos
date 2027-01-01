@@ -77,7 +77,11 @@ render_recovery:
 ---
 *This Arcana originally appeared on January 23, 2012.* 
 
+<div class="drop-cap">
+
 We'd like to tell you about Markus Staeheli. He's a **Magic** collector. And, no offense, he's way better at it than you. That's a pretty bold claim, but he's done something that doesn't even sound possible.
+
+</div>
 
 He's put together a complete set of Beta. And every single card is signed by the artist.
 

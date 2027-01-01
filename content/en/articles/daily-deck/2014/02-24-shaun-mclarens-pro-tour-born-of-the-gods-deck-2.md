@@ -100,7 +100,11 @@ render_recovery:
   - Wear // Tear
   occurrences: 36
 ---
+<div class="drop-cap">
+
 Congratulations to Shaun McLaren, [Pro Tour *Born of the Gods*](/en/events/2014/ptbng14/mclaren-weaves-victory-in-valencia) Champion! His W/U/R Control deck took down Jacob Wilson and his Pod deck in the finals of the tournament. You might know Shaun better by his **Magic Online** username: ArsenalMunch.
+
+</div>
 
   
 

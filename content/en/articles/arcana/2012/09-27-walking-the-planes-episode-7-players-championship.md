@@ -71,7 +71,11 @@ archive_source:
   sha256: 5a1950f2896e699c2d58d19e448b18da367c9fb828ca891860e77d259ff47943
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The **Magic** Players Championship was -- actually, you know what? Why not let Nate Holt and Shawn Kornhauser explain it, through the medium of video? It's time for another installment of Walking the Planes!
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)[.](http://www.youtube.com/embed/T5Omku_xC6A)
 

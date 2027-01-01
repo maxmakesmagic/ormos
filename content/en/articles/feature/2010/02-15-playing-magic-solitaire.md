@@ -78,7 +78,11 @@ render_recovery: []
 ---
 *This article was originally printed in Duelist #34*
 
+<div class="drop-cap">
+
 Ever wanted to challenge yourself to a **Magic** duel? Here's how! All you need is a deck (either a deck you use all the time or a sealed deck), the rules below, and a slightly different way of approaching the game. Solitaire **Magic** won't improve your timing skills or the menacing glare that intimidates opponents. It will, however, improve your card memory skills, including your ability to estimate how likely you are to draw a card based on how many cards you've seen.
+
+</div>
 
 ### Setting Up the Table
 

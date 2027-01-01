@@ -84,7 +84,11 @@ render_recovery:
   - Sidar Jabari
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Let's take a look at a card from the past: Shauku, Endbringer from *Mirage*.
+
+</div>
 
 [![](https://i.ormos.uk/4e/49/4e49c9796438e34d93b970ee14db1ab1cddf22b74f8da590f3764848ac3514ef.jpg)](#image)  
  

@@ -457,7 +457,11 @@ render_recovery:
 
 ![Zombie Cutthroat](https://i.ormos.uk/17/23/17230ab0e496cd282cf578cb5a4d94c59274bcdec8bb478e5bd973130355e09e.jpg)
 
+<div class="drop-cap">
+
 Okay. Here is the situation.
+
+</div>
 
 You are playing in a Sealed Deck tournament, and you went second. You just played a third-turn face-down creature and sent the turn back to your opponent who also played a third-turn mystery man. 
 

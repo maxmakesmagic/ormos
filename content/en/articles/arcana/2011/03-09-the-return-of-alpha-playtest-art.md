@@ -85,7 +85,11 @@ render_recovery:
   - Click to see just the art!
   occurrences: 8
 ---
+<div class="drop-cap">
+
 It is time, once again, to look at some of **Magic**'s earliest playtest cards! One of the neat aspects of these (aside from the fact that they predate the game itself) is the snippets of art used to illustrate each card. For example, from [this Arcana](/en/articles/arcana/2009/10-28-alpha-playtest-cards-more), here's Wrath of God:
+
+</div>
 
 ![](https://i.ormos.uk/8d/75/8d75d4c4b2f5331751e3612ca9c7b2bb1612461bdc31ed1be77c9ce5a6bc6033.jpg) 
 

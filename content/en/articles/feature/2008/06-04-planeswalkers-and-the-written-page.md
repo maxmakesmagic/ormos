@@ -84,7 +84,11 @@ archive_source:
   sha256: 5ee1e8f54143125bfb08baafeefa03fabed1742f3b5e7ee1bf522fd89d5ca791
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Greetings, planeswalkers, and welcome to a highly informational edition of Taste the Magic. If you read [Monday's announcement](https://web.archive.org/web/20080604000000/https://magic.wizards.com/en/node/610616) and [Mark Rosewater's article](https://web.archive.org/web/20080604000000/https://magic.wizards.com/en/node/617866) about some changes coming with *Shards of Alara* in the fall, you're already way ahead of the game. If you didn't, no sweat; you can read them in a bit. Today, as I am honored to be your Vorthos representative, I'll discuss the changes that are relevant to the storyline and worlds of **Magic**.
+
+</div>
 
 ### Magic's Publishing Structure
 

@@ -89,7 +89,11 @@ render_recovery:
 *As part of a special series, Latest Developments will be hosting a whole run of guest slots from some of the many people who work on **Magic** development. Enjoy!*  
  –Kelly Digges, **magicthegathering.com** editor
 
+<div class="drop-cap">
+
 Hello, hello!
+
+</div>
 
 Last week, everyone's favorite Serious Fun author and **magicthegathering.com** editor, [Kelly Digges](https://web.archive.org/web/20081121000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Kelly%20Digges), asked me to write this week's column, and let me know the theme of the week was Esper.
 

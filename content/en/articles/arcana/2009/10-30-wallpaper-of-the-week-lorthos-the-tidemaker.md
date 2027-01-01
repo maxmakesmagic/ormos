@@ -67,7 +67,11 @@ render_recovery:
   - Lorthos, the Tidemaker
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Kekai Kotaki's Lorthos, the Tidemaker art from *Zendikar*. Enjoy.
+
+</div>
 
   
   

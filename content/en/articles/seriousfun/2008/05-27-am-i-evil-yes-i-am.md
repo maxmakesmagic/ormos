@@ -77,7 +77,11 @@ archive_source:
   sha256: 845fa8a399e4aff339cb73c0bc2835e9a3c683a3b4182b194371ebf35b213f69
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello. Ferrett's evil twin here. I wish I could say that being dragged before an audience of several thousand mouthbreathers is a privilege, but truthfully it's putting a crimp in my evil schemes. The whole point of evil is that it works in *secrecy*, and I've spent my entire life working behind the scenes. 
+
+</div>
 
 Oh, you'd like *proof* of my evil? Very well. Here are some of the highlights. But I don't think you'll like them. 
 

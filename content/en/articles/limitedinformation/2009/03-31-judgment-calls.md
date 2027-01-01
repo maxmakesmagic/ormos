@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When you draft, there will more often than not be a couple of key picks that, depending on which way you go, will send your draft flying in one of several different directions. 
+
+</div>
 
 When your draft goes well, you'll think back on that decision and pat yourself on the back for your great understanding and your ability to feel out the draft.
 

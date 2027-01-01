@@ -84,7 +84,11 @@ archive_source:
   sha256: 3d75b486ebe044ca6df2f70194248b2f2182c88619f01b7fd297d54b28ad6074
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A barbarian, a warrior, and a berserker walk into a patisserie. Immediately the berserker blurts out, “I want some bread!” To which the pastry shop owner replies, “But of course. I have many tasty delights for you to choose from.” Then the barbarian steps up and pounds his fist on the counter. “Enough talk! Get us bread!” And the warrior chimes in with “Yeah, don’t make us bust this place up!” Calmly, the pastry shop owner produces a plate of chocolate croissant with a light sweet glaze. “How much?” asks the warrior, fetching his coin purse. “3 coins of the realm per pastry—that will be nine in all.”
+
+</div>
 
 “Nine!” the three ruffians yell in unison. “But we can get a whole rye loaf for three, or hard tack for less than one. What kind of bum deal is this!?”
 

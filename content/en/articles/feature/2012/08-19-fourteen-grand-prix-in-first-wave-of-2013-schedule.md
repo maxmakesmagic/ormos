@@ -68,7 +68,11 @@ archive_source:
   sha256: ae76e439d08724b845fcd97dd825aa68b150c97133bb0afe0c4d2fdf45e80ce7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The first season of Grand Prix play next year showcases fourteen events visiting ten countries over the first three months. The new season opens as 2012 closes out, with Indianapolis, Indiana, hosting the opening Grand Prix of the 2013 season just before Christmas.
+
+</div>
 
 ![](https://i.ormos.uk/a4/88/a48822b3d0c8d9a755a0ac62a2a2b3266c5ea91968f0a8df49220d6121eff890.jpg)
 

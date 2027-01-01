@@ -78,7 +78,11 @@ render_recovery:
   - Vulshok Sorcerer
   occurrences: 22
 ---
+<div class="drop-cap">
+
 Tom has made the top8 of English Nationals before and is strong limited player
+
+</div>
 
 ![Rain of Rust](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Rain%20of%20Rust&options=)
 

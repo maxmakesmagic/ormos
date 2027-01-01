@@ -98,7 +98,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Standard is an easy format to start playing, but a tricky format to completely break open. The abundance of tournaments in today's world means that the format is always changing—and you have to be on the cutting edge to succeed.
+
+</div>
 
 Unlike Modern or Legacy, where anything is viable and you can just play the same deck for years on end, Standard requires more adaptation. Shortly after a new set releases the decks quickly begin iterating into their most powerful versions, and deep into a tournament season the metagame is shifting and new decks are finding success each week. What's on top one week could be—and often is—doggie chow the next week. How can you stay ahead in a format like this?
 

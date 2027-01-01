@@ -798,7 +798,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 For part three of four of my “[preconstructing constructed](/en/articles/intotheaether/2004/11-23-way-of-intotheaether)” foray I promised to take a good hard look at my deck's colors. I have some business to clean up first, though.
+
+</div>
 
 Three reminders:
 

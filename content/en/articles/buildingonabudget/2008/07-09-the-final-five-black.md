@@ -92,7 +92,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Hello everyone, and welcome to Building on a Budget, the column dedicated to building decks that cost 30 tickets or less using **Magic Online**! In the past, we've usually started with a deck list and evolved it over a series of playtesting games, tweaking a card here and a card there. But I thought to myself, "Self, if you were confronted with a random pile of cards, how would you evolve *that* deck?" And from that thought, we have today's column: black!
+
+</div>
 
 Black, as a color in **Magic**, has many facets. One facet is dedication to the accumulation of power through any means possible. This is played out through sacrifice, self-discard, and loss of life. Black also deals in the supernatural horrific (skeletons, zombies, and the undead), reanimation (tied in to the theme of the dead), discard (again, playing on the theme of horror, except more mental than physical), and the draining of life ([Corrupt](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corrupt) / [Consume Spirit](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Spirit) type effects that are vampiric in nature). Black also likes directly killing creatures. Whereas the domain of red is dealing direct damage, the domain of Black is outright removing creatures from the board, with cards like [Terror](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) or [Shriekmaw](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw). Direct damage in black is usually tied to the vampirism theme.
 

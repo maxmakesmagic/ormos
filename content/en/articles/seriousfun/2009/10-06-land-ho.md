@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to Landfall Week! It's been a week since we first made landfall on *Zendikar* at the Prerelease (see what I did there?), and that means I've had time to look over the [Visual Spoiler](https://web.archive.org/web/20091006000000/https://magic.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/zendikar/spoiler) and comb through the set in [Gatherer](https://web.archive.org/web/20091006000000/http://gatherer.wizards.com/Pages/Default.aspx) finding cards I've just got to play with and decks I can't help but build. Then it's off to paw through my physical cards from Prereleases and Launch Parties to see what I can throw together.
+
+</div>
 
 Some *Zendikar* cards demanded a place in my existing decks. Others led me to entirely new deck ideas, some of which I've built and some I'm still pulling together. And there are still more that I haven't found a spot for yet, but that I have a feeling I'll be slinging sometime soon.
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: d7f156d7e2ff5ba5316eae2447cd3b4a28cb577521c20ce9f7378a1a6797bb65
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's a truism that Block Constructed often shapes future Standard, but I'm more concerned about right now. I'm impatient like that. You see, we have all of these sweet, sweet block decks utilizing cards that are perfectly legal in Standard right now. Or not utilizing them at all. We don't need to waste all that time looking into the future when we can have a pretty wild ride examining just what's going on in the here and now.
+
+</div>
 
 Okay, wild ride might be overstating it, but it's interesting just how much variation there is between the power levels in Standard and Block Constructed. The intriguing part is that the door swings both ways. You might think that a card being good in Standard would mean it was automatically among the best cards in the junior leagues of Block Constructed, but it turns out that context matters a great deal. So some of the best cards in Standard are actually close to unplayable in Block, and vice versa.
 

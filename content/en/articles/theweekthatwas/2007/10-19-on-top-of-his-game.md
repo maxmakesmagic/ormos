@@ -84,7 +84,11 @@ archive_source:
   sha256: 2b581a860503d7133d7c1b6bc4a9544a652cbc4cf16ab6057f3d2937fa8d8e26
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Remi Fortier knew his life was about to change as he activated his [Sensei's Divining Top](https://web.archive.org/web/20071019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) in the soon-to-be final game of [Pro Tour–Valencia](/en/articles/event-coverage/undated/fortier-reigns-in-spain-2).
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptval07/fortier_trophywater.jpg)*Fortier was the toast of Valencia, thanks to Venser...and a little rain delay.*"When I used my Top and saw Venser..." said Remi with a fleeting smile. The smile may have come and gone very quickly but it was more then he allowed himself to do throughout the Top 8. "I knew I was about to win $40,000."
 

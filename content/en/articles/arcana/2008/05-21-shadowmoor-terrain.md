@@ -76,7 +76,11 @@ archive_source:
   sha256: 3d7b6a70bf7af963f1f73c9bc79765ebfa36948a4bd531ae275121b02a3254e9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time to take another look at the *Shadowmoor* Style Guide. This time, we're going to learn about how the basic lands were concepted. It'll be fun!
+
+</div>
 
 ### Forest
 

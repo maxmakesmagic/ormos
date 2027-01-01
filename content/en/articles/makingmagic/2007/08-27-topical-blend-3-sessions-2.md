@@ -76,7 +76,11 @@ archive_source:
   sha256: fc890bc5f5b4854285e3344dc071d7f461ef8f9c3e2edcff13ae7f6a83ff912a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Topical Blend #3. For those of you that have no idea what I'm talking about, let me quickly recap. Whenever I do a Topical Blend, I ask my readers to send in suggestions for topics both **Magic** and non-**Magic**. I pick fifty of each suggestion and then let all of you vote on which one you want from each category. Then I write a column the intertwines the two choices.
+
+</div>
 
 My first Topical Blend interweaved My Ten Biggest Design Mistakes with Girls. It was called "[To Err Is Human](/en/articles/makingmagic/2005/03-07-topical-blend-1-to-err-is-human)," and it was one of my most popular columns ever. [The second Topical Blend](/en/articles/makingmagic/2005/12-12-topical-blend-2) combined Designing The Sixth Color with "Mark Rosewater Is @$^#%#$ Insane!" (a common header on a certain **Magic**-themed board). The article is one of my "out there" columns. If you go to the link let me stress that where you end up is in fact the article even if it doesn't seem like it. Really.
 

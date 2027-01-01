@@ -67,7 +67,11 @@ render_recovery:
   - Elvish Mystic
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Here's a peek at the upcoming promos for Friday Night **Magic**. Here's a reminder what you can get this month, what's coming next month, and our unveiling of what you can get in February!
+
+</div>
 
   
 

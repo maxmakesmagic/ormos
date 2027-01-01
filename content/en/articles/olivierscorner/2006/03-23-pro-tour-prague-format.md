@@ -68,8 +68,14 @@ archive_source:
   sha256: 00de423dde8bae25cc07801f1c1d53c8364b5ee8d301b7f10ce0d9e1a854db1b
 render_recovery: []
 ---
-![Mr Olivier Ruel](https://media.magic.wizards.com/image_legacy_migration/magic/images/ads/Be%20Olivier.jpg)Ladies and gentlemen, this is now **official**: the format for *[Pro Tour Prague](/en/events/2006/prague06/pro-tour-prague-info-sheet)* will be *Ravnica*-*Guildpact*-*[Dissension](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3)* booster draft. This decision surprised all the players. However, the same thing occurred in constructed already several times in the past, as a way to test players’ reaction, their ability to adapt to a new environment, and eventually ended up in some of the most interesting *Pro Tours*.  
+![Mr Olivier Ruel](https://media.magic.wizards.com/image_legacy_migration/magic/images/ads/Be%20Olivier.jpg)
+
+<div class="drop-cap">
+
+Ladies and gentlemen, this is now **official**: the format for *[Pro Tour Prague](/en/events/2006/prague06/pro-tour-prague-info-sheet)* will be *Ravnica*-*Guildpact*-*[Dissension](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3)* booster draft. This decision surprised all the players. However, the same thing occurred in constructed already several times in the past, as a way to test players’ reaction, their ability to adapt to a new environment, and eventually ended up in some of the most interesting *Pro Tours*.\
  This is how we have had a *[PT Honolulu](/en/articles/event-coverage/undated/living-on-heezy-street-2)* early March with Guildpact or a *[PT LA](/en/articles/event-coverage/undated/a-starring-role-for-antoine-ruel-2)* in late October last year with *Ravnica* (I’m not mentioning Block Constructed PTs as they have not always been fascinating, remember New York Rebel?).
+
+</div>
 
 ### THE LIMITED EXCEPTION
 

@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Ben Zoz](https://i.ormos.uk/63/1b/631b1a2d0a79926ec5e781b9c79ec7255fccb5cc1c19afeea140bf0064342222.jpg)
 
+<div class="drop-cap">
+
 There's been some talk that the Americans have gradually been losing ground on the Pro Tour, with Europe and Japan not only catching up, but surpassing the United States. It seems that the game has reached a crossroads in the States at this point for the older guard, as some of the better known veterans have faded away. However, as always, there are younger players waiting to take their spots. For this reason, it's only appropriate that America will send a young team to Worlds. Craig Krempels and Bill Stead are guaranteed spots- both have their fair share of success on the Pro Tour and Grand Prix circuits. Still, they may have the desire that comes from having more to prove, which would create the desirable combination of talent and motivation that often leads to success.
+
+</div>
 
 The third member of the team will be decided by this match. Unlike Stead and Krempels, Postlethwait and Zoz are "relatively unknown", although you shouldn't let that term fool you. In the past, U.S. Nationals has been a proving ground for future stars; players such as Eugene Harvey, Brian Hegstad and Gabe Walls made the National team as unknown players, only to achieve even more success later on. It remains to be seen if either of these players will follow the same path, but in any event this match would be an important first step in that direction.
 

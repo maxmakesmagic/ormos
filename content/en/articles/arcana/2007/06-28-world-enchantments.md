@@ -88,7 +88,11 @@ archive_source:
   sha256: 53694bcfb02287b1ef5f390d9f5f2c0d2c68f00276f603042bf6dfdcd8cb5e5c
 render_recovery: []
 ---
-Ruleof Law changes the rules of how many spells can be played per turn. [Furnace of Rath](https://web.archive.org/web/20070628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furnace+of+Rath) changes the rules on how much damage your spells do. Rites of Flourishing changes the rules of how many lands players can play and how many cards they draw per turn. The point is, tons of enchantments establish new rules for a game of **Magic**.
+<div class="drop-cap">
+
+Rule of Law changes the rules of how many spells can be played per turn. [Furnace of Rath](https://web.archive.org/web/20070628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furnace+of+Rath) changes the rules on how much damage your spells do. Rites of Flourishing changes the rules of how many lands players can play and how many cards they draw per turn. The point is, tons of enchantments establish new rules for a game of **Magic**.
+
+</div>
 
 ![Forsaken Wastes](https://i.ormos.uk/1c/73/1c73d2d92fbbacbe1d9f0a9c12be74653809e337f49b27d7341836d5f810853f.jpg)
 

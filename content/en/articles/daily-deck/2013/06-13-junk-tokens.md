@@ -104,7 +104,11 @@ render_recovery:
   - Trostani, Selesnya's Voice
   occurrences: 53
 ---
+<div class="drop-cap">
+
 If you liked the idea of tokens with Voice of Resurgence to make the Elementals big, deel on **Magic Online** finished 4–0 in a Standard Daily with a list you might be interested in. 
+
+</div>
 
  ![Voice of Resurgence](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Voice%20of%20Resurgence&options=) 
 

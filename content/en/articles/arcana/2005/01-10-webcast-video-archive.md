@@ -64,7 +64,11 @@ render_recovery: []
 
 [![Pro Tour](http://www.wizards.com/protour/images/pt_lg.gif "Pro Tour")](/en/events/2005/webcastarchive/webcast-video-archive)
 
+<div class="drop-cap">
+
 Magicthegathering.com's [Tournament Center](https://web.archive.org/web/20080503034345/http://www.wizards.com/default.asp?x=mtgcom/tournamentcenter) provides you with extensive coverage of **Magic** events all over the world. In addition to play-by-play blog-style reports and individual results, magicthegathering.com brings you live video of high-level **Magic** play as it happens.
+
+</div>
 
 But what if you missed the *live* video stream? What if you want to see video from a tournament from a while ago? 
 

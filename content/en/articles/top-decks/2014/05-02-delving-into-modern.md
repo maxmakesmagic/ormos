@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 I've got a busy couple weeks coming up. First of all, *Journey into Nyx* is officially out, which makes it fair game in every format, impacting some more than others. The formats that I have to worry about in particular are Modern for Grand Prix Minneapolis and Block for Pro Tour *Journey into Nyx*. Because I have thirteen teammates who would be very displeased with me if I started speculating about Block, however wildly, Modern seems like a better format to take a look at. Part of the reason I want to talk about Modern over Standard is that I've actually been playing a lot of Modern lately, and with a deck that's incredibly fun to pilot. Plus, even though Modern's vast card pool is resistant to outsiders, there are some *Journey into Nyx* cards that will make an impact, and discussing them seems fruitful. 
+
+</div>
 
 ### The Secrets of Modern
 

@@ -661,7 +661,11 @@ render_recovery:
   - Undying Evil
   occurrences: 839
 ---
+<div class="drop-cap">
+
 What makes a deck your favorite?
+
+</div>
 
   
   

@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Congratulations to Marlon Gutierrez on winning [Grand Prix Dallas/Fort Worth](https://web.archive.org/web/20131209000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpdfw13/welcome)! 
+
+</div>
 
   
   

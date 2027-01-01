@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 6802a775447206483f5e388e93d339acb5b90584465b487eaa74220450ec67ad
 ---
+<div class="drop-cap">
+
 Right now, I'm in my room at the Embassy Suites St. Charles sleeving a bunch of Standard decks in preparation for "spellslinging" at the [World **Magic** Cup Qualifiers](/en/events/2012/qualifiers/2012-world-magic-cup-qualifiers). I've spent the day reading Chuck Klosterman and Junot Diaz and have no idea really why declaring my choice of reading material would convey anything meaningful to anyone. It's cloudy outside. It's cool inside. Through my window I see billboards for Cracker Barrel and Cundiff Furniture and a crane that doesn't appear to be constructing anything. I ate dinner at that Cracker Barrel without an ounce of shame. The cornbread was divine. The sweet tea was very surely mortal. I miss the Midwest. My arteries don't.
+
+</div>
 
 ![](https://i.ormos.uk/41/c6/41c6a101c7017933255852a4dee223ea90dbf83be07a2d512a5388bdc48ffae9.jpg)
 

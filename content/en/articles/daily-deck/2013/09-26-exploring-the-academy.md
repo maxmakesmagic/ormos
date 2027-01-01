@@ -121,7 +121,11 @@ render_recovery:
   - Thrun, the Last Troll
   occurrences: 63
 ---
+<div class="drop-cap">
+
 I know that Caleb Durward ("He Who Got Survival Banned" is his official title) has been a champion of a black-green Legacy deck with Veteran Explorer for a long time (inexplicably called Nic Fit), so when I saw this list I immediately thought of him. This particular deck has added a whole new color, but all that does is up the sweetness factor, and who doesn't like sweetness? 
+
+</div>
 
  ![Academy Rector](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Academy%20Rector&options=) 
 

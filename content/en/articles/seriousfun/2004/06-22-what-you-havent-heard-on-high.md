@@ -87,7 +87,11 @@ render_recovery:
 ---
 ## Angels that should get more casual play
 
+<div class="drop-cap">
+
 In a column entitled Serious Fun, you might expect to hear a great deal during Angel week about the great champions of casual play – stuff like [Akroma, Angel of Wrath](https://web.archive.org/web/20040622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath); [Platinum Angel](https://web.archive.org/web/20040622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel); [Blinding Angel](https://web.archive.org/web/20040622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Angel); [Radiant, Archangel](https://web.archive.org/web/20040622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Radiant%2C+Archangel); and so on...
+
+</div>
 
 Eh. Not so much.
 

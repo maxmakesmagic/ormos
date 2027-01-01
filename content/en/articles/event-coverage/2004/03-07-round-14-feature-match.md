@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/3f/90/3f9011279979a7565bc98f6851610c2df3861b8aedde08f298cd00a8d07987fe.jpg)
 
+<div class="drop-cap">
+
 Both the French and Japanese Magic scenes have been on a tear recently. Just last week, Gabriel Nassif was defeated by Masashiro Kuroda in the finals of the Pro Tour. The two veterans that were slugging it out this round were bringing home Top 8 performances for their respective homelands since before it was the trendy thing to do.
+
+</div>
 
 If Antoine Ruel won this round he would be a lock to join his brother in the Top 8. Jin needed several factors to line up in is favor if he won but he was in a good position for them to come to pass.
 

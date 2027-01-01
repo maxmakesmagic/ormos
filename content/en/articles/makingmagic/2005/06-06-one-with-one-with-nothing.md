@@ -100,7 +100,11 @@ archive_source:
   sha256: 326295673857589a1cfe1922a73c782e4873d3a994e89cbbd1681d4f6b465249
 render_recovery: []
 ---
-Whileit's only been two weeks for all of you since my last column, it's been a month for me. (What with writing my columns early with my trip to E3 and the Memorial Day respite.) In that time, I've run another Invitational (number nine – I feel old; ooh foreshadowing), turned a year older (38 for my stalker fans) and am mere days away from having my dream house finally finish completion (after numerous, numerous, NUMEROUS delays). I've come back refreshed. Refreshed enough to dive into a snake pit or two. Okay, two. Two snake pits today. You'll see.
+<div class="drop-cap">
+
+While it's only been two weeks for all of you since my last column, it's been a month for me. (What with writing my columns early with my trip to E3 and the Memorial Day respite.) In that time, I've run another Invitational (number nine – I feel old; ooh foreshadowing), turned a year older (38 for my stalker fans) and am mere days away from having my dream house finally finish completion (after numerous, numerous, NUMEROUS delays). I've come back refreshed. Refreshed enough to dive into a snake pit or two. Okay, two. Two snake pits today. You'll see.
+
+</div>
 
 I mention often in this column that I read every letter sent to me. Since I have no one to prevent me from being bluntly honest (this should be apparent to my long-time readers), I should revise that to say that I start to read every letter. And I make it through more than most of you would believe if you had a chance to see some of my mail. (As a quick aside people – brevity and clarity; the two most important qualities of writing a good letter; well, and a sense of the writer; the three, three most – wait, I did this joke two weeks ago, sorry) But I always read enough to get a sense of what issue that reader cares about. It is from my letter reading that I came up with one of my valuable public awareness tools – the twenty percent metric.
 

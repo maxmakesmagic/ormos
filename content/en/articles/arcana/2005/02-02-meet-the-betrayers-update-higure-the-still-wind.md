@@ -64,6 +64,10 @@ render_recovery: []
 
 [![The Sound of Crickets by Alexander O. Smith](https://i.ormos.uk/e1/82/e182c399692b96b37ac2e46ac4084a18352981368367fe762bc25ed7071e4553.jpg)](https://web.archive.org/web/20080415035635/http://www.wizards.com/default.asp?x=magic/bok/higure)
 
+<div class="drop-cap">
+
 *He places a tabi boot of soft black felt, cleft between the first and second toes, on a vine finding purchase. When he vaults over, he is as quiet as an owl leaving its tree-bower to hunt.* 
+
+</div>
 
 Ready for the last legend vignette from the *Betrayers* set? This week's story is "**[The Sound of Crickets](https://web.archive.org/web/20080415035635/http://www.wizards.com/default.asp?x=magic/bok/higure)**" by Alexander O. Smith. Enjoy!

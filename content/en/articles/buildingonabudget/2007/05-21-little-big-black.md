@@ -88,7 +88,11 @@ render_recovery:
 
 <table><tbody><tr><td>&#10;			<ul><li>Building on a Budget is dedicated to making decks that cost 30 tickets or less on <b>Magic Online</b>. Weekly deck testing is done using <b>Magic Online</b></li>&#10;				<li>This week’s format? Standard. This includes <i>Ninth Edition</i>, <i>Ravnica</i>, <i>Guildpact</i>, <i>Dissension</i>, <i>Coldsnap</i>, <i>Time Spiral</i>, and <i>Planar Chaos</i>.</li>&#10;				<li>I need help playtesting for the 10 Decks in 10 Weeks Battle Royale! See the first section of this article for details!</li>&#10;			</ul></td>&#10;		</tr></tbody></table>
 
+<div class="drop-cap">
+
 Hey everyone, and welcome back to Building on a Budget! This week's deck takes something old, makes it something new, because it's borrowed, and... black? But before I get into this evolution, I am issuing a call for help from all the Building on a Budget true believers!
+
+</div>
 
 ### 10 Decks in 10 Weeks Battle Royale!
 

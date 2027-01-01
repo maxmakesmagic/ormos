@@ -43,7 +43,11 @@ archive_source:
   sha256: 54e8372da05a35e3bfa9e25c4427a14e9106585d5bf694f2a575a9e3dd3f2f15
 render_recovery: []
 ---
+<div class="drop-cap">
+
 And so it all comes down to this. After 17 rounds spread over three grueling days of competition, 234 players lay in the wake of the two who remained. They've come this far, and right now, everything is on the line for them.
+
+</div>
 
 It's not just the tournament at this point; it's personal. You just don't make it this far against the world's best without that competitive drive that demands nothing short of domination. Is it nice to know that at this stage you've already made at least twenty thousand dollars? Sure it is. But as Anton Jonsson and Shu Komuro walk toward their chairs under the lights and cameras of the final table, they're not thinking as much about the money. For now, for the next hour or two, all they're thinking about is finding a way to win the title, take the trophy, and become Pro Tour Champion.
 

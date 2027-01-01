@@ -896,7 +896,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 When the Hall of Fame was first announced during the 2005 Pro Tour season, a list was released that showed what years eligible players would show up on a ballot. Players do not become eligible for the Hall of Fame until 10 years after they first played on a Pro Tour, and each season was peppered with the game's greatest players. 
+
+</div>
 
 [![](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2)
 

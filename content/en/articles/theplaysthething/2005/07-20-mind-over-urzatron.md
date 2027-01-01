@@ -80,7 +80,11 @@ render_recovery:
     library?
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Before I begin, I'd like to thank everyone who wrote in to give me feedback on my first article that I couldn't write back and thank individually. There were simply far more of you than I ever expected, and while that is a good thing there are only so many hours in the day so if it seemed like no detailed reply was necessary consider this my answer. If you sent in a potential play situation, I saved it for when I have a chance to examine it. Keep letting me know what you think, keep providing good examples and I promise to make sure and at a minimum read all of it and respond when I can. However, please do not ask for advice on decks or decklists; that is a problem you must tackle yourself.
+
+</div>
 
 I'm going to start off with a small challenge in deck construction, despite the fact that this column is not about deck construction, because it is the purest illustration of this week's concept that I have ever seen. This happened to me at Regionals, where I decided to play for fun and to help me familiarize myself with Standard.
 

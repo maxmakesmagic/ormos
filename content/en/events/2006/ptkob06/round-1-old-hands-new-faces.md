@@ -82,7 +82,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/c1/2c/c12c3eb6d3cead3886a7084e552d85ec56ee0cc9240078a4486f21f6c691e636.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Hall of Famer Tommi Hovi squares off against relative newcomer Steve Sadin.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Tommi Hovi is fresh off a Top 32 appearance in Athens, one that was not good enough to qualify him for the next Pro Tour. Thankfully he's got that whole Hall of Fame thing on his side, allowing him to attend whatever effin' Pro Tour he wants. When asked what he's been up to recently in terms of work, he shrugged noncommittally. Apparently he got in some solid practice before Athens, though, and is looking to continue his run back to the top of the game. Sitting across the table from the Hall of Famer is teenager Steve Sadin. Sadin is a regular StarCityGames.com columnist and a sometime intern for Brian David-Marshall in New York City. Sadin has never made it big in Magic, but he's hoping to take his shot here in Kobe.
+
+</div>
 
 Sadin suspended a turn 1 Durkwood Baloth, and they were off. Turn 2 gave Sadin a Spinneret Sliver, while Hovi answered with Errant Doomsayers and then Amrou Scouts a turn later. Sadin flashed an Ashcoat Bear onto the board at the end of Hovi's turn. The Doomsayers were keeping down one of Sadin's bears while the other was getting in for two a turn, but they would soon have to compete with Hovi's Rebel chain. Might Sliver made that a much more interesting contest, as did the unsuspended Baloth.
 

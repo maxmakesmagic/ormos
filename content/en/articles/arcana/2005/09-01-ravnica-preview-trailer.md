@@ -92,7 +92,11 @@ render_recovery:
   - Scenes from the Ravnica preview trailer
   occurrences: 2
 ---
+<div class="drop-cap">
+
 It's only four days until *Ravnica: City of Guilds* previews officially begin here on **magicthegathering.com**. For now, immerse yourself in the setting with the Flash *Ravnica* preview trailer. Or download the Quicktime movie version of the trailer.
+
+</div>
 
 *(You'll need Macromedia Flash player or Quicktime installed for your browser.)*
 

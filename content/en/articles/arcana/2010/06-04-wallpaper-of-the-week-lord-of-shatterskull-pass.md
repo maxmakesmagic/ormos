@@ -71,7 +71,11 @@ archive_source:
   sha256: 96e35414638a00dce1a914a08ff670240ff9348056d631c332344885b125e41b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Kekai Kotaki's [Lord of Shatterskull Pass](https://web.archive.org/web/20100604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Shatterskull+Pass) artwork from *Rise of the Eldrazi*. Enjoy.
+
+</div>
 
 ![Lord of Shatterskull Pass](https://i.ormos.uk/0d/7f/0d7f2e1c989e46ab223420b0dcd995347cc88f0f3d002afa7c7ff66315017cf3.jpg)
 

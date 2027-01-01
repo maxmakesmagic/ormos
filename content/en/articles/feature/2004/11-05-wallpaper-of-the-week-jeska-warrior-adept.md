@@ -60,7 +60,11 @@ archive_source:
   sha256: c3ac503080ded91eaaf1b690b8e2f873bb2d723285c54fedf80b35dc076d5e8c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper, heading back into past sets for a bit, is rk post's **[Jeska, Warrior Adept](https://web.archive.org/web/20041105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeska%2C+Warrior+Adept)** from the *Judgment* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/a9/0c/a90c423dec05cd2d82992c3f9faeee45008d69c6086d60712ceada157cd01ecf.jpg)
 

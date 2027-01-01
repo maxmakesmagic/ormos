@@ -761,7 +761,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 If you were wondering where Swimming with Sharks was last week, it was substituted temporarily with "turkey day." That's a bit of a misnomer, however; due to my distaste for turkey, that most sandy tasting (if “tasting” can even be applied to so flavorless a bird) and dry traditional pabulum, at casa Flores, we had duck.
+
+</div>
 
 Even with no Swimming with Sharks to keep you updated, the Extended PTQ season has – believe it or not – rolled forward relentlessly, with strange and wonderful new developments popping up around the country and around the world. Since this is sort of a catch up week, we're going to start with some of the decks that I am *absolutely, positively, 100% certain* you have not seen yet from last week, and then move on to this past weekend's PTQ and GP results.
 

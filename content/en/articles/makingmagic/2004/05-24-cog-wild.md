@@ -84,7 +84,11 @@ archive_source:
   sha256: 5c0f60308bca44a90a52fdc2993122c0f7e25a4afe113e471e2430c3e00240d6
 render_recovery: []
 ---
-Welcometo Machine Week! This week we'll be touching upon one of the major themes of *Fifth Dawn*. (For more on how this theme came to be, see my first *Fifth Dawn* preview column, “[Dawn of a New Day](/en/articles/makingmagic/2004/05-03-dawn-of-a-new-day)”. ) To better explore this theme, I thought I'd use my column this week to look at two minor mechanics of the set that play into the machine theme. Yes, today you shall learn of the origin of the cogs and the gears.
+<div class="drop-cap">
+
+Welcome to Machine Week! This week we'll be touching upon one of the major themes of *Fifth Dawn*. (For more on how this theme came to be, see my first *Fifth Dawn* preview column, “[Dawn of a New Day](/en/articles/makingmagic/2004/05-03-dawn-of-a-new-day)”. ) To better explore this theme, I thought I'd use my column this week to look at two minor mechanics of the set that play into the machine theme. Yes, today you shall learn of the origin of the cogs and the gears.
+
+</div>
 
 ### The Gear of the Cog That Bit Me
 

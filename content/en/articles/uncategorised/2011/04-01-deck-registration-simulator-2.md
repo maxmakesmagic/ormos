@@ -50,6 +50,10 @@ archive_source:
   sha256: 4a968e3f17cf260201c3d0b4ad5b46ebaff57ba6e40e7ef493844b43d40ac198
 render_recovery: []
 ---
+<div class="drop-cap">
+
 One of the skills that separates the pro from the scrub is the ability to correctly register a deck. And the top players know that only practice can ensure that their deck-registration skills don't degenerate between tournaments. Try our Deck Registration Simulator to keep in shape!
+
+</div>
 
 [CLICK TO LAUNCH](https://web.archive.org/web/20110401000000/http://www.wizards.com/instructives/deckregistration.asp)

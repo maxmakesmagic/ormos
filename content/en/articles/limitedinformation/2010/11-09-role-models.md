@@ -76,7 +76,11 @@ archive_source:
   sha256: 19b9d87031255729a0808729e31793df8d5606fc2b0ce80f12da303ec7142c62
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Limited decks require a certain number of core components and supporting cards in order to function properly. When you get a lot of good cards that work well together and fit along a nice, tidy curve, you are going to be in pretty good shape when it comes time to play your matches.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/li116_embersmith.jpg)  
 

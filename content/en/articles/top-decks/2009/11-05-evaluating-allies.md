@@ -75,7 +75,11 @@ archive_source:
   sha256: b0803acd41e3d1304b8e23dd4df4d25856a0ade7e00ba760bee8315603314a45
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Reverend Toby Wachter once wrote this great article about moving through the stages of grief—from denial to acceptance—in the context of losing to a [Battle of Wits](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+of+Wits) deck; it basically began with a "you've got to be kidding me" to "looks like ya got me," and was full of fun at the same time as being informative (Toby was just about the first person to really try [Battle of Wits](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+of+Wits) in competitive **Magic**).
+
+</div>
 
 As someone who has lost to an Allies deck in Constructed, I recently felt a resonance with Toby's original article; today we might raise an eyebrow at a [Battle of Wits](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+of+Wits) deck, but we know better than to think it completely beyond Constructed viability. Jon Finkel has aced Invitational formats with Battle, and Billy Jensen made Top 8 of a Grand Prix with the strategy...But what about Allies?
 

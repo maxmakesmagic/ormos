@@ -85,7 +85,11 @@ archive_source:
 
   
 
+<div class="drop-cap">
+
 Welcome to *Planechase* Week! In case you've been hiding under a rock, *Planechase* is a brand-new product geared towards multiplayer play. The twist is that your duel keeps jumping from plane to plane (with use of a brand new type of card: plane cards), causing all sorts of chaos to happen to and around you. Today I'm going to explain where this product came from as well as talk about some of the design challenges the team had to overcome.
+
+</div>
 
 Speaking of the design team, I think I should start by introducing them to you.
 

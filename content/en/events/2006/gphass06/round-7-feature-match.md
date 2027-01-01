@@ -68,7 +68,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/ee/e1/eee100467facb636d6ec27568b1b5fb12abb4fcdce61a526d63ca0566d39aa45.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Pierre Canali shows off his best card</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 At the beginning of the round, both players had 15 points. They knew that another loss would most likely eliminate them from the competition, and both played very deliberately. Canali got the early lead with an Selesnya Envangel, that allowed him to play out a Siege Wurm despite having only three lands. Cabral had a Snapping Drake, a Bramble Elemental and a Surveilling Sprite, but slouched a bit when Canali transmuted a Dimir House Guard to find his bomb, Glare of Subdual. Canali's tokens subdued Cabral's creatures, and the Wurm kept hitting him. When Pollenbright Wings hit the Wurm, Cabral conceded.
+
+</div>
 
 1-0, Canali
 

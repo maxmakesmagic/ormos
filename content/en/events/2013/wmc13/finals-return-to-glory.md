@@ -65,7 +65,11 @@ render_recovery: []
 
  
 
+<div class="drop-cap">
+
 It all comes down to this. Hungary versus France vying for the title of the 2013 World **Magic** Cup champion.
+
+</div>
 
 For Thomas Nagy, returning captain of Team Hungary, and teammate Gabor Kocsis, this match is a shot at redemption. Both have represented Hungary for the past three years at the World **Magic** Cup, and last year they were ousted in Top 4 by eventual champions Chinese Taipei. Nagy chose to sit out and coach for the Top 8, trusting in his teammates and their preparation.
 

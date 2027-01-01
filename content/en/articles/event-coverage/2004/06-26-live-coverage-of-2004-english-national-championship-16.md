@@ -43,7 +43,11 @@ archive_source:
   sha256: 31b0ca8ed347b7a81ed25f76145a39dc7e2b8b1ebebeae272df8011b413acb1a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Aaron is a new player who only started at the *Mirrodin* prerelease, Where as Tom is an old hand having made top8 in this event two years ago. Coverage of Tom's draft can be found [here](/en/articles/event-coverage/2004/06-26-live-coverage-of-2004-english-national-championship-11)
+
+</div>
 
 ### Game 1
 

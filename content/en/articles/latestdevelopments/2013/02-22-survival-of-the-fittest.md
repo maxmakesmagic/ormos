@@ -76,7 +76,11 @@ archive_source:
   sha256: 0708c9a09c335315d94d29d1015592f31ea4e6cbe8f43784ec1367d2a1017eb2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 G*atecrash* brought one particular challenge in that it had the one color pair, green-blue, where both colors traditionally have the least amount of creature removal. Simic would face the challenge of holding the fort against some very offensive-minded opponents and, in many cases, doing so with creatures that initially enter the battlefield slightly understatted. While we've seen recent Limited formats where green-blue has shined via strong creatures in weak removal environments, like *Avacyn Restored* Limited, we learned our lessons there and wanted the removal to be significantly stronger in this set. So we'd need to get Simic combat-ready in other ways.
+
+</div>
 
 ![](https://i.ormos.uk/e7/1b/e71bd2bd05cc8713dfc023df4686c9f710ca299a019d47273ee00cf12b72654f.jpg)
 

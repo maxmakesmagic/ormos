@@ -88,7 +88,11 @@ render_recovery: []
 
 *Kelly Digges, editor of **magicthegathering.com***
 
+<div class="drop-cap">
+
 Last week we talked with Pickles pilot Paul Cheon about his victory in Krakow and virtual ascent to Level 6 mage. What fascinated me about Cheon's success story is that as recently as 2005, Paul was still grinding it out on the PTQ level. Shockingly, the same is also true of Resident Genius and recent resident of Level 6 in the Pro Players Club Guillaume Wafo-Tapa.
+
+</div>
 
 ![](https://i.ormos.uk/83/94/8394db53f5676b1942f5586b116dbf81d8ee2fae89f4fc7e17c5e32ea196bebf.jpg)*Few players shape the current control metagame as much as Guillaume Wafo-Tapa.*While Guillaume first played on the Pro Tour in Barcelona during the 2001 season, he never posted the results to stay there until his Top 16 finish in Hawaii to start off the 2006 season. Since then he has posted a Pro Tour victory, three additional Top 16 finishes on the Pro Tour, multiple Grand Prix Top 8s, and the title Resident Genius for his format-defining control decks.
 

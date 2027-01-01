@@ -89,7 +89,11 @@ render_recovery:
 ---
 * * *
 
-T this week's desktop wallpaper is Kev Walker's **[Rakdos Pit Dragon](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Pit+Dragon)** from the *Dissension* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Kev Walker's **[Rakdos Pit Dragon](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Pit+Dragon)** from the *Dissension* set. Enjoy.
+
+</div>
 
   
 

@@ -77,7 +77,11 @@ archive_source:
 ---
 ![](https://i.ormos.uk/13/03/13036b7094ef9cc0c7d1e143233d9bde80b2ad048577cb53945ff6039cafbd73.jpg)  
 
+<div class="drop-cap">
+
 By the time the style guide for a plane is complete, my brains have become saturated with that world. I can't stop thinking about its ins and outs, the whys and the wherefores. 
+
+</div>
 
 > > *Reality is merely an illusion, albeit a very persistent one.*  
 > >  —Albert Einstein

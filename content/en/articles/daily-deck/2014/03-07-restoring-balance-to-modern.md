@@ -103,7 +103,11 @@ render_recovery:
 ---
  ![Restore Balance](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Restore%20Balance&options=) 
 
+<div class="drop-cap">
+
 Restore Balance has made a splash at every single Modern Pro Tour but tends to get overshadowed by the other combo decks in the format. As Alfonso Barcelona Cabeza has shown us, Restore Balance got a great card from *Theros*—Thassa, God of the Sea. 
+
+</div>
 
 Thassa is in the sweet spot for Restore Balance at three mana. The deck uses cascade cards like Ardent Plea and Violent Outburst to only cascade into Restore Balance, which you cast immediately. If you've been picking up your lands with [Borderposts](https://web.archive.org/web/20140307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&name=+[borderpost]) (or can sacrifice them to Greater Gargadon), your opponent will have few permanents after Restore Balance. 
 

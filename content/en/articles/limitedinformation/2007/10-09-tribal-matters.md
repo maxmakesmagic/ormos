@@ -76,7 +76,11 @@ archive_source:
   sha256: c24c7feaa3e7e9f79537b439ceeac69c4b0dcf0b7201e47da1c4d9f4c02990da
 render_recovery: []
 ---
+<div class="drop-cap">
+
 After last week's Prerelease primer, I, alas, did not manage to attend one. In fact, I have yet to even play the set. However, I've made it my mission to talk to as many players who have attended them to make sure that this advice is as accurate as it can be. I've also pored through the spoiler list many, many times. Forgive me if some of these predictions prove a little off with more experience.
+
+</div>
 
  
 

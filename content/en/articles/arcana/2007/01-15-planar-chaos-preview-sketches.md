@@ -62,7 +62,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 Those nutty time rifts, with all their ripping of cosmic holes in space, time, and your web browser, have brought you some shocking glimpses of the upcoming *Planar Chaos* set. We’d like to show you a bit more today, but first things first. 
+
+</div>
 
 We assume you’ve already planned your trip to next weekend’s [prerelease](https://web.archive.org/web/20071020005522/http://wizards.com/default.asp?x=mtgcom/prerelease/planarchaos)? And you’ve already convinced your casual **Magic** buddies to come along to play with the new cards? Shiny. 
 

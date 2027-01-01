@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 I love these words. 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/sf/sf207_pretty_quote.jpg)  
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: e8cdb200ecd572488c6d01875bcd66c9c465646877e2164534d0cb89e8961a5a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 D*ominaria lies in ruins. Having survived more than a few cataclysms over the last few millennia, its shattered remains of forests and buildings punctuate a desolate landscape. But the damage inflicted on the plane at the center of the Multiverse is more than skin deep. Strange storms and shimmerings pass over the land, sometimes bringing with them flashes of Dominaria’s ancient past. It’s as though time itself has been shattered. Beings and places from across the plane’s long history blink into existence, often disappearing as quickly as they appeared.  
+
+</div>
   
  Amidst the upheaval, Teferi senses something the others cannot: The connection between the land and its mana has been deeply damaged. Teferi realizes that in order for the land of Shiv to be phased back in, to reclaim its place on Dominaria, this damage will have to be repaired. Teferi senses the presence of another planeswalker on this desolated Dominaria: the forest advocate Freyalise. Despite her bitterness toward him as well as the natural enmity between them, Teferi knows that he must seek her help.  
   

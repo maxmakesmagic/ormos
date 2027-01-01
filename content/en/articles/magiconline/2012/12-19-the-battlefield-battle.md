@@ -68,7 +68,11 @@ archive_source:
   sha256: 81afef2d0776140c609e71a586ba81af5d1a89a5baa47ecabcaa2bb90cf7b414
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello, digital Planeswalkers! On December 12, we released a build of the **Magic Online** beta client with some significant changes. Normally, this would be cause for one of my beta client update articles, but with **Magic Online** Week on DailyMTG.com right around the corner, we waited to include this overview of the latest updates to **Magic Online** as part of this theme week.
+
+</div>
 
 I'm sure some of you have already discovered the latest changes on your own, but for those who haven't played the beta client recently, there are some nice improvements in the new build. For starters, we caught up on some features and fixed some issues in the Collection scene that didn't quite make it in time for the big Collection-focused update from October 31. The Collection scene now has quick-toggle color filters, .csv importing and exporting, and some revisions to the sorting logic for color and mana costs. We also made some additional performance improvements in Collection, where manipulating thousands of **Magic** cards can take its toll on a CPU.
 

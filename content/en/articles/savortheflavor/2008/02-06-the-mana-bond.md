@@ -88,7 +88,11 @@ archive_source:
   sha256: 28c8a9ab79337718ace8a453821b513a584c66925e7fff0dd3e9d7ab57981585
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We'll be executed within the hour, master," said the apprentice. "We've got to think. There must be a way to break out of this cell!"
+
+</div>
 
 "No use," said the master. "Our mana bonds have been cut off. They've severed our connections to the land, meaning we have no access to mana. No mana, no magic." The master snorted. "But count your blessings—they've left us fresh gruel."
 

@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Hello everyone, and welcome back to Building on a Budget, the column dedicated to building decks that cost 30 tickets or less using **Magic Online**. My name is Ben Bleiweiss, and I'll be your host for two of the next three weeks (I have a week off next week, and then I return for my final column). In last week's column, I continued the series where I take a random list of rares that all cost half a ticket or less, such as this one:
+
+</div>
 
  
 

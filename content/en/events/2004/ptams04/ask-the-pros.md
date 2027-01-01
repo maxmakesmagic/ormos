@@ -162,7 +162,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Seat of the Synod" src="https://i.ormos.uk/b0/db/b0dbe43ca67f1429e4c83e769832f1b1c3c681c89fd289e07c7e61f37f50685c.jpg"></a></figure>
 
+<div class="drop-cap">
+
 One of the first rules that any new player hears about limited formats is that you should always play seventeen lands. It's human nature to want to fit as many spells as possible into your deck. There's nothing exciting about lands; they're like the offensive line in the NFL. Without them, the running back would never gain any yardage and the quarterback would always be sacked; yet no one gives them any credit. Basic lands are the workhorses of Magic: necessary, but unwanted.
+
+</div>
 
 Spells and creatures, on the other hand, are the definition of exciting. They have possibilities, they accomplish goals, and they attack your opponent. Yet they can't do any of these things if you don't have the land to cast them, if you're "mana screwed".
 

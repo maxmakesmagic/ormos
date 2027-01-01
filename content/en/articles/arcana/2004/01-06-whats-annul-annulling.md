@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 When Annul, the *Urza's Saga* counterspell that targets artifact and enchantment spells, was reprinted in *Mirrodin*, new art was commissioned for it. Brian Snoddy got the assignment of illustrating the reprint, and when he read Annul's art description -- 
+
+</div>
 
 > *This spell disassembles an artifact before it's even fully "summoned."*
 

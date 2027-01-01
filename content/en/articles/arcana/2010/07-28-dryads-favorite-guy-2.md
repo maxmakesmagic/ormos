@@ -76,7 +76,11 @@ render_recovery:
   - Borderland Ranger
   occurrences: 6
 ---
+<div class="drop-cap">
+
 The ***Magic** 2011* card Dryad's Favor depicts one of **Magic**'s mysterious, tree-dwelling dryads granting a worthy human the ability to pass through the woods with supernatural ease—to "walk the forest," if you will.
+
+</div>
 
 ![](https://i.ormos.uk/e4/fe/e4fe87f482318c9145a67789704191f306332cc6d899d83b6a6a5efbbb5ed771.jpg)
 

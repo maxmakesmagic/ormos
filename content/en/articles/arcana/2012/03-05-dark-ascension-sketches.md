@@ -71,7 +71,11 @@ archive_source:
   sha256: 2fece6918a998fa97c496fdf2155e007d3ceae6782d619e13915b4046c100f45
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's always fun to see the initial sketches that artists turn into the final art on each card. Here, then, are four eye-catching sketches from *Dark Ascension*. Mouse over each sketch to see the final version.
+
+</div>
 
 ### Ulvenwald Bear
 

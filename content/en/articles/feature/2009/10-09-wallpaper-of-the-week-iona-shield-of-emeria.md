@@ -60,7 +60,11 @@ archive_source:
   sha256: eb2f37b1c27b05ac7efe30c7231255d55c6647f1025c5c481ef0a5ec10339139
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Jason Chan's [Iona, Shield of Emeria](https://web.archive.org/web/20091009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iona%2C+Shield+of+Emeria) art from *Zendikar*. Enjoy.
+
+</div>
 
 ![Iona, Shield of Emeria](https://i.ormos.uk/27/11/27111ff08c71704561945c99f92b1b90a864d589c9a6e7d317da7f654db19df7.jpg)
 

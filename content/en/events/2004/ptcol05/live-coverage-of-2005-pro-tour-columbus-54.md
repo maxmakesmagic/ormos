@@ -52,7 +52,11 @@ archive_source:
   sha256: f82e6452900409ec7a3597d56e2f06f4d89bf2852bcf237616bde7cb96ccfd56
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Wondering how the Top 8 will turn out? Here's a quick look at the **MagicTheGathering.com** staff predictions:
+
+</div>
 
 **Mike Turian:**
 

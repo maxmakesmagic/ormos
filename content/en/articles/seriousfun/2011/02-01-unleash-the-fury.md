@@ -135,7 +135,11 @@ render_recovery:
   - Red Sun's Zenith
   occurrences: 70
 ---
+<div class="drop-cap">
+
 War. War never changes. And from the mix of crafty veterans and green recruits who made it to the Prerelease events I was at this past weekend, the war is just beginning.
+
+</div>
 
 ![](https://i.ormos.uk/f4/f5/f4f5b47aabafffe30dcfc38eea7db2da691f03c8ab660992ef42db1d8d774513.jpg)
 

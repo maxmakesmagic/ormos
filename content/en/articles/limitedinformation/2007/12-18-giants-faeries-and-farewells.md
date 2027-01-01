@@ -84,7 +84,11 @@ archive_source:
   sha256: abd3a156904edb9173a15b7712e3665d6c2988a1538c2f4a1d1afe9477ae3fec
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This is a sad occasion for me. It's my last article here at the helm of Limited Information. I'm leaving for several reasons. I've somehow found my way into the real world and I don't have enough time to really dedicate to **Magic** and writing these articles takes up more time than you'd think. It's not all bad news, as I'm passing the reins back into the more-than-capable hands of Noah Weil. I hope you've enjoyed the places I've taken the column and I hope to see you at a Limited Pro Tour soon.
+
+</div>
 
 I'll finish off the lists partly as promised. The whole list is far too much to tackle on top of everything else, as these things take a long time to prepare and check and mistakes still slip through. I've also decided to cut doing Goblins, despite this being my last article, because, simply put, I don't know how to draft them; or, at least, not enough to confidently pass it on to you guys. I never draft them because I don't feel they have too much power although Olivier Ruel assures me that to make them work you have to have some combination of multiple [Fodder Launch](https://web.archive.org/web/20071218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fodder+Launch)es and [Tar Pitcher](https://web.archive.org/web/20071218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tar+Pitcher)s and then [Boggart Birth Rite](https://web.archive.org/web/20071218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boggart+Birth+Rite)s, but this never really comes together for me. Faeries, however, are probably my most drafted archetype.
 

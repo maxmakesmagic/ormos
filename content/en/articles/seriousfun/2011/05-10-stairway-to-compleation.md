@@ -126,7 +126,11 @@ render_recovery:
   - Temple of the False God
   occurrences: 96
 ---
+<div class="drop-cap">
+
 Prerelease Events, like those that happened worldwide this past weekend for *New Phyrexia*, are one of the most exciting times for me to being playing **Magic**. While we've had the luxury of both the [Card Image Gallery](https://web.archive.org/web/20130704180021/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/newphyrexia/spoiler) and [Gatherer](https://web.archive.org/web/20110510000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&set=+[%22New%20Phyrexia%22]) being updated with the entirety of the set for almost two weeks, it wasn't until this past weekend that we had our first chance to see the latest cards live. I had an excellent time getting my hands even dirtier with the latest wares from the Phyrexians, and I was pleasantly surprised by the ferocity of the Mirran Resistance.
+
+</div>
 
 Something tells me the story isn't really over.
 

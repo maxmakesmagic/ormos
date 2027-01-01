@@ -67,7 +67,11 @@ render_recovery:
   - Reveal Giant Spider's fate!
   occurrences: 2
 ---
+<div class="drop-cap">
+
 We've got some videos for you today, in case you want to have some YouTubable ***Magic** 2010* action.
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
 

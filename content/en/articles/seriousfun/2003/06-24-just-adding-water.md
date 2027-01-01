@@ -85,7 +85,13 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-[Wing Shards](https://web.archive.org/web/20030624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wing%2BShards)This week, I’m going to be talking mainly to my more novice readers. (More veteran readers need not despair: I’ve got a swell, and fairly complicated, new format next week.) “Casual players” catches an awful lot of subsets. Some of these people are very good players who simply don’t go to tournaments. Others go occasionally. Still others are too new to have made a choice one way or the other. Often, players in that last group have little sense of why their decks win or lose, why some strategies succeed brilliantly why others fail miserably.
+[Wing Shards](https://web.archive.org/web/20030624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wing%2BShards)
+
+<div class="drop-cap">
+
+This week, I’m going to be talking mainly to my more novice readers. (More veteran readers need not despair: I’ve got a swell, and fairly complicated, new format next week.) “Casual players” catches an awful lot of subsets. Some of these people are very good players who simply don’t go to tournaments. Others go occasionally. Still others are too new to have made a choice one way or the other. Often, players in that last group have little sense of why their decks win or lose, why some strategies succeed brilliantly why others fail miserably.
+
+</div>
 
 Like the owner of a dying plant, you can see your deck needs *something*. But what? (I tried an oatmeal metaphor here in the first draft. It didn’t take.)
 

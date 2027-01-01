@@ -76,7 +76,11 @@ archive_source:
   sha256: 136cc20d5992a2caf7fbf2ab1b6e34436f5b5542a1bacba4fc2737de8cb6eaa2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Well, it's time to wrap up our "[Selecting *Eighth Edition*](https://web.archive.org/web/20021125000000/http://archive.wizards.com/default.asp?x=mtgcom/vote8e/home)" promo. R&D is putting the finishing touches on the set, the editing department is giving it a good scrubbing, and all the flavor text and art choices made by those of you that participated in our polls are being dropped into place.
+
+</div>
 
 So let's go over everything that has happened over the past too-many months.
 

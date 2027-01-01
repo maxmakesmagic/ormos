@@ -81,7 +81,11 @@ render_recovery:
 ---
 *Editor's Note: Rune had a couple weeks off while I was on leave. But fear not; we're back on our normal schedule now. –Aaron*
 
+<div class="drop-cap">
+
 Send your rules questions to level 4 judge Rune Horvik at ask@wizards.com. He answers approximately 30 questions every week.
+
+</div>
 
 Can't find the answer to your question? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20030726000000/http://archive.wizards.com/default.asp?x=mtgcom/satschoolarchive).
 

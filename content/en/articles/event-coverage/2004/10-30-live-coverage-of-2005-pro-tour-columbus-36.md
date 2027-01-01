@@ -43,7 +43,11 @@ archive_source:
   sha256: f9ac9e652b969f52dbdffa8977eb84fe654ee61fa6a9f7751edc2b9471934883
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We've secretly transmogrified the Day 2 standings at an undetermined point Saturday, exchanging player names with their deck archetypes. Here's a look at how the decks stack up.
+
+</div>
 
  
 

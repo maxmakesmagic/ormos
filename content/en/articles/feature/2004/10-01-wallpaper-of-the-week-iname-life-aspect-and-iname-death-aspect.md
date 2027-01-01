@@ -60,7 +60,11 @@ archive_source:
   sha256: 3a634077824be6e34a30282c18fa379e7ae73c90a5c8c9a3e2bc559c5e29735c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week you get two for the price of one! Today's desktop wallpapers are Justin Sweet's **[Iname, Life Aspect](https://web.archive.org/web/20041001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iname%2C+Life+Aspect)** and **[Iname, Death Aspect](https://web.archive.org/web/20041001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iname%2C+Death+Aspect)** from the [*Champions of Kamigawa*](https://web.archive.org/web/20041001000000/http://archive.wizards.com/magic/displayexpansion.asp?set=chk&page=1) set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/ee/d0/eed0bc3112da8789d7afc6fcfc0f6089e78b7542629580bf38427b06d5040fe4.jpg)
 

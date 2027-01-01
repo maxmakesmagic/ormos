@@ -84,7 +84,11 @@ archive_source:
   sha256: c2ecef3bacad7c814a616c5070af1c725e80109fedf18af6a8c0e6baf9fc550c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 F"errett," Kelly said to me, "You're the guy who believes that interpersonal politics has a role to play in multiplayer. Thus, I think this upcoming theme week will be just perfect for you."
+
+</div>
 
 "What's the theme?"
 

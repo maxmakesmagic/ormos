@@ -607,7 +607,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Cackling Imp" src="https://i.ormos.uk/43/41/4341fed7015b8457406784f44a6d22e372d26a4e966c911db1590347615d0343.jpg"></a></figure>
 
+<div class="drop-cap">
+
 What is fun?
+
+</div>
 
 It's a pretty simple question, but almost nobody can answer it. 
 

@@ -80,7 +80,11 @@ render_recovery: []
 
 ### Bala Ged
 
+<div class="drop-cap">
+
 The subcontinent of Bala Ged, separated from the continent of Guul Draz by a miles-long marsh, seems stuck in time, a primordial throwback to the way Zendikar might have been eons ago. Damp, fetid air, thick vegetation, algae-choked marshes, and mold-covered thickets—these are the elements that define Bala Ged. The subcontinent is also home to the surrakar, a reptilian humanoid race on the cusp of sentience. Few "civilized" humanoids call this place home.
+
+</div>
 
 ![](https://i.ormos.uk/a1/c4/a1c408d56d264adf9193f70dfb91b21bd7731ee94bfb0f1555b3c95f2a00235d.jpg)  
 ![](https://i.ormos.uk/28/2c/282c4f641c02b8628416542cec48b349a8ed27d9472fc56d2655cc1b164c2f1a.png)
@@ -172,7 +176,11 @@ Cut fungus is a dangerous plant that lives in the jungles of Bala Ged. A cluster
 ![](https://i.ormos.uk/bb/35/bb35c4832ff07a3acc6cc6f372faf861374e2eab4e1c59705f55002a048939f7.png)  
 ![](https://i.ormos.uk/95/cf/95cf472fbd153e7b690b71f1138ce6f238a688f57833b7f8b6291a7fd2a59072.jpg)  
 
+<div class="drop-cap">
+
 Elves are naturally an adaptive race and have fared better than most others on Zendikar. They are the most prevalent race in the continent of Murasa and have a strong presence in other regions such as Bala Ged. They mainly inhabit villages suspended from the treetops, building small villages in the tangled jungles that wend through the narrow lowlands of the hilly interior. Other elves use their culture of living life out on the limb to reside in cliff dwellings cantilevered against rock faces.
+
+</div>
 
 ![](https://i.ormos.uk/dc/65/dc659ee150be633fba120ac3e962ad16da8b361b9a29a0bbc11b400c61a372f3.jpg)  
 

@@ -302,7 +302,11 @@ render_recovery:
 ---
 ### Round 14: Murray "The Mauler" Evans vs. Julien Goron
 
+<div class="drop-cap">
+
 Murray "The Mauler" Evans was hoping to make the second Pro Tour Top 8 of his career -- he last appeared on that stage in San Francisco at the end of last season. He started this tournament off on fire with a 6-0 performance playing blue-red decks under the tutelage of Rochester sensei Jeff Cunningham (Cunningham was also responsible for Aeo Paquette drafting Affinity at this same event last year).
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/81/09/8109050ed49c7e5271f1df22873d8b271e53dd4df7be957138019f1aa1d26ef1.jpg"><br><i>The Mauler eyes another target.</i></td></tr></tbody></table>
 

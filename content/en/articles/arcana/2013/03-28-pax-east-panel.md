@@ -65,7 +65,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 We had a panel at PAX East featuring Adam Colby, Brady Dommermuth, Dave Guskin, and Scott Larabee. They talk about *Dragon's Maze*, announced *Theros* block, and went over the *Dragon's Maze* Prerelease. 
+
+</div>
 
   
   

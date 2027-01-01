@@ -102,7 +102,11 @@ render_recovery:
   - Silence
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Sometimes, when we're rummaging around for Arcana ideas, we run across Multiverse comments that stop us in our tracks. Like this:
+
+</div>
 
 > jh: nice  
 > DB: So good.

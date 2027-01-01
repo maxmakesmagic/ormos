@@ -129,7 +129,11 @@ render_recovery:
 ---
 [![](https://i.ormos.uk/44/37/4437799b50577e7100a8fbc2a8c23043eb3538a3b306967642bcf7df74b62216.jpg)](/en/events/2009/kyoto09/pro-tourkyoto-event-information)
 
+<div class="drop-cap">
+
 On the eve of [Pro Tour–Kyoto](/en/events/2009/kyoto09/pro-tourkyoto-event-information) a group of us coverage types were sitting around the hotel lobby making our pre-Pro Tour picks. A lot of well-known names were bandied about, and I would be hard-pressed to argue against the likes of Shuhei Nakamura, Guillaume Wafo-Tapa, Luis Scott-Vargas, or even current rising star Martin Juza, but the player I picked for a breakout weekend was Florida native David "Dirv" Irvine. 
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/b5/c4/b5c4706249f395c5454e5b49182b723fe2d869ac0353337c3062b3c4c08486b6.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Florida native and Reveillark enthusiast David Irvine</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

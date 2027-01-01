@@ -59,7 +59,11 @@ archive_source:
   sha256: 46a681707851aaeaa35c5f75bb02809f23c99ca1b67d869b19dd2eb3cd6b351a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Rebecca Guay's **[Aven Mindcensor](https://web.archive.org/web/20070629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Mindcensor)** from the *Future Sight* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/8f/7c/8f7c068cd99f55c992031dec1d58c6aa8b90c5ba42df7da390e6d697d749eb0d.jpg)
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: 7835693d4b01ea29aa9e07978d39636539b65d5ec03d87c107e263809f430634
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As mentioned in [last Tuesday's Card of the Day](/en/articles/cardoftheday/2006/05-01-card-of-the-day-may-2006) on [Jackal Pup](https://web.archive.org/web/20060523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup), sometimes illustrations come in that simply don't fit the intended card. When that happens, it's often the card that has to give way. Though these kinds of problems are pretty rare now, there are several well-known cases from earlier in **Magic's** history. For those that might have missed them, here are three of the most famous in one place for your viewing pleasure from *Mirage* block, in honor of *Visions* recently joining the Magic Online family.
+
+</div>
 
 ### [Sunweb](https://web.archive.org/web/20060523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunweb)
 

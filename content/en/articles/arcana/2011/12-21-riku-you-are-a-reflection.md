@@ -82,7 +82,11 @@ render_recovery:
 ---
 *We're taking a two-week holiday break and will be back with new stuff on Monday, January 2, 2012. Until then, please enjoy our favorite Arcanas of 2011. This article originally ran June 21, 2011.* 
 
+<div class="drop-cap">
+
 The first ***Magic: the Gathering** Commander* deck I played was "Mirror Mastery." It has three Legendary creatures I could choose as the commander for the deck, but it never was really a choice; I always picked Riku of Two Reflections.
+
+</div>
 
 I mean, he copies stuff! On the cheap! And the art is stunning. What exactly is going on in the art? Let's start with the art description:
 

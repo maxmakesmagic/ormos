@@ -68,7 +68,11 @@ archive_source:
   sha256: 08806cb33d947a741369a45d521c631b3d306f925f324c83b295f34b035c9c97
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Unless you were in Italy this past weekend, **Magic** has been a waiting game for the past week as we build up to the release of *Champions of Kamigawa*. Each day brings us another preview card, a new mechanic or keyword, and 24 hours closer to the release of the new block of cards. 
+
+</div>
 
 [Grand Prix–Rimini](/en/articles/event-coverage/undated/domingo-ottati-gives-rimini-a-rude-awakening-2) closed the books on *Mirrodin* block, at least as far as major tournaments are concerned. There are still a smattering of Pro Tour Qualifiers on the ledger, but the next time a Grand Prix event rolls around it will be a Limited tournament that introduces the world to the newest block. 
 

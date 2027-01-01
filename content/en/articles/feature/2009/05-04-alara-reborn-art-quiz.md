@@ -65,7 +65,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 5
 ---
+<div class="drop-cap">
+
 A*lara Reborn* features creatures and settings from all five of the shards all mashed together. But how well can you identify the cards based on elements in the background of the art? Let's find out!
+
+</div>
 
 <table><tbody><tr><td><a><img alt="Click to see!" src="https://i.ormos.uk/50/73/5073b0fc337c88f49946f9b527de12af6f940e4feedb6b2b8150bd49acaf8156.jpg"></a></td>&#10;			<td><a><img alt="Click to see!" src="https://i.ormos.uk/c2/a6/c2a62b63ff80c165f1172ecb78bc78b8b11040aa61770fd0d36e220d8626991c.jpg"></a></td>&#10;			<td><a><img alt="Click to see!" src="https://i.ormos.uk/7a/f2/7af2b2693d9b5a575bc65c1f43052918141014f5165b6945f052534d86625a4f.jpg"></a></td>&#10;			<td><a><img alt="Click to see!" src="https://i.ormos.uk/96/41/964151a2828b1b5d08bdece8404b417258c017be6a321a63eab5240d759ad812.jpg"></a></td>&#10;			<td><a><img alt="Click to see!" src="https://i.ormos.uk/f7/16/f716b05e6744f431854282e197acc945b351223fa62a2a6957aa04c51672d1cc.jpg"></a></td>&#10;		</tr><tr><td colspan="5"><i>After you guess, click the images above to see the full art</i></td>&#10;		</tr></tbody></table>
 

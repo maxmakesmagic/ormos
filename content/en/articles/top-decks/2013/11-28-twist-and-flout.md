@@ -101,7 +101,11 @@ Happy Thanksgiving, Everyone!
 
   
 
+<div class="drop-cap">
+
 The greatest ways to play are built to last. 
+
+</div>
 
   
   

@@ -60,7 +60,11 @@ archive_source:
   sha256: 807913726768221abac582fe8e1441675e57e2d31cd86a298d6ff4aedba83e65
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features David Rapoze's [Gideon, Champion of Justice](https://web.archive.org/web/20130123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Champion+of+Justice) from *Gatecrash*. Enjoy. 
+
+</div>
 
 We’ve added a new graphic for Twitter headers. It downloads as a zip file as it also includes a new icon template which can be used to go along with this wallpaper.
 

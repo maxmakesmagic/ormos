@@ -126,7 +126,11 @@ render_recovery:
   - Day of Judgment
   occurrences: 88
 ---
+<div class="drop-cap">
+
 Welcome back to previews for *Rise of the Eldrazi* here on **magicthegathering.com**. Last week I wrote about one of my favorite creature types in **Magic**, Elves. This week I would like to share my favorite Elf to be printed in a very long time. Rise of the Eldrazi is shaping up to be a very exciting set. We have already seen the absurd power of massive Eldrazi like like Kozilek, Butcher of Truth in the [Visual Spoiler](https://web.archive.org/web/20130924004621/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/riseoftheeldrazi). There has been a lot of speculation, though, about the castability of ten mana spells in Constructed. This week I am going to share one of the best mana acceleration creatures ever printed.
+
+</div>
 
 ![](https://i.ormos.uk/1e/aa/1eaae31afc730cf60a8de54429d3272f404df2f3a7dfe09a6422cbdbdcc8fac7.jpg) 
 

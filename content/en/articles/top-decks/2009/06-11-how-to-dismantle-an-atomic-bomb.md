@@ -178,7 +178,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I was having lunch with Zvi Mowshowitz last week (it was former *Beckett* **Magic: The Gathering** and StarCityGames.com columnist Mark Young's birthday!) and expressed that I was kind of bummed that there was no "real" Top 8 deck lists to discuss for [Pro Tour–Honolulu](/en/events/2009/pthon09/mitamura-finds-gold-in-paradise). Zvi pointed out that there was absolutely no reason to *not* discuss the top eight decks as if they were played ... After all, from a Top 8-ness standpoint, the fact that the final rounds of the Pro Tour were Draft has absolutely no bearing on the cutoff mechanics for a tournament like Honolulu.
+
+</div>
 
 I defer to the Hall of Fame deck designer, writer, and Pro Tour champion (and brisket gobbler). You can find the Top 8 competitors' Block Constructed decks [here](/en/events/2009/pthon09/deck-lists-block-constructed-decks-of-top-8-players).
 

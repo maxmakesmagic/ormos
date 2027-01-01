@@ -60,7 +60,11 @@ archive_source:
   sha256: 5413cd884745f5323851a86a51f0965e7c4416307e2b8ee398f62f37f43155e2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As we [announced here](/en/articles/arcana/2012/02-29-announcing-from-the-vault-realms) (and reminded people at San Diego Comic-Con), *From the Vault: Realms* will be released on August 31, 2012 with an MSRP of $34.99. It will contain fifteen powerful lands from the history of **Magic**. And here's a look at the box!
+
+</div>
 
 ![](https://i.ormos.uk/47/33/473393033e7cefd6bb220e3f4d2bcf96b0e7514960678bd7d4d1604e7fdfd8f8.jpg)
 

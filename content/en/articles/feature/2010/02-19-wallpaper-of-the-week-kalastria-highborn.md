@@ -60,7 +60,11 @@ archive_source:
   sha256: b8b0320341f3b35d567b66215d2865533faf1bac0fec7cc4475d68445c8fc34d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features D. Alexander Gregory's [Kalastria Highborn](https://web.archive.org/web/20100219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalastria+Highborn) art from *Worldwake*. Enjoy.
+
+</div>
 
 ![Kalastria Highborn](https://i.ormos.uk/1b/dd/1bdd52a2b856b62257b4a8d447bafdbeb59d0eaf2ca90bce9089085f78456570.jpg)
 

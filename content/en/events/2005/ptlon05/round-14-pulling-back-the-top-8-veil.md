@@ -67,7 +67,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/7f/e9/7fe924696894f9beedacd8d427591d289c48d6f29f9bafe55a5ff09a75a6f81f.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The pressure was tightening for a spot in the Top 8.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Both players stood at 10-3 coming into the round. With two rounds to go, it wasn't clear how many players, if any, would make Top 8 with 33 points, so both players were hungrily looking to add another three points to their total. For Tsuyoshi Fujita it would be a chance to improve on the second-place finish already on his resume, which came at Pro Tour Tokyo at the hands of Zvi Mowshowitz and "The Solution." For Pinkster of The Netherlands, it would be a chance for his first shot at a Pro Tour title.
+
+</div>
 
 ### Game 1
 

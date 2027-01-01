@@ -67,7 +67,11 @@ render_recovery:
   - Sylvan Scrying
   occurrences: 19
 ---
+<div class="drop-cap">
+
 John is noted English deck builder with a number of top-level decks to his and his team's name. Steve is the first English magic player as he was at Gencon when magic was first released. Both players have high place finishes in the past but nothing recent.
+
+</div>
 
 ### Game 1
 

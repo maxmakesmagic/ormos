@@ -63,7 +63,11 @@ render_recovery: []
 
 ![](https://i.ormos.uk/13/04/1304abba07dd0e44f6377a79891a508ed3ffbefb2fe562fa354953ded1c3821d.jpg)*Juza and Levy fight among the people. No arena necessary!*
 
+<div class="drop-cap">
+
 It's always a good sign when you sit down for a draft, take a good card as your first pick, and then get another copy of that card later on. Martin Juza's first-pick [Inferno Trap](https://web.archive.org/web/20091017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Trap) had a twin in his second pack, giving him Double Inferno Power. Raphaël Lévy started his draft off with a [Kazandu Blademaster](https://web.archive.org/web/20091017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kazandu+Blademaster), which also came to him as his second card from his third pack. Levy also ended up with a pair of [Shepherd of the Lost](https://web.archive.org/web/20091017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shepherd+of+the+Lost)s, courtesy of the third pick in his first pack and the first pick in his second pack. This battle between the fourth and fifth players in the standings could well decide who gets into the Top 8 at the end of the day. Or it might not. Frankly, the only way to tell is to play the game.
+
+</div>
 
 When the round started, the usual start-of-day bookkeeping meant that there was a delay before the feature matches were announced. By the time everyone realized that the round was starting without the arena being full, Juza and Levy had already started playing. These guys are all business! So that meant that instead of playing in the arena, Juza and Levy played at glamorous Table 41. Okay, Table 41 hasn't previously been known as being a particularly prestigious place to play, but there's no reason that couldn't change.
 

@@ -94,7 +94,11 @@ render_recovery:
   - Merieke Ri Berit
   occurrences: 10
 ---
+<div class="drop-cap">
+
 It's 2014: Do you know where your format is? 
+
+</div>
 
 ![](https://i.ormos.uk/79/6f/796fea57a028bc88a69487ffe602ac5e96e4a0f7070d439c26150e30ca48a876.jpg) 
 

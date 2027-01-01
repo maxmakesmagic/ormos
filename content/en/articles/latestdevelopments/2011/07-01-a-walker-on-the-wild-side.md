@@ -92,7 +92,11 @@ render_recovery:
   - here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello again. Welcome to ***Magic** 2012* previews Ohmygodmysetisfinallyhereyessssssss
+
+</div>
 
   
 

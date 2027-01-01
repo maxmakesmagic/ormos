@@ -123,7 +123,11 @@ render_recovery:
   - Time Reversal
   occurrences: 48
 ---
+<div class="drop-cap">
+
 The ***Magic** 2011* Prerelease was last weekend, and the set's [Launch Parties](/en/events/2008/release-facts/worldwide-launch-parties) are this coming weekend. That's an exciting time for us because it is fun to watch the beginning of a set's reception, and it also puts the spotlight on the Limited format that we spent so much effort to create. Today, I'll talk about that effort, and why I'm so proud of ***Magic** 2011*'s Limited format.
+
+</div>
 
 We've gotten lots of feedback that *Rise of the Eldrazi* Booster Draft is awesome. That is a huge credit to Matt Place, who was the lead developer of the set. His efforts to build lots of things to work with and intricate synergies into his set paid off massively. He ended up with a very deep Limited format as a result. There were plenty of fun decks to draft, card evaluation wasn't always obvious, and many cards could do surprising things in the right circumstances. Although ***Magic** 2011* does not have as many new mechanics in it, we were still eager to apply as many of the lessons we learned from *Rise of the Eldrazi* as we could. Along the way, we discovered a few other things we could do to make the set great for Limited. We'll start with the most obvious one.
 

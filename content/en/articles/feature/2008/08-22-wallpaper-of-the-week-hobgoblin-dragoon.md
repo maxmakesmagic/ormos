@@ -60,7 +60,11 @@ archive_source:
   sha256: 0faad8a427738ce2452d8065c4a6a5e93d61f5ed03bf8e1a505cc86948191633
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Matt Cavotta's **[Hobgoblin Dragoon](https://web.archive.org/web/20080822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hobgoblin+Dragoon)** from the *Eventide* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/e3/bb/e3bb458e3a5cb362ec9bac37a14027e428ce62f2c33b87304d8bb2c6a5decdb1.jpg)
 

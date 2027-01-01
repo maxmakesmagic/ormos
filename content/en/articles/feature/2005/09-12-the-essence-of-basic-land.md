@@ -76,7 +76,11 @@ archive_source:
   sha256: 333ffc5c855d4f369a401a76d3b8b0174804c14ab62789745f26ca3284f3ae47
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You might not think Mt. Rainier's National Park and **Magic**'s basic land cards have anything in common, but you'd be wrong. Long before any sketches were drawn or paintings commissioned, *Ravnica's* concept illustrators were out exploring Mt. Rainier's many different types of terrain.
+
+</div>
 
 ![Washington State's Mount Rainier](https://i.ormos.uk/29/f6/29f6162100edef04cac94e42a89f2906a13b6e291ec6ab4efbdf912e3958b2c2.jpg)
 

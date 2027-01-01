@@ -60,6 +60,10 @@ archive_source:
   sha256: 65f85d8cb15cbd32ae32dd7803041352cfb5cced51c6f35c3eb7689f50e2e0dc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time for the second part [Dark Discoveries](/en/articles/feature/2011/05-12-dark-discoveries-part-ii-4)! In this week's installment, Venser takes center stage, but Koth and Elspeth also make appearances. And stay alert for a cameo from a *New Phyrexia* card!
+
+</div>
 
 [![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/feature142w_thumb.jpg)](/en/articles/feature/2011/05-12-dark-discoveries-part-ii-4)

@@ -138,4 +138,8 @@ render_recovery:
 </div>
 </section>
 
+<div class="drop-cap">
+
 The China National Championships were held this past weekend. One of the most eye-opening decks in the Top 8 was played by one Li Meng. He piloted Mono-Black Control, one of the game's most powerful archetypes historically. Does Li's deck signal the latest coming of MBC? Check out the full [China National Championships coverage](/zh/articles/event-coverage/2011/07-03-2011) to see how his games played out.
+
+</div>

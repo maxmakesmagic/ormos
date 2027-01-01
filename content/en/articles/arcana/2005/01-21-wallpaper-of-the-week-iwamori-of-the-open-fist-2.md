@@ -75,7 +75,11 @@ render_recovery:
   - Iwamori of the Open Fist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Paolo Parente's **Iwamori of the Open Fist** from the upcoming *Betrayers of Kamigawa* set. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

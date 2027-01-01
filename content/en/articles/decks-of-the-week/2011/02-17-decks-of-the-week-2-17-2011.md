@@ -50,7 +50,11 @@ archive_source:
   sha256: 33de07a87d941d79b477e0d8c8edf4f2e3791e90086e1b13a37e46ab682bf488
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The first **Magic** Weekend is in the books, and what a weekend it was. Ben Stark defeated Paul Rietzl in the [Pro Tour finals](/en/events/2011/ptpar11/stark-flies-high-with-planeswalkers-in-paris), Brad Nelson earned the 2010 Player of the Year title over Guillaume Matignon in their [epic showdown](https://web.archive.org/web/20110217000000/http://www.wizards.com/Magic/Magazine/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptpar11/feature/poy), and David Sharfman outlasted 2,181 other players to take home the [Grand Prix trophy](/en/events/2011/gppar11/sharfman-triumphs-in-paris). 
+
+</div>
 
 *   **Magic Weekend Paris**
 

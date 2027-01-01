@@ -87,7 +87,11 @@ render_recovery:
   - Simic Sky Swallower
   occurrences: 2
 ---
-T this week's desktop wallpaper is rk post's **[Simic Sky Swallower](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Sky+Swallower)** from the *Dissension* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is rk post's **[Simic Sky Swallower](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Sky+Swallower)** from the *Dissension* set. Enjoy.
+
+</div>
 
 
 

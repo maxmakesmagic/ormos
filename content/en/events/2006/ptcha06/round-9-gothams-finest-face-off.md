@@ -99,7 +99,11 @@ render_recovery:
   - Birds of Paradise
   occurrences: 93
 ---
+<div class="drop-cap">
+
 These teams met on this second round of the second day full of confidence and bravado. Friends all, it was clear these competitors had a lot of respect for their opposing number. At 6-2 coming into this round, both teams were in rarefied territory, and everyone knew a Sunday appearance was definitely ripe for the taking. Despite a lot of friendly banter back and forth, both groups had their serious game on, as they and the spectators knew this was a very important round.
+
+</div>
 
 A seat: Mike Flores vs. Jon Sonne  
  B seat: Steve Sadin vs. Billy Moreno  

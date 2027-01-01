@@ -1299,7 +1299,11 @@ render_recovery:
 ---
 ### Eugene Harvey vs. Ben Rubin
 
+<div class="drop-cap">
+
 At various times in their careers each of these players has been considered the best American player in the game. Ben once was thought to be in the same rarified air as Finkel and Budde but he was not willing to commit the energy to the game that such domination requires. He has recently returned to competitive play and has two Grand Prix Top 8 finishes in Oakland and Anaheim. He won the latter with his innovative Dump Truck deck.
+
+</div>
 
 Eugene is the principal catalyst for the merger of the CMU and TOGIT teams and is certainly among the best players in the game to have not won a Pro Tour. He first became part of the Magic public's consciousness when he came out of seemingly nowhere at US Nationals to take the title. 
 

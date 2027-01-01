@@ -69,7 +69,11 @@ archive_source:
   sha256: 0f2e32792c3115c27632125df4ad570b107b23ecfb26196612fd3da01bbe45b0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello, I’m Garret and I built you something that I think is pretty neat. I'm excited to present the first ever **Sealed Deck Builder** activity!
+
+</div>
 
 ![](https://i.ormos.uk/8f/57/8f57e4b08c8c1b3906874db03a9ee7479293d6a0548f61bfaa596063c7707abe.jpg)  
 

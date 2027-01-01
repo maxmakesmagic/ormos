@@ -102,7 +102,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Welcome to the final day of the Great Designer Search 2! After three rounds of initial selection, 1,120 original submissionists were winnowed down to eight contestants. After five rounds of grueling design competition—and something like 100,000 words of meaty design discussion here on DailyMTG.com—those eight were reduced to just three finalists: Ethan Fleischer, Shawn Main, and Scott Van Essen.
+
+</div>
 
 Now, the finalists are here at Wizards of the Coast headquarters in Renton for an intensive rotation of interviews, lunch with the contestants from the original GDS currently working at Wizards, and a live design challenge. On the line is the Holy Grail for armchair **Magic** designers everywhere: a six-month design internship in **Magic** R&D.
 

@@ -166,7 +166,11 @@ render_recovery:
   - Divination
   occurrences: 102
 ---
+<div class="drop-cap">
+
 Last week, [I took a look](/en/articles/top-decks/2014/01-17-introducing-top-decks) at one of the best beatdown cards I've seen in a while, and today I have a card from the other end of the spectrum. While I don't mind attacking for 2 if that's what's good, nothing is better than drawing lots of cards and never missing a land drop. If you want to succeed with a control deck, all you really want to do is play lands and gain life, which is exactly what today's card does (and quite effectively, at that): 
+
+</div>
 
 ![](https://i.ormos.uk/8e/5b/8e5be8f988fc9b4b912f89544344b01883fb295c4a7c0c9847c653233808d353.jpg) 
 

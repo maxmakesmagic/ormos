@@ -72,7 +72,11 @@ render_recovery: []
 
 ### ![](https://i.ormos.uk/46/06/460607b01ecfd2541eef4d950c021cb2ebcc59fd07712a0790447ea21b35774b.jpg)Replicator
 
+<div class="drop-cap">
+
 Your opponents will have double the trouble defending against the duplicating creatures of **Replicator**. What little more it costs to play these harbingers of doom is well worth the suffering they inflict.
+
+</div>
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
 
@@ -125,7 +129,11 @@ Your opponents will have double the trouble defending against the duplicating cr
 
 ### ![](https://i.ormos.uk/7f/ac/7fac92315c72077dee58861c04478c883f90aed9175c4130c60105dd63ccfeea.jpg)Mercenaries
 
+<div class="drop-cap">
+
 With **Mercenaries** you enlist an infantry of vile fiends to do your bidding. Where there is one, there are many as you use these creatures' recruiting ability to spawn other monstrosities until the victory is secured.
+
+</div>
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
 
@@ -192,7 +200,11 @@ With **Mercenaries** you enlist an infantry of vile fiends to do your bidding. W
 
 ### ![](https://i.ormos.uk/21/2a/212a51cde367dd019477e9ded28dd18774d3ff5feed215a36b2c2a05f595f477.jpg)Eruption
 
+<div class="drop-cap">
+
 E**ruption** is bubbling over with creatures that can spell death to your rivals. Anything they fail to destroy is fodder for the laccolith and flowstone brutes that inhabit this deck.
+
+</div>
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
 
@@ -261,7 +273,11 @@ E**ruption** is bubbling over with creatures that can spell death to your rivals
 
 ### ![](https://i.ormos.uk/cd/45/cd45e583fbf6cbefe9eae038b11a2dd3c1f19d4321120d147d57e33dca0c01c5.jpg)Breakdown
 
+<div class="drop-cap">
+
 B**reakdown** gives you the advantage just long enough to give your opponents a thorough bashing. Gargantuan creatures can be played early, but with a slight catch: they decay quickly. So act fast.
+
+</div>
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
 

@@ -124,7 +124,11 @@ render_recovery:
   - Plains
   occurrences: 116
 ---
+<div class="drop-cap">
+
 Welcome back, laboratorians! It's good to be back from that holiday hiatus, and I've come with a pair of decks to celebrate the new year. Since this is my first article of 2014, I decided I should do something with that number. My first thought was to create a combo that deals exactly 2,014 damage. I figured getting a number that large would take some multiplication, so I did some quick calculations (by which I mean a Google search) to determine the prime factors of 2,014. Turns out they are 2, 19, and 53. Not exactly easy numbers to work with.
+
+</div>
 
 I did look at a few ways to pursue this angle: 19 is the maximum amount of life you can pay at the start of a game without dying, and fifty-three is the number of cards in your deck after you draw your opening seven. Although I found ways to take advantage of each of these numbers, combining them in a way that made sense was another matter entirely. Short on time and continuing to hit dead ends, I decided to go another route.
 

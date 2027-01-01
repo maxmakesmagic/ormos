@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Perusing the **Magic** record books and look at all the Pro Tour winners over the years, I was struck by how few of them were married at the time of their win. I believe there are fewer than a half dozen players who were married at the time of their victory. [Pro Tour–San Diego](https://web.archive.org/web/20210928054041/https://magic.wizards.com/en/events/coverage/ptsad10) winner Simon Görtzen can make that claim, but you have to go all the way back to 2004 and Masashiro Kuroda's win in Kobe to find the next most recent player who had to file a joint tax return. Other players married at the time of their victory include Scott Johns, Randy Beuhler, and possibly Pro Tour Two winner Shawn "The [Hammer of Bogardan](https://web.archive.org/web/20100319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hammer%2Bof%2BBogardan)" Regnier. There may be another one or two tucked away tin here that I overlooked, but there are clearly only three players this millennium that were married when they hoisted their trophy. 
+
+</div>
 
 ![](https://i.ormos.uk/21/1f/211f8139516976410a3930cb7ffda79177deb466d42a70b61f4b7ba5c50723b4.jpg)*Pro Tour-San Diego winner, Simon Gortzen.*  
 

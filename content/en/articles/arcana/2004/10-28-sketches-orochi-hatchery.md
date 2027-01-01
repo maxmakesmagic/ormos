@@ -129,7 +129,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20080520181337/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! *Champions of Kamigawa's* **[Orochi Hatchery](https://web.archive.org/web/20041028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Hatchery)** by veteran **Magic** artist Alex Horley-Orlandelli. Let's look behind the scenes of the creation of that piece. But first, some background on Alex's previous work.
+
+</div>
 
 ![Alex Horley-Orlandelli card fan](https://i.ormos.uk/54/57/54573da4ca33c4bf3c414f7384ec013bb2bfd90d51b5c1b4e6602ad36e30c18d.jpg "Alex Horley-Orlandelli card fan")
 

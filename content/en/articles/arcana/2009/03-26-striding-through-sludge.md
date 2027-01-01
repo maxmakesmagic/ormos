@@ -79,7 +79,11 @@ render_recovery:
   - Sludge Strider
   occurrences: 2
 ---
+<div class="drop-cap">
+
 When *Conflux* was concepted, the idea was that cards would show the results of planes overlapping, so there would be cards that combined the feel of Bant and Naya, for example.
+
+</div>
 
 So when Franz Vohwinkel's initial sketch for [Sludge Strider](https://web.archive.org/web/20090326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sludge+Strider) came back, there was a little concern that it looked too purely Grixis-y:
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: fb22b3151bab1adcc05d85b4f82e76e349910ba10ce789f3a4985b3c9b27b283
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today I'll be going over the results from last week's Limited Pointing exercise. If you weren't around for it then I'd suggest giving [last week's article](/en/articles/limitedinformation/2004/07-19-whats-the-point) a quick skim through and then having a look at the survey from that column too. I'll be going through Director of **Magic** R&D Randy Buehler's opinions on some of the cards as well as my own but I think you'll find it useful to give your own scores first before you're influenced by what anyone else thinks. 
+
+</div>
 
 The results made for some pretty interesting reading. There are some cards that were way over-valued and some that were consistently under-rated as well. Card evaluation is one of the key skills you need to be a successful drafter, but it's not always easy to determine just where on the scale a particular card should be. Everyone has their favourite cards – I recently took a lot of flack for drafting a second pick [Altar of Shadows](https://web.archive.org/web/20040726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Altar+of+Shadows) over [Shatter](https://web.archive.org/web/20040726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter) at my National Championships but that's still a pick I'd make again – but in general you need to know how high to value each and every card. Hopefully some of the examples from today's column will give you more a bit more information about the fine line between playable and unplayable. 
 

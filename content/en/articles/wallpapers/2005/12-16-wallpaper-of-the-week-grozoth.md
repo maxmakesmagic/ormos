@@ -59,7 +59,11 @@ archive_source:
   sha256: 93591bd08b7106cea292679375013e7088759bdf1793d5587c0c4b7ca8909a2d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Cyril Van Der Haegen's **[Grozoth](https://web.archive.org/web/20051216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grozoth)** from *Ravnica: City of Guilds*. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/e1/df/e1df02a04319e31110bdbbadce83e55c9156d9de75f659e23f9b2b021d828176.jpg)
 

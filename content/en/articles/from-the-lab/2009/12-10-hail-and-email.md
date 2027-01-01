@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Well, hello there! This is yet another installation in the weekly From the Lab column, in case you were lost. I know when it starts snowing, my sense of direction fades to black quicker than the landscape fades to white. A winter wonderland in New York starts off as titled, but quickly loses any trace of "wonder," culminating in straight-up depression in mid-February. So I've got to build up some positive energy to get me through.
+
+</div>
 
 ![](https://i.ormos.uk/4a/4f/4a4f08a5c9934d7b2d504072de8ba614f9066004cc2b9dae610318decf891830.jpg)  
 

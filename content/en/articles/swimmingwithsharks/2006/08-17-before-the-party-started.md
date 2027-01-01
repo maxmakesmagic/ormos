@@ -1224,7 +1224,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 No surprises: There have always been Black/Red decks.
+
+</div>
 
 I sometimes like to talk about how I was first seduced by the addictive hook of deck design by the card Kird Ape, that the Red one-drop that loves a Forest turned on a switch that had me - for the past dozen years or more - searching for the secret pass codes and cheats that allow you to navigate the backwater paths of the **Magic** universe (don't get me started on my 1994 first viewing of Magical Hack)... But really, B/R is - and always has been - even more obvious than G/R even, when a stamp reading "Play. Me. In. Your. Green. Deck." is printed on your favorite Red one-drop. 
 

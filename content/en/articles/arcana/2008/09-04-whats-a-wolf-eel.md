@@ -78,7 +78,11 @@ render_recovery:
   - Whimwader
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Let's say you're a **Magic** artist. And you're given this art description for a card named "Whimwader":
+
+</div>
 
   
 

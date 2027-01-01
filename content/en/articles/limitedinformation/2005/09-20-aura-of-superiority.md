@@ -83,7 +83,11 @@ render_recovery:
   - Click here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 There will be a couple of different topics in today's column as there are a couple of areas I want to cover. I have a couple of *Ravnica* cards to show you that any fan of Limited will want to see. (One has already been previewed in print, the other is new.) I also want to give everyone a little prerelease advice as I've had many requests for that from players who have emailed me in the last couple of weeks.
+
+</div>
 
 To start with I want to spend a little time talking about Auras, or more specifically Auras that enchant creatures. In [last week's sealed deck pool](/en/articles/limitedinformation/2005/09-13-exploring-9th-for-sealed) I initially listed [Unholy Strength](https://web.archive.org/web/20050920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unholy+Strength) in the 'unplayable' section, to the consternation of many players.
 

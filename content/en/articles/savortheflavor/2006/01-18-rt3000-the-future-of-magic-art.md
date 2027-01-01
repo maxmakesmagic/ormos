@@ -80,7 +80,11 @@ archive_source:
   sha256: 287d55b9b3efc549d96864f30a465232f54a9b20252f56140207686d465dacdf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's Taste The Magic is really just a super-sized answer to an Ask Wizards question. It's a question that needed the space and graphic capabilities of a full article to properly address.
+
+</div>
 
 > *With the advent of digital media in the cards' illustrations, does this mean the death of the oil and water color paintings in Don Hazeltine and Rebecca Guay that we so love and adore?*
 > 

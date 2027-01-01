@@ -92,7 +92,11 @@ archive_source:
   sha256: c3bcc812878f61bffa909a230e63a9e39b0cc971536d0d7f4a59bfee87330e28
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Little known fact: mana burn was almost removed from the game during the *Sixth Edition* rules change. How did it survive? Well, there was a mix of opinions about what to do with it, but one R&D person fought passionately to save it. His passion was enough to tip the scales and keep it in the game.
+
+</div>
 
 How did mana burn [end up being removed](/en/articles/feature/2009/06-10-magic-2010-rules-changes) ten years later? An R&D member fought passionately for its removal, building support and consensus among R&D. There were those who wished to save it, but this passionate R&D member managed to convince the majority that for the health of the game it was time for mana burn to go.
 

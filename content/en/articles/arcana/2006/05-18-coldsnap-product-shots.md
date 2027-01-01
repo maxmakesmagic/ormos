@@ -62,7 +62,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 It's going to be a frigid July.
+
+</div>
 
   
 

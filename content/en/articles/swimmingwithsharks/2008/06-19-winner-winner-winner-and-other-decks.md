@@ -820,7 +820,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Three sets and a couple of weeks in, this summer's [Block Constructed PTQ season](/en/events/2008/berlin08ptq/pro-tourberlin-qualifying-season-top-8-decklists-36) continues to shape up as an interesting tournament format. This week, we've got some of the same successful decks that we've seen thus far—and of the three PTQs that reported by my deadline—a predictable win from loved and hated (and always *respected*) Standard transplant Black-Blue Faeries, but the other two? Fresh and familiar at the same time; both of them.
+
+</div>
 
 For those of you who need a refresher course on how we do this during PTQ seasons, the white boxes indicate a Top 8 appearance for a deck archetype whereas the blue indicate a full-on PTQ win. Sometimes the numbers don't add up perfectly due to under-reporting or some other error (probably human error), but thankfully, with this week's three tournament results out of Burlington, Lincoln, and Minneapolis, we have exactly twenty-four boxes, three bearing blue envelopes all the way to Berlin, Germany.
 

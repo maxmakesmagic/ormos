@@ -404,7 +404,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 We are in a bubble of slow time for the purposes of this column. The Week That Was has been pretty slow as **Magic** hangs in a weird little limbo waiting for the last suspend counter to be removed from the new and old *Time Spiral* goodies that go on sale… any minute now. Things get going full speed this weekend with a buffet of events that will appeal to almost any **Magic** palette. 
+
+</div>
 
 ![](https://i.ormos.uk/b4/bd/b4bd39add3cff17f2559b58c73454a12badf1a2e1bbdad997c6aef2a0cd73887.jpg)
 

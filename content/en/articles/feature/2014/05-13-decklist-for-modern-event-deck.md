@@ -92,7 +92,11 @@ render_recovery:
   - Relic of Progenitus
   occurrences: 29
 ---
+<div class="drop-cap">
+
 In January, [we announced](/en/articles/arcana/2014/01-09-announcing-modern-event-deck) the Modern Event Deck, which releases at the end of the month (May 30, to be exact)! We have more information about it, including the decklist. 
+
+</div>
 
 ![](https://i.ormos.uk/67/99/6799fa3710e18c20dcbb375e10a9f33c7753aed38da030cbfe6a4de9b75974ad.jpg) 
 

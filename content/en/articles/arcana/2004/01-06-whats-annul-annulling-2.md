@@ -60,7 +60,11 @@ archive_source:
   sha256: 0365af247f8275511582bc351143dc4b031da63be9460717a663e89f1b2bdf37
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When [Annul](https://web.archive.org/web/20040106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annul), the *Urza's Saga* counterspell that targets artifact and enchantment spells, was reprinted in *Mirrodin*, new art was commissioned for it. Brian Snoddy got the assignment of illustrating the reprint, and when he read [Annul](https://web.archive.org/web/20040106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annul)'s art description -- 
+
+</div>
 
 > *This spell disassembles an artifact before it's even fully "summoned."*
 

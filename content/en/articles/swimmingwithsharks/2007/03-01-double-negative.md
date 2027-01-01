@@ -954,7 +954,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Really the most brain-bending possible question in all the realms of Dominia - this week at least - has got to be "What if Swimming with Sharks Didn't Ask 'What If?' with the rest of the columns?" Ambitious masterminds that we are, we Spikes have elected to try to answer that question. I know that it is difficult to get yourself around to seeing from this bold perspective, but really, we at Swimming with Sharks believe it is worth the effort. If your puny brain can't quite puzzle through it, you can just pretend for the purposes of this column that there isn't any theme this week at all and it will be a lot easier.
+
+</div>
 
 ... Easier than predicting the metagame for the current Extended [PTQ](/en/articles/event-coverage/undated/magic-the-gathering-pro-tour-qualifiers-2) and [Grand Prix](https://web.archive.org/web/20070312121547/http://www.wizards.com/default.asp?x=grandprix) season, that is!
 

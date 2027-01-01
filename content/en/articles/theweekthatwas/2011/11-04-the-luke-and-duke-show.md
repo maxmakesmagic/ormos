@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 682558d9a94e7614b30b20cb09035b41e54b09ab45b12d65a5f892c6b62ce932
 ---
+<div class="drop-cap">
+
 For the past few weeks we have been looking at the various components of the upcoming [**Magic** Weekend in San Francisco](https://web.archive.org/web/20111104000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/worlds) that will see the races for Rookie and Player of the Year, the Team World Championship, and the individual World Championship all play out. If that wasn't already more than enough drama, there is also the matter of the **Magic Online** Championship to settle up, with twelve players coming to the city by the bay to compete in something approaching thirty rounds of **Magic** between Worlds and the **Magic Online** Championship.
+
+</div>
 
 There were ten seasons throughout the year that each qualified a player, from Jörg Unfried in Season 1 to Andrew Cuneo—who was the first person to ever win an online qualifier to play in a Pro Tour way back when—in Season 10. Two-time GP Top 8 competitor Reid Duke won the Player of the Year tournament, and [Grand Prix Kitakyushu 2007](https://web.archive.org/web/20111104000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpkit07/welcome) winner Junya Iyanaga won the Last Chance Qualifier. Players qualified playing formats as varied as *Scars of Mirrodin* Block Constructed. Standard, Legacy, Extended, *Masters Edition IV* Sealed, Urza Block Sealed, *Scars of Mirrodin* Sealed, and ***Magic** 2012* Sealed.
 

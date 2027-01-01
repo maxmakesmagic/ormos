@@ -1631,7 +1631,11 @@ render_recovery:
   occurrences: 1
 ---
   
+<div class="drop-cap">
+
 **It’s that time again! Each time a Prerelease rolls around, we implement updates to the Comprehensive Rules and the Oracle card database.**  
+
+</div>
   
 
 * * *

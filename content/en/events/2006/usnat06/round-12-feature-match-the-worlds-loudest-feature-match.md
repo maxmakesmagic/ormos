@@ -69,7 +69,11 @@ render_recovery:
   - Arashi, the Sky Asunder
   occurrences: 40
 ---
+<div class="drop-cap">
+
 In what Randy Buehler billed as potentially the world's loudest feature match, this round pitted jokester Antonino De Rosa against similarly jab-slinging Gabe Walls. De Rosa's antics were in effect early. "How much you think the combined weight of this feature match is?" he asked an audience member.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/28/59/28598d3be923a5caec120cd445607df03b9f3763d3aee52826621c9832fdccf2.jpg"></div><div><i>Antonino De Rosa attempts to pout his opponent into submission.</i></div></td></tr></tbody></table>
 

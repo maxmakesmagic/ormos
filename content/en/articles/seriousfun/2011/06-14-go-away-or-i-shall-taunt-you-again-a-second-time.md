@@ -77,7 +77,11 @@ archive_source:
   template: drupal
   sha256: 7207ebc0b2c388e852a6c1a6b544c383b96a5adf281699e4786e80b33f3234de
 ---
+<div class="drop-cap">
+
 It's with giddy, heart-pounding joy that I eagerly wring my hands for this Friday's release of ***Magic: The Gathering** Commander* decks. These decks look like a boatload of fun, and picking up one for yourself is perhaps the next easiest thing to borrowing a Commander format deck from a friend.
+
+</div>
 
 However, there's more to these decks than just a quick-start kit to jump into gaming; among the 51 brand new **Magic** cards coming into existence are several legendary creatures suitable for commanding your forces. While I certainly plan to get funky with the wedge-colored creatures during [this weekend's Launch Parties](https://web.archive.org/web/20110614000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/commander-facts), it's the slightly less colorful legendary luminaries coming along for the ride that I'm most excited about.
 

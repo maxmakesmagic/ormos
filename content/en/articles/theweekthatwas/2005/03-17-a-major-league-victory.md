@@ -76,7 +76,11 @@ archive_source:
   sha256: 55cd533b4ecdfea0a5651ec231afe08f26d2f1d7099a8b84feae17404eee81b4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Nova are the [Pro Tour-Atlanta](/en/articles/event-coverage/undated/nova-burns-brightest-in-atlanta-2) champions and I have a theory about how I didn't see it coming . . .
+
+</div>
 
 <table><tbody><tr><td>&#10;			<p><b>Pro Tour-Atlanta</b><br>&#10;			Got movie fever? Watch Gabriel Nassif, Gab Tsang and David Rood capture their first Pro Tour title by checking out our video archive of all of Sunday's action, from the first draft to the final match.</p>&#10;&#10;			<ul><li><a href="https://media.ormos.uk/54/17/5417dc364b226b5bea9620283a4de483a8669dca548fcc81ba01b2743ca5ccb1.mp4">Final</a>: Nova vs. We Add (65 MB zip)</li>&#10;				<li><a href="https://media.ormos.uk/80/44/8044704d64dafd366caa1454defc140311091edc701f415b070954e60279a84c.mp4">Final Draft</a> (46 MB zip)</li>&#10;			</ul><p>Semifinal: We Add vs. Les baltringues de Ludipia</p>&#10;&#10;			<ul><li><a href="https://media.ormos.uk/b9/87/b9878a393eda8a2e57371707610832315b3b45ee119503be35dbaa5d828918cf.mp4">Part I</a> (36 MB zip)</li>&#10;				<li><a href="https://media.ormos.uk/d9/51/d951387854492794a2fc7242c073bf7d2e59d1aef0d4c020d2333edd5f14c583.mp4">Part II</a> (60 MB zip)</li>&#10;				<li><a href="https://media.ormos.uk/06/99/069946156f964dcd363a27fca2baae137b51ad68d1f418bedfdfe05cf98935b2.mp4">Draft</a> (50 MB zip)</li>&#10;			</ul><p>Semifinal: Nova vs. One Spin</p>&#10;&#10;			<ul><li><a href="https://media.ormos.uk/07/1f/071f5fa46ddf69a5edb8c643fca7c6916ed94d41a985623170ad33c851643de6.mp4">Part I</a> (53 MB zip)</li>&#10;				<li><a href="https://media.ormos.uk/28/d7/28d7e4d92ec220e6e1665a520d527a36d197f24ae6036c15036192e9a3c06ef8.mp4">Draft</a> (37 MB zip)</li>&#10;			</ul></td>&#10;		</tr></tbody></table>
 

@@ -74,7 +74,11 @@ render_recovery: []
 
 [Download **Magic Online**](/en/articles/magiconline/2011/10-17-download-magic-online)
 
+<div class="drop-cap">
+
 What could bring Nate and Shawn from Walking the Planes, Graham and James from LoadingReadyRun, Marshall Sutcliffe, Rashad Miller, and Brian David-Marshall together?
+
+</div>
 
 The inevitable defeat of the Community team at this year's Community Cup, of course!
 

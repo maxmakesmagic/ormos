@@ -71,7 +71,11 @@ archive_source:
   sha256: 72c892b35358927b1451a949196fdd1607e293f22b40d9418f189fef4e05171f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Every once in a while there is an opportunity to create an art series to represent a cycle of cards in an upcoming set. For *Fifth Dawn* the Magic art director felt there was a unique chance to assign two pieces of art that would visualize the before and after feel of casting +1/+1 versus casting -1/-1.
+
+</div>
 
 Here are the art descriptions assigned for each card:
 

@@ -834,7 +834,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/06/a7/06a776874263f40e547274abdb9df5d7c81a6877a1c39f11f005a0b36f3cc9a4.jpg)
 
+<div class="drop-cap">
+
 Last weekend, North American players took the first steps on what has become known as the Road to Worlds. All across the U.S. and Canada – and even as far off as South Korea – players vied for invites to U.S. and Canadian National Championships. The format for Regionals was post-*Dissension* Standard, which made these events the first Constructed tournaments featuring the ultimate expansion in the *Ravnica* block. 
+
+</div>
 
 I spoke with three different Regional champions about their decks, their expectations, and plans for Nationals. Joe Waller took part in one of the most far-flung events among all the U.S. Regionals, playing in the U.S. Military Regionals event in South Korea. Joe lives in Seoul teaching English as a second language, and it turns out that military Regionals events are open to U.S. citizens living abroad. Albert Ruskey is a 17-year old student from Victoria, British Columbia. Conrad Kolos is a 21-year old student at Temple University in Philadelphia. Thanks to all three of them for taking time away from their victory laps to answer ten questions about their Regionals experiences. 
 

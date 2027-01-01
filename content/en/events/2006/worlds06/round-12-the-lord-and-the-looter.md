@@ -86,7 +86,11 @@ render_recovery:
   - Spiketail Drakeling
   occurrences: 50
 ---
+<div class="drop-cap">
+
 Wow, what a match! The two most recent World Champions have just sat down opposite each other: 2004 winner Julien Nuijten from the **Magic** powerhouse country of the Netherlands, and the trophy holder of 2005, Katsuhiro Mori from Japan. Both players were tied for fourth place in the current standings at 27 points and had contributed to the position of their respective National teams: Japan held a highly contested first place while the Netherlands nipped closely on their heels, tied with three other teams.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/a6/24/a62414ea0626b60a2b0cdb167cf629d86be4dec3c120842603c638ff0fced9bd.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The champs settled it with a little brawn.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

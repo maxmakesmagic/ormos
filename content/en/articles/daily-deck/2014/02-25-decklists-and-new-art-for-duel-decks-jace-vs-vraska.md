@@ -57,7 +57,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 In just a couple weeks, on March 14, 2014, we will be releasing *Duel Decks: Jace vs. Vraska*! 
+
+</div>
 
 ![](https://i.ormos.uk/b8/f8/b8f8f48e3a8148c88480684562495d18eee993c68924c21f1e336b3c66fee9eb.jpg)  
 

@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 12d4af4d74875f906ea1f6da38f073259dc1e8bb4e26ab291ef52fd1a3dc9325
 ---
+<div class="drop-cap">
+
 This past weekend was an exciting one for the **Magic** development team. For many years, whether run by us or by independent tournament organizers, the State Championships has been the first large-scale debut of a new Standard format after a big set release. This year's State Championships was this past weekend, and it was the first time we got to see the results of all our work on Constructed with *Scars of Mirrodin*.
+
+</div>
 
 ![](https://i.ormos.uk/ae/90/ae908f36a954a3ffe71c91659496e2b2f70fc403e40182a169efc57080d5b10b.jpg)
 

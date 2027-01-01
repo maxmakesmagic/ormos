@@ -57,7 +57,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 It's that time again! The *Born of the Gods* Prerelease is just a few days away. We should be sure to reserve a spot at our local Prerelease if we haven't had the opportunity yet. These events have limited space and it's something we don't want to miss. The new set is full of hits and everyone seems to be bursting at the seams to play with cards like [Searing Blood](https://web.archive.org/web/20140129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blood); [Xenagos, God of Revels](https://web.archive.org/web/20140129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+God+of+Revels); [Brimaz, King of Oreskos](https://web.archive.org/web/20140129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brimaz%2C+King+of+Oreskos); [Bile Blight](https://web.archive.org/web/20140129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight); [Courser of Kruphix](https://web.archive.org/web/20140129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix); and [Drown in Sorrow](https://web.archive.org/web/20140129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drown+in+Sorrow). Today, we'll be taking a look at some of the most exciting *Born of the Gods* previews, discussing their Constructed applications, and building decks that fully utilize their power.
+
+</div>
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Xenagos%2C+God+of+Revels)](https://web.archive.org/web/20140129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+God+of+Revels)
 

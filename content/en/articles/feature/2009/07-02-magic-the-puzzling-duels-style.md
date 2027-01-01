@@ -75,7 +75,11 @@ render_recovery:
   - Reveal Bog Wraith's fate!
   occurrences: 2
 ---
+<div class="drop-cap">
+
 So you haven't played [**Duels of the Planeswalkers**](https://web.archive.org/web/20090702000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=Magic/Digital/DuelsOfThePlaneswalkers.aspx)? And you've got some excuse like "I don't have an Xbox," which is fine, but that means you're missing out on some fun.
+
+</div>
 
 Well, we have good news! It occurred to us that the puzzles, while naturally more fun in a full **Magic**-playing environment, work pretty well on their own. So, thanks to puzzlemeisters Mark L. Gottlieb and Jay Schneider, here are the puzzles for your enjoyment. Keep in mind that they get harder as you go along. Good luck!
 

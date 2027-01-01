@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/19/d2/19d2562e24dbd2325ada050fa33ddcbc8094a9a7c9462d1ba03e97aaf14bc4d2.jpg)
 
+<div class="drop-cap">
+
 Mattias Jorstedt from Sweden had red-hot last season with a couple of Pro Tour top 8 and a title in Yokohama to cap it off. Siron from Belgium had a good season a couple of years back where he finished 9th at PT Osaka but has been quiet of late.
+
+</div>
 
 ### Game 1
 

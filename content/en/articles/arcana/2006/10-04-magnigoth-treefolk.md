@@ -109,7 +109,11 @@ render_recovery:
 ---
  ![](https://i.ormos.uk/e2/59/e259fdfdc4c04eb956d47983dc59f2573ae3923eddd9688fc85826b9391bac2f.jpg) 
 
+<div class="drop-cap">
+
 It’s Timeshifted Week, so today we take a look into the history of one of *Time Spiral’s* timeshifted legends: Verdeloth the Ancient, a legendary magnigoth treefolk. But what’s a magnigoth?
+
+</div>
 
 > Multani … had no true body outside of plant life. He took his form from wood grain. Cellulose fibers were his muscles, heartwood his bones, sap his blood. His true home was the forest of Yavimaya, where he lived in the endless magnigoth trees.
 > 

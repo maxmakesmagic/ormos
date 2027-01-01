@@ -70,7 +70,11 @@ archive_source:
   sha256: 62f30c9d5e88349783e2aacaecc77b5809888a4617a888875e46a3e5211000d5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The website has been taken over by *Avacyn Restored* previews! You've probably noticed. So this seems like a good time to look at some of the alternate-art promotional cards that will be available at special events!
+
+</div>
 
   
 

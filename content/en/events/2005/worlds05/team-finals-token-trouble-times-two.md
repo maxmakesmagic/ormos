@@ -87,7 +87,11 @@ render_recovery:
   - Corrupt
   occurrences: 43
 ---
+<div class="drop-cap">
+
 Before the match began, I asked Jon Sonne what he thought his team's chances are in the finals.
+
+</div>
 
 "I think they out-opened us a little bit, but other than that it went as we expected," Sonne said. "We both had the same plans that we used in the Swiss." 
 

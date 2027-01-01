@@ -88,7 +88,11 @@ render_recovery:
 
 \*Tap Tap Tap\*
 
+<div class="drop-cap">
+
 Hey you - yes, you! On the other side of this computer screen. Do you know what time it is?
+
+</div>
 
 *\*It's Super-Fun Theme Deck Evolution Time!\**
 

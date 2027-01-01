@@ -155,7 +155,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Bonjour et bienvenue à Magic Academy. Je m'appelle Ted Knutson et je serai votre guide dans ce délicieux petit voyage hebdomadaire qui vous transportera de l'ignorance à l'extase du jeu. C'est la première fois que je prends en charge une rubrique hebdomadaire sur **magicthegathering.com**, mais bon nombre d'entre vous me connaissent déjà par mes reportages, mon travail à [StarCityGames.com](https://web.archive.org/web/20060719000000/http://wizards.com/leaving.asp?url=http://www.starcitygames.com/&origin=mtgcom_academy_1), ou encore parce que comme l'Agent Smith, je suis partout. Ceux d'entre vous qui ne me connaissent pas viennent d'avoir une petite présentation, alors tout va bien. Oui, oui, heureux de faire votre connaissance à vous aussi.
+
+</div>
 
 ![Wizard_Mentor](https://i.ormos.uk/4d/a1/4da16b4fd6490768d321bbf03735056834b50d221e82f17a562fa089e6f097e2.jpg)
 

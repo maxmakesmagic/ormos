@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Last week I got to preview Mana Confluence, a new version of an old favorite, and this week I get to preview an actual old favorite itself. Just as Mana Confluence helped aggressive decks more than anything else, this week's preview is going to be a shock for control decks. After all, control decks are the decks most bothered by cards like [Chandra's Phoenix](https://web.archive.org/web/20140418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Phoenix), [Voice of Resurgence](https://web.archive.org/web/20140418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence) and [Xathrid Necromancer](https://web.archive.org/web/20140418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xathrid+Necromancer), and control decks don't really care that much about the opponent's life total. Those factors combine to making the following card a very attractive addition to red-based control: 
+
+</div>
 
 ![](https://i.ormos.uk/0b/67/0b67fd73316422c712d8980f2e07a25614ba761ca07bf69b116fad23224662db.jpg)  
 

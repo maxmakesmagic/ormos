@@ -84,7 +84,11 @@ archive_source:
   sha256: fc0fe6e6219532943d30c2b88de36ea42c10b0256094073c5a8ba3d98b8eccc8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 For those of you unaware, I have a blog called [Blogatog](http://markrosewater.tumblr.com/), where I answer questions every day; post my daily comic, "Tales from the Pit;" and link to my weekly column and podcasts. About a month ago, someone wrote in wanting to go to Friday Night **Magic** ([FNM](/en/articles/event-coverage/undated/friday-night-magic-6)) at the local game store (LGS) but had some anxiety issues and was curious if I had any tips. I did not, but I opened up the question to my blog readers, whom I affectionately call Question Marks, because I thought there was a decent chance some of them would have good advice to give, having lived through something similar.
+
+</div>
 
 Well, the advice turned into stories about their first trips to FNM, which then turned into other stories about how **Magic** had improved their lives. I was touched by the tales, which I posted all during that day. It then dawned on me that this would make a great article. I've talked to so many people over the years who have shared how **Magic** has positively impacted their lives that I felt it was time to actually document some of this in an article.
 

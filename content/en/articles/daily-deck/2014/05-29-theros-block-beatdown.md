@@ -81,7 +81,11 @@ render_recovery:
   - Read the Bones
   occurrences: 26
 ---
+<div class="drop-cap">
+
 One of the holy grails of great **Magic** decks is the ability to play an aggressive deck capable of running over your opponents quickly while maintaining the ability to make powerful plays as the game goes on. With the bestow mechanic, Carlos Moral was able to build a deck that was powerful in all stages of the game. At [Pro Tour *Journey into Nyx*](/en/events/2014/ptjou14/chapins-journey-takes-him-to-pro-tour-title), Carlos finished in 18th place on the back of his mono-black aggressive deck. 
+
+</div>
 
  ![Master of the Feast](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Master%20of%20the%20Feast&options=) 
 

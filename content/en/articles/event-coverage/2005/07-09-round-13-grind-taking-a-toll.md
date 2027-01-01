@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/7b/ff/7bff0e31756856b2b6635e8d47c51a9837325ac7cd2d88a1c18f8bd07521c14d.jpg)*Two of North America's finest Magic writers battled it out.*
 
+<div class="drop-cap">
+
 Tim Aten is coming off an appearance at the **Magic** Invitational and has an impressive 9-3 record here in London. His other accomplishments include a self-deprecating personality and winning Grand Prix-Chicago as a member of the team :B. Jeff Cunningham, or "Ffej" as he's known to his friends, has been a solid player on the Tour for a good number of years. He has one Pro Tour and three Grand Prix Top 8s to his name.
+
+</div>
 
 ### Game 1
 

@@ -73,7 +73,11 @@ render_recovery: []
 ---
 ![Saviors of Kamigawa logo](https://i.ormos.uk/bc/ac/bcacf471becff715a5a7143396636f785912620f66f5a88d16f40b3c5631302d.jpg)
 
+<div class="drop-cap">
+
 S*aviors of Kamigawa*, the third and final set of the Kamigawa block, releases June 3, 2005. 
+
+</div>
 
 Watch for *Saviors* legend vignettes on **magicthegathering.com** starting the week of May 2nd, and then *Saviors* card previews starting the following week, May 9th. 
 

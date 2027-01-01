@@ -76,7 +76,11 @@ archive_source:
   sha256: 94aedee1010e6128d437b7eb84c09d163c4226816900614bc50910692d8fc67b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 While checking in on the various **Magic** happenings this past weekend via Twitter, Facebook, and the Tournament Center it quickly became apparent that there were a lot of players in the Eastern time zone all playing **Magic** at the same time. There were just under 400 players at the Atlanta 5K tournament, and there were over 300 PTQ players—I think an unprecedented number for a qualifier not held at some larger event—in Philadelphia. Within a several hour drive from Philly were another 220+ players at a PTQ in Connecticut. I posted a comment about it on Twitter (you can follow my occasional thoughts on **Magic** @[top8games](http://twitter.com/top8games) on Twitter) and learned that the Texas PTQ was straining under the weight of 270 competitors. As the numbers continued to pour in, virtually every location was significantly above even their best attendance numbers.
+
+</div>
 
 Taking special note of the dialogue about attendance were a handful of judges who had a back-and-forth about the numbers and some of the logistics of running a larger event. I decided to catch up with some of the head Judges from this weekend's North American events and get their opinions on the current Standard format, how they started judging, and what simple things players can do to improve their chances at an event. First let's get a quick rundown on the participants. If you want to see the deck lists from their events this weekend you can head over to [Decks of the Week](/en/articles/decks-of-the-week/2009/06-18-decks-of-the-week-6-18-2009) or just click the link in each judge's biographical information.
 

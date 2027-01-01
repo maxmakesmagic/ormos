@@ -60,7 +60,11 @@ archive_source:
   sha256: 9c57d1e443d37ebf776b38c14e3e042edba629ac2ea6976fea6e8933ffdd155d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We've got something interesting to show you today, if you're in the United States. If you're not, go ahead and skip this Arcana. Go read [Savor the Flavor](/en/articles/savortheflavor/2011/10-26-deathtrap) instead. It's good!
+
+</div>
 
 Okay. Monday, as you may know, is Halloween. And this Friday is a special Halloween-themed edition of [Friday Night **Magic**](https://web.archive.org/web/20111026000000/http://archive.wizards.com/magic/tcg/events.aspx?x=events/magic/fnm)! While retailer participation may vary, there ought to be cool decorations and special prizes. In particular, we'd like to highlight this item:
 

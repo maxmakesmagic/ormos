@@ -239,7 +239,11 @@ render_recovery:
   - Callous Oppressor
   occurrences: 1
 ---
+<div class="drop-cap">
+
 M**agic** is a game of context.
+
+</div>
 
 ![Dusk Imp is pretty darn close to Feral Shadow](https://i.ormos.uk/71/69/7169fd8826bfd24245b2f2d3a794f6b49a2a07262e0d4f370370b0385a70df52.jpg)
 

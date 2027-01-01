@@ -76,7 +76,11 @@ archive_source:
   sha256: fd86cdf79fa5a0690d09b51cefd12add6c2699c7cc2d6adffa14efcab6db4c79
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *Future Sight* is just around the corner. The *Future Sight* minisite launches this Wednesday, April 4.
+
+</div>
 
 ![](https://i.ormos.uk/66/ee/66ee6a1b9e2e56d05f0806d85bd096fbe8d77c0281578ba8a854c3ede581ef41.jpg)
 

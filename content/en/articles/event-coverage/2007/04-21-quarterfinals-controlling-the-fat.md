@@ -43,7 +43,11 @@ archive_source:
   sha256: 0d54aff0c6067fdb403cd10d3d75657cd575a48adc3afb0c0e797c0a8e41088f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Pro Tour Sunday again and a star-studded Top 8 is lined up to battle for the $40,000 first prize. This clash features two of Europe's rising stars.
+
+</div>
 
 ![Damnation](https://i.ormos.uk/08/8d/088d5b345d9733384d8a905759a5ccb37ad5c482ac122eec38e7a1c010bac470.jpg)
 

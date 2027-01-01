@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 I've been on vacation with my girlfriend since last Thursday. Don't tell anyone, but I have the fever. Ever since last week I can't get off this Pauper craze I've been on.
+
+</div>
 
 I've learned a lot since last week. A lot of my early understandings of the format were not even close to being correct. Last week I made a deck I thought to be pretty original. A few days after the column went to print, though, I started to realize a few things.
 

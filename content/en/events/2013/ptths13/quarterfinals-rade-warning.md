@@ -116,7 +116,11 @@ Makihito Mihara
 
   
 
+<div class="drop-cap">
+
 Fitting that on a Hall of Fame induction weekend, there should be a quarterfinal match with such strong Hall of Fame implications. One of the most hotly debated topics during the Hall of Fame voting last year surrounded Makihito Mihara, and whether or not his resume warranted selection. With four Pro Tour Top 8s and a World Champion title, Mihara made an incredibly strong case for himself, though he was hurt by a lack of travel outside of Japan for anything other than Pro Tours. In addition, he was hurt by a very strong class with some incredible names on the ballot. With this Top 8, his second consecutive, he appears to have shuttled his name to the top of the list for next year. 
+
+</div>
 
 But he isn't the only player in the Top 8 with a worthy resume. He isn't the only one in this match with a Hall of Fame worthy history. One of the longest tenured American players, Paul Rietzl was cutting his teeth and fleecing opponents who judged his skill by his age since the days of the Junior Super Series. Already a top player in the game, he was forced to take some time off of **Magic** for college, but, once finished, he stormed back, seemingly stronger than ever. He has three prior Pro Tour Top 8s, a win, and a slew of top Grand Prix performances. He has been in consideration in previous years, but he, like Mihara, was hurt on last year's ballot by the presence of such a strong class. This year, especially after this event, he has also stamped his ticket to the forefront of the conversation. 
 

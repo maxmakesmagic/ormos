@@ -68,7 +68,11 @@ archive_source:
   sha256: 3f5ca5077fafaed86bafdae06d19a778cc75f81c1a35959ed8fd268813892204
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's talk about [Thraben Doomsayer](https://web.archive.org/web/20120402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thraben+Doomsayer).
+
+</div>
 
 ![Thraben Doomsayer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thraben+Doomsayer)
 

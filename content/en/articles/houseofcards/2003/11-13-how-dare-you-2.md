@@ -2154,7 +2154,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 L[ast week](/en/articles/houseofcards/2003/11-06-how-dare-you) I presented the first wave of [Acrostic Deck Dare](/en/articles/houseofcards/2003/10-09-marks-deck-dare-2) deck submissions. This week I will present the second (and, sadly) last wave. There were so many great decks that I could easily write another column or two just to show them off. But it's time to move on. As I've said, there were hundreds of submissions, and I thank each and every person who sent one in. Acrostics paid tribute to **Magic** artists, films, books, historical events, video games, and more. HANDEL'S MESSIAH sat alongside ROB ZOMBIE MUSIC. James Groth-Olson made a J. GROTH-OLSON autobiographical deck. Glenn Davis and Sylverfang, picking up on a jab I made in my Dare column, both made the HOMELANDS acrostic deck—and they differed by only three cards. Nick Azer's LEON CZOLGOSZ deck took its theme from President William McKinley's assassin. Jack Oldsteel's SAPROLINGS ARE AWESOME deck competed with Fednis48's SAPROLINGS ROCK effort. Benn Freeman presented a symptom-by-symptom analysis of BIPOLAR DISORDER, while Lars Node asserted that GLOWSTICKS ROCK in his rave deck. And Tad Whitmore broke the 60-card rule for his Battle of Wits acrostic deck (THE WIZARD WHO MEMORIZES A THOUSAND BOOKS IS INSANE). Each card in that deck was related to Wizards, studying, or insanity.
+
+</div>
 
 ![](https://i.ormos.uk/71/15/7115de8ae598fc5f62731d56b5592bb8a4ae6e4d6ca80fffb39c0d5746c435a8.jpg)
 

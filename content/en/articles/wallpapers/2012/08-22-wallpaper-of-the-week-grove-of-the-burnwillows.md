@@ -70,7 +70,11 @@ archive_source:
   sha256: 775c616e5bcf78e33f663ac349f89b8175c96baebe9151175ddf6247720fbc04
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Cliff Child's [Grove of the Burnwillows](https://web.archive.org/web/20120822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grove+of+the+Burnwillows) from the *From the Vault: Realms*. Enjoy!
+
+</div>
 
 [![Grove of the Burnwillows](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/daily/activity/da1043_thumb620.jpg)](https://i.ormos.uk/27/58/2758aad4e24eb14603a459e70164f6abe6c83aad4f84072f4c8496e0350cb1cc.jpg)
 

@@ -104,7 +104,11 @@ render_recovery:
   - Vampire Nighthawk
   occurrences: 37
 ---
+<div class="drop-cap">
+
 Last weekend, while some of us were battling out [Team Sealed in San Jose](/en/events/2012/gpsj12/sperling-williams-and-rietzl-win-san-jose), the majority of North America was participating in the 2012's. With *Return to Ravnica* freshly introduced into the Standard format, a lot of people were looking forward to this weekend for inspiration as well as simply figuring out where things stood in Standard. All this week and most of next, we will be searching through the 2012's top 8's for some of the new lists that may be defining Standard in everything from Friday Night **Magic** to the Pro Tour. 
+
+</div>
 
  ![Jace, Architect of Thought](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Jace,%20Architect%20of%20Thought&options=) 
 

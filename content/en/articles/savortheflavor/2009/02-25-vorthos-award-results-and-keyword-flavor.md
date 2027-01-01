@@ -80,7 +80,11 @@ archive_source:
 >  Maude: Unflavored for me!  
 > *—The Simpsons, "Home Sweet Home-Diddily-Dum-Doodily"*
 
+<div class="drop-cap">
+
 Like nonfat ice milk, some keyword mechanics have only a wisp of flavor, and are there just to make the game go. There's a continuum of keywords from the mechanical cogs to those that drip with flavor, and while we love to tie mechanics and flavor close together, there can be tradeoffs to doing so. Today we take a look at the keywords (and ability words)—yeah, all of them!—from the perspective of where I believe they fall on the flavor continuum.
+
+</div>
 
 We'll start with the keyword mechanics that drip with flavor, the end of the continuum where Vorthos is happiest. Then we'll move into the middle zone where flavor is there, but is diminished for various reasons. Then we'll finish up with the clunkers, where the mechanics are useful but the flavor just does not come through.
 

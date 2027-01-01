@@ -71,7 +71,11 @@ archive_source:
   sha256: bc7c0ffa14377593524a347ed9e8c71f4fb696054970c6d9e925fb654ce8fadb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 What's that? You wish you knew more about *Alara Reborn*? You wish there were a place where you could see a visual spoiler of all cards that have been officially released? And it should also have world information, art, and a puzzle?
+
+</div>
 
 *And* you want an Orb of Insight? Wow, that's a lot of stuff, but we'll see what we can do...
 

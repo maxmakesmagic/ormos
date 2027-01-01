@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is John Avon's **City of Ass** from the upcoming *Unhinged* set. See, it's... a city where... donkeys live... anyway. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

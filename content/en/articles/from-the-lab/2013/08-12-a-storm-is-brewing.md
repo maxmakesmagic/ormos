@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Hello, Labbies! With the last two weeks having been focused on the excitement of Worlds Week and **Magic**'s 20th anniversary, I feel like ***Magic** 2014* has been lost in the shuffle a bit. Today, I'll be rectifying that by putting together a pair of decks based on some of my favorite cards in the set. The two decks also have something else in common. Both of them could be considered storm decks. Storm is perhaps the most broken mechanic in the history of **Magic**, and players have been taking advantage of that for years. Although M14 might not look like it has many storm enablers at a glance, you'd be surprised what you can do with a bit of ingenuity. 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/ftl/ftl260_stormkitties.jpg)  
 

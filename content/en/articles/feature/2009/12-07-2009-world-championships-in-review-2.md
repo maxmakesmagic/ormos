@@ -88,7 +88,11 @@ render_recovery:
 ---
 [![](https://i.ormos.uk/a7/30/a73034315d35d3a27dd1b414b7b2ea14250d83b623ce2e124d79721c4c057074.jpg)](/en/events/2009/worlds09/all-roads-lead-to-victory-for-coimbra-china)
 
+<div class="drop-cap">
+
 The 2009 **Magic** Pro Tour season concluded in [Rome at the World Championships](/en/events/2009/worlds09/all-roads-lead-to-victory-for-coimbra-china), and now it's time to see how the dust has settled. Worlds showcased the best players in Standard, Extended, and *Zendikar* Booster Draft. What Standard and Extended decks did the best against the field? Was Jund the juggernaut everyone thought it would be in Standard? Did Rubin Zoo continue its run from Pro Tour-Austin in the Extended rounds? Paul Jordan crunched the numbers for all the major deck archetypes. If you're looking for the hard numbers on what beat what, you won't want to miss it.
+
+</div>
 
 *   **[Feature: 2009 Worlds Metagame Analysis](/en/articles/feature/2009/12-07-2009-world-championships-metagame)**
 

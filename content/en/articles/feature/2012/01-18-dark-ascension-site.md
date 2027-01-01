@@ -71,7 +71,11 @@ archive_source:
   sha256: a086e474e1810ab20fa5a51ef56ef6f860ff46c0647e7d26ee0aee087136cfa7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey there! You look like someone who's enjoying the *Dark Ascension* previews. We can't actually see you, but we have a pretty good imagination. And in our imagination, you would like to know that today has another update for the *Dark Ascension* site!
+
+</div>
 
 The Card Image Gallery has every card that's been previewed anywhere. You might have missed something! And there's a new wallpaper with its very own preview card. And the World of Innistrad has been updated with some fascinating information about Sorin, the Lord of Innistrad.
 

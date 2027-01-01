@@ -959,7 +959,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to Part II. If you're asking Part II of what, I'll have to refer you to my column of two weeks ago. (Obviously, [What Do You Know, Part I](/en/articles/makingmagic/2007/11-26-what-do-you-know-part-i).)Today I am going to finish up my trivia romp through the expansions. But before I do let me address a few issues from the first half.
+
+</div>
 
 First up:
 

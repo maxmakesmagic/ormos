@@ -80,7 +80,13 @@ render_recovery:
   - Atog
   occurrences: 40
 ---
-![](https://i.ormos.uk/ab/64/ab64a918913c5a8d2132bf941cbd79541d6418cdb5fbad53b99f0eca70228f8f.jpg) Both players have one loss and Blech tried to talk Ruel into a draw but the Frenchman declined as he would still make day two if he lost which doesn't seem to be the case of the German. Ruel is running mono green Tooth and Nail and Blech is with Affinity.
+![](https://i.ormos.uk/ab/64/ab64a918913c5a8d2132bf941cbd79541d6418cdb5fbad53b99f0eca70228f8f.jpg)
+
+<div class="drop-cap">
+
+Both players have one loss and Blech tried to talk Ruel into a draw but the Frenchman declined as he would still make day two if he lost which doesn't seem to be the case of the German. Ruel is running mono green Tooth and Nail and Blech is with Affinity.
+
+</div>
 
 Blech (to me): "He's a bad man" (talking bout Ruel's refusal).  
  Me: "I would have done the same heh, sorry mbrah".

@@ -161,7 +161,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 On Friday, May 7, the following image appeared on the front page of **magicthegathering.com**:
+
+</div>
 
   
 

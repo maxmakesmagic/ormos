@@ -88,7 +88,11 @@ render_recovery: []
 
  
 
+<div class="drop-cap">
+
 On May 18-20, 2005 in Los Angeles at E3 (the Electronic Entertainment Expo), the Wizards of the Coast booth will host the Ninth Annual *Magic* Invitational. It will still be an invitation-only sixteen person round robin all-star game using five different formats. The winner will still get the opportunity to make their very own *Magic* card (complete with their image in the art). And the event will still be held on *Magic Online*. But a number of things about the Invitational are about to change.
+
+</div>
 
 ### Invite Club
 

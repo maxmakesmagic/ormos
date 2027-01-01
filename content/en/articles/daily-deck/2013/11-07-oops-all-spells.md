@@ -90,7 +90,11 @@ render_recovery:
   - Grim Monolith
   occurrences: 45
 ---
+<div class="drop-cap">
+
 One of the reasons that Legacy is awesome is that there are multiple manaless or near-manaless decks that see play, with this being the newest one. Dredge is the most-played manaless deck, and one- or two-land Goblin Charbelcher makes the rounds as well, but Oops, All Spells! is definitely the coolest. With the release of *Gatecrash*, two specific cards provided enough incentive to play zero lands, and both are members of the Dimir guild. 
+
+</div>
 
  ![Laboratory Maniac](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Laboratory%20Maniac&options=) 
 

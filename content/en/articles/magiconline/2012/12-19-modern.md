@@ -188,7 +188,11 @@ render_recovery:
   - Torpor Orb
   occurrences: 147
 ---
+<div class="drop-cap">
+
 Introduced in 2011, Modern is a format designed to bridge the gap between Standard (which rotates sets once a year) and Legacy (a non-rotating format that allows cards from all of **Magic**'s history). Expansions and core sets with the newer card frame (starting with *Mirrodin* and *Eighth Edition*) are legal in Modern. 
+
+</div>
 
 ### Deck Construction Rules
 

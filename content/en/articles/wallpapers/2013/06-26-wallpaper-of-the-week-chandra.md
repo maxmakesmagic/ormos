@@ -70,7 +70,11 @@ archive_source:
   sha256: 0df74312dc426b4cb34a0fb41d2f08aff237b2a7a883aec7b128fdced0a30e73
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Brad Rigney's Chandra. Enjoy.
+
+</div>
 
 [![Chandra](https://i.ormos.uk/ce/39/ce3951985f579b8b7d64e2f660a13d781fd05d37afb12644ed067cdbd1696819.jpg)](https://i.ormos.uk/7b/5b/7b5b34ccebc7bdca699a1438b75d5e3bcd3038de232e3f29b99797bf60381fed.jpg)
 

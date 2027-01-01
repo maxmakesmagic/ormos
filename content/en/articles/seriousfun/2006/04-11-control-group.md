@@ -560,7 +560,11 @@ render_recovery:
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/42/bd/42bdc2e2df58d8e25dc5e4d07d14079e4f99582f1e43019eefbe3bf78439040c.jpg"><br><i>Watch this space next week.</i></td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 The bad news is, I have no preview card this week. 
+
+</div>
 
 The good news is, next week I have a doozie of a control card. It may even be, dare I say, tournament-worthy. But whether it is or not, it inspired me to continue last week's theme of converting tournament decks into multiplayer decks – this time with control decks.
 

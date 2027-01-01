@@ -57,7 +57,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 If [Command Tower](https://web.archive.org/web/20131030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Command+Tower) is the only column you read then you've been missing out: this entire week has been Commander Week, and there's been plenty of good reads about your favorite format. 
+
+</div>
 
 ![](https://i.ormos.uk/29/09/290985b61af6e7aa5210b3b4a88afef0101d6d155a074d72414a076875e5b985.jpg)
 

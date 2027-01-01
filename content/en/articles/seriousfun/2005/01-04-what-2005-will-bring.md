@@ -78,7 +78,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Predict" src="https://i.ormos.uk/49/8b/498bb76d715bc9a67fb4134acb992caaa4eddfbfbdb064ba02f1606825e3b6d1.jpg"></a></figure>
 
+<div class="drop-cap">
+
 After a couple years doing this column, I realized this site needs something. It’s a gap we’ve had for a long time, but we can no longer sustain ourselves without this critical resource. No media vehicle has survived for more than two years without such a device, so I’m just in time to help **magicthegathering.com**.
+
+</div>
 
 This site needs an annual prediction article.
 

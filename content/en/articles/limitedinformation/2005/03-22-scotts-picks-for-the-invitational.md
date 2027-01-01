@@ -76,7 +76,13 @@ archive_source:
   sha256: 056f3e41f57804957991b2d5e06f4f1de724ab1594492f8f05b232dc25d460aa
 render_recovery: []
 ---
-![](https://i.ormos.uk/de/08/de0845362bc1f29d29eaae5a953284a7d3e934dc5e42aea6a8c598afcc68f82f.jpg)*PT Atlanta '05 Champs, Nova*Well Pro-Tour Atlanta was a bust for us unfortunately. You can probably predict things aren't going to start too well when one of the questions you ask when you register is “Yeah, um, so what happens if only two of our team can make it to the venue on the day of the PT?”
+![](https://i.ormos.uk/de/08/de0845362bc1f29d29eaae5a953284a7d3e934dc5e42aea6a8c598afcc68f82f.jpg)*PT Atlanta '05 Champs, Nova*
+
+<div class="drop-cap">
+
+Well Pro-Tour Atlanta was a bust for us unfortunately. You can probably predict things aren't going to start too well when one of the questions you ask when you register is “Yeah, um, so what happens if only two of our team can make it to the venue on the day of the PT?”
+
+</div>
 
 Unfortunately one of my teammates caught a savage virus just before we left for Atlanta and spent most of the holiday stuck in the hotel room. He did eventually make it down for the Pro-Tour itself but given the sickly nature of our card pools (and I don't mean “aww man that's sick!” here) I doubt it would've made a lot of difference had he been in perfect health! Our rare cards from the first sealed deck pool were a good indicator. From memory (so I might be off by one or two, but I don't think so) they were:
 

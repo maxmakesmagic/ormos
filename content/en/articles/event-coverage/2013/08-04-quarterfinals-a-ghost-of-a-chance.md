@@ -49,7 +49,11 @@ render_recovery: []
 
 [Team Czech Republic vs. Team Hungary (Unified Standard)](/en/articles/event-coverage/2013/08-04-semifinals-hunting-hexproof)
 
+<div class="drop-cap">
+
 Fourteen rounds, three formats, two days, eight teams left. So much has happened in this weekend of **Magic**, from crushing defeats to narrow escapes. Both France and Belgium have had their fair share of both as they made their way through the varied rounds of the tournament. Sneaking into Day Two by the skin of their teeth, Belgium found themselves paired up in the same first pool as France, who had demonstrated a far more dominating show on Day One, only dropping a single match all day. Both teams featured a strong lineup, with France led by Hall of Famer Raphaël Lévy and Belgium chaired by the twin threats of Vincent Lemoine and Marijn Lybaert. Both squads utterly dominated their pool, securing advancement to the second stage of Day Two before they sat down to their final match.
+
+</div>
 
 From there, however, the tone changed. France lost its first match against Greece, while Belgium drew with eventual Top 8 competitors Austria. Both teams bounced back with wins in the second round, but it was the final round that held the real fireworks. France escaped with a victory over Israel, with Raphaël Lévy defeating World Championship Top 4 competitor Shahar Shenhar to secure his team's berth in the Top 8. Belgium's match against Willy Edel and Brazil came down to the last turn, literally. With time expiring, Belgium's second and third matches went to time, meaning that the one match win they picked up was good enough to give them the victory and their own spot in the Top 8.
 

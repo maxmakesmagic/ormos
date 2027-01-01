@@ -85,7 +85,11 @@ render_recovery:
   - Jennifer Scales and the Ancient Furnace
   occurrences: 3
 ---
+<div class="drop-cap">
+
 When Scott Johns told the writers this would be corset week here on **magicthegathering.com**, no one was more surprised than I. Corsets? In **Magic**? That's not a lot of material to work with. But I gladly accept the challenge.
+
+</div>
 
 First, some historial reference. Corsets did not start, as many people think, during Victorian times (which would be the 19th century). Best estimates put the start at 16th century, toward the end of the Renaissance. According to a web site by Drea Leed (who appears to know far more about corsets than I do), 
 

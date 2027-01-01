@@ -71,7 +71,11 @@ archive_source:
   sha256: b729b03341843dd044e9e3b5437009e5499b6bbb47126fc986da9f31fcb1059a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As this goes live, it’s less than 100 hours until the [*Planar Chaos* prerelease events](/en/articles/feature/2007/01-12-planar-chaos-worldwide-prerelease-locations) begin all over the world. The [minisite](https://web.archive.org/web/20080517153342/http://www.wizards.com/default.asp?x=magic/planarchaos/home) has its last batch of updates today, which should help tide you over until then.
+
+</div>
 
 Today’s update features:
 

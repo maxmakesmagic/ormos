@@ -93,7 +93,11 @@ render_recovery:
 ---
 <table><tbody><tr><td><a href="https://web.archive.org/web/20050928000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/fcpics/play/zm12_play1-lg.jpg"><img src="https://i.ormos.uk/74/f3/74f30b4782285a7f94f592eeb7f3e88a32cd050e9124d4a265fc868705f8f77c.jpg"><br><i>Click to enlarge</i></a></td>&#10;		</tr></tbody></table>
 
+<div class="drop-cap">
+
 One of the most important skills in **Magic** is figuring out what your opponent has in his hand, then figuring out what to do about it. It is rare that you can be certain, but often there are not many ways for his plays to make sense. He may not think he's giving away his hand, but if you pay close enough attention, that is often exactly what he is doing. Today's two examples involve situations where your opponent makes an attack that only makes sense if they know something that you don't. You need to figure out what in order to know how to react. Regardless of the specific cards in play, this exact kind of scenario plays itself out on **Magic** tables all the time, which is why this skill is so crucial.
+
+</div>
 
 It is his attack phase, your declare blockers step.
 

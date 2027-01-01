@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ## Osyp Lebedowicz vs. Michael Jacob
 
+<div class="drop-cap">
+
 This round featured two players who were doing very well so far at this year's National tournament. Osyp Lebedowicz came into this round 5-1 taking his only loss here in the Limited rounds. His opponent Michael Jacob came into this round 6-0 by virtue of a "lucky" run in Standard and a "lucky" seat in the draft.
+
+</div>
 
 "It took a lot of elf, troll, warhammer for me to win in Standard. But I went 4-0, so can't complain."
 

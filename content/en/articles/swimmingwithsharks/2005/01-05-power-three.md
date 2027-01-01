@@ -1278,7 +1278,11 @@ render_recovery:
   - Yavimaya Coast
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Well that was a long break! I hope everyone reading this had a great holiday season and a happy New Year. For me, January 1, 2005 was as magical a day as they get: after hanging with my new daughter and wife, and hiking around Fort Tyron Park and the Cloisters, and dropping by Starbucks for an iced tea, I sauntered into Neutral Ground late in the afternoon and drafted me some *Champions of Kamigawa*. I chose and sculpted two of the most insane U/W decks I have ever seen... and went a combined 1-5 (see the second part of this article for the much more relevant gaming that was going on in the background). But it was good times.
+
+</div>
 
 Before getting into this week's Swimming with Sharks proper, there is some old business we have to clear up. We had a bit of a puzzle in 2004's last installment: [Throwing it Back One More Time](/en/articles/swimmingwithsharks/2004/12-15-throwing-it-back-one-more-time). The puzzle asked what (additional) deck served as the unique inspiration for my mono-blue deck (and who designed it). I checked the forums: no one got the answer right.
 

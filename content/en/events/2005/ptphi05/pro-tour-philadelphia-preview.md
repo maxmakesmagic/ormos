@@ -77,7 +77,11 @@ render_recovery:
   - Zo-Zu the Punisher
   occurrences: 27
 ---
+<div class="drop-cap">
+
 The Pro Tour pulls into the 30th Street Station in Philadelphia this Thursday, but before the first card is played, it's time to get the lowdown on the stories, players, cards, and decks you should watch for all weekend, from the LCQ to the finals webcast. 
+
+</div>
 
 ![](https://i.ormos.uk/7b/d6/7bd6083b4bd39196ca66b708cb41dacbe1215615c8ba81a6a10614ace483f6cf.jpg)
 

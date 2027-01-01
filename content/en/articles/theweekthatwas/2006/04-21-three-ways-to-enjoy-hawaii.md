@@ -84,7 +84,11 @@ archive_source:
   sha256: d15e2a7c8d3d4fd2b0c4ef73c62ecf47f5db832df235664c757432a443ba2789
 render_recovery: []
 ---
+<div class="drop-cap">
+
 From the Pro Tour-Prague fact sheet:
+
+</div>
 
 > *After and during registration, players will be treated to a traditional Czech Folk evening with music, catered food, and **complementary beer**, wine, and soft drinks. The restaurant will close at 23:00.*
 > 

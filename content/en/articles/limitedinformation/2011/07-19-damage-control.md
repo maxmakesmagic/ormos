@@ -76,7 +76,11 @@ archive_source:
   sha256: 5f35e787d3f622f20312e449a6f888cd752a6a71d8b60a182d9531c6ed84d422
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The experience that you get from playing Core Set Limited is unique in that it allows you to focus (almost exclusively) on your **Magic** fundamentals. Do you know how to [parse through a Sealed pool](/en/articles/limitedinformation/2008/04-15-diving-back-into-sealed)? How about [identifying whether or not a card is playable](/en/articles/limitedinformation/2010/07-27-finding-the-right-home)? Can you [evaluate the worth of an opening hand](https://web.archive.org/web/20110719000000/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li104) based on what else is in your deck? And so on.
+
+</div>
 
 ![](https://i.ormos.uk/fe/18/fe182b2df35303adf5a2d3b4f5d1a7156bd36a705dd2258e5ba33973af885297.jpg)  
 

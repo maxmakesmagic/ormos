@@ -73,7 +73,11 @@ render_recovery:
   - Pernicious Deed
   occurrences: 52
 ---
+<div class="drop-cap">
+
 As those who were having their Battle of Wits lists deck checked watched on, the competitors in this match shuffled up in silence. Both players have played in many Tours and have emerged as true professionals. Where younger, more care-free players would engage in witty banter and wear the game state on their faces, these two were all business. A majority of the words spoken might have been "go" as both took everything in stride and kept their heads in the game.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/16/66/16668a14ed6cdd3b653abbea99560103f94f25dcff4cb90300d2d6cbbee0da02.jpg"></div><div><i>Veterans of the game, Jeff and Itaru played on in quiet concentration.</i></div></td></tr></tbody></table>
 

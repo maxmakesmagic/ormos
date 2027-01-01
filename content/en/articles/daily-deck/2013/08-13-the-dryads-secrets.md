@@ -103,7 +103,11 @@ render_recovery:
   - Rolling Temblor
   occurrences: 57
 ---
+<div class="drop-cap">
+
 One of the sweetest cards I've had the pleasure of playing with is Quirion Dryad, and I've played with it in formats ranging from Vintage to Standard, hitting most of the formats in between. If a good Dryad deck untaps with a Quirion Dryad in play, it usually spells doom for its opponent in a few short turns, growing Dryad to an unreasonably large number. 
+
+</div>
 
  ![Quirion Dryad](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Quirion%20Dryad&options=) 
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: 06657416b57a7d22b5dae06a6e2388915ffd23a7d260dd95e3006616adddad90
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Mark Zug's **[Pegasus Stampede](https://web.archive.org/web/20041203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pegasus+Stampede)** from the *Exodus* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/3d/5a/3d5acfed58b03cdd6133cfb253c74571e7116564207493b1744c9911a8ca57a9.jpg)
 

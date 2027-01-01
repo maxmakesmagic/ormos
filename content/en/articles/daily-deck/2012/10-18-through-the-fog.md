@@ -98,7 +98,11 @@ render_recovery:
   - Witchbane Orb
   occurrences: 34
 ---
+<div class="drop-cap">
+
 Welcome back to Daily Decks! This week, we are taking a look at the results from the 2012's. Today, we feature a list from my home state of Colorado! Eric Weeden showed up to the tournament with an old favorite that has been absent from Standard for quite a while: Turbo Fog. 
+
+</div>
 
  ![Otherworld Atlas](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Otherworld%20Atlas&options=) 
 

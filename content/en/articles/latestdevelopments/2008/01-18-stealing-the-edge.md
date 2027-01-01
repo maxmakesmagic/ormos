@@ -276,7 +276,11 @@ render_recovery:
 
 <table><tbody><tr><td>&#10;<div><a href="https://web.archive.org/web/20080107094126/http://www.wizards.com/default.asp?x=magic/morningtide/home&amp;dcmp=ILC-MTGRGNMOR"><img alt="Click to learn more about the Morningtide Pre-Release!" src="https://i.ormos.uk/9e/a9/9ea950ed398b8f28891a42955390250f1d10223542d39ce621fb2ff799e3fd1b.jpg"></a></div>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 If you were a powerful planeswalker in a magical duel, and you could summon any kind of Rogue to help you, what would you want it to do? Well, what Rogues do best is theft, trickery, and sabotage. And enemy duelists' most powerful weapons are their spells. So the best thing a Rogue could do to help me would be to steal my opponents' spells. Then it would also be good if my Rogue used those stolen spells against them. And it would be really helpful if the Rogue countered their spells. Oh, and I'd want the Rogue to repeatedly punch my opponents hard in the face while doing it. And I'd want this Rogue to be really cheap, like two mana. In fact, I'd want the most efficient blue weenie I could possibly have: 2/2 for two mana with two relevant creature types.
+
+</div>
 
 To sum it up, I'd want a Rogue exactly like this:
 

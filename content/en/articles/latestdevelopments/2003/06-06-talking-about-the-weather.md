@@ -86,7 +86,11 @@ render_recovery: []
 ---
 *Randy's on vacation this week, so Paul Barclay, a fellow R&D member, has graciously agreed to pinch-hit...*
 
+<div class="drop-cap">
+
 A couple of times each week, one of the **Magic** designers will wander over to my desk and try to start a conversation about the weather. Then, about halfway through, they slip in their newest idea for a card. Usually it’s something totally crazy that wouldn’t work in a million years (remember [Artificial Evolution](https://web.archive.org/web/20030606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artificial+Evolution)?), and I have to be quick to point out where they’ve gone wrong. If I’m not fast enough, the card makes it into a set, and is inflicted on the unsuspecting public.
+
+</div>
 
 It always surprises them when I simply say, “Yes, no problem, that card’s fine.”
 

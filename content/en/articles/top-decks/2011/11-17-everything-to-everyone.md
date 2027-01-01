@@ -243,7 +243,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 By the time you are reading this, the 2011 World Championships will be mere hours away. Some of the best players in the world—joined by some of the greatest players of all time—will battle it out across four days and multiple formats. For singles competitors, Worlds is a three-format tournament, combining Modern, *Innistrad* draft, and of course the Standard format over a three-day period. At the end of the three Swiss formats, we will cut to a Top 8, who will determine the 2011 World Champion via single-elimination Standard play.
+
+</div>
 
 [![](https://i.ormos.uk/37/ca/37cabd8bfe4bdfd9a58845f9fe073ff45f6ee2ba46cd26b3136a6fe4a02a140f.jpg)](https://web.archive.org/web/20111117000000/http://staging.wizards.com/Magic/TCG/Events.aspx?x=events/magic/worlds)
 

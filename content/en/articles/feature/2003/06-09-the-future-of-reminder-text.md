@@ -77,7 +77,11 @@ archive_source:
   sha256: 4e65ac3cc79f1e324c1d79c61b7a8ecadb7b787c9b644cd179e104dc2c2f848b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A couple of weeks ago at [E-3](http://www.e3expo.com/), Wizards of the Coast gave away a [promotional card](/en/articles/arcana/2003/05-20-e-3-promo-card) that has generated quite a bit of buzz:
+
+</div>
 
 [![Two-Headed Dragon E-3 Promo Card (signed by artist Sam Wood) (click for reverse)](https://i.ormos.uk/04/6d/046d77e488989096ef366da28d938654500ba9936b836d7d1cc99e56b5fd4d94.jpg)](https://web.archive.org/web/20030609000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=global/images/mtgcom_arcana_350_pic2_en.jpg)
 

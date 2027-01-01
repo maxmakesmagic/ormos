@@ -77,7 +77,11 @@ archive_source:
 ---
 ![](https://i.ormos.uk/c2/38/c238093ad1217c248aa1b0ce24caf9abba0af01c526c55685e5905fa285afbdd.jpg)  
 
+<div class="drop-cap">
+
 So *Conflux* is out, filling in gaps in your *Shards of Alara*–era three-color decks and seeding your fertile mad-scientist subconscious with dreams of all-new archetypes. It's a funny thing we do, isn't it? Watching **Magic** sets come out, wondering how they will play and what they will do for our decks? It reminds me of those science competitions where they give you a brown paper sack full of rubber bands, dowel rods, and paper clips, and your job is to MacGyver together a device capable of moving a marble from point A to point B, or sheltering a chicken egg, or whatever. But instead of cushioning eggs, we have to defeat enemy planeswalkers. And instead of paper clips, we have "turn your hands into the head of a monstrous dragon, utter the ancient battle cry of a forgotten warlord, and unleash a torrent of skin-disintegrating flame on your enemies."
+
+</div>
 
 ![](https://i.ormos.uk/34/a5/34a5534076ec9b78a138b47806edf18cf7b3a51152116048091e9a167fd77075.jpg)  
 

@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 While a **Magic** set is being created, it's not uncommon for a card's rules text to change, which can impact flavor text. Re-worded rules text and added reminder text can crowd out those italicized gems o' wisdom, so occasionally even brilliantly-written flavor text, sadly, has to go. 
+
+</div>
 
 But sometimes that flavor text gets rescued.
 

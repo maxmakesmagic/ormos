@@ -1110,7 +1110,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to Scry Week! 
+
+</div>
 
 This week on Swimming With Sharks we will be exploring scry, which is one of my favorite keyword abilities in the game. If you've been reading my articles for any amount of time, you know that *Visions*, with its Impulses and Man-o'-Wars (relatively unexciting but also inexpensive spells), has long been my favorite set, and that I love to puzzle every last iota of value out of Constructed decks... as well as the cards that make them up. Scry, which is undercosted to the point of being essentially un-costed and attached to serviceable, workmanlike cards, is a perfect intersection of both ideals.
 

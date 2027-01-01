@@ -88,7 +88,11 @@ archive_source:
   sha256: ed65e2cc66c63368955e85ee4d604bfdfc618187cdd1870284034811dee24128
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ask an old kithkin alchemist what to do about faeries, and her first recommendation would be, "Just stay away from them. Their games only lead to trouble." If you prodded her for more practical remedies, she might recommend an elixir concocted of thyme and bitterblossom petals, the scent of which on your breath might distract them from their mischief for long enough for you to divert their tricks to someone else. But her ultimate suggestion would be this:
+
+</div>
 
 "Shackle your dreams—lock them tight in your head with all the determination you can muster—for the fae are jealous of them, and whisk them away like thieves for their master."
 

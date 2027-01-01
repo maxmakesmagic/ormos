@@ -52,7 +52,11 @@ archive_source:
   sha256: b719cb6956f8b5183f5151befaabda45d0a8cc9715a56d2b862d1381e059b6a3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 So you're on your way to the Pro Tour in Nagoya. Going halfway around the world? Get happy, because Nagoya is one of Japan's better kept secrets. It doesn't have the wild, prolific tourist public-relations machine behind it like Kamakura or Kyoto, but it's a happening city with numerous things to do besides playing **Magic** with the world's best. 
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>Pro Tour-Nagoya!</b>&#10;      <br> Brian David-Marshall breaks down the anticipated field at <a href="/en/events/2005/ptnag05/pro-tournagoya-preview">Pro Tour-Nagoya</a>, featuring 15 rounds of Rochester Draft.</td>&#10;  </tr>&#10;</tbody></table>
 

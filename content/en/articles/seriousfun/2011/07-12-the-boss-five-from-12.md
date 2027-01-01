@@ -200,7 +200,11 @@ render_recovery:
   - Cloud Spirit
   occurrences: 175
 ---
+<div class="drop-cap">
+
 For the uninitiated and unaware of my over-the-top excitement, I *love* new **Magic** sets. Everything from the buzzing interest of players to the crack-and-sniff ritual of opening a new booster pack, getting into the latest set is an ever-present desire I carry to every set release.
+
+</div>
 
 While some of you are much more particular about what sets excite you, and why they're specifically exciting at all, I have a different attitude. Thanks to a somewhat (but probably not) unique combination of adoration of commons, love of singleton formats, and desire to play with the biggest and boldest of spicy **Magic** cards, sets are veritable treasure troves of awesome for me.
 

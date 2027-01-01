@@ -67,7 +67,11 @@ archive_source:
   sha256: a75e1562642aacad9ef018d20f4ca12ade4fa13d2526efa242234d8278903fcb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Commander is many things, but above all, it's social.
+
+</div>
 
   
   

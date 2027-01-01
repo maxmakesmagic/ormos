@@ -82,7 +82,11 @@ render_recovery: []
 
 [Download **Magic Online**](https://web.archive.org/web/20140609000000/https://accounts.onlinegaming.wizards.com/) 
 
+<div class="drop-cap">
+
 It's very nearly time for [Time Walk](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Walk), because [Black Lotus](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) is back, as is [Ancestral Recall](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall). Soon, you'll get to make the most of the Moxes.
+
+</div>
 
 The anticipation is killing even us, so to kick off *Vintage Masters* Week, we're already looking ahead to the Prerelease, which begins this Friday, June 13, at 10 a.m., and continues on through Monday, June 16.
 

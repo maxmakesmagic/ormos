@@ -87,7 +87,11 @@ render_recovery:
   - Bull Rush
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Remember the hurda? They were a large pack animal we saw in *Zendikar*:
+
+</div>
 
 
 

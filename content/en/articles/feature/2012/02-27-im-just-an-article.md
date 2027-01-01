@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/51/38/513861debf46e8a5a63a5cc3bdba316cf03b4373ed252623eedc0d7bc67a2f13.jpg)
 
+<div class="drop-cap">
+
 There used to be an American TV show called *Schoolhouse Rock*. It was an educational show with different segments teaching kids about the world, science, math, and even the government. My favorite segment that lived on through the years is a song and animated cartoon called "I'm Just a Bill." It was all about explaining the process of how a bill turns into a law through the US House and Senate. It's a feature of the American government most kids couldn't care less about, but someone felt it important to begin explaining the system to kids.
+
+</div>
 
 In that same vein, although not musical and not animated, I'm going to share the process by which an article goes from a writer to your **DailyMTG.com** screen.
 

@@ -92,7 +92,11 @@ render_recovery:
   occurrences: 1
 display_title: The <i>Un</i> Starts Now
 ---
+<div class="drop-cap">
+
 Welcome to the first *Unhinged* Preview Week! That felt good. Let's try that again. Welcome to the first *Unhinged* Preview Week! Still feels awesome. Man, I could probably entertain myself doing this for most of the column, but I think I've used up my allotment of weird columns for the year, so let's get to what everyone wants to hear - the story of the design of *Unhinged*. Oh yes, and I'll preview a card. (And not just any card. One of the most controversial cards of the set.)
+
+</div>
 
 Often during preview columns, I wait to show you the preview card until deep into the article. Not today. I want to use the preview card today to set the tone for what *Unhinged* is going to be. If we'll print this card, who knows what else the set might contain. So without further ado:
 

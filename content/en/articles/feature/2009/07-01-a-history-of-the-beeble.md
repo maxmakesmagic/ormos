@@ -75,7 +75,11 @@ render_recovery:
   - Reveal Orcish Artillery's fate!
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Let's talk about Beebles! You are, of course, familiar with the adorable little guys that appeared in *Urza's Legacy*'s [Bouncing Beebles](https://web.archive.org/web/20090701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bouncing+Beebles) and *Urza's Destiny*'s [Bubbling Beebles](https://web.archive.org/web/20090701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bubbling+Beebles):
+
+</div>
 
 Ah, but do you know where they came from? The answer might surprise you, so let's take a trip all the way back to February 1998 and the cover of *Duelist* #22.
 

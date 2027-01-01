@@ -698,7 +698,11 @@ I think the best Swimming With Sharks pieces I did in 2005 were all in the off-s
 
 * * *
 
+<div class="drop-cap">
+
 Correctly playing your own deck is a difficult enough task. Tim McKenna used to say that it was *almost* okay that Affinity was the best deck because it was so difficult to play perfectly. Every little decision of which land to play down, whether or not to add a counter to AEther Vial, and how many creatures to send into the Red Zone could make a world of difference in terms of card counts and damage resolved. 
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/2d/e1/2de1c29bd1d69691047a8d896160218b24de5a388bbc9341ff839fbc346a0b8b.jpg"><br><i>Before this, there was . . . this.</i></td>&#10;</tr>&#10;</tbody></table>
 

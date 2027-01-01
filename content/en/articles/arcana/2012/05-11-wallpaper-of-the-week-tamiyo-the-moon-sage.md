@@ -71,7 +71,11 @@ archive_source:
   sha256: 1fbd66b45069d90142cb4340e3d77a42169ccaa75b9f7c31cf4cff8629f66cc2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Eric Deschamps's [Tamiyo, the Moon Sage](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tamiyo%2C+the+Moon+Sage) from the [*Avacyn Restored*](https://web.archive.org/web/20120511000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/avacynrestored) set. Enjoy.
+
+</div>
 
 <table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/e9/8b/e98bd88b70eada397187050d92b7e0e5771f2db8e3005791dc65fa84ce347a24.jpg">&#10;							<img alt="Tamiyo, the Moon Sage" src="https://i.ormos.uk/cc/a7/cca7ab18193f4035eeaf2a4cb471921251db929399f4a8c58539e74b81172d77.jpg"></a>&#10;					</td>&#10;					<td> </td>&#10;					<td><div><div><img alt="Tamiyo, the Moon Sage" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Tamiyo%2C+the+Moon+Sage"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 

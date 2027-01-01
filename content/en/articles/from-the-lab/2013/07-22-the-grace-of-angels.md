@@ -123,7 +123,11 @@ render_recovery:
   - Thune
   occurrences: 147
 ---
+<div class="drop-cap">
+
 With ***Magic** 2014* having just hit shelves this weekend, it's prime deck-building season. Players across the globe are experimenting with the new cards, trying to discover the next big thing. Of course, here at the Lab, experiments are our specialty, and I've suspended a couple of the set's rares in a plasmatic oxidative solution for further testing. My experiments yielded some intriguing results, and I'm happy to share them with you today. 
+
+</div>
 
 ![](https://i.ormos.uk/1a/8f/1a8f77e3a7df2d92e483e366ea2a98215a4062dab9018ea8f0a5ad589b21ea0a.jpg)
 

@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
+<div class="drop-cap">
+
 News flash—Faeries is awesome. The "flash"-y squad of [Mistbind Clique](https://web.archive.org/web/20110127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique), [Spellstutter Sprite](https://web.archive.org/web/20110127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellstutter+Sprite), [Vendilion Clique](https://web.archive.org/web/20110127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique), and sometimes [Scion of Oona](https://web.archive.org/web/20110127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scion+of+Oona) continued their butterfly-winged travels through the land of Extended success this past weekend, leading all archetypes in the Top 8 of Grand Prix Atlanta.
+
+</div>
 
 ![](https://i.ormos.uk/4f/d0/4fd0c720f8c3be1342f25f11782e70792290ced9834a7a85ed665d4fb0c453ba.jpg)
 

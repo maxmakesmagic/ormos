@@ -70,7 +70,11 @@ archive_source:
   sha256: 2e0342fe509afb0ca8facfb2e153b29c34f56bc776c463ff40431bf52f1fa14f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Sometimes you just want to look at a cute little gnome, you know? But we like to stay current around here and there aren't any gnomes in *Rise of the Eldrazi*. What to do? Well, luckily for us, *Urza's Saga* hit **Magic Online** a little over a month ago. And we've been shockingly negligent in showing you some of the cool tidbits from *that* set!
+
+</div>
 
 We shall start with a cute gnome. Let's say you wanted to show something that a mage would use to keep track of time. You'd probably end up with [Metrognome](https://web.archive.org/web/20100517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metrognome)!
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: 4f59cce85e3aa2d47688c8a8f41a43295e0c889aa66ac3cfb0a494a3707bbf65
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Coming into Round 10, both Stuart and Dan are sitting comfortably on 7-2 records. Stu is playing the [Magnivore](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magnivore) deck he's championed for what seems like an age, Dan is hoping to get the jump with a Zoo deck packed with efficient weenies and burn.
+
+</div>
 
 Stu won the die roll, and kicked things off with a tapped [Steam Vents](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steam+Vents). Dan had the turn one [Kird Ape](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape), but sadly had to take pay 2 life to cast it without even getting a [Forest](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) for his trouble, with [Sacred Foundry](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Foundry) coming down to pay for the monkey. This gave Stu a moment's pause, before he dropped an [Island](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) and played [Pyroclasm](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm), taking out the 1/1 Ape before Dan could play a [Forest](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest). Dan untapped for turn 2, then laid an untapped [Temple Garden](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+Garden).
 

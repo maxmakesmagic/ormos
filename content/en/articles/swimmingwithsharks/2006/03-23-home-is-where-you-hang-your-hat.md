@@ -1126,7 +1126,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 You know all those times you try to access **magicthegathering.com**, or any less entertaining and informative website really, and the Internet seems a wee bit slow? Sorry about that. It's me. Blame your old pal michaelj. Send hate mail to… Actually, there is a perfectly good forum link. So anyway, Wizards of the Coast has this eminently useful site application called [Gatherer, The Official **Magic: The Gathering** Card Database](https://web.archive.org/web/20060323000000/http://gatherer.wizards.com/). Via Gatherer, you can plug in whole card names, or just bits of cards names, or halfway remembered snippets of card text, and *wham*! Gatherer will tell you whatever you need to know. You can also toggle between different search parameters and leave the term field blank, and Gatherer will *still* reveal the secrets of the (**Magic**) universe to you! For example, I can just select format=Standard and card type=Lands and *bam*! Gatherer shows me that there are sixty different kinds of lands in the current relevant format. *Thank you ma'am Gatherer*.
+
+</div>
 
 If you are wondering why the site is sluggish once in a while, it's me. I do about a million queries on Gatherer per day.
 

@@ -54,7 +54,11 @@ render_recovery:
 
  
 
+<div class="drop-cap">
+
 Nine rounds of *Theros* block Sealed Deck have come and gone, and at the end of Day One here at Grand Prix Atlanta, only five players remain at the top of the standings with 9-0 records.
+
+</div>
 
  
 
@@ -731,7 +735,11 @@ Will these players propel their already stellar start with a solid performance i
 
  
 
+<div class="drop-cap">
+
 Although the actual Grand Prix doesn't begin until Saturday morning, there is a lot going on in the halls the night before. Side events are running, vendors are making sales and Grand Prix hungry players are battling it out for byes in Grand Prix Trials.
+
+</div>
 
  
 
@@ -782,7 +790,11 @@ You try and decide, and we will post updates with solutions to the sealed puzzle
 
  
 
+<div class="drop-cap">
+
 For many players, including those on the Top 25 Rankings, a Grand Prix in Atlanta simply meant staying for an additional week after Pro Tour *Journey into Nyx*, which also took place in the peach state's capitol. For others, a few days back home, whether it was for rest or for work, was the intermission between these two events. For many, a short (or long) drive or a flight was how they'd make the trip into town for this weekend's Grand Prix.
+
+</div>
 
  
 
@@ -815,7 +827,11 @@ Grand Prix Atlanta marks Taylor's third ever Grand Prix, his first being in Okla
 
  
 
+<div class="drop-cap">
+
 One of the most interesting things about new limited sets is how people value the cards in it. You might think that the best players figure out all the secrets in their testing for the Pro Tour. But in reality even the games best change their minds about the cards as they play more with them. Some of the cards turn out to be worse than they thought and some perform way better than suspected. We took the opportunity to ask some of the limited specialists about their hits and misses from *Journey into Nyx*.
+
+</div>
 
  
 
@@ -853,7 +869,11 @@ When it comes to the disappointing performers from *Journey into Nyx* the consen
 
  
 
+<div class="drop-cap">
+
 As per tradition, one of the 1298 players in the room was presented with a Sealed Pool that we had access to. While that player's deck has already been built, we are not ready to reveal it just yet. Instead, we offer you that player's Sealed pool.
+
+</div>
 
  
 
@@ -875,7 +895,11 @@ With some powerful White cards – including the devastatingly fast [Fabled Hero
 
  
 
+<div class="drop-cap">
+
 Swedish powerhouse Denniz Rachid might be known for making the top 8 at both Pro Tour *Dark Ascension* and *Avacyn Restored* a few years back. But what few people know is that his combined limited record at those events was 11–1, certainly making him a limited specialist. Although he admits not getting in as much draft and sealed deck practice as he used to, it was with familiar moves he took on our exercise pool to build a deck of it.
+
+</div>
 
  
 
@@ -996,7 +1020,11 @@ Finally, after tinkering with the Green/Blue build, Denniz took a final glance a
 
  
 
+<div class="drop-cap">
+
 While different pro players might have the same view of how a sealed deck pool should be built, they certainly have different methods of getting there. If anyone is a thorough sealed deck builder it is Dutch Hall of Famer, and recent PhD graduate Frank Karsten, who was next up to dissect the pool in our sealed deck build exercise.
+
+</div>
 
  
 
@@ -1101,7 +1129,11 @@ Being the analyst he is, Frank took a good look at other color combinations, eve
 
  
 
+<div class="drop-cap">
+
 The players barely had time to enjoy their three byes as action started here in Atlanta. Fresh off a fourth round win each, round five saw friends Tom "the boss" Ross and brewmaster Conley Woods square off for a shot at day two and the continuing hunt for Pro Points.
+
+</div>
 
  
 
@@ -1183,7 +1215,11 @@ In the end, it turned out that Woods mana accelerant [Sylvan Caryatid](https://w
 
  
 
+<div class="drop-cap">
+
 Swedish pro Denniz Rachid has amassed 21 Pro Points going into this weekend, but at this stage, his chances of hitting Platinum are low. While he still has a couple of Grand Prix slots that could add points to his overall total, he will need a Top 8 or better at Pro Tour **Magic** 2015 if he wants any shot of hitting Platinum once more.
+
+</div>
 
  
 
@@ -1241,7 +1277,11 @@ And with that, Stern began to climb back into the game. Arbiter netted Stern not
 
  
 
+<div class="drop-cap">
+
 Earlier today, we posted the Sealed pool of a mystery player who is playing in this Grand Prix. You had a chance to build a deck from that Sealed Pool, as this player did. Now, take a look at the deck this player decided to sleeve up for today's nine rounds of Limited.
+
+</div>
 
  
 
@@ -1335,7 +1375,11 @@ Going into the ninth and final round of the day, Duke sits at 6-2, having just d
 
  
 
+<div class="drop-cap">
+
 Although the Grand Prix is running late, most players were still hungry for victory. Especially those who has to win their last match to end the day with a 7-2 record and make it to Day Two. As it turned out a lot of big names had their back against the wall as they shuffled their decks for the last time of today and battled it out.
+
+</div>
 
  
 

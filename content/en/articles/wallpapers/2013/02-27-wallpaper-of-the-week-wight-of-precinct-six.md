@@ -63,7 +63,11 @@ archive_source:
   sha256: b1a2781743052769f6ac788d9ec3b9c742da9b08f5ff9949fb4967366ea31478
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Ryan Barger's [Wight of Precinct Six](https://web.archive.org/web/20130227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wight+of+Precinct+Six) from *Gatecrash*. Enjoy.
+
+</div>
 
 We’ve added a new graphic for Twitter headers. It downloads as a zip file as it also includes a new icon template which can be used to go along with this wallpaper.
 

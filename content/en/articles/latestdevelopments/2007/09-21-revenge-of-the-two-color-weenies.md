@@ -141,7 +141,11 @@ render_recovery:
   - here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello! I'm happy to see that Doran, the Siege Tower, the card I [previewed last week](/en/articles/latestdevelopments/2007/09-14-gnarls-barkley), received such a warm welcome and such positive reactions. The Siege Tower told me to tell you he's happy too. The card I'm previewing today was also made during development, this time to give the *Lorwyn* tribes a powerful foundation for aggression and consistency. I'll show how two-color weenie decks of the past desperately wanted this foundation and would have killed to get it. I'll show this week's preview card, give some tips for how to put it into decks, talk about developing it, and then hit some cool final side effects.
+
+</div>
 
 As Mark Rosewater explained [this past Monday](/en/articles/makingmagic/2007/09-17-lorwyn-at-all-costs), each of the eight Lorwyn tribes ranges across multiple colors. Here are those color combinations again:
 

@@ -119,7 +119,11 @@ render_recovery:
   - Spreading Seas
   occurrences: 194
 ---
+<div class="drop-cap">
+
 I wrote about an exciting new combo deck built around Pyromancer Ascension [last week](/en/articles/buildingonabudget/2010/07-21-pyromancer-ascension). I knew the deck was very powerful and I played a version of it at a 296-player Pro Tour Qualifier in Edison, New Jersey. I made a few play errors in round one and lost to a Mono-Red player. I rallied and won my next seven matches in a row. I drew into Top 8 and won my quarter and semi-final matches without dropping a game. I made some play mistakes in the finals and my opponent played exceptionally well. I was a bit upset with myself over the play mistakes, but it was exciting to do so well with a deck that was originally designed for my column. 
+
+</div>
 
 ![](https://i.ormos.uk/d8/75/d875ef1e63d0acd0223bbd65e5ffaf1be32a69125f8617eae43039db20085653.jpg)
 

@@ -80,7 +80,11 @@ render_recovery: []
 
 *In the interview Jon talks pretty frankly about his love for **Magic**, his early days on the Pro Tour, and what is like to have your life turned into a book. I hope you enjoy it as much as I enjoyed getting the opportunity to write it.*
 
+<div class="drop-cap">
+
 In the days before Kuala Lumpur, I sent an email to Jon Finkel about how Olivier Ruel was closing in on his career Pro Point total. Jon's reply?
+
+</div>
 
 "I guess I will just have to win this Pro Tour then."
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: 024aae451a7e140a7bcc3055ae721e41a9bfddc144f82f6b51b561ca8ebd9775
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's only Round 1, and we already get a fantastic matchup: Team China, headed by 2009 Worlds Team Champion Bo Li, against the defending champions, Chinese Taipei, headed once again by Tzu-Ching Kuo.
+
+</div>
 
 Li was quick to sing the praises of his teammates. Yi-Liu Liu is their backup ace, with over ten years experience and multiple stabs at the Pro Tour, most recently starting 6-0 at Pro Tour *Return to Ravnica*. Han Bing is their journeyman looking to break through, still smarting from a disappointing Top 32 finish at Grand Prix Shanghai after starting out 9-0. Last is the youngster, Huaiyuan Mu, who's only been playing two years and is proud to have have earned a national team appearance to start his resume. 
 

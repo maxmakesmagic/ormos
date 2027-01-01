@@ -76,7 +76,11 @@ archive_source:
   sha256: d5e6048dddec137f4a1a1fa4b9438c84b88cbd0411d50830bc31a26b8877d52e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week I'll be following up on [last week's article](/en/articles/limitedinformation/2005/05-31-saviors-first-look) where I took a look at the first half of the new *Saviors of Kamigawa* set. Today it's the turn of the red and green cards as well as the remainder of the set. Once again, I'm only commenting on these colours with regards to limited play. For constructed comments you'll need to check one of the other columns on our site.
+
+</div>
 
 ### Red
 

@@ -74,7 +74,11 @@ render_recovery:
   - Blessing of Leeches
   occurrences: 34
 ---
+<div class="drop-cap">
+
 Geoffrey Siron first popped up on the radar at this year's World Championships as a member of the Belgian National Team. He next appeared in the Top 8 of Pro Tour-Columbus with his Blue-green Madness deck. He has kept a low profile since then but after reeling off six straight wins on Day One he was looking good for a second Sunday appearance this weekend.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/e7/38/e7381e45bbc9ccf2d88de6cc7cdb79bb01e945c44437609f7267cd5cf716afc7.jpg"></div><div><i>Oiso had many a bomb, and Siron admitted he didn't like his chances.</i></div></td></tr></tbody></table>
 

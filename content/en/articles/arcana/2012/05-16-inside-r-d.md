@@ -71,7 +71,11 @@ archive_source:
   sha256: fc7e6a791c18e53cac59ba1a0d0b16cfd4ff0fd91f1e35dfbb9a7f62251fe582
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Wouldn't it be neat to sit down with members of **Magic** R&D and talk to them about how they made *Avacyn Restored*? Well, Rich Hagon and Rich Castle have lived that dream! And the result was a series of videos first shown at Pro Tour *Avacyn Restored*. Now the experience can be yours!
+
+</div>
 
 ### Design
 

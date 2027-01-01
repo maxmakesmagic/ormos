@@ -92,7 +92,13 @@ render_recovery:
   - Wayfarer's Bauble
   occurrences: 86
 ---
-![](https://i.ormos.uk/95/a3/95a32962a736bec17ab11127030dc449dbc51fcfea81d79ca26802693f82b1c2.jpg) This is it, the showdown for the C chair. This match featured two great players -- Jin Okamoto has a second place from Worlds 2003, and Kamiel Cornelissen has *two* second place PT finishes (back-to-back events at L.A. and Chicago from the 2000-2001 season). So in addition to the team title being on the line, one of these guys is walking away a champion at last.
+![](https://i.ormos.uk/95/a3/95a32962a736bec17ab11127030dc449dbc51fcfea81d79ca26802693f82b1c2.jpg)
+
+<div class="drop-cap">
+
+This is it, the showdown for the C chair. This match featured two great players -- Jin Okamoto has a second place from Worlds 2003, and Kamiel Cornelissen has *two* second place PT finishes (back-to-back events at L.A. and Chicago from the 2000-2001 season). So in addition to the team title being on the line, one of these guys is walking away a champion at last.
+
+</div>
 
 These players had actually faced each other once before, at the World Championships in Toronto, Canada, where Jin's Oath deck prevailed over Kamiel's White Weenie deck. Portent of things to come? Let's find out!
 

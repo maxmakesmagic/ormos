@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Last week, [I previewed the top five decks](https://web.archive.org/web/20140228000000/https://magic.wizards.com/en/articles/archive/top-decks/mastering-modern-2014-02-21) going into [Pro Tour *Born of the Gods*](https://web.archive.org/web/20140228000000/https://magic.wizards.com/en/events/coverage/ptbngs14), and we saw those decks and plenty more on **Magic**'s biggest stage. Luckily for us, the post–Pro Tour metagame is an interesting beast in its own right, and with [Grand Prix Richmond](http://www.magicgp.com/) fast approaching, I want to take a look at some of the other awesome decks Modern has to offer. Sadly, the deck I played is not one of them, as sleeving up [Valakut, the Molten Pinnacle](https://web.archive.org/web/20140228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Valakut%252C%2Bthe%2BMolten%2BPinnacle)s, [Primeval Titan](https://web.archive.org/web/20140228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan)s, and [Scapeshift](https://web.archive.org/web/20140228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift)s did not end up being very well-positioned for this tournament. I still have time to figure out something awesome to play next weekend, and it may well be one of the decks I'm about to take a look at. 
+
+</div>
 
 ### Pyromancer Storm
 

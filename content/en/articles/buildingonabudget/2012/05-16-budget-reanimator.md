@@ -118,7 +118,11 @@ render_recovery:
   - Ponder
   occurrences: 153
 ---
+<div class="drop-cap">
+
  *Its footsteps of today are the lakes of tomorrow.* 
+
+</div>
 
   
 

@@ -100,7 +100,11 @@ render_recovery:
   - Zealous Conscripts
   occurrences: 39
 ---
+<div class="drop-cap">
+
 As Standard continues to settle into place, we continue to see an influx of midrange strategies taking hold of the format. The range of these decks is certainly wide, but they are all slower than traditional aggro decks and faster than traditional control decks. This leaves a lot of cards and decks fighting for spots in the metagame, often knocking out other cards of similar power levels. For example, with Thragtusk picking up so much popularity and Restoration Angel working so well with it, Huntmaster of the Fells has fallen a bit out of favor, just for space reasons. But as Jun.I on **Magic Online** might have asked, [why not just run 'em all](https://web.archive.org/web/20130412004634/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/4520479&tablesort=2)? 
+
+</div>
 
  ![Angel of Serenity](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Angel%20of%20Serenity&options=) 
 

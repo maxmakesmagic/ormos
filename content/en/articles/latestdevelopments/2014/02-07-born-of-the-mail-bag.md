@@ -86,7 +86,11 @@ archive_source:
   sha256: 03d79eb53d6960fc9eab53dd8f2fd80b1b793594eacc22034e94916a8b11870f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I hope everyone enjoyed the *Born of the Gods* Prerelease. I am very happy with how the set plays in Limited, and I believe that it has quite a few great cards to add for Standard. If you want to see how, *Born of the Gods* [Super Sunday Series Finals](https://www.facebook.com/notes/magic-the-gathering-grand-prix-super-sunday-series/magic-the-gathering-grand-prix-super-sunday-series-finals-information/354934954637618) will be held at Wizards of the Coast's offices—so tune in to [Twitch.TV](https://web.archive.org/web/20140207000000/https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93amsterdam-standard-qualifier-season-top-8-decklists) to see the coverage.
+
+</div>
 
 But, I'm not here to talk about that right now—I'm here to answer questions sent in by readers by email or Twitter. If you have a question that you would like to get answered in a future mailbag, send them to me by clicking on "Email Sam" at the bottom of this article.
 

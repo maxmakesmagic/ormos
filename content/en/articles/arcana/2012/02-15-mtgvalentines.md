@@ -68,7 +68,11 @@ archive_source:
   sha256: 19421ce5b3db748e639dfdc666ae68e80650babe39505c31441b8ef8ff4b0ca5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 At 8:41 AM yesterday, Community Manager Mike Robles used the @wizards\_magic Twitter account to tweet [this](https://twitter.com/#!/wizards_magic/status/169461272826490881):
+
+</div>
 
 > ![](https://i.ormos.uk/57/32/5732d5f2b0800849d7623a46e8ad35c9c902749fc93282160d6811c21a36f7e0.jpg)
 > 

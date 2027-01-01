@@ -510,7 +510,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello everyone, and welcome back to Building on a Budget! [Last week](/en/articles/buildingonabudget/2008/01-16-intruder-alert-part-1-of-2) I built a budgetized version of an Intruder Alarm / infinite Elves and Saprolings deck, and played it in the casual room. In this week's article, we're going to explore the options for building a decent sideboard for this deck.
+
+</div>
 
 One of the greatest resources on **magicthegathering.com** is the [Magic Academy](https://web.archive.org/web/20080117111526/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=MagicAcademy). The Magic Academy, spearheaded by then-editor of **magicthegathering.com** Ted Knutson, was designed to teach people all about the game of **Magic** from the ground up. The series was started by Ted, and soon taken over by Pro Tour Player Jeff Cunningham. Without hesitation, I say that Jeff's work on the **Magic Academy** was some of the most important writing ever done about **Magic**. 
 

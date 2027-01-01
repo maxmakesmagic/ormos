@@ -135,7 +135,11 @@ render_recovery:
   - Traitor's Roar
   occurrences: 106
 ---
+<div class="drop-cap">
+
 Hello, and welcome back to the Lab. Please kindly follow me to the Observatory (yeah, I've got all sorts of amazing rooms in my lab) and take a look through my latest invention, the **Magic** Futurescope. This gizmo was designed to (what else) look into **Magic**'s near future. Sorta like an Infiltration Lens, but for **Magic**. Anyway, you know what it told me?
+
+</div>
 
 ![](https://i.ormos.uk/98/df/98df40e5cb0649063872e366e0eada473c47f4d8093370f9ff4a02f200c2790b.jpg)
 

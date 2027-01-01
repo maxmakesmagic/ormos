@@ -70,7 +70,11 @@ archive_source:
   sha256: ddbfaea665643ac46df1dcffea173c395c07dd51eaf74fb37e37d0d015e6e4a7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Tomoharu Saito is the Grand Prix–Singapore champion! The 2007 Player of the Year used Naya Zoo to take the championship title, conquering the Extended format for at least one weekend. Of course, you don't have to take Decks of the Week's word for it. Check out all the details from the event [in the official event coverage](/en/events/2009/gpsin09/saito-slaughters-singapore).
+
+</div>
 
 The Pro Tour Qualifier–Honolulu season is winding to a close with just a few weeks to go. The Pro Tour host city had its very own PTQ, sending in Top 8 lists for all to share. Make sure to check out Albuquerque, back-to-back events from Roanoke, Winnipeg, and more! If you're looking for a PTQ near you, check out [the official PTQ schedule](/en/events/2009/honolulu09-qualifiers/pro-tourhonolulu-2009-qualifiers).
 

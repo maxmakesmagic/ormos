@@ -77,7 +77,11 @@ render_recovery:
   - Surging Flame
   occurrences: 1
 ---
+<div class="drop-cap">
+
 T*erisiare, the island continent that was home to the Brothers’ War and the Ice Age, is in a state of rebirth known as the Thaw. The icy shell that encased the continent is melting away. Most of the inhabitants of Terisiare rejoice as the ice gives way to warmth and the rebirth of the land. But, in this time of great change, there are some who see it as a time to angle for power: a secretive society of mages poised to shroud the continent with their icy brand of magic.*
+
+</div>
 
 ### *COLDSNAP* SEALED DECK TOURNAMENT I
 

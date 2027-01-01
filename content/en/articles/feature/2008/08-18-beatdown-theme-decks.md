@@ -64,7 +64,11 @@ Aerodoom](#deck2)
 
 <h3 id="deck1"><img src="https://i.ormos.uk/88/37/88374953198bcf1b19dc1ec104de1bf6b0bc3d340645646ac27a0c0aa4fdce17.jpg" alt="">Ground Pounder</h3>
 
+<div class="drop-cap">
+
 There's a very old saying about **Magic** creatures: bigger is better! Who can argue with that? The bigger your creatures, the better they pound your opponent into mush. High toughness makes them hard to kill with damage and makes them tough to block effectively, because often it takes more than one blocker to destroy them. High power means they deal massive amounts of damage to your opponents, giving them precious little time to find a way to get rid of the fatties before they lose.
+
+</div>
 
 Gigantic creatures are what the "Ground Pounder" deck is all about. It contains some of the biggest, baddest creatures ever to stalk the planes of Dominia. The deck is designed to get you to the stage of the game where you can drop these creatures onto the table and toll them right into your poor opponent.
 
@@ -100,7 +104,11 @@ When you're playing against the "Aerodoom" deck, keep these things in mind: (1) 
 
 <h3 id="deck2"><img src="https://i.ormos.uk/f9/26/f926a358bba4d2ee4ca5790f541647ff7d9c2c2c31b0693107221c7df465373b.jpg" alt="">Aerodoom</h3>
 
+<div class="drop-cap">
+
 When you think of big creatures in blue and black, what leaps to mind? Flying, of course. Both colors have really giant creatures that deal a lot of damage and can't be blocked by your opponent's landlocked monsters.
+
+</div>
 
 It's no surprise, then, that we've loaded "Aerodoom" with big fliers. How do you win with the deck? Survive the early game with removal spells, then take to the skies! Your Drakes, Djinns, and Elementals will have your opponent diving for cover.
 

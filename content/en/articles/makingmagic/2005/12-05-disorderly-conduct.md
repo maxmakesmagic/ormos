@@ -76,7 +76,11 @@ archive_source:
   sha256: 2c669ed4a737974d9cd222cab29dcad70ee235f13958aa4fe8ceb6c8ba9f64ef
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Boros Week! This is the last of the *Ravnica* guild theme weeks and the fourth of ten of the *Ravnica* block guild theme weeks. Come *Guildpact*, I'll dedicate three different weeks to the black/white (the Orzhov Syndicate), red/green (the Gruul Clans) and blue/red (The Izzet). Then as *Dissension* rounds the bend, I'll touch upon black/red (The Cult of Rakdos), green/blue (The Simic Combine) and blue/white (The Azorius Senate). As always I feel obliged to point out that the ten two-color philosophy articles are based on a series of mono-colored philosophy articles I did – on obviously white, blue, black, red and green. ("[Seeing Red](/en/articles/makingmagic/2004/07-19-seeing-red)" has links to the other four, so all you need is that one link to find all five articles.)
+
+</div>
 
 But enough of the past and future. There's no time like the present. And in the present we're talking about red/white (aka The Boros Legion). Note that I'm talking about the philosophy of the intersection of red and white and not about the Boros Legion in particular. You'll have to wait for Matt's column (“Taste the **Magic**”) later this week for that. To explain color pie intersections, I always answer the following questions: 
 

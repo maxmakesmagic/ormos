@@ -43,7 +43,11 @@ archive_source:
   sha256: 031c6b6b7414796783354802016ea676c1ee0595bc53d3b66d533812e0da557c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Richard Hoaen is known in many circles as a Limited master. Ever since Pro Tour-Chicago (January 2003), where he finished in 22nd, he has finished in the top 16 of every single Limited Pro Tour. Add a Top 8 from Yokohama, and he has one of the most impressive Limited resumes of any player today. On top of that, he is currently 5-0 and hasn't lost a single game all day long. With a solid monoblack deck at his fingertips, it seemed like things were unlikely to change ![](https://i.ormos.uk/b2/1a/b21a0ff4e038de262ecbcabe2840f204acc943ca35731445f39723e063d9cb88.jpg)*One player would be saddled with his first loss.*
+
+</div>
 
 If there were one man to stop him Friday, though, it would be Eugene Harvey, former U.S. National Champion and one of the top players in the game. He's on a hot streak Friday with decks packed full of rares, from [Undying Flames](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undying+Flames) to [Jugan, the Rising Star](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jugan%2C+the+Rising+Star), to [Umezawa's Jitte](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte). He's also at 5-0 but doesn't quite have the perfect record; he's dropped two games thus far.
 

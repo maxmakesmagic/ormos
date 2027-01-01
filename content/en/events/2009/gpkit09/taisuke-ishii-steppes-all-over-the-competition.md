@@ -153,7 +153,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 The final point of damage has been dealt here in the southern city of Kitakyushu. Taisuke Ishii, having ridden his Sealed Deck to a perfect Day one record and Soaring Seacliffs to a Top 8 appearance, slew all comers, expertly piloting his aggressive red/white deck through a trap-laden Top 8 that consisted of some of the best Japanese players on the face of the earth. Ultimately, it was the quick and dirty Plated Geopede and Steppe Lynx that did the brunt of the load bearing. Thanks to them, Ishii was able to bear a load of his own, the weight of the trophy he received for besting Masashi Oiso in the finals to become the 2009 Grand-Prix Kitakyushu champion!
+
+</div>
 
   
   

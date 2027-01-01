@@ -103,7 +103,11 @@ render_recovery:
   - Timely Reinforcements
   occurrences: 53
 ---
+<div class="drop-cap">
+
 Gerry Thompson recently wrote about an exciting new Modern combo deck capable of attacking with Primeval Titan on turn two a reasonable portion of the time. That's pretty fantastic, but when you're trying to win on turn two, you obviously don't have a lot of time to set up your combo, so you have to just get lucky to have all the pieces. This means that it's important to have a reasonable backup plan in case you don't have everything, and this deck does a great job of having a reasonable backup plan and powerful synergies throughout the deck. 
+
+</div>
 
  ![Amulet of Vigor](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Amulet%20of%20Vigor&options=) 
 

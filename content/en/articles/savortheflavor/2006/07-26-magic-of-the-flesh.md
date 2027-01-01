@@ -83,7 +83,11 @@ render_recovery:
   - this email link
   occurrences: 1
 ---
+<div class="drop-cap">
+
 At the risk of starting out this week's column with a thud, I want to put a spotlight on a subject that arose from my column last week, “[I Freeze, Therefore I Am.](/en/articles/savortheflavor/2006/07-19-i-freeze-therefore-i-am)” In the last week I have learned through email from a handful of folks that the word Eskimo is not received kindly by those to which it refers. In fact, there is no one people who are actually Eskimo. The term is used to lump together all sorts of northern peoples, like Inuit, Aleutians, Yupic, Sug'Piak, and others. It's a term used only by people outside of these groups, and its use is frowned upon by them. Well, I learn something every day. And today, so do you. Given this enlightenment, I am going to have my editor change the text in “I Freeze, Therefore I Am.” to something that will not ruffle the folks slinging **Magic** cards way up north. Now on with the show.
+
+</div>
 
 The scroll was wrinkled and damp from the sweat on Gjorik's fidgeting, flustered hands. He read it and reread it, switching rooms and seating positions as if the change in angle or lighting would alter the runes long since ingrained in the parchment. The spell was as he had always known it, the way he had cast it countless times before. But this time he knew that it was not enough. It needed an infusion of power, but from where?
 

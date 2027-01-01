@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Craig Wescoe was the first person who seriously suggested building an [Immortal Servitude](https://web.archive.org/web/20130418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Immortal+Servitude) deck in Standard to me, but he was mostly interested in returning a lot of one-mana Humans with [Champion of the Parish](https://web.archive.org/web/20130418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+of+the+Parish) to create a huge creature. Since then, many others have suggested [Immortal Servitude](https://web.archive.org/web/20130418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Immortal+Servitude) for two as a combo engine with [Blood Artist](https://web.archive.org/web/20130418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Artist) and [Cartel Aristocrat](https://web.archive.org/web/20130418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cartel+Aristocrat) or [Bloodthrone Vampire](https://web.archive.org/web/20130418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodthrone+Vampire). 
+
+</div>
 
 ![Immortal Servitude](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Immortal+Servitude)
 

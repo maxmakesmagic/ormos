@@ -65,7 +65,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The [LoadingReadyRun](http://loadingreadyrun.com/) crew brings us their latest episode of Friday Nights where they road trip to Grand Prix Calgary! 
+
+</div>
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23fridaynightsmtg) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun)
 

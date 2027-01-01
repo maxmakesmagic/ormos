@@ -67,7 +67,11 @@ render_recovery:
   - Luminarch Ascension
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Michael Komarck's Luminarch Ascension art from *Zendikar*. Enjoy.
+
+</div>
 
   
   

@@ -59,7 +59,11 @@ archive_source:
   sha256: 74dd1088f997f23e549b347340420da11a3e159a7c54f0aca4e010b43e447624
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is the *Mirage* (and *Ninth Edition*) classic, **[Maro](https://web.archive.org/web/20051014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maro)** by Stuart Griffin. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/2e/0f/2e0f73eb5ae1c0155010fd7908fb59a0d81d3bb87feba346d0219ae6bfbeef07.jpg)
 

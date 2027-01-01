@@ -62,7 +62,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 We are planning some special events for the U.S. Thanksgiving Holiday weekend. We will be introducing the Fallen Angel Avatar as prizes for these events. Events include "Nix Tix" Draft queues, a 6x Standard event, and the first ever Prismatic format Premier Event! The details of all the events are below.
+
+</div>
 
 I hope everyone enjoys these events during the holiday weekend. We are also planning a slate of events for the Christmas Holiday that will offer further opportunities to win a Fallen Angel Avatar.
 

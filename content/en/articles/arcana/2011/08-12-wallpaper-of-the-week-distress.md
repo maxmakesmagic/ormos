@@ -71,7 +71,11 @@ archive_source:
   sha256: 4288a2e87343ee239b18ec47e6067f8d7e3454b86d4a2a0cec3fcc303fa7bf9b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Michael C. Hayes's somewhat disturbing [Distress](https://web.archive.org/web/20110812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distress), from the [***Magic** 2012* Core Set](https://web.archive.org/web/20110812000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2012). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

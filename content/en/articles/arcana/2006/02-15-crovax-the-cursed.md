@@ -155,7 +155,11 @@ render_recovery:
 ---
  ![Crovax the Cursed](https://i.ormos.uk/bd/21/bd21d9dae05ce0e1586917d70255f9c604f8845b6462d40d142545d29113a3e9.jpg) 
 
+<div class="drop-cap">
+
 The card **Crovax the Cursed** represents the cursed nobleman Crovax after he has become transformed into a vampire. And then there's Ascendant Evincar, which depicts Crovax after he's become the evincar of Rath. But that's not all the cards that depict this former *Weatherlight* crewman's bloody history -- not even close.
+
+</div>
 
   
 

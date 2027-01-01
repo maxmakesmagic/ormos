@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: cb60cf0138458031ca6a9cc239183f5f0abc85891b4e1abb83c0eea1eb8f362d
 ---
+<div class="drop-cap">
+
 When you make a pick, you are (usually) taking a card that you believe will make your deck better in some way. It is important to distinguish if that card is going to make the other cards in your deck better, if it is made better because of the other cards in your deck, if it is simply a good card that helps ensure that you will be able to put together a competitive deck (such as a cheap piece of on color removal), or if it is some combination of the three.
+
+</div>
 
 ![](https://i.ormos.uk/e6/31/e631ac46fb8a9b00ae907356bb5a0c16b543ff22bf7a8acd745ada35f836f813.jpg)  
 

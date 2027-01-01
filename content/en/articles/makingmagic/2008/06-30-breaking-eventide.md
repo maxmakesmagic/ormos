@@ -101,7 +101,11 @@ render_recovery:
   occurrences: 2
 display_title: Breaking <i>Eventide</i>
 ---
+<div class="drop-cap">
+
 Welcome to the first week of *Eventide* Previews. I planned to use my column today to preview a cool new card and explain how exactly we determined that *Eventide* was going to be the enemy hybrid set. But when I sat down at my desk and put my mind to it, I had a little problem. My brain didn’t agree with itself. That is, the left side of my brain (the logical, analytical side) and the right side of my brain (the holistic, intuitive side) had slightly different takes on how exactly *Eventide* came to be. Wanting to let every voice be heard, I decided to let each side write its own version of the column.
+
+</div>
 
 This means that there will be two columns today. Click below to read each one.
 

@@ -62,7 +62,11 @@ render_recovery: []
 ---
 ![Tempest](https://i.ormos.uk/b1/6a/b16a66c64e69e82d4dd1bf247dcdf5986a398df4b21b2693bb06b00ab31e0dc8.jpg)  
 
+<div class="drop-cap">
+
 The theme week for December 16-20, 2002 was "*Tempest* Week".
+
+</div>
 
 ### Monday
 

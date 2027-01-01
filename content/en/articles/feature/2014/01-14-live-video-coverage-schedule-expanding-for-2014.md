@@ -84,7 +84,11 @@ archive_source:
   sha256: 9a20bdccddf6d68241e4e2abcefcb2efaa1b4e2def584305675f97efa39490b7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 So you wanna watch some **Magic**? How do forty-three events across thirty-four weekends in 2014 grab you? 
+
+</div>
 
 Over the next twelve months, you'll be able to watch your favorite **Magic** players battle it out for fame, glory, big prizes, and the most elusive invitations in all of **Magic**—seats at the twenty-four-person **Magic** World Championship. All of this action will unfold before your viewing eyes at [Twitch.tv/magic](http://www.twitch.tv/magic) and our coverage partners' channels. 
 

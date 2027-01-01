@@ -76,7 +76,11 @@ archive_source:
   sha256: e55a79c8954308469bd7ac8f3dc34eda7d4b0239c55700b7714841ab16053314
 render_recovery: []
 ---
+<div class="drop-cap">
+
 So let's say you're opening a booster pack of *Shards of Alara*. Maybe it's at the [Prerelease](https://web.archive.org/web/20080909000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases) a few weeks from now, or a [Launch Party](https://web.archive.org/web/20080909000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/releases) the week after that, or sometime later when you get the chance.
+
+</div>
 
 You're not playing Pack Wars this time, [like I did a few weeks ago](/en/articles/seriousfun/2008/08-26-that-new-card-smell). No, this is one of your first packs of the new set, so you crack it open and savor every card. One by one, you read the commons, then the uncommons. (I can't tell you anything about those yet, but a few of my colleagues will be doing exactly that later this week.)
 

@@ -87,7 +87,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to Level Four Judge John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20060624000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20060624000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 Last weekend the largest Pro Tour in the ten-year history of the Pro Tour hit Charleston like a hurricane. Actually, it was more like a tsunami, with two Japanese teams making the Top 4, and Kajiharu80 taking home the triple trophies. First a few questions from the Pro Tour floor, and then on to questions from mere mortals.
 

@@ -119,7 +119,11 @@ render_recovery:
   - here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome back. Today I'm going to talk about our [recent change](/en/articles/event-coverage/2008/02-29-march-1-2008-dci-banned-and-restricted-list-announcement-magic-the-gathering) to Extended rotation. If tournaments aren't your bag, feel free to skip this one and check back later. 
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>Quick Quiz</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td> Under the old Extended rotation system, how many years of <b>Magic</b> sets would be legal in October 2009, when the set codenamed &quot;Live&quot; becomes legal for play? </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

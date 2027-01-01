@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 One of the holy grails of great **Magic** decks is the ability to play an aggressive deck capable of running over your opponents quickly while maintaining the ability to make powerful plays as the game goes on. With the bestow mechanic, Carlos Moral was able to build a deck that was powerful in all stages of the game. At [Pro Tour *Journey into Nyx*](https://web.archive.org/web/20140529000000/https://magic.wizards.com/en/events/coverage/chapins-journey-takes-him-pro-tour-title), Carlos finished in 18th place on the back of his mono-black aggressive deck. 
+
+</div>
 
 ![Master of the Feast](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Master+of+the+Feast)
 

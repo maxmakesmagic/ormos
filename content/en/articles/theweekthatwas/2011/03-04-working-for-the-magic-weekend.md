@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 If you are reading this column you have likely consumed a late-night meal at Waffle House or Denny's (or your country's variation thereof) after falling short of the mark at a PTQ. While drizzling your food with syrup, you wondered what would have been if you had tapped your mana a little differently or just held back an extra blocker. As you fueled up on one last cup of coffee you thought about the long ride home and what it will be like when you finally get that chance to play on the Pro Tour.
+
+</div>
 
 I have every confidence that with enough hard work and patience you will get to trade in pancakes for victory cake. In the meanwhile I wanted to share with you the stories of two PTQ players who kicked off their Professional **Magic** careers at [**Magic** Weekend Paris](/en/events/2011/ptpar11/stark-flies-high-with-planeswalkers-in-paris) and are already looking forward to [Pro Tour Nagoya](https://web.archive.org/web/20110304000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/nagoya11-qualifiers).
 

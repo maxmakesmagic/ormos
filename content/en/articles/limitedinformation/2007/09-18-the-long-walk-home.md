@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It sure is good to be back home. To have a bed to call your own, and not have to rush every morning for fear of checkout time and the endless hours of journeying that awaits you. It also means I have my faithful computer back and with it, **Magic Online**. After a wait to download the update it was time for my first draft in months, excluding a victorious three versus three in Florence (Tiago Chan, Gabriel Nassif, and myself against Shouta Yasooka, Tomoharu Saito, and Shuhei Nakamura). I've had many requests for a triple *Tenth* draft, and when I logged into **Magic Online**, there were seven people handily waiting in the 8-4 queue. It was meant to be.
+
+</div>
 
 ### Pack 1, Pick 1
 

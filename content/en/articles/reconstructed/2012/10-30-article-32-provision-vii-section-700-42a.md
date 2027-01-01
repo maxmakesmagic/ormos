@@ -199,7 +199,11 @@ render_recovery:
   - Rakdos Shred-Freak
   occurrences: 303
 ---
+<div class="drop-cap">
+
 It's Azorius week! That means it's time to talk about all of Isperia's provisions! Let's buckle down and get started.
+
+</div>
 
   
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 9fe08c3fc55cfb45bd25407ab02d5302924ffca4100a76e2637659de04b77cea
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It took a lot of work for [Snapcaster Mage](https://web.archive.org/web/20111024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) to exist. Let's go back to the beginning.
+
+</div>
 
 ### The Magic Invitational
 

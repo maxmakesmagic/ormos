@@ -646,7 +646,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This past weekend, I went to the *Coldsnap* Prerelease in Minneapolis. There were seven other players from our playgroup there during the day, and I think we all agreed the set had a lot of interesting things to offer.
+
+</div>
 
 I did well, so I would like to share what I learned. Prereleases are very popular among my readers, and snow is a mechanic I think can really impact the various non-sanctioned formats we play. To explain why, I have to put you all through a bit of tournament reporting. Strap on your ice skates and glide along with me.
 

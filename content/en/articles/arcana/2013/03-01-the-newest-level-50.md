@@ -68,7 +68,11 @@ archive_source:
   sha256: d2b88c9e4b0243e28b939b3ea15a0142e6c4b0e2f0d0415b4a34f9f020646bde
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Two weeks ago, Gerry Thompson got the first Pro Tour Top 8 of his career. And that gave him enough points to make Level 50 in Planeswalker Points! How rare is that? So rare that only eight people have done it:
+
+</div>
 
 Here's the complete list, the "Top 8," if you will:
 

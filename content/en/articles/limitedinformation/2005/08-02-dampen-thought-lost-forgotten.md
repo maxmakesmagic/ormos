@@ -87,7 +87,11 @@ render_recovery:
 ---
 ![Dampen Thought](https://i.ormos.uk/51/dc/51dc27ee8b09a7b84cf5f5d644220cb1b29e82caad14f9a9469bd8c4cd1c1c2e.jpg)
 
+<div class="drop-cap">
+
 This week I'm going to re-visit an old archetype many players now consider dead. When the draft format of choice was triple *Champions* the blue-white Splice archetype that won via [Dampen Thought](https://web.archive.org/web/20050802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought) decking was one of the most powerful archetypes around. It took many players a while to wake up to this fact but once they had [Dampen Thought](https://web.archive.org/web/20050802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought) became one of the most powerful first picks you could get. The deck was typically very heavy on the spells to allow it to Splice [Dampen Thought](https://web.archive.org/web/20050802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought) enough times to deck an opponent. It only really featured a few defensive creatures that could help stall the opponent while the [Dampen Thought](https://web.archive.org/web/20050802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought) was found and then did its stuff. 
+
+</div>
 
 With only one booster of *Champions* now remaining in the current draft format this particular deck type is considered all but dead. It's nearly impossible to get hold of multiple copies of [Dampen Thought](https://web.archive.org/web/20050802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought) and the Arcane spells in the later sets don't match up to the power of [Ethereal Haze](https://web.archive.org/web/20050802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethereal+Haze), [Candles' Glow](https://web.archive.org/web/20050802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Candles%27+Glow) and [Consuming Vortex](https://web.archive.org/web/20050802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consuming+Vortex), which were all top picks for this particular deck. 
 

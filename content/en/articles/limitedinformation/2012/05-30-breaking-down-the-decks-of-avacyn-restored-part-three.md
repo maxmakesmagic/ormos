@@ -76,7 +76,11 @@ archive_source:
   sha256: 4f7f40cba2dcdd6c4df2871efa8180e2cad03846fd23115c9ec43b44e8cbe8d3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 At [Pro Tour *Avacyn Restored*](https://web.archive.org/web/20120530000000/https://magic.wizards.com/en/events/coverage/angels-carry-hayne-miraculous-victory) in Barcelona, most of the players I talked to about *Avacyn Restored* Booster Draft considered Red-White Humans to be *the* best deck in the format. And with good reason.
+
+</div>
 
 If the right pieces fall into place, you will end up with a deck that's capable of executing a lot of turn-five or six kills—even if your opponent has some resistance! And even when you don't get everything you're looking for, if you prioritize taking inexpensive creatures and removal spells, you should still end up with a very competitive deck.
 

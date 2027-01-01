@@ -78,7 +78,11 @@ render_recovery:
   - Goblin Balloon Brigade
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Welcome back once to again to Sketches! Today's card is ***Magic** 2011*'s Fauna Shaman, which has been making quite a splash in Standard.
+
+</div>
 
 ### Artist Portfolio
 

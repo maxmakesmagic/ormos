@@ -75,7 +75,11 @@ render_recovery:
   - Bloodthrone Vampire
   occurrences: 2
 ---
+<div class="drop-cap">
+
 It is a truth universally acknowledged, that a **Magic** player in possession of a free weekend, must be in want of a fan convention to go to. You've got your PAX Prime, PAX East, Gen Con, even the mighty Comic Con International in San Diego. And then there are numerous smaller conventions at which a **Magic** fan can have fun.
+
+</div>
 
 But just in case you're at a convention in 2011 and you're not having *enough* fun, Wizards of the Coast is going to be giving away a promotional version of Bloodthrone Vampire.
 

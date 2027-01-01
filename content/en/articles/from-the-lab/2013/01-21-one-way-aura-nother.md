@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Welcome back, students of science! My memory of [last week](/en/articles/from-the-lab/2013/01-14-look-ooze-talking) is still a bit hazy, but I'm sure you all had some fun and learned a few things along the way. Probably. Anyway, on with today's activities. This week, we'll be taking a look at Auras. Auras are purely magical constructs that exist around a single object, often a creature. An Aura can provide one of any number of different benefits, depending on the spell used to construct it. Some Auras increase size and strength, others give a creature magical wings or a glowing suit of armor. Some of the most exotic and powerful Auras, however, have more unique effects.
+
+</div>
 
 ### Not Dead Yet
 

@@ -93,7 +93,11 @@ render_recovery:
   - Murder
   occurrences: 38
 ---
+<div class="drop-cap">
+
 This is an aggro/combo deck built to abuse Thrull Parasite and Gravecrawler. If you have a way to sacrifice Gravecrawler—and Thrull Parasite in play—you can continually recast it to trigger extort. If you don't have Thrull Parasite, Blood Artist can extort for free. (It can do this even if you do, actually, which is even better.) This deck can also use Thrull Parasite's second ability to remove a counter from Geralf's Messenger or Butcher Ghoul to allow it to undie again. 
+
+</div>
 
  ![Thrull Parasite](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Thrull%20Parasite&options=) 
 

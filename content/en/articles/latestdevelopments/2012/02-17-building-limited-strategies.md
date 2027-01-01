@@ -76,7 +76,11 @@ archive_source:
   sha256: c1192285a3b9816665edec42654079268becb13bdaf5a4dbba3d9a97c47c86dd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I write my articles about a week ahead of time, which means that as I click away on this keyboard I'm lounging away in beautiful Honolulu, Hawaii. I know, I know, the life of a **Magic** developer is fraught with tribulation, hardship, and peril. They even FORGOT to provide me an umbrella with which to accessorize this here frosted tropical beverage. The horror!
+
+</div>
 
 ![](https://i.ormos.uk/25/67/2567f445cd58d3b5280a0124870ef4c85a3903e135f94b612f37005ff11ace6e.jpg)
 

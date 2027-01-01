@@ -73,7 +73,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 It's Kamigawa Block featuring *Saviors of Kamigawa*. It's the [qualifiers](/en/events/2005/la05/pro-tour-tm-los-angeles-05-qualifiers) for Pro Tour Los Angeles. It's the beginning of a flood of decklists, decklists, decklists.
+
+</div>
 
 Check out the first [Top 8 decklists](/en/events/2005/la05ptq/pro-tourlos-angeles-qualifying-season-top-8-decklists-30) from the reported PTQ events, and read [Mike Flores's analysis](/en/articles/swimmingwithsharks/2005/07-07-a-surprising-premiere) of the first results of the Pro Tour Los Angeles PTQ season. 
 

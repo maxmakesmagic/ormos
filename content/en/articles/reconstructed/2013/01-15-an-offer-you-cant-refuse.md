@@ -169,7 +169,11 @@ render_recovery:
   - reconstructeddecks@gmail.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 There's a scene in most superhero plots where you can tell that the villain has finally figured out what makes the protagonist tick—and is about to take that to his advantage. It's discovered that the hero's goodie-goodie heart has a weak spot: his friends and family. You can see the twinge of a sneer on Norman Osborne's face as he hears that Peter Parker's love interest is Mary-Jane, and you can just *feel* he's scheming how to capture her.
+
+</div>
 
 And then you have the scene. You know the one. The scene where the hero has to choose. The ultimatum. Which will it be, Spider-Man? The woman you love, or this tram car full of innocent kids pleading for their lives?
 

@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 As you read this, I'm preparing for an exciting **Magic** weekend covering Grand Prix-Richmond – and the debut of *Guildpact* on the tournament scene. Not only is a cadre of Japan's finest currently flying toward Richmond, but there is going to be a car coming straight from Origins 1997 to the venue.
+
+</div>
 
 ![](https://i.ormos.uk/f6/54/f654d41873b4db169d4131f9c9d4e09bf22888e80e5a4008fd04a6ca9a3dd3d4.jpg)
 

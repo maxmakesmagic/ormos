@@ -78,7 +78,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Rashad Miller would like to tell you about the Last Chance Qualifiers that happened on **Magic Online** for the **Magic Online** Championship last December! For each tournament, Rashad has Top 8 highlights and a full replay.
+
+</div>
 
   
 

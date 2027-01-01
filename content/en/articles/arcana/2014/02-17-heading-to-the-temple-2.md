@@ -74,7 +74,11 @@ render_recovery:
   - Temple of Triumph
   occurrences: 9
 ---
+<div class="drop-cap">
+
 I'm as big a fan of dual lands as the next **Magic** player, and while I like the [shocklands](https://web.archive.org/web/20140217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&format=+[%22Return+to+Ravnica+Block%22]&type=+[%22Land%22]&text=+[pay]+[2]) of Ravnica just fine, I adore the [Temples](https://web.archive.org/web/20140217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&format=+[%22Theros+Block%22]&type=+[%22Land%22]&name=+[Temple]) of Theros. Whenever I draft *Theros* block, I never pass a Temple, even if it isn't in any of my colors (so I guess note that if you ever draft with me). 
+
+</div>
 
 Anyway, part of their appeal to me, beyond being dual lands and effectively giving me scry 1 for ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif), is the art. Trick "went deep" on the art of Temple of Mystery[in this Arcana](/en/articles/arcana/2013/10-01-temple-of-mystery), but I wanted to take this opportunity to "go wide" and show off the eight Temples we have available to us right now. 
 

@@ -1024,7 +1024,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to "Into the Aether"[\*](#footnote), my personal exploration of ***Magic** Online*. Who am I? First and foremost, I'm a **Magic** player who started playing back in *Ice Age*. I've written for a variety of websites, including this one as the first "[House of Cards](/en/articles/houseofcards)" columnist. Recently I've written (or am writing) [card names and flavor text](/en/articles/feature/2004/06-07-perspectives-of-a-writing-grunt) for *Fifth Dawn*, [*Champions of Kamigawa*](/en/articles/arcana/2004/08-18-meet-the-champions-update), *Betrayers of Kamigawa*, *9th Edition*, and *Saviors of Kamigawa*.
+
+</div>
 
 Most importantly for you, I'm also someone who has played ***Magic** Online* since its beta and who is online daily. If it gives any clue as to my ***Magic** Online* enthusiasm, I've "earned" nearly every avatar available in the game.
 

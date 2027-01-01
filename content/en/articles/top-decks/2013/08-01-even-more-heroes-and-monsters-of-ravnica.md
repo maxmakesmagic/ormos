@@ -67,7 +67,11 @@ archive_source:
   sha256: 7c0af71b54ff76e61a354766e4019c8b13d7dd7d978fa37b56f3952d134b92a2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you're just joining us this week, we're in the middle of saying farewell to the heyday of the *Return to Ravnica* block. Before getting into today's second, and final, look back over what in the block helped shape Commander, I want to touch on [last week's listing of ten Commander decks](/en/articles/top-decks/2013/07-25-heroes-and-monsters-of-ravnica)—one for each of the guilds.
+
+</div>
 
 I knew many of you liked decklists, but the response was far better than I anticipated.
 

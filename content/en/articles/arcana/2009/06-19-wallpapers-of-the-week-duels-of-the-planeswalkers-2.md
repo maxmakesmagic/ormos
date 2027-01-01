@@ -82,7 +82,11 @@ render_recovery:
   - Reveal Nightmare's fate!
   occurrences: 2
 ---
+<div class="drop-cap">
+
 D*uels of the Planeswalkers* is out! And to commemorate this momentous occasion, we've got two wallpapers!
+
+</div>
 
 But first! We'd like to introduce a special subfeature that's going to run *inside* **Magic Arcana** for the next three weeks! Take it away, Core Set Survivor!
 

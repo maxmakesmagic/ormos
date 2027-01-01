@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/35/87/35879f8520ccedd99adeb190946e002af8f053ef80a35b05e4da5c411d18f8f8.jpg)*Invitational Winner Terry Soh and his brother Joe face off against Hall of Famer Dave Humpherys and Steve Sadin.*
 
+<div class="drop-cap">
+
 Terry Soh needs little introduction as a former Invitational winner and multiple Pro Tour Top 8er. The [Rakdos Augermage](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Augermage)'s brother Joe, on the other hand, is a face that readers might not so readily recognize. Still, with the help of his more famous brother he managed to earn a slot here through a PTQ, and despite Joe's lack of Pro Tour experience, the duo seems to work well together as a team. Unlike many of their compatriots, they share physical drafting responsibilities, diligently splitting each set of picks in half while drafting so that both teammates are holding some of the cards. That teamwork mentality has paid off for the Malaysians as they enter Day 2 in a solid first place finish at the top of the field.
+
+</div>
 
 Their opponent's for this round are no slouches either. Dave Humpherys is a YMG Hall of Famer who grandfathered in the otherwise unqualified Sadin despite not playing 2HG until this past Thursday. It would seem that a million Pro Points and experience goes a long ways towards being a quick-study.
 

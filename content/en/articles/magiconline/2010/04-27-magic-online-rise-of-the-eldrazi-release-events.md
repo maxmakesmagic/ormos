@@ -68,7 +68,11 @@ archive_source:
   sha256: effd31a4b7baac05c16af7342445eaad3d7c0d7bcbee9af85be26119bebf45c2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 T*he colossal Eldrazi, soulless ravagers of the Æther, have awakened from their slumber deep within Zendikar’s core. Rely on your knowledge, your skills, and your weaponry, for only those who can command the Eldrazi—or escape them—stand a chance.* 
+
+</div>
 
 *Rise of the Eldrazi* goes on sale in the **Magic Online** Store on Monday, May 10 at 9:00 AM PDT (16:00 UTC). *Rise of the Eldrazi* becomes legal in ALL constructed formats following the May 6 downtime. 
 

@@ -78,7 +78,11 @@ render_recovery: []
 ---
 The October Thirty-One - By Ben Bleiweiss
 
+<div class="drop-cap">
+
 People have differing definitions of the concept of scary. Some are creeped out by slash fests like the *Nightmare on Elm Street* movies, or *Friday the 13th*. Others get their chills from more subtle spook fests such as Alfred Hitchcock's *Psycho* or M. Night Shyamalan's *Signs*. I tend to fall into the latter of these two camps of people. It might be initially jarring to see someone torn to shreds in any number of creative ways, but after the tenth or eleventh time Freddy dices up some scantily clad teen, the power of that horror loses some of its vigor. On the other hand, good atmosphere combined with unexpected twists in a fright film creates a much more lasting impression. There are only two deaths in all of *Psycho*, but one of them (the Shower scene) remains an indelible part of the public psyche some forty years after the film's initial release.
+
+</div>
 
 So what's all this talk about fear and what does it have to do with **Magic**?
 

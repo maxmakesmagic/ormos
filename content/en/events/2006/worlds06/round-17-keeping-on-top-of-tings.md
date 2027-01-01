@@ -264,7 +264,11 @@ render_recovery:
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/ce/e4/cee493f2711f42776e8c3399d1044729ce3ec50c86eefe2a5663a79f034f8367.jpg"><br><i>Gabriel Nassif and Ryuuchi Arita play hardball.</i></td></tr></tbody></table>
 
+<div class="drop-cap">
+
 For Round 17 the feature match area was graced with a pair of competitors with 10 Pro Tour Top 8s between them. With 6 to his opponent's 4, Gabriel was out in front, but there was a nod to Japanese **Magic** prowess in his deck choice. Nassif is playing AngelTop control, a deck piloted by Masashiro Kuroda at the Japanese 'Finals Competition' in the Extended portion on his way to victory.
+
+</div>
 
 Nassif won the roll and opted to play first. 
 

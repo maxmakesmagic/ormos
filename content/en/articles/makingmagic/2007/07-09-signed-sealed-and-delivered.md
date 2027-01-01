@@ -84,7 +84,11 @@ archive_source:
   sha256: f399281eb1a156e9bf361750729d08644887675f40bcb883591dafdc23ab3052
 render_recovery: []
 ---
-Welcometo Sealed Deck Week! This week we'll be examining an age-old format that actually has a much greater impact on design than one might think at first blush. Originally when I heard it was Sealed Deck Week, I was planning to write about how Sealed (and other Limited play) influences how we design cards. But something funny happened along the way.
+<div class="drop-cap">
+
+Welcome to Sealed Deck Week! This week we'll be examining an age-old format that actually has a much greater impact on design than one might think at first blush. Originally when I heard it was Sealed Deck Week, I was planning to write about how Sealed (and other Limited play) influences how we design cards. But something funny happened along the way.
+
+</div>
 
 [![Booster_Tutor](https://i.ormos.uk/e5/1c/e51c3b1537bc8f1dd55e4b2eff32f8a16a65b6fe84dc030b83b717b538ee86f6.jpg)](https://web.archive.org/web/20070709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Booster%2BTutor)
 

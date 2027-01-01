@@ -85,7 +85,11 @@ archive_source:
   sha256: d48573aa4b503db30894b39477798181a56e198a9e9f6dbda609eff75b2c2402
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As I type this I can hear the distinctive sounds of hundreds of *Magic* players compulsively shuffling the cards in their hands as the early rounds of [the 2011 World Championships](/en/events/2011/worlds11/japan-stands-tall-at-worlds-again) are underway. I cannot bring you the sounds of Worlds in my column, but I can certainly bring you the sights courtesy of Pro Tour photographer extraordinaire Craig Gibson.
+
+</div>
 
 ![](https://i.ormos.uk/91/c2/91c205a0429172af1d1847aad858ca1fe136dc7fb883d8a652b00e1e9f61af36.jpg)
 

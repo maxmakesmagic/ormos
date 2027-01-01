@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Matt Cavotta's **Hobgoblin Dragoon** from the *Eventide* set. Enjoy.
+
+</div>
 
   
 

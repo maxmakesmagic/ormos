@@ -76,7 +76,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Ready for another story about the heroes of Kamigawa? Check out the [*Champions of Kamigawa* site](https://web.archive.org/web/20080422233625/http://www.wizards.com/magic/displayexpansion.asp?set=chk&page=1) for an update in the "Meet the Champions" area.
+
+</div>
 
 [![Click to read the next story](https://i.ormos.uk/39/b9/39b97002c6fd1dfbf7e9b5513c9dfb1c9998673af99c0f4974c38cd043737e1c.jpg)](https://web.archive.org/web/20080415035730/http://www.wizards.com/default.asp?x=magic/chk/yamazaki)
 

@@ -131,7 +131,11 @@ render_recovery:
 ---
 ### Making Leylines
 
+<div class="drop-cap">
+
 I was part of both the design and development teams for ***Magic** 2011*. If the [Titans](https://web.archive.org/web/20100820000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&name=+[titan]&set=[%22Magic+2011%22]) received the most time and effort during the process, then [Leylines](https://web.archive.org/web/20100820000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&name=+[leyline]&set=[%22Magic+2011%22]) probably received the most worry. Why do you think that might be?
+
+</div>
 
 Before you clicked the mulligan button, you had an article that discussed how we want the game play of **Magic** to feel like it matters to the outcome. Imagine this card:
 

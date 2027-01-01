@@ -52,7 +52,11 @@ render_recovery:
 ---
  
 
+<div class="drop-cap">
+
 Day one started with 1,505 players and ended with just 204 making the cut after nine grueling rounds of Sealed Deck play. Atop the standings overnight with unblemished records of 9-0 were Konrad Sokolowski, Alessandro Portaro, Maximilian Reichl, Tamas Horvath, Benjamin Paulmaier, and perennial Czech super-pro Martin Jůza. But the competition today is going to be fierce. Can they keep the lead or will others rise to the top?
+
+</div>
 
 204 players will take part in two booster drafts of *M14* today, with three rounds each, and after that, eight of them will be invited back for one final draft in the Top 8. Follow us, both on text and live video, as we follow some of the world's best players navigate today's drafts. We'll be here when **Magic** history is made and when a new champion is crowned. Join us!
 
@@ -70,7 +74,11 @@ Day one started with 1,505 players and ended with just 204 making the cut after 
 
  
 
+<div class="drop-cap">
+
 Norweigan Pro Tour Hall of Famer Nicolai Herzog has not only one, but two limited Pro Tour victories under his belt. After ending up day 1 with an 8-1 record he started day two with a good chance of making the top 8. Although he's been away from the game for a few years he happily picked up his cards earlier this year and have done a fair amount of practice drafts on **Magic Online**.
+
+</div>
 
 The first pack saw Herzog dive into blue with a first pick [Opportunity](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opportunity), second pick [Divination](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divination) and third pick [Disperse](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disperse). Basically the dream of anyone hoping to assemble the best deck of the table. The big decision in the first pack was which color Nico to add to the Blue. Deciding between a [Mark of the Vampire](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mark+of+the+Vampire) and a [Giant Growth](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth) he took a long time before settling on the aura.
 
@@ -185,7 +193,11 @@ All in all his deck ended up very solid, and the Hall of Famer said he'd expect 
 
  
 
+<div class="drop-cap">
+
 Not since the days of *Urza's Saga* limited has there been such a consensus among the top players that one color is strictly better than others in limited. In those days Zvi Mowshowitz came up with a draft theory defined as The Rule, that says that there is a certain strategy that you should aim for in every draft format. The rule in *Urza's Saga* draft? Draft Black unless everyone else knows The Rule. This very much seems to apply to ***Magic** 2014* , where the rule would be to draft Blue, unless everyone else knows The Rule.
+
+</div>
 
 ![](https://i.ormos.uk/80/7b/807b0314489131583a283b989e80f6fb3ede27c4fc95aeaecf59bfca6c5de38d.jpg)  
 *Alessandro Portaro* 
@@ -211,7 +223,11 @@ Will the Blue mages succeed? And will The Rule be what people remember from the 
 
  
 
+<div class="drop-cap">
+
 On Friday evening, Czech superstar Martin Jůza claimed, "I'm going to win this GP. I'm telling you." He was very adamant about it. Seen in the light of day, for most people the idea of calling a Grand Prix before even the first round of play would appear outrageous, a joke at best. But Martin Jůza clearly is not most people. With a whopping sixteen Top 8s and four GP wins, adding another trophy to his collection seemed entirely reasonable, and then ... Then he actually managed to win every single round on Saturday. What started as a joke was ever closer to becoming a prophecy. In his way to continue this undefeated streak now stood Hungary's Tamas Horvath.
+
+</div>
 
 Horvath had drafted a solid green-black deck, while Jůza again went with his trusted blue to build a control deck, though this time, instead of the more popular black, he had drafted white, lots of [Angelic Wall](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Wall)s and [Celestial Flare](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Flare)s. How that would work out was yet to be seen.
 
@@ -239,7 +255,11 @@ Tamas Horvath had now broken Martin Jůza's winning streak and continued his own
 
 ### The Players
 
+<div class="drop-cap">
+
 As the draft progresses and players come closer to the money, tension rises at every Grand Prix. Two very serious looking gentlemen took a seat in round 11 when French Hall of Famer Raphaël Lévy took on Roman Katriner of Switzerland. A win here would let the winner advance to the draft pod final, needing just a few more wins to secure a money finish. (Raphael's recond so far was 9-1 and Roman's 8-1-1)
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gppra13/r11_Roman-Katriner.jpg)  
 *Roman Katriner of Switzerland* 
@@ -317,7 +337,11 @@ Result: Roman Katriner beats Raphaël Lévy 2-0
 
  
 
+<div class="drop-cap">
+
 Jérémy Dezani is no stranger to playing for top 8 in the last rounds of a Grand Prix. He made top 8 in Warzaw a few weeks ago and in Verona last spring. After going 3-0 in the first draft today his record was 10-2 going into the second draft. "I drafted a White/Black combo deck in the first draft with [Angelic Accord](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Accord) and two [Bubbling Cauldron](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bubbling+Cauldron), which also is my favorite archetype in ***Magic** 2014* ," he said.
+
+</div>
 
 In the second draft he ended up with a deck that to about 80 per cent looks like a regular Blue/White deck. Lots of fliers, a few defensive creatures like [Wall of Frost](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Frost) and [Wall of Swords](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Swords) and the usual assortment of blue spells. But what really makes his deck stand out are the last few cards he chose to include: two(!) copies of [Traumatize](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traumatize), a [Millstone](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Millstone), two [Tome Scour](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tome+Scour) along with two [Archaeomancer](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archaeomancer) to go with them. "I had the choice between playing with a couple of not so good cards or play these combo cards and I chose combo," said the Frenchman.
 
@@ -336,7 +360,11 @@ When approached about how he came up with this strategy and whether he had ever 
 
  
 
+<div class="drop-cap">
+
 Standing close to a group of players who have just completed their draft, one always hears some variation of the following sentence: "Dude, look at my deck. It's totally awesome!" Well, I took some looks, as well as some photos, and now I'd like to share a few of the more interesting ones.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gppra13/blog_look1.jpg)  
 *Everyone loves the Black-Red sacrifice theme, of course...* 
@@ -388,7 +416,11 @@ Standing close to a group of players who have just completed their draft, one al
 
  
 
+<div class="drop-cap">
+
 With just one loss after twelve rounds, going into the second draft, Martin Jůza definitely didn't have any second thoughts about his professed plan of winning this Grand Prix. Another good deck, another two wins would be all he needed to clinch a Top 8 berth.
+
+</div>
 
 The pack he opened included [Pacifism](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism), [Doom Blade](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade), and [Liturgy of Blood](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liturgy+of+Blood) as the top three cards, and while Jůza was clearly unhappy about taking a black card and passing another, he also wasn't going to pass on [Doom Blade](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade). The booster he was passed then offered a choice of [Bubbling Cauldron](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bubbling+Cauldron), [Enlarge](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlarge), [Deadly Recluse](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadly+Recluse), [Archaeomancer](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archaeomancer), and [Flames of the Firebrand](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flames+of+the+Firebrand). After some deliberation—wistful looks at [Archaeomancer](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archaeomancer) possibly—he took the Flames. Next came [Shock](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock), again passing solid blue ([Divination](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divination), [Scroll Thief](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scroll+Thief), [Seacoast Drake](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seacoast+Drake)), green ([Rumbling Baloth](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rumbling+Baloth)), and white ([Pacifism](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism)). Sticking to his colors was rewarded with a fourth-pick [Quag Sickness](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quag+Sickness), but for his fifth pick, Jůza drew a blank. The only black and red cards in the pack were [Dragon Hatchling](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Hatchling), [Wild Guess](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Guess), and [Altar's Reap](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Altar%27s+Reap), so he took [Kalonian Tusker](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalonian+Tusker) instead.
 
@@ -421,7 +453,11 @@ The deck:
 
  
 
+<div class="drop-cap">
+
 Within the past year, both of these players had won a Grand Prix and placed in the Top 8 of two more... and now they were at it again. Well, at least with another couple of wins. Scores of 10-2 so far into the tournament meant they were playing with their backs against the wall, as one more loss could spell elimination from Top 8 contention.
+
+</div>
 
 Krautmann, echoing his win at Grand Prix Warsaw with an aggressive red-green deck in Standard, had drafted an aggressive red-green deck. (Echoing, see?) Jérémy Dezani, meanwhile, had brewed a curious mill deck in blue and white.
 
@@ -445,7 +481,11 @@ When Dezani extended his hand in concession, Krautmann apologized. "In the first
 
  
 
+<div class="drop-cap">
+
 With only two more rounds left the players could almost smell the fresh air of the top 8. Round 14 saw a match between Mats Törnros, second place finisher at Grand Prix Gothenburg in June against Simon Ritzka, a self proclaimed bad die-roller from Germany. With two losses to their names, both players needed to win this match and the next to reach the top 8 and the final draft.
+
+</div>
 
 ### The decks
 

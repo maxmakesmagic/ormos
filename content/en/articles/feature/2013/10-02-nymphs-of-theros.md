@@ -92,7 +92,11 @@ archive_source:
   sha256: 182b96678890009f24778b2e2e3c279e1bab520ab2e91b349e3cb19d90fcc327
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Awaking into being, she experienced such sadness swelling in her core. Overcome with the grief of a life lost—no, many lives lost—and the spirits within the massive hydra forever extinguished, was the first of many feelings this youthful nymph would become familiar with. Arising from the grass beneath the spilled blood, Zoe stood and immediately fell to her knees to press her leafy forehead to one of the hydra's fallen heads. Her starlit hands caressed the front horn of the creature and she sang in a sad, low voice her first words in Theros. A blade had slain this majestic creature and it hurt Zoe, who was connected to all the souls of the forest. A servant of Nylea, Zoe wanted to protect the rest of her beloved beasts from the tragedy that had just occurred.
+
+</div>
 
 The sun set and a new day began before she stood again and took her first steps. Zoe followed a lynx into a grove of pale green olive trees and immediately understood that the grove was her home. Once inside, Zoe felt the presence of her creator. Thinking of the hydra's stillness and the dryness in her eyes, Zoe asked, "What is this sorrow? What is this world and why is it so cruel as to murder a living creature of greatness?"
 

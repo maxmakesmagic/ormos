@@ -76,7 +76,11 @@ archive_source:
   sha256: 04a8fb1efa3a1bad663ca33f9f772d4e2dc7e11f938329d8c1447d271918e4c8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week, I'm answering an email from a curious reader. Unfortunately, I've lost the email, and so I can't attribute it properly. My apologies. But it still brought up a great issue for Type I week, and so here's my paraphrase of the letter:
+
+</div>
 
 ![](https://i.ormos.uk/83/be/83be25476026c7fb024555de0993b1eaed0b68dd7dfa906e2af1daba32ffbd09.jpg)
 

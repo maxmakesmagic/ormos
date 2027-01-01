@@ -408,7 +408,11 @@ render_recovery:
 
 ### Carving Out Their Own Niche
 
+<div class="drop-cap">
+
 Long before **Magic** ever saw the light of day, such masters as J.R.R. Tolkein, Gary Gygax and Walt Disney defined many of the basic principles of what exactly it means to be a dwarf. Short? Check. Like digging underground? Check? Good at building armor? Check. The interesting question (for a column on **Magic** at least) is what has **Magic: the Gathering** added to the mythos of dwarves. Here are some of the juicy tidbits.
+
+</div>
 
 *   Dwarves (along with monkeys) have an unnatural hatred for non-basic land.
 *   Dwarves really enjoy blowing stuff up.

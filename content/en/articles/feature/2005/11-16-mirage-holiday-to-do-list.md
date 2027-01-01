@@ -60,7 +60,11 @@ archive_source:
   sha256: 6fb1f264197c058af83ebfa9db2f65459f24c4d581940e1864af30123e5eddb2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As we've [announced before](/en/articles/intotheaether/2005/06-30-really-really-big-news-no-bigger-than-that), *Mirage* is coming to ***Magic** Online*. With the holidays coming up, we know you've got a lot of lists to make and check twice. That's why today we proudly present:
+
+</div>
 
 ### Magicthegathering.com's *Magic Online Mirage* Holiday To-Do List
 

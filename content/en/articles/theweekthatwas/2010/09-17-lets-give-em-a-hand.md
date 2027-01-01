@@ -97,7 +97,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I have been spending a lot of time thinking about how infect is going to change the way we play **Magic**. It makes blocking harder. It makes not blocking almost impossible. And it could shorten games considerably as players choosing an infect strategy have to do half as much work as the rest of the **Magic** players who still want to deal 20 damage the old-fashioned way. 
+
+</div>
 
 I know I have been keeping an eye out for first-striking creatures to hold the infectious swarm at bay and could easily see myself more willing to play Fog effects than I normally am in Limited. Unfortunately, today's preview card does a nice little bit around blockers, Fogs, Propagandas, and whatever else you might do to not get poisoned. 
 

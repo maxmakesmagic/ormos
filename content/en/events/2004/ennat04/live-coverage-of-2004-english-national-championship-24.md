@@ -73,7 +73,11 @@ render_recovery:
   - Horned Helm
   occurrences: 21
 ---
+<div class="drop-cap">
+
 Scott and Andrew are both in serious trouble of being eliminated from the tournament. Andrew Mitchell has several high pro tour finishes, but hasn't been playing much recently. Coverage of Scott's draft can be found [here](/en/events/2004/ennat04/live-coverage-of-2004-english-national-championship-118). This may be Scott's last English nationals as he plans to move to Canada with his girlfriend about this time next year.
+
+</div>
 
 Scott's opening hand is a mulligan but his second hand seems quite good as he plays Steel Wall followed by Neurok Familiar, revealing Darksteel Ingot with his Pristine Angel in hand. Andrew's deck is looking mono red as he plays battered Golem followed by furnace whelp. The Furnace Whelp takes a fair chuck of his life total as Scott plays a Loxodon Anchorite. Scott misses his 5th land drop for several turns, which would allow him to play the Pristine Angel and establish himself a dominant board position, however he does stabilize against Andrews fliers, which now include a Nim Shrieker. He does this by casting Fabricate for Spire Golem and playing a Healers Headress. Soon later Scott used Serum Visions to get the land he needed for the Pristine Angel. The game was far from over, as Andrew had just made a Bone Splitter, a Spikeshot Goblin and a Leonine Bola. Scott was ready though, just as it looked that he was about to lose, Scott Detonated the Bola and cast Magma jet on the Spikeshot. From here on in although Scott had to be careful he was able to abuse his unfair rare for the win.
 

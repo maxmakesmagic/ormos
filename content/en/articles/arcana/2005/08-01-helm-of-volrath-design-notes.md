@@ -89,7 +89,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 We've [seen before](/en/articles/arcana/2004/09-30-mark-rosewaters-design-notes) how Mark Rosewater carries with him a piece of well-worn paper to jot down **Magic** card ideas. One of these ideas was "Helm of Volrath," the card that eventually [became *Mirrodin's* Mindslaver](/en/articles/makingmagic/2003/09-15-a-mind-is-a-wonderful-thing-to-waste).
+
+</div>
 
 ![Mark Rosewater's design notes: 'Helm of Possession'](https://i.ormos.uk/ea/81/ea812dfbb7f57aadf8fb12d6e83339ef321443faab03eb0878fff3ead2344657.jpg "Mark Rosewater's design notes: 'Helm of Possession'")  
 *Mark Rosewater's design notes: "Helm of Possession"*

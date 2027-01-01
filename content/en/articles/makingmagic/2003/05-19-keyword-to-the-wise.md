@@ -84,7 +84,11 @@ archive_source:
   sha256: 01fde15f7900cbd8cce2c11ac0a545dfbf2608d55609b49b4463708fc184b9d5
 render_recovery: []
 ---
-Oneof the advantages of putting your theme in the title is that the reader knows what to expect before they even click to the column. Obviously, that means this week I'm talking about keywords. For those unfamiliar with the term, a keyword is a word or series of words used as shorthand to represent a mechanic. Examples of keywords would be flying, first strike, flashback, and morph. Starting with the *Onslaught* set, R&D has had a shift in philosophy concerning keywords. I was hoping to use my column today to explain the reasons behind the shift.
+<div class="drop-cap">
+
+One of the advantages of putting your theme in the title is that the reader knows what to expect before they even click to the column. Obviously, that means this week I'm talking about keywords. For those unfamiliar with the term, a keyword is a word or series of words used as shorthand to represent a mechanic. Examples of keywords would be flying, first strike, flashback, and morph. Starting with the *Onslaught* set, R&D has had a shift in philosophy concerning keywords. I was hoping to use my column today to explain the reasons behind the shift.
+
+</div>
 
 ### I Want Some More
 

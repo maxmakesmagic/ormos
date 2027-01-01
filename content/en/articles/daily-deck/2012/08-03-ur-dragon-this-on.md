@@ -178,7 +178,11 @@ render_recovery:
   - Sarkhan the Mad
   occurrences: 103
 ---
+<div class="drop-cap">
+
 Many people ask pros what casual formats they tend to play. Usually the answers vary, but there is generally a clarification needed that they don't get to play said format as much as they would like. I would say Cube is the most accessible casual format for a professional **Magic** player due to a different individual setting it all up ahead of time. Commander, on the other hand, takes a pretty big commitment to be involved with, as your deck is very much an extension of you. However, no professional player was always professional and many, such as myself, played a lot more casual **Magic** earlier in our careers. I actually still remember my first Commander general, so I decided to pay homage.
+
+</div>
 
  ![Scion of the Ur-Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Scion%20of%20the%20Ur-Dragon&options=) 
 

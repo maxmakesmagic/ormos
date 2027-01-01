@@ -64,7 +64,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The Alex Initiative seeks support as the Loading Ready Run crew do battle with Commander. Alex wields [Purphoros, God of the Forge](https://web.archive.org/web/20131031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purphoros%2C+God+of+the+Forge); Kathleen battles with [Oona, Queen of the Fae](https://web.archive.org/web/20131031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oona%2C+Queen+of+the+Fae); Jeremy uses [Diaochan, Artful Beauty](https://web.archive.org/web/20131031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diaochan%2C+Artful+Beauty); while both Graham and Paul use the new *Commander* (2013 Edition) [Derevi, Empyrial Tactician](https://web.archive.org/web/20131031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Derevi%2C+Empyrial+Tactician). Meanwhile, James and Cam decide to make a new Cube! 
+
+</div>
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23FridayNightsMTG) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun)
 

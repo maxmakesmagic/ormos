@@ -68,7 +68,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 5
 ---
+<div class="drop-cap">
+
 M***agic** 2012* has been on sale for long enough that you should be able to recognize cards just from the background figures in the art. Or has it? Let's find out!
+
+</div>
 
 <table><tbody><tr><td><a><img alt="Click to see!" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/766_1.jpg"></a></td>&#10;			<td><a><img alt="Click to see!" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/766_2.jpg"></a></td>&#10;			<td><a><img alt="Click to see!" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/766_3.jpg"></a></td>&#10;			<td><a><img alt="Click to see!" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/766_4.jpg"></a></td>&#10;			<td><a><img alt="Click to see!" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/766_5.jpg"></a></td>&#10;		</tr><tr><td colspan="5"><i>After you guess, click the images above to see the full art</i></td>&#10;		</tr></tbody></table>
 

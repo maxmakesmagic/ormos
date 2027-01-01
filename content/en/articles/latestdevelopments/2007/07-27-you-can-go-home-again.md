@@ -93,7 +93,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 When you get hired as a **Magic** developer, a funny thing happens—you stop spending your free time playing **Magic**.
+
+</div>
 
 Many of us had either full-time jobs or school responsibilities that took up the bulk of our time prior to our working here, and we'd spend the bulk of our free time playing, talking about, reading about, or building decks for **Magic**, which could really cut into our social lives. Once we got to Wizards, all the **Magic** stuff moved into the "job" slot, freeing up the evenings and weekends for other pursuits.
 

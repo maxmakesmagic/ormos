@@ -71,7 +71,11 @@ archive_source:
   sha256: f1dbbcb31d69c53113be8f399db512996c7eeef8932c7f4385e1ad69adc287c2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As we've seen before, original art is often commissioned for the tokens of token-generating cards, either for **Magic** Player Rewards prizes or to serve as the visuals for ***Magic** Online* creature tokens. 
+
+</div>
 
 Way back during *Ravnica* previews, we showed you the [first set of token art](/en/articles/arcana/2005/09-26-ravnica-hunted-tokens-1) for *Ravnica's* Hunted creatures. Today we show you the rest.
 

@@ -94,7 +94,11 @@ render_recovery: []
 ---
 ## subhead
 
+<div class="drop-cap">
+
 Last week I gave [my view of Pro Tour–New Orleans and attempted to set the record straight on what actions tournament players should be anticipating from the DCI](/en/articles/latestdevelopments/2003/11-07-the-banning-balancing-act). (Here's a quick summary of that article: The Extended Constructed environment is not healthy and card bannings will be announced on December 1; those bannings will take effect January 1. However, the format is kind of fun until you get sick of it and it's good that the format for the first month of the upcoming Pro Tour Qualifier (PTQ) season will be exactly the same as the last Pro Tour format.)
+
+</div>
 
 At the end of last week's article my poll question asked whether you'd be interested in hearing more of my views on Extended. Here are the results:
 

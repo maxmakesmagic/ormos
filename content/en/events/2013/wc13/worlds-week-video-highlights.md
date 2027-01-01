@@ -59,7 +59,11 @@ archive_source:
   sha256: f1c4d7df5789f6dd53999552e040f46a163ffd54b1091b83550aee6cd216f462
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It has been an amazing week here in Amsterdam. Incredible stories and brilliant plays have unfolded. And many, many hours of video content have been produced.
+
+</div>
 
 As I have been writing features, interviewing players, and digging through decklists all week, I haven't been able to watch much of the video coverage. Fortunately, several booth commentators and people on social media alerted me of their favorite games to watch. From those, I selected four great games that featured cool plays on camera. Two of them (one Limited game and one Standard game) came from the World Championship, and the other two (one Limited game and one Standard game) came from the World **Magic** Cup, providing a nice diversity of tournaments and formats. 
 

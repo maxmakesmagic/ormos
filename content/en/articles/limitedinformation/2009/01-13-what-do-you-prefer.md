@@ -76,7 +76,11 @@ archive_source:
   sha256: e454979661ad219c1e86dd2a10840fb013d1fe8b762d291165d202e2eb289113
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In last week's bonus exercise we opened up our first pack, and it contained:
+
+</div>
 
 [Magma Spray](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Spray)  
 [Ridge Rannet](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ridge+Rannet)  

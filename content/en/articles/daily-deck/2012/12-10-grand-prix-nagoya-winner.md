@@ -90,7 +90,11 @@ render_recovery:
   - Rolling Temblor
   occurrences: 28
 ---
+<div class="drop-cap">
+
 Congratulations to Yuuji Okita, your Grand Prix Nagoya champion. You can find complete coverage of [Grand Prix Nagoya](/en/events/2012/gpnag12/okitas-glorious-rise-in-nagoya) on the official event coverage page. 
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Yuuji Okita</h2>

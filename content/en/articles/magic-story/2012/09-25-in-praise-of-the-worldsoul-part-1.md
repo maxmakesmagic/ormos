@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ![Common Bond](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Common+Bond)
 
+<div class="drop-cap">
+
 Tiptoes!" the young elf squeaked before yanking desperately on the left rein. Her wolf veered sharply and tripped off the low beam. The elf clutched at him, slipped sideways in the saddle, and they both tumbled awkwardly to the ground.
+
+</div>
 
 Ruzi fought the urge to laugh. "Tiptoes? Is that your new nickname?"
 

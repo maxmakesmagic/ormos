@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Congratulations to Jun Young Park, winner of Grand Prix Minneapolis 2014! 
+
+</div>
 
 <section class="archive-deck" data-deck id="scapeshift__jun_young_park">
 <h2>Scapeshift – Jun Young Park</h2>

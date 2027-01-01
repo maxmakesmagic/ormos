@@ -43,7 +43,11 @@ archive_source:
   sha256: 380680acffeb9d159450b3b7e1881316992f348adcce3ed33d25e5ce302a9caa
 render_recovery: []
 ---
+<div class="drop-cap">
+
 After Detonating one [Platinum Angel](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel) and [Shrapnel Blast](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast)ing another, Masahiro Kuroda emerged from the first day of competition as the only undefeated player. This marked the fourth time that the Japanese player has run the tables on Day One at a high level event. Perhaps the imminent birth of his first child will give him the boost he needs to follow this up with a stronger performance than the first three times--none of which resulted in a high overall finish.
+
+</div>
 
 Is deck was part of a liberal grouping of mono-red decks dubbed Big Red. Kuroda's version was clearly unlike many of the others. Like most of the Big Reds his deck featured [Arc-Slogger](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc-Slogger) but it also had some unusual burn spells including Barbed Lighting and [Pulse of the Forge](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+of+the+Forge).
 

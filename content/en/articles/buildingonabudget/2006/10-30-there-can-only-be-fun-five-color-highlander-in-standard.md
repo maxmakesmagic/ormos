@@ -86,7 +86,11 @@ render_recovery:
 ---
 <table><tbody><tr><td>&#10;			<p>Building on a Budget is dedicated to making decks that cost 30 tickets or less on <i><b>Magic</b> Online</i>. Weekly deck testing is done using <i><b>Magic</b> Online</i>.</p>&#10;&#10;			<p>This week's article is Standard legal. All cards in this week's deck come from <i>Ravnica</i>, <i>Guildpact</i>, <i>Dissension</i>, and <i>Coldsnap</i>.</p>&#10;&#10;			<p><i>Time Spiral</i> became available online on October 30th. <i>Time Spiral</i> was not available at the time this article was written.</p>&#10;			</td>&#10;		</tr></tbody></table>
 
+<div class="drop-cap">
+
 It's Halloween week here at Building on a Budget, and you know what that means!
+
+</div>
 
 October 31st, 2005: JMS, “[Selesnya United: Tokens on my Table](/en/articles/buildingonabudget/2005/10-31-selesnya-united-tokens-on-my-table)”  
  October 29th, 2004: Nate Heiss, “[The 10 Best Budget Cards of all Time](/en/articles/buildingonabudget/2004/10-29-the-top-10-best-budget-cards-of-all-time)”  

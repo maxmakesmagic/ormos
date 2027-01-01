@@ -70,7 +70,11 @@ archive_source:
   sha256: 43b07d6f6ba819680a2e91f920fe20df5ae22dce4e8c5ae9f1cb4f166aafc671
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features art from *Born of the Gods* by Peter Mohrbacher. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="Born of the Gods Key Art" src="https://i.ormos.uk/74/3a/743acafc5332b3b419a48c14f5865d7a93c233a2e1c96245c274cbac27b538ff.jpg"></td>&#10;			&#10;		</tr></tbody></table>
 

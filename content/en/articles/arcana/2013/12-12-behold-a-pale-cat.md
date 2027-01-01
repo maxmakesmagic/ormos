@@ -77,7 +77,11 @@ render_recovery:
   - Ashen Rider
   occurrences: 3
 ---
+<div class="drop-cap">
+
 I was asked this morning, "What's the story behind Ashen Rider?" 
+
+</div>
 
  ![Ashen Rider](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Ashen%20Rider&options=) 
 

@@ -165,7 +165,11 @@ render_recovery:
 ---
  ![Etherium_Sculptor](https://i.ormos.uk/5c/15/5c150a049832a22aff8ca45503289f3212b5303a94c9d444e33b9c90575ae271.jpg)
 
+<div class="drop-cap">
+
 Welcome, my friends, to Esper Week! For some reason (probably due to it being the week dedicated to all things black, blue, white, metal, and sphinx-y), I felt like digging out my Periodic Table of Elements. To my dismay, I could not find etherium on it anywhere. Strange, being that Esper is basically covered with the stuff. 
+
+</div>
 
 Now, I may not have my facts straight, but I believe etherium exists on Earth as we know it. In my trusty lab, I ran a couple of test subjects experiments through a Quantum Solaceizer, spent a couple of late nights submerged in a frenzy of work (and my *Seinfeld* Season 7 DVD), and even poured two beakers of harmless substances together, laughing insanely all the while. All this hard work boiled down to my soon-to-be-famous discovery. You know that sticky stuff on the back of stamps? That's etherium, in its solid form. As a final test, I stuck about fifty stamps on my head last night before retiring, and woke up with a presumably (I haven't counted the thousandth places yet) higher IQ, as well as a peculiar urge to mail a letter or ten.
 

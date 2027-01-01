@@ -71,7 +71,11 @@ archive_source:
   sha256: ef58c78fe68ab2aac2b580829cc85eb886dfe5e611dd457905d4d280d80040fb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's take a look at [Isolation Cell](https://web.archive.org/web/20110628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isolation+Cell) from *New Phyrexia*.
+
+</div>
 
 ![Isolation Cell](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Isolation+Cell)
 

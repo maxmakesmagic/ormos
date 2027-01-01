@@ -94,7 +94,11 @@ render_recovery: []
 ---
 ![Circle of Protection Black](https://i.ormos.uk/85/6e/856e564cb17b9535d17c5fcb5a187cdb21bb808fcf403eb98384b49d0404d9d8.jpg)
 
+<div class="drop-cap">
+
 Welcome to the first preview week for *Arabian Nights*! I kept saying there was more to come (and I didn't just mean [Circle of Protection: Black](https://web.archive.org/web/19931206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circle+of+Protection%3A+Black) and [Volcanic Island](https://web.archive.org/web/19931206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Island)), and today I get to give you a taste of **Magic**'s first ever expansion. I even have a preview card that I'll get to before I'm done. I want to set it up first, so you'll have to wait a little before you see it. If you can't wait just scroll down and meet me in the next paragraph. Now that they're gone, I just wanted to say to all the readers that stuck around - I like you better. Really. Just don't tell them that.
+
+</div>
 
 Before we dive into all the goodies that *Arabian Nights* has to offer, I'd like to begin something that I plan to make a staple in "Making **Magic**" previews: I'm going to introduce you to the design team. Without further ado, here you go:
 

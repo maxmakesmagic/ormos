@@ -75,7 +75,13 @@ render_recovery:
   - Fireball
   occurrences: 27
 ---
-![](https://i.ormos.uk/14/0f/140fb8239b836832386ccb4dce864e480a1c915572a7728ae1dfdfacdf37764f.jpg) There was more than a little pressure on the players in this match. They were sporting identical 12-4 records, with the winner earning the right to draw into the coveted Top 8. Ryo Ogura was handling a typical green-red deck, while Bevand got creative and brought a white-blue-red cog deck with a spicy win condition: Pristine Angel.
+![](https://i.ormos.uk/14/0f/140fb8239b836832386ccb4dce864e480a1c915572a7728ae1dfdfacdf37764f.jpg)
+
+<div class="drop-cap">
+
+There was more than a little pressure on the players in this match. They were sporting identical 12-4 records, with the winner earning the right to draw into the coveted Top 8. Ryo Ogura was handling a typical green-red deck, while Bevand got creative and brought a white-blue-red cog deck with a spicy win condition: Pristine Angel.
+
+</div>
 
 ### Game 1
 

@@ -83,7 +83,11 @@ render_recovery:
   - Tinker
   occurrences: 1
 ---
+<div class="drop-cap">
+
 [Last week](/en/articles/theweekthatwas/2007/04-13-the-legend-of-kenji) we took a look at the most current Player of the Year standings and – surprise, surprise – Kenji Tsumura had nosed out into the lead. This week the race enters stage two with Pro Tour–Yokohama. It was in Yokohama that Kenji first won the Player of the Year title during the very final round of the Swiss at the 2005 World Championships. That was the most recent event in the shadow of the giant ferris wheel, but Yokohama has being playing host to high level **Magic** for a long time now. 
+
+</div>
 
 ### 1999 World Championships
 

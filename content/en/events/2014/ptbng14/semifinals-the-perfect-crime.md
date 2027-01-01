@@ -113,7 +113,11 @@ Anssi Alkio
 
   
 
+<div class="drop-cap">
+
 This was an unlikely pairing for this leg of the Semifinals here at Pro Tour *Born of the Gods*. Anssi Alkio's U/R Twin deck found itself facing a nightmare scenario in the Quarterfinals, staring down a pair of Vedalken Shackles and a Blood Moon, yet he was able to deftly maneuver the quagmire, pulling out a stunning victory over Lee Shi Tian. Jacob Wilson, on the other hand, was matched up against Chris Fennell and his U/R Storm deck, a match-up that should traditionally pose quite a problem for Melira-Pod decks like Wilson's. Instead, Wilson absolutely crushed Fennell, winning his match in an impressive two games. 
+
+</div>
 
 ![](http://www.wizards.com/mtg/images/daily/events/ptbng14/sf_alkio_wilson.jpg) 
 

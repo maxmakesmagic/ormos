@@ -60,7 +60,11 @@ archive_source:
   sha256: a00651ccb74f5d310dac64bb643f376a514467f77b9914d043832528b02842c1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Jung Park's [Destructive Force](https://web.archive.org/web/20100820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Destructive+Force) artwork from *[**Magic** 2011](https://web.archive.org/web/20100820000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2011)*. Enjoy.
+
+</div>
 
 ![Destructive Force](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/520_thumb.jpg)
 

@@ -70,7 +70,11 @@ archive_source:
   sha256: 86d60d4f1cf62144ec212ac5fb5f6c4905900a74b520b420d47bbf9dca25913c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Consider the mighty [Terastodon](https://web.archive.org/web/20100217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terastodon). Here's the art description that was sent to Lars Grant-West.
+
+</div>
 
 > Location: Forest clearing, or towering over some treetops  
 >  Action: This is a mega-huge, fantasy pachyderm -- the lord of all the hugest mammals. Show it as a sort of cross between a rhino and an elephant -- tusks, nose horn(s), plates of armor, and thick round feet -- charging aggressively or rearing back over the treetops. It's definitely a fantasy creature -- perhaps it has six spiraling tusks, or a clawed trunk, or a partially bipedal stance.  

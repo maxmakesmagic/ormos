@@ -93,7 +93,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 P[ro Tour – Geneva](https://web.archive.org/web/20070206000000/http://archive.wizards.com/default.asp?x=mtgcom/protour/geneva07) is this weekend. Yay! Limited Pro Tours are the plutonium of draft theory. People discuss the ramifications of the winners’ choices for months and months after. To me, one of the most fascinating parts of the Pro Tour experience is watching how technology changes through the event. We players and pundits will spend the weeks after deciphering coverage notes and match results into cohesive draft blueprints. Given enough time, I’m sure anyone will figure something out. What’s more interesting is watching commonly accepted beliefs morph through the tournament itself. Perhaps the majority of the PT players entered thinking R/U suspend-storm was the golden ticket, but by the end it turned out G/U turbo-Acid was the sleeper hit. In draft one, the players with the secret tech dominate the tables, but word spreads. By draft four, the [Dream Stalker](https://web.archive.org/web/20070206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Stalker)s are being hated out and everyone looks like an imitator. Ah, but for the first couple of drafts, the originators are going to run the table. How does one get the opportunity to warp the Pro Tour metagame, alter the value of a single “mediocre” card? Same way you get to Carnegie Hall.
+
+</div>
 
 For a long time I resisted the idea that a Magic player needed a playgroup to shine. In theory, Magic is utterly self-reliant. There’s no teamwork, no handicapping, no weight class, no divisions. It’s just you versus the other guy. In my wayward youth, that romantic highlander concept had a lot of appeal. If I came up with some crazy, tournament-viable deck idea, I wanted the reward of being the only one who got to win with it. This, I came to realize, is a very flawed paradigm.
 

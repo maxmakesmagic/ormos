@@ -84,7 +84,11 @@ archive_source:
   sha256: cd5255e7711746f7459a021e4e9a4b4d43a80ad0709941692e3a0bc67ca4a147
 render_recovery: []
 ---
+<div class="drop-cap">
+
 So what were you doing on February 16th, 10 years ago?
+
+</div>
 
 I was trudging through downtown New York in the middle of a blizzard to attend the cocktail party that was going to kick off something called the Black Lotus Tournament series at the Puck Building. Players could qualify to play in the tournament by calling a special phone number, or in certain cases they received an invite to play in the event based on their Duelists Convocation International rating.
 

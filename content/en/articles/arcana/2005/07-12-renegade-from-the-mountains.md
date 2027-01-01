@@ -60,7 +60,11 @@ archive_source:
   sha256: c182737918f3f6362d0c303b5b586add8411be2d02bd4d148360278f7e1f0bf1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As we've seen during past [theme weeks](/en/articles/makingmagic/2004/07-19-seeing-red), red is about immediate gain, not about long-term loyalty. Allegiances are for white creatures. Forethought is for blue spells. **[Sokenzan Renegade](https://web.archive.org/web/20050712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sokenzan+Renegade)**, on the other hand, is a red creature through and through.
+
+</div>
 
 ![Sokenzan Renegade](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sokenzan+Renegade)
 

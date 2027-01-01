@@ -68,7 +68,11 @@ render_recovery:
   - Millstone
   occurrences: 7
 ---
+<div class="drop-cap">
+
 M**agic** and I go back a long ways. I have very fond memories of casting Prosperity when it was printed in *Visions*. That's one of the pieces of art from **Magic** which is indellibly inked into my mind.
+
+</div>
 
  ![3647](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&MultiverseId=3647&options=) 
 

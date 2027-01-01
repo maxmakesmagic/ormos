@@ -53,7 +53,11 @@ render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpbar14/d2_opening.jpg)
 
+<div class="drop-cap">
+
 Play on the second day of Grand Prix Barcelona has commenced. 539 teams, or a total of 1,617 players, had registered on Friday evening, but a mere 42 teams escaped the carnage of the first nine rounds with records of 7-2 or better. Those 42 teams have returned today for another five rounds, followed by the Top 4 playoffs for the best and most fortunate of them.
+
+</div>
 
 We already took an in-depth look at *Born of the Gods*/*Theros* Team Sealed yesterday, and all of this information does again come in handy today, because the format now is more of the same. That is, until the top-four teams sit down for two Team Booster Drafts at the very end.
 

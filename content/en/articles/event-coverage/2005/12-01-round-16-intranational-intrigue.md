@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/a7/35/a735ea11685aa2ab515239e6762c8b682fe7c123969f882885d4dae76cdd409e.jpg)*U.S. loyalties were torn in Round 16.*
 
+<div class="drop-cap">
+
 These two players get to battle consistently in playtesting back in the New York area, but it's rare that they would face each other with so much on the line. If I read the standings correctly, both of these men have to win out in order to have a shot at the Top 8, and Jon Sonne needs to keep racking up wins to help keep the U.S. at the top of the leaderboard for Saturday's Team Rochester action.
+
+</div>
 
 Josh Ravitz is playing full on Rift/Slide powered by [Life from the Loam](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) for this event, while Sonne is playing Dredgatog, a very different sort of deck from the Goblins deck he won the Legacy Grand Prix with three weeks ago.
 

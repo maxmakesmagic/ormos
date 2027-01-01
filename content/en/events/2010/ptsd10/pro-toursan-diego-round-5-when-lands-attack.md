@@ -106,7 +106,11 @@ render_recovery:
 ---
 ### Luis Scott-Vargas (Naya) vs. Gaudenis Vidugiris (Bant)
 
+<div class="drop-cap">
+
 The Round 5 feature match saw action between two Americans: superstar Luis Scott-Vargas and Grand Prix standout Gaudenis Vidugiris. Scott-Vargas, a California resident, qualified for the event through his Level 8 standing in the Pro Player's club. Vidugiris qualified in the same way, just behind Scott-Vargas with a Level 7 standing.
+
+</div>
 
 **Game 1** 
 

@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Despite a format with good mana, it never surprises me how creative some people can get. GW Aggro and Esper Humans are two relatively successful decks, but what would happen if you mashed them both together? I think you get something like Ryan Hipp's Bant Aggro deck.
+
+</div>
 
 ![Brimaz, King of Oreskos](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brimaz%2C+King+of+Oreskos)
 

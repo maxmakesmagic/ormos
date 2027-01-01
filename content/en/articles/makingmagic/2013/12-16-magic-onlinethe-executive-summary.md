@@ -68,7 +68,11 @@ archive_source:
   sha256: 098996264305ca3e9510c93797071156b4c4a21b8852a96e5387245a55002b70
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hi everyone, and happy holidays. In what's become a December tradition here at Wizards, I am happy to help kick off **Magic Online** Week on DailyMTG.com. For those of you who don't know me, I am the executive producer for **Magic Online**, and up until very recently I was in charge of all our *Duels of the Planeswalkers* efforts and some other unannounced digital **Magic** stuff. My role at Wizards has changed a bit recently; as we embraced the enormous opportunity to enhance **Magic Online**, it quickly became apparent that the product required a full-time executive producer who was dedicated just to **Magic Online**. We all know it needs as many dedicated resources as possible to be the great experience you all deserve.
+
+</div>
 
 ![](https://i.ormos.uk/dc/98/dc98e3545dbde4571bec8124c4a044c0e1e2b477d975b2fec4d395eca37b5e52.jpg)
 

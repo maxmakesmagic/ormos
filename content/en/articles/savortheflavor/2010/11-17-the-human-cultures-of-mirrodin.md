@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 19c21d59b7d14be77c0a99a63958d8b02f59c5f86ebc62d18d9cfd254cfa0ea9
 ---
+<div class="drop-cap">
+
 Mirrodin simmers with conflict. More of the foul Phyrexians emerge every day, boiling out of the hidden spaces of the world, gathering their forces for a major offensive that will carve their unequivocal mark on the surface of the plane. Mirrodin teeters on the brink of a history-scarring battle; scant hours separating it from the impact of a full-scale Mirran-Phyrexian war.
+
+</div>
 
 Today, as the shadow of war threatens to blot out the suns, we take a moment to observe some of the Mirran cultures—the five cultures of humans on Mirrodin. Think of this as a museum exhibit of humanity, a collection of artifacts and anecdotes meant to capture and document a people's existence at one crucial moment in time. In the coming weeks, as Phyrexia's full might comes to bear on the plane, no experience will be spared. No account of history will remain unchanged. No life will fail to bear a scar. 
 

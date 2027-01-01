@@ -380,7 +380,11 @@ render_recovery:
   - brian@fightlikeapes.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Where are your Goblin Assassins?
+
+</div>
 
 ![Goblin Assassin](https://i.ormos.uk/c9/e4/c9e4808d0a2a8fee2e0e421f3d7cc883fa4e52b4fe27f120b7ab593f70ebeb69.jpg)
 

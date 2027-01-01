@@ -71,7 +71,11 @@ archive_source:
   sha256: f0970019d8608c2132c044268c588ec82a2708136249736b49d120fe4ba9b903
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The [***Magic** 2011* Product Section](https://web.archive.org/web/20100623000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2011) is here, and it contains an unprecedented *eighty-nine cards* from the upcoming set! And over the next couple of weeks, more and more cards will be revealed until you can see every single card there.
+
+</div>
 
 But there's also ***Magic** 2011* wallpapers and set information. It's everything you need to know about the next core set as we count down to the ***Magic** 2011* Prerelease on July 10-11.
 

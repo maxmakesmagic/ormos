@@ -77,7 +77,11 @@ archive_source:
   sha256: 168adcf7e185e53bb20fb0f61067865976d2161a19c59e6db24637945a2430f8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Could there be a more perfect tournament location for Sequel Week than [Amsterdam](https://web.archive.org/web/20140511131751/http://www.wizards.com/magic/Magazine/Events.aspx)? This city has played host to a Pro Tour in 2004 and has seen Grand Prix action three times, including the first Grand Prix ever held, all the way back in March of 1997—won by Emmanuel Vernay. 
+
+</div>
 
 [![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw106_amsterdam.jpg)](/en/articles/feature/2010/08-26-pro-touramsterdam-artists)  
 

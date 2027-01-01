@@ -95,7 +95,11 @@ render_recovery:
   - Jace, Memory Adept
   occurrences: 23
 ---
+<div class="drop-cap">
+
 This past Wednesday, we put the entire ***Magic** 2012* set into the [Card Image Gallery](https://web.archive.org/web/20130707113032/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/magic2012/cig). I was going to talk about the cards, but I guess you've seen them all now. Move along, go to the Prerelease tomorrow, nothing to see here.
+
+</div>
 
 ...Okay, that's not true at all. There's still plenty to talk about! Tomorrow at the Prerelease, you'll be playing Limited. We've spent these two weeks talking about how cool each of these individual cards is, but not as much about what will happen when you start cracking them open in booster packs. The ***Magic** 2012* Limited environment is rather different than the previous two sets in the series, and we crafted it carefully to make it the way it is.
 

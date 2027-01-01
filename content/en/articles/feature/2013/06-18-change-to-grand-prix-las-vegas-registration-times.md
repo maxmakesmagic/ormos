@@ -70,7 +70,11 @@ archive_source:
   sha256: 4aae00ce8cdd1872295023ffff32d13826c3df36256f5c699b7a1d6ec69afcdc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Due to the high number of attendees anticipated at this weekend's event and in order to ensure a quality experience for all players, on-site registration for [Grand Prix Las Vegas](https://web.archive.org/web/20130618000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/lasvegas13) will close on Friday night at 8 p.m. **There will be no registration for Grand Prix Las Vegas on the morning of Saturday, June 22, as previously announced.**
+
+</div>
 
 Online preregistration for Grand Prix Las Vegas will remain open until 9 p.m. PT on Thursday, June 20, at the [Cascade Games website](http://www.cascadegames.com/events/933). Players are highly encouraged to take advantage of online preregistration.
 

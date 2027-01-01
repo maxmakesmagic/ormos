@@ -73,7 +73,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 The upcoming *[Guildpact](https://web.archive.org/web/20080509092701/http://www.wizards.com/default.asp?x=magic/expansion/guildpact)* set features three pre-constructed theme decks, each themed around one of *Guildpact's* guilds.
+
+</div>
 
 The third one is called **Code of the Orzhov**, and it looks a little something like this:
 

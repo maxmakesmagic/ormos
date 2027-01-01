@@ -84,7 +84,11 @@ archive_source:
   sha256: a752056902e6c24ef7ae061160840009e72d01850e8aee3392941922cff55bc1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I have often described **Magic** as a game of two-drops. 
+
+</div>
 
 Ever since a couple of uppity [Ironclaw Orcs](https://web.archive.org/web/20080703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ironclaw+Orcs) decided they could tussle with [Necropotence](https://web.archive.org/web/20080703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence)'s ponderous [Order of the Ebon Hand](https://web.archive.org/web/20080703000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Order%2Bof%2Bthe%2BEbon%2BHand), or even sneak past the odd [Erhnam Djinn](https://web.archive.org/web/20080703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erhnam+Djinn), what a player has done (or could stop) on the second turn has been a deciding factor in that player's—and that deck's—success. In a world that once consisted of [Orgg](https://web.archive.org/web/20080703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orgg)s, [Serra Angel](https://web.archive.org/web/20080703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel)s, and [Shivan Dragon](https://web.archive.org/web/20080703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon)s all played in the same deck, the two-drop redefined how Constructed **Magic** was played.... You could no longer sit there and do nothing for four turns and expect to be able to win.
 

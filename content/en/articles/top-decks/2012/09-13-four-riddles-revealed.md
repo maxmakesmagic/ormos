@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 As I have said a couple of times in a couple of different places already, Rakdos's Return is one of my favorite new cards from *Return to Ravnica*. I don't think it is the be-all-and-end-all or anything; and I don't think it is "the best" the way most readers use that term, but I really like it and think it will serve as an important tool and limiting factor in the upcoming Standard. Now, clearly, Rakdos's Return is a little bit difficult to evaluate. We have all kinds of opportunities to wag our fingers or nod our heads at the obvious cards, the ones we can see having applications in every game: cheap removal that we can compare to different cheap removal, undercosted or overpowered animal life—cards that, in general, buy us cardboard or mana whether we peel them on turn two or turn twenty-two. It just isn't a stretch to open our arms to a [Snapcaster Mage](https://web.archive.org/web/20120913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) or an Abrupt Decay.
+
+</div>
 
 But a Rakdos's Return?
 

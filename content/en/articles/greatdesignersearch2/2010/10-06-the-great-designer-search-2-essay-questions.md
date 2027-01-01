@@ -78,7 +78,11 @@ archive_source:
   sha256: eaa13b8f8deeb9ebe73acc895b3a64700934916c6d9f94ac5427baef0767bc8d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 One of my jobs as the Head Designer for **Magic** is to find new designers. Four years ago when I was offered the opportunity to have the very first design intern, I asked if I was allowed to fill the job any way I saw fit. They said yes. The result was [the original Great Designer Search](/en/events/2007/thefinishline/the-finish-line), where I went looking for our design intern among all of you. (Finding designers has historically proven to be very hard to do.)
+
+</div>
 
 ![](https://i.ormos.uk/5e/de/5ede02836f681b499142a989409534b5e633bdfce12af1d7a533cf9ddafea3ea.jpg)  
 

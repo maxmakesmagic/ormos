@@ -83,7 +83,11 @@ render_recovery:
   - Perplexing Chimera
   occurrences: 5
 ---
+<div class="drop-cap">
+
 I have a soft spot for deadly mythological creatures. Dragons, Gorgons, Gargoyles, Manticores, and... Chimeras! Whenever I play a game where I can have a Chimera as a companion I ironically name it "Bellerophon," because, well, [Bellerophon killed the Chimera](http://en.wikipedia.org/wiki/Bellerophon) in Greek mythology. 
+
+</div>
 
 The question is: *What is* a chimera? According to Homer's *Iliad*, the chimera was an immortal creature that could breathe fire, with a lion on the front, a snake in the back, and a goat in the middle. *Theros*'s Chimeras are a bit more... diverse: 
 

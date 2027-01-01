@@ -882,7 +882,11 @@ render_recovery:
 
 <table><tbody><tr><td>&#10;<li>10 Decks in 10 Weeks! Each week, I evolve a 2-Color Standard-legal deck that costs 30 tickets or less. At the beginning of the next week, I keep all of the cards of one of the two colors, and then switch to a different color combination!</li>&#10;<li>Week 1: G/W - <a href="/en/articles/buildingonabudget/2007/03-05-10-decks-in-10-weeks-the-two-ladies-g-w">The Two Ladies</a></li>&#10;<li>Week 2: G/R - <a href="/en/articles/buildingonabudget/2007/03-12-10-decks-in-10-weeks-a-wild-pair-g-r">A Wild Pair</a></li>&#10;<li><b>Week 3: R/U - The Chronicler</b></li>&#10;<li>Week 4: U/B - Grim Outlook</li>&#10;<li>Week 5: B/W - Rescue Me</li>&#10;<li>Week 6: W/U - A Blink In Time</li>&#10;<li>Week 7: W/R - ???</li>&#10;<li>Week 8: R/B - ???</li>&#10;<li>Week 9: B/G - ???</li>&#10;<li>Week 10: G/U - ???</li>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Welcome back to 10 Decks in 10 Weeks! For those who haven’t been with us the last couple of weeks, this is a bold experiment in which I take a two-color deck, fully evolve it, and then use the cards in one of the colors of that deck as the starting point for the deck in the following week!
+
+</div>
 
 ![](https://i.ormos.uk/ce/17/ce17ed7b2d1ea108ad0cbe796ed4fb7347dd80e06614d364ebdd1a73e145830a.jpg)  
 Last week’s deck was a green-red Wild Pair deck. This week’s deck is a red-blue Aeon Chronicler deck. Here’s the red cards that we left off with from last week’s build:

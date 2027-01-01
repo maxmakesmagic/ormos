@@ -67,7 +67,11 @@ render_recovery:
   - Noble Hierarch
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is perfectly suited for Mana Fixing Week: From *Conflux*, it's Mark Zug's **Noble Hierarch,**. Enjoy.
+
+</div>
 
   
 

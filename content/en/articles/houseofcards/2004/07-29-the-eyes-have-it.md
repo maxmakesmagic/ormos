@@ -534,7 +534,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to Ur-Golem's Eye Week! I've been pushing for this for a couple of months now, and Scott Johns finally agreed with me that it was an idea whose time was long overdue. The timing is a little unusual—last week was also a theme week, and next week will be one too; we never do three in a row unless we're previewing a new set. But that's just how important Ur-Golem's Eye Week is! By now I'm sure Scott Wills has discussed in depth when you should first-pick the Eye out of your *Darksteel* pack (“Hmm, there's a Pristine Angel, but…”); Mark Rosewater traced its design origins back to Worn Powerstone in *Urza's Saga*, Sisay's Ring in *Visions*, and Sol Ring in Alpha; Rei Nakazawa's feature article revealed whether the Ur-Golem was pals with the Ur-Dragon; Anthony Alongi has shown how *you* can be the Ur-Golem in the Planeswalkers' Masquerade multiplayer format; and Adrian Sullivan has broken the card wide open by pairing it with things like, um, Fireball. I'm sure the highlight of tomorrow will be Aaron Forsythe's development column (“We decided to reprint Sisay's Ring but had to change its name for flavor reasons. Join me next week when…”) But I don't want to get ahead of myself. I've got an Ur-Golem-size job to do.
+
+</div>
 
 ### Which Deadly Sin Is This? How Deadly?
 

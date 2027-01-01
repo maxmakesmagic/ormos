@@ -71,7 +71,11 @@ archive_source:
   sha256: f91fcc75eb3f5f7bf859781d8dfda5a64b7919ed0a6a59f8f31c6375e9ba2dab
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Raymond Swanland's apocalyptic [Into the Maw of Hell](https://web.archive.org/web/20111007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Maw+of+Hell), from [*Innistrad*](https://web.archive.org/web/20111007000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/innistrad). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

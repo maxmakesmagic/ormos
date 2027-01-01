@@ -43,7 +43,11 @@ archive_source:
   sha256: 27a750a70202ab36dfd9454181160f8c1d136b56e64f5eb7d6686135b11f5f07
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With a new set it's always interesting to see which strategies players use, especially in the team format. Here is the breakdown of what color combinations proved popular.
+
+</div>
 
 Many thanks to the judging staff for gathering this information during the deck check.
 

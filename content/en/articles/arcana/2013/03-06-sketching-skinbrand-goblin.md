@@ -75,7 +75,11 @@ render_recovery:
   - Skinbrand Goblin
   occurrences: 3
 ---
+<div class="drop-cap">
+
 It's always neat to look at the sketches that turned into **Magic** card art. But today we have sketches that are even neater than usual! This is Skinbrand Goblin.
+
+</div>
 
  ![Skinbrand Goblin](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Skinbrand%20Goblin&options=) 
 

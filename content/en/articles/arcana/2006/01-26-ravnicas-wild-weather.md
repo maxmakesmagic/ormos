@@ -162,7 +162,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Rain of Embers" src="https://i.ormos.uk/d7/73/d773774b6d2435583de653130e123191422d9113b82a7468ff486e922bf27456.jpg"></a></figure>
 
+<div class="drop-cap">
+
 In Ravnica, owning an umbrella isn’t nearly enough. Today we take a flavorful look at the atmospheric conditions of weather-torn Ravnica.
+
+</div>
 
 Several cards show us how tumultuous Ravnica’s climate can be. What conditions might a nervous skyrider trainee want to watch out for?
 

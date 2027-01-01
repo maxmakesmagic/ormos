@@ -83,7 +83,11 @@ archive_source:
   template: contentful
   sha256: ea01becd835628ad150790239dcae2a3808d00b24a8aabbed7239edc7314481a
 ---
+<div class="drop-cap">
+
 Welcome to Week Two of *Innistrad* previews. [Last week](/en/articles/makingmagic/2011/08-29-every-two-sides-has-a-story) I talked about the design of the most radical aspect of the set: double-faced cards. It formed a lot of lively debate and I plan to write an article talking about many of the issues raised, but I'm going to wait until after everyone gets a chance to play with the cards before I write it. Also, there's a lot left to tell about the design of *Innistrad* and I'm excited to tell it. If you haven't read last week's article, I suggest you do as this week's assumes you have.
+
+</div>
 
 Let me start today's column by doing the task I traditionally do at the beginning of the first preview article – introducing my design team. (The story of double-faced cards took up all the space last column.)
 

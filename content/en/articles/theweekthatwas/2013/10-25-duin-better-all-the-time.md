@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 One of my favorite aspects of covering **Magic** is watching the progress of players as they ascend through the various levels of the game's competition. It usually starts with some good finishes at an independent tournament series like the Star City Games Standard Open. PTQ success follows and then the game speeds up a notch at the Grand Prix and Pro Tour level. Brian Braun-Duin is coming off a two-week stretch that saw him Day Two his second stab at the Pro Tour before conquering the rest of the field at [Grand Prix Louisville](https://web.archive.org/web/20131025000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gplou13/welcome) to win the first premier-level trophy of his young career. 
+
+</div>
 
 Unlike many of the lifers I have covered in this column and who have been playing the game for more than half their lives, Braun-Duin only began playing with friends as a freshman in college when *Time Spiral* was released. 
 

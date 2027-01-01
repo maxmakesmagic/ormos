@@ -68,7 +68,11 @@ archive_source:
   sha256: d94b6b5ae73b8439ef0249b2ec3fcc236b1a0f532415621a817135e3651e5d6e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The **Magic Online** Championship has become something more than just THE culmination of the **Magic Online** year. Season after season, we have watched players make the transition from dominant online player to Pro Tour standout. 2011 MOCS Champion Reid Duke has been the most consistent player to take that route, with Platinum membership in the Players Club, multiple Grand Prix wins, and his 2nd-place finish at the World Championship at the start of this season. 
+
+</div>
 
 While Duke has been one of the most successful players on the Pro Tour, he has yet to experience the Sunday stage at that level of play—something that MOCS competitor Shaun McLaren crossed off his to-do list pretty early into his Pro Tour career. Not only did he cross off playing on Sunday, he crossed out all three of his Sunday opponents to become the [Pro Tour *Born of the Gods*](https://web.archive.org/web/20140321000000/https://magic.wizards.com/en/events/coverage/ptbngs14) champion. With the 2014 **Magic Online** Championship looming on the horizon, given the fact that we have not checked in on the most recent Pro Tour winner since his win in Valencia, it seemed like a perfect chance to chat with McLaren about his win and the journey from digital cards to physical play. 
 

@@ -214,7 +214,11 @@ render_recovery:
   - Supreme Verdict
   occurrences: 282
 ---
+<div class="drop-cap">
+
 Making the most with the least available is an admirable goal. Thousands of stories, both fiction and non, revolve around the success of ingenuity borne from missing resources. It's a well-worn trope that is personified by the titular character of the [1980s television series *MacGyver*](http://en.wikipedia.org/wiki/macgyver). 
+
+</div>
 
 ![](https://i.ormos.uk/29/6c/296cf9eadf8158834b1e5817e6e6558b91284987510b991b041e83006444f566.jpg)
 

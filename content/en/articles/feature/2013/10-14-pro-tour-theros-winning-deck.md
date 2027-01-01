@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Congratulations to Jeremy Dezani on winning Pro Tour *Theros*!
+
+</div>
 
   
   

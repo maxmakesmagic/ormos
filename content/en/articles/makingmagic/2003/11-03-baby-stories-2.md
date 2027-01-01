@@ -76,7 +76,11 @@ archive_source:
   sha256: 6a6678468d0db7c3c28fdefd3c41306db4d6b4fff4dfe36be6841f5156222912
 render_recovery: []
 ---
-OneMonday morning, R&D all came into the office to find a cupcake with a question mark on top of it. Each cupcake rested on a paper plate with a different picture glued on it. Each cupcake also had a slip of paper with the following message:
+<div class="drop-cap">
+
+One Monday morning, R&D all came into the office to find a cupcake with a question mark on top of it. Each cupcake rested on a paper plate with a different picture glued on it. Each cupcake also had a slip of paper with the following message:
+
+</div>
 
 ### SOMEONE IN R&D  
 HAS SOME INTERESTING  

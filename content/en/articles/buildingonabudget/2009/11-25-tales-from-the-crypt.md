@@ -117,7 +117,11 @@ render_recovery:
   - Darkwater Catacombs
   occurrences: 185
 ---
+<div class="drop-cap">
+
 My last few columns have been received very well. I was especially excited to see Sword of the Meek and Thopter Foundry in over 75% of the undefeated Extended decks at [Worlds](/en/events/2009/worlds09/deck-lists-top-extended-lists)! (The combo was known and the columns were more a product of these decks being tested than the decks were a product of the column. I deserve no credit.) Looking at budget options for Extended is something that really gets my mind churning, but a lot of readers have asked that I turn my attention back to Standard this week.
+
+</div>
 
 In all honesty, I had not given a great deal of thought to Standard over the last few weeks. I don't particularly enjoy playing with or against Jund decks and the current Standard metagame is full of them. I heard whispers of a deck that Traumatized itself in Standard and started to get interested again. There has been a lot of buzz around Crypt of Agadeem amongst my readers and I was anxious to see a decklist. I asked some friends about the deck and they told me I could probably find Shouta Yasooka's list on a lot of forums.
 

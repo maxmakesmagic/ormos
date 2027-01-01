@@ -71,7 +71,13 @@ render_recovery:
   - Oxidize
   occurrences: 21
 ---
-![](https://i.ormos.uk/ff/55/ff558cb7d5c04c57ff4616edb5263da986452a996b01362040dd3e5864f36414.jpg) Since Jon Finkel didn't come to this event, Darwin Kastle is now the only player who can claim he has competed in every single Pro Tour. Interestingly, this almost wasn't the case. "I didn't have the money to come, but a friend of mine lent me the money. This is the last one I'm qualified for, so I was pretty worried about it."
+![](https://i.ormos.uk/ff/55/ff558cb7d5c04c57ff4616edb5263da986452a996b01362040dd3e5864f36414.jpg)
+
+<div class="drop-cap">
+
+Since Jon Finkel didn't come to this event, Darwin Kastle is now the only player who can claim he has competed in every single Pro Tour. Interestingly, this almost wasn't the case. "I didn't have the money to come, but a friend of mine lent me the money. This is the last one I'm qualified for, so I was pretty worried about it."
+
+</div>
 
 The last time these two played was at Pro Tour Houston. Kastle taunted Kibler a bit, telling the story of how he won one of the games.
 

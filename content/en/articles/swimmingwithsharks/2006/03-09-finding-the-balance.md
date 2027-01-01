@@ -1220,7 +1220,11 @@ render_recovery:
   - Spirit of the Night
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Some years ago, Constructed **Magic** tournaments were dominated by combination decks. The Urza's Block untap mechanic made Tolarian Academy decks about twice as good as every other available option, with most games going fewer than three turns and first turn kills commonplace. A sweeping set of card bannings just shifted the best deck from Academy to a different Time Spiral deck, High Tide; what was almost *worse* about this was that Force of Will, the fastest and most consistent permission spell of all time, was best employed not in a control deck to *stop* a combo deck's setup, but in a combo deck, to force its key cards through for the win. Force of Will continued to aid "the enemy" when Trix became possibly the most feared deck in the history of **Magic**; never before had Necropotence successfully joined forces with Force of Will *and a 40 point life cushion* to utterly dominate a Constructed format. One color and one step worse than High Tide, Trix stole possibly the greatest anti-combination card of all time -- Duress -- and added that to an already overpowered team.
+
+</div>
 
 Many players succeeded on the amateur, Grand Prix, and even Pro Tour levels with these combo decks, but many more hated them and hated playing against them. Eventually an anti-combination backlash erupted across the **Magic** Internet, which, while perfectly reasonable on its face, snowballed past reasonable focus and any semblance of good sense. True, the best combination decks were drastically overpowered... but at least up until Trix, they were potentially beatable. Many players failed to recognize that, or that card combinations have (and *had*) some place in the competitive **Magic** landscape. The correct goal should not have been -- nor ever be -- a world *without* combination decks, but one where beatdown, combination, *and* control are all represented and viable in a format.
 

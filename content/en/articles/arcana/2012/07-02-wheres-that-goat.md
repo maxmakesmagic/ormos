@@ -68,7 +68,11 @@ archive_source:
   sha256: aea13b33f59180492d8d0d1484dcedf28490a9c4fde2c1505cabca0a677b8526
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last week, we looked at the tokens of ***Magic** 2013*, including this goat token:
+
+</div>
 
   
 

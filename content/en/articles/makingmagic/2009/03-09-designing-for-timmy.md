@@ -83,7 +83,11 @@ archive_source:
   template: contentful
   sha256: ba8e7e307e1eb1769b1ae4b10c4ba0fd06297b47e785ee884bc0e661127b45c6
 ---
+<div class="drop-cap">
+
 Welcome to Timmy Week! And yes, this means Johnny and Spike Weeks are coming—although not consecutively. This week we'll be exploring what I feel is the most misunderstood of the three **Magic** psychographics. (If you're curious why Vorthos and Melvin don't get listed here, they're not psychographics—read the end of [Timmy, Johnny, and Spike Revisited](https://web.archive.org/web/20090309000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr220b) or all of [Melvin and Vorthos](https://web.archive.org/web/20090309000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr278) for a more in depth explanation – this doesn't mean, by the way, they'll never get theme weeks just that they aren't part of our psychographic cycle of theme weeks.) As this is the design column, I thought I would use my articles during these weeks to talk about how to design for each of these three groups. Before I do that, I will spend a little time in each column explaining (or rather re-explaining – feel free to read "[Timmy, Johnny, and Spike](https://web.archive.org/web/20090309000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr11b)" and [Timmy, Johnny, and Spike Revisited](https://web.archive.org/web/20090309000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr220a) for even more on the topic) who each psychographic is.
+
+</div>
 
 Quick aside before we get top today's topic. We here at **magicthegathering.com** love giving you guys previews. Most of our preview goodness occurs during the official preview weeks, but every now and then we have fun showing you a card or two before the preview weeks even begin. Today is one such day. At the end of this aside I'll give you a link to today's **Magic** Arcana so you can see it for yourselves. Before I do, I just want to explain one little thing. To do that I thought I'd use my patented "Making **Magic**" dialogue format (complete with the normal large helpings of dramatic license):
 

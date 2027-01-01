@@ -50,7 +50,11 @@ archive_source:
   template: drupal
   sha256: b6d6880b0ed19c76028884a410afd2bdc7c0cbebde17444a1cb2a8654bd4e982
 ---
+<div class="drop-cap">
+
 Now that *Theros* is fully released, including [**Magic Online**](https://web.archive.org/web/20131009000000/https://accounts.onlinegaming.wizards.com/) (where I play the majority of my **Magic**). I have found **Magic Online** to be the best tool with which to help me improve my game over the years. The simple ease at which you can join a draft, combined with the rigid eye of rules enforcement looking on, creates an environment conducive to improvement. I never really feel like I've started to dive into a format until it's released on **Magic Online**.
+
+</div>
 
 I do enjoy going to [Friday Night **Magic**](https://web.archive.org/web/20131009000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=events/magic/fnm) still, as much for the social interaction as for the **Magic** itself. I won't be going this week, as I am underway to Dublin to cover [Pro Tour *Theros*](https://web.archive.org/web/20131009000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/theros13)! I hope you will join the coverage team and me as we bring you all of the draft action your Limited-minded heart can handle.
 

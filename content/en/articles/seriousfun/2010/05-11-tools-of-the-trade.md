@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 If you've just joined us here, welcome to Level Up Week! Level up is the mechanic that appears on the deceptively awesome leveler cards from *Rise of the Eldrazi*. With some time and investment you can get a lot out of just a little package. But there is more to leveling than creatures: consider how players and decks can change and grow over time. What my decks set out to do, and how I get my decks to do that, has subtly changed over the years. While I'm not out to "break" a format like Standard with the next greatest deck, being aware of the cards and different archetypes (varying overall approaches that decks can have) that exist within my collection of cards is an important consideration when setting off to create something new.
+
+</div>
 
 Starting with loose cards and ending up with a finished deck is certainly a level up unto itself.
 

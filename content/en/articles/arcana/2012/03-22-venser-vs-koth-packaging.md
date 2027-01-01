@@ -71,7 +71,11 @@ archive_source:
   sha256: ffb044482bb76a7f8e73b3312d3e404cfe1606b78b4db01889749bc62ebd2831
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You, of course, are looking forward to the release of [*Duel Decks: Venser vs. Koth*](https://web.archive.org/web/20120322000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/venservskoth/productinfo) on March 30. It will be available in English and Japanese and the MSRP is $19.99 . Well, the Japanese version will probably involve some amount of Yen, rather than US Dollars, but you get the general idea.
+
+</div>
 
 To help you in your quest to buy one of these, here's what it will look like. Enjoy!
 

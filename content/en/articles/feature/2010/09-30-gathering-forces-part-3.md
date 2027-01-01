@@ -71,6 +71,10 @@ archive_source:
   sha256: 85dd375211c3c2070f24d80a2b430de2ca3684ca26e75007297f07c654876d75
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There's only one part remaining in [Gathering Forces](https://web.archive.org/web/20100930000000/http://archive.wizards.com/Magic/Multiverse/Article.aspx?x=mtgcom/feature2/110a). And it's right here. How convenient!
+
+</div>
 
 [![](https://i.ormos.uk/48/15/481591eab125d681566c0dc37074af7200ac10f12772823ca7f30d328ad6b75a.jpg)](https://web.archive.org/web/20100930000000/http://archive.wizards.com/Magic/Multiverse/Article.aspx?x=mtgcom/feature2/110a)

@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/6d/05/6d05ee14d208635f8c0de5727318ad0f59e9287d3c88c88e0150e7830205c739.jpg)
 
+<div class="drop-cap">
+
 Going into this round, Benedikt has a loss and two draws while Mario has two losses. They are both running Elf and Nail, and apparently are both majoring in law.
+
+</div>
 
 On the other feature match, Kai and Bevand are whining about having no coverage. Sorry MmmBrahs.
 

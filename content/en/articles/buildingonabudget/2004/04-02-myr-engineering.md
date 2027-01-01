@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This week features a card from *Darksteel* with a lot of potential for degenerate use: 
+
+</div>
 
 ![Vedalken Engineer](https://i.ormos.uk/f8/6e/f86ecdf5f72c67fd4913eaec1c28760f82b7c2e4b39baa79b86570ffa16b25a5.jpg)
 

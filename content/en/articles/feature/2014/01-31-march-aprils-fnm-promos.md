@@ -71,7 +71,11 @@ archive_source:
   sha256: 92f625eae99e4e58d1a52bc5348ebc9e43ec12306a74221f23e87956697fa13d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Well because of the holidays I've fallen a little behind on showing you all the upcoming Friday Night Magic promos, so it's high time I catch up! As always, here's what you already should have known:
+
+</div>
 
 ### January 2014
 

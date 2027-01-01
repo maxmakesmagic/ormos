@@ -59,7 +59,11 @@ archive_source:
   sha256: 77359785ebcd0f055cd9b89a645972b6fe439bf03f52d27cf4830d918efd2fa7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The results from the first day of play are in, and we have pared the field down to a just 246 players, dropping nearly a third of the field. Five rounds of *Return to Ravnica* Block Constructed have brought us to the mid point of the tournament, and we can finally begin to see which of the decks in the field have begun to rise to the top. 
+
+</div>
 
 First, the numbers:
 

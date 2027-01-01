@@ -52,7 +52,11 @@ archive_source:
   sha256: 32bd31811871ac752f756b3f19d76a72f4bdcc83a70e03be1507b7ef77dda206
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The first day of competition has drawn to a close, and the standings are headed by a trio of 7-0's. Topping the list is the mighty swede Anton Jonsson. Behind him is relative unknown Bernard Da Costa Cabral from Belgium, and then there is Nicolai Herzog, showing the same draft prowess that carried him to the finals of Chicago early last year.
+
+</div>
 
 It's the usual mixed bag of big names jumbled up at eighteen points, like Nicolas Labarre, Osyp Lebedowicz, Mike Turian and Eugene Harvey. After the weeding of the sixth round, just a hundred and seventeen players remained.
 

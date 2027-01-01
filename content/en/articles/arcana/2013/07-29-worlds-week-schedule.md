@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/6a/43/6a43d29e207ef622aaf1761e1e17b68a41fabe989ae566c9d3625087a1e67f75.jpg)
 
+<div class="drop-cap">
+
 At this very moment, well, no that's not necessarily true. When this article publishes, I will be flying at 40,000 ft (12,192 m) on my way to Amsterdam for both the World Championship and the World **Magic** Cup! I'm super excited to go and watch all five days of **Magic** by the best players in the world battle.
+
+</div>
 
 Since we're holding two events that overlap I wanted to take today's Arcana to share the broadcast schedule and explain some of what is going to go on.
 

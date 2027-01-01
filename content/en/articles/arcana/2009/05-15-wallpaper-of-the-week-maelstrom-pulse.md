@@ -67,7 +67,11 @@ render_recovery:
   - Maelstrom Pulse
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Anthony Francisco's Maelstrom Pulse from *Alara Reborn*. Enjoy.
+
+</div>
 
   
 

@@ -88,7 +88,11 @@ render_recovery:
   - Ephara, God of the Polis
   occurrences: 6
 ---
+<div class="drop-cap">
+
 With nearly all **Magic** sets these days, I like to stop and admire the beauty that is the premium versions of cards. Specifically, we do this by examining the white underprinting utilizing in creating the highlights on our premium foils that you get in booster packs.
+
+</div>
 
 For this iteration of the "foil Arcana" I called upon two of my trusty advisors, Mike McArtor and Bonnie Bruendermann, to pick which cards to highlight for you all. Let's take a look at what they picked for me to highlight.
 

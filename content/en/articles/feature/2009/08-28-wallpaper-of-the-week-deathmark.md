@@ -60,7 +60,11 @@ archive_source:
   sha256: 7c1e40166a9ddafdb23ce6b2316cb28369e7c6e152b054704b01e73bb9968eed
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Steven Belledin's [Deathmark](https://web.archive.org/web/20090828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmark) art from ***Magic** 2010*. Enjoy.
+
+</div>
 
 ![Deathmark](https://i.ormos.uk/41/88/4188b2e2f4b48d06ebe14215688f2710a80352b78d7d5376dffe280edfc5a77e.jpg)
 

@@ -76,7 +76,13 @@ render_recovery:
   - Frogmite
   occurrences: 30
 ---
-![Jeroen Remie](https://i.ormos.uk/27/7a/277a75dfef54012fb82d8119bcf726ba3c137ad0f565fde37926a57bfe322f94.jpg "Jeroen Remie") There's no doubt Jeroen Remie is having a "tremendous month," as he puts it, winning Pro Tour-Seattle with his team, following that up by becoming the Dutch National Champion, and topping it off with a Top 8 appearance at Grand Prix-New Jersey. Facing off against Remie in a second-round feature match was Ben Rubin, winner of two Masters Series events and Grand Prix-Anaheim earlier this season. Both players were running a bunch of artifacts lands in their decks, but while Remie's are used to help power out Arcbound Ravagers and Affinity, Rubin's are used to help power out Krark-Clan Ironworks and sundry combo parts.
+![Jeroen Remie](https://i.ormos.uk/27/7a/277a75dfef54012fb82d8119bcf726ba3c137ad0f565fde37926a57bfe322f94.jpg "Jeroen Remie")
+
+<div class="drop-cap">
+
+There's no doubt Jeroen Remie is having a "tremendous month," as he puts it, winning Pro Tour-Seattle with his team, following that up by becoming the Dutch National Champion, and topping it off with a Top 8 appearance at Grand Prix-New Jersey. Facing off against Remie in a second-round feature match was Ben Rubin, winner of two Masters Series events and Grand Prix-Anaheim earlier this season. Both players were running a bunch of artifacts lands in their decks, but while Remie's are used to help power out Arcbound Ravagers and Affinity, Rubin's are used to help power out Krark-Clan Ironworks and sundry combo parts.
+
+</div>
 
 Jeroen started off with two mulligans, searching for a more aggressive hand. Rubin kept his hand and they were off. Rubin showed right from the start that his affinity deck was something different by playing an Ancient Den, Tree of Tales, and Talisman of Progress. The answer as to what deck he was playing soon became apparent when he casually dropped a turn-three Krark-Clan Ironworks to contend with Remie's Cranial Plating-equipped Disciple of Vault that was lowering Ben's life in six- and seven-point chunks.
 

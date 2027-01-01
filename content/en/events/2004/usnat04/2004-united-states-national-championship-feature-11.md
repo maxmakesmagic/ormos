@@ -78,7 +78,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Arcbound Ravager" src="https://i.ormos.uk/e0/41/e041a32d63de6200dc67a303e9fa68523448e28399c2684ec2ec70e4b0eacfb5.jpg"></a></figure>
 
+<div class="drop-cap">
+
 One of the questions coming into the tournament was just how big a part of the metagame Ravager Affinity decks would be. U.S Nationals often has a lot of hate for the best deck(s) coming out of Regionals, and the best deck this time was clearly the one that won more than 50% of the slots. Therefore, choosing to run "the best deck" would place you in a precarious position, as current Affinity decks have little variation in their design, which would make them easy to plan for.
+
+</div>
 
 However, after the Regionals dust settled, the general consensus was that there were three major decks: Ravager, Goblins, and Elf and Nail - all of which run the now banned Skullclamp. Elf and Nail won German Nationals while Goblins took home Japanese Nationals, proving that either deck could win a major event. The question now became which players would be willing to continue playing with the raw power of Affinity or Goblins at the cost of having a large target aimed squarely at their head. The success of the other two archetypes actually eased some of the pressure on Affinity players, as suddenly the hate was not aimed exclusively at them, but more players choosing to play Elf and Nail would become a problem, since that deck has a very solid matchup against Mr. Ravager and friends. The chart below shows how many people showed up to US Nationals with each archetype.
 

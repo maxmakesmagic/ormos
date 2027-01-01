@@ -149,7 +149,11 @@ render_recovery:
   - Tolarian Academy
   occurrences: 86
 ---
+<div class="drop-cap">
+
 Where to begin?
+
+</div>
 
 If we're talking about the beginning of my love for **Magic**, there are more possible answers to that question than you might think.
 

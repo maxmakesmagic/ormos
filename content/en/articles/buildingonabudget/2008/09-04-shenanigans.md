@@ -78,7 +78,11 @@ render_recovery:
 ---
 ![boggart shenanigans](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=boggart+shenanigans)
 
+<div class="drop-cap">
+
 Hello and welcome to another edition of Building on a Budget. My name is Jacob Van Lunen and I'm proud to announce that I will be the regular writer for this column from this point forward. I look forward to writing and look forward to hearing what all of you have to say. If there's something you'd like me to do more of, or something you'd like me to do less of, just speak up. I promise I'll read all the forums and check out all the e-mails I get. I want this column to be as much yours as it is mine.
+
+</div>
 
 Let me start by introducing myself to those of you who haven't heard of me. I'm a twenty-two-year-old **Magic** player living in Northern New Jersey. I won [Pro Tour San–Diego](/en/articles/event-coverage/undated/sliver-kids-stun-san-diego-2) in 2007 and have since been playing with a New York City–based team consisting of Zvi Mowshowitz, Jon Finkel, Jamie Parke, my San Diego partner Chris "doctor lachtopus" (pronounced lock-to-pus) Lachmann, Steve Sadin, and my humble self. 
 

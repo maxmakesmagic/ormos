@@ -99,7 +99,11 @@ render_recovery:
   - Negate
   occurrences: 39
 ---
+<div class="drop-cap">
+
 The Bant Hexproof deck continues to improve, as Robert Rusch demonstrated in Charlotte last weekend. Unflinching Courage is an obvious fit, as it pairs with other enchantments to make it almost impossible for the opponent to race, but it's possible that the bigger upgrade is Voice of Resurgence. 
+
+</div>
 
  ![Voice of Resurgence](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Voice%20of%20Resurgence&options=) 
 

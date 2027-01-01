@@ -76,7 +76,11 @@ archive_source:
   sha256: cf63c222a6c060f14d8bd8943cbc0abe6e1f9cfc74e45ff78056fac8f9dc6e3e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello everyone, and welcome to the end of Mana Fixing Week. **Magic** developers like mana fixers. We know that it isn't any fun when you can't cast your spells, and mana-fixing cards let you cast spells of various colors much more reliably. On top of being fun, casting cards of many colors more consistently is also powerful, and the most powerful mana fixing cards are often played heavily. Different categories of mana fixing cards being powerful can have subtle but significant effects on environments, and **Magic** developers think about those effects while they build sets. Today I'll talk about the non-obvious effects that various kinds of mana fixing have on **Magic** environments and what we've learned from watching them play out in the real world.
+
+</div>
 
 One obvious thing we do to fix mana is to print two-color dual lands, and from set to set they tend to work in very similar ways. We avoid making them strictly better than basic lands to make sure that there are costs to playing multiple colors. One way we do this is making them come into play tapped some of the time, like *Lorwyn*'s tribal lands. Another is to put an extra cost on making each of the two colors the dual land produces, like *Tenth Edition*'s painlands. The last trick we use is to make lands that produce two colors of mana but don't simply tap for one mana of either color, like *Shadowmoor* and *Eventide*'s filter lands.
 

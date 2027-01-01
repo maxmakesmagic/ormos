@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 19
 ---
+<div class="drop-cap">
+
 The idea of "underplayed" means different things to different people. 
+
+</div>
 
 To some, underplayed means something that was identified as competitive but never really shone on the big stage. To others, underplayed means a pet card of theirs that never quite worked. Going even further down the underplayed scale, underplayed can even mean a goofy card that never really had a major chance in Standard.
 

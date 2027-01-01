@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 S*cars of Mirrodin* [Game Day](/en/events/2009/gameday-facts/world-wide-game-day) is this weekend! Game Day is an exciting chance to show off your deck-building skills, win prizes, and immerse yourself in the story and flavor of a new set. Be sure to show up for your chance to win exciting extended-art cards from *Scars of Mirrodin* and preview cards from *Mirrodin Besieged*.
+
+</div>
 
 ![](https://i.ormos.uk/fb/9c/fb9c434dbb498596667add3fc39afe2f95a747335820ffebe47c988a091bfe85.jpg)*Extended-art cards from Scars of Mirrodin.*
 

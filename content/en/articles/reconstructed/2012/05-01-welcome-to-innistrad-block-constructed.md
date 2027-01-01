@@ -260,7 +260,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 You say you've been to Innistrad. You say you've drawn mana from its spooky forests and tombstone-ridden swamps time and time again, that you've summoned all manner of Zombie and Werewolf and Spirit. Innistrad, you say, is a plane you've grown to know well.
+
+</div>
 
 But have you ever seen it like this?
 

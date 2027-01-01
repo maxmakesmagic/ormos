@@ -43,7 +43,11 @@ archive_source:
   sha256: e359ca9323e7e026edc11c22c9dfd435f9d012b6380754a24f87b7aff84a2494
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Manuel Bevand brought the [Krark-Clan Ironworks](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Ironworks) deck to the forefront of the Standard environment, taking the deck to a 6-0 record at last season's World Championships. His deck could only be stopped by the power of Affinity in the semifinals in San Francisco. For Pro Tour-Columbus, he brought another combo deck of his own design, Sneak Attack. ![](https://i.ormos.uk/5c/cd/5ccdb43ca65d7f3e3c2d0f04c07ece79a4d209e1082dda124debcff56293862f.jpg)
+
+</div>
 
 Bevand's deck can get an almost unstoppable turn-one kill: [Chrome Mox](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox), City of Traitors or Crystal Vein and [Seething Song](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seething+Song) will let him cast a turn-one Sneak Attack or [Through the Breach](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Through+the+Breach) for [Serra](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra) Avatar. The only answer in the entire format to this improbable draw is Foil. Of course, Bevand hasn't managed that combo yet on day 1, but Bevand claims his deck records turn-one kills between three and five percent of the time.
 

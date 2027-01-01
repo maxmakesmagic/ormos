@@ -187,7 +187,11 @@ render_recovery:
   - latestdevelopments@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The tribe I want to talk about today is the Slivers, but I want to start by taking a step back and talking a bit about *Legions* in general and its place in the *Onslaught* block. There’s been a lot written already about how the “tribal” theme in *Onslaught* started out as a single Mistform creature and gradually evolved and expanded to take over the whole set. Along the way *Onslaught* grew an identity as the “creature block.” As soon as that theme took shape, it seemed obvious that *Onslaught* should have more creatures than normal sets – like maybe 75% creature cards.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img alt="Onslaught and Legions" src="https://i.ormos.uk/aa/fa/aafaa25972b44324d318998da09c6456c42baa098020ae2a38ea23a508cf8e09.jpg">&#10;      <br>Legions <i>takes the tribal theme from </i>Onslaught<i> a step further... all creatures.</i></td>&#10;  </tr>&#10;</tbody></table>
 

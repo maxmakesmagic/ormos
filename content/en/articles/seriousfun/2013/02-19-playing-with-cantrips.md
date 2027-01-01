@@ -76,7 +76,11 @@ archive_source:
   sha256: 60da67d73684aa133b3643fd6b1024d0d8a49ddfbd4625f3449035cfe4ae6b69
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I'm a fan of evolution. While it's usually discussed in terms of scientific theory and Darwin's legacy, I'm fonder of [its colloquial definitions](http://dictionary.reference.com/browse/evolution?s=t):
+
+</div>
 
 *   any process of formation or growth; development
 *   a product of such development

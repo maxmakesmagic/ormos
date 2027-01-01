@@ -70,7 +70,11 @@ archive_source:
   sha256: e3648879f043950432ad41f28604382cdd73783ea3bb3c936e7477bb59ee8b58
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We were supposed to wait until 2009 to start showing off images from *Conflux*, but we told the bosses, "No! We're not going to wait! We're going to show off the boosters *right now!* What do you think about that, bosses?" And what could the bosses say? They couldn't say anything! So here we go!
+
+</div>
 
 ![](https://i.ormos.uk/c8/45/c845e6bb25bdc0c95848255b60b4215d6d1e39484b9c98482356b665a94811ef.jpg) 
 

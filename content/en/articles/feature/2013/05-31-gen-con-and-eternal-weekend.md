@@ -70,7 +70,11 @@ archive_source:
   sha256: 5f647130ba7f77577f1ba670a05da7b756cf7395d7d84eaccf8a0fe50dd21ff1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 From August 15–18, all roads will lead to Gen Con in Indianapolis and, of course, there will be plenty of **Magic** on offer. With an exciting program of events running day and night, featuring formats from the mainstream to the manic, there really is something for everyone at this most wonderful of gaming weekends. One event that we just have to mention is particularly exciting and recognizes that **Magic** is celebrating a special birthday this year 
+
+</div>
 
 ### Gen Con 2013: Magic: The Gathering 20th Anniversary Tournament
 

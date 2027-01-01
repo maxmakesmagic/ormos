@@ -98,7 +98,11 @@ render_recovery:
     card text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 A while back, in an article called [Spelling it Out](/en/articles/savortheflavor/2007/04-19-spelling-it-out), we tried to find the answer to the question, “What is a spell?” I think the article does a pretty good job in zeroing in on something that seems pretty darn huge. If you have not read it already, it might be a good idea to jump back and skim it before continuing on. Today we’re going to explore a question that seems like it’s less hairy: what is an enchantment? (Ah, but little is as it seems.)
+
+</div>
 
 Here’s what Dictionary.com has to say (relevant definitions only):
 

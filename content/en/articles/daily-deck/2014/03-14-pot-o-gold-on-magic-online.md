@@ -62,7 +62,11 @@ archive_source:
 
 [Download ******Magic** Online****](https://web.archive.org/web/20140314000000/https://accounts.onlinegaming.wizards.com/) 
 
+<div class="drop-cap">
+
 Celebrating St. Patrick's day, we are launching a special event for **Magic Online** titled "Pot o' Gold" which will run until downtime begins on Wednesday. It is a nine-pack Phantom Sealed using packs from *Invasion* block, *Ravnica: City of Guilds* block, and *Shards of Alara* block. It's GOLD!
+
+</div>
 
 You can read the full announcement on the [**Magic Online** blog.](https://web.archive.org/web/20140314000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg_daily_other_03142014_potogold)
 

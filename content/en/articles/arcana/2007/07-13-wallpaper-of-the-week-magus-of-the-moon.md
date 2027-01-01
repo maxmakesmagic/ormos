@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Franz Vohwinkel's **Magus of the Moon** from the *Future Sight* set. Enjoy.
+
+</div>
 
   
 

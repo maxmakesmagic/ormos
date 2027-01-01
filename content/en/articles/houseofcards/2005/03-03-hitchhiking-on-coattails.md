@@ -604,7 +604,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 One of the most common questions readers ask me is whether I've read *The Hitchhiker's Guide to the Galaxy*. They recommend it. They think I'll enjoy it. I should check it out.
+
+</div>
 
 Ri-i-i-ight.
 

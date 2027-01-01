@@ -925,7 +925,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 *Lorwyn*'s out, and every deckbuilder's fingers are itching. Look at all those new cards—a vast wave of potential! You've started to play with them, but the sky's still the limit. What are we going to do? 
+
+</div>
 
 Why, we're going to hold the usual multiplayer challenge! Let us now ask the question: 
 

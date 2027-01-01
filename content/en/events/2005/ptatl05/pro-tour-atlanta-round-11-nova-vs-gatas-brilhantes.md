@@ -72,7 +72,11 @@ render_recovery:
   - Blessed Breath
   occurrences: 35
 ---
+<div class="drop-cap">
+
 This is it folks, the best players in the world laying it all on the line for a shot at the Top 4, thousands of dollars and another entry into the **Magic** annals of history riding on the results of you and your two good friends. In this case we have Player of the Year Gabriel Nassif and his cohorts David Rood and Gab Tsang facing off against Pro Tour-Nagoya champion Shu Komuro and teammates Ichiro Shimura and Tomohide Sasagawa. Nassif, Rood and Shimura all have previous Team Limited Top 4s to their names, so there's a lot of experience and star power in this huge elimination match.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/fa/da/fada761e622adb70fedb409bb1eb65704c44b4a949a52c2b2c42e78ec65e40aa.jpg"></div><div><i>Gatas Brilhantes' fate lay in the hands of Shimura.</i></div></td></tr></tbody></table>
 

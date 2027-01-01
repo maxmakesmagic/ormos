@@ -68,7 +68,11 @@ archive_source:
   sha256: ff5e4feb67b86f7a5c59315f9a47da1f8d30a6bb3ea423e5f41bde30c3b52cc1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to another edition of Sketches! Today we respond to a request in the forums! **Vektor480**, in response to a previous sketch arcana, had this [to say](http://forums.gleemax.com/showpost.php?p=19121151&postcount=369):
+
+</div>
 
   
 

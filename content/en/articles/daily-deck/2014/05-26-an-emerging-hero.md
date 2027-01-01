@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Narrowly missing out on the Top 8 of a Pro Tour can be a mixed blessing. While you miss out on the Sunday Stage, which can be disappointing, a finish just outside the Top 8 still provides a Pro Tour invitation, a handful of Pro Points, and a nice prize payout as a consolation.
+
+</div>
 
 ![Hero of Iroas](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Hero%20of%20Iroas&options=)Jared Boettcher has experienced this near miss two Pro Tours in a row. After a 9th-place finish at [Pro Tour *Born of the Gods*](/en/events/2014/ptbng14/mclaren-weaves-victory-in-valencia), Jared nearly duplicated the feat, finishing in 10th place at [Pro Tour *Journey into Nyx*](/en/events/2014/ptjou14/chapins-journey-takes-him-to-pro-tour-title). With two excellent Pro Tours, Jared finds himself comfortably in the lead of the [Rookie of the Year race](https://web.archive.org/web/20140526000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=protour/standings/roy201314). If Jared's lead holds, he will be invited to the World Championship later this year.
 

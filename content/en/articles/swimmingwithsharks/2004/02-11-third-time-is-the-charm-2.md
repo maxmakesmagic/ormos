@@ -75,7 +75,11 @@ archive_source:
   sha256: 411dd6c7e2b1b6bceb79c95588c862c355e7a920fac31de265aea1aabd25aa97
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the first installation of my third different column for **magicthegathering.com**. When I first started writing for the site almost two years ago I produced [Deconstructing Famous Decks](/en/articles/deconstructing-famous-decks/2002/03-12-deconstructing-suicide-black) every three weeks or so. The title pretty much sums up the goal of the column and I had a blast writing it. 
+
+</div>
 
 Last January I was given the opportunity to fill Ben Bleiwess’ shoes each Wednesday with a new column called [Learning Curve](/en/articles/learningcurve/2003/01-08-anyone-need-a-vigilante). The idea behind the column was to write about very basic fundamentals such as mana curves, land counts, understanding priority, etc. Somewhere in the middle of the year I was given a little more latitude to write about tournament **Magic** and the column began to drift inexorably in that direction.
 

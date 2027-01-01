@@ -101,7 +101,11 @@ render_recovery: []
 
   
 
+<div class="drop-cap">
+
 This is my daughter Rachel.
+
+</div>
 
 ![](https://i.ormos.uk/0e/90/0e90f583d61d27bde21669d05efa5558a922004f7ecb9d09b59eab540cad780b.jpg)  
 
@@ -230,7 +234,11 @@ Until then, may you learn by teaching.
 
 ![](https://i.ormos.uk/4a/ea/4aea52d0eea68b001f0c94b6d1a20c509a6ec361b83d8d6cca0c0dde32785f9a.jpg)  
 
+<div class="drop-cap">
+
 This is Mr. Nichols. He was the fifth grade teacher for my daughter Rachel. (An awesome teacher, by the way.)
+
+</div>
 
 Mr. Nichols is responsible for this article. How? He got me to volunteer to speak in his class about game design. The class was about to start a project where they had to make a game about the American Revolution. My speech was to be thirty minutes long and I had to provide a handout that fit onto one side of an 8.5 x 11" piece of paper. Restrictions breed creativity (or so I've heard) and I found this assignment to be very illuminating as to what makes games, and **Magic** in particular tick. I called my talk "Ten Things Every Game Needs." [Two weeks ago](/en/articles/makingmagic/2011/10-24-ten-things-every-game-needs-part-1), I revealed the first five things: A Goal, Rules, Interaction, A Catch-Up Feature, and Inertia. Today I get to the last five.
 

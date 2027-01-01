@@ -76,7 +76,11 @@ archive_source:
   sha256: 0c39b783936e673b0a7b2984396f109ef0737582bf0b8b5a832721b77c0ab11f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Throughout the year, Wizards of the Coast has been introducing players to changes in **Magic**'s global organized play structure. Having announced the new expanded [Grand Prix schedule](https://web.archive.org/web/20111102000000/https://magic.wizards.com/en/node/658291) in April and [Planeswalker Points](https://web.archive.org/web/20111102000000/https://magic.wizards.com/en/node/681001) in September, it's time to announce the changes involving Worlds, National Championships, and the Pro Players Club.
+
+</div>
 
 ### 2012 World Championship
 

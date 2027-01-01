@@ -77,7 +77,13 @@ render_recovery:
   - Savage Beating
   occurrences: 28
 ---
-![](https://i.ormos.uk/4c/36/4c36f401fbab8d4861290266b0cbd2bbcc80fa750f5c71875b1b16bf4fad021f.jpg) There was a long wait before the start of the match that allowed the players to wish each other good luck about three times.
+![](https://i.ormos.uk/4c/36/4c36f401fbab8d4861290266b0cbd2bbcc80fa750f5c71875b1b16bf4fad021f.jpg)
+
+<div class="drop-cap">
+
+There was a long wait before the start of the match that allowed the players to wish each other good luck about three times.
+
+</div>
 
 ### Game 1
 

@@ -542,7 +542,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Time Walk. When it comes to powerful cards, this is one of the best – no one will contest that. As an avid [5-color player](https://web.archive.org/web/20040908000000/http://www.wizards.com/leaving.asp?url=http://www.5-color.com&origin=mtgcom_daily_as31) (the paper-based real world inspiration for MTGO's Prismatic format), there are all kinds of old-school cards you'd love to have in your deck. I always tell people that simply having a single Time Walk in your deck increases your deck's power by twelve times. “Now your deck is twelve times as powerful. Do the math!” 
+
+</div>
 
 While there is no (real) mystical formula to figure out how much power a deck can gain from Time Walk, it goes without saying that the effect was too powerful. Wizards continuously makes newish versions of the card that are self-hindered in some way. The least hindered version, Time Warp, was only slightly more expensive, but at ![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif) the extra cost could really catch up with you. Red's Time Walk is Final Fortune. I am proud to play Final Fortune in all of my 5-color decks, that is, at least until I own a *real* Time Walk. Of course, Final Fortune's drawback is pretty huge; as it's name implies, if you don't win on that next turn, you lose the game. Still, beggars can't be choosers.
 

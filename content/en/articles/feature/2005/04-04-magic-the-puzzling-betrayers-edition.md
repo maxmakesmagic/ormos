@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ![Magic: The Puzzling](https://i.ormos.uk/85/86/85864c38e92399e1633a0571810ddf849cbef8c99020fed701138a805311febc.jpg)
 
+<div class="drop-cap">
+
 Your worst fears and highest hopes have come true: Magic: the Puzzling is back again. This time you are running the gauntlet against some of the worst betrayers history has ever known. Do you have what it takes to annihilate Benedict Arnold? Can you come out victorious against a seemingly impervious Brutus? By fighting fire with fire and using your new cards from *Betrayers of Kamigawa*, you may just have a chance. 
+
+</div>
 
 ### Main Puzzle
 

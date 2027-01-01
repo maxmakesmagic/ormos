@@ -338,7 +338,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 There are plenty of **Magic** stories that we can all share. One of my favorite **Magic** stories is a Type 1 story from a few years back. Bob Maher, Jr. was at a **Magic** event talking with a bunch of old-school Type 1 players like Rudy Edwards, Brian Weissman, and other luminaries. For over an hour they had been talking about just one thing: Type 1. They went over everything they could think of, arguing back and forth the pros and cons of everyone's ideas about the format. They were just wrapping up their talk, and were really excited about the things that everyone had contributed when, as luck would have it, Mark Rosewater strolled on by. Maher called out to Mark to join them.
+
+</div>
 
 “Mark! The guys and I have just been talking about Type 1, and what could be done to make the format really competitive and popular. We've got some really great ideas that we've hashed over, and we'd really like you to hear them!”
 

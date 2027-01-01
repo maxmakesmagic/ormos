@@ -123,7 +123,11 @@ render_recovery:
   - Shriekmaw
   occurrences: 156
 ---
+<div class="drop-cap">
+
 I've been playing a lot of Extended lately to get my Constructed fix. I've messed around with a lot of decks, and put a good deal of work into at least one. Today, I'd like to share some of what I've learned about Extended Transmuter, (Which you can read about [here](/en/articles/buildingonabudget/2010/11-24-extended-transmuter)) and give you my latest extended Elves! list, a powerful combo/aggro strategy that's sure to be a force in the upcoming Pro Tour Qualifier season. 
+
+</div>
 
 ![](https://i.ormos.uk/5d/c4/5dc4fc7610827906fa82807a5becf3d2ee92c7c1f2b083cfa4dae473ebf7871a.jpg)
 

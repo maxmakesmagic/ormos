@@ -43,7 +43,11 @@ archive_source:
   sha256: 5e07b34fac75484a233e650a6a08b6943c77e44de8b7f8c77a6029583d6c5f1d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 While there have been plenty of big stories already as the wild formats of this event begin to play out, one of the stranger events in Worlds history happened in Round 2 today, as German national team member Amiel Tenenbaum and Haluk Ornek of Turkey were both disqualified from the event without prizes after a draw on time. 
+
+</div>
 
 ![](https://i.ormos.uk/24/8e/248e59d95c9fe8b71d1daca00ca86ae082269f3c745e5f45bc69d4be3e448199.jpg)*Level 5 Judge Jaap Brouwer*
 

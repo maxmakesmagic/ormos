@@ -310,7 +310,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 With the quarterfinals behind us, it was now time to choose some national representatives for the finals. On one side of the bracket, it was two German players battling it out for the right to play in the finals, and on this side it was two competitors from Japan, Shuhei Nakamura and Takuya Osawa. At one point it looked like Japan was having a terrible event here in the Czech Republic, but in the end both of these players managed to make the final cut. They have played each other only once before, at Japanese nationals, where Osawa was able to take down the win.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/f1/e7/f1e772bbf415fe69cd45c362eb6798841f7481789a783fb99a78842a1656ad8e.jpg"><br><i>Nakamura looks for an answer.</i></td></tr></tbody></table>
 

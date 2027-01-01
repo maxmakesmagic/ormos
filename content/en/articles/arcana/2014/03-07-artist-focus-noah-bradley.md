@@ -60,7 +60,11 @@ archive_source:
   sha256: 379ac9ced4ed0e86aac3776586d7667ba7dcd2c4c3c731e32a000b1d3e330f2c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This weekend is [Grand Prix Richmond](http://www.magicgp.com/), and [Noah Bradley](http://www.noahbradley.com/) is among the artists who will be attending the event. So let's take a look at what cards he did in *Theros* and *Born of the Gods*.
+
+</div>
 
 Sometimes we add text with each image. This time, though, I'm just going to shut up and get out of the way of the art. Enjoy!
 

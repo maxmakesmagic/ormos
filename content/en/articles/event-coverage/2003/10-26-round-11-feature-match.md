@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/cc/ee/ccee6f34686b7f0fd3f01f16b50e390fad07d9be9732a7c1b0e38000084383d6.jpg)
 
+<div class="drop-cap">
+
 Reinhard Blech triumphed recently in Grand Prix Genova. His opponent, Dirk Baberowski, also from Germany, is no stranger to success with multiple Pro Tour titles under his belt.
+
+</div>
 
 Baberowski threatened an affinity style start to the first game as his deck whipped out [Welding Jar](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Welding+Jar) and Aether Spellbomb on turn 1. He unfortunately didn't have any Enforcer to take advantage of it but it did allow him to comfortably [Irradiate](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Irradiate) Blech's third turn [Spikeshot Goblin](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin).
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 3876166539824e05d77413b5bf9df78fc39853d429ba1be13eac82eea04d1c3a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 ### THE **MAGIC ONLINE** CUBE RETURNS!
+
+</div>
 
  
 

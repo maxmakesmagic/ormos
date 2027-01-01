@@ -326,7 +326,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Geoffrey Siron and his Blue-green Madness deck had won this matchup earlier in the tournament. In round 15 he defeated Pierre Canali's Affinity in Game 3 by top-decking a Wonder and an Oxidize two turns in a row. The win moved Siron to 36 points, where even a last-round loss to Ryuichi Arita didn't remove him from the Top 8.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/69/71/69716a51c3b55c06a142050f86cfd1425b697f66395219aca3f5f5d7e7ca9995.jpg"><br><i>Pierre Canali, left, and Geoffrey Siron</i></td></tr></tbody></table>
 

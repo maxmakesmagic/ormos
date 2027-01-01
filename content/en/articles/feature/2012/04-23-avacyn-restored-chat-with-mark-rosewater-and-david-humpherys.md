@@ -65,6 +65,10 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Join us for a live chat with *Avacyn Restored* R&D Members Mark Rosewater (Design Team) and David Humpherys (Lead Developer). They’ll be taking your questions and giving you some information on what it was like to help create the final set in the *Innistrad* Block!
+
+</div>
 
 Please note that this is a moderated chat, so your questions and comments will not automatically show up in the chat when you submit them.

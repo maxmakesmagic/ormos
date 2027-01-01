@@ -76,7 +76,11 @@ render_recovery: []
 
   
 
+<div class="drop-cap">
+
 Game Day for *Journey into Nyx* happens this weekend! In addition to a day-long Standard tournament, stores will also be running the ninth and final quest in the Hero's Path: the Defeat a God Challenge Deck. 
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)[.](http://www.youtube.com/embed/6-H-52bYpKc)
 

@@ -160,7 +160,11 @@ render_recovery:
   - Garruk, Primal Hunter
   occurrences: 90
 ---
+<div class="drop-cap">
+
 T*ime Spiral* was a set that was all about flashbacks. Sure, [they came literally](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&set=%7C[%22time+spiral%22]%7C[%22time+spiral+%22timeshifted%22%22]&text=+[flashback]), but they also came on many of the cards, referencing old favorites and connecting corny inside jokes. I loved the set, both for its awesome Limited environment as well as all the references I was able to enjoy. But one thing that also excited me about *Time Spiral* was the new and unique cards—most of which would come in *Future Sight*—but could be found throughout the block. Radha, Heir to Keld was one of these cards for me. It felt so cool and I just wanted to figure out the best way possible to abuse it!
+
+</div>
 
  ![Radha, Heir to Keld](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Radha,%20Heir%20to%20Keld&options=) 
 

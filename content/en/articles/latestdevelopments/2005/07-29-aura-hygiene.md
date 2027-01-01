@@ -84,7 +84,11 @@ archive_source:
   sha256: 65c14f1d393c73345a907bf6ec77afea677fcff4eb54c104bd9eae31fd11c8b9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey folks. Aaron “wasn't available” to write his column this week (contrary to all the rumors, it's nothing to be concerned about—as soon as Brian Schneider brings back the piñata, we'll be ready to start the intervention), so he asked me, as a beloved website alumnus, to fill in for him. What Aaron was going to do, and what I'll be doing instead, is talk to the **Magic** Rules Manager about the rules changes implemented with *Ninth Edition*.
+
+</div>
 
 As soon as the Rules Manager shows up, of course.
 

@@ -71,7 +71,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Bonjour et de nouveau bienvenue dans cette chronique dont la lecture, je l’espère, s’avère FUN-damentale. Je suis votre hôte, Ted Knutson., et je pourrais continuer à vous sortir des trucs aussi tordus toute la journée. Mais je ne le ferai pas, non pas parce que vous me suppliez de ne pas le faire mais parce que nous avons du pain sur la planche. La dernière fois, nous nous sommes quittés au beau milieu d’une affaire des plus importantes : apprendre comment bloquer et comment bien bloquer. 
+
+</div>
 
 Plutôt que de vous assommer avec tout un tas de citations et de règles, aujourd’hui je vais vous exposer des cas pratiques ce qui, je l’espère, vous permettra de résoudre facilement des situations qui vous paraissent complexes. Si tout se passe comme prévu, à la fin de la leçon d’aujourd’hui, j’aurai transformé les débutants en format bloc que vous êtes en véritables machines de guerre, une lame chauffée à blanc capable de pourfendre et de mettre en pièces les créatures de votre adversaire. Si vous n’avez pas lu [l’article de la semaine dernière](/en/articles/academy/2006/11-11-the-art-of-the-block) , je vous recommande fortement de prendre le temps de le consulter car je ferai souvent référence à des règles qui y sont abordées et que je ne répéterai pas ici.
 

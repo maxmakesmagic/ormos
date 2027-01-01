@@ -430,7 +430,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 As *Future Sight* underwent the changes all sets do in development, trying to adhere to a set of guidelines regarding which *Future Sight* cards were supposed to be "timeshifted" and which were supposed to be "normal" was a challenge for the developers. The timeshifted cards were, as a group, supposed to be indicative of the game's future, mainly by highlighting things we "haven't done yet"—either extrapolations of existing mechanics or bizarre new lines of text.
+
+</div>
 
 <table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Guardian of the Guildpact" src="https://i.ormos.uk/7e/af/7eaff8d8ad21077ae2df0b2522a9f265a74b672132ffede34a713c16de179a2d.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;<tr><td><i>From the future?</i></td>&#10;</tr>&#10;</tbody></table>
 

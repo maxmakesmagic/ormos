@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 26bcfccd121566c69580a19d8364ad05c5772930274ef12f79833609737120dd
 ---
+<div class="drop-cap">
+
 Yesterday, the front page featured Tim Willoughby's [***Magic** 2010* Prerelease Primer](https://web.archive.org/web/20090707000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/46). Even if you have been to a bunch of tournaments before, I would recommend reading Tim's article. In addition to a general overview of the Prerelease experience, he approaches the rules changes from a very clear, fundamentally sound way, which is something that we can all benefit from.
+
+</div>
 
 ![](https://i.ormos.uk/02/e9/02e98223773abd8ce1c161727b465ac0256b54dc9e4e0a366ea17611dc0bf4a9.jpg)  
 

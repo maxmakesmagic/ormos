@@ -68,7 +68,11 @@ render_recovery:
   - Jace's Erasure
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Everybody reading this knows who Jace is. At least I hope they do. He's kind of a big deal in **Magic**. In ***Magic** 2014* he looks like this: 
+
+</div>
 
  ![Jace, Memory Adept](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Jace,%20Memory%20Adept&options=) 
 

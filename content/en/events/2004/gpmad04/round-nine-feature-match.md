@@ -84,7 +84,11 @@ render_recovery:
   - Wizard Replica
   occurrences: 46
 ---
+<div class="drop-cap">
+
 Put yourself in Rui's shoes for a second here. He has just gone through a very long day fighting hard for his right to be here tomorrow. And now that he's on the final stretch he has just one more hurdle to leap - he has to win one more round. Against Kai Budde. Yup, THAT Kai.
+
+</div>
 
 It's as simple as this - winner makes day two, the loser gets to sleep late tomorrow.
 

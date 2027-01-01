@@ -966,7 +966,11 @@ render_recovery:
   - Honorable Passage
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hey-o! Today I will feature the extremely fun Momir Basic format again and cover the online *Time Spiral* Block Constructed results, as [Pro Tour–Yokohama](/en/events/2007/yokohama07/pro-touryokohama-2007)—which uses that very same format—is drawing close.
+
+</div>
 
 ### Momir Basic
 

@@ -95,7 +95,11 @@ render_recovery:
   - Solemn Simulacrum
   occurrences: 23
 ---
+<div class="drop-cap">
+
 Welcome to the first of two *Conflux* preview articles here at Latest Developments. I have a preview card that I will get to, but first I want to talk about the poll results from last week since they lead right into today's topic.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td colspan="3">&#10;      <b>How many Obelisks did you play in your last <i>Shards of Alara</i> draft deck?</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>0</td>&#10;    <td>1527</td>&#10;    <td>23.7%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>1</td>&#10;    <td>1513</td>&#10;    <td>23.5%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>2</td>&#10;    <td>1550</td>&#10;    <td>24.1%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>3</td>&#10;    <td>449</td>&#10;    <td>7.0%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>4 or more</td>&#10;    <td>134</td>&#10;    <td>2.1%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>I haven't drafted Shards of Alara.</td>&#10;    <td>1262</td>&#10;    <td>19.6%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>Total</b>&#10;    </td>&#10;    <td>&#10;      <b>6435</b>&#10;    </td>&#10;    <td>&#10;      <b>100.0%</b>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

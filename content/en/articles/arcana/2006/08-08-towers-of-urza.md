@@ -78,7 +78,11 @@ archive_source:
   sha256: 81948c83d149f7ff2d81de40cac9ff7b18a6405bda526f9f88db15cec9648aab
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This is [Urza's Tower](https://web.archive.org/web/20060808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower) from *Antiquities*:
+
+</div>
 
 ![Urzas Tower2](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urzas+Tower2)
 

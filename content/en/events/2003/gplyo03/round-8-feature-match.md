@@ -94,7 +94,11 @@ These two players both have a 6-1 record when facing each other in the eighth ro
 
 ### Game 1
 
+<div class="drop-cap">
+
 Baberowksi won the flip and chose to play first but had to trade in his opening hand for 6 new cards. He played out a turn 2 Sun Droplet as the first play of the match and added a Skeletonal Shard and Vulshok Gauntlets to the board next, while Sagol played out an Iron Myr in order to accelerate into a Vulshok Besterker. An Empyrial Plate for the Berserker made sure that the pressure was on. Deconstruct dealt with Sagol's equipment and Baberowski played out a Sculpting Steel, copying Sagol's Iron Myr. Sagol decided to keep the pressure on and played out an Ogre Leadfoot and Megatog during his next two turns, while Baberowski couldn't find a decent answer.
+
+</div>
 
 Sagol 1 - Baberowski 0
 

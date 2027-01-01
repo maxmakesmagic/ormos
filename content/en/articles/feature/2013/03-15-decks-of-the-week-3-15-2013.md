@@ -68,7 +68,11 @@ archive_source:
   sha256: 2f6d3975bd6a757ee1a9554433f792d6976843d3a057740ee2beecee03c13d22
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last weekend, Mike Krasnitski became the first Ukrainian to win a Grand Prix with his victory in [Verona](https://web.archive.org/web/20130315000000/https://magic.wizards.com/en/events/coverage/krasnitski-crushes-verona). Meanwhile, across the Atlantic and south of the equator, Jose Francisco da Silva won [Grand Prix Rio de Janeiro](https://web.archive.org/web/20130315000000/https://magic.wizards.com/en/events/coverage/da-silva-grabs-gold-rio). Congratulations to both! While both of those Grand Prix were in Standard, if you want to join Mike and Jose at Pro Tour *Dragon's Maze* by winning a PTQ, you'll need to brush up on Modern. Check out recent PTQ results to get an idea of the Modern metagame and find a PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#dgm)! Good luck; have fun! 
+
+</div>
 
 *   **Pro Tour *Dragon's Maze* Qualifier Season (Modern)**
 

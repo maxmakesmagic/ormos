@@ -79,7 +79,11 @@ render_recovery:
   - Vigor
   occurrences: 2
 ---
+<div class="drop-cap">
+
 In less than three weeks, one **Magic** player will be leaving the World Championships in [a new car](https://web.archive.org/web/20080422233615/http://www.wizards.com/default.asp?x=events/magic/worlds-07winacar)!
+
+</div>
 
 
 

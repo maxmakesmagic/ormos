@@ -60,7 +60,11 @@ archive_source:
   sha256: 19c9fb32b7f69a9917ae5c761d72280b57c09ea67cf21a90fb871420d4015a27
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let Richard Hagon be your guide through [Pro Tour–Honolulu](/en/events/2009/pthon09/mitamura-finds-gold-in-paradise), the second Pro Tour of the 2009 season. If you're not a regular reader of event coverage, this is a great starting place to learn the top players and storylines that have shaped this season. With exclusive player interviews, analysis of deckbuilding strategies, explanations of formats and the PT season, and much more, it's a cornucopia of information. 
+
+</div>
 
 **PRO TOUR–HONOLULU** 
 

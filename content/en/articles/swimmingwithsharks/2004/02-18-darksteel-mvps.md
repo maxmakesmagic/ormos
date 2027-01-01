@@ -1631,7 +1631,11 @@ render_recovery:
 ---
 ### Highlighting the new set's Blue commons
 
+<div class="drop-cap">
+
 It is going to be one of those PTQ seasons….
+
+</div>
 
 I missed out on a chance to play in a PTQ in Philadelphia this weekend due to it being scheduled on Valentine's Day. That would normally not be a big deal but it doesn't look like I will get a chance to play in a San Diego Qualifier tournament until the second half of March. I have a scheduling conflict this coming weekend that will keep me from the Edison, NJ PTQ and the delicatessen decadence that is Harold's. The next two weekends will be out of the question since I will be providing event coverage at [Pro Tour Kobe](/en/events/2003/kobe04/2004-pro-tourkobe) and then [Grand Prix: Hong Kong](/en/events/2004/hongkong04/grand-prix-hong-kong) the following weekend.
 

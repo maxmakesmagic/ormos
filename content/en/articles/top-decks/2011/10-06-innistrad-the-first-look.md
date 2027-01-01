@@ -90,7 +90,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The 2011s—a.k.a. Champs, a.k.a. States, etc.—are going to be upon us in a matter of weeks.
+
+</div>
 
 By any name, States has been my favorite tournament of the year for some five or six years (at least before the advent of the Star City Games Open Series), States gave us our first real look at a new set's format, what exciting cards might pan out to be good in Standard, and, of course, bragging rights.
 

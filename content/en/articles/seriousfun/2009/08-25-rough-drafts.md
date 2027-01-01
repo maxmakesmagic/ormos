@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 I have often alluded in this column to my abiding love of Limited, and of drafting in particular. I don't write about it very often because, well, Mr. Sadin has that covered (on the same day, no less). But nonetheless, a large percentage of my time playing **Magic**, and particularly of my two-player play, has been spent shuffling 40-card decks rather than 60-card versions.
+
+</div>
 
 There are a lot of reasons I like Limited; I am, as you might recall, a diversity gamer Timmy, so the fact that it's different every time is a huge draw. This has the neat side effect of letting me see new cards in action, sometimes in unlikely combinations. More than once, a Limited deck has given me an idea for a Constructed deck that I never would have had if I'd just been reading the list of cards in the set.
 

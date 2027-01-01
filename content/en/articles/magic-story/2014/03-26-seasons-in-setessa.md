@@ -81,7 +81,11 @@ render_recovery: []
 
 ### A Summer
 
+<div class="drop-cap">
+
 Throughout the forest, the children came. Some came in large clumps—raucous groups that shrieked and ran, ignoring their adult shepherds. Others came in small groups of two or three, quieter, watchful, with no one to shepherd them but each other, and so they did. Still others came alone, with no one to watch out for them at all. 
+
+</div>
 
 So many children. More than Cilissa had ever seen in one place. There had been one time, a few months before the attack, when she had played all day with the other village children during the planting festival. There had been seventeen children, a number Cilissa remembered with pride because she had been able to count them herself. The first thing she told her parents that night was not about the races she had won but how she had counted to seventeen.
 

@@ -300,7 +300,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hey friends. The last couple of weeks have been pretty rough for me.
+
+</div>
 
 Rewind to Sunday at [PT–Hollywood](/en/events/2008/pthol08/gindy-puts-name-in-lights). I had been dealing with a pretty bad blister on my left foot for a couple of days, and it finally got to the point where I couldn't walk on it without it hurting me a lot.
 

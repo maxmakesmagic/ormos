@@ -68,7 +68,11 @@ archive_source:
   sha256: af79c29c1a9565bbd19eba6683917cc2e218110fae0e47202f12a403d73d4c39
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Monday, October 15, 2012. The date has been circled in your diary for months. Today has been filling your head ever since the day you finally conquered the PTQ peaks and took down the resident grinder who always seems to have dashed your hopes in the Top 8. This time, it's you holding the proverbial blue envelope, and this time it's you who gets to mix it with the best in the world at [Pro Tour *Return to Ravnica*](/en/events/2012/returntoravnica12/pro-tour-return-to-ravnica-event-information).
+
+</div>
 
 With Modern the Constructed format this week, you've spent your long flight from home putting together what you think, hope, and pray is your final attempt at a seventy-five-card list that is going to take down the Pro Tour at your first attempt. You raise an inward smile as your rucksack of doom comes tumbling down the luggage chute in Seattle, and then it's off to your hotel. One of your compatriots has booked you half—or is it quarter?—of a single room not too far from the event site. It might not be the most comfortable, but at least you'll have company, and probably lots of it!
 

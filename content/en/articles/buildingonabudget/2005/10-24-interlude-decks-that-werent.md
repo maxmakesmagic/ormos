@@ -808,7 +808,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Maybe it's because of my recent paternity leave from work, but for some reason recently I'm playing a lot more **Magic** than can fit into this column. I find myself with a number of pet decks that I play in idle moments each day, tinkering with them all in parallel. It was always my intention to write an article showcasing my "spare time" decks, but then *Ravnica: City of Guilds* showed up and changed Standard all around. Now I find myself with some cool decks that have unwittingly stumbled into obsolescence. 
+
+</div>
 
 As a result, this article is going to be a sort of bridge between the Standard of yesterday and the Standard of today. I'm still going to show you the decks I've been playing, but now my task is to sift through them and try to figure out how--if at all--they adapt to the arrival of *Ravnica*. 
 

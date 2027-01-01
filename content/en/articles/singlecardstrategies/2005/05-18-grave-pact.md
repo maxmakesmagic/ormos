@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When I was in Philadelphia I walked by the most ridiculous game of **Magic** I've seen in some time. I can't remember all of the off-duty judges in the game, but I do remember John Carter and Sheldon Menery laughing a bit as someone activated a [Soul Foundry](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Foundry) with [Dominating Licid](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dominating+Licid) imprinted on it, someone else sacrificed a [Tornado Elemental](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tornado+Elemental) to *one* of the incredibly complicated spells on the table, causing the [Tornado Elemental](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tornado+Elemental) to pop up on yet *another* judge's side of the table (thank to an [Endless Whispers](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+Whispers)), only to have *them* sacrifice it yet again to some other weird rare card. And then everyone sacrificed a creature, and then passed around their creatures again thanks to that [Endless Whispers](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+Whispers).
+
+</div>
 
 “Why did you all sacrifice a creature?” I asked.
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: a8c207ada4fc9bf0f7dba08a838489880d1453835666b773b19b75b76c3226ae
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *Planar Chaos* previews begin on Monday!
+
+</div>
 
 *Planar Chaos* previews begin on Monday!
 

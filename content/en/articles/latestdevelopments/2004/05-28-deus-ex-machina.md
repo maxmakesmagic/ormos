@@ -349,7 +349,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 First off, I'd want to give thanks to local TO Tim Shields for his hospitality at the Seattle *Fifth Dawn* Prerelease last weekend. Tim was great, allowing myself and other members from R&D and the ***Magic** Online* team to battle against players using sealed decks. We all had a blast and learned a lot. Thanks, Tim!
+
+</div>
 
 ### God in the Machine
 

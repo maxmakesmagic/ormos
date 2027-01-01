@@ -105,7 +105,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Bienvenue à la semaine d'avant-premières *Lèveciel*, deuxième partie : Cette fois-ci, c'est une affaire personnelle. La semaine dernière, je vous ai expliqué le thème 'l'important, c'est la classe' de *Lèveciel* et la mécanique de parenté. Cette semaine, je vais vous parler de tout ce qu'il y a d'autre dans l'extension. Ce qui implique bien sûr de révéler une autre carte en avant-première. Et si vous n'avez pas encore eu la chance d'aller rendre visite au [mini-site *Lèveciel*](https://web.archive.org/web/20080228162821/http://www.wizards.com/default.asp?x=magic/morningtide/home), vous serez au paradis des avant-premières parce que je vais utiliser une certaine quantité des cartes déjà présentées (dans des magazines, surtout, mais ensuite rassemblées sur le mini-site) pour illustrer ce dont je parle.
+
+</div>
 
 Avant de commencer, je tiens à signaler que je vais vous montrer plein de choses (mais rien qui n'ait pas encore été présenté officiellement dans les médias). Cependant, je vais quand même révéler une certaine quantité d'infos et je sais qu'il y en a parmi vous qui veulent arriver au tournoi Avant-première en en sachant le moins possible. Je vous tire mon chapeau. Si vous êtes dans ce cas, veuillez arrêter de lire tout de suite et revenez me lire une fois que vous aurez été aux [tournois Avant-première](/en/events/2007/prereleases-mor/morningtide-worldwide-prerelease-fact-sheet) samedi et/ou dimanche. Pour ceux qui se demandent encore s'ils veulent continuer, sachez que je parlerai des différentes zones couvertes par l'extension, mais que je n’en révélerai pas tous les détails. Certes, vous verrez des cartes en gros-plan, mais je ferai tout mon possible pour vous parler de ce qui reste à découvrir sans vous gâcher le plaisir de le faire vous-même.
 

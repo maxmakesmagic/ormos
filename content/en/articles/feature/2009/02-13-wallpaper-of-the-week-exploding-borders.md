@@ -60,7 +60,11 @@ archive_source:
   sha256: d9289e13efb49af878f2826e3abffa621b712b6d19a64b84fc55db39f554c422
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Zoltan Boros & Gabor Szikszai's **[Exploding Borders](https://web.archive.org/web/20090213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exploding+Borders)** from the *Conflux* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/7f/32/7f3275235bfbec3633ff19a80043e101a0343c0c3f6d712277ac0a85127fd695.jpg)
 

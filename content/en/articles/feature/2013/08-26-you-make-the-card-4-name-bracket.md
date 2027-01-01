@@ -60,7 +60,11 @@ archive_source:
   sha256: ed596a39863c21583b98e02fe71b6e4bfea08613a3e69fae4fb93fe036f00162
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to You Make the Card! You've all been working together to make a real **Magic** card, to appear in an upcoming set. Your work is very nearly done. All this card needs from you is its final name! Here's where we are so far: 
+
+</div>
 
 ![](https://i.ormos.uk/db/d5/dbd5e09becadcf59663114ad5b1b7e5dad92c7350877fffa2328bd9697db1718.jpg)
 

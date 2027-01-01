@@ -84,7 +84,11 @@ archive_source:
   sha256: 0c8243171001b2e4f573221dc7d205b2d4454852d1e882d5775c0e0290c9627f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week, Making **Magic** and Latest Developments is going to try out a new feature, something we're calling Point/Counterpoint. I often talk about how R&D argues endlessly over the minutiae of **Magic**. It's one thing to hear about it and it's another to witness it firsthand. This week (and possibly in future weeks if you guys like this feature), I'm going to walk you through one side of an argument and then, on Friday, Zac will walk you through the other side. Zac and I have both agreed to write our columns without looking at the other's. The point of this feature is to show you that decisions are not always so simple. Oftentimes, both sides have very valid issues. That reality is a key part of making **Magic**.
+
+</div>
 
 So let's jump into today's topic: Should Draw be Targeted as a Default? Before I explain my side, let me clarify what exactly the issue is. Draw spells are spells that result in a player drawing cards. For purposes of this argument, cantrips—spells that draw a single card as a rider to the spell—are not going to be classified as draw spells.
 

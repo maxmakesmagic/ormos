@@ -103,7 +103,11 @@ render_recovery:
   - Living Death
   occurrences: 6
 ---
+<div class="drop-cap">
+
 *Time Spiral* features a 6-card cycle of suspend cards that mimic the functions of powerful spells from times past. [Lotus Bloom](https://web.archive.org/web/20061211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom) and [Ancestral Vision](https://web.archive.org/web/20061211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision) saw a lot of play at [Worlds](/en/events/2006/worlds06/mihara-dutch-crowned-world-champions). One that was encountered less often was [Living End](https://web.archive.org/web/20061211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End), a suspend throwback to the *Tempest* wrecking-ball, [Living Death](https://web.archive.org/web/20061211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Death).
+
+</div>
 
 <figure class="card-frame"><a><img alt="Living Death" src="https://i.ormos.uk/df/5d/df5dbdf598214957763b4ff657ccfdc42a3aa4b131d4ea6ceeb13d31c4808462.jpg"></a></figure>
 

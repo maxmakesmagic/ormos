@@ -126,7 +126,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 The other day I was doing a six-person draft with some of my friends where I first-picked a Scuttlemutt, second-picked a Boggart Ram-Gang, and third-picked a Tattermunge Duo. At this point I was pretty sure I was going to draft an aggressive mono-red deck. When I picked up a Giantbaiting and a Mudbrawler Raiders in my next two picks I was almost positive that I was going to have a mono-red deck.
+
+</div>
 
 Then a funny thing happened: I stopped seeing any red cards.
 

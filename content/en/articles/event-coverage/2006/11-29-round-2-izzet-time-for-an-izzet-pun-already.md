@@ -43,7 +43,11 @@ archive_source:
   sha256: 4f51e5a08582364a4e64f6da75d388611da11d90f92208097bd9b78a5ca21db3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 For an elite player coming into the World Championships, it's not unreasonable to hope for a couple early pairings that may not be as tough as might be expected once the field starts thinning out. So, for most players, it's usually a bad sign to hear your name called out as a feature match this early because it just confirms that you'll be starting right off with a top player. 
+
+</div>
 
 ![](https://i.ormos.uk/32/41/3241a6795be48b9788e619cd7a59f971f824a0911a222a10cbc5b1d02c6e6c51.jpg)*Johan Sadeghpour and Antonino De Rosa seem to enjoy their mirror match.*
 

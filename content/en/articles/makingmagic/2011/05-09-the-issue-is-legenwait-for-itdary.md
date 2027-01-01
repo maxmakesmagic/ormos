@@ -84,7 +84,11 @@ archive_source:
   sha256: 428d1aad0c72dcf3fed17724ac96b4f1a5e36f0dd001eec7b0c1384c723c3a7e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Praetor Week. This week will be about discussing the mythic rare cycle of legendary creatures that are running New Phyrexia. Designwise there isn't all that much to say about them beyond what I said [last week](/en/articles/makingmagic/2011/05-02-touch-of-evil), so I'm going to use today's column to do something I don't do often in this column. I'm going to explain a design problem to all of you that we haven't solved yet. What does this have to do with Praetor Week? Quite a bit, because the topic I want to discuss is something all the Praetors share in common: the supertype legendary.
+
+</div>
 
 First quick aside of the column. (Oh yes, there are more to come.) The problem I'm going to talk about today is what I refer to as a "problem of luxury." The game works just fine as-is and can continue to work with the issue I'm going to talk about. One of the things R&D tries to do, though, is to constantly find ways to incrementally improve the game. Today's issue falls in this camp. In short, R&D feels what we have is good, but it could be great. Today's column is about recognizing an issue that R&D thinks we could do better.
 

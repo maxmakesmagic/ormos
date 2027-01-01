@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## A strong multiplayer card from *Betrayers*
 
+<div class="drop-cap">
+
 This week, I'd like to focus in on one recently printed card. I don't often do this outside of card previews, since there are so many capable columnists who'll give you great suggestions on how to play a card. However, this one has passed by without much comment (probably due to mana cost), and I'd like to make sure folks don't forget about it.
+
+</div>
 
 This doesn't mean I'm going to build you a deck. Readers often ask me for deck lists. I generally don't like being that precise with group decks. With the ideas I'm giving below, you should be able to tap into your own creativity and share thoughts across the message boards. What works for your group should be different from what works in ours, and vice versa.
 

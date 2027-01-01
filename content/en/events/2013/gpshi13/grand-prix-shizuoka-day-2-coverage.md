@@ -53,7 +53,11 @@ render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gpshi13/opening2.jpg)
 
-D ay 2 is underway and 228 players are locked in combat. Just six rounds today will determine the Top 8, so every match is crucial. The field is rife with hopeful amateurs who have honed their skills at the local level and are ready to step onto the big stage. Of course, they'll have to fight their way past some giants of the game, including two of Japan's current Big Three: Number 7 Ranked Yuuya Watanabe, and Number 11 Ranked Makihito Mihara.
+<div class="drop-cap">
+
+Day 2 is underway and 228 players are locked in combat. Just six rounds today will determine the Top 8, so every match is crucial. The field is rife with hopeful amateurs who have honed their skills at the local level and are ready to step onto the big stage. Of course, they'll have to fight their way past some giants of the game, including two of Japan's current Big Three: Number 7 Ranked Yuuya Watanabe, and Number 11 Ranked Makihito Mihara.
+
+</div>
 
 A glance at the field reveals a lot of Mono-Blue Devotion, a lot of Esper Control, and many red-based aggro decks. Which players have correctly anticipated this metagame? What technology have they brought to defeat it? Will the pros put a stranglehold on the Top 8, or will an amateur break through and surprise everyone? Stay tuned, in just six short rounds we'll have our Top 8!
 

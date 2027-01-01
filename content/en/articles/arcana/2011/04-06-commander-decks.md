@@ -71,7 +71,11 @@ archive_source:
   sha256: 0ea21aa5bcf08eecd8fa1d4b943bf0847cb1c553b2184d62892da399304d9798
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As you may perhaps remember, [***Magic: The Gathering** Commander*](https://web.archive.org/web/20110406000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/commander/productinfo) is going to be on sale on June 17, and it will consist of five different 100-card singleton decks, each with a suggested retail price of $29.99. You may also remember that between the five decks, there are a total of 51 new **Magic** cards. But what you do not remember is what each of the decks will look like! To be fair, this is probably because we haven't shown them to you. Until now!
+
+</div>
 
 ### Heavenly Inferno
 

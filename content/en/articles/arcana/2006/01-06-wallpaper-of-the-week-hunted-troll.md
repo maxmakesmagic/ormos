@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Greg Staples's **Hunted Troll** from *Ravnica: City of Guilds*. Enjoy.
+
+</div>
 
   
 

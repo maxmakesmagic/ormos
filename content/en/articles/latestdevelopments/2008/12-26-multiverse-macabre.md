@@ -79,7 +79,11 @@ render_recovery: []
 *This Latest Developments article doesn't lay out any grand R&D strategy, nor does it defend or explain major development decisions. Instead, it follows one card through the development process via comments from Multiverse, the internal R&D card database. That means that you're getting a look at how members of R&D actually talk to each other about cards. It's far from the only article this year that made use of Multiverse comments, naturally, but it's the one that used them perhaps the most extensively. Enjoy!*  
 *–Kelly Digges, **magicthegathering.com** editor*
 
+<div class="drop-cap">
+
 **Magic** developers are responsible for improving and refining a set's identity, structure, and mechanics on a global, set-wide scale. But if you zoom in closer, **Magic** Developers also spend a lot of time fixing and improving individual abilities on individual cards. I've written about a lot of large-scale, macrocosmic topics in *Shadowmoor* development, so today I'm zooming in to a microcosmic topic: guiding you through the changes and challenges of an individual *Shadowmoor* card.
+
+</div>
 
 Since we update our sets in a top-secret database called "Multiverse," we have a record of all the changes a card traversed, and all the comments designers and developers made on the card along the way. Ironically, a set's development team members are the least likely to type in comments for their own set. After all, they can just convey their suggestions and complaints in the development meetings in person. The Multiverse comments are primarily used for people not on the team to communicate their feedback to the development team, and for the set's lead developer to convey the development team's response to that feedback.
 

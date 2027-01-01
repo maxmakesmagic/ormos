@@ -71,7 +71,11 @@ archive_source:
   sha256: 630c325f6c788d98a76b46510a9feb7aa4da4023ddd8ad62fd62081af67f1fd4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The upcoming *Ravnica: City of Guilds* set features four pre-constructed theme decks, each themed around one of Ravnica's guilds.
+
+</div>
 
 The second one is called **Dimir Intrigues**, and it looks a little something like this:
 

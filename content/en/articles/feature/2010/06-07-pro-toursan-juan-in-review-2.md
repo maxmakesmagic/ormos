@@ -52,7 +52,11 @@ archive_source:
   sha256: 07169d82316347e2a3424df4a6f0a15d7568be564a9a830a94abaa099b6c025f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The 2010 **Magic** Pro Tour season continued in [San Juan](https://web.archive.org/web/20100607000000/https://magic.wizards.com/en/events/coverage/paulo-celebrates-six-beach-san-juan), and now it's time to see how the dust has settled. The second Pro Tour of the season showcased the full *Zendikar* Block Constructed format, which is always a great place to look for seeds of the upcoming Standard rotationn to Standard. Was there a dominant archetype? How varied was the field? Paul Jordan crunched the numbers for all the major deck archetypes. If you're looking for the hard numbers on what beat what, you won't want to miss it.
+
+</div>
 
 *   **[Feature: Pro Tour–San Juan Metagame Analysis](/en/articles/feature/2010/06-07-pro-toursan-juan-metagame-breakdown)**
 

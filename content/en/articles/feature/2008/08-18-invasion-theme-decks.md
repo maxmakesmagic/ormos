@@ -80,7 +80,11 @@ render_recovery: []
 
 <h3 id="deck1"><img src="https://i.ormos.uk/74/f3/74f3929d7e09b5ab8d1babc32db6cc5dc13ab9fceb458120b1593734f75b4931.jpg" alt="">Blowout</h3>
 
+<div class="drop-cap">
+
 The basic premise of *Blowout* is that if all your opponent's creatures are dead, it's hard for him or her to block. Then you can attack with creatures like [Vicious Kavu](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vicious+Kavu) that deal a lot of damage even though they aren't that good in creature-to-creature combat.
+
+</div>
 
 This deck has a lot of dual-purpose cards, mostly creatures that also have a disruption effect. Knowing when to use which part of the card is a big part of playing the deck. It's pretty easy to see that it's almost always good to use your [Thunderscape Apprentice](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderscape+Apprentice)'s ability to make your opponent lose 1 life rather than attacking with it. But it's harder to know whether you should keep making your opponent lose life with your [Smoldering Tar](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smoldering+Tar) or sacrifice it to destroy a creature. There's no hard and fast rule, but usually it's best to play offensively: make the choice that will let you keep dealing damage to your opponent!
 
@@ -106,7 +110,11 @@ If you want to experiment with the deck, you have plenty of options. To emphasiz
 
 <h3 id="deck2"><img src="https://i.ormos.uk/42/eb/42ebbd01b55eda87832322ac5effffbf3fff8771b71a97825f405d65fc69fcc8.jpg" alt="">Dismissal</h3>
 
+<div class="drop-cap">
+
 D*ismissal* is the thinking person’s deck. The key to this deck is to concentrate on defense early and then gain control of the match. During the first few turns of the game, try to play some blockers and knock some cards out of your opponent's hand before they can be used. Save your removal spells until your opponent plays something really threatening.
+
+</div>
 
 Don't expect to win quickly with this deck, but do expect to win. Most of your ground creatures are designed for blocking because you're going to win the game in the air. Sometimes you'll get so far ahead that you can send in all your troops (especially if you can play the [Dream Thrush](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Thrush)–[Vodalian Serpent](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vodalian+Serpent) combo), but [Urborg Drake](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg+Drake) and [Faerie Squadron](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faerie+Squadron) are your MVPs.
 
@@ -134,7 +142,11 @@ There are a number of cool combos built into this deck. [Dream Thrush](https://w
 
 <h3 id="deck3"><img src="https://i.ormos.uk/fd/4d/fd4df6ad03fe574396928d60128a437a7209ce572fd62c80e61adb5a3a02b1cd.jpg" alt="">Heavy Duty</h3>
 
+<div class="drop-cap">
+
 H*eavy Duty* is an aggressive creature deck. In order to win with this deck, you'll need to get as many creatures into play as quickly as possible and attack with them. Don't be afraid to trade blows or even creatures with your opponent. (Don't worry - you will draw more creatures than your opponent does!) And whatever else you do, don't sit around waiting to see how the game develops. "Attack, attack, attack!" should be your philosophy.
+
+</div>
 
 Because creatures are your only path to victory, *Heavy Duty* features a few cards that can be used to save your creatures in an emergency, like [Explosive Growth](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explosive+Growth) and [Wax/Wane](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wax%2FWane). Unless you're delivering the final blow to your opponent, save these cards for creature-on-creature battles that have gone awry or for when your opponent tries to blow up your creatures with direct damage. Because this deck has so little creature removal (two [Shackles](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shackles) is it), be sure to save those cards for true threats to your deck.
 
@@ -160,7 +172,11 @@ One way you may want to modify *Heavy Duty* is by splashing in other colors. For
 
 <h3 id="deck4"><img src="https://i.ormos.uk/aa/11/aa11d5d59cf3661679429941f59460fb986c106637e00510540a520005856eed.jpg" alt="">Spectrum</h3>
 
+<div class="drop-cap">
+
 S*pectrum* is a five-color deck based in green. It uses green cards to gain access to the other colors, then plays a variety of powerful and expensive cards later in the game in an effort to overwhelm its opponent.
+
+</div>
 
 When you play this deck, there are two stages to the game. The first stage is building up your mana. During the first few turns, playing mana-increasing cards such as [Fertile Ground](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fertile+Ground) and [Harrow](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harrow) should take precedence over playing "business" cards such as [Tribal Flames](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribal+Flames) or [Yavimaya Barbarian](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Barbarian). Try to get as many land types as you can into play by sacrificing duplicate lands to [Harrow](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harrow)s and using Harrows and [Fertile Ground](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fertile+Ground)s to fetch types you don't have out yet.
 

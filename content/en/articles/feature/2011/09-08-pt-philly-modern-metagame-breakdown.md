@@ -70,7 +70,11 @@ archive_source:
   sha256: 4524fc5c9f42de026d637a6c8eae5f217003ebb67964692a7d0c4d0de183fa52
 render_recovery: []
 ---
+<div class="drop-cap">
+
 New formats are like new relationships. Every new deck idea you think of has the potential to be a lifelong mate. Every small card interaction could change the way you look at the format. You swoon over sideboards and ogle mythic rares. You might even reminisce about decks of past and think, "Hey, why don't I give that deck a call? We had a good thing going back then." And of course, there are plenty of fish in the proverbial new format metagame sea.
+
+</div>
 
 Yeah, new formats are pretty awesome. Modern is no different, and plenty of new relationships decks came to the Modern party in Philadelphia last weekend. You can read about Pro Tour Philadelphia in the [official coverage](https://web.archive.org/web/20110908000000/https://magic.wizards.com/en/events/coverage/estratti-starts-modern-revolution-philly), including [a brief look](/en/articles/event-coverage/2011/09-02-feature-a-modern-primer) at the expected archetypes heading into the tournament that explains how some of the major decks work.
 

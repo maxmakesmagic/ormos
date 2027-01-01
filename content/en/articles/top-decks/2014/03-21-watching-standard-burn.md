@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Last week in [Buenos Aires](https://web.archive.org/web/20140321000000/https://magic.wizards.com/en/events/coverage/monlevade-monstrous-buenos-aires), we saw a few interesting things happen. On a personal note, I was happy to see Paulo Vitor Damo da Rosa extend his Grand Prix Top 8 streak to two in a row, both because he's a good friend of mine and because he was playing Esper, a deck I love to play. From a metagame perspective, it was intriguing to see three Mono-Blue Devotion decks make Top 8, a deck whose popularity had been waning recently. 
+
+</div>
 
 For reference, the GP Buenos Aires Top 8:
 

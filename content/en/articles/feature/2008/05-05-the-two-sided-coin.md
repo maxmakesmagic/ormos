@@ -84,7 +84,11 @@ archive_source:
   sha256: 7733992c405f80e7831301d34445034e16a0d30d2a5bbebfeb986b82edd67913
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The spectacle of the Great Aurora has passed. The light of the sun has faded from the sky, leaving only the eerie glow of a clouded sky. The verdant meadow-fields dotted throughout an endless wood, once alive with chatter and the snippets of song carried on a drifting breeze, are now moors drowned in shadow and choked with the silence of prey fearful to reveal itself. Hope is gone from every heart, and the light-hearted world we came to know and love as Lorwyn is basically doomed.
+
+</div>
 
 Or is it?
 

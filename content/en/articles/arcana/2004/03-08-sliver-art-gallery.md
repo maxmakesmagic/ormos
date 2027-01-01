@@ -79,7 +79,11 @@ archive_source:
   sha256: d970300ee19bf21a7a21476e69043d38cd12fb5cd220e318fe2f94373a403977
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In the past we've featured a lot of *Legions* Slivers on [Sketches](https://web.archive.org/web/20040308000000/http://archive.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:):
+
+</div>
 
 *   [Quick Sliver](/en/articles/arcana/2003/01-22-sketches-quick-sliver)
 *   [Magma Sliver](/en/articles/arcana/2003/03-12-sketches-magma-sliver)

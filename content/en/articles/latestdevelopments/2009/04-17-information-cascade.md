@@ -84,7 +84,11 @@ render_recovery:
   - Sharuum the Hegemon
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Today I have the privilege of introducing *Alara Reborn*'s new mechanic. It's called cascade, and it's spectacularly fun. You may have already seen it on Bituminous Blast from the [Visual Spoiler](https://web.archive.org/web/20130702140852/https://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/alarareborn/spoiler).
+
+</div>
 
 ![](https://i.ormos.uk/f2/87/f2878acc867a71d6fa0bdca6b39b6962319e0ae4e1729d73becf8d34713d1c59.jpg) 
 

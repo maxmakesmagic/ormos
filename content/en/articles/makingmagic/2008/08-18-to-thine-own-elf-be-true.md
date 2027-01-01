@@ -415,7 +415,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to Elf Week! For those that were [paying attention](/en/articles/houseofcards/2007/05-30-elf-employment), you knew this day would come. For the rest of you, surprise. This week we'll be exploring a race that can be traced back to the very beginning of **Magic** (and many would argue long before that). Since I've used up my allotment of "cutesy" articles this last month and a half, I thought I'd use today's column as a chance to tell stories about some **Magic** elves. Don't worry, the vast majority of them are about design.
+
+</div>
 
   
 

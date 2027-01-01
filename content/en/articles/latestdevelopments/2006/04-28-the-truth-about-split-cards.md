@@ -1193,7 +1193,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 First off, I did a live chat about *Dissension* this past Monday here on the site. Those of you that missed it [can read the transcript here](https://web.archive.org/web/20060428000000/http://boards1.wizards.com/showthread.php?t=627795) (Thanks to PhoenixLAU).
+
+</div>
 
 ### Employee Prerelease
 

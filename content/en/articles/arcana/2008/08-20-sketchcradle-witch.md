@@ -60,7 +60,11 @@ archive_source:
   sha256: 056a4ca6402a1a627630d44e527bea8bfb39133793fe3b4b9a6077c3950a06b7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20080820000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/fullarchive&tablefilter=sketch)! For Elf Week, we're going to take a look at how [Seedcradle Witch](https://web.archive.org/web/20080820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seedcradle+Witch) came to be.
+
+</div>
 
 ### 1\. Art Description
 

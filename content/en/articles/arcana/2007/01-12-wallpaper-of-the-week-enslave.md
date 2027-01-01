@@ -79,7 +79,11 @@ archive_source:
   sha256: 433f2e6940b6abae104c68ffc2c91da4643843716cdb8f6b4fee3c0a4264e019
 render_recovery: []
 ---
-T this week's desktop wallpaper is Boros & Szikszai's **Enslave** from the *Planar Chaos* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Boros & Szikszai's **Enslave** from the *Planar Chaos* set. Enjoy.
+
+</div>
 
   
 

@@ -450,7 +450,11 @@ render_recovery:
 ---
 ### Why casual players should care about card advantage
 
+<div class="drop-cap">
+
 First, a pre-emptive strike to the "how could you forget…" crowd:
+
+</div>
 
 *   Howling Mine
 *   Horn of Greed

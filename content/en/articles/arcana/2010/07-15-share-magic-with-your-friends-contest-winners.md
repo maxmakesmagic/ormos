@@ -172,7 +172,11 @@ render_recovery:
 ---
 [![](https://i.ormos.uk/b7/c5/b7c56b29f6615166f8bf866c99bac2bc7a91d999ecc7108dcb7868b1b4f367c4.jpg)](https://web.archive.org/web/20120227160439/http://www.wizards.com/magic/tcg/resources.aspx?x=mtg/tcg/products/sorcerersapprentice)
 
+<div class="drop-cap">
+
 As we told you [last week](/en/articles/arcana/2010/07-07-share-magic-with-your-friends-contest), **Magic** is making an appearance in the Disney blockbuster *The Sorcerer's Apprentice,* which is in theaters ... today! What a coincidence!
+
+</div>
 
 We received a great many submissions to our contest. Five first-place winners each got a draft set of product for 8 friends consisting of a display of ***Magic** 2011* product (36 boosters), 8 alternate art Jace Beleren promo cards, and 16 movie tickets for them and their friends to go see *The Sorcerer's Apprentice*. And forty second-place winners each got an alternate-art Jace Beleren and four tickets.
 

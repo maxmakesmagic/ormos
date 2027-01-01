@@ -60,7 +60,11 @@ archive_source:
   sha256: 2561b4b4cfa03b99bc4710710aff6b1fa667e5a64bda47b45232ae4f8accfe77
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20050706000000/http://archive.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! Today we take a look behind the scenes of the creation of an aggressive new 3/3 ogre from *Saviors of Kamigawa*, **[Raving Oni-Slave](https://web.archive.org/web/20050706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raving+Oni-Slave)**. But first, some background on the artist, Eric Polak.
+
+</div>
 
 [Kitsune Loreweaver](https://web.archive.org/web/20050706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kitsune%2BLoreweaver)
 

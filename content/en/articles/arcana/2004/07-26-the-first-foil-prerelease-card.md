@@ -79,6 +79,10 @@ archive_source:
   sha256: f6ba62656f6c08d170f2fd71a2dcc72d9ea90cdcd23aa2a0d18e228171ae0c28
 render_recovery: []
 ---
+<div class="drop-cap">
+
 [Lightning Dragon](https://web.archive.org/web/20040726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Dragon) was the first widely-available foil premium card. It was the card given away at the *Urza's Saga* prerelease. Foil premium cards began showing up in regular booster backs in the next set, *Urza's Legacy*, and have been a part of **Magic** ever since.
+
+</div>
 
 ![Lightning Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Dragon)

@@ -60,7 +60,11 @@ archive_source:
   sha256: c0efdaa9d2184a698eacc9751bbe9e2602e08228fdfb4a3652115638ae49ade3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Did you know there are symbols associated with each of the Poleis in *Theros*? They were designed by [Adam Paquette](https://web.archive.org/web/20131119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+[%22Adam%20Paquette%22]) when he was doing concept art for the set. There isn't a specific explanation as to what each symbol means or represents for the polis, except that it was felt each captured the spirit and feeling of their represented polis.
+
+</div>
 
 ### Setessa
 

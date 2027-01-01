@@ -78,7 +78,11 @@ render_recovery: []
 ---
 *When we last saw our hero in [Part 1](/en/articles/feature/2008/07-16-concepting-eventide-part-1), he had just been handed the task of concepting* Eventide*. Today we rejoin him for the thrilling conclusion.*
 
+<div class="drop-cap">
+
 So there I was, tasked with the—um, task—of concepting the entire set of *Eventide*. Remember, we use the term "concepting" to mean the process of taking a bare set of mechanics for a card, deciding what that card should represent in the current setting, and then writing an art description, a set of visual instructions for the artist, for that card.
+
+</div>
 
 Technically there's a difference between a concept and an art description. A concept describes the flavor of a card, but stops short of actually describing visual details of the piece. A concept might be a written characterization of a card as a Noggle who's trained the hedge magic, for example, whereas the art description might specify the Noggle's surroundings, the details of its staff, its mood and costuming, and any action that he might be performing. The concept describes what it *is*; the art description describes what it *looks like*. There is a formal step on the schedule of every **Magic** set during which all the card concepts are turned into actual art descriptions, ostensibly by the art director. But we we're busy people, and generally collapse those two steps into one. The concepter (Brady Dommermuth in most cases, me in *Eventide*) has always just written concepts that are full-fledged art descriptions—and then the art director, Jeremy Jarvis, tweaks concepts that he thinks won't turn out well, and translates bits of language into "artspeak" that he knows the artists will respond to. 
 

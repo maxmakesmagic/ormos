@@ -72,7 +72,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Tomorrow, *Duel Deck: Jace vs. Vraska* will be on store shelves, so today I wanted to do something we normally only do for booster set releases: look at the premium white underlayer used when we make the premium foil cards. In Duel Decks, the front card of each deck is the only premium card, so that means today we're looking at the white underlayers of Jace, Architect of Thought and Vraska the Unseen.
+
+</div>
 
 ![](https://i.ormos.uk/0e/60/0e6070bb04483a04e26b9d594d868f0e0fded229430b82406817f74d9a91710d.jpg) ![](https://i.ormos.uk/91/b4/91b4476da4389c98028fd9ea9e7b2f38db2590ece0a0f9820c7fcd57a1437f59.jpg)  
  *(Click to change the view)* 

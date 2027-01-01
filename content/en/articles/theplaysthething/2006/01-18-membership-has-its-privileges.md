@@ -80,7 +80,11 @@ archive_source:
   sha256: be290d3973b917f88e7a2cb3f6c0ce5dc2c9dc4f0ceb8701a15d417f6e4aae03
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I only get one preview card this time around, so I made sure to make it count. At first glance, the Orzhov may not seem like the strongest guild. Chris Pikula has taken a deck with Orzhov flavor and proven it is a serious competitor in Legacy, but White/Black is not thought of as the same kind of staple as Red/Green beatdown or a Red/Blue deck full of spells. It also probably is not yet clear how the cards come together as a strategy, but once the whole picture is in place it will become clear that this guild is here to stay. Today I'm here to offer the most important piece of that picture. 
+
+</div>
 
 I have done a lot of set reviews and card previews in my day, but those were always speculation. The only way to know for sure how good a card is or what role it plays is to put it into your decks and see what happens. Report back after you're done. Luckily for me that is exactly what I got to do with today's card and the rest of the Orzhov guild. Most gold cards are flexible, able to adapt to a variety of strategies but holding special value to the ones where they fit best. Then there are the flagships that form the foundations of the strategies of entire color combinations while their casting costs reward that same focus. I can say with confidence that this card is the best and most important reason - but far from the only reason - out there to play with the Orzhov guild.
 

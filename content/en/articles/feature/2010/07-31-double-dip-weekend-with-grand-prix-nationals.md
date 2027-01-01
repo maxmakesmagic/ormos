@@ -68,7 +68,11 @@ archive_source:
   sha256: 94dba363f5acbd2204bb1a15266e4ee7392970bf77ad32abbbdf551188f31482
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The summer of high-level tournament **Magic** continues this weekend with Grand Prix–Columbus and Italy's National Championship.
+
+</div>
 
 Fresh off the burst of Standard deck techs that came out of last weekend's triple-Nationals action, what do the top Italian players have in store? Will the French Blue-white Control decks come to the fore, or will Red-green Ramp from Australia be the deck to beat? Bruno Panara and Andrea Vitali bring you all the excitement from Rimini.
 

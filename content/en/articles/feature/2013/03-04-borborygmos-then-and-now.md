@@ -60,7 +60,11 @@ archive_source:
   sha256: f99d9a05f96c1267b665331de7c3dbc30c425eaf571e4dbe84546cc8af27cf2c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Gruul Clans have had the same leader since the original *Ravnica* block. Here's what Borborygmos looked like in his *Guildpact* incarnation:
+
+</div>
 
 ![](https://i.ormos.uk/26/73/2673dfef65fc4b039e2850da32cfcaee041efbabfa966ffc0f21db4fc8371600.jpg)
 

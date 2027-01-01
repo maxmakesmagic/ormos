@@ -60,7 +60,11 @@ archive_source:
   sha256: bf38511a7ea1d2681be9c77d285abffdf9ea36e350b5c5a4e8efe1c105176aa7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The *New Phyrexia* rules update is upon us, and one theme kept popping up as I worked through the last few months: history. Our game has tremendous history, stretching from the early days of wondering why Moxes were any good to the proliferation (ha!) of the new **Magic** media. The history of the position of rules manager is also long. Fewer than a dozen men and women have held the position (even taking into account those who held it before the term "rules manager" was in use). Going through the Oracle and Multiverse databases, you can see clearly that each one put tremendous effort into improving our game, and I hope to follow in their footsteps.
+
+</div>
 
 I've come to learn that being in charge of Oracle updates mean you're in charge of a lot of history. Many different forces can impact rules and templating philosophy. Consistency, clarity, brevity, and game play are all important, and they often conflict. History also plays a role, as we want to remain true to the game's early roots even as we race toward **Magic**'s indisputably bright future. In this update we reach back and change some cards from **Magic**'s initial release in 1993, we introduce some rules to support its latest cards in 2011, and we pay tribute to the brave Mirrans, who are definitely history.
 

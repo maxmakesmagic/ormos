@@ -71,7 +71,11 @@ archive_source:
   sha256: b7cc0b5e217f0b053bb5e15dad1996216aa45cd1cd0063c9bf99571612105299
 render_recovery: []
 ---
+<div class="drop-cap">
+
 At the Prereleases for *Return to Ravnica* and *Gatecrash*, when players opened their guild packs, they were greeted with a letter welcoming them to the guild. If you went to a Prerelease, you probably remember this.
+
+</div>
 
 These letters are pretty clever. Everything from the wording to the typography conveys the values and beliefs of each guild. So let's look at them now!
 

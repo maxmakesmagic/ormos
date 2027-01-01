@@ -58,7 +58,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research, DailyMTG.com's exclusive [**Magic Online**](https://web.archive.org/web/20131010000000/https://accounts.onlinegaming.wizards.com/) column. *Theros* Release Events are in full swing on **Magic Online** and we're beginning to see the first results from Constructed Daily Events with *Theros*. This weekend, the best **Magic** players in the world will descend upon Dublin, Ireland, to battle it out for the title of [Pro Tour *Theros*](https://web.archive.org/web/20131010000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/theros13) champion. I'm particularly excited about this Pro Tour. Why? Well, a few months ago I took a weekend off from coverage and my wife was out of town for work. I tested hard and made the trip down to Philadelphia, Pennsylvania, to play in a Pro Tour *Theros* Qualifier. After going 11–0–1 on the day with a [Blasphemous Act](https://web.archive.org/web/20131010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blasphemous+Act) combo deck, I found myself with a free plane ticket to Ireland and the amazing opportunity to play on the Pro Tour for the first time since 2010.
+
+</div>
 
 ![](https://i.ormos.uk/61/e6/61e6160c3e74b2d8a22796ee57e0404c7a211d840dca6e802f97aafaced5c96d.jpg)
 

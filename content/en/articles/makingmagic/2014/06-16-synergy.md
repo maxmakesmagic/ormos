@@ -97,7 +97,11 @@ render_recovery:
 
  
 
+<div class="drop-cap">
+
 Back in 1994, in the first summer I played **Magic**, I became convinced I had the secret pass codes to the universe about a month into playing. The card that gave me my first inkling at superior understanding to this game was [Kird Ape](https://web.archive.org/web/20140616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape).
+
+</div>
 
 ![Kird Ape](https://i.ormos.uk/a7/8c/a78c87a271e1495cc050e5d0c1b9dd3b16ae64d47ee79adbc5bc631d4336abdc.jpg)
 

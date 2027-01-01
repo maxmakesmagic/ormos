@@ -84,7 +84,11 @@ archive_source:
   sha256: d299c5995d29c398b58d8479afef3d0881787386d13960e034b3faa383e19663
 render_recovery: []
 ---
-Welcometo the third and final Timeshift Week. Since I spent the last three columns talking about the overall set design of *Future Sight*, I thought it would be fun today to dig into some stories about the designs of individual cards. And since it's Timeshift Week, I decided to just stick to stories about timeshifted cards. Trust me, the timeshifted cards are where the majority of the wacky stories are.
+<div class="drop-cap">
+
+Welcome to the third and final Timeshift Week. Since I spent the last three columns talking about the overall set design of *Future Sight*, I thought it would be fun today to dig into some stories about the designs of individual cards. And since it's Timeshift Week, I decided to just stick to stories about timeshifted cards. Trust me, the timeshifted cards are where the majority of the wacky stories are.
+
+</div>
 
 **[Blade of the Sixth Pride](https://web.archive.org/web/20070430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade+of+the+Sixth+Pride)**
 

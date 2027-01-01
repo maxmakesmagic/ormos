@@ -60,7 +60,11 @@ archive_source:
   sha256: 32c335e4a69677300fd108bc2a8edeb1505af354bf4ac9092f9654c0211349e2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to a *Halloween Special* edition of [Sketches](https://web.archive.org/web/20051031000000/http://archive.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! Today we take a look behind the scenes of one of Ravnica's creepiest moonlit denizens, the **[Keening Banshee](https://web.archive.org/web/20051031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keening+Banshee)**. This wailing, soul-draining spirit haunts opponents as well as Ravnica's rooftops. But first, some background on the artist, Robert Bliss.
+
+</div>
 
 [![Skulking Ghost](https://i.ormos.uk/4e/c5/4ec55c89e87eb4fe8c2a800b10e19c2b9c3a28c4d585f82b94d8b442e006520a.jpg)](https://web.archive.org/web/20051031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Skulking%2BGhost)
 

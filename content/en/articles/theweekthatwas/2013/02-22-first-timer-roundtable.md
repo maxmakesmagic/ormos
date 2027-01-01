@@ -76,7 +76,11 @@ archive_source:
   sha256: 434b22c18d059cf5b4d2f4a1bd335d26645a8ef2dcc266de752effb62593f244
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I am still decompressing from the whirlwind of [Pro Tour *Gatecrash*](https://web.archive.org/web/20130222000000/https://magic.wizards.com/en/events/coverage/ptgtc13) . It was an amazing weekend, with the world's best **Magic** players putting the new *Gatecrash* cards through their paces in six rounds of Limited and thirteen rounds of Standard. We saw [Boros Reckoner](https://web.archive.org/web/20130222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner), [Cartel Aristocrat](https://web.archive.org/web/20130222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cartel+Aristocrat), and Burning-Tree Emissary all leave a huge impact crater on the Standard metagame. More than anything, though, it was weekend of firsts. We saw Melissa DeTora become the first female player in the history of the Pro Tour to play on Sunday. The two players in the field with the most Pro Points without a Pro Tour Top 8 got that monkey off their backs, as Gerry Thompson and Owen Turtenwald both reached the quarterfinals for the first time. Longtime competitor Tom Martell got the first win of his career—wearing Jon Finkel's scarf and playing a Sam Black–designed deck—to cap an amazing weekend.
+
+</div>
 
 Working in the coverage booth and at the newsdesk, I tend to have a fairly narrow view of the event, as we only skim the top of the standings for Feature Matches, and the demands of the wall-to-wall video coverage means we barely get out on the floor to take in the full magnitude of the event. There was a text piece done by [Blake Rasmussen](https://web.archive.org/web/20120229023051/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Blake%20Rasmussen) that reminded me that the Pro Tour Top 8 is not always the story. For many of the players coming to the event, just getting to the event and measuring themselves against the greats of the game is enough—not that making Top 8 wouldn't be nice in the process. The piece in question is about [four players from Greece and Cyprus](/en/articles/event-coverage/2013/02-16-friends-grecians-countrymen) all traveling to their first Pro Tour—with three of them getting into Day Two.
 

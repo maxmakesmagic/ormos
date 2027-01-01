@@ -70,7 +70,13 @@ render_recovery:
   - Disciple of the Vault
   occurrences: 21
 ---
-![](https://i.ormos.uk/60/4a/604a9e611531375cd6d6384d7eac37326504b77ed220cbdb2ee28d8bce30eb8f.jpg) This semifinal sees the veteran of the game versus one of it´s youngest stars. This is not your average ´best player of the world versus new guy that nobody knows´ Well, actually it is, but Julien is no slouch. He does repeatedly well in Dutch tournaments and is seen by the Dutch pro scene as their youngest addition and is tipped off by many to win his Nationals this year.
+![](https://i.ormos.uk/60/4a/604a9e611531375cd6d6384d7eac37326504b77ed220cbdb2ee28d8bce30eb8f.jpg)
+
+<div class="drop-cap">
+
+This semifinal sees the veteran of the game versus one of it´s youngest stars. This is not your average ´best player of the world versus new guy that nobody knows´ Well, actually it is, but Julien is no slouch. He does repeatedly well in Dutch tournaments and is seen by the Dutch pro scene as their youngest addition and is tipped off by many to win his Nationals this year.
+
+</div>
 
 About Kai… well he just wanted to mention that the German national soccer team is terrible since they couldn´t even beat Iceland in the qualifiers for the European Championship. Oh, and he won some tournaments over the years.
 

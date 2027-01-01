@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's Adventure Week here at **magicthegathering.com**, and what's a more adventuresome format than Limited? When you sit down for a Draft, or a Sealed Deck, you don't know what you're going to end up playing with. 
+
+</div>
 
 But more significantly than the immediate adventure that takes place during any single time you play Limited is your overall experience with a set.
 

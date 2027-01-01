@@ -71,7 +71,11 @@ archive_source:
   sha256: a372c070df0b30bf753bdc6c906782c5c622715440736208d78a6dbac1e31f0e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Michael Komarck's [Veteran Armorsmith](https://web.archive.org/web/20090724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Armorsmith) and [Veteran Swordsmith](https://web.archive.org/web/20090724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Swordsmith) from ***Magic** 2010*. Enjoy.
+
+</div>
 
   
 

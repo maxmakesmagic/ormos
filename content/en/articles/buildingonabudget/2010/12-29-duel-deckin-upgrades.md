@@ -76,7 +76,11 @@ Scars of Mirrodin *gave me an excellent chance to talk about the Tezzeret deck. 
 
   
 
+<div class="drop-cap">
+
 Welcome to the third week of *Scars of Mirrodin* previews here on **magicthegathering.com**. *Scars of Mirrodin* is shaping up to be one of the most exciting sets I've ever seen. My favorite creature of all time, [Trinket Mage](https://web.archive.org/web/20101229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage), is making his return. Also, it's been far too long since I've [poisoned](http://www.youtube.com/watch?v=YAjJlYlq2I8) someone in a sanctioned match.
+
+</div>
 
 A lot of readers have recently asked if I could shift the focus of the column to make it more accessible to casual players. Many of my readers have no interest in organized play, they seek out this column in hopes of finding an inexpensive casual deck or two that they can play with and against and amongst their friends. Other readers are interested in finding offbeat, inexpensive, and fun competitive decks that can do well in local tournaments. I try my best to appeal to both sides of the coin. In that vein, this week's column is geared toward the casual crowd. 
 

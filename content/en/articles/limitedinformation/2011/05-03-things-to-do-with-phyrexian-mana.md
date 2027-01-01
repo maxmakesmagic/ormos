@@ -76,7 +76,11 @@ archive_source:
   sha256: e82419d41babb47ab14afee50a3380b986e1e4b7a5fc1b59adb15dabd5cb04b9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Six mana for a 5/4 trampler is completely reasonable. No, I wouldn't always play that card, I would never spend on early pick on it, and I would be happy any time I could find a suitable replacement, but there are far worse ways to spend a turn than deploying a 5/4 trampler.
+
+</div>
 
 Five mana for a 5/4 trampler is a lot more attractive. With any sort of accelerant you can play it on turn four—and if your opponent doesn't have a removal spell, it's unlikely that he or she will have anything that can match it for another turn or two, allowing you to crack in for quite a bit of damage.
 

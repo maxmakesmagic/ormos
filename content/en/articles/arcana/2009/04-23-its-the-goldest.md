@@ -68,7 +68,11 @@ archive_source:
   sha256: 65a9bb2d996e57911cf725e519f0618ae371dabc618915991856b75f15d687cf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As we may have mentioned a few times, the *Alara Reborn* Prerelease is this weekend. But we're not going to talk about that here. Except for that sentence. And this [link to the Prerelease schedule](https://web.archive.org/web/20090423000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtgcom/events/prereleases). Instead, we're going to look at where *Alara Reborn* fits in the history of multicolor sets.
+
+</div>
 
 *Alara Reborn* is 100% multicolor. All 145 cards are gold. This is obviously the highest percentage. But *how* highest?
 

@@ -79,7 +79,11 @@ archive_source:
   sha256: 5660b52bacc82c3cd9716a381bb831b09c1ac853b38a0d14cd3e03d3a6045736
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here at **magicthegathering.com** it's traditional for us to highlight examples of extreme dedication to the growth of the **Magic** brand. This site's Content Manager Scott Johns and his wife Jillian have gone above and beyond the call of duty by adding another **Magic** player to the world the old-fashioned way -- and in the especially important female demographic. 
+
+</div>
 
 ![Violet Johns](https://i.ormos.uk/12/98/1298d6b219252055d591ccfe45cdcfa0b7ed2d07d46e208730bfd5d3767a2867.jpg) 
 

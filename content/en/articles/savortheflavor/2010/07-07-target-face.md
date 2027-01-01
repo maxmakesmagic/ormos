@@ -117,7 +117,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/10/3b/103b6a0df80d04ea5d15e7855dcf551f72b2fdf04f944f8f6cf2a0285e0eadd9.jpg)
 
+<div class="drop-cap">
+
 A planeswalker's face is one of his or her most cherished possessions. 
+
+</div>
 
 It's the preferred location for one's eyeballs, for example, among several other useful sensory organs. It houses the mouth, without which certain oaths against one's enemies may not be intoned. Where would the planeswalker be without the face? 
 

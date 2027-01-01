@@ -68,7 +68,11 @@ archive_source:
   sha256: 1bf686dc892c0fd78dede5948e0c56447f3b7851455d004d9951fdd9e7fff298
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Donato Giancola's stunning mural of the *Skyship Weatherlight* fighting Avizoa. Enjoy.
+
+</div>
 
   
 

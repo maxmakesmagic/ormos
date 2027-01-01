@@ -125,7 +125,11 @@ render_recovery:
   - Path to Exile
   occurrences: 129
 ---
+<div class="drop-cap">
+
 Welcome to the first week of *Worldwake* previews here on **magicthegathering.com**. Vampires have become a very popular archetype since the release of *Zendikar*. The deck can be very aggressive, and it has a lot of game against a large portion of the field. Most importantly, Vampires are awesome. Baron Sengir and friends will be happy to hear that *Worldwake* has a bunch of new vampiric friends and vampiric tricks to offer up.
+
+</div>
 
 ![](https://i.ormos.uk/8a/20/8a20754b318eaecbd7d74f5c1177dd4ca3c7306c79a19d6a36c6aae2ac8a2e9c.jpg) 
 

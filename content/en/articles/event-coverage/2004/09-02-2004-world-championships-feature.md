@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/4a/a7/4aa7d42bc244e269a13d1dc86876bc9fbb478f1e2cb03870f694ea0c880b3d5e.jpg)
 
+<div class="drop-cap">
+
 Sometimes, the little story touches a nerve. **Magic**, being a social activity, is a breeding ground for friendships and the tales such relationships generate, and Jingpeng Zhang's story is a perfect example of that.
+
+</div>
 
 A 26-year-old computer programmer, Zhang grew up in Gang Zhou, the largest city in southern China. After a 16th-place finish at the 2001 Chinese Nationals, Zhang decided it was time to move. His aspirations were larger than his homeland situation could meet, and with thoughts of eventually moving to the United States, he decided attaining Canadian citizenship would be a good step in that direction. Making the hardest decision of his life, he picked up and moved his belongings, his world, and his life to North America.
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 12e50a386e351c836a1b30edca04dfa2ee2165782fcb50785846a4bbecb07bcd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Exalted Week. This week, we'll be talking about the Bant mechanic from *Shards of Alara* that's found new life in ***Magic** 2013*. I'm going to use my column today to talk about its design, and in doing so I'm going to hit upon an aspect of game design I haven't spent much time talking about—understanding the first impression of the things you design. As you'll see, there's quite a bit to think about.
+
+</div>
 
 ### *Shard* Copy
 

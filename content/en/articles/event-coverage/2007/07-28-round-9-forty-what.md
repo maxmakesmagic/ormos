@@ -43,7 +43,11 @@ archive_source:
   sha256: 963b36aac7666a596393d5ff8ce959fd6afd311d54c23ab3fa7f807d723870c9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Thomas Drake sat down for this match a bit nervous and skittish. It was his first time on this side of the ropes in a Feature Match area, and he was staring down a tough opponent. The good Doctor Craig Krempels is a former National Champion and on a tear at this year's Nationals looking to become the first two-time U.S. National Champ.
+
+</div>
 
 ![](https://i.ormos.uk/33/79/33798d37497d3b996894a6a8c4fa7c441b242e5eb323ce49b67294f0bd725990.jpg)*Thomas Drake is a newcomer to the Feature Match area, while former U.S. National Champion Craig Krempels has been here once or twice before.*
 

@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Fate. Wow, that's a heavy proposition for a theme week. The ultimate question seems to be: Is everything preordained?
+
+</div>
 
 Now, I'm not sure I can add any great insights to this topic, which has been puzzled over throughout history by humanity's most extraordinary thinkers. But I find myself leaning toward a mixed theory. Everything *is* preordained, but the beauty of "now" (the present moment, the current position in which I am breathing air and existing) means I have the ability to shape my fate.
 

@@ -92,7 +92,11 @@ Mark Rosewater details all of the set's groundbreaking cards in [this article](/
 *   [*Arabian Nights* Oracle (.txt)](https://media.ormos.uk/3a/c9/3ac9c15eadfe9b88918e347751f74f4c4b35ed08b89186cf69b2ba5bc27d0c2f.txt)
 *   [*Arabian Nights* Oracle (.doc)](https://media.ormos.uk/df/f7/dff7644b0bc4bd70ee1c24a19e80c25812b386243003998276544455929d0555.doc)
 
+<div class="drop-cap">
+
 T**his is where it all began.**
+
+</div>
 
 Released in December 1993, five months after the release of the basic game, *Arabian Nights* was the first expansion for **Magic: The Gathering**. The flavor of the cards was based on the characters, stories, and objects in the classic Middle Eastern tales, *1001 Arabian Nights*.
 

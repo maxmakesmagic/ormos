@@ -646,7 +646,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I attended Grand Prix Seattle this past weekend. While I was there, I somehow magically came up with an idea for a cra-a-a-azy casual combo deck. Bear with me, because it's pretty far-fetched. It's got Dragon Tyrant as its primary win condition, for crying out loud! The deck features other rarely seen cards like Sandstone Needle and Desperate Ritual. At its heart, it's a Sneak Attack deck (with Through the Breach backup), and Serra Avatar and Blazing Shoal make two different types of turn-1 wins possible.
+
+</div>
 
 Of course, I wouldn't try a deck this goofy outside of my living room… or the Top 8 of a [389-person Grand Prix](/en/events/2005/gpseat05/the-rock-shines-in-the-emerald-city), which is where Tsuyoshi Fujita wound up. That's right: Sandstone Needle is now a Tier 1 Extended card. For that reason (and due to its continued status of being obviously overpowered), I will continue to boycott it in my casual decks. It's just not fair.
 

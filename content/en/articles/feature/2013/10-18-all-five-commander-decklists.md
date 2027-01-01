@@ -410,7 +410,11 @@ render_recovery:
   - Wash Out
   occurrences: 407
 ---
+<div class="drop-cap">
+
 Check out the full list of cards contained in *Commander* (2013 Edition), releasing November 1, 2013, on the [Card Image Gallery](https://web.archive.org/web/20140424033420/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/commander2013/cig). 
+
+</div>
 
 ![](https://i.ormos.uk/8c/ee/8ceede58f573af196e2be3c49f367c4c1d244dc3982545d2b10aa55f3c517ecb.jpg) 
 

@@ -932,7 +932,11 @@ render_recovery:
     card text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Grand Prix–Kansas City has come and gone, and I had a lot of fun playing Limited and eating awesome barbecue. When I was in Kansas City, some of the local players that I met told me to check out Fiorella's Jack Stack Barbecue. The main non-**Magic**al thing that I was looking to do while I was in KC was to eat some good barbecue. Jack Stacks did not disappoint, easily ranking with some of the best barbecue that I've ever had. As good as it was, I'd be lying if I said that I wasn't hoping that will change when I go to Memphis for Worlds this December.
+
+</div>
 
 Anyway, I don't want to get sidetracked talking about delicious, juicy, sweet, tender prime rib with awesome cheese filled sides... 
 

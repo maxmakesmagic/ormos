@@ -84,7 +84,11 @@ archive_source:
   sha256: ebddf48cf8fcb5863a62095cd5e0416ddf7e4dfae6464b3c501eac678a5382f4
 render_recovery: []
 ---
-Myemail surrounding *Time Spiral* has been overwhelmingly positive, but there are a few recurring complaints that keep coming to my inbox. Today, I’m going to talk about the biggest complaint. Here’s a letter that I feel sums up the thoughts on this issue:
+<div class="drop-cap">
+
+My email surrounding *Time Spiral* has been overwhelmingly positive, but there are a few recurring complaints that keep coming to my inbox. Today, I’m going to talk about the biggest complaint. Here’s a letter that I feel sums up the thoughts on this issue:
+
+</div>
 
 > Dear Mark Rosewater,
 > 

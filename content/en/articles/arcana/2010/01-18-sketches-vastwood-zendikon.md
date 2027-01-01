@@ -70,7 +70,11 @@ archive_source:
   sha256: aee4903e936b62eb361662a1e1e7c2e3a923dabb30e2c3a4ae104a1829f25cc7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to another edition of Sketches! Today we dive into *Worldwake*!
+
+</div>
 
   
 

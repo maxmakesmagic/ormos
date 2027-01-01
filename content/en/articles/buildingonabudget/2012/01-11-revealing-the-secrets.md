@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello and welcome to the first week of *Dark Ascension* previews! It's common knowledge that there's nothing I love more than a blue-red deck, and I'm lucky enough to preview one of the best cards for blue-red since [Deceiver Exarch](https://web.archive.org/web/20120111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch). Today's preview card turns *Innistrad* block's favorite mechanic into a backbreaking card-advantage source.
+
+</div>
 
 [Burning Vengeance](https://web.archive.org/web/20120111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Vengeance) decks have shown up occasionally in Standard events since the beginning of *Innistrad's* release. These decks use [Burning Vengeance](https://web.archive.org/web/20120111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Vengeance) to accrue additional card advantage from their flashback spells by burning creatures or simply applying some pain to the opponent's face.
 

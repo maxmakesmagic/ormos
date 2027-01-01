@@ -960,7 +960,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome Spikes and other super-competitive types! I've gotta tell you, I've seen the light. I know that two weeks ago I said that I'm a Johnny/Timmy according to the fun test devised by Making Magic columnist and R&D bigwig Mark Rosewater. Unfortunately, Johnny-faithful, that's just not true any more. I've gone over to the dark side. The Spike side. Char is my new favourite card (I'm very excited about its damage-to-cost ratio). 
+
+</div>
 
 I don't know how other Spikes feel, but sometimes I get bored winning every game I play on ***Magic** Online*. It wouldn't be so bad, this constant state of victoriousness, except I win every game in real life, too. Other than my car keys, I haven't lost anything since I was born. You might find that hard to believe, but it's true. I'm a master strategist and tactical genius on par with Admiral Ackbar. It's a trap? Yeah, well, *duh*.
 

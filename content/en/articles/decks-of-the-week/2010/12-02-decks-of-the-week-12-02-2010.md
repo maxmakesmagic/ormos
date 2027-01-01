@@ -67,7 +67,11 @@ archive_source:
   sha256: 40995c982045b64c50aa1327c9d602b517b53a9cd5e3bb8be0f7c113e7dae961
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The 2010 [World Championships](https://web.archive.org/web/20101202000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=events/magic/worlds) are only a week away! As the top players around the globe prepare for the grueling 18-round test across Standard, *Scars of Mirrodin* Booster Draft, and Extended, you can check out the top Standard and Draft decks below. From Grand Prix to Pro Tour Qualifiers to **Magic Online**, we've got you covered.
+
+</div>
 
 *   **Grand Prix-Nashville (*Scars of Mirrodin* Sealed Deck and Booster Draft)**
     *   [Top 8 Booster Draft Decks](https://web.archive.org/web/20101202000000/https://magic.wizards.com/en/events/coverage/xmas-comes-early-gerry-t)

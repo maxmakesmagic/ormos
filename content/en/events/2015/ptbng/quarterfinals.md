@@ -57,7 +57,11 @@ render_recovery: []
 
 [Shaun McLaren vs. Tim Rivera](/en/events/2014/ptbng14/quarterfinals-portent-of-betrayal)
 
+<div class="drop-cap">
+
 In the run up to the Top 8, there's a lot of speculation about match-ups, who'll win, who'll fall off, what match-ups certain players want to see, and, above all, how each player feels about their own chances.
+
+</div>
 
 If you ask Chris Fennell and Jacob Wilson about their odds against the other, they'll both give you the same response: they feel very good about their chances.
 

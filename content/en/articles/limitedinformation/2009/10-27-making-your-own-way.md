@@ -692,7 +692,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/c5/2e/c52e7044d5d10759382d93e3b17dfe0168eeec5cea6d2e3c1b0a3b8423971057.jpg)
 
+<div class="drop-cap">
+
 When I sat down to do my first booster draft, I had no idea what was going to happen. I had heard that I wanted to stick to two colors if I could help it, so I did that, but I didn't really understand what a mana curve was, or how important removal was, or really any of the basic strategies that go into successful drafting.
+
+</div>
 
 My deck wound up being pretty poor, but because I had stuck to two colors I could still play (somewhat) competitive games. I learned a lot during my first draft, things that I couldn't have hoped to piece together by simply reading about Limited. I got to get a feel for how Limited games played out as opposed to Constructed games, I got to see in action how important removal spells are, I got to see how important it was to have a proper balance between cheap spells and expensive, game-breaking spells, I got to see how effective evasion creatures are, and so on.
 

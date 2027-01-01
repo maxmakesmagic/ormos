@@ -97,7 +97,11 @@ render_recovery:
   - Angel of Salvation
   occurrences: 51
 ---
+<div class="drop-cap">
+
 Over three days of competition, an initial 195 teams has been whittled down to just four: two from Japan and two from the U.S.
+
+</div>
 
 Initially I thought Two-Headed Giant Draft was all about trying to assemble the best "Sealed Deck" by simply taking the best two cards, but as you have to go a looong way down the standings to find my finish (you might want to start from the bottom), I think we can safely say I was probably mistaken.
 

@@ -76,7 +76,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Hey there. Wanna see the [Prerelease](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3) card for *Eventide*? Hit the button below!
+
+</div>
 
 
 
@@ -84,7 +88,11 @@ Hey there. Wanna see the [Prerelease](/en/articles/event-coverage/undated/magic-
 
 
 
+<div class="drop-cap">
+
 Cool! Wait -- that's not right. It looks great, but it's not the actual card. Let's try again.
+
+</div>
 
 
 
@@ -94,7 +102,11 @@ Cool! Wait -- that's not right. It looks great, but it's not the actual card. Le
 
 
 
+<div class="drop-cap">
+
 Ah, that's better! Remember, you can get one for yourself by playing in a [Prerelease](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3) on July 12-13!
+
+</div>
 
 
 

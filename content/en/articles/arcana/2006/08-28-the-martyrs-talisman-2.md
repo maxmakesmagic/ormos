@@ -52,7 +52,11 @@ archive_source:
   sha256: c3ebdd4cbebeb2a917f3e21b43890ee65eb813bb2b69cacc8f36c508f10167a2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 All of the *Coldsnap* Martyrs were concepted as spellcasters blowing dust from their palms into magical energy. The transforming dust represents the card’s activated ability going off, giving a visual cue to the similarities of the mechanical cycle. Each Martyr was illustrated by a different artist: [Martyr of Sands](https://web.archive.org/web/20060828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Martyr%2Bof%2BSands), [Martyr of Frost](https://web.archive.org/web/20060828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Martyr%2Bof%2BFrost), [Martyr of Ashes](https://web.archive.org/web/20060828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Martyr%2Bof%2BAshes), [Martyr of Bones](https://web.archive.org/web/20060828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Martyr%2Bof%2BBones), and [Martyr of Spores](https://web.archive.org/web/20060828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Martyr%2Bof%2BSpores).
+
+</div>
 
 <table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Martyr of Frost" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Martyr+of+Frost"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Martyr of Ashes" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Martyr+of+Ashes"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 

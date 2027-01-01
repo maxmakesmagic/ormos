@@ -93,7 +93,11 @@ archive_source:
 ---
 *They've ruled for far too long.*
 
+<div class="drop-cap">
+
 Teysa sat in her favorite chair, made from Utvaran ebony, and let the blasphemous thought dwell in her mind for a while. She savored the feeling that it generated within her—a thrilling blend of sacrilege and freedom.
+
+</div>
 
 ![](https://i.ormos.uk/9d/14/9d14d7ba8db401b1a8f28892227df37231d4a605012bf15cf0e27237b3f8da3f.jpg)
 

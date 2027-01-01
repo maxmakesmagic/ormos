@@ -84,7 +84,11 @@ render_recovery: []
 
   
 
+<div class="drop-cap">
+
 With the conclusion of [Grand Prix Chicago](/en/articles/event-coverage/undated/jacob-wilson-is-first-in-the-second-city) and the win by young Jacob Wilson over Josh Utter-Leyton, we came to the end of a flurry of Modern events over the past several months. The finals was a nearly card-for-card mirror match of Jund decks that were splashing [Lingering Souls](https://web.archive.org/web/20121123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls). Jund has been a baseline deck for the format going all the way back to November of last year, when Reid Duke won the [**Magic Online** Championships](/en/articles/magiconline/2011/12-20-2012-magic-online-championship-series) over Florian Pils with [Bloodbraid Elves](https://web.archive.org/web/20121123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elves) cascading into a certain [three-mana Planeswalker](https://web.archive.org/web/20121123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=three-mana+Planeswalker). 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw221_duke_reid.jpg)
 

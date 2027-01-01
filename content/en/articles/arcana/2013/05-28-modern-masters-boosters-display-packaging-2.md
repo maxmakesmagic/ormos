@@ -60,7 +60,11 @@ archive_source:
   sha256: cb3a4202dd5b5f51af12bff976cb8d5261e2bb27051e2cb8acdf832812043d1f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's look at the cool pictures on the *Modern Masters* booster packs and booster display! 
+
+</div>
 
 ![](https://i.ormos.uk/2d/7f/2d7fee9774b1650957d50836de3f300dee8595871762dee18a6cd24dd3f9ec37.jpg)  
 

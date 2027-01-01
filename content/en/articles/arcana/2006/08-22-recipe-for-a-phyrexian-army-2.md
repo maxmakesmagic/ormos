@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 What's it take to bring an army of frozen Phyrexian monsters to life? Here's a fun recipe that follows the *Coldsnap* storyline. Follow along in your own kitchen at home!
+
+</div>
 
   
 

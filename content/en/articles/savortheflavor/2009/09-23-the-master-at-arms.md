@@ -79,7 +79,11 @@ render_recovery: []
 > *The Kor forsake roots for the winding of the path; forsake voices for the silence of the mind; forsake all else for the poverty of isolation.*  
 >  -Nomads *en*-Kor
 
+<div class="drop-cap">
+
 The kor are a race of nomadic, mainly white-aligned humanoids that have light blue or pale white skin. Male kor have chin barbels (sensory organs that look like short, catfish-like tendrils). We last saw the kor on Rath, where they, alongside the human Dal and Vec, had to choose between evading the ruthless evincar or allying with him. The noble *en*-Kor can be seen mainly in *Stronghold*, and the sneakier *il*-Kor can be seen during the revisitation of Dominaria's storylines in *Time Spiral* block (and on [Cat Burglar](https://web.archive.org/web/20090923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cat+Burglar)). There are also some kor in *Nemesis*, such as the Rebels [Lawbringer](https://web.archive.org/web/20090923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lawbringer) and [Lightbringer](https://web.archive.org/web/20090923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightbringer).
+
+</div>
 
 Note that Kor was not adopted as a creature type until around the time of *Time Spiral*, at which time the Kor creatures in *Stronghold* and *Nemesis* actually got their Oracle-ized race types (they were simply Soldiers or Rebels or other class types before). The *Zendikar* set takes full advantage of this Kor creature type innovation, elevating them to the status of a well-supported humanoid culture. The kor are native residents of Zendikar, and Zendikar may well be the origin world of Dominaria's kor.
 

@@ -548,7 +548,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I start off many card previews by telling tournament junkies to go away. It's not exactly a customer-friendly approach, and Wizards has my respect for letting me get away with it repeatedly. (The fact that they see their market in segments helps a great deal!)
+
+</div>
 
 But in this case, I don't mind if the tournament set tags along for the ride. They've got a few things to learn about casual **Magic** – specifically multiplayer **Magic** – and this is as good a time as any to teach them.
 

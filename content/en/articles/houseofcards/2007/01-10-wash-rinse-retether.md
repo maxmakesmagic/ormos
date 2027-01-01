@@ -1071,7 +1071,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 [Black Wrath! Green Ball Lightning!](/en/articles/makingmagic/2007/01-08-chaos-theory) [Red Akroma!](/en/articles/feature/2007/01-08-order-and-planar-chaos) I'm pretty sure that Aaron is previewing a Purple Horseshoe (Crab). Maybe (definitely) not. O, what odds-enhancing trinkets *Planar Chaos* brings with it!
+
+</div>
 
 My preview card hasn't done anything indecent to the colour pie. What it does is in the colour it's always been in. You might've seen its granddad somewhere before, like on various banned and restricted lists. All right, you jackals, I won't keep you in suspense any longer. But since it's so fun to be a tease during preview weeks, I'm going to make you click for your card.
 

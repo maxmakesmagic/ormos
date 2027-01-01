@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hi all, and welcome back to the Lab! *Mirrodin Besieged* has had some time to settle into our subconscious by this point. This window of time between now and the final set in the block is really starting to feel like the Mirran-Phyrexian war is surging as we speak. In fact, I'm pretty sure it is. Yes, people. The multiverse really exists. Somewhere, in a distant corner of our universe, the battle rages. I like to mentally conjure up the artwork for [Contested War Zone](https://web.archive.org/web/20110303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contested+War+Zone) at times, to remind myself of this.
+
+</div>
 
 ![](https://i.ormos.uk/49/10/4910bfc2b64f2b40ac61774d988da57316ecb0d060a5bd146eda4d2daf469536.jpg)  
 

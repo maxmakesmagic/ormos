@@ -69,7 +69,11 @@ archive_source:
   sha256: 3d75752e6b0614ffa618071ba5ff7c608c85163be1659d891cf02ab385e61ee8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Thursday and you know what that means: Decks of the Week is here! The 2008 World Championships are happening *right now* and you can find the live coverage of the event on the [Daily MTG section](http://www.magicthegathering.com/) of magicthegathering.com. So this week we bring you Decks of the Week, Worlds-is-happening-right-now edition!
+
+</div>
 
 Batting in first position are *Shards of Alara* Sealed Top 8 lists from the PTQ season for Kyoto. There are a few weeks left to qualify, so if you haven't trekked to your local PTQ, [what are you waiting for](https://web.archive.org/web/20081211000000/https://magic.wizards.com/en/node/640906)? You can prepare for the event by scoping out the strategies that have been successful so far this season, and of course [you can practice 24/7](https://web.archive.org/web/20081211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/digital/magiconline.aspx) thanks to **Magic Online**.
 

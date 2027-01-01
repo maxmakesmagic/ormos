@@ -73,7 +73,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 So you've been wondering what's going on with this new/old set, *Coldsnap*. First you hear that [it's a long-lost set from the Wizards vaults](/en/articles/feature/2005/10-26-coldsnap-q-a)—[then we set you straight](/en/articles/makingmagic/2006/02-06-back-issues#coldsnap) that it's actually a new set designed to cohere with a never-completed *Ice Age* block. Now it's time to strap on the fur gloves—and that one hat you got from your always-freezing aunt, the one with the earflaps on it—because now it's time to face that wintry blast for yourself.
+
+</div>
 
 ![](https://i.ormos.uk/27/b1/27b14787cae7afe62927572066c9faa45d70c019dfe993265862e8959ac4d442.jpg)
 

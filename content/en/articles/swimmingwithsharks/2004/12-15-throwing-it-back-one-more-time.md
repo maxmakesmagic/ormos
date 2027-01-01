@@ -1396,7 +1396,13 @@ render_recovery:
   - Mogg Fanatic
   occurrences: 1
 ---
-![](https://i.ormos.uk/54/6f/546f5cc6926008fcd1f1ab3151e3a32a9a8fe23012e4b337bd1bc3294e4d8d7c.jpg) Perhaps it's because **magicthegathering.com** is about to spiral backwards in time for the last two weeks of the month and I am just warming up. Perhaps it's because just about everybody loved [my Sligh article](/en/articles/swimmingwithsharks/2004/12-01-throwing-it-back-red-style) a couple of weeks back -- a rare event for the opinionated [Swimming with Sharks](https://web.archive.org/web/20090602122532/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive) crowd, let me tell you. Or perhaps it's because I love watching the evolution of decks, getting into the heads of designers around the world by deconstructing their creations, more than anything else in all the planes of Dominia. So for Puzzle Week, I have no choice but to throw it back one more time and look at how some of the top decks of today rely on the decks of yesteryear for their forms, ideas, and even specific card choices. I think you'll see how the pieces of some of these decks, and the sequences of how they play the game in different phases, fall together like puzzle pieces themselves.
+![](https://i.ormos.uk/54/6f/546f5cc6926008fcd1f1ab3151e3a32a9a8fe23012e4b337bd1bc3294e4d8d7c.jpg)
+
+<div class="drop-cap">
+
+Perhaps it's because **magicthegathering.com** is about to spiral backwards in time for the last two weeks of the month and I am just warming up. Perhaps it's because just about everybody loved [my Sligh article](/en/articles/swimmingwithsharks/2004/12-01-throwing-it-back-red-style) a couple of weeks back -- a rare event for the opinionated [Swimming with Sharks](https://web.archive.org/web/20090602122532/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive) crowd, let me tell you. Or perhaps it's because I love watching the evolution of decks, getting into the heads of designers around the world by deconstructing their creations, more than anything else in all the planes of Dominia. So for Puzzle Week, I have no choice but to throw it back one more time and look at how some of the top decks of today rely on the decks of yesteryear for their forms, ideas, and even specific card choices. I think you'll see how the pieces of some of these decks, and the sequences of how they play the game in different phases, fall together like puzzle pieces themselves.
+
+</div>
 
 ### Tooth and Nail
 

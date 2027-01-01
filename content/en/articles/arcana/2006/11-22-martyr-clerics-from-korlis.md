@@ -86,7 +86,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 You’ve seen a lot of snippets from the [*Time Spiral* style guide](/en/articles/feature/2006/10-16-the-look-of-time-spiral-4), but sometimes the development of costuming and visual design for *Time Spiral* went even further than the style guide. When old-school **Magic** artist Quinton Hoover was tapped to illustrate Children of Korlis, the creative team wanted him to go beyond the examples of white humans in the style guide.
+
+</div>
 
 ![](https://i.ormos.uk/f2/40/f2408d88d5a5a908dd951ef387cb7ca2717e7160123bceac77e5a37f9b118965.jpg)  
 *A typical white-aligned human from the salt plains*

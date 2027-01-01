@@ -462,7 +462,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 If you are a moderately experienced tournament player, chances are that you have acquired a fair number of skills from experience, by way of your pure number of draft seats occupied and raw volume of matches lost, picking hither nugget up here and thither kernel up there. You probably first heard about card advantage via an online strategy article, and as time went on, found ways to milk on board positions to find opportunities to gain card advantage, whether by blocking a smaller creature with a larger creature, taking one of two gang blockers out with a removal spell before the hammer of combat falls, or just figuring out that filthy feel good that comes with playing spells that instruct you to "draw a card."
+
+</div>
 
 If you are a moderately experienced tournament player, you may occasionally have flashes of brilliance that accompany your fair number of skills, those moments of vision and clarity that keep you interested, keep you moving forward, make you love **Magic** a little more than you did a minute earlier whenever they lead you to a tight play or down the path less traveled to victory. As a moderately experienced tournament player, you may even have suffered from an excess of luck on a particular lucky day, and may just have been able to make it home in the dead of some Saturday or Sunday night with a pocket full of bragging rights.
 

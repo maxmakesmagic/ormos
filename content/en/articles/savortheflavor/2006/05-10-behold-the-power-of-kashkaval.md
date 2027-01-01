@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/78/95/7895ae1a5a6bfee2168d46343e6277a5c98bd6174f6a3153792916a9d405db63.jpg)
 
+<div class="drop-cap">
+
 Kashkaval! What is that? There are two clues that predate this particular hint to the existence of the clues. 1. The flavor text for *Dissension's* [Ratcatcher](https://web.archive.org/web/20060510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ratcatcher).
+
+</div>
 
 > *An ogre's poisonous stench is like fine Kashkaval cheese to the noses lowest to the ground.*
 

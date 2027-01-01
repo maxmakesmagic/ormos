@@ -194,7 +194,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 The Gods have spoken and Nam Sung-Wook is your Grand Prix Melbourne 2014 Champion!Defeating local hero Patty Robertson in the finals, Nam also makes history by becoming the first South Korean player to win a Grand Prix. To make this moment even more special, his victory comes from ousting over 900 other players in Australia's largest ever tournament. 
+
+</div>
 
 Semifinalists Wei Yifan and Ash Webster have also tried their best to defend the trophy and they should not be disappointed to return home with a hefty prize check, along with airfare and a much-coveted invitation to Pro Tour Journey to Nyx. 
 

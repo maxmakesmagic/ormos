@@ -76,7 +76,11 @@ archive_source:
   sha256: 85a9ae6853609106111d655a8efff2374b551ea8b53c4cc061500e3ae37200ab
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Third sets are in many ways the best sets. If I worked in R&D, I would have a pretty basic plan for my blocks.
+
+</div>
 
 I would come out swinging in the fall by setting the stage for what the block is all about. Introduction to new mechanics, flavor, creature types, all of it. You have to make your mark early to really hook them. For the second set, I'd introduce a few new things, and refine the ones that already existed. I wouldn't try to reinvent the wheel, just explore some more space while introducing enough new stuff to keep it spicy.
 

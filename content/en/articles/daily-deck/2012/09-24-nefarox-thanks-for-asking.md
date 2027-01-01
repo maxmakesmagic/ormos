@@ -147,7 +147,11 @@ render_recovery:
   - Liliana Vess
   occurrences: 79
 ---
+<div class="drop-cap">
+
 Normally, we try to focus on one Commander deck each week here at Daily Decks, to make room for awesome Standard brews and innovative Legacy or Modern lists. With Return to Ravnica right around the corner, though, innovation in those formats has mellowed out recently. We will be bringing you plenty of Ravnica brews soon enough, but as a result, we get to take a look into the world of Commander twice this week!
+
+</div>
 
  ![Nefarox, Overlord of Grixis](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Nefarox,%20Overlord%20of%20Grixis&options=) 
 

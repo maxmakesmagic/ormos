@@ -70,7 +70,11 @@ archive_source:
   sha256: 8a68452c8150d7178e95045f9f9b1e90d811d4e1108b54b3d487f82578b708a1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Decks of the Week is taking a break from our regularly scheduled inclusion of **Magic Online** deck lists to bring you a Pro Tour smorgasbord! The first lists from the Pro Tour–San Diego Qualifier season are in, and we bring you a giant double serving of *Zendikar* Draft decks. What strategies are the world's best using to succeed in the format? Find out below, and click [here to find a PTQ near you](/en/events/2009/sandiego10-qualifiers/pro-toursan-diego-2010-qualifiers).
+
+</div>
 
 On top of that, this past weekend marked the conclusion of Pro Tour-Austin. None other than the Dragonmaster himself, Brian Kibler, took the crown earning himself a championship after an illustrious career that has spanned decades. You can read all the [official coverage from the event on the coverage site](/en/events/2009/ptaus09/kibler-completes-comeback-with-austin-victory). Of course, we've got a host of deck lists from the event below that you can enjoy right now (and the entirety of the Austin Extended deck lists will be right here next week!). We'll be back to our regularly scheduled program next week, so in the meanwhile enjoy!
 

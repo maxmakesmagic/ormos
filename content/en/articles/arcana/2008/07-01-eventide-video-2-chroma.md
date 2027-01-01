@@ -52,7 +52,11 @@ archive_source:
   sha256: c4ae0d2238e35fe544f571dc270a74d8842f68f925bf8118f0f56fa1366cd565
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Previews of *Eventide* continue today with another video! In order to be ready for the *Eventide* [Prerelease](https://web.archive.org/web/20080701000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases) on July 12 and 13, sit back, put your feet up (not in front of the screen), and enjoy... Chroma!
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
 

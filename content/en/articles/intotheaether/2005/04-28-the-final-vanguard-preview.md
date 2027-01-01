@@ -78,7 +78,11 @@ render_recovery:
 ---
 ### Zeal for the Zealot!
 
+<div class="drop-cap">
+
 Let's start things off with a little flashback from [last column](/en/articles/intotheaether/2005/04-21-five-more-avatars):
+
+</div>
 
  
 

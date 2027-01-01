@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research! This is a huge week for **Magic**: We've got [a Pro Tour to watch](https://web.archive.org/web/20140515000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/journeyintonyx14#viewer) less than 48 hours from now, we just watched one of the most exciting [Modern Grand Prix](/en/events/2014/gpmin14/parks-great-scape-in-minneapolis) events ever, and [*Vintage Masters* previews](https://web.archive.org/web/20140515000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/Vintagemasters/cig) are doing a great job of getting our blood pumping. Today, we'll be taking a look at an exciting card from *Vintage Masters*!
+
+</div>
 
 *Vintage Masters* will give [**Magic Online**](https://web.archive.org/web/20140515000000/https://accounts.onlinegaming.wizards.com/) players an opportunity to play with the most powerful and storied cards of the game's great history. Vintage has historically been a format that excluded the majority of **Magic**'s community. There simply aren't enough copies of cards like [Black Lotus](https://web.archive.org/web/20140515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) to make the format accessible to the masses.
 

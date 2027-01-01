@@ -68,7 +68,11 @@ archive_source:
   sha256: c72e2b9d43c8eceba25389ae3976d7e51571a2cd031a9d8987628f3bd311e4d3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I talk to a lot of **Magic** players. Sometimes via social media or **Magic Online**, sometimes in person at my local game store or at a Grand Prix tournament while doing coverage, and sometimes via email. I've chatted with the greenest possible players who were still relishing that first booster pack–opening experience. I've definitely talked a lot with grizzled veterans of the Limited format, staunch and entrenched in their ways.
+
+</div>
 
 I learned early on that everyone has his or her own view on how Limited works. I'm lucky in that I have a column with which to express how *I* think it works (or how it should, at least), but I found that I learn the most when I just listen. I listen to how other people approach things. I often disagree, but even when I do, I'll just keep on listening. It's not so much the conclusions that people come to, it's how they get there that I'm interested in.
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 099b681dae20fb8d3b10aca02a47173a483d6adb6ec82bf137bc4d1e24e96c46
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Two weeks ago, [we took a good close look](/en/articles/limitedinformation/2013/10-16-limited-toolboxrecurring-riffs-part-1) at an interesting way to help you digest the double helping of information that is a new set of **Magic** cards. By looking into the game's past, we found patterns that we can use to reduce the mental load when it comes time to face down a new set. We also talked about how you can front-load some of the work by thoroughly examining the new set mechanics before actually looking at each individual card. This way, when a new card with the mechanic appears, you can simply integrate it into the techniques you currently have at your disposal, like [the Vanilla Test](/en/articles/event-coverage/2012/10-20-video-feature-the-vanilla-test).
+
+</div>
 
 Another useful shortcut is to keep an eye out for "cycles" of cards. Cycles are groups of cards that have a similar representation in each of the five colors of **Magic**. I'll use a couple of examples from *Theros*:
 

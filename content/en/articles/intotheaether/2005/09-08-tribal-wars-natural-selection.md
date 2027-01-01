@@ -489,7 +489,11 @@ render_recovery:
 ---
 ### Greater Update
 
+<div class="drop-cap">
+
 I have to say it's been fun playtesting the final four Greater Good decks and it's been extremely tough choosing between them. I'm leaning in one particular direction at this point, but I still want to get in a couple more games with each of the decks before I make the final decision. So, no winner yet this week, but things might fall into place by this time next week!
+
+</div>
 
 ### R&D Members to start drafting on *Magic Online*!
 

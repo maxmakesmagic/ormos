@@ -78,7 +78,11 @@ render_recovery:
   - Fortify
   occurrences: 34
 ---
+<div class="drop-cap">
+
 These two competitors came into this round off perfect 2-0 records. Interestingly, they were both using the same color scheme from their drafting table: blue-white. Antoine's deck was extremely aggressive, with Amrou Scout, Outrider *en*-Kor, and double Knight of the Holy Nimbus. Sam's deck was slightly more controlling, with a Sliver component, multiple Castle Raptors, and *two*Sacred Mesa. 
+
+</div>
 
 The banter was light as the players discussed draft strategies and previous matchups. As soon as the round began though, it was all business. After a sincere but curt "good luck," the two pros began the battle.
 

@@ -64,7 +64,11 @@ render_recovery:
   - Last Word
   occurrences: 10
 ---
+<div class="drop-cap">
+
 Unlucky Rocco Palumbo. One turn from being Top 8 on the previous round, he has to face his worst match up as Luca Cialini and his blue Green deck stand in front of him on this last round's feature match.
+
+</div>
 
 ![Rude Awakening](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Rude%20Awakening&options=)
 

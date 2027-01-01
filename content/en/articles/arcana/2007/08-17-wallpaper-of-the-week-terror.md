@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Adam Rex's **Terror** from the *Tenth Edition* set. Enjoy.
+
+</div>
 
   
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 30701221401768b59e693b124f1d86df2607cb115af89b0335a379d292d9253b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 D*ragon's Maze* is coming out soon, and with it there'll be an updated set of policy documents (Infraction Procedure Guide, **Magic** Tournament Rules) covering how Competitive and Professional REL tournaments are run. We try to highlight important changes on dailymtg.com before the full release, and so we're back to announce (and provide some explanation for) a new change.
+
+</div>
 
 We've been seeing a big increase in appeals that seem, frankly, frivolous. We respect that players should have the right to have a second opinion from the top, but after being called over four or five times to say "yes, that's how [Thragtusk](https://web.archive.org/web/20130401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thragtusk) works" or "No, they didn't miss their trigger" to the same player, we wondered if there couldn't be a more streamlined approach that provided a check on rulings without being causing excessive work for the Head Judge.
 

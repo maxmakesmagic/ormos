@@ -85,7 +85,11 @@ archive_source:
   sha256: c701e204be272f0c42ce3f2d7aea554cbf56a0c2e32a35e25e82fb59dbb62d2b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Fuse Week. I already talked about the origin of the fuse mechanic during [the second week of *Dragon's Maze*](/en/articles/makingmagic/2013/04-15-a-maze-ing-grace-part-2) previews, so today, instead, I thought I would focus on how we expand upon mechanics when we bring them back. Keeping in the spirit of Fuse Week, I've written two mini-articles about this topic.
+
+</div>
 
 The first mini-article is called "New" and it explains mechanically what we look for when we try to advance an already-existing mechanic. Read "New" here.
 

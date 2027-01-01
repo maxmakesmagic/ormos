@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 A couple of weeks back we filled in the blank on the Pro Tour schedule by officially announcing that Worlds was going to be held in New York City. Also contained within that column were tidbits about the date locations of U.S. Nationals and the **Magic** Scholarship Series championship. In pursuing the information for that column I sent a series of questions to our man on the inside, DCI Program Manager Scott Larabee. 
+
+</div>
 
 Scott rarely lets me down but he left two questions conspicuously unanswered about the date, location, and formats of the 2007 Magic Invitational. For the past several years the events has been held in the virtual world utilizing ***Magic** Online* and stationed at E3, the electronic entertainment mega event in Los Angeles. 
 

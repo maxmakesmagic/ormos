@@ -149,7 +149,11 @@ render_recovery:
   - Mind Spring
   occurrences: 199
 ---
+<div class="drop-cap">
+
 Please don't read this article if you are planning to play Jund at Nationals Qualifiers this weekend. The rest of us would really appreciate if you looked the other way and all that.
+
+</div>
 
   
 

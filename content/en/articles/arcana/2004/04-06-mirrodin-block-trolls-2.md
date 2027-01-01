@@ -102,7 +102,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Every creature on the plane of Mirrodin is infused with metal. Goblins have spikes of iron. Wizards are part quicksilver. 
+
+</div>
 
 And the bodies of trolls are shot through with copper.
 

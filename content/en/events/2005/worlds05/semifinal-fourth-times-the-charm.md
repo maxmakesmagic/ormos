@@ -258,7 +258,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 These two players are developing quite the history. While they had never played each other in a Pro Tour before this week, in this tournament alone this will be their fourth battle. Their match record is a complete tie at 1-1-1. In Standard, Tomohiro Kaji was victorious. In draft, Katsuhiro Mori was the winner, and in Extended, they fought to a draw. This matchup would determine a victor in more ways than one.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/9a/31/9a3123655285ed1d8f1f7b7939d380df43d09e440c780832609048d911aedb7f.jpg"><br><i>These two countrymen became very familiar with each other over the weekend.</i></td></tr></tbody></table>
 

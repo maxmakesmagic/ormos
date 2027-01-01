@@ -82,7 +82,11 @@ render_recovery: []
 
   
 
+<div class="drop-cap">
+
 Card advantage is one of the most misunderstood terms in **Magic**, so let's start with a simple definition:
+
+</div>
 
 *If a sequence of plays (or decisions) ends with a player up one or more cards, that player has gained card advantage.*
 

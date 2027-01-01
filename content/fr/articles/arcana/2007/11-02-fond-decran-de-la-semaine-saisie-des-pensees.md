@@ -68,7 +68,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Cette semaine, retrouvez le fond d'écran dessiné par Aleksi Briclot's, la carte Saisie des pensées, issue de *Lorwyn*. Enjoy.
+
+</div>
 
   
 

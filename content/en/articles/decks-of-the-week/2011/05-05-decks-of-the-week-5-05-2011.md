@@ -52,7 +52,11 @@ render_recovery: []
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;&#10;&#10;&#10;&#10;&#10;<div id="storelocatorsearchbox1683808893">&#10;    <img src="https://i.ormos.uk/fa/0f/fa0f5455139d96402fbfc65c5045e07e8e274398df9100a5712c620b88f76e71.png">&#10;    <div>Find a Qualifier Near You!</div>&#10;    <div>Find a Qualifier Near You!</div>&#10;    <img src="https://i.ormos.uk/aa/2d/aa2d856b8b1852be77c7f1ab5a2a8d77bb1a0a6905da307d9b4e020d21db0d65.png">&#10;    <div id="storelocatorinput1683808893">&#10;        &#10;        <div id="storelocatorsearchbutton1683808893"></div>&#10;    </div>&#10;</div>&#10;&#10;&#10;&#10;<div>&#10;&#10;</div></td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;&#10;&#10;&#10;&#10;&#10;<div id="storelocatorsearchbox824065974">&#10;    <img src="https://i.ormos.uk/93/46/9346973541b25f3db8096dae125643ea10b8648bb6fb2125858c1db22d8149a3.png">&#10;    <div>Find a National Qualifier Near You!</div>&#10;    <div>Find a National Qualifier Near You!</div>&#10;    <img src="https://i.ormos.uk/aa/2d/aa2d856b8b1852be77c7f1ab5a2a8d77bb1a0a6905da307d9b4e020d21db0d65.png">&#10;    <div id="storelocatorinput824065974">&#10;        &#10;        <div id="storelocatorsearchbutton824065974"></div>&#10;    </div>&#10;</div>&#10;&#10;&#10;&#10;<div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 All is quiet on the paper front, but it's the calm before the storm as players prepare for the impact of *New Phyrexia* on Constructed formats from Standard to Legacy and everything in between. In the meantime, those metagames continue to evolve on **Magic Online**, and you can cruise the Standard lists for ideas for the last Friday Night **Magic** before *New Phyrexia* hits shelves.
+
+</div>
 
 *   **Standard on Magic Online**
 

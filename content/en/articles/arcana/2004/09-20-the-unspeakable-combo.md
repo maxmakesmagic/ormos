@@ -82,7 +82,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 C*hampions of Kamigawa* contains within it a three-part ritual to summon a powerful legendary kami. Though you dare not speak its name, you could instead utter these three spells:
+
+</div>
 
   
 

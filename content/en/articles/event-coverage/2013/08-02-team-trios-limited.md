@@ -51,7 +51,11 @@ archive_source:
   sha256: 36107ce18c6002fe3e0292f42cf68856b18078cf73589dcb6df2cde798449f8f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The World *Magic* Cup is underway here in Amsterdam, and over seventy teams from across the globe, from countries as large as China and the United States to teams from Singapore and Cypress, have joined together to do battle with one another to see which country will sit atop the world of *Magic* for the next year. The defending champions from Chinese Taipei are set to defend their title, though only the captain, Gold-level Pro Tzu-Ching Kuo, returns from last year's victorious squad. In order to repeat as champions, they must prove their skill across three unique formats: **Magic* 2014* Team Sealed Deck, Unified Standard Constructed, and *Return to Ravnica* Block Team Sealed Deck.
+
+</div>
 
 While these formats see only sparing use in the professional circuit (there are usually only three or so Team Limited Grand Prix events in a given season), they are wonderful ways for a group of friends or local players to challenge themselves and have some fun with *Magic* in a new way.
 

@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Look how far we've come since *Scars of Mirrodin* rotated. [Delver of Secrets](https://web.archive.org/web/20130906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) used to be the scourge of Standard, the most-feared deck by a wide margin. Less than a year later, and a [Delver of Secrets](https://web.archive.org/web/20130906000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Delver%2Bof%2BSecrets) deck can legitimately be classified as a rogue strategy. Granted, the deck did make Top 8 at [Grand Prix Kitakyūshū](https://web.archive.org/web/20130906000000/https://magic.wizards.com/en/events/coverage/tans-courage-crushes-kitakyushu), but that just makes it more exciting. 
+
+</div>
 
 ![Delver of Secrets](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Delver+of+Secrets)
 

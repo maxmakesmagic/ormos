@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Last week we saw the biggest Constructed tournament in Magic's history take place [in Richmond](/en/events/2014/gprich14/liu-shatters-the-richmond-record), and I somehow found myself in 8th place after the Swiss. While I did go 13–2, which is more than enough to Top 8 most Grand Prix, in this case only two people with that record made it out of a possible twelve, and I was one of the lucky two. My only goal was to do well enough that I could write about myself in this column, and I succeeded wildly!
+
+</div>
 
 Ok, maybe that wasn't my *only* goal, but now that we're here, I have to at least mention the deck I played, especially since it was one of five [Birthing Pod](https://web.archive.org/web/20140314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) decks in the Top 8 (and one of four Melira Pod decks). I actually want to look at some of the interesting decks that didn't make Top 8, especially since the cutoff was mainly tiebreaker-based, but first let's see what the Top 8 looked like:
 

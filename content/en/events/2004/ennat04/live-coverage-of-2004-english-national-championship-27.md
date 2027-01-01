@@ -85,7 +85,11 @@ render_recovery:
   - Solarion
   occurrences: 33
 ---
+<div class="drop-cap">
+
 The table Sam finds himself at contains:
+
+</div>
 
 Gideon Moss  
  Matthew Ballie  

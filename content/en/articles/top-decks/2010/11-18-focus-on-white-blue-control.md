@@ -95,7 +95,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This week I want to go over two different builds of White-Blue Control.
+
+</div>
 
 Like many players, I assumed White-Blue Control was, if not dead, at least severely wounded in Standard. It started off in *Scars of Mirrodin* Standard as a holdover from last summer ... White-Blue Control (alongside its sister-deck Red-White-Blue Planeswalkers) was a firmly tier one strategy, a fine home for "best card in Standard" contender: [Jace, the Mind Sculptor](https://web.archive.org/web/20101118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor).
 

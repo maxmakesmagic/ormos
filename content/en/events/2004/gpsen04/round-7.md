@@ -80,7 +80,13 @@ render_recovery:
   - Barter in Blood
   occurrences: 32
 ---
-![](https://i.ormos.uk/ad/4b/ad4bffe192386b13608541139ceff967174cff4779980c376d35c65a051164a1.jpg) Both of these players came into this round with 4-2 records, making a win critical.
+![](https://i.ormos.uk/ad/4b/ad4bffe192386b13608541139ceff967174cff4779980c376d35c65a051164a1.jpg)
+
+<div class="drop-cap">
+
+Both of these players came into this round with 4-2 records, making a win critical.
+
+</div>
 
 ### Game 1
 

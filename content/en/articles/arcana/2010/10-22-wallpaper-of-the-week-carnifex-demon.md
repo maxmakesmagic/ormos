@@ -71,7 +71,11 @@ archive_source:
   sha256: 2fc1fa5759e3ec6955ecd2ba0d81a62c372bbb455a77b75f738a904e4eee4c55
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Aleksi Briclot's [Carnifex Demon](https://web.archive.org/web/20101022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnifex+Demon) artwork from *[Scars of Mirrodin](https://web.archive.org/web/20101022000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/scarsofmirrodin)*. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

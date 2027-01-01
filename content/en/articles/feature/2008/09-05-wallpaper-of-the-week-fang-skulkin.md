@@ -60,7 +60,11 @@ archive_source:
   sha256: 19948b1cd739c89b88f72e894763a8830bc7d718b9539a7bddf40ffc5f76a56e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Ron Brown's **[Fang Skulkin](https://web.archive.org/web/20080905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fang+Skulkin)** from the *Eventide* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/ef/f0/eff0487cb539980588fe04b66ded7a97c3444cf1fd4240f7e63886f2138f97f7.jpg)
 

@@ -61,7 +61,11 @@ render_recovery: []
 ---
 ### Matt Ferrando vs. Guillaume Matignon (Draft)
 
+<div class="drop-cap">
+
 The background for the feature match in Round 7 didn't have the usual trappings of the arena. Undefeated at 6-0 was apparently the last place Matt Ferrando and Guillaume Matignon thought they'd find themselves on Day 1, so when the two of them were called repeatedly for their feature match the calls fell upon deaf ears. By the time they were located, their match had already begun but we were able to jump into the game just as the action started.
+
+</div>
 
 ### Game 1
 

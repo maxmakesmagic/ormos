@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## Setting the stage for Fifth Dawn
 
+<div class="drop-cap">
+
 For as long as anyone can remember, Mirrodin has toiled under the watchful gaze of its four suns. But in moments, the entire balance of the metal plane's skies changed, and with it the state of the game of **Magic**. *Fifth Dawn* is a perfect reflection of the set's contents in both mechanic and story. Now that the green sun is shining in the heavens, anything seems possible… and often is.
+
+</div>
 
 The last chapter in the story of Mirrodin (at least for now), *Fifth Dawn* may feel a little odd, at first. Some of its themes appear to be more at home in the *Invasion* cycle than in the modern artifact cycle! But even this is part of a larger theme: the conflict between flesh and steel, artifacts and colors, the organic and the metallic. Each half-flesh, half-metal inhabitant of Mirrodin embodies these conflicts, and the sudden appearance of spells and creatures that feed off of different colors of mana just goes to show that the tensions between the living and the created will reach its breaking point.
 

@@ -132,7 +132,11 @@ render_recovery:
   - Wildwood Rebirth
   occurrences: 66
 ---
+<div class="drop-cap">
+
 Did you know that for the past several years Wizards of the Coast has provided thirty-card sample decks to stores and organizations as an easy way for players to learn **Magic**?
+
+</div>
 
 We provide five decks, one for each color of the color pie, updating them each year with cards from the latest core set. Stores have begun to get these decks featuring cards from ***Magic** 2014 Core Set*. Let's take a look at their decklists!
 

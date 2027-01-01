@@ -60,7 +60,11 @@ archive_source:
   sha256: dcb4c19d839b380ad1c53497fb1ea2c721ca19078414fcfa9ff022e95f114c43
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Congratulations to Stanislav Cifka for storming to victory at [Pro Tour *Return to Ravnica*](https://web.archive.org/web/20121026000000/https://magic.wizards.com/en/events/coverage/cifka-savors-pro-tour-breakfast-champions) this past weekend! Get ready for [Grand Prix Chicago](/en/events/2012/chicago12/grand-prix-chicago-event-information) in a couple weeks by studying Stanislav's Second Sunrise deck as well as the decklists of all the Top 8 finishers. Remember that this PTQ seasons is *Return to Ravnica* Sealed and Draft, so make sure to get in as much practice as you can! Find a Pro Tour *Gatecrash* PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#gtc)! Enjoy! 
+
+</div>
 
 *   **Pro Tour *Return to Ravnica* (Modern)**
 

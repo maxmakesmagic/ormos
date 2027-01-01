@@ -70,7 +70,11 @@ render_recovery:
 
 <h3 id="deck1"><img src="https://i.ormos.uk/8c/5b/8c5b9e8298615c99b2cc0ff6c8e963246a173750352a38ca21ef58f5415aa095.jpg" alt="">Azorius Ascendant</h3>
 
+<div class="drop-cap">
+
 With the Azorius, you have the law on your side. The proud armada of white and blue fliers contained in the “Azorius Ascendant” deck will soar over the battlefield right into your opponent’s face. Meanwhile, your opponent’s attackers will be bogged down in your defensive web. Winning should be a mere formality.
+
+</div>
 
 The “Azorius Ascendant” deck can come out of the gates in two different ways. You might spend the early part of the game setting up your defense. Once you’re safe from harm, you’ll draw extra cards in clever ways and finally play out a fleet of fliers for the win. Alternatively, you can start by playing lots of cheap, aggressive fliers, such as Azorius First-Wing and Mistral Charger. Bombard your opponent while taking damage in return, and then tangle up the ground with your defenders. Your opponent’s creatures will face some serious blocking, while your creatures can hardly be blocked at all.
 
@@ -96,7 +100,11 @@ Once you’ve played the deck a few times, customize it. If you want more large 
 
 <h3 id="deck2"><img src="https://i.ormos.uk/0f/a7/0fa7a5ab96dead343b2bc54c6b6ba372f01a0a5d1fcbbbc0d4894290765e56ca.jpg" alt="">Rakdos Bloodsport</h3>
 
+<div class="drop-cap">
+
 The Cult of Rakdos is the most dangerous and reckless guild in all of Ravnica. With the “Rakdos Bloodsport” deck, you’ll need to adopt some of that mentality yourself. The guild’s mechanic—hellbent—rewards you for having no cards in your hand, a behavior that makes “careful” players cringe. But you must trust in the minions of Rakdos, throwing caution to the wind!
+
+</div>
 
 You’ll empty your hand the way you would with any other deck—by playing all your spells. You can dump plenty of one- and two-mana creatures on the table in the first few turns. Rakdos Signet will help you play your expensive spells quickly. Normally, you’d save your removal spells, such as Cackling Flames, for choice targets. With this deck, play them quickly just to keep your hand empty. Seal of Fire is doubly good. You can play it immediately, but you don’t have to use it until the time is right.
 
@@ -124,7 +132,11 @@ When you’re ready to modify the deck, other Rakdos cards in the Dissension set
 
 <h3 id="deck3"><img src="https://i.ormos.uk/d1/e4/d1e4faafde5831310737fb68f7464aef27c9d27629f435c246ec8b02f2c37865.jpg" alt="">Simic Mutology</h3>
 
+<div class="drop-cap">
+
 Strap on some goggles and snap on some gloves. You’re joining the Simic guild in the lab. With the “Simic Mutology” deck, you’ll experiment with creating bigger, weirder, nastier monsters. They’ll experiment with smashing your opponent. You’ll wind up with a bunch of fliers or a gang of gigantic creatures—or both!
+
+</div>
 
 In the early game, concentrate on playing lands. Get extra lands into play with Silkwing Scout (after it blocks) or Coiling Oracle. You might take some damage early on, but you’ll quickly have lots of mana. Your opponent will be in deep trouble when your fat creatures and chunky spells start showing up.
 

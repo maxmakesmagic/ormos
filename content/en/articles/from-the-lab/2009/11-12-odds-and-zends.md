@@ -136,7 +136,11 @@ render_recovery:
   - Obelisk of Esper
   occurrences: 90
 ---
+<div class="drop-cap">
+
 Ah, the non-theme week. How I slightly loathe you. If you all remember [last week](/en/articles/from-the-lab/2009/11-05-allied-strategies) when I heartily greeted you all with a rousing discussion of the Allies of *Zendikar*, you will recall that it was a theme week. I personally love theme weeks, and try to hit the theme perfectly spot on (or quirkily scattered, depending on my mood) every time.
+
+</div>
 
 ![](https://i.ormos.uk/9b/0e/9b0e42ce888cd3144b3a3d6057539ed2a34a6c9d03003ec05439140eb2511e00.jpg)  
 

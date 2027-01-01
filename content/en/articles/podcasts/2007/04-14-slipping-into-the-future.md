@@ -64,7 +64,11 @@ render_recovery: []
 
 [![](https://i.ormos.uk/b0/56/b056ef46c81bfc2ee4727187659dfb6050fe610330b83ec8f9f66cbdb9afd676.jpg)](https://web.archive.org/web/20071010111621/http://www.wizards.com/default.asp?x=magic/futuresight/home)
 
+<div class="drop-cap">
+
 *Let Jake Theis be your guide to a new audioscape as he brings you news and interviews from the world of **Magic** with monthly installments of the **Magic: The Gathering** podcast from the halls of Wizards of the Coast.* 
+
+</div>
 
 *To fully experience the podcast, we recommend that you use iTunes (at absolutely no cost to you). Our enhanced iTunes podcast features exclusive images that you won't want to miss. Not only does your free iTunes subscription get you these monthly reports plus multiple daily updates during Pro Tours and Grand Prix, but you'll also get our video segments from Pro Tours as video podcast downloads. Subscribe now and you can download the entire podcast catalog!* 
 

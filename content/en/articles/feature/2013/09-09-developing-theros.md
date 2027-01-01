@@ -81,7 +81,11 @@ render_recovery:
   - Gnaw to the Bone
   occurrences: 12
 ---
+<div class="drop-cap">
+
 Hello! I'm [Erik Lauer](https://web.archive.org/web/20140223104405/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Erik%20Lauer), and I was the lead developer on *Theros*. I've been on a lot of development teams over the years and have led quite a few as well. The most recent sets I led were *Innistrad*, *Return to Ravnica*, and *Modern Masters*. 
+
+</div>
 
 Today, I'm going to tell you some of the stories behind the development of *Theros*. But first, let's meet the development team: 
 

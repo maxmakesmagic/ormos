@@ -71,7 +71,11 @@ archive_source:
   sha256: b48b878c5072e9d473def56aa42d151c93632cef9fb0b1d66539df7897d5587d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Are you getting ready to go to the [*Alara Reborn* Prerelease](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3)? It's this weekend, you know.
+
+</div>
 
 What's that? You haven't decided yet, because you were waiting to see what the prerelease foil card would be? Well, let's remedy that... right now!
 

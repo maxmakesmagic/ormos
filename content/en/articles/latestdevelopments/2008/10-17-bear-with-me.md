@@ -90,7 +90,11 @@ archive_source:
 > 
 > The waiter whirls back to the kitchen. The customer yells behind him, "And make sure it's something I'll LOVE!"
 
+<div class="drop-cap">
+
 There are 249 individual cards in *Shards of Alara* I could choose from to cover in my first development column. After subtracting the basic land cards, the cards already covered by our other authors, and the "boring" cards, there's one card in particular that I have the most to say about it:
+
+</div>
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cylian+Elf)](https://web.archive.org/web/20081017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cylian+Elf)
 

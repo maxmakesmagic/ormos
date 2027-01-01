@@ -76,7 +76,11 @@ archive_source:
   sha256: 87069bd45507a45b7ccd441c3de97f845385a5485190e4cf74e82d3c2e8439e2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**agic: The Gathering** has come a long way since *Duelist* #1—almost 20 **Magic** sets containing over 3,000 cards and spawning 2.3 billion errata. During this outpouring of cards (and the coincidental loss of several million acres of rainforest), what has remained constant about **Magic**? Nothing, except perhaps the card backs. The card front has changed subtly—from the dropping of the gray title type, to the remodeled white mana symbol, right up to present-day additions like rarity signifiers and card numbers. Naturally the rules have become more complex over the years, and the art has changed constantly in style, intricacy and function. 
+
+</div>
 
 ### Pretty Pictures
 

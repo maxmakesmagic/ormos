@@ -87,7 +87,11 @@ archive_source:
   sha256: 668dc2eea2e729ccb647997cf5c8a4d64d7bb4d093873b3ec370741b82a26aaf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 [Last week](/en/articles/makingmagic/2005/06-20-decking-the-hall) I wrote an article that prompted a significant amount of emotional response. So much so that I felt obliged to write a second column about the topic. At the same time, it's Beatdown Week and I want to stay on topic. What's a writer to do? 
+
+</div>
 
 How about let the audience pick the column that they want to read? Yes, this week I've written two columns. You get to choose which one you'd like to read. (And if you want to go back and read the other one, I won't tell anyone.)
 

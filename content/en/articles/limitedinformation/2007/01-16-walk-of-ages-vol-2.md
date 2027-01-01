@@ -461,7 +461,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Last week we covered a *Time Spiral* draft that took an unusual route, into a multiple Zealot il-Vec deck. The thought processes behind each pick can be found [here](/en/articles/limitedinformation/2007/01-09-zealous-pursuits). Once again, here's the decklist:
+
+</div>
 
   
   

@@ -70,7 +70,11 @@ archive_source:
   sha256: d76454707b70ea694100d02666231ae66f4593e0509a796d9e7b4de6421fe734
 render_recovery: []
 ---
+<div class="drop-cap">
+
 T-shirts! Get your T-shirts!
+
+</div>
 
   
 

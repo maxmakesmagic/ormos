@@ -43,7 +43,11 @@ archive_source:
   sha256: 875163220343b89117c63f3578f118ae1a2d6f0a0146b751db4c8198e279a5e4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 "I have no idea how this happened," laughed Dave Tuite, still clutching Sean FitzGerald in a massive bear hug.
+
+</div>
 
 The final round of Day One had just come to a close, and Ireland had just closed the day out atop the standings, a perfect 7-0. After a night of sleep and celebration, they returned to a much less muggy event hall, ready to continue their domination. All smiles, they reflected on how fantastic their trip had been thus far.
 

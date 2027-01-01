@@ -1200,7 +1200,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Japanese Nationals is in the books and Counterbalance made a more than respectable debut on the Constructed scene. Of course, if you were a **Magic** card you could do a lot worse than to have reigning World Champion – and now Japanese National Champion – Katsuhiro Mori shuffling you up for tournament play. If you [read the coverage](/en/events/2006/jpnat06/world-champion-leads-the-way) or checked out [Frank Karsten's column this week](/en/articles/onlinetech/2006/08-30-snakes-rule-standard-life-from-the-loam-rules-extended), you are already familiar with the winning list and its rather ugly numbers. Say what you want about all the twos and threes in the deck – it is hard to argue with a 10-0 record in Standard play at Japanese Nationals, which has to be one of the tougher rooms in the world. 
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Katsuhiro Mori</h2>

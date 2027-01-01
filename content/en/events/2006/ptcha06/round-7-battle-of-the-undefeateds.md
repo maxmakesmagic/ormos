@@ -85,7 +85,11 @@ render_recovery:
   - Skeletal Vampire
   occurrences: 55
 ---
+<div class="drop-cap">
+
 After long and tiring battles, we come to this final round of Day One. Both teams have done well so far, the only two teams left who haven't suffered a loss. Yet they're both itching for something a little more: the right to be declared the undefeated team on this first day of Pro Tour-Charleston.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/37/75/3775ea251dcb64c4bbf66f1130f82b7c79068021ed8a846952a6e1abb23ce025.jpg"></div><div><i>Ichirou, Shu, and Shuhei wanted to be the sole undefeated team.</i></div></td></tr></tbody></table>
 

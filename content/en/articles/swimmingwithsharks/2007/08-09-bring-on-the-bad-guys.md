@@ -992,7 +992,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Has it really been almost a month since the last installment of our *Time Spiral* Block Constructed reviews? As I understand it, archetypes like Poison Slivers rose during our time spent on strategy and Standard... and have already disappeared, never to be heard from again (or at least until the next time somebody brings up the Two-Headed Giant Pro Tour). The decks that remain... well... They don't look a hell of a lot different from the ones we were looking at before **Magic** Weekend, U.S. Nationals, &c.
+
+</div>
 
 Some PTQs from the last three weeks:
 

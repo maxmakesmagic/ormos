@@ -50,7 +50,11 @@ archive_source:
   sha256: 824fdc606fb90649a61e67254da81e1080e0f6ca7327c2a43231db71af1b610b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to "On the Mirrodin Site," where we show off some of the recent highlights from the [Mirrodin Site](https://web.archive.org/web/20110228151411/http://www.wizards.com/magic/mirrodin/).
+
+</div>
 
 ![](https://i.ormos.uk/4e/36/4e36cfbc5b6a1adf7ee46ae29dfc3d07d5801935b83c59faa73e82aea0f3433f.jpg)
 

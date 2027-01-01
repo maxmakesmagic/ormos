@@ -70,7 +70,11 @@ archive_source:
   sha256: 802e6e90b4727f8d3fc390f7fc7ef002a9a050bf2f878cb79a23b4f9efd03c34
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ever find yourself with *too many* **Magic** cards? Not sure what to do with your sixth (or sixteenth) copy of that high-pick draft common? You could give them away to those less blessed with cardstock, of course—in fact, we highly encourage it—but sometimes that's still not enough. Your kid sister and her friends all have common play sets thanks to your generosity, the players at your local store are in the same predicament you are, and still you're awash in discarded commons, having trouble finding your floor beneath your piles and piles of cards...
+
+</div>
 
 Okay, maybe that's not so common a scenario outside the halls of Wizards, but it's just the situation that **magicthegathering.com** web developer—and avid Wizards Draft Club drafter—Dave Guskin found himself in... until web development manager Don Frazier linked him to [this web site](http://theiff.org/oexhibits/menger02.html) about fractal solids called [Menger sponges](http://en.wikipedia.org/wiki/Menger_sponge)—including instructions to make your own out of business cards—and said, "Hey, we should do this with **Magic** cards!"
 

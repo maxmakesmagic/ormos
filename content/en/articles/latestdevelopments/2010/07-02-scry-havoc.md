@@ -76,7 +76,11 @@ archive_source:
   sha256: f9587514c79d6463f3b03177bdcf6a19a2d512951c4e7a81be33b7c1b3c342ea
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today is the end of the first week of ***Magic** 2011* previews. Just like ***Magic** 2010*, about half of the cards in ***Magic** 2011* are completely new to the game. Unlike ***Magic** 2010*, ***Magic** 2011* contains a non-evergreen keyword mechanic: scry. This is the first time we've done that, and today I'll talk about why we did it here.
+
+</div>
 
 At this point, you might be wondering why I'm talking about this in the development article. This sort of thing normally sits in the design slot, as the choice of keyword mechanics for sets usually comes out of design. In the case of ***Magic** 2011* and scry, however, it didn't. As Mark Rosewater mentioned in [his article](/en/articles/makingmagic/2010/06-28-magic-goes-to-eleven) this week, I was on the ***Magic** 2011* design team. We spent a few weeks talking about big picture issues, then a few months making cards and putting together colors. When we were done with that, we took our scry-free set to its lead developer Erik Lauer and asked him what he thought.
 

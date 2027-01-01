@@ -52,7 +52,11 @@ archive_source:
   sha256: 2553b92c67bf487a469fb2e6be36ea2c6779a28a89d3e10faaca9cce52c95bbd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Unfortunately for Japanese Magic players, last week’s Pro Tour Amsterdam was yet another chapter in what has become a constant- Japanese players coming in second at the Pro Tour. Yet, just a year ago, a Japanese player on the Sunday stage was the exception, not the rule. Now that Japanese players have proven that they’re on par with the rest of the world by consistently making Top 8’s since Pro Tour Venice, the only accomplishment left is for a Japanese player to bring a Pro Tour Championship trophy home. It’s certainly inevitable, it’s just a question of who and when. I decided to get a head start, and asked some of the top pros who they think will be the first Japanese player to win a Pro Tour.
+
+</div>
 
 *Translation by Ron Foster*
 

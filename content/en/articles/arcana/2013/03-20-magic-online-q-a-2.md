@@ -65,7 +65,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Last week we held a live Q&A about the new **Magic Online** client via our [Twitch.tv](http://www.twitch.tv/magicprotour) channel. On the panel were:
+
+</div>
 
 *   Worth Wollpert - Executive Producer for **Magic Online** and **Duels of the Planeswalkers**
 *   Chris Kiritz - Business Manager for **Magic Online**

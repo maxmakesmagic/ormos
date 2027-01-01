@@ -76,7 +76,11 @@ render_recovery:
   - Phyrexian Plaguelord
   occurrences: 2
 ---
+<div class="drop-cap">
+
 You make the Duel Deck!
+
+</div>
 
 Wizards of the Coast is going to release a *Duel Decks* product on **Magic Online** called "*Mirrodin Pure vs. New Phyrexia*." As you might remember, one of those two is the name of "Action," the third set in *Scars of Mirrodin* block. But this isn't about that. It's about your chance to submit a deck list that will be used in *Duel Decks: Mirrodin Pure vs. New Phyrexia*.
 

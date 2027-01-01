@@ -91,7 +91,11 @@ archive_source:
 
   
 
+<div class="drop-cap">
+
 We want all of the one-color strategies to be viable in Cube. Mostly that's easy. Red aggressive decks are a Cube staple. Green ramp decks are very strong, the white beatdown decks play similarly to red decks with [Armageddon](https://web.archive.org/web/20131218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon) instead of burn spells, and everyone knows how good mono-blue control decks are. 
+
+</div>
 
 But in Cube, mono-black decks struggle for an identity, and our data showed that they struggle to win as well. So we started examining black Cube decks.
 

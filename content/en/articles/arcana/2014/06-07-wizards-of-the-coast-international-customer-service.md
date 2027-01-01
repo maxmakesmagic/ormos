@@ -89,7 +89,11 @@ render_recovery:
   - APAC-support@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Wizards of the Coast International Customer Service just got a lot more...serviceable. As of June 2 (last Monday!), the Game Support Team now provides email and phone customer service in Japanese and Spanish in select regions around the world (plus, you know, English), as well as improved coverage all over the globe.
+
+</div>
 
 Wizards of the Coast has been working to expand its customer service offerings for some time, and this represents the most recent step in the increasing globalization of this great game (and other Wizards of the Coast products).
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: 4ddfd2ecf9d046ceba50542ce117cc0435333af6ea4bb20a1d2700bbe79fe90b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Upon its release, **Magic** almost immediately became an international phenomenon. After it was originally introduced at Gen Con in 1993, small groups took the cards back to Canada and the United Kingdom. It did not take very long at all for this highly addictive hobby to find its way across dozens of borders and into the lives of fans worldwide.
+
+</div>
 
 Magic’s early days saw it spread out through Europe like wildfire. While in America hobby shops were the main vehicle for introducing the game to new fans, there were fewer such stores across the pond. Many of the earliest North European players have fond memory of playing **Magic** in… pubs! Drinking beer is allowed from a much younger age in places like Belgium and Ireland, and so players would get together over a pint and play for hours. 
 

@@ -1399,7 +1399,11 @@ render_recovery:
   - Enclave Cryptologist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This past weekend I had the pleasure of being a guest of Star City Games as a gunslinger at their big *Rise of Eldrazi* Prerelease in Richmond, VA. Originally, I had been scheduled to gunsling for their *Worldwake* Prerelease but I got snowbound in Seattle. Pete already had scheduled Mike Turian for this event but asked me to sling alongside him. How could I say no to a day of **Magic** with one of my all-time favorite players? The event was terrific and Nick Saban, who was running this tentacle of the Star City Games Prerelease octopus, was a gracious host who made sure that Saturday went perfectly for players, judges, and gunslingers alike. I played in the first flight of the day and went 3-1. This was my pool:
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Rise of Eldrazi Prerelease Sealed Pool #1</h2>

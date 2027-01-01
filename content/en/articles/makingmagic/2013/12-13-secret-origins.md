@@ -80,7 +80,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 So the column concept we had after I left Top Decks didn't really work out the way we originally envisioned. But don't worry! I'm returning to weekly here on DailyMTG.com in the beginning of next year with a bit of a different concept; I hope you love it. 
+
+</div>
 
 We wanted something special to bridge between now and then, and had the idea of interviewing my old friend and most-drawn-upon muse, Jon Finkel. Wow! Super original! Everyone wants to interview Jon Finkel. What do you even ask him? Everyone wants to figure out how you peel back the skull to reveal the secrets of Jon's computer-like super **Magic** mind. Did I mention everyone wants to do this? How do you do this well? 
 

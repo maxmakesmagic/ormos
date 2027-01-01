@@ -76,7 +76,11 @@ archive_source:
   sha256: be96158c3569c177e471c1c19e192d535d12f39d8a6cddc003b00cc67f79ecdb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today's column is going to be a bit of an odd one. Two weeks ago I wrote a column ("[The Troubled One](/en/articles/makingmagic/2005/03-21-the-troubled-one-2)”) that created a significant amount of e-mail and bulletin posts, much of which was a bit critical of what I said (or what I didn't say). As I read many of the comments I started getting a feeling of déjà vu. I realized that I had heard many of these comments before. I'm not trying to imply that it was the same writers (although some readers/writers are rather prolific), but rather I started noticing that certain themes about how R&D functions seem to be reccurring.
+
+</div>
 
 So I began looking at old e-mail and threads and discovered that my memory was correct. I talk a lot about individual decisions about specific design decisions but I've never really touched upon some of the big picture issues about how R&D functions, issues that are constantly talked about in these responses. It then dawned on me that it would be interesting to use my column this week to address some of these issues and set the record straight.
 

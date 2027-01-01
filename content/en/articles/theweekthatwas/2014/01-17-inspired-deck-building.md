@@ -83,7 +83,11 @@ archive_source:
   template: drupal
   sha256: a11ff9afbd38dc54d93d0631a9ee99525d9a750eef9b5c9dc71784e417b94964
 ---
+<div class="drop-cap">
+
 I am flat-out excited about playing with this week's preview card and the mechanic featured on the card. The mechanic is perfectly named to capture the eagerness with which I dove into Gatherer upon seeing this card and knowing that there would be more cards that play in this same sandbox. Let's not waste any more time preambling about the subject at hand and take a look at the newest tool in the deck builder's toolbox.
+
+</div>
 
 ![](https://i.ormos.uk/90/78/9078dee0980c696fbcddbecbcf121068b0a5d9c1b74cdd1af5797d27f5405e79.jpg)  
 

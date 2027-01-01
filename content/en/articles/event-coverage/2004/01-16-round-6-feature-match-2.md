@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Nassif v Rubin](https://i.ormos.uk/33/d2/33d27651a3f08c053f3a9c2c366274a2ed6e8a99684374037f9741f85b8811ae.jpg)
 
+<div class="drop-cap">
+
 All of the players in the Feature Match Area were facing elimination. Anyone without twelve points would be done for the day and the who's who of Magic that sat on the stage all had two losses pressing into their backs. Gabriel Nassif saw many a Day 2 and his fair share of Sundays last season. 
+
+</div>
 
 His opponent Ben Rubin was fresh off of his GP Anaheim vicotry. He was not expected to be here--he said he would not be attending during the Grand Prix. He grinned sheepishly when reminded thqt he had dismissed the possibillity of coming here. 
 

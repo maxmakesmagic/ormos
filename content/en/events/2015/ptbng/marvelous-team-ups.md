@@ -51,7 +51,11 @@ archive_source:
   sha256: 69f7aec55f9aeed908e9a274ecf240c23fc3acd87c442b34bc3216def9a5dc16
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When you look back on the recent history of the Pro Tour, it is definitely the exception to see someone win a title without being part of a large testing team. Both [Alexander Hayne](https://web.archive.org/web/20140207000000/https://magic.wizards.com/en/events/coverage/ptars12) and [Stanislav Cifka](https://web.archive.org/web/20140207000000/https://magic.wizards.com/en/events/coverage/ptrtr12) won their trophies with smaller, less formalized teams, but both had experienced support groups to work with. The idea of a superteam is not a recent development. You can look all the way back to the earliest days of the Pro Tour and find The Pacific Coast *Legends*, Hammer's Hitmen, East Coast Assassins, Team Deadguy, Team CMU, Team YMG, and so on.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/2014/twtw_wk05_285_cardart_akroanphalanx.jpg)
 

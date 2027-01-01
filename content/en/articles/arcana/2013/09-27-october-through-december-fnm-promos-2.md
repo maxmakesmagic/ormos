@@ -60,7 +60,11 @@ archive_source:
   sha256: 667584144912f54cd87ddb0fa7f401f316687b39ba0aca17f457781bc5cc73f4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 T*heros* releases today! So before we dive into the upcoming Friday Night **Magic** promos, let's first go over everything you can get at tonight's FNM.
+
+</div>
 
 First up, you can still get the September FNM Promo: [Experiment One](https://web.archive.org/web/20130927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Experiment+One).
 

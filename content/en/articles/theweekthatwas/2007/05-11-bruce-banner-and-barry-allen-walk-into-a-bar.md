@@ -992,7 +992,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 In little over a week there will be two Grand Prix tournaments taking place in two wildly divergent formats. [Grand Prix–Strasbourg](/en/events/2007/strasbourg07/tournament-information-side-events-entertainment-travel-information-contact) will be a Block Constructed format event with the same deck construction parameters that were in place for Pro Tour–Yokohama, which means there will be no *Future Sight* cards as those cards don't become legal for Constructed play until Sunday. 
+
+</div>
 
 ![Hulk Flash](https://i.ormos.uk/d2/be/d2be2cbc1748f0580c79cdf29f4e6e931baa59a6ca957679fc03d1cfaaa44d8a.jpg)
 

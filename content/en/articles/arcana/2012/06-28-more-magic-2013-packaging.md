@@ -68,7 +68,11 @@ archive_source:
   sha256: b72d0fac450b84ceca2aab96cb58168d91376fbd4bb93f8ab78b8ac05e0fc8f7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It is once again time to look at some of the products that make up ***Magic** 2013*. We will start with the Event Decks, which are designed to be playable at Friday Night **Magic**.
+
+</div>
 
 ![](https://i.ormos.uk/68/20/68204cd8c9960909acb34ad26aec9674a8efadc31d9095eb2588f67fdbd970f1.jpg)  
 

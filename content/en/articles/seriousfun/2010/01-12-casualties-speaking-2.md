@@ -58,7 +58,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Right before the holiday break it was [Goblin Week](https://web.archive.org/web/20100112000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/69). Since I'm a devout EDH enthusiast I, naturally, reviewed some of the more entertaining options for using a legendary Goblin as your general. But more importantly, I explained my boggart nature of "borrowing" the most interesting things around me for my own personal use, challenging you to share a themed (Goblin or not) EDH deck.
+
+</div>
 
 Shared you did.
 

@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/22/3b/223b66df3a81d0772bc5bfa6e4972e60c0ed794a1c308e35d0d14d39d2cff784.jpg)
 
+<div class="drop-cap">
+
 Welcome back to the third installment of *The Great Designer Search*. We'll begin today by eliminating three candidates. I will then share with you my comments on [last week's challenge](/en/articles/greatdesignersearch/2006/11-02-the-great-designer-search-episode-2-gimme-five). Finally, I will show you the second design challenge. You'll get to see what the remaining twelve applicants did and the judges (including myself - another change-up to go along with our move to Friday) will critique them (and we have a special judge sitting in today - more on that below).
+
+</div>
 
 Before I begin with my critique, I'd like to say a few words. We had over one thousand applicants for this design internship. We had an extensive interview process and narrowed down the field to fifteen candidates. These fifteen are the best of the best.
 

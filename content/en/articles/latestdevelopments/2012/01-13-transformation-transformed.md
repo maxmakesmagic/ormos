@@ -101,7 +101,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello. How are you? It's been a while, and I love what Zac's done with the place, but you've got me for today.
+
+</div>
 
 I led the development of *Dark Ascension*. Today marks the end of the first week of previews. You've only got two weeks before the Prerelease. Buckle your seatbelts, as my preview card today might make your head spin.
 

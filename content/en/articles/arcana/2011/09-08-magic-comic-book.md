@@ -60,6 +60,10 @@ archive_source:
   sha256: 6a396856b94bbe1df77503a7008608040225f5db30a5857961f0b10dd0c12453
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here's what you need to know: there's going to be a **Magic: The Gathering** comic book published by IDW. And there will be exclusive, playable, alternate-art cards that you can only get through select issues! For more information, check out [IDW's official announcement](http://idwpublishing.com/news/article/1938).
+
+</div>
 
 [![](https://i.ormos.uk/e2/42/e242eb05df0b535a90065848b3bc857bbdeb0ea0680def5ce0354cfcc54f45a6.jpg)](http://idwpublishing.com/news/article/1938)

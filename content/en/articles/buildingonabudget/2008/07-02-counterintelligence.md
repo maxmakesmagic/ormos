@@ -92,7 +92,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Hello everyone, and welcome back to Building on a Budget, the column dedicated to build decks using **Magic Online** that cost 30 tickets or less! We're in the middle of *Eventide* previews this week on **magicthegathering.com**, and poor ol' me never gets a preview card of my very own. So I gussied up my courage, and said to mean ol' Kelly Digges, "Hey Kelly? Can I get me one o' them preview cards?" and he said "Heck no, Ben! I'm-a busy previewing [one of my own](/en/articles/seriousfun/2008/07-01-the-crux-of-the-matter)! But I kept asking, and I kept asking, and finally Kelly agreed to meet me halfway: he let me put the focus of this week's deck under a hide/reveal link.
+
+</div>
 
 Click here to see what Counterintelligence is all about!
 

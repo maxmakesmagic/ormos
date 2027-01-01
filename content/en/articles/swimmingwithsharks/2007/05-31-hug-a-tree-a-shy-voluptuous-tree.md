@@ -1179,7 +1179,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 In Greek mythology, the dryad is a kind of female tree spirit, specifically the nymph of an oak tree. Like the awe-inspiring Pegasus and fearsome Cyclops, the reclusive dryad has found a home in the greater pantheon of fantasy and myth. Dryads are a common feature of C.S. Lewis's Narnian landscape, and the heir to the throne of the West weds a queen of dryad descent in David Eddings's *The Belgariad.* Of course the dryad lives on in the hearts, hands, and Red Zones of many the modern magician.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Dryad Arbor" src="https://i.ormos.uk/ea/73/ea737c7fb4e87593bc182a1c3a397613b84c2736d78a1c2686e4f0b680b2ce4e.jpg"></a></figure>
 

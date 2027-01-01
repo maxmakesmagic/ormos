@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/9e/ce/9ece6231b1227d2b17659a6e8343269a56755326db8ae1db47a451eb0419e117.jpg)
 
-T he Gods have spoken and the field of over 900 players has been reduced to just 128. Today, six more rounds of Standard will ensue before we make the final cut to the Top 8. Players are shuffling up as we speak and we can't wait for all the action to begin.
+<div class="drop-cap">
+
+The Gods have spoken and the field of over 900 players has been reduced to just 128. Today, six more rounds of Standard will ensue before we make the final cut to the Top 8. Players are shuffling up as we speak and we can't wait for all the action to begin.
+
+</div>
 
 With so many talented players making it through to Day 2, stay tuned as we deliver to you the latest updates from the source, along with live streaming video coverage!
 

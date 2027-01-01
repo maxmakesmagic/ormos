@@ -710,7 +710,11 @@ render_recovery:
 
 ![Chromium](https://i.ormos.uk/aa/ac/aaacee8df1f074efc59b70f8b7dc60ff0c01512249de4c8a9473d586547546b2.jpg)
 
+<div class="drop-cap">
+
 M**agic** has a long history with Elementals. When the game was born, it came with Earth, Air, Fire, and Water Elementals. That was enough for a while (hey, there *are* only four elements, after all), until *Legends* bent the laws of physics enough to introduce Time Elemental (cosmic) and Wood Elemental (less so). *Legends* also gave us Chromium—it may be an element, but it's not an Elemental. 
+
+</div>
 
 Elementals trickled in over time until *Mirage* came up with the innovation of an Elemental without "elemental" in its name: Maro! Not to mention (and I wish I didn't need to) the very confused non-Spirit creature Subterranean Spirit.
 

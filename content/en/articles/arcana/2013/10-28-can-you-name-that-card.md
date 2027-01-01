@@ -68,7 +68,11 @@ archive_source:
   sha256: 05c7d9452ed1e074ed7e8d050f675dd5056e1bcc635270fefc22fdd80ba7e630
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Magic players use the art to identify cards, many do so more than the actual written name. Looking across the battlefield you can see what you're facing just by seeing the renderings of Magic's amazing artists. But, can you identify the card just from the descriptions? I'm betting you might have some trouble even though, once you see the card, it becomes obvious.
+
+</div>
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?multiverseid=373547&type=card)
 

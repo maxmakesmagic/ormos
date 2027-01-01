@@ -258,7 +258,11 @@ render_recovery:
   - Scourgemark
   occurrences: 333
 ---
+<div class="drop-cap">
+
  *Theros* is an extremely high-synergy block. Unlike a block such as *Return to Ravnica*, which includes an entire menagerie of individually powerful multicolored cards, such as Supreme Verdict and Obzedat, Ghost Council, *Theros* has several strong cards that aren't immediately obvious at first blush. 
+
+</div>
 
 The deck builder in me loves it.
 

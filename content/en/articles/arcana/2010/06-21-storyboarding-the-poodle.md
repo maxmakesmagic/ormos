@@ -71,7 +71,11 @@ archive_source:
   sha256: 4ecdc16dc2a1a52de14d138467af9bf4e71a16863fa7336766c5a6c69dc29584
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time for another commercial from **Magic**'s past! Check it:
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
 

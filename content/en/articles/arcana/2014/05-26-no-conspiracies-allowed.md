@@ -70,7 +70,11 @@ archive_source:
   sha256: 64fb1bad78c5c271d4c887bb21afb7928a38988dadb65049df9081afa9f89fc5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When we announced *Conspiracy*, amid the puzzles and confusion, we also included a note that the entire set, except thirteen cards, would be legal in Vintage and Legacy. This caused quite a discussion. What were we doing? Why are these thirteen cards not legal in the formats? 
+
+</div>
 
 Hopefully, now that you've seen some of the cards, you understand just how warping they would be, and it will come as no surprise that we are formally announcing the banning of all thirteen cards of the conspiracy type from the Vintage and Legacy formats. And, as a result of that, they are also banned in Commander (since all cards banned in Vintage are also banned in Commander). This list includes four you haven't yet seen!
 

@@ -83,7 +83,11 @@ render_recovery:
   - Click to change!
   occurrences: 2
 ---
+<div class="drop-cap">
+
 From time to time, a sketch comes in that's so *right* that there's no point elaborating on it. So let's take a look at Dan Scott's Kor Skyfisher!
+
+</div>
 
 The card, as you may already know, looks like this:
 

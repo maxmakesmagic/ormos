@@ -76,7 +76,11 @@ archive_source:
   sha256: 80fcbd30a4c6bc315752f0c9406081c1540d239c9ba33b6e9834f7fd4378b6af
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Its name is spoken in whispers. It is synonymous with death on a mass scale, relentless and merciless predation, and the corruption and debasement of life. It is civilization founded on genocide. It is evil in its purest, most insidious, most hideously effective form. Once the nemesis of Dominaria, it now sets its sights on a new world.
+
+</div>
 
 It is *Phyrexia*.
 

@@ -111,7 +111,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 The design of the *Future Sight* timeshifted card frames is splashy, but also utilitarian. Their form follows function to a surprising degree. For example, you can read the mana cost of the “futureshifted” cards instantly when you have them fanned out (at least if you fan them in one direction—sorry, lefties). And you can even tell their card types.
+
+</div>
 
 > ![](https://i.ormos.uk/33/93/33934ec39996bfcd0e32b4343f106fe29ea686ad2cc6c2f79cc186bb42b97486.jpg)*“We wanted the player to know what type of card they had in their hand just by peeking at the corners of their cards.”  
 > --Robert Rapier, CAPS (Creative and Production Services)*

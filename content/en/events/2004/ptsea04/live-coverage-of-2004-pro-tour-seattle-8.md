@@ -61,7 +61,11 @@ render_recovery:
 ---
  ![One Dozen Eyes](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=One%20Dozen%20Eyes&options=) 
 
+<div class="drop-cap">
+
 One of the cool things about attending a Pro Tour or a Grand Prix is that there is usually an artist or two in attendance to meet and sign your favorite Magic cards. U.S. Nationals was considered a special event for Magic art fans because there were four artists in Kansas City. All of that pales, however, when compared to what happens when you hold an event in Seattle.
+
+</div>
 
 When talking to Pro Tour show manager Renee Roub, she said that Wizards initially solicited a couple of local artists to attend, but when word got out to the community, a flood of requests came in. By the time they printed up the signs for the artist schedule, there were eight confirmed artists on the list, and by mid-day Saturday another three had shown up, making for an astounding eleven artists at the event. 
 

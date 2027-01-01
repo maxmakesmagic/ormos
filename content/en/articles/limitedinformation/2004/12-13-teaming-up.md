@@ -76,7 +76,11 @@ archive_source:
   sha256: 1f4d3b5dad4bffa26ce813c0cceeebae898b8754888f296584f9033ed13b696e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Just as autumn turns to winter so too do the PTQ seasons pass into one another. We're just at the beginning of the team PTQ season now which will qualify you for [Pro-Tour Atlanta](/en/events/2004/atlanta05/2005-pro-touratlanta). Very little has been written about the *Champions* team format and given that this format will be at the forefront of most tournament players' minds for the next month or so now seems like an ideal time to start.
+
+</div>
 
 For those of you who are thinking about attending a team PTQ but aren't sure what's involved I'll give you a quick rundown. As I mentioned you need a team of three players who you'll play alongside of throughout the day. It's much the same as a regular sealed deck except this time you get given two tournament packs and four boosters from which you must construct a forty-card limited deck for each player on your team. These packs are split between the sets in the current block but right now we only have *Champions of Kamigawa* so you'll receive two *Champions* tournament packs and four *Champions* boosters as your card pool.
 

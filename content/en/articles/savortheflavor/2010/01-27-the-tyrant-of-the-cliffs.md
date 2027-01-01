@@ -76,7 +76,11 @@ archive_source:
   sha256: f68e76c8f298457329aef8eba3912c5ebbac2f95a2f382d4d009fc6520e30c40
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's impossible to sail past Zendikar's continent of Murasa. That's the problem with the place. You try, but you just never quite make it. Like any reasonable traveler, you intend to take the safe route around the continent, avoiding the hull-rending submerged trees of Sunder Bay, steering clear of the canyons of Kazandu and the rapids at Thunder Gap, letting the many-armed, gargantuan statues of the Na Plateau disappear into the mist astern. But things never go that way. Instead you find yourself fighting the deceitful currents, casting anchor in unknown waters, sacrificing cargo and crew to make a disastrous landing against the perpendicular cliffs of Murasa's shores.
+
+</div>
 
 ![](https://i.ormos.uk/b6/4f/b64f8bc8652cd66babcbb1fe10cd6d9efe6bfad17f8db95ca3010cf4640605c3.jpg)  
 

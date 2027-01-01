@@ -52,7 +52,11 @@ archive_source:
   sha256: eff0d23efdaaf10ab24cf3c661e90ff80c047b14e55f9118fc93c1d01586df59
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Slawomir Maniak's [Stormbreath Dragon](https://web.archive.org/web/20131120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) from *Theros*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="Stormbreath Dragon" src="https://i.ormos.uk/e0/aa/e0aa4a7e4c809b8e6116df1ec10c39c058cf8f3b6804c2e16453cea6b61deb60.jpg"></td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Stormbreath Dragon" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Stormbreath+Dragon"></div>&#10;			</div>&#10;			</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

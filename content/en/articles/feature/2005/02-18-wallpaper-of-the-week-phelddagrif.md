@@ -60,7 +60,11 @@ archive_source:
   sha256: e21ce102acb52fd50e57d9fa7fe196afc977c631b4da437544955147783eda81
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is that legendary hippo-generator from *Alliances*, Amy Weber's **[Phelddagrif](https://web.archive.org/web/20050218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phelddagrif)**. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/4a/52/4a52f642bd889c494339fcfa8c33434c4d164735af6f84b9905bd8d5484b903e.jpg)
 

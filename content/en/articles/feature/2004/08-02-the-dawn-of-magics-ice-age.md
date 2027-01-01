@@ -76,7 +76,11 @@ archive_source:
   sha256: 520fbf6a710ee0917038ed1c084f7679864a051986a3927b3b54aef6eeee7551
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This is the story of **Magic**'s first expansion - *Ice Age*. Don't buy into the common misconception that *Arabian Nights* was **Magic**'s first expansion merely because of its debut date! *Ice Age* was old before *Arabian Nights* was even conceived.
+
+</div>
 
 ### Foundation
 

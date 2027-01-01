@@ -76,7 +76,11 @@ render_recovery: []
 
 Available only on **Magic Online**, *Masters Edition II* features 245 cards with randomly-inserted premium cards and goes on sale for a limited time beginning September 22 at a price of $3.99 per booster pack. The cards are legal in the Classic format and any format that uses Classic to define card legality. It is available only in online booster packs and theme decks and the cards **are not redeemable for physical product**. The set includes 80 rares, 80 uncommons, 80 commons, and 5 snow-covered lands from the *Ice Age* set.
 
+<div class="drop-cap">
+
 M*asters Edition II* is a **Magic Online**-exclusive set composed entirely of cards originally printed in previous **Magic: The Gathering** sets and features many of the most popular cards from **Magic**'s past. All cards will appear with their original artwork and original-style card frames.
+
+</div>
 
 * * *
 

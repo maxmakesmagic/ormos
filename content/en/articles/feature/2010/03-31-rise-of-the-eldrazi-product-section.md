@@ -71,7 +71,11 @@ archive_source:
   sha256: 9cf7aa33a6c3205b44e0ab54f7ba3f8bdcc3d561bbe1a10cc14008e74b7acfa1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Wednesday means one thing: an update to the [*Rise of the Eldrazi* Product Section](https://web.archive.org/web/20100331000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/riseoftheeldrazi)! It also means other things, like Savor the Flavor and Building on a Budget and even some things not related to Daily MTG at all. But we're talking about the [*Rise of the Eldrazi* Product Section](https://web.archive.org/web/20100331000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/riseoftheeldrazi) here. And why wouldn't we? There's a new article about the storyline, a new puzzle, a new wallpaper, and new cards on the Visual Spoiler, the archive of all preview cards that have been officially released. That one gets going to be updated frequently over the next two and a half weeks as we count down to the *Rise of the Eldrazi* Prerelease on April 17-18.
+
+</div>
 
 [![](https://i.ormos.uk/fc/b9/fcb9575906eae2651928f39b91811db9707671f6bb2d519f09ad3f97ff6ac29b.jpg)](https://web.archive.org/web/20100331000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/riseoftheeldrazi)  
 

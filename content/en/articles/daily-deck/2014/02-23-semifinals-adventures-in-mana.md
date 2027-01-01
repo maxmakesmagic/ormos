@@ -89,7 +89,11 @@ Patrick Dickmann
 
   
 
+<div class="drop-cap">
+
 After already surviving his all-[Steam Vents](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steam+Vents) Quarterfinal match, Shaun McLaren is going to have his work cut out for him battling through yet another Izzet Mage. 
+
+</div>
 
 Patrick Dickmann is playing what might be the most successful twist on the [Splinter Twin](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) archetype to date, adding a very realistic beatdown plan with [Tarmogoyf](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) and [Scavenging Ooze](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze) to the already dangerous [Splinter Twin](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) combo. 
 

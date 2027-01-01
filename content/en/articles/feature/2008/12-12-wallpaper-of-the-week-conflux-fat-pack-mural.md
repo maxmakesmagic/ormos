@@ -60,7 +60,11 @@ archive_source:
   sha256: beea6f215f5e207197b1ab0662f52fd7353568227a833e1410be72b271f0b101
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We've got something special for this desktop wallpaper. The *Conflux* Fat Pack has a mural that we think you're going to enjoy. And here it is!
+
+</div>
 
 ![](https://i.ormos.uk/5d/9c/5d9c0073136089ceba7529a576012228a22e4dfdfb439ab5075e45f8f30ea387.jpg)
 

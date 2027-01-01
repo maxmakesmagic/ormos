@@ -78,7 +78,11 @@ archive_source:
   sha256: 3ee3104a6abb39b70668862ac9f17d69b49b16840d56bdf56919c444d1f21cd7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 **Hello and welcome to Magic Academy!** This week we'll be looking at some basic and important rules of thumb. They all fall under the category of *efficiency*. 
+
+</div>
 
 Over several games of **Magic**, minor advantages (or disadvantages) will begin to add up. With this in mind, it's important to design your approach to the game to be as efficient as possible. That is, to maximize the usefulness of your cards.
 

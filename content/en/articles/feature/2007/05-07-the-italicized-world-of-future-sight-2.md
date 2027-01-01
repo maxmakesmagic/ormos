@@ -70,7 +70,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 *Having conquered the bastion of suns, the Ota took its light for their own. **(Lumithread Field)***
+
+</div>
 
   
 

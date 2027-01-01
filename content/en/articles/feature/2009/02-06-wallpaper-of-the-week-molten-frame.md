@@ -60,7 +60,11 @@ archive_source:
   sha256: 2e8e3ab89d64b932ac38d9d6e793a910216c6d664a50888adde7ea33f8c64157
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Izzy's **[Molten Frame](https://web.archive.org/web/20090206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Frame)** from the *Conflux* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/9b/60/9b60bfa373564aa2b5fd6f165caf43c075cf00c70febe00075a7d768aeafa28d.jpg)
 

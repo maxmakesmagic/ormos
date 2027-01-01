@@ -43,7 +43,11 @@ archive_source:
   sha256: 3daf1d9bfb47e4e2ef909067bac6f65429c9449411fc486e14804c34c19dfa73
 render_recovery: []
 ---
+<div class="drop-cap">
+
 For two first-time Top 8ers, this would be a classic East meets West, aggro meets control matchup. Takuya Osawa's base Gruul deck squared off against Joe Crosby's base Azorius blue/black/white build with a spot in the semifinals on the line. ![](https://i.ormos.uk/b5/4f/b54fb9f4691e66515344756a22d47f6ba8c8714d20a401343fbad8a122ed0a10.jpg)*Longtime player Joe Crosby was in his first Pro Tour Top 8.*
+
+</div>
 
 ### Game 1
 

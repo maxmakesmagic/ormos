@@ -58,7 +58,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 It's the eve of Pro Tour *Born of the Gods*, and I've been in full-on Modern mode for over a week (along with the rest of Team [ChannelFireball](http://store.channelfireball.com/landing)). Modern is an awesome format, and is always very diverse, so it's been fun to dive into what it looks like after the recent banned list update. The loss of [Deathrite Shaman](https://web.archive.org/web/20140221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) and the freeing of [Wild Nacatl](https://web.archive.org/web/20140221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl) made a huge impact, although sadly the same can't be said of [Bitterblossom](https://web.archive.org/web/20140221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom). While I can't divulge what our team is playing quite yet, I can talk about what some of the most common decks in the format look like. **Magic Online** is a great source for decklists, both because of how rapidly the metagame evolves and because of how many different lists you can peruse, so I picked a representative list from a number of different archetypes to look at.
+
+</div>
 
 ### Melira Pod
 

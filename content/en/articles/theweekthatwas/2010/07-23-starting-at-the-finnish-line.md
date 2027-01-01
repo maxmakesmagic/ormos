@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Nationals season is rumbling into top gear this weekend as the Canadian, French, and Australian Championships will be covered [here](https://web.archive.org/web/20100723000000/http://archive.wizards.com/Magic/Magazine/Events.aspx) this weekend as they happen. Everyone will be looking to the results of these events to glean information about the post-M11 Standard metagame. It is likely, though, that this weekend's competitors will be looking to the less-heralded Finnish National Championships that occurred this past weekend—and the first Nationals to incorporate M11 into the Standard card pool. 
+
+</div>
 
 [![](https://i.ormos.uk/b5/f0/b5f0c688ff1157e36386b639a518219dedfbb9b38c653e652e4ac7b1553e4d43.jpg)](https://web.archive.org/web/20100723000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/canada)[![](https://i.ormos.uk/fe/ba/feba00adcee281c1b157bee590bf1390ea4887ef7f50eadff221b8fea3ec3082.jpg)](https://web.archive.org/web/20100723000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/france)[![](https://i.ormos.uk/51/b7/51b71947153364406e22e98ffdbe268a12a13041e8880aae197fc22ee1f7c78e.jpg)](https://web.archive.org/web/20100723000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/australia)
 

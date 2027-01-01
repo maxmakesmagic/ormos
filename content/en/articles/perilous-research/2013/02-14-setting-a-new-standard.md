@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research, DailyMTG.com's exclusive *Magic Online* column. This week, I'm going to be taking a look at some of the latest *Magic Online* Standard Daily Event results in an effort to effectively identify the new Standard metagame, now that *Gatecrash* has started to shake things up.
+
+</div>
 
 The best and brightest of *Magic Online* wasted no time updating their Standard lists for the new format. Cards like [Blind Obedience](https://web.archive.org/web/20130214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blind+Obedience) and [Boros Reckoner](https://web.archive.org/web/20130214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner) have quickly established themselves as staples of the Standard metagame. Other *Gatecrash* all-stars, like [Gyre Sage](https://web.archive.org/web/20130214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gyre+Sage), [Ghor-Clan Rampager](https://web.archive.org/web/20130214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghor-Clan+Rampager), and [Domri Rade](https://web.archive.org/web/20130214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domri+Rade), are scrambling to find their place in one of the most diverse Standard environments ever.
 

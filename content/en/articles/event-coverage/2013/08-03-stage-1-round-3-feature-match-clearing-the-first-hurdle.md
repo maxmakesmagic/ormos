@@ -51,7 +51,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 As the first stage of Day Two draws to a close, there is a great deal on the line for most of the teams in the tournament. While some teams, such as the powerful Belgian and French squads, were able to lock up their advancement after only two rounds of play, most were not so fortunate. In some situations, there is a convoluted list of contingencies that require every match in the pool to finish before the advancing teams can be determined. For a couple of matchups, however, things are far simpler: win, and you're in.
+
+</div>
 
 While Israel and the United States battled in one of these do or die matches under the lights and cameras of the stage, Estonia and Croatia quietly toiled away at Table 2, embroiled in their own match with the winner advancing to the final stage of play. Last year, at the inaugural World **Magic** Cup, both teams were able to advance past this first stage, with Croatia advancing as far as 5th place. Both teams return two members of their successful national squads, and all four are in play during this final Team Sealed round.
 

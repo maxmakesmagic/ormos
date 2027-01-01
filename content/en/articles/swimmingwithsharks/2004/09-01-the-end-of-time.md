@@ -80,7 +80,11 @@ archive_source:
   sha256: 3956a53c2d941674af04ac15cc426c32ae14420133ccc4a647db77b7c68af085
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Well sharks, here's what you've all tuned in for:
+
+</div>
 
 ![](https://i.ormos.uk/3a/91/3a91f5c62c7d90ea37fb0f09db795ca5d9b9c47d4579737491066a18cce1ae78.jpg)
 

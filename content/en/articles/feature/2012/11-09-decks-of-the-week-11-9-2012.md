@@ -60,7 +60,11 @@ archive_source:
   sha256: 514cddce6b0bf549ba0d2e880957f8e6c9d78aad2ac4b308cdb5ff4094370ce1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Congratulations to Jérémy Dezani for his victory at [Grand Prix Lyon](https://web.archive.org/web/20121109000000/https://magic.wizards.com/en/events/coverage/jund-jolts-jeremy-top) and Walker MacMurdo for his at [Grand Prix Auckland](https://web.archive.org/web/20121109000000/https://magic.wizards.com/en/events/coverage/macmurdos-opponents-get-their-pineapple-lumps)! While both of those Grand Prix were Constructed, the Pro Tour *Gatecrash* PTQ season is *Return to Ravnica* Limited—Sealed and Draft. Find a PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#gtc). In the meantime, see what other people are putting together in this season's Limited environments with the decklists here. Enjoy! 
+
+</div>
 
 *   [**Magic Online** PTQ on 11/4](https://web.archive.org/web/20130520101709/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/4520434)
 

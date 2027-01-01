@@ -78,7 +78,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/f3/6c/f36c9823180f0b8323be5f6b88d30cf4d37c04972af11401c93f4c88993c2763.jpg)
 
+<div class="drop-cap">
+
 Harkening to Disney's *Tron* might be a bit overzealous, but jumping into the world of [**Magic Online**](https://web.archive.org/web/20140612000000/https://accounts.onlinegaming.wizards.com/) really is like entering another plane of reality. In the real—paper—world I use a subset of cards to help me build Commander decks. Finding cards I don't have set aside is a combination of treasure hunting and frequent disappointment. Building someone else's Commander deck results in some loss of hair as I pull it out trying to grapple with fifty or more unique cards.
+
+</div>
 
 But it's different online.
 

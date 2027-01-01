@@ -60,7 +60,11 @@ archive_source:
   sha256: c72795813bbea7d700d78b20977041c4edb3543d39d6e835d0e9994e6332ec61
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Starting tonight at 9pm Pacific, **Magic Online** will have a new set of phantom queues for the next 24 hours titled "Fowl Play." The name is in honor of Thanksgiving here in the USA, so yes, we mean fowl, as in birds.
+
+</div>
 
 The phantom events are eight-person Sealed events featuring our most flockful sets: *Odyssey*, *Onslaught*, *Legions*, *Scourge*, *Eighth Edition*, *Lorwyn*, and *Morningtide*. And from those packs you'll build your forty-card deck.
 

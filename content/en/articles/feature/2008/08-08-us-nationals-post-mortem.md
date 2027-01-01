@@ -76,7 +76,11 @@ archive_source:
   sha256: afd911bfcea7dc1f5197a6914bfda3577eaf3552cab8a1414daf993ec2561501
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The United States have a new champion, and one that would make Dave Price proud. While Michael Jacob grabbed the headline, there were 217 other players fighting through the 17 rounds. We'll be diving into the specifics on how each Constructed deck performed. In another week or so I hope to be able to provide some numbers from the Limited portion of the event. Before any of that, we have a glimpse at how people qualified for the event.
+
+</div>
 
 <table><tbody><tr><td><b>Player Invite Source</b></td><td><b>Players</b></td><td><b>Percent</b></td>&#10;				</tr><tr><td>Regionals Championship</td><td>90</td><td>41.28%</td>&#10;				</tr><tr><td>Top 100 Composite Rating</td><td>50</td><td>22.94%</td>&#10;				</tr><tr><td>Grinder</td><td>26</td><td>11.93%</td>&#10;				</tr><tr><td>City Championship Winner</td><td>25</td><td>11.47%</td>&#10;				</tr><tr><td>Players Club 2+</td><td>19</td><td>8.72%</td>&#10;				</tr><tr><td>2007 U.S. National Team</td><td>4</td><td>1.83%</td>&#10;				</tr><tr><td>Military Regionals Championship</td><td>2</td><td>0.92%</td>&#10;				</tr><tr><td>Special Invitation</td><td>2</td><td>0.92%</td>&#10;				</tr><tr><td><b>Grand Total</b></td><td><b>218</b></td><td><b>100.00%</b></td>&#10;				</tr></tbody></table>
 

@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The newest incarnation of [Chandra, Pyromaster](https://web.archive.org/web/20130829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Pyromaster) is apparently a force to be reckoned with, at least according to Chris VanMeter's [article on Big Boros](http://www.starcitygames.com/article/26747_Can-Big-Boros-Compete.html). As promised, the deck is a higher-curve take on an aggressive archetype, and lands squarely in midrange territory. 
+
+</div>
 
 With [Mutavault](https://web.archive.org/web/20130829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault), [Chandra's Phoenix](https://web.archive.org/web/20130829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Phoenix), [Boros Reckoner](https://web.archive.org/web/20130829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner), [Thundermaw Hellkite](https://web.archive.org/web/20130829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundermaw+Hellkite), and burn spells, Chris's deck certainly threatens to deliver lethal promptly, making opponents care about their life totals much more than is normal against a control deck. Between [Bonfire of the Damned](https://web.archive.org/web/20130829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonfire+of+the+Damned), [Pillar of Flame](https://web.archive.org/web/20130829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillar+of+Flame), [Searing Spear](https://web.archive.org/web/20130829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Spear), and [Warleader's Helix](https://web.archive.org/web/20130829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warleader%27s+Helix), burning an opponent out from 12 life is not all that unrealistic, meaning that even a few hits from a Phoenix is something to be concerned about. 
 

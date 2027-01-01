@@ -181,7 +181,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Remember how some of the *Lorwyn* lands paired off to show [a single piece of art spread across two cards](/en/articles/arcana/2007/08-07-tenth-editions-preview-of-lorwyn)? Well, that happens in *Shadowmoor*, too. Observe Omar Rayyan's Plains and Island side by side:
+
+</div>
 
   
 

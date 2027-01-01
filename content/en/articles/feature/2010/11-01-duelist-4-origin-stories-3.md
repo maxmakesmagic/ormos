@@ -74,7 +74,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/6f/cf/6fcf807f77e59e3398102a2e99c67be36e4e4bd34aa7e35d758956287e39aef4.jpg)
 
+<div class="drop-cap">
+
 I'm fascinated by old issues of *The Duelist*, the print magazine that preceded this site. During the years of *The Duelist*'s run—1994 to 1999—**Magic**, and trading card games in general, went from an overnight sensation to an established part of the game industry. The magazine, especially in its earliest days when nobody really knew where all this was going, is a weird blend of the familiar and the bizarre.
+
+</div>
 
 For example, *Duelist* #4 contains an article announcing the formation of a new tournament format called "Type II," in which only cards from the last several sets would be allowed. Type II was later renamed Standard, and the article's take on the format's prospects turned out to be entirely accurate: "We think Type II will become a staple of the tournament circuit."
 

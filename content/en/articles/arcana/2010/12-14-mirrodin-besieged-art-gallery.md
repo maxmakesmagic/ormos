@@ -71,7 +71,11 @@ archive_source:
   sha256: 7dd7e2db4738b463b7ff507c7764c8213420fcb6abd6d7934d2540d673fc147a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Every time we have a new set coming out, we send out a gallery of the coolest, most exciting images to various websites around the world. And for this set, we remembered that we have a website of our own! So here, for the first time anywhere, is an assortment of *Mirrodin Besieged* art. Enjoy!
+
+</div>
 
 ![Mirrodin Besieged Preview Art](https://i.ormos.uk/33/6c/336c25a95ff7a0c5df4c5239c293bc709239b7b1e7693f67dccda64b8d28a043.jpg)  
 ![Mirrodin Besieged Preview Art](https://i.ormos.uk/7d/d6/7dd6227e9884bc28a62387d94e3380046a91b7259aed630c0293316c1c8a8868.jpg)  

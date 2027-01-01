@@ -103,7 +103,11 @@ render_recovery:
   - Emperor Crocodile
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When a new set of **Magic: The Gathering** comes out, art from the new set must be selected to showcase the iconic characters and to represent the theme and mechanics of the set. These pieces are often illustrated in proportions larger than the usual **Magic** art box, much like the [Tall Angels](/en/articles/arcana/2004/02-26-tall-angels) and other [big art](/en/articles/arcana/2004/04-14-more-darksteel-big-art) we've seen before on Magic Arcana, and they commonly appear on packaging of boosters and theme decks.
+
+</div>
 
 Today we look at a few famous characters and creatures from past sets, in their original dimensions rather than the way they appear on cards. Warning: this art is big -- prepare to scroll.
 

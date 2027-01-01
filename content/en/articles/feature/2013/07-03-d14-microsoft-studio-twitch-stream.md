@@ -60,7 +60,11 @@ archive_source:
   sha256: c2deae8a385100b0e8b6d5cd975e218157f583c8a88294ecfb40b7ed46974149
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today from 11 a.m. to 12 p.m. PT, there will be a streaming chat with **Magic** brand manager Adam Dixon and R&D Digital Designer Nik Davidson on the [Microsoft Studios Twitch stream](http://www.twitch.tv/microsoftstudios/) to talk about [***Magic** 2014—Duels of the Planeswalkers*](https://web.archive.org/web/20130703000000/https://magic.wizards.com/en/node/632136).
+
+</div>
 
 Adam and Nik will be talking about the game as well as highlighting the integration of story in this year's version of the Duels of the Planeswalker franchise. Nik will also be showing off the new sealed game play mode and talking some about deckbuilding from an R&D perspective.
 

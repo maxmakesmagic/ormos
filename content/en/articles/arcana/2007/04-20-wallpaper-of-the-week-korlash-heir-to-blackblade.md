@@ -68,7 +68,11 @@ archive_source:
   sha256: 915f3823d6651e080c118ecf041d17a3917083c2b195f9c5bd1c9d29999a6341
 render_recovery: []
 ---
-T this week's desktop wallpaper is Richard Kane Ferguson''s **Korlash, Heir to Blackblade** from the *Future Sight* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Richard Kane Ferguson''s **Korlash, Heir to Blackblade** from the *Future Sight* set. Enjoy.
+
+</div>
 
   
 

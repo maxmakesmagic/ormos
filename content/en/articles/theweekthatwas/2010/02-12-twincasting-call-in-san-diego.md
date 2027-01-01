@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Siblings have always been a part of the competitive **Magic** landscape going back to the very first Pro Tour, when Steven and Daniel O'Mahoney-Schwartz embarked on their careers in the Junior division on the top floor of the Puck Building 14 years ago. Just a handful of seasons later those brothers were on ESPN2 doing battle with a new set of siblings—Olivier and Antoine Ruel in the team challenge. Along the way there have also been the Zink brothers, a trio of Cornelissens, Matt Place and Dan Burdick, and most recently Brad Nelson and Corey Baumeister. Next weekend in San Diego almost 14 years to the date from that very first Pro Tour, a new pair of siblings—twin brothers, no less—will be embarking on their Pro Tour careers.
+
+</div>
 
 ![](https://i.ormos.uk/89/3c/893c1c4accaf6bc6e56c168fb407849c98904c6d321e963bf5fbb3e626a891e1.jpg)*Corey and Jared Mann*  
 

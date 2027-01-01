@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 11
 ---
+<div class="drop-cap">
+
 This weekend's [Pro Tour](https://web.archive.org/web/20140501075412/http://www.wizards.com/Magic/Magazine/Events.aspx) is the first run of a new format, which will itself flow, and twist, and change again like quicksilver. While there are a good number of players that will play according to book, I doubt very much that this article will explore every piece of closely guarded hidden-tech secreted away by the most elite of Pro **Magic** teams.
+
+</div>
 
 But in terms of a framework, I think we can really tie some principles together ... Certainly we can sketch out the forces of the metagame, if not the specific whorls and angles and shadows cast.
 

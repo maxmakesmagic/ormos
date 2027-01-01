@@ -68,7 +68,11 @@ archive_source:
   sha256: a7e68d95ee1d8fbb4f8801485f158b1e37d974cd61e1ffada6e8e39e69421130
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Heroic Week! For us Limited players, heroic represents a pretty specific entity. Namely, eighteen cards from *Theros*, [all featuring the heroic mechanic](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&text=+%5Bheroic%5D&set=+%5B%22Theros%22%5D). We are going to take this week to explore heroic as a mechanic and how it affects not only the actual games of **Magic** we play in *Theros*, but also how it affects the draft portion of the Limited experience.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/li270_agentoffates.jpg)
 

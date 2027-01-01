@@ -60,7 +60,11 @@ archive_source:
   sha256: 05ad85f38adf391a52002a1ab4564dc43630bf7c152832eccc42def5ae0d14f5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the *Time Spiral* edition of the [Lexicon](https://web.archive.org/web/20061213000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/fullarchive&tablefilter=lexicon), in which we explore the meanings of some of the more obscure words we use in the names of those cards. While many offbeat names in **Magic** (like “[Herd Gnarr](https://web.archive.org/web/20061213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Herd%2BGnarr)”) are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration.
+
+</div>
 
 ![Blazing Blade Askari](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blazing+Blade+Askari)
 

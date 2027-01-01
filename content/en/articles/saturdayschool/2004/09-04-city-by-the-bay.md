@@ -72,7 +72,11 @@ archive_source:
   sha256: 716563f9c46a585eb8f18ff5fa37a3184b07c184cbc283ebbabd51e33b9a3dbb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The 2005 **Magic** World Championships are well under way here in San Francisco, and we're nestled along the bay between the Golden Gate Bridge and Alcatraz. I'd tell you about how pretty the night's lights look reflecting across the water, but my editor would break out in hives when he realizes what time it must be. Even teachers have due dates, so let's dive right in.
+
+</div>
 
 ![](https://i.ormos.uk/1a/73/1a7331a4618c6137597a50e989671207f54b2c9362d4a803a3ffaa1707f60db8.jpg)
 

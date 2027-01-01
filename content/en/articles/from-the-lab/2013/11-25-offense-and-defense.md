@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Welcome, minions. Today I'll be looking at the most fundamental split among **Magic** players: Those who like playing offensively, and those who like playing defensively. To be good at this game, you need to be able to do both, and often you'll need to do both over the course of a single game. However, most players have a preference one way or the other. Would you rather attack for a huge amounts of damage, or prevent your opponent from doing so? Would you rather cast a big spell or counter one? The ability to do either or both is part of what makes **Magic** such a great game, and today I'll be looking at two decks that take each of these ideas to the extreme. 
+
+</div>
 
 Many players will talk about playing proactively vs. reactively, rather than offensively vs. defensively. These are similar concepts, and often line up quite nicely. However, they are not identical. An offensive deck can also be reactive, such as Counter-Slivers, which sought to put down a threat and then prevent the opponent from being able to stop that threat through the magic of counterspells. Conversely, a deck can be both proactive and defensive, such as decks featuring [Stasis](https://web.archive.org/web/20131125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis) and [Winter Orb](https://web.archive.org/web/20131125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winter+Orb). These decks seek to prevent the opponent from doing anything, but do so on their own terms rather than responding to the opponent's plays. 
 

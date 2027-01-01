@@ -70,7 +70,11 @@ render_recovery: []
 ---
 [![PAX East](https://i.ormos.uk/24/33/24330a6686d9800ed2b5b1a128a3c7d4249c60a227480d34c974b85ef99100f7.jpg)](http://east.paxsite.com/)
 
+<div class="drop-cap">
+
 Are you going to [PAX East](http://east.paxsite.com/)? If you are, there are a lot of **Magic**-related things you'll want to know about. If you're not, you can use this opportunity to construct an elaborate fantasy life in which you *are* going!
+
+</div>
 
 First of all, you know the bag you get when you show up? It usually has a program in it and some handouts? This year, it's **Magic**-themed! And it's really nice, too. It's got a drawstring that turns it into a backpack. You'll enjoy it! It's got a little **Magic**-themed surprise in it that we can't tell you about yet. But here's a hint: *You wear it on your head*. Now, here are some things we *can* tell you about.
 

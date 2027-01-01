@@ -43,7 +43,11 @@ archive_source:
   sha256: dc642f11a13187c75e80ff8720ee4b4c01b5af36e4efd5b05429d29161996878
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Franck was one of only three players with a perfect record coming into this draft. The others, Olivier Ruel and Alexandre Peset were also at his table, which was as follows
+
+</div>
 
 Yann Hamon - Steven Gouin - Emilien Barth - Olivier Ruel - Remi Lacorre - Franck Canu - Romain Clere - Alexandre Peset
 

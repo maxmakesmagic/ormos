@@ -61,7 +61,11 @@ render_recovery: []
 ---
 ### Russell Heitzmann vs. Luis Scott-Vargas
 
+<div class="drop-cap">
+
 Russell Heitzmann may not have a Pro Player level this year, but he is currently playing at the top tables in Day 2 of his fourth Pro Tour. He drafted an aggressive white-blue deck.
+
+</div>
 
 ![](https://i.ormos.uk/88/f4/88f4e80e8f80cc923241816b8315431c683674a85840d3c2ebf761391c9f6542.jpg)*Russell Heitzmann stands between Luis Scott-Vargas and an eleventh straight win.*  
 

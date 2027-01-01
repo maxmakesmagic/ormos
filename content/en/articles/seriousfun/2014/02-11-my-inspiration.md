@@ -95,7 +95,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 For me, inspiration comes from everywhere. One of my readers, Travis, provided me with some inspiration for a deck combining [Sands of Time](https://web.archive.org/web/20140211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sands+of+Time) and [Strionic Resonator](https://web.archive.org/web/20140211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strionic+Resonator) to create a situation where you can tap and untap your creatures, lands, and artifacts as often as you want during your upkeep. By itself, this is a little ridiculous, but add in various inspired creatures and things can get outright silly. [Oreskos Sun Guide](https://web.archive.org/web/20140211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oreskos+Sun+Guide) can give you all the life you want. The [Servant of Tymaret](https://web.archive.org/web/20140211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Servant+of+Tymaret) forces everyone to lose due to loss of life. [Siren of the Silent Song](https://web.archive.org/web/20140211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siren+of+the+Silent+Song) mills all of the opponents out of the game. I even put together a decklist for those of you whose playgroups get a kick out of unusual combinations of cards that just end games. 
+
+</div>
 
 <section class="archive-deck" data-deck id="inspired_combo">
 <h2>Inspired Combo</h2>

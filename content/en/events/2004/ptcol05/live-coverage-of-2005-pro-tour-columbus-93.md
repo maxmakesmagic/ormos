@@ -85,7 +85,11 @@ render_recovery:
   - Smother
   occurrences: 60
 ---
+<div class="drop-cap">
+
 The title of World Champion can bring with it an intimidating swagger. Julien Nuijten, all 15 years of him, is a kid who brought attitude to the table before any of us knew his name -- so now his diminutive shadow looms even larger. Unfortunately, such lights and tricks don't work on the beast that is the "cagey veteran," a label that defines Tsuyoshi Ikeda to a tee. With two Sunday finishes to his name, it's going take more than a little talk and a title to take him out before the cards come to play.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/fc/6b/fc6bba6648f9d54e385c7ae20466c831f98abba56949630e4348440bbe1612a1.jpg"></div><div><i>Julien Nuijten, left, and Tsuyoshi Ikeda</i></div></td></tr></tbody></table>
 

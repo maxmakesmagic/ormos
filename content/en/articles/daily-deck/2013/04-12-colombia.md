@@ -107,7 +107,11 @@ render_recovery:
 ---
 [![](https://i.ormos.uk/71/5d/715d6aeaf2100f25708e57122234f2cb76b132f901283f65ba2902725904e050.jpg)](/en/events/2012/qualifiers/2012-world-magic-cup-qualifiers)
 
+<div class="drop-cap">
+
 Vladimir Mayoral won the Colombian [WMCQ](/en/events/2012/qualifiers/2012-world-magic-cup-qualifiers) with his take on Prime Speaker Bant. 
+
+</div>
 
 Vladimir's deck is mostly what one would expect to see—acceleration, Loxodon Smiter, Restoration Angel, Thragtusk, Angel of Serenity, and Prime Speaker Zegana, with Garruk to supplement the Prime Speaker as additional card draw. His most interesting additions are his singletons—Clone, Garruk Relentless, and Sleep. Clone is remarkably good in Standard right now, as many people are playing excellent creatures that cost five or more mana. It's the perfect answer to Angel of Serenity and a great way to deal with Olivia Voldaren, a card this kind of deck can have a serious problem with. 
 

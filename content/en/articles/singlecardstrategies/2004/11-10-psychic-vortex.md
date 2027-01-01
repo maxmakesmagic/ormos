@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 If you work on decks a lot, you'll find that most of them aren't that good. Something is wrong with the deck, in general. It isn't good against the decks that are good. Maybe the rules make the deck clunky (or they simply don't let the cards do what you want them to do). Maybe there aren't enough good cards to go with the ones you want to use. Like any other creative process, it takes making a lot of decks before you get to a good one. In the end, most of the cards you might want to use end up on a shelf, tucked neatly away.
+
+</div>
 
 One of the great things about **Magic** is combinations of cards coming together. Wait long enough, and nearly any card that has a glimmer of hope can see the light of day. The rules will change ever so slightly, an errata will be made on a card, or a new card will come into the light, and suddenly, BLAMMO! your deck is back.
 

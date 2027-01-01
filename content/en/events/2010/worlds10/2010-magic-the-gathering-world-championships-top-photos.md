@@ -59,7 +59,11 @@ archive_source:
   sha256: 2b4f3e3ff423fec3ff224042861af0a9b5cbbfb5e65646250e3a04c6c9917cf6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Imagine that you could walk through [Worlds 2010](/en/events/2010/worlds10/theres-no-jace-like-guillaume) and only see the really cool stuff. Your experience would probably look something like this, thanks to the sterling work of photographer Craig Gibson.
+
+</div>
 
 ![](https://i.ormos.uk/cc/ca/cccab6b1b4ad02c63b790b5d93a8811320bf858ba5839a9d79669db1d6d3806a.jpg)  
 

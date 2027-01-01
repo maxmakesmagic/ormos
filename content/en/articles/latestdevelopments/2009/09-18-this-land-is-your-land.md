@@ -102,7 +102,11 @@ render_recovery:
   - Black Lotus
   occurrences: 29
 ---
+<div class="drop-cap">
+
 The world of *Zendikar* is one of high adventure and danger, and many of the set's mechanics, as seen on the cards in the [Visual Spoiler](https://web.archive.org/web/20130707130835/https://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/zendikar/spoiler), reflect this. For example, there are quest cards that represent expeditions into Zendikar's wilderness to retrieve powerful objects. 
+
+</div>
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img alt="Quest for Ancient Secrets" src="https://i.ormos.uk/5e/98/5e98d3c0f3b61953417f82ffefdc8690d0a1a5d523bea5873ca5c852b8024ed9.jpg" title="Quest for Ancient Secrets">&#10;        </div>&#10;        <br>&#10;      </td>&#10;      <td>&#10;        <div>&#10;          <img alt="Khalni Heart Expedition" src="https://i.ormos.uk/75/eb/75ebe4995eecb7fef491dc6370f3881deafb1892b60e80d86c7b90b0b2f45351.jpg" title="Khalni Heart Expedition">&#10;        </div>&#10;        <br>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 

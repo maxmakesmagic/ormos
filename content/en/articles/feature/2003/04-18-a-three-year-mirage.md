@@ -77,7 +77,11 @@ archive_source:
   sha256: 147b8014edd63a7d65607503d3bb901a3149f42f30c8334865caed70b3cc473a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 To talk about the *Mirage* set we need to go back to **Magic**’s beginning. In 1991, Richard Garfield had a large group of gamers at the University of Pennsylvania playtesting his new game concept – **Magic: The Gathering**. Richard would print cards every couple months and give each playtester about 60 cards. We traded, played some cross between Constructed and Sealed Deck, suggested changes to Richard, and designed our own **Magic** cards. Richard would listen to our suggestions, watch us play, then make changes to his card set and give us new decks to play with. This continued for over a year, then Alpha playtesting stopped and **Magic**’s first set was sent to the printer. The ending of the Alpha playtest didn’t end the playtesters’ addiction to **Magic**, but there were no more new **Magic** cards. One group of playtesters – Charlie Catino, Joel Mick, Howard Kahlenberg, Don Felice, Elliott Segal, and your author – continued to play by printing our own card set, which was a combination of Alpha and our own ideas. We called the set “the Menagerie,” which would later be named *Mirage*.
+
+</div>
 
 In 1993, ideas about what **Magic** would become seem inconceivable now. It was believed most people wouldn’t see all the rare cards. That’s the way Alpha playtesting worked. If you didn’t play games against a particular playtester, you wouldn’t see his rare cards. You would only hear stories about great power or weirdness. It was also believed Alpha would eventually be retired and completely replaced by other sets. The first replacement set was to be *Ice Age* and the second, *Mirage*.
 

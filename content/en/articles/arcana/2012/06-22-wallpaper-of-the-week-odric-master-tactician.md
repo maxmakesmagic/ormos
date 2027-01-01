@@ -60,7 +60,11 @@ archive_source:
   sha256: c460db6812557584c816ab82dce0e57264e78c8f435a9c0a3420500fcb0ba47e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Michael Komarck's Odric, Master Tactician from the [***Magic** 2013*](https://web.archive.org/web/20140218014532/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/magic2013) set. Enjoy.
+
+</div>
 
   
 

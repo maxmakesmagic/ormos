@@ -158,7 +158,11 @@ render_recovery:
 
 <h3 id="deck1"><img src="https://i.ormos.uk/b7/8a/b78a960a0667c1a9a7f7fb8d29126fd269567dd424cd61c9527c827802dc7a7b.jpg" alt="">Burial</h3>
 
+<div class="drop-cap">
+
 The best way to win with the "Burial" deck is to play an enormous horde of Zombies and swarm your opponent. Strength of Night, which can give all your Zombies +3/+3, certainly helps. The deck has over twenty Zombies, so you should be able to quickly stink up the table with them. If you ever run into a Zombie shortage, Grave Defiler and Phyrexian Arena can help you get more.
+
+</div>
 
 The "Burial" deck contains a lot of versatile cards. Llanowar Dead gives you both early-game mana and a beatdown threat. Play Foul Presence on your own creature and then tap it to kill other creatures-or play it directly on an opponent's small creature to kill it. Putrid Warrior can cause everyone to lose or gain one life. Usually you want everyone to lose one life, but opt for the life gain if you're low on life or if you have Phyrexian Arena in play. Soul Link can also boost your life total if you play it on one of your creatures that's attacking successfully, or you can use it to neutralize an opposing threat. It also goes great on a blocker, ideally Grave Defiler.
 
@@ -182,7 +186,11 @@ Since the "Burial" deck has three colors, getting the right color of mana can be
 
 <h3 id="deck2"><img src="https://i.ormos.uk/b4/2d/b42d01d39c0b511fde7209734a6af6f336137ad5cc944a52f75c6d56d4fc97f9.jpg" alt="">Pandemonium</h3>
 
+<div class="drop-cap">
+
 Having trouble deciding which color to play? With the "Pandemonium" deck, you can avoid the issue by playing all the colors. Your opponents will cower in fear as you unleash a variety of different threats. And with the Apocalypse set's Penumbra creatures at your disposal, the threats continue long after the cards go to your graveyard.
+
+</div>
 
 Playing the "Pandemonium" deck is all about being able to get the right mana. Multicolored decks can be tricky to play because you'll often draw spells of one color and lands that produce another. By using mana-fixing cards such as Lay of the Land and Harrow, you get the colors you need when you need them. Gaea's Balance can also fix any color deficiency, but be careful if your opponent has any counterspells. If Gaea's Balance is countered, you'll have already sacrificed five lands and you won't get them back.
 
@@ -206,7 +214,11 @@ The "Pandemonium" deck has several weaknesses. It's vulnerable to flying creatur
 
 <h3 id="deck3"><img src="https://i.ormos.uk/e6/ee/e6ee624576c5d1ac2b79e2cd5861fc1636de8e92dd3603be13489a1861c453d4.jpg" alt="">Swoop</h3>
 
+<div class="drop-cap">
+
 You've seen theme decks with lots of flying creatures before. What makes the "Swoop" deck different? Two things: It's got green in it, and it's bouncy! The way to win with this deck is to distract your opponent while your squadron of airborne critters pecks your opponent to death.
+
+</div>
 
 How do you distract your opponent? That's where the green cards and bouncy cards come in. Big green creatures provide ground defense while you mount your air attack. You can use spells that "bounce" permanents, such as Temporal Spring and Repulse, for several purposes: To buy time to whittle down your opponent's life total, to clear a path for your flying attackers, or to save important cards you control by returning them to your hand or library so you can play them again.
 

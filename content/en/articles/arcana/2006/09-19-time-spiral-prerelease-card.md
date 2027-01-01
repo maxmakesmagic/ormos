@@ -62,7 +62,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 The *Time Spiral* worldwide prerelease events are this weekend! Be sure to check out the [prerelease schedule](https://web.archive.org/web/20060919000000/http://www.wizards.com/default.asp?x=mtgcom/prerelease/timespiral) to find the prerelease event nearest you.
+
+</div>
 
 The *Time Spiral* promo foil prerelease card, featuring alternate art by Christopher Rush, is **Lotus Bloom**.
 

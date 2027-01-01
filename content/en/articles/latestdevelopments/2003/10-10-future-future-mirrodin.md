@@ -274,7 +274,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Since I know so many of you are busy preparing for the upcoming [State Championship tournament](https://web.archive.org/web/20050207052658/http://www.wizards.com/default.asp?x=events/magic/champs), I thought I'd add a little fuel to the fire by looking at a deck from R&D's Future Future League back when we were playtesting *Mirrodin*. 
+
+</div>
 
 I always look forward to States since it's the first time each year that the new set gets a workout in the Standard constructed format. However, I'm even more excited than usual this year. The *Odyssey* block has had such a profound impact on Standard for so long that just rotating it out would totally shake things up. Meanwhile, *Mirrodin* is such an open-ended set ([click here](/en/articles/makingmagic/2003/10-06-come-together) to read Mark's argument about modular design) that we really aren't sure what you guys are going to do with it. When *Onslaught* rotated into Standard, for example, we didn't know exactly which decks would be the best, but we did know that tribal decks and cycling decks would be viable. With *Mirrodin*, however, it's a lot more difficult to work out exactly where the metagame is going to go.
 

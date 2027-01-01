@@ -102,7 +102,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Suntouched Myr" src="https://i.ormos.uk/96/db/96db4bc943b1213bc9340831e90c8503f8a2f9bc41af7b040cf64b80b779fd34.jpg"></a></figure>
 
+<div class="drop-cap">
+
 *Fifth Dawn* cards with the Sunburst ability all share a visual cue -- Mirrodin's five suns somewhere in the art. See for example Skyreach Manta, Clearwater Goblet, and Arcbound Wanderer.
+
+</div>
 
 The suns in the art refer to the storyline element of the dawning of Mirrodin's green sun, while helping you remember the multicolored orientation of these artifacts with Sunburst.
 

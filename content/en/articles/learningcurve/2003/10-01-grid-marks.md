@@ -494,7 +494,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Regular readers probably realize that I rely on booster drafts as inspiration for most of decks and many of my columns. I was really sweating Artifact Creature Week right down to the wire. Originally I was going to write about the "replica" cycle but I really wanted to build a deck and while the replicas are pretty darned good in Limited, they don't seem destined for Constructed greatness. As my deadline approached I was still without a subject. Once again the act of cracking packs came to the rescue. 
+
+</div>
 
 <figure class="card-frame"><a><img alt="Leveler" src="https://i.ormos.uk/e7/c8/e7c89c55aaaf2615e33cda2266c47ed6cad04ba06747d7a7c695ea6f42343c06.jpg"></a></figure>
 

@@ -795,7 +795,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/47/b0/47b0f14cc69a4e3d9cab07904b480ee7530f98102d90cb33d710714a9a858d0a.jpg)
 
+<div class="drop-cap">
+
 As you read this I am flying on a plane towards Tokyo, Japan. Why? Because later this week (starting on Wednesday - definitely check out the coverage) is the twelfth annual **Magic: the Gathering** World Championships aka Worlds. I've significantly cut back my travel since the birth of my twins, but my wife and I struck a deal where I get to travel twice per year (and three times on any year with an *Un* release - Lora understands a man's need to run a tournament dressed as a large furry animal): once to the **Magic** Invitational (because it's my baby) and once to the World Championship. 
+
+</div>
 
 Why have I chosen to spend my second slot on Worlds? Because Worlds is the granddaddy of all Organized Play. It started first and it is the premier premier event of the year. Not to mention that this year is having the first ever [**Magic: the Gathering** Pro Tour Hall of Fame](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2) inductions. But the most important reason is “the streak”. You see, there are a small handful of people who have attended every World Championships. The list includes me (this one couldn't come as a shocker) and, uh, that's it. Just me. Richard Garfield has been to all the Worlds, except one. Skaff Elias (the creator of the Pro Tour) has been to every World Championships, except one. This Worlds will be Henry Stern's eleventh consecutive worlds. But he missed the very first one back in 1994. 
 

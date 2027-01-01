@@ -70,7 +70,11 @@ archive_source:
   sha256: 16cf1a1b3cf9327cca1a1d333d0d430c9e72b351adf76094a888d6e07d6ff774
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Go back in time and experience the history of the plane of Mirrodin! Starting Friday, March 18, you can join original *Mirrodin* Block drafts in the 8-Player Draft room. In addition to reliving this classic set that set the stage for the current *Scars of Mirrodin* Block, you will be able to earn War Marks to help you support your faction! 
+
+</div>
 
 Just maybe you can learn a new tactic or two that will help you in the war that currently rages. Remember, those who don't remember the past are doomed to repeat it. 
 

@@ -218,7 +218,11 @@ render_recovery:
   - Dragonmaster Outcast
   occurrences: 238
 ---
+<div class="drop-cap">
+
 Tomorrow a couple hundred of the greatest **Magic** players in the world are going to ram their Blightnings into each other's Kabira Crossroads, their Putrid Leeches into each other's Sprouting Thrinaxes, in Pro Tour battle. Sphinx of Jwar Isle will shroud the skies beneath the shadows of its seemingly inviolate wings ... at least until that Baneslayer Angel shows up and shows it just who is the real king—or queen as the case may be—of the feathered 5/5 set. Landfall triggers will stack up as Arid Mesas pile down in the graveyard. Planeswalkers and Scute Mobs will warp the battlefield ... at least so long as they can weave and dodge around a pesky squad of Vampire Hexmages. Eldrazi Monument will pave an invisible road across the sky, giving us a window into a future world where Eye of Ugin might matter ... *a lot*; and, somehow, inexplicably, and unbelievably still, Lightning Bolt will remain Standard legal.
+
+</div>
 
 ![](https://i.ormos.uk/9b/d2/9bd2a40b48eeb4dd304bc65a1ed0cf97d523608cb6fd1d165cd82878e442c554.jpg) 
 

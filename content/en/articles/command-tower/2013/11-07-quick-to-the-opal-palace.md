@@ -336,7 +336,11 @@ render_recovery:
   - Abyssal Gatekeeper
   occurrences: 331
 ---
+<div class="drop-cap">
+
 I have some stunning news that I want to announce first.
+
+</div>
 
   
   

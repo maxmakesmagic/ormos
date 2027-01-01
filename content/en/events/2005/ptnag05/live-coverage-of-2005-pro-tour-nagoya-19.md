@@ -74,7 +74,11 @@ render_recovery:
   - Yamabushi's Flame
   occurrences: 23
 ---
+<div class="drop-cap">
+
 When the second Rochester draft of the day began for Osyp Lebedowicz at Table 1, things were looking good. Starting with the very first pack, Osyp was able to establish himself as the red player, and it quickly looked like he would have two chairs in either direction between him and any other players drafting the red cards. Given Osyp's opinion that red is likely the strongest color in the format, it's an enviable position in which to find oneself.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/4f/9a/4f9a34bf978ca7a8a4a1cb11a51593a5ca572423c68c6c6f8ce9cb452ad51c4b.jpg"></div><div><i>Not the face of a happy drafter.</i></div></td></tr></tbody></table>
 

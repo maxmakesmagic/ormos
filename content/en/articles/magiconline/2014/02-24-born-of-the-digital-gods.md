@@ -79,7 +79,11 @@ archive_source:
 
 [Download ******Magic** Online****](https://web.archive.org/web/20140224000000/https://accounts.onlinegaming.wizards.com/) 
 
+<div class="drop-cap">
+
 This is the story of how *Born of the Gods* went from physical cards to a digital release. A few months ago, I told [a similar tale for *Theros*](/en/articles/feature/2013/09-30-putting-the-r-d-in-theros). Like *Theros, Born of the Gods* was full of adventure, progress, setbacks, and learnings. Let’s start by [paying tribute](https://web.archive.org/web/20140224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370606) to a new mechanic in *Born of the Gods*… 
+
+</div>
 
 This Is Just a Tribute 
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 4fee98a24d1376d61309e021b5e90bfb4dbcbd1dfeda3225a1e842373a3eacbf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's say it's Halloween. Yes, we are aware it's not actually Halloween today. We're pretending. And in the land of pretend, it's Halloween. You're walking through your neighborhood at night, and it occurs to you that you've never noticed just how spooky this place is.
+
+</div>
 
 Suddenly, you come upon a sight that *chills your blood*!
 

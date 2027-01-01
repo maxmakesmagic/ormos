@@ -454,7 +454,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 When I reflect on the development process for *Coldsnap*, I remember a tumultuous time of change. Two keyword mechanics—ripple and recover—were added. A cycle of gold cards were cut, as was most of the allied-color helping theme. The number of Aurochs cards increased, and the number of cards with the “Panglacial Wurm” mechanic was reduced. Legendary characters like Zur, Lovisa, Arcum Dagsson, and King Darien were given their own cards.
+
+</div>
 
 In order to write this article, I had to dig up the original design spreadsheet for *Coldsnap*, then codenamed “Splat.” Because I was being trained in our new card database software at the time, the set had to be compiled in an external Excel sheet as opposed to right in the database, which turned out to be handy in retrospect, as I have a wonderfully clean snapshot of the set on the day it was handed off to development.
 

@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 13
 ---
+<div class="drop-cap">
+
 In this week's installment of Top Decks, you will find...
+
+</div>
 
   
 1) Some gushing about the largest ever North American Grand Prix.  

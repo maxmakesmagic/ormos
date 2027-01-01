@@ -912,7 +912,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Lots to do today, lots to do. The problem with giving me a week off because of a U.S. holiday is that I have twice as much time to play and write. 
+
+</div>
 
 Before I start, I'd like to thank all of those who offered congratulations and well-wishes for the birth of my daughter. I had no idea there were so many fathers-of-two-children out there in **Magic** land. Your Message Boards posts, and especially your heart-felt e-mails, were great. Many thanks.
 

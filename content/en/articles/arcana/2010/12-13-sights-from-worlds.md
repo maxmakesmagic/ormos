@@ -70,7 +70,11 @@ archive_source:
   sha256: f037ed9a30e537ee69aee370d0653e9d921d716aeab1666e27105528acf659ed
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Worlds isn't all about the World Championships, you know. It's about a big festival of **Magic**, at which all sorts of wacky things happen. Well, not *all* sorts. That sounds excessive. Nobody spontaneously turned into custard or anything. But there was this:
+
+</div>
 
 ![](https://i.ormos.uk/bf/74/bf7486b3513e94b7fd76d1f49e8596c64914cbe4d94108fe4d47816b8ec68008.jpg)  
 

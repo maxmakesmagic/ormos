@@ -70,7 +70,11 @@ archive_source:
   sha256: 376c65535f700743e6783f626c7160991f94ea35a02fe6b5a45f0fc1ca4f5c0d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 W*orldwake* Game Day is this Saturday!
+
+</div>
 
 That, of course, raises some questions. Like "What's *Worldwake* Game Day?" and "What's Saturday?" We're going to tackle the first one. If you're in doubt about the meaning of "Saturday," consult your local calendar.
 

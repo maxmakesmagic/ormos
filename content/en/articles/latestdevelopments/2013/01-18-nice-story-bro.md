@@ -68,7 +68,11 @@ archive_source:
   sha256: 1cb281ddbdc10a772cfd9370b0b71b127683cc0c83a22f95d67b753749377f40
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today, I'm going to indulge in telling you a few of my favorite personal **Magic** stories from long ago. Some will be short and others long. Some won't be particularly humble. Since I have a Simic card to preview today, I'll steer down Green-Blue Memory Lane when I have an excuse. In anticipation of the *Gatecrash* Prerelease, I also have a couple of Prerelease tales for you. 
+
+</div>
 
 ![](https://i.ormos.uk/d4/99/d499eee169792906f4c9ecb8d354d3a0066f127f76f0102e4b63f24a4a5cc19d.jpg)
 

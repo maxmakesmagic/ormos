@@ -63,7 +63,11 @@ archive_source:
   sha256: 4e2ea7935de848d1e7aedfdc8cffc5f339305c4a5c98fafeb4da99af61e90502
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Tyler Jacobson's [Aurelia's Fury](https://web.archive.org/web/20130206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aurelia%27s+Fury) from *Gatecrash*. Enjoy.
+
+</div>
 
 We’ve added a new graphic for Twitter headers. It downloads as a zip file as it also includes a new icon template which can be used to go along with this wallpaper.
 

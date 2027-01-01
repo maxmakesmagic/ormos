@@ -68,7 +68,11 @@ render_recovery:
   - Fang Skulkin
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Ron Brown's **Fang Skulkin** from the *Eventide* set. Enjoy.
+
+</div>
 
   
 

@@ -1104,7 +1104,11 @@ render_recovery:
 
 <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/d2/a8/d2a8edcd37e08f26e9bfe4a0bd0e9dbd1e50e030448b5c595dfde98394339074.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/81/b2/81b25d31d57a840febf1bb928dad7785877d538d27c202b2fb513d5c36250610.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/82/8e/828e1b258c45956b4dfcf7c845615fe5438d3a5abfe41924eac2dd17ac3f17d5.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/4e/02/4e02de799db0661d48c6bebe0236ce19450e235fa0ffd78cdb1020e005094477.jpg"></td>&#10;<td><a><img alt="Blaze" src="https://i.ormos.uk/c5/3d/c53d8cea587a60ab87f1aa959aa35c24d5bdc769a2c06dc2540f3fc07414fa54.jpg"></a></td>&#10;<td><img alt="" src="https://i.ormos.uk/1f/2e/1f2e15ffa4ff562b309115825209450a9a30f64b72b9f0981a43a3dbd04b7cb7.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/33/54/3354a42c7b89603c538b1b981942e781012db4791e3e0f368b48f79a18d13c9e.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/86/12/861268c55a3cfea18fe45f2a7dac904d3c36f5df336597d7ce7ebcceae513637.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/55/d0/55d0c7b06f91c98f072bf91c089463e4a2aace798bb3ac296634446b51616c7e.jpg"></td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 With recent cards like Cloudpost, Urza's Mine / Urza's Tower / Urza's Power Plant, Journey of Discovery, and Gilded Lotus, there are opportunities for producing mana by the gobs. What better use for your mana-gobs than an ![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif) spell? 
+
+</div>
 
 Spells with variables in their mana costs have been creature removal spells, card-drawers, counterspells, creatures, artifacts -- everything under the Dominarian sun. Their flexible natures -- their ability to be early-game tricks, solid mid-game spells, or late-game world-shatterers, depending on what you need -- have served mages since the game's inception. Take a gander at this catalog of 100 ![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif) spells (and yes, there have been exactly 100 as of *Mirrodin*) throughout **Magic**'s history.
 

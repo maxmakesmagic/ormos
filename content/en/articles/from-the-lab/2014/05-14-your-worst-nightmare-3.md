@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Everything you feared is about to come true. For sixteen years, one card has haunted the dreams of players around the world. When it enters the battlefield, it induces sheer terror in the hearts of your opponents. With *Vintage Masters* soon to be released on **Magic Online**, the nightmare is returning. Of course, you always knew it would.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/ftl/2014/RecurringNightmare.jpg)
 

@@ -436,7 +436,11 @@ render_recovery:
   - Wood Elves
   occurrences: 421
 ---
+<div class="drop-cap">
+
 There's an order to the world of Commander. 
+
+</div>
 
   
   

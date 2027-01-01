@@ -100,7 +100,11 @@ render_recovery:
   - Restoration Angel
   occurrences: 96
 ---
+<div class="drop-cap">
+
 We're less than two weeks away from the release of *Avacyn Restored*. A lot of us will get our first opportunity to play with the new cards this weekend at the Prerelease. Until then, we're going to have to make some assumptions about the direction the Standard format will take.
+
+</div>
 
 ![](https://i.ormos.uk/30/44/3044acbe815094a40ef9ff7f1b6d668f91dc8be862b65f044a33262ade40e4a2.jpg) 
 

@@ -67,7 +67,11 @@ render_recovery:
   - Khalni Heart Expedition
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Jason Chan's Khalni Heart Expedition art from *Zendikar*. Enjoy.
+
+</div>
 
   
   

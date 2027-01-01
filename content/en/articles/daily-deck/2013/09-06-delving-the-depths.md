@@ -102,7 +102,11 @@ render_recovery:
   - Supreme Verdict
   occurrences: 51
 ---
+<div class="drop-cap">
+
 Look how far we've come since *Scars of Mirrodin* rotated. Delver of Secrets used to be the scourge of Standard, the most-feared deck by a wide margin. Less than a year later, and a Delver deck can legitimately be classified as a rogue strategy. Granted, the deck did make Top 8 at [Grand Prix Kitakyūshū](/en/events/2013/gpkit13/tans-courage-crushes-kitakyushu), but that just makes it more exciting. 
+
+</div>
 
  ![Delver of Secrets](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Delver%20of%20Secrets&options=) 
 

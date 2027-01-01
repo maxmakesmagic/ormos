@@ -68,7 +68,11 @@ archive_source:
   sha256: 3626730ba378a5a8ad8247f24c937fb33343b86b176542cfd411d15e353b2ce8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to our second episode where we get to see our applicants tackle their first design challenge and get to see all the judges (save myself) review their work. I will give my two cents on each finalist's work at the beginning of next week's episode when I eliminate three of them. 
+
+</div>
 
 Before we get to today's challenge, I want to tell you about a few new resources to follow *The Great Designer Search*. For starters we now have a home page explaining what's going on and listing all the articles so far. ([Click here.](/en/articles/greatdesignersearch/undated/the-great-designer-search)) In addition, all fifteen applicants now have their own pages complete with all ten essay questions and their multiple choice test scores, complete with which questions they got wrong. You can get to those pages by clicking on any of the avatars at the top of the [Great Designer Search home page](/en/articles/greatdesignersearch/undated/the-great-designer-search). Feel free to check them out, there's a *lot* to read!
 

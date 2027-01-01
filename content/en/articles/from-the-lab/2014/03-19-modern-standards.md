@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Hello, and welcome back to From the Lab! Today, I'll be doing something a bit different from my standard fare. Although this column is focused on casual play, I get lots of emails about decks for formats like Standard and Modern. Today, I'll be looking at a deck for each of those formats, sticking with my usual theme of crazy shenanigans.
+
+</div>
 
 ### The Not-So-Standard Deck
 

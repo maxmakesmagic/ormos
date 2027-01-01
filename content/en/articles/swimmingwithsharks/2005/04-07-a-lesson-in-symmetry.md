@@ -89,7 +89,11 @@ render_recovery:
 >  Could frame thy fearful symmetry?*  
 >  -William Blake
 
+<div class="drop-cap">
+
 One of the things that Scott Johns asked me to do with this column, especially when we are off-format (i.e. not poring over Extended Top 8 deck lists every week) is to delve into the more theoretical aspects of **Magic**. Most of you are probably familiar with at least basic **Magic** theory. For example, you probably know that [Hymn to Tourach](https://web.archive.org/web/20050407000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hymn+to+Tourach) (or descendents [Stupor](https://web.archive.org/web/20050407000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stupor), [Unburden](https://web.archive.org/web/20050407000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unburden), and [Waking Nightmare](https://web.archive.org/web/20050407000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waking+Nightmare)) generate *card advantage*. That is, each of these cards spends just one sorcery in exchange for removing two cards out of the opponent's hand.
+
+</div>
 
 > ***Card advantage** is any process by which a player obtains effectively more cards than his opponent, for instance by [Ancestral Recall](https://web.archive.org/web/20050407000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall)ing, netting three cards for one, or by playing [Ensnaring Bridge](https://web.archive.org/web/20050407000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge) so that single card nullifies several creatures.*  
 >  -Eric Taylor

@@ -76,7 +76,11 @@ archive_source:
   sha256: 30dbf3ff68958533f2f4fa57b37c4f919e5871c485451007fa3d6587ec53a4f7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In **Magic**, calling something "the best" is a statement loaded with challenges. What's the best card? Every argument is situational when talking about cards and a given metagame. Who's the best player? A player coming off a Platinum season might miss the cut at the next Pro Tour. How does that rate against a mid-tier pro who keeps earning a handful of Pro Points at every event? 
+
+</div>
 
 I'll leave the card debates to the hundreds of thousands of players cracking booster packs every day. But when it comes to players, that's more my territory. Let's take a look at the top four finishers at the 2013 World Championship:
 

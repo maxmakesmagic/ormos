@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 It was Wednesday, September 26, 2012. It was warm weather for mid-September Connecticut, an amalgam of Maryland summer humidity with the scent of crisp New England fall. The trees were dappled orange, red, brown, and yellow, each in more shades than I could ever list. It reminded me of childhood in wooded Pennsylvania, complete with the same chorus of crickets and toads that sang through the night.
+
+</div>
 
 I shook Bill's hand firmly, although not for the first time that day: My arrival at the airport, my gratitude over dinner, and my agreement of the New York City sports scene all warranted one beforehand. This last time was different. The grip wasn't as firm, and the movement wasn't as short. Our faces were lit with grins of joy. We weren't meeting as professionals or business agents, but as friends.
 

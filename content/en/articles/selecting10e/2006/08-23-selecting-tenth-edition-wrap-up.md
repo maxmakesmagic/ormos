@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/91/59/915908f634096091de33c0c35bef5e205af56f8f8636e880aeff35e03ef3962c.jpg)
 
+<div class="drop-cap">
+
 All the votes are in, the set is getting its last touches, and final versions of the sketches you chose have begun arriving here at Wizards of the Coast. After ten weeks of voting, it's time for the final edition of Selecting *Tenth Edition*! This week we'll list all of the results from last week and include lists on how all the votes came out so you've got one handy reference for all of the choices made by the readers this time around. At the end, we'll also reveal how the final art for [Fountain of Youth](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fountain+of+Youth) came out from the sketch picked by the readers.
+
+</div>
 
 As with its *Eighth* and *Ninth Edition* cousins, Selecting *Tenth Edition* caused of a lot of debate, cheers, and anguish. On the boards, readers were posting left and right about how certain they were on some votes (sometimes even accusing Wizards of putting in the fix) only to see the vote turn out the other way as the results were revealed. The sketches votes in particular seemed to throw people. And despite any claims that Wizards was putting chumps up against champs, I can tell you that many of the votes turned out differently than we thought they'd come out. But that's the beauty of these promotions. It's not about what we want, it's about giving you the chance to say what *you* want!
 

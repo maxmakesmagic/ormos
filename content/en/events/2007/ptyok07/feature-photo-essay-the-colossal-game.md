@@ -96,7 +96,11 @@ render_recovery:
   - Vampiric Link
   occurrences: 43
 ---
+<div class="drop-cap">
+
 Last night, after the Top 8 had been decided, the giant play mat in the middle of the Pro Tour–Yokohama tournament venue played host to a different kind of big event. The Colossal Game, an exhibition match using three-foot-tall cards, appeared in Japan for the first time. On one side of the gigantic Red Zone was ubiquitous Pro Tour veteran and commentator (and Wizards of the Coast VP of Digital Games) Randy Buehler; on the other, reigning World Champion Makihito Mihara of Japan. Buehler was assisted by New Zealand's Carter Digby, while Mihara paired with a Japanese player whose name the coverage staff didn't catch.
+
+</div>
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/f7/e6/f7e64595817a4a29fbaddf7d01024c88c087dd424c6d76a7a80b8363d4457e76.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Did we mention it was big?</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 

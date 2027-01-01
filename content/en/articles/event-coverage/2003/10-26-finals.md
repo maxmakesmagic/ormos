@@ -51,7 +51,11 @@ Bruno Carvalho is a Swiss player working his way up to some good results. He too
 
 ### Game 1
 
+<div class="drop-cap">
+
 Hamon was forced to mulligan but came out aggressive with a Tel-Jihad Chosen. The Chosen got mugged by a [Raise the Alarm](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raise+the+Alarm). Hamon tried to follow it with a [Spikeshot Goblin](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin) only for Carvalho to give him headaches with a [Crystal Shard](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Shard).
+
+</div>
 
 Carvalho sent in his Myr and Soldier token as a bluff. Hamon didn't bite and blocked the Myr, forcing Carvalho to save it with the Shard. Carvalho kept up the aggression with a [Skyhunter Patrol](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Patrol), but then he seemed to run out of gas. Hamon got rid of the troublesome Shard with a [Goblin Replica](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Replica) and then summoned a [Woebearer](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woebearer) that promised plenty of fun with his Replica.
 

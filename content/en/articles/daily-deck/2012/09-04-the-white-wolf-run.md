@@ -109,7 +109,11 @@ render_recovery:
   - Spellskite
   occurrences: 47
 ---
+<div class="drop-cap">
+
 With the recent release of ***Magic** 2013*, Standard has seen a few key shifts in the metagame. Specifically, Wolf Run decks turned to blue for the power of Temporal Mastery and Frost Titan. Traditional Wolf Run in its red-green shell still exists, of course, but outside of that, most other Wolf Run variants have lost popularity or faded out completely.
+
+</div>
 
  ![Sigarda, Host of Herons](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Sigarda,%20Host%20of%20Herons&options=) 
 

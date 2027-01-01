@@ -60,7 +60,11 @@ archive_source:
   sha256: 9d5f073f2790f310878f422b715550002f1bb3f2a65eeb64489163a7c86a02e3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Dave Kendall's **[Crumbling Necropolis](https://web.archive.org/web/20081126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crumbling+Necropolis)** from the *Shards of Alara* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/d0/6d/d06d09d25befd8ed262fd36dd16b0f9c05d9ffdf54159014139eeb0dd8f071db.jpg)
 

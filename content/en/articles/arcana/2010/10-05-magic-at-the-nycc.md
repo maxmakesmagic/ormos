@@ -68,7 +68,11 @@ archive_source:
   sha256: b11a49983d917e039c7a1c3d81e6753dcdcffeacd5956971cce278f8a0275d2e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Are you going to the New York Comic Con this weekend? Well, we are! In fact, there's a [list of our activities](/en/articles/feature/2010/09-29-magic-at-new-york-comic-con-2010) already. Here, we'll reprint the highlights so you don't even need to click that link.
+
+</div>
 
 ### Schedule Highlights
 

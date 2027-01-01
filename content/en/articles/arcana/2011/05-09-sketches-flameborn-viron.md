@@ -68,7 +68,11 @@ archive_source:
   sha256: bd02a7616f899ca140e7e82d3e6b4ab41c7a0f7ec9d47b0bacfd604c2d4330a5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to another edition of Sketches! Today we're looking at an enormous red creature: [Flameborn Viron](https://web.archive.org/web/20110509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flameborn+Viron), from *New Phyrexia*.
+
+</div>
 
 ### Artist Portfolio
 

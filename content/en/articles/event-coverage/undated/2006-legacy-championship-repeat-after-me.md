@@ -44,7 +44,11 @@ render_recovery:
   occurrences: 13
 - code: broad_content_selector
 ---
+<div class="drop-cap">
+
 On Friday, August 11 one man stepped to the forefront to claim the title of best “Eternal” player in the world. Who was this masked man and how did he become the first person ever to hold the titles of Vintage and Legacy World Champion at the same time? Read on, my friends, read on.
+
+</div>
 
 ### LEGACY FORMAT
 

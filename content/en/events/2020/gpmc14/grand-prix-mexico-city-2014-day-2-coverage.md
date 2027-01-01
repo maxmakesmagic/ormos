@@ -61,7 +61,11 @@ render_recovery:
 ![](https://i.ormos.uk/2e/1d/2e1dbf8b43150f36e0fc276ded68f98172daa5f652ba5bfb47fee2748339acb2.jpg)  
   
 
+<div class="drop-cap">
+
 The sun has risen, the players are seated, and it's time to get started with Day Two of Grand Prix Mexico City. While 704 players entered, only 111 of those players have returned to today's six remaining rounds before the Top 8 cut.
+
+</div>
 
 The format today is *Born of the Gods* / *Theros* / *Theros* Booster Draft, with Mexico City being the first time that this format has been played at the Grand Prix level. What sorts of new dynamics does *Born of the Gods* add to the *Theros* block Booster Draft format? Players are coming in today with a few decisive ideas that we'll be exploring in our draft features. Whether these players' perceptions on the new format ring true is another story, but we'll see later today.
 

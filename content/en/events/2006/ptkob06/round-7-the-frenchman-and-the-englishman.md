@@ -78,7 +78,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/bb/40/bb40623da9be3260808e7cc9e20006d51ba956586fbe7f975b032b0a268cc8ce.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Quentin Martin and Pierre Canali reenact the Hundred Years' War.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 I talked to Pierre Canali at breakfast on Thursday, and he said he was nervous before the tournament because he had not had time to prepare nearly as much as he would have liked. Work had been particularly busy for him lately, and he predicted an underwhelming performance for himself this weekend. Pierre of Thursday would be quite pleased to know that Pierre of Friday posted a 5-1 record through the first six rounds of the tournament and now needs only to defeat unwashed English vagabond Quentin Martin in order to give him very good position heading into the second day of Swiss. Martin obviously would like to be in the same boat, and drafted a fast red-white Rebels deck fully capable of allowing him to do just that.
+
+</div>
 
 ### Game 1
 

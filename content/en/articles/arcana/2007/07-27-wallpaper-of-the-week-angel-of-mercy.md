@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Volkan Baga's **Angel of Mercy** from the *Tenth Edition* set. Enjoy.
+
+</div>
 
   
 

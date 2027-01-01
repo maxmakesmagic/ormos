@@ -76,7 +76,11 @@ archive_source:
   sha256: 8ec0b0a0bd28f0019af710bf3305b6f58c8d83ce8e9f6de2b3a2902cc90312b1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Izzet is home to the masters of spellcraft on Ravnica. As [Mark Rosewater](https://web.archive.org/web/20140501120753/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Mark%20Rosewater) explains in [his article earlier this week](/en/articles/makingmagic/2012/11-12-designing-for-izzet), blue and red are traditionally the colors to which we give the most spells and the least creatures each set. In *Return to Ravnica*, we were eager to play up this spell-casting proficiency as much as possible for these mages and inventors. 
+
+</div>
 
 The earliest glimpses of the overload mechanic were very exciting to me as a player. My early years of **Magic** revolved around [Mana Drain](https://web.archive.org/web/20121116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Drain)ing spells to unleash huge [Fireball](https://web.archive.org/web/20121116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)s and [Lightning Bolt](https://web.archive.org/web/20121116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)ing pests until I found a suitable target for [Control Magic](https://web.archive.org/web/20121116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Control+Magic). [Forget](https://web.archive.org/web/20121116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forget)[Swords to Plowshares](https://web.archive.org/web/20121116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares), I didn't want to give my opponent that life. It would make it that much harder to burn him or her out of the game. I wanted to win with a different creature each match. With which creature? Well, that was up to my opponent. While I'd branch out to other colors, blue and red were my core colors in every event I played until and including the first Pro Tour. Izzet seems less concerned with enchantments that steal creatures, but I think I'll be able to adapt. 
 

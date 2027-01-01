@@ -68,7 +68,11 @@ archive_source:
   sha256: e6160a3791025038f71fdef62337586bccca6a438a8f08950af3f44bd775907f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 R*eturn to Ravnica* is nearly upon us! The hustle and bustle of the city, the scheming of a [dracogenius](https://i.ormos.uk/17/95/179504e39302272b0a9bb2372a912fac6d016ce017b584de2222fea129413863.jpg), and the first-pick mana-fixers are nostalgic reminders for those of us who experienced Ravnica the first time. *Return to Ravnica* marks my third set as a lead designer, after *Worldwake* and *New Phyrexia* (so it definitely includes a fatty or two). But before I spoil a fatty in the set, let's go behind the scenes and into The Pit, more than a year ago, for a look at the play-by-play process for two new mechanics I designed for *Return to Ravnica*: Golgari's scavenge and Izzet's overload.
+
+</div>
 
 As we explore Golgari's scavenge and Izzet's overload mechanics, I'll review their previous keywords; show you initial playtest cards we made during design for the new mechanics, with typos and all (we don't copyedit playtest cards, after all); explain how and why the new mechanics changed; and, lastly, show the finished cards with glorious artwork.
 

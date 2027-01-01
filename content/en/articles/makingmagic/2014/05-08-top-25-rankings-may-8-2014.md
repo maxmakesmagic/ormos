@@ -60,7 +60,11 @@ archive_source:
   sha256: 189d60d5d7fd561f917776efea9d078b075fc7eb032bd9fdbef63386a18da7a4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 So, the stage is set. The **Magic** Top 25 Pro Rankings have been lying dormant for several weeks now, with Jérémy Dezani of France a distance ahead of his nearest rivals. All that is about to change, one way or another, because a host of massively influential events are about to take place. The headline game-changer is, of course, Pro Tour *Journey into Nyx*, coming your way from Atlanta, Georgia. With so many Pro Points on the line, you can be certain that seismic shifts are going to create a very different Top 25 two weeks from now.
+
+</div>
 
 Before that, though, there's the small matter of a double-header Grand Prix weekend. In Europe, players can test out the *Theros* Block strategies in Limited play. *Journey into Nyx* packs will be opened by the thousands, with a day of Sealed Deck before the cut to Day Two and Draft. Across the Atlantic, Grand Prix Minneapolis will concentrate on the format from the last Pro Tour, Modern. Expect to see Tarmo-Twin, RWU Control, Melira-Pod, and an Greatest Hits of efficient cards from the last decade.
 

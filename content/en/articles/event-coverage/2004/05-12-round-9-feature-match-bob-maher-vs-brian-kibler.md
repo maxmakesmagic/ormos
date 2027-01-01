@@ -43,7 +43,11 @@ archive_source:
   sha256: 5e2563c6fba0bb5a55f8492aa3a78aaf6a8cf33ad2f64182fcfc336c14b813f9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Bob Maher, the newly-appointed [Juggernaut](https://web.archive.org/web/20040512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut), took his undefeated record into battle with Brian Kibler in Round 9. Maher's black-blue deck is nothing short of insane, loaded with removal, card advantage in the form of multiple [Gravedigger](https://web.archive.org/web/20040512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger)s and [Thieving Magpie](https://web.archive.org/web/20040512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thieving+Magpie), and all-around solid creatures. Kibler's red-white deck is also good, and luck gave him a [Shivan Dragon](https://web.archive.org/web/20040512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon) in the very last pack. Kibler's main deck [Karma](https://web.archive.org/web/20040512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karma) (due to the five black drafters at the table) could blindside Bob.
+
+</div>
 
 ### Game 1
 

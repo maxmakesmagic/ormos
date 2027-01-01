@@ -68,7 +68,11 @@ archive_source:
   sha256: c4d0b157f8eb2679661a820f5e0e1497ef00325c9656bbdbf01d33ce0828f5b3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 So it's Rakdos Week on DailyMTG.com and you know what that means for Latest Developments—it's time to talk about the unleash mechanic and all of the tricks we used to maximize its game play. On its face, unleash is the simplest of puzzles with the simplest of answers: Bigger is better, attacking rules, and blocking is for the lesser guilds. Based on the cards themselves and the Rakdos guild's aggressive role in the broader environment, unleashing is often satisfying and rewarding, an essential trait for any successful mechanic. As a general rule, we put mechanics in **Magic** sets because we want you to have fun using them. And at the end of the day, even if everyone unleashed every one of these creatures every time they played them, unleash will have delivered a singularly Rakdos play experience. 
+
+</div>
 
 But the development team had bigger goals for unleash as a mechanic. Basically, we envisioned a world where every unleashing was an opportunity for drama. That requires a level of emotional investment that just isn't possible, when you're ALWAYS or NEVER supposed to unleash. Whenever you're always supposed to take the same action, it can't really be your fault for taking that action. And you can't really learn from your "mistake." At the same time, you can't really take credit for that action and have no chance to feel good about getting it right (which is not the same as feeling good about beating someone down with a curve of unleashed monsters they can't handle).
 

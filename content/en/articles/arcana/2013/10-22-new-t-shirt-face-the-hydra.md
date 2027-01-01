@@ -60,7 +60,11 @@ archive_source:
   sha256: 3c6c08f0706648fad05a8c74d776e3daef97ded3c016a66a7d81e0e808a882a3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 How did you do at Game Day last weekend? Did you get to battle the Hydra on the third stage of the Hero's Path?
+
+</div>
 
 A lot of you have said how much you enjoyed facing the hydra, it is a new experience and something we were experimenting with, so to see your responses is awesome.
 

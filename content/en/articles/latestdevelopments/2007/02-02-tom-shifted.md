@@ -102,7 +102,11 @@ archive_source:
   sha256: 42207042fdcbf0fcdb3a3538dde075a1db62e781837360a8a9536cc8c368cda4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let’s talk about my man Tom. Tom is a tough customer from a tough family – his fiery gaze hints at the anger boiling up within him, ready to be unleashed at the slightest tap. Tom, of course, is Planar Chaos’s Prodigal Pyromancer, given that catchy moniker during the set’s design phase as a nod to his blue predecessor, “Tim” the Prodigal Sorcerer, who earned *his* nickname from fans of the movie *Monty Python and the Holy Grail* – which featured, ironically, a pyromancer of that name.
+
+</div>
 
 ![](https://i.ormos.uk/bc/d8/bcd86559012aa382f404fdcb6921b9052f4002834c9495b451d01a7e28c93dbd.jpg)**King Arthur**: *What manner of man are you, that you can summon up fire without flint or tinder?*  
 **Tim**: *I... am an enchanter*.  

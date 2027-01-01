@@ -255,7 +255,11 @@ render_recovery:
 
 <table><tbody><tr><td><figure class="card-frame"><a><img alt="Undead Warchief" src="https://i.ormos.uk/85/11/85112c72a1e773b2b637b5417a4c7c073346e3e4736b37ac5046dd276dd9e8f9.jpg"></a></figure><i>Da boss.</i></td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Lots of people have sent me emails asking me to talk more about what decks are good in the FFL (the Future Future League, our internal playtesting league), or what decks were good back when we were testing whatever set just came out in the real world. Well I went browsing back through our FFL message board from a year ago and I found a post about a Zombie deck that I ran back when we were testing *Scourge*. None of the cards have changed dramatically since then, so hopefully you’ll find this interesting….
+
+</div>
 
 Before I start the cut-and-paste portion of this article I should provide a translation guide. Most of the *Scourge* cards and even some of the *Legions* cards didn’t have real names yet, so my post is full of playtest names. (This will also give me a chance to show off a couple of other fun playtest names and random *Scourge* anecdotes while I’m at it.)
 

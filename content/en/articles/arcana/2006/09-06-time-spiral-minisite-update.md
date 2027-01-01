@@ -73,7 +73,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 Today the [*Time Spiral* minisite](https://web.archive.org/web/20080421212717/http://www.wizards.com/default.asp?x=magic/timespiral/home) updates with more exclusive goodies about the set. What’s the deal with the word “time” in the set’s title? What’s with the mash-up of Then and Now? The minisite gets into specifics and provides some more exclusive art previews featuring graphic expressions of some seriously messed-up timelines.
+
+</div>
 
 There’s also two more installments of the *Antiquities* comic, detailing part of the story of the brothers Urza and Mishra—particularly relevant given [Chris Millar’s card preview](/en/articles/houseofcards/2006/09-06-captain-of-industry) today.
 

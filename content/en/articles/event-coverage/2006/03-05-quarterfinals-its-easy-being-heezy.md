@@ -43,7 +43,11 @@ archive_source:
   sha256: 272ac4c5a515707798ade5fae6c1a1cedd93ee6cf3547aff9f16c25870bfaa6e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Neither of the two American players in this quarterfinal match felt they had an overwhelming advantage. Mark Herberholz played about 30 practice games on Saturday night and felt that at best he had a 55/45 advantage. ![](https://i.ormos.uk/bf/18/bf18c3f86b38cf4aa1451272c07980649e8db8205ff7867eb5e04a4729ba0277.jpg)*Two of America's finest battled in the quarterfinals*
+
+</div>
 
 "I think this matchup is really draw dependant," explained Herberholz. "So it basically is just based on luck but on the upside I am a pretty lucky guy."
 

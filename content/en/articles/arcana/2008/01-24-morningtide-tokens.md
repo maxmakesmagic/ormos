@@ -111,7 +111,11 @@ render_recovery:
   - Feudkiller's Verdict
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's time for everyone's favorite fake game show, "Meet the *Morningtide* Creature Tokens"!
+
+</div>
 
 First up, we have a 2/5 Treefolk Shaman:
 

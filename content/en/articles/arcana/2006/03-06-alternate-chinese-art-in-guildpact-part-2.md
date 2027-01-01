@@ -86,7 +86,11 @@ render_recovery:
   - Skeletal Vampire
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Today we follow up on our [earlier look](/en/articles/arcana/2006/02-23-alternate-chinese-art-in-guildpact-part-1) at alternate Chinese art in *Guildpact*. The art of these cards was modified for the Chinese market due to its restrictions on the depiction of human skeletons and other imagery.
+
+</div>
 
 Here's one the four cards modified: **Scab-Clan Mauler**. The art has a skull in the foreground, which was altered very subtly so as to obscure the nose cavity of the skull.
 

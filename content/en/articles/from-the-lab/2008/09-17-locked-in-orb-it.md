@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Welcome back to the Lab, faithful Johnnies old and new! This week I am fortunate to have a preview from *Shards of Alara*, which so far is shaping up to a set unlike any other. I mean, with bombastic effects (seen on exhibit A: [Sarkhan Vol](https://web.archive.org/web/20220526214109/https://magic.wizards.com/en/articles/archive/lab/mtg/daily/feature/3)) and interesting and potentially abuseable new keywords (check out the nifty Mycoloth Mark Rosewater [previewed on Monday](https://web.archive.org/web/20220526220838/https://magic.wizards.com/en/articles/archive/lab/mtg/daily/mm/4)), I can't wait to start fiendishly experimenting! 
+
+</div>
 
 Perhaps the most "out there" idea *Shards of Alara* has spoiled so far are the colored artifacts, unveiled by Kelly Digges [last week](https://web.archive.org/web/20220526090611/https://magic.wizards.com/en/articles/archive/lab/mtg/daily/sf/3) with Sphinx Sovereign and today in Doug Beyer's [dual preview](https://web.archive.org/web/20220526195716/https://magic.wizards.com/en/articles/archive/lab/mtg/daily/stf/4) of Ethersworn Canonist and Master of Etherium.
 

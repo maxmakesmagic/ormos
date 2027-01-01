@@ -43,7 +43,11 @@ archive_source:
   sha256: 58102d57a59ffbbee167ecb51e9acb9d838296a85acec0dc03299724f3af0e85
 render_recovery: []
 ---
+<div class="drop-cap">
+
 After three grueling days, it's the final round of individual competition before the cut to the Top 8. Katsuhiro Mori of Japan comes into this round living a nightmare and a dream all at once. After winning his first round this morning he had a lead over the field, likely needing just four points in five rounds to lock in a Top 8 spot. Since then he's lost four times and drawn once in a collapse that, should he miss Top 8 here, would be one of the worst Day Three disasters from any leader in the history of **Magic**'s World Championships.
+
+</div>
 
 ![](https://i.ormos.uk/53/85/538565d74051ffb635531148ff41a7735a7d15d2bcf332fa253c2edc83583fcf.jpg)*Mori and Postema enter. Only one leaves.*
 

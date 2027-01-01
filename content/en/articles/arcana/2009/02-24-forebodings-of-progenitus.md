@@ -83,7 +83,11 @@ render_recovery:
   - Relic of Progenitus
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Hey, wanna see something cool?
+
+</div>
 
 As you know, Progenitus did not appear in *Shards of Alara*, but it did appear in *Conflux*. Just so you remember it clearly, and because it looks cool blown up, here's the art for Progenitus:
 

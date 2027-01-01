@@ -95,7 +95,11 @@ render_recovery:
   - Ali from Cairo
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Come with us now to the long-ago days of *Time Spiral*! Remember [Fortune Thief](https://web.archive.org/web/20091209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fortune+Thief)?
+
+</div>
 
   
 

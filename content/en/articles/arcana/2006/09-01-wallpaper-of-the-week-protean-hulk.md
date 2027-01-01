@@ -89,7 +89,11 @@ render_recovery:
 ---
 * * *
 
-T this week's desktop wallpaper is Matt Cavotta's **[Protean Hulk](https://web.archive.org/web/20060901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Protean+Hulk)** from the *Dissension* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Matt Cavotta's **[Protean Hulk](https://web.archive.org/web/20060901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Protean+Hulk)** from the *Dissension* set. Enjoy.
+
+</div>
 
   
 

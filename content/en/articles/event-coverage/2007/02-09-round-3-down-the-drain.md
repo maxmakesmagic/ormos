@@ -43,7 +43,11 @@ archive_source:
   sha256: 7c6b1c80732cdb405cdc442a5226e6bf0e4eed98fc3af612572f8d3cf2b73bce
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This match-up pitted Makihito Mihara's 2-0 blue-white deck against André Coimbra's absurdly powerful 2-0 monoblack deck splashing one [Mountain](https://web.archive.org/web/20070209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) and a [Terramorphic Expanse](https://web.archive.org/web/20070209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terramorphic+Expanse) for [Strangling Soot](https://web.archive.org/web/20070209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangling+Soot) flashback. 
+
+</div>
 
 ![](https://i.ormos.uk/de/c0/dec058e64ec4dca1c79d1be39f8fd918a70bcef9617fc5671f5ecaf681a9224e.jpg)*Makihito Mihara packs a blue-white deck, widely considered one of the best decks before Planar Chaos…*
 

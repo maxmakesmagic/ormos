@@ -59,7 +59,11 @@ archive_source:
   template: contentful
   sha256: 3b23ba13c461615b982cafa2078f4818e55c39beddc1ac294f018ea9f0909250
 ---
+<div class="drop-cap">
+
 It's Praetor Week, so today we'll take a look at these walking (or lurching, or skittering) symbols of power who rule the five factions of New Phyrexia. These are icons of Phyrexia viewed through the lenses of the five colors of mana, each one of them a representation of the dark principles and twisted philosophies of its faction.
+
+</div>
 
 *   Elesh Norn, Grand Cenobite
 

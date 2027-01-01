@@ -43,7 +43,11 @@ archive_source:
   sha256: b7887341379dbe9b4b0c024843353738e18dade0691942a6a7fdedc459e430a4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This round saw the face off of two Japan's most popular pros. Tomoharu Saito has been tearing up the drafts all weekend, well known as the only player to achieve an 8-0 status. Opposing Saito this round is Japanese deck-innovator Takahiro Suzuki. Co-creator of the popular Ghazi-Glare and Solar Flare decks, this Tokyo University student has been proving his talent with the 40-card decks too.
+
+</div>
 
 ### Game 1
 

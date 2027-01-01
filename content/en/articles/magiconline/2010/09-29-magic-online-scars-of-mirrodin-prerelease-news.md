@@ -68,7 +68,11 @@ archive_source:
   sha256: c90d139e9a136909b4f379215b04068da1f5ec63a388088ae51d122d3e4057f6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Return to the metal plane of Mirrodin and experience the newest **Magic: The Gathering** expansion before it goes on sale… and now prereleases start earlier than ever before! All *Scars of Mirrodin* prerelease players will also earn a [Wurmcoil Engine](https://web.archive.org/web/20100929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine) prerelease card! 
+
+</div>
 
 The *Scars of Mirrodin* prerelease will feature three separate parts: Sealed Swiss Flights, Booster Draft Flights, and Casual Drafts. See below for details on these great events. 
 

@@ -821,7 +821,11 @@ render_recovery:
   - Kami of False Hope
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Whenever you sit down across from a player who is piloting a two-colour deck you will normally find that they are playing two allied colours. It's not surprising of course, as the allied colours tend to have more in common than the opposing colours do and blue-white or red-green (for example) tend to just work better than other misaligned combinations.
+
+</div>
 
 ![](https://i.ormos.uk/79/a5/79a54ae754aeb0296477ecb61e6f75de431312a33d85c1fb00098e26f1654a29.jpg)
 

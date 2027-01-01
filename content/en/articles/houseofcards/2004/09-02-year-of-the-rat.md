@@ -318,7 +318,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Way back during [Black Week](/en/articles/houseofcards/2004/02-05-black-out), I made the following statement: “There's no such thing as a rare Rat.” (Yeah, yeah, Mistform Ultimus. You know what I meant.) Apparently, the *Champions of Kamigawa* designers like making me look like a fool. Oh, they've been out to get me for months now. Why else would they say “Hi” to me nearly every day? It's all a plot. Why else would Brian Tinsman sneak into my house at night and rearrange the coins in my piggy bank? I know it's him. Why else would Bill Rose make absolutely no comments about the tinfoil hat I wear at night to keep him from stealing my thoughts? Because he's figured out a way to circumvent it. Why else would *Champions* include this card?
+
+</div>
 
 ![](https://i.ormos.uk/bd/dd/bddde1b5e78facad847bea13b1d7d1eafdca2ff901aa4565af6b19d3c692f59b.jpg)
 

@@ -462,7 +462,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/bc/28/bc2893d0b595fe7fa8e7d8cbbe2b9678d3360e6953b010b324fe55be5c9c7741.jpg)
 
+<div class="drop-cap">
+
 Mr. Zvi Mowshowitz (now half the man he used to be… literally) sat down this morning for an Eighth Edition Rochester draft tied for second place at 4-2. The table:
+
+</div>
 
 1\. Jens Thoren  
  2. Jon Finkel  

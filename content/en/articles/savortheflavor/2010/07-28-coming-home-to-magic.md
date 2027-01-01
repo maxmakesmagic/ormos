@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 4d02f6b9686ff6b6aca31f0a0473fb0cc752b870fb208f79e8c4c6a0f79c30f7
 ---
+<div class="drop-cap">
+
 To all of you who pointed out the play mistake in my [last article](/en/articles/savortheflavor/2010/07-21-nicol-bolas-archenemy), I thank you. The evil Kelly-Bolas-cheater (or more accurately, the all-of-us-misreading-the-Scheme-card) shouldn't have been able to nab Adam's [Rampaging Baloths](https://web.archive.org/web/20100728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampaging+Baloths) with [My Wish Is Your Command](https://web.archive.org/web/20100728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=My+Wish+Is+Your+Command), as it specifies "noncreature." Chalk it up to our limited experience with that Scheme—or maybe to [Nicol Bolas](https://web.archive.org/web/20100728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas)'s *un*limited experience with devious deception. It would have been a very different game had Kelly summoned, say, [Ajani Vengeant](https://web.archive.org/web/20100728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Vengeant) from Adam's fertile brain; I'm curious to see how we would have fared with Jenna having more life and with her [Oblivion Ring](https://web.archive.org/web/20100728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring) presumably hitting the stolen Ajani instead. That happens in casual games sometimes—cards get misread, there's no judge or **Magic Online** rules engine to correct us, and you move on.
+
+</div>
 
 Moving on in 3 ... 2 ... 
 

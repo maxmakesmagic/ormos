@@ -100,7 +100,11 @@ render_recovery:
   - Unsummon
   occurrences: 13
 ---
+<div class="drop-cap">
+
 It's nearly *Theros* Prerelease time! I remember the first Prerelease I went to after coming back to the game. It was *Shards of Alara*. That set had a lot going on, and it was a fun new world to explore. Not only were the cards interesting, there were even new types of cards we hadn't seen before (colored artifacts kind of blew my mind). 
+
+</div>
 
 Additionally, all of this newness was set in a really cool world, one where selected three-color chunks of the color pie had developed on their own, away from the remaining two colors.
 

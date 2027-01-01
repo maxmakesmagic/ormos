@@ -100,7 +100,11 @@ render_recovery:
   - Seraph of Dawn
   occurrences: 46
 ---
+<div class="drop-cap">
+
 I recently received a very cool reader submission for Pauper, thanks to a gentleman named Sebastian. He suggested taking a look at an innovative White-Blue Enchantment list that has done well in a couple Daily Events, and I liked what I saw. In a sea of monocolored aggro decks, this deck is doing something very different.
+
+</div>
 
  ![Dream Stalker](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Dream%20Stalker&options=) 
 

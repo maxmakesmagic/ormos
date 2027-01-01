@@ -589,7 +589,11 @@ render_recovery:
 
 > *I thought this deck should be a powerhouse, but I keep getting destroyed. I had [a 1-7 record with this deck](/en/articles/buildingonabudget/2006/09-18-living-a-double-life-part-1-of-2), and I think the record should be 7-1! Where am I going wrong? Help me Deck Doctor!*
 
+<div class="drop-cap">
+
 Well Ben, I like the concept of your deck, but I'm not going to lie – you've got some problems going on! Let's take a look at my handy-dandy [five rules of deckbuilding](/en/articles/buildingonabudget/2006/06-05-deckbuilding-101-five-tips-for-better-deckbuilding).
+
+</div>
 
 **Rule #3: Focus your goals, but don't be a slave to your theme.**
 

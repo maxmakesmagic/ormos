@@ -88,7 +88,11 @@ render_recovery:
 
 <table><tbody><tr><td>&#10;			<ul><li>Dragon Wars! In this five-part series, Ben builds a Standard-legal deck around each of the five <i>Planar Chaos</i> Legendary Dragons.</li>&#10;			</ul><ul><li><b>Week 1: Intet, the Dreamer</b></li>&#10;				<li>Week 2: Numot, the Devastator</li>&#10;				<li>Week 3: Teneb, the Harvester</li>&#10;				<li>Week 4: Oros, the Avenger</li>&#10;				<li>Week 5: Vorosh, the Hunter</li>&#10;			</ul></td>&#10;		</tr></tbody></table>
 
+<div class="drop-cap">
+
 Hey everyone, and welcome to Building on a Budget! This week is the first of a series of five articles centered around the Legendary Dragons from *Planar Chaos*. A few weeks ago, I put this poll at the end of my column, and got the following results:
+
+</div>
 
  
 

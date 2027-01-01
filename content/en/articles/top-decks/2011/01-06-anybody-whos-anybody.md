@@ -91,7 +91,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/ec/b4/ecb427593d0a3f2612987c7eb3ea9e5c3fc80e2d3f05a305b78c97aced4dfcfa.jpg)
 
+<div class="drop-cap">
+
 I am two-thirds of the way through an 0-3 draft performance at Jonny Magic's. Patrick Chapin is in town (New York, that is, "the City") for New Year's celebrations ... and where else were we going to go? The pair of us were bumming around the corner of Finkel's apartment when the Man ("the Machine") himself, and his mom, happened by.
+
+</div>
 
 "Are you guys going to head on up, or what?"
 

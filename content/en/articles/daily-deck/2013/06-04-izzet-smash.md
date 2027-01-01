@@ -97,7 +97,11 @@ render_recovery:
   - Raze
   occurrences: 35
 ---
+<div class="drop-cap">
+
 As Pauper is a large, non-rotating format, I don't often expect it to change a lot, but a new set is still often good for a deck or two, and with *Dragon's Maze*, Nivix Cyclops—a card I've been a little disappointed with in Limited—appears to have been the necessary card to put UR Kiln Fiend over the top. I assume the deck could have, or possibly did, exist in the past with Wee Dragonauts in that slot, but getting 3 extra power rather than 2 is a pretty big deal when the plan is to cast a lot of spells in a turn. 
+
+</div>
 
  ![Nivix Cyclops](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Nivix%20Cyclops&options=) 
 

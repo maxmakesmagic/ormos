@@ -98,7 +98,11 @@ archive_source:
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chronomaton)](https://web.archive.org/web/20120711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chronomaton)
 
+<div class="drop-cap">
+
 Bazzle woke with a start. He heard a cry of alarm and the sounds of boots rushing outside. He sat up with some effort and listened to the chimes and ticks of the two hundred twelve clocks around him. It was a comforting noise, so much so that the cry for help had to register a second time in his mind before he realized what had probably happened.
+
+</div>
 
 *It got out again. My creation continues to defy my wishes!*
 

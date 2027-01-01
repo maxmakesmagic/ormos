@@ -163,7 +163,11 @@ render_recovery:
   - latestdevelopments@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 One of the things R&D tries to do when designing and developing the small expansions that round out a block is to find a new twist for the mechanics that were introduced earlier in the block. In *Scourge*, for example, there are morph creatures with reveal costs that [don’t include any mana](/en/articles/learningcurve/2003/05-07-how-much-would-you-pay). Now when you’re wondering what your opponent’s face-down creature is, there are several possibilities for you to consider even when he or she is tapped out.
+
+</div>
 
 ![Decree of Silence by Adam Rex](https://i.ormos.uk/ec/3f/ec3f2ea963a9d44b7aba0adf68f99599ac911f582dd0d32327d4089da7787801.jpg)
 

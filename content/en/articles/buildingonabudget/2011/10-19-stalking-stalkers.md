@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 A few weeks ago I [had the pleasure](/en/articles/buildingonabudget/2011/09-07-curse-of-stalked-prey) of previewing [Curse of Stalked Prey](https://web.archive.org/web/20111019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+Stalked+Prey), an interesting new enchantment from *Innistrad*. This past week I received an email from a reader who has discovered what is probably the best way to abuse the new enchantment.
+
+</div>
 
 I had assumed that [Curse of Stalked Prey](https://web.archive.org/web/20111019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+Stalked+Prey) would be best suited for a swarm-based aggro strategy when I had initially seen the card. Cards don't always play as expected, though. [Curse of Stalked Prey](https://web.archive.org/web/20111019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+Stalked+Prey) has a secret. If we include [Curse of Stalked Prey](https://web.archive.org/web/20111019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+Stalked+Prey) in a deck with [Invisible Stalker](https://web.archive.org/web/20111019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invisible+Stalker), then our opponent will be put on a fast clock, and there's not much he or she can do about it.
 

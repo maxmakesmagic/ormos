@@ -376,7 +376,11 @@ render_recovery:
 
 ### My Promotion
 
+<div class="drop-cap">
+
 Mark Rosewater gave the details in his article, although I'm sure it was lost in the shuffle to most of you amidst the Rancored Elf business. I will be replacing Brian Schneider as the Lead Developer of **Magic** starting in August. That means I oversee development and playtesting and get approval over every card's cost, rarity, and mechanics. Heavy stuff.
+
+</div>
 
 Brian is a true master, and I'm slightly terrified at our ability to get on without him. No, his isn't as public a face as myself or Mark or Randy Buehler or other R&D members like Mark Gottlieb, Mike Turian, and Matt Place, but that's simply not his MO. Even when he was still playing the game, he was a huge influence and a massive contributor to the Pro Tour without ever calling much attention to himself. And so it is to this day. His understanding of what makes Limited and Constructed environments “work” is on what I consider a higher plane. His refusal to adhere to all the stodgy old R&D mantras has opened up what is possible in individual card sets as well as Constructed metagames.
 

@@ -70,7 +70,11 @@ archive_source:
   sha256: f31f5e16e1702c6f358369c53bb15eb92cea5f6821821c83f9d56eab8f99bef9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 How was your Prerelease? If you're like countless **Magic** players all over the world, you just finished an excellent weekend cracking the latest **Magic** core set: ***Magic** 2010*! Looking for some deck lists to get your creative juices flowing for the new Constructed formats headed your way? Decks of the Week is here with your weekly dosage exactly that !
+
+</div>
 
 And if you missed your Prerelease? Never fear; there's more Release Event festivities headed your way this weekend! Find out where on the ***Magic** 2010* [product page](https://web.archive.org/web/20100118183352/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/magic2010).
 

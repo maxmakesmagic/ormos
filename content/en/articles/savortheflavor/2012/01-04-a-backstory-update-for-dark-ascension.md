@@ -80,7 +80,11 @@ render_recovery: []
 
   
 
+<div class="drop-cap">
+
 What do you tell yourself when bad becomes worse?
+
+</div>
 
 ![](https://i.ormos.uk/99/a2/99a22bf4e7277cfe686332422c0c950c2010cab97e11605286eafff3cd6af751.jpg)
 

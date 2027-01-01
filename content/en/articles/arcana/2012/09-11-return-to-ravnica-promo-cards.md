@@ -68,7 +68,11 @@ archive_source:
   sha256: 1e4d515377e0f75fc7214ac3b04f13d17022757f04a64eabd44a7d48bfb8bb9d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It is time to look at some of the promo cards that will be associated with *Return to Ravnica*. For example, *Return to Ravnica* Game Day is October 27-28, 2012. And while supplies last, everyone who plays gets this!
+
+</div>
 
 ![Dryad Militant](https://i.ormos.uk/94/71/9471c77fedf84a1b4930e8aceaa01f381a83c56817d802fadd273ed3830cc8f1.jpg "Dryad Militant") 
 

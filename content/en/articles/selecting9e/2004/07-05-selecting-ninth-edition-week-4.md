@@ -62,7 +62,11 @@ archive_source:
   sha256: 5ba0de1d7ce17caa1f9831468bb4bc957eceb6af1c894279283c7c314630fb96
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the fourth week of [Selecting *Ninth Edition*](https://web.archive.org/web/20040705000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/selecting9e/home)! [Last week's vote](/en/articles/selecting9e/2004/06-28-selecting-ninth-edition-week-3-2) was nowhere near as close as [Blinding Angel](https://web.archive.org/web/20040705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Angel) vs. [Dawn Elemental](https://web.archive.org/web/20040705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawn+Elemental), but there was still an incredible amount of spirited debate on the merits of both cards. The results?
+
+</div>
 
 ![Mana Leak defeats Memory Lapse](https://i.ormos.uk/f3/b8/f3b80e404f5a500c9391e053f30ae7ce70030d3fe1e578af3fc6634c3633d06b.jpg)  
 **[Mana Leak](https://web.archive.org/web/20040705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) wins!**  

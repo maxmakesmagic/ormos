@@ -43,7 +43,11 @@ archive_source:
   sha256: 471fcd78ad8b82ae732c01d71a1e626bbde2772c0d3e7d3bca15e53d06193c78
 render_recovery: []
 ---
+<div class="drop-cap">
+
 At the close of business Friday, these were the last two teams with undefeated records. As such, they had a 9 a.m. appointment in the feature match area to narrow the undefeated to one team. Boat was sporting a spotless record at 6-0. While Les Baltringues de Ludipia were undefeated as well, there were some streaks in the shine on their record at 5-0-1. They took a draw in the first round but have been tearing it up ever since. ![](https://i.ormos.uk/4a/5b/4a5b85d396611c76bb957f5afeaefe79dfa4436b5e39e9ba9d0b8d7271070d44.jpg)*Boat (Bastos, Chan, Mariani) went 6-0 on Day 1.*
+
+</div>
 
 Boat is a Portuguese team made up of two-time Pro Tour Top 8 competitor Frederico Bastos, Nagoya 9th-place finisher Tiago Chan, and Pro Tour semi-regular Rui Mariani. When asked for his PT credentials Rui smiled, "I have three GP Top 8 in the last century and two PT Top 32 finishes."
 

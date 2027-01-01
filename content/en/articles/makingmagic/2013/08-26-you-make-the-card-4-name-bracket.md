@@ -60,7 +60,11 @@ archive_source:
   sha256: 97f79c24f9f15bf8cd4636b9954169df37812b8ee020c3496da40bb74fed9ea0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to You Make the Card! You've all been working together to make a real **Magic** card, to appear in an upcoming set. Your work is very nearly done. All this card needs from you is its final name! Here's where we are so far:
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/feat262a_ymtc_card.jpg)
 

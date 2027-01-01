@@ -101,7 +101,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to Pro Tour *Dark Ascension* Week. From now on, we are going to lead into each Pro Tour with a theme week playing up the upcoming Pro Tour. What exactly does that mean? I asked our new editor-in-chief Trick Jarrett. He said to talk about the upcoming format or the set the Pro Tour is named after. "So," I asked, "I could talk about *Dark Ascension*?" "Absolutely."
+
+</div>
 
 And that is how I've done a Making **Magic** first. Today is part three of a column and *it's* the theme week. Yes, I'm making the sacrifice of talking about *Dark Ascension* just days after it's been released. That's the kind of sacrifices I'm willing to make. With my intro out of the way, let's get back to talking about design stories of *Dark Ascension* cards.
 

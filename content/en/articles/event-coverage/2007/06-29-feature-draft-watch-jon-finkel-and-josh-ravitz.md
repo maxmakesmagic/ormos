@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Jon Finkel is a Hall of Fame **Magic** player who needs no introduction, towing along fellow New Yorker Josh Ravitz for the weekend. Ravitz, no slouch himself with a U.S. Nationals Top 8 as well as two Grand Prix Top 8s, benefits from Jon's status as a HOFer, allowing him to auto-qualify for the event simply by finagling his way in as Jon's teammate. In typical champion fashion, the duo ran their first table on their way to a 2-0 start, and the opportunity to glimpse the possible return of the Jon Finkel of yore was too much for the coverage team to pass up. Finkel and Ravitz were definitely the draft to watch.
+
+</div>
 
 ![](https://i.ormos.uk/19/a2/19a2f159056395637a026436b5bcb1c14e240a1c03436b92d6dd7983c5dc94ff.jpg)
 

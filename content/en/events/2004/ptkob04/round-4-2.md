@@ -76,7 +76,13 @@ render_recovery:
   - Darksteel Colossus
   occurrences: 52
 ---
-![](https://i.ormos.uk/7b/f8/7bf8004d31f82a6cb2e049966ef2dad4927b51e59db6c7555a8270f4d858831a.jpg) Coming into this weekend many players were grousing about a two-deck format. Everyone assumed that there would be Affinity decks and anti-Affinity Green-Red decks. The problem with all of the other decks was that they only beat one or the other of the aforementioned decks.
+![](https://i.ormos.uk/7b/f8/7bf8004d31f82a6cb2e049966ef2dad4927b51e59db6c7555a8270f4d858831a.jpg)
+
+<div class="drop-cap">
+
+Coming into this weekend many players were grousing about a two-deck format. Everyone assumed that there would be Affinity decks and anti-Affinity Green-Red decks. The problem with all of the other decks was that they only beat one or the other of the aforementioned decks.
+
+</div>
 
 Viva la France! Gabriel Nassif and the Ruel brothers concocted a nearly mono-green monstrosity that revolved around Cloudpost and Tooth and Nail. The deck is solid against both of the anticipated archetypes and has a good game against anything else the field might toss against them. 
 

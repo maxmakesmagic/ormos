@@ -67,7 +67,11 @@ render_recovery:
   - Molten Frame
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Izzy's **Molten Frame** from the *Conflux* set. Enjoy.
+
+</div>
 
   
 

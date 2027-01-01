@@ -71,7 +71,11 @@ archive_source:
   sha256: c7246feb6e532fdeb4d663dfc759eeabaf936fdba0e750dfb344d4d2887a34ff
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Game Day is coming! It's [on October 31](/en/events/2009/gameday-facts/world-wide-game-day), which should make it extra spooooooky.
+
+</div>
 
 Here's the Participation Card. It's full-frame, but it's not foil.
 

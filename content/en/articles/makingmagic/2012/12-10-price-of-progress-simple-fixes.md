@@ -148,7 +148,11 @@ render_recovery:
   - Dynacharge
   occurrences: 138
 ---
+<div class="drop-cap">
+
 As we talked about [last week](/en/articles/feature/2012/12-03-price-of-progress-paying-the-price), one of the easiest sets of mistakes to make while constructing a Sealed Deck is mistakes involving mana. You could make a mistake putting the proper amount of lands of each type in your deck to support the spells you'd like to play. You could be playing a combination of spells that would make the construction of a proper mana base impossible. Your mana base could prevent you from consistently playing the spells you want at the time you want. The list goes on. 
+
+</div>
 
 ![](https://i.ormos.uk/d6/b1/d6b1923a10f2f0b6d9b9b639489a171bd4ea584b14f9f4d8d6163a3eb01514af.jpg) 
 

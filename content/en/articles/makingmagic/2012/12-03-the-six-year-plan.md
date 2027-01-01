@@ -83,7 +83,11 @@ archive_source:
   template: contentful
   sha256: 757d07b6f3cc34c1c74c70155be915b81db2dd31ebdbe5094d59b66e4602393d
 ---
+<div class="drop-cap">
+
 Ten years ago, my then-boss, [Randy Buehler](https://web.archive.org/web/20121203000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Randy%20Buehler), the director of **Magic** Ramp;D, asked me into his office. He explained that he was interested in making some changes with how **Magic** was designed. For the previous few years, [Bill Rose](https://web.archive.org/web/20121203000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=bill%20rose) had overseen design while also serving as vice president of Ramp;D. Bill was stretched too thin. Randy wanted one person dedicated to overseeing design. The person he wanted to fill that role was me. That's the story of how I became the head designer for **Magic**.
+
+</div>
 
 ![](https://i.ormos.uk/9a/d9/9ad9c07d6755fa26ae6aa0f7cbcc754e7a4e428b1809967d58ba82381da42009.jpg)
 

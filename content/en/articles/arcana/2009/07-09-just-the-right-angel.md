@@ -96,7 +96,11 @@ render_recovery:
   reason: The archived link runs JavaScript. The preview kept its text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 So you've no doubt seen Baneslayer Angel by now. If you haven't, feast your eyes on this:
+
+</div>
 
 ![](https://i.ormos.uk/86/58/8658aeea6910bf7bf9abcc941a22bbfacfcb8c0163533457ecc0ab1c40fa74e2.jpg) 
 

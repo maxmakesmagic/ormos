@@ -84,7 +84,13 @@ render_recovery:
   - Shrapnel Blast
   occurrences: 48
 ---
-![](https://i.ormos.uk/d7/3a/d73a4f15d5b11be3f29346bd6c58e19aa402a7bfd68cbd99fae9bb6f07ca2d9d.jpg) Heading into round 15, Belgium held the team lead with 87 points. Geoffrey Siron finished second at Belgium Nationals and has contributed 33 points to the country's total. Siron placed ninth at Pro Tour-Osaka, which was *Odyssey* Block constructed. At the last minute he decided to switch to Tooth and Nail. He felt that his other top choice, monogreen Beacon of Creation, wasn't quite as good as it needed to be. Brock Parker picked Affinity, feeling that you can't go too wrong choosing rock. Both had a 2-1 record heading into the match.
+![](https://i.ormos.uk/d7/3a/d73a4f15d5b11be3f29346bd6c58e19aa402a7bfd68cbd99fae9bb6f07ca2d9d.jpg)
+
+<div class="drop-cap">
+
+Heading into round 15, Belgium held the team lead with 87 points. Geoffrey Siron finished second at Belgium Nationals and has contributed 33 points to the country's total. Siron placed ninth at Pro Tour-Osaka, which was *Odyssey* Block constructed. At the last minute he decided to switch to Tooth and Nail. He felt that his other top choice, monogreen Beacon of Creation, wasn't quite as good as it needed to be. Brock Parker picked Affinity, feeling that you can't go too wrong choosing rock. Both had a 2-1 record heading into the match.
+
+</div>
 
 ### Game 1
 

@@ -76,7 +76,11 @@ render_recovery:
   - Glimmervoid
   occurrences: 28
 ---
+<div class="drop-cap">
+
 Online Extended is an interesting format without a real analog in the world of "paper" Magic. It encompasses all the sets in Magic Online (Invasion - Darksteel, plus the last two Core Sets), and Entomb is banned, just as it is in regular Extended.
+
+</div>
 
 Because the pros don't have much time to dedicate to the format, so you might expect it to simply be a hodgepodge of old Standard decks retrofitted with a couple random cards. That's partly true. Goblin-Bidding and Ravager Affinity are both good, as are old standbys Psychatog and Blue-Green Madness. But there is also room for innovation, such as Brian Kibler's "Red Rock" (which includes the particularly vicious anti-Affinity sideboard card, Destructive Flow).
 

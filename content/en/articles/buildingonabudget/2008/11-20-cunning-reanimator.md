@@ -119,7 +119,11 @@ render_recovery:
   - Hallowed Burial
   occurrences: 220
 ---
+<div class="drop-cap">
+
 I've really been meaning to build a deck around Cunning Lethemancer. Making your opponents discard their relevant spells is pretty sexy. It's even more attractive when you can turn it into an advantage for yourself. I've been wanting to build a reanimator deck for some time now. Beacon of Unrest is going for less than 0.5 tickets and you can get Empyrial Archangel for 1.5 tickets in the classifieds section of **Magic Online**. I fiddled around with a build that was strictly focused on reanimating something very dangerous as quickly as possible, but I was disappointed with the results. I decided I could use the usual suspects (Shriekmaw and Mulldrifter) with Makeshift Mannequin and probably make a much better deck.
+
+</div>
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Cunning Lethemancer" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Cunning%20Lethemancer&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Makeshift Mannequin" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Makeshift%20Mannequin&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 

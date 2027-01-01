@@ -59,7 +59,11 @@ archive_source:
   template: drupal
   sha256: 67dbf660a5514f954882eba76ccb2aaf0b31c11f3745efe40c9ea32d1f6c51fa
 ---
+<div class="drop-cap">
+
 Last week on Latest Developments, [I talked about sideways strategies](/en/articles/latestdevelopments/2013/05-24-drafting-sideways) and how they impact the process we use to create sets for Limited. What we did with *Modern Masters* was a little bit different, though. *Modern Masters* was really built on the back of powerful cards that we wanted to reprint, and that meant trying to find ways to highlight them in Limited. While not every card will fit perfectly into a draft strategy, we did our best when creating the format to make sure that as many as possible could show up in Limited. It also gave us the chance to reprint a number of popular build-arounds from years past and give players a Limited experience that is at a higher power level than we generally print in most expansions these days. 
+
+</div>
 
 ![](https://i.ormos.uk/20/ff/20ffd89bcdbe2bf517974bbb4cd6097f23449b5241d2064405ba5ff5eb800a69.jpg)
 

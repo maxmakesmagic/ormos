@@ -1325,7 +1325,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I'm still suffering from *Champions of Kamigawa* fever. [Last week](/en/articles/intotheaether/2004/11-02-intotheaether-does-kamigawa) I talked about the *Champions* Release Events, which was my awkward, bumbling attempt to learn the new cards through Sealed Deck and Draft (many people were quick to point out the awesomeness of the White in my first Sealed League that I somehow neglected). Very soon I'll jump into a four-week *Champions* Sealed League. For now, though, *Champions of Kamigawa* is flowing freely online so it's time to turn an eye towards Constructed...
+
+</div>
 
 Today I'm going to revisit the ***Magic** Online* Constructed formats I've described previously--Emperor, Prismatic, PDC, Tribal Wars, and Singleton--now that *Champions of Kamigawa* has arrived. In fact, I'm going to pick a deck I built for each and see how it might change with *Champions*. Why? Because many people approach new sets less by what new decks are possible, and more by how old decks are changed. I usually start with the new, but for whatever reason today I'm feeling rather nostalgic for the old. 
 

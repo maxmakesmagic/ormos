@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/0a/a2/0aa2ffa91a27f2a555054b739e9c4ea5a8cc45abdd3344dd00c9a8b67061ff49.jpg)*Geoffrey Siron endures the match while Quentin Martin grins impishly.*
 
+<div class="drop-cap">
+
 These two players have been drafting against each other for the last two weeks at a pair of apartments in the Alps, splitting time between skiing and learning the twists and turns of this new, Chaotic format. Siron admitted that Quentin was clearly the better skier of the pair, but Martin was the house loser in drafting. While Siron himself had been doing reasonably well in testing, Florent Jeudon was apparently unbeatable, and may end up as a name to keep an eye on this weekend.
+
+</div>
 
 ### Game 1
 

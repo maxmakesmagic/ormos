@@ -556,7 +556,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 It appears my friend Anthony Alongi had some choice words for me in [his last column](/en/articles/seriousfun/2005/06-01-youre-fired). He doesn't specifically mention me by name, but I was able to decode his clever clues. So let me get this straight, Anthony: Just because I completely ignored your email message and trampled all over your theme the day before your column was posted, thus making you look like an unoriginal chump when, in fact, I'm the poacher—that *I'm* somehow at fault?
+
+</div>
 
 OK, Alongi. Sure. If everyone cooperates and pays attention to what everyone else requests, how is anyone supposed to steal anything from anyone else? This is America, buddy. Go back to your commune where no one shares and everyone hoards their own ideas for themselves, you pinko.
 

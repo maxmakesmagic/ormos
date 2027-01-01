@@ -70,7 +70,11 @@ archive_source:
   sha256: 26390dd6b0a3a1a3750fcd1e4cbcdc5f8f9792bcc04bb5bc9014f317ae9700ae
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Good news! **Duels of the Planeswalkers** 2012 is out today! You could go play it *right now*! Well, if you're reading this at 9:01 PM PDT, it's probably only available on Playstation® 3 so far, but by the time June 15 is in full swing, it will be available on Xbox LIVE® Arcade and PC via Steam® as well.
+
+</div>
 
 There are a lot of new features in Duels 2012 (as we sometimes call it when we're tired of typing "**Duels of the Planeswalkers** 2012"), but here's one that **Magic** players might be particularly interested in:
 

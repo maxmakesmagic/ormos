@@ -1878,7 +1878,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 So the "Most Powerful Card In *Future Sight*" contest sent well over two hundred and thirty emails tumbling into my inbox as everyone made their case for their favorite.
+
+</div>
 
 Most of you were passionate, giving me decks and long essays and funny stories. Some of you got disqualified early by not following the rules. (Hint: if you didn't have the exact words "Future Sight Powerful!" in the subject line of your email, you were out; my spam filter is strict but firm about such matters.) But when the dust cleared and my eyes stopped burning from staring at the computer screen, I could choose only one.
 

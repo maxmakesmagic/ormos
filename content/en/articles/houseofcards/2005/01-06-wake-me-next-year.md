@@ -582,7 +582,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 You know what the worst thing a writer can do is? The absolute worst thing? Write about writer's block. What a self-referential, self-obsessed, self-serving cop-out. It smacks of laziness and creative bankruptcy. When a writer has nothing to say, he shouldn't write -- he shouldn't write about having nothing to say. I can't imagine anything more boring than that. It's practically unforgivable.
+
+</div>
 
 That's why I swore I'd only do it as a last resort.
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: d956a6d8bb68793759bf010f7205d127d680f9a4d98e80163e8ac4b3a2fd3f2e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Sometimes, **Magic** art is straightforward and easy to parse; other times, it is more abstract, as it tries to capture a concept or an idea. Today, we're looking at the *Born of the Gods* uncommon [Dawn to Dusk](https://web.archive.org/web/20140331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawn+to+Dusk).
+
+</div>
 
 ![Dawn to Dusk](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dawn+to+Dusk)
 

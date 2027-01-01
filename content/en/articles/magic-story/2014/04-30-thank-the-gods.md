@@ -103,7 +103,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 At three months into the pregnancy, the midwife had announced that there would be twins, a divination that puffed her up like a haughty hen. But Raissa had already known this; the starfish had revealed this to her. It was also the starfish that showed her that one twin was a boy and one was a girl.
+
+</div>
 
 Raissa had visited the briny tidal pool often as she carried the twins. She gingerly picked her way down the jagged cliffs, her small hooves slipping on pebbles as she clung to the stones, inching toward the blue-green shore where she consulted the magical creature. Along the way, she collected clams to place in the pool next to the opalescent creature. The offerings made, its scintillant spiny surface swirled in a beautiful and mesmerizing dance until she tasted salt and felt herself floating like a mote in the pool, the starfish looming gargantuan before her. Looking up at the watery surface above her, images formed on its rippling underside, showing her visions of things she could not otherwise know.
 

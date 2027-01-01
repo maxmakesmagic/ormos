@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It doesn't take much to sell me on a deck with [Arcanis the Omnipotent](https://web.archive.org/web/20130821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcanis+the+Omnipotent), and that was the first card I saw [in this list](http://magic.tcgplayer.com/db/deck.asp?deck_id=1149985). While Arcanis isn't the commander, he certainly combines well with [Sedris, the Traitor King](https://web.archive.org/web/20130821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sedris%2C+the+Traitor+King), which coincidentally is another card I've enjoyed playing with. Granted, that is all in Limited, but the idea is the same. You get some creatures into the graveyard, whether the "fair" way by having them killed or the combo way by putting them there yourself, and Sedris does the rest. [Unearth](https://web.archive.org/web/20130821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unearth)ing creatures with "enter the battlefield" abilities or sweet tap abilities is especially fun, and if you take a look at the list, that's exactly what's going on here. 
+
+</div>
 
 The deck actually doesn't have a ton of creatures, but the ones it does have are awesome. Besides Arcanis, digging up [Archaeomancer](https://web.archive.org/web/20130821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archaeomancer), various [Clone](https://web.archive.org/web/20130821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone) creatures, or [Mindclaw Shaman](https://web.archive.org/web/20130821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindclaw+Shaman) all sounds excellent. This particular list is heavily focused on going infinite, which is something I have mixed feelings about, but I like to represent the range of the format. Some people do enjoy comboing off, and here we have a few different ways to do that. 
 

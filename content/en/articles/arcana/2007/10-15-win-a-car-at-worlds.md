@@ -62,7 +62,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 Wizards of the Coast is giving away more than a few trophies at the 2007 World Championships this year—we're giving away a car!
+
+</div>
 
 That's right, a new 2007 Toyota FJ Cruiser will be awarded to one **Magic** player in the "Win a Car" tournament, to be held Sunday, December 9 in an invitation-only Standard tournament. How can you win the car, you ask? There are two ways to qualify:
 

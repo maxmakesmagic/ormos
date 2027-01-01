@@ -80,7 +80,11 @@ render_recovery:
   - Coral Trickster
   occurrences: 26
 ---
+<div class="drop-cap">
+
 This was a potential Hall of Fame showdown. Of course, Katsuhiro Mori doesn't become Hall of Fame eligible until 2010. Mori was a teenager when he started playing and is barely a year younger than his opponent this round, Raphael Levy. Since players need to have been on the Pro Tour ten years to be Hall of Fame eligible, it should give you an idea of how young Levy was when he started his Pro Tour career a decade ago in this very city. 
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/18/37/1837044d300085c9ae19918e1153f73090867f9ff337cfb136bcf6edf1d77181.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Raphael Levy is a Hall of Famer as of yesterday, and Katsuhiro Mori is a contender for the class of 2010.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: a9c8202a9d1ba360af96d98ffd5b316697f1d880a77de9fd70f156b3e655e38f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hi—it's mail answerin' time. No time for intros. Many letters to answer. *¡Vámonos!*
+
+</div>
 
 > Dear Doug Beyer,  
 >  I just finished reading your article, "[Gold Records](/en/articles/savortheflavor/2009/05-20-gold-records)", and the question about equipments reminded me of a question I've been asked myself. All of my favorite decks from Alara have made use of Sigils in some way, and while at my local card shop I was asked "Why aren't they artifacts"? Now, I'm aware that some of the Sigils actually are, but the [Sigil of the Empty Throne](https://web.archive.org/web/20090527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigil+of+the+Empty+Throne) (my particular favorite), and the [Sigil of the Nayan Gods](https://web.archive.org/web/20090527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigil+of+the+Nayan+Gods) are enchantments. I tried to explain that maybe, it's the enchantment the sigil has upon it. 

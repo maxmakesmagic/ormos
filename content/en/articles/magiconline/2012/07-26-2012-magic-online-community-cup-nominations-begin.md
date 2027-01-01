@@ -68,7 +68,11 @@ archive_source:
   sha256: 5c0dd42db84e6fe6616236aae46853c358c95b9bf64414edc486bfd75c98c630
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As the days start to get shorter and the nights begin to get longer, Wizards of the Coast employees feel a change coming. For too long they have felt the agony of defeat by the hands of the Community Team and are no longer willing to accept it. This year's Community Cup will *Return to Ravnica* and there, in the darkest corner of "The Pit," the Wizards of the Coast team will be waiting. What does that mean exactly? It means you can expect to see Guilds, Events, and other surprises based on our fall release: *Return to Ravnica*! They will be choosing different Guilds, devising strategies and epic decks that will make the Community Team wish they never returned to Ravnica. Don't worry, though, the Community Team will also get to choose Guilds… not that it will give them a fighting chance. 
+
+</div>
 
 If you've never heard of it, the Community Cup is a way for the **Magic Online** team to thank a handful of dedicated community members for their commitment and contribution to **Magic Online**. How? We fly them all the way out to the Wizards of the Coast in Renton, WA, and challenge them to several rounds of **Magic Online** for the right to claim the Erik "Hamtastic" Friborg Memorial Trophy. Not only is pride at stake, because let's face it, which Community Team wants to be the first team to ever lose against Wizards?, but so is a special reward for the **Magic Online** Community - at least for those who participate in games during the event. 
 

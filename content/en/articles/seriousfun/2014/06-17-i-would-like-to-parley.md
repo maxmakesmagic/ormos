@@ -68,7 +68,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I hope all of you are enjoying your time with *Conspiracy*. I know my group is very excited about *Conspiracy*. How excited? This excited:
+
+</div>
 
 ![](https://i.ormos.uk/82/4c/824cddc4ae1d29a56483c295e4b3b7ce1584f6fed33b4a8609192182de18cf77.jpg)
 

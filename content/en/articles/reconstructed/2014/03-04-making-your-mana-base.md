@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 One of the most important, yet often unsung, aspects of deck building is your mana base. 
+
+</div>
 
 While your creatures and spells are the flashy pieces that will propel you toward victory, your three-color control deck probably wouldn't be able to win too many games if the only lands you could draw were Plains. Competitive **Magic** is commonly a game of small edges, and putting that little bit of extra effort into your mana base can be the difference between going 6–2 at your local PTQ and winning the extra game necessary to clinch that Top 8 slot. 
 

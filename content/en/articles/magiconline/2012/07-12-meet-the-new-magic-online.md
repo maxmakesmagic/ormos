@@ -76,7 +76,11 @@ archive_source:
   sha256: b7735cb346089932030b2859024ff32a0070bcc219fafaa0fa4e8337c4e6f5be
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Greetings!
+
+</div>
 
 As many of you know, we have been hard at work here at Wizards of the Coast redesigning the user interface (UI) for **Magic Online**. In fact, I'm sure many of you are participating in the beta, where your feedback and bug-finding have helped inform our decisions and improve the experience—thank you so much! As for the rest of you, it is my great pleasure today to give you a tour of the new **Magic Online** beta client!
 

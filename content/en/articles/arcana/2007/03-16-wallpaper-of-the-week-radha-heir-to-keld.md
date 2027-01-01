@@ -93,7 +93,11 @@ render_recovery:
     card text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Jim Murray's **[Radha, Heir To Keld](https://web.archive.org/web/20070316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Radha%2C+Heir+To+Keld)** from the *Planar Chaos* set. Enjoy.
+
+</div>
 
 
 

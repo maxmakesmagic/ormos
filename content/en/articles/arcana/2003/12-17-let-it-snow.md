@@ -160,7 +160,11 @@ render_recovery:
 ---
 [![Ice Age](https://i.ormos.uk/83/00/8300871e26c75052f9a0111ee42adaa645157f5ace2698e679878180fa1bca2e.gif)](https://web.archive.org/web/20081010203436/http://www.wizards.com/magic/expert/Ice_Age/Ice_Age.asp)
 
+<div class="drop-cap">
+
 It's December, and in Northern Hemisphere that means it's getting chilly. Here in Renton, Washington, the snow has mostly held off so far, but that doesn't mean we can't check out some snowy **Magic** cards.
+
+</div>
 
 Apart from the five snow-covered lands ([Snow-Covered Plains](https://web.archive.org/web/20031217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snow-Covered+Plains), [Snow-Covered Island](https://web.archive.org/web/20031217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snow-Covered+Island), [Snow-Covered Swamp](https://web.archive.org/web/20031217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snow-Covered+Swamp), [Snow-Covered Mountain](https://web.archive.org/web/20031217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snow-Covered+Mountain), and [Snow-Covered Forest](https://web.archive.org/web/20031217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snow-Covered+Forest)), six cards in **Magic** have the word "snow" in the title.
 

@@ -75,7 +75,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/cc/4e/cc4e8404e2f23cd28507e0c9301e4f2f9d6316afe6d8333e67492222d361637c.jpg)  
 
+<div class="drop-cap">
+
 This is hardly a five-mana 4/4 creature. If somebody is on the battlefield ready to help your Wolf Warrior, you instead have a five-mana 8/8 and that somebody else just got +4/+4 and is probably attacking. It's pretty rare to permanently add 12 power and toughness to your battlefield for the mere cost of five mana. I'm excited that we have a creature with such formidable stats in green: a Wolf that is something to fear!
+
+</div>
 
 ### Lend Me a Hand
 

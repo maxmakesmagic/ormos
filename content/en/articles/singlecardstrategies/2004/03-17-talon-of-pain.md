@@ -68,7 +68,11 @@ archive_source:
   sha256: 2557c532fe81e7a770e1fc55d0541c1aa2b1da4e6c46ebbff0b06f9f3bf9e7c7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A little bit of pain can be a good thing. Back when I was in high school (and fit), one of my coaches let me in on the secret: a bit of pain can mean that you're accomplishing something. Of course, this isn't a hard and fast rule. Sometimes pain just means you're hurting yourself too. In **Magic**, this second idea is usually more true than the first one. And with this week's card, [Talon of Pain](https://web.archive.org/web/20040317000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talon+of+Pain), you don't want the little bit of pain if you're going to accomplish something; it's your opponent's pain that matters.
+
+</div>
 
 If you're like most people the first time that you saw [Talon of Pain](https://web.archive.org/web/20040317000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talon+of+Pain), your eyes boggled out of your head and you might have said a naughty word. Almost nobody gets this card right the first time that they see it. If you just read the card really quickly, you'll get it wrong. Unless you already have the card imprinted on your brain, try it, and you'll see.
 

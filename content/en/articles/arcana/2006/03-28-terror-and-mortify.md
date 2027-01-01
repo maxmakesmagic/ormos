@@ -96,7 +96,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Ron Spencer's art for the Alpha [Terror](https://web.archive.org/web/20060328000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Terror) was submitted with the dimensions reversed. Jesper Myrfors, the art director for Alpha, just turned the art sideways. He thought it looked cool and kept it that way:
+
+</div>
 
 <figure class="card-frame"><a><img src="https://i.ormos.uk/1e/8a/1e8aea88c35d06d054a6291493f3171323bdb1108066e7900afb02c17aed051c.jpg"></a></figure>
 

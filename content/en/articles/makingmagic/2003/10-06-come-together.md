@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ![Magic's pendulum swings... (art from Liar's Pendulum)](https://i.ormos.uk/e9/59/e95958d12d80f0858a2a8ba982536da533a215c0f703ace6fbaab492308fc322.jpg)
 
-Probablymy favorite metaphor of **Magic** is that of a pendulum (you know, the metal point on a rope over a sand pit) constantly swinging in an ever-changing pattern. Design's job is to keep pushing the pendulum in new directions knowing that every aspect will eventually come back to center. Why do I bring up the pendulum metaphor (yet again)? Because today I'm going to discuss a different type of shift. One that is subtle yet key to **Magic** design. The reason I'm talking about it today is that this shift is no more apparent than the move from *Onslaught* block to the *Mirrodin* block.
+<div class="drop-cap">
+
+Probably my favorite metaphor of **Magic** is that of a pendulum (you know, the metal point on a rope over a sand pit) constantly swinging in an ever-changing pattern. Design's job is to keep pushing the pendulum in new directions knowing that every aspect will eventually come back to center. Why do I bring up the pendulum metaphor (yet again)? Because today I'm going to discuss a different type of shift. One that is subtle yet key to **Magic** design. The reason I'm talking about it today is that this shift is no more apparent than the move from *Onslaught* block to the *Mirrodin* block.
+
+</div>
 
 ### Give Piece a Chance
 

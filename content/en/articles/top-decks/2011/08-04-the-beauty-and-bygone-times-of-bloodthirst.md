@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 A query for the term "[bloodthirst](https://web.archive.org/web/20110804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?text=+%5Bbloodthirst%5D)" on [Gatherer](https://web.archive.org/web/20110804000000/http://gatherer.wizards.com/Pages/Default.aspx) will yield twenty-three **Magic: The Gathering** cards. Of these, one of them is [Bloodthirsty Ogre](https://web.archive.org/web/20110804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodthirsty+Ogre), which is not what we are looking for at all.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/td/td154_ogre.jpg)
 

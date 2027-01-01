@@ -43,7 +43,11 @@ archive_source:
   sha256: 426d496e1bffd3cd9b169212b67a4b5a5d25d9027e1a2c9c1babe31eb2122ae4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Rookie of the Year Sebastian Thaler and Kenji Tsumura have a very friendly rivalry. Both young players of incredible talent, they've crossed paths four times already, most famously at Pro Tour-Geneva. They met in the final round, with Kenji having locked up a spot in the Top 8. Unfortunately, Kenji couldn't scoop his friend in because Katushiro Mori would be on the bubble if both he and Kenji won. When the results came in and Mori wound up ninth on tiebreakers, Kenji was literally sick to his stomach for having denied Thaler a spot on Sunday.
+
+</div>
 
 They've have split the matches 2-2 in their four previous encounters. This weekend they brought along their good friends Florian Pils and Yuuta Hirosawa. This time, both teams needed a win to make the Top 4 (and then a little tiebreaker luck on top of that), so it would be a hard-fought match with no hard feelings.
 

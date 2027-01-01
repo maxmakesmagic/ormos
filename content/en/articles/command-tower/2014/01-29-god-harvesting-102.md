@@ -65,7 +65,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 We're just over a week away from the *Born of the Gods* release (with [Prereleases](https://web.archive.org/web/20140129000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/Prerelease-facts) happening worldwide this weekend!) and I couldn't be more tickled. Sweet new Gods, inspired new cards, new tributes to one of my favorite multiplayer mechanics, and even some new ways to bestow action for my [pauper cube are all there.](http://thepaupercube.wordpress.com/)
+
+</div>
 
 ![](https://i.ormos.uk/92/b0/92b0564cc5a8f9d48f84f838f802b2d2f20ab223b9d1f8f9dc52168e1a40b2ba.jpg)
 

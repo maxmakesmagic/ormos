@@ -60,13 +60,21 @@ archive_source:
   sha256: 4de286aecc7ce8df5cba595db3d634650b76b2b498a0b82dbfe00878a0927769
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I*n honor of Ice Age Week, today's Magic Arcana reprints an article from *Duelist* #8: "In Control: Key Strategies for Ice Age" by Jim Lin, one of the original designers of the *[Ice Age](https://web.archive.org/web/20040802000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expansion/iceage)* set. It's always fascinating and educational to see what has changed in **Magic** strategy -- and what hasn't -- over the years. Enjoy.*
+
+</div>
 
 ### In Control: Key Strategies for *Ice Age*
 
 *by Jim Lin*
 
+<div class="drop-cap">
+
 I don't know what the weather is like where you are, but as I write this here in Seattle, it's beginning to get a bit chilly. That's good, because it puts me in the right mood to keep working on the next **Magic: The Gathering** expansion, which develops a lot of the themes introduced in *Ice Age*. In designing the expansion, we've done a little bit of thinking on *Ice Age's* strengths and weaknesses, hoping that the expansion could serve to balance them out a bit. One broad category of cards that we've found Ice Age to be strong in is "deck control" cards. 
+
+</div>
 
 By deck control, I mean several things. If you've been reading *The Duelist, The Pocket Players' Guide*, or any other source of strategy advice on **Magic**, the idea that you should play with the smallest deck possible has probably been pounded into your head. Despite our best efforts, some cards are much stronger than others, and if you play with fewer cards, you are more likely to draw the killer cards you need for victory. 
 
@@ -90,7 +98,11 @@ Jim Lin is a Wizards of the Coast R&D "old-timer," involved since the initial pl
 
 ### Bigger is better - and possible
 
+<div class="drop-cap">
+
 Before *Ice Age*, you almost never saw anything as big or expensive as a [Shivan Dragon](https://web.archive.org/web/20040802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon) by the time you got around to summoning something that big, you were dead. With *Ice Age*, however, it isn't too hard to get out a [Shivan Dragon](https://web.archive.org/web/20040802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon) or a [Scaled Wurm](https://web.archive.org/web/20040802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scaled+Wurm) on the second or third turn. The key cards you need to do this are [Tinder Wall](https://web.archive.org/web/20040802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinder+Wall)s and [Orcish Lumberjack](https://web.archive.org/web/20040802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orcish+Lumberjack)s. 
+
+</div>
 
 ![Jokulhaups](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jokulhaups)
 

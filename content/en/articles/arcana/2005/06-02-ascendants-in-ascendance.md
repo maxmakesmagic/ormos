@@ -124,7 +124,11 @@ render_recovery:
 ---
  ![Kuon, Ogre Ascendant](https://i.ormos.uk/0a/1a/0a1abead2567bf36f767cc1744bfe8d4b0c77a66fb7061a30ddaa67d16bf6b20.jpg) 
 
+<div class="drop-cap">
+
 The *Saviors of Kamigawa* flippers, the ascendants, begin their lives as mortal creatures like the other Kamigawa block flippers. But these enlightened beings don't just gain in skill like some self-important graverobber, and they don't betray their mortal allies like some spirit-loving squire. 
+
+</div>
 
 These guys *ascend*. Once they flip, they aren't even creatures anymore -- they become powerful, legendary enchantments that represent the focused essence of their mortal forms, reminiscent of *Judgment's* incarnations. 
 

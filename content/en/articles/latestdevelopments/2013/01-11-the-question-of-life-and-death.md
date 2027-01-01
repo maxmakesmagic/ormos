@@ -73,7 +73,11 @@ render_recovery: []
 
   
 
+<div class="drop-cap">
+
 The question of life and death comes up often in R&D when developing a **Magic** set. In recent years, R&D has been pushing the power level of creatures, but it will always be important to have access to spells that kill those creatures, lest they get out of hand and turn every game into a no-fun, "no-win scenario." The balance between creatures and removal is one of the most important things to get right in a set in order to make it a success. 
+
+</div>
 
 In the first few months of 2012, I was spending a lot of time in R&D's Pit, contemplating "matters of life and death" in *Gatecrash*. I don't get to spend time in the Pit very often. The Pit is the part of the building where mechanics are painstakingly invented and cards are rigorously tested by professional **Magic** designers and developers. I'm a brand manager for **Magic**, so I spend most of *my* time an entire floor up from the Pit in the brand area. That's the part of the building where marketing plans
 

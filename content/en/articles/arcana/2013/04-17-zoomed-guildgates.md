@@ -60,7 +60,11 @@ archive_source:
   sha256: fc796a61536fe3771fb4a1470e9920cccdaa5bbdd6c271e304200e51b5c7b40e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As we showed during our Comic Con panel, the *Dragon's Maze* guildgates feature a zoomed out view of each of them. We did this during the panel but for a lot of you this will be your first change to see a good look at these gorgeous pieces of art. 
+
+</div>
 
 Click on the images to zoom out or zoom back in.
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: f8ee7fed27893c5a0147eff1449b2088cc4a62d5223ce3596840da78c6f0ce35
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *Ninth Edition* is an opportunity not only for new players to learn **Magic**, but also for old-schoolers to enjoy its history. You'll find elements from many planes and timelines in this Core Set, from the antiquated [Llanowar Elves](https://web.archive.org/web/20050802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Llanowar%2BElves) to the wise [Counsel of the Soratami](https://web.archive.org/web/20050802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Counsel%2Bof%2Bthe%2BSoratami) of the moonfolk of Kamigawa, from the solemn [Adarkar Wastes](https://web.archive.org/web/20050802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Adarkar%2BWastes) to Otarian [Form of the Dragon](https://web.archive.org/web/20050802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Form%2Bof%2Bthe%2BDragon).
+
+</div>
 
 One such flavor journey is a series of red cards related to flowstone. Flowstone in geology is the accumulation of calcite deposited by centuries of dripping water. [Flowstone in **Magic**](https://web.archive.org/web/20050802000000/http://gatherer.wizards.com/?first=1&last=100&term=flowstone&Field_Name=on&Field_Rules=on&Field_Type=on&Field_Flavor=on&setfilter=Allsets&colorfilter=All&typefilter=All&output=summary&sort=name&x=41&y=29) is a *much* more active substance -- magically animated stone that has attacked, afflicted and allied with mages across three planes.
 

@@ -92,7 +92,11 @@ When I first printed this column I got a bunch of mail asking how accurate the a
 
 So if you ever wanted to know what it would be like to have my job, read away.
 
-Oneof the questions I’m often asked is what is an average day like as a member of R&D. I could tell you but then I realized that with the Internet I could do even more. I could actually show you.
+<div class="drop-cap">
+
+One of the questions I’m often asked is what is an average day like as a member of R&D. I could tell you but then I realized that with the Internet I could do even more. I could actually show you.
+
+</div>
 
 So, welcome to "Making Magic's" first Choose Your Own Adventure. In this column, I will allow each one of you to experience a day in the life of an R&D member. More specifically, a day in my life as I cannot speak for anyone else. Each R&D members has a different skill set so each person’s day is unique. To keep in the spirit of the Choose Your Own Adventure genre, there are ways to lose.
 

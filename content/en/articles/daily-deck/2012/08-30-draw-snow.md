@@ -162,7 +162,11 @@ render_recovery:
   - Zuran Orb
   occurrences: 97
 ---
+<div class="drop-cap">
+
 Over the years, I think it's safe to say I have had my fair share of wacky brews. Some of these have been in the public eye, through Pro Tours or Grand Prix, but many were simply Friday Night **Magic** brews from back in the day. Friday Night **Magic** is awesome for expressing your creativity, and I remember doing so often. One deck that still sticks out to me was built on the back of Spiteful Visions and all of the Howling Mines in the format, along with some damage prevention in the form of Immortal Coil or life gain. This set up the game in such a way that your opponent was drawing more and more cards while taking damage in the process, while you kept the symmetry from doing you in as well.
+
+</div>
 
  ![Spiteful Visions](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Spiteful%20Visions&options=) 
 

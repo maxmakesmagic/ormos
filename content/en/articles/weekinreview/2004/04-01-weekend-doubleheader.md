@@ -82,7 +82,11 @@ render_recovery: []
 
 Grand Prix Columbus and Birmingham
 
+<div class="drop-cap">
+
 I've been a little busy, but I hear there were a couple of Grand Prix this last weekend, one in Columbus, Ohio; and one in Birmingham, England. Let's get straight to the decklists:
+
+</div>
 
   
   

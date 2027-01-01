@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 In last week's bonus exercise, you're playing in a 32-person single elimination Grand Prix Trial. In order to walk away with the byes you need to go 5-0—suffer a single loss and your tournament is over. You open the following Sealed pool:
+
+</div>
 
 <section class="archive-deck" data-deck id="grand_prix_trial_sealed_pool">
 <h2>Grand Prix Trial Sealed Pool</h2>

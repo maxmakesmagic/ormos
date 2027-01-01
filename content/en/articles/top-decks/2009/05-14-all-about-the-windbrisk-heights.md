@@ -164,7 +164,11 @@ render_recovery:
 > *"It seems like if you're not playing Windbrisk Heights right now you're not maximizing the value of your **Magic: The Gathering** collection ... Windbrisk Heights is clearly the top card."*  
 >  *–Brian David-Marshall*
 
+<div class="drop-cap">
+
 Hello everyone and welcome to our pre-Regionals Top Decks look at Windbrisk Heights that is *also* a look back at the recent **Magic Online** 2009 Championship and a handful of PTQ results (yes—we're already in the next PTQ season!), all geared towards one lofty goal: Acquiring invitations to this year's U.S. National Championship ... which will be up for grabs the day after tomorrow.
+
+</div>
 
  ![Windbrisk Heights](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Windbrisk%20Heights&options=) 
 

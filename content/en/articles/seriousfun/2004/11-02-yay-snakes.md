@@ -96,7 +96,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/2d/0d/2d0dc2da68f97227745901848a669c7a00d95dff0668b20a9566d316b101ab44.jpg)
 
+<div class="drop-cap">
+
 With Election Day upon those of us in America, I hope my readers worldwide will indulge me in a bit of political advocacy.
+
+</div>
 
 My recent stint as a “developer” for Wizards notwithstanding, I don't often get a chance to influence **Magic** set design or development – certainly not to the extent many readers appear to think I do. (For the hundredth time: I refuse to reprint [Swords to Plowshares](https://web.archive.org/web/20041102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares). It would violate Wizards' copyright.) But on this most democratic of days, I would like to pretend I have some say in what Wizards does next and…well, I'd like to vote for snakes.
 

@@ -93,7 +93,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Here's a question: What do you love about a **Magic** article?
+
+</div>
 
  
 

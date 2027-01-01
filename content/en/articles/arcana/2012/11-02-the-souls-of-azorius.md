@@ -77,7 +77,11 @@ render_recovery:
   - Soulsworn Jury
   occurrences: 7
 ---
+<div class="drop-cap">
+
 As you look at *Return to Ravnica* cards, you might notice a weird-looking Spirit here and there:
+
+</div>
 
   
 

@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 S*o now what?*
+
+</div>
 
 If you play long enough, against enough good people, finding yourself with your back against the right—or wrong—walls ... this is probably a question you will be asking yourself at some point (and maybe more than once). Especially if you are playing in a wide format full of many different kinds of viable decks, as in today's Extended.
 

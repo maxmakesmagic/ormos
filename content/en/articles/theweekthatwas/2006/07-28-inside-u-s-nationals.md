@@ -264,7 +264,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hey all. I am writing to you from inside the tournament of the Magic Weekend, which will encompass U.S. Nationals, Junior Super Series Championships, and a jumbo-sized Friday Night Magic. There will also be plenty of other events taking place, from side events to PTQs to the Game of the Year. There are even free snow cones in five **Magic** colors all weekend long. 
+
+</div>
 
 The great majority of you reading this will not be in steamy Atlanta this weekend, so I have decided to give you a guided tour of the site to show you what you are missing. The venue is the same one that housed last season's Pro Tour-Atlanta, the Cobb Galleria. All photos by Craig Gibson.
 

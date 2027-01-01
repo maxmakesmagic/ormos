@@ -76,7 +76,11 @@ archive_source:
   sha256: 374f4409317f7f16b722ad437c044ff70ad1d132d0913d5e6218d0cdeeba0838
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Y*ou are a planeswalker.* That's the idea, right? You're a powerful mage who travels from plane to plane, building an arsenal of spells and mana bonds from across an infinite Multiverse. It's that ability to walk the planes—accumulating knowledge of many worlds, perfecting a diversity of spellcraft undreamt of by the planebound, and leaving a plane if things get hot—that sets you apart from even the most powerful wizard on any given plane.
+
+</div>
 
 ![](https://i.ormos.uk/0f/99/0f99a96c07d141cc08bb1818d57816540eb02e854251f2259245ed8e79b4aad3.jpg)  
 

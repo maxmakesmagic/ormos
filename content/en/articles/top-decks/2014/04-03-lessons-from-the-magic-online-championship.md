@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 9
 ---
+<div class="drop-cap">
+
 Last weekend, sixteen of the world's greatest **Magic Online** players descended upon San Francisco with hopes of being crowned the 2013 **Magic Online** Champion. When the dust settled, only Lars Dam, 2013 **Magic Online** Limited Champion, remained. Today, we'll be taking a look at the most successful decks from the Standard and Modern portions of the [**Magic Online** Championship](https://web.archive.org/web/20140403000000/https://magic.wizards.com/en/events/coverage/dam-crowned-magic-online-champion).
+
+</div>
 
 ### Standard
 

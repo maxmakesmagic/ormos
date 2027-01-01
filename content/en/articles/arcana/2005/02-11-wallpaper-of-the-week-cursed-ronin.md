@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Carl Critchlow's **Cursed Ronin** from *Champions of Kamigawa*. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

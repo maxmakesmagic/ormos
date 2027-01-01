@@ -76,7 +76,11 @@ archive_source:
   sha256: 46ce06b14a56a33a8fe1996b4606c950aa5ad16cebcd63efef5ffa563735e980
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It is late in the deciding game in the last round of a PTQ, and you and your opponent are playing for a Top 8 berth. It is your opponent's turn. He has three cards in his hand and, after drawing, thinks for a long time, for he is facing near certain death in your next turn. Coming out of the tank, he taps four [Swamp](https://web.archive.org/web/20070911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)s, plays a [Henchfiend of Ukor](https://web.archive.org/web/20070911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Henchfiend+of+Ukor), and, in the same action, attacks with it, [Sedge Sliver](https://web.archive.org/web/20070911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sedge+Sliver), and [Ghostflame Sliver](https://web.archive.org/web/20070911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostflame+Sliver). Both of you are on 6 life.
+
+</div>
 
 ![The Situation](https://i.ormos.uk/17/e1/17e175bdb3f2ab5259d0f7fb11153ad46cca8515a1c62c3f73b7f62b145c8f30.jpg)
 

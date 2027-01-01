@@ -567,7 +567,11 @@ render_recovery:
   - Rampant Growth
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The Week's Unofficial tally:
+
+</div>
 
   
 

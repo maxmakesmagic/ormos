@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/01/1c/011c84cddea1a003c6fd43adb8dc1f223179844c19826d88b1955f9e7aedb4bf.jpg)*Sebastian Thaler of Germany and Kazuya Mitamura of Japan meet in both players' first Sunday appearance.*
 
+<div class="drop-cap">
+
 In the Top 8 of Yokohama, there were only two players not to have seen Pro Tour Sunday play before-though neither is any slouch at **Magic**. Sebastian Thaler was the Rookie of the Year last season, and lost out on a Top 8 slot in Geneva by only a single win. His opponent, Kazuya Mitamura was also a rising star of the 2006 season, having started at the same Pro Tour as Sebastian, PT-Prague. He managed a Top 8 in Charleston, which was also Block Constructed, so clearly these small-card-pool Constructed events are something of a specialty for him.
+
+</div>
 
 ### Game 1
 

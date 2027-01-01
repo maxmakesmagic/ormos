@@ -180,7 +180,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Everyone knows about You Make the Card and Selecting *Eighth Edition*, but those are by no means the only ways in which the readers of this website get to influence the game we all love. In honor of Week 100 here at Magicthegathering.com I thought it would be interesting to look back at the ten most influential poll questions from the last two years of my column.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Clone" src="https://i.ormos.uk/23/a7/23a703acb63d8531115eaac37ab98f7e4680812dee8b356385d760372c7b7c99.jpg"></a></figure>
 

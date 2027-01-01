@@ -57,7 +57,11 @@ render_recovery:
   - Meloku the Clouded Mirror
   occurrences: 7
 ---
+<div class="drop-cap">
+
 Have you heard of Von Dutch? No, they aren't a famous 80s rock band, but instead a gang of super-cool magicians. Jeroen Remie, Kamiel Cornelissen and Jelger Wiegersma haven't lost a Team Limited match since Day 1 in Pro Tour-Seattle, when they lost to Shu Komuro's team, TomTom.com. Of course, Komuro wasn't yet a Pro Tour champion when his team beat Von Dutch 2-1.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/63/d8/63d8319b45dd97da0e0788747388e933986d4d5f5aae530dec238f8c9d5e6b3f.jpg"></div><div><i>Paul Jordan LOL played different builds in each pool.</i></div></td></tr></tbody></table>
 

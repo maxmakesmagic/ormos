@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Hello, and welcome to the Lab! Enchantments have a long history of doing some unique things in the world of **Magic**. Many of the craziest effects in the game appear on enchantments, from the randomness of [Grip of Chaos](https://web.archive.org/web/20130826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grip+of+Chaos) to the artifact-animating [March of the Machines](https://web.archive.org/web/20130826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=March+of+the+Machines). Today I'll be looking at a few of my favorite enchantments, and building a pair of decks to take advantage of their abilities. 
+
+</div>
 
 ### It's Lonely at the Top
 

@@ -101,7 +101,11 @@ render_recovery:
   - Trinket Mage
   occurrences: 48
 ---
+<div class="drop-cap">
+
 Ever since its printing, Birthing Pod has been the subject of many brews, thought experiments, and crazy stories. The card is so unique and powerful that it has captured the hearts or minds of many **Magic** players. Over time, with just the printing of a single good creature at some spot along the curve, the entire make-up of Birthing Pod might change. It has been everything from Naya to Bant to green-blue-black. Over the past few months, a certain kind of Birthing Pod deck, Zombie Pod, has become popular. We saw the deck in action before ***Magic** 2013* was released, but I wanted to take another look at the archetype, to see where it has evolved to.
+
+</div>
 
  ![Birthing Pod](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Birthing%20Pod&options=) 
 

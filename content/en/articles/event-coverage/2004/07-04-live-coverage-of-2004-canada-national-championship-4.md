@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/1e/85/1e85058b926757727821002806b1f11b7a6e8a272df199cdca1322d563452656.jpg)
 
+<div class="drop-cap">
+
 Jason Howden came within a match of Top 8 in this building two years ago, but Boyd Hardie crushed his dreams. This time he had his berth secured before the final round. He's playing a very interesting blue-white control deck that sports the combo of [Raise the Alarm](https://web.archive.org/web/20040704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raise+the+Alarm) and [Proteus Staff](https://web.archive.org/web/20040704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Proteus+Staff) to power out a surprise [Darksteel Colossus](https://web.archive.org/web/20040704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus). It's also got a strong suite of tools against Affinity, too bad for his opponent, Murray Evans. Evans was once called The Mauler, a JSS dynamo that could tangle with the big name pros. He's no kid anymore, and has become a Pro Tour Regular.
+
+</div>
 
 "I don't know if I'd call Alberta the Prairies. I figure it's just Saskatchewan and Manitoba." - Jason Howden
 

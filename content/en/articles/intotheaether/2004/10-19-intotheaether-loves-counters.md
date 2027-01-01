@@ -1926,7 +1926,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Pardon me a moment whilst I channel Robert Jordan...
+
+</div>
 
 > *The Wheel of Magic Online turns, the Formats come and pass, leaving memories that become legend. Legend fades to myth, and even myth is long forgotten when the Format that gave it birth comes again. In one Format, called Sealed Leagues by some, a Format yet to come, a Format long past, a wind rose above the Trading Post. The wind was not the beginning. There are neither beginnings nor endings to the turning of the Wheel of Magic Online. But it was a beginning.*
 > 

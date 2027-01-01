@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 It seems like all I have been doing this week is answering my email—and I still have about 200 pieces that sit in my inbox unanswered. I try to respond to each piece, even if it is just with a “Thanks for writing!” but I am lagging behind very badly. Clearly the **Magic** playing community loves decks that feature [island](https://web.archive.org/web/20030618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=island)s and [forest](https://web.archive.org/web/20030618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=forest)s working together because my last two weeks of columns—each featuring blue-green decks—have provoked more reader response than any month of columns I can remember.
+
+</div>
 
 The way things normally work is that you the readers write in and ask me questions, but for the past two weeks I have reversed that trend and asked for your input and feedback.
 

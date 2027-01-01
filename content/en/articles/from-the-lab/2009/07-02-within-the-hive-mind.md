@@ -75,7 +75,11 @@ archive_source:
   sha256: ece241b991f1f791075381720f780fb74aa557fe2d5789db6b3379e2b542af10
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello there, folks. It is I, the friendly neighborhood laboratory-keeper around these parts! Welcome to another installment of the ***Magic** 2010* previews, which have certainly been exciting so far. [Some of this stuff](https://web.archive.org/web/20090702000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/magic2010/spoiler), I haven't even seen coming, and I semi-work for these guys!
+
+</div>
 
 ![](https://i.ormos.uk/c0/5a/c05a82263b7604969ae80445d3a7dc4910318f424f68633bc715a9215152cda4.jpg)
 

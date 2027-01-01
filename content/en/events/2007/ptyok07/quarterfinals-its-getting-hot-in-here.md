@@ -83,7 +83,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/de/2f/de2f35be164c25dd21d657e788f53ca243f46f4de7ccd84ed5c7f96de79d0ffd.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Raphaël Lévy and Tomoharu Saito both come to the quarters with impressive resumés.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Sunday competition started hot, as Hall of Famer Raphaël Lévy squared off against PT-Charleston winner Tomoharu Saito. Both players found their Yokohama success with red decks, Saito with red-green against Lévy's mono. The games promised some fiery back and forth action for this Quarterfinal five-game series.
+
+</div>
 
 ### Game 1
 

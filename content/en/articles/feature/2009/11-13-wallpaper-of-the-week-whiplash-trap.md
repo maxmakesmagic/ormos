@@ -60,7 +60,11 @@ archive_source:
   sha256: dad03ecb03f80c0fc76933b3f0ad14474fe17e7c581649b14ece456992352575
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Zoltan Boros & Gabor Szikszai's [Whiplash Trap](https://web.archive.org/web/20091113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whiplash+Trap) art from *Zendikar*. Enjoy.
+
+</div>
 
 ![Whiplash Trap](https://i.ormos.uk/79/5c/795cd5171794b25021d94ec63df173683a13bb05821de832663fcf2ff5910e32.jpg)
 

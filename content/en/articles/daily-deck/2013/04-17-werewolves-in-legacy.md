@@ -92,7 +92,11 @@ render_recovery:
   - Tormod's Crypt
   occurrences: 39
 ---
+<div class="drop-cap">
+
 I was skeptical when I heard that Jon Johnson had won a Legacy tournament with Hanweir Watchkeep. If I'd been told a Werewolf won a Legacy tournament, that's not the Werewolf I would have guessed. 
+
+</div>
 
  ![Hanweir Watchkeep](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Hanweir%20Watchkeep&options=) 
 

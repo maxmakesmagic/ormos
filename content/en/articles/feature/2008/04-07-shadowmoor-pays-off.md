@@ -92,7 +92,11 @@ archive_source:
   sha256: c9ca0f344f0fb033cff1b092d16df0ef5a5e6dc245e4679d74d0d8638fea4f8a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Oh, it's all come full circle! We told you so! Actually we couldn't. And it's been killing us.
+
+</div>
 
 Everything we so carefully set up with *Lorwyn* is now coming to fruition in *Shadowmoor*, and you love it, don't you? Sleeping lands awaken, the inhabitants change, mist rolls across the land, and creepy crawlies are once again free to roam in the deep shadows of unnatural night.
 

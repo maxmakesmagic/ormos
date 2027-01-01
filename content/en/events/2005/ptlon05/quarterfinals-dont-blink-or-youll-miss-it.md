@@ -72,7 +72,11 @@ render_recovery:
   - Barrel Down Sokenzan
   occurrences: 38
 ---
+<div class="drop-cap">
+
 Everything had fallen into place for Geoffrey Siron in the Top 8 of this Pro Tour. A unique assortment of packs allowed Siron to monopolize almost all of the red at the entire table; in fact, his opponent Oiso is the only other player using any red cards at all, and it's only a slight splash. As an example of the ridiculousness, he managed to score Ghost-Lit Raider and Undying Flames*out of the same pack*.
+
+</div>
 
 ![Undying Flames](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Undying%20Flames&options=)
 

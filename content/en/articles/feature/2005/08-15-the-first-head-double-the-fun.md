@@ -420,7 +420,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 There are enough dysfunctional families on television that it might be hard to believe that there is anything but bickering and mishaps whenever two people try to work together to accomplish something. In fact, reality is much different. People fall in love, have children and stay married. A community will unselfishly work together for the common good when disaster strikes. Even big companies rely on a group of employees to produce technical advances that benefit society, like the artificial heart and TiVo. Cooperation shouldn't be looked on as an exercise in the art of trying to get your own way, but a chance to produce bigger and better things. The Two-Headed Giant format finally gives **Magic** players an opportunity to work together and achieve something more than a single player can accomplish on her own.
+
+</div>
 
 I won't make any predictions for what will result from this new tournament format – I leave such speculation to experts like Anthony (maybe he could predict a job for me writing regularly at this site). I will, however, run through what advantages this format will bring to the tournament scene.
 

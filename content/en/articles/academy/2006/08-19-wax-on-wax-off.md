@@ -232,7 +232,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello again and welcome back to the series that hopefully proves that reading is truly FUN-damental. I'm your host Ted Knutson, and I could spit cheesy sayings like that at you all day long… but I won't, and not because you begged me not to. No, the reason is simply that I don't like cheese. It's also because when last I left you we were in the middle of some important business - namely that of learning how to block, and block well. 
+
+</div>
 
 Rather than peppering you with jacked up sayings both gouda and bad, today I'll be delving into practical blocking applications, and hopefully helping you simplify situations that can seem too complex. If everything goes according to plan, by the end of today's lesson I will have transformed you from a blocking novice into a combat cuisinart, slicing and dicing through your opponent's creatures like a hot knife through some other dairy product that is definitely not cheese. If you haven't read [last week's article](/en/articles/academy/2006/11-11-the-art-of-the-block), I highly recommend you take a few moments to do so now, because I'll be referencing some of the rules discussed there without explaining them again in this article.
 

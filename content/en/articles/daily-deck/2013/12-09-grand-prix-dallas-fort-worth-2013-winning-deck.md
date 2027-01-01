@@ -87,7 +87,11 @@ render_recovery:
   - Shrivel
   occurrences: 24
 ---
+<div class="drop-cap">
+
 Congratulations to Marlon Gutierrez on winning [Grand Prix Dallas/Fort Worth](/en/events/2013/gpdfw13/gutierrez-seizes-victory-in-fort-worth)! 
+
+</div>
 
   
   

@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 It's Jund Week here on **magicthegathering.com**, and I thought I'd take a sideways look at what that means. Jund is a world dominated by enormous, predatory dragons, creatures of—in the words of planeswalker and dragon enthusiast [Sarkhan Vol](https://web.archive.org/web/20081202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan+Vol)—hunger, heat, and need. That doesn't mean, however, that all dragons are the same .... 
+
+</div>
 
 *The Jund dragons are gathering for their weekly multiplayer **Magic** game at HELLKITE OVERLORD's lair. FLAMEBLAST DRAGON and PREDATOR DRAGON have just arrived. PREDATOR DRAGON looks antsy, and FLAMEBLAST DRAGON is, as always, visibly excited about her latest deck.*
 

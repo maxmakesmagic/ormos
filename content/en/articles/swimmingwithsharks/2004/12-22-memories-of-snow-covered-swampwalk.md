@@ -686,7 +686,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 We interrupt your regularly scheduled column for a walk down the icy path down of Kjeld's memory lane. 
+
+</div>
 
 Once upon a time, specifically when *Ice Age* was released, there was no [Swimming with Sharks](/en/articles/swimmingwithsharks). In fact, there were no **Magic: the Gathering** content websites at all! There were, however, still **Magic** tournaments, where players were perhaps even more cutthroat and competitive than the sharks are today. Because message boards were then used only by a tiny minority of extremely savvy Internet users who had primarily university-provided email accounts, the discourse between players also drove far fewer ideas. So instead of a column like the one BDM brought you up until this week, players relied primarily on print books and magazines to get an idea of what other players were bringing to the table.
 

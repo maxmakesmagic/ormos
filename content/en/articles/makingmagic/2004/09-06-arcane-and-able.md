@@ -84,7 +84,11 @@ archive_source:
   sha256: 4db07337c903599b79909e9aa25d7e9eae9221ab7fa65a699e052919eb7724c0
 render_recovery: []
 ---
-Oneof the most common questions I'm asked is “Aren't you afraid that you guys are going to run out of ideas?” The short answer is no. But then, when is my column about the short answer? The long answer involves letting you all in on a little secret. (Just between us.) The designers actually create more in a year than we're able to print. Not only aren't we running out of ideas, we're actually stockpiling them.
+<div class="drop-cap">
+
+One of the most common questions I'm asked is “Aren't you afraid that you guys are going to run out of ideas?” The short answer is no. But then, when is my column about the short answer? The long answer involves letting you all in on a little secret. (Just between us.) The designers actually create more in a year than we're able to print. Not only aren't we running out of ideas, we're actually stockpiling them.
+
+</div>
 
 Not only aren't we running out of ideas, we're actually stockpiling them.
 

@@ -669,7 +669,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Constructed Premier Events have resumed on **Magic** *Online*  as you read this, so it’s time to find good decks for Standard with *Planar Chaos*. In the last months, we saw that Standard was dominated by [Dralnu du Louvre](https://web.archive.org/web/20070314000000/http://boards1.wizards.com/showpost.php?p=10849654&postcount=39), [Dragonstorm](https://web.archive.org/web/20070314000000/http://boards1.wizards.com/showpost.php?p=10549960&postcount=5), [Mono Green Aggro](https://web.archive.org/web/20070314000000/http://boards1.wizards.com/showpost.php?p=10564000&postcount=28), [U/G Scryb&Force](https://web.archive.org/web/20070314000000/http://boards1.wizards.com/showpost.php?p=10550522&postcount=18), [Angelfire](https://web.archive.org/web/20070314000000/http://boards1.wizards.com/showpost.php?p=10826206&postcount=38), and [U/W Tron](https://web.archive.org/web/20070314000000/http://boards1.wizards.com/showpost.php?p=10564007&postcount=29). Dralnu du Louvre in particular appeared to be the most popular deck. What changes will *Planar Chaos* bring?
+
+</div>
 
 First, I think that these decks will remain top tier decks. There is nothing in *Planar Chaos* that invalidates their strategies. There are even some potential improvements to be found. For example, Timbermare may find a place in Mono Green Aggro (it also works well with Scryb Ranger) and Damnation may be included in the sideboard of Dralnu du Louvre (I don’t think it belongs main deck, as Dralnu du Louvre is a counter deck built to work at instant speed, so this sorcery that interferes with that “everything in the deck can be cast at instant speed” strategy should only be seen as a sideboard card against very fast creature onslaughts). 
 

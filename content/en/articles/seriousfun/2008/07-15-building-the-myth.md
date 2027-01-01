@@ -84,7 +84,11 @@ archive_source:
   sha256: 0d5bbf2cfb3433bf2cb51da4787892bcf44458ad7170b0b6ac543de4963f8146
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This past weekend my girlfriend and I went to the shore (In New Jersey, we call the ocean "the shore") to celebrate the Fourth of July. Towards the end of dinner on Saturday night my father began chanting, "Dairy Queen." At first it was just a whisper, but he got louder each time: "Dairy Queen, DAIRY QUEEN!" 
+
+</div>
 
 "That stuff is so bad for you. Besides, we've already had so many calories," my mom retorted.
 

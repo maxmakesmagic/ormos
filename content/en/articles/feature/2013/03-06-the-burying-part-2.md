@@ -96,7 +96,11 @@ render_recovery: []
 
 ![Domri Rade](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Domri+Rade)
 
+<div class="drop-cap">
+
 Domri Rade was entombed in the earth.
+
+</div>
 
  
 

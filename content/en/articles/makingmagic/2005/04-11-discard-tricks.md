@@ -92,7 +92,11 @@ archive_source:
   sha256: 71d20e5059bb4ada1ce6d1a5688c5d6f558e77bbe4523a9670802df0981ba8e3
 render_recovery: []
 ---
-Welcometo Discard Week! This week we'll be talking about the dark side of card advantage. And as this is the design column, I feel kind of obliged to talk about how to design discard cards. (Call it a personal weakness.) This isn't a topic for the squeamish, but if you're ready to see how mental disruption works, read on.
+<div class="drop-cap">
+
+Welcome to Discard Week! This week we'll be talking about the dark side of card advantage. And as this is the design column, I feel kind of obliged to talk about how to design discard cards. (Call it a personal weakness.) This isn't a topic for the squeamish, but if you're ready to see how mental disruption works, read on.
+
+</div>
 
 ### Pick a Discard, Any Discard
 

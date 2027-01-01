@@ -60,7 +60,11 @@ archive_source:
   sha256: 278bb99059730d0f254638be6c8fbb9df56fad5eb1c260f1e2174da4612d92d0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As we work our way through the nearly *ten thousand* Flavor Text submissions, we're getting down to just the last couple votes at this point, so let’s get right to it! Last week’s card vote was [Weird Harvest](https://web.archive.org/web/20040830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weird+Harvest+) against [Animal Magnetism](https://web.archive.org/web/20040830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animal+Magnetism). 
+
+</div>
 
 ![](https://i.ormos.uk/ab/29/ab29222ab9a3e28f2a10d44a40cfbd1da1849cc01ad8b69a1495009628743c48.jpg)  
 **[Weird Harvest](https://web.archive.org/web/20040830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weird+Harvest) wins it!**  

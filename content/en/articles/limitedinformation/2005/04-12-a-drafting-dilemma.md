@@ -85,7 +85,11 @@ render_recovery:
 ---
 *Editor's note: Regular columnist Scott Wills is taking a three-week break for his wedding and honeymoon. In the interim, Matthew Vienneau will be filling in on Limited Information.*
 
+<div class="drop-cap">
+
 Welcome back to week two of my stint as guest host! While I could go on about my adventures in Costa Rica last week zipping through the rainforest attached to a thin wire 50 feet above foaming rapids, you’re not here for that, you’re here to read about **Magic**!
+
+</div>
 
 ### The Qualifiers
 

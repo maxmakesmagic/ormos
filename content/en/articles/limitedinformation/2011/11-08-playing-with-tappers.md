@@ -86,7 +86,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 [Avacynian Priest](https://web.archive.org/web/20111108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacynian+Priest) is the latest in a long line of "tappers," a term that has been pretty much universally applied to creatures that can tap other creatures. (Some bits of **Magic** slang can be difficult to decipher the meaning of when you first hear them, but fortunately the term "tapper" has a fairly clear origin.)
+
+</div>
 
 ![Avacynian Priest](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Avacynian+Priest)
 

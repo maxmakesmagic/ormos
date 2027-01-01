@@ -56,7 +56,11 @@ render_recovery: []
 ![](https://i.ormos.uk/8f/57/8f57e4b08c8c1b3906874db03a9ee7479293d6a0548f61bfaa596063c7707abe.jpg)  
 [![](https://i.ormos.uk/db/7b/db7b346a572f6abfc2124de8bcbe450278987ac01aa223721834f0c302fbebd3.jpg)](#)
 
+<div class="drop-cap">
+
 Welcome back to the **Magic: The Gathering** Sealed Deck Builder! This week, we have a 6 pack *Avacyn Restored* pool.
+
+</div>
 
 [![](https://i.ormos.uk/2a/7a/2a7aeaff64c1d7acc7979f9abccf68735c2248a25e8558e02a20f16bc81a0408.jpg)](#)
 

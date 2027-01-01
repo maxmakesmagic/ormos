@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Preview week brings the same feelings to me every time. Before I worked at Wizards I would log on each day trying to find the card that would make me build a new deck, or make my existing deck better.
+
+</div>
 
 I think that feeling of exploration, of the unknown, is what makes new sets so exciting for me. Right before I open my first packs of a new set, I think, "Today is the day that I will solve **Magic** and become its master."
 

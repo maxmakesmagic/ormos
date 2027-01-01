@@ -303,7 +303,11 @@ render_recovery:
 
 ### Grand Prix Weekend
 
+<div class="drop-cap">
+
 I am just back from the Grand Prix and I am so tired that it is officially the first time I have ever found myself wanting to be on-theme for a Theme Week. After a long weekend of coverage I had the added bunus of sitting on the runway for more than an hour wating for my plane to take off. I have little snippets of things to write about but not necessarily one unified article in me this week and long for the confines of a theme week to guide me. I considered writing on-theme (I wasn't on the original list for Sorcery Week) but I haven’t paid attention to what sorceries people are going to write about this week. How embarrassing would it be to have two writers do the same article about Hunger of the Nim? 
+
+</div>
 
 I was hanging out in the hotel lobby with a gaggle of **Magic** players—anyone know the collective noun for magicians?--the night after the Grand Prix and there were two players who stood out due to their nervous energy. They seemed restless, twitchy, and excited. We struck up a conversation and it turned out they were two-thirds of the team that had just won the Sunday Pro Tour Qualifier. 
 

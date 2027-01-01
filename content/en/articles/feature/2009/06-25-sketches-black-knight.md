@@ -83,7 +83,11 @@ render_recovery:
   - Reveal Regeneration's fate!
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The challenge with doing a core set is that iconic cards need iconic art. Take Black Knight, which first appeared in *Alpha*:
+
+</div>
 
  ![Black Knight](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Black%20Knight&options=) 
 

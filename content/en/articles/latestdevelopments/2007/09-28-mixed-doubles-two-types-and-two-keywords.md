@@ -90,7 +90,11 @@ render_recovery: []
 ---
 *"A card type, two keywords, and a token type walk into a bar...."* 
 
+<div class="drop-cap">
+
 Today's preview card is a nifty number that will always keep your opponents on their toes, both when you play it and when you have three mana up and they think you *might* play it. But I didn't choose this card because it can be a double [Chastise](https://web.archive.org/web/20070928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chastise) or [Wing Shards](https://web.archive.org/web/20070928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wing+Shards) for 2G. I didn't choose it because this [Chastise](https://web.archive.org/web/20070928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chastise) can attack for damage. And I didn't choose it because this [Wing Shards](https://web.archive.org/web/20070928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wing+Shards) pumps up your [Wellwisher](https://web.archive.org/web/20070928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wellwisher)s and Timberwatch Elves while getting pumped up by your [Elvish Champion](https://web.archive.org/web/20070928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Champion) and scads of *Lorwyn* Elves. Instead, I chose it because it's one card in the set that touches two new types and two new keywords, allowing me to sneak out four different development stories in one column. These two types and these two keywords aren't always intertwined. They all just happened to meet on the same card.
+
+</div>
 
 This time I won't keep you in suspense. 
 

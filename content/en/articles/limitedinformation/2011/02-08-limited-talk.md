@@ -76,7 +76,11 @@ archive_source:
   sha256: 6ba7e7ded478bead11cdb09c1016b7a6f9b05dde09e7d3ef6fb5bd6eedcc6308
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The **Magic** Weekend in Paris is just a few short days away and there are a lot of exciting things to look forward to. The first of its kind: A tiebreaker Player of the Year Showdown between Brad Nelson and Guillaume Matignon. A Pro Tour showcasing a Standard format and a Limited format that are in their absolute infancy (it hasn't even been two weeks since the *Mirrodin Besieged* Prerelease!*).* And, to top it all off, there's also going to be a Limited Grand Prix (which is likely to break all sorts of attendance records) and a host of other cool events.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/li129_redzenith.jpg)  
 

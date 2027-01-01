@@ -65,7 +65,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Yesterday, the community got a chance to ask R&D's Mark Globus and Lead Designer for *Dragon's Maze* Alexis Janson questions during a live hangout! You can view the recording of the hangout down below!
+
+</div>
 
   
   

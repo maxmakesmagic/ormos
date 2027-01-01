@@ -92,7 +92,11 @@ archive_source:
   sha256: 2fc7981e46bdba753db3e1ac3e144aa55a573dcdc04fb3895e0b7ecc446610b2
 render_recovery: []
 ---
-AfterI finished my first hundred weeks of Making Magic, I wrote a [column](/en/articles/makingmagic/2003/11-24-one-hundred-and-counting) where I recapped and graded all my columns to date. Then after my second hundred weeks, I wrote [another column](/en/articles/makingmagic/2005/10-31-two-hundred-and-counting) where I recapped and graded 101 through 200. Perhaps you can see where this is going.
+<div class="drop-cap">
+
+After I finished my first hundred weeks of Making Magic, I wrote a [column](/en/articles/makingmagic/2003/11-24-one-hundred-and-counting) where I recapped and graded all my columns to date. Then after my second hundred weeks, I wrote [another column](/en/articles/makingmagic/2005/10-31-two-hundred-and-counting) where I recapped and graded 101 through 200. Perhaps you can see where this is going.
+
+</div>
 
 My "N Hundred and Counting" articles serve two purposes. For the longtime reader it's a chance to look over the last two year's worth of articles with some insight both on what I think of it quality-wise and some trivia about how I wrote it or what impact it had. For the new readers, it's a quick way to look through my archive to see what old articles you might want to take a peek at. For me, it's a chance to wax nostalgic as I remember what I've been doing week in and week out for the last hundred weeks.
 

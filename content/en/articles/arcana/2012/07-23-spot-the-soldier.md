@@ -70,7 +70,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 10
 ---
+<div class="drop-cap">
+
 It's Exalted Week! And you know what creature type sometimes has exalted in ***Magic** 2013*? Soldiers! How many of the following Soldiers from ***Magic** 2013* and the history of **Magic** can you identify from their art?
+
+</div>
 
 Click each piece of art to see what card it's from!
 

@@ -81,7 +81,11 @@ archive_source:
   sha256: f95084dd7e84d1394897ee44b39b0d022c03c288070dfd5ddb593904c09bd17f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The introduction of any new mechanic invariably means one thing: more rules to learn! If you are a student of the rules of **Magic**, the new "morph trigger" abilities in *Legions* should be easy enough to work through. But for the rest of us, here's a primer on how this new twist on an old ability will play out.
+
+</div>
 
 ### THE BASICS
 

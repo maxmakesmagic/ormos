@@ -95,7 +95,11 @@ In addition, Constructed Vintage and Legacy events will begin paying out *Vintag
 
 Possess the Power! 
 
+<div class="drop-cap">
+
 Time Walk, Black Lotus, Ancestral Recall... cards of legend and staggering power. Now in **Magic Online**, you can own some of the most powerful and storied cards in **Magic** history, and play with that power in the Vintage format. 
+
+</div>
 
 *Vintage Masters* Prerelease Events begin Friday, June 13, at 10:00 (AM) PDT and continue through Monday, June 16! We have a host of Draft events planned, as well as the Swiss Sealed event to give players a chance to build with *Vintage Masters*. Will you open a booster containing one of the famed Power 9 cards?
 

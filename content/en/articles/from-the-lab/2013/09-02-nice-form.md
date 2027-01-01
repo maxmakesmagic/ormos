@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Helcome to the Lab, friends! Today I have the pleasure of helping kick off *Theros* previews, and I've got a sweet card to share with you all. I know most of you are just going to scroll right down to it if you haven't already, so without further ado, I present to you Artisan of Forms. 
+
+</div>
 
 \>> Click to Show
 

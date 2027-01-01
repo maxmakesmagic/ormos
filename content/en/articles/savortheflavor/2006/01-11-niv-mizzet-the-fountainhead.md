@@ -84,7 +84,11 @@ archive_source:
   sha256: 79b30517ae2035a5c0e710aafa297efa802746eb7166a2647032320295f46b57
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When I saw which *Guildpact* card Taste The Magic was assigned by Scott Johns to preview, I was immediately excited and conflicted. Niv-Mizzet, the Firemind is about as cool a card as you'll ever see- but how would I explore its wonders without giving away too much about the Izzet? I wanted to talk about all the flavor that the dragon packs, but I didn't want to steal too much from the Izzet article I'd be writing soon enough. Well, in grand Izzet fashion, I decided to throw caution to the wind and go all-out right here! I'd figure out how to work the Izzet guild article some other time. (The Izzet are famous for back-burnering responsibilities to make time for fun and fancy!) Let's have a look at the fun and the fancy:
+
+</div>
 
 ![](https://i.ormos.uk/be/fd/befdf83a911186c511907cf00845260099a6d8af080aa6600e4aa9e5907efbb2.jpg)
 

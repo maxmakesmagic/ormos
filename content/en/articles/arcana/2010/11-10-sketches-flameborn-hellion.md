@@ -70,7 +70,11 @@ archive_source:
   sha256: 035cbba66feb98d0f10caa56763cbdedada6eb0160e342f5b896e6847f7506cd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to once again to Sketches! This time, we're going to look at the latest example of **Magic**'s Hellions.
+
+</div>
 
 ### Artist Portfolio
 

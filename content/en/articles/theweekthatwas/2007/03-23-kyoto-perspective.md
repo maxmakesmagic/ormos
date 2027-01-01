@@ -1152,7 +1152,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Both Frank Karsten and Mike Flores have touched on the results from [Grand Prix–Kyoto](/en/events/2007/gpkyo07/amateur-wins-in-kyoto) in the past two days, but I am going to revisit the event to look at the [metagame breakdown from the second day](https://web.archive.org/web/20070323000000/http://www.wizards.com/default.asp?x=mtgevent/gpkyo07/metagame) of what should be a very important tournament when people begin preparing for their Regionals metagame. 
+
+</div>
 
 The most successful decks in reaching the second day of competition in Japan all had the words 'Mine,' 'Tower,' and 'Power Plant' on their decklists. All totaled there were 92 of each of the Urza lands fighting for the cash, points, and glory in Kyoto, with 23 different players piloting a big mana deck on Day Two. Of the Tron subtypes, tournament winner Yuuya Watanabe's Izzetron deck was the most popular flavor with just over half of the Day Two players flashing out Bogardan Hellkites and Sulfur Elementals. 
 

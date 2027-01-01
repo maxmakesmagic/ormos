@@ -89,7 +89,11 @@ Explore the untold story of one of the most famous Legends in book 1 of the new 
 
 The *Legends* cycle continues in Jedit. Get a glipse of an alternative future than the one told in Invasion.
 
+<div class="drop-cap">
+
 L**egendary Heros.**
+
+</div>
 
 Like any other world, Dominia has its *Legends*. In this new expansion you'll meet Johan, Gabriel Angelfire, Sivitri Scarzam, Hunding, and many more.
 

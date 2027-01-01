@@ -110,7 +110,11 @@ render_recovery:
   - Gauntlet of Power
   occurrences: 2
 ---
+<div class="drop-cap">
+
 *Planar Chaos* is a journey through the alternate past. Seal of Primordium, for example, in effect adds a sixth card to the [*Nemesis* cycle of seals](https://web.archive.org/web/20070321000000/http://ww2.wizards.com/gatherer/index.aspx?term=seal%20of&Field_Name=on&setfilter=Nemesis). Like much of *Planar Chaos*, it represents a slightly distorted perspective of the color wheel, yet makes sense in the flavor of its new color as well. In this case, the precedent is clear—*Planar Chaos's*[Seal of Primordium](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Primordium), a "Seal of [Naturalize](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize)" is a logical companion to the *Nemesis*[Seal of Cleansing](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Cleansing), a "Seal of Disenchant."
+
+</div>
 
 <table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Seal of Primordium" src="https://i.ormos.uk/47/91/47916f4571070d225665d9cb903d0ca435c592c7c600be06263d0bfcdbfe7d5e.jpg"></a></figure>&#10;</td>&#10;<td></td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Seal of Cleansing" src="https://i.ormos.uk/45/42/4542b4bb85b2a1cad1956e768a4a435a143af7c5b36e42344c32d0551e98b73e.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

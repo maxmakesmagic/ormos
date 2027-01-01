@@ -96,7 +96,11 @@ render_recovery:
 
 <table><tbody><tr><td><img alt="Mistform Ultimus Watch" src="https://i.ormos.uk/b7/8a/b78a46babe112753d012e772e6a8748bc3c2b5b6f0e2fc7d21ccf1d351dc62c6.jpg"><br><i><a>Mistform Ultimus</a> -- still legendary, but no longer creature type Legend!</i></td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Welcome to a supplemental edition of **Mistform Ultimus Watch**. In this recurring sub-feature of Magic Arcana, we keep track of what creature types that auto-updating *Legions* creature has recently become, and in effect, what creature types are part of **Magic**.
+
+</div>
 
 In today's case, we can report that Mistform Ultimus will actually *lose* one creature type in the near future -- but the card will still be functionally the same.
 

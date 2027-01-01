@@ -95,7 +95,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to Level Four Judge John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20060527000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20060527000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 Regionals exploded the new Standard onto the world last weekend. Sporting reliable multicolored mana bases complements of the complete *Ravnica* dual land cycle augmented with the *9th Edition* painlands, every color was out in a kaleidoscope of decks. Saturday School will leave the deck critique to the pros and put the prose to the rules…
 

@@ -70,7 +70,11 @@ archive_source:
   sha256: 3bea8a94241f68c427ff5ae6ad383b7f2e66bea992ac3f1944a0eb98b7aa790a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Volkan Baga's [Temple Garden](https://web.archive.org/web/20121024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+Garden) from [*Return to Ravnica*](https://web.archive.org/web/20121024000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/returntoravnica) . Enjoy.
+
+</div>
 
 [![Temple Garden](https://i.ormos.uk/02/22/0222516fe5689f06441f05293450d547ac0c4b770037c1b4d07314a5296cb061.jpg)](https://i.ormos.uk/92/33/9233f08cda8be0a583d7c84510c235db99f5a86f302ced5f557b49eebd09069b.jpg)
 

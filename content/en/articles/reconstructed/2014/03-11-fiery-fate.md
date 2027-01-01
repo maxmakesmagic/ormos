@@ -76,7 +76,11 @@ render_recovery:
 ---
 *Fate.*
 
+<div class="drop-cap">
+
 It has been described as many things. Fixed. Fickle. Fatal. As both a blessing and a curse of the human nature. And, most commonly, unchangeable.
+
+</div>
 
 Well, I like to think about it a little differently.
 

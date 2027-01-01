@@ -43,7 +43,11 @@ archive_source:
   sha256: 3a0836329267ce8f9420e0a47d1259936c64f67aa8e2ae68cc74e556a13c7420
 render_recovery: []
 ---
+<div class="drop-cap">
+
 What do Japan and the Netherlands have in common? Aside from the fact that I can make lowbrow innuendos from both the Netherlands and Nippon, not a lot. Apart from the fact that they are both apparently ridiculous at *Champions/Betrayers/Saviors* booster draft.
+
+</div>
 
 A total of 107 players made it through to Day Two of Pro Tour-London, and based on the statistics, if you are looking for the best places to sharpen up your draft skills, either Japan or the Netherlands are the places to be. Forty-five percent of the 35 Japanese players made it through to Day Two, and they weren't just scraping in either. A full quarter of the top 16 hail from the Land of the Rising Sun, and seem set on making sure the sun sets on US hopes of dominating Pro Tour stops any time soon. Nine of the 14 Dutch players are in similar shape, with plenty of players pushing for the top spots.
 

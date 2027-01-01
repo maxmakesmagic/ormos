@@ -708,7 +708,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 So, Top-Down Week, huh? I wasn’t sure what to make of this topic. Was there some sort of “Elves Gone Wild” flashing in the works? Would each of the columnists be receiving a new convertible for their efforts? Not yet (though they’re probably saving the free cars for the end of the week, right?) No, “top down” refers to the process of starting a design with a high concept and then hammering out the details from there, rather than the normal design procedure, which is to work from the ground up. 
+
+</div>
 
 <figure class="card-frame"><a><img alt="Nefashu" src="https://i.ormos.uk/49/e0/49e0818b0bec65dc055e29de9c07d2463a0663fd69adae93f7ffc33701c14c17.jpg"></a></figure>
 

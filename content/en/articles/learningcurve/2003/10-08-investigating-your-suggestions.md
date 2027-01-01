@@ -383,7 +383,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Thank you to everyone that wrote in over the last week in response to my [Grid Marks article](/en/articles/learningcurve/2003/10-01-grid-marks). As promised I am going to share some of the letters and suggestions I received with you this week and offer some additional comments of my own.
+
+</div>
 
 ### Vaults vs. Swamps
 

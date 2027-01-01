@@ -106,7 +106,11 @@ render_recovery:
   - put it in red
   occurrences: 28
 ---
+<div class="drop-cap">
+
 Welcome to Monstrosity Week. This week, we're going to be talking about the new *Theros* mechanic, monstrosity. Here's the complete origin of the mechanic: 
+
+</div>
 
   
 

@@ -71,6 +71,10 @@ archive_source:
   sha256: e429737bcf42269097e3062da17c521475c5f14272e4dcda0d2d76dd9da4ee31
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Well, what can we say about this? Created by [confectionism](http://www.confectionism.net/), it's ... cake! Yum!
+
+</div>
 
 ![Cake](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/arcana/422_cake.jpg)

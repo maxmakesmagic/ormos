@@ -504,7 +504,11 @@ render_recovery:
 
 ![You Make the Mirage Theme Deck](https://i.ormos.uk/d1/72/d1727ae3697fa06f35f02874c5057ac6c2acf8b4a87697047451d18195855d92.jpg)
 
+<div class="drop-cap">
+
 As a reminder, the color pair is red-blue and our theme is "Two Elements: Fire and Air". Our rare cards are Subterranean Spirit and Mist Dragon.
+
+</div>
 
 Thank you all for your [creature votes](/en/articles/feature/2005/10-24-you-make-the-mirage-theme-deck-part-4)!
 

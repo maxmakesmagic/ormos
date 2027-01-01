@@ -267,7 +267,11 @@ render_recovery:
 
 The future.
 
+<div class="drop-cap">
+
 We are just a few days away from seeing the stage set for the next several months of Standard. [The Pro Tour](/en/events/2013/theros13/pro-tour-theros-event-information) right after the Standard rotation tends to be one of the most impactful of the year, as the best players in the game reveal the strongest decks they can bring to the table. This time is no exception, as all eyes focus in on one of **Magic**'s premier shows. 
+
+</div>
 
 As is ReConstructed tradition on Pro Tour weeks, it's time to take a competitive look at Standard. Let's work on a deck with the intention of getting it into a shape similar to what I would actually consider sitting down with the morning of the event.
 

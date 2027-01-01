@@ -76,7 +76,11 @@ archive_source:
   sha256: 3eaaa317f22af9c503422338f677b04e2a58be15cf3a37174f7adb4dbbf27f2c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the Arena of the Ancients!
+
+</div>
 
 Before we get to the Top 4, let's see how we got here.
 

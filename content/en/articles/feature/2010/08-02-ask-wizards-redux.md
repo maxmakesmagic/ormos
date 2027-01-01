@@ -376,7 +376,11 @@ render_recovery:
   - Temple Bell
   occurrences: 1
 ---
+<div class="drop-cap">
+
  *When we discontinued Ask Wizards as a daily feature, we mentioned that it would return from time to time. Subsequent low question volume has made that a difficult commitment to keep, but after a solicitation in Community Spotlight, we've got a nice big crop of questions and answers just in time for Feedback Week.* 
+
+</div>
 
 *If you want to see more Ask Wizards, click the "Respond" link below and fire away—and check out [Mark Rosewater's article today](/en/articles/feature/2010/08-02-feedback-to-basics), which includes a guide to writing good questions that'll get good answers.* 
 

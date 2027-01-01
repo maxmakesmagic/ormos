@@ -68,7 +68,11 @@ archive_source:
   sha256: b638b2783ae50aabac2645232710dcb3a77663e6320525be7813ed05dbd13e1b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Darksteel Week! Note that this is Darksteel Week not *Darksteel* Week (the italics makes all the difference) so we're going to be talking about the indestructible metal and not the expansion that broke **Magic** in half. Okay, I'm going to be talking about the indestructible metal and not the expansion. I'm not sure if all the other columnists are up on the italics tech. 
+
+</div>
 
 There are thirteen cards in **Magic** with Darksteel in their name. Here they are in case you're curious:
 

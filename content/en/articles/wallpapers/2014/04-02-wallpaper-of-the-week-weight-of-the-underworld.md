@@ -70,7 +70,11 @@ archive_source:
   sha256: 8b98aab91f87bcefe539a1c11fe592216c6e2f506cac654ee6c8285f8df949e4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Wesley Burt's [Weight of the Underworld](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weight+of+the+Underworld) from *Born of the Gods*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/1c/7d/1c7df7b74e1736ac4fb25a52f6754c684aac3cc0f0ed22ab0dcfe821a5c425ac.jpg"></td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Weight of the Underworld" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Weight+of+the+Underworld"></div>&#10;			</div>&#10;			</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

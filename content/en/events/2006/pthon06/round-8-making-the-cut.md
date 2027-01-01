@@ -81,7 +81,11 @@ render_recovery:
   - Kokusho, the Evening Star
   occurrences: 32
 ---
+<div class="drop-cap">
+
 There were probably more people here at their first Pro Tour than usual, thanks to the new PTQ prize structure. The Pro Tour can be an amazing experience, but on your first time out, it can be equally daunting. Eric Darland came prepared to enjoy his time in Hawaii (perhaps the most redundant line I have written all day) and found himself within striking distance of Day Two, which has got to make your first Pro Tour that much more special. I mean, sure it's a little less of that well-earned beach time, but heh, you'd probably spend it here watching the action anyway.
+
+</div>
 
 So the next step is to take down whoever dares to stand in your way! For Eric, this could be somewhat of a problem, because siting quietly across from him is the reigning Player of the Year, Kenji Tsumura. Did I mention it could be daunting? Thankfully for Eric, he has some great friends who were there to cheer him on. However, they couldn't agree on their advice.
 

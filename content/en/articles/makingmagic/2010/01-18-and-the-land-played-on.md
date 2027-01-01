@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 01f36c7a0f10b83e5b8fc86fb2c6e813c497a252aa41b56fac2bc35204cbb18c
 ---
+<div class="drop-cap">
+
 Welcome to *Worldwake* Previews, Week 1. It's time to shake the present that is *Worldwake* and see what we can deduce. Quite a bit, I hope, as I helped wrap the thing. Mostly what I'm going to do today is walk you through one of *Worldwake*'s major themes (including showing you a preview card) and then talk a bit about the challenges of designing a second set. Actually those are backwards. What I need to do is explain how we design a second set first because that will explain why the major theme we have is the major theme. So if you're at all interested in what *Worldwake* has to offer (and if you aren't, what are you, made of stone?), stick around.
+
+</div>
 
 ![](https://i.ormos.uk/35/92/35927f32e9f5b979c8e13f0ce2824e7295b8b4c430303a722b940a413f190546.jpg)  
 

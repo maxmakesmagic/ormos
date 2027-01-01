@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 No – this article is not about the card [Life Burst](https://web.archive.org/web/20040806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+Burst). Get over it. It is, however, about other equally cool life-gain, however.
+
+</div>
 
 ![Clearwater Goblet](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clearwater+Goblet)*Underappreciated means underpriced!*
 

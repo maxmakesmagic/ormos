@@ -68,7 +68,11 @@ archive_source:
   sha256: 925153eb303e96b7076b8910f932fa8b557c04f5b251770173f602f20a0cf3dd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's the first day of the year and we're already deep into *Gatecrash* previews. Let's keep the momentum going with a look at the booster packs!
+
+</div>
 
 ![](https://i.ormos.uk/d6/b8/d6b84efe46fb56b3a04da9f46b01abab80ece11eea59fefb3b6dc80cdb4277da.jpg) 
 

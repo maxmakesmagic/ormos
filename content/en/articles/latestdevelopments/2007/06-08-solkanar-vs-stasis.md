@@ -86,7 +86,11 @@ render_recovery: []
 ---
 [![Parallectric_Feedback](https://i.ormos.uk/0c/b3/0cb32874ef7fae9246ac72b1f86f6fcd8dab49f7290ee47e3412d44dfec88bf2.jpg)](https://web.archive.org/web/20070608000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Parallectric%2BFeedback)
 
+<div class="drop-cap">
+
 Matt Place, one of **Magic**'s top developers, recently returned from a week-long trip back to his hometown of Kansas City. Usually whenever one of us is away from the office for any period of time, we try to find someone that plays **Magic**—someone we normally wouldn't talk to about the game, either at a local store or tournament, or just reconnecting with an old friend—and talk to them about the game and how they experience it. Often times what we hear is wildly different from what we think (or sometimes hope) to hear, but we take it all very seriously, and always download all of the feedback to the crew back at the office. I find the viewpoints of people that play the game but aren't patched into the network of Organized Play and various **Magic** websites that we're all so used to very fascinating.
+
+</div>
 
 Anyway, Matt, while home, was introduced to a friend of a family member, and that person played **Magic** with a bunch of other kids at his high school. Matt asked him if they ever played multiplayer, and the kid just kind of looked at him for a moment before answering that that was the only way they ever played. He then asked what his favorite sets were, and the kid said *Invasion*, *Odyssey*, and *Onslaught*. A reasonable answer, but there's a high chance that those are simply the sets from which the bulk of his collection is made. Matt them asked him what he thought about newer sets like *Ravnica*, and the kid just shrugged and shook his head. "I don't like them. They make the game too easy—I liked it better when you had to work to kill your opponent."
 

@@ -158,7 +158,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20080510150332/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches)! Today we look at the process behind illustrating that angry thunderhead of Balduvia, Lovisa Coldeyes. But first, some background on the artist, Brian Snoddy.
+
+</div>
 
 ### Artist Portfolio
 

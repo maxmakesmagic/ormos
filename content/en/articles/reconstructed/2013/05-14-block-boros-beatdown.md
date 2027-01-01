@@ -209,7 +209,11 @@ render_recovery:
   - Domri Rade
   occurrences: 295
 ---
+<div class="drop-cap">
+
 Ah, the Block Constructed Pro Tour. [Pro Tour *Dragon's Maze*](/en/events/2013/dragonsmaze13/pro-tour-dragons-maze-event-information) pulls all of the recently printed cards onto the center stage, giving us a glimpse of what the Standard format to come will look like. 
+
+</div>
 
 If [Mark Rosewater](https://web.archive.org/web/20140409114659/https://www.wizards.com/Magic/Magazine/Archive.aspx?author=Mark%20Rosewater)'s adage "restrictions breed creativity" wore the face of a format, this is the one it would choose. Cards not quite good enough for current Standard can shine, and with the limited card pool, players are really forced to figure out how to attack problems in innovative ways. Compared to other formats, Block is fairly unexplored. 
 

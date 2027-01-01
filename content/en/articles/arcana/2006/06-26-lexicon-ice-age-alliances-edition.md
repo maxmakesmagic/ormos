@@ -127,7 +127,11 @@ render_recovery:
     card text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to a special pre-*Coldsnap* edition of the [Lexicon](https://web.archive.org/web/20080427031138/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=lexicon), in which we revisit the *Ice Age* and *Alliances* sets and explore the meanings of some of the more obscure words we use in the names of those cards. While many offbeat names in **Magic** (like "[Shyft](https://web.archive.org/web/20060626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shyft)") are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration.
+
+</div>
 
 * * *
 

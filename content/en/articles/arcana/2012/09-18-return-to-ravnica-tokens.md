@@ -85,7 +85,11 @@ render_recovery:
   - Night Soil
   occurrences: 3
 ---
+<div class="drop-cap">
+
 As you may know, there are tokens in *Return to Ravnica*. But you might *not* know exactly what they look like. Let's fix that!
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img alt="Return to Ravnica Bird Token" src="https://i.ormos.uk/c9/43/c9432aa20c0acef0a6e708ad1bff8ba470f6a91ec5c6dfc1bfbeabbf87b91fb5.jpg" title="Return to Ravnica Bird Token">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img alt="Eyes in the Skies" src="https://i.ormos.uk/69/20/6920efc0c4a567525c6b8e55d22e1a14ad681351873ff1196e356d90a781ee99.jpg" title="Eyes in the Skies">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

@@ -146,7 +146,11 @@ render_recovery:
 
  Merciless Predator | Art by [Michael C. Hayes](https://web.archive.org/web/20111004000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22michael+c.+hayes%22])
 
+<div class="drop-cap">
+
 Welcome, fellow Internet denizens! This is the first, and only, Serious Fun dedicated to spinning the hairiest works and darkest decks *Innistrad* has to offer us. You won't find any Avacynian fallacies here. We're going to rock the blood red *all night, every night!*
+
+</div>
 
 That's right, you're reading Howlin' Mad Stybs's "Mad Minutes" feedback, a time when I take the crazy things *you* sent in and put them up for the entire Internet to see. Over the last two weeks I've challenged you to challenge me with decks for our [Werewolf](https://web.archive.org/web/20111004000000/http://gatherer.wizards.com/pages/search/default.aspx?action=advanced&subtype=%7C[%22werewolf%22]) and [Zombie](https://web.archive.org/web/20111004000000/http://gatherer.wizards.com/pages/search/default.aspx?action=advanced&subtype=%7C[%22zombie%22]) friends. Let me just say that some of you are real animals, ones even my hardened heart wouldn't want to meet during the day in Thraben.
 

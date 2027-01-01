@@ -68,7 +68,11 @@ archive_source:
   sha256: d108b4cd4dd701f62492b48dd79deff19c35b4782ebf0f244a98c03d7ecaa0b6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As mentioned by [Tom LaPille in Latest Developments](/en/articles/latestdevelopments/2011/08-12-welcome-to-the-modern-world), we are happy to announce that the Modern format is coming to **Magic Online** after the downtime on August 24. Originally introduced as one of the formats for the 2011 Community Cup, Modern will now receive an in-game format filter and will be added to our rotation of Core formats events. Prizes for Modern tournaments will match the prizes awarded for Standard and Extended tournaments.
+
+</div>
 
 After the August 24 downtime, the following event types will be available for Modern:
 

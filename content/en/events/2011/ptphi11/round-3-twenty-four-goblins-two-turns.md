@@ -128,7 +128,11 @@ Jon Finkel
 vs.  
 Zvi Mowshowitz](https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/fm4)
 
+<div class="drop-cap">
+
 The third round threw together two of the biggest names in ****Magic****: Patrick "The Innovator" Chapin and Jon "Jon Finkel" Finkel, a man who had never needed much more of a nickname than his own name. Both players had managed to lose one of their first two rounds, and that gave this feature match some added bite. A 2-1 record would set the winner up for a run towards an excellent 4-1 record in the first day of Modern competition, while the loser would be heading towards the wrong end of the standings table.
+
+</div>
 
 As they took their seats under the heat of the lights, Pat Chapin was his usual jittery self, while Finkel carried himself with a deliberate and unhurried pace—he would not be rushed. Chapin was packing the Splinter Twin combo deck, while Jon Finkel was also in blue-red with the Pyromancer Ascension combo at his command.
 

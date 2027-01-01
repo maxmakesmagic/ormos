@@ -254,7 +254,11 @@ render_recovery:
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/6c/8b/6c8bfe77a4d798e4453f1a8a9d403f0580435e2bda5c2c1222819bad6ed1ac91.jpg"><br><i>(Art shown only because the word “Zeppelin” appears to the left.)</i></td></tr></tbody></table>
 
+<div class="drop-cap">
+
 As a person graduates from one phase of life to another; be it high school, college, pee wee league soccer, or the Jelly of the Month Club, nostalgic feelings well up, time is taken to reflect, and really cheesy sayings end up defining the moment. When approaching my high school graduation, so many cornball folks were saying things like “what a long strange trip it's been” or “it's a long and winding road.” Song quotes were big for the young doofs of Orange High who could not craft for themselves a thought that summed up their bittersweet feelings about the end of an era. I scoffed at them, and their lame need for the Beatles or Led Zeppelin to speak for them.
+
+</div>
 
 But now I sort of understand. The *Dissension* cat is out of the bag now. There are no more *Ravnica* tidbits waiting behind the velvet purple curtain. Sure, there are some little secrets I can divulge, but the meat is on the plate and there is no Ravnican dessert. This makes me feel like the Orange High School cornballs back in 1989. I get it now. They were bummed - as I am a bit bummed now. The *Ravnica* block was my first experience as a member of **Magic's** Creative Team. In a way, this marks the coming of the end of an era for me. But I will not wallow. I will not quote Billy Squier or Journey or the Stones. Instead, I choose to celebrate this third and final installment of Ravnican goodness by quoting Josuri and Chagrach, Mathvan and Uzric. That's right, I am going to brighten my mood by taking a stroll down the Gnat Alley of *Dissension* flavor text. What does this mean? I will let you know by kicking off the flavor text nostalgi-o-rama right now:
 

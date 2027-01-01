@@ -79,7 +79,11 @@ render_recovery:
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>VIDEO ARCHIVES</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      &#10;      <ul>&#10;        <li>&#10;          <a href="http://www.youtube.com/watch?v=2dgyHsW9LtM">Final: Duke vs. Shenhar</a>&#10;        </li>&#10;        <li>&#10;          <a href="http://www.youtube.com/watch?v=yWI4mjUlnVM">Semifinal: Duke vs. Utter-Leyton</a>&#10;        </li>&#10;        <li>&#10;          <a href="http://www.youtube.com/watch?v=ZCmJY5AlBEY">Semifinal: Stark vs. Shenhar</a>&#10;        </li>&#10;      </ul>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Shahar Shenhar came to the World Championship as the youngest player in a field filled with Hall of Famers, Pro Tour Champions, and multiple Player-of-the-Year winners. After five days of grueling competition, the 19-year-old from Israel defeated Reid Duke to become the **Magic** World Champion. Shenhar's Blue-white-red Flash deck appeared to be a major underdog against Duke's Hexproof deck, yet Shenhar found a way to win in a thrilling five-game final. 
+
+</div>
 
 The top overall seed heading into the Top 4, Duke defeated reigning Player of the Year Josh Utter-Leyton in the semifinals while Shenhar dispatched 2013 **Magic** Pro Tour Hall of Fame-elect Ben Stark in the other half of the bracket. Shenhar then came back from losing the first two games of the finals to to defeat Duke.
 

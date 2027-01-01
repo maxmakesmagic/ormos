@@ -677,7 +677,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 It's interesting that a few people on the Message Boards wrote that my evolved *9th Edition* [preconstructed experiment](/en/articles/buildingonabudget/2005/09-19-dead-aflame-beware-the-husk) is turning out to be a “mess” and “lacks focus.” This is not to say that the negative feedback was in the majority, but I think a lot of people looked at the deck last week and thought it was underpowered, fragmented, or just plain boring. My guess is that these people didn't try playing the deck or their own variation on it.
+
+</div>
 
 Here is the deck as I left off last week:
 

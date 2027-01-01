@@ -70,7 +70,11 @@ archive_source:
   sha256: e23062a8e5db4aa6b0e3fc1bf440b0ba3a92c2d98b8f4a75a6d31ae3bcf5aede
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We are now one vote away from completing the second "You Make the Card." All that's left is selecting flavor text. After pouring through over 4600 entries, the Creative Text team narrowed down the submissions to the following ten entries (in the order they were received):
+
+</div>
 
 > ### Flavor Text #1
 > 

@@ -84,7 +84,11 @@ archive_source:
   sha256: aed0c3af61139cc2b7d7df0b2ba3182ff54d578c78634cb105298750fe802cf0
 render_recovery: []
 ---
-Welcometo Combo Week! This week we'll be exploring one of the cooler aspects of the trading card game – the chemical reaction when two or more cards come together to create something greater than the sums of their parts. And since this is the design column, it makes perfect sense for me to talk about the design of famous combos. There's just one teensy problem. We don't design combos.
+<div class="drop-cap">
+
+Welcome to Combo Week! This week we'll be exploring one of the cooler aspects of the trading card game – the chemical reaction when two or more cards come together to create something greater than the sums of their parts. And since this is the design column, it makes perfect sense for me to talk about the design of famous combos. There's just one teensy problem. We don't design combos.
+
+</div>
 
 The game of **Magic** has millions, perhaps billions, maybe even trillions, possibly quadrillions, who are we kidding – some number so large than it would mentally cripple any human who could truly comprehend it – of combos. (Be aware that the quality level varies greatly – there are scores of combos of the [Great Defender](https://web.archive.org/web/20040927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Great+Defender) / [Creature Bond](https://web.archive.org/web/20040927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creature+Bond) / [Fissure](https://web.archive.org/web/20040927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fissure) quality.) How can R&D not have designed any?
 

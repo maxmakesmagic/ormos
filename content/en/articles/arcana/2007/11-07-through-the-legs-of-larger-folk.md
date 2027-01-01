@@ -103,7 +103,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The first kithkin in **Magic**, [Amrou Kithkin](https://web.archive.org/web/20071107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amrou+Kithkin) from *Legends*, is flavored as being so short and agile that it's able to "run between the legs" of creatures much larger than it. Its *Weatherlight* homage, [Kithkin Armor](https://web.archive.org/web/20071107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kithkin+Armor), continued this flavor trend, granting the sneaky nimbleness of a kithkin to another creature.
+
+</div>
 
 <table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Amrou Kithkin" src="https://i.ormos.uk/c9/88/c98898b8120772589016f994bc1b36e1de6fae4c228c942280501a9dbbb02e8e.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Kithkin Armor" src="https://i.ormos.uk/c3/f2/c3f20c4ce5a0b48216874b0122be466bfb992548126456083bff3c82f633da0e.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

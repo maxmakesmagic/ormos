@@ -81,7 +81,13 @@ render_recovery:
   - Pulse of the Grid
   occurrences: 69
 ---
-![](https://i.ormos.uk/06/79/0679fe85c9ea46ac2636c25b191e6f60648c2cdd90f44cfbecff006cc9bf213d.jpg) Jens, sitting in the 1-2 bracket, looked even more dejected than usual. Well, that's a bit of a lie, as he looked just the way he always looks. Actually, he tends to remind me of Marvin, the depressed robot from the Hitchhiker's Guide to the Galaxy, which ties in nicely to the artifact version of himself that's on Solemn Simulacrum. His opponent, Jin Okamoto, is an acclaimed Japanese player who also has quite a poker face.
+![](https://i.ormos.uk/06/79/0679fe85c9ea46ac2636c25b191e6f60648c2cdd90f44cfbecff006cc9bf213d.jpg)
+
+<div class="drop-cap">
+
+Jens, sitting in the 1-2 bracket, looked even more dejected than usual. Well, that's a bit of a lie, as he looked just the way he always looks. Actually, he tends to remind me of Marvin, the depressed robot from the Hitchhiker's Guide to the Galaxy, which ties in nicely to the artifact version of himself that's on Solemn Simulacrum. His opponent, Jin Okamoto, is an acclaimed Japanese player who also has quite a poker face.
+
+</div>
 
 ### Game 1
 

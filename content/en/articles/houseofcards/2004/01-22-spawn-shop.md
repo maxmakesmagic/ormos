@@ -452,7 +452,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Don't you hate it when your creatures die? There you are, minding your own business, innocently creating a horde of hideous monsters for the express purpose of tearing your opponent into bite-size chunks, and your opponent disrespects you enough to try and *stop* you! That is flat-out rude behavior. I mentioned two weeks ago that *Darksteel* has a sub-theme, possibly intentional, possibly not, of hosing Wrath of God (though not necessarily Akroma's Vengeance or Oblivion Stone). Equipment is good at this as a rule: the 1/1 bodies are easily replaced while the real muscle ([Sword of Light and Shadow](/en/articles/seriousfun/2004/01-20-walk-through-the-valley), anyone?) sits on the table waiting for someone else to pick it up. [Skullclamp](/en/articles/houseofcards/2004/01-08-clamp-down) in particular takes some of the teeth out of a good Wrathing. Indestructible creatures clearly thumb their noses at the Wrath of a god that was all-powerful just a few sets ago. Arcbound creatures are not invulnerable to board-sweepers (in fact, it's just about the only thing that gets all those darn counters off the table) but they make any other creature removal about as effective as a paper towel in a leaky battleship. So, keeping in the same spirit, here's another weapon in that arsenal:
+
+</div>
 
 ![](https://i.ormos.uk/9e/95/9e95db887c0553fca4e725d4fe429c2ed3a8e3a7b19541db4a014fe996037c47.jpg)
 

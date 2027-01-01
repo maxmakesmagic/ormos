@@ -60,7 +60,11 @@ archive_source:
   sha256: 5a33779d44d4e39dcd419094236e802ac17392d78a191b4f262209d080284196
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Preparations for launch weekend vary from person to person. Kathleen struggles with tweaks to her Standard deck. Alex loses himself in attempting to solve the release puzzle. Baxter has a ridiculous tail.
+
+</div>
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23fridaynightsmtg) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun) 
 

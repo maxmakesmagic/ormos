@@ -83,7 +83,11 @@ Jeremy Dezani
 
  
 
+<div class="drop-cap">
+
 Dagan smiled as he sat down to the Final table across from his good friend Jeremy Dezani. "This feels like home," he said. "Like we're play-testing in Paris."
+
+</div>
 
 It is supremely fitting that in a weekend utterly dominated by Blue Devotion that Les Bleus should meet in the finals in a virtually identical mirror match. These friends and teammates have survived the crucible of this Top 8, which, at first glance, seemed so bad for the trio of Mono-blue Devotion decks in the field. Yet they persevered, and won through some incredible circumstances to meet in the finals.
 

@@ -946,7 +946,11 @@ render_recovery:
 ---
 ### Top 8 from the JSS Challenge
 
+<div class="drop-cap">
+
 Every year **Magic** players get all jazzed about Standard in anticipation of Regionals, Provincials, and Nationals Qualifiers around the globe. This must be quite amusing to the under 16 set since they have had their finger on the pulse of Standard since before the New Year when the Junior Super Series Challenges kicked off for the 2003-2004 season.
+
+</div>
 
 ![](https://i.ormos.uk/a6/ae/a6ae524a0000ba867b2e750898458bd69d5580f5a0714d2a2e1b357d78814288.jpg)
 

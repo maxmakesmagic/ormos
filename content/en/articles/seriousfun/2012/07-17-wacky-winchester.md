@@ -166,7 +166,11 @@ render_recovery:
   - Siege-Gang Commander
   occurrences: 205
 ---
+<div class="drop-cap">
+
 Sometimes you just have *the urge*. It's like a dark voice or passenger in your brain, whispering what it wants, demanding to be served.
+
+</div>
 
 *"Open the booster packs, Adam*."
 

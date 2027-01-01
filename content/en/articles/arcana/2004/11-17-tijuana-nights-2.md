@@ -83,7 +83,11 @@ render_recovery:
   - message boards
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Want a closer look at the new novel by the master craftsman who brought you *The Cheesehandler*?
+
+</div>
 
 ![Tijuana Nights](https://i.ormos.uk/09/cf/09cfd42c0ed3fcd33aa854595defb43436a09a7e6f2545571c261534ef2481d5.jpg)  
  *Mockup by Unhinged art director Brian Dumas* 

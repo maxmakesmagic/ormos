@@ -60,6 +60,10 @@ archive_source:
   sha256: 35019418e17486d7dcfd9ed0aa195f5a76a93654f35a670bb74d00fe1369b68e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time for the third part [Dark Discoveries](/en/articles/feature/2011/05-19-dark-discoveries-part-iii)! We don't want to spoil anything about what Tezzeret finds, so just go ahead and read it for yourself!
+
+</div>
 
 [![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/feature143w_thumb.jpg)](/en/articles/feature/2011/05-19-dark-discoveries-part-iii)

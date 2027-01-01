@@ -149,7 +149,11 @@ render_recovery:
   - Wargate
   occurrences: 95
 ---
+<div class="drop-cap">
+
 Cascade is a mechanic that produces free spells, and that is an element of **Magic** that developers must treat carefully. There were a number of things that could have gone wrong with cascade, but we were able to get the mechanic to a place that was both safe and fun. I'll talk about our journey to understand cascade as a mechanic overall, then discuss one of the questions we had to answer about how we were going to use it.
+
+</div>
 
 ![](https://i.ormos.uk/6f/13/6f1328b70b4cb5da235b422251c6cb01c52a00a7d61b9f9fcd523358a2720a20.jpg) 
 

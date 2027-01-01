@@ -71,7 +71,11 @@ archive_source:
   sha256: 749941f2dbcc557e9531af8becab0a3b79b81d58f0474ce819885563d63b06e0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Thursday, which means that tomorrow is Friday. And *that* means that tomorrow night is [Friday Night **Magic**](/en/articles/event-coverage/undated/friday-night-magic-6)! Since we're now in January, there's a new card being given out at FNM. Check it!
+
+</div>
 
 ![Everflowing Chalice](https://i.ormos.uk/63/76/6376743000ccee776b53b7ae2687bed389795d2100b531952da5ff3fec72058f.jpg "Everflowing Chalice")
 

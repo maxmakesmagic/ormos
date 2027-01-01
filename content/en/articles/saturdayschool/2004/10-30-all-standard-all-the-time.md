@@ -79,7 +79,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to **Magic** Rules Manager John Carter. Can't find the answer to your question somewhere else? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20041030000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 State, Island, Principality, Province, etc. Championships were last weekend, and there is a ton of decklists available [right here](https://web.archive.org/web/20041030000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/champs/welcome). Check 'em out for the latest in post-Kamigawa tech. In honor of the new hotness in Standard, this week's column is 100% Standard.
 

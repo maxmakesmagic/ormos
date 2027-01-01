@@ -94,7 +94,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 In honor of Treefolk Week, today we take a look at the sketch stages of the art of a few Treefolk cards. *(Mouse over each sketch to see its final art.)*
+
+</div>
 
 We start with the honorable Doran, a demonstration of how the Treefolk creatures in *Lorwyn* are unusual in that they span across three colors instead of just two (or five). Doran was commissioned for booster packaging (seen at the end of [this Arcana](/en/articles/arcana/2007/08-14-lorwyn-booster-packaging))—he is definitely a face of the set.
 

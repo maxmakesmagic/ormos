@@ -97,7 +97,11 @@ render_recovery:
 ---
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/46/b0/46b0b888a8ff8487bb2fe28c837e21bcca539e348e8567082afcae95d766cf6e.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mike Hron and Takuya Osawa vie for different but equally impressive achievements.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
+<div class="drop-cap">
+
 It has been 6 years and 7 days since an American won a Limited Pro Tour. It seems like it's been about 6 hours since a Japanese player won one, though Takuya Osawa was actually the last to do it back in Prague last season. Osawa has a chance to do it again here, while Mike Hron is looking to change American **Magic** fortunes and bring a new trophy home to the country that once dominated Limited events around the world. Even from an insider's perspective, the level of play in this Pro Tour has been some of the highest anyone can recall, especially at the end as players struggled to make the Sunday Draft. The Top 32 going into the final draft was practically a who's who of major players in the last two seasons, but Hron and Osawa managed to down all comers and are now the last two men standing. Hron, a 27 year-old American hailing from Madison, Wisconsin, is an old-timer who seems to win whenever he plays - but rarely plays. An excellent Limited player, he can usually be seen at Grand Prix in the Midwest and has a long association with Bob "The Great One" Maher. His last notable appearance was when his team finished second to :B at Grand Prix - Chicago 2004.
+
+</div>
 
 Hron kept his draft strategy relatively open as the tournament moved along, starting with heavy black builds and then shifting with the metagame as more players started to draft black. His player profile says that he tried to avoid green at all costs, but apparently that was a luxury not afforded to him in the final draft, as he has a three-color base green deck featuring fatties like Spectral Force and Stonebrow, some decent removal, and Tromp the Domains to finish off opponents quickly. Osawa's deck is a spicy meatball itself, consisting of a number of excellent blue morphs, two Errant Ephemeron, two Corpulent Corpse, and three Phthisis.
 

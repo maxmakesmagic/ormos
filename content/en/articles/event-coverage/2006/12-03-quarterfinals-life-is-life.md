@@ -43,7 +43,11 @@ archive_source:
   sha256: d6dcf29901af89e8eb19294e2e33d9fc691976f34816eaf937c535f0a326bd58
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Gabriel Nassif and Tiago Chan squared off in a match that was expected to go long: Gabriel's Martyr-Tron against Tiago Chan's [Demonfire](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonfire) control deck. Talk of the day was the enormous amount of time the match could take, with Nassif gaining endless amounts of life with [Proclamation of Rebirth](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Proclamation+of+Rebirth) and [Martyr of Sands](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyr+of+Sands) but not actually winning. Tiago would have a hard time pushing through enough damage with his Angels, [Demonfire](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonfire)s, and [Sacred Mesa](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Mesa).
+
+</div>
 
 ### Game 1
 

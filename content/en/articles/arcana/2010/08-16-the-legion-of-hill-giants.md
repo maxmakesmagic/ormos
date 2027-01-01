@@ -75,7 +75,11 @@ render_recovery:
   - Trokin High Guard
   occurrences: 30
 ---
+<div class="drop-cap">
+
 Since the dawn of **Magic**, the term for a vanilla 3/3 that costs ![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif) has been "Hill Giant."
+
+</div>
 
   
 

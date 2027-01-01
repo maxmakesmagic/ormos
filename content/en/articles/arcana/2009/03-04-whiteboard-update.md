@@ -71,7 +71,11 @@ archive_source:
   sha256: 8e34557a0e14073c3e955f5e1d626a3b5f93110dfc59d2cce6a10ce71e09e766
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey, let's check in with the R&D whiteboard!
+
+</div>
 
 ![](https://i.ormos.uk/de/db/dedb50052058056b8581be17f62641c8aa5390761f4eaef476197992bc398954.jpg)\
 

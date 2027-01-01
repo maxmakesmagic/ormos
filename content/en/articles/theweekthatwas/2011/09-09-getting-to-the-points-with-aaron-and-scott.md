@@ -76,7 +76,11 @@ archive_source:
   sha256: 98787e61d6ae28c78c3f5bdef258ec8e48afd28717b30de01f14cbc3469c847d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As explained in this week's [announcement](https://web.archive.org/web/20110909000000/https://magic.wizards.com/en/node/681001) by Mike Turian, the long-running Elo rating system that has been in place since the beginning is being replaced by a new system called Planeswalker Points. It is going to completely change the way your rating works and who gets invited to Pro Tours, and it will make Friday Night **Magic** more meaningful than it has ever been since it was introduced way back in 2000.
+
+</div>
 
 [![](https://i.ormos.uk/1b/9e/1b9eb2417514841b8d8f7d3ebaf1b6b38df85633b631094fe20a8aa969cfebfa.jpg)](https://web.archive.org/web/20191120141217/http://www.wizards.com/magic/PlaneswalkerPoints)  
 

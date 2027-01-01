@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 12
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research. [Last week](/en/articles/top-decks/2014/03-20-grand-prix-cincinnati-standard-primer), we took a look at Standard in preparation for Grand Prix Cincinnati. [Cincinnati is in the books](/en/articles/event-coverage/undated/boggemes-breaks-through-in-bearcat-country), and Standard has a new boogieman. Today, we'll be talking about Standard in a world ruled by Esper in an effort to prepare ourselves for Grand Prix Beijing this weekend, and Grand Prix Albuquerque the week after.
+
+</div>
 
 More than 1,700 players showed up to battle with their favorite Standard strategy in Cincinnati last weekend. Only two players remained when the dust settled—Brad Nelson and Kyle Boggemes. Brad Nelson is a former player of the year who has now Top 8ed five of his last six Standard Grand Prix events. Kyle Boggemes is a former Pro Tour finalist who has been taking a break from competitive gaming for the last few years. They did not prepare together. Yet, there we sat, [watching a finals match](https://www.youtube.com/watch?v=ed7nMCGkSxs) between two players with nearly identical main decks. Why did Esper perform so well last weekend? What changes will we see in other decks as a result of this tournament? Will Esper continue being the deck to beat in coming weeks?
 

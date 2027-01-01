@@ -52,7 +52,11 @@ archive_source:
   sha256: 1548f72566d87612d27480009b8e1228e7b5422d26b324210cc156dcc5cfad06
 render_recovery: []
 ---
+<div class="drop-cap">
+
 B*etrayers'* creepy **[Shirei, Shizo's Caretaker](https://web.archive.org/web/20050201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shirei%2C+Shizo%27s+Caretaker)** is a death kami with a mission. Shirei tends the bloody battlefield of Shizo, depicted on *Champions of Kamigawa's* [Shizo, Death's Storehouse](https://web.archive.org/web/20050201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shizo%2C+Death%27s+Storehouse).
+
+</div>
 
 ![Shizo, Death's Storehouse](https://i.ormos.uk/14/30/14306fb9a513df9afeb9e94469174ae857eb7a9b4ce535097f9d91893432e253.jpg)
 

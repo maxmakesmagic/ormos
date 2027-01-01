@@ -43,7 +43,11 @@ archive_source:
   sha256: 7eed133a467e053e214c8f3f50ad9d4615218f7bd2e7710d3ff2b3455251641b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Mind's Desire has been a tier 2 combo deck for most of its brief history. The cards have always been good enough to captivate combo players, but it's always been eclipsed by other slightly more-broken decks in the format. It's back again this year in a couple of different varieties, and it's possible that this year it just might be the best deck in the field. Don't believe me? We'll let some of the players sitting near the top of the standings defend their choices, and then you can make up your own mind.
+
+</div>
 
 ### Black Desire
 

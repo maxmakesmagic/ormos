@@ -398,7 +398,11 @@ render_recovery:
 
 (Note: If you're attending GenCon this year, don't miss the announcement at the end of the article.)
 
+<div class="drop-cap">
+
 Magic articles are almost always written about wonderful decks. By the time someone gets around to writing about Their Amazing Deck, they're doing it because they're pretty sure it's a good one. 
+
+</div>
 
 ![Dismal_Failure](https://i.ormos.uk/08/4a/084a179ca0a13a54926165f2a00537e546ea83b8de94f83ae7f4cc5d8d43782c.jpg)
 

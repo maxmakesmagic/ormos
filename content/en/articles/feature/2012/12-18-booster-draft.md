@@ -194,7 +194,11 @@ render_recovery:
   - Trestle Troll
   occurrences: 165
 ---
+<div class="drop-cap">
+
 Booster Draft (or just Draft) is by far the most popular format on **Magic Online**. A draft consists of eight players selecting cards one at a time from three booster packs. Pro Tours (**Magic**'s most prestigious tournaments) always put on two drafts, which at least partially explains the format's popularity. A lot of players like to look at successful draft decks (those that go 4–0) to get an idea of the kinds of successful draft archetypes that exist and to help them improve their own drafting skills. The competitive aspect aside, many players just enjoy drafting, either as a way of honing their skills or of acquiring new cards. 
+
+</div>
 
 ### Deck Construction Rules
 

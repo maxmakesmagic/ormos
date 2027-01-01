@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/08/aa/08aa043f8535594a6588b28c12357f5feebe1e6f278641c00b3bade19e655847.jpg)
 
+<div class="drop-cap">
+
 With synchronized swimming on in the background (and a deadline looming) while waiting for the medal rounds of Olympic Basketball to begin, I could not help but draw comparisons between the Olympic Games and the impending World *Magic* Cup. After months of trials and qualifying events, the nations of *Magic* will be sending scores of teams to Indianapolis to determine the first ever World *Magic* Cup Champion.
+
+</div>
 
 Just like the Olympics have certain countries that you think of as powerhouses—United States, China, Russia—there is a short list of countries you think of when it comes to international *Magic* team competition. The United States has won a dynastic eight times, although it has been several years since they last hoisted a trophy. Japan and Germany are the only other countries to have won more than once with a pair apiece, and only five other countries have won a single time—Netherlands, Switzerland, Canada, Slovakia, and China.
 

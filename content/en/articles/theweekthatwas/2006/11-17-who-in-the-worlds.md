@@ -68,7 +68,11 @@ archive_source:
   sha256: e430558938a05199f2478357384910906102193151369167a0567ab9610a8884
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The marathon of 2006 is turning into an all-out sprint. Grand Prix–New Jersey is in the books, Grand Prix–Yamagata is this weekend and then all eyes turn to Paris and the World Championships. 
+
+</div>
 
 But before we lift the lid on the big Worlds surprise I hyped last week, the events of the past weekend demand review. [Grand Prix–New Jersey](/en/events/2007/gpnj06/usa-crumbles-canadians-claim-crown-in-jersey) lived up to the hype and then some this past weekend. The 900-plus competitors ended up being the highest turnout for a North American Grand Prix since the last Grand Prix–New Jersey and set a new record for individual Limited attendance on the continent. The previous record was set in pre-*Kamigawa* Columbus, Ohio during the *Mirrodin* Block season.
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: aa0685006ba4db2de8bd1bf52e5462abb5edf2375c4f71086a8539a065f24be2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 So the plan last weekend was to get up early on Saturday and draft all day long. Normally weekend drafts don't start until noon at the earliest but getting an early jump just meant more drafts could happen. I was looking forward to getting at least four eight-man drafts in with a table that included multiple players seriously preparing for Kuala Lumpur. It would be valuable research for this weekend's Pro Tour – at least that is what I told my wife.
+
+</div>
 
 The confirmation e-mails circulated throughout the list to make sure that we would achieve the critical mass eight players. I had been sick in the days leading up to the weekend with a fever hovering around 100 and sent a message to the list saying I was going to have to pass. The reply from Josh Ravitz suggested a novel way to break the fever...
 

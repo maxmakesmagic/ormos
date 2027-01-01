@@ -548,7 +548,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Happy Thanksgiving everyone! I’m lucky enough to get the Thanksgiving column this year, and I plan on making it count. Who knows when Thanksgiving will fall on a Thursday again? (Though, to be honest, what I’m most looking forward to is the day my column appears on Easter. I’ve got some extra-special treats I’ve been saving up for that one!)
+
+</div>
 
 I’ve got plenty of things to be thankful for this year. For starters, I’m thankful that I have a widely-read Internet column where I can freely share my pro-vegetarian rhetoric on this, the most meat-centric day of the year. This may not have anything to do with **Magic**, but if the website editors will indulge me for a paragraph or two, let’s examine the underpinnings behind the so-called “Turkey Day.” It’s no secret that the cruelly murderous poultry industr *\[blah blah blah --Ed.\]* that *Mirrodin* has finally arrived on ***Magic** Online*! Like many other Wizards of the Coasters, I love the window of time after a new expansion goes live online, but before sanctioned tournaments start. For these few precious days, people actually play in the Casual Drafts room because they’re so eager to get their hands on the new cards, and drafting with three boosters is much more interesting than simply opening three boosters. Since I’m not allowed to play in sanctioned drafts, I have to wait for these three or four times a year to have unlimited online drafts on demand. Now that it’s here, it’s like some sort of holiday!
 

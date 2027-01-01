@@ -68,7 +68,11 @@ archive_source:
   sha256: 75f48e6b4979f7f7b0b02b235822cb3a9c4d891ea939a2145de16469e4e5d1d2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *Zendikar* and *Worldwake* have been a successful stab at evoking the flavor of exploration and discovery, and with that theme's time in the sun soon to overshadowed by the *Rise of the Eldrazi*, it seems fitting to take this opportunity to uncover more secrets about how the game comes together. So today I'm going to let you in on some of the more nuts-and-bolts aspects of what we concern ourselves behind the scenes, and what we worry about to make sure Vorthoses everywhere have a good feeling when they open new packs of cards. You've seen the style guides—now you're going to see what we do with them.
+
+</div>
 
 ### Namebase
 

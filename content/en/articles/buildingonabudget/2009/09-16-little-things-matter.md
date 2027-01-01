@@ -97,7 +97,11 @@ render_recovery:
   - Shivan Oasis
   occurrences: 34
 ---
+<div class="drop-cap">
+
 Welcome to the second week of Zendikar previews here on **magicthegathing.com**. Preview season has always been one of the most exciting times for me. I play a good amount of casual **Magic**, and I've always loved going online to see new cards one or two at a time. I feel like this process gives me a lot more insight than just seeing the set as a whole. For example, had *Alara Reborn* been spoiled all at once, I would have never seen the interaction between Bloom Tender and the Borderposts. In fact, I doubt I would have ever seen potential in the Borderposts at all.
+
+</div>
 
 ![](https://i.ormos.uk/ae/6e/ae6e114166a1779f7eadce3d55590b6c0ee25cee5bdd288dc6250610f5eb682c.jpg) 
 

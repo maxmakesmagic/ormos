@@ -71,7 +71,11 @@ archive_source:
   sha256: b2f49a4bf353dfb942fb5f75f02f101edd68dab73c3636ec12e7b1187ca869e2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey, wanna see something cool? Here's the Germ token that comes in some *Mirrodin Besieged* packs.
+
+</div>
 
 ![](https://i.ormos.uk/6b/24/6b24bc469b665fc7295f3b1818e7ffb6c9f0f77fb9cffdcdd3d525a801ef0691.jpg)\
 

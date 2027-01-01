@@ -71,7 +71,11 @@ archive_source:
   sha256: 308caf33f4b64e35e71ff4a58195bc12a8b12af9209eff287abda9a0ed2acdee
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Thursday, which means that tomorrow is Friday. And *that* means that tomorrow night is [Friday Night **Magic**](/en/articles/event-coverage/undated/friday-night-magic-6)! Since we're now in February, there's a new card being given out at FNM. Check it!
+
+</div>
 
 ![Spellstutter Sprite](https://i.ormos.uk/9e/34/9e345f57fa643464f6f6f6cdc41d6f6e6a6885ef12fb86c9c618d62e5aa4c264.jpg "Spellstutter Sprite")
 

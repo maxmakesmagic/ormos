@@ -81,7 +81,13 @@ render_recovery:
   - Blinkmoth Nexus
   occurrences: 42
 ---
-![](https://i.ormos.uk/27/c5/27c55358814201c9ae353425b8b2f5caeebe7b4f209ae6710f4bf93b0f05e18e.jpg) These two players have risen to the top table after seven rounds of grueling *Mirrodin* Block Constructed. Raphael is playing TwelvePost, the breakout deck of the tournament, with four Cloudposts and eight more ways to find them accelerating out gigantic creatures and entwined Tooth and Nails. Kuroda, on the other hand, is running Big Red, a mono-Red control deck filled with burn, artifact hate, and the typical Red creature base at this tournament: Arc-Slogger and Solemn Simulacrum. They are the only undefeated players and are both hoping to finish the day in the same fashion.
+![](https://i.ormos.uk/27/c5/27c55358814201c9ae353425b8b2f5caeebe7b4f209ae6710f4bf93b0f05e18e.jpg)
+
+<div class="drop-cap">
+
+These two players have risen to the top table after seven rounds of grueling *Mirrodin* Block Constructed. Raphael is playing TwelvePost, the breakout deck of the tournament, with four Cloudposts and eight more ways to find them accelerating out gigantic creatures and entwined Tooth and Nails. Kuroda, on the other hand, is running Big Red, a mono-Red control deck filled with burn, artifact hate, and the typical Red creature base at this tournament: Arc-Slogger and Solemn Simulacrum. They are the only undefeated players and are both hoping to finish the day in the same fashion.
+
+</div>
 
 ### Game 1
 

@@ -76,7 +76,11 @@ render_recovery: []
 
 Art by [Chippy](https://web.archive.org/web/20100301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Chippy%22%5D)
 
+<div class="drop-cap">
+
 The Eldrazi were colossal predators that roamed the Æther, devouring the mana and life energy of any plane they encountered, leaving lifeless husks in their wake. Recognizing the danger to countless planes, a trio of planeswalkers of old lured the Eldrazi to the mana-rich world of Zendikar, trapping them in material form and confining them on the plane using unimaginably powerful magic.
+
+</div>
 
 ![](https://i.ormos.uk/8a/ef/8aef2f66fb5f6342061f9559546b85c6f673b1e86d0417440a65179af517dc90.jpg)
 

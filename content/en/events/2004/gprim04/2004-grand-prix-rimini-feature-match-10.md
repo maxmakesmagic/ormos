@@ -76,7 +76,11 @@ render_recovery:
   - Moriok Rigger
   occurrences: 39
 ---
+<div class="drop-cap">
+
 It's the last round of the swiss, and Tosana and Paselli are playing for top 8. Tosana is playing a Mono-Red deck while Paselli is with Affinity. The red player is an amateur and could bring back a nice money prize if ever he clinches a top 8 slot whereas Paselli is a former Italian national champion.
+
+</div>
 
 ![Furnace Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Furnace%20Dragon&options=)
 

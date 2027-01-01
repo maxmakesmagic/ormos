@@ -84,7 +84,11 @@ archive_source:
   sha256: c6534d2415402f074120b5d865e5d8c2f280e9a2c7095429d0d8d85cc9279656
 render_recovery: []
 ---
+<div class="drop-cap">
+
 My friend and former Pro Tour–Atlanta and Pro Tour–Charleston teammate Paul Jordan sent me his statistical analysis of the drafts at U.S. Nationals, and let me tell you, the amount of data here is simply overwhelming. 
+
+</div>
 
 If you've seen [his analysis](/en/articles/feature/2008/06-04-standard-by-the-numbers) of [Pro Tour–Hollywood](https://web.archive.org/web/20080826000000/https://magic.wizards.com/en/events/coverage/gindy-puts-name-lights) or more recently, [his analysis](https://web.archive.org/web/20080826000000/https://magic.wizards.com/en/articles/archive/us-nationals-post-mortem-2008-08-08-0) of the Constructed portion of [U.S. Nationals](/en/articles/event-coverage/undated/jacob-re-ignites-great-chicago-fire-2), then you already know a little bit of what he's capable of, but those are just the tip of the iceberg. PJ's ability and willingness to mine tournament results for data is completely unparalleled, and I look forward to seeing what he is able to do for Berlin and Worlds.
 

@@ -59,7 +59,11 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
+<div class="drop-cap">
+
 Welcome back to the Draft Viewer! Today we've got *Scars of Mirrodin*-*Mirrodin Besieged* booster draft from the Top 8 of a Premier Event on **Magic Online**!
+
+</div>
 
 [![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/activity/da658_ss.jpg)](https://web.archive.org/web/20110302000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=2108834)
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 40f89dd53b492f38e3fbb4297f8928052de927a22aa14e9657f66723078ddca8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As Pro Tour *Dragon's Maze* and the conclusion to the 2012–13 pro season fast approaches, it is time to announce the details of the 2013–14 Pro Tour season and Pro Players Club.
+
+</div>
 
 The addition of a [fourth Pro Tour](/en/articles/feature/2013/02-18-fourth-pro-tour-coming-in-2014) required us to realign the beginning and the end of the pro season. The 2013–14 season will begin at Grand Prix Guadalajara (May 24, 2013) and conclude with the Core Set Pro Tour (Summer 2014). The plan going forward is for the summer Pro Tour to mark the end of a season, and the first Grand Prix after that Pro Tour will start the new season.
 

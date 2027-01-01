@@ -109,7 +109,11 @@ render_recovery:
   - Stifle
   occurrences: 72
 ---
+<div class="drop-cap">
+
 Despite Legacy's immense card pool (or perhaps as a result of it), it sometimes can be hard to break into the metagame. This deck looks like it may be poised to do just that, by playing a number of sweet cards and combos that used to be powerhouses as recently as two decades ago.
+
+</div>
 
  ![Scroll Rack](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Scroll%20Rack&options=) 
 

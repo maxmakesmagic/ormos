@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Anthony S. Waters's **Hail of Arrows** from the *Saviors of Kamigawa* set. Enjoy.
+
+</div>
 
   
 

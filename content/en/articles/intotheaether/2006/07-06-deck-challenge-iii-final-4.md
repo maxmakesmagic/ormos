@@ -2110,7 +2110,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Okay, the results are in and the Final Four are set! Congratulations to Agentkirb, Crusader, Kiendrid601, and R41d. I've got a tough choice ahead of me, with Possession decks spanning four different formats: Extended, Vanguard, Standard, and *Ravnica* Block constructed. In the coming week I'll be testing each of these decks in its relative format to get a feel for how well it plays, how powerful it is, and just how much fun it is to play. If you see me online and have a deck of the appropriate format, drop me a message and we'll play if I'm not already in the middle of something, though please don't put together an anti-Possession deck just to be cute.
+
+</div>
 
 <table><tbody><tr><td colspan="3"><b> Which Psychic Possession Deck Do You Like Best? </b></td>&#10;</tr>&#10;<tr><td>Deck#7: Leveler Possession (Extended) by Agentkirb</td>&#10;<td>1322</td>&#10;<td>36.0%</td>&#10;</tr>&#10;<tr><td>Deck#10: Chronatog Possession (Vanguard) by Crusader</td>&#10;<td>658</td>&#10;<td>17.9%</td>&#10;</tr>&#10;<tr><td>Deck #1: Niv-Mizzet Possession (RBC) by Kiendrid601</td>&#10;<td>369</td>&#10;<td>10.0%</td>&#10;</tr>&#10;<tr><td>Deck#5: Puzzlebox Possession (Standard) by R41d</td>&#10;<td>340</td>&#10;<td>9.3%</td>&#10;</tr>&#10;<tr><td>Deck#9: Malignifant Possession by mejes</td>&#10;<td>296</td>&#10;<td>8.1%</td>&#10;</tr>&#10;<tr><td>Deck#3: Enchanting Possession by IntoTheRain</td>&#10;<td>246</td>&#10;<td>6.7%</td>&#10;</tr>&#10;<tr><td>Deck#2: Niv-Mizzet Wizards by amethystmage</td>&#10;<td>150</td>&#10;<td>4.1%</td>&#10;</tr>&#10;<tr><td>Deck#4: Wasting Possession by omenofthephoenix</td>&#10;<td>145</td>&#10;<td>3.9%</td>&#10;</tr>&#10;<tr><td>Deck#8: Descendant Possession by russel_lunt</td>&#10;<td>75</td>&#10;<td>2.0%</td>&#10;</tr>&#10;<tr><td>Deck#6: Puzzlebox Possession (Extended) by Amethyst Shadow</td>&#10;<td>72</td>&#10;<td>2.0%</td>&#10;</tr>&#10;<tr><td><b>Total</b></td>&#10;<td><b>3673</b></td>&#10;<td><b>100.0%</b></td>&#10;</tr>&#10;</tbody></table>
 

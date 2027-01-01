@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/71/68/7168727c1ae6a55227953d0b6fca32710293161dbd95d90f4812c0b79f6af698.jpg)*Dimir met Dimir late on Day Two.*
 
+<div class="drop-cap">
+
 Carlos Romão and Frank Karsten are currently second and fourth in the standings, respectively, and drafted next to each other at table one before Round 10. In fact, they both ended up drafting the Dimir Guild, a fact that should favor Romão since he was passing to Karsten in packs 1 and 3. Karsten is splashing red for [Viashino Fangtail](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viashino+Fangtail) and [Galvanic Arc](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Arc), while Romão has only blue and black.
+
+</div>
 
 Karsten is a solid player with a recent top 8 in Nagoya, while Romão is a former World Champion who would undoubtedly love to grab another shot at the title. They played each other two rounds previous and ended up with a draw.
 

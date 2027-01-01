@@ -78,7 +78,11 @@ archive_source:
   sha256: fa021c9db54fd38ab682b4952a4b315edd3b6cb61533118c4313efb788b96b56
 render_recovery: []
 ---
+<div class="drop-cap">
+
 At the Prerelease this past weekend, or looking over the Card Image Gallery, perhaps you found yourself staring at a [particularly disturbing piece of art](https://web.archive.org/web/20110509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Unlife) and wondering what's going on in it, or reading [some bit of flavor text](https://web.archive.org/web/20110509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corrosive+Gale) that suggests there's more to the story. Maybe you're wondering how [Melira, Sylvok Outcast](https://web.archive.org/web/20110509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Melira%2C+Sylvok+Outcast) fits into the story, or why [Urabrask](https://web.archive.org/web/20110509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urabrask+the+Hidden) is called "the Hidden."
+
+</div>
 
 Over the last five weeks, the Planeswalker's Guide to New Phyrexia has run in Savor the Flavor, showcasing the world of New Phyrexia with card art, concept illustrations, and text from the *New Phyrexia* style guide. It's both a field guide to the set and an inside glimpse at the resources the creative team used as they built the setting of New Phyrexia in all its horrifying, biomechanical, panchromatic glory. We present it here in its entirety, with improved navigation between the various sections.
 

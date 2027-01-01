@@ -60,7 +60,11 @@ archive_source:
   sha256: bee65d9d7b78489929c6ddd5093ec0577fcd06f156b5fe0dbe34c3eede7de9c5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let Pro Tour Statisician Richard Hagon be your guide through the [2011 World Championships](/en/events/2011/worlds11/japan-stands-tall-at-worlds-again), the final Pro Tour of the 2011 season. If you're not a regular reader of event coverage, this is a great starting place to learn the top players and storylines that have shaped this season. With exclusive player interviews, analysis of deckbuilding strategies, explanations of formats and the PT season, and much more, it's a cornucopia of information. 
+
+</div>
 
 **2011 WORLD CHAMPIONSHIPS** 
 

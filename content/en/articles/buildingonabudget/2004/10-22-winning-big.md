@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Today's deck is one that you have seen many times before…yet it isn't. I am counting the days until [*Kamigawa's **Magic** Online* release](/en/articles/magiconline/2004/09-16-champions-of-kamigawa-release-events), and I decided that the last deck before that time should be a twist on something that many of you already play. 
+
+</div>
 
 This deck is about big things.
 

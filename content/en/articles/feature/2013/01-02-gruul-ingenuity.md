@@ -96,7 +96,11 @@ Hope you enjoy and thanks for reading!
   
   
 
+<div class="drop-cap">
+
 The Izzet always had the best spells.
+
+</div>
 
   
   

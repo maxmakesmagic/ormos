@@ -86,7 +86,11 @@ render_recovery:
 ---
 [![](https://i.ormos.uk/44/37/4437799b50577e7100a8fbc2a8c23043eb3538a3b306967642bcf7df74b62216.jpg)](https://web.archive.org/web/20090226000000/https://magic.wizards.com/en/node/640936)
 
+<div class="drop-cap">
+
 Pro Tour Kyoto begins tomorrow. It features the first of this year's Pro Tours in a new format: half Standard, half Draft. In the past players prepared for just one format, so this tournament is more like a National Championships in the way it tests players across formats.
+
+</div>
 
 The Standard format will be receiving a shot in the arm named *Conflux*; this Pro Tour will be the first big event with *Conflux* in the mix... So how will players incorporate the new cards in this otherwise well-known format?
 

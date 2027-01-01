@@ -72,7 +72,11 @@ render_recovery:
   - Heliod's Emissary
   occurrences: 24
 ---
+<div class="drop-cap">
+
 Sitting as the lone 8-0, there are a lot of eyes on Michael Hetrick entering the weekend's second draft. After acing the draft part of the exam yesterday, he's clearly demonstrated he knows the format inside and out.
+
+</div>
 
 That's why you have to believe him when he said his deck didn't turn out well.
 

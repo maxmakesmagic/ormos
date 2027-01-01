@@ -94,7 +94,11 @@ render_recovery:
   - Decklist
   occurrences: 14
 ---
+<div class="drop-cap">
+
 When a new set comes out, it can send you in all kinds of new directions. Sometimes, a crazy new card will open up a new archetype. (Such as my Ephara deck [last week](/en/articles/reconstructed/2014/01-28-the-ephara-side).) Other times, the one or two missing pieces you need for a deck finally come together and snap into place.
+
+</div>
 
 This is one of the latter instances.
 

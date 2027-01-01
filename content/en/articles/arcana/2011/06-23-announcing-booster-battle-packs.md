@@ -70,7 +70,11 @@ archive_source:
   sha256: e3c50d65bd0c3fe4a4da05f669c1b9fd044f1153db1a93912e5e5cd7f8c2f73f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We've got something new today! It's a two-player limited game in a single $9.99 package:
+
+</div>
 
 ![Booster Battle Pack Display](https://i.ormos.uk/ce/93/ce93c4964acedbdcc48a1a4110665c4ea1d335c853fd5a5bdc29847370149dd4.jpg "Booster Battle Pack Display") 
 

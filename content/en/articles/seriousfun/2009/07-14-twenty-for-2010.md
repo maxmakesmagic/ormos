@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 58cfaa491742d3d80ed0c60b61976b7575e3945f96b4e43b3923c002d906c4bf
 ---
+<div class="drop-cap">
+
 As you might be aware if you've been to the site in the last several weeks, ***Magic** 2010* hit the Prerelease circuit this past weekend. I myself wasn't able to make it out this time due to mismanaged temporal concordance (otherwise known as a scheduling conflict), but I hope those of you who did had a blast.
+
+</div>
 
 ![](http://wizards.com//mtg/images/daily/sf/sf47_cross1.jpg)  
 

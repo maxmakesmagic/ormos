@@ -862,7 +862,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to Kicker Week! It's the week where you get to put a little extra in and get a little extra out. What I'm trying to say is that I'm taking donations and/or bribes. For a few extra dollars, I'll build you some extra-special decks and try to crack some extra-painful jokes. Like I always say, the squeaky wheel gets the grease, and I sound like a rusty mouse over here. It's a robotic mouse, presumably.
+
+</div>
 
 No takers? Well, I guess I'll build some just plain special decks, then. Let's kick it.
 

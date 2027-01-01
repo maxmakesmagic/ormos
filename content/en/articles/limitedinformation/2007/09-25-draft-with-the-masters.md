@@ -76,7 +76,11 @@ archive_source:
   sha256: 658f2726c8ff18e1f27acf0f6b8e0561e58df500f5cfac744e3693bd79ccce35
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *Masters Edition* was released a few days ago, and although its purpose was to introduce old cards for the **Magic** **Online** Classic formats, it has been available to play in Limited. We've been able to play with it in triple *Masters Edition* and *Masters* / *Tenth* / *Tenth* drafts and in *Masters* / *Tenth* Sealed. Obviously, this set wasn't designed for Limited, but this doesn't mean we can't have fun with it. It's a very small set which means, much like *Coldsnap*, we're able to analyze it very quickly and when we draft it, and it's almost like drafting a Constructed deck because you can be sure to end up with multiples of most commons, especially if they are late picks. 
+
+</div>
 
 The set has several irregularities. There is no enchantment removal and no colour fixing. Most creatures are very small. There are plenty of one-toughness creatures. There are lots of colour-hosing spells, meaning that some cards' value goes up in certain matchups (like [Roots](https://web.archive.org/web/20070925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roots) in green-black versus an [Order of Leitbur](https://web.archive.org/web/20070925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Order+of+Leitbur)). There are, as was the nature of cards back in the day, plenty of cards with two or three coloured mana in their casting costs, which on top of the lack of fixing, makes for tight mana bases in exclusively two colour decks. In triple *Masters*, the three-colour gold cards are completely unplayable and can be discounted as blanks. There are also no combat tricks; only [Death Ward](https://web.archive.org/web/20070925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Ward) (bad) and [Holy Light](https://web.archive.org/web/20070925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Holy+Light) are contenders for this category, meaning you can block and attack safely. I'm going to take a quick glance at each of the colours and what they have to offer, paying close attention to any synergistic plans we can come up with. 
 

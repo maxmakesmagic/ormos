@@ -78,7 +78,11 @@ archive_source:
   sha256: 6735f324919378637ec8b44e2cc412e73570a9498a61bc4b7bad11cc301e9970
 render_recovery: []
 ---
+<div class="drop-cap">
+
 C*onspiracy* finally releases tomorrow and we can hardly wait to get started cracking conspiracies and revealing hidden agendas. But while we carefully plot our drafting schemes and plan our alliances (only to later break them, of course), let's take a little time to explore the wilds of Fiora, the home plane of [Dack Fayden](https://web.archive.org/web/20140605000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dack+Fayden), by looking at the various tokens *Conspiracy* will be bringing to the table.
+
+</div>
 
 ### Zombie
 

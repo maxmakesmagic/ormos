@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/08/aa/08aa043f8535594a6588b28c12357f5feebe1e6f278641c00b3bade19e655847.jpg)
 
+<div class="drop-cap">
+
 This week is the first [World **Magic** Cup](https://web.archive.org/web/20120813000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/worldmagiccup) event (held at [Gen Con](http://www.gencon.com/)), where teams from around the world will play for the honor of representing their countries to earn the ultimate team reward. The idea of a world team competition is nothing new for **Magic** and dates all the way back to the second **Magic** World Championships in 1995. The creation of the team event has a very interesting beginning (one I talked briefly about in [my column on the different Worlds](/en/articles/makingmagic/2009/11-16-around-the-worlds-in-fifteens-years) back in 2009) and I felt it was worthy of an entire column.
+
+</div>
 
 I consider myself one of the historians of **Magic**, partly because I'm one of the people communicating with all of you and partly because I've just been around for a long time. I love telling stories and I love **Magic** history so today's column is a marriage of those two loves. With that out of the way, let's begin our story.
 

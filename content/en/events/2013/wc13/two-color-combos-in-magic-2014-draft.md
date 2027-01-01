@@ -106,7 +106,11 @@ render_recovery:
   - Celestial Flare
   occurrences: 69
 ---
+<div class="drop-cap">
+
 Out of all the formats that the World Championship competitors have to tackle this week, **Magic** 2014 Limited is the newest one. Allow me to introduce all ten two-color combinations for this brand new draft format. 
+
+</div>
 
 Being familiar with all the two-color combinations is important because, contrary to *Modern Masters* and *Return to Ravnica* block draft, it is very difficult to draft a deck with three or more colors in *M14*. According to Limited genius and newly minted Hall of Famer Ben Stark, who posted a Top 8 finish in the *M14* Limited Grand Prix in Rimini just last weekend, most of the *M14* drafts will lead to a two-color deck. "There is not enough mana fixing to draft a Five-color green deck. Sure, there's Lay of the Land, but that's not enough, especially with all double-colored cards," he explained. "As for going mono-color, there's hardly any reward for doing so. I remember that back in Kamigawa draft, you could get rewarded for going mono-color with cards like Charge Across the Araba. That was an insane payoff. In *M14*, the only real reward at common is a flimsy 0/1 with firebreathing, and that's not enough," he said, referring to Dragon Hatchling. 
 

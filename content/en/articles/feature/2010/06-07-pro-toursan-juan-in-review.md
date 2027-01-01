@@ -91,7 +91,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The 2010 **Magic** Pro Tour season continued in [San Juan](/en/events/2010/ptsj10/paulo-celebrates-six-on-the-beach-in-san-juan), and now it's time to see how the dust has settled. The second Pro Tour of the season showcased the full *Zendikar* Block Constructed format, which is always a great place to look for seeds of the upcoming Standard rotationn to Standard. Was there a dominant archetype? How varied was the field? Paul Jordan crunched the numbers for all the major deck archetypes. If you're looking for the hard numbers on what beat what, you won't want to miss it.
+
+</div>
 
 *   **[Feature: Pro Tour–San Juan Metagame Analysis](/en/articles/feature/2010/06-07-pro-toursan-juan-metagame-breakdown)**
 

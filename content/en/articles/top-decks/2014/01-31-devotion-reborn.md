@@ -102,7 +102,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Welcome to the first non-preview Top Decks, where we get to catch the tail end of *Theros* Standard right before the release of *Born of the Gods* (the Prerelease is this Saturday, which I'm very excited for). Even though the format is about to change, there's still plenty to be learned from what decks are the best right now. Many of those decks will continue to be great, and as it turns out, some of the most exciting cards in *Born of the Gods* fit perfectly into them. Let's take a look at the current top of the heap, and how *Born of the Gods* will affect it.
+
+</div>
 
 The last Grand Prix of this format was [Grand Prix Vancouver](/en/events/2014/gpvan14/hayne-wins-third-gp-in-six-months), where Alexander Hayne completed "the three Grand Prix wins in six months" hat trick. The Top 8 from that tournament was as follows:
 

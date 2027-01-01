@@ -170,7 +170,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Nick Eisel qualified for Nationals by making Top 4 at Western Pennsylvania Regionals. In Round 2 his fate was to sit down in the Feature Match area across from a man who got an automatic invite: Antonino De Rosa, the defending U.S. National Champion. The banter started immediately.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/c7/80/c780cbfda4054cf7a8a305c85a230081f286af4921f5710d1e0c7f6b276fcbd5.jpg"><br><i>Nick Eisel faced off against the defending U.S. National Champ in round 2.</i></td></tr></tbody></table>
 

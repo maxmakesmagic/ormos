@@ -68,7 +68,11 @@ archive_source:
   sha256: 0c3492ecf736440ffeb3fd70d4ee5dc2692b60e8285eafcc875534c899d1976b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We're down to just one week left in the balloting for the [2010 Pro Tour Hall of Fame](https://web.archive.org/web/20100820000000/https://magic.wizards.com/en/node/574031). While the remaining voters stew over the tough choices facing them on how to cast their five votes, the number of voters and interested members of the **Magic** community sharing their ballots continues to grow. Thanks to the wonders of Twitter and Facebook, it's never been easier to share your picks, debate the merits of players, and stump for who you think deserves **Magic** immortality.
+
+</div>
 
 [![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw102_hafBanner.jpg)](https://web.archive.org/web/20100820000000/https://magic.wizards.com/en/node/574031)  
 

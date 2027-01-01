@@ -72,7 +72,11 @@ render_recovery:
   - Essence Sliver
   occurrences: 22
 ---
+<div class="drop-cap">
+
 Not just a wonderful phrase, the Wild Pair deck has made it to Pro Tour-Yokohama, and the Japanese players who are running it, including Naoki Shimizu, are rather hoping that it isn't just a passing phase. They have chosen to eschew the "Timon and Pumba" pairing of Verdeloth the Ancient and Krosan Tusker (due in no part to the fact that Pumba isn't in this block), and have a better plan. 
+
+</div>
 
  ![Wild Pair](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Wild%20Pair&options=) 
 

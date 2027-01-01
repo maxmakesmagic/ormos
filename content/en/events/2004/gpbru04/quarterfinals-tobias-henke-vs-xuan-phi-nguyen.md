@@ -76,7 +76,13 @@ render_recovery:
   - Welding Jar
   occurrences: 56
 ---
-![](https://i.ormos.uk/a9/6c/a96ccb1cc820b875e77834645425d032093aae916586e2e7833d26c534184b23.jpg) This quarterfinal is a matchup between 2 lesser-known Germans. Tobias brought a version of Ravager-Affinity to the table and Xuan-Phi is playing a standard Goblin deck. Before they could start playing, the table judge checked their sleeves and noticed that Tobias's had color differences. He had to resleeve. After putting thirty-or-so cards in new orange sleeves, he realized that he didn't have 60 sleeves of that color. A new pack of sleeves was found that actually held a sufficient amount, and after resleeving again the players were finally ready to go.
+![](https://i.ormos.uk/a9/6c/a96ccb1cc820b875e77834645425d032093aae916586e2e7833d26c534184b23.jpg)
+
+<div class="drop-cap">
+
+This quarterfinal is a matchup between 2 lesser-known Germans. Tobias brought a version of Ravager-Affinity to the table and Xuan-Phi is playing a standard Goblin deck. Before they could start playing, the table judge checked their sleeves and noticed that Tobias's had color differences. He had to resleeve. After putting thirty-or-so cards in new orange sleeves, he realized that he didn't have 60 sleeves of that color. A new pack of sleeves was found that actually held a sufficient amount, and after resleeving again the players were finally ready to go.
+
+</div>
 
 ### Game 1
 

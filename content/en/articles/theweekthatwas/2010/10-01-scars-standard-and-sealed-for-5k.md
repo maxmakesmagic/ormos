@@ -846,7 +846,11 @@ render_recovery:
   - War Priest of Thune
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I am back from a week-long **Magic** adventure that had me in Seattle for a sneak peek at the new set, some live Vintage Highlander Rotisserie draft, and then I went to Calgary to be a guest at the Prerelease run by the always awesome Jason Ness. I wrote about my first draft experience in last week's column; look below for a teaser picture of the Rotisserie draft experience that I believe someone else will be writing about in the coming weeks; and I am going to provide you with my gunslinger card pool that I used this weekend. 
+
+</div>
 
 ![](https://i.ormos.uk/47/eb/47eb2eb25fcfea3e506dfb30075ba1732d60f5144050a8b29ea14238fbcd282d.jpg)
 

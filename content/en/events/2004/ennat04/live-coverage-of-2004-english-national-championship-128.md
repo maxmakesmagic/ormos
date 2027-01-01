@@ -72,7 +72,11 @@ render_recovery:
   - Great Furnace
   occurrences: 41
 ---
+<div class="drop-cap">
+
 Nick is playing one of the new breeds of Ravager Affinity, replacing the now banned Skullclamp with Cranial Plate. Jeremy Duck is playing Red/Green Goblins, and looks to be the favourite, due to his 4 maindeck Oxidize and Electrostatic Bolt, and also 4 Naturalise and 3 Viridian Shaman in his sideboard.
+
+</div>
 
 ### Game 1
 

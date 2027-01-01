@@ -472,7 +472,11 @@ render_recovery:
   - Lore broker
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello. Mark Rosewater here. No, you didn't click the wrong article. Today, I'm writing “Building on a Budget”. Why? Because Jay's busy writing “Making Magic” - you know, my weekly column on **Magic** design. Say what? You see, we're having a little fun this week here at **magicthegathering.com**. Yes, it's Swap Week. Here's how it's going to work. Each day, the two daily columnists are switching up their columns. (I'll leave the details as an exercise for you the reader.) What this means today is that you get to hear Jay sound off about **Magic** design and me about deck building on a budget.
+
+</div>
 
 Here's the rub. Jay's never designed a **Magic** card in his life and the last time I was seriously in to deck building, Bill Clinton was serving his first term. (For my non-American readers that's '92 through '96.) But I'm never one to back away from a challenge. And besides, while it might have been a while ago, I at least have done the thing I'm being asked to write about today. Jay on the other hand? Not so much (which is part of the fun of course). Be sure to check out how he handles “Making Magic”. I know I will.
 

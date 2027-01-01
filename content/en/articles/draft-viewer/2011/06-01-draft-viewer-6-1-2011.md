@@ -325,7 +325,11 @@ render_recovery:
   - Venser's Journal
   occurrences: 341
 ---
+<div class="drop-cap">
+
 Welcome back to the Draft Viewer! Today we've got a *New Phyrexia / Mirrodin Besieged / Scars of Mirrodin* draft from a Pro Tour Qualifier on [**Magic Online**](https://web.archive.org/web/20110806184535/http://www.wizards.com/Magic/Digital/MagicOnline.aspx?). You can check out the full **Magic Online** PTQ schedule [here](/en/articles/event-coverage/2011/04-06-magic-online-pro-tour-qualifiers-magic-weekend-philadelphia-2011).
+
+</div>
 
 [![](https://i.ormos.uk/08/b3/08b3d5e7b3503126146d75c9f67cbc2e5f78558d179a9112fe3d75182108f1f7.jpg)](https://web.archive.org/web/20110601000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=mtgo2422657)
 

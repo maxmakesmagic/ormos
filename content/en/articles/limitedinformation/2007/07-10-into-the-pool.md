@@ -718,7 +718,11 @@ render_recovery:
 
 ![Guerrilla_Tactics](https://i.ormos.uk/ef/76/ef7692125f5559cae0831df2da4b5f528a041d8d466a6def24dc1d35d9c606c7.jpg)
 
+<div class="drop-cap">
+
 Sealed Deck Week has made me realise how little I play Sealed nowadays. In the past, I would travel the country for a PTQ season, opening a Sealed Deck every weekend, relishing the Prerelease of each new set and the general thrill of cracking open a Sealed pool to see what goodies you've opened and how you are going to craft the pool into a winning deck. Now the only time I get to play Sealed is Day 1 of a Grand Prix, which isn't nearly as often as I'd like to, because I really enjoy Sealed. 
+
+</div>
 
 I hear complaints that Sealed is really random, and it is true that it is probably the most random sanctioned format. Yet the only time its true randomness is felt is when you play a Swiss tournament with no cut to Top 8. This is because I feel that with enough skill every Sealed pool is capable of posting the X-2 or X-1-1 record (I've probably played somewhere between one and two hundred Sealed decks and looked at many more pools, and I think I've only ever seen maybe, just maybe, five unplayable pools).
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 71c26fda6de68c19b2d6d864443e69b7b100f1d62a6b640748508ca51948e882
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When people ask you how long you've been playing **Magic**, what do you say? If you're like me, you don't tell them the number of years you've been playing, or the date you started. Numbers are hard to remember—but everybody remembers their first set.
+
+</div>
 
 ![](https://i.ormos.uk/e7/32/e732f4d3cdcbd924ad63b5c2a7498ca3398e615230e884dc4eccb112bbc425f0.jpg)  
 

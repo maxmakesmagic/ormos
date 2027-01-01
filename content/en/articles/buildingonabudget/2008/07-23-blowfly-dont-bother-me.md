@@ -86,7 +86,11 @@ render_recovery:
 ---
 *Welcome to Mimic Week! All this week on **magicthegathering.com**, the regular columns will appear as usual… but with a twist. Your eight regular writers, plus at least two guest authors who've written for the site before, are hiding in the ten regular column slots—maybe even their own—under a clever pseudonym: The Mimic! Can you figure out who actually wrote each article? Tune in Monday, July 28 for the answers!*
 
+<div class="drop-cap">
+
 Hello everyone, and welcome back to Building on a Budget, the column dedicated to building decks that cost 30 tickets or less on **Magic Online**. For this one I wanted to take a crack at a card that allows for some crazy board positions, interesting play decisions, and the chance to play control with a little combo thrown in. I had no idea what deck I wanted to end up with, all I knew was that I wanted to use this little gem:
+
+</div>
 
 ![Blowfly Infestation](https://i.ormos.uk/1d/8c/1d8c65b3be9b765c91f8ba01750c049e9a9dab82e154ae0dc27784e5fdfcf1ba.jpg)
 

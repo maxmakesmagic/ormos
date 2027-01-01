@@ -76,7 +76,11 @@ archive_source:
   sha256: e7dae99f9441a5d2d4dd69a6a0ca698fe8e45613996e293ac40ae59f307806de
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Magic: the Puzzling, *Guildpact* edition. Once again we'll explore some possibilities that turn traditional games of **Magic** on their sides. However, I have heard that it's also The Izzet week on magicthegathering.com. I suppose it would make sense to build some puzzles based on that particular guild. If only The Izzet had anything to do with puzzles, or weird interactions, or wanting to explore possibilities! 
+
+</div>
 
 Part I: Replication Aberration 
 

@@ -694,7 +694,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Whew, I can stop refreshing my browser now. There I am.
+
+</div>
 
 In [Anthony's column this week](/en/articles/seriousfun/2004/06-29-a-breath-of-fresh-air), he advocated going… um, let me check… outside. That's kind of strange, because I'm not sure I've ever been there. I looked it up in my atlas; I searched for it on my globe—no dice. I tried to find it on the Internet, and when I came up empty (*they* sure hadn't heard of the place), I became reasonably convinced that this “outside” location doesn't exist. OK, a fantasy setting. I can work with that.
 

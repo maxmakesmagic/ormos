@@ -78,7 +78,11 @@ archive_source:
   sha256: a5f2962f9978913d1341c5dde8fad085488e714e0ec870eadf8d95ef421bc8da
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello and welcome to Magic Academy! This week we'll be looking at a fundamental strategic consideration: inevitability.
+
+</div>
 
 ![Overrun](https://i.ormos.uk/8e/c8/8ec83d49de1aafb982ae43db9a5046c13881f7405abc65ee9cc85727965c7f11.jpg)
 

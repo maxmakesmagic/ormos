@@ -68,7 +68,11 @@ archive_source:
   sha256: b391bc8eca79d4ba58f761d73b3e239f1db267ce7ec1540cce598b0b0ec6a768
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The [Stillmoon Cavalier](https://web.archive.org/web/20081215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stillmoon+Cavalier) rears up on his dark horse as he mounts his attack from the playmat placed haphazardly under an assortment of cardboard piles strewn about my dining room table. The mp3 player in the corner randomly constructs a soundtrack and provides a rhythm for my work. The phone rings. I don't pick up. There are groupings of cards by color and some assembled by theme. Tribes gather on one side of the table while artifacts and interesting enchantments flank multicolored piles of common and uncommon puzzle pieces. The empty cans of Red Bull and Diet Coke are casualties of my struggle, and no spare shred of scrap paper or ink pen will escape being drafted in my war against time.
+
+</div>
 
 ![](https://i.ormos.uk/24/34/24344ae8be144946200637a8ad42d94e7a45b47081efde382f3d8c9e3bfdddbf.jpg)  
 ![](https://i.ormos.uk/e2/31/e231139e55810c6fa2fc998416da64f65849847aaf489f83bff59f4ec99d6d3c.jpg)

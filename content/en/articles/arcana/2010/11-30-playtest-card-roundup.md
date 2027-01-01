@@ -150,7 +150,11 @@ render_recovery:
   - Moat
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Let's talk playtest cards! We've got a big pile here marked "For use in future Arcana," and since a flying car just went by, that must mean the future is now!
+
+</div>
 
 ![](https://i.ormos.uk/64/43/6443302b5fa16bc89fde8ac8429d4e7bec2f88384cc1a4f1257b84118af7b0db.jpg) 
 

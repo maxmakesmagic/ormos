@@ -384,7 +384,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 My time with Limited Information is nearing its end. After this week, there's an insanely cool theme week, followed by my very last edition. As next week is on-theme, and the final week is earmarked for something special, that means this is my last chance to explore strategy and theory. As it turns out, there are a few things I'd like to discuss while I still have the pen.
+
+</div>
 
 ![reparations](https://i.ormos.uk/01/6c/016c9a5c9162bbd7b4a28a79699899ef3dfea7013c1ace403529a3518c085cf1.jpg)
 

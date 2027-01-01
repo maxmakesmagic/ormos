@@ -83,7 +83,11 @@ archive_source:
   sha256: 5756b0309ebe6c8dcd44248c37c7f6b88f2104ddf7490e62358ac743488b9c89
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome, Laboratiorians. Today is a very special day here on DailyMTG.com, as I get to help kick off 20th Anniversary week. To honor this game's long history, I'll be taking a look at the Top 20 Johnny cards of all time. These are cards that have a reputation for enabling all sorts of intriguing interactions, from crazy infinite combos to silly synergies. Some have shown up at the highest levels of competitive **Magic**, while others are hits at the casual table.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/ftl/ftl259_sundial.jpg)*[Sundial of the Infinite](https://web.archive.org/web/20130805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sundial+of+the+Infinite) | Art by [Vincent Proce](https://web.archive.org/web/20130805000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Vincent%20Proce%22%5D)*
 

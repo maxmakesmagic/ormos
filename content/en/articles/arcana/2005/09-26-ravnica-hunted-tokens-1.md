@@ -101,7 +101,11 @@ render_recovery:
   - Hunted Dragon
   occurrences: 1
 ---
+<div class="drop-cap">
+
 As we've [seen](/en/articles/arcana/2005/08-17-ninth-edition-saproling-token-art) [a few](/en/articles/arcana/2005/06-14-urami-token-art) [times](/en/articles/arcana/2005/05-03-oyobi-spirit-token-art) [before](/en/articles/arcana/2004/06-01-pincher-token-art), original art is often commissioned for the tokens of token-generating cards, either for Magic Player Rewards prizes or to serve as the visuals for ***Magic** Online* creature tokens.
+
+</div>
 
 *Ravnica* has its share of token-producers -- in fact, there's an entire rare cycle of huge monsters (as Aaron Forsythe [described](/en/articles/latestdevelopments/2005/09-23-ravnica-review-and-preview) in his column Friday) that give tokens *to your opponent* to balance their grossly undercosted price tags. For example, here's blue's Hunted Phantasm:
 

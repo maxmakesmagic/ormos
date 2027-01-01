@@ -84,7 +84,11 @@ render_recovery: []
 
 ![](https://i.ormos.uk/e9/2f/e92f42b449735c299a9844fbdb944640f3a30249d64b9b21806611d1f6e37a77.jpg)
 
+<div class="drop-cap">
+
 What defines a game? Chess consists of a set of rules. But chess is also the shape of the pieces, the manner in which the game is played, the history of the game. If you always play chess in front of a fire with a cup of hot chocolate, then for you this atmosphere is part of the game itself. You might think of a game of chess as a person: The rules—the object of the game, the functions of the pieces—are the skeleton, relatively inflexible and providing structure for the rest. Then there is the body, or form of the game—the colors of the board, the military names, and the shapes of the pieces.
+
+</div>
 
 The flavor that a game has can completely change the experience a player has playing it. If a game has a science-fiction flavor, I will have a different experience than if it has a historical flavor, even if the game rules are essentially the same. Similarly, when I play *go*, if I play on a plastic board with plastic pieces, my play experience is completely different than if I play with a wooden board and stone pieces. I believe that some players internalize the game enough that the environment and trapping of the game make no difference; these people are playing a celestial *go*, a *go* that resides only in their hearts and minds. Unfortunately, I am anchored in *this* world when I play and only occasionally get a visitor's pass to a different world. For many game players, the form and flavor of a game is as important as the rules themselves.
 
@@ -96,7 +100,11 @@ It is interesting to track how traditions get spread. The call of "Magic Realm" 
 
 ### Zen and the Art of Game Playing
 
+<div class="drop-cap">
+
 When I play a game I am very familiar with, I frequently find myself falling into a state of detachment. My body and enough of my brain know the task I am performing so that "I" can take a break. The mind is cleared as the body goes on autopilot, producing a special sort of relaxation—one in which there isn't enough concentration left over to worry about problems outside the game that I otherwise might fixate on. I am told that musicians are familiar with this frame of mind; I experience something akin to this when I juggle, or when I take a shower.
+
+</div>
 
 Although the best part of a game is the problem solving and innovation that it stimulates, I know many good game players who aren't at all innovative in certain games. There was probably some problem solving when they learned the game, but eventually they found a skill level they were comfortable with, kicked back, and settled in.
 
@@ -118,7 +126,11 @@ Understanding the role of ritual in games can add to your enjoyment of playing t
 
 ![](https://i.ormos.uk/f7/53/f7530bf29f5f957369050f86d1369bec4e8f90aab5c8cd65cc8f2e71ce0edc35.jpg)
 
+<div class="drop-cap">
+
 Have you ever played a game against someone who took game playing so seriously that he or she wasn't fun to play against? The player scowled with concentration, cursed when she made a mistake, and generally treated the game much more like a life-or-death situation than it ought to be. When she lost she blamed her luck, and when she won she treated you to a triumphant and detailed explanation of how you were defeated.
+
+</div>
 
 Have you ever competed against a player who just didn't try? While you attempted to play the best game you could he chatted with other players and made whimsical decisions. When he won it was frustrating because he used a strategy that relied on luck, and when he lost it was frustrating because he didn't care in the first place. Your game-play effort was wasted on someone who wasn't putting up a fight.
 
@@ -128,7 +140,11 @@ These two "camps" and the conflict between them have parallels in other circles:
 
 ### Innovators Versus Honers
 
+<div class="drop-cap">
+
 So where do these two apparently opposite styles of play come from? The difference between playing games "for fun" and playing games "seriously" may emerge from the difference between the ritual game player and the non-ritual game player I described in *Duelist* #9. On the other hand, this distinction may sometimes stem from a player's preference for developing certain skills as he or she becomes a better game player.
+
+</div>
 
 Excellent in game play develops from two kinds of game play: *innovative play* and *honing play*. A person who is new to the game usually goes through a period of innovation in which he or she uncovers new strategies (all of which are probably well known by veterans of the game). The innovator operates by intuition, experimenting with new approaches, guessing at what might improve his or her game, and keeping a sharp lookout for what works. In situations where everyone starts a game on equal footing, a good innovator has the edge; after something new is discovered, there may even be a brief period where the innovator is the champion among his or her peers. Soon, however, imitators study the discovery and begin using it. This is where the "honers" step in—the players who take inventions and perfect them. Honing usually involves much more rigorous work and patience than inventing.
 
@@ -144,7 +160,11 @@ I liked the attitude of these players; they understood that at its core **Magic*
 
 ![](https://i.ormos.uk/ac/ef/acef52bdb2a2635fb202d974895131dd6ff4d78cdd4eb9e08c66a4d858e56231.jpg)
 
+<div class="drop-cap">
+
 Innovating versus honing, fun versus seriousness—there are no right or wrong choices here, just different ways of viewing game playing. I like playing with players at both ends of the spectrum as well as those in between. The games I most enjoy are those that I can play seriously with my friends who take games seriously and in a relaxed manner with my friends who don't take them so seriously. That's why I like games that have a lot of depth but in which luck can give the game to anyone. It is an added bonus if the game is quick; then the really serious player can see his or her winning strategy pay off over the course of a session while the less concerned player can have sporadic wins.
+
+</div>
 
 When playing a game with someone who has a different playing style than you, you have three options: You can suffer, which is certainly the worst choice. You can quit playing with that opponent; this may lead to some hard feelings, although in the end if you aren't having fun this may be the best course of action. Or, preferably, you can learn to play in a manner that gives you both the best "compromise" game experience possible. For example, if you are a serious player playing games with less serious opponents you can find challenges in other ways than you do when you play with those who approach games with the same gravity as you do. Try challenging your intuition by playing quickly: play **Magic** with a less-than-optimal deck and see if you can win anyway. Try a crazy strategy and see what happens. Let your opponent take back moves if he or she wants to; after all, it can only make the game more of a challenge.
 

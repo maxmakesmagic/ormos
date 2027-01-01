@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## What your group can gain from Emperor Draft
 
+<div class="drop-cap">
+
 In the past, I've [written](/en/articles/seriousfun/2004/02-10-drafting-emperor-style) once or twice on Emperor Draft format. Draft Week is a great time to revisit the topic and give you a diagnostic tool to determine if Emperor Draft is right for your group.
+
+</div>
 
 First, you should know where I stand. I believe if Wizards ever sanctions multiplayer formats, Emperor Draft should be one of the first two or three such formats it sanctions. It's follows a familiar and well-known casual format (emperor), forces players to change how they value many cards, doesn't require much (if any) rethinking in design or development, and dovetails nicely with my ongoing case that Wizards could make a ton of money off of combining the profitability of tournament play with their customers' natural tendency to cluster into teams.
 

@@ -108,7 +108,11 @@ archive_source:
   sha256: b07255e1b4dbc4ff864f1a959f0dfcdcc73b6bf2e21cf8cf43ce50dda5d6c8cd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When I was caught stealing from the magister's study, I was given two choices. I could join the noble Akroan soldiers, or I could be executed. The magister must have been a wicked man, I thought, for he was sentencing me to death—I just got to choose the timetable.
+
+</div>
 
 It's true, I wouldn't have necessarily died in combat, but then the Nyxborn stabbed into my torso, its six sharp claws clenched into my body. My spear had been knocked from my hand and the strange creature that was centaur and kraken and spider threw me over my fellow soldiers into the sealed gates behind. I lay on the ground, my helmet turned and blocking some of my vision, unable to breathe. I might not have been destined to die in combat, but the Fates would be severing my thread just the same.
 

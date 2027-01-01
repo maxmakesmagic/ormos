@@ -61,7 +61,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 Here we are at the final step of "[Selecting *Eighth Edition*](/en/articles/selecting8e)": the basic land art. (The flavor text winners are going through editing, and we'll have them next week.)
+
+</div>
 
 For each of the five basic lands, you get to select four pieces of art from those provided. The four highest-scoring pieces will be those used in *Eighth Edition*. It's that simple.
 

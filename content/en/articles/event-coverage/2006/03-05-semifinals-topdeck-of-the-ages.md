@@ -43,7 +43,11 @@ archive_source:
   sha256: f6541ae90f8eea5524f11b86ebace6fef2795765becb0fa83527040fd6536bc1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 So I was playtesting…" said Olivier Ruel as he arrived at the table for his semifinal match. "Neither one of our decks won a game when we went second. I *really* hope I win this die roll."
+
+</div>
 
 ### Game 1
 

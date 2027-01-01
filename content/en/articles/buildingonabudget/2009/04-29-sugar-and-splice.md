@@ -114,7 +114,11 @@ render_recovery:
   - Blind Hunter
   occurrences: 247
 ---
+<div class="drop-cap">
+
 I've got a really exciting and Johnny-riffic Pauper deck to share with you this week. Before I get to that, though, I want to start by apologizing for [last week's article](/en/articles/buildingonabudget/2009/04-22-grindin). I had good intentions. I thought the deck was a budget alternative in Standard. One comment really rang through in the forums for me. A reader brought it to my attention that the deck is significantly weaker than a nearly identical list that runs Cryptic Command. I didn't know the addition of Cryptic Command would change the deck so dramatically. I played a few games with the deck after adding Cryptic Command and the deck was astronomically better.
+
+</div>
 
 My biggest goal when I took over this column was to create fun, original, and powerful decks without spending too much. You (the reader) deserve much better than a budget version of a popular pet deck. It's one thing to replace Cryptic Commands with other Counterspells in a control deck that plans to use it as a Counterspell 90% of the time. In the Grinding deck, the Command is an extremely important survival tool against the midrange decks. I don't want this column to provide bad deck lists of known decks.
 

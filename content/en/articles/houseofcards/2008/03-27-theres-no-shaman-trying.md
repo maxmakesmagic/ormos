@@ -797,7 +797,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to Shaman Week! It's kind of like two weeks ago, but with a different banner(et). Let me start this week's column by admitting that I had no idea what kind of puns I would use when I sat down. When I don't know what to do, my fallback for random theme weeks (and this week's theme was selected by Rainbow Knights' armourer) is to type the word in question into the Orb of Punsight (itself a non-hilarious, non-pun) and see what verbal misdemeanors it spits out. This is unlike my old process, whereby I sat around and played a one-man word association game, repeating the word (in this case "shaman") out loud until some hitherto hidden connection revealed itself. I abandoned the technique since there was potential for embarrassment when you chanted made-up words like "Meadowboon" with different intonations or inflections... alone... in the public library. As it turned out, the Orb wasn't much help, either. It seems that Mr. Rosewater beat me to the pun(ch) and I decided to borrow other parts of his article instead. Luckily, there was at least one unused "shaman" pun, so this article will thankfully not go untitled.
+
+</div>
 
 Since it's Shaman Week, I guess I ought to build some decks around Shamans. As with most of these creature-type theme weeks, I have a few options. I can put together some tribal decks or I can pick some creatures with the relevant subtype and build decks around them. I've already built my fair share of Shaman tribal decks (well, at least two), so I'm going to do the latter. Hold on to your britches.
 

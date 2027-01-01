@@ -52,7 +52,13 @@ render_recovery:
 ---
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/nac04/aBruce.jpg)*Jacob Bruce*This game was all about mana denial as Jacob Bruce used a second turn [Smother](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother) to remove his opponent's [Birds of Paradise](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) to see him miss a second land drop.
+![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/nac04/aBruce.jpg)*Jacob Bruce*
+
+<div class="drop-cap">
+
+This game was all about mana denial as Jacob Bruce used a second turn [Smother](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother) to remove his opponent's [Birds of Paradise](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) to see him miss a second land drop.
+
+</div>
 
 "I knew it! I read it in your eyes," boasted a satisfied Bruce. He played out a [Rotlung Reanimator](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rotlung+Reanimator) and then used a [Death Cloud](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Cloud) for one to destroy one of his opponent's now two lands, and a [Vine Trellis](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vine+Trellis) – setting him back to one mana yet again. Bruce himself did not suffer as much, as his [Rotlung Reanimator](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rotlung+Reanimator) left a 2/2 Zombie in its wake. 
 

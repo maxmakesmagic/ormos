@@ -75,7 +75,11 @@ render_recovery:
   - here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 [Nate Heiss](/en/authors/nateheiss) is a genius. I asked him to make this PDC combo deck that... wait, wait. I'm getting ahead of myself. 
+
+</div>
 
 ### Common Knowledge
 

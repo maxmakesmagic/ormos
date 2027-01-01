@@ -83,7 +83,11 @@ render_recovery:
   - click here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 One of the fun things about a core set, from the point of view of the person who does the Arcanas (that's me!) is that reprints provide an excuse to look back at interesting things we didn't have time or space to talk about when they actually happened.
+
+</div>
 
 Such is the case with Vedalken Entrancer, which is making a triumphant return in ***Magic** 2013* after not having been seen since its original appearance in *Ravnica: City of Guilds*.
 

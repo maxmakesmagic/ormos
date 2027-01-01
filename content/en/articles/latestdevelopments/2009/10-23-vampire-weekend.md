@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 As Mark Rosewater mentioned on [Monday](https://web.archive.org/web/20091023000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/61), I was part of the *Zendikar* Vampire team, which designed many of *Zendikar*'s Vampires and was responsible for the overall feel of the Vampires as a tribe. However, the Vampires also changed a lot in development. During that time, the *Zendikar* development team turned them from a pile of mechanics into a coherent group of cards that was fun to play. 
+
+</div>
 
 ![](https://i.ormos.uk/48/5b/485b4391fc52401737ab2af42ef7df58021d5cb6727a6063c873aa2ac08bdf04.jpg)  
 

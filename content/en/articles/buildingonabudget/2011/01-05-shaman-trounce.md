@@ -109,7 +109,11 @@ render_recovery:
   - Burrenton Forge-Tender
   occurrences: 186
 ---
+<div class="drop-cap">
+
 Welcome to 2011's first installation of Building on a Budget. It's no secret that Rage Forger is one of my favorite cards to have been printed in the last few years. Rage Forger is a card that hits for a lot of damage out of nowhere. It provides extraordinarily aggressive starts that are nigh impossible to outrace. 
+
+</div>
 
 ![](https://i.ormos.uk/9a/04/9a0431946f6281150322d1264db54d90f494dfa08cd3a80bc6800454ea41c290.jpg)
 

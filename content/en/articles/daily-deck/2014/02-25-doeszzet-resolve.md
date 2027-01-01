@@ -116,7 +116,11 @@ render_recovery:
   - Wear // Tear
   occurrences: 42
 ---
+<div class="drop-cap">
+
 Oddly enough, there aren't nearly enough cards in Standard that deal with both Pack Rat and Underworld Connections. At least, there aren't enough obvious ones. Sometimes you have to dig a little deeper and come out with something like Izzet Charm. 
+
+</div>
 
  ![Izzet Charm](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Izzet%20Charm&options=) 
 

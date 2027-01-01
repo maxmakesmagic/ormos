@@ -83,7 +83,11 @@ archive_source:
   template: contentful
   sha256: 07b15fb4fadf28ac4dfdbc5d7447af3f7e4dc591ca89c6d3c1c55eb13be669a7
 ---
+<div class="drop-cap">
+
 Welcome to Bloodthirst Week. This week we'll be exploring a mechanic of Ravnica's Gruul guild that found its way into the core set with ***Magic** 2012*. When I first heard the topic of the theme week I assumed I would write an article about what we look for in returning mechanics specifically in the core set. As I began to figure out what I wanted to write, it hit me: I'd already [written about it](/en/articles/makingmagic/2011/06-27-putting-on-a-core-set) a month ago. (Okay, it wasn't the whole column, but it was enough to make me rethink what I was going to write this week.)
+
+</div>
 
 As I thought more about returning mechanics, I found myself thinking about an important aspect of game design: resource management. Note that I'm not talking about the game mechanics of resource management, but the resource management of game mechanics. Just as gamers have to worry about the resources we as game designers give them, so too do game designers have to be careful with the resources they have available.
 

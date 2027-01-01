@@ -77,7 +77,13 @@ render_recovery:
   - Frogmite
   occurrences: 27
 ---
-![](https://i.ormos.uk/4e/b2/4eb2349438869c8eb5a89846954c6a70820a78ec81a25b8b4c9574b1b83f921b.jpg) Both of these players are on the bubble for Top 8- one more loss, and they don't play tomorrow. To say that Walls isn't confident would be a bit of an understatement.
+![](https://i.ormos.uk/4e/b2/4eb2349438869c8eb5a89846954c6a70820a78ec81a25b8b4c9574b1b83f921b.jpg)
+
+<div class="drop-cap">
+
+Both of these players are on the bubble for Top 8- one more loss, and they don't play tomorrow. To say that Walls isn't confident would be a bit of an understatement.
+
+</div>
 
 Walls- "He's got three Spikeshot Goblins and I've got three Molten Rains, so it's evenly matched."
 

@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 15
 ---
+<div class="drop-cap">
+
 Two weeks ago, I wrote an article about [building mana bases](https://web.archive.org/web/20140318000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/rc/289)—and then challenged all of you to put this knowledge into action and send me your best decks of three (or more) colors. And what a sight! This colorful smorgasbord made for a nice break from several of the more devotion-heavy decks that have risen in popularity recently. 
+
+</div>
 
 A lot of the decks were more midrange or control focused, which makes sense: those are the decks where three-color mana bases are a bit easier to make work, since you have more time to develop them. (Be sure to check out the honorable mentions at the end of the article for some of the most interesting ones!)
 

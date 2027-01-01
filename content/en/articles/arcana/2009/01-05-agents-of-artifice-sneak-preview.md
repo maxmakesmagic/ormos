@@ -70,7 +70,11 @@ archive_source:
   sha256: 0624075d55c9727c4ba43f731e474c0d360c036cb8aac04ce005480c76d0a708
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back! We missed you.
+
+</div>
 
 ...okay, with the sappy stuff out of the way, we've got a treat for lovers of the written word. As you may know, Ari Marmell's novel *Agents of Artifice*, the first planeswalker novel, will be released on January 27, 2009 (its ISBN is 978-0786951345 if you want to order it!). It stars [Jace Beleren](https://web.archive.org/web/20090105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren), [Liliana Vess](https://web.archive.org/web/20090105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess), and [Tezzeret the Seeker](https://web.archive.org/web/20090105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tezzeret+the+Seeker).
 

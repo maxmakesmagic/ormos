@@ -68,7 +68,11 @@ archive_source:
   sha256: a23bfa07c59dcbbfa6f3662bdef8651ea767866d8a872860ef4ffd70d483ac23
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Block Constructed has historically been a portent of things to come in Standard.
+
+</div>
 
 The format typically doesn't get a whole lot of love in most circles, since the full block is only available for a few short months before a shiny new block with fancy new toys comes into town. The card pool is smaller than Standard, which leads to solved formats. Generally a block can be fully explored in Constructed pretty quickly. Adding in another block or two plus a main set, obviously, changes that math.
 

@@ -172,7 +172,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Legacy in its modern form was created in September of 2004, when it received its own banned list for the first time. The first Legacy Grand Prix took place in Philadelphia in November of 2005, with 495 players in attendance. Since that first Grand Prix, Legacy has become more and more popular. Legacy Grand Prix attendance has skyrocketed, culminating last year in the 2,227-player [Grand Prix Madrid](/en/events/2010/gpmad10/muller-magical-in-madrid), the largest tournament in **Magic** history. Independent tournament organizers have taken to it as well, with events like the StarCityGames.com Opens featuring the format. There are also a large amount of smaller Legacy tournaments run at stores around the world. It's clear that Legacy has hit a nerve with the **Magic**-playing public.
+
+</div>
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/d8/71/d87116f17889edb73db35b94e7467db32def162c7e6b133596208541346bd90c.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Drafting chairs at the 2,227-player Legacy-format GP Madrid</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 

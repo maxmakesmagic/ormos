@@ -75,7 +75,11 @@ archive_source:
   sha256: 4b4f67242c16ed6baecbc6a429ccfa829df286ef1b2e307d1d952da01b40e65a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You know what's better than one? Two.
+
+</div>
 
 ![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/daily/ct/ct262_ytjnscqd1k.jpg)
 

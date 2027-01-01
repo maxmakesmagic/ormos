@@ -76,7 +76,11 @@ archive_source:
   sha256: 35dea6997f04bf30ff4c57ea10de3a207bcecb174b8a0dd08cd22a6362ea79ed
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You've drafted your two packs of *Shards of Alara* and you've got a pretty solid Naya deck with a green-white base and the potential to splash a [Bant Charm](https://web.archive.org/web/20090217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bant+Charm).
+
+</div>
 
 ![Wild Nacatl](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wild+Nacatl)
 

@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Flashback is one of my favorite mechanics of all time. Why? Because I'm a guy who loves value. When I play **Magic**, I want everything to matter. I don't want my spells to stop being relevant after I cast them. What do I look like, some wasteful burn player? It's not fair to use a card halfway and discard it forever; I want to use every part of the buffalo.
+
+</div>
 
 Flashback does just that. Not only will I cast my spell the first time around, but I'm going to cast it again and give my opponent a tour of Valuetown. Still, I feel like there's a way I could accrue even more value with my flashback spells. 
 

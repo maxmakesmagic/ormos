@@ -63,7 +63,11 @@ render_recovery: []
 ---
 ### Introduction
 
+<div class="drop-cap">
+
 The *Alara Reborn* Prerelease is just a couple of days away, and I am super excited about it. Let me let you in on a little secret about *Alara Reborn* ... I *love* this set. I've been pushing the idea of an "all-gold set" around here for years (though, oddly, no one ever thinks I'm serious when I say these things), and when it finally got the green light, I was privileged enough to be right at the heart of it. I've got my grubby little fingerprints all over its cards; it's certainly the Gottliebiest set to date (though, make no mistake, it's quite Forsythey, Jansonesque, and Tinsmanic as well). I'm immensely proud of it, and I can't wait for you folks to play with it.
+
+</div>
 
 But before the [Prerelease](https://web.archive.org/web/20090422000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prereleases) rolls around (I'll be at the Seattle event at Safeco Field), I get to roll up my sleeves and be the **Magic** mechanic, tightening the pipes and flushing out the valves to keep the inner workings of the game running smoothly. That means updates to the Oracle card database, as well as the Comprehensive Rules.
 

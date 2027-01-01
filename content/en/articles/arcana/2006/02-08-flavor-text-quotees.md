@@ -145,7 +145,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 If you had some way to interview your average shopkeep of Ravnica, you'd have your ear talked off with some outlandish tales. Many pieces of **Magic** flavor text take the form of quotes attributed to some of these everyday citizens. With some dedicated flavor-hunting you can string together quite a body of quotes from individual characters in the setting.
+
+</div>
 
 Or you can just read today's Arcana.
 

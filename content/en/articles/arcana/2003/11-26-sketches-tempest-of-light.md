@@ -113,7 +113,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20080520181337/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:). This week we look at white's instant-speed [Tranquility](https://web.archive.org/web/20031126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tranquility) from *Mirrodin*, **[Tempest of Light](https://web.archive.org/web/20031126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempest+of+Light)**. The piece was painted by Wayne England.
+
+</div>
 
 ### 1\. Art Description
 

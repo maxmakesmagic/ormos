@@ -71,7 +71,11 @@ archive_source:
   sha256: 7415ac9795e27ab8706289cfbd6c1aa2e16c65815ad61d138134f5e82d045614
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Greg Staples's Captain's Call from the [***Magic** 2013*](https://web.archive.org/web/20120615000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2013) set. Enjoy.
+
+</div>
 
 <table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/bc/2a/bc2ab2bb8560066d2b904e3853dd2a916e482621c2ed6bc52b978d3602b0c4f4.jpg">&#10;							<img alt="Captain's Call" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/995_thumb.jpg"></a>&#10;					</td>&#10;					<td> </td>&#10;					<td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/tcg/products/m13/nemt85ezj9_en.jpg"><br></td>&#10;				</tr></tbody></table>
 

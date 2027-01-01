@@ -68,7 +68,11 @@ archive_source:
   sha256: 559dcb6c32ccf27f56fa1bd09b6a2d3441e1e20f0c74a8fe87f3015b3223c2a6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today, I’m super excited to announce a new project from Wizards of the Coast’s digital studio: **Magic Online** Buddy featuring everybody's new **Magic** friend: Planey!
+
+</div>
 
 ![](https://i.ormos.uk/1d/82/1d825968dacdf1e1795217593f705ef45de13f0b953d6daad6ec2545b805992f.jpg) 
 

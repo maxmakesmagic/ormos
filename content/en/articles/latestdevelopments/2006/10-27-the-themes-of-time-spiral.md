@@ -402,7 +402,11 @@ render_recovery:
 > *"So, I hear they're releasing a set full of all the old mechanics just thrown together. I wonder how that's going to play. Probably like crap, like a bunch of somebody's old cards all shuffled together."*  
 >  —people, upon hearing of *Time Spiral*'s theme
 
+<div class="drop-cap">
+
 Oh, people, how little credit you give us sometimes.
+
+</div>
 
 ![Saltcrusted_Steppe](https://i.ormos.uk/a1/e3/a1e3e724d7183177586440391d395bff40758f2b07964bd09684eae3b8478737.jpg) We knew from the very earliest days of design that, while we wanted the initial vibe of the set, even down to the level of when players were thumbing through cards from booster packs, to be "temporal chaos world" where anything can and did happen, there needed to be some underlying structure to guide gameplay. Themes were woven in. Keywords were pigeon-holed in specific colors. Helper cards were created to empower certain strategies. And when the salty, apocalyptic dust settled, it all worked out.
 

@@ -89,7 +89,13 @@ render_recovery:
 ---
 ### Game 1
 
-![](https://i.ormos.uk/d6/a4/d6a4fb7ac0143dcdd92a8ae1ae1fcc38465b69f8115749af2e1b03ab0a0d42c5.jpg) Before the match started, Jelger paid respect to the deck Bruno is playing; he stated that it's the best deck in the top-8. Bruno won the toss and decided to play.
+![](https://i.ormos.uk/d6/a4/d6a4fb7ac0143dcdd92a8ae1ae1fcc38465b69f8115749af2e1b03ab0a0d42c5.jpg)
+
+<div class="drop-cap">
+
+Before the match started, Jelger paid respect to the deck Bruno is playing; he stated that it's the best deck in the top-8. Bruno won the toss and decided to play.
+
+</div>
 
 Jelger started with a Silver Myr. Bruno reacted with a Lumengrid Sentinel. The Sentinel tapped the Myr, but Jelger played a Needlebug as an instant. Both the mentioned creatures attacked and score was 19 Jelger, 18 Bruno.
 

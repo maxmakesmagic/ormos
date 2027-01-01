@@ -60,7 +60,11 @@ archive_source:
   sha256: 5ae35219b93bd9e30b983c0d241afd16c17166da29f6e7b8e87235619131fa32
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Kathleen, Graham, and Cameron team up to face Xenagos in the epic conclusion to the Hero's Path! 
+
+</div>
 
 Talk about this series on Twitter with the [#FridayNightsMTG](#) hashtag and be sure to follow [@loadingreadyrun!](#) 
 

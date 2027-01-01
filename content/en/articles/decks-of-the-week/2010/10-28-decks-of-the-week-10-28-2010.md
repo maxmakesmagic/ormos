@@ -52,7 +52,11 @@ render_recovery: []
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;&#10;&#10;&#10;&#10;&#10;<div id="storelocatorsearchbox438915790">&#10;    <img src="https://i.ormos.uk/c9/e4/c9e41ee7d109d164834d47223df87b017e93a0965ad3d739cbd986da58a03fab.png">&#10;    <div>Find a Game Day Near You!</div>&#10;    <div>Find a Game Day Near You!</div>&#10;    <img src="https://i.ormos.uk/aa/2d/aa2d856b8b1852be77c7f1ab5a2a8d77bb1a0a6905da307d9b4e020d21db0d65.png">&#10;    <div id="storelocatorinput438915790">&#10;        &#10;        <div id="storelocatorsearchbutton438915790"></div>&#10;    </div>&#10;</div>&#10;&#10;&#10;&#10;<div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Do you have your deck list ready for *Scars of Mirrodin* Game Day this weekend? The new set is now on **Magic Online**, so check out the Standard events below for deck list ideas and then head to a local WPN location for [Game Day](/en/events/2009/gameday-facts/world-wide-game-day). If drafting is more your style, you can see winning strategies from Grand Prix–Toronto as well as a half-dozen qualifiers for Pro Tour–Paris. 
+
+</div>
 
 *   **Grand Prix–Toronto (Scars of Mirrodin Booster Draft)**
 

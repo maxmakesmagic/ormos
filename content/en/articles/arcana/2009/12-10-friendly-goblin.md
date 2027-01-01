@@ -70,7 +70,11 @@ archive_source:
   sha256: 1b2c5747369282ce5b02d916e7bb0b6875abb71466b8a49ccbf2fba2aa004945
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When the ***Magic** 2010* rules changes came around, one of the things the rules gurus wanted to do was to clean up "Bands with other". Here's how it originally worked in *Legends*:
+
+</div>
 
 ![](https://i.ormos.uk/60/79/6079e8205717ef19a82f08055591f8ba07439926e5b40906316de271d09cba46.jpg) 
 

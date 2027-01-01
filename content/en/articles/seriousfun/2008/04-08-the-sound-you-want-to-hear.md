@@ -84,7 +84,11 @@ archive_source:
   sha256: 0868c5dd825e3205f7630b738513030f27fbedcb93247d525f18f88ad9de4533
 render_recovery: []
 ---
+<div class="drop-cap">
+
 W*hack*. 
+
+</div>
 
 That's the sound you wanna hear when you're playing a card in multiplayer—the hard, meaty sound of a blow hitting home. What fun is it to drop a card if you're not going to rip someone to shreds? 
 

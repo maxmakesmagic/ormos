@@ -618,7 +618,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 I remember when Buried Alive was first printed in *Weatherlight*. I had an exciting idea for a deck and I hurriedly threw it together for a tournament at Neutral Ground. My first round opponent had seen me scrambling about for cards and was trying to puzzle out what heinous combo I had stumbled across. He badgered me with questions but I wasn't going to tell him—especially when I looked at my hand and saw the turn-five kill awaiting me. He was going to have to wait and see the deck in action.
+
+</div>
 
 ![Spirit of the Night](https://i.ormos.uk/8f/d9/8fd9e1c2eb352ea23317fc7231a6538effe669fc62836cf3e25421b2a9fb1b8b.jpg)
 

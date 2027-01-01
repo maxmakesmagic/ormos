@@ -79,7 +79,11 @@ render_recovery:
   - Moonhold
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Mike Dringenberg's **[Moonhold](https://web.archive.org/web/20081226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonhold)** from the *Eventide* set. Enjoy.
+
+</div>
 
   
 

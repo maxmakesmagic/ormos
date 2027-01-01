@@ -83,7 +83,11 @@ render_recovery:
   - Windrider Eel
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Let's talk for a moment about the *Rise of the Eldrazi* card Knight of Cliffhaven. For those of you who haven't committed it to memory, here it is again.
+
+</div>
 
 ![](https://i.ormos.uk/fd/93/fd93e164bfa8b92a4f1cf040c441ea670f4b19384651062ab42b4c3239350595.jpg) 
 

@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Every week, I sit down to build a new deck, and one of the first cards I think about is [Necrotic Ooze](https://web.archive.org/web/20120606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necrotic+Ooze). I've made a few Standard decks that include the card, but they all include hard-to-acquire rares like [Griselbrand](https://web.archive.org/web/20120606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand) and [Liliana of the Veil](https://web.archive.org/web/20120606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil). This past week, I've been fooling around with a [Necrotic Ooze](https://web.archive.org/web/20120606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necrotic+Ooze) deck for Modern. The deck can be acquired fairly easily and it has been performing very well in heads-up queues and the tournament practice room. I'd like to share my current list and give an in-depth explanation of the card choices.
+
+</div>
 
 ![](https://i.ormos.uk/9a/75/9a75c77ae52ce361fd0a677c953b27bbc69627d9765deb4f97a6c5f448f456d1.jpg)
 

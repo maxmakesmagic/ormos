@@ -76,7 +76,11 @@ archive_source:
   sha256: ca55c8efe1bdce812f32214268afaaab5f2468a8f3646bbac85f95cd1bd04e7c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's been an interesting week on the limited front. We've had another limited GP over in [Hong Kong](/en/articles/event-coverage/undated/live-coverage-of-2004-grand-prix-hong-kong-2). I like following coverage of events like that as much as everyone else and there were some interesting articles that covered sealed deck builds and drafts. I encourage you to check it out if you haven't already.
+
+</div>
 
 As I write this everyone is still waiting for *Darksteel* to arrive on ***Magic** Online*. Hopefully by the time this article is up there will be some sort of resolution. Drafting *Invasion-Planeshift-Apocalypse* with multi-coloured cards is a nice change of pace but I'm looking forward to getting some more practice with *Darksteel*. Most of my drafting is done online these days due to commitments at home, but we have a Grand Prix of our own coming up in England soon ([GP Birmingham on March 27th & 28th](/en/events/2004/birmingham04/grand-prix-birmingham)) so I'd like to get some more *Darksteel* practice in before then.
 

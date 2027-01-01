@@ -284,7 +284,13 @@ render_recovery:
   - Relic Bane
   occurrences: 1
 ---
-![](https://i.ormos.uk/48/a3/48a329aefac6853d19bd01ec7173ee76ec35bc19e35215bf38b13cf332c75f47.jpg) The common consensus going into today's draft was that Anton Jonsson was the favorite to walk away with the championship trophy. This is his third Pro Tour Top 8, and he's considered one of Europe's top players. Combine this talent with the practice of countless Magic Online drafts, and you've got a formula for success. If Jonsson was the favorite before the boosters were opened, he's definitely the player expected to win it all after the decks were drafted. His deck contains three bombs in Pentavus, Platinum Angel and Megatog, and has plenty of power in between.
+![](https://i.ormos.uk/48/a3/48a329aefac6853d19bd01ec7173ee76ec35bc19e35215bf38b13cf332c75f47.jpg)
+
+<div class="drop-cap">
+
+The common consensus going into today's draft was that Anton Jonsson was the favorite to walk away with the championship trophy. This is his third Pro Tour Top 8, and he's considered one of Europe's top players. Combine this talent with the practice of countless Magic Online drafts, and you've got a formula for success. If Jonsson was the favorite before the boosters were opened, he's definitely the player expected to win it all after the decks were drafted. His deck contains three bombs in Pentavus, Platinum Angel and Megatog, and has plenty of power in between.
+
+</div>
 
 Osamu Fujita is one match away from the finals, a place he knows all too well. Fujita is highly regarded in Japan, but has been nicknamed a "Silver Collector" due to the fact that he often reaches the finals of major events, but has yet to win one. Today is his chance not only to pull it off, but also to become the first Japanese Magic player to win a Pro Tour. 
 

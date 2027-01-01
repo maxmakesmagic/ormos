@@ -60,7 +60,11 @@ archive_source:
   sha256: 4c294077a73f4108e7863f9545ea833b5511b1e3d2953ecf8a98578dbf11dc4a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Alittle over a year ago, I ran my [first Nuts & Bolts column](/en/articles/makingmagic/2009/01-12-nuts-bolts-card-codes) (on card codes for those that might not have read it). The idea behind it was that there is a lot of minutiae that goes into design and that part of understanding the process is learning about all the little things we do. At the end of the column I asked if you all wanted to see more of this kind of thing and the response was an overwhelming "yes, but no too often." So I present my 2010 Nuts & Bolts column. For today I've chosen the topic of Design Skeletons.
+
+</div>
 
 ### Design Skeletons in the Closet
 

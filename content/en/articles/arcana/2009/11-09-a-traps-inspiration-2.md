@@ -60,7 +60,11 @@ archive_source:
   sha256: 9b30f4aeb0342f6816290a7d6ade622a212a19f1b0f65387418e369b49fd6fcc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Z*endikar* wasn't the first appearance of traps in **Magic**. A quick Gatherer search will reveal the existence of [Traproot Kami](https://web.archive.org/web/20091109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traproot+Kami)s and [Trapjaw Kelpie](https://web.archive.org/web/20091109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trapjaw+Kelpie)s, and Trappers of the [Ballynock Trapper](https://web.archive.org/web/20091109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ballynock%2BTrapper), [Benalish Trapper](https://web.archive.org/web/20091109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Benalish%2BTrapper), [Dauthi Trapper](https://web.archive.org/web/20091109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dauthi%2BTrapper), and [Rathi Trapper](https://web.archive.org/web/20091109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rathi%2BTrapper) varieties. There are even [Giant Trap Door Spider](https://web.archive.org/web/20091109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Trap+Door+Spider)s and, if you squint, [Kongming's Contraptions](https://web.archive.org/web/20091109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kongming%2527s%2BContraptions) and [Extraplanar Lens](https://web.archive.org/web/20091109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Extraplanar%2BLens)es to look out for.
+
+</div>
 
 But there's one pre-*Zendikar* trap that has a striking similarity to the deadly peril that awaits adventurers in the latest set. Can you think of what it is?
 

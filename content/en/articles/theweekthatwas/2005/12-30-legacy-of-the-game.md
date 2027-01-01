@@ -80,7 +80,11 @@ Nothing is as much fun as getting it right. Usually I wait until after a tournam
 
 The potential Hall of Famer sweated all week that he would look bad come the GP, but ended up coming within one game of winning the whole thing. I think maybe the added pressure sharpened his skills and pushed him to do better than he might have otherwise. I am currently accepting pre-Tournament interview 'applications' for the 2006 season.
 
+<div class="drop-cap">
+
 This past weekend saw [Grand Prix action](/en/articles/feature/2005/11-05-triple-your-extended-pleasure) on three different continents. We had a relative unknown conquer Australia, a World Champion dominate Europe, and a rising star shine brightest among a constellation of Japan's biggest names. If you want Extended tech, you have four tip-top Top 8s to draw upon over the past two weekends -- whether your tastes run toward Tog, Madness Tog, or the way-out [Seismic Assault](https://web.archive.org/web/20051230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seismic+Assault) deck from Japan. 
+
+</div>
 
 Of course, none of that tech will do you much good if you are heading to Philadelphia for this weekend's North American Grand Prix. Legacy is the format on tap for Saturday, marking the first time that an Eternal format has been a part of the Pro Tour since the 1996 Type 1 Pro Tour in Dallas. It is going to be a relatively unexplored format that has seen little high-profile action, caught between the allure of Vintage and the necessity of Standard and Extended. For those of you unable to make the trip to Philly, there will be another Legacy Grand Prix in Lille, France on Dec. 17-18.
 

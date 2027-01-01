@@ -510,7 +510,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Ninja Week. Right. Is this some kind of sick joke, Scott? Rub my nose in it, huh? I guess I can't blame you. And I guess I deserve it. But if I'm going to be taunted like this, then I'm not going to toe the company line. You, the reader, come to me because you know I shovel what no one else will: Pure, military-grade truth. Everyone else is swimming in a heated, Olympic-size pool of propaganda. Or should I call it Rosewaterganda? The spin doctors at Wizards of the Coast put Mother Theresa's spin doctors to shame. Well, start casting the made-for-CourtTV biopic of *Whistleblower: The Mark Gottlieb Story: Power, Fame, and Ninjas: An American Tragedy*, because my very loud silence is finally over.
+
+</div>
 
 <table><tbody><tr><td>&#10;<h3><i>You know I shovel what no one else will…</i></h3>&#10;</td></tr>&#10;</tbody></table>
 

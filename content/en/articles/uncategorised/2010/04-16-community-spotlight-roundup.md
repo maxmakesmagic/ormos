@@ -55,7 +55,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 We have three things that we think are Community Spotlight-worthy this week. And we don't feel like choosing between them or making them fight to the death for our amusement, so we're just going to give you all three. You're *welcome*.
+
+</div>
 
 ### *Rise of the Eldrazi* R&D Chat
 

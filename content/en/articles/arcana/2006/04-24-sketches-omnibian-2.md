@@ -60,7 +60,11 @@ archive_source:
   sha256: c2b2424a34c99c1f5acde7ba100af123bc7d96959cdfd274c6fb3bdeeaf6e2d6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20060424000000/http://archive.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! Today we take a look at a new goodie from *Dissension* in [Omnibian](https://web.archive.org/web/20060424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omnibian). But first, some background on the artist, Jim Nelson.
+
+</div>
 
 [Belltower Sphinx](https://web.archive.org/web/20060424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Belltower%2BSphinx)
 

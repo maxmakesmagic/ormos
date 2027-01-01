@@ -60,7 +60,11 @@ render_recovery:
 amp;amp;auto\_play=falseamp;start\_volume=25"/> '; orb = orb.replace('orbject','object'); $('videowrapper').replace(orb); });  
  -->![](https://i.ormos.uk/64/9d/649d9fa016004a27853abc2ff5818f0ae55224daba9b82a1254f15182181f245.jpg)  
 
+<div class="drop-cap">
+
 Armed with only a single bye, Ryo Nakada fought his way through nearly 1800 players to emerge a champion. Playing a tweaked version of the White Weenie deck that put Ben Stark in the Top 4 of Grand Prix Dallas he swept Day 1 with a perfect 9-0 record, and didn't take a loss until Round 12. His opponent? Fellow finalist Shota Takao. Takao had been turning heads all weekend with his Esper Humans deck, and led the field into the Top 8.
+
+</div>
 
 Standard looked to be quite healthy as a variety of decks were on display. Mono-Blue Devotion, Mono-Red and Boros devotion decks, Control decks both Esper and Blue-White, and Black-based midrange decks, whether mono-colored or Black-White. That diversity was on display in the Top 8 as well. As the quarterfinals began, eyes were on the two big names, 2011 World Champion Junya Iyanaga and former Player of the Year Shouta Yasooka. Both of them fell to Takao's Esper Humans. Meanwhile on the other side of the bracket, Nakada swept Keisuke Sato's Colossal Gruul deck and scored a thrilling last-second victory against Hajime Nakashima's Mono-Blue Devotion.
 

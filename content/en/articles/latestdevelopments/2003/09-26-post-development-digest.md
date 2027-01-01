@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ## Stories from the Making of Mirrodin
 
+<div class="drop-cap">
+
 As I was trying to figure out what to write my column about this week, I was reviewing the *Mirrodin* file and reminding myself of interesting anecdotes from our development work last fall and winter. I kept accumulating stories that I thought would be fun to tell, but none of them seemed worthy of an entire article. Here, therefore, are three completely unconnected tales from the trenches of *Mirrodin* development.
+
+</div>
 
 ### How Many Thumbs Do Goblins Have, Anyway?
 

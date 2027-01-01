@@ -98,7 +98,11 @@ render_recovery:
   - Library of Alexandria
   occurrences: 1
 ---
+<div class="drop-cap">
+
  *Planar Chaos* previews are afoot, so to kick things off from my end, here's a rundown of the members of the development team:
+
+</div>
 
 ![](https://i.ormos.uk/b4/cb/b4cb1dbc8b6ce71bfe038cb69426ccfbcc17b7781c40cd762bbfe20c243502e3.jpg) **Devin Low** – *Planar Chaos* marked Devin's first stint as lead developer of a set—and he did such a bang-up job that he was given the lead on the next upcoming large set, codenamed "Peanut." *Planar Chaos* was no day in the park for development; not only was it designed by Bill Rose, the department Vice President and Devin's *boss's* boss's boss, but all the color pie shenanigans enacted in the set posed challenges that developers never had to deal with before — I distinctly remember Devin, after a long, grueling meeting about exactly where each ability would end up in PC's version of the pie, lamenting, "I hope I'm not overseeing the downfall of **Magic**." Granted, he was kidding (he's a kidder, that one), but that statement reflects the stress that *Planar Chaos* caused us. Did it work? Was it worth the trouble? Yes and yes. I'm sure you'll agree when you open your first packs next weekend that all the crazy shiftin' going on makes for great fun, and that the more things change, the more they actually stay the same. But enough about Devin...
 

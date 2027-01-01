@@ -59,7 +59,11 @@ archive_source:
   sha256: 16c0cdb6506e8eb039e7ef633726c12cccfb1f2ab373841f6f4137cc24ef456b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Adam Rex's **[Oona, Queen of the Fae](https://web.archive.org/web/20080627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oona%2C+Queen+of+the+Fae)** from the *Shadowmoor* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/07/29/07299ab401ef1d5ccf4c3e6d7c00003f8e69a0161d252bcb5d72ee8d8566e4a4.jpg)
 

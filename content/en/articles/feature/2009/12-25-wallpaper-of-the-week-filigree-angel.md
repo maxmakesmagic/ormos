@@ -62,7 +62,11 @@ render_recovery: []
 ---
 *This article originally ran on May 22, 2009.*
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Richard Whitters's [Filigree Angel](https://web.archive.org/web/20091225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Filigree+Angel) from *Alara Reborn*. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/49/64/4964857432909651659349c0a0732fbcb3fa37445b5003ac8350ef5a7037f53d.jpg)
 

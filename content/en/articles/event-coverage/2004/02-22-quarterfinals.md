@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/14/b2/14b2ce837118a7345624a45402328d67e837b300ae06b70689d60ddc1e3785f4.jpg)
 
+<div class="drop-cap">
+
 Dirk Hein is no stranger to Grand Prix Top Eights. He had one in Munich just last season, in Limited as well. Gundersen is the last undefeated player of the tournament storming through the Swiss to end the fifteen rounds with an amazing forty points.
+
+</div>
 
 ### Game 1
 

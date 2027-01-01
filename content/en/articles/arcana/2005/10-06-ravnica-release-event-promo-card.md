@@ -79,7 +79,11 @@ archive_source:
   sha256: a28b377122f75456c4d5eee1a2618a4fd079beadbf6a0b67e0d87b9fc6d5fc81
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you attend this weekend's [*Ravnica* Release Events](https://web.archive.org/web/20051006000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/release), you'll get a special, promotional, premium **[Dimir Guildmage](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Guildmage)**:
+
+</div>
 
 <table><tbody><tr><td><img alt="Dimir Guildmage - Release Event Promo" src="https://i.ormos.uk/05/bc/05bcdb7a47f702794dd292cebbad188f16bfbc6a168e48d5a2dc61421ad1b4aa.jpg"></td><td></td><td><img alt="Dimir Guildmage - Release Event Promo" src="https://i.ormos.uk/66/bf/66bf0b74acccbd561bdcc84ed16192758633e3b37abf8400cdea8755a433c9f5.jpg"></td></tr></tbody></table>
 

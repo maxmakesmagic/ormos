@@ -67,7 +67,11 @@ render_recovery:
   - Banshee's Blade
   occurrences: 10
 ---
+<div class="drop-cap">
+
 Sam is England's top pro player with over 30 pro point. Stefano has been to a number of pro tours
+
+</div>
 
 ### Game 1
 

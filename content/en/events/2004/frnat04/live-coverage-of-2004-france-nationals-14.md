@@ -384,7 +384,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/49/d7/49d7243884fe13702cf80ac6549f3a59dbd34643e08ed379cbe180c1aee652ca.jpg)
 
+<div class="drop-cap">
+
 Leading the field at 9-1 after defeating Alexandre Peset last round, Damien needs only a draw to make sure of top eight. Steven was two points back at 8-1-1, needing a win in either of his last two rounds. Damien is playing Big Red, and Steven is playing Affinity
+
+</div>
 
 ### Game 1
 

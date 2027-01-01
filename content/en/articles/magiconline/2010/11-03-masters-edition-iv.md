@@ -69,7 +69,11 @@ Available only on **Magic Online**, *Masters Edition IV* features 269 cards with
 
 *Masters Edition IV* includes 12 land, 80 common, 72 uncommon, 105 rare cards and is not redeemable.
 
+<div class="drop-cap">
+
 M*asters Edition IV* is a **Magic Online**-exclusive set composed entirely of cards originally printed in previous **Magic: The Gathering** sets, including *Antiquities, Arabian Nights, Ice Age, Legends, Limited (Alpha), Portal, Portal Second Age, The Dark,* and more! All cards will appear with their original artwork and original-style card frames.
+
+</div>
 
 The set goes on sale in **Magic Online** beginning January 10 and will be available for a limited time. 
 

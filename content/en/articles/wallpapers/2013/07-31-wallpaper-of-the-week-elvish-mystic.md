@@ -52,7 +52,11 @@ archive_source:
   sha256: d574bef055f4b91099e070c5a76a0930e1b5fcf86f0f7de555f1ca7d503d5709
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Westley Burt's [Elvish Mystic](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic). Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="Elvish Mystic" src="https://i.ormos.uk/39/73/397395d223c15c12060028d67163f5f5cdd25ac4d252273e42bdc98bd88ae2aa.jpg"></td>&#10;			<td> </td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

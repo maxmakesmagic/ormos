@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 3d2290ae228eccc954ebefeab50c8233ed17d1efd13981b2fea937854a089d85
 ---
+<div class="drop-cap">
+
 What's the opposite of a theme? Explosives, maybe. Instead of a unifying element to draw all the parts of a column together, today I set a bunch of trinitrotoluene in the middle of Savor the Flavor and elbow the plunger. Put on your safety goggles and step behind the explosion-proof screen, friends, because here come a bunch of random flavor-related stories from *Shards of Alara* and beyond.
+
+</div>
 
 Toughness Rangers
 

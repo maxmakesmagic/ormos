@@ -583,7 +583,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello everyone, and welcome to the first *Morningtide*-online edition of Building on a Budget! As you may remember from [some weeks ago](/en/articles/buildingonabudget/2008/02-06-the-five-lost-tribes-of-morningtide), I designed five decks, each pertaining to one of the "lost tribes" of *Morningtide*! I held a poll to see which deck you'd like to see evolved, and the winner was the Assassin deck!
+
+</div>
 
 <table><tbody><tr><td colspan="3"><b>Which deck would you most like to see me evolve in a future column? </b></td>&#10;</tr>&#10;<tr><td>Assassins (The Silent Killers)</td>&#10;<td>2924</td>&#10;<td>25.5%</td>&#10;</tr>&#10;<tr><td>Knights (Good Knight to You)</td>&#10;<td>2578</td>&#10;<td>22.5%</td>&#10;</tr>&#10;<tr><td>Druids (Land Grab)</td>&#10;<td>2516</td>&#10;<td>22.0%</td>&#10;</tr>&#10;<tr><td>Archers (What Goes Up...)</td>&#10;<td>1986</td>&#10;<td>17.3%</td>&#10;</tr>&#10;<tr><td>Clerics (Prevent This!)</td>&#10;<td>1446</td>&#10;<td>12.6%</td>&#10;</tr>&#10;<tr><td><b>Total</b></td>&#10;<td><b>11450</b></td>&#10;<td><b>100.0%</b></td>&#10;</tr>&#10;</tbody></table>
 

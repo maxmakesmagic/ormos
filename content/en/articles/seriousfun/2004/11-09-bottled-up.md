@@ -80,7 +80,11 @@ render_recovery: []
 
 *In non-**Magic**-related news: I won my local election. So despite my frequent strategic analyses to the contrary, I guess you really can mix politics with multiplayer **Magic**. My bad.*
 
+<div class="drop-cap">
+
 *Unhinged* offers cards that do occasionally atrocious things, just for the sake of having a bit of fun. For example:
+
+</div>
 
 ![World-Bottling Kit](https://i.ormos.uk/42/49/424967e9d20cddba15cbc939f1f4adf9b542f10354bafd69c5e04f836b82988e.jpg)
 

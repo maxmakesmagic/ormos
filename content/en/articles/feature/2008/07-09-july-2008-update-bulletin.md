@@ -61,7 +61,11 @@ archive_source:
   sha256: 5b66417a2c4e6d48485fb5ab26b37827253a30199c5dde815e62822c496393e4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's that time again! Each time a Prerelease rolls around, we implement updates to the Comprehensive Rules and the Oracle card database.
+
+</div>
 
 These updates happen *only* when a new set is released, so corrections or improvements that have come to our attention over the past few months are being implemented now. In addition, some rules changes are necessary to make the new cards work.
 

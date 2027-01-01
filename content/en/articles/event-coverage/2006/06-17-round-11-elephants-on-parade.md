@@ -43,7 +43,11 @@ archive_source:
   sha256: ad3396da856593a40db37d7e14c2ebf471969bdf24a3bbb4190bf7e4be164442
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Jack L. Stanton is one of those pieces of ancient Pro Tour history that few people know about. A former reporter for The Sideboard from waaaay back in the day, he's met Zak Dolan and perhaps every World Champion at one time or another - and is willing to regale those patient enough to listen to him with hours of tales about forgotten people and deeds of **Magic**'s yesteryear. That's why it's somewhat surprising to find Jack, Steve Jarvis, and Alex Sittner sitting at table two here in Charleston, especially this late in the tournament. Everybody knows the old guard can no longer play and expect to win, right? ![](https://i.ormos.uk/76/ec/76ec8c4c39c7747578bf7149afa67038e64f478c77faf618a357e2de2ff7ecb8.jpg)*C'mon Ant, it's not that bad.*
+
+</div>
 
 Antonino De Rosa, Alex Lieberman, and Ken Ho are out to prove just that. De Rosa is coming directly off of a win at Grand Prix-Toronto, Lieberman is one of the best new American pros to hit the scene in some time, and Ken Ho… well, Ken Ho holds a Pro Tour and a Grand Prix title from a few years ago. When asked if Ken Ho was the least remembered of the modern-era Pro Tour winners, Ken responded, "Hey, I've forgotten about me. I'm a different man these days."
 

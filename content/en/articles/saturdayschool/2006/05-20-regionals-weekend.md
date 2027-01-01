@@ -382,7 +382,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Send your rules questions to Level Four Judge John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20070911015239/http://www.wizards.com/default.asp?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20070810030042/http://www.wizards.com/default.asp?x=mtgcom/satschoolarchive).
+
+</div>
 
 * * *
 

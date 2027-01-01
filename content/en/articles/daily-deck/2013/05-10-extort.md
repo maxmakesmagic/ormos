@@ -95,7 +95,11 @@ render_recovery:
   - Sin Collector
   occurrences: 36
 ---
+<div class="drop-cap">
+
 Both Crypt Ghast and Pontiff of Blight play really well together—Crypt Ghast gives you enough mana to pay to extort as many times as you have the ability and Pontiff of Blight makes sure you have lots of instances of the ability. They don't really look like strong enough creatures to build a deck around, but I love extort enough to try. 
+
+</div>
 
  ![Pontiff of Blight](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Pontiff%20of%20Blight&options=) 
 

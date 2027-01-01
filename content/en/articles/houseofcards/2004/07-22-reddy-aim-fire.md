@@ -675,7 +675,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 And finally it comes to red. I can't say I'm a big fan of the color since, if you were to classify me as a **Magic** color, I'd be blue. Well, blue-black. Black-blue. OK, I'd be black. *You will all bow before me!* 
+
+</div>
 
 Naw, I'm kidding. But in keeping with [Mark R.'s classification](/en/articles/makingmagic/2004/07-19-seeing-red) of imaginary characters as one color or another, I figured I'd classify myself. Why not? I'm twice as imaginary as anyone he's ever profiled. I'm an analytically-minded, chaotic-deck-making, instinct-driven rules manager (for the **Duel Masters**, **Neopets**, and **GI Joe** TCGs). So that would be blue, red, green, and white. The only part of my personality that's truly black would be the pure evil at the depths of my soul. No biggie.
 

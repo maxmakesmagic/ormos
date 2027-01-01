@@ -898,7 +898,11 @@ render_recovery:
 
 *Editor's Note: This was the article Ben submitted for his audition article three months ago, so if things don't look quite how the current Building on a Budget columns look, that's why.*
 
+<div class="drop-cap">
+
 Mycosynth Lattice is one of those cards that tugs at my [inner-Johnny](/en/articles/makingmagic/2002/03-11-timmy-johnny-and-spike-2) heart strings. This *Darksteel* rare changes the rules of the game in multiple ways, and therefore is perfect for building a deck around. Let's examine, quickly, exactly what it is that the Lattice does.
+
+</div>
 
 1.  It turns all permanents in play into artifacts. This has twofold usefulness – turning all of your creatures, lands and enchantments into artifacts, or turning all of your opponent's creatures, lands and enchantments into artifacts.
 2.  It fixes the color of mana. With the Lattice in play, you (and your opponent) can use any mana as any other color of mana. This is especially useful for multi-colored spells (think Nephilim) or spells which require a large colored-mana commitment (Consume Spirit).

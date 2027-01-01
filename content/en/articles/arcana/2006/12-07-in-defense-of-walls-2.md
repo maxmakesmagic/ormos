@@ -192,7 +192,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 *Time Spiral’s* timeshifted cards brought back with them some pretty archaic-looking Wall-matters text.
+
+</div>
 
 <figure class="card-frame"><a><img src="https://i.ormos.uk/43/5d/435d54a94ff73624cf799f8b7b4b33fc2f76f70e8dee67f945d7973288d82022.jpg"></a></figure>
 

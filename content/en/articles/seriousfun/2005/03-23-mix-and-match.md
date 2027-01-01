@@ -88,7 +88,11 @@ render_recovery:
 ---
 ## Construct your own individualized Serious Fun column!
 
+<div class="drop-cap">
+
 Despite a constant flow of ideas from readers and our play group, every once in a while I run completely dry. It's an occupational hazard.
+
+</div>
 
 When this happens, I'm lucky enough to be able to turn to my wife to help me through these writer's block moments. MaryJanice Davidson is an accomplished, best-selling author ([www.maryjanicedavidson.net](http://www.maryjanicedavidson.net/), but you should probably enjoy sassy modern romances before investigating) who spends her entire time either (a) writing, (b) sleeping, (c) having fun with our kids, or (d) all three at once. (She is that darn talented.) It's a hell of a way to live, and I'm insanely jealous.
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 07980e1a66e953dec58940512047e7c4424fff755e344153cf84318d93170eea
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We announce changes to the **Magic** Banned and Restricted lists four times every year. This quarter's B&R announcement is available [here](/en/articles/feature/2009/03-20-march-20-2009-dci-banned-restricted-list-announcement). Today I'll discuss each format that has been either been played seriously or experienced changes since the last announcement, and I'll introduce a new **Magic Online**–only format that will launch later this year. If you're unfamiliar with any of the previously existing formats I talk about today, [this page](https://web.archive.org/web/20090320000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=judge/resources/banned) contains information about all of them.
+
+</div>
 
 ### Standard
 

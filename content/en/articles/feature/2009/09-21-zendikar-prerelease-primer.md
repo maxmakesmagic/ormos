@@ -76,7 +76,11 @@ archive_source:
   sha256: 1cdb1b96a089d278b65bef2db8cf511a020d464a4d2afd78a49e4b9c56a46f54
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I feel like the name of our latest **Magic** expansion is one that I can imagine being shouted from a hilltop, heralding a whole new Standard format, and echoing in the valleys below. Not every set name lends itself to such exclamation points, though *Conflux*, with its villainous Nicol Bolas storyline, did sound good being cried much like the name Khan, with a shake of the fist.
+
+</div>
 
 ![Zendikar!](https://i.ormos.uk/82/c7/82c7878b30e352dbc1697de1203d93ce4a463653a85cf7947e3e1e8f01556013.jpg)
 

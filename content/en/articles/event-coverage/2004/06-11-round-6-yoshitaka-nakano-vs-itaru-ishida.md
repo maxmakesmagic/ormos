@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/2c/d0/2cd042b7d82a03e2eef6315a58a16c499ac73a4ffca9a662a65156fd80ae721e.jpg)
 
+<div class="drop-cap">
+
 Itaru Ishida tends to be the sentimental favorite among Japanese Magic players. Before Kuroda became the first Japanese Pro Tour Champion, when you asked a Japanese player who they would like to see become the first to earn that honor, the name that came up more than any other was Ishida. Likewise, in an online Fantasy Nationals contest where players got to select who they thought would win this tournament, Ishida came in first. Why all this attention and respect? Ishida has been a fixture of competitive Magic from the beginning, and many feel that his talents have yet to translate to the big finishes that will earn him the acclaim that he deserves. Unfortunately, this tournament may not be the one to make that happen, as he came into this round at 3-2. Still, with a big winning streak he might be able to make a run at the Top 8. His opponent this round is Yoshitaka Nakano, a local favorite from Osaka who has a respectable amount of Pro Tour experience under his belt.
+
+</div>
 
 ### Game 1
 

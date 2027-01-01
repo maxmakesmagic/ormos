@@ -816,7 +816,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 As the Single Card Strategies column winded down to its final few articles, I knew that I would have to revisit the Reader Challenge one last time. The Reader Challenge is one of the most polarizing things about this column, with people mostly completely loving it or completely hating it – but since most of you are in the “love it” camp, it seemed like a necessary thing to do before saying goodbye.
+
+</div>
 
 The Reader Challenges all generally work the same way. I ask my Readers to take on a card and make a deck that most thoroughly exploits and abuses that card. Most of the Challenges have had a column before them explaining my own view on the card, but this challenge is a lot like [the last challenge](/en/articles/singlecardstrategies/2005/06-08-tortured-existence) (Tortured Existence) in that I didn't explore the card beforehand. Everything here comes from the readers first and foremost. In this Challenge, I didn't explore anything beforehand because the Challenge itself was for each reader to choose a card, any card, and make a deck that depends on that card. 
 

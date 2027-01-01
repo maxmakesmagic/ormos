@@ -52,7 +52,11 @@ archive_source:
   sha256: 37d43836cdd5a3c37df8f6a26261e3f4ee95ac330547453ffe408f8da1a58ebc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Despite being the enemy of red-color of chaos and destruction-and of black-color of power and death-*white* is the true master of destroying permanents. The concept of a "reset button," a spell that destroys entire categories of permanents at a go, belongs in many ways to white, whose destructive capabilities are at their strongest when wiping clean an entire battlefield at once.
+
+</div>
 
 Take a look at some of white's most destructive board-sweepers through the ages to see what happens when you wrong a color with a strong sense of justice.
 

@@ -180,7 +180,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The Dark Horse Comics title *Gerrard’s Quest* depicted part of the *Tempest* Block storyline, much of which was also shown on cards.
+
+</div>
 
 Can you match these pages from the comic with the *Tempest* Block cards that show the same events?
 

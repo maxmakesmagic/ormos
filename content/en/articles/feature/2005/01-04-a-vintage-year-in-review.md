@@ -59,7 +59,11 @@ render_recovery:
   - Decklist
   occurrences: 10
 ---
+<div class="drop-cap">
+
 The Vintage format (also referred to by its older name, "Type 1") has undergone an important transformation this year. Last year it rose from the ashes, and now it has become part of something one can only describe as the Vintage PTQ Circuit. What does this mean and what can we learn from Vintage in 2004? Read on.
+
+</div>
 
 For some time Vintage was widely regarded as a dead format. In recognition of the format's resurgent popularity, Wizards decided to add a Vintage Championship at Gencon. This year was another important step in the development of the format. Star City Games and a few other bold individuals like Ray Robillard hosted tournaments across the United States that attracted hundreds of players because of their attractive prize structure. The tournament scene has grown and there are important strategic consequences that follow.
 

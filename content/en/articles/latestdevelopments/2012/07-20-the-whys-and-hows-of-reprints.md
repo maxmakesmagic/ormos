@@ -76,7 +76,11 @@ archive_source:
   sha256: e1c2628a227bc98af68813f800d12af6811e69abc1a55a5cd278461d45ea54fc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Man! A themeless week!
+
+</div>
 
 It feels like I've been previewing some kind of card or mechanic for like a month now. It's good to get a breather. I hope y'all have had a chance to play with ***Magic** 2013* now that it's on sale, and I hope you've had good experiences. I'm eager to see what kinds of decks y'all brew up for Standard, and I'm crossing my fingers that some of the Easter eggs we tried to sprinkle into the set for Limited end up getting unearthed.
 

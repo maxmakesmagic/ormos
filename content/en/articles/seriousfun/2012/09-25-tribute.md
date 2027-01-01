@@ -76,7 +76,11 @@ archive_source:
   sha256: ea77066db752ff5f4ca8419109ca5ce7a4b0c886cdd545662bf949f2e60721e6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This isn't The Greatest Article in the World, it's just a tribute (to a good one): [Jay Moldenhauer-Salazar's "Interlude: Investing in Real Estate."](/en/articles/buildingonabudget/2005/08-29-interlude-investing-in-real-estate) It's one of a handful of articles that changed my entire view of deck building and card collecting. You can read it yourself, which I recommend if you're interested in glimpsing the **Magic** of years gone by. The message is short and powerful:
+
+</div>
 
 *   Lands that produce more than one color of mana help your decks perform significantly better. ("Significantly," as in *with statistical significance*, from science.)
 

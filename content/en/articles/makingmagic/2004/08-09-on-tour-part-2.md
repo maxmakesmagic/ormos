@@ -84,7 +84,11 @@ archive_source:
   sha256: b6d1a4029cfe4b1b24a4949f8adfe84b6ca278289d3c476d89ed04db8e99b173
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When [last we left the Pro Tour](/en/articles/makingmagic/2004/07-26-on-tour-part-1), we had just finished the fifth season. The time is September, 2000.
+
+</div>
 
 ### SEASON SIX (‘00/'01)
 

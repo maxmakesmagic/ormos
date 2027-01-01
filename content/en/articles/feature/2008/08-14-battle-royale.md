@@ -77,7 +77,11 @@ The *Battle Royale* set contains 4 decks of 40 cards, each deck constructed for 
     [800x600](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/magic/expert/battle_royale/images/broyale.bmp)
     [640x480](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/magic/expert/battle_royale/images/broyale_640.bmp)
 
+<div class="drop-cap">
+
 You'll need every facet of your personality to survive a *Battle Royale*™ game.
+
+</div>
 
 Diplomat. Comedian. Traitor.
 

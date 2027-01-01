@@ -76,7 +76,11 @@ archive_source:
   sha256: 93874873e209d0a35d68daae2c8a0ae278cf2213409df6e0c85ee64c27bcbc17
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In my first *Invasion* draft, I wound up with an absolute mess of a deck. I tried to draft a "White-Blue Control deck" full of life gain, counterspells, and a bunch of other cards that didn't actually do anything other than delay the inevitable (and they weren't even great at doing that). After I failed to win even a single game that draft, I realized that I had a lot to learn if I was going to win at Limited.
+
+</div>
 
 ![](https://i.ormos.uk/a1/8e/a18eb9c34ce0ff6bbb6aeee18f4d22a8ac8025a291baaa4359fc893a0aea8731.jpg)  
 

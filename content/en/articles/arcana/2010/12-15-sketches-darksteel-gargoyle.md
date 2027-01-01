@@ -60,7 +60,11 @@ archive_source:
   sha256: e52105889cf4d796045cb99c9d3e76a131933efc78db64c65b30b0e10988c092
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to once again to Sketches! It's Darksteel Week, so we're digging deep into the vault to bring you a Darksteel card that's also a *Darksteel* card!
+
+</div>
 
 ### Artist Portfolio
 

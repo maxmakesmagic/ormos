@@ -86,7 +86,11 @@ archive_source:
   sha256: 5faff43db2e093aa5a077262ea5698757866817d141928ca7b90cebb1fb150c9
 render_recovery: []
 ---
-WhileI often delve in the behind-the-scenes of **Magic** design (after all, it's my column's theme), I most often do so by focusing on a particular project – an expansion, a mechanic or a card. I then spend my column following the development of said project. But that gives a very warped view of my day-to-day job. You see, I don't spend all my time on one project, finish it and then move on to the next one. I work on everything that's relevant all the time, juggling all the various projects. This is something that you seldom see. Well, until today, that is.
+<div class="drop-cap">
+
+While I often delve in the behind-the-scenes of **Magic** design (after all, it's my column's theme), I most often do so by focusing on a particular project – an expansion, a mechanic or a card. I then spend my column following the development of said project. But that gives a very warped view of my day-to-day job. You see, I don't spend all my time on one project, finish it and then move on to the next one. I work on everything that's relevant all the time, juggling all the various projects. This is something that you seldom see. Well, until today, that is.
+
+</div>
 
 Yes, today's column is about my job at a moment in time. Today, to be exact. I want to give you a different vantage point. I'm going to show you **Magic** not from the vantage of any one project but from a point in time. Of course, my present is your future, so this column will double as a little taste of things to come. And before the column is over I am going to give all of you the chance to make a decision that will affect **Magic** design that you won't all see until 2008. (And not to get you over excited, it's not a very significant decision, but one I thought you all might enjoy making.)
 

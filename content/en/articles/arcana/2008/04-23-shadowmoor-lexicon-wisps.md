@@ -60,7 +60,11 @@ archive_source:
   sha256: 18d20688a485bc64caad41715f1ae455305259986ccdec7b989467208f3b3975
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Greetings! Are you having trouble telling your [Aphotic Wisps](https://web.archive.org/web/20080423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aphotic%2BWisps) from your [Niveous Wisps](https://web.archive.org/web/20080423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Niveous%2BWisps)? That's a problem many people struggle with every day in this world of ours.
+
+</div>
 
 But struggle no more, for this special edition of the [Lexicon](https://web.archive.org/web/20080423000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/fullarchive&tablefilter=lexicon) is here to help you look behind the adjectives to see their hidden meanings. You will never again suffer the shame and humiliation of saying "[Cerulean Wisps](https://web.archive.org/web/20080423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cerulean%2BWisps)" when you really meant "[Viridescent Wisps](https://web.archive.org/web/20080423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Viridescent%2BWisps)."
 

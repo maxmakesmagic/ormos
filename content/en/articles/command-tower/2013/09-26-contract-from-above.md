@@ -75,7 +75,11 @@ archive_source:
   sha256: d420e828c564fa7187788f3447efed863b4b0b10c05e8a2b0df19abbb90c1aa3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Every **Magic** player is different.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/ct/ct266_mirrorgallery.jpg)
 

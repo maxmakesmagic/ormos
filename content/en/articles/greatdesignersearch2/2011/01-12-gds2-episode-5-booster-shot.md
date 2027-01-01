@@ -78,7 +78,11 @@ archive_source:
   sha256: f93e0819f75026fde413ec329e3100a98b8aadddc7563b2b2d5a579a2cdf7858
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Episode #5 of the Great Designer Search 2. In our [last episode](/en/articles/greatdesignersearch2/2010/12-22-gds2-episode-4-trading-places) the judges reviewed the submissions for the third Design Challenge and I made the third elimination, Jonathan Woodward. The remaining five contestants were then given the fourth Design Challenge. Today we'll be judging the submissions from that Challenge.
+
+</div>
 
 ![](https://i.ormos.uk/5e/de/5ede02836f681b499142a989409534b5e633bdfce12af1d7a533cf9ddafea3ea.jpg)
 

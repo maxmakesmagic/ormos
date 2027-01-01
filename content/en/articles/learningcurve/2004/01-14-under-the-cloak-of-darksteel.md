@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/magic/images/mtgcom/fcpics/learning/106_bonesplitter.jpg)
 
+<div class="drop-cap">
+
 I have not seen much of *Darksteel*. I have deliberately only seen cards that I am previewing or are being previewed in order to be able to play at the upcoming Prerelease tournaments. I know as much about the set as you do (actually, probably less than you do). It has been months since our introduction to the *Mirrodin* block and I doubt a week has gone by where I have not drafted the set. It has been fascinating to watch the value of cards rise and dip over that short span of time. No subsection of cards has seen more wild fluctuation than Equipment. It is understandable. Equipment was a brand new type of card with a fresh new effect on the game when they hit play.
+
+</div>
 
 [Bonesplitter](https://web.archive.org/web/20040114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter) and [Loxodon Warhammer](https://web.archive.org/web/20040114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer) did not take very long to puzzle out. I remember doing my first draft and being greeted by the sight of each of these two in my very first pack. I eventually chose the game-breaking Warhammer and was—predictably—quite pleased with the results. After that first draft I asked a few friends about what they would have taken faced with the same choice. Opinions were split and a number of people were put off by the six mana it would take to play the Warhammer and equip it.
 

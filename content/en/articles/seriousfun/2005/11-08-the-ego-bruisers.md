@@ -76,7 +76,11 @@ archive_source:
   sha256: 73fdbf38c18b5aad34f2fc3ebc20f519337e590b1c92c4cedf534ad36ec4295e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Right off the bat, I want everyone to understand my philosophy when it comes to blue-black in multiplayer.
+
+</div>
 
 *In group games, blue-black exists to blow up combo decks.*
 

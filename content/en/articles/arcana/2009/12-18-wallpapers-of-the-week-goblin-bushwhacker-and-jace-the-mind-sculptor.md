@@ -71,7 +71,11 @@ archive_source:
   sha256: 174462a8cd48cccd14d1189de9766eec97ab3a2e5abfdc02606a88046ec8a313
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We're going to end 2009 with a double helping of wallpapers. First, we've got a little something for Goblin Week: Mark Tedin's [Goblin Bushwhacker](https://web.archive.org/web/20091218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Bushwhacker) from *Zendikar*.
+
+</div>
 
   
 

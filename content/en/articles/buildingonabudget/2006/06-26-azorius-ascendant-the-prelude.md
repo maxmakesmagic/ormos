@@ -749,7 +749,11 @@ render_recovery:
   - Teferi's Puzzle Box
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome back to Building on a Budget! As you may have inferred from the title of this article, I'll be playing around with the [Azorius Ascendant theme deck](https://web.archive.org/web/20090604155854/https://www.wizards.com/magic/displaythemedeck.asp?set=dissension&decknum=1&lang=en) in this column. This theme deck evolution will be handled differently than previous excursions into this domain – but I'll get to that in a moment.
+
+</div>
 
 Blue/White historically has been the classic control combination. One of the earliest successful decks, entitled appropriately enough, “The Deck”, used a suite of Mana Drains, Counterspells, Jayemdae Tomes, Disrupting Scepters, Swords to Plowshares, and other control cards to lock down the board, ending the game with Serra Angel. Later successful U/W decks ranged from White Weenie splashing Blue for Sleight of Mind (and later Mana Leak), to Zvi's “The Solution” deck which won Pro Tour Tokyo in 1998. 
 

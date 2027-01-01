@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/24/02/2402db3a68ffd25848ee01434af3c87c441ac0b22f4446d287645932672af9ea.jpg)
 
+<div class="drop-cap">
+
 Adam brought a removal-packed red-black deck to the table with tons of depth, but Chris felt his threats matched up well with Horvath's removal, as he didn't have many blue creatures for Horvath's [Terror](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror)s, or many significant artifacts for Horvath's several artifact destruction cards. However, it would still be a stretch, as Chris's deck was significantly less powerful than his opponent's.
+
+</div>
 
 As he shuffled up, Chris noted that he had a test at ten in the morning, and it was a fourteen-hour drive home. Seeing as it was 8:30 already, I don't like his chances for doing well in his course. Hopefully his professor will understand - there are some things that come before education. Like playing Magic cards.
 

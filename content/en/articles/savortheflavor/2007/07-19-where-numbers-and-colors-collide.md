@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## In the blurry world of art evaluation, putting numbers to your feelings may bring things into focus.
 
+<div class="drop-cap">
+
 A few days ago I had a conversation with **Magic** art director Jeremy Jarvis. I was patting him on the back for a job well done on the last few sets—*Future Sight*, *Tenth Edition*, and *Lorwyn*—sets that, in my humble opinion, have an overall art quality that top all their predecessors. In our conversation I mentioned how much I had always loved the art from *Mirage*, and how I had always put it at the top of my art list. It has so many different art styles as well as early work from a lot of **Magic**'s long-time heavyweights like Donato Giancola and Kev Walker.
+
+</div>
 
 [](https://web.archive.org/web/20070719000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polymorph)[![Polymorph](https://i.ormos.uk/22/18/221845faeba9956a1a221c7a4a105b6636b86ba9d57df9ace4d16818446c72e5.jpg)](https://web.archive.org/web/20070719000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polymorph)
 

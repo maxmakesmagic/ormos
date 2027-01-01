@@ -70,7 +70,11 @@ archive_source:
   sha256: b1820c74f1400ad024dccf01b6ba47ce79b1fd094227512a41c9882049368469
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to another edition of Sketches! Today we're looking at one of the pieces of art that gives *Innistrad* its creepy atmosphere: Peter Mohrbacher's Ghost Quarter.
+
+</div>
 
 ### Artist Portfolio
 

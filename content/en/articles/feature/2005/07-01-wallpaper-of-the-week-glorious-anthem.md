@@ -60,7 +60,11 @@ archive_source:
   sha256: 34e1e110858198e4c67b5cae1c88a3b5b009bfc5aa1c222fe556c0fef9627a5a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Kev Walker's **[Glorious Anthem](https://web.archive.org/web/20050701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorious+Anthem)** from the *Urza's Saga* (and *Eighth Edition*) set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/43/82/4382403754b1f8c4ec744d778a7a02760a26e26f968a18353835ea71b230bf84.jpg)
 

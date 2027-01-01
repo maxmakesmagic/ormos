@@ -68,7 +68,11 @@ archive_source:
   sha256: ee7114cf240d029cde17a611a9467e0ca83759932dc6f3f596fcbceea24fe89e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Do you like cheesesteaks? The clock is ticking on your chances to earn an invitation and airfare to Pro Tour Philadelphia! The [Standard Pro Tour Qualifier season](https://web.archive.org/web/20110721000000/https://magic.wizards.com/en/articles/archive/qualifiers-pro-tour-philadelphia-2011-2011-03-23) concludes July 31, but there are still more than 50 qualifiers to be run worldwide over the next two weekends so assemble that Standard deck and find a tournament near you! 
+
+</div>
 
 *   **Japan National Championship (Standard)**
 

@@ -309,7 +309,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Il y a des mots pour lesquels je suis toujours un dyslexique du clavier, quel que soit le nombre de fois que je les tape. Après avoir travaillé sur **Magic** pendant plus de dix ans, vous pourriez penser que je serais capable de taper le mot 'créature' les yeux fermés, et pourtant, la moitié du temps, je tape toujours 'créatuer'. Et quand j'essaie d'écrire 'Multivers', j'obtiens bien trop souvent 'Mutlivers'.
+
+</div>
 
 Un soir, travaillant assez tard à mon bureau à Wizards of the Coast pour rattraper du retard, j'ai tapé 'Mutlivers' et ma cervelle perverse a lu 'Muttleyvers'. Et je me alors suis imaginé Muttley, le clébard ricanant d'Hanna-Barbera (en France, Diabolo des Fous du volant), soudain le créateur des mondes fantastiques innombrables de **Magic**, refilant l'étincelle d'arpenteur aux êtres inférieurs qu'il jugeait digne en se gaussant de son rire caractéristique. Il était vraiment tard, j'étais claqué, et j'ai explosé de rire. Et c'est à ce moment précis que l'homme de ménage est venu vider ma corbeille à papiers. De toute façon, vous me direz, il est déjà convaincu que je suis une sorte de joueur clodo de bureau à moitié taré !
 

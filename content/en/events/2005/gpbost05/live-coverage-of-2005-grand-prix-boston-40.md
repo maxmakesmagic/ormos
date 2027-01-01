@@ -75,7 +75,11 @@ render_recovery:
   - Eternal Witness
   occurrences: 28
 ---
+<div class="drop-cap">
+
 In the classic battle between speed - Joshua Ravitz Garza's Red Deck Wins - and control - Jeff Garza's Rock - Joshua got of to a fast start: Grim Lavamancer, Mogg Fanatic and a Wasteland for Garza's Treetop Village. When he followed that with Rishadan Port Jeff Garza visibly slumped in his chair.
+
+</div>
 
 The best he could do was try Cabal Therapy, calling Blistering Firecat and missing. Slowly he tried to climb out of his mana problems, with Ravitz unable to find any extra pressure. Eventually Garza reached four open mana and used Pernicious Deed to cleaned the table at thirteen life.
 

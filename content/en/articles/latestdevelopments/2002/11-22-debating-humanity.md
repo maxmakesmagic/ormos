@@ -127,7 +127,11 @@ render_recovery:
   - latestdevelopments@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 About a year ago we had a lot of debates on creature type "Beast" in R&D. We worried about the fact that all our other tribes had a nice, coherent flavor but Beast had previously been used as just a catch-all creature type for anything that didn't fit anywhere else.
+
+</div>
 
 ![Bonespurs and Beasts](https://i.ormos.uk/a6/7b/a67bc07bf78543c6466e031fa3f8b8930c163571f69da2657862ed1bba5e99e8.jpg)
 

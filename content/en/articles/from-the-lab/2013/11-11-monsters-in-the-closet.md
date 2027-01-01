@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 We're kicking off Monstrosity Week today, celebrating all sorts of hydras and gorgons and other various beasts that make up the most challenging obstacles a hero must overcome. Although hero stories are usually about the one person who manages to slay the monster, the pile of skeletons often found in its lair demonstrates that these creatures win far more often then they lose. Hopefully the same will be true of a deck built around them.
+
+</div>
 
 *   Gorgon with the Wind
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 4bbcc3a2294ef008fb137704018de2c1cafec0e58b4129c3148a17916f13acb9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It is hard to imagine an 11th-place finish at a Grand Prix being labeled as "cooling off," but what else can you call Sam Black's 11th-place finish at [Grand Prix Toronto](https://web.archive.org/web/20131206000000/https://magic.wizards.com/en/events/coverage/lax-wins-canadas-largest-gp) this past weekend? Previous to the *Theros* Limited tournament, Black had made the Top 8 of every Premier-level event he had played in since [Pro Tour *Theros*](https://web.archive.org/web/20131206000000/https://magic.wizards.com/en/events/coverage/ptthr13), and steadily clawed his way up the [Top 25 Pro Player Rankings](/en/events/2013/rankings/top-25-magic-pro-rankings). When the new rankings were introduced, Black found himself headed into Pro Tour *Theros* as No. 25. 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw276_oct10.jpg)  
 *Rankings as of October 10, 2013* 

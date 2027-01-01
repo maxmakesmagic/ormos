@@ -76,7 +76,11 @@ archive_source:
   sha256: 63cfddd48c9ff99ec55e46b81f4544c4ec9a3db3f61fb9bc1586f43ffd77ec9a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It has been a slow couple of weeks for those of us in the weekly recap business. The next wave of Grand Prix events are still a week off, and the Limited PTQ season does not provide the same depth of material to masticate each week that a Constructed season offers. 
+
+</div>
 
 The past couple of weeks have provided insights into the minds of players qualified for the upcoming Pro Tour and Invitational. Two weeks ago, we [dropped in on Jeroen Remie](/en/articles/theweekthatwas/2005/04-01-a-look-into-the-future) and learned about the international cartel of players attempting to put an end to Japanese dominance on the Pro Tour. Last week, we [visited Dan O'Mahoney-Schwartz](/en/articles/theweekthatwas/2005/04-08-unfinished-business) to learn about the differences between then and now for the semi-retired Pro as he was preparing for Philadelphia.
 

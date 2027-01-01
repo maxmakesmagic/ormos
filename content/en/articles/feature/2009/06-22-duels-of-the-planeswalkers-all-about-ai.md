@@ -76,7 +76,11 @@ archive_source:
   sha256: e6c88e49e03584b5c735d07b944cfb23427f3704781d30a23a35b1e2aa1f04fb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hi! Patrick Buckland here, CEO and owner of [Stainless Games](http://www.stainlessgames.com/home/go/), the developer of **Duels of the Planeswalkers**. Last Wednesday, I wrote about [the engine](/en/articles/feature/2009/06-17-duels-of-the-planeswalkers-the-magic-engine-2) that drives **Duels**. In that article, I explained that the **Magic** engine is self-contained (separate from the user interface or any other code) and instance-based (you can have more than one of them at once).
+
+</div>
 
 This separation has many advantages, some of which I talked about, but the stand-alone nature of the **Magic** engine is vital in another respect: the AI.
 

@@ -93,7 +93,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I love Brian David-Marshall. You all know he's a great writer, a well-connected traveler, and our very own Pro Tour Historian. Some of you know him as one of the founders of the famous Neutral Ground store in New York as well as the Gray Matter tournament group, making him one of the unsung pioneers of **Magic** Organized Play. To me, he's a grand storyteller, mischief-maker, and reveler that really makes the off-the-clock time at big events worth the trip for me.
+
+</div>
 
 Having traded places with BDM for last week's “Swap” theme/experiment/fiasco, I find myself with several loose-end topics this week that all kind of step on the toes of the stuff BDM usually writes about or has written about in the past. Too bad for him; I need all the compelling content I can find.
 

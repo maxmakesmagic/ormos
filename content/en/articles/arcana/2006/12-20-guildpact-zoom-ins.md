@@ -60,7 +60,11 @@ archive_source:
   sha256: f5aba0f9a1cba765143855758f9af4da37473f2f2e007667e436a649b3874287
 render_recovery: []
 ---
+<div class="drop-cap">
+
 R&D's creative team plus a **Magic** artist is a powerful and sometimes *subtle* combination. Once design and development construct a card's mechanic, the creative team weaves it conceptually into the setting, and the artist realizes that vision in paint and pixels. In the course of all this collaboration, the **Magic** card gets flooded in rich detail, which all gets tucked into a few square inches of cardboard. We'd like to take a moment to zoom in on a few of the more subtle *Guildpact* art pieces so you can appreciate some of that detail.
+
+</div>
 
 [Vacuumelt](https://web.archive.org/web/20061220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vacuumelt)  
 *[Vacuumelt](https://web.archive.org/web/20061220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vacuumelt) art by Nottsuo*

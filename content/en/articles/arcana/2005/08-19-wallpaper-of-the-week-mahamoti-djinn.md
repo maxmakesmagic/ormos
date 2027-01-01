@@ -83,7 +83,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Greg Staples's **Mahamoti Djinn** from the *Ninth Edition* of the Core Set. Enjoy.
+
+</div>
 
   
 

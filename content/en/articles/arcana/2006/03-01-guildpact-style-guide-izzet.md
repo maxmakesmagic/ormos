@@ -150,7 +150,13 @@ render_recovery:
   - Sword of the Paruns
   occurrences: 3
 ---
-![Guildpact style guide images by D. Alexander Gregory](https://i.ormos.uk/08/0b/080b5835cc9fdf9a92a07ef00f2f93c28ffc1b6779b0d9f7df9404b6d322c74c.jpg) With Blue's creativity fueled by Red's passion, the Izzet guild powers Ravnica's infrastructure while advancing its frontiers of utterly insan-- er, *inspired* -- magical innovation. Today we take a peek at the *Guildpact* style guide to see how the look and feel of this simultaneously scattered and sublime guild came together. 
+![Guildpact style guide images by D. Alexander Gregory](https://i.ormos.uk/08/0b/080b5835cc9fdf9a92a07ef00f2f93c28ffc1b6779b0d9f7df9404b6d322c74c.jpg)
+
+<div class="drop-cap">
+
+With Blue's creativity fueled by Red's passion, the Izzet guild powers Ravnica's infrastructure while advancing its frontiers of utterly insan-- er, *inspired* -- magical innovation. Today we take a peek at the *Guildpact* style guide to see how the look and feel of this simultaneously scattered and sublime guild came together.
+
+</div>
 
 *A style guide is a document of text and reference illustrations used to guide artists who work on a **Magic** set. The concept illustrations shown in this Arcana are all by *Guildpact's* lead conceptual artist, D. Alexander Gregory.* 
 

@@ -70,7 +70,11 @@ render_recovery: []
 ---
 *This article originally ran on March 5, 2009.*
 
+<div class="drop-cap">
+
 Recently, this question came in over the Ask Wizards Hotline:
+
+</div>
 
 **A guy at my store had a 4 digit DCI number. What's the lowest DCI number still used? Is/was anyones DCI number just 1?**
 

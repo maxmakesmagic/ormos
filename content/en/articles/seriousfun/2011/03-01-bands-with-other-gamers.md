@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 7c07f743a71c812cd5850ee4cd60c4456a0fe3720abbb87956932444de22859a
 ---
+<div class="drop-cap">
+
 Two weeks ago, I shared [some personal stories](/en/articles/seriousfun/2011/02-15-this-is-an-arms-race) about the escalation of power in gaming: the idea that there is a natural tendency for each of us to increase the potency of our decks, often in response to the powerful things *other* decks are doing.
+
+</div>
 
 ![](https://i.ormos.uk/2f/da/2fda9e40ad8a3b1dd639cace59fccdbc92539d3c51cc7a9679325bf723f1322f.jpg)
 

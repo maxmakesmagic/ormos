@@ -71,7 +71,11 @@ archive_source:
   sha256: aa6cff50d2b7e1a9fbe450b99d99e80115f34c8334a859c6e7d02ac025d1a0fc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There's a new addition to the under-13 girls demographic around the Forsythe home. Congratulations to Aaron and Anne, the proud parents, and to big sister Athena.
+
+</div>
 
 ![](https://i.ormos.uk/0f/2f/0f2ffc7c5ac604920ee6a3b771b55c9b664f03312459e36f2ddec075979be827.jpg)
 

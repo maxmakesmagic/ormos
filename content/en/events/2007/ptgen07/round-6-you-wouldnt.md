@@ -70,7 +70,11 @@ render_recovery:
 ---
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/57/d9/57d995e51b7fe21115a0b38fc3def859498bf1a8c90327a0432a7aff94d4bdaa.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Olivier Ruel and Rasmus Sibast both came into Round 6 on the brink of elimination.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
+<div class="drop-cap">
+
 This is the final round before the first set of cuts. With 12 points needed to advance to the next draft, I confirmed with both players that it was an elimination round for them. Olivier laughed, "This is my *fourth* elimination match today!" … "I lost my first two matches, and then lost the first game of the next match, and the second game I missed my land drops on second and third turn!"
+
+</div>
 
 ### Game 1
 

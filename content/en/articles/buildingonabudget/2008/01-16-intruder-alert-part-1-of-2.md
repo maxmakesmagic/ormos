@@ -623,7 +623,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hey everyone, and welcome back to Building on a Budget! Ever wanted an infinite supply of Elves and Saprolings? Stay tuned! For this week's column, I'm going to take a look at a rogue deck, built around Intruder Alarm, which recently finished in the Top 8 of a Pro Tour Qualifier. But before I get down to examining that deck and seeing how we can adapt it for a Building on a Budget, I want to talk to you, my readers, about the budget part of this column.
+
+</div>
 
 Since I've taken over Building on a Budget, I've had just a couple of simple rules that I follow for each and every week:
 

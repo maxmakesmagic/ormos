@@ -71,7 +71,11 @@ archive_source:
   sha256: 394851d29f5a1243f803eeb7d2cbb16ca2e7d65809818f2fc1c939f0ee7fefbb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to Web Comic Wednesday. It's time for Part 3 of *Fuel for the Fire*, in which—well, why don't you just [read it for yourself](https://web.archive.org/web/20081119000000/https://magic.wizards.com/en/node/626866)?
+
+</div>
 
 [![Click to start reading!](https://i.ormos.uk/94/a2/94a26c1f02c57f2eab87c13181701b2644a7334739206715191936858fae02d4.jpg)](https://web.archive.org/web/20081119000000/https://magic.wizards.com/en/node/626866)\
 

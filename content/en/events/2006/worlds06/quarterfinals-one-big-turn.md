@@ -84,7 +84,11 @@ render_recovery:
   - Hunted Dragon
   occurrences: 68
 ---
+<div class="drop-cap">
+
 Coming into this tournament, most people knew that the Decks to Beat were Dragonstorm and Boros. Sure, there were other decks on the radar, and over the last few days more have appeared, but at the heart of it all ticked the four- to five-turn clocks set by these two decks.
+
+</div>
 
 Not only are Makihito Mihara and Paulo Vitor Damo da Rosa helping wave the flags of these flagship decks on the final stage today, but Damo da Rosa is also a member of the Brazilian National Team. In classic Brazilian style, he's representing his home turf by wearing the timeless Brazilian soccer shirt (or football jersey, for those of you outside America). Mihara, on the other hand, is part of the strong Japanese contingent here this weekend, as they are most weekends when it comes to the Pro Tour. 
 

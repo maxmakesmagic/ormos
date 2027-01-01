@@ -162,7 +162,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Greetings and welcome back to our weekly clinic on the game of **Magic**. In [our last installment](/en/articles/academy/2006/11-04-the-dynamics-of-a-turn), I walked through a turn with you in an effort to cram a lot of rules knowledge, execution, and timing into your brains, while hopefully not inducing too much of a headache. I also promised that we would be coming back the Combat Phase in particular because a lot of action occurs there, and it deserves more time and explanation than I could devote in that article. Thus, this week will be a combat-centric article, and it will be devoted almost entirely to one specific topic: blocking.
+
+</div>
 
 I was initially going to delve into attacking this week, but at some point my puny little brain realized that a lot of attacking takes place when your opponent has no good blocks. Therefore, defining “good” blocks and separating “good” blocks from “bad” blocks took on a higher priority. I'm also covering blocking first because that's the area where I tend to see new players make the most mistakes. Creatures are valuable resources, and learning to block prudently will not only help them live longer, but should help you live longer (and win more) as well. 
 

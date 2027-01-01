@@ -76,7 +76,11 @@ archive_source:
   sha256: cdc1aca5af334371da3407564de865dbf2c0ffc0a1db7594db01a858d821bdd1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Now that the pre-release has come and gone hopefully most of you will have had a chance to play with *Saviors of Kamigawa*. Whenever a set gets added to a limited format it's always worth spending some time reviewing the colours and seeing what has been gained and lost for each colour. When a third set gets added the impact on sealed deck events is much less then the impact on draft formats. Any standard sealed deck from now on will have one *Champions* tournament pack and a booster each of *Betrayers* and *Saviors*. The sole booster of *Saviors* is only replacing one fifth of that card pool and it's replacing a booster of *Betrayers* that would've been used previously. In draft however we're moving from a *Champions-Champions-Betrayers* format into a *Champions-Betrayers-Saviors* format so in this format *Saviors* will make up a full third of your card pool and it's also replacing a *Champions* booster instead. That means one less pack of [Kabuto Moth](https://web.archive.org/web/20050531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabuto+Moth)s and [Glacial Ray](https://web.archive.org/web/20050531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Ray)s to look forward to in the future.
+
+</div>
 
 I'm not going to give a card-by-card review although I'll try and remember to talk about all of the important commons. Instead I'm going to take some time looking at each colour and seeing what it adds to the format and also what is lost. The focus will mainly be on the commons as those are the cards that will be your bread and butter for the next few months.
 

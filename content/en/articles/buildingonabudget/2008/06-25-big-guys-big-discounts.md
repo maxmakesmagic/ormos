@@ -658,7 +658,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Hello everyone, and welcome back to Building on a Budget, the column dedicated to building decks that cost 30 tickets or less on **Magic Online**! This week’s column is the evolution of the Big Guys, Big Discounts deck from [two weeks ago](/en/articles/buildingonabudget/2008/06-11-los-senores-gigantes-part-1-of-2). You voted, and here’s the deck that you most wanted to see evolved!
+
+</div>
 
   
   

@@ -88,7 +88,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The [*Dark Ascension* Launch Party](/en/events/2008/release-facts/worldwide-launch-parties) starts on Friday. That means that it's the first time you can go to your local store and purchase some *Dark Ascension*! And it also means fun fun fun! The kind of fun that comes with alternate-art promos just for participating, while supplies last!
+
+</div>
 
 And the existence of alternate art means Arcana fodder, since we again get to look at how two different artists interpret the same art direction. And since it's a double-faced card, we get to do that *twice*. Let's go!
 

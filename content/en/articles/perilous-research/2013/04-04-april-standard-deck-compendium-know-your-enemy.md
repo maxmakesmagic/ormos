@@ -71,7 +71,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello and welcome to Perilous Research, DailyMTG.com's exclusive **Magic Online** column. Over the course of the last week I played more than seventy-five matches of Standard on **Magic Online**. I played with every deck I deemed tier one in an effort to understand each archetype's strengths and weaknesses. With massive preparation under my belt, I traveled to Philadelphia to try my luck in the PTQ. There, 226 players showed up to battle with their favorite Standard decks and I managed to go undefeated throughout the entire day and secure a spot at [Pro Tour *Theros*](https://web.archive.org/web/20130404000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/protour/qualifiers/dublin13), which will be my first Pro Tour since 2010. Knowledge is power. 
+
+</div>
 
 Today, I'm going to talk about the current state of Standard in an effort to arm my readers with the same knowledge I used to take down the PTQ. In my opinion, there are six tier-one decks in Standard right now: Aristocrats, Junk Rites, Red-White-Blue, Esper, Naya Blitz, and Red-Green. Last Sunday's **Magic Online** Standard Premier Events give us an excellent snapshot of the current state of Standard. Let's dive right in and take a look at some decklists. 
 

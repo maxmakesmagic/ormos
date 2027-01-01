@@ -663,7 +663,11 @@ deck_sources:
 
  
 
+<div class="drop-cap">
+
 Finding an undervalued strategy can often yield gains. Tom Ross understood this perfectly, taking an Izzet deck filled with cards he believes to be undervalued, and exploiting the intricate synergies within to pull ahead of Jon Stern in Round 11 of Grand Prix Houston.
+
+</div>
 
 Ross's deck is an interesting take on Izzet, relying on the very obvious synergies between the Izzet cards and casting spells, but using some fairly unorthodox cards to achieve his record. His 2-1 win over Canadian Pro Jon Stern put "The Boss" up to 10-1, keeping him strongly in the running for Top 8. Their pod was very difficult, featuring other strong players like Matt Costa and Shuhei Nakamura.
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: 57d4502860c3431b531c23d8cf6a458d6480fdd3f5ef19fea23d9cd7fb869118
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Did you know that we used to give out playmats to competitors at the World Championships? They looked like this.
+
+</div>
 
 ![](https://i.ormos.uk/dc/7d/dc7dc8663dee2d83e0296e55f00f1410eac506393f849d7a094e00630fb5623a.jpg)  
 

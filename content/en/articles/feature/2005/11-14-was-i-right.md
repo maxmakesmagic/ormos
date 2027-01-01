@@ -76,7 +76,11 @@ render_recovery:
   - Get to it!
   occurrences: 2
 ---
+<div class="drop-cap">
+
 We're back! Did everyone who read [part one last week](/en/articles/feature/2005/11-07-dont-get-left-behind-two-heads-are-more-fun-than-one) go out and play in a Two-Headed Giant tournament like they were supposed to? Did you have a great time? Did you get your butt kicked?
+
+</div>
 
 *Did you remember to study for the pop quiz?*
 

@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 10
 ---
+<div class="drop-cap">
+
 The machinations of Ravnica are in place. The maze is being run. The mysterious wonders of the Implicit Maze are upon us.
+
+</div>
 
 Now what?
 

@@ -88,7 +88,11 @@ archive_source:
   sha256: 7d0c2a2aa8c8b57d1b670f67cf8c47b13c0533329e989bc0f80394463a7bd442
 render_recovery: []
 ---
-Hellofrom the land of [StarCityGames.com](http://www.starcitygames.com/)! It's been a while, but Aaron managed to wrest me away from the grasp of one Pete “Darth Junior” Hoefling in order for me to present to you, in an absolutely random fashion, the Top 50 Soldiers of all time.
+<div class="drop-cap">
+
+Hello from the land of [StarCityGames.com](http://www.starcitygames.com/)! It's been a while, but Aaron managed to wrest me away from the grasp of one Pete “Darth Junior” Hoefling in order for me to present to you, in an absolutely random fashion, the Top 50 Soldiers of all time.
+
+</div>
 
 Oh wait, I missed that week.
 

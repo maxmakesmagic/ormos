@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Welcome back to the Lab. With Avacyn's restoral on **Magic**'s nearby horizon, I thought I'd help the transition from darkness to light by discussing some of *Dark Ascension*'s wackier white cards. These cards have all piqued my curiosity, so let's get building!
+
+</div>
 
 Requiem for a Dream
 

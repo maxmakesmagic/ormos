@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Last week, I asked if my readers would like to see my take on [Heartless Summoning](https://web.archive.org/web/20111207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartless+Summoning) in Modern. I received an overwhelmingly positive response. I decided to start working on a Modern [Heartless Summoning](https://web.archive.org/web/20111207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartless+Summoning) deck last Thursday and began playing the deck obsessively, tweaking it as I played matches. At this point, I have about thirty matches under my belt with various builds of [Heartless Summoning](https://web.archive.org/web/20111207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartless+Summoning) in Modern. Today, I'd like to share the finalized version of the deck.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/boab/boab172_cross.jpg)  
 

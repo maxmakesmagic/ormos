@@ -76,7 +76,11 @@ archive_source:
   sha256: ba3f124eaf762bcbc2fbc40b58d5f105b1a1f7b94fcae501edcc45301232e8ac
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Why do we play games? I think it's primarily because we want to have fun and long-lasting experiences. That sense of long-lasting fun comes from learning the games' rules, competing within them, and eventually succeeding. Winning is just one way to succeed when you play a game. Any time we experience moments of discovery or accomplishment, that's success—and those moments stick with us and give us stories to tell long after the gaming session ends.
+
+</div>
 
 I'm going to talk today about a Beta program that we've launched for achievements in Planeswalker Points. Now, in addition to recognition of your participation and wins, you'll be able to receive acknowledgement of the "cool things" you do while playing. You can then share those fun experiences with the world as part of your Planeswalker Points Scorecard. You can see your **Magic** event history on the Planeswalker Points website—where you played and what you won—and that is also the best place to track all of the fun things you did at those events.
 

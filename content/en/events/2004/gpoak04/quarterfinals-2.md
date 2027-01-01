@@ -89,7 +89,13 @@ render_recovery:
   - Shatter
   occurrences: 76
 ---
-![Those aren't ID cards, baby.](https://i.ormos.uk/71/10/711006a77c84ee78670be5ef4e66e1f732e82d73dc25712b79e4ad68b1cb12fc.jpg "Those aren't ID cards, baby.") Ben Rubin and Ken Ho are old friends from the Bay Area. They play together frequently although both players profess to have little more than a passing interest in professional Magic. While they were shuffling Patrick Sullivan walked by and laughed at the former Pro Tour Champion Ken Ho. "I told you you'd be back!"
+![Those aren't ID cards, baby.](https://i.ormos.uk/71/10/711006a77c84ee78670be5ef4e66e1f732e82d73dc25712b79e4ad68b1cb12fc.jpg "Those aren't ID cards, baby.")
+
+<div class="drop-cap">
+
+Ben Rubin and Ken Ho are old friends from the Bay Area. They play together frequently although both players profess to have little more than a passing interest in professional Magic. While they were shuffling Patrick Sullivan walked by and laughed at the former Pro Tour Champion Ken Ho. "I told you you'd be back!"
+
+</div>
 
 Ken laughed and shook his head in denial. This was just a local tournament for him and if he avails himself of the Pro Tour slot it will only be because it is for San Diego. Ben is having a hard time backing up his claims of disinterest. After winning Anaheim he attended Amsterdam despite his assurances that he would not do so. He even went so far as to write an article for one of the major websites about his deck.
 

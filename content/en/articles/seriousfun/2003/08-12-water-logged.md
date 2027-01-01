@@ -83,7 +83,11 @@ render_recovery:
   - seriousfun@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The first time I thought there might be something special about blue was when I saw my first counterspell. No, not [Counterspell](https://web.archive.org/web/20030812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) with a capital "C," but the first type of spell that stopped another spell. It was amazing, a true breakthrough card, one that would change my life forever.
+
+</div>
 
 ![Mystic Denial](https://i.ormos.uk/5c/61/5c61809734cf1cbe2401b6ee50a90bb82e84db1274b2a1cc6852727b530ce210.jpg)
 

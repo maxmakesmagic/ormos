@@ -76,7 +76,11 @@ archive_source:
   sha256: e3e7079e7a3b45095a2a1786ac0127753308e7eaa148f54f2ddb31c077213442
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello! I'm Max McCall, digital designer in **Magic** R&D. Last week, I wrote about how [**Duels of the Planeswalkers** 2013 was my first project at Wizards](https://web.archive.org/web/20120618000000/https://magic.wizards.com/en/node/681551), and how excited I am that it's hitting shelves this week. Today, I want to focus specifically on the development of **Duels** for the iPad. We ran into a unique series of challenges in bringing **Duels** onto the tablet.
+
+</div>
 
 **Duels of the Planeswalkers** has a play pattern that's great for gaming on the go. There are hours and hours of game play in **Duels**, but all of the game play is broken up into very discrete ten-minute chunks. Which means it's easy to play a single duel or Encounter while you have a bit of downtime.
 

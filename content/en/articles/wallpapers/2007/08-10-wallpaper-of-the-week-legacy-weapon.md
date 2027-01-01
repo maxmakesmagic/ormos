@@ -59,7 +59,11 @@ archive_source:
   sha256: 2dd4c27cdae27d553718296b102d24b8621d6123e6622d8642f6e64f1402a25d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Terese Nielsen's **[Legacy Weapon](https://web.archive.org/web/20070810000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Legacy+Weapon)** from the *Tenth Edition* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/30/a4/30a4a2debe34390b92028143b5f32c84946ed427e215aa5fcbb1650d743a5949.jpg)
 

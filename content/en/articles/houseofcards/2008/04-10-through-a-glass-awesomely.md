@@ -909,7 +909,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Howdy, all. It's that time of year again: spring! Around these here parts, it means a few specific things. The Toronto Maple Leafs are getting ready to hit the links, while their loyal fans bemoan the fact that the Leafs' championship drought inches closer to the half-century mark; the Toronto Blue Jays are about to lose half of their lineup to season-ending injuries; and the Toronto Raptors… Well, who knows what they're doing these days (besides raising my blood-pressure)?
+
+</div>
 
   
 

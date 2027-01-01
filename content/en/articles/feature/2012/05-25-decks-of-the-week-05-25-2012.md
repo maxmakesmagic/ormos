@@ -60,7 +60,11 @@ archive_source:
   sha256: 57dbad6af9edc656883c5551b9fabb308898b474a3640fc75f2b65de93ee43f9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Qualifier season for Pro Tour *Return to Ravnica* is in full swing. Standard events are being held all around the world for [the chance to compete in Seattle this October](/en/articles/feature/2012/03-15-qualifiers-for-pro-tour-return-to-ravnica-in-seattle). Check out the Top 8 decklists from some of the recent PTQs (including those on **Magic Online**) to see what you're likely face if you want to battle for a Pro Tour invitation! 
+
+</div>
 
 *   **Pro Tour *Return to Ravnica* Qualifier Season (Standard)**
 

@@ -52,7 +52,11 @@ archive_source:
   sha256: f6692e0419ee396dbdb170741d87c8d3b9885827956f33b0e3505189e7725649
 render_recovery: []
 ---
+<div class="drop-cap">
+
 P*lanar Chaos* features timeshifted cards that resemble older cards, but twisted into a new color. The art of these cards often references the original in some way, or other past cards to flavor.
+
+</div>
 
 Check out the art of two graveyard-manipulation spells—one a spell from *Ice Age*, the other timeshifted in *Planar Chaos*.
 

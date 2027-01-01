@@ -67,7 +67,11 @@ render_recovery:
   - Deathmark
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Steven Belledin's Deathmark art from ***Magic** 2010*. Enjoy.
+
+</div>
 
   
   

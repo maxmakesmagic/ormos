@@ -76,7 +76,11 @@ Antoine Ruel](http://magic.wizards.com/en/articles/archive/world-champion-decks-
 [![Jan Tomcani](https://i.ormos.uk/80/5e/805e5039968c8934e10fa0b0dac0fc1d7545b32cb1b466439adfdd581cc12a8f.jpg)  
 Jan Tomcani](http://magic.wizards.com/en/articles/archive/world-champion-decks-2001-theme-decks-2008-08-19#deck4 "Click to view 'Jan Tomcani'.")
 
+<div class="drop-cap">
+
 P**lay Like The Pros**
+
+</div>
 
 Play four decks from four of the top Pro Tour players: The **Magic: The Gathering** 2001 World Championship Decks. These four decks rose to the top of the heap at the Worlds tournament in Toronto, now you can own them and find out why.
 

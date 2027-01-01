@@ -67,7 +67,13 @@ render_recovery:
   - Pulse of the Fields
   occurrences: 22
 ---
-![](https://i.ormos.uk/77/a4/77a4292356ba5af270e5413e6863c8ebe947ced8625e58bd539b00ade8d2d83e.jpg) One of Belgium's finest Stan van der Velden brought an eccentric March of the Machines deck to the table. Julien is with a red/green land destruction deck.
+![](https://i.ormos.uk/77/a4/77a4292356ba5af270e5413e6863c8ebe947ced8625e58bd539b00ade8d2d83e.jpg)
+
+<div class="drop-cap">
+
+One of Belgium's finest Stan van der Velden brought an eccentric March of the Machines deck to the table. Julien is with a red/green land destruction deck.
+
+</div>
 
 ### Game 1
 

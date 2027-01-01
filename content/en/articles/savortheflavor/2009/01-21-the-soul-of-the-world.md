@@ -76,7 +76,11 @@ archive_source:
   sha256: a1c54f44c9d5c7a665513a81e99d7ba600a19296c6ed90465792654b86612d84
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Buried under centuries of jungle growth, something slumbers in the Valley of the Ancient. The Cylian elves constantly monitor the valley and the steam that rises from three vents on the forest floor. They believe this is the slow, even breath of the hydra-god Progenitus at rest. Many elves devote their lives to the hydra, doing whatever they can to understand his will and keep him at peace.
+
+</div>
 
 The elves believe that the hydra-god is both the origin and sustainer of life in Naya. But he must remain dormant under the ground. If Progenitus rises again, the world will be consumed under the force of the catastrophic storms he will unleash upon creation. Despite their efforts to placate him, Progenitus is stirring. As the planes begin to merge, blue and black mana seeps back into Naya, and the hydra-god awakens.
 

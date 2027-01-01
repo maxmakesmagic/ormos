@@ -60,7 +60,11 @@ archive_source:
   sha256: d503a02c49f525f0cd44c284b4cd4e963fdc3b8c458416204ebef2508e9af23e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Imagine a 7/7 [Altar of Shadows](https://web.archive.org/web/20040617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Altar+of+Shadows) slithering toward you, or an indestructible, 9/9 [Darksteel Forge](https://web.archive.org/web/20040617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Forge) wrenching itself free of its foundation and crashing into combat. If you like that sort of thing, we've got some spells for you.
+
+</div>
 
 Planeswalkers have been animating enormous artifacts since the time of the *Limited Edition Alpha* set, and the current *Mirrodin* block hasn't slowed them down any. Want an old-school combo? Enchant [Aladdin's Lamp](https://web.archive.org/web/20040617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aladdin%27s+Lamp) with [Animate Artifact](https://web.archive.org/web/20040617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animate+Artifact) and swing for 10. Want some more animated-artifact goodness? Check out these tricky transmogrifying spells, old and new: 
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 4acf273d0e4c0214a8507bb53cc81bd0763cc6e673911cb667abe07589800a45
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There is one of them in every playgroup. You know exactly who I mean, too. When Brian Kibler debuted [Sword of Feast and Famine](https://web.archive.org/web/20120203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Feast+and+Famine) in the newly *Mirrodin Besieged*-powered Standard format for Pro Tour Paris, it changed the way people played competitive **Magic** for months afterwards. It was an eye-opening experience, as the synergy of [Stoneforge Mystic](https://web.archive.org/web/20120203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) into Sword and an equipped [Squadron Hawk](https://web.archive.org/web/20120203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk) untapping five lands to deploy a post-combat Gideon was laid out on the deck tech.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw180_sword.jpg)
 

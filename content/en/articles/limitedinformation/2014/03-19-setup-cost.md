@@ -68,7 +68,11 @@ archive_source:
   sha256: 2f9ae79e3d92b8f414ac8fdc7cfabbc357db1f51dc84b276a91e611b61655dea
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The biggest hurdle I see Limited players face is difficulty in evaluating cards. I spend a good portion of energy attempting to improve that right here in this column. Card evaluation provides a fundamental foundation from which to operate in the world of Limited **Magic**. Being able to cut through the hyperbole, hype, and hearsay surrounding the release of a new set allows you to get ahead of the competition in a meaningful way. It also allows you to craft your own style when it comes to deck building and drafting. 
+
+</div>
 
 We use many tools, shortcuts, and heuristics along the way to help us get a clean look at a card or format. The Vanilla Test, The Groan Test, uniqueness of effect, removal criteria, and various grading systems are all useful tools. I use these every day, and even more when new cards are being introduced. I continue to use and refine them. But it's also important to allow for new tools to appear in your toolbox.
 

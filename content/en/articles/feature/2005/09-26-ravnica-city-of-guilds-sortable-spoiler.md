@@ -75,7 +75,13 @@ render_recovery:
   - 'Or launch Ravnica: City of Guilds in Gatherer'
   occurrences: 1
 ---
-![Ravnica: City of Guilds](https://i.ormos.uk/53/a0/53a0092f737d574c05d9f5285de5c18f99e8ef8500ac014deff37fbe5729512f.jpg) As is now the tradition for new sets, we post the full card list for a set right on the front page of **magicthegathering.com** on the Monday after that set's prerelease event. Here, then, is the sortable spoiler list for *Ravnica: City of Guilds*. Enjoy! 
+![Ravnica: City of Guilds](https://i.ormos.uk/53/a0/53a0092f737d574c05d9f5285de5c18f99e8ef8500ac014deff37fbe5729512f.jpg)
+
+<div class="drop-cap">
+
+As is now the tradition for new sets, we post the full card list for a set right on the front page of **magicthegathering.com** on the Monday after that set's prerelease event. Here, then, is the sortable spoiler list for *Ravnica: City of Guilds*. Enjoy!
+
+</div>
 
   
 

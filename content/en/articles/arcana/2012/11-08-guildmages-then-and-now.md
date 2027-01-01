@@ -84,7 +84,11 @@ render_recovery:
   - Vitu-Ghazi Guildmage
   occurrences: 10
 ---
+<div class="drop-cap">
+
 The guildmages are one of the iconic cycles from the original *Ravnica* block that we revisited with a new cycle in *Return to Ravnica* and the yet-to-be-released *Gatecrash*; let's look at how their art changed between the two iterations.
+
+</div>
 
 ### Azorius
 

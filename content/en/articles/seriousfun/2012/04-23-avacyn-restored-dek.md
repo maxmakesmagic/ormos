@@ -58,7 +58,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 If I had to give myself **Magic** creature types, I'd almost certainly be a Human Advisor Rogue. I'm a human—no doubts there—who writes and otherwise actively advocates to others... which sounds an awful lot like every advisor I've ever met.
+
+</div>
 
 ![](https://i.ormos.uk/a6/53/a653d3d065ba5e58b76efab671b9886906149150b0356f1bdd78c359494de219.jpg)
 

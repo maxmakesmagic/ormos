@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Welcome back to Building on a Budget! How often do I start my column with those words? I have no clue, but I like welcoming everyone back to my column. If you’re a first time reader, I offer you a welcome *to* Building on a Budget. You don’t get a back, so I’ll put back in the back and back up the introduction.
+
+</div>
 
 Grammar…sense…tingling….
 

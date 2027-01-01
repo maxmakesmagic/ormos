@@ -59,7 +59,11 @@ archive_source:
   sha256: 16f461f219fd7d8d400dbbe2b0d7a4c5a52a9e4703c43888ef06241972db3faf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper showcases the *Eventide* Fat Pack wraparound art by Christopher Moeller. Enjoy!
+
+</div>
 
 ![](https://i.ormos.uk/ac/e2/ace2b491c2325197b3281f3c15e9a1cb6aa5f3ba4b9c1772872bfd86b63b03eb.jpg)
 

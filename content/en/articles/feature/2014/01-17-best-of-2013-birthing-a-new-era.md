@@ -83,7 +83,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Jund has been the bogey man of Modern since the first wave of bannings, so it's odd to think about a time in which Jund wouldn't be the most feared deck. For the most part, every other deck in the format was something you might expect to play against only once or twice over the course of a large tournament, mostly thanks to Modern's diversity.
+
+</div>
 
 ![Birthing Pod](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birthing+Pod)
 

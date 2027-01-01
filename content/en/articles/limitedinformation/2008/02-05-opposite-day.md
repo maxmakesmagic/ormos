@@ -76,7 +76,11 @@ archive_source:
   sha256: efbe370f372859ce713b067c676bb12e2319c025570040230271c105831a96af
 render_recovery: []
 ---
+<div class="drop-cap">
+
 How do you win more? Many virtual squids have given their virtual ink to answer this most primal of questions. The subject matter this week relates, but I want to look at things from a different angle. This week we're going to ask a different question: how do you get your opponent to win less?
+
+</div>
 
 You see...you see your hand, you see your creatures, you see your obstacles, you see your plans in your head. This is well and good; being able to visualize resources is an important step to using those resources. Here's the thing though: your opponent is doing the same thing. And there's a conflict with their interest and yours, what we colloquially call **Magic: The Gathering**. While powering through with your plans is a good start, a key corollary tack is to derail your opponent's interests. You know, disrupt them.
 

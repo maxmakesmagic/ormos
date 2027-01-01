@@ -108,7 +108,11 @@ render_recovery:
   - Spellskite
   occurrences: 60
 ---
+<div class="drop-cap">
+
 It's been quite some time since I've cast a Spellstutter Sprite, and to be honest, I miss it. When I saw this beauty of a deck in the [Top 16 decklists](/en/events/2013/gpkc13/manfield-is-the-rite-man-for-kansas-city#1a) from [Grand Prix Kansas City](/en/events/2013/gpkc13/manfield-is-the-rite-man-for-kansas-city), it immediately piqued my interest. Not only does it utilize the power of Spellstutter Sprite, it also has Delver of Secrets and Snapcaster Mage, more cards that are incredibly sweet. 
+
+</div>
 
  ![Spellstutter Sprite](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Spellstutter%20Sprite&options=) 
 

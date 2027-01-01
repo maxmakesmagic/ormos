@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/ed/13/ed137106837950be71c48ec914ba1bd370fa951a4c8d786ae7fbb30a0d39791f.jpg)
 
+<div class="drop-cap">
+
 Terry Han Chuen Soh, Wai Kin Au Yong, and Chuen Hwa Tan probably aren't household names to most **magicthegathering.com** readers, but they are making waves this weekend. Soh finished in the Top 8 of the individual competition, and has two previous Top 8's at limited Grand Prix. With one Grand Prix Top 8 to his name already, Malaysian National Champ Yong is looking to win for his country. All three Malaysians play **Magic Online** at least 2-3 times a week. Ironically they have talked with the Japanese to form the team strategy they will be using today.
+
+</div>
 
 S.A.I.? [www.shop-fireBall.com2](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=www.shop-fireBall.com2)? The Japanese National team at Worlds doesn't have any players from these two successful teams. Instead Japan's hopes ride with Shuuhei Nakamura, Tsuyoshi Fujita, and Kenji Tsumura. Fujita is one of the top Japanese players. He was the first Japanese player to ever make a Pro Tour Top 8, finishing second at Pro Tour-Tokyo. Nakamura lives close to Fujita, which gave them ample opportunity to practice for team day. In fact, newcomer Tsumura traveled down to Osaka in order to practice with his teammates for Worlds.
 

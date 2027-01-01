@@ -76,7 +76,11 @@ archive_source:
   sha256: bc246911829390649e19289366b1e0dbfcd7fc2c24dd46be5297a9409335e3ae
 render_recovery: []
 ---
+<div class="drop-cap">
+
 [](https://web.archive.org/web/20070812021340/http://www.wizards.com/default.asp?x=mtgcom/prerelease/guildpact)The current issue of *InQuest Gamer* shows off **Angel of Despair**, a splashy new Orzhov creature you'll see in booster packs of *Guildpact*. We recommend you check out the magazine for the full text and art of Angel of Despair!
+
+</div>
 
 But today we take a look behind the scenes at some of the graphical tweaking the **Magic** art team did for Angel of Despair. First off, here's the initial sketch artist Todd Lockwood submitted for the Angel:
 

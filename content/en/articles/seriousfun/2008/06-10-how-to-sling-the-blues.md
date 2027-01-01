@@ -593,7 +593,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Counterspells don't work in multiplayer," I hear. Then I arrive at our table, where you can almost always see one or two Counterspell decks, and wonder why Counterspells *do* work for some people.
+
+</div>
 
 The answer is in how you play Counterspells. Counterspell-packin' decks, particularly in multiplayer, require a level of finesse and understanding to pull off. Unlike beatdown decks, which can often win just by windmill-slamming your hand onto the table, Counterspell decks are much more vulnerable to losing thanks to poor decision-making.
 

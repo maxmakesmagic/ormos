@@ -63,7 +63,11 @@ render_recovery: []
 ---
 ### Vanguard Cards
 
+<div class="drop-cap">
+
 As stated, all 32 physical vanguard cards and all 74 digital vanguard cards are being entered into Oracle (and thus Gatherer). Nearly all of the physical cards are getting template updates to their modern template equivalents, but this is pretty straightforward stuff in just about all cases. (Unlike the crazy **Magic Online** vanguard cards, the physical ones had relatively simple abilities.) Note that although the printed cards had the word "character" on their type lines, we've decided that "vanguard" is the more appropriate card type.
+
+</div>
 
 We're also renaming the characteristics that appear only on vanguard cards. These are the modifiers that adjust your starting and maximum hand size and your starting life total. On the printed cards, these were called "Starting & Max. Hand Size" and "Starting Life," respectively. This is entirely inaccurate! Let's take the latter characteristic. It's a number with an operator that's applied to your starting life total, like "-1" or "+3." To be accurately described as the "starting life," it'd be a straight-up number like "19" or "23" instead. For that reason, these will be called "hand modifier" and "life modifer," respectively.
 

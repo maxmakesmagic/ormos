@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 One of the experiences I've heard shared around Commander is how it's a bit like a virus.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/ftl/ftl111_engine.jpg)
 

@@ -83,7 +83,11 @@ As Steve notes below, we will be tasking Pro Tour commentator and **Magic** podc
 //Trick Jarrett  
  Editor-in-Chief, DailyMTG.com 
 
+<div class="drop-cap">
+
 A nearly five years, my run as the columnist for Limited Information has come to an end. I'll be passing the torch on to the more-than-capable hands of Marshall Sutcliffe (who many of you probably already know from his video coverage at Pro Tours and Grand Prix, as well as his podcast *[Limited Resources](http://lrcast.com/)* ). 
+
+</div>
 
 I know Marshall's going to be great (even if he doesn't yet understand that [Judge's Familiar](https://web.archive.org/web/20121212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Judge%27s+Familiar) is actually a one-mana [Lava Axe](https://web.archive.org/web/20121212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Axe)), and I'm already looking forward to tuning in every Wednesday to read what he has to say. 
 

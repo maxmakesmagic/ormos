@@ -71,7 +71,11 @@ archive_source:
   sha256: d09d94eddbfecbe722e3926f7a2dd65c30e6edf34e8fb07ccba2439354efec34
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The purpose of **Magic** Arcana is to take you inside the walls of Wizards of the Coast and maybe give you a taste of what it's like to make **Magic: The Gathering**. So it makes perfect sense that, today, we're highlighting the "Inside R&D" videos that are made for the Pro Tour. Take it away, cool behind-the-scenes videos!
+
+</div>
 
 ### Introduction
 

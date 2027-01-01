@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/d0/a8/d0a84856f3081d6506dbede6fce884fea4fe947c3ff94029015b87c48f8726ba.jpg)
 
+<div class="drop-cap">
+
 Because the *Ravnica* block is divided by guilds in a unique 4/3/3 split, the design team was quite wary of giving away too much information about the latter two sets in the block via the structure of the first. In other words, they didn't want too many cycles that stretched across the block that would be too predictable in *Guildpact* and *Dissension*.
+
+</div>
 
 In fact, the only hard-and-fast cycles handed over to development were the rare lands—which were printed exactly as they were designed—and a cycle of common lands meant to facilitate multicolored play in Limited. The rest of the design cycles were very, very loose, and many of them made it through development that way.
 

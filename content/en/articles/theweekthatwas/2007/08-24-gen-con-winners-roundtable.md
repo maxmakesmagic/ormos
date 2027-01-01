@@ -2080,7 +2080,11 @@ render_recovery:
 
 [![](https://i.ormos.uk/20/21/20212c15f0d889680f91a6d5b4eb7f2ca1f85f6beab75299323647eb329ca7ef.jpg)](https://web.archive.org/web/20080615150905/http://www.wizards.com/default.asp?x=welcome/conventions/gencon07)
 
+<div class="drop-cap">
+
 The summer can be a little rough when you are in the tournament commentary and coverage game. The last Pro Tour ended on the first day of July and the last Grand Prix occurred the week before that. We had a brief respite with U.S. and U.K. Nationals getting some big-box coverage, but other than that it has been a pretty sparse schedule of events to report on in this column. 
+
+</div>
 
 Well apparently tournaments are like buses...none come along for months and then eight come along at once. This past weekend saw $1,000 Constructed tournaments, multiple PTQs, several different Championship events, and a triple-digit Melee tournament all taking place at Gen Con. You can read about the events – and a whole bunch of other Wizards related stuff regarding Gleemax, Dreamblade, and Dungeons & Dragons – on the [coverage page from the four-day weekend of gaming in Indianapolis](https://web.archive.org/web/20080615150905/http://www.wizards.com/default.asp?x=welcome/conventions/gencon07). It also provided me the perfect opportunity to bring back the roundtable format for this week as I caught up with seven different winners from the weekend. 
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: f3defd9a65390ce3f7dc192de10ab816aad4d9e44b0249705718dcc012ee8815
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Back when we showed off the [*Dark Ascension* Art Gallery](/en/articles/arcana/2012/01-04-dark-ascension-art-gallery), there was a mysterious piece of art that kind of stood out.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/896_jarofeyeballsfinal.jpg)
 

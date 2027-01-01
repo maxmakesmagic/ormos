@@ -84,7 +84,11 @@ render_recovery:
   - Wee Dragonauts
   occurrences: 72
 ---
+<div class="drop-cap">
+
 Forty-One," said Antonino De Rosa, telling Shuhei Nakamura that he was indeed playing one more card than the minimum in his draft deck. "I couldn't figure out what to cut, so I had to play one more."
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/44/38/443831f85c0c26c16c4d1157c9322437a4b437b02753ca4fbb7bb306f370374f.jpg"></div><div><i>Antonino was all smiles before the match.</i></div></td></tr></tbody></table>
 

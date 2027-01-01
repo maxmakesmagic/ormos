@@ -75,7 +75,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Remember [last week](https://web.archive.org/web/20120508000000/http://magic.wizards.com/en/node/663086) when we showed you the *Avacyn Restored* Event Decks? Now we're showing you what's inside them!
+
+</div>
 
 ### Humanity's Vengeance
 

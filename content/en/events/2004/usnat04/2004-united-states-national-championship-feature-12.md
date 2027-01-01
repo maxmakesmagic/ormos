@@ -630,7 +630,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Ah, Sunburst. While it pays to be skeptical of mechanics that require you to play with three or four colors, it seems like the Pros aren't quite appreciating the efficiency of these cards quite yet. It's common to see Skyreach Mantas traveling all the way around the table into the lone Sunburst player's eager arms. Yet you can hardly say the cards aren't powerful. A 5/5 flier for five mana, a 4/4 for four that casts Ancestral Recall when it dies, and an artifact that kills two or three of your opponent's creatures are all cards that you can reasonably expect to pick up in *Fifth Dawn*.
+
+</div>
 
 Gabe Walls showcased the power of Sunburst when he was one of seven players to go 4-0 in yesterday's draft. In fact, he did it without losing a single game.
 

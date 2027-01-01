@@ -75,7 +75,11 @@ render_recovery:
   - click here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Let's talk for a second about Metallic Mastery, which represents the Phyrexians' ability to use the Mirrans' own technology against them.
+
+</div>
 
  ![Metallic Mastery](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Metallic%20Mastery&options=) 
 

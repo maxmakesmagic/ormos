@@ -60,7 +60,11 @@ archive_source:
 ---
 20
 
+<div class="drop-cap">
+
 Your life total is 20, you are on the plane of Innistrad, and the sun has just gone down. Can you survive the night?
+
+</div>
 
 The game starts *now*.
 

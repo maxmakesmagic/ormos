@@ -88,7 +88,11 @@ render_recovery:
 ---
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akrasan+Squire)](https://web.archive.org/web/20090303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akrasan+Squire)
 
+<div class="drop-cap">
+
 You're still in the same draft pod you were in [last week](https://web.archive.org/web/20090303000000/https://magic.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/li/27). You first-picked the [Akrasan Squire](https://web.archive.org/web/20090303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akrasan+Squire) over a [Grixis Charm](https://web.archive.org/web/20090303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grixis+Charm), [Sprouting Thrinax](https://web.archive.org/web/20090303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprouting+Thrinax), and [Court Archers](https://web.archive.org/web/20090303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Court+Archers). Second pick you took [Knight of the Skyward Eye](https://web.archive.org/web/20090303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Skyward+Eye) over [Scavenger Drake](https://web.archive.org/web/20090303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenger+Drake), [Courier's Capsule](https://web.archive.org/web/20090303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courier%27s+Capsule), and [Blister Beetle](https://web.archive.org/web/20090303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blister+Beetle). Third pick you took [Resounding Silence](https://web.archive.org/web/20090303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Resounding+Silence) over [Tidehollow Strix](https://web.archive.org/web/20090303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidehollow+Strix) and [Fire-Field Ogre](https://web.archive.org/web/20090303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire-Field+Ogre).
+
+</div>
 
 You then get passed a pack that contains:
 

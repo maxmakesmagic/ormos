@@ -70,7 +70,11 @@ archive_source:
   sha256: 6103dd27da6be3800b481ec604c42e387ef4cb6e2e9d6216fcbde4171ab5ef56
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Most **Magic** art descriptions instruct illustrators to create pieces that stand on their own. Sometimes, though—happily for **Magic** Arcana—the art description specifically calls out another piece of art.
+
+</div>
 
 That’s the case with the art description rk post was sent for the spell that would eventually become [Flame Jab](https://web.archive.org/web/20080722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Jab):
 

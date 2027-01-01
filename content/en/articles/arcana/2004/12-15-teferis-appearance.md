@@ -158,7 +158,11 @@ render_recovery:
   - puzzle box
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The celebrated and wise planeswalker Teferi made his initial appearance in card names and flavor text way back in *Mirage*, in cards like Teferi's Imp, Teferi's Curse and Reality Ripple. He was referenced lightly during Urza block (Stern Proctor, Disruptive Student) and once in Masques block (just Excavation as far as we can tell), but he didn't show up in earnest in **Magic** *art* until *Invasion*.
+
+</div>
 
 In that set, Teferi was depicted with a characteristic robe, headdress and staff. Check it out:
 

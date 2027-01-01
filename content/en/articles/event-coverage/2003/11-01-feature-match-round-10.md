@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![Feature Match: Masashi Oiso vs. Jin Okamoto](https://i.ormos.uk/ff/e4/ffe487b5abb6713a7b32dbe51378692fa4214fbc8e5993f072b1dffae1443f8c.jpg)
 
+<div class="drop-cap">
+
 It wouldn't be much of a stretch to say that Masashi Oiso and Jin Okamoto are the two best **Magic** players in Japan right now. Oiso made the finals of Pro Tour Yokohama, which helped carry him to a Rookie of the Year title. "The Last Emperor" Jin Okamoto finally made a Pro Tour Top 8 after many near misses when he reached the finals of Worlds in Berlin a few months ago. Japan produced four Pro Tour Top 8's last season, but the country is still looking for its first Pro Tour Championship. Without a doubt, Oiso and Okamoto represent the best hope for accomplishing that, and are in prime position to do so this weekend with 7-2 records. Oiso is playing [Tinker](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker), and Okamoto is playing a Gob-Vantage deck similar to the one he helped put on the map at Worlds, but with added kick from [Chrome Mox](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox), [Seething Song](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seething+Song) and [Goblin Charbelcher](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Charbelcher).
+
+</div>
 
 ### Game 1
 

@@ -100,7 +100,11 @@ archive_source:
   sha256: 36efd180eb9025dea9bcda4ccbdf191efc10db4b538efbba3d48dc1dcc4f3c1f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Deadly machines exchange laser volleys over a pockmarked battlefield… Strange creatures stalk human colonists through dark and twisted jungles… Desperate outcasts tear through sunbaked deserts in ramshackle buggies…
+
+</div>
 
 Welcome to the future. Welcome to **Space**!
 

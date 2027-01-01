@@ -85,7 +85,11 @@ render_recovery:
   - brian@fightlikeapes.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 As I come to the end of my second month of Learning Curve, the creative process for the column is beginning to develop a pattern. The feedback from each week's column seems to lead me into a topic for the next one. After my [article](/en/articles/learningcurve/2003/02-19-why-are-these-cards-good) on Banned and Restricted cards from last week I received the following email:
+
+</div>
 
 > I'm new to the game. The Neo-Academy deck you show in your column completely baffles me. How in the world does the player inflict any damage to someone besides him/herself?
 

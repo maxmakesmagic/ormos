@@ -181,7 +181,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Willkommen, treue Leser! Heute werden wir uns um eine de wichtigsten strategischen Entscheidungen kümmern, auf die ich in unser kürzen wöchentlichen Zeit eingehen kann.
+
+</div>
 
 > *Lehn’ dich zurück und höre die Geschichte,  
 >  über eine Schicksalsreise in ein anderes Land.  

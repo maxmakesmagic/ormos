@@ -506,7 +506,11 @@ render_recovery:
 
 ![Nihilistic_Glee](https://i.ormos.uk/2f/20/2f203197bb71d13a59207d7cfac7b5e934e86b7f568549e62d22c7ce6ba8948d.jpg)
 
+<div class="drop-cap">
+
 Welcome to Rakdos Week! The last of the Guild theme weeks, this one features the most sinister Guild of them all (if you don't count the Orzhov, the Dimir, or the Simic). The Rakdos are pretty hard to pin down (and torture), but one thing is for sure: they have a bad attitude. Some might go so far as to call the Rakdos nihilists. Say what you like about the tenets of the Selesnya Conclave, at least it's an ethos. Of all the ethos' they don't have, the one furthest from Rakdos minds is “Safety First.” Rix Maadi, the underground “palace” that the cultists call home, makes the Temple of Doom look like the Four Seasons. “To your right, you'll find the world-famous Wall of Skulls. To your left is a fountain spouting liquid-hot magma. Check-out is at noon, unless we decide to murder you in your sleep for fun.”
+
+</div>
 
 Furthering their total disregard for safety, many of the cult members' clothes have knives on them. One cultist goes so far as to wear something called a “kill-suit.” The sewing of said suit resulted in the untimely deaths of thirty-four Rakdos tailors and one concerned Goblin parent, who ill-advisedly told his son, “You're not leaving the house dressed like that,” before being impaled on his son's cuff-links. That's some dangerous attire, and I haven't even talked about the Serrated Socks or the Bonnet of Blades.
 

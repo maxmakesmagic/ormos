@@ -273,7 +273,11 @@ render_recovery:
 ---
 ### How to Win Seventeen Consecutive Matches
 
+<div class="drop-cap">
+
 Scratch that .... This will only get you about 11 of the 17:
+
+</div>
 
   
 

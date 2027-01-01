@@ -453,7 +453,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 After an incredibly long day, consisting of five different drafts, the Finals went by in a relative blur. Andrew Longo, Eric Phillipps, and Eric Berger defeated Matt McCullough, Ari Lax, and Alex John in a quick two-set match fraught with punishing draws, aggressive openings, and stifling defense.
+
+</div>
 
 This trio of friends from the New York area used many of the same tricks they had used to make it to Day 2 to help them become the Grand Prix Providence champions. One of Phillipps's all-stars from his Finals deck was Blood Baron of Vizkopa of Vizkopa, the same card he used to run roughshod over the Finals. Longo's Finals deck made great use of Unflinching Courage, which Berger had used to destroy two different drafts earlier in the day. But the biggest card in the Finals was certainly Phillipps's Blind Obedience, which managed to slow down the stupidly aggressive decks Lax and McCullough drafted just enough for him to take over. 
 

@@ -102,7 +102,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This has been a hectic couple of weeks. I've had non-stop playtesting in the days leading up to [Pro Tour-Prague](/en/events/2006/ptpra06/osawas-wurms-flog-prague), a full slate of coverage plus webcasting duties, and now right into my digital commentary for the 2006 **Magic** Invitational. Throw in a little jetlag and you have the makings of a fairly short column this week. Boosted in spirit by the excellent spirits in Prague, I had originally intended for this to be a mega-column that incorporated everything that got missed over the last weekend. 
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/df/9f/df9f0a5310a66978b8367832e3ec6de00d3906e2f84e9efcb800f4bb19c0426c.jpg"><br><i>Takuya Osawa came back from Prague $40,000 richer.</i></td>&#10;</tr>&#10;</tbody></table>
 

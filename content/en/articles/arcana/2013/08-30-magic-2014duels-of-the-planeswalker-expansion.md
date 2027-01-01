@@ -62,7 +62,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/f3/7c/f37c6d10a3a28e1c6dd36949a1844077aa94d8928855327518b163b6eea6e07a.jpg)
 
+<div class="drop-cap">
+
 Coming in September, the first expansion for ***Magic** 2014—Duels of the Planeswalkers*! It will begin rolling out across platforms on September 18, 2013, and will become available depending on platform and region after that.
+
+</div>
 
 Let your spark grow into a raging wildfire! Explore new planes and fight new enemies with the ***Magic** 2014—Duels of the Planeswalkers* expansion, featuring additional campaign levels, decks, and challenges.
 

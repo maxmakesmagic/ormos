@@ -78,7 +78,11 @@ archive_source:
   sha256: 9c8b1b1a36ad665d15d6825f90cd6bcac65533684548cd2d3eeba5d8b67a63e1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 One of the hardest parts of the GDS is that each Design Challenge I have to eliminate a candidate. After today, there will only be seven designers remaining. I will list each designer's name. If you click on it you will see whether they are in or out. Candidates that are in will have a green **CONTINUE PLAYING**. The candidate that is eliminated will have a red **GAME OVER**. I will then give a short summary of where I feel they stand or why they were eliminated.
+
+</div>
 
 ### Shawn Main
 

@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Lost in the hubbub surrounding [Grand Prix-Niigata](https://web.archive.org/web/20050729000000/https://magic.wizards.com/en/events/coverage/godos-gifts-keeps-giving) was the start of an exciting time for all Constructed deck fans around the world. [Italian Nationals](https://web.archive.org/web/20050729000000/https://magic.wizards.com/en/node/575471) marked the beginning of Nationals season – the midway point between Regionals and World Championships on the Road to Yokohama. 
+
+</div>
 
 Nationals has always been an exciting time where new decks surface from unexpected places. While you do see the big-name Pros from around the world, you also see up-and-coming regional players receive an opportunity ply their deck-construction skills on the National level. The addition of these players into the competitor pool means Nationals often has fresh-faced Constructed talent approaching the game with an innovative and non-jaded approach that has produced some memorable decks. These decks don't always have a legacy beyond that specific tournament – they are often metagame-specific decks that benefited from the element of surprise.
 

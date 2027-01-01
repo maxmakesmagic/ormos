@@ -68,7 +68,11 @@ archive_source:
   sha256: b7ead1408cb7b066e6a251d6b9c914416363d52cf5983a442f466c235a5c0203
 render_recovery: []
 ---
+<div class="drop-cap">
+
 For **Magic: The Gathering** there are usually two different types of storyline: that of a player and that of a deck. Sometimes we see historic dominance by an individual that overshadows any new deck type or technology that has happened. Other times there is a hot new deck that managed to stay secret long enough to take a format by storm. The [2010 World Championships](https://web.archive.org/web/20160325102524/http://magic.wizards.com/en/events/coverage/theres-no-jace-guillaume) began looking like it would be one of those rare times when a dominant player and a hot new deck would be the same story. Brian Kibler and his white-blue "[Caw-Go](/en/articles/feature/2010/12-13-brian-kiblers-caw-go)" control deck began 6-0, and Brian had only two losses by the end of day two. Most people believe they would see the dragonmaster become the birdmaster on Sunday (or, you know, Saturday night stateside). Kibler was still running hot coming into the tournament and had just gotten some new bling, [Hall of Fame](https://web.archive.org/web/20101216000000/https://magic.wizards.com/en/node/574031) style. Of course he was going to win it all!
+
+</div>
 
 As they say in baseball, though, that's why they play the games. Extended proved to be Brian's undoing. With his falter, the story of the tournament became something different. Now it was no longer an exclamation point on Hall of Fame voting but a fight to see if the Brad "FFfreak" Nelson could hold onto his Player of the Year lead despite a below-average performance.
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: 52f7b66ce068a68956a9d2f3eda76b9f5b724a4d2cfc77379ecc9136b2eb39aa
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to our latest look at the **Magic** Top 25 Pro Rankings, and another double-header weekend of Grand Prix action. In Japan, [Nagoya](https://web.archive.org/web/20140417000000/https://magic.wizards.com/en/events/coverage/kasuga-drops-hammer-nagoya) was the venue, while [Philadelphia](https://web.archive.org/web/20140417000000/https://magic.wizards.com/en/events/coverage/grand-prix-philadelphia-coverage) hosted North American action, with both cities featuring *Theros*/*Born of the Gods* Limited. Nagoya saw two of the three biggest movers on the weekend. Hong Kong's Lee Shi Tian has an excellent track record, most recently when making the Top 8 of [Pro Tour *Born of the Gods*](https://web.archive.org/web/20140417000000/https://magic.wizards.com/en/events/coverage/ptbngs14) in Valencia. In Nagoya, he had to settle for 3 additional Pro Points, thanks to a 13th-place finish. Even so, in a tightly packed group in the rankings, those points were enough to take him past Josh Utter-Leyton, Alexander Hayne, Jacob Wilson, Stanislav Cifka, and Willy Edel, up five places to No. 10. 
+
+</div>
 
 The other climber to come out of Nagoya was Kentaro Yamamoto, another player who has a Pro Tour Top 8 to his name this season, in this case from [Pro Tour *Theros*](https://web.archive.org/web/20140417000000/https://magic.wizards.com/en/events/coverage/ptthr13) back in Dublin, last year. In Nagoya, his efforts were good enough for 32nd place, and that's a good place to be, since it nets a 2nd Pro Point for being inside the Top 32. His ranking shifts upwards by three to No. 22. 
 

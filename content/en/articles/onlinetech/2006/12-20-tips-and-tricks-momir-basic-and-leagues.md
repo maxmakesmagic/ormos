@@ -1334,7 +1334,11 @@ reprint_of:
 
 ![](https://i.ormos.uk/96/05/960593e0fc120fa1bcb869f4f9ac40d0781b8ea1adc8eebd079a45e3a1bccaf2.jpg)
 
+<div class="drop-cap">
+
 Since we are in the middle of the [*Time Spiral* release events](/en/articles/magiconline/2006/10-24-time-spiral-release-events) this week (with an [awesome server load](https://web.archive.org/web/20061220000000/http://boards1.wizards.com/showpost.php?p=10535097&postcount=1)), there are no Constructed Premier Events to report on. Instead, I figured this would be a good time to cater to the less experienced ***Magic** Online* players and present some tips and tricks for ***Magic** Online* beginners. First, let me refer you to a useful article by Hollow0n3 on "[Basics for Beginners](https://web.archive.org/web/20061220000000/http://wizards.com/leaving.asp?url=http://www.mtgotraders.com/articles/mtgoforbeginners/mtgobasics.html&origin=mtgcom_daily_fk18)." It goes over such things as navigating the interface, playing games, and using your collection. It is a good place to start. Another good resource is the ***Magic** Online* FAQ, which you can find [here](https://web.archive.org/web/20061220000000/http://boards1.wizards.com/showthread.php?t=408056).
+
+</div>
 
 I also have some extra tips and tricks for you regarding stuff that isn't clearly documented and that I once had to find out the hard way.
 

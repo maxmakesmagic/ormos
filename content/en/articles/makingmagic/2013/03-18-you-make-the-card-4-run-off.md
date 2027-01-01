@@ -70,7 +70,11 @@ archive_source:
   sha256: dd1c445466570477a5d07a0f2e61e30e8be920553d029553c8d4d616c054fd13
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to “You Make the Card,” the promotion where you, the **Magic**-playing community, get to collectively design a **Magic** card. Last week, our first decision was about what card type we should make.
+
+</div>
 
 Well, the results are in, and I have to admit that we're all fairly surprised.
 

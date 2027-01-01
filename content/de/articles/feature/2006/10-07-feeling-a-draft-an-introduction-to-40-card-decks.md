@@ -163,7 +163,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Hallo, meine Freunde! Heute wird ein verrücktes herzzerreißendes Nachschul-Special. Einer von uns wird etwas schockierendes beichten. Einer von uns wird dem anderen dabei helfen, besser zu werden. Und wir werden alle bis zum Ende der Episode am Leben bleiben. Davon abgesehen werde ich keine Versprechungen machen – und du solltest das auch nicht ...
+
+</div>
 
 ### Heute, auf einer ganz besonderen Blüte …
 

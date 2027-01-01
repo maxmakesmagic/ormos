@@ -92,7 +92,11 @@ archive_source:
   sha256: b0377fe2cb1b955354e728bf3396d27cc9ea6e5a4837035543bc5a33bc340b4b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello!*Planar Chaos* lead developer Devin Low here, leaping at the chance to talk about some *Planar Chaos* development techniques while Aaron is out of the office. The development team knew going in that making the alternate color pie work would not be easy. We could set all the structure and color rules we wanted, but we knew the set would only be loved by the public if the color shifts "felt right." But how can you possibly make white counterspells and blue discard spells "feel right?" Fortunately, the design team discovered a technique to do just that: 
+
+</div>
 
 >  *To make a classic mechanic feel right in a new color, combine it with a dose of what you're used to in that color, creating a card that is part groundbreaking and part familiar.*
 

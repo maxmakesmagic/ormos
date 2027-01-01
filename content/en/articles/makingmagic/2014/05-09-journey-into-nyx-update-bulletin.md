@@ -68,7 +68,11 @@ archive_source:
   sha256: 417fe7a906cd7cbd1034beff87c9705059a2d8987ec0e66a34ae2e708316e773
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Most of the time, the Update Bulletin gives everyone a sneak preview of the Comprehensive Rules and Oracle changes coming with the launch of a new set. Unfortunately, this time around the article you're now reading was delayed. Sorry about that! So, all the changes I'm about to talk about have already happened. I assume this didn't cause a distortion in the space-time continuum.
+
+</div>
 
 On the plus side, if I'm going to be late with a set's Update Bulletin, boy did I pick the right set. *Journey into Nyx* has two new mechanics that play well and have plenty of cool interactions... but as ability words they don't have any actual, you know, rules. There weren't that many cards in Oracle to look at, either. Most of the work done was of a "clean-up" nature, with one notable exception we'll talk about later. Because we didn't change much this time around, the format of this article will be compressed to one page. I assume this didn't cause a distortion in the space-time continuum.
 

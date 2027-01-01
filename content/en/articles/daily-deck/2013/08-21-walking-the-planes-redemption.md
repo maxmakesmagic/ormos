@@ -67,7 +67,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Worlds Week 2013 in Amsterdam was the most spectacular event in the history of **Magic**. With epic showdowns between world class players every round, emotions ran high. Walking the Planes Episode #16: "Redemption" is about revenge, conquering the past, an ascending star, a colossal battle of nations, and a tyrannical monster gone mad with power. 
+
+</div>
 
 Follow Walking the Planes on Twitter ([@WalkThePlanes](https://twitter.com/walktheplanes)). 
 

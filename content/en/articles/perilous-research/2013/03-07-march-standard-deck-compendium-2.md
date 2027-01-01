@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 14
 ---
+<div class="drop-cap">
+
 Hello and welcome back to Perilous Research, DailyMTG.com's exclusive **Magic Online** column. Every month, I spend at least one week breaking down the **Magic Online** Standard metagame. Performing well in large **Magic** tournaments isn't an easy task, especially in the current Standard environment. There are so many archetypes that you will almost certainly face off against a deck you're unfamiliar with, thus putting you at a pretty big disadvantage. Today, I offer up the latest **Magic Online** [Standard Deck Compendium](https://web.archive.org/web/20130307000000/http://archive.wizards.com/magic/magazine/features.aspx?tag=standard%20deck%20compendium), a piece that's filled to the brim with all the Standard archetypes that have performed well recently. Armed with knowledge of all these decks, you should rarely find yourself in a spot where you don't know what you're up against. Let's get right into the decklists! 
+
+</div>
 
 <section class="archive-deck" data-deck id="skulldeaths_junk_rites">
 <h2>Skulldeath's Junk Rites</h2>

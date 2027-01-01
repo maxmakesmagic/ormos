@@ -83,7 +83,11 @@ render_recovery:
   - Fated Retribution
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Chaos does not fall into white's slice of the color pie. However, righteous fury and divine acts of annihilation do. Today we're looking at the card Fated Retribution.
+
+</div>
 
  ![378383](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&MultiverseId=378383&options=) 
 

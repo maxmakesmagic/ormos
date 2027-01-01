@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Last weekend's StarCityGames.com Open in Las Vegas saw some old favorites appear in the Top 8… like Aggro Loam! This powerful midrange deck has a deceptively strong land-based engine revolving around [Life from the Loam](https://web.archive.org/web/20111108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam). The *Ravnica* sorcery combines with cycling lands like [Forgotten Cave](https://web.archive.org/web/20111108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Cave) to help [Countryside Crusher](https://web.archive.org/web/20111108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Countryside+Crusher) get big quickly and let you kill out of nowhere with the one-two punch of [Seismic Assault](https://web.archive.org/web/20111108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seismic+Assault). Check out this deck for your next Legacy tournament!
+
+</div>
 
 <section class="archive-deck" data-deck id="tony_deveyras_aggro_loam">
 <h2>Tony DeVeyra's Aggro Loam</h2>

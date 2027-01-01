@@ -276,7 +276,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Short article this week, to spare my sanity for the longer series I started last week and will continue for the next two non-theme weeks.
+
+</div>
 
 Normally during a theme week, I spend a little bit of time talking about my personal experience with the theme – why I love black spells; or what I don't enjoy about elves; or what Akroma, Angel of Wrath has taught me about multiplayer **Magic**. But there's an occasional theme week, like Cantrip Week, which forces me into embarrassing admissions.
 

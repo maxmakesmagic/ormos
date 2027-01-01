@@ -518,7 +518,11 @@ render_recovery:
 ---
 ### Tom Guevin (Games Heaven) vs. Paul Rietzl (Academy Games)
 
+<div class="drop-cap">
+
 Prior to the start of this match, the Top 4 agreed to split the money evenly with each player getting $1250. However, they were going to play out the top four for rating points, glory, and an automatic invite to next year's NAC!
+
+</div>
 
 ### Game 1
 

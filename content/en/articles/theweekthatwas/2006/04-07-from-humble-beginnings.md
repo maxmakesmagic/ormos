@@ -320,7 +320,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 What do the following players have in common?
+
+</div>
 
   
 

@@ -222,7 +222,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Hello again, friends. [Last week’s article](/en/articles/academy/2006/07-15-instant-gratification) was a taste for the sorts of topics we will be covering in the coming weeks and months. This week, however, we are going to take a step back and give you an in-depth look at all of the information available to you on a **Magic** card. All of the info packed onto that petite piece of cardboard can be a little overwhelming at first, especially for some of the more complicated cards out there, but a little explanation about the important parts should ease your entry into the game.
+
+</div>
 
 ### ![](https://i.ormos.uk/24/00/2400a0777a8dc34f25363607c2d3b7223cd8a90b182aba487713c4b8e7d928a4.jpg)Name
 

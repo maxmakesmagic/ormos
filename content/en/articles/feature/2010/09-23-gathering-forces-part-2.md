@@ -71,6 +71,10 @@ archive_source:
   sha256: 3fd4711305b23e2adc56b18a5d1ffff7bcacf4fe097c38a2c1136e248a90dbc9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Elspeth and Ajani are still embroiled in webcomic-based action. We speak, of course, of part two of [Gathering Forces](https://web.archive.org/web/20100923000000/http://archive.wizards.com/Magic/Multiverse/Article.aspx?x=mtgcom/feature2/109a)!
+
+</div>
 
 [![](https://i.ormos.uk/ca/fe/cafe416923f1c73b11fda4c4d45a2b2cc23068a1b3ab902a2e663605268e86fd.jpg)](https://web.archive.org/web/20100923000000/http://archive.wizards.com/Magic/Multiverse/Article.aspx?x=mtgcom/feature2/109a)

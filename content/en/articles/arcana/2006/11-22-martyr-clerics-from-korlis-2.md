@@ -60,7 +60,11 @@ archive_source:
   sha256: dd0fbf5f1c5e83001bb948254b83f337268faedde556bc7b7f23941c50606264
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You’ve seen a lot of snippets from the [*Time Spiral* style guide](https://web.archive.org/web/20061122000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/367), but sometimes the development of costuming and visual design for *Time Spiral* went even further than the style guide. When old-school **Magic** artist Quinton Hoover was tapped to illustrate [Children of Korlis](https://web.archive.org/web/20061122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Children+of+Korlis), the creative team wanted him to go beyond the examples of white humans in the style guide.
+
+</div>
 
   
 *A typical white-aligned human from the salt plains* 

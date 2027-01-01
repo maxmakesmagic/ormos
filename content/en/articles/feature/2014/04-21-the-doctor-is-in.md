@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 As some of you may know, I'm a pretty big fan of [Nivmagus Elemental](https://web.archive.org/web/20140421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nivmagus+Elemental). While there is no storm equivalent in Standard (thankfully), there is the cipher mechanic, which allows you to grow your [Nivmagus Elemental](https://web.archive.org/web/20140421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nivmagus+Elemental) over time. Additionally, the cipher spells that target work pretty well with the heroic mechanic as well! 
+
+</div>
 
 ![Nivmagus Elemental](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nivmagus+Elemental)
 

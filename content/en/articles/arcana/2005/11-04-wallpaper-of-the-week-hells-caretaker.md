@@ -83,7 +83,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is *Ninth Edition's* **Hell's Caretaker** by Greg Staples. Enjoy.
+
+</div>
 
   
 

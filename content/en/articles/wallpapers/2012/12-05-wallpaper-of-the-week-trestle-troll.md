@@ -70,7 +70,11 @@ archive_source:
   sha256: c96ea0db9e186a4b5dbf8f1ef79b948d17c13c406e8d5206a84866afb4a36106
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Peter Mohrbacher's [Trestle Troll](https://web.archive.org/web/20121205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trestle+Troll) from [*Return to Ravnica*](https://web.archive.org/web/20121205000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/returntoravnica) . Enjoy.
+
+</div>
 
  
 

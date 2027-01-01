@@ -71,7 +71,11 @@ archive_source:
   sha256: d0e4306828977aa051ed65b40c58534735758c56c2a642a9d58b0a56b212ec24
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The [*Planechase* Release Events](/en/events/2009/planechase-facts/magic-the-gathering-planechase-release-events) are this weekend, September 4-6. Whee!
+
+</div>
 
 There's more information about *Planechase* [on the *Planechase* page](https://web.archive.org/web/20130308082242/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/planechase/productinfo), including full decklists. But there's one more card you haven't seen yet!
 

@@ -665,7 +665,11 @@ render_recovery:
 
 > *… and then I woke up.*
 
+<div class="drop-cap">
+
 That was weird. I don't know where I was last week. Someone suggested that I must've had a terrible bump on the head and that I wasn't really gone. But I did leave you, Johnnies - that's just the trouble. And I tried to get back for days and days. It wasn't a dream - it was a place. And [JMS](/en/articles/houseofcards/2006/11-29-return-of-the-bird-soldier-horror) - and [Adrian](/en/articles/singlecardstrategies/2006/11-30-gaeas-blessing) - and [Randy](/en/articles/latestdevelopments/2006/12-01-lessons-at-the-louvre) - and [BDM](/en/articles/deconstructing-famous-decks/2006/11-28-deconstructing-stasis) – and, uh, [BDM](/en/articles/swimmingwithsharks/2006/11-30-swimming-in-the-seine) were there.
+
+</div>
 
 Thank goodness I'm home! And this is my column - and you're all here! And I'm not going to leave here ever, ever again, because I love you all! And - Oh, Beedie Em - there's no place like House of Cards.
 

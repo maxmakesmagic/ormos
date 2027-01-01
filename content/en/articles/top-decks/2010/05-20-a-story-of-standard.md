@@ -1491,7 +1491,11 @@ render_recovery:
   - Vampire Nighthawk
   occurrences: 1
 ---
+<div class="drop-cap">
+
 So, National Qualifiers have supplanted the traditional Regional Championships. A cross between old Regionals and the old (beloved, but ultimately somewhat useless) State Championships, National Qualifiers seem to be an upgrade to the previous system. I, for one, was a big fan of being able to play a few minutes from my house this year, in an eight-invitation event!
+
+</div>
 
 So, how did National Qualifiers play out? Here are the stats—the known stats at the time of this writing, that is—for Qualifiers in the US:
 

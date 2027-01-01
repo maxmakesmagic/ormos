@@ -599,11 +599,15 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 *The symbols are spread throughout Aphetto, marking sites where minions of the Raven Guild and the Cabal can seek refuge."  
  "So, where can I find one of these symbols?"  
  "Sorry, I can't speak of it."  
  "But--"  
  "Zip it!"*
+
+</div>
 
 ![Single Card Strategy by Bennie Smith](https://i.ormos.uk/9a/78/9a7875c9d743a13dbd53eff3ad1e905227d4629d15c32bf43f0126299f76483e.jpg)
 

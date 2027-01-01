@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 [Grand Prix Nagoya](https://web.archive.org/web/20040902000000/https://magic.wizards.com/en/events/coverage/goblins-take-title-nagoya) marked the last significant Standard event before the 2004 World Championships. After this weekend Standard will become the domain of Friday Night **Magic** until the introduction of [Champions of Kamigawa](https://web.archive.org/web/20040902000000/http://archive.wizards.com/magic/displayexpansion.asp?set=chk&page=1) and the much-anticipated State Championships.
+
+</div>
 
 Grand Prix Nagoya's Pro Tour Invitations fed into Pro Tour Columbus but unlike every other PTQ held around the World it was run using the Standard format--the same format as Grand Prix Kuala Lumpur. Last year at the similarly Standard Grand Prix Bangkok, Tsuyoshi Fujita dropped a goblin bomb on the format with his Goblin Bidding deck. 
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 11bcba7eb0fc5662f0ae79f8cfa96409580e02ef72cc7b5a4452c90afab2180b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In multiplayer, the planeswalkers are like having an additional buddy who's working only for you. Oh, sure, you have to pay mana to get your friend out beside you... But when you slide them onto the table, there's that delightful feel of a *card* having your back.
+
+</div>
 
 "Hey, Ajani, mind casting a spell for me?"
 

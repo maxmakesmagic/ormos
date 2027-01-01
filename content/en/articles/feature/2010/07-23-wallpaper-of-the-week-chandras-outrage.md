@@ -60,7 +60,11 @@ archive_source:
   sha256: ce92cafdba01f255e5159fe4359688521403a8067fc4858ec7ba3107c6f44ce9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Christopher Moeller's [Chandra's Outrage](https://web.archive.org/web/20100723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Outrage) artwork from *[**Magic** 2011](https://web.archive.org/web/20100723000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2011)*. Enjoy.
+
+</div>
 
 ![Chandra's Outrage](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/500_thumb.jpg)
 

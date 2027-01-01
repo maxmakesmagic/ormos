@@ -67,7 +67,11 @@ archive_source:
   sha256: 3f869364b01868acc27fe43609995e4a62fa7fe4350b30194a7aaea957b7c6f8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As *Rise of the Eldrazi* approaches, deck builders are getting in their final chances to work on Constructed metagames before the new set arrives. [Grand Prix–Brussels](/en/articles/event-coverage/undated/thrinaxes-sprout-for-giusti-in-brussels) set the record for the largest Standard event ever last weekend, with Emanuele Giusti taking home the trophy with Jund, defeating Zoltan Szoke and Mythic in the final. Check out the Day One undefeated lists for Jeroen Aga's Allies deck that didn't lose a match until round 13! If Extended's more to your liking, check out the 11 fresh Top 8s from San Juan PTQs. The [season ends April 11](https://web.archive.org/web/20100401000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/sanjuan10-qualifiers), so there's still a chance to earn that invite and plane ticket to Puerto Rico!
+
+</div>
 
 *   **Grand Prix–Brussels (Standard)**
 

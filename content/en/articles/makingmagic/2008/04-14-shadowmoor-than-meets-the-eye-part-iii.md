@@ -95,7 +95,11 @@ display_title: <i>Shadowmoor</i> than Meets The Eye, Part III
 ---
 > *[Previously in "Making **Magic**"](/en/articles/makingmagic/2008/04-07-shadowmoor-than-meets-the-eye-part-ii): Mark tried to make the hybrid mechanic a major part of* Ravnica *block. Didn't happen. Mark tried to make the hybrid mechanic a major part of* Time Spiral *block. Didn't happen. So when an opportunity came along for which the hybrid mechanic seemed like a perfect fit, Mark leapt at the chance. But his job with the* Shadowmoor *block was far from done.*
 
+<div class="drop-cap">
+
 I have talked numerous times about how I wanted the two mini-blocks (*Lorwyn* and *Shadowmoor*) to fit together. They had to have their own identities yet feel connected. They had to have unique themes yet be synergistic. They essentially had to make sense both in isolation and together. This led to the idea of having the two blocks being mirror images of one another. *Lorwyn* would be the happy-go-lucky sunny world and *Shadowmoor* would be the dark, creepy underbelly world. Brady's shorthand during early design was "forest by day" and "forest by night". I used to refer to it as the bright side of fairy tales and the dark side. (By the way, it is quite interesting to read the darker versions of some of the more classic fairy tales—they are *very* different.)
+
+</div>
 
 I bring this up because the last two columns I've been talking about how the hybrid mechanic and the "color matters" theme was created. While this element helped shape the set and created synergy between the two blocks it did very little to set up the contrast between the two worlds. Yes, the color-shifting of the tribes helped play up the feel of a great change, but it didn't really hammer home that *Shadowmoor* was the dark side of *Lorwyn*. Today's column explains how we wove this element into the design. And yes, I have a preview card, but as with the last two weeks, I'll show it when the time is right.
 

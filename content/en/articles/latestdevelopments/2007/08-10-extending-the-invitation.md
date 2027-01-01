@@ -1142,7 +1142,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 If you haven't [checked out the Storyteller Ballot](/en/events/2007/mi07/evan-erwin-is-the-magic-storyteller) for this year's **Magic** Invitational, I implore you to do so now. The submissions range from merely very entertaining to wildly hilarious.
+
+</div>
 
 When I look at those entries and think about the buzz they'll generate and the fun they just injected into **Magic** as a whole, it really makes me happy that we're opening up the **Magic** Invitational more and more.
 

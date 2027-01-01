@@ -79,7 +79,11 @@ render_recovery:
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/sf/sf210_quote.jpg)
 
+<div class="drop-cap">
+
 This is one of the most famous stanzas of fantasy poetry, appearing multiple times (in multiple versions) across many of J.R.R. Tolkien's *Lord of the Rings* series and related books. The reason this is so powerful is that the messages it's sharing are useful:
+
+</div>
 
 *   Just because something isn't shiny at first glance doesn't mean it isn't valuable, and
 *   Trying something new doesn't mean you aren't comfortable with what you have.

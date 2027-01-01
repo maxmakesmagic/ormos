@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 As a follow-up to last month's [Phelddagrif](/en/articles/arcana/2005/02-18-wallpaper-of-the-week-phelddagrif) wallpaper, this week's desktop wallpaper is Matt Cavotta's **Questing Phelddagrif** from *Planeshift*. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

@@ -107,7 +107,11 @@ render_recovery:
   - Rest in Peace
   occurrences: 55
 ---
+<div class="drop-cap">
+
 It's been long enough since we've seen Hawks carrying Swords that I was legitimately surprised to see such a deck among Daily Event lists on **Magic Online**. This isn't exactly the UW list that dominated Standard for so long, as it's got an additional color, but the Hawk-Sword combo is still alive and well. 
+
+</div>
 
  ![Squadron Hawk](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Squadron%20Hawk&options=) 
 

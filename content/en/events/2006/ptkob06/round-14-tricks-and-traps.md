@@ -63,7 +63,11 @@ render_recovery:
   - Pit Keeper
   occurrences: 15
 ---
+<div class="drop-cap">
+
 We're nearing the end of the road now. Both of these players are in spitting distance of the Top 8. Wins here and in the last round will place one competitor squarely in Sunday territory. Before dreams of Day Three glory, these two Japanese masters needed to duel.
+
+</div>
 
 ### Game 1
 

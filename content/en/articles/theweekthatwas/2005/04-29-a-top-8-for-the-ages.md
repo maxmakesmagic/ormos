@@ -76,7 +76,11 @@ archive_source:
   sha256: 9aced6e8849641e063f82aebf6c29258485376df87ba4f8944013f82c63d8a55
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This weekend in Detroit far exceeded my expectations. While it is a good thing to have some fresh faces make it to the Top 8 of a Grand Prix or Pro Tour, you still want to see your top-name players do well. The [Top 8 from Detroit](/en/articles/event-coverage/undated/berkowitz-destroys-detroit-2) looked like the type of Grand Prix Top 8 from years past where every player sitting down to draft had plenty of Pro Tour experience under their belts. 
+
+</div>
 
 Some numbers for this Grand Prix Top 8:
 

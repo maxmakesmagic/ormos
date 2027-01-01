@@ -71,7 +71,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Falls ihr heute noch nicht [die öffentliche Bekanntmachung](/en/articles/feature/2008/06-02-changes-as-of-shards-of-alara) gelesen habt: Zeitgleich mit dem Set *Fragmente von Alara* kommt es zu einigen weitgreifenden Änderungen bei **Magic**. Daher möchte ich meine Kolumne heute dazu nutzen, um kurz darzulegen, was diese Veränderungen bedeuten und warum wir glauben, dass sie wichtig für das Spiel sind. 
+
+</div>
 
 ### Das Spiel ist der König
 

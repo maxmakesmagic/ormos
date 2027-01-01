@@ -59,7 +59,11 @@ render_recovery:
   - Heartbeat of Spring
   occurrences: 18
 ---
+<div class="drop-cap">
+
 It will be several weeks before we know what the best decks in Extended really are, but this format has shown us several strong contenders. Many old decks that seemed like they should compete have fallen by the wayside or been incorporated into more successful strategies; others proved not quite ready for the highest level. In the end, while there were other successful decks I feel that two were the stars of the tournament: PT Jank (aka Boros Deck Wins) and Dredgeatog.
+
+</div>
 
 ![Grim Lavamancer](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Grim%20Lavamancer&options=)
 

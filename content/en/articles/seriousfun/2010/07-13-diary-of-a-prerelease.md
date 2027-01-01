@@ -87,8 +87,12 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/43/70/43708ffcc3e57f349a8a4f6cd4018342c51170b9f4f4c269879772937ba86393.jpg)
 
+<div class="drop-cap">
+
 I was set up to gunsling some ***Magic** 2011* Sealed alongside the illustrious Scott Larabee, Program Manager for Organized Play—the guy in charge of making sure every part of the different levels of sanctioned **Magic** events, from the smallest of starts through to Grand Prix and Pro Tour events, are working together to make **Magic** an awesome experience. He also loves to play **Magic**.  
  Funny that.
+
+</div>
 
 Saturday, July 10
 

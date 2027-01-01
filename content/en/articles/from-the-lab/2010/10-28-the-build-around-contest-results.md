@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 10
 ---
+<div class="drop-cap">
+
 Hey there, folks, and welcome back to the Lab! This time around, as promised, I will unveil the results of a little contest I ignited roughly a month ago. Click [here](/en/articles/from-the-lab/2010/09-02-sequel-sequence) to head back to the column where I laid down the rules and deck-building criteria. If you're all caught up, then let's get started! 
+
+</div>
 
 ![](https://i.ormos.uk/3a/65/3a6566f07c2f79ae8c8150d575e25db5bb202712d7823cc946de25142a25905d.jpg)
 

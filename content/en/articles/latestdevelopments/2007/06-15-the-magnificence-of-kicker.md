@@ -260,7 +260,11 @@ render_recovery:
     card text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I have no quarrels with kicker, no real bones to pick, no sighing lament about how difficult it is to develop, or how it ended up more or less powerful in tournaments than we'd hoped, or how it leads to some sort of game state that some or all of the design and/or development teams don't like.
+
+</div>
 
 Kicker is a great mechanic.
 

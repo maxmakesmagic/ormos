@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: ede1b2c5df328ba5cec8e5cf097be3800008026e0b3c29cce09d9c6e5e5f6661
 ---
+<div class="drop-cap">
+
 It's been a while since I've done a Multiverse article. Conveniently, it's also been a while since I knew a Multiverse file as well as I know the file for ***Magic** 2012*, as I was the set's lead developer. Let's do this.
+
+</div>
 
 For those of you who haven't been around for a while, Multiverse is the database we use to build **Magic** sets. While much of it is administrative and used to handle things like art credits, collector numbers, and so on, we also use it to control card texts, and it has space for us to use to communicate with each other. Everything you see in monospace in this article came directly from internal communications that took place during ***Magic** 2012* design and development.
 

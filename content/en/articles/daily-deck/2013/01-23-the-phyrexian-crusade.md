@@ -96,7 +96,11 @@ render_recovery:
   - Sickening Shoal
   occurrences: 28
 ---
+<div class="drop-cap">
+
 I first saw today's deck (or at least the archetype) while preparing for [Pro Tour *Return to Ravnica*](/en/events/2012/ptrtr12/cifka-savors-pro-tour-breakfast-of-champions). There was at least one player who was playing it in Daily Events on **Magic Online** and doing well with it consistently but, unfortunately, I don't remember the username. Regardless, the deck is notable both in that its strategy is substantially different from most other decks and that it has had consistent, moderate success on **Magic Online** without ever really breaking through to major physical tournament success that I'm aware of. 
+
+</div>
 
  ![Runechanter's Pike](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Runechanter%27s%20Pike&options=) 
 

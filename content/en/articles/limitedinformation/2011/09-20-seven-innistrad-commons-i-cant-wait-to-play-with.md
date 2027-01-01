@@ -92,7 +92,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The *Innistrad* prerelease is this weekend, and I can't wait. After a summer full of blazing-fast ***Magic** 2012* Limited, it's going to be interesting to play in a format where one-mana 1/1s are only playable in very specific archetypes.
+
+</div>
 
 The entirety of *Innistrad* went public on Monday (you can see the whole set in the [*Innistrad* Card Image Gallery](https://web.archive.org/web/20130702103407/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/innistrad/cig)), and I've already found a lot of things to be excited about. Flashback is one of my all-time favorite mechanics, so I'm very happy to see that back. I also get the feeling that I'm going to have a lot of fun drafting aggressive token strategies.
 

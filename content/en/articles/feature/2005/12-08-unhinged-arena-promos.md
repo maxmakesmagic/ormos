@@ -60,7 +60,11 @@ archive_source:
   sha256: 93dbe42d029f8925a0042145853df0d01d4c9762b3340bf4d5f15468da8d887b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 [](https://web.archive.org/web/20051208000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/arena) As we've seen in [past](/en/articles/arcana/2004/11-09-unglued-2-veggie-creatures-2) [Arcanas](/en/articles/arcana/2005/08-08-punny-djinns-2), the *Unhinged* set resurrected some of the ideas of the never-released set *Unglued 2*, but a lot of art was still commissioned for *Unglued 2* and never used.
+
+</div>
 
 The [Arena League](https://web.archive.org/web/20051208000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=arena) found a handy use for some of that art -- a set of *Unhinged* promotional cards featuring the original *Unglued 2* art. These cards were in the *Unglued 2* design file and made it to print in *Unhinged*. There's even alternate flavor text on four of them. Check it out.
 

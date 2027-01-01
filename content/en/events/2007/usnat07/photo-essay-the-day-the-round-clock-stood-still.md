@@ -57,7 +57,11 @@ render_recovery:
   
   
 
+<div class="drop-cap">
+
 Every year, the best players in the nation get together to do battle to decide once and for all (or at least until next year) who the greatest truly is. As I wandered around the event hall, I was struck by the sheer awesomeness of some of the things I saw. It's such a level of awesomeness that even my incredible vocabulary and grasp of the English language can't begin to sum it up. I did what any good writer would do in that situation. I gave up using words and grabbed Craig Gibson, our resident photographic genius, to show you what I mean.
+
+</div>
 
 First off, let me say that nothing says "Fear me, I am a **Magic** player to be reckoned with" quite like an exceptionally outlandish piece of headgear. I'm talking fuzzy hats, 
 

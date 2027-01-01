@@ -110,7 +110,11 @@ render_recovery:
 
  
 
+<div class="drop-cap">
+
 Grand Prix Miami showcases one of the most diverse Standard formats in recent memory. Twenty-six unique archetypes are being represented on the second day of competition. Junk Rites was easily the most played deck this weekend, the one-time format boogieman remains the most common deck in the field. Bant Auras showed up in big numbers this weekend; Many players hoped to prey on the midrange decks they expected to make up the majority of the day one field. The big surprise of this weekend is Bant Control. Reid Duke 4-0ed a **Magic Online** Daily Event with the deck earlier this week and it seems that a lot of people caught on and decided to sleeve up a dinosaur. The gambit paid off, though, and Bant Control strategies that were considered outdated just a week ago are the third most represented deck in the field.
+
+</div>
 
 |   |
 | --- |
@@ -150,7 +154,11 @@ Grand Prix Miami showcases one of the most diverse Standard formats in recent me
 
  
 
+<div class="drop-cap">
+
 Bant Control strategies are nothing new. The powerful color combination had an incredible performance at Pro Tour *Gatecrash* earlier this year. The deck plays some of the most powerful cards available in the current Standard: [Thragtusk](https://web.archive.org/web/20130629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thragtusk), [Jace, Architect of Thought](https://web.archive.org/web/20130629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought), [Sphinx's Revelation](https://web.archive.org/web/20130629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation), and [Farseek](https://web.archive.org/web/20130629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek) work in harmony to overpower any opponent. In recent months, though, most players have moved away from the deck because of its game-one weakness to [Lingering Souls](https://web.archive.org/web/20130629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls). Something happened quietly since the release of *Dragon's Maze* that once again gave Bant an opening to come in and show the world why the former best control deck in Standard is viable once more.
+
+</div>
 
 ![Nephalia Drownyard](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nephalia+Drownyard)
 
@@ -257,7 +265,11 @@ It seems the stars have aligned for Bant Control this weekend in Miami. The triu
 
  
 
+<div class="drop-cap">
+
 It all began with two titans, and nothing could have been more symbolic or appropriate. Each time [Grave Titan](https://web.archive.org/web/20130629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan) was cast, it inched Guillaume Matignon closer to victory in the World Championship, and Brad Nelson closer to the edge of his seat. As the final one hit the table, Nelson's world imploded.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gpmia13/Nelson1.jpg)  
 *Brad Nelson* 
@@ -324,7 +336,11 @@ Spectacular. Just like Brad Nelson.
 
  
 
+<div class="drop-cap">
+
 Most players have certain expectations when sitting down to play a match on day two of a Grand Prix. Sure, this is one of the most diverse Standard environments ever, but you wouldn't expect to play against something completely off the radar. I'd like to take a look at some of the strange brews that made their way into the second day of competition here in Miami.
+
+</div>
 
 <section class="archive-deck" data-deck id="patrick_chapins_grixis_control">
 <h2>Patrick Chapin's Grixis Control</h2>
@@ -561,7 +577,11 @@ Bryan Holthouser decided this weekend would be a good time to unleash the Cyclop
 
  
 
+<div class="drop-cap">
+
 Lands prove to be the deciding factor more often than not in the control mirror, and for Frank Skarren's Esper Control deck, three was the magic number as he emerged victorious in a three-game battle against William Cao's UWR Flash deck.
+
+</div>
 
 Game 1 showed the true effects of losing the land battle in the control matchup, as Cao likely would have been able to stabilize with more than three lands available before turn seven, but with Skarren milling three of his potential land draws on turn four, it became nearly impossible for Cao to get back into the game. He managed to resolve and go to town with [Thundermaw Hellkite](https://web.archive.org/web/20130629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundermaw+Hellkite), but ultimately lost him to back-to-back [Warped Physique](https://web.archive.org/web/20130629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warped+Physique)s. Skarren milled six cards per turn and coasted to victory soon thereafter.
 
@@ -598,7 +618,11 @@ With Cao stuck on three lands in Game 1, Skarren losing Game 2 with three lands 
 
  
 
+<div class="drop-cap">
+
 Aggressive decks appear in nearly every format, partially because of the cog-like nature of the decks' pieces. Rarely do we encounter a format setting in which there are no creatures at Converted Mana Cost one or two that are capable of providing incremental tempo advantage, so whether Red, White, Green, Black, Blue, or some combination thereof, the aggressive archetype enjoys at least a small amount of success. The extent to which these decks populate the room is mostly a function of the individual power level of creatures like [Burning-Tree Emissary](https://web.archive.org/web/20130629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning-Tree+Emissary) and the ability to close the game with cards like [Hellrider](https://web.archive.org/web/20130629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hellrider) or [Falkenrath Aristocrat](https://web.archive.org/web/20130629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Falkenrath+Aristocrat). The success of these decks, however, is instead a function of the previous two variables in conjunction with the presence and power level of cards that disrupt tempo like [Feeling of Dread](https://web.archive.org/web/20130629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feeling+of+Dread) and [Azorius Charm](https://web.archive.org/web/20130629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Charm).
+
+</div>
 
 ![Burning-Tree Emissary](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Burning-Tree+Emissary)
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: d8068fc6f48c636716caf043df1b300e66fd7fa625c505f1473bca19a526daf0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When I last appeared on this website, I was involved in the [Great Designer Search 2](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2) contest. A little over a year ago, I was in state of transition. I was trying to make a graceful exit from my career as a bookseller to the more creative field of animation (not *re*animation, which is an entirely different thing!). When opportunity came knocking on my door, however, I put my plans aside and entered the contest. The winner would get a six-month paid internship working as a designer in **Magic** R&D.
+
+</div>
 
 I figured I would be eliminated quickly, but I would feel like a fool if I didn't at least try to get a job designing my favorite game. Instead, my work turned out to be the sort of thing that the judges were looking for and I took the shortest possible route into **Magic** design. It's good to have a plan in life, but it's also good to stay alert for opportunities that no one can plan for.
 

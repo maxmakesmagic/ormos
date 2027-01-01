@@ -92,7 +92,11 @@ render_recovery:
   - Lobotomy
   occurrences: 20
 ---
+<div class="drop-cap">
+
 By this point in Timmy Week, Timmy himself needs little introduction. Mark Rosewater talked about [designing for Timmy](/en/articles/makingmagic/2009/03-09-designing-for-timmy) on Monday and Kelly set out [a manifesto for Timmy](/en/articles/seriousfun/2009/03-10-the-timmy-manifesto) on Tuesday. You might think that now you know everything there is to know about Timmy, but he also has a dark side that no one else this week has been willing to expose. Today I'll talk about how we develop for the four subtypes of Timmies that Kelly talked about on Tuesday, then I'll talk about a different and more sinister kind of Timmy that you might not have thought of as a Timmy before.
+
+</div>
 
 ### Power Gamers
 

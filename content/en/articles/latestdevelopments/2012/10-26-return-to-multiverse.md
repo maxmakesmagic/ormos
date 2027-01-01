@@ -76,7 +76,11 @@ archive_source:
   sha256: 4fdd7485836fa0f2d41949bbef4216e34547c1543859690d6cceb1c2dd5acaf5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Frequent readers of this column will know that Multiverse is our internal database used to track **Magic** cards already printed, early in design, and everything in between. One of the duties of being a designer or developer is making occasional passes on the cards in Multiverse and leaving comments. Looking back on the file a year later provides insights to the design and development processes, and a few laughs. You'll find both here.
+
+</div>
 
 But first, the cast of characters:
 

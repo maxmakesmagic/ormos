@@ -108,7 +108,11 @@ render_recovery:
   - Skeletal Vampire
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This was [a historic **Magic** weekend](/en/events/2006/ptcha06/kajiharu80-puts-the-char-in-charleston) chock-full of firsts, which is only fitting for the first ever Team Constructed Pro Tour. Team formats have been a staple on the Pro Tour since the '99-00 season when Darwin Kastle led Rob Dougherty and Dave Humpherys to the winner's circle in Washington, D.C.. Decks had to be 40 cards high for that event (a glib way of saying the format was Limited) and they remained that high for the next seven team events. 
+
+</div>
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/20/f2/20f23c5dd48c179fc7afdf5463fdd78a86c04083b230c86b266235839fccbe27.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Kajiharu80 -- Tomohiro Kaji, Shota Yasooka, Tomoharu Saito -- took home the trophies from Pro Tour-Charleston.</td>&#10;    </tr>&#10;  </tbody></table>
 

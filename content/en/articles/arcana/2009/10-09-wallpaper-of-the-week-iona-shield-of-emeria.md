@@ -67,7 +67,11 @@ render_recovery:
   - Iona, Shield of Emeria
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Jason Chan's Iona, Shield of Emeria art from *Zendikar*. Enjoy.
+
+</div>
 
   
   

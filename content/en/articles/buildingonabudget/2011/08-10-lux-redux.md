@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I wrote about a [Lux Cannon](https://web.archive.org/web/20110810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lux+Cannon) deck [a few months](/en/articles/buildingonabudget/2011/02-16-good-lux) back. Since then, many readers have sent me emails asking if I could update the list with *New Phyrexia* and ***Magic** 2012*. [Lux Cannon](https://web.archive.org/web/20110810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lux+Cannon) is a powerful spell that has the ability to completely take over any game in which it is left untouched. It's a difficult card to build around, but putting in a bit of work can often be very rewarding.
+
+</div>
 
 ![Lux Cannon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lux+Cannon)
 

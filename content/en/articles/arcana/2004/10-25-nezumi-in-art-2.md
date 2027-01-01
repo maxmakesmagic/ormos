@@ -60,7 +60,11 @@ archive_source:
   sha256: 851e19b064120fbbeaba2b9014d731327ab0b4141e17c861c42f5b79333432cd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 From the [Kamigawa Glossary](/en/articles/arcana/2004/09-14-a-kamigawa-glossary-part-1):
+
+</div>
 
 > **nezumi** (nay-ZOO-mee) Rat. In Kamigawa, short for nezumi-bito, meaning “ratfolk.”
 

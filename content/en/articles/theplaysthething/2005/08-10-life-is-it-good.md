@@ -88,7 +88,11 @@ render_recovery:
   - What other option should you have considered?
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Each **Magic** game you play is filled with decisions. Often the decision will evolve around a trade-off between resources. Is my creature worth trading for his? What is more important right now, cards in hand or life points? Sometimes these decisions are subtle, sometimes they're more blatant. In the most extreme case, the cards will present you with choices and you'll have to pick one. Most cards that explicitly present your opponent with a choice are not good cards because you are letting your opponent make that choice. Take [Browbeat](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Browbeat). If it always let you draw three cards or always did five damage, it would be excellent, but there are too many times when you want to do one badly and don't care much about doing the other. Then there are times when it is less clear. This one comes from Sean Siqianma.
+
+</div>
 
 [![](https://i.ormos.uk/61/b0/61b05816615e51b72d39fcf759467df3f8159eba2011fa86beb12fc353e6a64d.jpg)](https://web.archive.org/web/20050810000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/fcpics/play/zm5_red-lg.jpg)  
 

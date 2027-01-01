@@ -60,7 +60,11 @@ archive_source:
   sha256: 1ce75c192133a76174adf719f6402e16577461c95e53d8b50b44c99dd8e768c5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today I want to try something new with the Arcana column I'm calling "Artist Focus." The idea is that I will pick an artist and show you all the works by that artist in a specific set. Now, I'm no art critic, and I'm not a member of the creative team, so I will display this art without comment and simply let you enjoy the wonderful work by our artists.
+
+</div>
 
 First up is a relative newcomer to **Magic**'s artist lineup, Adam Paquette.
 

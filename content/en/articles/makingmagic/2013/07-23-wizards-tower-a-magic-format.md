@@ -84,7 +84,11 @@ archive_source:
   sha256: cb8200d8750d7b566317576f5e5cb02800a7ee4ace11a378bccb88534e62e8ea
 render_recovery: []
 ---
+<div class="drop-cap">
+
 One day, while working in the Pit (our affectionate name for the R&D area) I overheard someone say, "Have you played [Tom LaPille](https://web.archive.org/web/20140508201555/http://www.wizards.com/magic/magazine/archive.aspx?author=Tom%20LaPille)'s Cube? It's awesome!" Cube is a **Magic** Draft format in which a player constructs a pool of cards and then makes boosters to accommodate an eight-person draft.
+
+</div>
 
 I was immediately intrigued by the idea of making a **Magic** game experience that my friends and I could play through. It sparked the old game master itch, and I knew I wanted to try out something like that.
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 42d0d4a2f22be1ff2382f40b45bd81ec69dd99bb6cd0b76dfd880c3ed618306e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There are an incredibly large number of viable decks in Modern, spanning every style of play, but many of them have been a part of the fabric of the format for many years now. These decks get tweaked as new cards come out, but it is rare that a new card will enable a completely new archetype or deck, especially one that will be better than other options in the field. Modern already has decks capable of assaulting players on any conceivable axis, and the ones that are at the top of the field are ones that have survived the fairly strong selective pressures that high-level competition places on Modern.
+
+</div>
 
 No one is going to break Modern. These words rang over and over again across conversations with many of the top deck-builders in the room. Everyone seemed to be of the opinion that the changes to Modern would certainly cause a shakeup of what people chose to play, but there wasn't going to be anything that was truly going to surprise people.
 

@@ -69,7 +69,11 @@ archive_source:
   sha256: 509662ed87b9c400d730fbb66c1b77a26df22b2e519f21da6d528ea59efa356c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 After careful review of the play patterns across two seasons since the debut of Planeswalker Points, Wizards of the Coast will be adjusting the point thresholds for Grand Prix byes.
+
+</div>
 
 The new levels will be 400 Seasonal Planeswalker Points for a one-round bye, 750 for a two-round bye, and 1500 for a three-round bye. These changes go into effect immediately for the April 2–August 19, 2012 season. Players who reached the previous levels during the December 26, 2011–April 1, 2012 season will receive byes in the current season of Grand Prix based on the old thresholds.
 

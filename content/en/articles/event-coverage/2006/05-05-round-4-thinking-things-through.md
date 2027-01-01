@@ -43,7 +43,11 @@ archive_source:
   sha256: 34f2321225b2d13cc4ec2e571770a87f1ba2a3ca3caaae8b27ee224366030bf8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The start of this match between our reigning world champion Katsuhiro Mori and perennial fan favorite Olivier Ruel is delayed as Olivier is distracted posing for photos with his ever growing legion of fans. Mori is even displaced from his seat in the feature match area as an Olivierite insisted on getting a picture taken shaking hands across the table with his idol.
+
+</div>
 
 ### Game 1
 

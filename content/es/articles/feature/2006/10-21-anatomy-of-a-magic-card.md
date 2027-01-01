@@ -193,7 +193,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Hola de nuevo, amigos. [El artículo de la semana pasada](/en/articles/academy/2006/07-15-instant-gratification) fue una especie de entrante para el tipo de temas que cubriremos las próximas semanas y meses. Esta semana, sin embargo, vamos a dar un paso atrás y echaremos un vistazo detallado a toda la información que nos proporciona una carta de **Magic**. Toda la información que contiene esa pequeña pieza de cartón puede ser avasalladora al comienzo, especialmente para alguna de las cartas más complicadas ahí fuera, pero una pequeña explicación sobre las partes más importantes hará más fácil tu entrada en el juego. 
+
+</div>
 
 ### ![](https://i.ormos.uk/24/00/2400a0777a8dc34f25363607c2d3b7223cd8a90b182aba487713c4b8e7d928a4.jpg)Nombre
 

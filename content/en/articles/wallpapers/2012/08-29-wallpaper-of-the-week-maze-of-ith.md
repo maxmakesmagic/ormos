@@ -57,7 +57,11 @@ render_recovery:
   - Maze of Ith
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Yeong-Hao Han's Maze of Ith from *From the Vault: Realms*. Enjoy.
+
+</div>
 
   
 

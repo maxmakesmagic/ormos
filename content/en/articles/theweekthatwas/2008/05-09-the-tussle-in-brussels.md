@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 I led off last week's column with a paragraph about "looking forward to seeing the [coverage from Brussels](https://web.archive.org/web/20080509000000/https://magic.wizards.com/en/events/coverage/cornelissen-claims-victory-brussels) as the best players in the World put the newest set through it paces in a Limited Grand Prix for Pro Tour–Berlin." Those words could not have been more prophetic as a field of more than 1,400 players was whittled down to an impressive Top 8—and a top 4 for the ages. 
+
+</div>
 
 Many times you will see four or five top players in a Top 8 only to have them feed on each other in the quarters or get upset in their bracket. No offense to Holger Lange, Alexandre Peset, Rogier Kleij, or Gaetan Lefebvre, but they weren't final four everyone sitting at home this weekend was hoping to see when the brackets were posted. There was one Hall of Famer, three future Hall of Famers, 20 combined Pro Tour Top 8 appearances, three Pro Tour champions, and way in excess of a half a million dollars in lifetime winnings vying for the Brussels trophy once the semifinals were set.
 

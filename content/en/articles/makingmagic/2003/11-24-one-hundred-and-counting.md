@@ -84,7 +84,11 @@ archive_source:
   sha256: ef57044a08503af5626e08013e4911ebf34ecdff1fd0491e1cf38aa9fe0abbf2
 render_recovery: []
 ---
-Welcometo the 100th week of **MagictheGathering.com**! It seems like just yesterday that we started the site. But a lot has changed. We’ve swapped a few columnists. We’ve designed two **Magic** cards. We’ve chosen repeats for *Eighth Edition*. We’ve answered five hundred “Ask Wizards” questions. And we’ve added a substantial number of new readers.
+<div class="drop-cap">
+
+Welcome to the 100th week of **MagictheGathering.com**! It seems like just yesterday that we started the site. But a lot has changed. We’ve swapped a few columnists. We’ve designed two **Magic** cards. We’ve chosen repeats for *Eighth Edition*. We’ve answered five hundred “Ask Wizards” questions. And we’ve added a substantial number of new readers.
+
+</div>
 
 In fact, the last part is what today’s column is all about. During these last hundred weeks, I’ve written a hundred columns. (Okay, as a few readers pointed out to me in e-mail and on last week’s thread, I’ve written somewhere between ninety-seven and ninety-nine articles. It all depends on what you choose to count.) Most readers haven’t been reading for a hundred weeks. That means that there are a lot of my old articles that many of you might not have read.
 

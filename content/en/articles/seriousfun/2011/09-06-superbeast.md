@@ -155,7 +155,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I'd like to share the "Word of the Day" today: *serendipitous*. Here is the definition, according to [reference.com](http://dictionary.reference.com/browse/serendipitous):
+
+</div>
 
 ![](https://i.ormos.uk/ca/42/ca4285dadcb61b411a28b62f8ebda525ee5d8a069c7eff64fd62864d788ada89.jpg)
 

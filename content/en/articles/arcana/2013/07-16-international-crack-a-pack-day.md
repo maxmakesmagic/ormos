@@ -68,7 +68,11 @@ archive_source:
   sha256: c0055326c8f14786de800cfd7533a585681f654bb3d995bdeccc1f25c925c6a5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Twenty years ago, at a convention in Wisconsin, gamers gathered at GenCon and opened the very first packs of **Magic: The Gathering**. Twenty years ago, very first new pack smell from **Magic** cards was unleashed upon the world!
+
+</div>
 
 We've kept our twentieth anniversary celebrations fairly low-key, but with so much going on we've touched on it from to time. Such as sharing the [Usenet post by Peter Adkison](/en/articles/arcana/2013/01-23-twenty-years-ago) twenty years to the day after it was posted.
 

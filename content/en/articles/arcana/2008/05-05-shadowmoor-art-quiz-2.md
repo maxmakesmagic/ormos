@@ -97,7 +97,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Now that *Shadowmoor* has hit stores, it's time to take a look at the creatures that lurk in the dark corners of the art. Well, a couple of these are actually brightly-lit and close to the center, but you know what we mean: it's time for a *Shadowmoor* Art Quiz! Guess which card each creature was clipped from, and then click to see if you were right. It's educational *and* fun!
+
+</div>
 
 <table><tbody><tr><td><a><div><img alt="Click for Answer" src="http://www.wizards.com/magic/images/mtgcom/arcana1000/1583_1.jpg" title="Click for Answer"></div></a></td>&#10;<td><a><div><img alt="Click for Answer" src="http://www.wizards.com/magic/images/mtgcom/arcana1000/1583_2.jpg" title="Click for Answer"></div></a></td>&#10;<td><a><div><img alt="Click for Answer" src="http://www.wizards.com/magic/images/mtgcom/arcana1000/1583_3.jpg" title="Click for Answer"></div></a></td>&#10;<td><a><div><img alt="Click for Answer" src="http://www.wizards.com/magic/images/mtgcom/arcana1000/1583_4.jpg" title="Click for Answer"></div></a></td>&#10;<td><a><div><img alt="Click for Answer" src="http://www.wizards.com/magic/images/mtgcom/arcana1000/1583_5.jpg" title="Click for Answer"></div></a></td>&#10;</tr>&#10;<tr><td colspan="5"><i>After you guess, click the images above to see the full art</i></td>&#10;</tr>&#10;</tbody></table>
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: a4738d22e3a13bfec7bd457bf62fbd30e9de273d0bcb98e5fe7b3ff06b77c8b2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 On Tuesday, January 2, 2002, **MagicTheGathering.com** (or **DailyMTG.com** as it's more commonly referred to today) began "publication." Because it was a Tuesday and my column was on Mondays (I'll get to why that is later in the column), I wrote [the very first feature article](https://web.archive.org/web/20120102000000/https://magic.wizards.com/en/articles/archive/beginning-2002-01-02-0), in which I explained what readers could expect from the new site. It's interesting how many of those features and columns exist ten years later. As it's our anniversary, I thought it was about time for me to tell the origin story of the site, as I was intimately involved in it. If you've ever wondered how the site, or certain columns, or certain daily features came to be, or even how Aaron Forsythe got hired at Wizards, today's the day to find it all out.
+
+</div>
 
 ![](https://i.ormos.uk/66/70/6670aed1b7e389785145215d12c64d348d80622c4d867c818ac4aec61b59eaf1.jpg)  
 

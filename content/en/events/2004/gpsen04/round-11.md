@@ -73,7 +73,13 @@ render_recovery:
   - Platinum Angel
   occurrences: 20
 ---
-![](https://i.ormos.uk/a7/a3/a7a3314d37cd82be034408f5f4644d21e03731abf6c55ff485394a32bbd47a86.jpg) Akira Asahara is one of Japan's top players at the moment. He won Grand Prix Kyoto, had back-to-back Top 16's at Extended Pro Tours, and won the traditional end of the year tournament in Japan. He's also extremely influential as a deckbuilder, and heads up a team that has been named the "Union of Asahara" by the younger players on it. His opponent this round, Koichiro Maki, is one of Japan's true veterans. Despite being the editor in chief of Sideboard Japan, he still has the time and motivation to be active in competitive Magic, and is able to put up strong tournament finishes.
+![](https://i.ormos.uk/a7/a3/a7a3314d37cd82be034408f5f4644d21e03731abf6c55ff485394a32bbd47a86.jpg)
+
+<div class="drop-cap">
+
+Akira Asahara is one of Japan's top players at the moment. He won Grand Prix Kyoto, had back-to-back Top 16's at Extended Pro Tours, and won the traditional end of the year tournament in Japan. He's also extremely influential as a deckbuilder, and heads up a team that has been named the "Union of Asahara" by the younger players on it. His opponent this round, Koichiro Maki, is one of Japan's true veterans. Despite being the editor in chief of Sideboard Japan, he still has the time and motivation to be active in competitive Magic, and is able to put up strong tournament finishes.
+
+</div>
 
 ### Game 1
 

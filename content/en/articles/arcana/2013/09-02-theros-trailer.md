@@ -65,7 +65,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 For those of you who didn't see it yet, here is the *Theros* trailer we revealed at the PAX Prime event this past weekend. Enjoy!
+
+</div>
 
   
 

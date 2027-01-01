@@ -78,7 +78,11 @@ render_recovery: []
 ---
 > *"You smell that? Do you smell that? Fresh cardboard, son. Nothing else in the world smells like that. I love the smell of fresh cardboard in the morning."*
 
+<div class="drop-cap">
+
 How was your weekend? Did you like it? I love Prerelease weekend. You get to see all the new cards, some of which you've seen in previews. There are new mechanics, creature types and themes. You look at your card pool and the first thing you have to do is read every card, then you have to do the usual sealed shenanigans. You have to evaluate not only the power of every individual card, but then the strength of each colour as a whole and then the various brand new interactions and combos with other colours. And finally, you have to trim your deck down to around twenty-three nonland cards and, once your finished working out what your land ratio is, you are finally finished. Then you get to play against other people's new cards, most of which you haven't seen. You have to run into most combat tricks and rares at least once before you learn to take them into account. 
+
+</div>
 
 I've received plenty of emails in the past few weeks asking me how one goes about appraising a new format. Others, who were not around during *Onslaught* block, have inquired as to how to go about playing a tribal format. I've covered how to examine cards both individually and within the context of their block in past articles. We often talk about how cards differ in strength within each colour combination. You will also often see cards such as Slivers in uncertain places within pick orders because their strength depends entirely on the context of the format and the deck they are being drafted. Tribal formats are a combination of both of these aspects. But before I dip into the complexities of *Lorwyn* and the various tribes that come with it, what's the best way to examine a new Limited format? How do you go about becoming good as fast as possible and pushing every edge you can get? 
 

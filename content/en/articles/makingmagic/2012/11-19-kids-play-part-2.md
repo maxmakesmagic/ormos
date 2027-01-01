@@ -83,7 +83,11 @@ archive_source:
   template: contentful
   sha256: 1867628dba4457ef02dfc6386c17fc6cf98180011a36ccd24d2b8ebe7ebe6ec1
 ---
+<div class="drop-cap">
+
 There are few things in life that change your world view more than being a parent. [Two weeks ago](/en/articles/makingmagic/2012/11-05-kids-play-part-1), I started talking about how lessons learned from parenthood have shaped me as a designer. Today is Part 2 of that column. If you haven't read Part 1, I urge you to do so, because I'm writing today's column assuming you have.
+
+</div>
 
 *   Lesson #6: You're Going to Make Mistakes
 

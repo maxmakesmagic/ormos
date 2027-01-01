@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/a5/f9/a5f97cf5d2ba26692249dc3e8da155af5fc56ae4b3c1e91bc545646e7765e822.jpg)*Luis Scott-Vargas, Pro Tour–Berlin Champion.*  
 
+<div class="drop-cap">
+
 Luis Scott-Vargas is no stranger to winning having captained last year's [U.S. National Team](/en/articles/theweekthatwas/2007/08-03-anatomy-of-a-nationals-team) and hoisted a trophy when the Grand Prix circuit visited his [home state of California](https://web.archive.org/web/20081107000000/https://magic.wizards.com/en/events/coverage/scott-vargas-repeats-golden-state). Shockingly, he was a stranger to the so-called Sunday Stage of the Pro Tour having never emerged from the Swiss rounds with even a single-digit finish. Top 32 was familiar territory but the Top 8 eluded him until this past weekend in Berlin.
+
+</div>
 
 Once he got there it looked like a quick exit was looming as he fell into a two-game hole against Kenny Öberg and the Tezzerator but as Luis continued to tinker with his sideboard strategy he finally added all the copies of his [Umezawa's Jitte](https://web.archive.org/web/20081107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte)s to his deck transforming the blazing fast [Grapeshot](https://web.archive.org/web/20081107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grapeshot) Elves from combo deck to green beatdown deck. Luis came back to win three straight games and then went through the same emotional rollercoaster in the semifinals against five-time Pro Tour Top 8 competitor and reigning Player of the Year Tomoharu Saito. He did not need any extra games in the finals as he dispatched his opponent Matej Zatlkaj in the minimum number of games and a total of roughly nine turns during the match. 
 

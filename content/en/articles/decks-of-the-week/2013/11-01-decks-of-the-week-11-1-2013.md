@@ -63,7 +63,11 @@ archive_source:
   sha256: 9f2328aa0086c61380d0e9776fd9711cc06f8cf552a41410006d7b0e49c75e21
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last weekend's [Grand Prix Antwerp](/en/events/2013/gpant13/dickmann-unleashes-twins-in-antwerp) set the bar for the largest Modern tournament ever with 1,600 players. German college student Patrick Dickmann won the tournament with a UR Splinter Twin deck. Congratulations Patrick! If you'd like to join Patrick at Pro Tour *Born of the Gods* in Valencia, Spain, one way is to win a Pro Tour Qualifier (PTQ)! This season's format is *Theros* Limited. Find a PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#bog)! Good luck; have fun!
+
+</div>
 
 *   **Grand Prix Antwerp (Modern)**
 

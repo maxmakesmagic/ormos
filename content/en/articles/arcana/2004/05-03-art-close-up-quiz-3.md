@@ -73,7 +73,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 While **magicthegathering.com** looks forward to *Fifth Dawn* for the next three weeks leading up to the [prerelease](https://web.archive.org/web/20080416125625/http://www.wizards.com/default.asp?x=events/magic/prereleases), today at Magic Arcana we're taking a bit of a look back. 
+
+</div>
 
 This week's Art Close-Up Quiz may take a bit more research than [#1](/en/articles/arcana/2004/04-21-art-close-up-quiz-2) or [#2](/en/articles/arcana/2004/04-12-art-close-up-quiz-1): the cards pictured in ultra-close zoom below are *not* restricted just to the recent *Mirrodin* block.
 

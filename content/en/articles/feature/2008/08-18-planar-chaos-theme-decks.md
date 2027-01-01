@@ -72,7 +72,11 @@ render_recovery: []
 
 <h3 id="deck1"><img src="https://i.ormos.uk/8e/75/8e7550dbca0e0afbae167ecee8ecceae51c834d41ab2437d0176a94ca2d01c0e.jpg" alt="">Endless March</h3>
 
+<div class="drop-cap">
+
 For the creatures in the “Endless March” deck, the battle never ends—and they wouldn’t have it any other way. This deck revolves around the interaction of vanishing and “rescue.” It’s an ideal match: When a vanishing creature gets low on time counters, play a rescue creature and return it to your hand. You can replay it fully restocked with time counters!
+
+</div>
 
 Your rescue creatures do more than return your [Calciderm](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Calciderm)s to your hand. If you rescue [Mogg War Marshal](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+War+Marshal), you’ll get another Goblin token when you replay it. If you rescue [Icatian Javelineers](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icatian+Javelineers), it’ll come back with a fresh javelin counter. A rescue creature with flash can save a creature after combat damage has been assigned, or after it’s been targeted by a spell that will destroy it.
 
@@ -97,7 +101,11 @@ Don’t be afraid to rescue your own rescue creatures! If you play [Dust Element
 
 <h3 id="deck2"><img src="https://i.ormos.uk/68/82/68825402e9e0ed256bf133cec067603dc80828d98a3abae8569ac5655bac4a23.jpg" alt="">Ixidor&#x27;s Legacy</h3>
 
+<div class="drop-cap">
+
 Ixidor was the master illusionist who created morph magic, and his legacy is one of trickery and deceit. While playing the “Ixidor’s Legacy” deck, you’ll pick up right where he left off.
+
+</div>
 
 Shapeshifting is this deck’s specialty. Your face-down creatures do it. Your Shapeshifters do it. Cards like [Unstable Mutation](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unstable+Mutation) or [Shaper Parasite](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaper+Parasite) do it. But the real fun is when you shift the shape of your opponent’s creatures! Shaper Parasite can drop a small creature’s toughness to 0, spelling its immediate doom. Even better, [Serendib Sorcerer](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serendib+Sorcerer) and [Merfolk Thaumaturgist](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Thaumaturgist) can team up to turn any creature into a not-long-for-this-world 2/0.
 
@@ -122,7 +130,11 @@ After you’ve dealt with your opponent’s threats, it’s time to finish the g
 
 <h3 id="deck3"><img src="https://i.ormos.uk/59/ef/59ef0ac567c4122a844baf6a66eea8957ee607150e30141172c2bfb119a60121.jpg" alt="">Rituals of Rebirth</h3>
 
+<div class="drop-cap">
+
 Some view death as a door into another world. The “Rituals of Rebirth” deck views death as a revolving door that leads right back onto the battlefield!
+
+</div>
 
 Early in the game, drop giant creature cards into your graveyard with cards like [Icatian Crier](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icatian+Crier), [Fa’adiyah Seer](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fa%E2%80%99adiyah+Seer), and [Greenseeker](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greenseeker). Then play [Resurrection](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Resurrection) or [Dread Return](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dread+Return) to put a gargantuan attacker from your graveyard directly into play. [Teneb, the Harvester](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teneb%2C+the+Harvester) is your best bet: Not only is it a 6/6 flying Dragon, but it’ll reanimate more of your creatures as it takes huge chunks out of your opponent’s life total. If you haven’t gotten Teneb into your graveyard yet, you have plenty of other options, like [Phantasmagorian](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantasmagorian) or [Jedit Ojanen of Efrava](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jedit+Ojanen+of+Efrava). Your opponent will have a hard time dealing them with on turn 4!
 
@@ -147,7 +159,11 @@ As the game goes along, you’ll accumulate so much land that you can simply pla
 
 <h3 id="deck4"><img src="https://i.ormos.uk/59/66/596699d3df75af39b9e3b9fa4411a8541ac51063a17d3b9cb3cb2c9148ab968f.jpg" alt="">Unraveling Mind</h3>
 
+<div class="drop-cap">
+
 Ever wished you could control time? While playing the “Suspended Sentence” deck, you’ll use suspend, vanishing, and cards that manipulate time counters to knock the timestream on its ear!
+
+</div>
 
 The most important card in the deck is [Paradox Haze](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paradox+Haze). Giving yourself two upkeeps a turn means you’ll pull time counters off your suspended cards twice as fast. This is especially good for your [Reality Strobe](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Strobe) and [Festering March](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+March), which re-suspend themselves each time you play them.
 

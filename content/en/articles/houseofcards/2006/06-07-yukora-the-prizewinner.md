@@ -1286,7 +1286,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 To borrow a phrase, I'm the third best player in my playgroup. The results don't lie. Well, sometimes they do - like the time my results told my (ex-)girlfriend how she looked in those jeans. But most of the time they're honest. I recently finished third in a draft. With four other people. I guess that isn't really that great, but it's [better than 499th](https://web.archive.org/web/20060607000000/http://www.wizards.com/default.asp?x=mtgevent/gptoro06/stand11). Some of the things I liked best about Mark Gottlieb's House of Cards were the Reject Rare Drafts (which can be found [here](/en/articles/houseofcards/2005/06-28-reject-rare-draft), [here](/en/articles/houseofcards/2004/03-18-reject-rare-draft-2), and [here](/en/articles/houseofcards/2005/03-17-reject-rare-draft-3)). That's where you and your friends rustle up forty-five of your most unloved Rare cards, make them into makeshift booster packs and then draft them. I did one of these drafts recently, and I'd like to file this report.
+
+</div>
 
 ### Dramatis Personae:
 

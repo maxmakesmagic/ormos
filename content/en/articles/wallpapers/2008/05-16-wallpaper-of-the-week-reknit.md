@@ -59,7 +59,11 @@ archive_source:
   sha256: 60db1f09259015fcb57bbfc38e4e53a33697031d2b47c07ba8db279891feedd5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Zoltan Boros & Gabor Szikszai's **[Reknit](https://web.archive.org/web/20080516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reknit)** from the *Shadowmoor* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/92/31/9231cc0945dce243e413424ea4d1d71548d9ceb4fe0e811ddaa1e6ca82ae9270.jpg)
 

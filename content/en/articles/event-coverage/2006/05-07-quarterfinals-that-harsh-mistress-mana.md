@@ -43,7 +43,11 @@ archive_source:
   sha256: 881e7d6707e626e592af0c39319da51debd295cb81e96f114c201cf48cd6ae6a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Forty-One," said Antonino De Rosa, telling Shuhei Nakamura that he was indeed playing one more card than the minimum in his draft deck. "I couldn't figure out what to cut, so I had to play one more." ![](https://i.ormos.uk/44/38/443831f85c0c26c16c4d1157c9322437a4b437b02753ca4fbb7bb306f370374f.jpg)*Antonino was all smiles before the match.*
+
+</div>
 
 Nakamura took this to mean bad things for his chances of advancing out of the quarterfinals, but had he known De Rosa's deck contained no bounce lands, Signets, or mana-fixing of any kind, he might have been more confident.
 

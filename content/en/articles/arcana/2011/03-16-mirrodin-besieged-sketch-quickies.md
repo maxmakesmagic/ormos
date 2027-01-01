@@ -71,7 +71,11 @@ render_recovery:
   - Show Sketch
   occurrences: 8
 ---
+<div class="drop-cap">
+
 Let's look at some sketches! And for a change of pace, let's look at several sketches in a row. Why not, right?
+
+</div>
 
 ### Metallic Mastery
 

@@ -105,7 +105,11 @@ render_recovery:
   - Verduran Enchantress
   occurrences: 40
 ---
+<div class="drop-cap">
+
 Legacy has a very large card pool. Theoretically, there are endless amounts of new decks that could be created and played, but the barrier to entry is always whether those decks are actually good or not. There are storm decks, aggro decks, decks looking to cheat a giant monster into play, control decks, graveyard-based decks, and then various two-card combo decks. While that might not cover everything, it is pretty extensive. That is why a deck like Enchantress intrigues me. It has been around since the invention of Legacy, quietly putting up good results from time to time, but rarely mentioned as a staple of the format.
+
+</div>
 
  ![Words of Wind](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Words%20of%20Wind&options=) 
 

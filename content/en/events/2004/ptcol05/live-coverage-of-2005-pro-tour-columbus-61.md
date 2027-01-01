@@ -60,7 +60,11 @@ render_recovery:
   - Cranial Extraction
   occurrences: 2
 ---
+<div class="drop-cap">
+
 These players have two things in common: They are both writers for Star City (though they have vastly different styles when they write), and they are both outstanding Constructed Magicians. Aside from that, these two players are almost as different as night and day
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/51/33/51336fcd796ed825c6c84177ee0c83f3032d45f941ea48e3dc9a036f6a7ec0d5.jpg"></div><div><i> Osyp Lebedowicz</i></div></td></tr></tbody></table>
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 5d5b654bbb07b774a72e3ad94d8bb163793bbaba1169ec43501d363656e8645d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It is possible that I was eight years old but I would doubt very strongly that at the time I was in fact yet eight years old. Close though. We are on a plane. My mom and I. She had to fly around a lot for work back then, and rather than leave me seated and drooling in front of the television set her philosophy was that I might as well go witness what the world had to offer. That, and I was real good at sticking these little round neon orange stickers onto phone-company floor plans—shiny!—and nobody else wanted to do the work. Ergo we are on a plane. To Los Angeles. To install a phone system for some BellSouth installation somewhere.
+
+</div>
 
 ![](https://i.ormos.uk/31/44/3144ab443a960d7fb85311d42bb4286dfbc9c221b4acd4e74345a7cd189377a6.jpg)
 

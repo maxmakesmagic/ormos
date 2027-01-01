@@ -1126,7 +1126,11 @@ render_recovery:
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/7a/59/7a596662bfca7c8ac2621e594abdfc38dc48d7167d8e744ffc7f8c5f0613cbe4.jpg"><br><i>GP Sendai Champion, Ichiro Shimura</i></td></tr></tbody></table>
 
+<div class="drop-cap">
+
 The Grand Prix circuit returned to the Tohoku region of Japan for the third time last weekend with [GP Sendai](/en/events/2004/gpsen04/live-coverage-of-2004-grand-prix-sendai), this time testing the players' skills at *Mirrodin-Darksteel* sealed and draft play. Over 500 players attended, with most of the top Japanese pros present at the event. Only the Ruel brothers and Sam Gomersall showed up from outside of the region – all three spent nearly a month hanging out in Asia.
+
+</div>
 
 After eight rounds of sealed deck play, two competitors emerged undefeated. Yasutomi Hiroto piloted a red-white deck that contained many Myr to help bring Megatog or Pristine Angel into play more quickly. Shimada Masake achieved an 8-0 record with a Red-Blue-White deck featuring Arc-Slogger, Spikeshot Goblin, and Duplicant.
 

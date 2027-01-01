@@ -198,7 +198,11 @@ render_recovery:
   - Cruel Ultimatum
   occurrences: 188
 ---
+<div class="drop-cap">
+
 Once again we have a new large set with Standard States right around the corner. *Shards of Alara* looks to be an awesome set, but it has big shoes to fill! As these five new shards join Standard, fan favorite *Time Spiral* (and the rest of its block, of course) will be leaving... So goodbye to Lightning Angel, Teferi, Mage of Zhalfir, Damnation, and Tarmogoyf. Goodbye also to the mighty Skred and the rest of *Coldsnap*!
+
+</div>
 
 And a warm welcome to dozens of new cards featuring an innovative look at multicolored mana.
 

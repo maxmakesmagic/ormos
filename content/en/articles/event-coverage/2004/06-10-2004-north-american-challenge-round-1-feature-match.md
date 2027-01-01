@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Mike McGee is a New Jersey player that is pretty well known on the East Coast PTQ circle. He won an NAC qualifier held at Grand Prix: Washington DC and is one of 124 players gathered here in hopes of winning the big prize. Ben Caless is a regular and an occasional employee of Academy Games in Ayer, MA – one of the closest stores to Milford, where the finals are taking place.
+
+</div>
 
 McGee is relying on the proven power of the Ravager Affinity decks, while Caless is playing one of the most rogue decks at this tournament. His mono-black [Death Cloud](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Cloud) control strategy is sure to raise some eyebrows in this tournament – but can it beat what is acknowledged to be the best deck in the format?
 

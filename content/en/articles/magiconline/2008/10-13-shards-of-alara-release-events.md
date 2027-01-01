@@ -68,7 +68,11 @@ archive_source:
   sha256: c12667e0d0fe5ac6f728db255b4c285502a29a0481e52b7c88438b1088c4497f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 On Monday, October 20 at 12:00 pm PDT, *Shards of Alara* goes on sale in the Magic Online store.
+
+</div>
 
 NOTE: *Shards of Alara* becomes legal in ALL Constructed formats the day it goes on sale (October 20). All casual rooms, constructed queues, and Premier Events will use *Shards of Alara* starting on October 20. 
 

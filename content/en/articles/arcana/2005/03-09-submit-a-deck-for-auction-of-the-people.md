@@ -73,6 +73,10 @@ render_recovery: []
 ---
 [![Magic Invitational 2005](https://i.ormos.uk/68/b7/68b7f09b5bda563c13948cc1fb7972d015a698785b982da353c94d823676d09f.jpg)](/en/articles/event-coverage/2005/03-02-auction-of-the-people-deck-submission)
 
+<div class="drop-cap">
+
 Want to be part of this year's **Magic Invitational**? Submit a deck with a **word theme** for the Auction of the People! Then during the Invitational, May 18-20, watch on ***Magic** Online* as the pros bid life and cards for the privilege of playing your finely crafted deck.
+
+</div>
 
 [Click here to learn more, and to submit your deck!](/en/articles/event-coverage/2005/03-02-auction-of-the-people-deck-submission)

@@ -148,7 +148,11 @@ render_recovery:
   - Surgical Extraction
   occurrences: 106
 ---
+<div class="drop-cap">
+
 It has been a crazy handful of weekends for Grand Prix Baltimore Champion Matt Costa. Coming into Pro Tour *Dark Ascension*, the 19-year-old from Eastham, Massachusetts, had just 16 points in the 2012–13 Pro Players Club standings. With scheduled exams making it murky as to whether or not he'll be able to play in Pro Tour *Avacyn Restored*, he was very concerned about being able to continue playing **Magic** at the Pro Tour level come the next season.
+
+</div>
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/mtg/images/daily/twtw/twtw184_matt.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Matt Costa, Grand Prix Baltimore Champion, 2012</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 

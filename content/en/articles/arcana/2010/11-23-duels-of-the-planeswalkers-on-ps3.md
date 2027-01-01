@@ -76,7 +76,11 @@ archive_source:
   sha256: 4e3caae2873b4078e8cb9fb6fea82175a78d7071afaf0449a2a19dd4541557f3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Good news! **[Duels of the Planeswalkers](https://web.archive.org/web/20101123000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=Magic/Digital/DuelsOfThePlaneswalkers.aspx)** is coming to the Playstation 3! It will be available on Tuesday, November 23, which is approximately zero days from today. In fact, it's probably available right now in the Playstation Store!
+
+</div>
 
 [![](https://i.ormos.uk/d3/55/d3550195dc35a015592c46424bae5d9832ac46f8840f1db5ee3182cbe3ff5adc.jpg)](/en/articles/feature/2010/05-18-duels-of-the-planeswalkers-core-game)
 

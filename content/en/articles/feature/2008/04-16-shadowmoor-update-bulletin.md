@@ -77,7 +77,11 @@ archive_source:
   sha256: a46d2bfd4a49bb3e3a10e6f77734536ad6072111fd4c0250cd8ff919d3a2d535
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With the *Shadowmoor* [Prerelease](https://web.archive.org/web/20080416000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases)—a hybrid, persistent, conspiratorial, withering, untapping cavalcade of awesome new cards—just days away, it's time for me to unveil the latest bits of tinkering to the Oracle card database and the **Magic** Comprehensive rules.
+
+</div>
 
 These updates happen *only* when a new set is released, so corrections or improvements that have come to our attention over the past few months are being implemented now. In addition, some rules changes are necessary to make the new cards work.
 

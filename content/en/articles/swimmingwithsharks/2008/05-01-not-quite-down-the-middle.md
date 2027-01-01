@@ -843,7 +843,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 So where do we begin? The beginning of course!
+
+</div>
 
 The first really legitimate victory for a hybrid mana cost belongs to Katsu Mori and his Selesnya Guildmages. Of the first crop of hybrid mana cards, Selesnya Guildmage was the *first*, and I think ended up in first position, ultimately, as well.
 

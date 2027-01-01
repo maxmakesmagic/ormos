@@ -83,7 +83,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Believe it or not, I’ve already taken on banding. I highly encourage you to take a gander at my groundbreaking, award-winning, trend-setting article about the “bands with other” ability (a subset of banding). Why, let’s set up a link to it right [here](/en/articles/feature/2002/03-06-absurd-or-ridiculous-you-decide). 
+
+</div>
 
 ### Deck Dares Never Die
 

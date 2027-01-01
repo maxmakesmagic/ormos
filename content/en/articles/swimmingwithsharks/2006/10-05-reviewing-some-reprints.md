@@ -80,7 +80,11 @@ archive_source:
   sha256: 78f24b912372f1479b0f948763f27340f228ddb8987f9657cf30378c5a7fb712
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Timeshifted Week!
+
+</div>
 
   
 Well, I suppose since it's Thursday and Timeshifted Week began on Monday, you've either already had your welcome or never actually noticed it was a theme week, which would make my greeting three or four days tardy (go figure, given the time theme). Sorry about that.

@@ -84,7 +84,11 @@ render_recovery:
   - Plains
   occurrences: 38
 ---
+<div class="drop-cap">
+
 Welcome to the traditional Pro Tour feature match between the two undefeated players from Day 1. This event featured a Pro Tour giant facing off with the hometown hero. About the only thing these two players have in common was the Reverse the Sands they each played in their first draft Friday.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/a1/ed/a1edca09bfd813ea9c901730616146b8995c67da2ae9054a1baa7f53204b0c12.jpg"></div><div><i>Shiozu, left, and Jonsson were the only undefeateds after Day 1.</i></div></td></tr></tbody></table>
 

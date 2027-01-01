@@ -78,7 +78,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/a3/4f/a34fca11cbfdcbb86bc9928fa239e5585a478548a138b219dd66898b1a7ce811.png)
 
+<div class="drop-cap">
+
 Congratulations to Mini\_Gnarls and fukusin777, the new *Born of the Gods* champions! Mini\_Gnarls took the title in Standard format, while fukusin777 claimed the Limited format crown.
+
+</div>
 
 Mini\_Gnarls emerged from a field of these strong Top 8 competitors:
 

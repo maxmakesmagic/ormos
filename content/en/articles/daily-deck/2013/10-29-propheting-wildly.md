@@ -98,7 +98,11 @@ render_recovery:
   - Master Biomancer
   occurrences: 39
 ---
+<div class="drop-cap">
+
 After the success of mono-blue devotion [in Dublin](/en/events/2013/ptths13/dezani-proclaims-allez-les-bleus-at-pro-tour), it's natural to try and figure out how to evolve the deck, and who's better at evolution than the Simic? This deck keeps all the powerful elements of the original devotion deck, while looking to green to ramp up the power level and add some new synergies. 
+
+</div>
 
  ![Prophet of Kruphix](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Prophet%20of%20Kruphix&options=) 
 

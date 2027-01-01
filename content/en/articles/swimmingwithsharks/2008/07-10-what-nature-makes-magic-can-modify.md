@@ -84,7 +84,11 @@ archive_source:
   sha256: 805a183aa82a0884dd21abb2cd061c2340c6a6a74e04aa1eb8b3d3539d95329e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I haven't personally attended a [Launch Party](https://web.archive.org/web/20080710000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/releases) (formerly Release tournaments) since *Ravnica: City of Guilds* (I finished second!), but I think that I am going to make a point of hitting the *Eventide* Launch Party in a few weeks. Why? The Launch Party promo card is an absolutely stupendous creature! I don't know anything about trading (and in fact we columnists don't even get a notice as to the commonality of the cards we preview), and I don't want to invoke that hallowed and diamond-encrusted name of [Tarmogoyf](https://web.archive.org/web/20080710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) at this stage of the summer prematurely... but this creature seems really awesome and versatile, potentially big but cheap to play. Like [Tarmogoyf](https://web.archive.org/web/20080710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), I can see it going into all different kinds of decks and being a great contributor to them. The only problem? **Magic** is a game of increasingly awesome two-drops, and this card only costs *one* mana.
+
+</div>
 
 ![Figure of Destiny](https://i.ormos.uk/9e/ae/9eae8642fcaf448627a45de51dc37116c57b7d934e9ecf434242e85d866f8f8a.jpg)
 

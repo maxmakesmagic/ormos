@@ -76,7 +76,11 @@ archive_source:
   sha256: ce8d61251c7596cd915dcefde821523f57e9a9ba0412eb93030e970d4905f44d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**agic** is once again being printed in Korean!
+
+</div>
 
   
 

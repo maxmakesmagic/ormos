@@ -123,7 +123,11 @@ render_recovery:
   - olivierscorner@hotmail.fr
   occurrences: 1
 ---
+<div class="drop-cap">
+
  *Today, I am going to introduce you to my brother *Antoine*. The 26-year-old triple GP champion and PT San Diego finalist had a difficult season last year, having almost no money finish until he won PT Los Angeles. In good shape since then and currently 5th at the 2006 Pro Player Race, Antoine explains us what eventually made him a PT champion while he was not playing his best **Magic**. He also shares his thoughts onPrague and the current draft format.* 
+
+</div>
 
 ![](http://www.wizards.comhttp//www.wizards.com/magic/images/ads/Be%20Oc%20Aruel1.jpg) **Olivier: Let’s start with a fast introduction.**  
  Antoine: Sure. I’m 26, I live near Montpellier, France and I’m a **Magic** Pro Player.  

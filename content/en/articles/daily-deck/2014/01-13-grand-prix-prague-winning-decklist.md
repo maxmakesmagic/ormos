@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Congratulations to Vjeran Horvat on becoming champion of [Grand Prix Prague](https://web.archive.org/web/20140113000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppra14/welcome)! 
+
+</div>
 
   
 

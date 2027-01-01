@@ -104,7 +104,11 @@ render_recovery:
   - Blind Hunter
   occurrences: 83
 ---
+<div class="drop-cap">
+
 A stroll across the floor here will reveal a sea of dual lands (both the rare kind and the Karoo kind), split cards, and multicolored mana costs. In this wacky golden world, what color combinations have shown the most potential?
+
+</div>
 
 Only three guilds have shown up in any significant numbers without any third color support. These decks take a lot of strain off of teammates' decks by not stealing any significant number of spells and almost never stealing lands they might need.
 

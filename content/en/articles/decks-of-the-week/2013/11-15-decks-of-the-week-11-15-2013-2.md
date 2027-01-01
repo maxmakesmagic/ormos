@@ -50,7 +50,11 @@ archive_source:
   sha256: 86cc233b57e0d5fe4ee11000a77601d259b4f5ebc8968a15ef7ce4f051a8ed08
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Congratulations to Samuel Marti, whose success with *Theros* Limited led him to victory at [Grand Prix Valencia](/en/events/2013/gpval13/smarty-marti-vanquishes-valencia) last weekend! If you're planning on attending a PTQ this season, you might find the decklists out of that GP of particular interest, as this season is *also* using *Theros* Limited. Find a PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#bog)! Good luck; have fun! 
+
+</div>
 
 *   **Grand Prix Valencia (Limited)**
 

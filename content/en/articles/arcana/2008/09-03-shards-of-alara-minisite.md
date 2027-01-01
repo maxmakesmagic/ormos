@@ -71,7 +71,11 @@ archive_source:
   sha256: a590463dfcfa2f3c3c7506df6af25470ce065299e2ad376568cd86041bbf9b03
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The [*Shards of Alara* minisite](https://web.archive.org/web/20080903000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/tcg/products/shardsofalara) is up!
+
+</div>
 
   
 

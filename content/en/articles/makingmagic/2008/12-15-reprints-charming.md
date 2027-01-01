@@ -84,7 +84,11 @@ archive_source:
   sha256: 3f8c135ebf51776465dd78e84aa957a7c8b6ffa56047a19a0821f612a71973e7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Rerun Week! No, it's not the start of the two weeks at the end of each December where we rerun each author's two favorite columns for the year (that begins next week). No, this week is all about reruns, including reprints in the game. As this is a design column this seemed like an excellent time to talk about why we reprint things.
+
+</div>
 
 One of the side effects of having written over three hundred fifty columns is that I've touched upon this topic not once but twice. During *Onslaught* previews in an article entitled [Cycling Cycling](/en/articles/makingmagic/2002/09-16-cycling-cycling), I revealed that we were bringing back cycling and I explained why we reprint mechanics. Then three years later in an article titled [Once More With Feeling](/en/articles/makingmagic/2005/08-01-once-more-with-feeling), I wrote a design column about the importance of repetition. I now take you to my shoulders, where the little Angel Mark and the little Devil Mark have a conversation.
 

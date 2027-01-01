@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/7e/9c/7e9c61573cf38c835a530205103208d649d92e8b35e0a0b1fe0141e27dcd9f04.jpg)
 
+<div class="drop-cap">
+
 While the Pro Tour is the main focus of attention right now for most here in Yokohama, there is a strong contingent of players here for the *Future Sight* Prerelease events also running here this weekend. With the Pro Tour already having cut for Day 2 as I write this, this includes a hefty amount of Pros, who, as gamers, are just as excited about the brand new set as the rest of us. 
+
+</div>
 
 I went down to the floor to get some first impressions both from players in one of the flights and from those who were peeping on the sidelines looking for a first look at what Block might become.  
  Paulo Vitor Damo da Rosa seemed pretty happy with his (at time of writing) 2-0 deck. "Maelstrom Djinn is pretty much always a quick 10 damage in the air, and I have 2 copies of Foresee to find it, or maybe my Disintegrate." The blue card drawer was just one of the cards with scry that Paulo was all in favour of. "Scry is really good mechanic for Limited, it just sort of smoothes your draw and makes the game more fun."

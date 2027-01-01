@@ -59,7 +59,11 @@ render_recovery:
   - Serve
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Welcome to Wallpaper of the Week! It's Fuse Week and we have something special for you! The Facebook header combines both sides of [Ryan Barger](https://web.archive.org/web/20130508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Ryan+Barger%22])'s Protect & Serve. 
+
+</div>
 
   
 

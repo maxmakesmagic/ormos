@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to *Innistrad*. Today's weather is cloudy, with a chance of death. I mean, have you *seen* some of the locals?
+
+</div>
 
   
 ![](https://i.ormos.uk/d1/0b/d10b04e1cbe631954f3004d3788245014733b95e0c9a4baf3794eb961aa6fe6b.jpg)

@@ -71,7 +71,11 @@ render_recovery:
   - Fated Intervention
   occurrences: 5
 ---
+<div class="drop-cap">
+
 It's Fated Week here at DailyMTG.com, so let's look at [the Fated cycle](https://web.archive.org/web/20140311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&sort=cn+&name=+[fated]) from *Born of the Gods*! Trick took [a close-up look at one](/en/articles/arcana/2014/01-30-fated-retribution-2) already, but since Mark Rosewater wrote this week about [the history behind the cycle's design](/en/articles/makingmagic/2014/03-10-twist-of-fate), today we're going to show off all five art pieces. 
+
+</div>
 
 ![](https://i.ormos.uk/67/a1/67a1df48002f433cfe7367a3ac66dfa8f64d9c46c858dd02d1d1590e7ba68b9a.jpg) 
 

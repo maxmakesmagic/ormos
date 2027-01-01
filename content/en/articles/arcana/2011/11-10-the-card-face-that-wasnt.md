@@ -70,7 +70,11 @@ archive_source:
   sha256: 3b419dfd7b937e7a4f32d0f962ac6410cc19347a59f45e175133f705b0421dca
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey, wanna see something neat? Check out this page from the May, 2000 issue of *Topdeck* Magazine, featuring something we didn't end up doing. (Just to be clear: this is an eleven-year-old article, describing something that didn't happen.)
+
+</div>
 
 ![](https://i.ormos.uk/14/34/1434782a8c19b90a5bb981129f42c822a3b503345cdeec5dde53e6604fedb5ec.jpg)  
 

@@ -53,7 +53,11 @@ archive_source:
   sha256: 5e03a028be74acf9353314c79a2a9cf1a0ef4337cfd2215792fd0117a13b676b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There have been a number of you asking about the tokens for *Journey Into Nyx*, so here they are along with the cards which produce them!
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/6a/1a/6a1adeedd7e1e93926a2cce7c988831d8bcd308f5931b0f2d03fd9e1d6900574.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/53/30/533040cdb3d9e6a98dea3a8652dad198c45dfb0acd42afda3fc118e0a487e27d.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Multiplayer games take more time.
+
+</div>
 
 ![](https://i.ormos.uk/9d/ca/9dcad8e257244b6ad4373966eaa91c4f6dae12f750173b72f267c09b69bd79b1.jpg)
 

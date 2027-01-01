@@ -453,7 +453,11 @@ render_recovery:
 ---
 ### The Creative Echo
 
+<div class="drop-cap">
+
 Wizards has always enjoyed supplying us with little cycles of cards that all of the colors have access to. During *Odyssey*, they gave us both the Rites and the Dreams, a set of cards, at least one of each color, that required discards to power their effect. In *Darksteel*, Wizards continues this tradition with the Echoes. All of the Echoes have the same basic effect: you target something appropriate with your Echo spell, and then the Echo happens to everything else that has the same name.
+
+</div>
 
 It's a clever idea, and I definitely take my hats off to whoever came up with the concept. I like cards like the Echoes; they are simple and elegant, but have a little special something that makes them interesting. To my mind, that is good card design. Of course, depending on what you are doing, the Echoes were not all created equal. When it comes to sheer power, Echoing Ruin is the only card that is really seeing widespread play right now (because the Mirrodin Block makes us all want to play artifacts). Poor little Echoing Calm is like the runt of the litter, sitting off to the side, barely having anyone that wants to play with him. But, where the rest of the Echoes either blow something up or can be used as a combat trick, Echoing Truth gets a chance to be really creative.
 

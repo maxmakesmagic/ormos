@@ -710,7 +710,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This is going to be my last Limited Information column for a few weeks, as I'm disappearing off to Canada to get married in a few days' time. While I could possibly write an article while we're honeymooning on a nice sunny beach somewhere, to be honest with you all, I'll probably have better things to do! A guest columnist will be taking over for the next three weeks, but I will be back the following week with more Limited analysis for you. In the meantime, we have a Sealed Deck pool from last week up for discussion and that is going to be the topic for today's column.
+
+</div>
 
 As a reminder, here's the pool I'll be discussing. You can download [a Magic Online .DEC file](https://media.ormos.uk/07/0d/070d848d22056c557f756b3798bfede1a744d4276fb5a2a67bc70a392fb3461a.dec) of it too if you like.
 

@@ -88,7 +88,11 @@ archive_source:
   sha256: afae0cf888dcdea77bae310e9116e142b15501bc384ca48bcc60749c0eb25388
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There is a rich history of Magic cards that are related to farming. Cards like [Swords to Plowshares](https://web.archive.org/web/20140205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares) or [Goblin Settler](https://web.archive.org/web/20140205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Settler) or even one of the original cards: [Farmstead](https://web.archive.org/web/20140205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farmstead).
+
+</div>
 
 In *Born of the Gods* there is [Karametra, God of Harvests](https://web.archive.org/web/20140205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karametra%2C+God+of+Harvests). I [looked at her](/en/articles/arcana/2014/01-21-karametra-3) art a few weeks ago, but today I wanted to highlight a fun nugget in another *Born of the Gods* card: [Reap What Is Sown](https://web.archive.org/web/20140205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reap+What+Is+Sown).
 

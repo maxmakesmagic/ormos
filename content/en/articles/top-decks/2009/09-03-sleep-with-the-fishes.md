@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Last Friday provided a rare treat.
+
+</div>
 
 It was a surprising reunion of sorts, where long-lost Latest Developments author Randy Buehler and current **Magic Online** boss Worth Wollpert were both in town. We played a couple of ***Magic** 2010* and *Shards of Alara* block drafts, generally had a great time, and ended up eating like five pizzas from Brian David-Marshall's favorite source of slices. I lost a lot in the Alara drafts, but M10 was just brilliant. I had never drafted M10 before but ended up with a [Magma Phoenix](https://web.archive.org/web/20090903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Phoenix) / [Fireball](https://web.archive.org/web/20090903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) / [Liliana Vess](https://web.archive.org/web/20090903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess) monster with three [Tendrils of Corruption](https://web.archive.org/web/20090903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Corruption) worth a clean sweep (even if my team lost). That wasn't the surprising part, though.
 

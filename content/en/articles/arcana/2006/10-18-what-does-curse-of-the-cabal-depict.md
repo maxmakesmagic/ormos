@@ -99,7 +99,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Curse of the Cabal" src="https://i.ormos.uk/f7/0d/f70d6a4eb3dd085b6e8ab383fddf90d9c8244f5a9f955a9dfd9e14fb809e427f.jpg"></a></figure>
 
+<div class="drop-cap">
+
 Welcome to what is turning out to be “[Curse of the Cabal](https://web.archive.org/web/20061018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+the+Cabal) Day” on **magicthegathering.com**! In addition to Card of the Day and Chris Millar’s article on the card, today Magic Arcana focuses on the art of, and flavor behind, [Curse of the Cabal](https://web.archive.org/web/20061018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+the+Cabal).
+
+</div>
 
 In the *Odyssey* and *Onslaught* Block storylines, the Cabal was a twisted and corrupt brotherhood always lusting for Otaria’s reins of power. The Cabal hosted—and fixed, and profited from—brutal but broadly popular pit-fights. The coliseum where the pit-fights occurred can be seen, logically enough, on John Avon’s [Cabal Pit](https://web.archive.org/web/20061018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Pit):
 

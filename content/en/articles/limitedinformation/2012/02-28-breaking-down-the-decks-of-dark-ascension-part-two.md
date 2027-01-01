@@ -86,7 +86,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Last week, I began my exploration of the top decks in *Dark Ascension* by taking a look at [what makes green-white and white-blue tick](/en/articles/limitedinformation/2012/02-21-breaking-down-the-decks-of-dark-ascension-part-one). This week, I'm going to continue this series by going under the hood of Red-Green Werewolves and Black-Red Vampires.
+
+</div>
 
 Enough preamble, let's dive in!
 

@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It won't hurt."
+
+</div>
 
 I remember the words clearly. It's an interesting thing about trauma: You never forget some details, even if you're missing everything else. I recall a friendly blonde nurse showing me a miniscule needle. I turned to my mom who merely smiled in support. Then, as the nurse spoke those haunting words, my gaze drifted back over to my shoulder again where a needle the size of a great sword was jammed into my deltoid.
 

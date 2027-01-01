@@ -89,7 +89,11 @@ render_recovery:
 ---
 ![Vulshok concept art by Matthew Wilson](https://i.ormos.uk/29/cb/29cb22f166f3938ffdce23d22c20a9dc56f666d45fe8eef4022e8706df56444f.jpg)
 
+<div class="drop-cap">
+
 It's Red Week, so let's take a look at that reddest of Mirrodin cultures, the Vulshok.
+
+</div>
 
 The Vulshok are a culture of passionate artificers and fierce warriors that share the Oxidda Mountains with the goblins. Their look, defined in part by concept artist Matthew Wilson, includes the metallic spike-growths in place of hair (see [Tears of Rage](https://web.archive.org/web/20040721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tears+of+Rage)) and, of course, their spiky gauntlets (see [Feedback Bolt](https://web.archive.org/web/20040721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feedback+Bolt)).
 

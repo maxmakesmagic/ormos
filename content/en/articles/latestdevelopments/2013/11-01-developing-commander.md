@@ -67,7 +67,11 @@ archive_source:
   template: drupal
   sha256: 7957e8c3261880342813c87ffca6a4d1e639357fb3d7bf34aabdd73ce63e90e8
 ---
+<div class="drop-cap">
+
 I talked a few weeks ago about using *Commander* (2013 Edition) to [develop cards for eternal formats](/en/articles/latestdevelopments/2013/10-18-developing-for-eternal-formats), but that isn't the only product we develop the cards in *Commander* for. We also develop them for Commander. While most of the design team members are players you might more closely associate with the format, development also tries to keep up on it and, of course, apply the principles we use on other products to the format. 
+
+</div>
 
 ![](https://i.ormos.uk/ea/f0/eaf043bf24ed8e32021aae044fdcff6059dd13ee13650005d5c8b466b0f1d1a3.jpg)
 

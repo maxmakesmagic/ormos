@@ -68,7 +68,11 @@ archive_source:
   sha256: c5447865b86985d87b826391114d9515e4f9c2fbf089a3f2027cfa6d3c42eda0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to another edition of Sketches! Let's get right to it: [Tower Gargoyle](https://web.archive.org/web/20081211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tower+Gargoyle)
+
+</div>
 
 ### Artist Portfolio
 

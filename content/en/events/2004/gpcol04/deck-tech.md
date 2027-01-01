@@ -70,7 +70,11 @@ render_recovery:
   - Arcbound Reclaimer
   occurrences: 14
 ---
+<div class="drop-cap">
+
 This feature was originally going to be a feature match between Rob Dougherty and Dan Bridy. Both players were 6-2 and were in the mid-nineties of the standings. Rob was reasonably certain that a draw would allow both players to advance to Day Two. Dan was unsure but ultimately decided to roll the dice that not many players ahead of them would draw and the two players filled out the results slip and pawed through each other's decks.
+
+</div>
 
 Rob let out a sigh of grateful relief when he saw a pair of Vedalken Engineers and a Memnarch. Bridy saw the Surestrike Trident and had the opposite reaction, "Maybe we should have played."
 

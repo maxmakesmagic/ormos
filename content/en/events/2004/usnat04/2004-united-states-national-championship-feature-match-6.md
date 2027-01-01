@@ -73,7 +73,13 @@ render_recovery:
   - Vengeance
   occurrences: 37
 ---
-![Bill Stead](https://i.ormos.uk/0d/7f/0d7fa930db45c6c311efc8abba1a1edcf438060545a0af85e424895d44b87803.jpg "Bill Stead") I am not going to even try and build up the drama of this match--it was a massacre. It was as close to decided before they even started to play as any Top 8 match in history. Mike Aitchison was playing a red-green beasts deck. His opponent was Bill Stead playing green-white control with eight main-deck Wraths.
+![Bill Stead](https://i.ormos.uk/0d/7f/0d7fa930db45c6c311efc8abba1a1edcf438060545a0af85e424895d44b87803.jpg "Bill Stead")
+
+<div class="drop-cap">
+
+I am not going to even try and build up the drama of this match--it was a massacre. It was as close to decided before they even started to play as any Top 8 match in history. Mike Aitchison was playing a red-green beasts deck. His opponent was Bill Stead playing green-white control with eight main-deck Wraths.
+
+</div>
 
 Mike Aitchison seemed to know he had no chance after an evening of play testing with his glum friends who were watching from along the rail. The only person who didn't want to say the match was predetermined was his opponent Bill Stead, "Why do people keep saying that?"
 

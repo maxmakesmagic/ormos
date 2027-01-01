@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to Sliver Week! As everyone knows, I have been a huge fan of slivers since I got passed my first [Watcher Sliver](https://web.archive.org/web/20070713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watcher+Sliver) in a triple *Time Spiral*—hold that thought, that's my editor calling.
+
+</div>
 
 ![Virulent Sliver, Two-Headed Sliver, and Screeching Sliver](https://i.ormos.uk/3a/96/3a96b0b97460f23fe66df886a35a5a108bb29c1c89162a869c59c92afa3ef8f6.jpg) "Uh-huh..."
 

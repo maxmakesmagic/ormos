@@ -60,7 +60,11 @@ archive_source:
   sha256: f602ae71ea6a1fee309b4bf3c00bab0e2fed88cc8162e08523df7e0553a0b4bb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 W*orldwake* is out today! And the Internet is awash in set reviews. Here are some of the ones we've found.
+
+</div>
 
 ### Full Set Reviews
 

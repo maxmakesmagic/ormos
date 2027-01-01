@@ -76,7 +76,11 @@ archive_source:
   sha256: a87bb29f93aaf8e2eef004b5e52d2b76dfdf879409a3da455cfcc58132eccdc0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I started [the last column](/en/articles/limitedinformation/2013/05-28-modern-mastery-part-one) by claiming that *Modern Masters* is a real Draft format. When I first got wind of the product, I assumed the card choices would be mainly based on the Modern Constructed format. Anything relating to the Limited format would be brushed aside. Secondary. 
+
+</div>
 
 I was not correct in this assumption.
 

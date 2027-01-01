@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab. At the end of last week's article, I posed a single-card challenge of sorts, in the spine-tingling form of [Deadeye Navigator](https://web.archive.org/web/20120517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadeye+Navigator), a new card that caught my eye as a Johnny card to watch. After sifting through a thudding amount of emails, I've tried to scrape the coolest ideas out of the bunch. Thanks to all who submitted! (Ideally, this prompt only whetted your appetite for emailing me about cool deck ideas.)
+
+</div>
 
 Navigation Tips
 

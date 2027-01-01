@@ -68,7 +68,11 @@ archive_source:
   sha256: 3d9564aa4b992b22deafbfbfd3a489fef965a0bd8e703427dc9e471013ad4588
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The PTQ formats for Pro Tour *Gatecrash* are Sealed Deck in the Swiss rounds followed by Draft in the single-elimination Top 8, as explained [here](/en/events/2012/gatecrash13-qualifiers/qualifiers-for-pro-tour-gatecrash). Check out the Top 8 decklists from recent PTQs (including those on **Magic Online**) to see what kinds of archetypes people are putting together. Find a PTQ near you with this [handy list](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#gtc)! Enjoy! 
+
+</div>
 
 *   **Pro Tour *Gatecrash* Qualifier Season (Standard)**
 

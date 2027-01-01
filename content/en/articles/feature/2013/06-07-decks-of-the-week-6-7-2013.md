@@ -60,7 +60,11 @@ archive_source:
   sha256: 8187ad01c39a3a326c86316be3c084662bf1d0655b5042d5e1a0ae8bd9f52c1b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Exciting news for Modern players, as *[Modern Masters](https://web.archive.org/web/20140413152922/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/modernmasters/productinfo)* releases today! There'll be a [Limited Grand Prix featuring it](/en/events/2013/lasvegas13/grand-prix-las-vegas-event-information) later this month, but since the current PTQ season is Standard, let's help you keep up on that metagame. Check out these Top 8 Standard decks from recent PTQs and WMCQs, as well as various decks from recent **Magic Online** events. Find a PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#theros). Good luck; have fun! 
+
+</div>
 
 *   **Pro Tour *Theros* Qualifier Season (Standard)**
 

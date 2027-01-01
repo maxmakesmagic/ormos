@@ -145,7 +145,11 @@ render_recovery:
   - Sower of Temptation
   occurrences: 106
 ---
+<div class="drop-cap">
+
 [D**uels of the Planeswalkers** 2013](https://web.archive.org/web/20140427133552/http://www.wizards.com/magic/digital/duelsoftheplaneswalkers.aspx?), the digital incarnation of **Magic: The Gathering** is available on XBox Live, PS3, Steam, and iPad. All of these platforms are getting a Deck Pack with two new decks for you to play in the campaign and in multiplayer!
+
+</div>
 
 This deck pack has already begun releasing around the world, so check for it on your favorite platform!
 

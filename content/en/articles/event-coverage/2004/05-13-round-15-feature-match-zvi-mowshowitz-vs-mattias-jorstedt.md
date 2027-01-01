@@ -43,7 +43,11 @@ archive_source:
   sha256: 8185e0d1cc7f26e97910bf9fe34c2ab62256861d14f7b09d631b7d7343408e5b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This is it folks, the big one, the match to see who gets to take on The Great One in the finals. Mattias comes in with the advantage, as a win for him gives him the slot outright. For Zvi to make it he needs to win here and then he needs Carlos to lose his match, allowing him to make it in on tie-breakers.
+
+</div>
 
 Zvi comes to this battle armed with a Psychatog variant sporting green for Pernicious Deed, which he hopes is the answer to the Affinity decks many expected to see in this format. And that's exactly what Mattias is running. How did it turn out? Let's find out.
 

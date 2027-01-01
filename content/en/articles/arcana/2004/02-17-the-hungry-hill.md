@@ -68,7 +68,11 @@ archive_source:
   sha256: ab53f0c9c063675beb1bb6cd5551c2f05873912aaa2a2555d4f71d5b45c44e20
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This little gem is a three-stage concept sketch from the *Odyssey* style guide. In the style guide it is presented without caption or explanation, and we felt that that was part of its charm. Click the buttons below the image to see what happens.
+
+</div>
 
 anchor
 

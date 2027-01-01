@@ -78,7 +78,11 @@ archive_source:
 *As part of a special series, Latest Developments will be hosting a whole run of guest slots from some of the many people who work on **Magic** development. Enjoy!*  
  –Kelly Digges, **magicthegathering.com** editor 
 
+<div class="drop-cap">
+
 Hello there everyone! My name is Tom LaPille and I started developing **Magic** sets four months ago. The first **Magic** cards I bought were a two *Tempest* theme decks and the game never let me go. Since then, **Magic** has taken me all over the continental USA, as well as to Hawaii, Canada, and Spain, and it's currently put me here in Seattle, Washington at what can only be described as a dream job. I fantasized about working here for many years and started seriously working toward that goal about a year ago, and now that I'm here it's every bit as awesome as I thought it would be. If you're ever on the fence about whether to pursue a lifelong dream, go for it. It'll be worth it, and you only get to live once!
+
+</div>
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%5Bcard%5D)](https://web.archive.org/web/20081107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%5Bcard%5D)
 

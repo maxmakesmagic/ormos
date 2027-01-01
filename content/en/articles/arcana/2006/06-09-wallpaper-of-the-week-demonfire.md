@@ -87,7 +87,11 @@ render_recovery:
   - Demonfire
   occurrences: 2
 ---
-T this week's desktop wallpaper is Greg Staples' **[Demonfire](https://web.archive.org/web/20060609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonfire)** from the *Dissension* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Greg Staples' **[Demonfire](https://web.archive.org/web/20060609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonfire)** from the *Dissension* set. Enjoy.
+
+</div>
 
 
 

@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 So in case you haven’t already noticed, today is the preamble to one of the most exciting new eras in the history of **magictheGathering.com**. Once Monday rolls around, readers will have the opportunity to enjoy a heretofore unseen level of support and information via our new Premium service, which will offer these unparalleled services for **Magic** players who want the best information possible. 
+
+</div>
 
 Those of you unwilling to meet the not-so-humble requirements for membership will still be able to enjoy the site you have come to know and love each day-- you just won’t be able to enjoy it as much as your more spendthrifty counterparts. There will be an extra level of insight that won’t be available to the everyday readers, although non-Premium members will still get the nuts and bolts they need to keep up with all the **Magic**al happenings. 
 

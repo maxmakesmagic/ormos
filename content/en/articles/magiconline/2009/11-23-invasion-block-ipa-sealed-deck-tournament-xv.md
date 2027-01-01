@@ -68,7 +68,11 @@ archive_source:
   sha256: 8d1802db7f3a320be4dbe8122e807ed40314bdbc72d5a1cd1404cc9184fe9dc0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 T*he Phyrexians are invading Dominaria. The strong will fall. The swift will perish. The rich will burn. Because there is only one way to fight the Phyrexians - together.* 
+
+</div>
 
 Play with a favorite classic block and compete for great prizes!
 

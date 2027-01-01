@@ -88,7 +88,11 @@ render_recovery:
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/sf/sf236_frenchkitty.jpg)
 
+<div class="drop-cap">
+
 I don't speak much French. Despite a few years of language classes in high school and college, I'm left with just a shadow of what I learned.
+
+</div>
 
 *Parlez-vous anglais?*
 

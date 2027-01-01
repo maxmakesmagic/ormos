@@ -59,7 +59,11 @@ archive_source:
   sha256: 61acbd562b240f9488ae11e8e0645fdd2c66c9b74129c7aba75e964dd9114f11
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Richard Whitters's **Crabapple Cohort** from the *Shadowmoor* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/f4/59/f459b2cbc61d8d97229feadbf0aca7189fe203f399eaf03f75534618c0e16c84.jpg)
 

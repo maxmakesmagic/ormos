@@ -70,7 +70,11 @@ archive_source:
   sha256: 2d18f446ccf707409ba1650c09f8ab085da9fb994728a6ddbfd1b144230c8913
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Grand Prix Kobe has been rescheduled for April 23-24, 2011. The event was postponed from its original date following the damage caused by the magnitude 9.0 earthquake and resulting tsunami on March 11.
+
+</div>
 
 The format for the Grand Prix is Extended and the Top 16 finishers will earn invitations to Pro Tour Nagoya, as previously announced. All byes earned at Grand Prix Kobe Trial tournaments will apply. For more information about Grand Prix Kobe, visit the [event information page](/en/events/2011/kobe11/grand-prix-kobe-event-information).
 

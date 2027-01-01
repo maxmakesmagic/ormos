@@ -52,7 +52,11 @@ archive_source:
   sha256: af57a3796d67d3b1461530a22a7828a60247e1b9d7bd4ceaea4bd8ecc0fb0063
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The 2009 Magic Online Live series provides new and long time Magic Online players the chance to compete for cash prizes and an opportunity to talk with some of the developers and managers of Magic Online face to face.
+
+</div>
 
 Each of the called out live events will offer a Single Elimination Challenge tournament with a $5000 cash prize pool and a Magic Online town meeting with members of the MTGO team. Magic Online Live side events may be scheduled at some locations as well. 
 

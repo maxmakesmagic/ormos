@@ -99,7 +99,11 @@ render_recovery:
   - Terror
   occurrences: 17
 ---
+<div class="drop-cap">
+
 Welcome back to our series of feature articles previewing the amazing new art coming in *Tenth Edition* which, in the process, also lets you discover many of the cards in the set well before its release. First off, here are the answers from [last week's article](/en/articles/feature/2007/06-25-countdown-to-tenth-edition-3-2):
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>1.</td>&#10;    <td>&#10;      <a>Sylvan Basilisk</a>&#10;    </td>&#10;    <td>2.</td>&#10;    <td>&#10;      <a>Unholy Strength</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>3.</td>&#10;    <td>&#10;      <a>Wall of Fire</a>&#10;    </td>&#10;    <td>4.</td>&#10;    <td>&#10;      <a>Vampire Bats</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>5.</td>&#10;    <td>&#10;      <a>Stronghold Discipline</a>&#10;    </td>&#10;    <td>6.</td>&#10;    <td>&#10;      <a>Wild Griffin</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>7.</td>&#10;    <td>&#10;      <a>Suntail Hawk</a>&#10;    </td>&#10;    <td>8.</td>&#10;    <td>&#10;      <a>Wall of Wood</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>9.</td>&#10;    <td>&#10;      <a>Sudden Impact</a>&#10;    </td>&#10;    <td>10.</td>&#10;    <td>&#10;      <a>Wall of Swords</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>11.</td>&#10;    <td>&#10;      <a>Time Stretch</a>&#10;    </td>&#10;    <td>12.</td>&#10;    <td>&#10;      <a>Sunken Hope</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>13.</td>&#10;    <td>&#10;      <a>Upwelling</a>&#10;    </td>&#10;    <td>14.</td>&#10;    <td>&#10;      <a>Story Circle</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>15.</td>&#10;    <td>&#10;      <a>Uncontrollable Anger</a>&#10;    </td>&#10;    <td>16.</td>&#10;    <td>&#10;      <a>Treetop Village</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>17.</td>&#10;    <td>&#10;      <a>Terror</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

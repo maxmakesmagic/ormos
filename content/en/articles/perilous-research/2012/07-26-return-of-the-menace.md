@@ -202,7 +202,11 @@ render_recovery:
   - Fettergeist
   occurrences: 240
 ---
+<div class="drop-cap">
+
 Last week, Standard had hit a sweet spot. Just about every archetype was viable: Zombies, Ramp, Control, and Delver were all posting impressive results in the **Magic Online** daily events. There's a danger to diversity at times, though. The metagame had become too diverse for its own good. A few weeks ago, everyone's deck had been tuned to perform well against Delver strategies (creatures and Bonfire of the Damned). The decks aiming to beat Delver were very successful at doing so. They were so good at this that newer decks built to attack the decks that beat Delver started popping up (Ramp strategies).
+
+</div>
 
 Rock-Paper-Scissors is a reasonably simple game wherein each choice has the same chance to be victorious. Countless **Magic** metagames have been referred to as Rock-Paper-Scissors metas. However, **Magic**'s take on Rock-Paper-Scissors isn't quite as cut-and-dried as the original version. In **Magic**, Rock doesn't always beat Scissors.
 

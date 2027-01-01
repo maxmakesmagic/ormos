@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: fde013c9d7f93896a145f4c44c60dbf7c3c76b723ae6bd59860df89f5999cbcf
 ---
+<div class="drop-cap">
+
 You've already seen today's preview card.
+
+</div>
 
 Or at least, you've already met the creature *behind* the card.
 

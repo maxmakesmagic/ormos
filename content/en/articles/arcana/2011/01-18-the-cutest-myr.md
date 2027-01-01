@@ -71,7 +71,11 @@ archive_source:
   sha256: 759e5eed9222ab3e4c3953e0c7d947fa29b8e73959226e3f39b5025ecba8e379
 render_recovery: []
 ---
+<div class="drop-cap">
+
 What's 1/1, 13 inches tall, and deals 2 damage when it goes to the graveyard? Give up?
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/627_largemyr.jpg)\
 

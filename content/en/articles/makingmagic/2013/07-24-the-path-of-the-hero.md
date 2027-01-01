@@ -84,7 +84,11 @@ archive_source:
   sha256: 49fe2056c7f0a3f424f60a49194a757d9bacbe2dde8bc9619f1c83e89a6dbd42
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When we started getting into the details of a block built around Greek Mythology and the tropes of that mythology, we realized there was something so fundamental to mythology that we HAD to include it—the concept of the epic Hero of myth. You'll see this motif echoed in mechanics and cards in the *Theros* block and with the Planeswalker Elspeth in her role as a reluctant hero. When it came time for me to look at *Theros* block and its associated events with a critical eye, I saw a great opportunity for us to do something ambitious across multiple events that could capture the unique feel of the mythological Hero.
+
+</div>
 
 With the help of [Aaron Forsythe](https://web.archive.org/web/20140127032524/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Aaron%20Forsythe), [Mark Rosewater](https://web.archive.org/web/20140501120753/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Mark%20Rosewater), and the **Magic** brand and R&D creative teams, I designed a representation of the epic journey of the Hero through a series of nine quests that we're calling The Hero's Path. You'll get to do these quests in stores starting with *Theros*, and they range from simple and straightforward to some nail-bitingly challenging **Magic** experiences. Each set has its own arc of three quests culminating in an epic... well, we'll get to that a little later in the article. WINKY FACE.
 

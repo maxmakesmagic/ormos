@@ -60,7 +60,11 @@ archive_source:
   sha256: 3ddbec62a830833807aa672d4cee1ec67891195c61271b49f2e36f862f55cd04
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to the Draft Viewer.
+
+</div>
 
   
 

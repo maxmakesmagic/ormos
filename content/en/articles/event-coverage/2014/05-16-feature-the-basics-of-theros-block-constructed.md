@@ -43,7 +43,11 @@ archive_source:
   sha256: 04935bcd52954882142424279b5727680a187109a4637ad8e45761e86c4c26e8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This is one of the richest, most intriguing Block Constructed formats in a very long time. With access to incredibly powerful cards, an abundance of incredible lands, and a number of well-supported "build around me" cards, *Theros* Block Constructed is a far more wide open field than many of us would have ever expected. As diverse as the card pool appears to allow builders and brewers to be, there are a few restrictions that it places on them as well, limitations that warp the format and draw a divisive line between the decks that have a chance from those that don't. 
+
+</div>
 
 "I think a lot of people might have tricked themselves this tournament," Brad Nelson began. "Preparing for this event, it was really easy to come up with a suboptimal version of a deck that others might have perfected and write it off. They may have made their deck well, but when you do it with incorrect assumptions, it skews the deck. It's easy to be inbred in your testing.
 

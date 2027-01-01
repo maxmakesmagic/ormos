@@ -90,7 +90,13 @@ render_recovery:
   - Vedalken Engineer
   occurrences: 39
 ---
-![](https://i.ormos.uk/20/d0/20d048e543f45a60a607bb9dc58e380886a219dde8ec3edf9c4dcfb9eecfe5ef.jpg) As these two players got right down to business, so shall we.
+![](https://i.ormos.uk/20/d0/20d048e543f45a60a607bb9dc58e380886a219dde8ec3edf9c4dcfb9eecfe5ef.jpg)
+
+<div class="drop-cap">
+
+As these two players got right down to business, so shall we.
+
+</div>
 
 ### Game 1
 

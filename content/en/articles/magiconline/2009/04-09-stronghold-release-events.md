@@ -68,7 +68,11 @@ archive_source:
   sha256: 0e376a05f6d859c3cd545f744f4a4f1adcb13becc2953ea3f1ca8c8804429cf9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 On Monday, April 13 at 9:00 am PDT, *Stronghold* goes on sale in the Magic Online store.
+
+</div>
 
 NOTE: *Stronghold* becomes legal in ALL Classic-based Constructed formats following the April 8th downtime. The Classic-based formats are Classic, Tribal Wars (Classic), Classic with Vanguard, Prismatic, 100-Card Singleton, Pauper, and Freeform.
 

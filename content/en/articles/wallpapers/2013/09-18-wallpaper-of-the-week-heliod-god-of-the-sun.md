@@ -70,7 +70,11 @@ archive_source:
   sha256: 86ea12bf090300ff1570a426e768a2a6a1a4abf406b8d49477eb93e7a7ca758f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Jaime Jones's [Heliod, God of the Sun](https://web.archive.org/web/20130918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heliod%2C+God+of+the+Sun) from *Theros*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="Vanquish the Foul" src="https://i.ormos.uk/de/05/de0561ebfbef750115c0c0af4e66459be071a3734ccbec2ec6337ca81b543f8a.jpg"></td>&#10;			<td> </td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

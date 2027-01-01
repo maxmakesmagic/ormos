@@ -52,7 +52,11 @@ archive_source:
   sha256: 7c16a343c17387cfc96b8c4fbfb871ac0c81844513d975d05b343412e8e3022a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We're down to the last three weeks of voting! Over these final weeks we'll have three votes for flavor text as well as the final card vs. card and sketch decisions. And, in the final week, you'll get the fun chance to make your first decision as a **Magic** Brand Manager. So, if you've just been a spectator so far, your window for influencing **Magic's** next core set is rapidly coming to a close!
+
+</div>
 
 [Last week](https://web.archive.org/web/20060802000000/https://magic.wizards.com/en/articles/archive/selecting-tenth-edition-week-7-2006-07-26), the readers of **magicthegathering.com** got to sink their teeth into the giant Dragon vote. With 11 options to choose from, there were two clear leaders, but only one gets the slot and dragons don't deal in runoffs.
 

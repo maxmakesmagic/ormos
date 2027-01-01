@@ -100,7 +100,11 @@ render_recovery:
   - email form
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Greetings from Tokyo. I am in town to cover Japanese Nationals, which [kicked off a few hours before you started reading this](https://web.archive.org/web/20060825000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/jpnat06/welcome/). If you're interested in Standard at all, it's a tournament you'll want to follow because this weekend’s National Championship will be the first such tournament to feature Coldsnap in the Constructed portion of the event. The newest set became tournament legal last Sunday, but since the various Nationals started on Friday it was not allowed to be used on Sunday – the players had no choice but to play their suddenly old-fashioned Standard decks for one more day.
+
+</div>
 
 One of the guys in the Neutral Ground draft gaggle is Luis Neiman. Luis currently lives in New York City, but was once an Argentinean player of some renown. He went back to his old stomping grounds last weekend to cover the 2006 Nationals and sent me back the following update:
 

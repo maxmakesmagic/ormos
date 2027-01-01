@@ -51,7 +51,11 @@ archive_source:
   sha256: 43be8269d44d45d3bdf4b38989d6a82d148e59228cbb767d5342eaaa9d789c05
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Sitting as the lone 8-0, there are a lot of eyes on Michael Hetrick entering the weekend's second draft. After acing the draft part of the exam yesterday, he's clearly demonstrated he knows the format inside and out.
+
+</div>
 
 That's why you have to believe him when he said his deck didn't turn out well.
 

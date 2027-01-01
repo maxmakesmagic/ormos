@@ -305,7 +305,11 @@ render_recovery:
 ---
 <figure class="card-frame"><a><img alt="Soldevi Machinist" src="https://i.ormos.uk/51/85/5185d48a567da76600de13606ef3e1a8e98e03366bf17e926eacce5f49dcc8b0.jpg"></a></figure>
 
+<div class="drop-cap">
+
 In*Ice Age* and *Alliances,* one of the subplots told by the flavor text is the ongoing argument between Arcum Dagsson, the [Soldevi Machinist](https://web.archive.org/web/20050713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldevi+Machinist); and Sorine Relicbane, [Soldevi Heretic](https://web.archive.org/web/20050713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldevi+Heretic). It's centuries after the Brothers' War between Urza and Mishra, and Dagsson is leading the charge to dig up the ancient artifacts and use them to create a better civilization.
+
+</div>
 
 Throughout *Ice Age,* Dagsson and Relicbane argue over the safety of using these powerful magic items that laid waste to the country many years earlier. Arcum Dagsson has more quotes, showing that he's generally winning the argument; alongside his argument with Relicbane (shown in [Staff of the Ages](https://web.archive.org/web/20050713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Staff+of+the+Ages), [Sunstone](https://web.archive.org/web/20050713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunstone), and [Pentagram of the Ages](https://web.archive.org/web/20050713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentagram+of+the+Ages)), he's even creating new items, like Whalebone Glider and, of course, the various "Arcum's" items, such as the Sleigh.
 

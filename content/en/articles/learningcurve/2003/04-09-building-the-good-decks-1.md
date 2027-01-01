@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The time for Regionals is almost upon us. Regionals, for those that don't know, is a series of Standard tournaments held on the same day all over the country (and on different days in other parts of the World). Just about anyone can play in them, and the top performers at each event get invited to their country's **Magic** national championships. You can do some more research on US Regionals [**here**](https://web.archive.org/web/20030409000000/http://archive.wizards.com/default.asp?x=events/regionals/us03) (other countries, check [**here**](https://web.archive.org/web/20030409000000/http://archive.wizards.com/default.asp?x=events/magic/regionals)), plus I'll be going over more details about the event as the month goes on.
+
+</div>
 
 If you plan to play in Regionals, or even if you just play smaller, local Standard tournaments (such as [Friday Night Magic](https://web.archive.org/web/20030409000000/http://archive.wizards.com/default.asp?x=events/magic/fnm)), you should have some awareness of what the very best decks available are. Our sister website, [Sideboard.com](https://web.archive.org/web/20030409000000/https://magic.wizards.com/en/articles/archive/event-coverage/3rd4th-place-playoff-rob-nadebaum-vs-daniel-clifton-2015-07-22), often provides the latest decklists from high-level tournaments and goes over them in depth. Over the course of the next few weeks I am going to be discussing some of the dominant decks in the current Standard format with a focus on the more casual player as opposed to the top-notch pro. I will try to prioritize which rares you should be trading for and which ones can be replaced with more available cards while trying to preserve the deck’s competitiveness. After a few weeks we will have compiled a pretty impressive array of decks. You can choose to use this array either as an arsenal of weapons or as a gauntlet to test decks of your own fiendish design against. Even of you are against the idea of copying someone else's deck, you should have an awareness of the existence of these decks and expect a certain percentage of your opponents in any Standard tournament to be playing with them. Know thy enemy!
 

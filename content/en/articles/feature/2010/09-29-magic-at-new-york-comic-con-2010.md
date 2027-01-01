@@ -70,7 +70,11 @@ archive_source:
   sha256: a9cb3872ecb0ece6d4e8088d4ff52f4e94641c259d8a007054d8ad122893310d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 New York Comic Con 2010 is a week away and Wizards of the Coast will be there at Booth 1624. Demos of **Magic: The Gathering** will be running all weekend, along with **Duels of the Planeswalkers** demos on Xbox and PC. You can also challenge the Frag Dolls on Duels for a chance to win an Astro A30 gaming headset! 
+
+</div>
 
 **Magic** tournaments will be running October 8-10 on the South Concourse of the Jacob Javits Convention Center, so be sure to stop by to enter a Mini Master event, Super Friday Night **Magic**, a **Magic** Intro Pack League, or get in on a booster draft. 
 

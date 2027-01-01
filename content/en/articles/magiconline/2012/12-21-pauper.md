@@ -142,7 +142,11 @@ render_recovery:
   - Weatherseed Faeries
   occurrences: 89
 ---
+<div class="drop-cap">
+
 An increasingly popular Constructed format on **Magic Online** is Pauper. Because it consists of relatively plentiful commons, the barrier to entry is fairly low. But that doesn't mean the power level of the format is! 
+
+</div>
 
   
 

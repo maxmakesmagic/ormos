@@ -51,7 +51,11 @@ archive_source:
   sha256: 14fc5187e9a9ae56b6ba41cdbb8ca8fed45f7dc287be0bf98f7247e67d112564
 render_recovery: []
 ---
+<div class="drop-cap">
+
 To most people, Hall of Famer Kai Budde is the German [Juggernaut](https://web.archive.org/web/20140221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut), a Sunday killer, and one of the best players of all time. To his fans, he's a legend, a **Magic** player whose legacy is secure, and one of the greatest minds the game has ever seen.
+
+</div>
 
 To team CFB: The Pantheon, he's the cook.
 

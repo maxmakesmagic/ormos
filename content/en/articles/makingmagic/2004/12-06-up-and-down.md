@@ -268,7 +268,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I thought I'd leave the fun and wacky world of *Unhinged* this week (although I do have some more FAQ entries at the [end of the article](#morefaq)) to talk about a slightly more serious issue that's been itching to get out. Often in my e-mail I get letters that paraphrase as such:
+
+</div>
 
 > *Dear Mark,*
 > 

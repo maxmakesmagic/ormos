@@ -95,7 +95,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I have to admit that I was wrong. I thought [Grand Prix Las Vegas](/en/events/2013/gpveg13/oliver-is-the-modern-master-in-las-vegas) was going to be big, but I had no idea that it would be anywhere close to the nearly 4,500 players that took part in the history-making tournament. In fact, at one point, I was convinced that [Grand Prix Providence](/en/events/2013/gppro13/old-friends-new-champions-in-providence) would be the larger of the two events. Like I said... wrong. 
+
+</div>
 
 As the magnitude of my wrongness continued to mount, I realized that I could not let this occasion pass without actually witnessing the historic event firsthand. I spent the week in California, working out of Sacramento, and decided that instead of flying home on Friday I would adjust my travel plans for a couple of days in Nevada. I preregistered as soon as I knew I was going and was assured a seat in the tournament. I was worried about finding a room and reached out to [Rich Hagon](https://web.archive.org/web/20140419235648/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Rich%20Hagon) and found out that his little playtest group had a room with an extra bed I could nab. 
 

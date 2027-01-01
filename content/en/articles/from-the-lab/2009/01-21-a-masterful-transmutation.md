@@ -87,7 +87,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/9f/37/9f37700db35b28cdbee95db53346c00e451f2099e353d9184cdb560e7f1ea9ad.jpg)
 
+<div class="drop-cap">
+
 As artifacts have become just as important as the other card types (a process that began in earnest in the Fall of 2003 with *Mirrodin* block), we as **Magic** players have seen the "artifact versions" of casual staples printed and used in various ways. [Verduran Enchantress](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verduran+Enchantress) got a metal-based face lift for its counterpart [Vedalken Archmage](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Archmage). [Kismet](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kismet) was reduced in cost by one and received the colorless treatment to become [Orb of Dreams](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orb+of+Dreams). You get the picture.
+
+</div>
 
 Now it's 2009 (I know I'm still wrapping my head around it.) However, you'd think by now we might have an artifact version of the Timmy staple [Elvish Piper](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Piper). The closest that we've come on that front is the lowly [Copper Gnomes](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copper+Gnomes), which isn't repeatable, unlike the consistent Piper.
 

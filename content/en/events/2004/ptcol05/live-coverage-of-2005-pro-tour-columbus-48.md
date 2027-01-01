@@ -286,7 +286,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Both of these Pro Tour giants came into Round 4 with 2-1 records. Ben Rubin played a blue-green Madness deck designed by Jeff Cunningham, master of blue-green Madness. Rubin said that he had made a few small changes from Cunningham's version but that it was still the same basic deck. Rubin has had four Pro Tour Top 8s but they were all more than three years ago. More recently, Rubin has experienced success at Grand Prixes, with Top 8s at both Grand Prix-Oakland and Grand Prix-Anaheim last season.
+
+</div>
 
 Kamiel Cornelissen brought an Aluren deck to Columbus, saying it was a modified version of Frank Karsten's Aluren deck. Cornelissen finished sixth in last year's Player of the Year race. His Top 8 finish in Pro Tour-Amsterdam and Top 4 finish with Von Dutch left him 22 points shy of Player of the Year Gabriel Nassif. 
 

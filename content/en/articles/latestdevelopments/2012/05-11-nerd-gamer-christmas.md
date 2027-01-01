@@ -86,7 +86,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The week or so before a Pro Tour has always been my favorite time of year. It's like nerd gamer Christmas, but with hundreds of thousands of dollars on the line!
+
+</div>
 
 You never know what you're going to find underneath the tree. Maybe it's an awesome sideboard strategy—like cascading into the same spell every turn, which we brainstormed for our five-color control deck at [Pro Tour Honolulu 2009](https://web.archive.org/web/20120511000000/https://magic.wizards.com/en/events/coverage/mitamura-finds-gold-paradise). Maybe it's finding that super-sweet kill card for an engine you already know is *so painfully close* to perfect, like [Mirror Entity](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Entity) was in the "Elves!" deck that swept [Pro Tour Berlin 2008](https://web.archive.org/web/20221004224523/https://magic.wizards.com/en/node/502416). Maybe it's brewing up a whole new deck altogether, like the out-of-left-field [Tooth and Nail](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) Rock list that Marijn Lybaert, Bill Stark, and I piloted at [Pro Tour Valencia 2007](/en/articles/event-coverage/undated/fortier-reigns-in-spain-2). One thing is for sure: despite all the time you've spent practicing and practicing and practicing, tuning and tuning and tuning, perfecting every single card in the deck you *think* you want to play, that last week always changes everything.
 

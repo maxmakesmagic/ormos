@@ -68,7 +68,11 @@ archive_source:
   sha256: 73b54a3f49d3f41142a6d530ae70ecc516d405a571fce87e425601510644e2eb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Normally, we don't accept outside submissions, especially for **Magic Arcana**. After all, who knows more about the inner workings of Wizards of the Coast than us?
+
+</div>
 
 However, we got this email from Matthew Tang about a Halloween-themed tournament called "Form of the Vanguard", and frankly, there's nothing we can do to improve upon his description and pictures. So, take it away, Matt!
 

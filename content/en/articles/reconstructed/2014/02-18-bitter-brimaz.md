@@ -315,7 +315,11 @@ render_recovery:
   - Savor the Moment
   occurrences: 391
 ---
+<div class="drop-cap">
+
 This weekend is Pro Tour *Born of the Gods*! The world's best **Magic** players will all congregate in gorgeous Valencia, Spain, for a chance at walking away with $40,000. 
+
+</div>
 
 The format of choice this time around? Modern!
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: 5c95bc1b734b89daa5810339ae82affb4ed59b948f9de0c2ebf9e9e56be4572f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last week we held a live Q&A about the new **Magic Online** client via our [Twitch.tv](http://www.twitch.tv/magicprotour) channel. On the panel were:
+
+</div>
 
  
 

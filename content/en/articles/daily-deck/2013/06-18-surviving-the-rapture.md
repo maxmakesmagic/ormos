@@ -96,7 +96,11 @@ render_recovery:
   - Unflinching Courage
   occurrences: 40
 ---
+<div class="drop-cap">
+
 Hall of Famer Frank Karsten recently tweeted this deck he built, and I think it's a cool enough deck to share with everyone. Or maybe I just can't ignore a Doomed Traveler deck. (Not just a deck with Doomed Traveler, but a deck that's based on playing all the different Doomed Travelers.) 
+
+</div>
 
  ![Supreme Verdict](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Supreme%20Verdict&options=) 
 

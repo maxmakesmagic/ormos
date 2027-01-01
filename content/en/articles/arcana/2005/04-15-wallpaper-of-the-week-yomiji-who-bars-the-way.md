@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Hideaki Takamura's excellent piece, **Yomiji, Who Bars the Way** from *Betrayers of Kamigawa*. Enjoy.
+
+</div>
 
   
 

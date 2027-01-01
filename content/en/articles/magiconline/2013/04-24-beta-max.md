@@ -68,7 +68,11 @@ archive_source:
   sha256: 510b6a2b6887f66e103e75970c2dfb0f4ef72390cc00dd66207e5160179a4bf8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Greetings, digital Planeswalkers! After today's downtime, **Magic Online** will come up with [a new build of the beta client](/en/articles/magiconline/2011/10-17-download-magic-online) available, and I'm back once again to walk through some of the latest changes. (For a complete changelist, see [this forum thread](https://web.archive.org/web/20130424000000/http://community.wizards.com/go/thread/view/75846/29466403/wide_beta_changelist).)
+
+</div>
 
 Before we jump in, though, I want to make sure you saw [Chris Kiritz's article yesterday](/en/articles/magiconline/2013/04-23-magic-online-wide-beta-spotlight) announcing the Wide Beta Spotlight! After downtime on Wednesday, May 8, we will have two days during which the beta client will be the only **Magic Online** client available. The first day will be our normal tournament offerings, but on Thursday, May 9, starting at 10:00 a.m. Pacific, players participating in the Wide Beta Spotlight will be able to play in [*Dragon's Maze*](/en/articles/magiconline/2013/04-23-dragons-maze-prerelease-release-events-and-wide-beta-spotlight) Prereleases a day early!
 

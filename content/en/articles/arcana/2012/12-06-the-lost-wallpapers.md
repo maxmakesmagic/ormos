@@ -77,7 +77,11 @@ archive_source:
   sha256: 969c68df5e8dc701b716065c8595724ee13ceaec03f8a7fcefbfff7d09dc88da
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Art Fight: Ravnica is gone. And that means that all the wallpapers that were saved up for it are now fair game. And these are wallpapers featuring art that was specifically commissioned for Art Fight! So here are the ten guild wallpapers that were originally going to be distributed there, plus the *Dragon's Maze* wallpaper that actually was!
+
+</div>
 
 ### Azorius
 

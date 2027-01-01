@@ -89,7 +89,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The Kamigawa block is suffused with setting, story, and flavor - and Magic Arcana will be one key way to discover the world behind the cards. Watch this space for behind-the-scenes concept art, rich storyline info, a glossary of Japanese terms relevant to Kamigawa, a look behind the flavor text of Kamigawa block, and more. 
+
+</div>
 
 Today we focus on a single man whose destiny was central to the set's main tale. Rei Nakazawa's [feature article this week](/en/articles/feature/2004/08-30-we-are-the-champions-my-friend) previews **Konda, Lord of Eiganjo**, the card representing the patriarch of a powerful ruling family in the world of Kamigawa. Haven't read Rei's article yet? [Go read it!](/en/articles/feature/2004/08-30-we-are-the-champions-my-friend)
 

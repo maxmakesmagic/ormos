@@ -76,7 +76,11 @@ archive_source:
   sha256: 05642907195c3f431e7f5f91c9212dadf0f4673cfa264fbc4c72e0baa5a99e17
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Making its debut at Pro Tour-London last weekend was **magicthegathering.com's** new [Draft Viewer](https://web.archive.org/web/20050714000000/http://gatherer.wizards.com/magic/draftools/draftviewer2.asp?draftid=7_10_2005_3_34_53_0), which enables you to replay the entire Top 8 draft from each seat at the table. You can see what cards came to each Pro, and gain insight into why they made the choices that they did.
+
+</div>
 
 Much was made of Masashi Oiso's unfocused draft, which left him with a black-green mess splashing red for two [Spiraling Embers](https://web.archive.org/web/20050714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiraling+Embers). If you haven't seen it yet, our Sunday webcast featured Oiso's draft, and you can [watch it here](https://media.ormos.uk/b5/c7/b5c7f3c82262094e1832ca5965a0f38dcc6985d0054150f13abb5c98d805d0c3.mp4) (39.9 MB zip). 
 

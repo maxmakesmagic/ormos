@@ -104,7 +104,11 @@ render_recovery:
 ---
  ![Yomiji, Who Bars the Way](https://i.ormos.uk/d1/05/d105e807ba61aaebb2f5b3113bef7c9f239dbc9c4ad1685a88dee2a5bd6e4a4f.jpg) 
 
+<div class="drop-cap">
+
 You've already seen **Yomiji, Who Bars the Way** in an Arcana about [sketch choices](/en/articles/arcana/2005/02-28-betrayers-sketch-choices-2) and as a [wallpaper](/en/articles/arcana/2005/04-15-wallpaper-of-the-week-yomiji-who-bars-the-way). But there's another tidbit behind this deceptively pervasive kami.
+
+</div>
 
 Yomiji is an enigmatic entity who holds sway over gates between worlds. The flavor of the card's mechanic is that it uses that power to seal off the after-world from legends, hence keeping them from dying.
 

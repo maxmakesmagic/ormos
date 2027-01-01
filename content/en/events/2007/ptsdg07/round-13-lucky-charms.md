@@ -80,7 +80,11 @@ render_recovery:
   - Fury Charm
   occurrences: 71
 ---
+<div class="drop-cap">
+
 Sitting down to the first round of Day 3 competition we have reigning team champions Tomohiro Kaji and Tomoharu Saito defending their title. You'll recall they won Pro Tour-Charleston last year alongside Shota Yasooka, though in a Constructed format instead of Limited. Sitting across from them are 2006 Rookie of the Year Sebastian Thaler and teammate Florian Pils. The two German players live in close proximity to one another and while they haven't been playing Two-Headed Giant together for very long (this is the inaugural season, after all), both said they've been playing together for quite some time.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/29/ad/29adec96803ec2da2352b8fcd1df3df92fc53d2d615e89272e0e4a409f2ac4a3.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Florian Pils and Sebastian Thaler play with the prospect of a shot at the Top 4 looming over them just as surely as the hall's replica of Serra Angel.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

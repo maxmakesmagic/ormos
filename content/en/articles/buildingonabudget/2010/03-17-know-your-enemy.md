@@ -115,7 +115,11 @@ render_recovery:
   - Hell's Thunder
   occurrences: 201
 ---
+<div class="drop-cap">
+
 I have been playing a lot of Standard recently. I was hoping that Jund would meet its demise at [Pro Tour–San Diego](/en/events/2010/ptsd10/gortzen-goes-all-the-way-in-san-diego). Unfortunately, Jund still rules the Standard metagame. Jund is the best deck because it is extremely hard to hate, it plays some of the most powerful spells in Standard, and it can afford to play a lot of land considering the power level of its spells. Many people, myself included, have made any number of decks that supposedly beat Jund. The truth of the matter, however, is that Jund has no "bad" matchups. Sure, there are decks that beat Jund more than 50% of the time, but there are certainly no decks that beat jund more than 65% of the time. I never truly understood this until recently.
+
+</div>
 
 ![](http://www.wizards.com/mtg/images/daily/boab/boab82_broomate.jpg) 
 

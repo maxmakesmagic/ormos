@@ -87,7 +87,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/71/b4/71b4ce1e829cfdda59b0e36d88a809bde59aea008b4664a99def289305f2744c.jpg)*Hall of Famer Darwin Kastle*
 
+<div class="drop-cap">
+
 I headed North to Boston this past weekend as a guest of Hall of Famer Rob Dougherty to join him and Darwin Kastle as a gunslinger at his *Alara Reborn* Prerelease. I was honored to play alongside such illustrious company and, of course, excited to get my hands on the new cards and test drive the new cards. I was also chagrined to have not realized by the time I turned in my column last week that the Borderposts would count as one-drops that would not only make a hasty, full-sized [Jund Hackblade](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jund+Hackblade) possible but extremely likely. I usually need to have the cards in my hands to fully parse them and flat-out missed that interaction when I turned in my column. Thanks to everyone who wrote to point that out to me. The irony of the oversight was not lost on me when I dropped my very first *Alara Reborn* Limited match to a first-turn Borderpost / second-turn Hackblade (with a little help from [Bloodbraid Elf](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) into [Maelstrom Pulse](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Pulse)).
+
+</div>
 
 ![](https://i.ormos.uk/ad/b1/adb105cf92df372b4c78835e7069c596fb27d5d7cbb8244d432c6de9e688af69.jpg)  
 

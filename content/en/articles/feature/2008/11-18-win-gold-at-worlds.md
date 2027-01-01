@@ -70,7 +70,11 @@ render_recovery: []
 ---
  
 
+<div class="drop-cap">
+
 **Magic** tournaments have given away interesting prizes for years. A cruise. Delicious Kobe beef. Computers. iPods. Cars. Well, we're just skipping to the top.
+
+</div>
 
 ### WIN GOLD
 

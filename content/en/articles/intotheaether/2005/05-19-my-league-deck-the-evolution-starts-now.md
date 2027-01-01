@@ -874,7 +874,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/c8/aa/c8aa601cf6e56dc3a376f15112cfe945445409a6f87e264de0f1dc8381ed162f.jpg)
 
+<div class="drop-cap">
+
 One of the most satisfying parts of writing for **magicthegathering.com** is getting email from people who are just starting to tiptoe around the notion of “diving in” to the **Magic** waters. I've been playing **Magic** since very close to its beginning and have watched the game and the community grow by leaps and bounds, so it's great to get the perspective of a person who's discovering this brand new world for the first time.
+
+</div>
 
 A lot of the letters that come in ask about advice for trying out ***Magic** Online*; they express concern about the costs involved and wonder *where do I begin?* The answer I always give—*try playing in a League*. This was even before I had even tried League play online, but I was familiar with how leagues functioned in paper **Magic** down at your local game shop. The concepts are the same.
 

@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Welcome to another week of *Born of the Gods* previews. Today, we'll be looking at a unique card that has the potential to do some very powerful things. There's something heartwarming about aiming a burn spell at your opponent's face without definitive knowledge that it will be lethal or put you in a position to win the game the following turn. Doming our opponent reminds us of a simpler time; a time where we didn't know any better.
+
+</div>
 
 Generally speaking, we want to be aiming our burn spells at our opponent's creatures until our opponent is in range of being burned out of the game. It's bad business to aim our burn directly at our opponent when he or she has a creature in play. The creature in play is going to deal damage equal to its power in multiplicative intervals. We aim our [Lightning Bolt](https://web.archive.org/web/20140123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) at our opponent's 3/3 instead of at our opponent because his or her 3/3 is essentially going to represent 3 points of damage for each subsequent turn.
 

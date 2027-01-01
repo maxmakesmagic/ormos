@@ -57,7 +57,11 @@ render_recovery:
   - Cruel Ultimatum
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Todd Lockwood's Cruel Ultimatum. Enjoy. 
+
+</div>
 
   
 

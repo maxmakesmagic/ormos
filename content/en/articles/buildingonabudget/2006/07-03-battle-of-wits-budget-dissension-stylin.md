@@ -696,7 +696,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome back to Building on a Budget! Where is the evolution of [the Azorius Theme Deck that I started last week](/en/articles/buildingonabudget/2006/06-26-azorius-ascendant-the-prelude)? Silly rabbits! If you read through the entire article, you'd already have known that I'm digressing for a week, while your votes from last week's poll were tabulated.
+
+</div>
 
 It's ok. I still love y'all.
 

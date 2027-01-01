@@ -76,7 +76,11 @@ archive_source:
   sha256: 30ce72de705a1218d38f6c74946d470b358054cd199c5d9b458726064a7ae533
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here comes the *Coldsnap* Fat Pack, in the tradition of such fondly-remembered products as the [9th Edition Fat Pack](https://web.archive.org/web/20060522000000/https://magic.wizards.com/en/node/608941) and the [*Ravnica* Fat Pack](/en/articles/arcana/2005/09-19-ravnica-fat-pack)!
+
+</div>
 
 ![](https://i.ormos.uk/01/74/01743119cbeb43498b66f536afcd132af3138381149563e422a83e0a02913458.jpg)
 

@@ -230,7 +230,11 @@ render_recovery:
   - Memoricide
   occurrences: 426
 ---
+<div class="drop-cap">
+
 We certainly live in exciting times! 
+
+</div>
 
   
   

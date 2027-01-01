@@ -1428,7 +1428,11 @@ render_recovery:
   - Plains
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome back to Limited Information! We've got a few things going on this week, so first things first, let's talk about the poll from last week:
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td colspan="3">&#10;      <b>Play first or draw first?</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Play first. This deck is aggressive and wants to lay the beats ASAP.</td>&#10;    <td>3074</td>&#10;    <td>45.8%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Draw first. His deck is prone to self-destruct. Why not promote it?</td>&#10;    <td>1589</td>&#10;    <td>23.7%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Draw first: He wants something. That's reason enough to do the opposite.</td>&#10;    <td>1542</td>&#10;    <td>23.0%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Play first. You always play first in Draft. The opponent is wrong for wanting to do anything else.</td>&#10;    <td>504</td>&#10;    <td>7.5%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>Total</b>&#10;    </td>&#10;    <td>&#10;      <b>6709</b>&#10;    </td>&#10;    <td>&#10;      <b>100.0%</b>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

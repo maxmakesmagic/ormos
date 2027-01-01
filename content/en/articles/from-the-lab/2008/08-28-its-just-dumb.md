@@ -153,7 +153,11 @@ render_recovery:
   - Thornweald Archer
   occurrences: 130
 ---
+<div class="drop-cap">
+
 Howdy, Johnnies, and welcome to the first edition of From the Lab! I'll be your host one last time, before noted combination enthusiast Noel deCordova takes over full-time next week. Along with the new name, the column will be swapping places with Building on a Budget, because, as far as I can tell, we could all use a little Johnny craziness to get us over the mid-week hump. Check back Wednesday for more mad, silly, potentially dangerous science (that's really **Magic**).
+
+</div>
 
 From the Lab. I know what you're thinking, and the answer is, "No, it's not an advice column for dogs, by dogs." As much as I like Labrador Retrievers, I just don't think they, or their canine brethren, have the chops to write about **Magic**. [I could be wrong, however](/en/articles/seriousfun/2006/04-25-playing-magic-like-an-alpha). 
 

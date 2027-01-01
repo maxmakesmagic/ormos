@@ -92,7 +92,11 @@ archive_source:
   sha256: 8e56c42fa68d5803dffcf935bbbb5e28255dfb9b615e9d79b1898a43cb87a79e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's *Unglued* Week here at **magicthegathering.com** and I realized I had too many article ideas to fit into my column. So, I convinced our illustrious editor to allow me to write the feature article for this week. And I'll probably use some of the ideas for **Magic** Arcana. And perhaps some for Card of the Day. Maybe I'll even work some into Ask Wizards. Why am I doing so much for *Unglued* Week? Because I love *Unglued*.
+
+</div>
 
 ![](https://i.ormos.uk/53/55/53551ebcdc300d36d5f2dac90cbe479577b906d8088732750187987680e6c8c0.jpg)
 

@@ -82,7 +82,11 @@ render_recovery:
   - Frostling
   occurrences: 58
 ---
+<div class="drop-cap">
+
 B:B and Shonichide Pon were undefeated after two rounds but the teams expected nothing less than perfection. Who can blame them? Shonichide Pon features Mashashi Oiso, Katsuhiro Mori and Masahiko Morita. A few of the best Japanese players at this event. Oiso has placed in two Top 8s in the past year and just recently won Grand Prix-Boston. They didn't know it yet but they would be facing off for the first time against :B. The team of Tim Aten, Gadiel Szliefer and John Pelcak won the Team Grand Prix in Chicago and finished in 7th at Pro Tour Seattle.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/2b/78/2b78e8b924e9f5845d6faca02b2931d0a30e07213c231ff42415fb18f9a9a803.jpg"></div><div><i>:B grabbed for colors during their deckbuild.</i></div></td></tr></tbody></table>
 

@@ -70,7 +70,11 @@ archive_source:
   sha256: 5079bcd9ebb682e8d89f55649344e267e27c52e0c066e2afc3ceaa757626fcb1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features James Ryman's Archangel of Thune. Enjoy.
+
+</div>
 
 [![ArchangelofThune](https://i.ormos.uk/35/7e/357e5384f280204819eb5b7b538f170146a5e117a71636005f34c9f953cb3001.jpg)](https://i.ormos.uk/55/c4/55c48137fe9001cd5fcc0b074ee5f19671eb70b4828c0fa06f40b31dc624c8e4.jpg)
 

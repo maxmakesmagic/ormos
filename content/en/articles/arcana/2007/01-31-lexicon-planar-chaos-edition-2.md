@@ -60,7 +60,11 @@ archive_source:
   sha256: 4d8ecbfc3093abfcca3192ae48d978776092cea05540af53c08e48a6f3031b9a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The goal of The Lexicon is to teach players the meanings of some of the more obscure words we use in card names. While many of the offbeat names (like "[Ridged Kusite](https://web.archive.org/web/20070131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ridged%2BKusite)") are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration. Check out these Lexicon entries drawn from *Planar Chaos* cards.
+
+</div>
 
 ![Cautery Sliver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cautery+Sliver)
 

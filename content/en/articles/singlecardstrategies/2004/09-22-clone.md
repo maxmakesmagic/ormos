@@ -474,7 +474,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Ah, yes. Burning the midnight oil.
+
+</div>
 
 On the weekend of a Prerelease, sleep can be a rare commodity. I'm sure I'm not the only one out there who gave up a little of that precious sleep to do things like draft. *Champions of Kamigawa* is one of the most fun sets I've had the pleasure of playing with since *Invasion*, and I gave two whole days of my life to the new set just because I wanted to.
 

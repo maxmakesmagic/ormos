@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 The other day I was looking over the formats available to ***Magic** Online* players, and realized I had not played a game of Prismatic in quite a while—not since *Ravnica* had been released, in fact! When *Guildpact* brought the cycle of Nephilim, I knew I would someday be compelled to build a Nephilim deck, and what better format to give them a run than Prismatic?
+
+</div>
 
 For those unfamiliar with the format, I included some links here ([Prismatic with Comedy Al](/en/articles/intotheaether/2005/08-11-prismatic-with-comedy-al)) and since then Doug Beyer wrote [Prismatic in the Ravnica Era](/en/articles/magiconline/2005/11-28-prismatic-in-the-ravnica-era), which is a fine updated look. The basic rules are this:
 

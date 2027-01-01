@@ -57,7 +57,11 @@ archive_source:
   sha256: f6f53a1ac63d89ad4d32a18d364d87a1c776c828227be9a9ce58d695473f4845
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to the Draft Viewer! Today, we've got the draft from the **Magic Online** Live Series, played in person at PAX! The complete coverage is [here](/en/articles/event-coverage/undated/magic-online-live-series-penny-arcade-expo-pax-2009), or you can dive straight into the Draft Viewer. Enjoy.
+
+</div>
 
   
 

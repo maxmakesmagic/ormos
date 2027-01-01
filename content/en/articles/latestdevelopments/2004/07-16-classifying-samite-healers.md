@@ -84,7 +84,11 @@ archive_source:
   sha256: a14fc6b78d2074bbef764dfcade7bae387f902ba6335e13602f0c4bba5637cb2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Recently I've been spending a good chunk of my time helping put [Ninth Edition](https://web.archive.org/web/20040716000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/selecting9e/home) together, and it has been a blast. I was working "upstairs" on the Web Team two years ago when *Eighth Edition* was being assembled; even though I wasn't on the 8E team I made a couple sound suggestions (like reminding R&D that [Phyrexian Plaguelord](https://web.archive.org/web/20040716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Plaguelord) and [Plow Under](https://web.archive.org/web/20040716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plow+Under) were not, in fact, on the [Reserve List](https://web.archive.org/web/20040716000000/http://archive.wizards.com/Magic/TCG/Article.aspx?x=magic/products/reprintpolicy)). After that little taste of Core Set cobbling, I was anxious to have a hand in Ninth.
+
+</div>
 
 Choosing and testing cards has been fun so far, but, as with every *Magic* set, there are these little "issues" that need to be addressed.
 

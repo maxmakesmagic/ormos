@@ -508,7 +508,11 @@ render_recovery:
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/e4/23/e423ccc0582859ae457a347c741693efcbc2489cd8603a15f79cd0ddf6da0a3f.jpg"><br><i>Kowal, GP Houston ‘02</i></td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 It's a sad day when a good friend leaves town. In less than two weeks, [Pro Tour Columbus](/en/events/2004/columbus05/2005-pro-tourcolumbus) will be upon us, and my good friend Brian Kowal will be leaving town. He'll be off to the far off and fabled “East Coast” to run a game store, but in the mean time, we're doing what we've done for some time – we're playtesting for a tournament. This time around it's [States](https://web.archive.org/web/20050207052658/http://www.wizards.com/default.asp?x=events/magic/champs) and the [Last Chance at Columbus](/en/events/2004/columbus05/2005-pro-tourcolumbus#sides).
+
+</div>
 
 During the course of all of this frantic playtesting, Brian came over to check out the new changes to one of the decks we were working on. The next day, he e-mailed our mailing list with a joking slam on me:
 

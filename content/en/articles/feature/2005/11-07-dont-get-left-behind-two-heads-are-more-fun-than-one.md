@@ -83,7 +83,11 @@ render_recovery:
   - email to Wizards of the Coast
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Over my many years as a Pro Tour (and now a Pro Tour Qualifier) player, there have been numerous times where I would have gladly given one of my nuts (in the [Nut Collector](https://web.archive.org/web/20051107000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nut%2BCollector) sense of course) to have a close friend watching over my play. Said friend would be able to provide such nuggets of wisdom as "don't accidentally mana burn yourself to death" (PT Chicago 1999 at 5-0) and "don't cycle that card, it can stop his combo from going off" (PT Chicago 1999, the next round) and a particular favourite from the Grand Prix Detroit top 8 – "Don't forget to play a land". These little tidbits of information would have earned me thousands more in prize money (and not just in Canadian dollars!) and no doubt locked in a third vote to go to Japan this December for the [Hall of Fame induction ceremony](https://web.archive.org/web/20051107000000/https://magic.wizards.com/en/node/574031). But alas, **Magic** is an individual game and you live and die (again and again) on your own mistakes. 
+
+</div>
 
 Until now.
 

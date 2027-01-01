@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: de8ba40a227bf5dad77ad982ed874cebad971c774f5a23697ba6d56c7879ab7f
 ---
+<div class="drop-cap">
+
 Today is the last day of Burn Week. It's been over a month since I did an article that went card-by-card, with occasional Multiverse comments, so I think we're about due. Today, I'll be taking a tour of the burn cards of Standard and musing about things when I feel inspired.
+
+</div>
 
 ![](https://i.ormos.uk/bb/ac/bbacd1718fcf84c472a8ab62d70f4c6826da6418670e72e1002772618d6e081f.jpg)![](https://i.ormos.uk/1d/31/1d314ad741efce24bd9b40a77b43e46b13bc3fa59bb2fff124cdf72f1d9e7983.jpg)
 

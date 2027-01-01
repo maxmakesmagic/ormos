@@ -84,7 +84,11 @@ render_recovery:
   - Chrome Mox
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I have mentioned in previous columns how much I regretted having to pass on an opportunity to do coverage of [Grand Prix Boston](/en/events/2005/gpbost05/japan-strikes-again). There was the Extended format feeling the initial churns from the paddle that is the [Top 8 decklist page](/en/events/2005/phi05ptq/pro-tourphiladelphia-qualifying-season-extended-top-8-decklists-3), the first wave of Japanese players to tackle an American Grand Prix, and the development of the stubborn Temporary Solution deck to write about. 
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <p>&#10;        <b>DAN OMS THROUGH THE YEARS</b>&#10;        <br> Daniel O'Mahoney Schwartz's Top 8 finish at Grand Prix-Boston marked a return to the game after a prolonged absence. Here's a rundown of Dan OMS's career Top 8 finishes.</p>&#10;      <ul>&#10;        <li>Grand Prix-Boston, 2005</li>&#10;        <li>Grand Prix-Amsterdam, 2000-01</li>&#10;        <li>Pro Tour-Washington D.C., 1999-00 (Antarctica)</li>&#10;        <li>Grand Prix-Pittsburgh, 1999-00 (Antarctica)</li>&#10;        <li>Grand Prix-Copenhagen, 1999-00</li>&#10;        <li>Grand Prix-St. Louis, 1999-00 (Antarctica)</li>&#10;        <li>Grand Prix-Cannes, 1999-00 (The Tightans)</li>&#10;      </ul>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

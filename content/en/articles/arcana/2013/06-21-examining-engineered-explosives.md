@@ -67,7 +67,11 @@ render_recovery:
   - Engineered Explosives
   occurrences: 3
 ---
+<div class="drop-cap">
+
 There were a number of new art pieces on cards in *Modern Masters*, among them was a rare from *Fifth Dawn* called Engineered Explosives.
+
+</div>
 
 Even though the new card is in *Modern Masters*, the art remained set on the plane of *Mirrodin*. If you look carefully in the art you can see the hexagonal metalic plates which make up the ground on *Mirrodin*.
 

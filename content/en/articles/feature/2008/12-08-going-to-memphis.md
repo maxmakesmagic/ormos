@@ -76,7 +76,11 @@ archive_source:
   sha256: 87fcfc1011b6bd2fc7ae02da2dc4c76a4648a793966be8b144ff2a6b717a3867
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Now you're staring out to a brown horizon, peaks of waves frothy caps of white, gusts of wind like mammoth breaths. The Mighty Mississippi, your brochure reads, and "mighty" starts to seem less like hyperbole and more like a statement of fact. The sun pulses even in the gripping cold, its reflection mirrored off the Pyramid and blinding. Passing drivers squint and visor their hands over their eyes. Insects flitter even in winter. The dew on the grass holds far into midday. Then a barge's horn shatters the silence, even and tedious, the cocoa baritone of a Beale Street bluesman blends with last night's muted saxophone and this morning's passing trolleys and the radio and the lights and the B.B. King on the jukebox in the BBQ Shop and the sizzle of flipped pancakes at the Arcade and most of all the air, that insistent Southern air fresh and new, like the dawning of another world, and all of the sudden you realize that yes, in fact, you're in Memphis.
+
+</div>
 
 [![](https://i.ormos.uk/57/e4/57e4d6abe5440722e5feee7bda6277c20171029b9e1e5d2200454ca9293c0514.jpg)](https://web.archive.org/web/20081208000000/http://archive.wizards.com/magic/magazine/events.aspx?x=mtgevent/webcast/home)
 

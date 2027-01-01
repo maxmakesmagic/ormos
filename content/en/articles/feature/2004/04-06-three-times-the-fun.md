@@ -60,7 +60,11 @@ archive_source:
   sha256: 79756e3c06b0a7a7d829e35aeecec826f434b8927c2b5dbe5ea8c00695357745
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You and two friends walk into a PTQ…
+
+</div>
 
 It is not the start of some bad joke. Rather it is my way of opening this article to let you know that the Team Limited season is getting underway. Team Limited is my all-time favorite **Magic** format and not just because it is the only format I have ever won money at on the Pro Tour (although it does give it quite the boost).
 

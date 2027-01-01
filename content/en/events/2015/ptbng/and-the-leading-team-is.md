@@ -51,7 +51,11 @@ archive_source:
   sha256: 832fc0caea111a28d887b3ecaeb26acb7e49fbc548d511aebf1e4d06fb2cc457
 render_recovery: []
 ---
+<div class="drop-cap">
+
 At the end of the weekend, one player will thrust a trophy in the air, get handed a giant check, and forever have their name aligned with Budde, Finkel, and more as Pro Tour winners.
+
+</div>
 
 But if you take your focus off the center of the picture, chances are you'll see them surrounded by friends, well-wishers and teammates who are just as deliriously happy for one reason: their team performed the best.
 

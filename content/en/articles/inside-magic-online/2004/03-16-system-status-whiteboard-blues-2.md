@@ -86,9 +86,13 @@ render_recovery:
 ---
 ### Where we go from here
 
+<div class="drop-cap">
+
 *On a whiteboard…  
  With black curtains…  
  Near the dev team.*
+
+</div>
 
 Whoops, back up there. No curtains. Anyway…
 

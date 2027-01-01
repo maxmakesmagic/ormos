@@ -68,7 +68,11 @@ archive_source:
   sha256: d8c38bcdf0a94069256845ad95cbbed7687997bf312ac9919602e90bbabb2a12
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's talk about the *Return to Ravnica* Booster Battle Pack. In its native environment, it looks like this:
+
+</div>
 
 ![](https://i.ormos.uk/7b/b9/7bb9bea3af13467fbeb0dc46899b089b450bfe1a8e54dafac043d0fac6e7d8d8.jpg) 
 

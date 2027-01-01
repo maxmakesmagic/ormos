@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab. This week is once again dedicated to revealing the results of a contest I announced last year. Lots of details are available in these handy links to [related articles](/en/articles/from-the-lab/2011/11-10-scatterbrain), like [last week](/en/articles/from-the-lab/2012/02-02-the-underlying-theme-part-one).
+
+</div>
 
 ![](https://i.ormos.uk/cf/73/cf73bb9c4fc4550f608b698322e25c12160f6bfd85a154efa4e793eacf2a9560.jpg)  
 

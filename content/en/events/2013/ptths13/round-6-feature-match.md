@@ -136,7 +136,11 @@ vs.
 
   
 
+<div class="drop-cap">
+
 Earlier this morning, No. 15 Ranked Player Luis Scott-Vargas had been inducted in the Hall of Fame, and even before, with five Top 8 finishes at the Pro Tour and one win along with numerous other achievements, the man known all over the world as "LSV" hardly needs an introduction. Facing him this round was an almost just as famous player: Paul Rietzl, who has three Top 8s and one win to his name.
+
+</div>
 
 Clearly, this was a battle of giants, and it also pitted both of the most prominent teams against each other, Luis Scott-Vargas being captain of Team ChannelFireball and Rietzl a member of Team StarCityGames. As befits such an illustrious pairing, both players entered the round with unblemished records of five wins, zero losses. However, only one of them would advance to 6-0... 
 

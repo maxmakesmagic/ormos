@@ -52,7 +52,11 @@ archive_source:
   sha256: 7cc56f15643c2c33955d5785007dc0dd63ce78d5a3f6e991882059dd126f5e59
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The message has been received loud and clear. The bulk of tournament Magic players concur with the bannings that go into effect for Extended in a few short weeks. After a thoroughly degenerate tournament at Pro Tour New Orleans the DCI stepped in and dramatically altered the environment with one of the most extensive banning announcements in memory. They go into effect on January 1st—right in the middle of the Extended PTQ season. PTQ attendance has been down across the country and it assumed that players are waiting for the new format before dipping their toes into shark filled waters.
+
+</div>
 
 The tone for the weekend was established when you only needed to be in the upper 25 percent of the field to make the Top 8 of Thursday’s PTQ for Kobe. I’ll save you the trouble of doing the math—that’s only thirty-two players. Each of the following day’s four Grand Prix Trials had better attendance but barely. If you put them all together they approached the numbers you would normally see at a Trial the night before the Grand Prix.
 

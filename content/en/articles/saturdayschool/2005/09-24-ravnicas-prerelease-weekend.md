@@ -87,7 +87,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to Level Four Judge John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20050924000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20050924000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 It's finally here. *Ravnica, City of Gold*, I mean *Guilds*. There are [prereleases](https://web.archive.org/web/20050924000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/prereleases) all over the place, and if you're reading this early, print it out and have a buddy read it on the way if you have to, but get to the prerelease. This set's so good that at least one Tournament Organizer has gone so far as to offer [a money-back guarantee](http://www.graymatterconventions.com/ravnica/guarantee.html)!
 

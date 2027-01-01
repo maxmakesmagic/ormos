@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: fd067110b68130d607415799006477c092caa9aed65247a17401a5043f071e65
 ---
+<div class="drop-cap">
+
 It was a pretty exciting Nationals season with France's freshly minted Hall of Famer Olivier Ruel, American juggernaut Paul Cheon, and the Netherlands 2006 World Team Champion Robert Van Medevoort all earning spots on their National teams. Despite these impressive players racking up Pro Points and opportunities to fight for national pride at Worlds no team is more exciting than the one fielded by Japan and captained by certain future Hall of Famer Masashi Oiso. 
+
+</div>
 
 When you look into the future at the year-by-year Hall of Fame eligibility of players who have crossed the 100-point threshold there are only a few that you know are "mortal locks" to be inducted no matter how the voting may change. Just like Jon, Bob, and Kai, there are certain players who demand your attention. While he may not have been the first Japanese player to make a Pro Tour Top 8 or the first to win a Pro Tour, Oiso was the player that people pointed to in the early part of this decade and realized that Japan was going to be a major **Magic**al force on the Pro Tour for a long time.
 

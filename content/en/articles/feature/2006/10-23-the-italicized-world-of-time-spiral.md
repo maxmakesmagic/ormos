@@ -76,7 +76,11 @@ archive_source:
   sha256: 2068cc746ac4b18a736139022c1c1a671c651555f04c4e55493979ba25983556
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's about four o'clock in the morning, Pacific time. The lights of a container barge inch across a black Puget Sound outside my window. There's a sentence I can't get out of my head. It's a piece of flavor text for a *Time Spiral* card.
+
+</div>
 
 “Go back to sleep, you dummy,” I tell myself. “You'll remember it in the morning.”
 

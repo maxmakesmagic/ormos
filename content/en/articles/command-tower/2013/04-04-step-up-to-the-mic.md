@@ -75,7 +75,11 @@ archive_source:
   sha256: 7e60e68d33bcb308b6ca3a821e4149f01fc194b00d2e6a87c8d01ab110e3f988
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I'm Adam Styborski, and I'm a Commander fanatic.
+
+</div>
 
 Through the [years at the helm of Serious Fun](https://web.archive.org/web/20130511015126/https://www.wizards.com/Magic/Magazine/Archive.aspx?tag=Serious%20Fun&description=Serious%20Fun), I've shared my passion for Commander too many times to list. From [my Commander Box of preselected awesome cards](/en/articles/seriousfun/2011/11-08-boxing-day) to a variety of [rules tweaks and alternative formats](/en/articles/seriousfun/2013/02-19-playing-with-cantrips), I've tried just about everything to get more out of my favorite format. You'd think I hit my limit for what I can do.
 

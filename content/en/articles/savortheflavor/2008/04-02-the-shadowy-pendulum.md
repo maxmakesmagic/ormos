@@ -84,7 +84,11 @@ archive_source:
   sha256: bfb992a48422fcaf69db34688ce40d739628522a0fbd32e54836ae3be85c8018
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Waaaay back in [September of 2007](https://web.archive.org/web/20080402000000/https://magic.wizards.com/en/node/621961) I talked about the way **Magic's** pendulums were swinging with *Lorwyn* (and how that makes me salivate a bit). The message at the time was that we were letting the pendulums of setting, scope, and emotional tone swing in a new direction on their own. *Lorwyn* -- it's a departure from the gloomy post-apocalpytic setting of *Time Spiral* Block. It's a break from gore and diabolical evil and world-spanning crisis. It's a breath of fresh spring air for the art of **Magic**, giving some spotlight time to a few growing things for a change. It's a lighthearted romp through the woods in a game that's usually about killing enemy wizards across dimensions.
+
+</div>
 
 Yes, the setting of *Lorwyn* was all those things. But confession time: it was something else, too. It was the wind-up to a hard shove of the pendulum.
 

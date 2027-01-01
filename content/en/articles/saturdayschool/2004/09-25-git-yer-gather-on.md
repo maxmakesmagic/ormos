@@ -87,7 +87,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to **Magic** Rules Manager John Carter. Can't find the answer to your question somewhere else? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20040925000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 Here we are again, hot off the heels of the *Champions of Kamigawa* prereleases. We're going to take a trip down to Portland, Oregon for questions off the prerelease floor. After that, it's time for more CHK mailbag action. Then we're back to business as usual. But first, there's big news about Oracle, the card database.
 

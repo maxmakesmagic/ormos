@@ -87,7 +87,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/89/48/894867e8be218e2482e86b6ca699cb69b24cba1f114f47b80d5a60f16e27c4d6.jpg)
 
+<div class="drop-cap">
+
 Hello? Anybody out there? Oh, sorry, I just didn't see you over the incredible mound of **Magic** deck ideas, combos, and synergies that *Conflux* has brought to the table. The latest expansion to the endless repertoire of **Magic** has been out and steaming for a solid three weeks now, and I've barely scratched the surface of the set. [Last week](https://web.archive.org/web/20090218000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ftl/25) I got my gigantic love of [Exploding Borders](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exploding+Borders) off of my chest during Domain Week, and [two weeks before that](https://web.archive.org/web/20090218000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ftl/23) I basically did the same thing with [Cylian Sunsinger](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cylian+Sunsinger). Smack dab in the middle of those two articles were [two other *Conflux*-oriented decks](https://web.archive.org/web/20090218000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ftl/24), like a Hydra-filled Oreo. Today, I'm going to spread out the *Conflux* love amongst three decks, classic style. Let's dive in and see what treasures lie under our noses!
+
+</div>
 
 Taste the Rainbow
 

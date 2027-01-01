@@ -77,7 +77,11 @@ render_recovery:
   - Jace, the Mind Sculptor
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Remember the [*Worldwake* Planeswalker Chase](https://web.archive.org/web/20111025195057/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/worldwake/planeswalkerchase), which gave the world its first look at Jace, the Mind Sculptor? Let's take a look behind the scenes at how it was put together!
+
+</div>
 
 The first thing we knew we wanted to do was spread out the locations, so the pieces would be found by different people. And we spread them out a lot.
 

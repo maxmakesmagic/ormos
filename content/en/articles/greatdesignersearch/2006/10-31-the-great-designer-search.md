@@ -60,7 +60,11 @@ archive_source:
   sha256: 7838ebfe32f3c1d1163e0297a34228068be9f2527f58fe26dc7139821a68e00b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the Great Designer Search, Wizards of the Coast's historic search for R&D's first ever **Magic** design intern! On Friday, August 25th, [the Great Designer Search began](/en/articles/greatdesignersearch/2006/08-25-the-great-designer-search-begins). All applicants began by answering ten challenging essays. Everyone that passed that first wave was given a thirty-five question [multiple-choice exam](/en/articles/greatdesignersearch/2006/10-09-the-great-designer-search-the-test-2) to test their knowledge of general design principles and the kinds of issues that have been dealt with on **magicthegathering.com** over the years. Everyone still remaining that [scored at least 30](/en/articles/greatdesignersearch/2006/10-11-the-great-designer-search-multiple-choice-test-answers) on the test was then given a set of design challenges, and on Thursday, October 26, [15 finalists were announced](/en/articles/greatdesignersearch/2006/10-26-episode-1-in-the-beginning). 
+
+</div>
 
 On this page you can easily find all of the article run so far, as well as pages on each of the 15 finalists. You can click on any of the avatars at the top of this page to get more information on each of the 15 finalists, including how they answered all of the essay questions and how they did on the multiple choice test (including which answers they missed). 
 

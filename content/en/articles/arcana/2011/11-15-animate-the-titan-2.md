@@ -83,7 +83,11 @@ render_recovery:
   - Click here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Last week, we [took a look at](/en/articles/arcana/2011/11-08-what-animate-dead-says) the version of Animate Dead that appears in *Premium Deck Series: Graveborn*. We mostly talked about the text, but the art is of some interest, too. Let's look at that card again!
+
+</div>
 
 ![](https://i.ormos.uk/71/86/718682663bb5275dade1fc83e885e7384bba89b92fbe611ad77f63572004b1dd.jpg) 
 

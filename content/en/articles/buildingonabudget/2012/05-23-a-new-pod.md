@@ -127,7 +127,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/1a/55/1a55c6b6cf42dc704643932031b4b9fbd0be14d735985d7909e115a0c4f3f2d8.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Nick Spagnolo</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 The Standard metagame was turned on its head this past weekend. The first two weekends of Standard with *Avacyn Restored* foretold of a format dominated by Red-Green Aggro and Wolf Run Ramp strategies. This week, Brad Nelson and Lewis Laskin showed up at two different high-profile tournaments playing a [mono-blue Grand Architect deck](/en/articles/daily-deck/2012/05-22-architect) designed by Nick Spagnolo, one of the best deck builders in the world.
+
+</div>
 
 Lewis made it all the way to the semifinals of the StarCityGames.com Standard Open in Orlando, where his opponent, John Cuvelier, was able to win with some exceptional draws and even more exceptional play. Brad found himself in the finals of [Grand Prix Minneapolis](/en/events/2012/gpmin12/calcano-triumphant-with-aberrant-delver-deck), where he lost to Christian Calcano's innovative Blue-Red Delver deck.
 

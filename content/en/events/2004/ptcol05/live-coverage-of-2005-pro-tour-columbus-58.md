@@ -66,7 +66,11 @@ render_recovery:
   - Tooth and Nail
   occurrences: 13
 ---
+<div class="drop-cap">
+
 In the beginning, when Magic was full of simmering, bubbling lava and theme decks the world over, the player had only one resource from which to derive his inspiration: the mind.
+
+</div>
 
 Through the years, the game has evolved, from casual to competitive, simple to complicated. With it, a community has sprung up, starting as a single cell organism that's evolved into the Interne monster. With the creation of Magic's first at large website, the Magic Dojo, came the 'Net deck. For the first time ever, one did not need to build their own decks, instead having the option to rely upon the efforts of others, reaping the rewards when such creations had stood the test of tournament play well enough that their owners would want to boast about their creations with pride.
 

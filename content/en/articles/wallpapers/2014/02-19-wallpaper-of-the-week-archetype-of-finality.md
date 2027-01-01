@@ -63,7 +63,11 @@ archive_source:
   sha256: 02a9131c348516bb92cbb350383296d2e7c8f7371e66810fd3154732bafb37ed
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Chris Rahn's Archetype of Finality, from *Born of the Gods*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="Archetype of Finality" src="https://i.ormos.uk/3f/2f/3f2f8b16dccb0bf1e67a85c1316cfa315243e1ac52526009296bf26107f69fbb.jpg"></td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Archetype of Finality" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Archetype+of+Finality"></div>&#10;			</div>&#10;			</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

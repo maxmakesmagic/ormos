@@ -962,7 +962,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello everyone, and welcome to the last edition in this series of BoaB Unplugged! In this week's article, I'm going to take a look at twenty older, underutilized rares available on **Magic Online**. All twenty of these cards are Build-Around-Me (BAM) gems—cards that are the center focus of a deck. In the past two articles ([here](/en/articles/buildingonabudget/2008/04-16-boab-unplugged-budget-cards-to-think-about-part-1) and [here](/en/articles/buildingonabudget/2008/04-23-boab-unplugged-budget-cards-to-think-about-part-2)), I've looked at cards that I've wanted to use in Standard, but haven't yet. In this article, each of these cards would be the centerpiece of its respective deck!
+
+</div>
 
 And for those waiting for the Round Robin—it's returning next week, so mark the date on your calendar as Building on a Budget will return, 3.0 style!
 

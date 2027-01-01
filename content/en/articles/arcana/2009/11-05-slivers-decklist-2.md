@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 So we suppose you're wondering what cards are going to be in [*Premium Deck Series: Slivers*](https://web.archive.org/web/20091105000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/pdsslivers/productinfo), eh? Well, wonder no more!
+
+</div>
 
 <section class="archive-deck" data-deck id="premium_deck_series_slivers">
 <h2>Premium Deck Series: Slivers</h2>

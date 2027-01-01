@@ -60,7 +60,11 @@ archive_source:
   sha256: 3a00ad7da53e1d34a0fd37f36b0c5354bea2c5c97e144bd95381e0f616fbe4da
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to "On the Mirrodin Site," where we show off some of the recent highlights from the [Mirrodin Site](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/).
+
+</div>
 
 Because this is the final installment this year, we're going to do things a little differently. And by that we mean that we're not going to give you individual highlights at all. Because the Mirrodin Site is stuffed to bursting with updates! Field Reports from both Mirrans and Phyrexians? They're there. Art, flavor, and card names from upcoming sets? Also there! And a general sense of the progress of the war between the Phyrexians and the Mirrans? The site is positively suffused with it!
 

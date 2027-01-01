@@ -132,7 +132,11 @@ render_recovery:
     card text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 There are Vedalken on Mirrodin, which means that they show up in both *Mirrodin* and *Scars of Mirrodin.* But they exist in other planes, sometimes in radically different forms. So they've been in a lot of sets.
+
+</div>
 
 How many of these Vedalken can you identify?
 

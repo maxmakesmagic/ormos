@@ -366,7 +366,11 @@ render_recovery:
 
 > “Of course you lost everything, you got hustled! Yeah, they *let* you win the first 'guess a number' game, and right, *then* he wants to play for money? Yeah, I thought so. Just stay away from this 'Professor X' guy, and – oops, I gotta go.”
 
+<div class="drop-cap">
+
 Oh, hello there. A number of months ago I ran a poll asking the readers how they liked their walkthroughs. Here are the results of that poll again:
+
+</div>
 
   
 

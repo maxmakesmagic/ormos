@@ -948,7 +948,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello and good luck! Two months ago, **magicthegathering.com** content manager Scott Johns bargained for my release from a Northern Ontario labour camp where I had spent the previous six years ice-mining for the Canadian government. Despite my wild-eyed stare and frost-caked beard (or, perhaps, *because* of them), he asked me if I would like to be the peg-legged and patch-eyed captain of the good ship House of Cards. 
+
+</div>
 
 ![](https://i.ormos.uk/08/2b/082b24711a46151d525f8cf178e9e0dd76a90b3b4df19efeadb839daf943e6ac.jpg)
 

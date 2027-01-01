@@ -84,7 +84,11 @@ archive_source:
   sha256: f9a79d8e3a07db1b421dc7d6e642a18d2729c6274b473d0f816ac304c53f0dc6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Rakdos week! I'm a big fan of this guild and Red/Black in general. The ability to blow stuff up is a natural fan favorite, but Rakdos archetypes excel in other areas as well. Since RGD is on the way out, it seemed silly to concentrate solely on *Dissension* offerings. So instead, we'll start off with some particular Rakdos cards and see how they relate into the larger themes of Limited and R/B. Included in this examination is a never-before-seen card. Why are we showing this card? Is it in *Time Spiral*? Is the mystery torturous? Welcome to Rakdos week! 
+
+</div>
 
 ![Wrecking_Ball](https://i.ormos.uk/7d/56/7d56eb0227e09ff471a3de8c5729ce94cb8ffcb58163455b064b612027d4c3bf.jpg)
 

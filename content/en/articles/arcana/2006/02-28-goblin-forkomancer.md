@@ -71,7 +71,11 @@ archive_source:
   sha256: cb967d82636cd4f608c17c384ee38c6ddb219c6cc22dd90ed08f482351213eb7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Izzet labs, packed full of sensitive reagents, are chain reactions waiting to happen. The Izzet are all about replicating an effect multiple times, which is why the card you know as **[Goblin Flectomancer](https://web.archive.org/web/20060228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Flectomancer)** was originally designed to have a [Fork](https://web.archive.org/web/20060228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fork)/[Twincast](https://web.archive.org/web/20060228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twincast)-like ability instead of its redirection ability.
+
+</div>
 
 Matt Cavotta -- who still, somehow, finds time to illustrate cards even with [his job](/en/articles/makingmagic/2004/09-27-combo-platter) as **Magic** Creative Writer -- was assigned to the card back when it still had its [Fork](https://web.archive.org/web/20060228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fork) ability. That's why his initial sketch shows the Izzet goblin wearing a sort of tuning-fork-like projection on his helmet. Check it out:
 

@@ -103,7 +103,11 @@ render_recovery:
   - Fog
   occurrences: 36
 ---
+<div class="drop-cap">
+
 We are going to get our hands a little dirty this week. I often receive questions via various Internet delivery methods. Many of the questions are about the current Limited format or maybe a tough pick someone had to make. This week, I'm going to address one type of question that I get fairly often from newer drafters. Before we dive in, though, remember that all levels of drafter can benefit from a thought exercise now and again. 
+
+</div>
 
 It's important to discuss all levels of strategic topics. Even if you have been drafting for years, it's just proper maintenance to revisit the inner workings of your decision process from time to time. It acts as both a refresher and a reminder to keep you from going off track with your fundamental Limited concepts.
 

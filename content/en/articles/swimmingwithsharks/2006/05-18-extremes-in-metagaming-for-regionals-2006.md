@@ -1151,7 +1151,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/87/74/877491efa89164c5b718af51ff603a7c4c9f7ab0e9cf88b044f27eeebc408e50.jpg)
 
+<div class="drop-cap">
+
 The current Standard metagame contains perhaps 20 viable decks... Team Orzhov alone features Ghost Husk, Ghost Dad, Hand in Hand, "Orzhov Descent," and various hybrids… before you even leave the aggressors for the decks with (or without!) Dimir House Guard into Wrath of God (not to mention closely associated "Beach House" Loxodon hybrids and variants). As for the Stomping Ground decks, you have true Heezy Street, sub-optimal lists with Shock, Llanowar Elves, or Rumbling Slum, and all flavors of Zoo, from 20/20/20 decks like Fujita's "Zoo Pants" (Golgari Grave-Troll much?) to transformative Glare of Subdual sideboards like Billy Moreno's. Speaking of Glare decks, you have the World Championship decks, the hybrid pre-sideboarded Greater Good decks, and the PTQ Ghazi-Chord deck, which is basically a World Championships deck with no transformative sideboard but cramming Shining Shoal (a.k.a. the nuts) down your craw main (nice Yosei). As for Blue and Blue/Red decks, there are lots of *kinds* of those as well. Some people have insisted the return of Jushi Blue is a reasonable one for the current format, while others prefer their control flavored via Guillaume Wafo-Tapa; there is great dissent among the Steam Vents players, with decks ranging from the tempo control and permission of the aforementioned Wafo-Tapa to the proactive tempo control of Vore, both of which are at a right angle to IzzeTron (or URzaTron) (or Tron-Wildfire)... and don't even get me started on *Annex*-Wildfire!
+
+</div>
 
 Missing from the above opening paragraph are any and all new Azorius, Rakdos, Simic, or Azorius-, Rakdos-, or Simic-hybridized or "improved" decks and archetypes, old R/W Champs decks like Boros or Fungus Fires, any and all decks featuring the card "Gifts Ungiven" (and there are probably three or more distinct viable builds without leaving a single basic framework of three or four colors)... and that "Heartbeat of Spring" thing. To wit, twenty distinct decks is likely an estimate shy of the mark.
 

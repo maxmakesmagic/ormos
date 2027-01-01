@@ -67,7 +67,11 @@ archive_source:
   sha256: bfbd225750e8b99d261504ea113be83f3a84923d7849f869cb8e7dc95206c48b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's the calm before the *Worldwake* storm hits the world of **Magic**. With the new set becoming legal for play starting on Friday, the Constructed metagames are preparing for the shift. Before you head to the [Launch Party](https://web.archive.org/web/20100204000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/release-facts) this weekend, we have a few more Extended Top 8s from Pro Tour Qualifiers along with the regular slew of Standard, Block, Extended, Classic, Pauper, Standard Singleton, and 100-Card Singleton lists for your enjoyment and edification!
+
+</div>
 
 *   **Pro Tour–San Juan Qualifier (Extended)**
 

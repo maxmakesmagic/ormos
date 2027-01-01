@@ -67,7 +67,11 @@ render_recovery:
   - Grisly Salvage
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Friday night is fast approaching! In fact, that's tonight! Time to look ahead beyond what you might get if you go to Friday Night **Magic** tonight, away to what you could get next month, beyond the month after, all the way to November, the month after that. 
+
+</div>
 
 ### Tonight's Promo - August
 

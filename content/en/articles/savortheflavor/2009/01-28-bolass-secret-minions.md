@@ -77,7 +77,11 @@ archive_source:
 ---
 ![](https://i.ormos.uk/b1/ea/b1eaa1f60ba12f4e1978b5d10550d9ad95418ffe1ee4e80b71374ecbcd08ba74.jpg)
 
+<div class="drop-cap">
+
 As Nicol Bolas knows, the road to power is paved with the backs of willing minions. Total dominion over the Multiverse isn't going to arrive gift-wrapped on anyone's doorstep—even on the broad and inviting doorstep of an ancient, super-intelligent dragon like him. Power takes *people*. Any good diabolical plan requires servants just as any good machine needs its tiny, tireless, interlocking cogs.
+
+</div>
 
 But it's tough to find good help these days.
 

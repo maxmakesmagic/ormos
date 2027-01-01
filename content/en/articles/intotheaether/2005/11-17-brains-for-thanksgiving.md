@@ -442,7 +442,11 @@ render_recovery:
 
 ### Announcements (and Links) Galore!
 
+<div class="drop-cap">
+
 As the Holiday Season rapidly approaches, Wizards of the Coast has been as busy as Santa's elves putting together some awesome things for us ***Magic** Onliners* to enjoy... provided we have been good little boys and girls! If you've been naughty, your Thursday update will take from now until the New Year to finish loading, which is the virtual equivalent of a lump of coal in your stocking. So make sure you're nice! Here's a quick rundown of all the special events coming up in case you've missed the news.
+
+</div>
 
 ### First, in case you haven't seen it yet: [IPA IV is here](/en/articles/magiconline/2005/11-09-invasiontm-block-ipa-sealed-deck-tournament-iv)!
 

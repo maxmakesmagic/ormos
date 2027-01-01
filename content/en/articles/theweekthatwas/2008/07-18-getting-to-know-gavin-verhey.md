@@ -464,7 +464,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Gavin Verhey, better known as Lesurgo on countless **Magic** forums, is an 18-year old, soon-to-be college junior at Washington State. While his long-term **Magic** goal is to get a job in **Magic** R&D, he has been toiling in the PTQ ranks for the past couple of years hoping to see if he has what it takes to play in the game's toughest arena.
+
+</div>
 
 Just two weeks ago he earned the opportunity—and the airfare—to play in Berlin. It would be reasonable for Gavin to expect to have some success when he gets there as he has done well at every level of competition he has played at.
 

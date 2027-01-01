@@ -87,7 +87,11 @@ render_recovery:
 ---
 ## Anthony continues ninja week, and reports on *Magic Online*
 
+<div class="drop-cap">
+
 For those of you into ***Magic** Online* but not ninjas, feel free to skip to the second part of this article.
+
+</div>
 
 For the first half of this article, we'll be discussing the ninja of *Betrayers* and how they stack up in multiplayer formats.
 

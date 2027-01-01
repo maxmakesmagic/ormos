@@ -69,7 +69,11 @@ archive_source:
   sha256: a210099ac075e5e52efd3c54b118ff447e23b96d630d1a33e24193b166d41399
 render_recovery: []
 ---
+<div class="drop-cap">
+
 On October 21, **Magic: The Gathering** and video game fans worldwide can play with new decks, experience never-before-seen challenges, and battle new adversaries on Xbox LIVE Arcade with the first expansion for **Magic: The Gathering** – *Duels of the Planeswalkers*. 
+
+</div>
 
 Duel **Magic**’s iconic dragon Planeswalker Nicol Bolas with the brand new downloadable content featuring: 
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: fe4532f1123689edb9205c9f119d9924c17f77f5b4834a7f07ecc544f2535486
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Week Two of *Avacyn Restored* Previews. Last week, [I talked about the design of the miracle mechanic](https://web.archive.org/web/20120416000000/https://magic.wizards.com/en/node/654966). This week, I'm going to talk about everything else. That's a lot to cover so we better get started.
+
+</div>
 
 ### A Long Time Ago
 

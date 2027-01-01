@@ -84,7 +84,11 @@ This quarter final sees two amateurs meeting in the quarterfinals. Daniel Madan 
 
 ### Game 1
 
+<div class="drop-cap">
+
 Both players seemed happy with their opening hands and Daniel opened up with a Pyrite Spellbomb which he followed up with a turn two Slith Firewalker signaling is aggressive intent. The slith swung in again on turn 3 whilst the spellbomb was sacrificed to dig for the third land which was nicely waiting on the top of the library. Sebastien made his first play when he cast a freshly drawn Terror during his main phase. Daniel did not miss a beat in the pressure however making a Clockwork Condor on his forth turn making Sebastien's reply of Neurok Spy seem a little small.
+
+</div>
 
 Daniel had yet to find any of his equipment cards however and this meant that the Loxodon Punisher he cast on turn 5 was not as large a threat as it could have been. Daniel however seemed to still be searching for gas as he was forced to tap out for Thoughtcast on his fifth turn and was less than impressed when his attempt to trade the spy for the punisher was thwarted by a Call of the Kha.
 

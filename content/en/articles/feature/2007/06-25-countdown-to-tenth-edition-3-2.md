@@ -102,7 +102,11 @@ render_recovery:
   - Earth Elemental
   occurrences: 20
 ---
+<div class="drop-cap">
+
 Welcome back to our series of feature articles previewing the amazing new art coming in *Tenth Edition* which, in the process, also lets you discover many of the cards in the set well before its release. First off, here are the answers from [last week's article](/en/articles/feature/2007/06-18-countdown-to-tenth-edition-2):
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>1.</td>&#10;    <td>&#10;      <a>Giant Growth</a>&#10;    </td>&#10;    <td>2.</td>&#10;    <td>&#10;      <a>Hill Giant</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>3.</td>&#10;    <td>&#10;      <a>Ghitu Encampment</a>&#10;    </td>&#10;    <td>4.</td>&#10;    <td>&#10;      <a>Howling Mine</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>5.</td>&#10;    <td>&#10;      <a>The Hive</a>&#10;    </td>&#10;    <td>6.</td>&#10;    <td>&#10;      <a>Faerie Conclave</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>7.</td>&#10;    <td>&#10;      <a>Femeref Archers</a>&#10;    </td>&#10;    <td>8.</td>&#10;    <td>&#10;      <a>Gaea's Herald</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>9.</td>&#10;    <td>&#10;      <a>Dusk Imp</a>&#10;    </td>&#10;    <td>10.</td>&#10;    <td>&#10;      <a>Guerrilla Tactics</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>11.</td>&#10;    <td>&#10;      <a>Fugitive Wizard</a>&#10;    </td>&#10;    <td>12.</td>&#10;    <td>&#10;      <a>Holy Day</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>13.</td>&#10;    <td>&#10;      <a>Evacuation</a>&#10;    </td>&#10;    <td>14.</td>&#10;    <td>&#10;      <a>Holy Strength</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>15.</td>&#10;    <td>&#10;      <a>Forbidding Watchtower</a>&#10;    </td>&#10;    <td>16.</td>&#10;    <td>&#10;      <a>Firebreathing</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>17.</td>&#10;    <td>&#10;      <a>Essence Drain</a>&#10;    </td>&#10;    <td>18.</td>&#10;    <td>&#10;      <a>Honor Guard</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>19.</td>&#10;    <td>&#10;      <a>Dross Crocodile</a>&#10;    </td>&#10;    <td>20.</td>&#10;    <td>&#10;      <a>Earth Elemental</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

@@ -101,7 +101,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Lucilde Fiksdotter is the leader of the Order of the White Shield, an elite cadre of Kjeldoran knights who fought the forces of the necromancer Lim-Dûl. Lucilde herself was quoted in the flavor text of several *Ice Age* and *Alliances* cards—her words carried inspiration to all her knights in the long winter before Freyalise's thawing World Spell.
+
+</div>
 
 <table><tbody><tr><td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/1a/72/1a72daff488c76909dbcd82576950ed07cb233b5a30b97fcfc2e55827bd7adc0.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/1b/67/1b675c5195778f894b466c234907798149bec65f9e22e64679a7996ef0d68c73.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;<tr><td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/a0/19/a0199b078fb00d42d6a16fd54e501e0e64e45d8dd5267e5f5aad7bf5b1c345ae.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/61/e2/61e2a3059e0dda04cc82f5ec21b286c0170f6f02b1037895d9ddaf219edf0e95.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

@@ -478,7 +478,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 OK, I'm putting away my monkeys and my robot ninjas and my Clone-a-MoonTM device. This week it's just me.
+
+</div>
 
 Hi.
 

@@ -107,7 +107,11 @@ render_recovery:
   - Mana Leak
   occurrences: 39
 ---
+<div class="drop-cap">
+
 Many years ago, Mark Rosewater introduced the three psychographic profiles of **Magic** players to the public. You can find the article [here](/en/articles/makingmagic/2002/03-11-timmy-johnny-and-spike-2) and the follow-up to the article [here](/en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-3). 
+
+</div>
 
 If you already know about Timmy, Johnny, and Spike, just jump down to the next section.
 

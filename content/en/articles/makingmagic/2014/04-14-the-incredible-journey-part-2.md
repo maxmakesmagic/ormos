@@ -100,7 +100,11 @@ render_recovery:
   occurrences: 3
 display_title: The Incredible <i>Journey</i>, Part 2
 ---
+<div class="drop-cap">
+
 Welcome to the second preview week for *Journey into Nyx*. As the "Part 2" in the tile might give away, this is the second (and final) article about the design of *Journey into Nyx*. Before I get to the second half of the story (along with a fun new preview card), I thought I would quickly recap [the first half](/en/articles/makingmagic/2014/04-07-the-incredible-journey-part-1) in a small play: 
+
+</div>
 
 ### The Gods Must Be Crazy
 

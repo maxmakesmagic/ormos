@@ -70,7 +70,11 @@ archive_source:
   sha256: a2b1766f9c7022999dc70ac8e43e63ea960241b8759cb1df26b30238fc768805
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Karla Ortiz's Teysa, Envoy of Ghosts from *Dragon's Maze*. Enjoy.
+
+</div>
 
 [![Teysa, Envoy of Ghosts](https://i.ormos.uk/6f/38/6f3802787e109a73e8c152834c1ad4eac0ee88f7626f9354e9fc78ab7d503b62.jpg)](https://i.ormos.uk/29/65/2965eccbab6fc6490322e9d8ae0fabf1f4f994e89eab49a0970a3f7c13b607c7.jpg)
 

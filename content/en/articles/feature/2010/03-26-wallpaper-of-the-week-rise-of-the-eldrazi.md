@@ -60,7 +60,11 @@ archive_source:
   sha256: 3989dcb923a6a76992b602e244f35ca9b4d4b17ea1a7263492690c44baba99eb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Michael Komarck's artwork from the [*Rise of the Eldrazi* Fat Pack](/en/articles/arcana/2010/03-11-rise-of-the-eldrazi-fat-pack-2). Enjoy.
+
+</div>
 
 ![Rise of the Eldrazi](https://i.ormos.uk/55/f8/55f8699889828715d12b42dc0623b74d59f7216ad1ca15f354718c7b7e1d0b3a.jpg)
 

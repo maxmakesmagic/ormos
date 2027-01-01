@@ -76,7 +76,11 @@ archive_source:
   sha256: 4101cd5c6e2687ad9e1a439c123b492aeb2b0ab03a474e47d69ff63e9c071607
 render_recovery: []
 ---
+<div class="drop-cap">
+
 C*ostume.* Noun. A thingy we put on to take the identity of someone else. We don our polyurethane Halloween finery to enter Candy-Seeking Wolverine Mode or to spend the evening subsuming our own identity into that of Sexy Frankenstein. Or whatever. Your mileage may vary. But that's not the only meaning of "costume" I want to talk about today.
+
+</div>
 
 In a behind-the-scenes-of-**Magic**-flavor context—one of my favorite contexts, as contexts go—when we talk about "costume," we mean something more like what a movie studio means. Moviewise, costuming is part of the overall look of the film; it's one part of the production design. It's an element of the set dressing that happens to be stitched onto the actors. Costuming is what communicates the time, place, and detail of the setting in anthropological terms. Costuming is *worn culture*.
 

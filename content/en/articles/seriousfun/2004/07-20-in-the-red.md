@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## The math of Magic's hottest color
 
+<div class="drop-cap">
+
 Those of you with some accounting experience (or who happen to play with numbers in Microsoft Excel a lot) know that spreadsheets show negative numbers differently. Positive numbers show as black, while negative numbers show as red. The crimson ink or pixels make clear one thing: these numbers are in trouble.
+
+</div>
 
 Red is a warning, in countless natural and man-made contexts. It is an indicator that something is in danger. In **Magic**, that something is your opponent's life total.
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: fe8e9442d5f37e8220d861fd78ad473172daef6cc1abdd1468684fb45f5c1583
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We're doing something a little different with the *Shards of Alara* Fat Packs. They're going to look like this:
+
+</div>
 
   
 

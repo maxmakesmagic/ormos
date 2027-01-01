@@ -59,7 +59,11 @@ archive_source:
   sha256: edb574d89c753d7df0ac15642255b96aca1464c51c4dd2f891f1cfb4a91dc1a0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 After pouring through 388 decklists, talking to players, setting our coverage gnomes to research mode, and throwing up the Metagame symbol to call in all of the collective knowledge of *Return to Ravnica* Block Constructed we could find, we'd like to think we have a pretty good handle on the metagame. 
+
+</div>
 
 With *Dragon's Maze* in the mix now, the Block Constructed metagame that has existed on **Magic Online** for months has been shaken up and had its feet put above the flames of Pro Tour testing. We put together a list of the top five *Dragon's Maze* cards to watch out for this weekend. Some may dominate enough to carry players to a crown, while others may fall flat on their face, but each one of these cards will, in some way, define the metagame here this weekend. 
 

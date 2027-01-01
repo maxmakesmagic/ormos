@@ -76,10 +76,14 @@ archive_source:
   sha256: 446a66ff627a08d4e0bf5f4c755c907f6e583157daf4a0d0e6b687b6f211cf3f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Premise 1: I get a lot of email from Savor the Flavor readers. It's true! And I read them all.  
  Premise 2: I only answer one email per week in the column. Okay, sometimes I throw a couple of quickies in there. But most of the time just the one.  
  Premise 3: I don't delete email. I put it in all kinds of little subfolders, but I never toss it.  
  Conclusion: A lot of worthy questions go unanswered.
+
+</div>
 
 ![](https://i.ormos.uk/6a/e7/6ae78c9b4471537a6bf43a8b6144b69b96310a5446d36dd08f4af3a54c6a07e8.jpg)
 

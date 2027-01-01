@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/78/76/78760a3ca65897c1b12e1a1eb859f949059e372c437639af658a296878479eec.jpg)
 
+<div class="drop-cap">
+
 This is it. The big game. The end of the biggest Grand Prix in the history of the Pro Tour Circuit. Bernardo hardly had time to breath after a grueling long semifinal while Kai has been resting for quite a while after demolishing a very unlucky Raphael Levy in the semifinals in another chapter of the "Levy Losing Streak" (Raphael has lost something like the last NINE matches against Kai Budde).
+
+</div>
 
 ### Game 1
 

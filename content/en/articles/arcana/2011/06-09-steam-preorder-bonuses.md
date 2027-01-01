@@ -68,7 +68,11 @@ archive_source:
   sha256: c4d90d7ecf4fcc0ea8c471f1804816dc119229856a6037acce3b8f76da4073a5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 And now for a brief change of topic. **Duels of the Planeswalkers 2012** is being released on June 15 (although that date might vary by platform and region), and you can already [preorder it on Steam](http://store.steampowered.com/app/49470/) if you want to play it on your PC.
+
+</div>
 
 Ah, you say, but what's in it for you? What sort of enticement have we created to get you to preorder it? Well, how about a special hat? How about *two* special hats?
 

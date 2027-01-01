@@ -63,7 +63,11 @@ archive_source:
   sha256: 7cf2b907c4309046e0b843dc75de46ef1011f72cc1b7e4726b60f30f976f778e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Tyler Jacobson's Domri Rade from *Gatecrash*. Enjoy.
+
+</div>
 
 We’ve added a new graphic for Twitter headers. It downloads as a zip file as it also includes a new icon which can be used to go along with this wallpaper.”
 

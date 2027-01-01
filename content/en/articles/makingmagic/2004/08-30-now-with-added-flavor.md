@@ -84,7 +84,11 @@ archive_source:
   sha256: 219b7254e03547f1208ed9d1c445330caa8563f71f9adb2db7d6c9218830e35e
 render_recovery: []
 ---
-Welcometo the first week of *Champions of Kamigawa* previews. The time has begun to lift the veil on this fall's new large expansion. And, of course, to preview the first card of the set. Which I will. Eventually. Now I can't keep you from scanning down and reading it right now, but if I've managed to convince you to read this far, I ask (as always) to wait until the article gets there naturally. The card will be much more interesting in context.
+<div class="drop-cap">
+
+Welcome to the first week of *Champions of Kamigawa* previews. The time has begun to lift the veil on this fall's new large expansion. And, of course, to preview the first card of the set. Which I will. Eventually. Now I can't keep you from scanning down and reading it right now, but if I've managed to convince you to read this far, I ask (as always) to wait until the article gets there naturally. The card will be much more interesting in context.
+
+</div>
 
 So the first column on *Champions of Kamigawa*. Where should I start? Oh, I know, the Borg. Just stay with me. Now, for those two or three of you out there that are unfamiliar with *Star Trek: The Next Generation*, let me fill you in on a little history. The original *Star Trek* series aired in the 1960's. Then in the 1980's, Paramount decided to re-launch the franchise on television (buoyed by the success of a series of films). In *Star Trek*, the classic villains of the Federation were the Klingons. But in fine *Star Trek* tradition, the former enemies would become friends (well, sort of) symbolized by the fact that a Klingon (okay, a Klingon raised by humans, for my fellow nerds out there) was the ship's security officer Worf (yes he didn't start as the security officer but how good of an idea was Tasha Yar anyway? – Maybe she was worth it just for “Yesterday's Enterprise”).
 

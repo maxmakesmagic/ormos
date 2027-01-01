@@ -133,7 +133,11 @@ render_recovery:
   - take a look
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello and welcome to the first preview week for *Scars of Mirrodin*. Lords, creatures that give all other creatures of the same type +1/+1, have been an integral part of **Magic** since the beginning. Lords aren't just a gimmick either. Look at this deck list that Marijn Lybaert took all the way to the Top 8 at Pro Tour–Amsterdam just [last weekend](/en/events/2010/ptams10/rietzl-sweeps-to-victory-in-amsterdam). 
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Marijn Lybaert's Merfolk</h2>

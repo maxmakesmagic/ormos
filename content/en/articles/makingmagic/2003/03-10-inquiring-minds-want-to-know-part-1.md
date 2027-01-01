@@ -84,7 +84,11 @@ archive_source:
   sha256: 0b765f39d932123a7d1517f263022718a2d2a73fc6d63afc9fd03245cf5c679c
 render_recovery: []
 ---
-Thisweek, I’m sitting down with the readers of my column to have a personal one-on-thirty-thousand chat. While I have done numerous interviews over the years, I believe this one will hit a few areas I’ve never talked about before.
+<div class="drop-cap">
+
+This week, I’m sitting down with the readers of my column to have a personal one-on-thirty-thousand chat. While I have done numerous interviews over the years, I believe this one will hit a few areas I’ve never talked about before.
+
+</div>
 
 Before we begin, I commend all of you. You guys did your homework in spades. I got a ton of questions—so many I wanted to answer, in fact, that I’ve decided to break the column up into two sections. Today is the first half, and the second half will appear two week from today (as next week is a theme week). Thanks to everyone out there that took the time to send in a question.
 

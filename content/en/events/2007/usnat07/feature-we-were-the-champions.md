@@ -44,7 +44,11 @@ archive_source:
   sha256: 75406d83bf64a1a88187a301c7fdc58bb1c513e6df5cc44a12cc6b888faeea56
 render_recovery: []
 ---
+<div class="drop-cap">
+
 At the end of this coming Sunday, a new player will be able to wear the moniker, "Best Player in American **Magic**." OF those players in the event, only four have previously held the title. Eugene Harvey won in 2002, Craig Krempels won in 2004, Antonino DeRosa won in 2005, and Paul Cheon is the current US champ. There has long been a stigma that goes along with being the US champion. The game was created in the US, and for the better part of its life, the best players in the world were, in majority, American.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/15/7e/157e3f8ab6b8bdcd8cb4e484abc4156b8f15778b005cb60f6abe27a04ab32b6d.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Left to right, Eugene Harvey, Paul Cheon, Antonino De Rosa, Craig Krempels.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

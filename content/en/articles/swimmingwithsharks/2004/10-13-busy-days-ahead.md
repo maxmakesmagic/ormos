@@ -855,7 +855,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Sharks of the **Magic** world have a lot to look forward to. Not only do we have the *Champions of Kamigawa* Sealed Deck PTQs [just kicking off](/en/events/2004/nagoya05/pro-tour-tm-nagoya-05-qualifiers), but we are also about to hit the annual [Champs tournaments](https://web.archive.org/web/20050404115849/http://wizards.com/default.asp?x=events/magic/champs). This article is going to address both halves of the busy days ahead: The first part is going to be a bit of a follow-up to [last week's article](/en/articles/swimmingwithsharks/2004/10-06-champions-sealed-deck-my-build) on designing a sealed deck, and the second half is going to be an introduction to Champs.
+
+</div>
 
 ### Part I: PTQ at Neutral Ground - New York, 9 October 2004
 

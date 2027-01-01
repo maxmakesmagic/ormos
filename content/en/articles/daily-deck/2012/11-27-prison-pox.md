@@ -98,7 +98,11 @@ render_recovery:
   - The Abyss
   occurrences: 35
 ---
+<div class="drop-cap">
+
 Generally, for a format like Legacy, the best decks tend to sit in that upper sphere of viability for quite a while. The format has no rotation, so without something vital being banned or unbanned, the format's best decks have the luxury of staying there. Of course, new sets do have an impact on the format, but you are talking about increasing the card pool by maybe 1%. Compare this to Standard, where *Return to Ravnica* makes up more than 20% of the format. So, while new lists are always being invented, those lists also have to do well to really make it into the spotlight. Shawn Riggin did just that with his take on Mono-Black Smallpox. 
+
+</div>
 
  ![Smallpox](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Smallpox&options=) 
 

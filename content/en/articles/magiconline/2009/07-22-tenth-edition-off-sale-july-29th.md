@@ -69,7 +69,11 @@ archive_source:
   sha256: 710e5e86031871fea900e36f0a226a73935efe94a343c7140291b63977e65917
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M***agic** 2010* arrives in the **Magic Online** Store August 3rd! Sadly this means *Tenth Edition* is leaving. After the July 29th downtime, *Tenth Edition* will no longer be available for sale. Nix Tix *Tenth Edition* queues are running until July 29th though, and are a fantastic way to say farewell to this great core set. 
+
+</div>
 
 *Tenth Edition* rotates out of the Standard format and ***Magic** 2010* becomes legal in ALL constructed formats following the July 29th downtime. 
 

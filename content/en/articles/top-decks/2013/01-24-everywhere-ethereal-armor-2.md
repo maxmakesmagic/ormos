@@ -264,7 +264,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 So between the end of last year and the beginnings of *Gatecrash* it has been some time since Top Decks has been dedicated to reporting the relevant formats' actual *top decks*. So with all respect to Domri Rade, Gyre Sage, and Duskmantle Seer... it's time to talk *Ethereal Armor*. 
+
+</div>
 
 ![](https://i.ormos.uk/76/e7/76e75159e56e206b605c321f1725e842e62f2a24a0eaec41d75d9dd92c73fe3e.jpg)
 

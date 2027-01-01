@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The Pro Tour is a wild horse that does not want its riders to sit comfortably on its back. It can be a heartbreaking moment when players have spent their entire **Magic** playing careers just trying to earn that chance to ride the horse. For most players, it will end in a dusty fall onto the hard-packed dirt as it bucks and thrashes and bares its teeth, trying with every fiber of its being to buck them from the saddle. We talk to players all the time who have dug in their spurs and broken the beast (or the format) and are able to string together appearance after appearance with solid finishes and all the rewards that come with it. But even for that elite class of players, it's rare for them to have lasted very long out of the gate in their first attempt to ride at that level. 
+
+</div>
 
 I get to look back at the careers of the very best players year after year, by virtue of my involvement with the **Magic: The Gathering** Pro Tour Hall of Fame, with their Pro Tour appearances and finishes laid out in column after column of an Excel spreadsheet. Time and time again there will be multiple-PT gaps between appearances at the onset of their careers as players have to dust themselves off and get right back on that horse via another PTQ or Grand Prix finish. 
 

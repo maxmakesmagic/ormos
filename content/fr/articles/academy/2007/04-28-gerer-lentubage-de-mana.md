@@ -104,7 +104,13 @@ render_recovery:
 ---
 * * *
 
-![Mana_Screw](https://i.ormos.uk/e7/0d/e70dcbd2d0e5f8e75e53b76928780c914606f37407511f3008530665e7354425.jpg)Salut tout le monde, et bienvenue à Magic Academy ! Cette semaine nous allons examiner comment gérer au mieux une situation frustrante qui sera familière à tous les joueurs de **Magic** — l'entubage de mana. C'est un aspect important, mais c'est aussi particulièrement agaçante, du jeu, n'est-ce pas les amis ?
+![Mana_Screw](https://i.ormos.uk/e7/0d/e70dcbd2d0e5f8e75e53b76928780c914606f37407511f3008530665e7354425.jpg)
+
+<div class="drop-cap">
+
+Salut tout le monde, et bienvenue à Magic Academy ! Cette semaine nous allons examiner comment gérer au mieux une situation frustrante qui sera familière à tous les joueurs de **Magic** — l'entubage de mana. C'est un aspect important, mais c'est aussi particulièrement agaçante, du jeu, n'est-ce pas les amis ?
+
+</div>
 
 L'entubage de mana existe sous trois formes : le manque proportionnel de mana (*entubage de mana*), l'inondation proportionnelle de mana (*inondation de mana*), et l'absence d'une couleur principale (*entubage de couleur*). D'une certaine manière, on peut éviter l'entubage de mana en prenant de bonnes décisions de mulligan, et en construisant son deck en tenant compte du mana. Mais tout le monde se retrouve en crise de mana à un moment donné ou à un autre. La question, c'est comment gérer ce problème au mieux.
 

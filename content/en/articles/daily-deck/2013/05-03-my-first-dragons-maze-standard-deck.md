@@ -101,7 +101,11 @@ render_recovery:
   - Sorin, Lord of Innistrad
   occurrences: 53
 ---
+<div class="drop-cap">
+
 As we prepare for *Dragon's Maze* release today, it's time for me to share a Standard deck for the new format. There's one card in *Dragon's Maze* I absolutely had to build a deck with: Varolz, the Scar-Striped. Varolz is kind of like a bigger Cartel Aristocrat, and *Dragon's Maze* brings along a much bigger Doomed Traveler to go with it in the form of Voice of Resurgence. 
+
+</div>
 
  ![Voice of Resurgence](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Voice%20of%20Resurgence&options=) 
 

@@ -171,11 +171,17 @@ render_recovery:
   - JENNIFER SCALES!
   occurrences: 1
 ---
-![](https://i.ormos.uk/d4/83/d48315f1c4b3888b885e4e7db305c443541cfedcb1fb2c04138263c3a69cf0f6.jpg) One Tuesday, one winter, one dreary work day,  
+![](https://i.ormos.uk/d4/83/d48315f1c4b3888b885e4e7db305c443541cfedcb1fb2c04138263c3a69cf0f6.jpg)
+
+<div class="drop-cap">
+
+One Tuesday, one winter, one dreary work day,\
  An ornery writer had something to say.  
  The theme was the Izzet,  
  A challenge for his wit,  
  Yet editor guidelines he wished to obey.
+
+</div>
 
 "Izzet," he admitted,  
  "A quiz here submitted:  

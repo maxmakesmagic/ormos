@@ -83,7 +83,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 They weren't kidding.
+
+</div>
 
 *Time Spiral* is set to shake tournament **Magic** up in ways none of us laymen could possibly have predicted.
 

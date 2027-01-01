@@ -51,7 +51,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 No matter what happens here, no matter if the roof collapses and crushes No. 2 Ranked Reid Duke's perfectly flowing mane, no matter if he walks out of the room without ever slinging a spell, what we already know is that Duke will take over as the leader in the Player of the Year race and, probably, in the rankings as well. That's big game.
+
+</div>
 
 It's difficult to believe, given his stature in the game and success over the last few years, but this is actually Duke's first ever Pro Tour Top 8. Not that you'd know from the way he prepares. As other players were elsewhere waiting for their rounds to begin or mentally preparing themselves, Duke was battling, running games against teammates who were more than willing to help test.
 

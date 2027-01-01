@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Welcome back. It's World **Magic** Cup week, which is a bit strange since I don't have many diverting thoughts about the event. I've got the usual package today: three decks around recently printed cards. No real thematic linkage this week. I considered a reprisal of my [article/experiment](/en/articles/from-the-lab/2010/07-08-magic-world-cup) from a couple summers ago, but then I stopped considering that, and started considering mentioning it in the intro.
+
+</div>
 
 ### Blue Beats
 

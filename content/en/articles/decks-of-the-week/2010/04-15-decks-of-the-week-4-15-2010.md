@@ -67,7 +67,11 @@ archive_source:
   sha256: f9f444e17f1a167165d65374503811ee11dea174c5d04628cc8ead2f3bacbf55
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let us take a moment to look back at the Extended Pro Tour–San Juan Qualifier season which concluded last weekend…OK, time's up! *Rise of the Eldrazi* arrives this weekend at [Prerelease events](https://web.archive.org/web/20100415000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts) around the world, and the complete set is now posted in our [Visual Spoiler](https://web.archive.org/web/20100415000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/riseoftheeldrazi/spoiler)! So get cracking on those deckbuilding ideas and have a great time this weekend with the debut of *Rise of the Eldrazi*.
+
+</div>
 
 *   **Pro Tour–San Juan Qualifier (Extended)**
 

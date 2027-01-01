@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research. Today, I'll be taking a look at another preview card from *Theros*. *Theros* is already shaping up to be one of the most exciting sets in years. Don't miss your opportunity to be among the first to battle with *Theros* at your local Prerelease. [Locations and event times can be found here!](https://web.archive.org/web/20130912000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prereleases) The *Theros* Prerelease will be an excellent chance to meet new players and get involved in sanctioned play, and it will be your only chance to get your hands on one of five exclusive promotional Prerelease premiums. You can hang out and battle all day, or just play a single Sealed Deck event. This Prerelease is sure to be one for the ages! 
+
+</div>
 
 I started playing **Magic** a long time ago—I was nine or ten years old when I first started getting involved in the game. I played casually among friends for the most part, but I was hurled into the fiery chaos of competitive **Magic** when my brothers and I first started scouring the Internet for high-level deck concepts. Through the years, I've learned many lessons from specific cards. [Cruel Ultimatum](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Ultimatum) taught me patience; [Cabal Therapy](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) taught me to read my opponents; [Lin Sivvi, Defiant Hero](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lin+Sivvi%2C+Defiant+Hero) taught me about card advantage; and [Mirari's Wake](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake) taught me how to transition between attacking and blocking roles within a particular game. 
 

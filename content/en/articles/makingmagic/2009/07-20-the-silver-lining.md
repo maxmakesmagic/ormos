@@ -84,7 +84,11 @@ archive_source:
   sha256: fee1b06d774c27563b3a9df4573183ee80d9ef8170279e495d616da13ca0da42
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Favorite Flavor Week! Let me start by explaining that we are beginning a new subtheme for theme weeks: Favorite \_\_\_\_\_\_\_\_\_\_ Week. From time to time we'll run theme weeks where the columnists get to talk about their favorite (fill in the blank). For the first Favorite theme week, we've embraced the theme of resonance from ***Magic** 2010*, and each author is going to talk about those cards, decks, mechanics, or storylines have their favorite flavor.
+
+</div>
 
 As this is Favorite Flavor Week and not Flavor I Admire Week or Flavor I Feel Is Best for the Game Week, I figured out mighty quickly where my favorite flavor could be found: inside of silver borders. Yes, the flavor that lies closest to my heart appears in the *Un-* sets (more specifically, for those that don't know what I mean, *Unglued* and *Unhinged*—and if you have no idea what I'm talking about, you can click [here](https://web.archive.org/web/20090720000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=[%22Unglued%22]) and [here](https://web.archive.org/web/20090720000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=[%22Unhinged%22])). The *Un*\- sets are parody sets where we approach the game from a much more light-hearted vantage point. In short, it's the set where we take ourselves the least seriously and poke fun at the work we normally do.
 

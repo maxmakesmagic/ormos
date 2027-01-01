@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 I love preconstructed decks. I have a collection of every precon back through *Invasion*, with a smattering of earlier ones as well. When my wife and I play **Magic** at our dining room table or out at a restaurant, it's precon versus precon, always and every time. Just look at my Building on a Budget [archives](/en/authors/jaymoldenhausersalazar) – I revamped that entire column to focus on evolving preconstructed decks. One of my greatest career highlights is the opportunity to [create a Mirage precon](/en/articles/buildingonabudget/2005/12-19-interlude-my-mirage-precon-part-2).
+
+</div>
 
 I love preconstructed decks. If I wasn't already married, I would marry a precon. If I was going to have more children, I would name them Sparkler, Snowscape, or Stampede. Love precons. Love them. Adore.
 

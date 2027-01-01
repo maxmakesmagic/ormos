@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ## In multiplayer, it's best if no one knows for sure what you're up to.
 
+<div class="drop-cap">
+
 Who are you?
+
+</div>
 
 Sit down with me at this table. We'll play a few games. I'll tell you who you are. So will my friends. We'll *all* know.
 

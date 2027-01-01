@@ -270,7 +270,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 There were lots of angles coming into this round of action - the first round with fresh new draft decks. A member of the U.S. National team, Neil Reeves has helped push the Americans to the top of the team leaderboard on the strength of his 3-0 performance in the first draft pod.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/26/d0/26d02fe90c5163244265d0b4ca8cc237b977ded1f9376e5a6c836e8d996c8e1d.jpg"><br><i>Neil and Kenji had contrasting decks.</i></td></tr></tbody></table>
 

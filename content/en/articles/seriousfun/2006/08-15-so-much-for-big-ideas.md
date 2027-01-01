@@ -84,7 +84,11 @@ archive_source:
   sha256: f103e6254f1ba481869e074250e66a474bcd9771232dda9a7e108b368e87da6a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Sandwiched in between two of my "big idea" articles is a theme week that couldn't focus on a more ironic color combination: red and black.
+
+</div>
 
 If you're looking for big ideas this week, you picked the wrong time. Red and black, the color combination of the Rakdos guild, do not come together to "think". They come together to *act* and to *win*, at any cost.
 

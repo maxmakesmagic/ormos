@@ -70,7 +70,11 @@ render_recovery: []
 ---
 [![Scourge](https://i.ormos.uk/65/ee/65eeea3cfc60c2fa936bde3c3039528e2172990dc733474f81e73911a4f3b3d6.jpg)](https://web.archive.org/web/20030521000000/http://archive.wizards.com/default.asp?x=magic/expansion/scourge)
 
+<div class="drop-cap">
+
 So how did it go? I'm asking about the Scourge prerelease, of course. Although I am a huge fan of these tournaments and encourage you all to attend them, I am unable to actually compete in the event due to my advance knowledge of the set. Frown.
+
+</div>
 
 I still go, though. Not only do I get to hang out with my friends but I get to catch up with old faces that only seem to show up for prerelease tournaments. I play a little bit on the side in non-sanctioned, friendly drafts but not until later in the day when the action is winding down and players have won some packs. I don't mind the wait though. I get to observe how the new set works and see all the new cards in action. Plus I want to see how my predictions from the previews panned out.
 

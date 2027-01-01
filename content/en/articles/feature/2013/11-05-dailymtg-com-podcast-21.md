@@ -67,7 +67,11 @@ render_recovery:
   - DailyMTGCast@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Trick, Gavin, and Tifa are back with a quick episode talking about *Commander* (2013 Edition) and *Theros*. They will be back again in two weeks with another episode!
+
+</div>
 
 **[Episode 21 - Commander & *Theros*](https://media.ormos.uk/a1/15/a1155c4bcba4308c4f153040763536c8d9816d86d00b791a056d11db14bd738f.mp3)** - *(12:25)* (5.68 MB)
 

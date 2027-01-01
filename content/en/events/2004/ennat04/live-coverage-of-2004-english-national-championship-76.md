@@ -69,7 +69,11 @@ render_recovery:
   - Echoing Truth
   occurrences: 14
 ---
+<div class="drop-cap">
+
 Craig Jones is more often noted for his event coverage but back in 1998 he did win GP Birmingham. Tom Harle has done well at English Nationals before with a top 8 a number of times.
+
+</div>
 
 ### Game 1
 

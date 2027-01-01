@@ -79,7 +79,11 @@ archive_source:
   sha256: a91f1db6776584afdb1dd3f3b5ed66880504f0824211453ca3c77e05ccaff94f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today we take a look at *Invasion's* style guide. A style guide is a series of reference illustrations and text given to the artists that worked on the set. 
+
+</div>
 
 In the *Invasion* storyline, when [Tsabo Tavoc](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tsabo+Tavoc) leads the Phyrexian army into Benalia, [Gerrard Capashen](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gerrard+Capashen) collects a prison full of criminals and renegades to come to Benalia's aid.
 

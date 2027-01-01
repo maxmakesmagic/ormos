@@ -101,7 +101,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Now that *Morningtide* previews are complete and the set is revealed in its entirety, allow me to reveal the *Morningtide* development team in its entirety:
+
+</div>
 
 ![Mike Turian](https://i.ormos.uk/4d/df/4ddf17870927d1fa29f7c99e3b74f59ad7b39456776c837fd321939967d75c7b.jpg)
 

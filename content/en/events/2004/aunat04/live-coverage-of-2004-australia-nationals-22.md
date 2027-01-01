@@ -74,7 +74,11 @@ render_recovery:
   - Urza's Power Plant
   occurrences: 34
 ---
+<div class="drop-cap">
+
 Blast from the past Michael Doecke found himself playing against the teammate of former national champ Justin West who he had lost to in the first round. Supporting the exact same deck Andrew Grain must have felt pretty confident coming in to this match however he realized that his deck no longer had the surprise value it would normally contain. Grain is no slouch on the magic scene, having made the top 8 before as having a GP win to his name this would be an exciting match.
+
+</div>
 
 ### Game 1
 

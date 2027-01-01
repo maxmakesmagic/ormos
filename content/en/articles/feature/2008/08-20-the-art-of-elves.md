@@ -84,7 +84,11 @@ archive_source:
   sha256: cca1a93eb7fe9cecc20ac6dccbb1a4950701eb6cf11fe5f66b69716cd050d712
 render_recovery: []
 ---
+<div class="drop-cap">
+
 FUN FACT: The spelling of the term "Llanowar," now known as the name of a forest in Dominaria where a proud race of elves lives, was probably inspired by the Welsh language. In Welsh, [the pronunciation of the double L](http://www.youtube.com/watch?v=JNN3Cpnur1k) is difficult to describe in text, but it's sort of a whispered, percussive hiss sound with the tongue held in position to pronounce the letters "t" and "l" together. I kind of love that sound and consider it to be awesome. Using that pronunciation to say "Llanowar" would be beautiful, but the accepted pronunciation in **Magic** basically treats the double L as if it were a single L, hence simply: "LAN-oh-war."
+
+</div>
 
 By the way! Today? Elves. Medium? **Magic** art. Let's go. Spartans, prepare for some pointy-eared glory.
 

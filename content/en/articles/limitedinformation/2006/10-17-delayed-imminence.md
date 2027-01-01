@@ -125,7 +125,11 @@ render_recovery: []
   
   
 
+<div class="drop-cap">
+
 Welcome to Suspend week! This time we're going to look at one of the most interesting and powerful of *Time Spiral's* new mechanics. And, I'm pleased to announce, this format *does not* contain [Remand](https://web.archive.org/web/20061017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand), so suspend is a major player. This week will be an evaluation of suspend for Limited and a look at how to maximize its offerings in the game. We'll look at the numbers for the creatures, then wrap it up with a few scenarios. 
+
+</div>
 
 The first thing to investigate with suspend is whether it's a device that actually saves you mana. Yes, the suspend cost is generally less than the cost in the upper right corner. The more relevant question is how suspending a creature compares to just playing a land every turn for the normal cast. When you compare suspend with normal mana progression, how does suspend stand up? Let's examine the difference with [Durkwood Baloth](https://web.archive.org/web/20061017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Durkwood+Baloth).
 

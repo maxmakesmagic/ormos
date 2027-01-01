@@ -77,7 +77,11 @@ render_recovery:
     card text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 What’s wrong with this picture?
+
+</div>
 
   
 

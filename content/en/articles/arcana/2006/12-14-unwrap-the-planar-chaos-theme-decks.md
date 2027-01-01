@@ -83,7 +83,11 @@ render_recovery:
   - Unwrap
   occurrences: 5
 ---
+<div class="drop-cap">
+
 To hold you over during **magicthegathering.com’s** holiday break (remember, the site goes into “Best Of” mode next week), today we drop upon you a pile of Arcana-licious presents. You need only tear through their wrapping, then proceed straightaway with the dancing about the room in your footie pajamas.
+
+</div>
 
 Because today we unleash a little *Planar Chaos*.
 

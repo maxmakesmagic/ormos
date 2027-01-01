@@ -89,7 +89,11 @@ render_recovery:
 
 *Scott Johns, **magicthegathering.com** Site Manager*
 
+<div class="drop-cap">
+
 Happy Fourth of July from the future! And welcome to Enchantment Week. Ah, enchantments! They're easily my second- or third-favourite type of nonland permanent.
+
+</div>
 
 Like balloons and my '80s-era television from Sears, enchantments are famous for their static abilities. Others have triggers. You put some on animals and some on players. Some enchantments just sit around and annoy everybody, like Stasis. Others just sit around and annoy me, like [Aura Shards](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aura+Shards).
 

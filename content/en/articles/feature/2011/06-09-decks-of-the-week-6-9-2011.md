@@ -68,7 +68,11 @@ archive_source:
   sha256: 87537dd3c90a4bfe6f616938f47fe205311641194b38e9cc1129c740f573bf29
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Grand Prix Singapore is in the books, with Pro Tour superstar Paulo Vitor Damo da Rosa taking home the trophy. You can see every Day Two deck list below, and don't forget to tune in to Pro Tour Nagoya this weekend to see Paulo and all your other favorite Pros battling in *Scars of Mirrodin* Block Constructed and Booster Draft. The [live Top 8 webcast](https://web.archive.org/web/20110609000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/webcast/home) begins at 9:45 p.m. ET on Saturday, June 11.
+
+</div>
 
 *   **Grand Prix Singapore (Standard)**
 

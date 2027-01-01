@@ -141,7 +141,11 @@ render_recovery:
   - Smite
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Power struggles shift control back and forth from good to evil, worlds literally collide, and the Multiverse rolls on. That is, for everyone except the minotaur.
+
+</div>
 
   
 

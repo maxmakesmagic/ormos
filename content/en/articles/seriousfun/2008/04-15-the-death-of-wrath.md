@@ -76,7 +76,11 @@ archive_source:
   sha256: 312e2371a36f528e27679167ae530800657164e66790fa5f87a0eb3a6014ed02
 render_recovery: []
 ---
+<div class="drop-cap">
+
 My friend Josh loves [Wrath of God](https://web.archive.org/web/20080415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God). To be more specific, he loves every [Wrath of God](https://web.archive.org/web/20080415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God).
+
+</div>
 
 That's right; as a control player at heart, Josh has never met a board-clearer he didn't like. [Pernicious Deed](https://web.archive.org/web/20080415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed)? Sign him up. [Akroma's Vengeance](https://web.archive.org/web/20080415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Vengeance)? Loving it. [Inferno](https://web.archive.org/web/20080415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno)? Oh, he's all over that. If it's a way of emptying the table of every creature, Josh will put it into his good decks. 
 

@@ -158,7 +158,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Cards like Clockspinning, Paradox Haze, Dust of Moments, and Rift Elemental are great cards in the *Time Spiral* Block for manipulating time counters. And there are plenty of ways to abuse them: speed up your suspend spells, slow down the vanishing of your permanents or speed it up, keep bad things out of play or hasten their appearance.
+
+</div>
 
 <table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Clockspinning" src="https://i.ormos.uk/68/19/6819f5d16e3b5925b22b8bdf4b799617c675061755d8e42b388a5d75e2833ca9.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Dust of Moments" src="https://i.ormos.uk/0a/9a/0a9a3f40eb44c28831caab246db53529f10155f7e5a2106ed0fdad873bd406dc.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Rift Elemental" src="https://i.ormos.uk/20/df/20dfcf3c251f0fe32724d7a69f01e91c8abd9df4a9d39b199c3ad159622019f2.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

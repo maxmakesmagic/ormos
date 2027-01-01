@@ -59,7 +59,11 @@ render_recovery:
   - Akki Underling
   occurrences: 12
 ---
+<div class="drop-cap">
+
 Despite full block draft being available for about six weeks now, there is still some disagreement about the pick orders for certain cards. In fact, many players, especially those who took part in the recent **Magic Online** beta test, felt that their opponents in Thursday's practice drafts still had much to learn about the format. I've tracked down the pros and asked them their opinions on some of the more hotly debated dilemmas.
+
+</div>
 
 **Horobi's Whisper vs. Okiba-Gang Shinobi**
 

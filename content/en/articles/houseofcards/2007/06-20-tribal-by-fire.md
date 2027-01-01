@@ -686,7 +686,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello, fellow humans, and welcome to House of Cards! (You'll have to trust me that the exclamation mark was warranted.) I'm very excited, you see. I haven't done what I'm about to do since way back in 2006. No, I'm not going to send my article in on time (though, by gum, I'm gonna try). I'm going to build a whole column's worth of decks for Standard Tribal Wars!
+
+</div>
 
 \[CROWD GOES WILD\]
 

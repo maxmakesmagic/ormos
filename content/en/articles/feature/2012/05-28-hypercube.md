@@ -68,7 +68,11 @@ archive_source:
   sha256: 28456a376af23b04941fa8b443e43c80a5ef141785b10868dce7353cdc735cec
 render_recovery: []
 ---
+<div class="drop-cap">
+
 One of the great strengths of **Magic** is that it doesn't offer you a single game, but rather games nested inside games inside decks inside formats inside rules. That interplanar rabbit hole runs deep. *Planechase* presents a compelling variant, where the rules of the game are unstable and able to change with the roll of a die.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/feature197_oki.jpg)
 

@@ -76,7 +76,13 @@ render_recovery:
   - Pentavus
   occurrences: 23
 ---
-![](https://i.ormos.uk/76/2f/762fc304da1e737554822dae78ffa82206b0eb07db8ba9347199109268a3067b.jpg) With two rounds to go it's crunch time for the competitors. Barbero was undefeated at one point with only a draw to keep him from the top as they went into day two. Courtois quietly won his way up to draft on the top pod. But now an early loss this draft has turned this into a straight knockout. Both players need to win to have a chance of advancing.
+![](https://i.ormos.uk/76/2f/762fc304da1e737554822dae78ffa82206b0eb07db8ba9347199109268a3067b.jpg)
+
+<div class="drop-cap">
+
+With two rounds to go it's crunch time for the competitors. Barbero was undefeated at one point with only a draw to keep him from the top as they went into day two. Courtois quietly won his way up to draft on the top pod. But now an early loss this draft has turned this into a straight knockout. Both players need to win to have a chance of advancing.
+
+</div>
 
 ### Game 1
 

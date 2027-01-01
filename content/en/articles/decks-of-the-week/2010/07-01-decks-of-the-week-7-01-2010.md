@@ -70,7 +70,11 @@ archive_source:
   sha256: 96eb856ca3c9c68e906ffd7089082c23c64a5a093652f8f17bd3df90d7146723
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's National Championship season! Over the next three months, thousands of **Magic** players across the world will be taking their shots at glory and national pride, with spots in the 2010 World Championships on the line. If you're one of those players, what better time than now to start preparing by reviewing top Standard deck lists from Pro Tour Qualifiers, National Qualifiers, and **Magic Online**! 
+
+</div>
 
 *   **Pro Tour–Amsterdam Qualifier (Standard)**
 

@@ -213,7 +213,11 @@ render_recovery:
   - Urborg
   occurrences: 328
 ---
+<div class="drop-cap">
+
 The current Extended format is full of iconic opening sequences. You know, the ...
+
+</div>
 
   
 

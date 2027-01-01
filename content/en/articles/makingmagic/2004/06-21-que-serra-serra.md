@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ![Serra Angel](https://i.ormos.uk/cd/6d/cd6d32cd30e69749858b0124e1d46d5ab1cb4c92df3e4a93f8c8b98068973f33.jpg)
 
+<div class="drop-cap">
+
 This week will be dedicated to the loftiest of creature types, the angel. And I'm excited to announce that I've managed to snag the grandmommy of all angels for a one on one interview. So without any further ado, I present [Serra Angel](https://web.archive.org/web/20040621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel)'s first sit-down interview.
+
+</div>
 
 **Me:** You have a reputation for being rather reclusive, so I'd like to start by thanking you very much for joining us.
 

@@ -91,7 +91,11 @@ archive_source:
   template: contentful
   sha256: 0b8cf7c3feb5afed5a57cd7a43b0f947032b561f788aa2c9dee951fb580225c8
 ---
+<div class="drop-cap">
+
 Flavor text is near and dear to my heart. I have been writing these little gems for close to a decade now and I am still amazed at how much fun, wisdom, intrigue, smackdown, and sass can be packed into a few, carefully chosen words.
+
+</div>
 
 If long-form writing is the awesome dinosaur that rules the literary wilderness, then these little snippets of flavor text are the hot-blooded mammals that are kicking ass in the shrubs.
 

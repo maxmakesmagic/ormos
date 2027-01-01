@@ -76,7 +76,11 @@ archive_source:
   sha256: bf991d45a8c0204785a20c10d7b05831d62417fb9d55824c8cfa81bac8f89480
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Commander! It's the format where over-the-top dream teams of legendary badasses haymaker each other into stupors so self-expressively unique that they make *snowflakes* look *netdecked*. The format where punch-drunk commanders rise again and again to out-over-the-top one another above a din of battle-cries screamed in the key of *ridiculous*.
+
+</div>
 
 This is a thing? People do this? I want... I want to go to there.
 

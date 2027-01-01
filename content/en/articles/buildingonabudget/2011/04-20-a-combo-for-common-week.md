@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to Common Week here on **MagicTheGathering.com**. Common Week seems like a good time to check in on the current Pauper format. Pauper is a powerful format, available on **Magic Online**, that allows you to play with cards from any set ever printed. There's a catch, though: you may only use commons when building your deck.
+
+</div>
 
 ![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/daily/boab/boab139_fissure.jpg)  
 

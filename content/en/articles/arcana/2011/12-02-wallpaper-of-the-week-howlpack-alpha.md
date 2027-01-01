@@ -71,7 +71,11 @@ archive_source:
   sha256: 56e4b774c81d9a1bde404506c20687f3f3fd11e80b58b7bb1fb9aa60191669f1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Svetlin Velinov's Mayor-on-his-day-off [Howlpack Alpha](https://web.archive.org/web/20111202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howlpack+Alpha), from [*Innistrad*](https://web.archive.org/web/20111202000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/innistrad). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

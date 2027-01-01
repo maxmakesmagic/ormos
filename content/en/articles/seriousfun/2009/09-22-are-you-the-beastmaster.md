@@ -76,7 +76,11 @@ archive_source:
   sha256: 24f8eb074b21babf14c7df14f57ec171b40e501dd1e6a734bef79c24e51ac4cd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 By now, you've had a few weeks to explore the world of *Zendikar*. You've no doubt seen that it's the kind of place where the land itself holds secrets both perilous and priceless. It's beautiful and treacherous, bountiful and bizarre, and definitely not for the faint of heart.
+
+</div>
 
 To reap the rewards of *Zendikar*, as you've heard, groups of brave adventurers ally together for mutual protection and venture out into the wilds. They have to contend with dangerous traps, vicious creatures, strange relics, and the hazards of Zendikar itself to claim their rewards.
 

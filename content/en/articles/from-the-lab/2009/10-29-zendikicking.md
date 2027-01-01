@@ -87,7 +87,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/fe/4b/fe4b7469381065bb2d9847255ad6c4fc8754695aa87796188e8f3d98abb1fa28.jpg)
 
+<div class="drop-cap">
+
 And we're back with another episode of From the Lab! [Last week](/en/articles/from-the-lab/2009/10-22-thursday-bloody-thursday) I talked about all manner of Vampire-related cards, including and limited to [Vampire Hexmage](https://web.archive.org/web/20091029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Hexmage), [Blade of the Bloodchief](https://web.archive.org/web/20091029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade+of+the+Bloodchief), and [Blood Tribute](https://web.archive.org/web/20091029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Tribute). For many readers, I suppose this latter card and the deck I built around it really resonated. I received a good amount of email saying how much you liked the deck.
+
+</div>
 
 I looked at [Blood Tribute](https://web.archive.org/web/20091029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Tribute) again and saw not just a Vampire card, but one of *Zendikar*'s many beastly and expensive spells with kicker. This is one of these mechanics that, in my mind, is one of the essential parts of **Magic**, because every other mechanic is really a version of kicker. As for kicker itself, I simply love what they've done to its reminder text. I've always thought that "If the kicker cost was paid," had about three too many syllables. And every time I kick a [Torch Slinger](https://web.archive.org/web/20091029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torch+Slinger), I don't pump a fist. I kick a fist. Yeah!
 

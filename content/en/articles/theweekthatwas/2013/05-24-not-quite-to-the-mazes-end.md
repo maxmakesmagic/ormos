@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Pro Tour *Dragon's Maze* was simply an amazing weekend of **Magic**, with five players getting to the Top 8 with previous Pro Tour Top 8 experience, two players getting there on their debut performance, and one longtime veteran getting as far as the finals in the best finish of his career. But you can read all about that and go see them play on Sunday in [the coverage](https://web.archive.org/web/20130524000000/https://magic.wizards.com/en/events/coverage/ptdrm13). What I like to do after a Pro Tour is acknowledge the players who had a great weekend but came up just short of the Top 8.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw248_protour.jpg)
 

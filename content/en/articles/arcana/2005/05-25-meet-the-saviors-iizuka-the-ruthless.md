@@ -73,6 +73,10 @@ render_recovery: []
 ---
 [![Iizuka the Ruthless by Gwendolyn Kestrel](https://i.ormos.uk/71/b9/71b9571a0e663dc3de1cf1e9baf08f072f82b797df911f47b2aa75de473ab943.jpg)](https://web.archive.org/web/20080415035810/http://www.wizards.com/default.asp?x=magic/sok/iizuka)
 
+<div class="drop-cap">
+
 Ready for the next *Saviors of Kamigawa* legend vignette? 
+
+</div>
 
 This week's story is "[Iizuka the Ruthless](https://web.archive.org/web/20080415035810/http://www.wizards.com/default.asp?x=magic/sok/iizuka)" by Gwendolyn Kestrel, the tale of an ambitious samurai willing to do whatever it took to fulfill his destiny. Enjoy!

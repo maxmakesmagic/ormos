@@ -71,7 +71,11 @@ archive_source:
   sha256: d9bf6872677cd6240a70cae45c67820066181bfffa578623421cc6c638f5649f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here is the art for the *Dark Ascension* card [Lost in the Woods](https://web.archive.org/web/20120227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lost+in+the+Woods).
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/916_lostinthewoods.jpg)
 

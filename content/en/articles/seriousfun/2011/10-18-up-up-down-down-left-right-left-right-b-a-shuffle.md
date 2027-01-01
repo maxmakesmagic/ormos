@@ -128,7 +128,11 @@ render_recovery:
   - Village Cannibals
   occurrences: 50
 ---
+<div class="drop-cap">
+
 You're staring down a gaggle of beasties, each one baring teeth, claws, and other unpleasant implements of flesh rending. You look left: more terrors and creepers. You look right: even *more* things that go bump in the night. Behind you lies only the cold, damp stone of a dew-filled night. At your sides: a broken arm and snapped, dulled sword. Above you: a cloudy night lit up by a full moon. Below you lies only where your blood will soon pool.
+
+</div>
 
 ![](https://i.ormos.uk/99/77/997787d4efbd856481b5656cd1f59d915c64fab4af90586abe14cc065e2b9347.jpg)
 

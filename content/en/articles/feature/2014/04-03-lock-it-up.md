@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Since "Prison" decks aren't very fun to play against, it's no surprise why cards like [Smokestack](https://web.archive.org/web/20140403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokestack) or [Trinisphere](https://web.archive.org/web/20140403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinisphere) don't show up often. However, Modern offers a wide, diverse card pool where (almost) anything is possible.
+
+</div>
 
  ![Ghostly Prison](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Ghostly%20Prison&options=)
 

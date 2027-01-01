@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 A [few articles ago](/en/articles/seriousfun/2013/06-04-the-flyin-lion), I built an alpha version of a deck featuring [Krond the Dawn-Clad](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krond+the+Dawn-Clad). The deck was created because I like the card and wanted to try to feature him. I mean, a flying lion who wears sunshine?! I included a variety of cards, most of them somehow related to Auras, then mashed them together to see which cards were exciting and which just weren't going to make the cut. I'll save you the trouble of linking back to the original article and list the deck below:
+
+</div>
 
 <section class="archive-deck" data-deck id="krondsunshiny_day">
 <h2>Krond—Sunshiny Day</h2>

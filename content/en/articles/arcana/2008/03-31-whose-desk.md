@@ -68,7 +68,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 3
 ---
+<div class="drop-cap">
+
 For today's Magic Arcana, we're giving you a chance to pretend you're a member of R&D! Unfortunately, you're a junior member (you've only been in the department since the begining of the paragraph, after all!), so your job is to carry things from desk to desk. And no one seems to have their name on their desk!
+
+</div>
 
 So: can you guess which member of R&D belongs to which desk? To make it a little easier, we're using only people who either write for **magicthegathering.com**, used to write for **magicthegathering.com**, or have done Dossiers.
 

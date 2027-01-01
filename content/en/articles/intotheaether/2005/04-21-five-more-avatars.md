@@ -78,7 +78,11 @@ render_recovery:
 ---
 ### Rainbow Stairwell Land Base
 
+<div class="drop-cap">
+
 I know many of us Rainbow Stairwell fans are eager to see how the poll on land bases shook out. Here are the results:
+
+</div>
 
 <table><thead><tr><th colspan="3"><b>When you Play Rainbow Stairwell, Which Land Base Do You Use?</b></th>&#10;		</tr></thead><tbody><tr><td>4 non-basic lands of your choice + 4 of each basic land (another version of “RS Singleton”)</td>&#10;			<td>466</td>&#10;			<td>38.3%</td>&#10;		</tr><tr><td>2 of each Invasion dual land + 3 of each basic land</td>&#10;			<td>344</td>&#10;			<td>28.3%</td>&#10;		</tr><tr><td>1 non-basic five card cycle + 4 non-basics of your choice + 3 of each basic land (4/2 or “RS Singleton”)</td>&#10;			<td>303</td>&#10;			<td>24.9%</td>&#10;		</tr><tr><td>Other land configuration</td>&#10;			<td>104</td>&#10;			<td>8.5%</td>&#10;		</tr><tr><td><b>Total</b></td>&#10;			<td><b>1217</b></td>&#10;			<td><b>100.0%</b></td>&#10;		</tr></tbody></table>
 

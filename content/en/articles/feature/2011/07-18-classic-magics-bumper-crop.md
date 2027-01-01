@@ -96,7 +96,11 @@ render_recovery: []
 
   
 
+<div class="drop-cap">
+
 It's not exactly crop rotation, but the release of *Classic*—the sixth edition of the **Magic** trading card game—may look like a whole new farm to some players. Rotated out are such staples as [Shivan Dragon](https://web.archive.org/web/20110718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon) and [Lord of the Pit](https://web.archive.org/web/20110718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+the+Pit); growing in those fields are new favorites like [Balduvian Horde](https://web.archive.org/web/20110718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balduvian+Horde) and [Vampiric Tutor](https://web.archive.org/web/20110718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Tutor). Of course, many players are old hands at the rotation game—they've seen 'em come and seem 'em go, and this season's cards-by-the-bushel is next season's cash crop. (They even get that arthritic feeling in their joints when "a new edition's a-comin'.") This time around, though, things look more different than ever before—the Farmer's Almanac didn't exactly predict a change this dramatic. So just what's going on?
+
+</div>
 
 ![](https://i.ormos.uk/8a/a4/8aa436418d2c0892b879e65abf6c22af70f2962739ae1cb782eaf3e5372e9fd6.jpg)  
 

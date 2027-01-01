@@ -68,7 +68,11 @@ archive_source:
   sha256: 437e050174258b45925dfa0e4d86f0d63fb3b99e9b60154e438dcba6f6bbd13b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time for another weekly look at the **Magic** Top 25 Pro Rankings. With Grand Prix happening in both Malaysia and Canada, there was likely to be some movement in the table, and while the top half has stayed as-you-were, the bottom half has a very different complexion this week, thanks to three standout performances. 
+
+</div>
 
 In [Kuala Lumpur](https://web.archive.org/web/20140130000000/https://magic.wizards.com/en/events/coverage/lis-stars-shine-kuala-lumpur), the format was *Theros* Limited, and 2006 Player of the Year Shota Yasooka added to his vast collection of Top 8 appearances. He was easily the most accomplished at the final table, and it was a surprise to see him fall in the quarterfinals. Nonetheless, that's now back-to-back Top 8s for Yasooka, who is coming into form nicely, ahead of Pro Tour *Born of the Gods*, coming next month in Valencia, Spain. With a fearsome reputation as a master deck builder, Yasooka's PT rivals will no doubt note his Limited performance in Kuala Lumpur. On the back of his performance, Yasooka moves up four spots to No. 19 in the rankings. 
 

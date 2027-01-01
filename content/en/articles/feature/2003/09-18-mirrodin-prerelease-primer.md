@@ -92,7 +92,11 @@ render_recovery: []
 ---
 ***For all the details on the upcoming* Mirrodin *Prerelease events, click [here](https://web.archive.org/web/20030917000000/http://archive.wizards.com/default.asp?x=events/magic/prereleases).*** 
 
+<div class="drop-cap">
+
 Tick…tick…tick…tick…
+
+</div>
 
 That's the sound of the clock counting off the moments to the *Mirrodin* Prerelease. Players all over the world are keenly aware of the countdown and are anxiously awaiting this weekend. Are you among them?
 

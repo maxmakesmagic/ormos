@@ -307,7 +307,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Eternal Weekend is in the books, and we have ourselves two new champions! Ari Lax, after years of near misses at high profile Legacy tournaments, managed to finally secure himself a title, winning the 2013 Legacy Championships on the back of Death and Taxes, wholly appropriate given the setting. The following day, at the Vintage Championship, it was Joel Lim playing Reel Fish deck that managed to best the other competitors on his way to becoming the winner of the 2013 Vintage Championship!
+
+</div>
 
 Given the high level of exposure that many of the more degenerate combo decks in both formats had seen in the weeks leading up to Eternal Weekend, it was incredibly fitting that the two champions would manage to win their titles wielding creature-based aggressive decks. Lax's Death and Taxes, with its aggressive and disruptive white creatures, has a lot in common with Lim's Reel Fish deck, which relies on aggressive Merfolk backed up with permission. These decks proved more than capable of defusing big combo decks like Sneak and Show, Storm, and Dredge, as they won playing "fair" **Magic** against an unfair field. 
 

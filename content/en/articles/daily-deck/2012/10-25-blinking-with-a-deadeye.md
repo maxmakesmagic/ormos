@@ -102,7 +102,11 @@ render_recovery:
   - Zealous Conscripts
   occurrences: 36
 ---
+<div class="drop-cap">
+
 One of my favorite cards of all time is Momentary Blink. The card was extremely versatile in its uses, seeing play with just about every enters-the-battlefield creature in the formats it belonged to. One of the reasons Momentary Blink was so cool was that it offered multiple uses of the effect, which was all Blink decks wanted to do. With *Avacyn Restored*, we saw a lot of one-time blink effects printed, but not too many multiple-use blinks. One of the cards that did do this, though, was Deadeye Navigator. 
+
+</div>
 
  ![Momentary Blink](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Momentary%20Blink&options=) 
 

@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 A few weeks have passed and everyone seems to be settling in to their new, post-***Magic** 2012* Standard decks. Red decks have proven themselves to be very powerful, but white-blue decks found a new tool from ***Magic** 2012*: [Timely Reinforcements](https://web.archive.org/web/20110803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timely+Reinforcements). That was enough to push the red decks back out of the spotlight, and Standard has found a nice balance where many decks are playable in a competitive setting.
+
+</div>
 
 Today, I'd like to talk about a more casual exercise. Building tribal decks is one of the easiest deckbuilding challenges. Decks built around a particular creature type and cards that care about it are fun, they're focused, and they often have the ability to beat some of the most powerful decks in a given format. There are a few things you need to check before you try to build your latest tribal deck.
 

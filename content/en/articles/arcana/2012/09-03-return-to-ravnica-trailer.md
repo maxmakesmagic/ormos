@@ -65,4 +65,8 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 If you were at the **Magic** PAX Party over the weekend, you might have already seen this video. But what if you weren't? Well, then you're going to see it right now! Behold, the *Return to Ravnica* Trailer!
+
+</div>

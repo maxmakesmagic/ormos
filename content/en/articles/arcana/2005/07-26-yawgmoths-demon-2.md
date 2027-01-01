@@ -77,7 +77,11 @@ render_recovery:
   - Yawgmoth Demon
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Remember the symbol of Phyrexia? We mentioned in an [earlier Arcana](/en/articles/arcana/2004/02-16-the-symbol-of-phyrexia) how it crops up in the art of cards like Order of Yawgmoth and Yawgmoth's Edict, and looks a little something like this:
+
+</div>
 
 ![The symbol of Phyrexia](https://i.ormos.uk/52/02/5202c099ba339c4b8c355e83bf63e36506a9e2dc7c6b6f8f0987a631b22c4941.jpg "The symbol of Phyrexia") 
 

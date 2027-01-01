@@ -67,7 +67,11 @@ render_recovery:
   - Spiny Starfish
   occurrences: 2
 ---
+<div class="drop-cap">
+
 When it comes to the animal kingdom, we cover a very wide swath of both the familiar Earthly animals as well as the broad range of mythical and magical animals. From the smallest germs to the massive Krakens. Today though we're going to look at a rather small branch of Magic's creature tree of life: Echinoderms.
+
+</div>
 
 Echinoderms are a phylum of marine animals where the animals are recognizeable by their "radial symmetry" to include sea urchins, sand dollars, sea cucumbers, and... starfish!
 

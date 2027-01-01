@@ -50,7 +50,11 @@ archive_source:
   sha256: 40d404d922c77e2d046b8c3ce33acae85130e0d3a923479a736ed8c226cd409c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Warsaw played host to the first [Block Limited Grand Prix](/en/events/2014/gpwar14/anteri-completes-his-3-2-1-in-warsaw) featuring all three sets from the *Theros* block. After finishing 3rd and 2nd in two European Grand Prix, Venezuelan Fabrizio Anteri got his win in Poland. Meanwhile, here in North America, Jun Young Park worked his way through an impressive Top 8 to win Modern [Grand Prix Minneapolis](/en/events/2014/gpmin14/parks-great-scape-in-minneapolis). Pro-level play hits its apex this weekend with Pro Tour *Journey into Nyx*! There will be [live coverage](/en/events/2014/journeyintonyx14/pro-tour-journey-into-nyx-event-information#viewer) all weekend. And if you dream of Pro Tour glory yourself, head to a Pro Tour Qualifier (PTQ) for Pro Tour ***Magic** 2015* near you. Find one with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#m15). Good luck; have fun! 
+
+</div>
 
 *   **Grand Prix Warsaw (Block Limited)**
 

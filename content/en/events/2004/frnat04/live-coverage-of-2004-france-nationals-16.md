@@ -73,7 +73,11 @@ render_recovery:
   - Rorix
   occurrences: 23
 ---
+<div class="drop-cap">
+
 Both of these players were going to Worlds but here they were playing for the extra pride that a spot on the National Team will give (along with extra pro points and an extra $1000 minimum. Like practically everyone else in the top eight, they are both playing red, Peset with Goblin Bidding and Reaubourg with big red.
+
+</div>
 
 ### Game 1
 

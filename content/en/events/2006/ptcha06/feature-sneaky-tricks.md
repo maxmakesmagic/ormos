@@ -77,7 +77,11 @@ render_recovery:
   - Firemane Angel
   occurrences: 53
 ---
+<div class="drop-cap">
+
 One of the aspects of Magic that makes it such a compelling game is that while the basics are fairly easy to pick up, one almost never stops learning about its subtleties and intricate card interactions. Here are a few Sneaky Tricks you should know about if you plan on playing *Ravnica* Block Constructed anytime soon. Or Standard. Or Extended. Heck, these are just a few obscure but cool things you should know to get ready for the big time:
+
+</div>
 
 ### Voidslime
 

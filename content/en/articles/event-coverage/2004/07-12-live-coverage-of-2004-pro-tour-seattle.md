@@ -60,7 +60,11 @@ render_recovery:
 ---
 ![Culling Scales](https://i.ormos.uk/8e/06/8e06106d71d57217ce0ebc8b505790f630e25347d10690c8204a976960faed21.jpg)
 
+<div class="drop-cap">
+
 Japan has dominated Seattle. S.A.I. went 2-1-2 during the Saturday’s draft portion, and that included holding a strong lead over Pocket Rockets in round 11 before accepting a draw. S.A.I. features Ichirou Shimura, Masami Ibamoto and Ryuuichi Arita, and all three are newcomers to the Top 4. That’s in stark comparison to Japanese veterans [www.shop-fireball.com2](http://www.shop-fireball.com2/), who have more than 70 combined Pro Tour appearances. Jin Okamoto was a finalist at Worlds 2003 and has been APAC Champion. Tsuyoshi Ikeda made the Japanese National team in 2000. Itaru Ishida has made 12 Grand Prix Top Eights. The trio went 3-0-2 on Saturday to nail down the second seed in Sunday’s action.
+
+</div>
 
 The last time S.A.I. was featured, they played blue/black in seat A, green/red in B, and white/red in C. This time, they started off with Ibamoto taking [Skeleton Shard](https://web.archive.org/web/20040712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skeleton+Shard+) -- showing that he most likely would not be green/red again.
 

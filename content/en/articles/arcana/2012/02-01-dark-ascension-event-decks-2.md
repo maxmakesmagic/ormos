@@ -68,7 +68,11 @@ archive_source:
   sha256: 3ff2f0f82b5b0edbccc5dfc4c0a0916b4d5754218ffbdd072cffed66758b6a9d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The *Dark Ascension* Event Decks won't be on sale until February 24, but we thought you might like a look at them a little early. Here we go!
+
+</div>
 
   
 

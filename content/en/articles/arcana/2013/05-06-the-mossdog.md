@@ -75,7 +75,11 @@ render_recovery:
   - Thrashing Mossdog
   occurrences: 5
 ---
+<div class="drop-cap">
+
 When you first looked at *Dragon's Maze*'s Thrashing Mossdog you might have just seen some gruesome Golgari pet. But if you look at the art closer you might realize this isn't just a household pet - even for the Golgari.
+
+</div>
 
 Color: Green creature (Golgari guild)  
  Location: Golgari turf.  

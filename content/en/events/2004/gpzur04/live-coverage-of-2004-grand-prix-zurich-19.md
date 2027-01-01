@@ -71,7 +71,13 @@ render_recovery:
   - Condescend
   occurrences: 26
 ---
-![](https://i.ormos.uk/b7/a0/b7a007f156c81e4be8cc462288db5a5b6987480f80e6d4ac0eed39b32b45de78.jpg) This is it. The big one. A full day of Magic, well seven rounds so far, just to earn the right to play this last match. Winner makes day two, loser gets to wander around the tournament site looking for money draft partners for tomorrow.
+![](https://i.ormos.uk/b7/a0/b7a007f156c81e4be8cc462288db5a5b6987480f80e6d4ac0eed39b32b45de78.jpg)
+
+<div class="drop-cap">
+
+This is it. The big one. A full day of Magic, well seven rounds so far, just to earn the right to play this last match. Winner makes day two, loser gets to wander around the tournament site looking for money draft partners for tomorrow.
+
+</div>
 
 ### Game 1
 

@@ -112,7 +112,11 @@ render_recovery:
   - Tormod's Crypt
   occurrences: 52
 ---
+<div class="drop-cap">
+
 All week here at DailyMTG.com, we have been paying homage to the white-blue guild formerly (and presently) known as Azorius. So far, Daily Decks has taken a look at white-blue in [Standard](/en/articles/daily-deck/2012/11-01-blumans) as well as [Modern](/en/articles/daily-deck/2012/10-31-clique-clique-pull), but that isn't the only place where white-blue is viable. Legacy has seen its fair share of white-blue decks including anything from Stoneforge Mystic brews to more controlling Standstill lists with only a handful of win conditions. *Avacyn Restored* introduced a pretty nifty keyword for older formats, though, and miracles is most certainly a solid white-blue option, as Justin Adams can attest to. 
+
+</div>
 
  ![Sensei's Divining Top](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Sensei%27s%20Divining%20Top&options=) 
 

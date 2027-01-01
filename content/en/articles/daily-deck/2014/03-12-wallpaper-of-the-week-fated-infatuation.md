@@ -49,7 +49,11 @@ archive_source:
   template: drupal
   sha256: 054b2d00e42b5b6542fc1e748bcd005735846c2b063aa1a659dfa3b15ffd2c9b
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Winona Nelson's [Fated Infatuation](https://web.archive.org/web/20140312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fated+Infatuation) from *Born of the Gods*. Enjoy. 
+
+</div>
 
   
 

@@ -104,7 +104,11 @@ render_recovery: []
 
 *This article originally ran February 26, 2007*
 
+<div class="drop-cap">
+
 Deadly machines exchange laser volleys over a pockmarked battlefield… Strange creatures stalk human colonists through dark and twisted jungles… Desperate outcasts tear through sunbaked deserts in ramshackle buggies…
+
+</div>
 
 Welcome to the future. Welcome to **Space**!
 

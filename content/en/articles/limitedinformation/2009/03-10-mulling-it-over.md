@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Last week we just finished constructing the following draft deck:
+
+</div>
 
   
 

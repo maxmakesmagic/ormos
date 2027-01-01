@@ -60,7 +60,11 @@ render_recovery:
 amp;channel=magicamp;auto\_play=falseamp;start\_volume=25"/> '; orb = orb.replace('orbject','object'); $('videowrapper').replace(orb); });  
 -->![](https://i.ormos.uk/8a/a6/8aa6bda12d0ec69cd70c4b6b7609f961757b0efcfc060f655db2a7b471cf2cea.jpg)  
 
+<div class="drop-cap">
+
 A total of 1,622 players put Grand Prix Montreal on the record-sized event map for Canada. Like its sister event over the same weekend in Bueno Aires, Montreal pulled in a fantastic number of competitors from the world over. Here, it was all about *Born of the Gods* and the Limited environment its created. 
+
+</div>
 
 After a cut down to 170 players, thanks to nine rounds of Sealed deck, it was Gerard Fabiano that drafted his way to victory in the still-frozen north. Duel-wielding [Celestial Archon](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Archon)s in his final deck, Fabiano used the same plan every pro had brought for the weekend: aggression. The dominance of white-based aggressive decks was hard to miss as Fabiano's finals opponent, Dave Shiels, used a suite of his own fliers and tricks to cut a path through the Top 8. 
 

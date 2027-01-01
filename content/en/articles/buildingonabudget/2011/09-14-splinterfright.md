@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello and welcome to another week of *Innistrad* previews. *Innistrad* is a graveyard-centric set. There are a whole slew of cards that interact with or from the graveyard and another group of spells dedicated to putting cards into the graveyard.
+
+</div>
 
 Lhurgoyf was one of the game's most iconic creatures when I first began playing. Heated four-player battles during recess were often won by a player topdecking [Lhurgoyf](https://web.archive.org/web/20110914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lhurgoyf) when everyone's graveyards were full of creatures.
 

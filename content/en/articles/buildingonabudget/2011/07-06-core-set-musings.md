@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The ***Magic** 2012* Core Set Prerelease is this weekend. The new core set looks very powerful and very fun. There are also a lot of interesting shifts in the basic strategy of the game as a result of ***Magic** 2012*. I'm excited to see what the new Standard environment might look like after ***Magic** 2012* is introduced into the metagame. The full card list goes up at the same time as this article, so I can't predict the upcoming metagame with perfect accuracy, but you can see it now in the [Card Image Gallery](https://web.archive.org/web/20110706000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/magic2012/cig) on the [***Magic** 2012* Minisite](https://web.archive.org/web/20110706000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/magic2012).
+
+</div>
 
 [Rampant Growth](https://web.archive.org/web/20110706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth) will be reintroduced to the Standard metagame. This may seem nonthreatening at first, but [Rampant Growth](https://web.archive.org/web/20110706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth) will reliably allow people to cast their Titans a turn earlier than they would have otherwise. Titans will probably be the endgame plan of every competitive non-combo deck that isn't trying to win by the fourth or fifth turn. The Titans do a lot of work. They live through [Dismember](https://web.archive.org/web/20110706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember), the most important removal spell in Standard. They also have a powerful effect upon entering the battlefield. Someone playing against a Titan may have a removal spell in hand, but by the time he or she can cast it, the Titan will have already netted some amount of card advantage for its controller.
 

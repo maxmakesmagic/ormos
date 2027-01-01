@@ -48,7 +48,11 @@ deck_sources:
   captured_at: '2017-11-01 00:23:31+00'
   sha256: a576c6a3bde34458d79b443ada921573cf7ac892a3e4918278dba950c402113e
 ---
+<div class="drop-cap">
+
 After nine rounds of Standard play, Day One is done. Out of the original 984 players, 162 have earned the right to come back tomorrow and compete for the title of Grand Prix Warsaw Champion.
+
+</div>
 
 We've seen all kinds of interesting cards and decks competing today. The biggest stories to come out of Day 1 were the continued dominance of Jund, Gruul aggro, and UWR Flash, and the surprising revitalization of Bant Hexproof.
 
@@ -160,7 +164,11 @@ Join us here tomorrow for more text and video coverage as we see who of the 162 
 
  
 
+<div class="drop-cap">
+
 As is tradition, the Grand Prix weekend started early with a number of last-chance Grand Prix Trials on Friday. We have compiled almost all of the winning deck lists from these events to glean a first glimpse into the metagame we can expect to see throughout the tournament.
+
+</div>
 
 The big story here: Kibler Gruul! The following lists are sorted into two categories. First are decks that have the exact same 60 main-deck cards that Brian Kibler used to go undefeated in the Standard portion of last week's World Championships. Second are other decks. Both categories make up half of the winning lists, that is, the Gruul deck won half of all Trials. Quite an astonishing feat!
 

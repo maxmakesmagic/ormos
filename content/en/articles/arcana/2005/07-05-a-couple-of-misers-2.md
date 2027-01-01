@@ -130,7 +130,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 *Saviors of Kamigawa* enhances the rest of the Kamigawa block in part by making hand size explicitly matter. Two blue creatures, Minamo Scrollkeeper and Trusted Advisor, do that by increasing your maximum hand size, allowing you to build up bigger and bigger Somamaros or Sokenzan Spellblades, for example.
+
+</div>
 
 Since black is the color of discard, it instead forces your opponent to have a *smaller* hand size. Two black creatures punish your opponent's hand in ways that mirror the Scrollkeeper and the Advisor. Both are rat shamans, representing a particular sect of the Nezumi: *insect* shamans.
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: 83b8a15e648b895aa82e8b3b50aba07d6ba8b8f75109ea51b59fd8b99a7912b5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When I first heard the words "Vintage" and "Masters" together I have to admit I got pretty excited. Even without any actual knowledge of what the set was about, I knew there was potential.
+
+</div>
 
 After a sit-down conversation with Ian Duke and Adam Prosak—the developers for *Vintage Masters*—I'm even more excited. Not only does *Vintage Masters* allow us to finally play Vintage Constructed on **Magic Online**, it also means we get to draft all these sweet cards.
 

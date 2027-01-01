@@ -79,7 +79,13 @@ render_recovery:
   - Echoing Ruin
   occurrences: 40
 ---
-![](https://i.ormos.uk/f3/ca/f3cacf9eb0ce138c95cb43a628226abbbac0a7556c9aaeb17e18300e9063180d.jpg) This has been a very, very long day but things seem to be working out well for these two players. They have sailed through six rounds without a scratch and whoever wins this round will almost certainly be guaranteed a seat tomorrow.
+![](https://i.ormos.uk/f3/ca/f3cacf9eb0ce138c95cb43a628226abbbac0a7556c9aaeb17e18300e9063180d.jpg)
+
+<div class="drop-cap">
+
+This has been a very, very long day but things seem to be working out well for these two players. They have sailed through six rounds without a scratch and whoever wins this round will almost certainly be guaranteed a seat tomorrow.
+
+</div>
 
 ### Game 1
 

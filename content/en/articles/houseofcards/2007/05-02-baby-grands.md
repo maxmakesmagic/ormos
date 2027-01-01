@@ -663,7 +663,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to Timeshifted Week 3, or, for all you Romans, Timeshifted Week III. The "problem" with building decks with a set as kooky as *Future Sight* is that it's hard to know where to begin. This week's theme narrows the focus a tad, but I want to narrow it even further. You ever hear of Dakkon Blackblade? Cool. What about Rorix Bladewing? Yeah, he's a good one. Do the names Kamahl, Blade of Krosa, Orim, Samite Blademaster, and Alexi, Zephyr Blademage sound familiar? Well, they shouldn't, because I just made them up. However, partially made up or not, all of these famous Legends have little babies in *Future Sight*. They're kind of like the Muppet Babies, but with bigger swords and more fiery breath. If you think that sounds impressive, just wait till you see the decks they go into!
+
+</div>
 
 ### Ordeal or No Ordeal?
 

@@ -108,7 +108,11 @@ render_recovery:
   - Tragic Slip
   occurrences: 38
 ---
+<div class="drop-cap">
+
 I'm on a bit of a reader submission kick this week because I just realized that my emails had been redirected to an account I hadn't been watching (which I'd requested, but it happened much later than I thought) and I hadn't noticed because I'd been so busy testing for [Pro Tour *Dragon's Maze*](/en/events/2013/ptdgm13/voice-raises-wescoe-above-all-at-pro-tour) (so if you wrote me and never got a reply, that might be why). 
+
+</div>
 
  ![Master of Cruelties](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Master%20of%20Cruelties&options=) 
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: 9e41d3f7240f20d78fe9f535426ee69b8ac3c6f5f760e764b2966e21280f4e31
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I wonder what the ***Magic** 2011* Fat Packs are going to look like. If only there were some way to find out. Some sort of ... anyway, you know where this is going. Let's go!
+
+</div>
 
 ![](https://i.ormos.uk/b5/91/b5919d14a7f0851fb8953f6df2ee58a6f63afe6433ada02ff80c1cf1521747ae.jpg)  
 ![](https://i.ormos.uk/ba/03/ba03873f435cad9b1b4b4e8a13b5e694e47eb49462d8ef2b6e37f4ff958178c7.jpg)  

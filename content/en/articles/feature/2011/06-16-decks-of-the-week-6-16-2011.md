@@ -68,7 +68,11 @@ archive_source:
   sha256: 2e234aada88287322f3b6c919e97ee54d21e1c167d404b0644b13a56fcb98bfe
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Pro Tour Nagoya is in the books, and congratulations to champion David Sharfman. The 21-year-old player from Florida followed up his Grand Prix title from **Magic** Weekend Paris by [taking home the big trophy](https://web.archive.org/web/20110616000000/https://magic.wizards.com/en/events/coverage/sharfman-masters-magic-weekend-nagoya) at **Magic** Weekend Nagoya. Check out all the Block lists that earned 18 or more points in the 10 rounds of Constructed in Nagoya for deck-building ideas across all formats!
+
+</div>
 
 *   **Pro Tour Nagoya (Block Constructed and Booster Draft)**
 

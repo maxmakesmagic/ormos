@@ -88,7 +88,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/4d/43/4d43af2961f2629c4dcbb47a6330efb2c70172a5701eba44aa9b8cc8ba22119b.jpg)
 
+<div class="drop-cap">
+
 Ahh, another theme week. Like Noel deCordova over on From the Lab, I love theme weeks because of the direction they provide. Sometimes I'm not quite sure what to write about, but then I check the schedule and discover that it's Prosthetic Forehead Week or whatever, and I'm set.
+
+</div>
 
 Since this week is Mana Fixing Week, I'll be looking at—
 

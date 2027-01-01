@@ -79,7 +79,11 @@ render_recovery:
   - Agent of Horizons
   occurrences: 7
 ---
+<div class="drop-cap">
+
 The five Temple Cards in *Theros* are very exciting. They mix allied and enemy color pairs and when they enter the battlefield, though they enter tapped, the ability to scry early can be really beneficial to players.
+
+</div>
 
  ![Temple of Mystery](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Temple%20of%20Mystery&options=) 
 

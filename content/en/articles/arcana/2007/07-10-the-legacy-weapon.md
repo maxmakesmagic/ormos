@@ -76,7 +76,11 @@ archive_source:
   sha256: efca1b8dfaf9fb1ad894748401fcda45e9f61f006b86fbb1023fb28e8f3c9e80
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Threatened with the threat of Phyrexia's invasion of Dominaria, the artificer-turned-planeswalker Urza undertook his most ambitious endeavor: the construction of the Legacy. The Legacy, a collection of powerful artifacts and beings, together proved an incredibly potent weapon against the dark lord Yawgmoth.
+
+</div>
 
 *Tenth Edition's* printing of Legacy Weapon, featuring new art by Terese Nielsen, shows over a dozen of the Legacy artifacts right in the art box. How many can you recognize? (Beware, a couple of them are sneaky!) Watch Magic Arcana in the near future for the answers.
 

@@ -92,7 +92,11 @@ archive_source:
   sha256: be81629660bc5b37c8b93b058193bdd81e79ecf3145e561c2969480ee18ff549
 render_recovery: []
 ---
-Welcometo *Morningtide* Preview Week #1. Yes, it's time to start whetting your appetite for the second piece of the *Lorwyn* block. As usual I have a preview card for you, but that's going to come a little later as I want to talk about a few things before I show off the card. Also, before the column is over I'm also going to reveal and explain one other thing about *Morningtide*. Sound good? Then let's get started.
+<div class="drop-cap">
+
+Welcome to *Morningtide* Preview Week #1. Yes, it's time to start whetting your appetite for the second piece of the *Lorwyn* block. As usual I have a preview card for you, but that's going to come a little later as I want to talk about a few things before I show off the card. Also, before the column is over I'm also going to reveal and explain one other thing about *Morningtide*. Sound good? Then let's get started.
+
+</div>
 
 ### Good *Morningtide*
 

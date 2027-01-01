@@ -233,7 +233,11 @@ render_recovery:
   - Sprouting Thrinax
   occurrences: 362
 ---
+<div class="drop-cap">
+
 This week we are going to talk about hybrid decks. Playing a hybrid deck is a simple and effective way of gaining an edge in Constructed **Magic**, in particular in the midst of a non-new Constructed format.
+
+</div>
 
 What is a hybrid deck?
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 35534c1b52237656c9900824958f21311f3db233c6cf5f359920fe2d3fa70478
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last weekend, Reid Duke and Josh McClain met again in the finals of a Modern GP at [Grand Prix Detroit](https://web.archive.org/web/20130920000000/https://magic.wizards.com/en/events/coverage/mcclains-pod-plays-cop-detroit), and this time, Josh avenged himself of [the previous loss](https://web.archive.org/web/20130920000000/https://magic.wizards.com/en/events/coverage/mcclains-pod-plays-cop-detroit). Congratulations, Josh McClain! Switching from Modern to Limited, which this PTQ season uses, the booster packs will be from ***Magic** 2014* for another week; then, beginning on September 27, PTQs will use boosters from *Theros* instead. In fact, *Theros* Prereleases are happening all over the world this weekend—some are probably even happening *right now*! Make sure to check out the [*Theros* Card Image Gallery](https://web.archive.org/web/20140609081522/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/theros/cig) for the entire set and find a PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#bog). Good luck; have fun! 
+
+</div>
 
 *   **Grand Prix Detroit (Modern)**
 

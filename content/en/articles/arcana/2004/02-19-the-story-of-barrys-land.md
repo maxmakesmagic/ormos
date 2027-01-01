@@ -76,7 +76,11 @@ archive_source:
   sha256: dfa21e6acc544169086a35f3521ea04c2aa8dcae2747f86c678d8ccf4eb983d9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In the days of the *Invasion* block, the domain mechanic loomed large. The more basic land types you controlled, the more powerful the effects you could generate with cards like [Allied Strategies](https://web.archive.org/web/20040219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Allied+Strategies), [Tribal Flames](https://web.archive.org/web/20040219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribal+Flames), and [Ordered Migration](https://web.archive.org/web/20040219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordered+Migration). But not all of R&D's domain ideas made it to print. 
+
+</div>
 
 One card, a nonbasic land card designed to have strong interactions with the domain mechanic, never made it onto cardboard. This is the story of "Barry's Land," as told by its designer, Mark Rosewater:
 

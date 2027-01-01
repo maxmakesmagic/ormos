@@ -84,7 +84,11 @@ archive_source:
   sha256: e7138be9fe1b2d94b7f7cac39db7121c9850f96c26e99008f32cdc9ab3814f7e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Top-Down Week! This week we're exploring a facet of **Magic** where form leads function. Most often when I'm creating **Magic** cards I start with the mechanics and work in the flavor later, but sometimes in design flavor comes first. We call this top-down design as you start with what you want the card to represent and use that as the inspiration for the design. Today I am going to walk you through a top-down design to help you get a better understanding of how top-down design works.
+
+</div>
 
 Here's what I'm going to do. I am going to pick a topic to design right now. Literally as I'm writing this, I am going to pick a category and then design some cards. The idea behind this is so that I can walk you through how top-down design works, for me at least. Top-down design will vary from designer to designer so I can't tell you exactly how to do it, but I hope by showing you how I do it, it can give you ideas. I also should point out that having done this a long time, I blend and internalize a lot of the steps I'm spelling out, but for the purposes of today I am going to carefully walk through step by step.
 

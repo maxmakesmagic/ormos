@@ -125,7 +125,11 @@ render_recovery:
   - Maelstrom Pulse
   occurrences: 210
 ---
+<div class="drop-cap">
+
 Hello, and welcome to another edition of Building on a Budget. I just got home from [U.S. Nationals](/en/events/2009/usnat09/gindy-gets-us-lead), where I took ninth place. If any of you were following the tournament you probably noticed that the [Top 8 decks](/en/events/2009/usnat09/gindy-gets-us-lead#2) had almost eighty Vivid lands between all the lists. This probably means that you folks need a deck specifically designed to beat up on these types of decks.
+
+</div>
 
 I think it's pretty clear that Anathemancer may be the best card in the current Standard metagame.
 

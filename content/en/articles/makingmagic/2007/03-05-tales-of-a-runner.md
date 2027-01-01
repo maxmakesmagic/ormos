@@ -110,7 +110,11 @@ archive_source:
   sha256: 94f016ff3db1a5e84939bcc1e9441a20b11fc6caa323016913ebc91cdd7075e9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's say a major gaming magazine decided that they wanted to start writing feature articles about personalities in the gaming world. Then of all the people they could have chosen they somehow choose you. Now suppose you had a weekly column read by tens of thousands of gamers. Would you make mention of said article in said magazine in your said column or should you stay silent out of a fear of seeming overly egotistical?
+
+</div>
 
 For the viewers at home, this is what I call a "no brainer." For you see, I already know I'm overly egotistical, and so do all my faithful readers. So really, what do I have to lose? Yes, in this month's *Inquest Gamer Magazine*, there's a six-page feature devoted to little old me. And I don't mean about my role as Head Designer (although it comes up a couple of times). This article is actually about *me*. You want to know how I ended up where I did, how I got there, and lots of little factoids and quotes from family and friends, then you might want to take a peek at the article. If such an idea sounds boring then by all means don't you dare buy or borrow a copy of *Inquest Gamer Magazine* #143.
 

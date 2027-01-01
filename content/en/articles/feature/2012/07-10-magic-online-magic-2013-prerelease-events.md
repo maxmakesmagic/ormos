@@ -68,7 +68,11 @@ archive_source:
   sha256: 08f477ea6518f0004669efe62f8bb94b1d1612857257ae4cbe1a6387302d9158
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I**nfinite Worlds, Infinite Possibilities**
+
+</div>
 
 Lurking in the shadows of ***Magic** 2013* is a nefarious force in the Multiverse, a Planeswalker unlike any other: [Nicol Bolas](https://web.archive.org/web/20120710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas). This mighty dragon has driven entire planes to ruin, and now he returns with a new supporting cast. You have taken the mantle of a Planeswalker, now it is time to face a greater challenge and challenge your friends--and yourself--in the ultimate battle of wits. 
 

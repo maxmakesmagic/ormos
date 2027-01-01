@@ -60,7 +60,11 @@ archive_source:
   sha256: 9fb280a3b692f673105b2042d02ad69d9e26592f5c7bf7e5c193c9b0abb9ded6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When *Planechase* (2012 Edition) comes out on June 1, there are going to be special release events. And those release events are going to have a special promo card that's not included in any of the four *Planechase* (2012 Edition) decks.
+
+</div>
 
 And the promo card looks like this:
 

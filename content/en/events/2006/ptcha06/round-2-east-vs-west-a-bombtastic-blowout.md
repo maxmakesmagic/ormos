@@ -84,7 +84,11 @@ render_recovery:
   - Ribbons of Night
   occurrences: 36
 ---
+<div class="drop-cap">
+
 East vs. West. On one side, Kajiharu80, a squad of young Japanese talent. Tomohiro Kaji and Tomoharu Saito were formerly two-thirds of One Spin, a Top 4 squad from Pro Tour-Atlanta. Joining them as their third is the much-heralded Shouta Yasooka, tasked with the job of filling Kenji Tsumura's slot. On the other side is Southern Comfort, made up of three of the PT's most laid-back personalities - Sam Gomersall, Neil Reeves, and Mark Herberholz. Reeves has a Top 4 to his credit in Team Limited, and Herberholz was the winner of the last constructed Pro Tour in Honolulu, so this should be quite a battle.  
+
+</div>
   
 
 <table id="generic_table"><tbody><tr><td>Kajiharu80</td><td>Southern Comfort</td></tr><tr><td>Kaji: Blue-black-green fatty control</td><td>Herberholz: 5-color fatty control</td></tr><tr><td>Yasooka: Blue-white-black Arbiter control</td><td>Reeves: Blue-white-red Firemane control</td></tr><tr><td>Saito: Black-white-red burn and beats</td><td>Gomersall: Orzhov aggro-discard</td></tr></tbody></table>

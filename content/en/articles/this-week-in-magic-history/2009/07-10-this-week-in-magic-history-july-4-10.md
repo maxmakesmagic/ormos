@@ -243,7 +243,11 @@ render_recovery:
 
 ![Nicolai Herzog](https://i.ormos.uk/5d/f2/5df222e2efbc70514fe6789c16621c843246431f7115469f672c5c76c10ceab0.jpg "Nicolai Herzog")
 
+<div class="drop-cap">
+
 This Top 8 had two Norwegians: Sigurd Eskeland and Nicolai Herzog. Both were veterans of the game: Sigurd with a Pro Tour title and Nicolai a former European champion. While the rest of the players did their best to slow them down, no one could stop Nicolai Herzog. In the end, what goes around comes around. Norway had had enough. They wanted the title back. So Nicolai Herzog became the first and last two-time continental champion. Four years later, he would enter the [Pro Tour Hall of Game](/en/articles/event-coverage/undated/nicolai-herzog-magic-pro-tour-hall-of-fame).
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <h3>Top 8 Final Standing</h3>&#10;      <table>&#10;        <tbody><tr>&#10;          <td> 1.  <b>Nicolai Herzog</b> (Norway)</td>&#10;          <td>$15,000</td>&#10;        </tr>&#10;        <tr>&#10;          <td> 2.  <b>Pierre Malherbaud</b> (France)</td>&#10;          <td>$7,500</td>&#10;        </tr>&#10;        <tr>&#10;          <td> 3.  <b>Jussi Salovaara</b> (Finland)</td>&#10;          <td>$5,500</td>&#10;        </tr>&#10;        <tr>&#10;          <td> 4.  <b>Sigurd Eskeland</b> (Norway)</td>&#10;          <td>$4,500</td>&#10;        </tr>&#10;        <tr>&#10;          <td> 5.  <b>Gabriel Nassif</b> (France)</td>&#10;          <td>$3,000</td>&#10;        </tr>&#10;        <tr>&#10;          <td> 6.  <b>Stuart Wright</b> (England)</td>&#10;          <td>$2,500</td>&#10;        </tr>&#10;        <tr>&#10;          <td> 7.  <b>Thomas Shaw</b> (France)</td>&#10;          <td>$2,000</td>&#10;        </tr>&#10;        <tr>&#10;          <td> 8.  <b>Borut Todorovic</b> (Slovenia)</td>&#10;          <td>$1,500</td>&#10;        </tr>&#10;      </tbody></table>&#10;      <p>(Click <a href="/en/events/2003/euro03/2003-european-championship-final-standings">here</a> for complete final standings)</p>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

@@ -217,7 +217,11 @@ render_recovery:
   - Shadow of Doubt
   occurrences: 248
 ---
+<div class="drop-cap">
+
 Welcome to my second go-round for The Past Returns Week. I have written more columns for this site than anyone else, so it only fair that I get to go twice. This week I am returning, as close to live and direct as this column ever gets, from Paris, France at the conclusion of Day One of the [2006 **Magic: The Gathering** World Championships](/en/events/2006/worlds06/mihara-dutch-crowned-world-champions) to break down the results from the Standard format at the conclusion of six rounds of play. Not only will I be bringing you the freshest decklists straight from the oven, but I will be stacking them on top of each other – in old SWS fashion – taking them from first to worst. 
+
+</div>
 
 ![](https://i.ormos.uk/e3/64/e364c1e23432ab33467c99a7165f1e81fa8e6c7e3d9efef619bc0f314a4596a2.jpg)
 

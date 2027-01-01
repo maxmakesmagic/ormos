@@ -92,7 +92,11 @@ archive_source:
   sha256: 6cef8f899080095df51832be21178910d911bc5598cfd7a78125ab8a12c397aa
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I'm back this week with more questions on *Guildpact*. I thought I could get another 20, but so many of the ones that were asked were very similar to the ones I answered in my column two weeks ago, so I just have ten this time.
+
+</div>
 
 First, though, I want to address another misconception about development. People generally accept that the earliest *Magic* developers — those that let [Black Lotus](https://web.archive.org/web/20060210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus), [Ancestral Recall](https://web.archive.org/web/20060210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall), and [Mind Twist](https://web.archive.org/web/20060210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Twist) be printed in the same set with [Deathlace](https://web.archive.org/web/20060210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathlace) and [Pearled Unicorn](https://web.archive.org/web/20060210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pearled+Unicorn) — didn't have firm grasp on power level, so those transgressions were okay (and even good for the game). Similarly, there is an attitude that the development during the Urza's block was also very flawed, and that measures have been put into place to make sure we don't make ridiculous sets like that again (and such measures are in place). But I think that there is a feeling that now that R&D is full of veteran developers with years of Pro Tour experience that we should understand how to cost every single card such that it could be played in Constructed. I mean, how can we seriously think [Frazzle](https://web.archive.org/web/20060210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frazzle) should cost 3U? We must not know what we're doing.
 

@@ -746,7 +746,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Hello, hello!
+
+</div>
 
 Last week, everyone's favorite Serious Fun author and **magicthegathering.com** editor, [Kelly Digges](https://web.archive.org/web/20120128062700/http://www.wizards.com/magic/magazine/archive.aspx?author=kelly%20digges), asked me to write this week's column, and let me know the theme of the week was Esper.
 

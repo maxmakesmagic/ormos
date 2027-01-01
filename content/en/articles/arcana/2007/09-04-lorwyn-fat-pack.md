@@ -70,7 +70,11 @@ archive_source:
   sha256: f7a82d953264cb9e058a667e2ae5326a9280452448f954cca0390531fa43dbf2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *Lorwyn* is just around the corner! So naturally, you're planning to buy as much as you can as soon as you can (which would be at the [Release Tournaments](https://web.archive.org/web/20070904000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/releases) over the weekend of October 12-14), right?
+
+</div>
 
 Well, where do you think you're going to put all those delicious cards? You can't just carry them around loose in your pockets, you know. That'd be messy, and it would keep your pockets from carrying other things, like delicious candy.
 

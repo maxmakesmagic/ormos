@@ -124,7 +124,11 @@ render_recovery:
   - Vessel of Endless Rest
   occurrences: 60
 ---
+<div class="drop-cap">
+
 One of the things I love about a new set are the various set reviews. I flip from one to the next, getting a sense of what each player likes about the new set. Some look at *Dragon's Maze* cards from a Limited perspective, determining how the cards stack up against each other and where they might pick a particular card in drafts. Some look at the Constructed formats. "This card is amazing in Modern!" "This card has implications for the Legacy format." "This card will be a bomb in Standard!" 
+
+</div>
 
 There aren't many of us who do the same for the various multiplayer formats. There are some of us out there, but even then, most are focused on Commander. I look at cards through a sixty-card multiplayer-format lens. And none of this 40 life stuff. Get your defenses up fast; 20 life is all you get!
 

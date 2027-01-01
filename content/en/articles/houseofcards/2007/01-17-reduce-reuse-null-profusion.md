@@ -767,7 +767,11 @@ render_recovery:
 
 ![Cry_of_Contrition](https://i.ormos.uk/a8/44/a844e6eb7867c3fb80ee94c4374503398d9408085fe94b54ce420e612db2cb3d.jpg)
 
+<div class="drop-cap">
+
 Hello everybody! Welcome to House of Cards. Before I get to the business at hand, I'd like to issue a heartfelt cry of contrition. Four of them, in fact.
+
+</div>
 
 Apology 1: [Last week](/en/articles/houseofcards/2007/01-10-wash-rinse-retether), I hinted that Aaron Forsythe would be previewing a purple Horseshoe Crab. This couldn't be further from the truth. In reality, even on such a chaotic plane as this one, Aaron [previewed a much cooler card](/en/articles/latestdevelopments/2007/01-12-a-trip-to-the-library): Magus of the Library. (Apology 1a: I'm extra sorry to the Horseshoe and/or Crab lovers for getting your hopes up.) 
 

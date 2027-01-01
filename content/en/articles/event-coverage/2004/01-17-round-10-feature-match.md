@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/ea/57/ea57dc4074266c81e72346fe9caf2911ff2e5f9dc9933c3090b2c09b672eb49b.jpg)
 
+<div class="drop-cap">
+
 Mark Zajdner proclaimed himself a casualty of the CMU/TOGIT themed round of features. While Andrew Cuneo is not the most well known member of the powerhouse American team but he is one of the original core members going back to the days of Alpha. He is also one of the most highly regarded deck builders by Pros in the know.
+
+</div>
 
 Quietly his blue-white Mind's Desire deck has been tearing up the PTQ circuit and has qualified a handful of players. Andrew had fallen away from the game but since winning the online qualifier for Worlds last year he has been seen on the Tour with more frequency than in years past.
 

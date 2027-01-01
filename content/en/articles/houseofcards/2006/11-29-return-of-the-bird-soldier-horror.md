@@ -785,7 +785,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I know, I know... *Where's Gottlieb?!?*
+
+</div>
 
 <figure class="card-frame"><a><img alt="Possessed Aven" src="https://i.ormos.uk/ff/d9/ffd9b2c61e724abd387f5d44dd47b0187ed1ecceecb13f20223b711cad26366c.jpg"></a></figure>
 

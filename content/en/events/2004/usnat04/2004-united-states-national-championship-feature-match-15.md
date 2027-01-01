@@ -71,7 +71,13 @@ render_recovery:
   - Sundering Titan
   occurrences: 64
 ---
-![Craig Krempels](https://i.ormos.uk/53/d9/53d9895f5902cd44dc5577a18dcb3a5e02cc7df9ae347ac27b8909cc5fa5c76b.jpg "Craig Krempels") Craig and Alex both played Elf and Nail during the Constructed portion of US Nationals so this quarterfinal match was an almost complete mirror match. However, one of the key differences that Craig's deck had was the presence of Triskelion. The Triskelion would allow him to fire down Alex's Symbiotes and then his Wood Elves. Craig's recent successes include a 2nd place finish in Grand Prix Columbus and a 9th place finish in Pro Tour Yokohama. Alex placed in 19th a month ago at Pro Tour San Diego and last year at Nationals finished in 19th place.
+![Craig Krempels](https://i.ormos.uk/53/d9/53d9895f5902cd44dc5577a18dcb3a5e02cc7df9ae347ac27b8909cc5fa5c76b.jpg "Craig Krempels")
+
+<div class="drop-cap">
+
+Craig and Alex both played Elf and Nail during the Constructed portion of US Nationals so this quarterfinal match was an almost complete mirror match. However, one of the key differences that Craig's deck had was the presence of Triskelion. The Triskelion would allow him to fire down Alex's Symbiotes and then his Wood Elves. Craig's recent successes include a 2nd place finish in Grand Prix Columbus and a 9th place finish in Pro Tour Yokohama. Alex placed in 19th a month ago at Pro Tour San Diego and last year at Nationals finished in 19th place.
+
+</div>
 
 ### Game 1
 

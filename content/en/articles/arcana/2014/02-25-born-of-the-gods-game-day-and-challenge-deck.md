@@ -76,7 +76,11 @@ archive_source:
   sha256: 258744cd0de417125b95780f771ac0df62cda6a144eac1b66fbe118a39a19791
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This weekend, stores across the globe are running *Born of the Gods* Game Day, a day-long Standard tournament. They are also running the sixth quest in the Hero's Path, with the Battle the Horde Challenge Deck. 
+
+</div>
 
 ### Game Day Tournament
 

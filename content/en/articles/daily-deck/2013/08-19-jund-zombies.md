@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The [World **Magic** Cup](/en/events/2013/wmc13/levy-du-soleil-en-france) was quite the source of interesting Standard decks, including this one. I got to watch Chile's Felipe Tapia Becerra dismantle a RWU control deck in one of the rounds, and followed Chile's progress through the rest of the event, where they finished in the [Top 16](/en/events/2013/wmc13/top-16-standard-decklists). Felipe then followed that up by finishing 2nd at [Grand Prix Warsaw](/en/events/2013/gpwar13/wenzel-wins-in-warsaw) just a week later! 
+
+</div>
 
 Jund aggro isn't a new strategy, and neither is Zombies, but I haven't seen them combined for a while now. The core of the deck is its removal-resistant threats, the unholy trio of [Geralf's Messenger](https://web.archive.org/web/20130819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geralf%27s+Messenger), [Lotleth Troll](https://web.archive.org/web/20130819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotleth+Troll), and [Falkenrath Aristocrat](https://web.archive.org/web/20130819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Falkenrath+Aristocrat). None of them care in the slightest about [Supreme Verdict](https://web.archive.org/web/20130819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict), and all of them happen to dodge the vast majority of removal spells in the format. 
 

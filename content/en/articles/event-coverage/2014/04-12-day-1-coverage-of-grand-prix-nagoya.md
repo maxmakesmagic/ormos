@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gpnag14/king_of_hill.jpg)
 
+<div class="drop-cap">
+
 From a field of 1786 there remain only 215. *Theros* / *Born of the Gods* Sealed Deck is a format that allows no room for stumbles and those that have crossed the threshold are breathing a sigh of relief. Six players ended the day with perfect 9-0 records: Takatoshi Satou, Masaki Sugai, Koichi Arita, Yuuki Ichikawa, Ryousuke Kasuga, and Chang-Hoi Kim. A half-step behind them is our King of the Hill, Kalim Oldzey, who seized the table in round seven and held it until the end of day. He'll face stiff competition as we shift into Draft for Day 2.
+
+</div>
 
 In fact, only three of the six Top 25 Ranked Players managed to make it to the draft tables, and all with the minimum 7-2 record: Pro Tour *Theros* Top 8'er Kentarou Yamamoto (25), Grand Prix Beijin Champion Yuuya Watanabe (8), and Pro Tour *Born of the Gods* Top 4'er Shi-Tian Lee (15). They'll need to sweep their drafts if they want a shot at the trophy. Will they, or will a pro like Ken Yukuhiro or Tzu-Ching Kuo shake up the rankings? Will an amateur catch lightning in a bottle and take home the glory? Tune in tomorrow to find out!
 

@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I can't recall ever seeing [Doran, the Siege Tower](https://web.archive.org/web/20131022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doran%2C+the+Siege+Tower) and [Geist of Saint Traft](https://web.archive.org/web/20131022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft) join forces, although it makes some amount of sense. Disregarding the casting costs, because that's what this deck does, the two cards do work toward the same plan. They both hit harder than a three-cost spell has any right to, and they both are very resistant to removal. Geist is worse against opposing creatures, and Doran is worse against opposing spells, with a slight advantage going to Geist because of the evasion. 
+
+</div>
 
 ![Doran, the Siege Tower](https://i.ormos.uk/e8/6f/e86f54cff775d422e02c72b195d24d7e51450a5db74fc771eb28c48025acb7bf.jpg)
 

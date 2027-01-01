@@ -98,7 +98,11 @@ render_recovery:
   - Sift Through Sands
   occurrences: 83
 ---
+<div class="drop-cap">
+
 Being undefeated after Day 1 is an incredible feeling but it brings with it an equal amount of pressure; suddenly, making Top 8 is no longer a dream, it's *expected*. No one wants to fall from first place to something below the magical eighth. There's an immeasurable sense of relief that comes with winning the match to clinch your Top 8 berth. And no one wanted that feeling more at this point than Anton Jonsson, who had fallen to 10-2 after a 9-0 run to start the tournament.
+
+</div>
 
 When asked about his fifth draft deck, he was all business:
 

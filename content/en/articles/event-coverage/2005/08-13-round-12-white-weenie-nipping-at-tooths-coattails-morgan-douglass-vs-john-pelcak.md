@@ -44,7 +44,11 @@ archive_source:
   sha256: b79b5258d919493a2aa937eb1367a2da537282d2f36ef2f7cffacda4369ecb9f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 John Pelcak is a member of Taking Back Sunday and one of the leaders of a group of bearl-y Minnesota players that includes Gerry Thompson and what I'm told are hundreds, or perhaps thousands, of barns. He made his first break into stardom as one of Tim Aten's "children" on :B, the team that finished 7th at Pro Tour-Seattle and who later won Grand Prix-Chicago. Pelcak also has posted a string of Grand Prix Top 16 finishes, but has yet to make a solo appearance in a Top 8.
+
+</div>
 
 ![](https://i.ormos.uk/47/e7/47e76e3aa34d5d94642262b9bca2efde9c1104d87eddb77a71271a191ccfbff9.jpg)*John Pelcak was one of many players running Tooth and Nail*
 

@@ -88,7 +88,11 @@ archive_source:
   sha256: 12633ca17cf26073d6843682a95579f3888bbe2344961ec63760fb22b7104dc8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It is Rakdos week – finally. You know, this is the sort of treatment I would have expected for the Gruul. But the Rakdos? They're so much fun—it seems like we would have put the spotlight on them a lot sooner. Oh yeah, nobody thinks they're the hoot that they really are. In fact, not only have the **magicthegathering.com** brass misread the Demon Cult, but the entire city of Ravnica does as well. There are a few, a special few like us, who can see beyond the façade of littered corpses and free-flowing blood to what the Rakdos really are; a bunch of fun-lovin' peeps.
+
+</div>
 
 ![Rakdos_Carnarium](https://i.ormos.uk/8d/79/8d790d6450305ebdfface7c009bdf95e3274a60e05204cd3e2f476ec9bfffef7.jpg)
 

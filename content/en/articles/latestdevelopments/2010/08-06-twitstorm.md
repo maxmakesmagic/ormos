@@ -89,7 +89,11 @@ render_recovery:
   - Swamp
   occurrences: 18
 ---
+<div class="drop-cap">
+
 On Monday while I was eating lunch, I tweeted this:
+
+</div>
 
 > ![](https://i.ormos.uk/22/25/22255541996d42c0d92a8649a50f2319a1f5f5e99e655f6b26546a188adea7e9.jpg)
 > 

@@ -60,7 +60,11 @@ archive_source:
   sha256: a29091443a80c9f62ead5e01ce7e82e97b82bb9a6075d01e085232a0df486216
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let Richard Hagon be your guide through [Pro Tour–Austin](/en/events/2009/ptaus09/kibler-completes-comeback-with-austin-victory), the third Pro Tour of the 2009 season. If you're not a regular reader of event coverage, this is a great starting place to learn the top players and storylines that have shaped this season. With exclusive player interviews, analysis of deckbuilding strategies, explanations of formats and the PT season, and much more, it's a cornucopia of information. 
+
+</div>
 
 **PRO TOUR–AUSTIN** 
 

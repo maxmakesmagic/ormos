@@ -67,7 +67,11 @@ archive_source:
   sha256: e34ad1d9d1323de1ea53eacff382f1bdb7622b2b1367117dc7e68708010a5331
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you're looking for a top Standard deck, Decks of the Week is the place for you. National Qualifiers took place in North America last weekend and more than 40 locations have submitted their Top 8 decks. You still have time to find the right Standard deck for you to take to [*Rise of the Eldrazi* Game Day](https://web.archive.org/web/20100520000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/gameday-facts) or [Grand Prix–Washington D.C.](https://web.archive.org/web/20100520000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/washingtondc10) this weekend, so get clicking!
+
+</div>
 
 *   **Pro Tour–Amsterdam Qualifier (Standard)**
 

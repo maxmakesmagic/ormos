@@ -60,7 +60,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/97/83/9783a5991f6b31f5d176b9c148dd9eab7bd32aa180f47e2e66d172400fad20e4.jpg)
 
+<div class="drop-cap">
+
 Wow. So these 4,300 players have been winnowed down greatly—to 443 to be exact. It was a long haul, broken into three separate flights, even into separate halls, but the first day of Grand Prix Richmond is in the books! Tomorrow the groups combine and the best of the best will converge for six more rounds of Modern goodness before cutting to the Top 8.
+
+</div>
 
 Sitting atop the standings are Ben Friedman, Andrew Calderon, Noah Walker, Zach Jesse, Jonathon Chappell, Patrick Dickmann, Daryl Ayers, Ian Ayal, Mario Martinez, Jeff Folinus, and William Aitken. They are all undefeated (and true undefeated, none of that 8-0-1 horse-hockey).
 

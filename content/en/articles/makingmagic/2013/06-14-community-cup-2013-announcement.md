@@ -76,7 +76,11 @@ render_recovery:
   - Mulldrifter
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Throughout the five-year history of the **Magic Online** Community Cup, the event has served as an annual smorgasbord of agony and defeat for Wizards of the Coast. Each year, Wizards has asked the members of the **Magic Online** community to nominate their ideal champions to come visit our corporate HQ and play a few friendly matches, and each year a new Community Team would assemble and demolish any and all opposition we put forward to stop them. 
+
+</div>
 
 Last year, however, that reign of glory was put to an end. The Wizards Team struck back:
 

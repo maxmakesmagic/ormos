@@ -76,7 +76,11 @@ archive_source:
   sha256: 718e9be4a4e19aa5e20896fe2d1b99d2d6e1269332fa06d20abc927f40ef6313
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Of all the enemy color combinations, black-green is probably my favorite. Part of this is because it's easy for a player like me to get behind the flavor. Green is about life and black is about death. That sounds pretty far apart, but there's a natural cycle most people understand that connects the two: things that live eventually die, and feed the next cycle of life. 
+
+</div>
 
 In fact, the word "cycle" pretty much says it all. Do such enemy-pair cycles exist that can connect, say, blue and red, or white and black? Eh, maybe we could pop one or two graceful thoughts on the message boards, if we tried. But these would not be as intuitive to most people.
 

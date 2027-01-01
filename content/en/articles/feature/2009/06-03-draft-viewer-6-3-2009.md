@@ -52,7 +52,11 @@ archive_source:
   sha256: 7d26354351c5edcb9b7624a626143f8f48ca43cf56181af32fd8cde9f0f486ba
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to the Draft Viewer! The *Shards of Alara-Conflux-Alara Reborn* drafts are going, and we've got one for you. Enjoy!
+
+</div>
 
 [![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/activity/203_ss.jpg)](https://web.archive.org/web/20090603000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=acr365309)
 

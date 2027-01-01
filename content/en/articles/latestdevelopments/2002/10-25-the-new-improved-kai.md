@@ -99,7 +99,13 @@ render_recovery:
   - latestdevelopments@wizards.com
   occurrences: 1
 ---
-![Magic Online Grinning Demon](https://i.ormos.uk/14/ec/14ecc9207eba16e2cec7abbe5a8159d03e5d20215ade89487b6d9570bb860fdb.jpg) First, I want to follow up on an article I wrote a few weeks ago about the impending release of *Onslaught* on ***Magic** Online*. The Invitational helped us find three tiny bugs in *Onslaught* cards, which we’ll have no trouble fixing in the next week and everything will be ready to go on November 1st. *Onslaught* product will go on sale in the company store on Friday, November 1st and will be immediately legal in the casual play rooms.
+![Magic Online Grinning Demon](https://i.ormos.uk/14/ec/14ecc9207eba16e2cec7abbe5a8159d03e5d20215ade89487b6d9570bb860fdb.jpg)
+
+<div class="drop-cap">
+
+First, I want to follow up on an article I wrote a few weeks ago about the impending release of *Onslaught* on ***Magic** Online*. The Invitational helped us find three tiny bugs in *Onslaught* cards, which we’ll have no trouble fixing in the next week and everything will be ready to go on November 1st. *Onslaught* product will go on sale in the company store on Friday, November 1st and will be immediately legal in the casual play rooms.
+
+</div>
 
 For those of you interested in ***Magic** Online* tournament play with *Onslaught*, we’re going to have special “release events” in the Premier Events room starting Sunday, November 3rd at noon Pacific time (3pm Eastern). These will be sealed deck tournaments and a new one will start up every three hours until Monday night. We will also turn on the 8-man draft queues at noon Pacific on Sunday the 3rd.
 

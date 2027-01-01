@@ -99,7 +99,11 @@ associated_pages:
 - path: /en/articles/makingmagic/2007/02-26-nights-of-the-round-table-arabian-nights
   label: Click here to see that glimpse.
 ---
+<div class="drop-cap">
+
 Welcome to What If… Week! In honor of the alternate reality craziness that is *Planar Chaos*, we've decided to have a theme week all about alternate realities. Not one alternate reality mind you, but every column this week will be exploring a different what if scenario. And for each one, the author was allowed to pick the what if situation he wanted. 
+
+</div>
 
 As a Monday columnist I get the chance to start this ball rolling, so let me begin by telling you my what if:
 

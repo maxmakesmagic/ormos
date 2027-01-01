@@ -76,7 +76,11 @@ archive_source:
   sha256: 24d946b4f265b1d8c08069338cc70ce9d1f941394c27720c9e567055c3705010
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *Wren's Run Packmaster*.
+
+</div>
 
 Sounds like a tongue twister, doesn't it? Go on. Say it four times fast. Oh, you did say it fast?
 

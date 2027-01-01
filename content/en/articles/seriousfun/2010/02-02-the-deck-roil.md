@@ -87,7 +87,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/e1/aa/e1aadb4947c431671bbc72e2b8fa142dca146fd3fbc8fc5b32f49535aeb83368.jpg)
 
+<div class="drop-cap">
+
 Welcome to the post-*Worldwake* world! While the handy [Gatherer](https://web.archive.org/web/20100202000000/http://gatherer.wizards.com/) was updated right before the Prerelease events it won't be until this weekend that you can buy fresh, crisp booster packs to fill your heart's desire for new cards. Of course boosters are just one way to get into the latest (and greatest?) set; single cards are one of the biggest drivers of deliciously new creations. You know how I love [delicious, nutritious fatties](https://web.archive.org/web/20100202000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/74) so it's no surprise that there's a lot for me to love in *Worldwake*.
+
+</div>
 
 Your mileage may vary, of course, as every card has its fans but I'm fairly limited in space here. I've already covered [Novablast Wurm](https://web.archive.org/web/20100202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Novablast+Wurm) and [Butcher of Malakir](https://web.archive.org/web/20100202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+Malakir) and I don't presume to have come up with anything brilliantly new for either of those awesome cards, but there was one more fatty that made me utterly and completely thrilled to see: [Terastodon](https://web.archive.org/web/20100202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terastodon). I'm an [EDH](https://web.archive.org/web/20100202000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/13) fanatic and I'm just going to get my need to talk about it out of the way first.
 

@@ -82,7 +82,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/46/f3/46f3a6bcbc1f936d067fc05d5fe50d2bbec0a089fda2b35f78efcc94e67a906b.jpg)
 
+<div class="drop-cap">
+
 I don't know about you guys, but I just cannot figure out how Drew Lachey and the clod-foot Jerry Rice defeated the powerhouse that is Stacy Keibler on Dancing With The Stars. Drew Lachey is a 2/2 weenie at best, and Jerry Rice is like [Shivan Dragon](https://web.archive.org/web/20060322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon)\- dominant in the old days, but who really plays with him now? If you really think about it, Stacy's legs are a good 4/4 each, and that doesn't even count the built-in [Control Magic](https://web.archive.org/web/20060322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Control+Magic) each one has when they move. But, even with all that power, the Kieblerdrix was defeated.
+
+</div>
 
 How was this possible? Was the fix in? However this travesty went down, I was befuddled. And I was similarly befuddled when I saw some of the results from MTG.com's [Legends Brackets](https://web.archive.org/web/20060322000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/youdecide_legendsbracket.asp). There were matchups that I was certain would go one way, but ended up going the other. Could it be that the same bunch of misguided fans cast their votes for both Jerry Rice *and* [Meloku the Clouded Mirror](https://web.archive.org/web/20060322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meloku+the+Clouded+Mirror)? Are all the dog lovers out there voting for Drew Lachey *and* [Tolsimir Wolfblood](https://web.archive.org/web/20060322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolsimir+Wolfblood)?
 

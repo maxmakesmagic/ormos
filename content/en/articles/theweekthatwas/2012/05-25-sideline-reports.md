@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 4aee987675ee51efacf5a485003695ab95b980602ead4b855ee7992f569a9d06
 ---
+<div class="drop-cap">
+
 Every **Magic** player with even a shimmer of competitive fire has at one point or another fantasized about playing in the finals of the Pro Tour. When the jagged edges of reality begin to poke into that fantasy you realize how much has to happen for you to get there. First of all, you need to qualify—something hundreds of other people in your area are also gunning for every Saturday. Then, metaphorical blue envelope in literal hand, you need to find a team of like-minded and motivated players to work with. With new cards coming out just weeks before the event, you and your team have to not only find a deck but accurately gauge what everyone else is going to be playing. And then... assuming you have qualified, you have found the right team, and your team has found the right deck, it needs to be your turn.
+
+</div>
 
 ![](https://i.ormos.uk/af/98/af98bfa27d55c4c82c3c1ceca1d8078872a6d4702836983c6f03897b9c1a6cc6.jpg)
 

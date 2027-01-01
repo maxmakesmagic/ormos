@@ -43,7 +43,11 @@ archive_source:
   sha256: 137aea97ab34bd58089364497ba4f2382bcf8b5d043ed35b8f94665558f25173
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Craig Krempels and Antonino De Rosa used to be teammates on the now-defunct TOGIT team. The are still reasonably good friends, but here they are pitted against each other after sitting next to each other at Pod 1 for the final draft of the weekend. In terms of deck advantage, De Rosa has a clear lead since he swiped all of the good white cards in *Betrayers of Kamigawa* before Craig could get his hands on them and paired those with a series of strong blue cards to boot. Craig's deck just did not come together in the draft, and while his deck is okay, nobody who knew what they were doing would ever mistake it for "good."
+
+</div>
 
 ![](https://i.ormos.uk/92/57/9257dcdf8e34754d6ff326c95d28c818a3eeb835d6e4fc6411139c515f374006.jpg)*De Rosa aced Krempels out of white in the draft.*
 

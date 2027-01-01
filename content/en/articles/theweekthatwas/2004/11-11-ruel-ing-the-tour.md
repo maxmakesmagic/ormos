@@ -311,7 +311,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Olivier Ruel has been playing **Magic** for a long time. At one time he was considered among the best French players in that country‘s emerging **Magic** scene. He and his brother Antoine first came to the public's attention during the 1999-00 season when they (along with teammate Florent Jeudon) formed Black Ops and won Grand Prix-Cannes. 
+
+</div>
 
 <table><tbody><tr><td><img src="http://www.wizards.com/global/images/mtgcom_daily_bd149_picMain_en.jpg"><br><i>Olivier Ruel plays to the camera in Columbus.</i></td>&#10;</tr>&#10;</tbody></table>
 

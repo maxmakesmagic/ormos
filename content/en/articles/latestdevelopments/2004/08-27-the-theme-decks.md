@@ -91,7 +91,11 @@ render_recovery:
   - my mailbox
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Since there is no theme this week on the website, I figured I'd talk about something else with a theme: theme decks. You know, those decks that come out with every set and have funny little names like "Master Blaster" and "Wicked Big." One question that shows up in my mailbox every now and then is, “Why are the theme decks so bad?!”
+
+</div>
 
 What are you talking about?
 

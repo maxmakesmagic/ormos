@@ -61,7 +61,11 @@ render_recovery: []
 ---
 *This article originally ran October 26, 2007*
 
+<div class="drop-cap">
+
 This week's desktop wallpaper features the five *Lorwyn* Planeswalkers, by Aleksi Briclot. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/cd/91/cd91ece7f0c99a3ffe75c93bcb2a6844b2ce58907f4d5c511fa8dbb017184849.jpg)
 

@@ -72,7 +72,11 @@ render_recovery: []
 
 [Download **Magic Online**](/en/articles/magiconline/2011/10-17-download-magic-online)
 
+<div class="drop-cap">
+
 This past weekend, the Community Team sought sweet revenge in the 2013 Community Cup, and they claimed it from the reigning Wizards Team, beating them with a score of 233 to 201 and claiming the 2013 Erik "Hamtastic" Friborg Memorial Trophy ([learn more about Erik "Hamtastic" Friborg](/en/articles/feature/2011/04-06-goodbye)).
+
+</div>
 
 <table><thead><tr><th>The Community Team</th>&#10;			<th>The Wizards Team</th>&#10;		</tr></thead><tbody><tr><td>Tom Delia<br>&#10;			Melissa DeTora<br>&#10;			Reid Duke<br>&#10;			Kenji Egashira<br>&#10;			Michael Jacob<br>&#10;			Keya Saleh<br>&#10;			Jan van der Vegt<br>&#10;			Matthew Watkins</td>&#10;			<td>Brian Clinton<br>&#10;			Aaron Forsythe<br>&#10;			Sean Gibbons<br>&#10;			Dave Humpherys<br>&#10;			Alexis Janson<br>&#10;			Ryan Spain<br>&#10;			Sam Stoddard<br>&#10;			Mike Turian<br>&#10;			Worth Wollpert</td>&#10;		</tr></tbody></table>
 

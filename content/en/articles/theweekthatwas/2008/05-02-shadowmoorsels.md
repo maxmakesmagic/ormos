@@ -92,7 +92,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I don't know about the rest of you, but I am ready to read about some **Magic**. I am looking forward to seeing the coverage from Brussels as the best players in the World put the newest set through it paces in a Limited Grand Prix, as well as hear stories from [Launch Parties and Release Events](https://web.archive.org/web/20080502000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/releases) around the globe. 
+
+</div>
 
 This Grand Prix offers invitations to Pro Tour–Berlin—interestingly, Berlin will be a Constructed event, but Brussels is the first of multiple Grand Prix tournaments this year that have their formats untethered to the Pro Tour they are feeding. It is not unusual to see a Standard Grand Prix during Extended season or the occasional Legacy event during Block season, but the card minimums usually remain the same—60-card Grand Prix events for 60-card Pro Tours. 
 

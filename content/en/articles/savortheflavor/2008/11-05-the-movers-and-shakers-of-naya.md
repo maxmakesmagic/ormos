@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 90797ce2fd5ef51401372d3e034eb9b4f34541b226e7fe35b30e9b9c5de19092
 ---
+<div class="drop-cap">
+
 Why am I happy it's Naya Week? I'll tell you.
+
+</div>
 
 Because my column falls on Wednesday, and this Wednesday is the sigh of relief day. Because we in the States finally have a day to relax. Barring some kind of lawsuit shenanigans, America's next president has been elected. At this writing I don't know who it is, and I hope it's my guy (and no political flaming in the boards thread, please!). But either way, I'm glad it's over and done with, so I can get my brains shipped back off to Alara. Via priority interplanar mail.
 

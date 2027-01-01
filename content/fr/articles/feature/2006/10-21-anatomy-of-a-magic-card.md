@@ -186,7 +186,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Rebonjour les amis. [L'article de la dernière fois](/en/articles/academy/2006/07-15-instant-gratification) était un petit avant-goût du style de sujets que nous allons traiter dans les semaines et les mois à venir. Cependant, ici, nous allons procéder à un petit retour en arrière pour vous proposer une étude en profondeur de tous les renseignements qu'on peut trouver sur une carte **Magic**. Toute l'info rassemblée sur ce petit bout de carton peut paraître de prime abord un peu intimidante, surtout en ce qui concerne les cartes les plus compliquées, mais une petite visite guidée des parties importantes devrait vous faciliter l'entrée dans le jeu.
+
+</div>
 
 ### ![](https://i.ormos.uk/24/00/2400a0777a8dc34f25363607c2d3b7223cd8a90b182aba487713c4b8e7d928a4.jpg)Nom
 

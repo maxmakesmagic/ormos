@@ -89,7 +89,11 @@ Raymond Tan
 
   
 
+<div class="drop-cap">
+
 Imagine it's your first Pro Tour. You've qualified thanks to what our media guide calls a "bonkers Grand Prix win rate" of 76.5 percent, mostly on the back of your Grand Prix win mere months ago. Now imagine you're 10-2 with just a few rounds remaining at your debut Pro Tour, poised for a run at the Top 8 if you can just make it past the Face 2 Face team member sitting across from you in the feature match area. 
+
+</div>
 
 Tough to picture, right? That's because it's insane. 
 

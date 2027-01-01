@@ -568,7 +568,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 [Last week](/en/articles/singlecardstrategies/2004/07-21-furnace-of-rath) was Red Week at **magicthegathering.com**. I was so happy to have a whole week celebrating Red, I hoped I could extend the party just a little bit more by making last week's card the subject of a Reader Challenge. I was sure I was not the only player out there who really likes Red and I made a bet with myself that the challenge would go over well.
+
+</div>
 
 ![](https://i.ormos.uk/68/64/6864d508af37ffeb29183bb61fe2a353228e764778322ff8fa5d0bc708b9a6b1.jpg)
 

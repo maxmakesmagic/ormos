@@ -134,7 +134,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The legend of Darigaaz, the Igniter began long before his card was printed in *Invasion*, and his story continued throughout the *Invasion* block.
+
+</div>
 
 ![Darigaaz_the_Igniter_640](https://i.ormos.uk/f0/9a/f09a0820b50a59d45c75eed7569b6bcb56c3e92143691a3929c76622e2001319.jpg)  
 *Darigaaz, leader of the dragon nations of Shiv.*  

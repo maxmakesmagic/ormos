@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ## Previewing Heed the Mists
 
+<div class="drop-cap">
+
 It's always a bit of challenge to think about what to say in a preview article, especially when my column focuses on ***Magic** Online*. I asked Alan Comer and Rachel Reynolds, ***Magic** Online's* programmers, if there were any cool development stories to share about my preview card. Nope, they said, but there are apparently lots of interesting stories from *Betrayers* that will show up in future weeks. Until then, it's up to me and me alone to dive into the following card:
+
+</div>
 
 ![](https://i.ormos.uk/97/50/9750ae5d4dca03207e5898098affe1295f054c164b84eb34ab63356351c1f8a8.jpg)
 

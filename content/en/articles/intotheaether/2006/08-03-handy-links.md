@@ -646,7 +646,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 One project I had percolating for this column at some point this summer was to do what I was calling a “big links” piece, where I would compile a sort of “one-stop shop” of handy links for ***Magic** Online*-related stuff. Unfortunately my time writing this column is coming to an end and I'm not going to have time to do the full-blown version, but I did put together some handy links to reference material gathered in my column during my tenure. My goal was to make this a good page to bookmark to find ***Magic** Online* information; many of the linked articles also include further links to “drill down” for additional information. I was especially interested in compiling a list of the more useful “Tips and Tricks” over the past year or so.
+
+</div>
 
 **Casual/Player-Run Events**
 

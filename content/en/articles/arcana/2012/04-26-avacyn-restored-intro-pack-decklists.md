@@ -75,7 +75,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 When you go to the *Avacyn Restored* Prerelease this weekend (April 28-29, 2012), you won't be able to buy the Intro Packs yet. They go on sale along with the rest of the set on May 4. The MSRP is $12.99 for these sixty-card decks, which are designed to introduce beginning players to the new set. Each one comes with a booster pack of *Avacyn Restored*. And here's what's in them!
+
+</div>
 
 ### Angelic Might
 

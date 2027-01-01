@@ -68,7 +68,11 @@ archive_source:
   sha256: 3367d2dd969a7a261b22bbd3ebb8f0f2b06a1574cd86eca472a406c5008727fa
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Tribute Week! We have touched on the tribute mechanic a few times already, but this week we go deep. We are going to cover every single **Magic** card with tribute ever printed. That's right, [all eleven of them](https://web.archive.org/web/20140226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&set=+%5B%22Born+of+the+Gods%22%5D&text=+%5Btribute%5D). We are going to talk about how tribute works, its strengths and weaknesses, as well as what we can learn from the mechanic. 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/2014/li_wk08_288_cardart_shrikeharpy.jpg)
 

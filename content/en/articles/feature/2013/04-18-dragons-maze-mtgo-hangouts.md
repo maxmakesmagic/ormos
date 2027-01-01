@@ -60,7 +60,11 @@ archive_source:
   sha256: 6c2cc15e58211f7da64d71dc5be6cd9593c27ba342116b3e907ae843aedbff41
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Time to do some hanging out with people from Wizards! Next week we'll have not one, but two awesome opportunities for you to tune in and talk to people here!
+
+</div>
 
 ### Magic Online Q&A
 

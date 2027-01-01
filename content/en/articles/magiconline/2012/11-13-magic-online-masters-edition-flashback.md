@@ -68,7 +68,11 @@ archive_source:
   sha256: 8dee2e15eeea6dd08cddf0b3265d29fcf6fd4afb3269850f63bcbd8817130234
 render_recovery: []
 ---
+<div class="drop-cap">
+
 ### **Magic Online *Masters Edition* Flashback!**
+
+</div>
 
 With the holidays around the corner, family and friends in town, and the shopping extravaganza of Black Friday looming, it's the perfect time for an escape. Join us on **Magic Online** for a *Masters Edition* Flashback.
 

@@ -153,7 +153,11 @@ render_recovery:
   - Scourge of Numai
   occurrences: 154
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab. This week it's none other than Bloodthirst Week, seven (well, five) days dedicated to the little mechanic from *Guildpact* that could. As I've mentioned before, I love when mechanics from days past make a return leap into modern **Magic**, whether with a game-play twist or not. Bloodthirst in ***Magic** 2012* basically returns to its damage-dealing days from *Guildpact*, but this time with Vampires.
+
+</div>
 
 I wondered if any *Guildpact* cards with bloodthirst would make the leap to the big time, but as those cards were guild specific (Gruul smash!), they didn't exactly qualify for a core set. The closest parallel was Bloodrage Vampire, a color-shifted Bloodscale Prowler.
 

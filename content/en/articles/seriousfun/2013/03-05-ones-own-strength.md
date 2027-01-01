@@ -70,7 +70,11 @@ archive_source:
   sha256: a5b33e49a4ddff7561acd6d40e4542bd5d5936911facce2ba2b3061094696228
 render_recovery: []
 ---
+<div class="drop-cap">
+
 What does it mean to be a member of a guild? Are you fulfilling an identity, letting yourself become absorbed into the greater whole of your comrades? Are you aligning your goals for mutual gain, achieving personal belief as your carry others forward?
+
+</div>
 
 Guilds are about us doing what we want with other players who happen to want to do that, too.
 

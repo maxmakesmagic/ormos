@@ -103,7 +103,11 @@ render_recovery: []
 
 <h3 id="deck1"><img src="https://i.ormos.uk/9d/94/9d94409c18d24cef9dfef07a31ee9494de9bb761d51616e6bbb468fac713b085.jpg" alt="">Burning Sky</h3>
 
+<div class="drop-cap">
+
 The "Burning Sky" deck was constructed by the readers of **MagicTheGathering.com** through a series of online polls. The result of the "You Make the *Mirage* Theme Deck" campaign is a deck filled with deception, aggression, power, and guile. The forces of an angry earth are at your command.
+
+</div>
 
 The "Burning Sky" deck's wide range of Efreets, Djinns, and Elementals let you scorch clear the battlefield or simply fly above any defenders. Funnel red mana into [Wildfire Emissary](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildfire+Emissary) and [Pyric Salamander](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyric+Salamander) for maximum power. Sacrifice [Flame Elemental](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Elemental) to burn out a problematic creature on the other side of the table. Let Suq'Ata Firewalker deliver a precision 1-damage strike to any target, or have [Subterranean Spirit](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Subterranean+Spirit) zap everything (except itself) at once. Be careful, though—the Firewalker's ability won't protect it from [Subterranean Spirit](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Subterranean+Spirit)'s blast.
 
@@ -159,7 +163,11 @@ After you've played some games with the "Burning Sky" deck, you may want to alte
 
 <h3 id="deck2"><img src="https://i.ormos.uk/a5/6c/a56cbeafae5fa4cb6e97be2a375019350eca126e0011fa31d5d2b4f4237863a5.jpg" alt="">Jungle Jam</h3>
 
+<div class="drop-cap">
+
 Constructed by ***Magic** Online* tournament winner Markus Pettersson, the "Jungle Jam" deck lets you truly unleash your animal instincts. This aggressive deck can accumulate an unstoppable Griffin air force, aided by an array of angry animals on the ground. Bare your claws, growl, and attack!
+
+</div>
 
 Spend the first few turns of the game developing your mana. It's crucial that you get to the point where you can produce four mana as soon as possible. Thanks to the deck's numerous copies of [Rampant Growth](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth) and [Quirion Elves](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quirion+Elves), though, that might be as early as turn three. Then it's time to start building your flock.
 
@@ -218,7 +226,11 @@ After playing with the deck for a bit, you can take it in a few different direct
 
 <h3 id="deck3"><img src="https://i.ormos.uk/da/24/da2473c94011caa138a99ec716fdd7a09ee5f9b4f6fd388de770cbd328858bc5.jpg" alt="">Night Terrors</h3>
 
+<div class="drop-cap">
+
 Built by **MagicTheGathering.com** columnist Jay Moldenhauer-Salazar—with ample help from his readers—the "Night Terrors" deck ensures that the thing that goes bump in the night is you. Loaded with more creepy-crawlies than a haunted cemetery on Halloween, this deck is sure to give your opponent something to scream about.
+
+</div>
 
 At heart, the "Night Terrors" deck is a beatdown deck with some tricks up its sleeve. Your best course of action is to play out efficient attackers and, well, attack with them. The deck features two tremendously efficient flying creatures: [Skulking Ghost](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skulking+Ghost) is a 2-power creature with flying that costs only two mana, and [Feral Shadow](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Shadow) provides the same power and evasion for just one mana more. Neither creature is durable, but their goal is to damage your opponent in the early game—you'll have more devious tricks to pull later.
 
@@ -273,7 +285,11 @@ After creeping out your opponents with this deck, you might want to make it even
 
 <h3 id="deck4"><img src="https://i.ormos.uk/d2/4a/d24a661a0f6b0905a9bb1003f1945b03c112cf7c8a435227daec1a0cd12925ab.jpg" alt="">Ride Like the Wind</h3>
 
+<div class="drop-cap">
+
 If you like attacking, the "Ride Like the Wind" deck should make you very happy indeed. If you like watching your opponent cringe helplessly at your never-ending, unstoppable onslaught, then so much the better!
+
+</div>
 
 The "Ride Like the Wind" deck has a very simple plan: Step 1, play creatures. Step 2, attack with them. Step 3, see step 1. This deck takes full advantage of the flanking ability. Since that ability only works while the creatures that have it are attacking, it's best to keep them charging at your opponent.
 

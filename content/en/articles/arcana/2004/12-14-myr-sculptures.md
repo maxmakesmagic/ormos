@@ -52,7 +52,11 @@ archive_source:
   sha256: 61a063ea5658cff5bcce937e91812c4750a22d20b240261daf8d4d4e30605ac7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You know that the five [mana myr](https://web.archive.org/web/20041214000000/http://gatherer.wizards.com/default.asp?term=_myr&fields=%7Cname&format=Mirrodin&color=All&output=summary&sort=power&first=4) from *Mirrodin* all have a distinctive artifact-race look.
+
+</div>
 
 You may not know that they were recently immortalized in three dimensions by 3-D artist [Henry Higgenbotham](https://web.archive.org/web/20041214000000/http://gatherer.wizards.com/default.asp?term=Henry_G._Higgenbotham&fields=%7Cartist&format=Allsets&color=All&output=summary&sort=name&first=1) (visit his site at [www.henryh.com](http://www.henryh.com/)). Here are some photos of the statues he created and showed off at [2004's World Championships](https://web.archive.org/web/20041214000000/https://magic.wizards.com/en/events/coverage/nuijten-nassif-dominate-worlds) in San Francisco.
 

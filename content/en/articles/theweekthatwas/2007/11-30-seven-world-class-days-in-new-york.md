@@ -91,7 +91,11 @@ render_recovery:
   - Vigor
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The whirlwind of **Magic**, good times, famous faces, history, and drama that is the [World Championships](https://web.archive.org/web/20130624130340/https://www.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/worlds) will touch down in my hometown starting this weekend. It has been more than six years since the last time the Pro Tour visited New York City, and almost a dozen since the very first Pro Tour was held here in the city that never sleeps. I cannot even begin to express how excited I (and almost every New York area player I know) am to share this week of **Magic** with the rest of the world. 
+
+</div>
 
 This column will walk you through the week that will be in **Magic** with key events, some of my favorite places to eat and drink, and—for those of you who are not fortunate enough to be making the trip—what stories you can look forward to in the Tournament Center. 
 

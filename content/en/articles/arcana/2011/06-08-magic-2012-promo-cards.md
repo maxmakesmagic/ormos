@@ -71,7 +71,11 @@ archive_source:
   sha256: bb8cf8a266379ff8a7f9bcbf71b3edece9b7b4d8ef4fba1d001b213df16bc2f2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The prerelease for the ***Magic** 2012* Core Set will be on July 9-10. When you play in one, asssuming supplies hold out, you'll get this alternate-art promo card:
+
+</div>
 
 ![Bloodlord of Vaasgoth](https://i.ormos.uk/1b/a2/1ba2d84fc9f716e08d25f6be095cce8d4907a5665a2d361076cfc72248ce6503.jpg)  
 

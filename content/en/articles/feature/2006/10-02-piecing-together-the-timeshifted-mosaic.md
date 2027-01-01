@@ -90,7 +90,11 @@ render_recovery: []
 
 ![Horror of Horrors](https://i.ormos.uk/88/8b/888b0a2d2649e0dd9d47dd73c05cc6ff045b78554089df91f7bdd8952a7eab38.jpg)
 
+<div class="drop-cap">
+
 Those "famous last words" were spoken in an early *Time Spiral* design meeting by the set’s lead designer, Brian Tinsman. I was thrilled. Most people in R&D really enjoy working on, playing with, and tweaking the new cards we make set after set, but few of them enjoy exploring new combinations of preexisting older cards as much as I do. I love, love, love working on Core Sets because it’s fun trying to solve problems using preexisting pieces, and I also enjoy digging up obscure nuggets from the past that entertain and often baffle my coworkers and, later, the playing public: "[Horror of Horrors](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horror+of+Horrors)? Is that even a real card? What does it do again?"
+
+</div>
 
 There’s so much more to this game beyond the flashy tier-one constructed cards, the first-pick commons, and even the casual-favorite combo pieces—there are so many little gems that are passed over by the masses but invariably are *someone’s* favorite cards, were part of *someone’s* very first booster pack they opened, and are vital to *someone’s* hilarious story about how they beat their friend with some weird deck.
 

@@ -93,7 +93,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Nomadic **Magic** players, event coordinators, and coverage team members are all living out of suitcases these next few weeks as the second leg of the 2009 Pro Tour season is in full gear. [Grand Prix–Barcelona](https://web.archive.org/web/20090529000000/https://magic.wizards.com/en/events/coverage/calafell-cascades-victory) is on the books and an updated version of the Cascade Swans deck from [last week's column](/en/articles/theweekthatwas/2009/05-22-the-hot-list), a.k.a. The Ugly Duckling, emerged on top—and not without a little bit of controversy.
+
+</div>
 
 In my interview with Parth Modi last week, who played the deck to a U.S. Nationals invitation, attributed the deck's origins to Chris Davis. In the coverage from Barcelona it became clear that Paulo Vitor Damo da Rosa felt that the deck was something he created and was somehow leaked to players participating in Regionals without his approval. Deck design is always a sticky and complex situation. It does appear that Chris Davis and PV were working on the deck via the same online team, but Parth had no idea about Paulo's involvement at the time he played the deck, and the deck came with a strong recomendation from his teammates to play it at Regionals.
 

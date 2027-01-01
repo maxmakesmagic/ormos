@@ -1379,7 +1379,11 @@ render_recovery:
 ---
 ### Sealed Decks as works in progress
 
+<div class="drop-cap">
+
 I am a huge fan of the new set-up for theme weeks here at **magicthegathering.com**. With eleven weekly columns there is no reason to have *all* of the writers addressing the theme week topic. In the past I often stretched the boundaries of the theme to encompass something tangential that I wanted to address. The funny thing is, despite not being scheduled to write an article on theme this week, I do find myself writing near-topic once again. Perhaps it is just force of habit.
+
+</div>
 
 When you play in Sealed Deck PTQs it not an uncommon experience to have your opponent flip through their deck after game one and remove a huge chunk for an already sleeved portion of their sideboard. Occasionally they will be switching out one color for another to deal specifically with cards in your deck. Most times they will explain that they built their deck wrong and the switch is to a more correct configuration after every game one. Call it a deck mulligan if you will.
 

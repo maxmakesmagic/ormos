@@ -70,7 +70,11 @@ archive_source:
   sha256: 080f6dfc809348d659fcece1c061ac015b0fa5b4eed2b9b9b106fbee6ac902d3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features D. Alexander Gregory's [Ajani, Caller of the Pride](https://web.archive.org/web/20120808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%2C+Caller+of+the+Pride) from the [***Magic** 2013*](https://web.archive.org/web/20120808000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2013) set. Enjoy.
+
+</div>
 
 [![Ajani, Caller of the Pride](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/activity/da1033_thumb.jpg)](https://i.ormos.uk/a2/5a/a25a76327b110e4f9db8ae5f37d60f00e31341a6626caf074779599be3dea05b.jpg)
 

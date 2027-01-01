@@ -1542,7 +1542,13 @@ render_recovery:
   - Dosan the Falling Leaf
   occurrences: 1
 ---
-[![](https://i.ormos.uk/34/eb/34ebf6af20abf69bd3e9879d55e174c4ef39c5fc207e034c483abcda244f1ef6.jpg)](/en/events/2005/champs05/2005-champs-decklists) For the first time in recent memory, with no specter of Affinity, no grandfathered Goblins or Astral Slide looming over Standard from either Block or the previous Standard, 2005 Champs was a wide open format. Players came to claim their turf with a huge variety of decks... Sure, they had Gifts Ungiven, but some played aggressive Gifts with Black and Blue bears. White Weenie -- possibly the most popular deck from the summer PTQs -- returned from *Kamigawa*, sometimes combined with Red cards from the new Boros Guild, sometimes in its traditional one color mode. With just over half the North American Champs reporting at the time of this writing, we can already see more than 30 different archetypes posting Top 8 finishes in the various Provincials and States.
+[![](https://i.ormos.uk/34/eb/34ebf6af20abf69bd3e9879d55e174c4ef39c5fc207e034c483abcda244f1ef6.jpg)](/en/events/2005/champs05/2005-champs-decklists)
+
+<div class="drop-cap">
+
+For the first time in recent memory, with no specter of Affinity, no grandfathered Goblins or Astral Slide looming over Standard from either Block or the previous Standard, 2005 Champs was a wide open format. Players came to claim their turf with a huge variety of decks... Sure, they had Gifts Ungiven, but some played aggressive Gifts with Black and Blue bears. White Weenie -- possibly the most popular deck from the summer PTQs -- returned from *Kamigawa*, sometimes combined with Red cards from the new Boros Guild, sometimes in its traditional one color mode. With just over half the North American Champs reporting at the time of this writing, we can already see more than 30 different archetypes posting Top 8 finishes in the various Provincials and States.
+
+</div>
 
 Here is our first look at an unofficial tally of what we have so far:
 

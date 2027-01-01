@@ -68,7 +68,11 @@ archive_source:
   sha256: b7924848f14feabc43db0a73fb346d0c59f3d9298b4e778d4c90104d57c1bdb7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 While deciding what to write for **Magic**'s 20th anniversary, nostalgia came into play. I thought about the history of **Magic**, and [Serious Fun](https://web.archive.org/web/20140410022952/http://www.wizards.com/Magic/magazine/archive.aspx?tag=serious%20fun&description=serious%20fun), in particular. This column has seen its focus shift as each writer has made the column his own. Rather than tell you about it myself, I thought it would be best to bring back the writers so they can tell you themselves!
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/bf/0d/bf0d38382fe697c2db1d8c87d0f8179a53b08e6b8eb23727fbbf79fa34163139.jpg"><a href="https://web.archive.org/web/20130812080438/http://www.wizards.com/magic/magazine/archive.aspx?author=anthony%20alongi">Alongi</a>.</td>&#10;			<td><img src="https://i.ormos.uk/ec/15/ec156d974e07ef475e594d33e5677febf4770bd8e3df74be0f23d9a9d4889831.jpg"><a href="https://web.archive.org/web/20130812074550/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=The%20Ferrett">The Ferrett</a>.</td>&#10;			<td><img src="https://i.ormos.uk/e0/0c/e00c2900e4532fed44efdbc0223f486ee1518c0cf594bb289867319eeda0f043.jpg"><a href="https://web.archive.org/web/20130927013638/https://www.wizards.com/Magic/Magazine/Archive.aspx?author=Kelly%20Digges">Digges</a>.</td>&#10;			<td><img src="https://i.ormos.uk/93/32/933262654d3db058b9aafafe0aee285ae01f6419112fd7c8b0e5e2751f212b07.jpg"><a href="https://web.archive.org/web/20130626082839/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Adam%20Styborski">Stybs</a>.</td>&#10;		</tr></tbody></table>
 

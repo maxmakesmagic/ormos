@@ -60,7 +60,11 @@ archive_source:
   sha256: 1e58f032e8a4e2a0cd0013af033e1438ab280e6c3bcf5db15a2cd1c08f43e128
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Back in *Alpha*, [Giant Growth](https://web.archive.org/web/20080311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth) was simple: See this rat? It's enormous! Look at those tiny bones next to it!
+
+</div>
 
 ![Giant Growth](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Giant+Growth)
 

@@ -91,7 +91,11 @@ render_recovery: []
 
 ![](https://i.ormos.uk/e0/0c/e00c2900e4532fed44efdbc0223f486ee1518c0cf594bb289867319eeda0f043.jpg)
 
+<div class="drop-cap">
+
 Richard Garfield knows a thing or two about games. In other news, water is wet, the sun is hot, and Tarmogoyf is pretty good, I hear.
+
+</div>
 
 No, you don't need to be a genius to see that the man who created **Magic**—and, in the process, the concept of the trading card game—probably is. But it's my guess that relatively few **magicthegathering.com** readers have any direct experience with his thoughts on games and game design.
 

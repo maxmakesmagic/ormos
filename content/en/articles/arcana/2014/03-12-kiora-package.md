@@ -86,7 +86,11 @@ archive_source:
   sha256: 7af0bd1394cd2351a5296d79d0a017d87e239a962bf3d36b2c90f1859a6a1c61
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I am a big fan of Planeswalkers, and I always look forward to the new Planeswalker card(s) in every new set. My friend (who gave me the idea for this Arcana) and I even built a Cube based around my deep-seated [love of the characters](https://web.archive.org/web/20140312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=love+of+the+characters) and [their awesome cards](https://web.archive.org/web/20140312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=their+awesome+cards). It's been a few weeks since we last talked about *Born of the Gods*'s Planeswalker, so it seems like a good time to pull together everything[\*](#*) we have on her into one handy place. Sound like fun? I hope so! 
+
+</div>
 
 Let's start with art:
 

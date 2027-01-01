@@ -84,7 +84,11 @@ archive_source:
   sha256: 984c6cc6d18cc2592ba1376efbc9e1c547402a8e3202e620747bc986d2777836
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A long time ago I wrote an article called [How To Dodge Bullets In Six Easy Lessons](http://www.starcitygames.com/php/news/article/427.html), which was about a vital question: 
+
+</div>
 
 "How do you win when you're The Threat?"
 

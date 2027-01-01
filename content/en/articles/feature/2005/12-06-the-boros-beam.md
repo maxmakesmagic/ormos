@@ -60,7 +60,11 @@ archive_source:
   sha256: 0945cabfbdb4aeeac97123441b423e3b49397036eb17a239d9c4d08bcdf8bd87
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's [Boros Week](/en/articles/makingmagic/2005/12-05-disorderly-conduct) on **magicthegathering.com**, so today we're taking a peek behind the scenes of a card with the Boros mechanic, radiance -- in particular the art of the card **[Cleansing Beam](https://web.archive.org/web/20051206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cleansing+Beam)**.
+
+</div>
 
 ![Cleansing Beam](https://i.ormos.uk/ac/ea/acea0e5f736974e9f35b36ac74c62497424694ee9827f76892f28d4af8955940.jpg)*A bolt from the heavens rips through the bodies of two shadowy imp  
 creatures in the art of [Cleansing Beam](https://web.archive.org/web/20051206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cleansing+Beam).*

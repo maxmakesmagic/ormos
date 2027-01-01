@@ -115,7 +115,11 @@ render_recovery:
   - Heat Shimmer
   occurrences: 42
 ---
+<div class="drop-cap">
+
 I have been podcasting about **Magic** with Mike Flores for the better of a decade and throughout that time he has backed me into the corner of defending all the green cards. There was a time when Mike liked green cards. He built a green-white deck that Brian Kibler took to the Top 8 of US Nationals. You probably have not heard about the time he won a PTQ with Gnarled Mass but I can assure that it happened. Yet somehow he has continually pushed himself further and further away from all things green. He won't draft green. Won't build green decks. I don't even think he recycles. 
+
+</div>
 
 ![](https://i.ormos.uk/c1/fc/c1fcf3f7175a1de6c079ddb3f63d3d678536b7e2a3b279fd07d59c52e08d45a8.png)
 

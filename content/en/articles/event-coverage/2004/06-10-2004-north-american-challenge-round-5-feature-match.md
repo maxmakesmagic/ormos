@@ -52,7 +52,11 @@ render_recovery:
 ---
 ### Game 1
 
+<div class="drop-cap">
+
 Morgan did not have an ultra-fast start, but he did manage to get two [Frogmite](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite)s and a [Skullclamp](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) into play by his third turn. Considering the matchup, Tautic's third turn was far more impressive. With help from a Talisman, he played out [March of the Machines](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=March+of+the+Machines), effectively [Armageddon](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon)ing his opponent. On the following turn he cast [Wrath of God](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God), leaving no permanents on his opponent's side of the table at all.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/nac04/aMorgan.jpg)*Sean Morgan*For the rest of the game, the only thing Morgan could do was to draw a card and pass while Tautic summoned a [Damping Matrix](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damping+Matrix) and attacked for three every turn.
 

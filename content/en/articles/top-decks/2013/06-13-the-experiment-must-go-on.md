@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Creating a Commander deck from scratch can be tough, but even just changing a deck you already have can be hard. When you're talking about sixty, seventy, or even more unique cards the options can be daunting.
+
+</div>
 
 That's what we were faced with [two weeks ago](/en/articles/top-decks/2013/05-30-melek-commander-paragon) when we gathered together the submissions for a [Melek, Izzet Paragon](https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Melek%2C+Izzet+Paragon) Commander deck built from many of your suggestions.
 

@@ -60,7 +60,11 @@ render_recovery:
   - Terravore
   occurrences: 16
 ---
+<div class="drop-cap">
+
 Gadiel Szleifer is one of the hottest players on the planet. Tied for second in the Player of the Year race, Szleifer already has a Top 8 in Extended this season. At the moment, however, he's 3-3 and fighting for his Pro Tour life. His opponent Akira Asahara, is one of the best players in the world when on Japanese soil. Asahara is a Constructed master who also picked up a Grand Prix win in Limited earlier this year.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/bb/99/bb99d79d20b88335a9bbe97f0fdfa4cfd8046678abe2f7a7679eec71695c6804.jpg"></div><div><i>Gadiel needed a strong finish to take the lead in the Player of the Year race.</i></div></td></tr></tbody></table>
 

@@ -145,7 +145,11 @@ render_recovery:
   - Evolving Wilds
   occurrences: 318
 ---
+<div class="drop-cap">
+
 The *Mirrodin Besieged* Event Decks are an exciting new product. Players looking to play in sanctioned Standard events can buy a single product that's ready to compete in tournaments. This week, I'd like to discuss an evolution for Infect and Defile, a *Mirrodin Besieged* Event Deck.
+
+</div>
 
 ![](https://i.ormos.uk/0c/da/0cda6ab5d532cdb75af68e0f1b7ed44ed87e0fe307d18b8dd4c3491a5fbf3a01.jpg)
 

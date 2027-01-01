@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## Making discard work in multiplayer
 
+<div class="drop-cap">
+
 As I mentioned two weeks ago in writing generally about control strategies, there are certain types of cards and decks that struggle in group games. The more opponents you have, the less effective these cards and decks are.
+
+</div>
 
 This week, we focus specifically on one of those control strategies: Discard.
 

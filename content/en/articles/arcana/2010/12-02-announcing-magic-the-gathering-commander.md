@@ -68,7 +68,11 @@ archive_source:
   sha256: 0a5e24b3fcf6a478fada22e096dcedfe5b628594f2bac010a097454a92a518cb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Are you familiar with EDH? If you're not, here are the absolute basics: it's a player-created format in which each player selects a Legend to be the General, then makes a hundred-card deck based on that General's colors. And no card other than basic lands appears more than once. It's a lot of fun, and it's an entirely community-maintained format.
+
+</div>
 
 With that out of the way, we have an exciting announcement today! There are more details in [Aaron Forsythe's article](/en/articles/feature/2010/12-02-magic-the-gathering-commander) today, but here are the basics.
 

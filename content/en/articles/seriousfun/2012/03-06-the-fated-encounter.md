@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It wasn't long ago that I was at [Grand Prix Baltimore](/en/events/2012/gpbal12/costa-outlasts-baltimores-best) and felt like Ke$ha: I was heading out for a good night and boys were blowing up my phone. Technology I only understood as science fiction in episodes of *Star Trek: The Next Generation* is today an everyday convenience, and my "smart phone" lets me do very dumb things, like put out a general call for Commander games at a Grand Prix with attendance in excess of 1,500 players (not counting those who didn't register for the main event).
+
+</div>
 
 ![](https://i.ormos.uk/37/80/378069f67a4f5e04819eff792883e413e148a120cec60d5259887ec226adfd79.jpg)
 

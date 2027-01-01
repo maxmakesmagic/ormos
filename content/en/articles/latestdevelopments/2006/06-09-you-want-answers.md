@@ -92,7 +92,11 @@ archive_source:
   sha256: 3f30a3bdd1dd1fc0da5910190bbe94704af9de0dd37394a1cfb12ddc05831771
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I'm having a heck of a week, friends. Not only is the big set I'm designing (“Peanut”) beginning to enter development, but I've recently received a promotion that I'll get in to at some later point…
+
+</div>
 
 For this article, however, I have ten reader questions about the development of *Dissension* and the *Ravnica* block. Let's get started:
 

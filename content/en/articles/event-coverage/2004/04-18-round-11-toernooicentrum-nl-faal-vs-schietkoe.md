@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/34/35/3435ba5725587306aad8733199d1596b5d794614dafb8cf93005c45cecc285dd.jpg)
 
+<div class="drop-cap">
+
 The Dutch rampage at Grand Prix Bochum continues. Yesterday these two teams slugged it out in the last round to see who would go into day two as tournament leaders. Schietkoe were victorious that time and now it was time for a rematch. The winner would book a place in the top 4, the loser would have a second chance in the next round.
+
+</div>
 
 Walking over and looking at the decks during construction my first thought was "That's a typical Bram deck".
 

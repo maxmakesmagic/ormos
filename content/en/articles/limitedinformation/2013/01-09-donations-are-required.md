@@ -76,7 +76,11 @@ archive_source:
   sha256: cdabc060e32f861bf2e5775c43e34b75f527fbb6b90491140ee5360fdfe52827
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I mentioned in last week's article that I am a fan of value. Value is a slang word used in **Magic** circles to denote when one gains significant advantage from a card or interaction. 
+
+</div>
 
   
 

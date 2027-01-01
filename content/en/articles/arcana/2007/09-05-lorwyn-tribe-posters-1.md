@@ -79,7 +79,11 @@ archive_source:
   sha256: cafb64fda6b41d0e3ba2ae822a7908f74b4b46f76844fc5f42e69c7f758bde4b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hold on to your hats for an exciting revelation about the next **Magic** set. Ready?
+
+</div>
 
 *Lorwyn* is a tribal set!
 

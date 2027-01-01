@@ -76,7 +76,11 @@ render_recovery:
   - Bogardan Hellkite
   occurrences: 29
 ---
+<div class="drop-cap">
+
 This is the feature match with all the titles. Pick one. No matter which one you choose, the ending will be the same. This is the sort of inevitability that Ruud had to face. Enjoy it.
+
+</div>
 
 The Pro Tour's Stupidest Criminals  
  Stolen Wins  

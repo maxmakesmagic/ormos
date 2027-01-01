@@ -83,7 +83,11 @@ render_recovery:
   - Grafdigger's Cage
   occurrences: 12
 ---
+<div class="drop-cap">
+
 Now that [Pro Tour *Avacyn Restored*](/en/events/2012/ptavr12/angels-carry-hayne-to-miraculous-victory) is finished, we can move on to the winner of the [Fantasy Pro Tour](/en/articles/arcana/2012/05-03-fantasy-pro-tour-avacyn-restored). Congratulations to Florian Koch! He scored 4917 points with this lineup.
+
+</div>
 
   
 

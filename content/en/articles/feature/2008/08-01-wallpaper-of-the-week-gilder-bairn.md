@@ -60,7 +60,11 @@ archive_source:
   sha256: 7ded93387b1a7317fbbbab5d6f07308fefb6ee469bc2a5ae2176f79833a66ace
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Nils Hamm's **[Gilder Bairn](https://web.archive.org/web/20080801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilder+Bairn)** from the *Eventide* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/8a/95/8a95f94c685af5251955e2a110032d40695a65d3bbcd9652562d4a1e7852359b.jpg)
 

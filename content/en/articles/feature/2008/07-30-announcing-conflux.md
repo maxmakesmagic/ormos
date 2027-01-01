@@ -68,7 +68,11 @@ archive_source:
   sha256: 9e6bb6f49ff3ce0da8abaac2ef0f5ba77cc312a7a077bd29310f936f453a680b
 render_recovery: []
 ---
+<div class="drop-cap">
+
  **Magic**'s February 2009 small set, code-named "Paper", is called *Conflux*. 
+
+</div>
 
   
 

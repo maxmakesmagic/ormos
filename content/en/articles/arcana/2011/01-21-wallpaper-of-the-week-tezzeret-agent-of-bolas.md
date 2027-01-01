@@ -71,7 +71,11 @@ archive_source:
   sha256: dc54f8bb7bbcd0a7c23c7f3fcd04d29af318c049de8252c84e65a24db5722dbb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Aleksi Briclot's Tezzeret, Agent of Bolas artwork from [*Mirrodin Besieged*](https://web.archive.org/web/20110121000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/mirrodinbesieged). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

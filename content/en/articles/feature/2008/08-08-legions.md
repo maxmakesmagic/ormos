@@ -89,7 +89,11 @@ Now Kamahl must sweep the land clean of this terrible blight. But his fury may d
 
 [Download a sample chapter](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=Books/Downloads/products_magicnovel_178510000.zip) (zip)
 
+<div class="drop-cap">
+
 T**he Coming War**
+
+</div>
 
 The illusionist Ixidor has been banished to a mystic imprisonment and the weary Kamahl retreats into the Krosan Forest where the magic of the Mirari continues to intensify and mutate all life on Otaria. In the midst of this turmoil, the stage is set for an epic confrontation between Phage and Akroma who will stop at nothing to destroy each other once and for all. Their personal conflict has gone beyond hatred as they both draw armies to their sides, some with promises of glory, and others with false promises of hope.
 

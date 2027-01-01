@@ -80,7 +80,11 @@ render_recovery:
   - Psionic Blast
   occurrences: 49
 ---
+<div class="drop-cap">
+
 As the players sat down in the feature match area, two of Germany's hottest young stars sat side by side on one side of the feature match table: Sebastian Thaler (formerly known as Sebastian Aljiaj) was facing down Quentin Martin, and Jan-Moritz "J-mo" Merkel, winner of [PT - Kobe](/en/events/2006/ptkob06/merkels-time-is-now), was pitted against French player Guillaume Wafo-Tapa. Both players came into this round at 7-1 and still running strong.
+
+</div>
 
 ### Game 1
 

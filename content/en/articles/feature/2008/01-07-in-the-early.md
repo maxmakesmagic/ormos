@@ -52,7 +52,11 @@ archive_source:
   sha256: 91d8d27efdbf86089603e166148c77505a85fc6ebfac700c416dfcfb735bf0b4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Absolute perfection is impossible, especially in the worlds of **Magic**. [Serra Angel](https://web.archive.org/web/20080107000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Serra%2BAngel) tried it with her Realm, and it all fell apart. Urza wanted to create the ultimate defense against the Phyrexians, only to fall into the sway of their leader, Yawgmoth. And although the plane of Lorwyn is peaceful and sunny, there is still danger and trouble. *Morningtide* offers up a few more sources of danger and trouble while still acknowledging Lorwyn's basic nature. The entire world is like a fairytale, but it's easy to forget that not all of them have happy endings.
+
+</div>
 
 The *Morningtide* novel is definitely proof of this concept, showing some of the shadier sides of this world without night. Rhys, once a prominent hunter among the elves, has two big problems. He's being blamed for a cataclysmic event that killed many of his fellows. Even worse, his horns are broken, which makes him ugly. This makes him doubly damned in the eyes of his society. Knowing his skill and reputation, they are pulling out all the stops to bring him to their vicious brand of justice. As if he didn't have enough to worry about with his own skin, he has to deal with the Aurora. What is the Aurora? Most know it as pretty lights in the sky, and apart from the kithkin, who use the event to mark one of their great celebrations, most don't think much of it. But a few wise heads seem very concerned about it, which in turns concerns Rhys.
 

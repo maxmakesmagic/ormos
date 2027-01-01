@@ -157,7 +157,11 @@ render_recovery:
   - Wound Reflection
   occurrences: 88
 ---
+<div class="drop-cap">
+
 With the *Return to Ravnica* Prerelease just around the corner, **Magic** players everywhere are busy scraping together deck ideas and wants/needs lists in anticipation of the newest **Magic** expansion. As soon as the [Card Image Gallery](https://web.archive.org/web/20130606065930/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/returntoravnica/cig) went up, some brave Commanders started brewing with the new set for the hundred-card format. While it might be Selesyna Week next week, this week anything goes. So I decided to dedicate today's deck to one of my favorite cards from *Return to Ravnica*: Rakdos, Lord of Riots.
+
+</div>
 
  ![Rakdos, Lord of Riots](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Rakdos,%20Lord%20of%20Riots&options=) 
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: ef12919b85c3470dcb3f59fb4c78f6f61de388561d2ff9384e667955c97ccd22
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Happy holidays **Magic Online** players!
+
+</div>
 
 The year 2013 was crazy and it's hard to believe we're wrapping up and getting ready for 2014 already. While the year was filled with ups and downs, as [Worth mentioned in his article](/en/articles/makingmagic/2013/12-16-magic-onlinethe-executive-summary), we are building toward a long-term vision of what digital **Magic** should be. Despite the challenges we faced during the last half of the year, the work planned for 2014 helps set up **Magic Online** for a strong future.
 

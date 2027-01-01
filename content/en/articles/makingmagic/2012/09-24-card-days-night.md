@@ -76,7 +76,11 @@ archive_source:
   sha256: fc75d957a4a026499acd8e713ebe75e4a3d7e3313ddebf4813d2ba573f33ac29
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There are eight million stories in the naked city. The cards in *Return to Ravnica* don't have quite that many, but there are quite a few. Today, I'm going to share with you some thoughts and stories about a number of cards in *Return to Ravnica*. I do this every set, so I'm sure you already know the routine. That said, let's get to the cards.
+
+</div>
 
 ![](https://i.ormos.uk/b2/25/b22516116f02f52a3ec383778a01441d6557e5f6718c3acdb269f37920051aa9.jpg)
 

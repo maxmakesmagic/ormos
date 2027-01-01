@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 With every new set comes another batch of Intro Packs. Let's show you the decklists in *Theros*! With five two-color decks that vary their strategies these five decks are a blast to play!
+
+</div>
 
 ### Favors From Nyx
 

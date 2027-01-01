@@ -332,7 +332,13 @@ render_recovery:
 ---
 ### Color matters
 
-![](https://i.ormos.uk/9a/92/9a92babf9d3afa2adc0e68bde55908446ab1a92a087696a954ce9ecc12a2d26c.jpg)A funny thing happened on the way to the artifact block…
+![](https://i.ormos.uk/9a/92/9a92babf9d3afa2adc0e68bde55908446ab1a92a087696a954ce9ecc12a2d26c.jpg)
+
+<div class="drop-cap">
+
+A funny thing happened on the way to the artifact block…
+
+</div>
 
 The big news about *Fifth Dawn* is that it introduces a heavy five-color theme to the previously heavily colorless *Mirrodin* Block. There are new mechanics and card cycles that reward you for being able to produce as many colors of mana as possible. This should not be confused with the Domain cards from *Invasion* Block as this is quite different. Domain rewarded you for having as many of the basic land types in play as possible—the cards in *Fifth Dawn* don't care one whit about what lands you have in play. The cards in *Fifth Dawn* are only concerned with what—and how many—colors of mana you can generate. Mana-fixing is the order of the day here.
 

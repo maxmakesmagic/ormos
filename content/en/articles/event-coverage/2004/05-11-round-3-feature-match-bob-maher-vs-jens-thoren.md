@@ -43,7 +43,11 @@ archive_source:
   sha256: cb57fbbdb857eb48cf93f36410c82c1ecf39b4c1518bf289c2c9c998ef99a74a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Jens was last year's big winner at this very event, and his signature card--[Solemn Simulacrum](https://web.archive.org/web/20040511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum)--has been doing good work as a chump blocker in the days since. His opponent, Bob Maher, has won a Grand Prix, a Pro Tour, and Worlds, and is looking to immortalize his pleasant mug on his own card with a win here.
+
+</div>
 
 Bob's deck is comprised of Invasion and Seventh Edition exclusively, and is a decent red-green beatdown deck, even if it has a few junky cards. Thoren chose his packs with an eye towards black, but the packs didn't out for him; the best rare he has is [Decree of Savagery](https://web.archive.org/web/20040511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree+of+Savagery). Blech.
 

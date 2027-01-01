@@ -71,7 +71,11 @@ archive_source:
   sha256: 91a8c6ab1848a369917672f9013c20faeb14f1f66752fc81e30bd8db47fe9d42
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Do you know how many Pro Tours there have been? A lot, that's how many! And a lot of them had laminated badges. That many badges would probably look pretty cool all together, right?
+
+</div>
 
 ![Pro Tour Badges](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/daily/arcana/726_badges.jpg)  
 

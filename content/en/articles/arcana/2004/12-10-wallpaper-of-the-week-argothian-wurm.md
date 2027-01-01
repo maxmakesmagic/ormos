@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Kev Walker's **Argothian Wurm** from the *Urza's Saga* set. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

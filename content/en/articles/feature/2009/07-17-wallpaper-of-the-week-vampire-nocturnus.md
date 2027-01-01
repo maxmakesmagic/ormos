@@ -60,7 +60,11 @@ archive_source:
   sha256: d445a8dd8e6f319ae1e44775fa05a6b7f0b9b762f4b1d564b807279f771b20eb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Raymond Swanland's [Vampire Nocturnus](https://web.archive.org/web/20090717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Nocturnus) from ***Magic** 2010*. Enjoy.
+
+</div>
 
 By the way, we recently redesigned the [Wallpaper Archive](https://web.archive.org/web/20211205012256/https://magic.wizards.com/en/articles/archive/wallpaper-week-archive-2008-08-23) so it's sortable by artist or expansion. And it's got bigger thumbnails, too. [Check it out](https://web.archive.org/web/20211205012256/https://magic.wizards.com/en/articles/archive/wallpaper-week-archive-2008-08-23)!
 

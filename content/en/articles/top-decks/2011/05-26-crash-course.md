@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 13
 ---
+<div class="drop-cap">
+
 This weekend is a rare Grand Prix devoted to the now-popular Legacy format. I still recall a few years back, when Billy Moreno brewed up the first winkings of his [Hulk](https://web.archive.org/web/20110526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Protean+Hulk)[Flash](https://web.archive.org/web/20110526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash) deck on the big wooden blocks in my living room, not yet knowing that a returning Steve Sadin would—maybe a week later—emerge a [Grand Prix champion](https://web.archive.org/web/20110526000000/http://archive.wizards.com/magic/magazine/events.aspx?x=mtgevent/gpcol07/welcome) with arguably the greatest single-tournament deck of all time.
+
+</div>
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Protean+Hulk"><img alt="" src="https://i.ormos.uk/71/de/71de820d3a8dc28aac4b05e72ac4421c317473ed2883e81f8c46ef17b0ccea12.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=3337"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=3337"></a></div></div></td></tr></tbody></table>
 

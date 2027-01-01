@@ -72,7 +72,11 @@ render_recovery: []
 
 <h3 id="deck1"><img src="https://i.ormos.uk/f7/f9/f7f93f7c054701e625fa6f5b52a0e391b5485da4a84b6be26c95b1c39d1327c1.jpg" alt="">Goblin Mob</h3>
 
+<div class="drop-cap">
+
 Welcome to the wonderful world of Goblins. This deck is definitely not about the long game-it's about playing creatures quickly and attacking with them. With over twenty creatures that cost three mana or less, you should be able to get out a horde of the little monsters before your opponent has much of a defense set up.
+
+</div>
 
 But if Goblins have a weakness, it's their lack of toughness. If you find yourself wanting to block, resist the urge! Instead, press the attack and continue to "go aggro." If your opponent manages to get out an effective blocker early, do everything you can to get it out of the way. Blow it up, or go ahead and slam your Goblins right into it! If you can force your opponent to trade a creature for one of yours, great! If not, just try to get your licks in early.
 
@@ -101,7 +105,11 @@ If you're looking to improve the deck, think about tightening up some of the com
 
 <h3 id="deck2"><img src="https://i.ormos.uk/ab/c2/abc2d175e205fed632441e69f7f1215228fc0ce478d5ba9b0ef62b97963cb99e.jpg" alt="">Max Attax</h3>
 
+<div class="drop-cap">
+
 There are some who will tell you that size doesn't matter, but don't let those scrawny little weaklings tell you what to think. The basic goal of the "Max Attax" deck is to pound your opponents into the ground with your big ol' creatures before said opponents get the chance to give you any back talk.
+
+</div>
 
 Playing the deck is pretty simple. Most of the cards in the "Max Attax" deck are a little pricey, so playing lands-and [Krosan Drover](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Drover)s-is essential to getting your larger creatures into play. Missing even one land play could hurt your chances of winning. Try to stay in the game long enough to get to five or six mana, and then start playing your big Beasts. Once you stabilize, you should be able to win in two or three attacks, especially if you get to play an [Accelerated Mutation](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accelerated+Mutation) to pile on 6 or more extra damage.
 
@@ -130,7 +138,11 @@ To mess with your opponents in the midgame, play [Dragon Shadow](https://web.arc
 
 <h3 id="deck3"><img src="https://i.ormos.uk/c8/53/c853b433bbc1d877d0809043f17148cbcdccbe9f00038a639150c1f3c0f3875c.jpg" alt="">Pulverize</h3>
 
+<div class="drop-cap">
+
 Imagine you're matched up once again with your nemesis, Fred. When Fred beats you, which seems to be just over half the time, he always gloats for hours afterward. This time, you're hoping to wipe the grin off his face. But it's not looking good. Fred has three 6/6 Beasts in play, and he's been applying the beats to your face for a couple of turns now. He didn't leave any creatures back to block, but he doesn't care. He has 20 life, and you're toast after one more attack. What could you possibly do in one turn? All you have in play are eight mountains and a [Goblin Machinist](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Machinist).
+
+</div>
 
 The Machinist has 0 power, but you have faith. You draw your card for the turn: a mountain. You play mountain number nine. "Just give up," jeers Fred, "you're done." Not so fast, Fred. You attack with the [Goblin Machinist](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Machinist). You pay {2R} to play the Machinist's ability. You reveal cards... [Scornful Egotist](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scornful+Egotist)! That's +8/+0. You play the ability again and reveal more cards... [Aven Fateshaper](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Fateshaper)! That's another +7/+0. Once more... [Erratic Explosion](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erratic+Explosion) for another +3/+0. An 18-power Machinist. Not quite enough. Fred wins-by the skin of his teeth. He looks a little nervous. You ask for a rematch.
 
@@ -157,7 +169,11 @@ Before you know it, you're on the brink of losing again to the same giant creatu
 
 <h3 id="deck4"><img src="https://i.ormos.uk/ea/84/ea843740540bb9620e0532f0587b615572c02e05187c17682b2946a7afa2d457.jpg" alt="">Storm Surge</h3>
 
+<div class="drop-cap">
+
 To win with the "Storm Surge" deck, you need to get as much power as you can out of your ten storm cards. With all the cheap creatures and instants in the deck, you can play spells rapidly and then follow them up with a massive storm spell. But for that strategy to work, you must be patient and plan wisely. Always look ahead to see if you can set up a good situation. Don't play your one-mana instants at the first opportunity. Save them instead. Then when you leave yourself open to a big attack, surprise your opponent by playing one or two cheap spells followed by Wing Shards!
+
+</div>
 
 Of course, you can't hold on to all of your low-cost spells. "Storm Surge" starts out like any other white-weenie deck. You should play out some quick creature threats and start attacking right away. Many opponents will have bigger creatures in their decks than you have in yours, but your storm tricks and flying creatures will start kicking in about the time those monsters hit the table. Hopefully, you'll deal enough damage in the early game that your opponents won't be able to attack you with bigger creatures for fear of a lethal counterattack.
 

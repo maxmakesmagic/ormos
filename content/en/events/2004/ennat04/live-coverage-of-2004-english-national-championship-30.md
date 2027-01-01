@@ -70,7 +70,11 @@ render_recovery:
   - Oblivion Stone
   occurrences: 17
 ---
+<div class="drop-cap">
+
 Steve Easton may be the first English player to play with magic cards, as he started playing at the Gen con, where Magic was first demo'ed. His first Pro Tour; Columbus back in the first year of the pro tour earned him a 28th place finish, playing a Counter post deck in Ice Age block constructed. Paul Willis has also had success on the pro tour, although he has been playing for a while, he made money in Kobe playing a speedy affinity deck which he also sports today (although the list is much different).
+
+</div>
 
 The winner of this match will be guaranteed a spot in the top eight as these two players sit top of the Swiss, Steve has just won his last 6 rounds of draft making him tied for English Nationals draft champion with Sam Gomersall.
 

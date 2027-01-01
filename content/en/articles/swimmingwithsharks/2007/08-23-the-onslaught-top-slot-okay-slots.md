@@ -2124,7 +2124,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 White was the unconditional king of *Onslaught* tournament play. I would argue that the most enduringly strong cards from the set—and, when you get to cards like Akroma, Angel of Wrath from *Legions* or Decree of Justice and Eternal Dragon from *Scourge*, the whole shebang—are the poster children of this block. White in *Onslaught* was a flashing neon sign that advertised utility and unconditionally useful and mana consistent spells, a refreshing reversal of the previous Wild Mongrel\- and Psychatog-centered *Odyssey* mechanics-driven strategies. White's best card—and arguably the best card in the set if not *Onslaught*, *Legions*, and *Scourge* together—remains one of my absolute favorite spells.
+
+</div>
 
 **Winner Winner:** Akroma's Vengeance
 

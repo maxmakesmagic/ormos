@@ -77,7 +77,11 @@ render_recovery:
   - Grimgrin, Corpse-Born
   occurrences: 2
 ---
+<div class="drop-cap">
+
 From time to time, we like to show the art description for a **Magic** card, followed by the art. This is so you can see how the artist interpreted the creative team's ideas. And it's good fun. But today, let's turn it around. First up, let's look at the art for Grimgrin, Corpse-Born. 
+
+</div>
 
  ![Grimgrin, Corpse-Born](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Grimgrin,%20Corpse-Born&options=) 
 

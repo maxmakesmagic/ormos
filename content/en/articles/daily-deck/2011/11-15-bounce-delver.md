@@ -80,7 +80,11 @@ render_recovery:
   - Psychic Barrier
   occurrences: 15
 ---
+<div class="drop-cap">
+
 Looking for an easy pathway into Standard? TCGplayer.com writer Justin Vizaro [wrote an article](http://magic.tcgplayer.com/db/article.asp?id=10144) about budget-friendly decks in Standard, include this Bounce-Delver deck. If you're looking for an entryway into Standard, try building something like this!
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Justin Vizaro's Bounce-Delver</h2>

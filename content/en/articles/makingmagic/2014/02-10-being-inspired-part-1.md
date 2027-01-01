@@ -105,7 +105,11 @@ render_recovery:
   - Siren of the Silent Song
   occurrences: 7
 ---
+<div class="drop-cap">
+
 Welcome to Inspired Week. The theme of the week is the new inspired mechanic from *Born of the Gods*, but as [I have already written an article](/en/articles/makingmagic/2014/01-21-born-legacy) about how the inspired mechanic was designed, I thought I'd venture down a slightly different take on this week's theme. You see, I am asked all the time where my, and my fellow designers', inspiration comes from. For today's column (and next week's) I thought I'd start with *Theros* and work my way back through every block **Magic** has ever done to tell you what inspired it. I hope that sounds fun. 
+
+</div>
 
 ![](https://i.ormos.uk/02/fc/02fcbec87ab883c6a187bfaddfcd5fe3cddaa951cc40ba83dd372a24a707a690.jpg) 
 

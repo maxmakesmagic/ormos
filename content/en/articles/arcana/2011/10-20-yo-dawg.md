@@ -71,7 +71,11 @@ archive_source:
   sha256: d305bfef6a64038fdb4205c9321265cbe4383bd263dd4fd49f971147b762c29b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 For today's Arcana, we have an exclusive behind-the-scenes look at the sort of thing members of R&D do to entertain themselves while stickering playtest cards.
+
+</div>
 
 This comes courtesy of Mr. Tom LaPille. You either get it or you don't.
 

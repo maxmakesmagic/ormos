@@ -103,7 +103,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The look of the color green in post-apocalyptic Dominaria is… not that green. You’ll see vegetation, but it’s clinging fungus. You’ll see ground cover, but it’s low, sickly moss. You’ll be hard-pressed to find even a single tree-leaf in art of *Time Spiral*.
+
+</div>
 
 ![](https://i.ormos.uk/22/3b/223bbaacccab6caa8ec5f9c6e497a00b119ae18ce6732f84d4483067a802b14f.jpg)  
 *Yes, these are green cards!  

@@ -150,7 +150,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Team Draft day at Worlds is often referred to as the most grueling day in Magic, even more so than Rochester Draft day at a Team Pro Tour because here players have *already* battled through three full days of Magic and now must tackle the game's most taxing format for four more rounds. When former Finnish National Champion Tomi Walamies was asked at Pro Tour--London if he'd be playing in Nats again this year, he told us that he absolutely would not be doing so because he just couldn't make himself want to play on draft day here. In short, it's a beating.
+
+</div>
 
 For those of you that are unaware of how Team Rochester works, allow me give you a quick recap.
 

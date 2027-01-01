@@ -62,7 +62,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 On Monday, October 29th at 9:00 am PST, *Lorwyn* goes on sale in the Magic Online store.
+
+</div>
 
 NOTE: *Lorwyn* becomes legal in ALL Constructed formats the day it goes on sale (October 29). All casual rooms and constructed queues will use *Lorwyn* starting on October 29. Constructed Premier events will not run until November 12 and will use *Lorwyn* starting on that date.
 

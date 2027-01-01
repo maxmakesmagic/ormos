@@ -128,7 +128,11 @@ render_recovery:
   - Gomazoa
   occurrences: 80
 ---
+<div class="drop-cap">
+
  *Ilove* creatures. It's no secret that a [hard-hitting fatty](/en/articles/seriousfun/2011/06-07-we-need-mana-charged-power-now) or [fearsome flyer dripping with flavor](/en/articles/seriousfun/2011/06-28-angelic-resolution) excites me much more than some [seemingly (but not really) random trinket](/en/articles/from-the-lab/2011/06-30-infinite-appetite) or a [necessary-but-dull utility spell](http://twitter.com/#!/maro254/status/86102398250139649). Tapping that inner spark of "Aww yeah!" is all it takes to set my card-flopping desire afloat.
+
+</div>
 
 But there's a certain kind of creature that really stokes the fires of my will to beatdown: the "lord." From a pauper implement like Veteran Swordsmith to the as-mana-intensive-as-you-can-make-it Joraga Warcaller, playing creatures that boost other creatures makes playing more creatures *great*.
 

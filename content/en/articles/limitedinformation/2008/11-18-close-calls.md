@@ -834,7 +834,11 @@ render_recovery:
   - Obelisk of Grixis
   occurrences: 1
 ---
+<div class="drop-cap">
+
 In last week's bonus exercise you were sitting down in Game 1 of the Top 8 of a PTQ with the following deck:
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>PTQ Top 8 Deck</h2>

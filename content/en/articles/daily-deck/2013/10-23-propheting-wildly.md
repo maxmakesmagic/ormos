@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 After the success of mono-blue devotion [in Dublin](/en/events/2013/ptths13/dezani-proclaims-allez-les-bleus-at-pro-tour), it's natural to try and figure out how to evolve the deck, and who's better at evolution than the Simic? This deck keeps all the powerful elements of the original devotion deck, while looking to green to ramp up the power level and add some new synergies.
+
+</div>
 
 The core of the engine is still comprised of Thassa and [Master of Waves](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves), with all the cheaper creatures used to power them up. It's kind of funny that both these cards require devotion, but play in the opposite way. Thassa is nearly impossible to kill, but needs followers to start smashing, whereas [Master of Waves](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) is fairly easy to remove and needs very little help to end the game if it isn't. Either way, when these are rolling, your opponent is probably dead. [Bident of Thassa](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bident+of+Thassa) is also a key part of the deck, and again justifies playing all of the cheap blue creatures that would otherwise be underpowered.
 

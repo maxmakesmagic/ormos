@@ -87,7 +87,11 @@ render_recovery:
   - Borderland Ranger
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This is [Cudgel Troll](https://web.archive.org/web/20090720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cudgel+Troll), illustrated by Jesper Ejsing.
+
+</div>
 
   
 

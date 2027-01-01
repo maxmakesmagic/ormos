@@ -59,7 +59,11 @@ archive_source:
   sha256: 9df6b3bd3cac5c794dbb831875e393e9c390130b5c86ab65ed019211ccd57ee5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Todd Lockwood's **[Teysa, Orzhov Scion](https://web.archive.org/web/20060113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teysa%2C+Orzhov+Scion)** from the *Guildpact* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/69/83/69832cb73dec01f2073bcdb5f9fa3d039f7c4a7bfff1470702e867675a02c1b3.jpg)
 

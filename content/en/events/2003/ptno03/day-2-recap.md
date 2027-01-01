@@ -142,7 +142,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 After a grueling sixteen rounds of play in a format that has everyone talking, the Top 8 is set for tomorrow. When the lights go on and the cameras go into focus, there will be three French players, all running "The Clock", a combo deck that revolves around Mana Severance and Goblin Charbelcher. Thanks to plenty of tutoring capabilities in the form of Tinker, Intuition and Vampiric Tutor (as well as Brainstorm), the deck can apparently win on turn three around 45% of the time. When all is said and done, this is likely to be the deck that is talked about when Pro Tour New Orleans 2003 is discussed in the annals of Magic history. Of course, it doesn't hurt that three of France's top players will be running it. This will be Nicolas Labarre's fourth Pro Tour Top 8, his first being back at Pro Tour Rome in 1998. Gabriel Nassif will continue his incredible run over the past year tomorrow, and add even more credibility to his growing reputation as one of the best in the world. Yann Hamon is the third Frenchman playing Charbelcher in the Top 8, and to say he's having a good fouteen days would be a massive understatement- he just won Grand Prix Lyon last week, which featured over a thousand players. These three players are definitely the ones to keep an eye on tomorrow- they have an incredibly powerful deck, and the skill to succeed with it. 
+
+</div>
 
 ![](https://i.ormos.uk/e2/a2/e2a245c5492e391a21da3df57c45db253375d47243aafa62e45ca7cce5824248.jpg)
 

@@ -222,7 +222,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Pour commencer, j'aimerais informer nos gentils lecteurs que, si vous désirez faire une copie de cet article, vous pouvez automatiquement créer un lien en payant ![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif) au moment où vous lisez ceci.
+
+</div>
 
 ![](https://i.ormos.uk/9d/e7/9de7c07702f5b87ee4390d0b87ba926f9d6c4edb7133b19e34b79a76707ed6b0.jpg)
 

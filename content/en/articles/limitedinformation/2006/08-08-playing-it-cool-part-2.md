@@ -526,7 +526,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to the second half of our *Coldsnap* exploration for Limited play. We'll be continuing the examination of some of the themes and mechanics of this set, as well as go over a few of the more intriguing individual cards. We've got a lot of ground to cover today, so let's get started. First up: the powerful recover.
+
+</div>
 
 ### Recover
 

@@ -346,7 +346,11 @@ render_recovery:
   - Tezzeret the Seeker
   occurrences: 357
 ---
+<div class="drop-cap">
+
 With great power comes great responsibility. 
+
+</div>
 
 The now-cliché advice given to Peter Parker—better known as Marvel's Spider-Man—is useful even beyond the world of comic books, including in Commander. Commander includes so many powerful cards that it's impossible to avoid running into broken things, at least unless you specifically avoid it. It's this choice that defines the format: Choosing the less-broken path creates more interesting games and forges friendships. 
 

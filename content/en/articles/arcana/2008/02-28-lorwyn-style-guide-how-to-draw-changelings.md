@@ -132,7 +132,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Changelings automatically become everything they see, but that doesn't mean they don't all have some similarities. Let's take a look at the instructions the artists were given, shall we?
+
+</div>
 
 ![](https://i.ormos.uk/25/d8/25d8899adf23af2023209fd5072b7f764abb1484d2a79a3b7526854284e67ff3.jpg)
 

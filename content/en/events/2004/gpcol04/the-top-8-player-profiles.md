@@ -71,7 +71,11 @@ render_recovery:
   - Aether Spellbomb
   occurrences: 17
 ---
+<div class="drop-cap">
+
 Instead of giving you the normal Top 8 profiles, we decided to give you a preview of the top 8 draft by talking to each of the competitors and getting their impression of the current Limited format, their color preferences, and finding out what colors they would really like to stay out of. ![](https://i.ormos.uk/5f/b2/5fb2e302e898dcb2fa2f89518725b03582ec28dd01461253acc2f36dc360b9b6.jpg)
+
+</div>
 
 ### Craig Krempels
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 3bfe46f41c52cde30ce94f0665073961d86f705ca48edb9fc9f979742e96188b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today we have a special treat: a look behind the scenes of the development of new art for a *Ninth Edition* card, *and* the confirmation of a card from the upcoming *Ninth Edition* set. Think of it as a sort of Sketches/*9E*-spoiler combo platter. 
+
+</div>
 
 That pinging artifact **[Rod of Ruin](https://web.archive.org/web/20050418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rod%2Bof%2BRuin)** has been part of every base set -- now called the Core Set -- in the history of **Magic**. Here's the spoiler part: it's in [Ninth Edition](https://web.archive.org/web/20050418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninth+Edition) of the Core Set, too, releasing this summer. That's official -- you can write it down and everything.
 

@@ -46,7 +46,11 @@ archive_source:
   sha256: 7e848ba175715c1e0a49a01e052bd997a5ccd8d1b466b95d9502391527ff44e0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Round 2 of the World Championships sees France's Gabriel Nassif versus Mike Hron of Madison, Wisconsin, USA. Gab is known for his mastery of Constructed play, including a Top 8 at last year's World Championships, while Mike's big move on the Pro Tour came this year in Geneva at the start of the season, where he became the first American in years to win a Pro Tour.
+
+</div>
 
 To determine who was to go first, Gab got two cards from a Legacy deck and shuffled them up.
 

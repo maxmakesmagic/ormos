@@ -71,7 +71,13 @@ render_recovery:
   - Pewter Golem
   occurrences: 18
 ---
-![](https://i.ormos.uk/21/f3/21f39b453da8883d0ac9f9ee3bacf8769b68736c43795d1653d1b2966723a922.jpg) This is the big one. After thirteen rounds only a handful of the 1353 initial players can still make the Top 8. Here two Germans battle for a single slot. It's no surprise to find German players at the top of the standings and absolutely no surprise to find Kai Budde playing for the Top 8.
+![](https://i.ormos.uk/21/f3/21f39b453da8883d0ac9f9ee3bacf8769b68736c43795d1653d1b2966723a922.jpg)
+
+<div class="drop-cap">
+
+This is the big one. After thirteen rounds only a handful of the 1353 initial players can still make the Top 8. Here two Germans battle for a single slot. It's no surprise to find German players at the top of the standings and absolutely no surprise to find Kai Budde playing for the Top 8.
+
+</div>
 
 ### Game 1
 

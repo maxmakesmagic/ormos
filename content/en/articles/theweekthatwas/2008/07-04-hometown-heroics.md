@@ -870,7 +870,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Imagine sitting down to build your *Shadowmoor* sealed deck at [Grand Prix–Indianapolis](/en/events/2008/gpind08/no-stopping-jelger) as one of just over 1,100 competitors. With just a shade over 10 percent of the field advancing to Day 2, every decision is critical. Players with only two losses will almost certainly advance but it is highly unlikely that anything worse than 7-2 will be playing in anything other than public events on Sunday. Imagine the pressure as you agonize over card choices, color pairings, and even your mana base.
+
+</div>
 
 Now imagine that you have no byes. 
 

@@ -96,7 +96,11 @@ render_recovery:
   - Life
   occurrences: 71
 ---
+<div class="drop-cap">
+
 We have a tendency to focus on the most unusual, most crazy, or most *broken* decks that show up at each new Constructed Pro Tour. However many players - myself included - shy away from solitaire 60s that draw their whole decks, untap their lands repeatedly, or generate nigh-infinite sums of mana. We love the so-called *fair* decks. We cheer for regular decks with interactive elements. We love attacking for two.
+
+</div>
 
 So how is it that players who are running regular old two-power creatures can compete in a format against Gifts Ungiven, Dredge engines, or the almighty Dr. Teeth?
 

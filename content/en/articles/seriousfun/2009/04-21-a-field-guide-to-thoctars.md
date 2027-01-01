@@ -69,7 +69,11 @@ archive_source:
 ---
 ![](https://i.ormos.uk/85/5f/855f198c738596388392b7cba3fcc268b341e3f33c96ad0b8dd35d35144fa644.jpg)
 
+<div class="drop-cap">
+
 O*h, hello! Thanks for joining me.*
+
+</div>
 
 *I'm here in the Alaran jungle, formerly part of the shard of Naya—and still home to the legendary wild thoctar.*
 

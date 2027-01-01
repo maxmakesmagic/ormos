@@ -1085,7 +1085,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 It has taken me a couple of weeks but I am finally returning to the card pool I presented [a few weeks back](/en/articles/swimmingwithsharks/2004/03-24-scanning-the-horizon-2). I combined the cards from my PTQ sealed deck with the card pool Scott Wills was analyzing in his column to create a Team Sealed card pool that would be representative of what you and two pals might get to work with at a Team PTQ or the Team Grand Prix that looms this weekend.
+
+</div>
 
 I was going to tackle the card pool myself the following week but in the wake of Grand Prix Columbus I opted to trot out some JSS decklists instead. Scott Johns gave me another week to avoid diving back into the pool when he asked me to be the on-topic columnist for that day of the Hidden Gems theme week. I have to confess I was happy for the distraction. Every time I tried to figure out how I would build the decks for this card pool I felt stymied. 
 

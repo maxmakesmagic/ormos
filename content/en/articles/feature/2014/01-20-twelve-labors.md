@@ -102,7 +102,11 @@ render_recovery:
   - Nylea, God of the Hunt
   occurrences: 35
 ---
+<div class="drop-cap">
+
 B*orn of the Gods* will be in your hands soon, during the Prerelease February 1–2 at [a store near you](https://web.archive.org/web/20140120000000/http://locator.wizards.com/). I hope you find fun, excitement, and memories waiting inside your booster packs. New cards doing new things, exploration, and discovery await. 
+
+</div>
 
 Opening my first cards from *Ice Age* booster packs felt like gifts from the gods. I never thought to question *how* or *why* these new cards existed, how they came to be. I simply wanted more cards, *needed* more cards. There existed cards by the thousands I'd never learned or played. 
 

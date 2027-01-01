@@ -63,7 +63,11 @@ archive_source:
   sha256: 1eec222c4b0628d10f43934b4f34f2fb526f89daa7003ae5664e2a472c020e58
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Oops, looks like some Friday Nights spilled into this episode of Walking the Planes! But the boys from LoadingReadyRun aren't the only ones who stand out in the **Magic** community. Twitch streamer Kenji Egashira found an exceptional way to bring **Magic** into your home. Cancer survivor Maya Carroll's bravery would stand out in any crowd, even as **Magic** gave her a way to blend back in. And then there's Alexander Hayne, whose victories on the battlefield make for an exceptionally promising career in pro **Magic**! 
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)[.](http://www.youtube.com/embed/y0TP7vmMnK0)
 

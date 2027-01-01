@@ -43,7 +43,11 @@ archive_source:
   sha256: 5e655bd74ff3cea382749bee7d2e206a6d438772504d4988494dbdb3f0588246
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Who can keep track of this stuff anymore? At some point in the past, the New York-New Jersey trio of Josh Ravitz, Osyp Lebedowicz, and John Fiorillo may or may not have been part of well-know teams TOGIT and/or 7 Kings. But in these days of loose loyalties, they've chosen to call themselves "Punting Baxter." That's how they roll, I guess.
+
+</div>
 
 Across from them sits a team known as "Go Anan is the Best Player," centered by - you guessed it - Go Anan. Anan, a Japanese import studying in Boston, is flanked by a pair of Fujitas, Osamu and Tsuyoshi, who have four Pro Tour Top 8's between them.
 

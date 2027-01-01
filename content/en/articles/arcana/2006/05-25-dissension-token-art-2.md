@@ -110,7 +110,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The *Dissension* release for ***Magic** Online* is right around the corner! The set features four new pieces of art commissioned for the latest crop of token-generating cards. So, while you drool at the prospect of picking up your Momir Vig and Lyzolda avatars (see [Bennie Smith's article today](/en/articles/intotheaether/2006/05-25-mtgo-iii-news-and-more) for more on those), here's an exclusive look at the new token menaces you'll be summoning up shortly. 
+
+</div>
 
   
   

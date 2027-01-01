@@ -60,7 +60,11 @@ archive_source:
   sha256: 2cdd4515a758236b385549bceaa64fd3719e8b9f3ed667eebf682af5915fae22
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Is the weather miserable this time of year where you live? Maybe you should think about a trip to Hawaii! *Innistrad* Sealed Deck/Booster Draft qualifiers for the February Pro Tour in Honolulu run until December 25, so check out the winning draft strategies below and find a PTQ near you to earn a trip to tropical Hawaii!
+
+</div>
 
 *   **Pro Tour *Dark Ascension* Qualifier Season (*Innistrad* Booster Draft)**
 

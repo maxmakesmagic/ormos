@@ -101,7 +101,11 @@ render_recovery:
   - Preemptive Strike
   occurrences: 24
 ---
+<div class="drop-cap">
+
  **Magic**'s starter-level "Portal" sets -- *Portal*, *Portal Second Age*, and *Portal Three Kingdoms* -- were designed to expose new players to the fun of **Magic** without requiring them to learn too much complexity. The distinction between instants and sorceries was kept out; all non-creature spells in those sets were made card type "Sorcery." 
+
+</div>
 
 However, these sets had "sorceries" that could be played during combat, or during other players' turns: see Assassin's Blade or Mystic Denial. In regular **Magic** play, these would of course be called instants.
 

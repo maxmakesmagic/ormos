@@ -43,7 +43,11 @@ archive_source:
   sha256: 34f872732300f1cc027f8a6965081665be9b0db3d243b04c92e33dca93f59628
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Five players sat at 33 points heading into Round 15, with a thicket of 30-pointers lurking in the back. Pro Tour veteran Antoine Ruel and newcomer Benjamin Peebles-Mundy sat among the 33s, with their eyes on a Sunday seat.
+
+</div>
 
 ### Game 1
 

@@ -128,7 +128,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/40/55/4055ca32a45f85692f6113b5382bbe0f17a27d668fcba2ddd665011560fd539f.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Bing Luke</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Toward the end of last year we got to meet Bing Luke when he qualified for the [**Magic** World Championships](/en/events/2010/worlds10/theres-no-jace-like-guillaume) by virtue of his invitation to also compete in the **Magic Online** Championships (or MOCS). The online slugger got his first look at big league pitching—call it a cup of coffee in the big leagues—and picked up four match wins on the weekend. What was fascinating to me about getting to know Bing was that he lived right here in New York City and yet was not really connected to any of the existing play groups in the metro area.
+
+</div>
 
 When the StarCityGames.com Standard Open rolled into Edison I had the chance to hang out with Bing over pastrami sandwiches at Katz's Delicatessen, along with several dozen other **Magic** players either from or in New York for the tournament weekend. It was Bing who suggested Wall of Tanglecord for the Green-Blue Wave deck I took to a 21st place finish at that event. That was one of just two live **Magic** events Bing participated in since Worlds last December as he migrates from being solely an online player to a mix of online and live play.
 

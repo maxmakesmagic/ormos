@@ -79,7 +79,11 @@ render_recovery:
   - Magma Jet
   occurrences: 27
 ---
+<div class="drop-cap">
+
 Stay open. Read the signals. Adapt, as there are enough playables to change your colors. These are the refrains we hear from the pros again and again about *Theros* Limited. But that doesn't mean you shouldn't pick most powerful cards early on. And sometimes those first four picks are hard to turn away from. If you are lucky enough to pick two Gray Merchant of Asphodel for the first and second picks, it will be difficult to leave black, which could potentially be a problem if the person to your right opened an Abhorrent Overload, then happily shipped you the merchant. Christian Calcano ran into a similar case in the second draft of the weekend. He second-picked a Gray Merchant and "went for it." His last pack gave him basically a single Pharika's Cure as the only good, playable card. 
+
+</div>
 
 Other times, your opening pack is a bellwether for the under-picked colors and you can just skate to the finish line. Enter No. 25 Sam Black. Part of Team StarCityGames (who is additionally doing quite well in the Constructed portion), and currently sitting in second place with 24 points, the Midwesterner stayed open, read the signals, but never had to adapt.
 

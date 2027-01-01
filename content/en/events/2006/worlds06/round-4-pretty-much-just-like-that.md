@@ -73,7 +73,11 @@ render_recovery:
   - Worship
   occurrences: 24
 ---
+<div class="drop-cap">
+
 While these two shuffled up, I asked if they'd played each other before. They both nodded yes, but it was Paulo of Brazil that offered up who won it between them in Hawaii, with a smile and a wink, while Osyp shuffled on determinedly. 
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/8b/95/8b95b78261824b6a20f9b6cb4e2022d823b4c89a006d2042c562cbe1a1b762ee.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Paulo Vitor Damo de Rosa makes a play while Osyp Lebedowicz looks nonplussed.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

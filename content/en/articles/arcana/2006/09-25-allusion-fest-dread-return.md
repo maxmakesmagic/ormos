@@ -52,7 +52,11 @@ archive_source:
   sha256: c2f224d44055691de46e21476ebef961bcec8fd18fccf0ab8818284931f3e1a5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *Time Spiral* overflows with allusions. Check the cards you got at the prerelease, or browse the spoiler—you’ll find resurrected mechanics, Easter egg art references, tips-o’-the-hat in both card names and flavor text, even combinations of nods to multiple past **Magic** cards that span all parts of the card. It would take a keen eye and accomplished **Magic** career for you to identify them all, but we’ll give you hints for a few—well, no, for a metric ton—of them here over the next few months. Keep an eye or two on **magicthegathering.com** for the continuously-unfolding allusion-fest.
+
+</div>
 
 Here’s a sample.
 

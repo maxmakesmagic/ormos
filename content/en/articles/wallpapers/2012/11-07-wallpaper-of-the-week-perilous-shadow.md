@@ -70,7 +70,11 @@ archive_source:
   sha256: 77ad014bf51f35a519d6c27fe89c3d6a5da5685d144525e569a5b8a90279f752
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Clint Cearley's [Perilous Shadow](https://web.archive.org/web/20121107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Shadow) from [*Return to Ravnica*](https://web.archive.org/web/20121107000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/returntoravnica) . Enjoy.
+
+</div>
 
 [![Perilous Shadow](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/activity/da1098_thumb.jpg)](https://i.ormos.uk/c3/af/c3af43b7cf42923f91fe8d6ab8707c2b2096876c1ea332c125c636499a2e8062.jpg)
 

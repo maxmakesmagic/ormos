@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Feature Match: Zink vs. Jorstedt](https://i.ormos.uk/b7/69/b76917cc67f6fda63f0b547c858455b83987f162311cb6da2675123bdec577ce.jpg)
 
+<div class="drop-cap">
+
 Last season, both of these players made huge waves. Jorstedt made two Top 8's, and followed that up by winning Pro Tour Yokohama. Interestingly enough, the Swede's success up until his Pro Tour victory was somewhat quiet, as most casual followers of the Pro Tour were not terribly familiar with him. After his great year, however, everyone knows him as one of the best players around. Daniel Zink is the current Magic World Champion, after winning the biggest tournament of the year in his home country of Germany back in August. It'll be interesting to see how he follows up that finish here in New Orleans, the first individual Pro Tour of the season. He's playing Gob-Vantage, while Jorstedt is running blue/red [Tinker](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker).
+
+</div>
 
 ### Game 1
 

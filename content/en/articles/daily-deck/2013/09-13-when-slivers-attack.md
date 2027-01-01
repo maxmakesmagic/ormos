@@ -88,7 +88,11 @@ render_recovery:
   - Unflinching Courage
   occurrences: 39
 ---
+<div class="drop-cap">
+
 Who says Slivers aren't a force to be reckoned with in Standard? You throw enough of 'em into a deck and something sweet is bound to happen, as today's list proves. This is one of the most streamlined decks I've had the pleasure of featuring, but that seems to be a consistent characteristic of the Sliver tribe. It rewards you for playing nicely, but in a very Borg-like way. If you are going to be Slivers, you better be SLIVERS, with very little room for anything else.
+
+</div>
 
  ![Megantic Sliver](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Megantic%20Sliver&options=) 
 

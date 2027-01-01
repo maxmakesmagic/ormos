@@ -73,7 +73,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 If you haven't already checked out **magicthegathering.com's** [*Guildpact* minisite](https://web.archive.org/web/20080222102519/http://www.wizards.com/default.asp?x=magic/guildpact/home) for info on the Gruul Clans, you should head there today. Why izzet a such a good idea?
+
+</div>
 
 [![The Izzet guild symbol](https://i.ormos.uk/d5/23/d5236429202276847659ff83a43cbcb6b0aeed54b7b26d58b79c28a513b51f5a.jpg)](https://web.archive.org/web/20080222102519/http://www.wizards.com/default.asp?x=magic/guildpact/home)
 

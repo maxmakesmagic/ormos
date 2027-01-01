@@ -76,7 +76,11 @@ archive_source:
   sha256: 8f62272aa0b83bbfc583dae308a597becb4772f722f184a28c5c7bccabc4ada6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 From the name, you might guess that *Future Sight's* [Knight of Sursi](https://web.archive.org/web/20070508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+Sursi) hails from a place called Sursi. Although it may sound unfamiliar, Sursi is an actual (albeit obscure) place in **Magic** continuity. Before *Future Sight,* the only card ever to mention Sursi is [Mesa Pegasus](https://web.archive.org/web/20070508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesa+Pegasus) way back in Alpha, in the flavor text:
+
+</div>
 
 ![Mesa Pegasus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mesa+Pegasus)
 

@@ -110,7 +110,11 @@ render_recovery:
 ---
 ### Jan Doise vs. Shouta Yasooka
 
+<div class="drop-cap">
+
 Jan Doise has made two Grand Prix Top 8s, one in Cologne and one in Genova, but hasn't yet made his breakout performance into a Pro Tour Top 8. This might be his weekend to do so, with his Elves! combo deck featuring both the Mirror Entity combo and going large with a team of Elves, which as it turns out is not too shabby either.
+
+</div>
 
 His opponent, Shouta Yasooka, is an accomplished mage. He has a stunning nine GP Top 8s along with the Pro Player of the Year title in 2006 and a trophy as one member of the winning trio at PT: Charleston. The quiet Japanese pro brought a Gifts Tron blue-black control deck to battle, finding his way to the top tables with a combination of powerful artifacts and insane card drawing. 
 

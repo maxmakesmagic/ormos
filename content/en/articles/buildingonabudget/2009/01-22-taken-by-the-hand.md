@@ -127,7 +127,11 @@ render_recovery:
   - Magma Spray
   occurrences: 134
 ---
+<div class="drop-cap">
+
 Change is coming. You can see it in everyone's eyes. The excitement and anticipation has been building. Building up to a moment. A moment when the bland becomes exhilarating. Yes, the time is upon us. [*Conflux* Prereleases](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3) are forthcoming.
+
+</div>
 
 ![](https://i.ormos.uk/87/df/87df54a58f45e871b4820d677ef8fc286eab095352571e13ef1725072de6d541.jpg) 
 

@@ -94,7 +94,11 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
+<div class="drop-cap">
+
 Whenever a big Standard tournament like Regionals happens, I can't wait to see all the new decklists, as are most fans of the format. Of course, most people are trying to get an accurate read of what the metagame will look like going forward, but I'm interested in how R&D did with their own internal metagame a year ago.
+
+</div>
 
 Below I'm going to compare seven decks that finished highly (second or better) in Regionals this year with their vague analogues from the R&D labs—the “Future Future League”—of a year ago, when Guildpact and Dissension were in development.
 

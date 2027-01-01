@@ -143,7 +143,11 @@ render_recovery:
   - Verdant Catacombs
   occurrences: 108
 ---
+<div class="drop-cap">
+
 Welcome back to the lab! We're here in week two of *Journey into Nyx* previews, and I've got a pretty special one to show off today. It takes a new mechanic and combines it with one we haven't seen in nine years. Let's take a look at Disciple of Deceit.
+
+</div>
 
 ![](https://i.ormos.uk/d9/20/d9207c2578b29262ecb57bf8f1d1febf60d75a5a9fd48cbeae89439397eca54a.jpg) 
 

@@ -590,7 +590,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 With all the previews and Halls of Fame and such lately, I haven't had much time to talk to you all about what *Mirrodin* does to a multiplayer environment. Of all the formats that are out there, sanctioned or unsanctioned, very few are going to get as brisk a breeze as multiplayer environments.
+
+</div>
 
 After all, most casual groups play with Type I restrictions - either formally or informally - and so we experience the full gamut of card interactions. At the same time, we don't have a tournament or duel atmosphere that sharpens decks to the point where we can assume a metagame and test our decks against a "gauntlet" of tried and true types, like red beatdown or white-blue control.
 

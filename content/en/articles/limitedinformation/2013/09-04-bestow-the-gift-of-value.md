@@ -68,7 +68,11 @@ archive_source:
   sha256: 6985fc723dc071148ff2ee4140c0a66af2cbe9e3e6fec86c5a4017847eaf5d5e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It comes up so quickly every time. I have been writing this column for a while now, and playing **Magic** again even longer than that. Still, every time preview week rolls around, I am taken off guard. As you will see by reading ahead, I have not one, but a full cycle of five cards to share with you today. 
+
+</div>
 
 *Theros* is largely unknown at this point, but a few clues are starting to show up as cards are previewed. First, enchantments seem to matter. Enchantments are a relatively unexplored corner of the **Magic** world. They have been twisted and tweaked, but never pushed in a direction as hard as the cards we are going to talk about today. 
 

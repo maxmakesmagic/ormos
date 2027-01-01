@@ -86,7 +86,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 [Pro Tour *Dragon's Maze*](/en/events/2013/ptdgm13/voice-raises-wescoe-above-all-at-pro-tour) showcased the top players in the world in both the *Return to Ravnica* Block Constructed format and the full *Return to Ravnica*-*Gatecrash*-*Dragon's Maze* Booster Draft. Now it's time to put that information to use at your [Friday Night **Magic**](/en/articles/event-coverage/undated/friday-night-magic-6)! 
+
+</div>
 
 ![](https://i.ormos.uk/6b/6f/6b6f17bce2e891566e479280a30a5cbe41354c28d8c9f615bd7ca238d28358d8.png)
 

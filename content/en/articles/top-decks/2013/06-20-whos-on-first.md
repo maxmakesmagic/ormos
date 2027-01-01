@@ -89,7 +89,11 @@ render_recovery:
   - Command Tower
   occurrences: 25
 ---
+<div class="drop-cap">
+
 There's a good reason the format is called "Commander."
+
+</div>
 
   
   

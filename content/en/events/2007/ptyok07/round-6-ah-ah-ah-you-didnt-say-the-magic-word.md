@@ -71,7 +71,11 @@ render_recovery:
   - Phyrexian Totem
   occurrences: 27
 ---
+<div class="drop-cap">
+
 Does your deck have a name?" asked Mori as he sat down at the table. Johan shook his head sadly. "My deck is named BabyStar." And you people think American deck names are seemingly random and unintelligible.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/53/43/534373d6c6309b5bf45e8b574cce8c916ba30cc157980728dbc46e293747c42e.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Katsuhiro Mori, piloting 'BabyStar.'</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

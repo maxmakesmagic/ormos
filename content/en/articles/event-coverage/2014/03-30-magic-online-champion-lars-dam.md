@@ -43,7 +43,11 @@ archive_source:
   sha256: 2a0fcef408a235c571be1083c089cd0de1ca5ab9f7726ad6c2c9014bd30cfabb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 After sitting atop the standings for most of the weekend, Lars Dam has won himself the right to take a break. His Finals match against Cory Lack was short and sweet. He was handed his giant check and his flaming-tear-trophy-thingy. He walked out of the room to the applause of his fellow competitors. And now he has slumped into a chair, smile on his face.
+
+</div>
 
 "Great weekend," he began with a shake of his head.
 

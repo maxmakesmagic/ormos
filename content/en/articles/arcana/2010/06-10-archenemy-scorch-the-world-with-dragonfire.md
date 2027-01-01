@@ -98,7 +98,11 @@ render_recovery:
   - Volcanic Fallout
   occurrences: 32
 ---
+<div class="drop-cap">
+
 Let's recap the *Archenemy* decks we've seen so far."[Assemble the Doomsday Machine](/en/articles/arcana/2010/06-01-archenemy-assemble-the-doomsday-machine)." "[Bring About the Undead Apocalypse](/en/articles/arcana/2010/06-03-archenemy-bring-about-the-undead-apocalypse)." "[Trample Civilization Underfoot](/en/articles/arcana/2010/06-08-archenemy-trample-civilization-underfoot)." And now ... Scorch the World with Dragonfire!
+
+</div>
 
 ### Scorch the World with Dragonfire
 

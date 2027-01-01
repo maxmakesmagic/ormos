@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 You know it had to be this one on Golgari Week. This week's desktop wallpaper is the *Ravnica: City of Guilds*, **Savra, Queen of the Golgari** by Scott M. Fischer. Enjoy.
+
+</div>
 
   
 

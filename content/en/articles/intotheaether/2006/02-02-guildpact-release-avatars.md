@@ -79,7 +79,11 @@ render_recovery:
 ---
 ### *Guildpact* hits MTGO 2/27
 
+<div class="drop-cap">
+
 The light at the end of the tunnel is in sight! In case you haven't seen the announcement, mark your calendars: *Guildpact* hits the Online Store and becomes legal to play Monday, February 27 th at 9:00 am PST, and *Guildpact* Release Events start on Wednesday, March 1st. As usual, the events include Release Leagues (one week long), Draft Queues, Premier Event Flights (2x and 4x Prizes), and the Release Championship. Keep in mind that the Thursday downtime will be hitting as normal, so make sure you're not in the middle of a League game or something when that occurs!
+
+</div>
 
 Getting 1st place in the 2x PE or getting Top 4 in the 4x PE will qualify you for the Release Championship where you play for free and booster pack prizes go all the way down to 64th place. Winning the Championship gives you a complete set of ***Magic** Online* Premium (foil) *Guildpact* cards! 2nd place gets a complete set of regular (non-foils) ***Magic** Online Guildpact* cards!
 

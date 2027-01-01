@@ -87,7 +87,11 @@ render_recovery:
   - Dralnu, Lich Lord
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Greg Staples' **[Dralnu, Lich Lord](https://web.archive.org/web/20061117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dralnu%2C+Lich+Lord)** from the *Time Spiral* set. Enjoy.
+
+</div>
 
 
 

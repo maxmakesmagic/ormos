@@ -70,7 +70,11 @@ archive_source:
   sha256: f8c91abf9c029eebe859156dcd7b04c0dcb92ed188d0183f746beada5ab113fd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A**rigger** is someone who deals with rigging—ropes, chains, tackle, or other gear for lifting heavy objects. A rigger might be an expert in ropes and pulley for the transport of ship cargo, a master of scaffolding and trusses for theater work, or someone charged with the important and detail-oriented job of packing parachutes.
+
+</div>
 
 [Steamflogger Boss](https://web.archive.org/web/20070503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steamflogger+Boss) has introduced Rigger as a creature type in **Magic**. The Boss is the operator of a "steamflogger," a steam-powered artifact jalopy designed to "motivate" the pilot's fellow riggers. Note that the machine he pilots has two types of "motivator" appendages—a whip arm and a claw-like appendage. That is some good rigger motivation. But even more is going on in Warren Mahy's art—let's take a look.
 

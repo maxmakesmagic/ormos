@@ -1162,7 +1162,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 As I write this, two days after the introduction of Multi-Lab, I have nearly 800 requests for deck-tweaking help in my mailbox. So I'm going to go out on a limb and say that there's some demand for this sort of service. (My wife told me, only half-jokingly, that I ought to set up my own website and PayPal account and charge $5 - $10 per response. What a mercenary! I love her.) 
+
+</div>
 
 ![Anthony Alongi's Multi-Lab](https://i.ormos.uk/fa/75/fa75c03f23ba1d0dbe09246affbc4fd646c6c07222ef2989d507d279b97a5c8e.jpg)
 

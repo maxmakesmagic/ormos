@@ -104,7 +104,11 @@ render_recovery:
 ---
 ### Ben Rubin (Green-Blue-Black Landfall) vs. Josh Utter-Leyton (Blue-Red-Green Combo)
 
+<div class="drop-cap">
+
 With such a quick match between Ruel and Martell, there was plenty of time to reveal the secret second feature match between ChannelFireball.com superstar Josh Utter-Leyton and Pro Tour Hall of Famer Ben Rubin. Utter-Leyton was up a game with his Blue-Red-Green control deck versus Rubin's Green-Blue-Black landfall control-combo deck, which they described as "a good game, until the Comet Storm for 10." A quick turn three Jace followed by a turn four Oracle of Mul Daya gave Utter-Leyton a huge land advantage, so that he was ready on the last possible turn with a gigantic Comet Storm to take down Avenger of Zendikar and all of its Plant brethren.
+
+</div>
 
 Josh Utter-Leyton 1, Ben Rubin 0
 

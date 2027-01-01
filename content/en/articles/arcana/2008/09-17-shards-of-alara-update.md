@@ -71,7 +71,11 @@ archive_source:
   sha256: 3ab5dda5e193dff0a413cd7ccec8f12ef9a219df96cf5d39b6f2f682d9381375
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's [*Shards of Alara* product section](https://web.archive.org/web/20080917000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/tcg/products/shardsofalara) update has something you've never seen before. It's called the "Alara Explorer", and it lets you wander the five shards, interacting with monsters, mages, and, um, something else beginning with "m". Possibly "magma". Oh, and you'll get to see over a hundred pieces of art from *Shards of Alara* as you interact. Neat!
+
+</div>
 
 And as usual, there's a new flavor piece (about monsters!), a new puzzle, and a new wallpaper. Plus, of course, our visual spoiler. C'mon over!
 

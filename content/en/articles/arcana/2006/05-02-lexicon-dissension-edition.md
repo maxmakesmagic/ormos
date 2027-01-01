@@ -112,7 +112,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The goal of The Lexicon is to teach players the meanings of some of the more obscure words we use in card names. While many of the offbeat names (like "plaxcaster") are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration. Check out these Lexicon entries drawn from *Dissension* cards.
+
+</div>
 
 * * *
 

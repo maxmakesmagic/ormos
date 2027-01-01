@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I've been liking hybrid decks recently, and particularly ones that combine the [Life from the Loam](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) engine with other themes and/or colors. Maybe it's that I like the combination of two good things, or that I really like casting [Life from the Loam](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam), or possibly both. Either way, today I'm taking a look at a deck that lands somewhere on the [Life from the Loam](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) to Maverick spectrum, with interesting elements of each.
+
+</div>
 
 The deck is certainly more Loam-based than not, with the full seven [Life from the Loam](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam)s (thanks to [Burning Wish](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Wish)), but the presence of [Knight of the Reliquary](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary), [Gaddock Teeg](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaddock+Teeg), and [Green Sun's Zenith](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Green+Sun%27s+Zenith) adds some spice. You don't often see [Dark Confidant](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant), [Chalice of the Void](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void), [Gaddock Teeg](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaddock+Teeg), and [Burning Wish](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Wish) all fighting side by side, although some of these pairs do like teaming up.
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 3cff14fc3bdf99246c54d1b351630556bbb902bd2d426e3d2a0c8f3c9b0dfc70
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Happy Holidays everyone!
+
+</div>
 
  
 

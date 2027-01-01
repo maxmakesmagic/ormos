@@ -70,7 +70,11 @@ archive_source:
   sha256: b0c6dcc8d412b01a1b5fcc2624f616504eca262167c23777b1b828570920cb79
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Following up [the recent announcement](/en/articles/feature/2013/09-05-more-grand-prix-more-prize-money-coming-in-2014) about the increases to Grand Prix prize money starting in December 2013, we are excited to announce that team Grand Prix will have a similar expansion to the prize pool. 
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>Place</td>&#10;    <td>Prize Money</td>&#10;    <td>Pro Points</td>&#10;  </tr>&#10;  <tr>&#10;    <td>1</td>&#10;    <td>$8,100 </td>&#10;    <td>6</td>&#10;  </tr>&#10;  <tr>&#10;    <td>2</td>&#10;    <td>$5,400 </td>&#10;    <td>5</td>&#10;  </tr>&#10;  <tr>&#10;    <td>3–4</td>&#10;    <td>$3,000</td>&#10;    <td>4</td>&#10;  </tr>&#10;  <tr>&#10;    <td>5–8</td>&#10;    <td>$2,025</td>&#10;    <td>3</td>&#10;  </tr>&#10;  <tr>&#10;    <td>9–12</td>&#10;    <td>$1,275</td>&#10;    <td>2</td>&#10;  </tr>&#10;  <tr>&#10;    <td>13–16</td>&#10;    <td>$1,125</td>&#10;    <td>1</td>&#10;  </tr>&#10;  <tr>&#10;    <td>17–20</td>&#10;    <td>$1,050</td>&#10;    <td>0</td>&#10;  </tr>&#10;  <tr>&#10;    <td>21–24</td>&#10;    <td>$900</td>&#10;    <td>0</td>&#10;  </tr>&#10;  <tr>&#10;    <td>25–36</td>&#10;    <td>$750*</td>&#10;    <td>0</td>&#10;  </tr>&#10;  <tr>&#10;    <td>37–51</td>&#10;    <td>$600*</td>&#10;    <td>0</td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="3">*Based on attendance <br> Prize money listed is awarded by team, Pro Points awarded by player. All prizes displayed in US Dollars. Prizes subject to change. </td>&#10;  </tr>&#10;</tbody></table>
 

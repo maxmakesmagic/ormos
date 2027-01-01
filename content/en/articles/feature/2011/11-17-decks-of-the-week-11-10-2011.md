@@ -68,7 +68,11 @@ archive_source:
   sha256: e271bf5582d70b8b3379f4a70b1428a378ee5bcbf5573b6d4470f9b32037907a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 After the last few weeks of many Pro Tour Qualifiers and a few Grand Prix, the *Innistrad* draft format is proving to be a fascinating environment. Check out the top lists from Grand Prix San Diego and the latest batch of Pro Tour Qualifiers as a primer for what to expect this weekend at the 2011 **Magic** World Championships in San Francisco. Not only will the top players from around the world be showing off their drafting skills, but you'll also get your fill of Standard and Modern lists plus some Legacy too! The action starts Thursday morning at 10 a.m. PT. 
+
+</div>
 
 *   **Grand Prix San Diego (*Innistrad* Limited)**
 

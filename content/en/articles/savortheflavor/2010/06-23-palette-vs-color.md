@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: d0ab92e6527514a39a557174a12bb07c77cffee42bff8d645d21f3bcddb11ea2
 ---
+<div class="drop-cap">
+
 Quick. What color is this card?
+
+</div>
 
   
 ![](https://i.ormos.uk/5b/35/5b35d312c62dc20379802efce543cc5fcd12357f252cd5d4f6227466ce6891b8.jpg)

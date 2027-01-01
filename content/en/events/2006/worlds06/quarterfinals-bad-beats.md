@@ -81,7 +81,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/6d/e9/6de90cbee07862323d82024a420675338307d82326199219915dcb82e10e86e0.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ryo Ogura specializes in World Championships Top 8s.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 The World Championships appear to be Ryo Ogura's forte, as the 22 year old Nagoya Pro sealed his second Pro Tour Top 8 this weekend, both of which have come at the World Championships. Ogura started his week by defeating newly enshrined Hall of Famer Bob Maher and ended his run to the Top 8 by defeating one of the hottest players in the World in Willy Edel, though he did lose to doppelganger and fellow Top 8 member Tiago Chan along the way. He'll be looking to better his 2004 Worlds Top 8 appearance by making it out of the quarterfinals.
+
+</div>
 
 Sitting across from Ogura is 20-year-old Portuguese rookie Paulo Carvalho. This is Carvalho's first Pro Tour appearance, and he's here by virtue of finishing third at Portuguese Nationals. The Portuguese team finished one win short of playing on Sunday, but they are certainly cheering on Carvalho in his quest to join Jan-Moritz Merkel and make it back-to-back rookie Pro Tour winners. The deck matchup here pits Ogura's blue-white Tron deck designed by Katsuhiro Mori against Carvalho's updated version of red-green Heezy Street, a deck Carvalho said he chose because he was hoping to meet Tron decks. 
 

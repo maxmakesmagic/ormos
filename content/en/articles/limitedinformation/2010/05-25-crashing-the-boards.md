@@ -76,7 +76,11 @@ archive_source:
   sha256: 650d0af638c71e78c9a1c59d54c2ec428ee8b5f57dfe3cda41d2c990fc20f51c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Rebound week is an excellent chance for us to talk about our favorite rebounders. Those cards that work extra hard to give you an extra chance to cast your spells. If you are behind, a well-timed rebound can get you right back into the game. And if you're already ahead, a single rebound can be enough to bury your opponents. If you get to substantially out-rebound your opponent, perhaps by resolving multiple [Staggershock](https://web.archive.org/web/20100525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Staggershock)s and/or Distrotion Strikes, then it's pretty unlikely that he or she will be able to stop you from winning.
+
+</div>
 
 But how do you use your rebound spells to best effect, and how can you evaluate these spells that come back for more?
 

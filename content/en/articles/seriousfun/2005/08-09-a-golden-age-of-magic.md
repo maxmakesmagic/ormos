@@ -76,7 +76,11 @@ archive_source:
   sha256: 2a01a36836fcfc9615090295801d6cd68e4616fc8d757ec32529d90ef8d12c25
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There are times when I feel older than I usually do.
+
+</div>
 
 One of those came a few weeks ago, when a reader emailed me enthusiastically about one of the game theory columns I did. The exact context isn't important; he closed his email with the sentence:
 

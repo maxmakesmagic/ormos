@@ -118,7 +118,11 @@ render_recovery:
   - Sokenzan Bruiser
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20080520181337/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! Yesterday Mark Rosewater [previewed](/en/articles/makingmagic/2005/01-10-when-ninjas-attack) *Betrayers of Kamigawa's* **Higure, the Still Wind**, an ability-filled legendary ninja. Let's look behind the scenes of the creation of that art piece. But first, some background on the previous work of the artist, Christopher Moeller.
+
+</div>
 
 ![Judgment's Crush of Wurms by Christopher Moeller](https://i.ormos.uk/17/c0/17c07f4ea0dd49722855c5e0b30272078afcdb44f885a0723a4c0aa490069432.jpg)
 

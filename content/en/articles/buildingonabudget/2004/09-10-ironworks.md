@@ -86,7 +86,11 @@ render_recovery:
 ---
 ![Krark-Clan Ironworks](https://i.ormos.uk/70/58/7058699f9b7e0edf41f5b9e4183b7a757d050d51dd129987bde09b64e133560d.jpg)
 
+<div class="drop-cap">
+
 The first thing everyone did when *Fifth Dawn* was released was email me about [Krark-Clan Ironworks](https://web.archive.org/web/20040910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Ironworks). While I was gracious for the pile of email, I couldn't cover that deck yet since *Fifth Dawn* wasn't out on ***Magic** Online* yet. Since this column is primarily geared for the ***Magic** Online* audience, sometimes the topics you want to hear about get pushed back a while – in this case, a long while.
+
+</div>
 
 Combo decks always make very popular budget decks, because if the combo can be built on a budget, the likelihood is that it is nearly as good as the fully tricked out version. Combos, in essence, are simple things. They usually aren't done with fancy, expensive cards. In retrospect, it is the cards that find or accelerate out the combo pieces that are typically the expensive parts of any combo deck.
 

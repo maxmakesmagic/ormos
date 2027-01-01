@@ -1656,7 +1656,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Happy 2007! **Magicthegathering.com** went on a short holiday break the last two weeks, but the online tournaments went on regardless. So today I will try to play catch-up and cover the new decks and metagame swings of the last three weeks of December. In order to start the new year with a bang, I have put a ton of decklists in today's column!
+
+</div>
 
 ### Standard: Mystical Teachings Is the Next Big Thing
 

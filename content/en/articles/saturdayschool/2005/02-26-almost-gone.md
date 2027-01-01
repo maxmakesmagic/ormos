@@ -79,7 +79,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to **Magic** Rules Manager John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20050226000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20050226000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 February's almost over, and that means one thing: March. And what does March mean? March 1st is one of four times a year the DCI reserves to make changes to the banned and restricted lists. And in case you missed last week talking about a whole new environment or [Aaron Forsythe's article](/en/articles/latestdevelopments/2005/02-11-the-tale-of-two-formats) comparing Standard and Extended, there are big changes around the corner. 
 

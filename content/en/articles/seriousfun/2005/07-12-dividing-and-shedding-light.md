@@ -200,7 +200,11 @@ Ed. Note: While House of Cards is on hiatus we'll be moving Anthony's column bac
 
 * * *
 
+<div class="drop-cap">
+
 First, I'd like to welcome myself back to Tuesdays. Wednesdays were nice, but ultimately too hard to spell. 
+
+</div>
 
 As we continue "Rainbow Week" here at **magicthegathering.com**, I wanted to come at the theme indirectly. (When we did theme week assignments, I heard Bennie Smith would cover Rainbow Stairwell, an increasingly popular casual format in ***Magic** Online*. Enthusiasts of this format can look forward to that! And this leaves me free to go in another direction.)
 

@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![Goblin Charbelcher](https://i.ormos.uk/04/40/0440a60b8646087f4221a26bb9cd46f1999e3569d34fa68dba728c9646b13db9.jpg)
 
+<div class="drop-cap">
+
 While much ado has been made about leaked YMG tech and CMU-TOGIT Chalice technology, three French players have been sitting at the top tables all weekend moving toward the Top 8 with [Goblin Charbelcher](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Charbelcher) decks. Nicholas Labarre, Yann Hamon and Gabriel Nassif all won their fifteenth rounds of play and put them in a position to draw into the Top 8-possibly even make it in with losses.
+
+</div>
 
 Nicholas Labarre and Yann Hamon were playing card for card identical decklists-when the judges lost Yann's original list they simply photocopied Labarre's list and replaced his name with Yann's. 
 

@@ -76,7 +76,11 @@ render_recovery: []
 *"[Deathrite Shaman](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) is banned. [Bitterblossom](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) and [Wild Nacatl](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl) are unbanned."*  
  – February 3, 2014
 
+<div class="drop-cap">
+
 Pro Tour *Born of the Gods* showcases a Modern format that was radically changed by the latest Banned and Restricted List announcement. Heading into the event, players knew that Jund would be severely weakened by the loss of [Deathrite Shaman](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman). In their testing, players had to figure out how dangerous [Wild Nacatl](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl) decks would be, and if the return of [Bitterblossom](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) would turn Faeries or Black-White Token decks into serious contenders.
+
+</div>
 
 The most scary decks in Modern are also among the fastest. Zoo shares that part of the metagame spectrum with the more combo-oriented Aggro decks. Infect threatens to kill on turn two, but can be stopped by removal spells. Affinity loses creatures, equipment, and mana sources alike to artifact removal. Hexproof Auras aims to circumvent targeted removal altogether, but is weak to global enchantment removal effects.
 

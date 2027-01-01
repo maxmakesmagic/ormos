@@ -871,7 +871,11 @@ render_recovery:
   - Scryb Ranger
   occurrences: 1
 ---
+<div class="drop-cap">
+
  *Time Spiral* Block Constructed is shaping up to be an intricate dance between beatdown, control, and even a little combo. At the core of what makes this format so interesting is an air of inherent customizability born of strong mana and card manipulation options available to essentially any color, and across the gamut of different strategies. Some of the options are subtle... and at the same time obvious. This is going to be a little fast forwarding given the rest of the structure of this article, but check out Gabriel Stoffa's PTQ winner from last week's event in Minneapolis, Minnesota:
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Gabriel Stoffa</h2>

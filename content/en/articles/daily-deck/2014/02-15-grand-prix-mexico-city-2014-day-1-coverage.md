@@ -60,7 +60,11 @@ render_recovery:
 ![](http://wizards.com//mtg/images/daily/events/gpmex14/saturday_closing.jpg)  
   
 
+<div class="drop-cap">
+
 It has been an incredibly interesting day here at Grand Prix Mexico City, as we slowly whittled the 704 initial players down to a svelte 111. Leading this pack are a trio of 8-0 players: Ramon Vasquez, Juan Acosta Portilla, and Charlie Rinehart. These players take a large advantage into the final rounds of play, a nice edge in this as-of-yet untested Booster Draft format.
+
+</div>
 
 This was our first chance to see *Born of the Gods* in Sealed Deck, and it did not disappoint. The addition of a trio of new red removal cards led to a surge in the number of players playing what was once considered the most maligned color in *Theros* Limited, as red decks could be seen dominating the top tables all day long. While the rise of red may have been the story of the day, black would have the [Last Laugh](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Laugh), making up two of the undefeated decks despite an otherwise poor showing in the Sealed Deck portion of the tournament. 
 

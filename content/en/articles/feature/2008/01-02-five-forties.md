@@ -1714,7 +1714,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Has this ever happened to you? You'll be typing at a workstation, or perhaps shuffling something, when suddenly you get The Itch. It's a small feeling, a prickle really, but very, very pervasive. Luckily for most people—you, probably—that itch is easily scratched. Send out the call, "Draft at XYZ's house tonight!" or just fire up **Magic Online** and run a queue there. For some people, an afflicted few, their options are a touch more restricted. I've been happy to fall into that camp. The job is great, and the usual excise of Limited play hardly raises a blip. But once in a while... well, that itch again.
+
+</div>
 
 So it was with great pleasure that Seattle once again hosted the Draft Extravaganza. Brainchild of local judge Tony Mayer, this tournament is held once a year, in May. On that happiest of days, the most fanatical drafters in the area get together for one long day of grabbin' and passin'. There are no less than *five* drafts of various format held at the Draft Extravaganza, ergo the event is unsanctioned, ergo Wizards employees are more than welcome to attend, ergo I knew exactly where I and a number of colleagues were going to be that Saturday. 
 

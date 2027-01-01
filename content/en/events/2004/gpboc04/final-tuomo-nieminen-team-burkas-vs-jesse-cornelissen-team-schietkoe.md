@@ -83,7 +83,13 @@ render_recovery:
   - Psychic Overload
   occurrences: 54
 ---
-![](https://i.ormos.uk/18/26/182694fd4cd43736f014f0d6465bf3054b62d8bde2060196803fd0e7b2a05284.jpg) Tuomo was playing a blue and red deck based on affinity, while his opponent Jesse took a black/blue artefact-build into the field.
+![](https://i.ormos.uk/18/26/182694fd4cd43736f014f0d6465bf3054b62d8bde2060196803fd0e7b2a05284.jpg)
+
+<div class="drop-cap">
+
+Tuomo was playing a blue and red deck based on affinity, while his opponent Jesse took a black/blue artefact-build into the field.
+
+</div>
 
 ### Game 1
 

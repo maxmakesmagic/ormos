@@ -84,7 +84,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/e2/f3/e2f341c13efcbb21c6fbf3d01e4991b2bf497a1590c685ae84107a2743cd1c9d.jpg)
 
+<div class="drop-cap">
+
 At this point you've heard a *lot* about *Tenth Edition* and [**Magic** Game Day](https://web.archive.org/web/20070709000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/07gameday) (coming July 14!). So far all signs suggest that our goal of making **Magic** Game Day the number one **Magic** day of the year is going even better than planned. But that's still not enough. So, this time around we're going to try something a little different.
+
+</div>
 
 A [little over a month ago](https://web.archive.org/web/20070709000000/https://magic.wizards.com/en/node/602066), we gave you a first look at the theme decks for *Tenth Edition*. In the past, normally you'd have to wait until the set comes out to find out what's actually in each theme deck, but this time we're going to show you right now, before the set's even released. As if that weren't cool enough, that means you're also getting a certain number of what basically are preview cards for the new set.
 

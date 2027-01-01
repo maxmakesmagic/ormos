@@ -283,7 +283,11 @@ render_recovery:
 
  ![Kird Ape](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Kird%20Ape&options=) 
 
+<div class="drop-cap">
+
 Today you are going to read this issue of Top Decks, which is about the Extended [Pro Tour–Berlin](/en/events/2008/berlin08/pro-tourberlin). You are going to go night-night. When you wake up, it is very likely Pro Tour–Berlin will be well underway, and you can tune in here to **magicthegathering.com** and follow along with what promises to be a Wild West of Kird Apes and Arcbound Ravagers.
+
+</div>
 
 So this article is going to try to give you a little context as to what you might see starting tomorrow.
 

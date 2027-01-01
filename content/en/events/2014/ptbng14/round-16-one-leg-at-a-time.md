@@ -137,7 +137,11 @@ Saul Aguado
 
   
 
+<div class="drop-cap">
+
 Everything is on the line as the big clock in the front of the room is reset to the fifty-minute mark for the final time for this Pro Tour. At least two of the spots in tomorrow's Top 8 were still up for grabs, and nothing was settled yet as far as how the Top 16, Top 32, and Top 64 would shake out. Anything could happen, and it would all happen within these final fifty minutes. 
+
+</div>
 
 This particular match featured one of the most consistent decks in the format, the incredibly redundant U/R Twin deck, piloted by the consensus best player in Canada, No. 14 Ranked Player Alexander Hayne. It also featured one of the most volatile decks in Modern, Hexproof Auras, piloted by Spaniard Saul Aguado. Both decks are capable of explosive wins, seemingly out of nowhere. Due to the nature of the Hexproof deck, which is designed to avoid having to interact with an opponent, this match-up often turns into a big goldfishing contest. In this case, the winner of the contest would secure themselves a spot in the Top 50, while the other would likely fall out of the Top 64. 
 

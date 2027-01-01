@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Last week I [asked readers](/en/articles/buildingonabudget/2010/10-13-distortions) if they had experimented at all with [Mimic Vat](https://web.archive.org/web/20101020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mimic+Vat), a powerful new rare from *Scars of Mirrodin*. My inbox was flooded over the past week. I managed to read all the emails that had been sent over and was exceptionally impressed with the deck-building skills of my reader base.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/boab/boab113_vat.jpg)
 

@@ -114,7 +114,11 @@ render_recovery:
   - Yixlid Jailer
   occurrences: 54
 ---
+<div class="drop-cap">
+
 When I first heard about Legacy, I was introduced to the format by hearing about a lot of the cooler combo decks available. Goblins was mentioned to me, as was Merfolk, but the exciting decks were those using Goblin Charbelcher or High Tide to create crazy, unbeatable turns. One of the combos mentioned to me was one using Cavern Harpy. The idea was to play the Cavern Harpy for free and then bounce it with its own ability a bunch of times, replaying it for free over and over and generating some type of crazy advantage. Whether you won with a Soul Warden or a Tendrils of Agony really didn't matter, but the combo seemed awesome. 
+
+</div>
 
  ![Cavern Harpy](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Cavern%20Harpy&options=) 
 

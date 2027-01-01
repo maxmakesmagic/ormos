@@ -127,7 +127,11 @@ render_recovery:
   - New Phyrexia
   occurrences: 207
 ---
+<div class="drop-cap">
+
 I received a lot of positive feedback for [my column on Standard infect](/en/articles/buildingonabudget/2011/05-11-all-in-fect-redux) with *New Phyrexia* last week. This week, I'd like to discuss another overlooked card from *New Phyrexia*. Fresh Meat is card that got a bit of attention when it was originally revealed, but the hype seems to have died down.
+
+</div>
 
 ![](https://i.ormos.uk/b1/f2/b1f268c29ca5865be37854168bdd58efb5d97100c6a97e3e8ef377757f67517f.jpg)
 

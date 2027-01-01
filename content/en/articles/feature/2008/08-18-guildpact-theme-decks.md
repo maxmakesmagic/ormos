@@ -65,7 +65,11 @@ render_recovery: []
 
 <h3 id="deck1"><img src="https://i.ormos.uk/e5/cb/e5cb10238080fac161ec9739a795c81dc1d36d1fce7bd88abc33124d8cca028a.jpg" alt="">Code of the Orzhov</h3>
 
+<div class="drop-cap">
+
 The Orzhov know how to get what they want—they bleed it out of their victims. Slo-o-owly. While playing the "Code of the Orzhov" deck, you'll strip away all opposing threats while you gradually, relentlessly pick away at your opponent's life total. There's nothing more satisfying to members of the Orzhov than being in complete control of the suffering inflicted on their enemies.
+
+</div>
 
 Your first order of business is to set up your defenses. Once you play Souls of the Faultless or Hissing Miasma, or you grant one of your creatures regeneration with Strands of Undeath, your opponent may find that attacking you just isn't worth it! By using your spells to remove select creatures that threaten your affairs, you'll bring the game to a halt. That's when the bleeding begins.
 
@@ -93,7 +97,11 @@ To take this deck to the next level, add more of the cards you see helping you w
 
 <h3 id="deck2"><img src="https://i.ormos.uk/8e/b6/8eb6375a9d9ec2920f6abd30caf3c84cadde8e8937607f08d3613e4a79befd65.jpg" alt="">Gruul Wilding</h3>
 
+<div class="drop-cap">
+
 The "Gruul Wilding" deck pounds your opponent with furious monsters. The creatures in your deck are probably already bigger than the creatures your opponent has—but factor in the bloodthirst ability and your power-pumping enchantments and there's no contest! When your opponent starts crying for mercy, don't bother showing any. It's not the Gruul way.
+
+</div>
 
 Get your small creatures on the table as soon as possible and start attacking with them. This deck is all about aggression, and you want your opponent to feel the pain—partially because it's fun and partially because you have lots of creatures with bloodthirst, like Bloodscale Prowler and Scab-Clan Mauler. Don't be afraid to play them when you can't get the bonus. This deck will find other ways to make them stronger, and an attacking creature is better than a creature sitting in your hand.
 
@@ -121,7 +129,11 @@ To improve the deck, try reducing the number of expensive creatures in favor of 
 
 <h3 id="deck3"><img src="https://i.ormos.uk/c2/8a/c28afbb054fec8ce554074282caef048ca7fd01c8c62887d7477d754cc7bce8e.jpg" alt="">Izzet Gizmometry</h3>
 
+<div class="drop-cap">
+
 The "Izzet Gizmometry" deck does what the mad Izzet scientist-wizards do best: Whip up tons of nasty instants and sorceries—with explosive results! This deck is jam-packed with instant and sorcery spells, many of which can copy themselves thanks to replicate. Nearly all the creatures in the deck reward you when you play instants and sorceries as well! The replicated copies won't trigger your creatures' abilities, but who cares? You're getting tons of extra spells! It all adds up to an avalanche of magical craziness that'll bury your opponent.
+
+</div>
 
 Early in the game, your goal is just to stay alive as you play out your lands. Spells like Electrolyze, Repeal, and Runeboggle all help keep the board clear of annoying attackers while drawing you valuable extra cards. When you can, start deploying your creatures. Gelectrode, Tibor and Lumia, and the enchantment Leyline of Lightning all let you deal extra damage each time you play an instant or sorcery. If you can zap an enemy creature, great! If instead you have to zap your opponent, great! Wee Dragonauts is your main route to victory—depending on how many spells you play, they can bash in for 3, 5, or even 7 damage a turn.
 

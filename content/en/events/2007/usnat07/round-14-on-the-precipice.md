@@ -78,7 +78,11 @@ render_recovery:
   - Remand
   occurrences: 70
 ---
+<div class="drop-cap">
+
 Brad Nelson hails from Bismarck, North Dakota and when asked whether he'd had any solid finishes prior to this weekend he responded with "Uh…I've won an 8-4?" Cedric Phillips, on the other hand, Top 8ed Grand Prix-Columbus in 2004 and is a **Magic** columnist for an online strategy site. Both were all business this round playing for a possible spot in the Top 8. Phillips came into the match with 28 points needing a win and some lucky tie breaks to make it. Brad, on the other hand, was possibly in with so much as a draw, netting him a single point. With solid tiebreaks, that looked to be good enough but a win made him a hard lock.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/75/93/75936f7cd08543a29e5d3bb7e50f9574f1ce55d61c77f523fecca4c0d4cf61b2.jpg">&#10;      </div>&#10;      <div>&#10;        <i>A win and Nelson would be on to the Top 8.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

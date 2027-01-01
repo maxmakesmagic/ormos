@@ -65,7 +65,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 5
 ---
+<div class="drop-cap">
+
 So you think you know ***Magic** 2013*? Can you recognize cards from the background characters? Let's find out!
+
+</div>
 
 <table><tbody><tr><td><a><img alt="Click to see!" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1011_1.jpg"></a></td>&#10;				<td><a><img alt="Click to see!" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1011_2.jpg"></a></td>&#10;				<td><a><img alt="Click to see!" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1011_3.jpg"></a></td>&#10;				<td><a><img alt="Click to see!" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1011_4.jpg"></a></td>&#10;				<td><a><img alt="Click to see!" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1011_5.jpg"></a></td>&#10;			</tr><tr><td colspan="5"><i>After you guess, click the images above to see the full art</i></td>&#10;			</tr></tbody></table>
 

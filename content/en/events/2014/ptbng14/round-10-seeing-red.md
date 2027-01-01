@@ -112,7 +112,11 @@ Nico Bohny
 
   
 
+<div class="drop-cap">
+
 With a combined six rounds of Booster Draft and ten rounds of Modern, players are looking for two strong Limited performances to boost their records and to compensate for some of the inevitable losses in the Constructed portion. If you happen to lose three matches in Constructed, the math is simple: you cannot afford to lose a match of Limited on your way to the Top 8. For Round 10, we join two players who have already lost three matches of Modern. Undefeated in Limited up to now, both have to keep winning to keep the dream alive.
+
+</div>
 
 Nico Bohny is the lone Swiss member of the Austri-Germany Alliance. A mainstay on the Pro Tour, Bohny found himself not qualified for Pro Tour *Born of the Gods*, looking to Top 25 Pro Tour *Theros* in Dublin. Proving his understanding of *Theros* Limited, he supported his 6-3-1 Constructed performance with a 5-1 in Draft, concluding in a 16th place finish for the Swiss. Known for his durdly Limited decks, Bohny acknowledges the speed of the format and drafts accordingly. He is open to draft any color combination, winning his first draft pod with a blue-green tempo deck. 
 

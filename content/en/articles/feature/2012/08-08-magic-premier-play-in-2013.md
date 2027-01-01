@@ -70,7 +70,11 @@ archive_source:
   sha256: 25840d05b1f1eb36bb31641b45e1cfb07908267aafc19c8a017d8aabd2ff7b61
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As the qualifier season for Pro Tour *Gatecrash* kicks off in a few weeks, we wanted to take the time to give you an overview of next year's plans for **Magic** Premier Play.
+
+</div>
 
 Let's start with the Pro Tour locations. The Pro Tour visits two new cities in 2013 and returns to a city that has always been a favorite among the players. Pro Tour *Gatecrash* will be held in Montreal, Quebec, on February 15–17, and the format will be Standard and *Gatecrash* Booster Draft. Pro Tour *Dragon's Maze*, the third set in the *Return to Ravnica* block, will be held in San Diego, California, on May 17–19, and will be *Return to Ravnica* Block Constructed and *Dragon's Maze*/*Gatecrash*/*Return to Ravnica* Booster Draft. The season concludes with Pro Tour "Friends" held in Dublin, Ireland, on October 11–13. The format in Dublin is Standard and "Friends" Booster Draft.
 

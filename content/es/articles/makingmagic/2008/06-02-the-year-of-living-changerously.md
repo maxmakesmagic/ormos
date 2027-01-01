@@ -71,7 +71,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Si todavía no has leído [el anuncio oficial de hoy](/en/articles/feature/2008/06-02-changes-as-of-shards-of-alara), habrá grandes cambios en **Magic** desde la expansión *Fragmentos de Alara*. En esta columna los guiaré por lo que significan estos cambios y por qué creemos que son importantes para el juego. 
+
+</div>
 
 ### Jugar es lo importante
 

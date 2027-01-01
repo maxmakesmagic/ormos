@@ -79,7 +79,11 @@ archive_source:
   sha256: 0b5a7d92bab95bcdbfccb420d8be6994b2fc71a71be6f65b1c3aca7f9cb51bd7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Da. That's right. Russian **Magic** cards. 
+
+</div>
 
 Bam:
 

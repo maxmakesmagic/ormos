@@ -76,7 +76,11 @@ archive_source:
   sha256: 0742fa4385fb514c7274cee63009f1a26c9ac2906776d34ca8f7a550f17b1f1b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's been seven years, so forgive me if I get the details wrong. As this aged and likely addled brain recalls, my old friend Bill Macey was running hot in the midnight Grinder. The year was 1999, and the event was U.S. Nationals. To be more precise, the last U.S. National Championship of the 20th would be contested later in the weekend, but Bill was vying for one of those extra spots Wizards of the Coast dangles in front of the unqualified players via single elimination tournaments during the days leading up to the big show.
+
+</div>
 
  
 

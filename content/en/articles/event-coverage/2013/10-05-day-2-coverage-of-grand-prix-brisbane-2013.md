@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpbri13/opening2.jpg)
 
+<div class="drop-cap">
+
 Brisbane: 466 players fronted up to Grand Prix Brisbane yesterday, but we did the cruellest thing we could think of and made them fight it out amongst themselves, and only 80 players survived\* to play Modern constructed today.
+
+</div>
 
 (\*figuratively, we've had no actual fatalities so far this weekend, fingers crossed.)
 

@@ -73,7 +73,11 @@ render_recovery: []
 ---
 ![Alara Reborn](https://i.ormos.uk/00/19/0019732a17ef46234fb99a9c4ce18a84c418ed9995aa8d8641de9eba6f6f574f.jpg "Alara Reborn")
 
+<div class="drop-cap">
+
 As is our tradition for the Monday after a new set's prerelease events, today we post the full card list for the latest set right here on the front page of **magicthegathering.com**. Here is the sortable spoiler list for *Alara Reborn* and the complete visual spoiler for the entire set, in each of the nine languages it was printed in! Enjoy! 
+
+</div>
 
 
 

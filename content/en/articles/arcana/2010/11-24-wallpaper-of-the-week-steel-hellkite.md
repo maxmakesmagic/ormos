@@ -71,7 +71,11 @@ archive_source:
   sha256: c36cba77bdf73d60f036e0a0a62c0a671fbc93c6ca05210893e3530d0cb6d08f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features James Paick's [Steel Hellkite](https://web.archive.org/web/20101124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Hellkite) artwork from *[Scars of Mirrodin](https://web.archive.org/web/20101124000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/scarsofmirrodin)*. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

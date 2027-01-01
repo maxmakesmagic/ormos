@@ -79,7 +79,11 @@ render_recovery:
 ---
 > *Two of the top eight decks at this year's Pro Tour-Los Angeles fell into a new category that has been dubbed "Dancing Gnomes" for its use of the [Corpse Dance](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpse+Dance)-[Bottle Gnomes](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bottle+Gnomes) combination.*
 
+<div class="drop-cap">
+
 Dancing Gnomes" combines elements of control with a creature-based strategy and makes use of the graveyard as a resource. These decks usually win either by getting two [Tradewind Rider](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tradewind+Rider)s going and returning all of an opponent's cards to his or her hand, or by sheer creature beatdown after casting [Living Death](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Death) with a creature-heavy graveyard. Either way, ending life totals of 40 or more are not uncommon. 
+
+</div>
 
 Pro Tour–Los Angeles was a *Tempest-*only tournament that severely restricted card selection. The Dancing Gnomes deck isn't quite as viable in the Srandard environment in which [Armageddon](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon) and mass creature destruction are common, but versions with more counterspells can still work well. In this article, however, we'll just look at the *Tempest* versions.
 

@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Many games of **Magic** are mundane. Creating stories is an exception. 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/ct/2014/ct_wk12_292_cardart_ctorycircle.jpg)
 

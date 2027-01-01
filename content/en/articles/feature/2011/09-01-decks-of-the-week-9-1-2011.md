@@ -68,7 +68,11 @@ archive_source:
   sha256: 6c839c8996c1e3425137734547e74de7265133adf8f4f39864ab0cd48f81866c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Modern format has arrived! **Magic Online** has been cranking out Daily Events for a week now (which you can find below), and on Friday the pros get their hands on the format at Pro Tour Philadelphia. The format stretches all the way back to *Eighth Edition* and the first *Mirrodin* block, providing more than 6,000 cards with which to craft an entirely new metagame. The [live Pro Tour Top 8 webcast](https://web.archive.org/web/20110901000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/webcast/home) begins Sunday at 10:45 a.m. ET. One name we'll be watching for is Yuuya Watanabe, who just won back-to-back Grand Prix with his victory in Pittsburgh!
+
+</div>
 
 *   **Grand Prix Pittsburgh (Standard)**
 

@@ -82,7 +82,11 @@ render_recovery:
   - Jace, Memory Adept
   occurrences: 10
 ---
+<div class="drop-cap">
+
 On this week's Latest Developments, I decided to open it up to a mailbag. I asked you all for some questions, and you responded! I don't have the room to respond to all of them, but I did get to a few. I hope that this can become a regular feature of the column, so keep sending them into me, and I will get to them on a semi-regular basis.
+
+</div>
 
 First off, one from one of my trusty editors, Mike:
 

@@ -70,7 +70,11 @@ archive_source:
   sha256: 2ce4604f85e23e5819a7df005851f659f4a5f87965fccb3aaa9056fdd25f11c9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You've already seen the [*Tenth Edition* theme decks](https://web.archive.org/web/20070531000000/https://magic.wizards.com/en/node/602066) and heard about [**Magic** Game Day](https://web.archive.org/web/20070531000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/07gameday) coming up July 14th. Today we take another step deeper into this *Tenth Edition* of the core set by looking at its booster packs.
+
+</div>
 
 The 10E boosters sport a cool color-coded look to them. Don't worry, they're still randomized—full of delectable five-color mysteries just like any booster pack of **Magic**. But each booster shows off the power of one of the five colors with a little extra "zing." Enjoy.
 

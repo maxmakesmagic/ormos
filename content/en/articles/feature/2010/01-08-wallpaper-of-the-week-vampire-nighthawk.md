@@ -60,7 +60,11 @@ archive_source:
   sha256: 40f757043bd42ad9f6cbdbe66737c1d2a699e5cbb173ce59901e74a2fd169cf3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Jason Chan's [Vampire Nighthawk](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Nighthawk) art from *Zendikar*. Enjoy.
+
+</div>
 
 ![Vampire Nighthawk](https://i.ormos.uk/00/8c/008cfc951a2bb27e5f878cfb5e73ebbeb29fd0b614e714e28385100a0eaba504.jpg)
 

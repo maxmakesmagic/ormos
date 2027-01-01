@@ -214,7 +214,11 @@ render_recovery:
 
 ![Monk_Idealist](http://www.wizards.com/magic/images/cardart/UZ/Monk_Idealist.jpg)
 
+<div class="drop-cap">
+
 Two weeks ago, I began my "Big Idea" series. If you don't know what a "Big Idea" means to me, [go on back and read it](/en/articles/seriousfun/2006/07-25-whats-the-big-idea). Things have become Too Darn Big to rewind it all and explain it again!
+
+</div>
 
 The feedback from the first article was overwhelmingly positive, which I appreciate. **Evaluation** – and the related idea that we should *measure the value we add* in all arenas – is a Big Idea we can all get behind! I hope this next Big Idea will measure up as well.
 

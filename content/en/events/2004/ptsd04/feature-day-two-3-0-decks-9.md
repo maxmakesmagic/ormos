@@ -746,7 +746,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Throughout Day Two so far there are twenty-nine decks that have managed to post a perfect 3-0 record. Three players-Nicolai Herzog, Aniol Alcaraz, and Mark Herberholz-were able to dominate both drafts and post perfect records throughout the entire day so far.
+
+</div>
 
 Herzog went with a Black/Red deck with a small splash of Blue in the first draft and a solid Green/Red build featuring Grab the Reins and Molder Slug in the second. His first deck featured Arcbound Crusher, Somber Hoverguard, Nim Shrieker, and Myr Enforcer as creatures that benefited from his four artifact lands and three Talismans. There were no bombs but just a solid assortment of creatures, removal, and utility artifacts like Talon of Pain and Thunderstaff.
 

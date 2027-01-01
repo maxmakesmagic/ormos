@@ -49,7 +49,11 @@ archive_source:
   template: drupal
   sha256: cd7b162ca23013a253abaaa4e5fcec9fa69fff3816f11c08d13f2fbaadbf623e
 ---
+<div class="drop-cap">
+
 Despite an unusual and epic blizzard that shut down Dallas/Fort Worth's airports, roughly 800 players made it to [Grand Prix Dallas/Fort Worth](/en/events/2013/gpdfw13/gutierrez-seizes-victory-in-fort-worth) last weekend. The blizzard wasn't the only gauntlet, though, as the Top 8 contained **two** Hall of Famers! Despite those challenges, Marlon Gutierrez of Mexico City battled his way to victory. Congratulations Marlon! One way to join Marlon at *Journey into Nyx* in May is to win a PTQ. Find one near you with [this handy link](https://web.archive.org/web/20131213000000/https://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/protour/qualifierlist#jou)! Good luck; have fun! 
+
+</div>
 
 *   **Grand Prix Dallas/Fort Worth (Standard)**
 

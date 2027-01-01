@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Before I get into the topic for this week's column I'm going to talk about [last week's](/en/articles/limitedinformation/2004/11-29-thinking-ahead) for a few paragraphs. It generated quite a few e-mails and message board posts (as I thought it might) and most of them were in the same vein albeit with one minor difference. The average post or e-mail looked something like:
+
+</div>
 
 >  *"The best pick isn't [Scuttling Death](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scuttling+Death), it's clearly [Honden of Cleansing Fire](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honden+of+Cleansing+Fire)"*
 

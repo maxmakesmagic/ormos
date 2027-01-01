@@ -68,7 +68,11 @@ archive_source:
   sha256: bcf437b3f5193c0dd10b547c7d093414dd3f8168ba8a29f07c9f8e7c1da3b224
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The idea is simple—splice a Grand Prix onto a Pro Tour weekend. The execution quickly spirals away from simplicity for everyone involved—ask the judges, organizers, dealers and players (see: Rietzl, Paul). The logistics alone would scare off most folks from even making an attempt at such an ambitious weekend. Thankfully, those putting together **Magic** Weekend Paris were not deterred and the result was a spectacular success of a weekend. With nearly [300 sanctioned events](http://twitter.com/davidvog/status/36878779943108608) for over 2,700 players in there was certainly a cavalcade of result slips indicating success or failure. I'd love to be able to sift through all of those results but a full time job and MBA classes at night are somewhat greedy for my time. Failing that though, we can take a walk through the results of the PT and the 2,466 matches that were played. That should give us enough to talk about, no?
+
+</div>
 
 Going into the tournament, chatter I was hearing centered on White-Blue Control (or Caw-Go), [Valakut, the Molten Pinnacle](https://web.archive.org/web/20110217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Valakut%252C%2Bthe%2BMolten%2BPinnacle), Kuldotha, White Weenie, Blue-Black Control and probably some other decks. We know this was mostly correct, as Rashad Miller took the time to sieve through all 482 deck registration sheets and get his MS Excel on [here](/en/articles/event-coverage/2011/02-10-feature-day-1-standard-metagame-breakdown). For reference, so you don't have to keep clicking back and forth, here's the metagame that was PT Paris 2011:
 

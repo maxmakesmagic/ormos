@@ -718,7 +718,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome back everyone! [Last week](/en/articles/feature/2006/03-13-new-guilds-new-draft-strategies) we talked about mana and guild rankings for the new set and how those influence the drafting environment. Apparently this is a hot topic for the readers, which is great. I'm a huge fan of discussions like these; I think nothing is more valuable than discourse with your fellow players. Hopefully this time we can give everyone even more to chew on. Let's get started with the reader exercises from last week.
+
+</div>
 
 ### Scenario #1
 

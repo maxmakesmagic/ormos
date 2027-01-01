@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 0eabcb779ea0bd97795ba5cf50263d952acf1d8d8852d31874970aa4c2d93ac9
 ---
+<div class="drop-cap">
+
 Being a planeswalker is pretty sweet, right? We travel the planes, under our own agenda, playing with power beyond most mortals' comprehension. Thanks to [*Planechase*](/en/articles/feature/2009/08-10-planechase-rules-revealed) we've been able to see more planes than ever before. While I think I'll be avoiding [the plane of Wildfire](https://web.archive.org/web/20110322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=the+plane+of+Wildfire) for the foreseeable future, exploring the nooks of the multiverse is what **Magic** is all about (aside from all the *other* stuff it's all about).
+
+</div>
 
 This week is Mirrodin Week, which means that now, more than any other time, is perfect to look at the titular plane. While we've been spending a lot of time on Mirrodin-related ideas, thanks to the recent releases of *Scars of Mirrodin* and *Mirrodin Besieged*, the opportunity to look over the entirety of Mirrodin—from the original *Mirrodin* through the upcoming "Action"—is one that I can't pass up.
 

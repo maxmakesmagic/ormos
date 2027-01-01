@@ -43,7 +43,11 @@ archive_source:
   sha256: e39dc0cf02064f2edbb74e96d7cd327241ca8cb3996e7e6473265d0dee271992
 render_recovery: []
 ---
-P art of being a successful tournament player is staying on top of important rules changes, and this event features not just an important rules change but also a completely new system for [official penalty guidelines](https://web.archive.org/web/20070209000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/doccenter/home). I sat down with level 4 judge Toby Elliott and DCI Judge and Investigations Manager Andy Heckt to get all the information.
+<div class="drop-cap">
+
+Part of being a successful tournament player is staying on top of important rules changes, and this event features not just an important rules change but also a completely new system for [official penalty guidelines](https://web.archive.org/web/20070209000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/doccenter/home). I sat down with level 4 judge Toby Elliott and DCI Judge and Investigations Manager Andy Heckt to get all the information.
+
+</div>
 
 **Rules Changes**
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: ad6e6bb12cb1e583e98511b4c53fd0d82f21a16082f0013046fbc1fbcfce9c11
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Conspiracy is a multiplayer draft format all about subtlety, diplomacy, backstabbing, nuance, and betrayal. Well, mostly. Multiplayer can be about a lot of things. Sometimes, it's just about having the biggest hammer and smashing faces. It's just like the old saying goes: "The best defense is an anarchist dragon throwing open the gates to the smiling courtiers and leading a rabble army to inevitable regicide, upheaval, and revolution." 
+
+</div>
 
  Meet Scourge of the Throne. 
 

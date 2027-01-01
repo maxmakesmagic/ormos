@@ -107,7 +107,11 @@ render_recovery:
   - latestdevelopments@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 My favorite moments when thinking about **Magic: The Gathering** are when I'm looking at a card, trying to figure out what to do with it, and suddenly something clicks and I see a huge range of possibilities that I didn't even realize were there at first. For me, this usually happens when a recursive loop comes together. In my mind I get this image of things looping out of control, like when you're standing between two mirrors and the image just bounces back and forth and spirals off infinitely as far as you can see. **Magic** would be a pretty cool game even if it were just creatures and spells and everyone just attacked and blocked, but these "[Johnny](/en/articles/makingmagic/2002/03-11-timmy-johnny-and-spike-3)" moments give it amazing depth. 
+
+</div>
 
 All week now you've been reading about the new "morph trigger" mechanic that's coming out in the *Legions* set. I think it's a pretty cool extension of morph, and now there are a lot more things that can happen when somebody has a face-down creature in play; however, once Skinthinner or Skirk Marauder does its thing, that's it -- it's just a body that attacks and blocks now. 
 

@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Bill Stead](https://i.ormos.uk/85/bc/85bcf42677bad0dd832937d3b7f2d47e61793d9b26e8c5cb87c5969d0b76de54.jpg)
 
+<div class="drop-cap">
+
 All the players and judges involved in this match knew right from the start that it would be excruciating. Anyone who looked at the bracket matchups ahead of time predicted this semifinal, but board control versus board control matches tend to be anything but fun. Both players would have a lot of dead cards for this matchup, since their decks were designed to decimate a field of Affinity and Goblins, not to play the control mirror match. Fortunately the players were motivated beyond fun at this point, since the winner of this match would be assured a spot on the National team, while the loser would have to face off in the third/fourth place match for the final slot.
+
+</div>
 
 ### Game 1
 

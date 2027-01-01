@@ -84,7 +84,11 @@ archive_source:
   sha256: 6b638671b735f26d4ab3f246c1ae11f59a15825bcd636a9e385b9647f11b150d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to ***Magic** 2010* Previews, Week 1. This week we're going to start showing off many of the cool new (and returning) features of the latest core set. But as you will see, this time we've taken the core set in a whole new direction. What are we doing, and what inspired us to do it? Before today's column is done, you'll know. Plus, you'll get a nifty preview card. All yours for the low, low price of "read the rest of my column."
+
+</div>
 
 ![](https://i.ormos.uk/08/49/0849d6c0601d9b3098f0e99a252b8ba2ff638a2d9448acf9cbef51e87279cb0a.jpg)
 

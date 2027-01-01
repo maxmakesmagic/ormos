@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome back to *Innistrad* previews here on **DailyMTG.com**. This week, I have an interesting enchantment that's sure to be great for casual play and may have a chance in competitive play if it's given the right tools to work with.
+
+</div>
 
 ![](https://i.ormos.uk/27/0a/270a3cc1577687605478798acf64bb20ca7c5b7818e95356e9ad05876d1cc756.jpg)  
 

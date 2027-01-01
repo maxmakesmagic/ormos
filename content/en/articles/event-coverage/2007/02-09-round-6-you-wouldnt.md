@@ -43,7 +43,13 @@ archive_source:
   sha256: 42267affb9b5efe77b21cf50645bd2307d299d0e48bcd8aceb31a7caa5bb8b44
 render_recovery: []
 ---
-![](https://i.ormos.uk/57/d9/57d995e51b7fe21115a0b38fc3def859498bf1a8c90327a0432a7aff94d4bdaa.jpg)*Olivier Ruel and Rasmus Sibast both came into Round 6 on the brink of elimination.*This is the final round before the first set of cuts. With 12 points needed to advance to the next draft, I confirmed with both players that it was an elimination round for them. Olivier laughed, "This is my *fourth* elimination match today!" … "I lost my first two matches, and then lost the first game of the next match, and the second game I missed my land drops on second and third turn!"
+![](https://i.ormos.uk/57/d9/57d995e51b7fe21115a0b38fc3def859498bf1a8c90327a0432a7aff94d4bdaa.jpg)*Olivier Ruel and Rasmus Sibast both came into Round 6 on the brink of elimination.*
+
+<div class="drop-cap">
+
+This is the final round before the first set of cuts. With 12 points needed to advance to the next draft, I confirmed with both players that it was an elimination round for them. Olivier laughed, "This is my *fourth* elimination match today!" … "I lost my first two matches, and then lost the first game of the next match, and the second game I missed my land drops on second and third turn!"
+
+</div>
 
 ### Game 1
 

@@ -176,7 +176,11 @@ render_recovery:
   - Trostani, Selesnya's Voice
   occurrences: 238
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research, DailyMTG.com's exclusive [**Magic Online**](https://web.archive.org/web/20131003000000/https://accounts.onlinegaming.wizards.com/) column. *Theros* Prerelease events start tomorrow on **Magic Online**! That means we're just a few short days away from **Magic Online** post-*Theros* Standard events. Last weekend, a few hundred magicians descended on Worcester, Massachusetts, to battle in the first major post-*Theros* Standard tournament. The [StarCityGames.com](http://www.starcitygames.com/) Standard Open in Worcester gives us a more concrete snapshot of the new expected Standard metagame. Today, we'll be using the information from last weekend's event to gain a strong understanding of the decks that will likely be major players in the early weeks of *Theros* Standard. 
+
+</div>
 
 ![](https://i.ormos.uk/43/cb/43cb623d195f85106e5131c4ac9973babdb2e193aa6479eedb91d2ae47c75cca.jpg)
 

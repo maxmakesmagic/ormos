@@ -116,7 +116,11 @@ render_recovery:
   - Runeclaw Bear
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Some of the art in ***Magic** 2010* is new, and some is classic art from the previous printings of cards. But how well can you identify the cards based on elements in the background of the art? Let's find out!
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a>&#10;        <div>&#10;          <img alt="Click to see!" src="http://www.wizards.com/mtg/images/daily/arcana/238_thumb1.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a>&#10;        <div>&#10;          <img alt="Click to see!" src="http://www.wizards.com/mtg/images/daily/arcana/238_thumb2.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a>&#10;        <div>&#10;          <img alt="Click to see!" src="http://www.wizards.com/mtg/images/daily/arcana/238_thumb3.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a>&#10;        <div>&#10;          <img alt="Click to see!" src="http://www.wizards.com/mtg/images/daily/arcana/238_thumb4.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a>&#10;        <div>&#10;          <img alt="Click to see!" src="http://www.wizards.com/mtg/images/daily/arcana/238_thumb5.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="5">&#10;      <i>After you guess, click the images above to see the full art</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

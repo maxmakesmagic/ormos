@@ -69,7 +69,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Cette semaine, nous sommes fiers de vous proposer le magnifique dessin d'Eric Fortune pour la carte Patrouille de Vanneurs issue de *Lèveciel*. Enjoy !
+
+</div>
 
   
 

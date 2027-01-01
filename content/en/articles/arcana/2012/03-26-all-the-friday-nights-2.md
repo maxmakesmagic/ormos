@@ -80,7 +80,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Four weeks ago, we [presented](/en/articles/arcana/2012/02-28-presenting-loadingreadyrun) the debut of [LoadingReadyRun's](http://www.loadingreadyrun.com/) Friday Nights series. All four videos now exist. And since there's a chance you haven't seen them, here they are!
+
+</div>
 
   
   

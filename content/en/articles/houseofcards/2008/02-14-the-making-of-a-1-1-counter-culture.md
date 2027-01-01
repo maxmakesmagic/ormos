@@ -784,7 +784,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to +1/+1 Counter Week! Call it Bead Week, Penny Week, or Marble Week (Note: Do not use marbles as +1/+1 counters. Unless you're a Hippo.) if you like. It doesn't really matter what you call it as long as you don't call it Late for Dinner Week. The more important thing is what you do with this time and the +1/+1 counters.
+
+</div>
 
 As Mark Rosewater mentioned [on Monday](/en/articles/makingmagic/2008/02-11-1-1-size-fits-all), +1/+1 counters have been a part of the game since Alpha. You can trace their lineage from Fungusaur through to Fungal Behemoth and on to Fungus Sliver, while making numerous (and, happily, fungus-free) detours along the way. Mark also noted that the +1/+1 counter can have many different flavours, from the representation of out-of-control fungal growth to the representation of controlled fungal growth and everything in between. At once highly adaptable and intrinsically flavourless, +1/+1 counters easily assume the flavour of their surrounding elements. They're kind of like tofu that way. Or chameleons. Or, I guess, chameleons made of tofu. Either way, fry some up for me!
 

@@ -74,7 +74,11 @@ render_recovery:
   - Arcbound Ravager
   occurrences: 21
 ---
+<div class="drop-cap">
+
 While constructed environments have been known to be inbred, this is a little ridiculous. The players at the top of the standings had so thoroughly played one another that they all got paired down, creating a plethora of bubble matches between players with 36 and 33 points. Mike Turian covered the Nicholas West vs. Jeff Garza match. Here's how the others went down:
+
+</div>
 
 ![Daru Spiritualist](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Daru%20Spiritualist&options=)
 

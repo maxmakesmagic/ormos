@@ -76,7 +76,11 @@ archive_source:
   sha256: 4a47985993c9ffedae4780c27b1e90011a2d35471f70d3500509238a08bc0922
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When I started putting together this week's column I realized that I had a number of different items I wanted to talk about. No single one was particular lengthy, so I decided to do a hodge-podge column with a little of this and a little of that. And yes, for those who've been eagerly awaiting, at the column's end is Extra Pulled #3 with the **Magic** card name chains and a new project for you all to help me out with.
+
+</div>
 
 ### Design of the Times
 

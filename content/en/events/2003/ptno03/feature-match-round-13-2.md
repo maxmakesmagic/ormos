@@ -97,7 +97,13 @@ render_recovery:
   - Bosh, Iron Golem
   occurrences: 84
 ---
-![Feature Match: Thoren vs. Cunningham](https://i.ormos.uk/b3/43/b343dee901d19737a26b96d035ba39ef28718d1b25312380fb280f92d00801e1.jpg "Feature Match: Thoren vs. Cunningham") The mood was rather subdued as the players sat down to shuffle up for this match. Jens Thoren, otherwise known as the Silent Assassin, was quiet as usual, in addition to looking a little peaked. He claimed it wasn't from a night out on the town, but given that last night was Halloween and we're in New Orleans, who really knows. He brought Team Punisher's build of Blue/Red Tinker Stax to the table. Jeff Cunningham, on the other hand, was playing Psychatog with a splash of Red.
+![Feature Match: Thoren vs. Cunningham](https://i.ormos.uk/b3/43/b343dee901d19737a26b96d035ba39ef28718d1b25312380fb280f92d00801e1.jpg "Feature Match: Thoren vs. Cunningham")
+
+<div class="drop-cap">
+
+The mood was rather subdued as the players sat down to shuffle up for this match. Jens Thoren, otherwise known as the Silent Assassin, was quiet as usual, in addition to looking a little peaked. He claimed it wasn't from a night out on the town, but given that last night was Halloween and we're in New Orleans, who really knows. He brought Team Punisher's build of Blue/Red Tinker Stax to the table. Jeff Cunningham, on the other hand, was playing Psychatog with a splash of Red.
+
+</div>
 
 ### Game 1
 

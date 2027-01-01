@@ -84,7 +84,11 @@ archive_source:
   sha256: 5640f91175ed0cb8ccdb8474d957cb5380a5edda5e499aea2a45965ce292c1a7
 render_recovery: []
 ---
-Twoweeks ago, I began a column inspired by lessons in my life and how they impacted both my own life and that of my **Magic** design. If you haven't read it, it's required reading for today's column. (The “Part II” thing might give that away.) Click [here](/en/articles/makingmagic/2006/02-20-life-lessons-part-i) if you haven't had a chance to see it yet. Alright, everyone's read “Part I”? Then on to “Part II”.
+<div class="drop-cap">
+
+Two weeks ago, I began a column inspired by lessons in my life and how they impacted both my own life and that of my **Magic** design. If you haven't read it, it's required reading for today's column. (The “Part II” thing might give that away.) Click [here](/en/articles/makingmagic/2006/02-20-life-lessons-part-i) if you haven't had a chance to see it yet. Alright, everyone's read “Part I”? Then on to “Part II”.
+
+</div>
 
 ### Lesson #6
 

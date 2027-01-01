@@ -99,7 +99,11 @@ render_recovery:
 ---
 [](https://web.archive.org/web/20030511000000/http://archive.wizards.com/default.asp?x=magic/products/scourgePrerelease)
 
+<div class="drop-cap">
+
 Earlier in the year, I wrote an [article](/en/articles/feature/2003/01-24-prerelease-primer) extolling the virtues of playing in the *Legions* Prerelease—not dissimilar from the one that appeared a few weeks back prior to North American Regionals. Well, as *Scourge* previews draw to a conclusion, we find ourselves only a few days away from being able to actually play with the cards. Although the *Scourge* set does not go on sale until May 26, players fortunate enough to live within driving distance of a Prerelease will have the opportunity to play Sealed Deck with the new *Scourge* cards and win additional *Scourge* packs almost a week and a half before most stores will have the product on their shelves. Click **[here](https://web.archive.org/web/20030511000000/http://archive.wizards.com/default.asp?x=events/magic/prereleases)** to find a Prerelease near you.
+
+</div>
 
 A couple of days after the *Legions* Prerelease I received an email from a Canadian player who had an amazing Prerelease experience:
 

@@ -59,7 +59,11 @@ archive_source:
   sha256: 21bebade56fef964d24f94962e53f2c444b74dc0848594d945be6b34eb8677d7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Michael Phillippi's **[Autochthon Wurm](https://web.archive.org/web/20051007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Autochthon+Wurm)** from *Ravnica: City of Guilds*. But first...
+
+</div>
 
 ### Screen Saver
 

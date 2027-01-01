@@ -84,7 +84,11 @@ archive_source:
   sha256: c1202cb7f92d589e43bba180f4eea2b251a038da1345b34d02c8f60e7dddb9f1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Before I begin, I'd like to give a great big thank you to all of you who wrote in to thank me for my column and let me know all that they've learned from it. Learning you've helped people out is what makes writing like this worthwhile, and I don't consider the column a failure at all. Instead, I consider it a noble experiment that resulted in some excellent content, but which couldn't quite work as designed in the end.
+
+</div>
 
 Here's a light one to think about before this week's main event:
 

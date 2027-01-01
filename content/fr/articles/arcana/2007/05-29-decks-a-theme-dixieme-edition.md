@@ -121,7 +121,11 @@ render_recovery:
 
 [![Dixième édition](http://www.wizards.com/global/images/magic_expansion_10e_expansionLogo_fr.jpg)](/en/events/2007/07gameday/magic-the-gathering-worldwide-game-day)
 
+<div class="drop-cap">
+
 *La Dixième édition* arrive en force lors du gigantesque événement appelé Game Day **Magic** ([www.wizards.com/magicgameday](https://web.archive.org/web/20070529000000/http://www.wizards.com/magicgameday)), le 14 juillet. Ne le ratez pas pour découvrir la *Dixième édition* comme des milliers de joueurs à travers le monde. Vous avez un ami qui aimerait apprendre à jouer à **Magic** ? Emmenez-le avec vous au Game Day ! Toutes les informations utiles sur [www.wizards.com/magicgameday](https://web.archive.org/web/20070529000000/http://www.wizards.com/magicgameday).
+
+</div>
 
 Qu'allez-vous allez voir au Game Day ? Qu’est-ce que les magiciens de Wizards of the Coast ont trouvé dans leurs vieux grimoires ? Quels sont les secrets de la *Dixième édition* ?
 

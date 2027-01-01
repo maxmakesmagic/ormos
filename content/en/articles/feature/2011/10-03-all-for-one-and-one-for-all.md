@@ -97,7 +97,11 @@ render_recovery: []
   
 ![](https://i.ormos.uk/0b/c2/0bc2b3c971e60bed9b201834b490f9f64e89d025d5c3e446c4c067a026470432.jpg)
 
+<div class="drop-cap">
+
 Ilove team games. I've often thought that the hobby game industry does not represent them proportionately to their play value, preferring free-for-all forms of conflict when more than two players are involved. There are many reasons why team play excites me where free-for-all play often leaves me cold.
+
+</div>
 
 Playing games on a team leads to new and interesting strategies, as players specialize in what they're particularly good at or enjoy doing. In a solo game or free-for-all, this specialization can leave a player too vulnerable. In a team game you have teammates to cover your shortcomings.
 

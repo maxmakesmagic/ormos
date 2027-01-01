@@ -72,7 +72,11 @@ render_recovery: []
 ---
 *We're taking a two-week holiday break and will be back with new stuff on Monday, January 3, 2011. Until then, please enjoy our favorite Arcanas of 2010. This article originally ran August 11, 2010.*
 
+<div class="drop-cap">
+
 Just look at him.
+
+</div>
 
   
 ![](https://i.ormos.uk/9a/49/9a49d8605f960c7e29d768b6f730fa7c880c1aea10b42a80749c30acd2d6bc03.jpg)

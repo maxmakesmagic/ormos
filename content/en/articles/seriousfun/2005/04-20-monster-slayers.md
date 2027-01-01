@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## The personalities that make multiplayer great
 
+<div class="drop-cap">
+
 Come on. After I smacked everyone's hindquarters two weeks ago with [a reminder of what we all do wrong](/en/articles/seriousfun/2005/04-06-multiplayer-monsters), you didn't think I would pass on the opportunity to pat everyone on the back for what we do right, did you?
+
+</div>
 
 Following are seven behaviors we can all present to make group games more fun. I tried to avoid the more obvious stuff – but chances are, some of you already do one or more of these things. If this all looks familiar, give yourself (and your group!) a gold star.
 

@@ -75,7 +75,11 @@ render_recovery:
   - Ink-Eyes, Servant of Oni
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Wayne England's **Ink-Eyes, Servant of Oni** from the upcoming *Betrayers of Kamigawa* set. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

@@ -176,7 +176,11 @@ render_recovery:
 
 [![Click to read the next story](https://i.ormos.uk/15/9c/159c54b8d06f791d2fba20478cd35e70957f9f3c4fc14dafd60884419a4c746c.jpg)](https://web.archive.org/web/20080501193029/http://www.wizards.com/default.asp?x=magic/chk/iname)
 
+<div class="drop-cap">
+
 Ready for another story about the heroes of Kamigawa? Check out the [*Champions of Kamigawa* site](https://web.archive.org/web/20080422233625/http://www.wizards.com/magic/displayexpansion.asp?set=chk&page=1) for an update in the "Meet the Champions" area.
+
+</div>
 
 This week's story is "**[Thankless Child](https://web.archive.org/web/20080501193029/http://www.wizards.com/default.asp?x=magic/chk/iname)**" by Rei Nakazawa. It's the story of Iname, a legendary kami with two opposing halves: one side representing life, the other death. Enjoy!
 

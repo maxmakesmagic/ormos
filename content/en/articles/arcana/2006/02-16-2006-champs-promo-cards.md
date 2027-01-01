@@ -79,7 +79,11 @@ archive_source:
   sha256: ac52773d6e74ce6fc6eaea64ba558b902d8c62776e8e2fc06816d23ca82cfadf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here's something to sink your teeth into.
+
+</div>
 
 ![Champs promo card - Electrolyze](https://i.ormos.uk/5d/b5/5db5f12a9cdbe2e41bf513ebc812c98d44cc51e3a667fec62afb1cae6fc8f311.jpg)
 

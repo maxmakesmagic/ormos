@@ -725,7 +725,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Hello everyone, and welcome to the last part of the first Building on a Budget Round Robin! My name is Ben Bleiweiss, and I write this here column—dedicated to building decks using **Magic Online** that cost 30 tickets or less. When we left off last week, we were about to evolve a blue-red card-drawing / Words of War deck as brought to me by Enright.
+
+</div>
 
   
 

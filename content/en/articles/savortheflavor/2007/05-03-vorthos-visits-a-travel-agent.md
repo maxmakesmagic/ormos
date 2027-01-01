@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## Book your tickets now—Future Sight offers a glimpse of many exciting new places Magic may visit.
 
+<div class="drop-cap">
+
 Last week we took the hat off some *Future Sight* timeshifted art and let its hair down. This week is Timeshifted Week, so again we're dealing with the cardboard of the future. This time, however, we're going to take in bits and pieces from all over the card—art, names, and flavor text. Also, this week I'm going to try not to butcher the truth. They say the pen is mightier than the sword, but the cleaver can do damage both ways. Last week I said that Jeremy Jarvis lead the design of the *Future Sight* timeshifted card frames. Not the case. I also said that Eric Fortune paints in watercolors, and that Jarvis had a secret plot to employ watercolorists. Well, I've been informed that Eric Fortune did not use watercolors on his **Magic** art, and that sort of kills my whole conspiracy theory on Jarvis and his evil watercolor plot. Surely there's something else we can blame on him. Um... I hear he was one of the people who kept voting for Sanjaya. Anyway, last week Abdullah the Butcher, this week Jimmy "Superfly" Snuka.
+
+</div>
 
 ![island4](https://i.ormos.uk/bf/01/bf014b298a0d28525adef8c73dde71c0b2eedd21dce1545b6c0fc49e4cd76ba6.jpg)
 

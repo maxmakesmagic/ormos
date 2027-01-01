@@ -68,7 +68,11 @@ archive_source:
   sha256: 7a0cd73f57525a1db4bf13772bac03eb1144d69311566916ce8348020600f23b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week, we've got *four* desktop wallpapers for you, featuring the art from all of the **Magic: The Gathering** holiday cards!
+
+</div>
 
 First up, we've got Darrell Riche's **Fruitcake Elemental** from 2006.
 

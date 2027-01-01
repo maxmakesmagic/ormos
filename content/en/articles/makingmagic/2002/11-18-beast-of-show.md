@@ -84,7 +84,11 @@ archive_source:
   sha256: 023b9bbcc877aff0dedcbadfd7c699e37608e3f27c4aa742682a883d9abde316
 render_recovery: []
 ---
-Welcometo Beast Week! This week we’ll be discussing the biggest creature type to be featured in *Onslaught*. I thought I’d use the beast theme to address an issue that has caused much discussion over the years. The issue? The consolidation of creature types.
+<div class="drop-cap">
+
+Welcome to Beast Week! This week we’ll be discussing the biggest creature type to be featured in *Onslaught*. I thought I’d use the beast theme to address an issue that has caused much discussion over the years. The issue? The consolidation of creature types.
+
+</div>
 
 ![Slipstream Eel](https://i.ormos.uk/47/ab/47abb47f4d9cf2130be744831a2ee8618b29f9ed7c026b50ab5191e404e7a71e.jpg)
 

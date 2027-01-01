@@ -116,7 +116,11 @@ render_recovery:
   - Overrun
   occurrences: 194
 ---
+<div class="drop-cap">
+
 Hello, and welcome to another edition of Building on a Budget. A few weeks ago I got really excited when I clicked on the [Daily Deck](https://web.archive.org/web/20140105222930/http://www.wizards.com/magic/magazine/archive.aspx?tag=dailydeck) and saw that this monstrosity had Top 8ed a PTQ in Illinois:
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Chris Boomer's Warp World Revolution</h2>

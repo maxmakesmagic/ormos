@@ -182,7 +182,11 @@ render_recovery:
   - Rest in Peace
   occurrences: 253
 ---
+<div class="drop-cap">
+
 Welcome back to Perlious Research, DailyMTG.com's exclusive **Magic Online** column. Standard seems to have been shrouded in mystery since the release of *Return to Ravnica*. Now, with the data acquired from **Magic Online** events, we're finally able to take an objective look at the new metagame. 
+
+</div>
 
 The new Standard is a tough cookie to crack. Geralf's Messenger decks of all varieties seemed to dominate the format in the first two weeks. Hyper-aggressive black decks were being played by so many people that most lists looked pre-sideboarded for the Zombie matchup last weekend. 
 

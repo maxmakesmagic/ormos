@@ -287,7 +287,11 @@ render_recovery:
   - Rakdos Ringleader
   occurrences: 309
 ---
+<div class="drop-cap">
+
 This is the obvious: it's Rakdos Week and the "last week" of articles in 2012 for me. There are going to be a few surprises over the two-week break, and *Gatecrash* previews will begin firing on New Year's Eve. These are great reasons to throw a party. 
+
+</div>
 
 So let's talk Rakdos:
 

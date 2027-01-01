@@ -43,7 +43,11 @@ archive_source:
   sha256: e907b020b621be9fcad5c7a815f0b10648f115a5de7c11451dde2ff13eb2b992
 render_recovery: []
 ---
+<div class="drop-cap">
+
 While constructed environments have been known to be inbred, this is a little ridiculous. The players at the top of the standings had so thoroughly played one another that they all got paired down, creating a plethora of bubble matches between players with 36 and 33 points. Mike Turian covered the Nicholas West vs. Jeff Garza match. Here's how the others went down:
+
+</div>
 
 ![Daru Spiritualist](https://i.ormos.uk/d3/86/d386723cf25fb9126e0cd782aaf93c4a5636115abecea2447f4011b6ce0cffd9.jpg)
 

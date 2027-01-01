@@ -68,7 +68,11 @@ archive_source:
   sha256: 9e6b593df3df117d3c933513f54160bc28f693e64fbec393a96ba2b768af7303
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When I'm on the road with other **Magic** players, we loved to prove our superiority. One of the main ways I did this since college was to challenge friends to name a card using as little information as possible.
+
+</div>
 
 Now you can play this in a handful of ways. My group of friends usually would just have the moderator provide one piece of information off the card at a time, allowing people to guess. I know another group of friends would have the moderator provide them usually the set, and they would bid how many pieces of information they thought they needed before they could identify the card.
 

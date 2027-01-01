@@ -89,7 +89,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Dan Scott's **[Gelectrode](https://web.archive.org/web/20060303000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gelectrode)** from the *Guildpact* set. Enjoy.
+
+</div>
 
   
 

@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 19491248163acbade6042876f0ea602748eb9da135253a79f5056bd0288ae307
 ---
+<div class="drop-cap">
+
 Welcome to ***Magic** 2012* Core Set previews! This week I'll be talking about the design of the latest core set. I'll introduce you to the design team. I'll explain how a core set gets designed I'll even show off a brand-new card. So sit right back and let's get this column started.
+
+</div>
 
 ![](https://i.ormos.uk/1e/63/1e6323a5240035cd9e6e64176ad8edd0add7be7180c019a60e97dc8437c6a2fb.jpg)  
 

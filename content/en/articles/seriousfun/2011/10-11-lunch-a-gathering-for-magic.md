@@ -119,7 +119,11 @@ render_recovery:
   - Merciless Predator
   occurrences: 91
 ---
+<div class="drop-cap">
+
 While many of you are already aware, this may come as a surprise to some of you: I'm *not* a full-fledged employee of Wizards of the Coast. My daytime proclivities are completely unrelated to **Magic** and the awesome things I enjoy in my free time.
+
+</div>
 
 For me, **Magic** is a hobby. It's a hobby that I'm dedicated to, work hard to grow and share, and find infinitely exciting to explore, but a hobby nonetheless. While [working for Wizards](http://jobs.hasbro.com/go/digital-media/306703/) is an amazing thing [from all appearances](/en/articles/makingmagic/2008/11-24-80-000-words-with-directors-commentary-6), I have to find creative solutions to spice up the doldrums of the everyday with **Magic** additives. One way to do so was a subtle tip from Tom LaPille in [his article introducing Winchester Draft](/en/articles/latestdevelopments/2011/05-20-winchester-draft): **Magic** over lunch.
 

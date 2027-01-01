@@ -63,7 +63,11 @@ archive_source:
   sha256: f0f8b96f7f1ce0b5d40a18fadd611b487d969f7c7b8ea317f6aec317eb79d17f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Aleksi Briclot's [Akroma's Vengeance](https://web.archive.org/web/20130828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Vengeance) from *From the Vault: Twenty*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="Venser, Shaper Savant" src="https://i.ormos.uk/45/aa/45aa0215ecea1f0f8f7c85d82411fa800c2a13fde2c3002213a3527b71bc041d.jpg"></td>&#10;			<td> </td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

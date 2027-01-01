@@ -76,7 +76,11 @@ archive_source:
   sha256: 374cbb4882c65ad8804f134282198de9b51c301ac903f6c6959f6dc0f2fd423c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Things move quickly once a new set is out. Pick orders start getting sorted, people figure out what is working and what isn't. Mediocre cards are weeded out in favor of stronger ones. Eventually, things hit a certain stride, and once they do, we can use this to our advantage.
+
+</div>
 
 In Constructed **Magic**, people often refer to the "metagame" as the collection of popular decks that one would expect to play against in a given tournament. This exists in Limited, too, even if it isn't quite as set in stone as you'd find in sixty-card decks.
 

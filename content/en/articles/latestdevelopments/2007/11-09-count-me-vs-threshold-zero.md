@@ -776,7 +776,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Compare these two hypothetical Elf tribal decks:
+
+</div>
 
   
 

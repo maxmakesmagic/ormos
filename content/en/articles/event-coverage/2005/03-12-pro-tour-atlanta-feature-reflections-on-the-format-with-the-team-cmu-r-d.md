@@ -43,7 +43,11 @@ archive_source:
   sha256: 32302085984b37e87e59d7b81d4cdd823db658a1b2e1fd15811c615599e71944
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Throughout the years, there have been few teams that have had as great or as long-lasting an effect on the game as the boys from CMU, particularly in Team Limited.
+
+</div>
 
 In the U.S. it was almost always the CMU strategies that were ahead of the game for Team Limited, and more than few CMU teams made the Top 4 of the Pro Tour as a result of their hard work on a format. These days the Team CMU legacy is mostly carried by Team TOGIT, a result of the CMU/Togit merger a couple of years ago. Thus, even though many of the CMU alumni have gone on to work for Wizards of the Coast designing the game they came to love, you can see the fingerprints of Car Acrobatic Team, Potato Nation, and Zabuton Nemonaut lingering on the successful teams of today.
 

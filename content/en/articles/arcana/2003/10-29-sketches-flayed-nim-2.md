@@ -94,7 +94,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to this spooky *Halloween Special* edition of [Sketches](https://web.archive.org/web/20080520181337/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:), in which we dredge the [Mephidross](/en/articles/arcana/2003/10-20-mirrodin-environments-black) of the plane of Mirrodin for some creepy **Magic** art. This week's Sketches focuses on Trevor Hairsine's metallic ghoul **Flayed Nim**.
+
+</div>
 
 ### 1\. Art Description
 

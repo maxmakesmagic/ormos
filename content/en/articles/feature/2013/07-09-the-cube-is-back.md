@@ -68,7 +68,11 @@ archive_source:
   sha256: 44fecc73bf6646560bb36eff78cc1c35bd4cfa88cf238505ac7e39fe06fb8e4b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The **Magic Online** Cube returns once more, kicking off after the downtime on July 17th, 2013.
+
+</div>
 
 A **Magic Online** Cube is a selection of a few hundred cards that can span the entire history of **Magic**. These are divided into fifteen-card “booster packs” for drafting, but there are no multiples of cards—each card is unique in the Cube. Playing a **Magic Online** Cube is like taking an action-packed tour of **Magic**’s past.
 

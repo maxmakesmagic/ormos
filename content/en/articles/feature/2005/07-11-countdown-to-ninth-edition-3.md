@@ -110,7 +110,11 @@ render_recovery:
   - Form of the Dragon
   occurrences: 21
 ---
+<div class="drop-cap">
+
 First off, here are the answers from [last week's article](/en/articles/feature/2005/07-04-countdown-to-ninth-edition-2):
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>1.</td>&#10;    <td>&#10;      <a>Circle of Protection: Red</a>&#10;    </td>&#10;    <td>2.</td>&#10;    <td>&#10;      <a>Battle of Wits</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>3.</td>&#10;    <td>&#10;      <a>Dancing Scimitar</a>&#10;    </td>&#10;    <td>4.</td>&#10;    <td>&#10;      <a>Elvish Bard</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>5.</td>&#10;    <td>&#10;      <a>Clone</a>&#10;    </td>&#10;    <td>6.</td>&#10;    <td>&#10;      <a>Creeping Mold</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>7.</td>&#10;    <td>&#10;      <a>Dream Prowler</a>&#10;    </td>&#10;    <td>8.</td>&#10;    <td>&#10;      <a>Craw Wurm</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>9.</td>&#10;    <td>&#10;      <a>Circle of Protection: Black</a>&#10;    </td>&#10;    <td>10.</td>&#10;    <td>&#10;      <a>Elvish Piper</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>11.</td>&#10;    <td>&#10;      <a>Cowardice</a>&#10;    </td>&#10;    <td>12.</td>&#10;    <td>&#10;      <a>Air Elemental</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>13.</td>&#10;    <td>&#10;      <a>Baleful Stare</a>&#10;    </td>&#10;    <td>14.</td>&#10;    <td>&#10;      <a>Cruel Edict</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>15.</td>&#10;    <td>&#10;      <a>Anaba Shaman</a>&#10;    </td>&#10;    <td>16.</td>&#10;    <td>&#10;      <a>Boomerang</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

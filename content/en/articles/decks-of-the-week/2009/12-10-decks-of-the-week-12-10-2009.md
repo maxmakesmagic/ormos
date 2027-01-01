@@ -70,7 +70,11 @@ archive_source:
   sha256: d1557e47d71770c4a59573754986692eb16c80e0edee8aa4971e339d616b97a1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The last Worlds deck lists have trickled in, and they're just in time for the Pro Tour–San Juan qualifier season! Top Extended deck lists from the world's best minds will give you plenty of room for thinking over the December break. On top of that, we've got more lists for the PTQ season for San Diego, as well as everything from the world of **Magic Online**.
+
+</div>
 
 Enjoy!
 

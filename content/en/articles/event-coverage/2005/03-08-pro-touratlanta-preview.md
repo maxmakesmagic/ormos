@@ -43,7 +43,11 @@ archive_source:
   sha256: 035a89b960c3aa219bf15fa4a6b40becb20bc9f7f1ebecb714bcc6b878a18294
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This weekend marks the return of the Pro Tour to Atlanta, Georgia, for the first time in nine years. The last time the Pro Tour graced these southern streets was in 1996 for the fourth Pro Tour -- which also marked the release of *Mirage*. In fact, the players in the Pro Tour used *Mirage* for the tournament, marking the first and only time that a Pro Tour was played as a Prerelease. 
+
+</div>
 
 <table><tbody><tr><td>&#10;						<br><i>Poulter, Justice and Johns from Atlanta's past.</i></td></tr></tbody></table>
 

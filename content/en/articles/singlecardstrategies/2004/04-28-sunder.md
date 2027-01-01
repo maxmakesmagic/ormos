@@ -72,7 +72,11 @@ archive_source:
   sha256: 9015bb35f8d21ba0e3d57bce2d3ef4fd00f79df87684dba7913cad2bf6d98f32
 render_recovery: []
 ---
+<div class="drop-cap">
+
 One of the great, fun aspects of **Magic** is looking at your pet cards. I think we've all sat around brainstorming and thinking of clever ways to make our friends and enemies go just a little bit crazy. One of my favorite pieces of such brainstorming in recent memory was Mark Gottlieb's “[Geddon Warmer](/en/articles/houseofcards/2004/02-12-geddon-warmer)”, a modern classic of evil. I had more than a couple of friends that were howling with laughter reading that piece.
+
+</div>
 
 There is something really insidious about wreaking havoc. We all like to do it. Whether we play with friends at home or in a shop or take long journeys to a big tournament, it all boils down to the same thing: we want to wreck people. 
 

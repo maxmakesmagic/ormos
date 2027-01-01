@@ -80,7 +80,11 @@ render_recovery:
 ---
 ### Tom Keren vs. Shuhei Nakamura
 
+<div class="drop-cap">
+
 The second day of competition was well underway when Player of the Year frontrunner Shuhei Nakamura, running the Elves! deck, sat down to square off against Tom Keren, piloting a Rock deck featuring Life from the Loam. The young Frenchman is a newcomer to the feature match area, and he faced a doozy; Nakamura already has one Top 8 this season from Pro Tour–Hollywood and is recognized as one of Japan's all-time greats.
+
+</div>
 
 ### Game 1
 

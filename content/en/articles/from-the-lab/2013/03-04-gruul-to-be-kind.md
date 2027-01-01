@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Welcome to the Lab! It's time for Gruul Week here in DailyMTG.com, and I'm kicking things off with a pair of combo decks that [Borborygmos](https://web.archive.org/web/20130304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Borborygmos) could be proud of. Red and green are the two colors best known for smashing, and many players don't look any further than that. However, there are combos to be found in every color combination, and Gruul is no exception. Even the ultimate Timmy guild has a few tools for Johnny hiding in the background.
+
+</div>
 
 ### What Doesn't Kill You Makes You Stronger
 

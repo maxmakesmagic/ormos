@@ -348,7 +348,11 @@ render_recovery:
   - Viridian Zealot
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Makihito Mihara and Kenichi Fujita are two men in need of a win. Mihara made top 8 at last year's National Championships. Fujita made a top 8 appearance at Grand Prix Sendai '03. This win will help solidify their chances to get back to the forefront of the Japanese Magic community.
+
+</div>
 
 Mihara's deck relies on the tried, trusted Goblin Bidding build. More recent goblin decks avoid the massive combo power of Patriarch's Bidding in favor of more reliable draws, but some Goblin players still prefer to have the really big combo win. Kenichi Fujita's G/B Death Cloud build has lots of artifact hate, land fetching, and general aggressive tendencies. 
 

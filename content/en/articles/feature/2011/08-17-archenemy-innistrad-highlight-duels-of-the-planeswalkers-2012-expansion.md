@@ -80,7 +80,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/e2/fd/e2fdf6f0496177bfbbfcee808158a7666698c54858669a57cfacde2fa36356d7.jpg)
 
+<div class="drop-cap">
+
 Coming this fall, **Magic: The Gathering – Duels of the Planeswalkers** 2012 fans can "Ascend Into Darkness" with new art and cards, new decks, new campaign levels, new challenges and more on their Xbox 360, PC, or PS3 in the **Duels of the Planeswalkers** 2012 Expansion.
+
+</div>
 
 New features include sneak previews of six *Innistrad* cards and the ability for players to take on the role of the Archenemy. There will be eleven new single-player campaign levels where you must defeat three Planeswalkers as the Archenemy, and you can create multiplayer games and choose to play either as the Archenemy or as a Planeswalker battling to take down the Archenemy. Players will also be introduced to Ral Zarek, a new Planeswalker exclusive to **Duels** 2012.
 

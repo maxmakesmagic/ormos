@@ -136,7 +136,13 @@ render_recovery:
   - Whispersilk Cloak
   occurrences: 126
 ---
-![](https://i.ormos.uk/a0/9c/a09ce708361fdc7f9a666d81d1d253108426d2a58111b09677d8add4ba3ce9bc.jpg) These 2 teams were both at 22 points, in a good position to make it to the top 4. Team $MIR is formed of Andre Muller, Hans Joachim Hoh (aka HaJo), and current World Champion Daniel Zink. Team C 1000 is formed of Sven Martineau (aka MiniSven, since he is rather young and tiny), Bas Knapen, and Tim Claessen: three pretty much unknown players from the Netherlands, but they all are fine players with the occasional PT qualification under their belt. While Team $MIR already has enough pro points between them to be qualified for the team pro tour, Team C 1000 is still hungering for that invite.
+![](https://i.ormos.uk/a0/9c/a09ce708361fdc7f9a666d81d1d253108426d2a58111b09677d8add4ba3ce9bc.jpg)
+
+<div class="drop-cap">
+
+These 2 teams were both at 22 points, in a good position to make it to the top 4. Team $MIR is formed of Andre Muller, Hans Joachim Hoh (aka HaJo), and current World Champion Daniel Zink. Team C 1000 is formed of Sven Martineau (aka MiniSven, since he is rather young and tiny), Bas Knapen, and Tim Claessen: three pretty much unknown players from the Netherlands, but they all are fine players with the occasional PT qualification under their belt. While Team $MIR already has enough pro points between them to be qualified for the team pro tour, Team C 1000 is still hungering for that invite.
+
+</div>
 
 Team C 1000 won the coin toss, and they decided to kick off.
 

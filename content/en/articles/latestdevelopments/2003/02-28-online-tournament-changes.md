@@ -91,7 +91,11 @@ render_recovery:
   - latestdevelopments@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 In honor of the Wizards Invitational, [which starts today](/en/articles/latestdevelopments/2003/02-21-banning-good-or-bad), I bring you news of upcoming changes to the organized play system on ***Magic** Online*. Basically, the Tournament Team took a long, hard look at the way things have been going since we launched. We’re generally pretty happy, but we didn’t let that stop us from putting together a package of improvements that we think will make things even better.
+
+</div>
 
 ### A New “Casual-Friendly” Booster Draft Queue
 

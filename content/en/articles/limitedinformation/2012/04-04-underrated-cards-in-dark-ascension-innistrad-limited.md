@@ -76,7 +76,11 @@ archive_source:
   sha256: 0d550090762e7330a2fa97a7e4be7a43d707de7fb6c0420f6c30edbfa9c1b75d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In every set and every draft format, there are cards people persistently misevaluate. Sometimes these cards are secretly amazing in the right decks; other times, these cards are way less powerful than people think they are. But more often than not, the cards that people really misevaluate are the role players that can really shine in the right matchups.
+
+</div>
 
 With that in mind, let's take a look at an undervalued card in every color from *Dark Ascension* or *Innistrad*.
 

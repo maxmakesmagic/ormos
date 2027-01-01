@@ -84,7 +84,11 @@ archive_source:
   sha256: e8f81f2dd47b0ec8df01fb7087c3f2de34bca7e2615d6ab3c9095fcbbfa480f0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Eldrazi Week! Zendikar and **Magic** are getting to meet these ancient giant monsters for the first time (okay, Zendikar has met them once before) and we thought, what better way to welcome them than have a theme week in their honor? As is often the case with theme weeks for me, the obvious thing to talk about (in this case how the Eldrazi were originally designed) has already been the subject of an article (in my column [On the Rise, Part I](/en/articles/makingmagic/2010/03-29-on-the-rise-part-i)). Instead I thought I would tackle an interesting design issue that the Eldrazi brought up: designing elements that need specific environments to work.
+
+</div>
 
 ### Raising Eldrazi
 

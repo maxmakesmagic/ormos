@@ -61,7 +61,11 @@ render_recovery: []
 ---
 ### Luis Scott-Vargas (Naya) vs. Jeroen Kanis (Mono-Red)
 
+<div class="drop-cap">
+
 Luis Scott-Vargas is 16-0.
+
+</div>
 
 Jeroen Kanis, at 12-4, is definitely the underdog in this match-up. One of Kanis's losses came Round 10 at the hands of Scott-Vargas when they faced off with their draft decks.
 

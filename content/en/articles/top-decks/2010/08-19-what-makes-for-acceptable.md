@@ -168,7 +168,11 @@ render_recovery:
   - Mana Leak
   occurrences: 166
 ---
+<div class="drop-cap">
+
 This is Opening Hand Week.
+
+</div>
 
   
 

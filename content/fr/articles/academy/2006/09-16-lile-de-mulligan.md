@@ -172,7 +172,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Rebonjour, ô fidèles lecteurs. Aujourd'hui, nous allons discuter de la décision stratégique qui sera certainement la plus importante de toutes les leçons que je vais vous donner dans cette rubrique hebdomadaire.
+
+</div>
 
 > *Installez-vous confortablement et je vais vous raconter une histoire,  
 >  un voyage vers le destin.  

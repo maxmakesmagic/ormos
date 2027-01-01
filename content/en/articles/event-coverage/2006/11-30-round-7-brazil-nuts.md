@@ -43,7 +43,11 @@ archive_source:
   sha256: 3db7bba47b69593cfbedc21c76724ae229a0d842bed2ed6c420a10e470eb1f45
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I thought National team members could not play each other in the tournament?" asked Gabe Walls as we wandered by the Feature Match area where Paulo Vitor Damo da Rosa and Willy Edel were preparing to square off in a battle of 6-0 records. 
+
+</div>
 
 Paulo Vitor is the Captain of the Brazilian National Team, but Edel is not actually on the team. Gabe's confusion was understandable though as Edel has been one of the most visible members of the Brazilian **Magic** scene for the past two Pro Tours with back-to-back finals appearances at [Charleston](https://web.archive.org/web/20061130000000/https://magic.wizards.com/en/events/coverage/kajiharu80-puts-char-charleston) and [Kobe](/en/articles/event-coverage/undated/merkels-time-is-now-2) - the only two Pro Tours he had attended this year. The former finish came at the side of Paulo as a member of Raala Pumba. Paulo has been on a tear this season with money finishes at every Pro Tour he has attended including a Top 64 in Kobe.
 

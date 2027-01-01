@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 025c3629f2887644aa14835e6551340c0e6e2231f84126e9bec2042fcfe72e72
 ---
+<div class="drop-cap">
+
 Welcome to the second *New Phyrexia* Preview Week. Last week I talked about [the creation of Phyrexia mana](/en/articles/makingmagic/2011/04-25-phyrexian-powers-international-mana-mystery). This week I'm going to pull back the discussion a bit to talk about a bigger-picture design issue, something that the design team had to deal with from day one. That issue: making the set feel Phyrexian. In today's column I'll be walking through the set pointing out the many ways we accomplished this task. Yes, today is all about eeeeevil. (Imagine me putting my pinky to the corner of my mouth—yes, somehow *New Phyrexia* makes me keep referencing *Austin Powers.)*
+
+</div>
 
 Faces of Evil
 

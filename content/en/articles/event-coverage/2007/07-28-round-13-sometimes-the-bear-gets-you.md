@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ## Thomas Huteson vs. John May
 
+<div class="drop-cap">
+
 Thomas Huteson and John May were sitting at 27 points each coming into the round. With two rounds to go, it was vital to get a win here. They would go for that important win with vastly different archetypes-May was playing Solar Flare, while Huteson piloted a Gruul deck. Both players were new to the bright lights and high visibility of the Feature Match area, and it showed as they were quiet as church mice before the game. Antonino De Rosa, sitting at the next table, got them talking a little, but they mostly shuffled in silence before presenting their decks. John mulliganed to six after a minute of thought involving some pained facial expressions. He kept his six-card hand, and Huteson kept his first seven.
+
+</div>
 
 ### Game 1
 

@@ -70,7 +70,11 @@ archive_source:
   sha256: 98cb6f60b96a2da1d125b0a2c790baad47e5035fe0ab71ccc214002ab583d70c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Mark Winters's [Nekusar, the Mindrazer](https://web.archive.org/web/20131106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nekusar%2C+the+Mindrazer) from *Commander* (2013 Edition). Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="Nekusar, the Mindrazer" src="https://i.ormos.uk/32/40/32400b5935e976076d707bffd393c607c3eb9aad0e8253a2ed5992f186ba5a60.jpg"></td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Nekusar, the Mindrazer" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nekusar%2C+the+Mindrazer"></div>&#10;			</div>&#10;			</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

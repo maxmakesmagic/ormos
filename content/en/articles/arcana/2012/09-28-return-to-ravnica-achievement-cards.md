@@ -71,7 +71,11 @@ archive_source:
   sha256: 8163203934f2971c43e873a48c07caead1761052c5e2a8e1c9eab4dc39a897b4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When you go to the *Return to Ravnica* Prerelease this weekend (you *are* going to the Prerelease this weekend, aren't you?), you'll get a Guild Prerelease Pack. And inside it, among other things, there will be an Achievements card:
+
+</div>
 
 ![](https://i.ormos.uk/ca/28/ca28b62c2cf28907e62010a2a714a1a9f3295593ba4352150c153be4e1cbd9ae.jpg)  
 

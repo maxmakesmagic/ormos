@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 01bc33254675367a9a781bee9429d87e918ac3604890a846c64e7b3f135206b8
 ---
+<div class="drop-cap">
+
 Hello all! I'm back from Berlin and settling in back at home. I've got more **Magic** tales from the road to share, but for this week, I wanted to tackle an issue raised in a letter I received a few months ago, after I mentioned that I consider myself a cook: **Magic** food.
+
+</div>
 
 Odds are very good that if you're reading this, you play **Magic**. Odds are even better that you eat food on a regular basis. And if you're like the rest of us, you've almost certainly found yourself, at some point, trying to do both at the same time. And whether it's a bag of chips, a slice of pizza, or a three-course steak dinner, you're going to find that some things are easier to eat while playing than others.
 

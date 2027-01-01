@@ -76,7 +76,11 @@ archive_source:
   sha256: 2dfa8dacae8ff24f5ceedcdae005a143745428e40fd5cd7ad00d0b5958dd4358
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Two weeks ago we [announced](/en/articles/theweekthatwas/2009/08-07-2009-pro-tour-hall-of-fame-class) the impending Hall of Fame induction of Antoine Ruel, Kamiel Cornelissen, and Frank Karsten at this year's World Championships in Rome. This week we get to hear from the players themselves. Over the past several years this has become one of my favorite columns of each year. The Hall of Fame Roundtable provides me an opportunity to sit down with some of the game's greatest players and hear firsthand about the start of their careers, what they remember most about playing on the Pro Tour, and how it feels to have their name engraved on that Hall of Fame ring.
+
+</div>
 
 ***BDM:** First off, congratulations to all of you on your election to the Pro Tour Hall of Fame. Did you think you would get voted in this year? Can you describe how you felt after you found out you would be stepping onto the stage in Rome to be inducted?*
 

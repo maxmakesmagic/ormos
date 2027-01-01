@@ -74,7 +74,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 These two cards have something in common.
+
+</div>
 
   
 

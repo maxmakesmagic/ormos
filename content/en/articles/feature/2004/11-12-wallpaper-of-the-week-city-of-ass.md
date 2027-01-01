@@ -60,7 +60,11 @@ archive_source:
   sha256: 2bb6ec9ddf1926b79cc803fdb55dbe5fba9c155ca71a270058eb2d6516db91b2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is John Avon's **City of Ass** from the upcoming *Unhinged* set. See, it's... a city where... donkeys live... anyway. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/04/5d/045d57bb8f4ace54cce72b6f05e7b3d7cd40deeee02d4c5d2b72e96ffa53c912.jpg)
 

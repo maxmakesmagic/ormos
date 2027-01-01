@@ -76,7 +76,11 @@ archive_source:
   sha256: b24133bb8fd6ed14e7edc6337a8947afc4036ef16cbecb04e1edfb7c8099035b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When I began as an intern at Wizards of the Coast, *Gatecrash* was in the last few days of its development. *Gatecrash* is the final set for the foreseeable future that I will experience for the first time in its final form. It was still being played in the [Future Future League](/en/articles/latestdevelopments/2010/03-05-welcome-to-the-future-future), but most of the names were final and only a few minor tweaks happened to the cards after I began. From here on out, it's all remembering playtest names, old abilities, and how cards used to read. 
+
+</div>
 
 Today, I am a full-time developer, the [*Gatecrash* Prerelease](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) is tomorrow (or as the denizens in the APAC region like to call it, today), and the excitement I used to get from actually playing in the events has been replaced by the excitement of seeing other people experience the set for the first time. Much like in years past, I rushed to Twitter and various Internet forums when the new previews went up each night, excited to see which cards were previewed and how the cards I have been playing with for several months now were perceived by the public at large. As a developer, I do get attached to cards in a set that I either had a hand in creating or just enjoy playing, and it's wonderful to watch people react in similar ways to how I did when I first read them. 
 

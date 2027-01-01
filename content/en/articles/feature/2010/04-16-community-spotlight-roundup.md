@@ -60,7 +60,11 @@ archive_source:
   sha256: 208aad5c88c55dae9467b644b08f52a4e2ddf5ea0d1aabdb25b1409ba7c32220
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We have three things that we think are Community Spotlight-worthy this week. And we don't feel like choosing between them or making them fight to the death for our amusement, so we're just going to give you all three. You're *welcome*.
+
+</div>
 
 ### *Rise of the Eldrazi* R&D Chat
 

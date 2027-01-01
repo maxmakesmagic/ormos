@@ -95,7 +95,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Usually, after a set is released, I do a card-by-card column where I walk through the set and tell some stories about the designs of a bunch of the cards. Normally, I don't do this for the core sets because I'm not on their design teams, and thus I don't really have many stories to tell (other than ***Magic** 2010*, I haven't been on a core set design team in years). But then it dawned on me that I do have a bunch of stories, just not on the new cards in the set. You see, the core set is filled with lots of old cards, many of which I did work on the design teams for. So, today, it's a card-by-card article about not the new cards, but the old timers.
+
+</div>
 
 A quick note before I begin. I've told parts of some of these stories before. It's hard to write for ten-plus years without any repetition. Also, I don't want newer players to not hear fun stories because they don't search through more than five hundred old columns. I will try to add some new elements to the stories I've told before to let even the longtime readers learn something new.
 

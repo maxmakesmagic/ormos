@@ -84,7 +84,11 @@ archive_source:
   sha256: c1662a7132b6761acd8c10ce636f08ef1751fdb86a9b47a684048dc732aabbbe
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As we all know, I am awesome. And as my plans for total world domination near completion, I thought I'd take time out to share my awesomeness with all of you. If you poor schlubs out there knew a mere fraction of what I do about life, maybe yours wouldn't suck so badly. That's why, in an uncharacteristic act of generosity (but a very characteristic act of self-demagoguery), I have decided to encapsulate the lessons I've learned about life—let's call them “Life Lessons”—and teach them to you. It's the only way you'll learn.
+
+</div>
 
 ![](https://i.ormos.uk/c2/ea/c2ea6d646657dda212cf881ad4bc801e0e3e6a3ce6f9dd3ce0b178d6ed44364a.jpg)
 

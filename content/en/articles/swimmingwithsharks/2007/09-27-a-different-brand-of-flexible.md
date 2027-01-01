@@ -76,7 +76,11 @@ archive_source:
   sha256: 7d63c677b35b53d896a9ad662eceb327fbfb48611a8bd8618245bfd5d9061e03
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This past summer I was working on a Standard [Mystical Teachings](https://web.archive.org/web/20070927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings) deck with my Michigan-based friends Mark Herberholz and Pat Chapin. Pat initially thought about Teachings, I told him it was awful, I worked on it behind his back, and I presented Mark with “my” deck (not awful). Par for the course in deck design circles!
+
+</div>
 
 All of us are very opinionated in general, but a deck like Teachings almost falls under “special case” at the onset. You can change *one card* in a deck full of tutors and change a common matchup by 25%, easily. Collectively, we disagreed about more than one thing, but for the purposes of this article, there was only one spell that mattered.
 

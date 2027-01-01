@@ -76,7 +76,11 @@ archive_source:
   sha256: 3ff0b5042c497a760ba65ac99db93b6b7dcddbe2de7e7e2b2a27265192b9fab7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's been just over a year since we launched the redesigned magicthegathering.com and folded in the content that had previously lived on Sideboard.com and the *Magic Online* page. Over the course of that year we've had a couple author switches along the way but the actual schedule of columns on the site has remained the same. As you may have noticed with today's articles, that schedule has changed a bit. For this article, I'm going to take a moment for a quick look at magicthegathering.com; past, present, and future. Along the way I'll let you know the new column schedule, and, because we like you (and, well, because we can!) I've also got three very cool sneak peeks. But that's the future, so first things first...
+
+</div>
 
 ### The Past
 

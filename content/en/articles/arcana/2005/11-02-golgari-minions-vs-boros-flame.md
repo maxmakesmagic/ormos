@@ -111,7 +111,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 We've already seen the key to Guild Golgari's strategy in Ravnica: [plant zombies](/en/articles/arcana/2005/10-27-ravnica-style-guide-golgari) that never seem to die, elven beast-riders that do periodic corpse round-ups for recycling, elementals that taint what little woods Ravnica has left. 
+
+</div>
 
 ![Woodwraith Strangler, Grave-Shell Scarab, Woodwraith Corrupter](https://i.ormos.uk/73/68/73682e7b833283d37d09afb2985278b3bda243c52b11d8e8314691ac20a3f968.jpg)
 

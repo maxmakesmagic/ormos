@@ -76,7 +76,11 @@ archive_source:
   sha256: 18baf2a7dfdcf0a24f5e70012c9415d28e4cabfac82945d68ea7ddab7f29062b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Prerelease season has rolled around again, and I for one have been chomping at the bit for the next chance to play with all new cards in a fun tournament setting for some time. I view Prereleases as being the very purest example of a "limited" tournament. Not only is everyone limited to being able to play with the cards you've opened (in this case three *Shards of Alara* boosters and three very exciting *Conflux* boosters), but everyone is working with a more limited understanding of what the possibilities of the format are.
+
+</div>
 
 ![](https://i.ormos.uk/25/6a/256a6faf8a2bcbde914b507a3b22a177f3c0fc3703f631fc3040467e2eb6e417.jpg)
 

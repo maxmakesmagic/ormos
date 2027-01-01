@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 There are many large-scale development questions that we ask ourselves from time to time. For example, we might ask how many creatures we want in average Limited decks, what range of strategies we want a color to have in Constructed, or what the right amount of niche draft strategies within a set is. One such question that we often ask is how important opening hands should be.
+
+</div>
 
 ![](https://i.ormos.uk/c1/9d/c19d0409a9fb75090c5ae66f36b72cba04f2d4db32adb7b131239f6173766888.jpg)  
   

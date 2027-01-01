@@ -91,7 +91,11 @@ render_recovery:
   - Forced Worship
   occurrences: 15
 ---
+<div class="drop-cap">
+
 The race for Pro Tour Player of the Year is about to enter its second leg with Grand Prix Prague next weekend. It is going to be a grueling five-week stretch that should go a long way to determining the results when the Player of the Year hopefuls cross the finish line at Worlds in San Francisco at the end of the year. Players going to all five events will face four different formats—Limited, Standard, Legacy, and *Scars of Mirrodin* Block Constructed—with a whole new set plopped right in the middle of all of them.
+
+</div>
 
 If you take a snapshot of the [four players currently in the money of the race](/en/articles/event-coverage/undated/2011-pro-tour-player-of-the-year-standings)—using the term in the horse-racing sense—you find Ben Stark, Owen Turtenwald, Paul Rietzl, and Martin Juza hoping to maintain their pace over the next two months. Player of the Year front-runner Ben Stark will be attending four of the five events, skipping the event next weekend in Prague.
 

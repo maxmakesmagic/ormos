@@ -168,7 +168,11 @@ render_recovery:
 
 <table><tbody><tr><td>&#10;<div><b>Related Articles</b></div>&#10;<li>See how it all turned out in <a href="/en/articles/selecting9e/2004/09-20-selecting-ninth-edition-wrap-up">Selecting <i>Ninth Edition</i></a>.</li>&#10;<li>See the results from the original, <a href="/en/articles/selecting8e/2002/11-25-selecting-eighth-edition-wrapup">Selecting <i>Eighth Edition</i></a>.</li>&#10;<li> See the final results of this promotion in the <a href="/en/articles/selecting10e/2006/08-23-selecting-tenth-edition-wrap-up">Selecting <i>Tenth Edition</i> Wrapup</a>.</li>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Welcome to Selecting *Tenth Edition*, where over the next ten weeks you'll get the chance to play the role of R&D Developer, Art Director, flavor text judge, and even Brand Manager for **Magic's** milestone *tenth* core set! Starting today and running into August, each Wednesday we'll give you a set of votes that give you the chance to shape how the future set comes out. If you've ever had an opinion about which cards you think do or don't belong in the core set, how they look, or even more, this is where you get to weigh in. Each vote changes the set, and each one is up to the readers.
+
+</div>
 
 For those that aren't familiar with what we're doing here, you'll want to click the links on the right for Selecting *Eighth Edition* and Selecting *Ninth Edition* to get caught up. This time around we'll have five different categories for your voting pleasure. 
 

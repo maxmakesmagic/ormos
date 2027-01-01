@@ -60,7 +60,11 @@ archive_source:
   sha256: ba4c109945619adb183bb06f35dba0cd487ee3cde443bc3008fcad13faac91b6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features John Avon's [Strip Mine](https://web.archive.org/web/20090904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strip+Mine) art from *From the Vault: Exiled*. Enjoy.
+
+</div>
 
 ![Strip Mine](https://i.ormos.uk/1f/c2/1fc218879bb6ec39f7daa50270a2af9d41b8cb9230be51367128666e09e028e1.jpg)
 

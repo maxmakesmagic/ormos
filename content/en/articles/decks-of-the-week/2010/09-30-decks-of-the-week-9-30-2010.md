@@ -52,7 +52,11 @@ archive_source:
   sha256: 711b940f943bd43138833d392109ab1f1226741467fadfac413b8e0c41ade1af
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We hope you all had a fantastic time at the *Scars of Mirrodin* Prereleases last weekend, whetting your appetite for the new set and triggering all sorts of deckbuilding ideas. Your first chance to buy the new set is Friday, so make your way to a store near you … and while you're there, you might as well join in the fun by playing in a [Launch Party](https://web.archive.org/web/20100930000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/release-facts)! While you're waiting for the weekend to arrive, take a gander at the rest of the Extended decks from the record-setting Pro Tour-Amsterdam and the cavalcade of decks tearing up the **Magic Online** metagames.
+
+</div>
 
 *   **Pro Tour Amsterdam (Extended)**
     *   [A-F](/en/articles/event-coverage/2010/09-05-pro-touramsterdam-extended-decks-a-f)

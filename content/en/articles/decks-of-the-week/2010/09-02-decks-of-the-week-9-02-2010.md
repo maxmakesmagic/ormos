@@ -63,7 +63,11 @@ archive_source:
   sha256: c1cabccc167698d62211d9287134d740e273d40073fbc1226b1164c648edf28c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There are some good decks here but with [Pro Tour–Amsterdam](/en/events/2010/amsterdam10/pro-touramsterdam-event-information) starting up Friday there’ll be plenty more. Will some of the below decks see play in Amsterdam? Assuredly. Will some secret new tech appear and take everyone by surprise?
+
+</div>
 
 *   **Gothenburg Grand Prix 2010 (Standard)**
 

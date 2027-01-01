@@ -702,7 +702,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to this old house of cards! As you probably all know, *Future Sight* is almost upon us. At the time of this writing (Spring, 1974), the complete spoiler, sortable or not, is not yet available. Since I can't see into the future, I figured I'd do the next best thing and consult those who (probably) can. I'm talking about giant floating eyeballs. Incognito, oxymoronic planeswalkers. Watchers. You know, creatures and players with extraordinary vision.
+
+</div>
 
 The question then is: How can I build some decks with future sight without actually using *Future Sight*?
 

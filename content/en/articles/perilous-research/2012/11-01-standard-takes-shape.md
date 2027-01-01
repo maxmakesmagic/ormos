@@ -180,7 +180,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello and welcome to another edition of Perilous Research here on DailyMTG.com. The new Standard format is beginning to take shape and **Magic Online** gives us a bird's-eye view of all the action. Most decklists are still pretty unique, but the first dominant archetypes of the format are beginning to take shape. 
+
+</div>
 
 Last week, midrange black-red-green decks seemed to be emerging as the dominant archetype in the new Standard. These Jund decks have continued to enjoy success, but aggressive green-white decks and black-green-white decks built around Unburial Rites have proven themselves to be just as deadly in the new Standard format. 
 

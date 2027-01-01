@@ -184,7 +184,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 In Matt Cavotta's second Taste the Magic column, entitled [Snack Time with Vorthos](/en/articles/savortheflavor/2005/08-31-snack-time-with-vorthos),Matt introduced the world to Vorthos, what he believed was the fourth psychographic profile alongside Timmy, Johnny, and Spike. In my column "Timmy, Johnny and Spike Revisited" (click [here](/en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-2) for the test that precedes the article and [here](/en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-4) for the article itself; "Timmy, Johnny, and Spike Revisited" is my follow-up to "[Timmy, Johnny, and Spike](/en/articles/makingmagic/2002/03-11-timmy-johnny-and-spike-2)," one of the most-visited columns in all of **magicthegathering.com**'s history). I explained that I believed Matt was in error:
+
+</div>
 
 > The last thing I feel obliged to touch upon is the "fourth" player type introduced by Matt Cavotta in his column on the creative side of **Magic** ("Taste the Magic"). In his column, Matt explained that he felt there was a missing fourth player type who he named Vorthos. Rather than paraphrasing, why don't I just quote Matt:
 > 

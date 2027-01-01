@@ -65,7 +65,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 More people than ever are going to Grand Prix events. And you could be one of them! Here's how:
+
+</div>
 
   
 

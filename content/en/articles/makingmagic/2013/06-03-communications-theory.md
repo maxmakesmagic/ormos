@@ -96,7 +96,11 @@ render_recovery:
   - Eye of Ugin
   occurrences: 6
 ---
+<div class="drop-cap">
+
 I often get versions of the following letter: 
+
+</div>
 
   
 

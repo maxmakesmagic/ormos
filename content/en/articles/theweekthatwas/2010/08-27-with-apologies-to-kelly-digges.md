@@ -86,7 +86,11 @@ render_recovery:
 ---
 [![](https://i.ormos.uk/51/62/51625709bfc0b111a9a11800c256afa3cf270d02b304b72e13647ae9185ae406.jpg)](https://web.archive.org/web/20100827000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat10/welcome#2)
 
+<div class="drop-cap">
+
 I think I knew I would be playing Dredgevine at [U.S. Nationals](https://web.archive.org/web/20100827000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat10/welcome#2) ever since I got the chance to watch Devon O'Donnell wrestle with the controls of his blue-black version at the 2010 TCGPlayer.com Series in Hartford, Connecticut. The deck was obviously very powerful and seemed like a heck of a lot of fun to play. I could not boot up **Magic Online** fast enough when I got home to start playing around with the list. 
+
+</div>
 
 I talked to Devon about the deck as he made his way to the Top 4 of the event and he said he took the inspiration for the deck from a Trial-winning list in the last hours before Grand Prix–Sendai. The deck was packed with some unconventional choices and it was likely the first time anyone had played with [Renegade Doppelganger](https://web.archive.org/web/20100827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Renegade+Doppelganger), [Enclave Cryptologist](https://web.archive.org/web/20100827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enclave+Cryptologist), or [Sedraxis Alchemist](https://web.archive.org/web/20100827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sedraxis+Alchemist) in a high-level Constructed event. 
 

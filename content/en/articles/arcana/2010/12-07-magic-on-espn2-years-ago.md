@@ -62,7 +62,11 @@ archive_source:
   sha256: ef3803b3460fcb441d20a6462c9519a9d7ff99c5d26508d5ee633fe88d9467f0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As you might be aware, the 2010 **Magic** World Championships are this week. And that reminds me of this magnet I've got on a file cabinet.
+
+</div>
 
 ![](https://i.ormos.uk/3a/23/3a23493546fdd8d052c0574be9b2f75489a70d40a0551d51153621eed09edc49.jpg)
 

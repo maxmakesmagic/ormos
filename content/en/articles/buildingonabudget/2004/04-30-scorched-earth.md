@@ -217,7 +217,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Molten Rain" src="https://i.ormos.uk/2c/85/2c85b7e1321af4db3f9bbdbe26a694343e513b0bf3a6feee4dda7c222fd0b3be.jpg"></a></figure>
 
+<div class="drop-cap">
+
 Every so often, I get the feeling I want to go blow up some lands. Land Destruction decks are fun to play and will generally obliterate your opponent when they work. Back in the old days of magic people used to play land destruction all the time. The thought of attacking a whole new subset of resources turns a lot of people on to this type of deck. Usually creatures are the target of removal, but by attacking lands, you never have to worry about your opponent not having any creatures (if they are playing a control deck), leaving lots of dead cards in your hand. Also, against a creature deck, attacking their mana can leave them with lots of guys clogged up in their hand that will never see the light of day. The theory back then was that your deck should focus on attacking one type of resource and crippling it – creatures in play, cards in hand, or lands. Eventually this theory evolved because if you were only attacking lands and they snuck a creature through it was very difficult to deal with.
+
+</div>
 
 This deck uses a mix of land destruction cards and creature removal. More or less could be played of either, but I recommend you find the mix that is appropriate for your metagame. If you play against a lot of control decks, you will want more land destruction – if you play versus more weenie decks, you will want more creature elimination. Even though the name of the deck implies everyone's lands being blown up, I assure you it's only your opponent's.
 

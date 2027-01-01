@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Welcome back to the Lab. HAHAHAHAHAHAHAHAHA! Okay. I'm allowed to do that. It says so in the Handbook. Yes, that's a capital H. Yes, I frequently ramble.
+
+</div>
 
 My, I'm quite jolted at the moment. Look how clipped my paragraphs are! Look how spontaneously I can rattle off sentences that serve no purpose other than confusing you! Eggshells drastically babble along the cresting waves of my sub-un-meta-conscious. See!!??
 

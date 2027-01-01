@@ -92,7 +92,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 [Azure Mage](https://web.archive.org/web/20110811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azure+Mage) is kinda sorta a perfect card.
+
+</div>
 
   
 

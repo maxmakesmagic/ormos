@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## All the mana, but half the casting
 
-N[Nicol Bolas](https://web.archive.org/web/20040301000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nicol%2BBolas), [Hypnox](https://web.archive.org/web/20040301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypnox), [Crush of Wurms](https://web.archive.org/web/20040301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crush+of+Wurms)… some **Magic** cards could be pretty amazing if it wasn't for one little problem: they just cost too much mana. We have all played enough games where turn one is "land, go," and turn two isn't much different. But what if mana wasn't a problem? What if every card that came down was a ridiculous bomb that would shake up the entire game? What if a game went more like this:
+<div class="drop-cap">
+
+[Nicol Bolas](https://web.archive.org/web/20040301000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nicol%2BBolas), [Hypnox](https://web.archive.org/web/20040301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypnox), [Crush of Wurms](https://web.archive.org/web/20040301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crush+of+Wurms)… some **Magic** cards could be pretty amazing if it wasn't for one little problem: they just cost too much mana. We have all played enough games where turn one is "land, go," and turn two isn't much different. But what if mana wasn't a problem? What if every card that came down was a ridiculous bomb that would shake up the entire game? What if a game went more like this:
+
+</div>
 
 > **Steve:** On my main phase I'll play [Akroma, Angel of Wrath](https://web.archive.org/web/20040301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath), and I'll attack Matt with it.
 > 

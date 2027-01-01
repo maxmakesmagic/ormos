@@ -1868,7 +1868,11 @@ render_recovery:
   - Sunblast Angel
   occurrences: 1
 ---
+<div class="drop-cap">
+
 S*cars of Mirrodin* is sure to spawn all new strategies and anti-strategies. Artifacts weren't very important in pre-*Scars* Standard. You had the odd Everflowing Chalice or Basilisk Collar, but they weren't really something that most players prepared for (that's why Howling Mine decks could perform so well, sometimes). Conversely, last time we had any kind of "*Mirrodin*" in Standard, one of the best decks was a Mono-White Control deck that splashed green for *just* one card main deck ... Oxidize!
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Brian Kibler's Green-White Control</h2>

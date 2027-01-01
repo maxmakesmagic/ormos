@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Congratulations to Robert Berni on winning the [Grand Prix Phoenix](https://web.archive.org/web/20140407000000/https://magic.wizards.com/en/events/coverage/bernis-devotion-pays-phoenix)!
+
+</div>
 
   
 

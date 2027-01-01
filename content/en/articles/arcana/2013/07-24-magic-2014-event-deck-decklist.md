@@ -97,7 +97,11 @@ render_recovery:
   - Skullcrack
   occurrences: 32
 ---
+<div class="drop-cap">
+
 With the release of ***Magic** 2014* comes a new Event Deck. This one is called "Rush of the Wild."
+
+</div>
 
 *With your horde of warriors, shamans, and wild beasts, your goal is to put your opponents on the back foot, then smash through their defenses. This deck lets you take the offensive, dominating the battle and denying your enemy time to execute a strategy.* 
 

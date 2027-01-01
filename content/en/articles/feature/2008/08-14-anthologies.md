@@ -77,7 +77,11 @@ Check out the **Preconstructed Decks** section below to view the decklists for t
 *   [![Green / White](https://i.ormos.uk/91/35/9135232e23c67b5bcf11c9ac03f77c90f50af16edc561b9027f6e6f31173241a.jpg)Green / White](/en/articles/feature/2008/08-18-anthologies-theme-decks "Click to view 'Elvish Predation'.")
 *   [![Black / Red](https://i.ormos.uk/73/99/7399716339a71dc00bbc5cd455ebffb33726fa0be21384202e66cb3a801a57db.jpg)Black / Red](/en/articles/feature/2008/08-18-anthologies-theme-decks "Click to view 'Boggart Feast'.")
 
+<div class="drop-cap">
+
 P**lay With the Dream Team**
+
+</div>
 
 Recruit forces from across the scope of time. The **Magic: The Gathering** - *Anthologies* box set combines the might of two armies assembled from the wide range of Dominia's history. Relive the **Magic** TCG's past and revel in its present with the *Anthologies* box set. 
 

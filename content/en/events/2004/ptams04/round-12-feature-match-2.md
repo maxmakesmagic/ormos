@@ -80,7 +80,13 @@ render_recovery:
   - Gold Myr
   occurrences: 30
 ---
-![](https://i.ormos.uk/86/22/8622733d4a6b97ce999e19454ab372b4d00758bea9466246a55f001fa780e6e2.jpg) It's hard not to get excited when two giants of the game sit down to battle. Harvey's resume might not be the world-shaker that Budde's is, but really, it'll be a while before anyone measures up. Even still, the soft-spoken CMU'er is universally seen as one of the game's best. The two shuffled and talked about the tournament so far.
+![](https://i.ormos.uk/86/22/8622733d4a6b97ce999e19454ab372b4d00758bea9466246a55f001fa780e6e2.jpg)
+
+<div class="drop-cap">
+
+It's hard not to get excited when two giants of the game sit down to battle. Harvey's resume might not be the world-shaker that Budde's is, but really, it'll be a while before anyone measures up. Even still, the soft-spoken CMU'er is universally seen as one of the game's best. The two shuffled and talked about the tournament so far.
+
+</div>
 
 "I've paris'ed maybe once yesterday, and it was the same with all my opponents. It seems like you don't have to mulligan a lot in this format, between Spellbombs and Myrs." - Kai Budde
 

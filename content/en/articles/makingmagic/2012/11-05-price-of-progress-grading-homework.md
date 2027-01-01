@@ -162,7 +162,11 @@ render_recovery:
   - Ghoulflesh
   occurrences: 222
 ---
+<div class="drop-cap">
+
 Welcome back to another installment of Price of Progress, a feature series looking at the Sealed Deck format! We kicked things off last week with an initial glance at how to approach building a sealed deck. While it was a very basic primer, the underlying processes are incredibly important to getting better at building a sealed deck. 
+
+</div>
 
 It's a Trap!
 

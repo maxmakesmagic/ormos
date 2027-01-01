@@ -70,7 +70,11 @@ archive_source:
   sha256: 10ed3005d0e228676d1c6a4d9139027de0d595d65c05f0d68ddd596f3b1ceaec
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Brave heroes, your Hero's Path continues this weekend! A terrible hydra menaces the countryside and the poleis need those possessing courage and skill to slay it! 
+
+</div>
 
 [![](https://i.ormos.uk/ff/bc/ffbcd0095219885f26bf178166507385f53e5b41dcc248302e1b4c2d62fb6cad.jpg)](https://web.archive.org/web/20131017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=373640)  
 

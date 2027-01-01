@@ -50,7 +50,11 @@ archive_source:
   sha256: 0c6b0beb9fafc893435312a87a2212ebb654d374cfc2162ce0974adcf3096876
 render_recovery: []
 ---
+<div class="drop-cap">
+
 All eyes are focused on Magic Weekend Paris, where the top **Magic** players from around the world have sprung their new Standard creations. You can find complete coverage starting approximately 4 a.m. Eastern time on Thursday [here](https://web.archive.org/web/20130412004657/https://www.wizards.com/Magic/Magazine/Events.aspx), with Pro tour deck lists, video deck techs, feature match coverage, and much more posted throughout the weekend.
+
+</div>
 
 *   **Standard on Magic Online**
 

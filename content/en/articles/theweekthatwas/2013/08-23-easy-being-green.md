@@ -68,7 +68,11 @@ archive_source:
   sha256: 006bb7e8ccdc2a57e3c16345f3f29c12b35d89adda9c47f8c4d303697f00071e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The first time I ever recall hearing about eventual Pro Tour Hall of Famer [Raphaël Lévy](/en/articles/event-coverage/2006/11-16-magic-the-gathering) was when an odd little mono-green deck called Legion Land Loss started popping up on the late, lamented **Magic** Dojo. He had played the deck to a Grand Prix title in Lyon and it would not be the last time a mono-green deck would propel him to victory. Just a couple of weekends ago, in Amsterdam, Lévy was the captain of the French National team that won the [World **Magic** Cup](/en/articles/event-coverage/undated/levy-du-soleil-en-france), and his weapons of choice included Forests and an assortment of Elves. 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw261_team_worldmagiccup_2013.png)
 

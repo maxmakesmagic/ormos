@@ -104,7 +104,11 @@ archive_source:
   sha256: 432030f741b24af2a6b54c7d81ab56c4fd21f5265360da83b815cdd332b78f2c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Scott Johns mentioned in his article [last Saturday](/en/articles/feature/2006/07-08-taking-you-to-the-beginning-at-last) that the latest Oracle update was going to reflect some serious changes with regard to retraction of previous power-level errata. He was right. I'll go over what was done, why, and what you might expect from us in the future.
+
+</div>
 
 ### Quick Primer: What is Oracle?
 

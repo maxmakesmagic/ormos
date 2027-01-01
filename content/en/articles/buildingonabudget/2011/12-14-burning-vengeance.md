@@ -125,7 +125,11 @@ render_recovery:
   - Wurmcoil Engine
   occurrences: 312
 ---
+<div class="drop-cap">
+
 Hello and welcome to Flashback Week! Today, I'm going to show you my latest Burning Vengeance deck.
+
+</div>
 
 Last week, a lot of readers were upset about the difficulty of acquiring some of the cards in my Modern Heartless Summoning deck. This week, I'm going to make sure the deck I write about is especially easy to acquire.
 

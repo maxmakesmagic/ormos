@@ -70,7 +70,11 @@ archive_source:
   sha256: c6acad89430f84423e87161a22ce3158351d09bb27abfa6bb6f4e9074beffb21
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We're coming into the final stretch (it turns out a non-creature artifact has a lot fewer decisions than a creature) of “You Make the Card #2”. And we finally have a name. No more \[Gazarsgo's Plow\]. The second card created by the people is going to be called… Crucible of Worlds.
+
+</div>
 
 ![Crucible of Worlds](https://i.ormos.uk/fc/df/fcdfe96a0f6355a3528de3a4490174bf38583498fb6c42f29f3fcb026a7e1530.jpg)
 

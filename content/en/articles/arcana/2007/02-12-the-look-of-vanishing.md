@@ -68,7 +68,11 @@ archive_source:
   sha256: c59a16f4e4286eee9e5043310b7d1319f601721a69329fa0686bcc3148af0f66
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Vanishing is a *Planar Chaos* twist on *Nemesis’s* fading mechanic. It’s more intuitive to play, more compatible with other *Time Spiral* block mechanics (in that it uses time counters, like suspend)—and it has its own visual cue. 
+
+</div>
 
 Check out the art of Calciderm, the splashy time-shifted version of Blastoderm. 
 

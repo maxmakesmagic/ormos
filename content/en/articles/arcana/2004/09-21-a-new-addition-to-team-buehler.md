@@ -79,7 +79,11 @@ archive_source:
   sha256: 321afd869be482bba2088a1ef503f6cd645f5b62fcd8497b4eeed62467ef3c91
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Congratulations to Randy Buehler, Director of **Magic** R&D, and Del Laugel, **Magic** Lead Editor, on the success of their recent collaborative project! 
+
+</div>
 
 ![Kira Elizabeth Buehler](https://i.ormos.uk/ff/4d/ff4dbdecd8c9e7a6aa91b4e29ff1ce918d1a3109dd66cbfb898f15e5fefe7e42.jpg)
 

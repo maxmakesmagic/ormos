@@ -129,7 +129,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 We've got some videos for you today, in case you want to have some YouTubable ***Magic** 2010* action.
+
+</div>
 
   
 

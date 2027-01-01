@@ -94,7 +94,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 P*lanar Chaos* is out… And the casual world, as it always is, is abuzz with possibility. What will be the new hotness of Chaos? What will be the card that everyone groans and goes, “Lordy, not [Stuffy Doll](https://web.archive.org/web/20070206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stuffy%2BDoll)?”
+
+</div>
 
 I wish I could tell you. 
 

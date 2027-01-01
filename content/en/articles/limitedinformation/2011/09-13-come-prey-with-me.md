@@ -76,7 +76,11 @@ archive_source:
   sha256: 53f4b3da5d38d411da7e3f5a9d1a730d330a70514d56c3b6290b0198e6648bc8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Limited formats are defined, in large part, by what each color is able to do. If black and red are the only colors that are able to actually kill creatures outside of combat, then it will become extremely important for players to play (or at least splash) black and/or red so as not to lose whenever an opponent plays a bomb or a strong utility creature.
+
+</div>
 
 When just about everyone is actively fighting over red and black so they can get their hands on at least a little bit of creature removal, then red and black become less desirable base colors (as you have little chance of getting passed high-quality cards late), but remain excellent splash colors as you will be able to easily add whatever [Lightning Bolt](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) / [Doom Blade](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) type cards you open to your deck.
 

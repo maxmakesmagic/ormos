@@ -68,7 +68,11 @@ archive_source:
   sha256: 689965541db16abaa355c5c41298a94b4d3f0e7a8f441b936cf49c8f92833798
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey. You're looking good today. But, and please don't take offense at this, you could look even better. What if you got some **Magic**-themed bags, shirts, belts, and iPhone covers? Right? That would make you look great. That would make you *feel* great! And by an astonishing coincidence, several companies have **Magic** merchandise going on sale right now. Check it out:
+
+</div>
 
 ### Red Monkey
 

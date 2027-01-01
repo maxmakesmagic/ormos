@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Spike is an interesting character. Spike is the player who thinks long and hard to make the correct play every time, something most of us strive to do. Spike also tends to be the person who gets upset when he loses, something that hopefully we all strive not to be. Winning is what Spike came to do, and he or she won't be happy with a bad showing.
+
+</div>
 
 ![](https://i.ormos.uk/72/56/72561ead38a0c2416afdd3b8a4587c8ef131d68811d4b69457fff4da173994ce.jpg)  
 

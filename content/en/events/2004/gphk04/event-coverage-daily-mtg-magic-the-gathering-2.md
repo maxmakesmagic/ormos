@@ -59,7 +59,11 @@ render_recovery:
 ---
  ![Darksteel Pendant](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Darksteel%20Pendant&options=) 
 
+<div class="drop-cap">
+
 No card in Darksteel seems to spark more controversy than the innocuous Darksteel Pendant. It is equally loved an reviled by different segments of the professional Magic community. While not as heated as the Tooth/Scale imbroglio from Amsterdam, the arguments for and against can get pretty intense.
+
+</div>
 
 Okay. Not so intense but it's a card that the pros can't seem to get a handle on and we asked several of them for their opinions on the card…Darksteel Pendant or no?
 

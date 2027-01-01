@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 New set releases are always very exciting, and by the time this goes up, you will all be getting ready to go to your *Unhinged* [release tournaments](https://web.archive.org/web/20041119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/prereleases). Actually, the best advice I can give you today is to put your ***Magic** Online* ways on pause for the weekend and go enjoy the splendor of *Unhinged* at your local card shop. I went to an *Unglued* sealed tournament when it first came out, and it was a blast!
+
+</div>
 
 Of course, after the weekend you might need to get your ***Magic** Online* fix, so I bring you another budget deck from the bin. This week I will be talking about one of *Champions of Kamigawa's* lesser-known creature types. No, I am not talking about Shamans, I am talking about Warriors!
 

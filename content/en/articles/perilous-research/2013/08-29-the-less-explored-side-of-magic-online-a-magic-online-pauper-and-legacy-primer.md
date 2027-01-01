@@ -258,7 +258,11 @@ render_recovery:
   - Wilt-Leaf Liege
   occurrences: 298
 ---
+<div class="drop-cap">
+
 Hello and welcome back to Perilous Research, DailyMTG's exclusive [**Magic Online**](https://web.archive.org/web/20140217125411/http://www.wizards.com/Magic/Digital/MagicOnline.aspx?x=mtg/digital/magiconline/download) column. We're just one week away from *Theros* previews, and the suspense is killing me. Today, we're going to examine the state of Pauper and Legacy on **Magic Online**. Pauper is one of the most popular Constructed formats on **Magic Online**; the decks are, for the most part, easy to acquire and the game play is Legacy-esque complex. Legacy is widely considered the most skill-intensive Constructed format at the moment. Live Legacy tournaments are greatly affected by local metagames and the whim of the moment. On **Magic Online**, we get a clear picture of the most competitive decks the format has to offer in an unadulterated state. 
+
+</div>
 
 ### Pauper
 

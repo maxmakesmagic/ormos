@@ -68,7 +68,11 @@ archive_source:
   sha256: e1b0921c57ca3b840f8663ed40f796b509282d2c24d60fde8618163c47372c1f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I've never been in this position before. When I came back to **Magic** around the release of *Shadowmoor*, we were on the eve of a true, three-set, multicolored block: *Shards of Alara*. I cut my Limited teeth during that block and learned a lot from it.
+
+</div>
 
 Things were different back then. We drafted the packs in the same order they were released. For example, after *Alara Reborn* was released, we drafted it last in the order of packs. Nowadays, we will be starting with a *Dragon's Maze* pack and moving in reverse chronological order. This system has many benefits and I prefer it to the old way. But that also means I haven't been here before. Not quite like this.
 

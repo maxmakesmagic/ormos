@@ -92,7 +92,13 @@ render_recovery:
   - Reject Rare Draft
   occurrences: 1
 ---
-![](https://i.ormos.uk/96/67/9667ed326384f9a23911b785eeac4e7ee5f4f0af6dd4c98cd5fb9341762d4ca5.jpg) As I approach my 400th **Magic**-related article (about 200 here, plus another 150 Casual Fridays columns from Star City Games and the late Dojo, plus a few extras here and there for those sites), I hope my readers will forgive me if I return to a topic I've written about before.
+![](https://i.ormos.uk/96/67/9667ed326384f9a23911b785eeac4e7ee5f4f0af6dd4c98cd5fb9341762d4ca5.jpg)
+
+<div class="drop-cap">
+
+As I approach my 400th **Magic**-related article (about 200 here, plus another 150 Casual Fridays columns from Star City Games and the late Dojo, plus a few extras here and there for those sites), I hope my readers will forgive me if I return to a topic I've written about before.
+
+</div>
 
 I want to help you all get the most out of your cards.
 

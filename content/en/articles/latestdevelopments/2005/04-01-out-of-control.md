@@ -473,7 +473,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Many current **Magic** developers were avid control players before they started working here. So, what bias did they bring to the job? Take a look at some modern control decks and judge for yourself.
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Gabriel Nassif</h2>

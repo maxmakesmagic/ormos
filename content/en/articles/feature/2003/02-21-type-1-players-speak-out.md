@@ -85,7 +85,11 @@ archive_source:
   sha256: df79e73b6b04a2a018f1de81fc84f4e94c74378cbd5570b45e8f33071bd03395
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A few weeks ago, knowing that "Banned & Restricted Week" would be coming up on the site, I posted a thread on our boards and on the boards of a popular Type 1 site ([www.themanadrain.com](http://www.themanadrain.com/)), asking for veteran Type 1 players to write in with their suggestions on how they would change the Type 1 Banned and Restricted Lists.
+
+</div>
 
 The responses I got were great. Not only were most of them well thought out, but also well written. After churning through the inch-thick stack of printouts, I compiled the information into a sort of "Top 10 List" of suggestions, which I present below.
 

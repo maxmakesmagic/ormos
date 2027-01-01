@@ -149,7 +149,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab. It's Standard Week, which would seem to suggest that I'll "tackle" the format this week, aiming to wrench the top decks off the throne through rogue-deck-building antics. Well, you could have that mindset, I guess, but I fall on the low-key end of the competitive branch. I'd mostly like to highlight interactions that I found within this format, as always in the form of offbeat deck ideas. Some readers have emailed me some fascinating Standard lists in the past weeks (riding the tide of ***Magic** 2013*, no doubt), so I'll share those as well.
+
+</div>
 
 So, let's get to today's standardized docket.
 

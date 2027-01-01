@@ -59,7 +59,11 @@ archive_source:
   sha256: cb961b7431ab7edeef893775c125c3d4624609149cab4c85d09023bcbd03eb9e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Jeremy Jarvis's **[Mossbridge Troll](https://web.archive.org/web/20080606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mossbridge+Troll)** from the *Shadowmoor* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/37/2c/372c9f9fc6aa7efb6201ee3fde509f515e9412a8f3fecc30028fa79e94ce8aeb.jpg)
 

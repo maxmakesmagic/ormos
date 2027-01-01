@@ -102,7 +102,11 @@ render_recovery:
   - Venser, the Sojourner
   occurrences: 26
 ---
+<div class="drop-cap">
+
 Much of the effort in *Mirrodin Besieged* development went toward making the Mirran and Phyrexian halves of the set feel cohesive as units but distinctly different from each other. I have [written in this space](/en/articles/latestdevelopments/2011/02-25-mirran-meddling) about one of the ways we did that, which was to have separate teams attack each half of the file. Although I led the Mirran side of that effort, we were all cognizant of what made each side distinctive, and we spent plenty of time as a larger team talking about how to make the Phyrexian cards pop in colors that weren't traditionally Phyrexian. Today, I'll talk about some Phyrexian cards from *Mirrodin Besieged* that show the sort of things we were thinking about at the time.
+
+</div>
 
 ![](https://i.ormos.uk/1e/92/1e92e76e7cba4377a30a1857455a1f8749609e1c6b42842348e090a6595392eb.jpg) ![](https://i.ormos.uk/1f/d2/1fd2a26da80569850e3a8c86f73c9f047f93db841b890ecbd5bfe412de18b081.jpg)
 

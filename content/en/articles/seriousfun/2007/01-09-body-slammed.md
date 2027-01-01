@@ -456,7 +456,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I gotta be honest with you: I played today's preview card in my usual Tuesday multiplayer mayhem, and it *destroyed* my friends. They never had a chance. Completely wiped ‘em out. 
+
+</div>
 
 But that's mostly because they didn't sign the NDA.
 

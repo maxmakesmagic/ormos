@@ -64,7 +64,11 @@ render_recovery: []
 
 <h3 id="deck1"><img src="https://i.ormos.uk/8b/74/8b74db36a4f55fa67eab224aad7cba4908aa311d7d9762a407c7dbf97474360b.jpg" alt="">Legion of Glory</h3>
 
+<div class="drop-cap">
+
 It’s said that fortune favors the bold, and the noble fighters that make up the “Legion of Glory” deck are both bold and fortunate. Control the battlefield, keep your opponent’s forces off balance, and your determined little army will march to victory!
+
+</div>
 
 The “Legion of Glory” deck is filled with efficient creatures. In fact, none of them cost more than three mana. Early in the game, get out as many creatures as you can and start attacking before your opponent can set up a defense. As the game progresses and larger creatures start appearing on the other side of the table, your forces may start to seem overmatched. Don’t worry—they have some tricks up their sleeves.
 
@@ -80,7 +84,11 @@ You can also keep the pressure on by enchanting your attackers. Not only do Sun 
 
 <h3 id="deck2"><img src="https://i.ormos.uk/ed/d0/edd08d0bf2ce3ee1b79a65378c109fa3f716fd0750f899732808bfb31a33908c.jpg" alt="">Savage Stompdown</h3>
 
+<div class="drop-cap">
+
 In Jamuraa, the law of the jungle is “Eat or be eaten.” Guess which side the “Savage Stompdown” deck is on? This unruly horde of Rhinos, Cheetahs, Elephants, Apes—as well as other not-so-natural animals—doesn’t take kindly to intruders on their home turf, and is ready to do some turf invading of their own. It’s time to go feral!
+
+</div>
 
 More than half of the cards in the deck cost four mana or more, so spend your early turns developing your mana base and playing defense. Getting an early Quirion Elves allows you to start playing your beefy creatures as quickly as turn three. If you can’t find the Elves, don’t be afraid to block with a Raging Gorilla to trade with an early attacker or to use Rock Slide to take out a single creature. Targeting one of your opponent’s creatures with Feral Instinct (while that creature isn’t attacking you, of course) is also a good idea, just so you can draw an extra card. Once you hit four lands, you’ll be plenty busy, so there’s no need to hold those spells back.
 
@@ -98,7 +106,11 @@ The “Savage Stompdown” deck has an unusual feature for a red-green creature 
 
 <h3 id="deck3"><img src="https://i.ormos.uk/e4/fd/e4fdc515a723e263200f6c49643c8c4fa4fb1d02683d9e57bc763a8a936430ab.jpg" alt="">Unnatural Forces</h3>
 
+<div class="drop-cap">
+
 With the “Unnatural Forces” deck, you won’t just beat your opponent. You’ll flummox, bewilder, and frustrate anyone who dares take you on! Armed with the tools to manipulate your opponent’s creatures, hand, and library, you might as well be rewriting the laws of nature themselves.
+
+</div>
 
 The “Unnatural Forces” deck is mainly a reactive deck. You’ll wait for your opponent to do something, then you’ll undo it. Once your opponent runs out of steam, you’ll take control of the battlefield. By that time, you’ll be poised to win with creatures that never really die, such as Brood of Cockroaches or Restless Dead, creatures that smash in for a ton of damage at once, such as Waterspout Djinn or Fetid Horror, or the combination of the two: Necrosavant. Sacrificing Brood of Cockroaches to resurrect Necrosavant is perfect, because the Cockroaches will come back from the dead as well!
 
@@ -114,7 +126,11 @@ But the manipulation doesn’t end there. Simply using Coral Fighters or Sealed 
 
 <h3 id="deck4"><img src="https://i.ormos.uk/37/15/3715c47ddf61e14478e01f0b17f86c86f463e3ac5fdeafd554501b9afd32366a.jpg" alt="">Wild-Eyed Frenzy</h3>
 
+<div class="drop-cap">
+
 The “Wild-Eyed Frenzy” deck does one thing: Attack. Or, rather, ATAAAAAAACK!!!!! It’s designed to send in a wave of screaming, ravenous Goblins at the beginning of the game, then follow that up with a wave of lumbering Minotaurs and other marauders. Toss in some burn and a few potentially ridiculous power-boosting spells, and you might have a deliciously short game on your hands.
+
+</div>
 
 What’s so ridiculous about this deck? Imagine this sequence. Turn one: Play Keeper of Kookus. Turn two: Play Goblin Elite Infantry. Turn three: Play Goblin Soothsayer and Goblin Recruiter, putting all the rest of your Goblins on top of your library. Turn four: Play Song of Blood followed by a second Song of Blood. Thanks to Goblin Recruiter, each one will dump four creatures from your library into your graveyard. When you attack with your four creatures, they’ll each get +8/+0, for a total of 36 damage. On turn four!
 

@@ -78,7 +78,13 @@ render_recovery:
   - Leonin Scimitar
   occurrences: 30
 ---
-![](https://i.ormos.uk/49/cc/49cc0c80c42f6ab33c8b3c2f63974b615b74797e42d370371d4ef49928061bdd.jpg) There are only two Spanish players in the Top 8 and one of them has to face Kai Budde in the Quarterfinals. Marrero drew that dubious honor. The crowd is leaning against the barriers to catch all possible glimpses on the action on this table. If Marrero loses no one will blame him, but if he wins... it will be almost like winning the Grand Prix for the crowd, and even if he didn't press on to win he would have at least stopped the Juggernaut right here and now.
+![](https://i.ormos.uk/49/cc/49cc0c80c42f6ab33c8b3c2f63974b615b74797e42d370371d4ef49928061bdd.jpg)
+
+<div class="drop-cap">
+
+There are only two Spanish players in the Top 8 and one of them has to face Kai Budde in the Quarterfinals. Marrero drew that dubious honor. The crowd is leaning against the barriers to catch all possible glimpses on the action on this table. If Marrero loses no one will blame him, but if he wins... it will be almost like winning the Grand Prix for the crowd, and even if he didn't press on to win he would have at least stopped the Juggernaut right here and now.
+
+</div>
 
 ### Game 1
 

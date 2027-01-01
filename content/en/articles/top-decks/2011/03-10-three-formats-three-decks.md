@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 It is hard to stick only to one format when there is so much craziness happening across the various planes of the multiverse... Not just in Extended at the PTQ level, but also in the realms of Standard and the increasingly popular Legacy format.
+
+</div>
 
 Up First: Red Deck (Actually) Wins
 

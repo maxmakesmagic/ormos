@@ -64,7 +64,11 @@ render_recovery:
   - Chromatic Sphere
   occurrences: 10
 ---
+<div class="drop-cap">
+
 This quarterfinal matchup was a repeat of the table two pairing from round fourteen. The Dutchman Jeroen Remie played a very standard Vial Affinity deck against the Frenchman Alexandre Peset who played Tooth and Nail with Electrostatic Bolts main. Peset won the match but due mostly to what Remie called "insane" draws. Peset had lost Game 1 due to keeping a hand with no artifact removal but won games two and three after drawing a lot of his sideboard cards.
+
+</div>
 
 ### Game 1
 

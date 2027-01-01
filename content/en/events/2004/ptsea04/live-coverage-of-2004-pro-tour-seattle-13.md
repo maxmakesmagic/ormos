@@ -87,7 +87,11 @@ render_recovery:
   - Goblin Replica
   occurrences: 41
 ---
+<div class="drop-cap">
+
 Bottom Set faced off against The Brockafellers in a match as likely to be played in the Feature Match area as over a table of green felt. ![](https://i.ormos.uk/8f/6e/8f6e045980628aa7d201e61580b4aa8aa4c1abf81a4c1319bf6f09efb2bc7030.jpg)
+
+</div>
 
 At Pro Tour Boston, The Brockafellers (William Jensen, Brock Parker, and Matt Linde) took home the PT Team title and came to Seattle looking to defend it. Bottom Set (Bob Maher, David Williams, and Neil Reeves) barely missed out on Top 4 in Boston, losing in the last round of competition to finish sixth. Maher has accomplished everything that can be done in Magic -- with his win at this year's Magic Invitational, he won the right to create his own Magic card. Bottom Set also features Magic's newest celebrity in Williams, who placed second in this year's World Series of Poker. 
 

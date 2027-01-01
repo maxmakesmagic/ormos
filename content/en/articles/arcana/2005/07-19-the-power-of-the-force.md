@@ -70,7 +70,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 What began as a rough, pencil-sketched, woodland creature in Greg Staples's sketchbook...
+
+</div>
 
 ![Sketch by Greg Staples](https://i.ormos.uk/8a/02/8a02295c07975cfb04a0cc0aadd28c0830b559c76ed1f900d4b5f3fec034dc43.jpg)
 

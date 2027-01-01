@@ -726,7 +726,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hi there, Johnnies! There is much work to be done today, tough, gruelling work building decks around cards that nobody loves – reject rares, they are often called. This week, I'm going to feature one such card from each of the last three expansions – *Dissension*, *Coldsnap*, and *Time Spiral*.
+
+</div>
 
 Let's get started, shall we?
 

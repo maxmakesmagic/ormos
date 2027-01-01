@@ -1111,7 +1111,11 @@ Welcome to [Pro Tour–Austin](/en/events/2009/ptaus09/kibler-completes-comeback
 
     *by Bill Stark*
 
+<div class="drop-cap">
+
 It is arguably the toughest Pro Tour Qualifier in the world, the Last Chance Qualifier held before each and every Pro Tour. This grueling event allows the Top 4 competitors entrance into the Pro Tour the following day, often just hours after the LCQ itself finishes. With *Zendikar* freshly introduced to Standard, the coverage team couldn't pass up the opportunity to show you these deck lists.
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Chas Hinkle</h2>
@@ -1602,7 +1606,11 @@ It is arguably the toughest Pro Tour Qualifier in the world, the Last Chance Qua
 
     *by Richard Hagon*
 
+<div class="drop-cap">
+
 That's the slogan for the Mongolian BBQ restaurant across the road from the convention center here in Austin, and it also applies to the Extended format that's bursting with entertainment. Just as importantly, it's also bursting with *Zendikar*. 
+
+</div>
 
 You wouldn't always expect a brand-new set to have a massive impact on a mature format like Extended, but a solid 10% of the set has seen play here on Day One. Here are the cards we've seen heading into action so far:
 
@@ -1690,7 +1698,11 @@ Oh yeah, fetch lands. They're pretty good in Extended too.
 
     *by Richard Hagon*
 
+<div class="drop-cap">
+
 Market research is an imprecise tool, but then so is a spade, and we’ve been using those for a while to good effect. Here, on the eve of the Pro Tour, our trusty researcher braved the air-conditioned convention center to get answers to a smorgasbord of burning issues. Here’s how the numbers broke down, with all numbers being approximate:
+
+</div>
 
 <table>&#10;    <tbody><tr>&#10;      <td colspan="2">Question: How many <a>Hypergenesis</a> decks will there be in the Top 8?</td>&#10;    </tr>&#10;    <tr>&#10;      <td> 0</td>&#10;      <td>50%</td>&#10;    </tr>&#10;    <tr>&#10;      <td>1</td>&#10;      <td>40%</td>&#10;    </tr>&#10;    <tr>&#10;      <td>2</td>&#10;      <td>7%</td>&#10;    </tr>&#10;    <tr>&#10;      <td>3</td>&#10;      <td>3%</td>&#10;    </tr>&#10;    <tr>&#10;      <td>4 or more</td>&#10;      <td>0%</td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -1724,7 +1736,11 @@ Well, if they’re right, we certainly haven’t interviewed the winner, as nobo
 
     *by Bill Stark*
 
+<div class="drop-cap">
+
 From the moment they were printed, the Zendikar traps have been the victim of everyone's favorite Admiral Ackbar meme. While they are the pinnacle of professional in the competitive arena, even Magic's best players can fall victim to the wackiest the Internet has to offer. Here are some of the best "It's a trap!" faces from the pro world, featuring the traps they're playing in this weekend's first bout of Limited rounds.
+
+</div>
 
 ![](http://www.wizards.com/mtg/images/daily/events/ptaus09/Trap_Dictus.jpg)
 
@@ -1756,7 +1772,11 @@ Gerard Fabiano: "It's a ... wait. Nice try, Fabiano …"
 
     *by Marc Calderaro*
 
+<div class="drop-cap">
+
 So by now, you’re familiar with Extended. You know the cards that matter, the decks they go in. Zoo has its stable of cards, Dredge chooses from a group of win conditions, Martyr of Sands likes to pair with other white cards (but apparently fancies Phyrexian Arena as well), and Dark Depths is, like, totes in love with a certain slinky vampire. But even if you know the archetypes to choose from, the format is so much more than that. And changing a few cards or tweaking a few numbers can mean the difference between a humorously oversized check and a humblingly regular-sized one. I took a quick scan of the room and asked players about some card-specific choices and how they’ve been fairing so far.
+
+</div>
 
 ![Meddling Mage](https://i.ormos.uk/11/e8/11e803a04e7d5827993c0950da0f3e66589a6e02670841ca6e8c12ac8a6c44e7.jpg)
 
@@ -1782,7 +1802,11 @@ Pick your favorite archetype, then pick your favorite build, then know the match
 
     *by Monty Ashley*
 
+<div class="drop-cap">
+
 There’s more to Pro Tour-Austin than just the Pro Tour. It’s really more like a **Magic** convention with a large tournament in the middle. 
+
+</div>
 
 The Public Events area, for example, features a great many small tournaments all weekend long, including four-person Elder Dragon Highlander games for a mere five dollars. There’s a Super Friday Night Magic event (on Friday, natch!) and a live round of Question Mark, hosted by **Magic** trivia Master Mirthful Mark Rosewater. And there’s even a $15 Legacy tournament on Sunday where the prize is an uncut *From the Vault: Exiled* card sheet.
 
@@ -1800,7 +1824,11 @@ If you think you can do better, come on over to the Austin Convention Center, ch
 
     *by Monty Ashley*
 
+<div class="drop-cap">
+
 Since you’re reading a coverage blog *right now*, we can assume that you’re the sort of person who likes blogs about high-level **Magic** events. But there’s a chance that you wish this blog could be more concerned with the details. What, you may be wondering, is the number of people who got game losses for Illegal Decklists? Did anyone have a 16-card sideboard and, if so, what was the penalty? Did anyone rack up four missed trigger penalties on a single fetch land?
+
+</div>
 
 Well, we’ve got some great news for you! It turns out that there’s a [judge blog](http://www.dcifamily.org/AUS09/) being kept by the estimable Riki Hayashi where all these questions can be answered! It’s at dcifamily.org, which also gave the world judge blogs for [Pro Tour–Honolulu](http://www.dcifamily.org/HNL09/) (featuring pictures of judges skydiving and performing karaoke, although not at the same time), [Grand Prix–Prague](http://www.dcifamily.org/PRG09/) (featuring castles, cathedrals, and industrial halls), and [various East Asian events](http://www.dcifamily.org/BKK09/) (featuring top tips for calling a draft by the numbers, and also delicious sushi).
 
@@ -1812,7 +1840,11 @@ Riki will be updating throughout the weekend, bringing a judge’s perspective t
 
     *by Bill Stark*
 
+<div class="drop-cap">
+
 Extended has demonstrated itself to be a very exciting format, and as the players ended Round 5 and prepared to shift to draft, ten of them had managed to tear off undefeated records. Full deck lists will be released throughout the weekend, with 100% of the decks to appear at a later date here on **magicthegathering.com**, but for now we’re going to analyze the archetypes those players represented.
+
+</div>
 
 <table><tbody><tr><td><div><img src="http://www.wizards.com/mtg/images/daily/events/ptaus09/blog_kibler.jpg"></div><div><i>Brian Kibler, center, sat at 5-0 on the way into the draft rounds.</i></div></td></tr></tbody></table>
 
@@ -1840,7 +1872,11 @@ And there you have it! Ten players undefeated after five rounds representing eig
 
     *by Monty Ashley*
 
+<div class="drop-cap">
+
 Here are the Top 8 contenders in the Player of the Year Race as they ranked coming into Pro Tour–Austin:
+
+</div>
 
   
 

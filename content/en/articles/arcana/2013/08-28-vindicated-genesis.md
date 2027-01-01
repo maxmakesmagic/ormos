@@ -72,7 +72,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/14/48/1448bb22ddc345eddf0258a16af27d436146ef128d62d6244cf82a4d13c9e391.jpg)
 
+<div class="drop-cap">
+
 It's no secret, I'm a fan of our judges. I love meeting judges whenever I travel to the Pro Tour. With judges around the world helping to oversee and facilitate a fun and fair competitive **Magic** scene there are plenty more to meet! 
+
+</div>
 
 Most people see them as the referees of the game, which is certainly true, but it's far from the full picture. There is a very vibrant judge community to oversee game play, facilitate events, teach new players, and generally help the **Magic** community continue to grow and be more awesome! 
 

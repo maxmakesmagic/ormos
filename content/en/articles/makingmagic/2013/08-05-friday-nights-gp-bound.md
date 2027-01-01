@@ -60,7 +60,11 @@ archive_source:
   sha256: 494ba399620194848639eca3e61e925b585a8afc7dde66f7e79e721efb9432a3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The [LoadingReadyRun](http://loadingreadyrun.com/) crew brings us their latest episode of Friday Nights where they road trip to Grand Prix Calgary! 
+
+</div>
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23FridayNightsMTG) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun) 
 

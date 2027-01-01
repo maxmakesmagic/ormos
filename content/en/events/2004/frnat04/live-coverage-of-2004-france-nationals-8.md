@@ -288,7 +288,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/6f/d1/6fd19ec1425561428f32450483f2b5a083b6b53f27d9439804e657e4333b239b.jpg)
 
+<div class="drop-cap">
+
 Both of these players were on 25 points facing the simple math that if they won they were in, but anything less would certainly knock them out. With everyone above them on 27 or more points intentionally drawing, this was the only match playing where both people could make it in. They were both playing affinity.
+
+</div>
 
 ### Game 1
 

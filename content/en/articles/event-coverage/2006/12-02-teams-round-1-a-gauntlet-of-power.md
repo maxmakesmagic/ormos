@@ -43,7 +43,11 @@ archive_source:
   sha256: c8a5cb9544edde7daf3e12c95e632181a521e636d75832ed638f2205de783077
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With all the individual Swiss days of this wild Worlds now behind us, it was time for the big day for the national teams. More than any other teams day I can remember, (and I've been to a *lot* of World Championships), this one just seems to have *everything* riding on it. First off, four of the five top players after the individual Swiss rounds are on national teams, and *all four* of those national teams are at the top two tables of the teams event as today begins. Those teams are Portugal, Wales, Brazil, and Japan.
+
+</div>
 
 ![](https://i.ormos.uk/4b/a1/4ba1d66a7c403e924af6c47a2b290bebff9b442cc8dba58be0386d457ee6d052.jpg)*Hidenori Katayama, Katsuhiro Mori, and Shouhei Yamamoto square off against Elton Fior, Paulo Vitor Damo da Rosa, Carlos Romão.*
 

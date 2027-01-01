@@ -76,7 +76,11 @@ archive_source:
   sha256: 60c9d1cb3765eece2ddf3d6670ad09d5cb46873a7d399376aa222a43c8790b6c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The set just came out so it's time for my card-by-card story column. I know I just finished up my *Scars of Mirrodin* version of this column(Parts [1](/en/articles/makingmagic/2010/11-22-thats-going-to-leave-scars-part-1), [2](/en/articles/makingmagic/2010/12-06-thats-going-to-leave-scars-part-2), and [3](/en/articles/makingmagic/2011/01-03-thats-going-to-leave-scars-part-3).) a few weeks back, but I don't want to get as behind with *Mirrodin Besieged* as I did with *Scars of Mirrodin*. As I wasn't the lead designer of this set (I was merely on the design team) and it's a smaller set, I have only one column's worth of stories to tell. Enough with the chitter chatter, on with the stories.
+
+</div>
 
 ![](https://i.ormos.uk/71/ee/71ee8bfeb6cc81ddbc1b8f2921c584e5f7813c6a0bab1f419ff1bd7a8f176599.jpg)
 

@@ -1333,7 +1333,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 For a change, I'm going to step away from Constructed decks for a week and tell the tale of a casual draft format. It is, in fact, my absolute favorite **Magic** format, filled with unlikely events, bizarre plays, gasps of shock, and peals of laughter. Welcome to the Reject Rare Draft. 
+
+</div>
 
 ![New York, New York](https://i.ormos.uk/5a/98/5a98a64bb3052e0e982b23617adbcc584451b14427f3df6856d97c08da8dce0b.jpg)
 

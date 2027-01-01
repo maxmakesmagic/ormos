@@ -71,7 +71,11 @@ archive_source:
   sha256: 7341f98ac333f9bba508b3d9a662c00a9c0167aa88d774920dc9b4f8cd33795e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey. Wanna see the *Rise of the Eldrazi* Swamp art?
+
+</div>
 
 ![](https://i.ormos.uk/c6/6d/c66d3725cbbc548acba5df0fa79c58057763c59168c7bf889aba87fe5d5d70c8.jpg)
 

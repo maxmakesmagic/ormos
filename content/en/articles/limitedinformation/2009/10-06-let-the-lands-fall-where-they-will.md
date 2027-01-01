@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The weekend before last, I took on challengers at Gray Matter's New York City Prerelease, and I opened the following Sealed pool:
+
+</div>
 
 <section class="archive-deck" data-deck id="steve_sadins_prerelease_sealed_deck_pool">
 <h2>Steve Sadin's Prerelease Sealed Deck Pool</h2>

@@ -71,7 +71,11 @@ archive_source:
   sha256: 63b5ba098551a88355e0c996a646d14099d04ebcdabdcb38a6dd0d40d4072812
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *Time Spiral’s* magus cycle represents wizards in post-apocalyptic Dominaria who have unlocked the power of ancient artifacts. 
+
+</div>
 
 <table><tbody><tr><td>&#10;							<div><div><img alt="Memory Jar" src="https://i.ormos.uk/37/4c/374ca96e0fa01f2fd11b74c502a81cae97d5a660bb4584b46d71f7c73f740e07.jpg"></div></div>&#10;						</td><td>&#10;							<div><div><img alt="Magus of the Jar" src="https://i.ormos.uk/f1/b6/f1b6a62c081bc77de3ab204b9d3a7f26765bc64e0e96a672804d937602b43133.jpg"></div></div>&#10;						</td></tr></tbody></table>
 

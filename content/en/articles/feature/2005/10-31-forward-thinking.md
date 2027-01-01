@@ -89,7 +89,11 @@ render_recovery:
 
 ![Strategic Planning](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Strategic+Planning)
 
+<div class="drop-cap">
+
 Sun Tzu, a military strategist, once stated *"Tactics without strategy is the noise before defeat."* This statement, written more than 2,000 years ago, tells us that action without planning can be fatal. **Magic** is a strategy game. But too often **Magic** players play the "game" while ignoring the importance of strategy. *Attend to the strategy and your game will strengthen immeasurably.*
+
+</div>
 
 This article is written to ease you into thinking strategically and persuade you of the importance of doing so. To accomplish that, I need to be absolutely clear what it is we are talking about. So before we get under way, let me quickly define some key terms as I will be using them. 
 

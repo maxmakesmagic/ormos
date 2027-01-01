@@ -90,7 +90,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This past weekend marked the State Championships in the United States, and Provincials in Canada. States has been one of my favorite tournaments of the year for about the past five or six years; though it lacks the Blue Envelopes of a Pro Tour Qualifier, or the National Championships invitation of a Regional event, or the $5,000 purse of a $5,000 tournament ... 
+
+</div>
 
 States, to me, marks the dawn of the new year. It is the first tournament, typically, where we wake up and smell the new cards intermingling with last year's Block Constructed decks. It sets the tone for the next 6-10 months ... sometimes all 12!
 

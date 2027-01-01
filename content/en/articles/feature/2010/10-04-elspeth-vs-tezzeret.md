@@ -68,7 +68,11 @@ archive_source:
   sha256: 54bc9bfa0b8bd02741e0de516808c9ad95853442bb98b6e421145b417c46e9fb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It was like the second or third of January, 2009, and gusts of rain billowed like curtains along the road outside my loft. If Kuala Lumpur raindrops have [names](/en/articles/feature/2009/11-02-got-there), KL storms have personalities—and this one was a jogger cut off by a speeding motorbike, a midday napper wakened by a honking horn. The sky was the kind of gray that sucks away the light around it and renders everything the color of an afterthought, and the air felt vacant, like an empty safe.
+
+</div>
 
 ![](https://i.ormos.uk/d2/b6/d2b66826b9215cad35b434c5e65a55b0fa69b94a9533aee948c33c9a2f5d0036.jpg)
 

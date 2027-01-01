@@ -78,7 +78,11 @@ archive_source:
   sha256: ad05f796886c6f935e3981adb84bd4c60ad1d5ffcf91da5790b1e0e9bf542b00
 render_recovery: []
 ---
+<div class="drop-cap">
+
 D*arksteel* artifact creatures with the Modular keyword, such as [Arcbound Slith](/en/articles/makingmagic/2004/01-12-arcbound-to-happen), have their design roots in *Visions'* chimeras: **[Brass-Talon Chimera](https://web.archive.org/web/20040113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brass-Talon+Chimera)**, **[Iron-Heart Chimera](https://web.archive.org/web/20040113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iron-Heart+Chimera)**, **[Lead-Belly Chimera](https://web.archive.org/web/20040113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lead-Belly+Chimera)**, and **[Tin-Wing Chimera](https://web.archive.org/web/20040113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tin-Wing+Chimera)**.
+
+</div>
 
 Each of the four chimerae are 2/2 artifact creatures for ![4 generic mana](/assets/mana/colorless4.svg). Each has an ability that it can transfer to other Chimera brethren when it dies. And each was illustrated by Mike Dringenberg, artist behind several other *Mirage* block cards and, more recently, the [Talisman of Indulgence](https://web.archive.org/web/20040113000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Talisman%2Bof%2BIndulgence), [Damping Matrix](https://web.archive.org/web/20040113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damping+Matrix) and [Jinxed Choker](https://web.archive.org/web/20040113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jinxed+Choker). 
 

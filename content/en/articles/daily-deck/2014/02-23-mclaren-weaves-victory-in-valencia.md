@@ -98,7 +98,11 @@ amp;hl=enamp;fs=1amp;rel=0">
 *   [Dickmann vs. Seibold](https://www.youtube.com/watch?v=e8jw4Yxgqjw)
 *   [Playlist: Rounds 1-16 (YouTube)](https://www.youtube.com/playlist?list=PL3rP64NRtmbhdJIhUpL4fFZ0w-Pe9lJin)
 
+<div class="drop-cap">
+
 Welcome to the Modern **Magic** world, Shaun McLaren. The 25-year-old Canadian best known as a **Magic Online** player defeated fellow countryman Jacob Wilson in the finals of Pro Tour *Born of the Gods*, earning the $40,000 first prize, a spot at the World Championship, and immediate promotion to Platinum status in the Pro Players Club. McLaren's WUR Control deck outmaneuvered Wilson's Melira Pod deck in a thrilling five-game match thanks to the timely use of [Threads of Disloyalty](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Threads+of+Disloyalty). McLaren came back from a 2-1 deficit to win the last two games and secure the victory. Game 4 was particularly tense when it looked like Wilson might actually come back after losing all his lands to an ultimated [Ajani Vengeant](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Vengeant). 
+
+</div>
 
 Spain continued to be a home away from home for Canadian **Magic**, as McLaren followed up on Alexander Hayne's win at Pro Tour *Avacyn Restored* last year in Barcelona. Expect to hear plenty from these three Canadians the rest of the season as all three jump into the hunt for Player of the Year. 
 

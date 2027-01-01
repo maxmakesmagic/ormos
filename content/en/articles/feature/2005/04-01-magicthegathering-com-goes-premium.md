@@ -76,7 +76,11 @@ archive_source:
   sha256: 848141ddd086792a3ade8281eeeacf1c07b50ac69726d5811b90c399a87da8de
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You knew it was destined to happen. Yet ironically, I'm about to spend an entire article telling you why. But before I get to the reasons (and really, aren't we as a society way too hooked on motivations) let me explain what's happening. 
+
+</div>
 
 As of Monday, April 4th, **magicthegathering.com** is going to have a premium option. Premium option? Yes, basically if you give us money we're going make the site even better. Much, much better. I mean it better be for the amount of money we're going to charge. But enough of details that might dissuade you from the brilliance of this idea. 
 

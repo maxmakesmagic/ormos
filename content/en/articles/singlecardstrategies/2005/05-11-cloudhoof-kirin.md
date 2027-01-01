@@ -630,7 +630,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This last weekend was [Pro Tour Philadelphia](/en/events/2005/ptphi05/szleifer-seizes-sunday) and the *Kamigawa* Block Constructed format has been fleshed out as far as it can be – up until the next day. Yes, this week begins the two weeks of previews of the new set *Saviors of Kamigawa*. I'm sure that by the end of those two weeks you'll have even more questions whetting your appetite for the [Prerelease](https://web.archive.org/web/20051116184817/http://wizards.com/default.asp?x=events/magic/prereleases), but there are some things you can have a handle on. By the time this article gets to the printers, for example, I'll have had the chance to find out who was the winner (Gadiel Szleifer), what they played (Gifts Ungiven Toolbox), and what was the most played card (Sakura-Tribe Elder). On your end, you'll have learned about one more card that you would be lucky to crack open in the Prerelease- Cloudhoof Kirin.
+
+</div>
 
 ### Ecology of the Cloudhoof Kirin
 

@@ -440,7 +440,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 *Champions of Kamigawa* hit the stores this past weekend and before you could even put Bushido on the stack the Limited Pro Tour Qualifier season for Pro Tour–Nagoya had begun. There were qualifiers all over the world utilizing *Champions of Kamigawa* Sealed Deck with a Rochester Draft Top 8. 
+
+</div>
 
 Here on the East Coast of the United States, Rob Dougherty and the YMG gang were hosting one such tournament in lovely Brighton, Mass. There were more than 100 players vying for the invite, pack prizes, and $500 travel award. When the battling came to a close there was a **magicthegathering.com** columnist holding the elusive blue envelope…
 

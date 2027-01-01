@@ -68,7 +68,11 @@ archive_source:
   sha256: c2c7596ce44628fce38236405731af8560937edba19900c2ffd452b74f8a6dab
 render_recovery: []
 ---
+<div class="drop-cap">
+
 All the votes are in, the cards have been selected, and final art for the sketches you chose is starting to arrive here at Wizards of the Coast. In this final wrap-up edition we’ll list all the final results (including the flavor text vote for [Shock](https://web.archive.org/web/20040920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)) as well as unveil the final art for the winning [Mahamoti Djinn](https://web.archive.org/web/20040920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mahamoti+Djinn) sketch. Here we go!
+
+</div>
 
 ### Card vs. Card votes
 

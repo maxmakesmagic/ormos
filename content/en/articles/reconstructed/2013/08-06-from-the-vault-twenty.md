@@ -520,7 +520,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I scrolled down the page. My chin was resting between my forefinger and thumb, face relaxed. I was calm. At equipoise. Around me sat printouts full of decklists, release dates, and World Champions. The words "20th anniversary set, one card from each year" was circled on a notepad to my right, written in hasty scrawl only I could decipher. I was a scientist in his laboratory. It was me and the cards. 
+
+</div>
 
 I clicked on the link to the 2010 World Championships. And suddenly, everything changed.
 

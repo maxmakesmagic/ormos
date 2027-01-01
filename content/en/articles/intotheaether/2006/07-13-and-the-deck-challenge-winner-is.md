@@ -813,7 +813,11 @@ render_recovery:
   - Life from the Loam
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Real quick, before I get started, are you or do you know players who use the MTGO screen names jomesy or Mozzam? Drop me an email from the link at the bottom of this column; I'd like to get in touch with them!
+
+</div>
 
 ### Deck Challenge III Finale
 

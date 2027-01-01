@@ -178,7 +178,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Austin, Texas resident Robert Berni got his first opportunity at nearly achieving a Grand Prix title back in July of 2013, where he reached the Top 8 of Grand Prix Kansas City. However, his hopes of a win were shut down by Seth Manfield that day, the eventual winner of the event. 
+
+</div>
 
 Today, however, was a different story. Overcoming a field of 1463 players, Berni's Mono-Black Devotion deck earned him win after win through two Days of Standard action before he finally cemented his place in the Top 8 at the top of the standings. Once he reached the Top 8, he had to overcome three different archetypes in order to claim the title. In the Quarterfinals, he dispatched Daniel Ward, the sole Bant Control player in the Top 8. In the Semifinals, he overcame William Levin's Jund Monsters. 
 

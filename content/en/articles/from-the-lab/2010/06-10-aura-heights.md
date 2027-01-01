@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Hey all! Welcome back, and get primed for an aura good time! That's right, it's Aura Week! Although not technically a repeat theme week (from Enchant Creature Week back in 2002), Auras are special and deserve our honor.
+
+</div>
 
 I started my thought process on this week by asking myself, "Self, what is an Aura?" In the lexicon of the sticky and uptight rules, it's a type of enchantment that can be placed on permanents, players, or even instants in the graveyard! From there it affects whatever it is enchanting.
 

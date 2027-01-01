@@ -60,7 +60,11 @@ archive_source:
   sha256: b35a844a48ad5825c26f6e73eddaa0ad60d9b5c3dbcfd2bcfda703670a268c76
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This weekend is [Grand Prix Las Vegas](/en/events/2013/lasvegas13/grand-prix-las-vegas-event-information). The format is *Modern Masters*, with Sealed Deck on Day One and Draft on Day Two. The event will showcase *Modern Masters* as a set and will be the broadest stage it will appear in. It's sure to be an exciting event, and I am eagerly anticipating doing the commentary for it.
+
+</div>
 
 One of the main reasons for this is that I don't know what to expect. I'm not sure if the players do, either. The format is so diverse and powerful that there are many different archetypes and directions one can go. Since the first day of the competition is Sealed Deck, the players won't have quite as much control over what decks they run as they will in the second day.
 

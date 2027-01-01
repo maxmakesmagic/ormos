@@ -68,7 +68,11 @@ archive_source:
   sha256: 83282dc3c45157df0ce3247e3c7547d95118f382ec9c6917093f831800bada19
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Psst! Hey you! Yeah, *you*. That's right, the one reading these words. You wanna see the *Scars of Mirrodin* Fat Pack? Of course you do! Well, peep this! No, wait. Does anyone still "peep" things? That seemed a little strained. For now, just look at it. You can peep it later, on your own time.
+
+</div>
 
 ![](https://i.ormos.uk/5a/65/5a659d57670dc61b921d07f0c8cdeaafb81718856bea95744cd9dc6e8b0f7f7f.jpg) 
 

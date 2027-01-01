@@ -210,7 +210,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Momentary Blink (Scintillement momentané) a exécuté tout un tas d’acrobaties incroyables depuis son apparition dans *Spirale temporelle*. On a parfois l’impression de rencontrer chaque semaine une nouvelle combo Momentary Blink (Scintillement momentané). Grâce à son scintillement, votre créature centrale esquive une Incinerate (Incinération). Vos Avalanche Riders (Chevaucheurs d’avalanches) filent sans payer le coût d’écho, puis réapparaissent pour détruire plus de terrains. Votre mue à trois manas disparaît, puis réapparaît en tant que Akroma, Angel of Fury (Akroma, ange de la Fureur) à huit manas. Votre Mulldrifter (Vagabond des pensées) s’esquive et revient à nouveau pour piocher plus de cartes. Et bientôt, votre [Murderous Redcap](https://web.archive.org/web/20080518030759/http://www.wizards.com/default.asp?x=magic/shadowmoor/spoiler) (Bonnet-rouge meurtrier) peut réapparaître pour se débarrasser de son marqueur -1/-1 et de nouveau infliger deux blessures. Le Momentary Blink (Scintillement momentané) est sans aucun doute une belle mise à jour du Flicker (Clignotement), le rituel rare de *La Destinée d’Uzra* dont elle s’inspire.
+
+</div>
 
 Malgré tout ce que Momentary Blink (Scintillement momentané) sait faire, il y a clairement quelques trucs qui lui sont impossibles. Il ne peut pas sauver vos créatures de la Wrath of God (Colère de Dieu) ou de Pyroclasm (Pyroclasme), car votre créature revient toujours immédiatement, juste à temps pour mourir dans un renvoi en masse. Vous ne pouvez pas utiliser le Momentary Blink (Scintillement momentané) pour planquer votre créature assez longtemps pour dévaster la table de jeu avec un Jokulhaups (Jökulhlaups) et la faire ensuite revenir, car le scintillement ne le garde simplement pas assez longtemps à l’écart. Par contre, la Liberate (Libération) d’*Invasion* est une carte similaire qui vous permet de sortir votre créature du jeu pour le tour complet pendant que la Wrath (Colère de Dieu) ou la Damnation (Damnation) se résout, pour ensuite faire revenir la créature en jeu à la fin du tour.
 

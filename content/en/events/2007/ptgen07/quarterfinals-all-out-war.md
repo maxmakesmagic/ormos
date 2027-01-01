@@ -95,7 +95,11 @@ render_recovery:
 ---
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptgen07/QF_Edel_Kenji.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Willy Edel and Kenji Tsumura are two of the hottest players on the tour today.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
+<div class="drop-cap">
+
 Willy Edel is the hottest player on the planet. The 27-year-old Brazilian first charged onto the scene with his Brazilian teammates at Pro Tour - Charleston last year, where they made the finals, then reappeared in the finals of Kobe in October where he lost to Jan-Moritz Merkel. Now he's in his third Top 8 in four major events and hoping to be the proverbial bride this time. Standing in his way is probably the last player he wanted to see in the Quarterfinals, five-time Top 8er Kenji Tsumura. Kenji and countryman Takuya Osawa demolished the field this weekend, sitting atop the standings for almost the entirety of the first two days. Kenji was also in the Top 8 back in Merkel's Kobe, and has also played the bridesmaid role before while never winning a trophy. Today he'll be looking to cement the growing aura around him, matched only by that of Kai, Jon, and perhaps Nassif in **Magic** history.
+
+</div>
 
 The draft went quite well for Kenji. He opened Firemaw Kavu and then started picking black cards, but he was firmly pushed into green while the two players in front of him squabbled over the black pickings. Once his colors were set, he ended up with a very strong red-green deck with removal, fat, and card drawing (thanks, *Planar Chaos*!). Edel, on the other hand, was not so fortunate. His first two packs went well and he said that he set himself up to receive the green and blue goods in *Planar Chaos*, but the packs and players in front of him did not cooperate. This left him scrambling for playables in a format typically loaded with them, and created a need for him to splash a pair of Whitemane Lions. He said he might have a chance in a three-game match, but with the elimination rounds playing as the best of 5, he felt he'd need a minor miracle to pull through.
 

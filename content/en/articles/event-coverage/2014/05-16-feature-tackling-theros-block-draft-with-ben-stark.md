@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 "I don't have any good cards."
+
+</div>
 
 That's not a phrase any player would want to offer about their draft, and certainly not one you'd expect from Pro Tour Hall of Fame and No.4 Ranked Player Ben Stark. His array of aggressive white-red cards wasn't anything to write home about – though it was serviceable for a 2-1 record to start the day – but you'd be mistaken to take this deck from Stark and assume Limited is a weakness.
 

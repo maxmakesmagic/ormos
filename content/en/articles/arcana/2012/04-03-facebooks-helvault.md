@@ -76,7 +76,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 We had a Facebook thing (on [our Facebook page](http://www.facebook.com/magicthegathering)) and people opened the Helvault very quickly. So let's see what your reward is for opening it so quickly!
+
+</div>
 
 Click on the Helvault to see a sneak preview from *Avacyn Restored*!
 

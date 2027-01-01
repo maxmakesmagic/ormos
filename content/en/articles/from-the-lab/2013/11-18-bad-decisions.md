@@ -137,7 +137,11 @@ render_recovery:
   - Domri Rade
   occurrences: 199
 ---
+<div class="drop-cap">
+
 Welcome back to the Lab, my fellow mad scientists. I've got an interesting experiment planned for today. We're going to have a bit of fun with mind control. Not Mind Control, mind you. Controlling creatures is far too easy. We're going to control other players. 
+
+</div>
 
 ### A Contest of Wills
 

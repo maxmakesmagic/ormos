@@ -76,7 +76,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/0f/0b/0f0b36043258ce6cabedc0f8d6140cbd7304904da6ffcee913e8dacfe4825fde.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Former World Champ Jakub Slemr was back slinging spells in Prague.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 This matchup features two distinctly different players. Maximilian Bracht of Germany has been playing for almost ten years now, but didn't get into tournaments until a few years ago. His first Pro Tour appearance was at Columbus, he joined the gravy train starting in London, and he's fresh off a Top 8 at Pro Tour-Honolulu.
+
+</div>
 
 Then there's Jakub Slemr. Jakub is a former World Champion, having taken the title down all the way back in 1997, around when Bracht was first learning how to play. Slemr would go on to make two more Top 8 appearances, which was enough to put him on the ballot for the first class of the Magic Hall of Fame. Jakub is here courtesy of a Sponsor's Exemption invitation, courtesy of Wizards of the Coast. A recent addition, these special invites are given out to celebrity players under special circumstances on a case-by-case basis. (The other player to receive one so far is David Williams.) 
 

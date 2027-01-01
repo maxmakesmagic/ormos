@@ -666,7 +666,11 @@ reprint_of:
 
 * * *
 
+<div class="drop-cap">
+
 Welcome to Don Slaught Week here at **magicthegathering.com**! 
+
+</div>
 
 ![Don Slaught](https://i.ormos.uk/dc/ea/dcea18add16f289deb7cb9579376640498644b7b2d70d1d06d23f151af852c39.jpg)
 

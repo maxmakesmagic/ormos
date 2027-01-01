@@ -75,7 +75,11 @@ render_recovery:
   - Azorius Guildmage
   occurrences: 1
 ---
+<div class="drop-cap">
+
 T minus one work-week and counting until this weekend's [*Dissension* release tournaments](https://web.archive.org/web/20060501000000/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/release/dissension). Go ahead. [Click the link.](https://web.archive.org/web/20060501000000/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/release/dissension) [Click it](https://web.archive.org/web/20060501000000/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/release/dissension) and find a local shop where you can bust open some *Dissension* packs. It's the release tournament -- all the fun of the prerelease, but with a different promo card. 
+
+</div>
 
 Oh, and this is the card: 
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: fbedd3e5998652dbabd3e881d4edb4afc01b60e4b0114f09c785db81c4de2b40
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The original plan here was to throw down a couple of lines about [Mesa Pegasus](https://web.archive.org/web/20031203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesa+Pegasus) ( Hey, I could have done a two-parter on the Pegasus and covered Flying AND Banding weeks!) and find a clever segue into talking about team formats. A wrench was thrown into that plan when Anthony Alongi sent out a preemptive e-mail to the other writers of this site laying claim to the Theme Week Dodge before I could. The letter was addressed to everyone but Anthony is a cagey politician from years of multi-player games and I could read between the lines…
+
+</div>
 
 It was made clear to me that no matter how many [Mana Flare](https://web.archive.org/web/20031203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Flare)s and [Howling Mine](https://web.archive.org/web/20031203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine)s I put into play I would be the first man down in any **Magic** experience that involved more than two players. The Godfather of multi-player didn’t say anything directly but it was clear I would sleep with the Islandfishes if I didn’t stay on topic. So without any further ado…
 

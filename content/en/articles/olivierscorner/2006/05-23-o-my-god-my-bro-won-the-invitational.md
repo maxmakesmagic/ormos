@@ -76,7 +76,11 @@ archive_source:
   sha256: 81e18a8287a7f88c04fec8aea4fb69afb0835fa2a810e846997aadc7acf162c7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I'm finally back home after having been abroad for three weeks. I've already talked to you about Amsterdam and Prague, but still not about Los Angeles.
+
+</div>
 
 ![Antoine Ruel, The 2006 Invitational Champion](https://media.magic.wizards.com/image_legacy_migration/magic/images/ads/Be%20Oc%20Champ.jpg)
 

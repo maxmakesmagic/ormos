@@ -60,7 +60,11 @@ archive_source:
   sha256: 8799e553aabe14531a79a6acaa4bf2eb901d4272cbb413554a93afd6c67c8619
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week, we are rolling out a Black Friday/Holiday Sale/You-Are-Awesome deal! You'll be able to buy ***Magic** 2014—Duels of the Planeswalkers* for 50% off, both the main game and the expansion!
+
+</div>
 
 Here's the run-time for this promotion based on your chosen platform:
 

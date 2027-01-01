@@ -76,7 +76,11 @@ archive_source:
   sha256: af3ca1fd179dc939717750e651773ddd7444685fb40fba3a29551b0f49cbde32
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In last week's bonus exercise we opened up a pack that contained...
+
+</div>
 
 ![Agony Warp](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Agony+Warp)
 

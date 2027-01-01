@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Krark-Clan Ironworks](https://i.ormos.uk/70/58/7058699f9b7e0edf41f5b9e4183b7a757d050d51dd129987bde09b64e133560d.jpg)
 
+<div class="drop-cap">
+
 Out of a field of 146 competitors comes an incredibly varied Standard metagame. There were eight different major archetypes, and a host of rogue decks, several of which under the control of highly skilled players. By the end of the tournament, we'll have some clues about which decks are really the best in the field, but after the first three rounds, there was no consensus among the players as to which decks are the best.
+
+</div>
 
 The four most common decks were blue-white control, Goblins, affinity, and Astral Slide. While the top four make up two-thirds of the field, no deck alone made up a quarter of the field. Following closely on the heels of the control and beatdown decks comes combo ([Tooth and Nail](https://web.archive.org/web/20040626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail), and Ironworks), and land destruction (Ponza and [Obliterate](https://web.archive.org/web/20040626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate)). Rounding out the field are the rogue decks, including decks built around [Ion Storm](https://web.archive.org/web/20040626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ion+Storm) and [March of the Machines](https://web.archive.org/web/20040626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=March+of+the+Machines).
 

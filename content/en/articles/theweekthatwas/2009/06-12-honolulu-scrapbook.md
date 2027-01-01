@@ -134,7 +134,11 @@ render_recovery:
   - Sedraxis Specter
   occurrences: 49
 ---
+<div class="drop-cap">
+
 It took three tries, but Kazuya Mitamura finally has the Pro Tour title that narrowly eluded him in Yokohama. It was the perfect capper to [a weekend in sunny Honolulu](/en/events/2009/pthon09/mitamura-finds-gold-in-paradise) that saw a second career Top 8 for old-schooler Brian Kibler, a long-awaited Top 8s for Zac Hill, Christophe Gregoire, and Paul Rietzl, and break-out finishes for Tom Ross, Conley Woods, and Michal Hebky. Looking through a list of the rares in the draft, it quickly becomes clear that this was a bomb-laden Top 8 with Banefire, Lavalanche, Caldera Hellion, Meglonoth, Mycoloth, Flameblast Dragon, Scepter of Dominance, Rakka Mar, and Obelisk of Alara among the cards lurking at the back of packs—all cards on the top of any drafter's wish list heading into a Top 8 draft. It makes Mitamura's win all the more impressive when you consider that his deck contained none of these rares. In fact, the only rare in his deck was Quietus Spike, a card does not appear on many drafter's letters to Santa, although it did have some nice synergy with the eventual champion's pair of Vithian Stingers. If you have not already done so, you should head on over to the [Draft Viewer](https://web.archive.org/web/20090612000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=6_7_2009_1) and follow along with each of the Top 8 players' picks and see what you would have done sitting in their seat.
+
+</div>
 
 ![](https://i.ormos.uk/24/70/2470a171ec0e994f0f138d986483436461fc64c8db809b8346a7abbdc00280af.jpg) 
 

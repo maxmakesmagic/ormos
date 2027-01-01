@@ -170,7 +170,11 @@ render_recovery:
   - Tormod's Crypt
   occurrences: 214
 ---
+<div class="drop-cap">
+
 Hello and welcome to Perilous Research, DailyMTG.com's exclusive **Magic Online** column. Last weekend, sixteen of **Magic Online**'s best and brightest gathered at PAX East for the [**Magic Online** Championship](/en/events/2013/mocs12/butakov-tramples-his-way-past-the-opposition). Today, I'm going to take a look at the top-performing Standard decks from that event and discuss these decks' positions in the current **Magic Online** metagame. 
+
+</div>
 
 The **Magic Online** Championship is an opportunity for the best players on **Magic Online** to show off their talent for huge prizes and even larger bragging rights. [Brian David-Marshall](https://web.archive.org/web/20140107062630/http://www.wizards.com/magic/magazine/archive.aspx?author=brian%20david-marshall), [Rich Hagon](https://web.archive.org/web/20130518212842/http://www.wizards.com/magic/magazine/archive.aspx?author=rich%20hagon), [Marshall Sutcliffe](https://web.archive.org/web/20131031213936/http://www.wizards.com/magic/magazine/archive.aspx?author=marshall%20sutcliffe), [Rashad Miller](https://web.archive.org/web/20130518215641/http://www.wizards.com/magic/magazine/archive.aspx?author=rashad%20miller), and [Steve Sadin](https://web.archive.org/web/20130520112843/http://www.wizards.com/magic/magazine/archive.aspx?author=steve%20sadin) did an excellent job providing insightful coverage of the whole event. You should [check it out here](/en/events/2013/mocs12/butakov-tramples-his-way-past-the-opposition) if you didn't have a chance to follow along with the action. 
 

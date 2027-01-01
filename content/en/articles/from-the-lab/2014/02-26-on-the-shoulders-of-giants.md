@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Welcome, laboratorians! It's Tribute Week here on DailyMTG, and this theme proved to be particularly challenging. While brainstorming ideas, I quickly realized that tribute is not the greatest mechanic in the world for Johnnies. Whichever effect you're trying to take advantage of, your opponent can simply choose the other one.
+
+</div>
 
 There are certainly some interesting things you can do with the mechanic if you stretch for it, but another idea caught my attention. What if I made this entire article a tribute? The only question left was what it should be a tribute to. I could make it about famous combo decks throughout Magic's history, but I've already built a number of decks based on old combos in this column. Of course, this column was around for a long time before I came along. Why not make a this a tribute to some of the previous mad scientists who ran this place?
 

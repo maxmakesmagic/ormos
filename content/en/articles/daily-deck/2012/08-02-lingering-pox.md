@@ -99,7 +99,11 @@ render_recovery:
   - Tribute to Hunger
   occurrences: 42
 ---
+<div class="drop-cap">
+
 Control, Aggro, Infect, Tokens, Commander—white and black tend to keep their distance from each other due to a difference in ideals, but recently, the white-black influx has invited all of the previously mentioned archetypes to adapt the odd-couple and use it to good effect. However, black and white have a much deeper history than just a few recent archetypes. Back in the days of old, black and white had a bit of a rivalry, each sporting its own Knight with protection from the other that would spawn a trend. During the days of Kamigawa, though, with Ravnica's Orzhov reinforcing it, a matrimony between the colors was made once again. The deck featured both Hand of Cruelty and Hand of Honor, and was commonly named "Hand in Hand" as a result. While naming conventions have changed plenty of times over the years, Joseph Snyder decided to pay homage to the archetype with a new take on the list and a play on the word "Hand."
+
+</div>
 
 Obviously, with a modern-day set of cards and environment, the deck had to evolve. It looks quite different than it used to, but the core game play is very similar. Despite ***Magic** 2013* giving us access to both Knight of Infamy and Knight of Glory, the list uses neither. Instead, the deck looks to pressure its opponent with a fast start and enough discard to disrupt the opposing game plan. We have seen Gravecrawler and Geralf's Messenger team up before, but nothing quite like this. With no other Zombies in the deck, Gravecrawler really relies on its bigger brother here. Ravenous Rats fills in the role of the two-drop, allowing the deck to have a smoother curve, but its offensive potential is not the best. Instead, it, paired with cards like Duress, Smallpox, and Liliana of the Veil, really punish an opponent who is trying to hold on to cards.
 

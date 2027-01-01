@@ -71,7 +71,11 @@ archive_source:
   sha256: 7dc61e309eb3d5a546e4d9052d00fc50a03fbaed4cdf1b4f5aff87adbdb579c5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The upcoming *[Guildpact](https://web.archive.org/web/20080509092701/http://www.wizards.com/default.asp?x=magic/expansion/guildpact)* set features three pre-constructed theme decks, each themed around one of *Guildpact's* guilds.
+
+</div>
 
 The first one is called **Izzet Gizmometry**, and it looks a little something like this:
 

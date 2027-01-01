@@ -76,7 +76,11 @@ archive_source:
   sha256: 29a4debb07fef0970d069b4f560bb9a668a0ce501e58a50de25d7f26185aca0c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you are playing a game of Limited and you draw an opening hand that has no lands in it, you will barely have enough time to blink before you decide to mulligan it. Similarly, if you have seven lands in your opening hand (and you aren't playing a clumsy, multi-color deck that is seriously lacking mana-fixing) then you are probably going to spend more time cursing in your head about not seeing a spell than you will spend deciding if you want to keep or not.
+
+</div>
 
 But any hand that is in between these two extremes is worth spending some extra time on. Sure the majority of one- or six-land hands are going to be worth sending back, but in my day I've seen my fair share of one-land hands that are actually really good, as well as a countless number of three- and four-land hands that are actually pretty miserable.
 

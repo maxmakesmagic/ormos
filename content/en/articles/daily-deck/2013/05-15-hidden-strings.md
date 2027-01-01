@@ -97,7 +97,11 @@ render_recovery:
   - Izzet Staticaster
   occurrences: 41
 ---
+<div class="drop-cap">
+
 Even though Hidden Strings is a terrible card in Limited, it's the kind of card that has some potential in Constructed. It can tap blockers "for free" by targeting your opponent's creatures so that the creature you cipher onto gets through, and then the cipher trigger can untap the lands you used to play it so you can cast something else. If the opponent can't block, it actually generates mana the turn you play it, and more after that. This makes it one of the most potentially abusable mana accelerators in Standard. 
+
+</div>
 
  ![Hidden Strings](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Hidden%20Strings&options=) 
 

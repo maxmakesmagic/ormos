@@ -93,7 +93,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Last week, we looked at the first three tribes of *Lorwyn*, grading according to several criteria: 
+
+</div>
 
 *   Strategy: What the tribe wants to do, and how well that would fare in multiplayer.
 *   Versatility: Can the tribe win in more than one way, or is it restricted to only lockdown or only attacking?

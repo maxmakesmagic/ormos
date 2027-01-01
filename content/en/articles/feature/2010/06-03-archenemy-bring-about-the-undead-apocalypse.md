@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 You saw the *Archenemy* deck "[Assemble the Doomsday Machine](/en/articles/feature/2010/06-01-archenemy-assemble-the-doomsday-machine)" last Turesday. So naturally you've been on pins and needles wondering when you'd get to see the next one. The answer is: right now!
+
+</div>
 
 ### Bring About the Undead Apocalypse
 

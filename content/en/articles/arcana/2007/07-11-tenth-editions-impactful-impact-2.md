@@ -90,7 +90,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Sudden Impact, finding its way back inside black borders in *Tenth Edition* [this weekend](/en/events/2007/07gameday/magic-the-gathering-worldwide-game-day) for the first time since *Tempest*, has had a lot of different illustrations through the years.
+
+</div>
 
   
 

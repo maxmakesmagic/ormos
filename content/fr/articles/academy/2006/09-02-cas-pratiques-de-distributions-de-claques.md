@@ -295,7 +295,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Salutations . L’article de cette semaine n’est que la suite de celui de la semaine dernière "[ça va saigner !](/en/articles/academy/2006/11-25-we-got-da-beats)", aussi ceux d’entre vous qui ne l’ont pas lu devraient le faire maintenant tandis que ceux qui l’ont lu devraient avoir fait leurs devoirs. Nous avons beaucoup de choses à voir aujourd’hui et peu de temps pour le faire, alors allons-y !
+
+</div>
 
 ### Rappel des devoirs
 

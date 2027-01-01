@@ -109,7 +109,11 @@ render_recovery:
   - Tormod's Crypt
   occurrences: 53
 ---
+<div class="drop-cap">
+
 Legacy is often regarded as a stable format. A player is able to build his or her favorite deck and play it for years. It will wax and wane in power level during that time, but the deck will most likely be legal, which is reassuring. However, it is easy to then make the leap that Legacy does not change often, which is most certainly not the case. Legacy has had format-rocking bans and unbans, as well as newly printed cards that have changed the face of the format. From Flash dominating [Grand Prix Columbus](/en/events/2007/gpcol07/hulk-flash-smashes-columbus) years ago to the printing of Mental Misstep, shaking up Legacy is as much a part of the format as the stability it also offers. One awesome deck that came out of the format five or so years ago was one that happened to be playing forty-three lands.
+
+</div>
 
  ![The Tabernacle at Pendrell Vale](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=The%20Tabernacle%20at%20Pendrell%20Vale&options=) 
 

@@ -86,7 +86,11 @@ render_recovery:
   - Click here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's *Planechase* week, which we are interpreting to mean "anything to do with Planeswalkers is fair game". So we're going to jump in The Way-Back Machine and shoot back to the days of *Apocalypse*! How many of the planeswalkers on the Planeswalker's cards can you name? (And no looking at the flavor text!)
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Planeswalker's Mirth" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Planeswalker%27s%20Mirth&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div id="div1c">&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Diversionary Tactics" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Diversionary%20Tactics&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="2">&#10;      <div id="div1a">&#10;        <a>Who is this?</a>&#10;      </div>&#10;      <div id="div1b">It's Commodore Guff, seen here on the right side of <a>Diversionary Tactics</a>!</div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

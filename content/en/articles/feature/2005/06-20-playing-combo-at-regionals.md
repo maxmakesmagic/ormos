@@ -818,7 +818,11 @@ render_recovery:
 
 ![The Duelist Sideboard Magazine - July 1997](https://i.ormos.uk/74/29/7429c219e9b595e19d05ff4a968e1eeb1abdcebd3d23f11b4c95e41794143f9f.jpg)
 
+<div class="drop-cap">
+
 I have always been a combo lover. My first sight of a real combo engine was PT Paris back in 1997, when Mike Long won the tournament with ProspBloom. Since then, I have been trying everything in tournament play, from Turbozvi to Mind over Matter to Tight Sight, to finally Ironworks which gave me my first big PT finish. 
+
+</div>
 
 In this article, I will present you with several decklists of potentially exciting combo decks for you to try at [Regionals](https://web.archive.org/web/20070429134350/http://www.wizards.com/default.asp?x=events/magic/regionals). Before I do that, I'll present you with a few general guidelines about why it's a good thing to base your deck around a combo, especially in the current environment. 
 

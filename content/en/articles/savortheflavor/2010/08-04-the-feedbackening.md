@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 2aa4a14ba791fa5249494d047571bb653bef9131e00d0a1e2df7d94f445d8cc0
 ---
+<div class="drop-cap">
+
 The time has come. It's Feedback Week, ladies and gentlemen. We finally break our silence. You're finally being allowed to bear witness to members of Wizards Ramp;D, the professional creators of **Magic: The Gathering**, opening up about the game and responding to your questions. 
+
+</div>
 
 ![](https://i.ormos.uk/b9/12/b9127dfb06ce0e8110376264cd27d6ccde97b6a55aa9fabba6604efeba1f0317.jpg)
 

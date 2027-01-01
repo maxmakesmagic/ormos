@@ -160,7 +160,11 @@ render_recovery:
   - Battle Mastery
   occurrences: 173
 ---
+<div class="drop-cap">
+
 Hey there, folks. As you may know, it happens to be Domain Week, which is good news if you're a fan of this newly christened ability word. Even when the mechanic was without its fancy errata (all the domain cards from *Invasion* block received the Oracle treatment, along with Tromp the Domains from *Time Spiral*. Or at least, that's what the [latest update bulletin](/en/articles/feature/2009/01-29-january-2009-update-bulletin-3) penned by the great Mark Gottlieb said. Don't look at me!), it was still a fan favorite. As I quickly mentioned [two weeks ago](/en/articles/from-the-lab/2009/01-28-in-sunny-glaciers) during the Cylian Sunsinger festival, two of my favorite domain spells ever were Ordered Migration and Allied Strategies. The reason why? I'm not quite sure. They were both expensive, yet immensely rewarding. In short, domain—or the mechanic designed by "[Barry](/en/articles/feature/2009/02-09-whatever-happened-to-barrys-land)," who I believe was a clever pseudonym—ruled back in the day.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Ordered Migration" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Ordered%20Migration&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Allied Strategies" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Allied%20Strategies&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

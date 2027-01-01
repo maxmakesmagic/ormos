@@ -82,7 +82,11 @@ render_recovery: []
 
   
 
+<div class="drop-cap">
+
 Have you ever gone into the third pack of a draft and still needed to get something to make your deck complete? 
+
+</div>
 
 If you've drafted even a couple of times, your answer is almost certainly yes.
 

@@ -385,7 +385,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 I *was* going to write about Seshiro the Anointed this week. But, that will have to wait. After I placed 6th this weekend at the [Wisconsin States](/en/events/2004/champs04/2004-magic-state-province-territory-island-champs-wisconsin) event, Scott Johns wrote me a short little e-mail that derailed my other thought for this week’s column:
+
+</div>
 
 > Your deck from States looks great! Care to do an article on it for this week's column? :)
 

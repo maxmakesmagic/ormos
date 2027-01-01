@@ -76,7 +76,11 @@ archive_source:
   sha256: 4fc21f779d600e4bd74ad4dad31892c99ba5d175602b02b2b9a1517f63a5b00c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's been a while since I’ve done an article where readers wrote in distressed missives advocating their favorite cards (“How could you forget…?”), so Legend Week provides me with an excellent opportunity to devalue your own opinions in favor of my own. Can’t wait to get started!
+
+</div>
 
 Not all legends are that legendary. [General Jarkeld](https://web.archive.org/web/20030826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=General+Jarkeld), for example, is not exactly Norman Schwarzkopf when it comes to outflanking your opponent with a surprise maneuver. [Stangg](https://web.archive.org/web/20030826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stangg) is an overpriced, double-wide target. And [Atogatog](https://web.archive.org/web/20030826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atogatog)…well, I don’t even want to talk about that one.
 

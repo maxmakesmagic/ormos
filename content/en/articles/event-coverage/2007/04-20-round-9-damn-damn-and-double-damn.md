@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/f9/6c/f96cd1ad0ef0ee9a8d124b9f83a89e4c0ca069ea06ffe5d8a3971c3c03f2ff32.jpg)*Olivier Ruel is an old hand…*
 
+<div class="drop-cap">
+
 Olivier Ruel sat down in Round 9 of Pro Tour—Yokohama for what is approximately the eleventy billionth feature match of his **Magic** career. For Will, it was the very first. He has only played a couple of PTQs, and after winning out with Scepter Chant, he was on his way to Japan. On Day 1, his Sliver deck picked up only a single loss, beating both White Weenie and Teferi Control with equal ease. For his matchup against Olivier, he would have to deal with a full four [Damnation](https://web.archive.org/web/20070420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation) main, and three copies of [Snapback](https://web.archive.org/web/20070420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapback) that could potentially break up the Sliver synergy.
+
+</div>
 
 ### Game 1
 

@@ -52,7 +52,11 @@ archive_source:
   sha256: 82706d1334d7bc66b3442eda904b2ace0d38bcd6b7eecd4a8a737d5c8afe8523
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time for your test! *Theros* releases tomorrow and we want to make sure you all are able to visit the plane and not sound like foreigners. For that reason, we have constructed the following quiz on the proper pronunciation of a few Theran words.
+
+</div>
 
 ![](https://i.ormos.uk/83/ec/83ecb393259611bba501e7b3a8a63d454905a3e647318f480268b9bb331ee107.jpg)
 

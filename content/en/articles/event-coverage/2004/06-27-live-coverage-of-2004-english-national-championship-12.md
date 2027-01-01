@@ -43,7 +43,11 @@ archive_source:
   sha256: d634f7699ec04f3aa170b8f5907b9b4f48c3f604edfd2f6995e16fc17c100ab7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This matchup heavily favors the U/R [Obliterate](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate) deck as the U/W deck struggles to kill fast enough to prevent [Obliterate](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate) creating an insurmountable board position.
+
+</div>
 
 ### Game 1
 

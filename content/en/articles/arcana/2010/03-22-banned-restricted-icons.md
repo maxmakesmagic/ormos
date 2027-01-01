@@ -71,7 +71,11 @@ archive_source:
   sha256: 11215bbbb90ed438a2fcbd1b5e380573da47d589da084a81201f9281f15c69af
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Once upon a time, there was a magazine called Sideboard. It used to cover **Magic** tournament play and rules changes and the like. Here's a scan of part of a page from 1997.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/arcana/411_BannedList.jpg)  
 

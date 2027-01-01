@@ -75,7 +75,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/d8/3b/d83b2474d7b531cd1fb8db07b041fe00740ea2eb7db4a50e6e5bdb7699e988bb.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Fujita had plenty of answers in his deck.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Call it a battle between the fair decks.
+
+</div>
 
 While everyone else around them was doing unseemly things with mechanics like storm, dredge, and affinity, these two salty Pro Tour vets were happily spending their turns attacking for two. Both players' decks were one-man creations with little outside input. Raphael Levy, who has two Pro Tour Top 8s in Chicago '99-00 and Worlds '98, was playing an aggressive green-black deck that would sniff at being called Rock. Highlights included Hypnotic Specter, Dark Confidant, and Call of the Herd, not to mention some elven and avian acceleration for the three drops. 
 

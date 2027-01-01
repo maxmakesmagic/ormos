@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/1c/bf/1cbf1162ab0922d4736cb28da0f17e5f394c381f48b46ad550802b6abc4e53bb.jpg)
 
+<div class="drop-cap">
+
 Meyer and Tosana were at the top of the standings after day one, not losing a single match but drawing once each. They got paired this morning sitting at table two of the Grand Prix. Meyer won GP Vienna, "a long time ago" to quote his own words, back in 2001 to be precise, while Tosana's still an amateur, as it's his first GP day two.
+
+</div>
 
 Tosana won the toss and opened with [Darksteel Citadel](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Citadel) against Meyer's Citadel, Aether Vial start. The Italian player then only played a [Mountain](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) and said go, not very happy to see two [Arcbound Worker](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Worker)s and three [Frogmite](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) hit the board on Meyer's second turn. Tosana had a third turn [Arc-Slogger](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc-Slogger) though but he chose not to block on Meyer's thirds turn, as Meyer had a Vial set on two. Meyer had no other play except for a second Vial as he was stuck on one land, and the Italian could safely untap on a healthy twelve lives, holding an [Electrostatic Bolt](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Bolt) and a [Detonate](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detonate). Meyer still didn't draw a land, and lost almost his whole army to the removal spells.
 

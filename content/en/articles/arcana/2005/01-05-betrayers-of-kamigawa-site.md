@@ -62,7 +62,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 Announcing the *Betrayers of Kamigawa* site!
+
+</div>
 
 [![Betrayers of Kamigawa site](https://i.ormos.uk/47/9d/479de3646e1e4e22c3639c18ed436383f9fabfe7a1834e185a21fe948c1fcd61.jpg)](http://www.magicthegathering.com/bok)
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: 2077da20f012ea9651c4d0e212af2546f5847f21a9c3907b9f2eee30ddadbbf9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Thursday, which means that tomorrow is Friday. And *that* means that tomorrow night is [Friday Night **Magic**](/en/articles/event-coverage/undated/friday-night-magic-6)! And since it's the first week of August, there's a new card being given out at FNM. Check it!
+
+</div>
 
 ![Cultivate](https://i.ormos.uk/b8/1b/b81bdf1cc4f1f15025a5b4f2b59c151b52ccdc8756c414ff0db940bc6213b40b.jpg "Cultivate")
 

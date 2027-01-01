@@ -52,7 +52,11 @@ archive_source:
   sha256: 21f375d5146bdd01190b4691b883cff75e62ceb10dfde35330d5b7c5557064f2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Modern-day Dominaria is showing signs of recovery from its apocalypse-scarred and time-rift-tormented past. Pockets of civilization have begun to [Dakmor Salvage](https://web.archive.org/web/20070530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dakmor%2BSalvage). Signs of life have [Magus of the Vineyard](https://web.archive.org/web/20070530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Magus%2Bof%2Bthe%2BVineyard) the once-inert wasteland. And one of the best places to look for some of these attempts at recovery is on *Future Sight* cards.
+
+</div>
 
 The island of Tolaria was not in great shape the last time the storyline focused on it. Even centuries before the events of the *Time Spiral* Block, fallout from Urza's dangerous time-travel experiments caused time storms to ravage the island. The Academy recovered, but later, during the events of the *Invasion* Block, the mage Barrin cast the Obliterate spell that left the island a ruin.
 

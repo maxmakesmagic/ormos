@@ -59,7 +59,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 On va aller droit au but. Voilà la carte qui sera remise (dans la limite des stocks disponibles) pour les Avant-Premières et les Launch Parties des *Eclats d'Alara* !
+
+</div>
 
   
 

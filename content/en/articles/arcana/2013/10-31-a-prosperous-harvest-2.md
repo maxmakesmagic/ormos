@@ -60,7 +60,11 @@ archive_source:
   sha256: e441b02cddad84d55df8045ab36b63f110b31d72525762c2ebccabed6813ccf9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**agic** and I go back a long ways. I have very fond memories of casting [Prosperity](https://web.archive.org/web/20131031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prosperity) when it was printed in *Visions*. That's one of the pieces of art from **Magic** which is indellibly inked into my mind.
+
+</div>
 
 ![3647](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=3647)
 

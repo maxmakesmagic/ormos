@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/e3/e8/e3e8d9a1e7f4d0c386ea95664935c820bf6989df7939d537e2f13b89661817a4.jpg)  
 
+<div class="drop-cap">
+
 This past weekend, after weeks of building excitement, thousands of **Magic** players came together with one goal: Open the Helvault! Packs were cracked, decks were built, and games of **Magic** were played as Helvaults around the world opened and spilled out their contents.
+
+</div>
 
 ### The Prerelease
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: a41a1499f6126d0c82361952bc5e17fbd67dbfc7f78c90c7d78dc0fa976227dd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Multiple formats are finding time under the spotlight this month. Two Grand Prix highlighted the schedule, as a *Dark Ascension/Innistrad* Sealed Deck/Booster Draft event in Kobe was won by Masahiro Hiraga thanks to [Sudden Disappearance](https://web.archive.org/web/20120224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Disappearance), while Bronson Magnan and his Aggro Loam build took home the trophy at the Modern event in Lincoln. If you're looking for deck variety, six different archetypes were represented in Lincoln's Top 8. Plus, there are seven Modern PTQs to peruse for deck ideas to take to your next Pro Tour Qualifier!
+
+</div>
 
 *   **Grand Prix Kobe (*Dark Ascension/Innistrad* Limited)**
 

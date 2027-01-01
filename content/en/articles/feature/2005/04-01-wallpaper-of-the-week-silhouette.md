@@ -60,7 +60,11 @@ archive_source:
   sha256: 8d4d53ac904b69f923ab6513df224259b8fd57e2c92c11700879914bf7509e33
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Kaja Foglio's **[Silhouette](https://web.archive.org/web/20050401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silhouette)** from *Legends*. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/67/bd/67bda1955adbef13a60138a720ff47d6c51013daecadb07c3d89ed2fcb8eefd8.jpg)
 

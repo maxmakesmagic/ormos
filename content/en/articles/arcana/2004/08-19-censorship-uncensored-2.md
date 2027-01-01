@@ -107,7 +107,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 In Mark Rosewater's [*Unglued* Week feature article](/en/articles/feature/2004/08-16-get-it), he mentions that the art of the card Censorship was made from a cropped piece of art from Keeper of the Mind. 
+
+</div>
 
 "Matt Wilson, the card's illustrator, was then **Magic**'s art director and thought the use of censored art on Censorship would be funny."
 

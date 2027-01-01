@@ -103,7 +103,11 @@ render_recovery:
   - Trostani, Selesnya's Voice
   occurrences: 43
 ---
+<div class="drop-cap">
+
 The card Mana Drain is absurd. At twice the mana it still seems extremely powerful. While it's possible to build a deck around exploiting eight+ mana spells with Plasm Capture as a supplemental ramp spell, I think it's better to take advantage of the mana offered by Plasm Capture to allow a deck to do something it wouldn't normally be capable of doing, to avoid flooding on redundant accelerators. 
+
+</div>
 
  ![Plasm Capture](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Plasm%20Capture&options=) 
 

@@ -105,7 +105,11 @@ render_recovery:
 
 *"Take off every deck! You know what you want for great gaming."*
 
+<div class="drop-cap">
+
 Do you like taking names? I'm sure you like kicking **Magic** around. If you happen to not mind either you're in luck: it's Pick a Side Week, and if you've taken a look around recently, you may be a bit perturbed. The entire plane of Mirrodin is at war, and you have the chance to align with one side, the native Mirrans, or the other, the infesting Phyrexians, and join in the battles abroad.
+
+</div>
 
 Actually, "abroad" is a bit of a misnomer there. The battles are all quite close to home. A quick trip to your local Wizard's Play Network location should reveal a scene of controlled carnage: players of both Mirran and Phyrexian affiliation slinging some cards in the name of their faction, earning points to show which one rules here.
 

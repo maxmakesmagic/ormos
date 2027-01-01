@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 One more weekend. Just one more weekend until we get to see the greatest **Magic** players in the world put the cards from *Gatecrash* through their paces at the highest level of competition. Somewhere in the neighborhood of four hundred players are heading to Montreal for [Pro Tour *Gatecrash*](https://web.archive.org/web/20130208000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/gatecrash13) for six rounds of drafting with the new set and ten rounds of the brand-new Standard format. It seems pretty likely that if you are reading this column you will be watching the live coverage at home. 
+
+</div>
 
 [![](https://i.ormos.uk/31/c4/31c4348d52d258f7a199acdaae92e68204930cbf49285b33a615e89586ec0c2d.jpg)](https://web.archive.org/web/20130208000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/gatecrash13#viewer)
 

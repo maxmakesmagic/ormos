@@ -87,7 +87,11 @@ render_recovery:
   - Pentarch Paladin
   occurrences: 2
 ---
-T this week's desktop wallpaper is Jim Murray's **[Pentarch Paladin](https://web.archive.org/web/20061103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentarch+Paladin)** from the *Time Spiral* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Jim Murray's **[Pentarch Paladin](https://web.archive.org/web/20061103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentarch+Paladin)** from the *Time Spiral* set. Enjoy.
+
+</div>
 
 
 

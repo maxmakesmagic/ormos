@@ -52,7 +52,11 @@ archive_source:
   sha256: 7a3b52cbbce16a120dd5b46e190535662c836c23e7823668d44f5ebe1dd313ac
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Jung Park's [Nykthos, Shrine to Nyx](https://web.archive.org/web/20130925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx) from *Theros*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="Nykthos, Shrine to Nyx" src="https://i.ormos.uk/c7/df/c7df3c35646944cd0204d314f67eddba5ce08a9f689a5d2b00276225cc302ded.jpg"></td>&#10;			<td> </td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

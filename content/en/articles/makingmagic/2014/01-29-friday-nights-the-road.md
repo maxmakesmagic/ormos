@@ -60,7 +60,11 @@ archive_source:
   sha256: f3229871e57a65d499140ee54632865724c9faeddb31be1f6490cc68e40869fd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Kathleen and the LoadingReadyRun crew prepare for the *Born of the Gods* Prerelease. Will Kathleen’s unique strategy pay off in the end? Will others bend to her suggestion? 
+
+</div>
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23fridaynightsmtg) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun) 
 

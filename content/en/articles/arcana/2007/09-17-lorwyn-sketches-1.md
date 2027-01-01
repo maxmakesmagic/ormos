@@ -62,7 +62,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 Behind every great piece of **Magic** art is a promising sketch. Today we take a look at a the sketches behind several recent *Lorwyn* card previews. (Mouse over each sketch to see it transform into the final art for the card.)
+
+</div>
 
 Here's the sketch Dread, [previewed](/en/articles/seriousfun/2007/09-11-that-sinking-feeling) last week by The Ferrett:  
 [![](https://i.ormos.uk/ee/56/ee56642f04a5b684646b3fd67eae471f08d597584370b4afd3973ab2e3081ad2.jpg)](#image)  

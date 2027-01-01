@@ -68,7 +68,11 @@ archive_source:
   sha256: a4a97c0a480ac56cb1a4ba78ed8a03966f60932907c4662ce00f44ad65701e48
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Invitations to Pro Tour *Avacyn Restored* in Barcelona are going fast! There are only two more weeks to play in a Modern [Pro Tour Qualifier](https://web.archive.org/web/20120323000000/https://magic.wizards.com/en/node/640181) before the season ends. April 1 also marks the end of the season to earn invitations to your country's [World **Magic** Cup Qualifiers](https://web.archive.org/web/20120323000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/worldmagiccup/qualifiers) via Planeswalker Points thresholds, so find a tournament near you and earn those invitations! 
+
+</div>
 
 *   **Grand Prix Nashville (*Innistrad/Dark Ascension* Limited)**
 

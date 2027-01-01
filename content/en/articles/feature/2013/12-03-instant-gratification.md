@@ -57,7 +57,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 Greetings and welcome to Magic Academy. My name is Ted Knutson and I will be your host on this delightful weekly journey from ignorance into bliss. This is my first time helming a weekly column here at **magicthegathering.com**, but many of you may already know me from my coverage writing, from my work over at [StarCityGames.com](https://web.archive.org/web/20131203000000/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.starcitygames.com/), or because like Underdog's Savoir Faire, I am everywhere. Those of you that don't know me have just been introduced, so it's all good. Yes, I'm happy to meet you too.
+
+</div>
 
 ![Wizard_Mentor](https://i.ormos.uk/4d/a1/4da16b4fd6490768d321bbf03735056834b50d221e82f17a562fa089e6f097e2.jpg)
 

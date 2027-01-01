@@ -1331,7 +1331,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 There was a point on Saturday at [Pro Tour–Hollywood](/en/events/2008/pthol08/gindy-puts-name-in-lights) last weekend when it became apparent that Charles Gindy had a shot at making the Top 8. You could see very clearly what it meant to him as he talked about what was shaping up to be his best finish on a Pro Tour in five or six tries. The 22-year-old bill collector from Jacksonville, Florida began playing **Magic** before he was even a teenager and has spent at least half of his life playing the game.
+
+</div>
 
 Little did he know that when he first picked up **Magic**, it would one day see him picking up a $40,000 check for playing a game that was immediately attractive to him—and just not for the beautiful artwork. 
 

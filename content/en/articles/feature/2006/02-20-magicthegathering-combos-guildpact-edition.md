@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 My friends, you may have wondered what I've been up to in the past few months. You may have noticed that I've been shirking my duties as **Magic** Rules Manager—why, I haven't invented insane keywords like “substance” in over three months. You may have noticed that my secret volcano lair inside Mt. St. Helens has stopped erupting. You may have noticed that news reports of my army of genetically engineered nuclear mutant robot ninjas have all but vanished from the papers. So what have I been doing with myself? What new, secret project have I been working on? It's something I'm very excited about. And it's something you're all going to be very excited about as well.
+
+</div>
 
 Introducing my new enterprise, COMBO SECRETS!
 

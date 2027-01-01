@@ -98,7 +98,11 @@ render_recovery:
   - Venser, Shaper Savant
   occurrences: 44
 ---
+<div class="drop-cap">
+
 I was definitely skeptical when Victor Wlaschitz wrote me to tell me about his Ink-Treader Nephilim deck in Modern, but his deck has a great plan and looks like an absolute blast to play. 
+
+</div>
 
  ![Ink-Treader Nephilim](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Ink-Treader%20Nephilim&options=) 
 

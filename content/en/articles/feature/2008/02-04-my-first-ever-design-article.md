@@ -76,7 +76,11 @@ archive_source:
   sha256: f9289058c9c839e574fdaf087a604c94ff0e952cc335c8a29e62f5e3ac43199d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Salutations! Today you will learn what it's like to be thrown down into the fiery chasm known as the *Morningtide* design team. Since I seldom get face time with you to share my experiences inside **Magic** R&D despite my meticulous notes and photogenic memory, I have voluminous stories to tell, so let's dive right in.
+
+</div>
 
 ### Required Reading
 

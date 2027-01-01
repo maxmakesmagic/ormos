@@ -91,7 +91,11 @@ render_recovery:
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%5Bcard%5D)](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%5Bcard%5D)
 
+<div class="drop-cap">
+
 I'm feeling much better than [last week](https://web.archive.org/web/20081230000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/8) (thanks to everybody who wrote in wishing me well!), and I'm ready to actually *play* some **Magic**. It's rather nice not to feel like a shambling zombie, even if it would have been entirely appropriate for Grixis Week.
+
+</div>
 
 Grixis is—let me put this bluntly—kind of a nasty place. It's got blue, black, and red mana, but no white or green mana to speak of. Without white to impose rules and green to make things flourish, Grixis is a place of unchecked death and decay. Lich-kings rule over crumbling necropolises, zombies and skeletons roam a landscape that is actually—skip the rest of this sentence if you're reading this right before lunch—*made of rotting flesh*. The few living humans have to skulk in the shadows just to keep from having their life energy harvested by some undead necromancer.
 

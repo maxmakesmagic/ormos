@@ -80,7 +80,11 @@ render_recovery: []
 ---
 <table><tbody><tr><td>&#10;						<br><i><a href="https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrodin%27s+Core">Mirrodin's Core</a> art<br> by Greg Staples</i>&#10;					</td></tr></tbody></table>
 
+<div class="drop-cap">
+
 The center of Mirrodin boils with raw mana. Centuries before the events of *Fifth Dawn*, raging streams of mana punched holes through Mirrodin's surface and arced out from the core, creating Mirrodin's four suns. These lacunae --
+
+</div>
 
 <table><tbody><tr><td>&#10;						<p><i>We interrupt this narrative to bring you a quick Lexicon entry:</i><br><br><b>la·cu·na</b> (plural la·cu·nas or la·cu·nae) </p><ol><li>An empty space or a missing part; a gap.</li>&#10;								<li>In anatomy: a cavity, space, or depression, especially in a bone, containing cartilage or bone cells.</li>&#10;							</ol></td>&#10;				</tr></tbody></table>
 

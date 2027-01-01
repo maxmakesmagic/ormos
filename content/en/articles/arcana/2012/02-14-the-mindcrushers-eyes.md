@@ -71,7 +71,11 @@ archive_source:
   sha256: 906d3fb019d540565fd852b813d729663575efc7b1f4b13497bc5ce7f6cf3bd6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This is [Geralf's Mindcrusher](https://web.archive.org/web/20120214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geralf%27s+Mindcrusher), a blue rare from *Dark Ascension*.
+
+</div>
 
 ![Geralf's Mindcrusher](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Geralf%27s+Mindcrusher)
 

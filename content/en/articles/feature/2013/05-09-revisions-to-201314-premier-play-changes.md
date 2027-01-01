@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/news246_logo.jpg)
 
+<div class="drop-cap">
+
 After absorbing and analyzing feedback on the wide-ranging changes to [Premier Play announced](/en/articles/feature/2013/04-25-outlining-the-2013-14-premier-play-season) on April 25, we are adjusting two important pieces.
+
+</div>
 
 ### New Platinum Threshold
 

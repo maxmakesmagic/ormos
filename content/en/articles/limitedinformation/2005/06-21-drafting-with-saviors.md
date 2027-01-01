@@ -85,7 +85,11 @@ render_recovery:
   - My Pick
   occurrences: 29
 ---
+<div class="drop-cap">
+
 For this week's article I'm going to do another draft walk-through, but this time with the addition of *Saviors of Kamigawa* courtesy of the ***Magic** Online* beta program. The beta seems to be going well and *Saviors* is due for release on the 27th of June so it won't be too much longer before you'll all be drafting with it.
+
+</div>
 
 This article will likely be long enough as it is so I'll cut the preamble short. It's a standard eight player *Champions-Betrayers-Saviors* draft. With the set still fairly new, card ratings and deck archetypes still aren't completely established so let's just see where the draft takes us.
 

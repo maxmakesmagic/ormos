@@ -624,7 +624,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/0b/27/0b2778c966cb78e7411d854f7239aa69a782cb2469fda9a46b055715474f7302.jpg)
 
+<div class="drop-cap">
+
 Osyp led with AEther and Necrogen Spellbombs, followed by Nuisance Engine. Mike, on the other hand, led with a curve of Leonin Skyhunter and Vulshok Battlegear. Osyp's turn four play, Neurok Spy, traded with a Vulshok Berserker. Osyp sacrificed his Necrogen Spellbomb and passes the turn, then fell to fourteen from the attack. Mike played Steel Wall and equips it with Longbow. Osyp made a Pest token at end of turn.
+
+</div>
 
 He then untapped and Domineered the Steel Wall. How embarrassing.
 

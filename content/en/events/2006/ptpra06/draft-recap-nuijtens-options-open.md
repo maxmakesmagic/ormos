@@ -71,7 +71,11 @@ render_recovery:
   - Ocular Halo
   occurrences: 23
 ---
+<div class="drop-cap">
+
 After I tried to qualify for the main event by playing the Last Chance Qualifier with 411 other anxious players for four scarce places and failed, I had to consider what I wanted to do for the rest of the weekend. Of course I could see the beautiful city of Prague or play a few side events, but I opted to do some coverage. Although having Eelco van Ruth in your car and hotel room can be hard, it has one big plus: he knows everyone. So, when we arrived at the playing area he walked into some officials, shook some hands and asked around and after an hour I was becoming a journalist.
+
+</div>
 
 In my younger years I wrote some chess and bridge reports for the local papers, but I never did any Magic coverage before. Just when everybody was seated for the first draft, I finally got my press card and ran to the table where I could cover Julien Nuijten. I found him pretty easily because he we was wearing an orange Dutch soccer shirt. I sat down behind him and started up the laptop I borrowed from Van Ruth, which made some happy Windows-noises. Van Ruth used his computer the last few days to wake me with loud music, so I knew I introduced myself to the tables around me very well. Sitting left to Nuijten was the well-known North American pro Richard Hoaen. I didn't see another famous player at the table.
 

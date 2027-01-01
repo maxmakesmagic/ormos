@@ -89,7 +89,11 @@ render_recovery: []
 *Kelly Digges  
  Editor, **magicthegathering.com***
 
+<div class="drop-cap">
+
 Welcome to Solid Gold Week! This week we'll be discussing all things gold. As Making Magic is eight years old and we've done numerous multicolored cards and sets in that time, this is a topic I've covered pretty thoroughly. I realized I haven't done a card by card design article in a while so I figured I could kill two birds with one stone (man, that's a graphic metaphor) and have a column dedicated to a number of multicolored cards I've designed over the years.
+
+</div>
 
 ![](https://i.ormos.uk/ac/01/ac013b672de0784f1a0dd2afb5abadc16c160e2e736f92aaa4db237957b22aa3.jpg)
 

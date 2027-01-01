@@ -64,7 +64,11 @@ render_recovery: []
 
 ![](https://i.ormos.uk/ae/9a/ae9a274760400ba5a7a9567a767ea9aff1fdc20c4e90836a6d5e48e4cd1f8da6.jpg)
 
+<div class="drop-cap">
+
 Welcome to the [2006 Magic World Championships](/en/events/2006/worlds06/mihara-dutch-crowned-world-champions)! The best **Magic** players in the world have flocked to Paris with the hope of taking home the world championship trophy. Randy Buehler's prowling the event floor to bring you all the info straight from the players' mouths. With 357 players representing 64 countries, there's sure to be plenty of stories, tall tales, anecdotes, and bad-beat stories to fill the airwaves.
+
+</div>
 
 New podcasts will be posted here throughout the tournament. You can also get the podcasts delivered directly to your computer by subscribing to the **Magic** Podcast via iTunes (information below).
 

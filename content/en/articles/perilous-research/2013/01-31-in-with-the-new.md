@@ -178,7 +178,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello and welcome to the latest installment of Perilous Research, DailyMTG.com's exclusive **Magic Online** column. We have a lot to talk about this week: The latest round of [bannings](/en/articles/feature/2013/01-28-january-28-2013-dci-banned-restricted-list-announcement) are sure to shake things up in Pauper. The banning of Bloodbraid Elf may affect Modern Jund and many four-color creature strategies in the format. Lastly, *Gatecrash* release events are taking place this weekend in card shops around the world. *Gatecrash* Prerelease events start just one week later on **Magic Online**. I'd like to talk about the implications of an earlier **Magic Online** release and go over some of the basic Limited strategy you may need when competing in Sealed events next weekend. 
+
+</div>
 
 ### Pauper
 

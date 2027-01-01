@@ -60,7 +60,11 @@ archive_source:
   sha256: 88b1a13df8654f585390280657aa931f88ca136ce4f2dfe298d3a53618c0e121
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Tomasz Jedruszek's artwork from the *Rise of the Eldrazi* card Skywatcher Adept. Enjoy.
+
+</div>
 
   
 

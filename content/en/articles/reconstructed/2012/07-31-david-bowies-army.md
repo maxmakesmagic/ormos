@@ -242,7 +242,11 @@ render_recovery:
   - Traveler's Amulet
   occurrences: 314
 ---
+<div class="drop-cap">
+
 When I say "Standard tribal," you probably conjure up an image of the *Innistrad* tribes. Werewolves flipping back and forth, Vampires full of delicious +1/+1 counters, and Spirits flying over the heads of the wingless. Thanks to the uncommon *Dark Ascension* lords, the tribal attention has been shifted off the traditional races. For now, the horrors of the night run free.
+
+</div>
 
 But this summer, one ruler is looking to make his mark on a city. A new legend will rise.
 

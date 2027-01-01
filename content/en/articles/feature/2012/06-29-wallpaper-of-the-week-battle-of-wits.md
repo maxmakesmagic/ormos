@@ -60,7 +60,11 @@ archive_source:
   sha256: b0a88e4bc184153e9905e552e0b21a6d35c21f6a4805627a77f6df8cb3bee874
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Jason Chan's Battle of Wits from the [***Magic** 2013*](https://web.archive.org/web/20120629000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2013) set. Enjoy.
+
+</div>
 
 ![Odric, Master Tactician](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1005_thumb.jpg)
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: 57f5fae8d31bd993f1eaa6431f2cf08a9c5bedc742b0d8df698d08052fbf1531
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The players sat down and began shuffling, having been revitalized by a tasty Pro Tour Top 8 lunch. Before that, Shu had trounced Vasilis Fatouros, while Murray had pulled out a match against Jarno Harkonen's triple shrine concoction. They were both quiet, but determined. ![](https://i.ormos.uk/98/2e/982ebae39d8a366ecdf1a0926a65d56d6be745615d0ce36e1f647953af02b4d8.jpg)*Evans faced frequent mulligans in the semifinals.*
+
+</div>
 
 ### Game 1
 

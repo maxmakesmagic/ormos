@@ -225,7 +225,11 @@ render_recovery:
   - Spell Pierce
   occurrences: 283
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research, a column where I take a look at the **Magic Online** metagame and do my best to offer up unique insights on card changes and performance variance. This week, we're going to discuss White-Blue Delver's reestablished dominance in Standard and then we will take a quick look at **Magic Online**'s growing Legacy scene.
+
+</div>
 
 ![](https://i.ormos.uk/44/bb/44bbf693a50101cebcbea4bc6580b0fa0b8ce923bf7a1582dab152ffd2b97281.jpg)
 

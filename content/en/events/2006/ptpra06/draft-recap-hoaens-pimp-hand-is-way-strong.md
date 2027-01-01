@@ -552,7 +552,11 @@ render_recovery:
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/1d/00/1d00773f0b87e1735e050e81303b943a1be053955fb0be63663ff6db7b2e25c1.jpg"><br><i>Hoaen entered Prague with a draft reputation matched by few other competitors.</i></td></tr></tbody></table>
 
+<div class="drop-cap">
+
 The Ho is a pimp when it comes to Limited formats. Underrated for his Constructed skills, Rich Hoaen is widely regarded as one of the very best Limited players in the game by virtually every Magician on the planet. The Japanese speak of him in hushed, reverent tones, and people up and leave ***Magic Online*** draft queues in droves when rhoaen deigns to speak in one. Therefore the choice to follow his first draft in this unique and fascinating full block was an obvious one.
+
+</div>
 
 Talking to Richie before the draft, he said he'd been going four colors in a lot of the practice drafts he had done, whether he was drafting green or not. Here in this draft, he opened a relatively weak *Ravnica* pack with Brainspoil, Thundersong Trumpeter, Bramble Elemental, and Veteran Armorer as the only notable picks, and immediately went green, picking the Bramble. Former World Champion Julien Nuijten was seated to Rich's right, and immediately cooperated by shipping the big man a Siege Wurm to go along with Oathsworn Giant, Skyknight Legionnaire, and Golgari Rot Farm. High quality cards quickly petered out, however, as Rich had to take a Flight of Fancy in pack 4, Spectral Searchlight in pack 5, and Elves of Deep Shadow in pack 6 for his playable cards, before he wheeled the Rot Farm tenth, shooting a pair of raised eyebrows at the table in the process.
 

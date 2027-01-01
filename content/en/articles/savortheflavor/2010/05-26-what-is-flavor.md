@@ -76,7 +76,11 @@ archive_source:
   sha256: 62c640e9648e06ca6f81e8ed3b77c968376bbb686ad0007c5f9c3db9309905ba
 render_recovery: []
 ---
+<div class="drop-cap">
+
 [Ice Cage](https://web.archive.org/web/20100526000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ice%2BCage) is, to most people, flavorful. [Emrakul, the Aeons Torn](https://web.archive.org/web/20100526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn) oozes with flavor, too. So does the sanity-degenerating [Sarkhan the Mad](https://web.archive.org/web/20100526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan+the+Mad). So does the head-regenerating [Protean Hydra](https://web.archive.org/web/20100526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Protean+Hydra). What do all these flavorful cards have in common?
+
+</div>
 
 ![](https://i.ormos.uk/5c/4e/5c4e3f4771a2175dece2ae2a3c1ab8177f666894cb2f5db237fcfeb260f17ede.jpg)  
 

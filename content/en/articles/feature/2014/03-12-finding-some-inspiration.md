@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Sometimes you look at a decklist and you can't figure out exactly what's going on. If it were a flash in the pan, I might be able to move on, but lists like these have been popping up with multiple 3–1 and 4–0 finishes in **Magic Online** Daily Events. 
+
+</div>
 
 ![Inspiration](https://i.ormos.uk/21/62/216241aced4a5ef5149abf526bd2f871c3ecc52de7dddf9bfa26061a190ec011.jpg)
 

@@ -75,7 +75,11 @@ render_recovery:
   - resumes@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Wizards of the Coast has always believed in hiring gamers to work at the company. **Magic** fans have watched a steady stream of Pro Tour players take over the **Magic** development process and the recent [Great Designer Search](https://web.archive.org/web/20070126000000/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/thefinishline) culminated in all three finalists being offered internships. (GDS fans may also be interested to know that both Noah Weil and Mark Globus have also signed up to work at Wizards since the end of the contest.) Well, we're not done hiring yet...
+
+</div>
 
 Wizards is in the process of expanding our digital gaming presence. **Magic** Online has been quite successful for us, and many of you have probably heard about [Uncivilized: The Goblin Game](https://web.archive.org/web/20090603170203/https://www.wizards.com/Magic/Magazine/Article.aspx?x=goblinz/welcome), which goes into internal alpha testing next month. We have a number of other ideas about cool things we could do on the web or other digital platforms. Over the next few months, we're going to be posting quite a number of job openings so we can bring these ideas to life. Our hope is that we can find web developers, web designers, producers, project managers, programmers, and game support personnel who also happen to be gamers. We're going to need some managers too.
 

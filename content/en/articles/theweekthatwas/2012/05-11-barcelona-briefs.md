@@ -85,7 +85,11 @@ archive_source:
   sha256: fbe9698b392eed828960bfdb01fa2a4a270f08d060a510f84ad1e768b297d9c4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The *Magic* world has converged on Barcelona, Spain, for the final event of the [2011–2012 Pro Tour season](/en/events/2006/playersclub/pro-players-club-guidelines-and-procedures). By the time this column goes live on the mothership, we will be getting underway for Round 1 of the action; as you can imagine, things are pretty hectic as my column deadline approaches. Fortunately, I get to work in thousand-word chunks for this column as I give you a glimpse into the days leading up to the event.
+
+</div>
 
 First up was sightseeing, which included taking in the Ramblas—a main drag of shops and eateries in the heart of the city. The highlight was definitely the Mercat de la Boqueria, a sprawling farmers market that offered everything from emu eggs to a dazzling array of fresh produce at its countless stalls.
 

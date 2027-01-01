@@ -60,7 +60,11 @@ archive_source:
   sha256: 017d7a79e1a8ba5a8760eb4ea48b7975397266d5c3c7f03a9c1a64324b54909e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We had a panel at PAX East featuring Adam Colby, Brady Dommermuth, Dave Guskin, and Scott Larabee. They talk about *Dragon's Maze*, announced *Theros* block, and went over the *Dragon's Maze* Prerelease.
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
 

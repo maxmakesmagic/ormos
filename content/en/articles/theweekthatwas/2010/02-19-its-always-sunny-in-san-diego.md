@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The up-and-coming player from our store to keep a look out for is Matt Nass. He just recently qualified for the Pro Tour on **Magic Online** and he won our last $5K," said Jon Saso of Superstars in [last week](/en/articles/theweekthatwas/2010/02-12-twincasting-call-in-san-diego)'s WPN Spotlight. Just a few short days later and Nass finds himself alone atop the standings in both the Player of the Year and Rookie of the Year races with his 10points from winning [Grand Prix–Oakland](/en/events/2010/gpoak10/nass-steamrolls-oakland-in-dynamic-debut). In addition to the Pro Points and money for winning, it also locked in an invite to Pro Tour–San Juan for the 18 year old tennis coach from Stanford, California. Nass earned an invite to San Diego via an online qualifier and will be playing this weekend. 
+
+</div>
 
 ![](https://i.ormos.uk/13/50/135044ceee7c45eba44093e537d79e922e739516113db93cdf03ed32df0fc09d.jpg)  
 

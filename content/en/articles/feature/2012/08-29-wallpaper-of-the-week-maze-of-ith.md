@@ -60,7 +60,11 @@ archive_source:
   sha256: 27fe53ea43eb94fb0eb51555eb83d6e5fee8454bb593d1bbb44a4b5d5ea242da
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Yeong-Hao Han's [Maze of Ith](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maze+of+Ith) from *From the Vault: Realms*. Enjoy.
+
+</div>
 
 [![Maze of Ith](https://i.ormos.uk/ec/c1/ecc15282a3cac589d7ca00c72c570e514a849080c14ce7238f1d30bf94db5683.jpg)](https://i.ormos.uk/ad/24/ad247f85b4778b24bbf7987e1ba95ea597dbd587410d86304976549caa6e4555.jpg)
 

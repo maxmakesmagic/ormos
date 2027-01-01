@@ -1167,7 +1167,11 @@ render_recovery:
   - Words of Wisdom
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Last week, in [L.A. in Translation](/en/articles/swimmingwithsharks/2005/11-03-l-a-in-translation), we set up the gauntlet for the current Extended PTQs. In that article, we said that a good gauntlet would be made up of Psychatog decks (both Dredge-inclusive and Mental Note), Boros Deck Wins, Heartbeat combo, Billy Moreno's new version of Madness, and perhaps some non-Top 8 scoring Affinity or Goblin decks. With three, Three, *THREE* Grand Prix Top 8s to look at this week, it is interesting to see how preparing for the metagame in such a way would have served us on the grander scale.
+
+</div>
 
 ### [Grand Prix Melbourne](/en/events/2007/gpmelb05/dr-teeth-chomps-another-title)
 

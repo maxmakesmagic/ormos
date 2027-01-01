@@ -56,7 +56,11 @@ render_recovery: []
 
 [Download ****Magic Online****](https://web.archive.org/web/20131111000000/https://accounts.onlinegaming.wizards.com/) 
 
+<div class="drop-cap">
+
 Pro Tour *Journey into Nyx* takes place May 16-18, 2014, in Atlanta, Georgia, USA; only the best will have what it takes to qualify for a spot. The Magic Online Pro Tour Journey into Nyx Qualifier season will consist of 16 events between December 7, 2013 and March 9, 2014. Prove yourself and cement your place at Pro Tour Journey into Nyx, all while basking in the cool, comfortable glow of your computer screen.
+
+</div>
 
 Beginning this season, we’ve made some changes to the Pro Tour Qualifiers to help distinguish **Magic Online** Pro Tour Qualifiers events from our regularly scheduled event offerings. While most Magic Online events have a relatively flat prize structures, Pro Tour Qualifiers will have a new, top-heavy prize structure to better represent their role in providing players the chance to play on Magic’s ultimate proving ground: the Pro Tour. And since the primary goal of the Pro Tour Qualifiers is to qualify people for Pro Tour, we have restructured our Pro Tour Qualifiers to payout prizes distributed more towards players who made—or were in contention to make—the Top 8 of the event. That means there will no longer be the need to play on for 11 rounds, only to be awarded 1 booster for your efforts.
 

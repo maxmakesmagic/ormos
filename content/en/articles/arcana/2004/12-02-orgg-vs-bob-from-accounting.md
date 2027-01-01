@@ -94,7 +94,11 @@ render_recovery:
   - unzip utility
   occurrences: 2
 ---
+<div class="drop-cap">
+
 In the **Magic: The Gathering** marketing archives are some classic **Magic** TV commercials. For Throwback Week we thought we'd resurrect one of these commercials in Magic Arcana. 
+
+</div>
 
 You might have seen the [Orgg](https://web.archive.org/web/20041202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orgg) squashing Bob from Accounting in [this spot](http://www.wizards.com/magic/images/ads/mtg_commercial_orgg.zip) (6.7 MB Zipped MOV).
 

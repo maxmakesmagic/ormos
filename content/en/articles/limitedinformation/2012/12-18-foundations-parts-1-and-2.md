@@ -73,7 +73,11 @@ Happy Holidays!
 
 Foundations, Part 1: Drafting and Building 
 
+<div class="drop-cap">
+
 Five years ago, [Quentin Martin stepped down](/en/articles/limitedinformation/2007/12-18-giants-faeries-and-farewells) as the Limited Information columnist, giving the position back to [former writer Noah Weil](/en/articles/limitedinformation/2008/01-08-back-in-black-blue-red). Noah had written the column for nearly a year prior to that point, and while he was happy to take up the position again for a little while, he knew he wouldn't be able to commit the time that a weekly column required for more than a couple of months. 
+
+</div>
 
 The fact that Noah was only going to be writing the column for an interim period gave me an opportunity to audition to be the (then) new Limited Information columnist.
 
@@ -277,7 +281,11 @@ As Steve notes below, we will be tasking Pro Tour commentator and **Magic** podc
 
 * * *
 
+<div class="drop-cap">
+
 A nearly five years, my run as the columnist for Limited Information has come to an end. I'll be passing the torch on to the more-than-capable hands of Marshall Sutcliffe (who many of you probably already know from his video coverage at Pro Tours and Grand Prix, as well as his podcast *[Limited Resources](http://lrcast.com/)*). 
+
+</div>
 
 I know Marshall's going to be great (even if he doesn't yet understand that Judge's Familiar is actually a one-mana Lava Axe), and I'm already looking forward to tuning in every Wednesday to read what he has to say. 
 

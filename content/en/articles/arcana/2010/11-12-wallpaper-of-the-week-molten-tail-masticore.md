@@ -71,7 +71,11 @@ archive_source:
   sha256: b3ddaa3ca0df37e3f50b79f8f098ea0ab5f9e30fcf9bc28a15f2243e24edb651
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Whit Brachna's [Molten-Tail Masticore](https://web.archive.org/web/20101112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten-Tail+Masticore) artwork from *[Scars of Mirrodin](https://web.archive.org/web/20101112000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/scarsofmirrodin)*. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

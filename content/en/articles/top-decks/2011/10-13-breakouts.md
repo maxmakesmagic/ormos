@@ -189,7 +189,11 @@ render_recovery:
   - Vulshok Refugee
   occurrences: 366
 ---
+<div class="drop-cap">
+
 As I might have mentioned last week, I got to spend this past weekend in Nashville, TN; manning the commentary booth of the StarCityGames.com Opens there with Joey Pasco of Yo! MTG Taps fame. It was a great time and an honor from my perspective, and it seems like viewers, for the most part, appreciated our efforts.
+
+</div>
 
 Additionally and in other news, I got to see, first-hand, some of the breakout decks of the upcoming Standard. Here is how the Top 8 bore out (and more on that in a moment):
 

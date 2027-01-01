@@ -73,7 +73,11 @@ render_recovery:
   - Putrid Imp
   occurrences: 28
 ---
+<div class="drop-cap">
+
 With one of the most wide-open environments in Pro Tour history, the Columbus metagame was a mystery when we started Friday morning. Some said Reaminator was the best deck, some insisted Rock, RDW2K4, Tog…the list goes on, and the correct answer was anybody's guess. But now, the data is in -- the reanimated are better than the animated. This matchup was an example of that.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/69/b0/69b0ec875a705d8550adc5f059be76e881cfbd51bdf0cb8a5ad24d143a87ded1.jpg"></div><div><i>Gadiel Szleifer, left, and Javier Dominguez</i></div></td></tr></tbody></table>
 

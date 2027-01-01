@@ -72,7 +72,11 @@ render_recovery: []
 
 ### Polar Opposites
 
+<div class="drop-cap">
+
 The most consistently aggressive guild in *Return to Ravnica* Limited is, without a doubt, Rakdos. And it's not just popular, it's good, too. 
+
+</div>
 
   
 

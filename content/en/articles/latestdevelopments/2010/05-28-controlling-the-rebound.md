@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 34f581f7b806886a9143f11cba8cec9bcde5d34fd9865f12abe7e6ba95bf9046
 ---
+<div class="drop-cap">
+
 Earlier this week, Mark Rosewater wrote about how the rebound mechanic was one of the last pieces to be added to the design of *Rise of the Eldrazi*. By that point, the designers were almost done with their work, and although a few of their rebound cards made it all the way through to print, most of their effort was focused on making sure that rebound was a fun mechanic overall rather than making sure that individual rebound cards were as strong as they could be. Once they were satisfied that it was fun, they left the task of worrying about each individual rebound card to the developers. 
+
+</div>
 
 Matt Place and the *Rise of the Eldrazi* development team spent some of their early time wrestling with those cards and trying to figure out what effects made for good rebound cards. As it turned out, there are a number of perfectly fine **Magic** cards that make for pretty dumb-feeling rebound cards. For example, pretty much anything that increments or decrements something without caring about the board, felt silly. For example, the text boxes "Draw a card. Rebound", "Gain 2 life. Rebound", and "CARDNAME deals 3 damage to target player. Rebound", all make you wonder why you're doing the extra bookkeeping when you could just have everything up front and the effect would be pretty much the same.
 

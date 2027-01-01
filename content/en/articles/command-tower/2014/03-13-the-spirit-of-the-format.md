@@ -376,7 +376,11 @@ render_recovery:
   - Wild Ricochet
   occurrences: 300
 ---
+<div class="drop-cap">
+
 What is the spirit of Commander? 
+
+</div>
 
   
   

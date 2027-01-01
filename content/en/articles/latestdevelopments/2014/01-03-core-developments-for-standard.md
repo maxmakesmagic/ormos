@@ -121,7 +121,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Aiming core sets is difficult. Technically, trying to aim how any **Magic** set will impact Constructed is pretty difficult, but core sets have a whole slew of challenges that make them a slightly different animal from expansions. A core set is always released when Standard is at its largest, which means it has the mathematically smallest immediate impact on the format, assuming that the cards in the set are no more powerful than in the other expansions surrounding it. We could power the cards up to make sure that they do more, but that is just a recipe for disaster in the long term, causing each core set to be stronger than the last, and the proceeding large set stronger to accommodate. Certainly, this was one of the problems with the [Titans](https://web.archive.org/web/20140103000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&name=+[Titan]&set=+[%22Magic+2011%22])—they were the driving forces of Standard for almost the entire time they were legal—overpowering so many other cards in the format that Standard often felt like it was based around them, instead of around the blocks. It's nice when cards like Squadron Hawk, Master of the Wild Hunt, or even Baneslayer Angel make a noticeable impact on Standard and allow decks that may not have existed without them to flourish, but it has taken us some time to have a better idea on how to let cards have this kind of impact without simply dominating the format. 
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Squadron Hawk" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Squadron%20Hawk&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Baneslayer Angel" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Baneslayer%20Angel&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

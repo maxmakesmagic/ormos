@@ -114,7 +114,11 @@ render_recovery:
   - Sulfur Falls
   occurrences: 130
 ---
+<div class="drop-cap">
+
 Welcome to the Lab, folks! The [Prerelease](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) for *Dragon's Maze* is this weekend, and I hope you're all as excited as I am to go support your favorite guild. This time we'll have all ten guilds represented, so you won't have to go with your second or third choice. (On a related note, I highly recommend you preregister for [your local event](https://web.archive.org/web/20130422000000/http://locator.wizards.com/) to ensure you get the guild you want. Packs for some of the more popular guilds may run out if attendance is high.) If all goes according to plan, I'll be sporting a Boros sharpie tattoo again, courtesy of local artist and **Magic** player Leah Andersen, and we'll see if we can't one-up *Gatecrash* by getting players to represent all ten guilds. 
+
+</div>
 
 ![](https://i.ormos.uk/7a/43/7a4303c49e308bba4a44496e8a41b875058cf0ba0d8b7a206d7b7a749656fe6a.jpg)
 

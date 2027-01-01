@@ -90,7 +90,11 @@ render_recovery:
   - Wren's Run Packmaster
   occurrences: 16
 ---
+<div class="drop-cap">
+
 If you spend any time in the Fantasy and Science Fiction section of your local book store, we're not a bit surprised. And you might have seen the lavish *Spectrum 15,* the annual compilation of the best in Fantastic Art.
+
+</div>
 
 ![Spectrum 15](https://i.ormos.uk/c7/59/c7597984f4fa899a3c1836632a0727a98db0b52a27898c9dc133c52bab2367cf.jpg "Spectrum 15") 
 

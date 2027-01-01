@@ -276,7 +276,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 In true Your Move Games fashion, Justin Gary showed up playing Reanimator. His teammates Rob Daugherty and Dave Humpherys are also playing the Reanimator deck. While the deck suffered the loss of Entomb from the Extended bannings, it still has been strong enough to help Gary get out to a 5-0 record -- as if $128,090 in lifetime winnings and 235 lifetime Pro Tour points weren't a testament enough to what the man has accomplished in his time on the Pro Tour.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/67/1f/671ffe963c69efd8f45530aa250367ab544f091a9a1690159fae8efc8b3da443.jpg"><br><i>Masashi Ooiso, left, and Justin Gary</i></td></tr></tbody></table>
 

@@ -83,7 +83,11 @@ render_recovery:
 
  
 
+<div class="drop-cap">
+
 June is going to be a busy month for **Magic**!
+
+</div>
 
 On June 6, previews for the much-anticipated ***Magic: The Gathering** Commander* kick into gear. On June 15, **Duels of the Planeswalkers** 2012 hits virtual shelves (at least on some systems—exact availability dates may vary). That weekend, ***Magic: The Gathering** Commander* hits actual shelves, with Launch Parties to celebrate. And on June 27, ***Magic** 2012* Core Set previews begin. (Plus there's Pro Tour Nagoya June 9-12 or the *New Phyrexia* Game Day on June 11.)
 

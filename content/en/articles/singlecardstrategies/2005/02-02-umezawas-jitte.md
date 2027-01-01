@@ -318,7 +318,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 At the first pre-release some weeks ago I had the pleasure of opening up this bad boy, and I couldn't have been more impressed at the kind of craziness that ensued every time I had it in play. 
+
+</div>
 
 <figure class="card-frame"><a><img alt="Umezawa's Jitte" src="https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg"></a></figure>
 

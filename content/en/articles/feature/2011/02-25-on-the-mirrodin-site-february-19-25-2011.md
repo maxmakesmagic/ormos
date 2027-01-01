@@ -60,7 +60,11 @@ archive_source:
   sha256: df101e1e18dac03027a7a4377d2d2faa6084deada49452d7ffd5cf36bb2f11af
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to "On the Mirrodin Site," where we show off some of the recent highlights from the [Mirrodin Site](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/).
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/activity/da655_image1.jpg)  
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: a1cdc2837f059f5c08a467b9dc467ce09fa0fc04de062538e03091706c2ba374
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey there! Let's take a look at some ***Magic** 2013* packaging! Sounds like fun, right? For example, here's the ***Magic** 2013* Fat Pack:
+
+</div>
 
 ![](https://i.ormos.uk/69/67/696761225d77e658d65f712800071e6cc433787a26e6f09af461aa80c48fecbd.jpg)  
 

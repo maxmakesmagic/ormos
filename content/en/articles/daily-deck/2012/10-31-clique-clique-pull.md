@@ -105,7 +105,11 @@ render_recovery:
   - Threads of Disloyalty
   occurrences: 45
 ---
+<div class="drop-cap">
+
 All this week it has been (and will continue to be) Azorius Week here at DailyMTG.com, and I figured it was about time we got involved as well! With *Return to Ravnica*, new metagames have developed in both Standard and Modern, and even Legacy has felt a little bit of the impact. Naturally, with Azorius being oneof the five guilds of *Return to Ravnica*, it has begun to flourish in Constructed. While we will be moving over to Standard tomorrow, today I wanted to take a look at what the Azorius Guild can bring to a format like Modern. 
+
+</div>
 
  ![Vendilion Clique](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Vendilion%20Clique&options=) 
 

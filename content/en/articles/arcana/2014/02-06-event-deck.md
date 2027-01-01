@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Here is a look at the *Born of the Gods* Event Deck decklist called "Underworld Herald."
+
+</div>
 
 *The "Underworld Herald" deck combines aggressive swarms of creatures with devastating spells that destroy your opponent’s forces. Enchantment creatures and powerful devotion creatures give you a solid backup plan if your initial offensive can’t finish things off.*
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: 355a9b78bf3790048a45cb618aeac31ff0936ec6d5ccb4a5328fa10e09da65ce
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It will be several weeks before we know what the best decks in Extended really are, but this format has shown us several strong contenders. Many old decks that seemed like they should compete have fallen by the wayside or been incorporated into more successful strategies; others proved not quite ready for the highest level. In the end, while there were other successful decks I feel that two were the stars of the tournament: PT Jank (aka Boros Deck Wins) and [Dredge](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dredge)atog.
+
+</div>
 
 ![Grim Lavamancer](https://i.ormos.uk/95/ad/95adf2b8e8ce61ec8853986b91befd0cbdeac4e363ba4ff16ac8bca3c020c4dc.jpg)
 

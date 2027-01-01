@@ -58,7 +58,11 @@ render_recovery:
   - Deprive
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Since the earliest days of the Pro Tour, players have been teaming to pool their talents, realizing that banding together with other talented players only serves to strengthen everyone's game. Traditionally, the biggest, highest-profile, and most successful teams have come out of North America and Europe. They have the largest player bases and tournaments, so there has always been a need to find some way to gain a competitive edge. 
+
+</div>
 
 Asia has always been an area that is associated with lone guns like Shouta Yasooka or loose associations of players that test together, but have never banded together to form a concrete team. Over the last year, however, this association has begun to change. From the year that Tzu-Ching Kuo and the Chinese Taipei national team won the inaugural World **Magic** Cup, there has been a steady rise in the number of high-level finishes from Asian players from outside of Japan, and a big reason for this has been the formation of Team MTG Mint Card. 
 

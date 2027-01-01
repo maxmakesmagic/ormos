@@ -77,7 +77,11 @@ archive_source:
 render_recovery: []
 display_title: Storming the <i>Gatecrash</i>, Part 1
 ---
+<div class="drop-cap">
+
 It's become tradition for me to tell individual card stories the week after the previews. As someone who loves tradition, I wouldn't dream of breaking it, so let's get to the stories.
+
+</div>
 
 ![](https://i.ormos.uk/3f/9e/3f9e815041935ba1bd8bc4db9ff17b0363bdcd9c3d2ad96c0fdc800a005ea79a.jpg)
 

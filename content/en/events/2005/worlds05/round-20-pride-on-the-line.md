@@ -372,7 +372,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The English and Scottish national teams have a natural rivalry that would be put to the test in this feature match. Neither of the teams are in contention for the team finals, but a win here could still mean additional money and, more importantly, serious bragging rights.
+
+</div>
 
 The draft seemed to go reasonably well for both sides, although after the decks were built the English were convinced of a loss. In particular, Sam Gomersall's Dimir deck only had seven creatures and was forced to play four Stasis Cells as well as some other questionable cards.
 

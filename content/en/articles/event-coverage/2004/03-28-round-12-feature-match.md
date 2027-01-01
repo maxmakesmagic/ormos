@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/75/4f/754f49f179caa777d902ae03a70324e1b30fedf03376d6a43a1ce9aeb6f2dbf1.jpg)
 
+<div class="drop-cap">
+
 Both players are on 9-2, and a loss puts either out of contention for the top eight, so this is a critical match for both. Richard Moore is an upcoming English player who is starting to find success on the tournament scene after starting out a judge. Richard still holds amateur status so is set to make a fair sum no matter what happens. Armin has been here before, having made the top eight of GP Prague last season.
+
+</div>
 
 ### Game 1
 

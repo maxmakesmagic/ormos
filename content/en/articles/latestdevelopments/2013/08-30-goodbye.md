@@ -98,7 +98,11 @@ render_recovery:
   - Blustersquall
   occurrences: 27
 ---
+<div class="drop-cap">
+
 If you've been playing **Magic** for longer than one block you've probably started using **Magic** sets to keep track of the passage of time. If you're new to the game, welcome—it gives me great pleasure to share this vision of your future with you. I don't have any developer insight to share with you today. I can't tell you anything you don't already know about how **Magic** weaves itself into the fabric of your lives, serving both as a seed from which relationships grow and the trellis that gives structure to our personal and shared narratives. 
+
+</div>
 
 ![](https://i.ormos.uk/8c/b8/8cb8c521b14e3785d9fda95166414046000cb0c530a1ed1527f73bee71fadc68.jpg) 
 

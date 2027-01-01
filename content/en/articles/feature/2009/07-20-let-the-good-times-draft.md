@@ -358,7 +358,11 @@ render_recovery:
   - Aven Farseer
   occurrences: 555
 ---
+<div class="drop-cap">
+
 The most magical part of slinging cards for me isn't usually the game, but rather the surrounding stories—everything from lucky topdecks to bad beats, and the cool plays in between. Sure, **Magic** is fun to play, but what keeps us coming back is the camaraderie ... and the oh-my-god-I-just-bluffed-him-right-out-of-the-match excitement that, quite frankly, can be contagious.
+
+</div>
 
 That's why when the Sixth Annual Seattle-area Draft Extravaganza rolled around a few weeks ago, hosted by the inestimable and welcoming Tony Mayer and Eric Reasoner, I knew it was time to get my game on again among real-world folks. Thanks to its proximity to ravenous Wizards drafters, the Draft-stravaganza is unsanctioned—meaning not only could we play, but (hopefully) no particularly cutthroat competitor was going to chop me down with rules lawyering! Woo!
 

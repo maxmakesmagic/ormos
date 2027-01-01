@@ -86,7 +86,11 @@ render_recovery:
   - Spawnwrithe
   occurrences: 4
 ---
+<div class="drop-cap">
+
 In the wake of the [Great Designer Search 2](/en/articles/greatdesignersearch2/2010/11-03-the-great-designer-search-2-meet-the-finalists), both Mark Rosewater and I have received a number of curious emails. Why, they ask, are we running a second Great Designer Search before we run a first Great Developer Search?
+
+</div>
 
 ![](https://i.ormos.uk/d9/10/d910f03fb360f03e93186006879daf827a807b36281ae67ca25b76555ab3590d.jpg)
 

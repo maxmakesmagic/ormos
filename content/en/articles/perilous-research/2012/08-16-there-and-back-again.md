@@ -222,7 +222,11 @@ render_recovery:
   - Sandstorm
   occurrences: 269
 ---
+<div class="drop-cap">
+
 Welcome to the latest edition of Perilous Research. Last week, an examination of Standard illustrated the dominance of Delver decks. However, the new Zombie-based Birthing Pod decks did a lot of damage and Delver was pushed out of the spotlight for a few days. The Delver decks were forced to adapt their lists into something that had a chance against the newest deck on the block.
+
+</div>
 
 ### Standard
 

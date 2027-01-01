@@ -89,7 +89,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Pro Tour *Theros* is in the illuminated manuscripts and [it was a tournament for the ages](/en/events/2013/ptths13/dezani-proclaims-allez-les-bleus-at-pro-tour). When we began the webcast on Sunday the assembled players had already participated in eighteen previous Top 8s; adding to his already mythical status, a returning Hall of Famer casually made the Top 8 with just a Prerelease's worth of preparation—in both formats; and three players who saw themselves come up just a little short on last year's Hall of Fame ballot all added one more compelling reason for the committees to reconsider them next year. 
+
+</div>
 
 Set against a backdrop of heroic mythology, it was only fitting that the only players without a Top 8 coming into Sunday's action were the last two players standing, as Jérémy Dezani and Pierre Dagen dispatched their more-experienced opponents to face each other in the finals. It began with a handshake and ended in a hug as we all learned that Team Revolution was a force to be reckoned with and that Champion Dezani's outstanding win rate in Standard coming into the weekend was no fluke.
 

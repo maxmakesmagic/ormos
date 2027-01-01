@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 I spent this past weekend in Columbus, Ohio as a guest of Mike Guptil at the PES Regional Prerelease, which had close to 300 unique players show up for a chance to play in Sealed Deck flights, Two-Headed Giant, and eight-person Booster Draft. They could also try and take a pack off of me at the Champion Challenge station—if someone challenged me to a single game and beat me I had to give them a *Zendikar* booster pack. Having set up at a handful of these events over the past year, I have learned that 10 hours of playing the same Sealed Deck all day long can be a little mind-numbing so I ended up with four different pools of cards over the weekend—two specifically for gunslinging and two from playing in Sealed Deck flights. I was surprised by how different the decks all turned out, and I had a great time meeting people in Columbus and successfully defending the better part of the box I was set up with on Saturday morning.
+
+</div>
 
 Here is the very first deck I built and the cards I left sitting on the bench:
 

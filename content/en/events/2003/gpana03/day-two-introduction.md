@@ -52,7 +52,11 @@ archive_source:
   sha256: d817736ac58994e9f45cce12a7ab762aaaa0aa360ccef2ff57e9e268a2ea03e9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 DayTwo of Grand Prix: Anaheim is under way! It is a little early for most players' tastes but they *are* playing on Day Two and sleeping in is cold comfort for players who are not among those rubbing their eyes this morning.
+
+</div>
 
 The small starting field of 273 has been pared down to almost a fourth of its starting size. It will be interesting to see if the degenerate decks rise to the top now that most of the field has been cleared away or will the Tog players, Red Deck Winners, and meta-game analysts emerge on top.
 

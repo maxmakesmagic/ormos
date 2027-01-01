@@ -76,7 +76,11 @@ render_recovery:
   - Avatar of Woe
   occurrences: 4
 ---
+<div class="drop-cap">
+
 We showed off the 2010 Pro Tour card on [the **Magic** Pro Tour Facebook page](http://www.facebook.com/magicprotour) over [here](http://www.facebook.com/photo.php?pid=2934808&id=36573882851). And here it is again.
+
+</div>
 
   
 

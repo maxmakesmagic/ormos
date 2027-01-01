@@ -132,7 +132,11 @@ render_recovery:
   - Brain Gorgers
   occurrences: 85
 ---
+<div class="drop-cap">
+
 With the grinding of gears and tightly bound machinery, the laboratory platform begins to descend. Steam billows from respective pipes and lights from various computerized devices flash. As the platform sinks into the room, the light of the moon can be seen through a thick veil of rain and lightning. But for the roaring thunder and howling wind, the only sound comes from the open mouth of the mad scientist. Peals of laughter, tinged with the slightest madness, corkscrewing through the air. At last he quenches his own mirth to speak, to let the words themselves define his actions.
+
+</div>
 
 "THEY'RE ALIVE!"
 

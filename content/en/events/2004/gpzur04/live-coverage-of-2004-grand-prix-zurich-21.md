@@ -75,7 +75,13 @@ render_recovery:
   - Thirst for Knowledge
   occurrences: 35
 ---
-![](https://i.ormos.uk/78/85/788590dcb79a49320853fb2b4a4989dbe51d662f0fa4524539cbe2af4ea70267.jpg) This is what it's all about. The only two remaining players with a perfect record Jan and Matteo face of for the right to book a place in the top 8 right here and now.
+![](https://i.ormos.uk/78/85/788590dcb79a49320853fb2b4a4989dbe51d662f0fa4524539cbe2af4ea70267.jpg)
+
+<div class="drop-cap">
+
+This is what it's all about. The only two remaining players with a perfect record Jan and Matteo face of for the right to book a place in the top 8 right here and now.
+
+</div>
 
 Brodzak is packing Affinity while Cirigliano is using a very peculiar controllish Green-Blue deck with stuff like Crystal Shard. It might strange but it got him here.
 

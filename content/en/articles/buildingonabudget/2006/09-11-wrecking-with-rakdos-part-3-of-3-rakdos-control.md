@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Welcome back to Building on a Budget! You voted for Hellbent, and in my last column, you got [Hellbent Aggro](/en/articles/buildingonabudget/2006/08-28-wrecking-with-rakdos-part-2-of-3). In this week's column, I'm going to take Hellbent in the other direction, and build towards Rakdos Hellbent Control.
+
+</div>
 
 Before I go on, I'd like to address a couple of topics that were raised in the forums of my previous article. Don't worry – we'll get to the deck soon enough! (See, I don't get a card preview for *Time Spiral*, but I want to build some sort of suspense in my column.) 
 

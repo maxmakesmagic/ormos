@@ -80,7 +80,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Bonjour et bienvenue à Magic Academy ! Cette semaine, nous allons étudier les protocoles de jeu utilisés entre autres dans les événements de Jeu Organisé. 
+
+</div>
 
 ![](https://i.ormos.uk/14/42/1442a67ec8cef36045dbe5ed663b82e972f9a2181f4549346456e7e9850639ca.jpg)
 

@@ -1077,7 +1077,11 @@ render_recovery:
 ---
  ![Pentad Prism](https://i.ormos.uk/c9/4d/c94d6856633784cc339e91cc06918ceb08eece39322eb4eebe2dbd41d040df9d.jpg) 
 
+<div class="drop-cap">
+
 Wow!
+
+</div>
 
 Wow, wow, wow!
 

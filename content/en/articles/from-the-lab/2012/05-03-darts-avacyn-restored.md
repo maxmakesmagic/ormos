@@ -142,7 +142,11 @@ render_recovery:
   - Scavenging Ooze
   occurrences: 128
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab. Although it might be May, as I write this I'm still swallowed by the gloom of April. No wait—that's just my own bitterness seeping though. Nothing personal, April. You're chill.
+
+</div>
 
 A new **Magic** set is just the remedy I need. After a fun weekend of absorbing the new set through my computer screen, I'm ready to tackle this set, which has its fair share of Johnny angles. Whenever I stumble upon a card that seems extremely compelling, with shreds of infinity dangling from its sides like damp kite strings, I try to actualize its potential. Thus, today I bring back the friendly "Darts" title. Last used as the front half of a palindrome with [wacky *Innistrad* cards](/en/articles/from-the-lab/2011/10-27-darts-innistrad), I figured I'd transform it into a recurring article subtype.
 

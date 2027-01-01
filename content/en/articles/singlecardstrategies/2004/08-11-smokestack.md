@@ -736,7 +736,11 @@ render_recovery:
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/58/97/5897a4df84ac8d37011dacb5ef9d91516be351a1bd46cb32d0a506d0ce44e878.jpg"><br><i>Andrew Wolf, US Nationals ‘02</i></td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 One of my favorite things about writing the [Single Card Strategies](https://web.archive.org/web/20040811000000/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=Single-CardStrategie) column is to revisit some of my very favorite moments in deckbuilding. [Last week](/en/articles/singlecardstrategies/2004/08-04-pox), when I talked about Pox, it was a special treat just to be able to mention Andrew Wolf's Pox deck. His deck is easily one of my favorite decks ever, even with all of its rough edges. (He and I talked on the phone about it and laughed at ourselves for all of the terrible choices we made as deckbuilders back then.)
+
+</div>
 
 Most of the time, I make decks with an eye on tournament play, and there are a lot of inherent limitations on creativity when it comes to making those decks. If you play in Block Constructed, say *Odyssey* Block Constructed, for example, it's quite hard to make a deck that doesn't include one of the following cards: Wild Mongrel, Psychatog, Mutilate, or Mirari's Wake. So it goes that many, many decks get sent to Deck Limbo, tossed into File 13 with rarely any hope that they'll see the light of day again. Plenty of great cards never have their potential realized, because they may have only been good for a week, or they may have only been good if something else didn't happen to exist.
 

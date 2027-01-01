@@ -71,7 +71,11 @@ archive_source:
   sha256: 0d6883f05dee5c7c4a1f6a1c20a400f76ab07ff9a8d6cb91fdf8d2117f75cf3a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time for another episode of Walking the Planes! Nate Holt and Shawn Kornhauser were at Pro Tour *Avacyn Restored* in Barcelona to get the lowdown on the team showdown between ChannelFireball and the two StarCityGames squads, insights on Jedi mind tricks, a behind-the-ropes look at Alexander Hayne's miraculous victory, and much more. Watch it!
+
+</div>
 
 Follow Nate on Twitter: [@WalkThePlanes](http://twitter.com/walktheplanes)
 

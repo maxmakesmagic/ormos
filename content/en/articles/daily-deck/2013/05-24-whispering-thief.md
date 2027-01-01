@@ -90,7 +90,11 @@ render_recovery:
   - Unsummon
   occurrences: 55
 ---
+<div class="drop-cap">
+
 I spent most of my time testing for [Pro Tour *Dragon's Maze*](/en/events/2013/ptdgm13/voice-raises-wescoe-above-all-at-pro-tour) trying to build decks that used cipher—either Hidden Strings, Whispering Madness, or both. The Whispering Madness deck felt close, but the removal in Block just wasn't quite good enough. In Standard, access to better mana and cheaper removal offers a lot of new options, and the combo is definitely outstanding once it gets going. 
+
+</div>
 
  ![Hidden Strings](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Hidden%20Strings&options=) 
 

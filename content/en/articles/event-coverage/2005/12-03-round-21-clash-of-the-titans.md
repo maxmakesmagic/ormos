@@ -43,7 +43,11 @@ archive_source:
   sha256: 45d73fd40e47a8f3580406ede74f2dd3330b6efb28eaea891a23d5594a5f4f52
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Many anticipated seeing this match under the lights on Sunday, but it came too soon for Jon Sonne, Neil Reeves, and Antonino De Rosa. The top-ranked American team came into the Rochester Draft tournament with a lot of confidence, but they were facing the team they least wanted to see. Ichirou Shimura, Takuma Morofuji, and Masashi Oiso came into the tournament lacking confidence in their practice and communication, but they managed to pull two decisive wins to get here. With a win, Japan could keep its hopes of making the team finals.
+
+</div>
 
 ![](https://i.ormos.uk/34/ad/34ad101aa834e655d42be7f28b243a1296e98bb8b95c1b1db16ead5f55e2fff1.jpg)*The crowd gathered for the matchup of the day.*
 

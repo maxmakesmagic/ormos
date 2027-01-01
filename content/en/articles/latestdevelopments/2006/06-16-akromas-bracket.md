@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ![Akroma, Angel of Wrath](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Akroma,%20Angel%20of%20Wrath&options=)
 
+<div class="drop-cap">
+
 Typical scenario. “Kid” is some relative neophyte to *Magic*, still in the “big creatures are awesome” phase. “Spike” is a long-time player who recognizes good cards from bad and isn't interested in the bad ones.
+
+</div>
 
 > ***Kid** opens booster pack and rifles to the rare, and is overjoyed to see that it is [Akroma, Angel of Wrath](https://web.archive.org/web/20060616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath).\**  
 > **Kid**: Oh my God! A 6/6 Angel with flying and first strike and all kinds of other stuff! This card is so awesome! I bet it's worth ten dollars! It's going right in my deck!  

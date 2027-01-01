@@ -84,7 +84,11 @@ archive_source:
   sha256: 7d9a938d787696cfb84f4d2e6953f110483ffd87005bf5be3c0aaf2150298a28
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Selesnya Week. For those keeping count, this is actually the second Selesnya Week. During the original *Ravnica* block, we had ten guild theme weeks and for *Return to Ravnica* block, we're doing it again. It's always a challenge to revisit theme weeks, because I already wrote the first article that came to my mind the last time we had the theme week. But I'm always up for a challenge. You can see all ten guild weeks along with my articles on color philosophy [here](https://web.archive.org/web/20121001000000/http://archive.wizards.com/Magic/Magazine/Features.aspx?tag=Color%20Pie). (My guild theme week articles were about the color philosophy of the two colors in question, along with the philosophy of the guild itself.)
+
+</div>
 
 As I spent the last batch of guild theme weeks talking about color philosophy, I thought I would spend the theme weeks this time talking about guild design. Today, for example, I am going to talk about how to design for green-white in the abstract and Selesnya in particular. I'll also look at the two guild mechanics (from original *Ravnica* block and *Return to Ravnica* block) to go a little more in depth as to how they were designed and what needs the mechanics had. Hopefully, that sounds like fun.
 

@@ -154,7 +154,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 [The Prerelease](https://web.archive.org/web/20080702034348/http://www.wizards.com/default.asp?x=events/magic/prereleases) draws near! Are you prepared? Have you been paying attention?
+
+</div>
 
 One reader sent me a letter last week asking a question that has probably been on the lips of quite a few people over the last month:
 

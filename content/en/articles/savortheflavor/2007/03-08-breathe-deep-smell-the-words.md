@@ -82,7 +82,11 @@ render_recovery:
 ---
 ## A stroll amongst the sweet-smelling flavor flowers of Planar Chaos.
 
+<div class="drop-cap">
+
 It has been said that a picture is worth a thousand words. This must be why Wizards of the Coast decided to hire me, an artist, to be the **Magic** Creative Writer. I've illustrated over a hundred **Magic** cards, so that means I must have at least a hundred thousand words of awesomeness to contribute as well. Of course, it is foolish to equate these two completely different things (and to completely butcher the meaning of a fine little piece of old wisdom). One thing's for sure, they did not hire me to do equations, though I was, as a 6th grader, on the Math Decathlon team. But, in the many, many years hence, I discovered how much more fun pictures are than plain ol' numbers.
+
+</div>
 
 ![](https://i.ormos.uk/d3/e2/d3e26a74ba0760eb136c7356d660cbd829832e9d8c90c8be256342a65855ac17.jpg)
 

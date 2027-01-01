@@ -87,7 +87,11 @@ render_recovery:
   - Rakdos Guildgate
   occurrences: 7
 ---
+<div class="drop-cap">
+
 As you get ready for the [Prerelease](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) for *Dragon's Maze*, I am excited as a game designer because I get to see how all of our effort at Wizards of the Coast R&D over two years translates into the player experience. *Dragon's Maze*/*Gatecrash*/*Return to Ravnica* is, in my opinion, one of the best Limited environments we have ever produced, and it is a worthy successor to the wildly popular *Ravnica*/*Guildpact*/*Dissension* of yesteryear. It teaches us something about how to design and develop better Limited environments, and I hope that you all enjoy it as much as we do. 
+
+</div>
 
 ![](https://i.ormos.uk/2a/86/2a86488eb6c99154ceb4533588d8cb515227c2d04cf5a545ffdfc6599aa740b1.jpg)
 

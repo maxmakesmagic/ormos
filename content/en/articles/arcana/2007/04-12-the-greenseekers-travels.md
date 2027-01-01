@@ -60,7 +60,11 @@ archive_source:
   sha256: 1316fc5c7f28b2ff8b8d2a8e7f80ea3f641f1e6f6acaafc9d89167e5d401a49c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The devastated forests of post-apocalyptic Dominaria don't support much more life than some low, scrubby moss these days. But some have devoted their lives to the exceptions. The flavor text of several cards in *Time Spiral* Block focus on the plight of the *greenseeker*, a druid whose life's mission is to roam Dominaria in search of any thriving plant matter.
+
+</div>
 
 ![Greenseeker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greenseeker)
 

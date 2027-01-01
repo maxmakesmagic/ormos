@@ -68,7 +68,11 @@ archive_source:
   sha256: 8b6f663d74f6e8c62aad432eb532c44ba527a4a82257dd709f501cf62421f63c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Play in a *Zendikar* Prerelease event and experience the newest **Magic: The Gathering** set 3 days before it goes on sale! Compete in one of these sealed flights and receive an exclusive prerelease [Rampaging Baloths](https://web.archive.org/web/20091011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampaging+Baloths+) promo card!
+
+</div>
 
 NOTE: *Zendikar* becomes legal in ALL constructed formats following the October 14 downtime. 
 

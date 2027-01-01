@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/51/b1/51b1b6e1f7f1063b6dafa4b46b1697e453da3ceb49a0e5323f93715aa705df7d.jpg)*Ellis celebrated his birthday at the Pro Tour.*
 
+<div class="drop-cap">
+
 Having just turned 38, Chad Ellis is one of the "old men" of the Pro Tour now. He is what we refer to over here as an OBG, an oldie but a goodie. As one of the only Your Move Games players here, he is representing with the traditional red dragon shirt. His opponent, Itaru Ishida, doesn't hold the age advantage, but holds huge amounts of experience on the Pro Tour, being eligible for the Hall of Fame vote next season and having had a Top 8 at Pro Tour-Seattle, along with countless Grand Prix Top 8s to his name -- including a win this season in Singapore.
+
+</div>
 
 After Gadiel Szleifer took back Sunday in Philadelphia for the USA, here Ishida will be hoping to reassert Japan's incredible dominance in top-level **Magic** in the last couple of seasons, alongside many of his Japanese peers. Chad is out to stop him.
 

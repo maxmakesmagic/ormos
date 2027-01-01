@@ -76,7 +76,11 @@ archive_source:
   sha256: d47b8b20aefc4a85f358d30591d4b5f76d6e994e7d8f0e4709b57bf5f06cacec
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I am a believer in perspective. I think that it helps everything, from big life decisions to decisions reserved for those of us who are **Magic**ally inclined. For us Limited players, perspective means keeping the big picture in mind when a new set arrives. *Born of the Gods* has barely stepped over the doorframe, but as we proceed in decoding this juicy new problem, we should keep a few fundamental truths in mind.
+
+</div>
 
 The most important truth here is that *Born of the Gods* is a second set, and only represents one pack in a typical draft. It's easy to get caught up in the hype riot that ensues with every new release. New mechanics and cards promise to change the entire Limited landscape. While change is usually welcomed at this point, it's up to us to frame that change properly. In this case, it means recognizing that only one of our three packs will not be *Theros* boosters.
 

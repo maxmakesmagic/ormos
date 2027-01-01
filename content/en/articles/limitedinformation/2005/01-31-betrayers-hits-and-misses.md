@@ -76,7 +76,11 @@ archive_source:
   sha256: b9bab88193f3402a20383bd3ed49ec3f984a7b4b3b55f06eeb7fe3c12617b420
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I hope you all had fun at the *Betrayers* pre-releases last weekend. To kick off my coverage of the new set I'm going to be running through some observations that I've made from my experiences at the pre-release and doing some drafts this last week. I'm separating them out into 'Hits' and 'Misses' as I'll be discussing some cards that over-performed and some that didn't turn out to be as good as I thought. We'll go more in depth as the weeks progress as well as doing some “Which card do you draft” articles once everyone's had a chance to get more familiar with the cards. The new set is already being tested for ***Magic** Online* so you won't have too long to wait before you can start drafting with it there.
+
+</div>
 
 Anyway, on with the show!
 

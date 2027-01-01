@@ -139,7 +139,11 @@ render_recovery:
   - Search for Tomorrow
   occurrences: 127
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab. Today I'm excited to dive into some juicy *Mirrodin Besieged* cards. It's a pastime I truly enjoy for all new sets. Someday when I'm rich and can fill my Olympic-sized swimming pool with **Magic** cards, I can actually literalize that statement. But it is a swimming pool, so they would all have to be Islands.
+
+</div>
 
 ![](https://i.ormos.uk/cd/15/cd15c7874b3037291cfc06993baeb62e3d456d2f592993a5701a4c0e9c11f33d.jpg)
 

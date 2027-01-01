@@ -95,7 +95,11 @@ render_recovery:
   - Ghor-Clan Rampager
   occurrences: 27
 ---
+<div class="drop-cap">
+
 Remember [last week](/en/articles/latestdevelopments/2013/04-12-room-to-grow) when I said *Dragon's Maze* was a dense set? From the reactions I've been reading from preview season, it looks like most of you agree with me. We have never done a Large-Large-Small block structure before, but it really opened itself up for a lot of interesting possibilities. Many cards in *Dragon's Maze*, like Render Silent and Putrefy, were cards originally in the *Return to Ravnica* and *Gatecrash* files, but just didn't fit. Some were cards that came out of things we felt were missing from the early sets after more playtesting. Today's preview card came out of that second batch. 
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/05/10/0510c0e0c1df4e18846a77ea875d04a6d348473b34b352b7c459eefd9728526c.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/a2/36/a23611451fd3846d832f7d31a9cf7819ef59949ba89e595e8a46e0be1a12e2b0.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

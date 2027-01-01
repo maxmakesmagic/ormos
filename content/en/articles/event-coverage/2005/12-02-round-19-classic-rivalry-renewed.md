@@ -43,7 +43,11 @@ archive_source:
   sha256: 12b44ed38f0fabc5181005d67c9c5123a089a5c4c78ea1d35b2184581748ac93
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This match started poorly for China, as their champion Hui Zhang had registered a 39-card deck. He was visibly flustered as the judges pulled him aside to explain the ruling. He could beat the odds by winning two in a row against Takuma Morofuji, but it wasn't going to be easy.
+
+</div>
 
 ![](https://i.ormos.uk/e3/a1/e3a19449c049fe7100613933c3055dcb19136a9392a9717ea2215f957ca077bd.jpg)*Shimura had an early lead on Long.*
 

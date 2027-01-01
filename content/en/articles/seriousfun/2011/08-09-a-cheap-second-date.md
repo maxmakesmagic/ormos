@@ -207,7 +207,11 @@ render_recovery:
   - Into the Roil
   occurrences: 191
 ---
+<div class="drop-cap">
+
 I'm a pragmatist about many things in life. It feels natural for me to look at something like a new restaurant or product as ask "What makes this better than what already works?" While there's significantly less pragmatism between **Magic** and myself—we all have our indulgences—I sometimes see things that make me pause and consider if there's a simpler way to jump in.
+
+</div>
 
 **Magic** has many ways to play, and I'd argue one of the greatest is with the Commander format. Packed with admirable traits such as card variety, multicolor encouragement, and **Magic** flavor, I can't imagine heading to my local game store without a 100-card deck or two in tow.
 

@@ -92,7 +92,11 @@ archive_source:
   sha256: 22312b9505dc2a4cec8221fdeabe5946a026ea95b098b26d38d9be849853858d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to *Shadowmoor*! I've been excited about *Shadowmoor*'s release for over a year now. *Shadowmoor* kicks off a completely new **Magic** block, with totally new keywords and themes, and a very different look and tone. Allow me to introduce the development team that brings it to you:
+
+</div>
 
 ![Aaron Forsythe](https://i.ormos.uk/cc/88/cc886ad1801d000e9f8ccad3e73a31d571306e9ce45cdc656ac198f23d06f9f0.jpg)
 

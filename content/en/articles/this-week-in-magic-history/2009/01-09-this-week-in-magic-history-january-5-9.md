@@ -253,7 +253,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/c7/ba/c7ba22c105b9dd6a3f4f959f97bb33e17bb4e3facdd2a26271d2c9f362c1579d.jpg)
 
+<div class="drop-cap">
+
 On January 4, 2003, Zvi Mowshowitz wins Grand Prix New Orleans piloting his pet deck TurboLand. In short (though nothing about TurboLand is short) Zvi combined Exploration and Horn of Greed to generate massive amounts of mana and cards, capping things off with repeating Time Warps thanks to drawing his whole deck and then putting the Warps back in his deck courtesy of Battlefield Scrounger. Here's the famous deck in all its mad genius glory:
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Grand Prix New Orleans: Turboland</h2>

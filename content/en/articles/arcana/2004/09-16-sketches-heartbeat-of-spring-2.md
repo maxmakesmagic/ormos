@@ -60,7 +60,11 @@ archive_source:
   sha256: 010b4223f714f42171c8d6d366b03097b518df90533beff8bc5cb340abd55b7c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20040916000000/http://archive.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! *Champions of Kamigawa's* **Heartbeat of Spring**, [previewed yesterday](https://web.archive.org/web/20040916000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mf7) by Mike Flores, was illustrated by **Magic** art veteran and [Kamigawa concept artist](https://web.archive.org/web/20040916000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/228) Rob Alexander. This green reimagining of red's [Mana Flare](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Flare) is just one example of the stunning art in *Champions of Kamigawa*; let's look behind the scenes of the creation of that piece. But first, some background on Rob's previous work.
+
+</div>
 
 ### Artist Portfolio
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: e8f967d60cb92c03714141ee92d33a3d5a9a7987d64f20801eee15dbc310d013
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Qualifiers for [Pro Tour *Return to Ravnica*](/en/events/2012/seattle12-qualifiers/qualifiers-for-pro-tour-return-to-ravnica-in-seattle) are over! But don't worry—your Pro Tour aspirations are not. The qualifying season for February's [Pro Tour *Gatecrash*](/en/events/2012/gatecrash13-qualifiers/qualifiers-for-pro-tour-gatecrash) begins soon! In the meantime, here are some of the Top 8 decklists from recent PTQs (including those on **Magic Online**). Enjoy!
+
+</div>
 
 (PS: Don't forget, the [World **Magic** Cup](/en/articles/event-coverage/undated/2012-world-magic-cup) is going on [right now](/en/events/2004/webcast/magic-the-gathering-webcast-schedule)! [Check it out](http://www.twitch.tv/magicprotour)!) 
 

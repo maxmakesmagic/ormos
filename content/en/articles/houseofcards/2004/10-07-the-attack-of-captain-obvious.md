@@ -90,7 +90,11 @@ render_recovery:
   - here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 My secret's out, I suppose. I'm a supervillain.
+
+</div>
 
 I thought I was careful. I cultivated an alter ego. I never attempted heinously convoluted world-domination schemes without my costume. I avoided overtly taunting superheroes like some of my more reckless brethren. But it all started to fall apart.
 

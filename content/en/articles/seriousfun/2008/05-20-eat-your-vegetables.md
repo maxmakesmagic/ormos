@@ -76,7 +76,11 @@ archive_source:
   sha256: 03181d30fe17b27352eb17f0f2a305b1bc9151be6fc79f94761158f03a339088
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last week, I talked about [the glorious plays](/en/articles/seriousfun/2008/05-13-the-plays-you-remember) that make **Magic** fun. That was dessert, the delightful slice of cake brimming with yummy frosting. This week? It's the spinach, the not-quite-as fun stuff you have to chow through in order to *get* to that glorious, glorious dessert. 
+
+</div>
 
 That's right; I'm talking about mana bases. 
 

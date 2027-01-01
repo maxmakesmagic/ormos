@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/c2/42/c242beb363c9d6005ec6cfc6e6dbea6236cb85b04f7ca089e119797d799e0511.jpg)
 
+<div class="drop-cap">
+
 The tournament has been all Domingo Ottati's so far. The young Italian player finished day one at the top of the standings. The first points he dropped was a draw in round 13 that guaranteed to put him into the top 8. Now one match is all that's stands between him taking the whole title. Florian Pils of Germany might have something to say about that though. Despite the dominance of Affinity, once again - as in Zurich - it is blue-green control versus [Tooth and Nail](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail).
+
+</div>
 
 Ottati went first and nothing happened for the first few turns as both players laid out lands. Pils went for a [Solemn Simulacrum](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum) on turn 4, only for it to run foul of a [Condescend](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condescend). A second [Serum Visions](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions) gave Ottati control over his card quality.
 

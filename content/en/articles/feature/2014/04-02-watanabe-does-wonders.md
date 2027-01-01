@@ -55,7 +55,11 @@ render_recovery: []
 
  
 
+<div class="drop-cap">
+
 Playing in his 20th Grand Prix Top 8, Yuuya Watanabe has triumped over Sherwin Pu in a rather nail-biting final. This win is especially memorable for Watanabe, as it bumps him to his seventh title. This means he now tied in first place with Kai Budde for number of Grand Prix victories, cementing him as the greatest Grand Prix master of all time.
+
+</div>
 
 When Esper Control dominated in Cincinnati last week, Watanabe accurately predicted the rise of Boros Burn decks as a trump. The inclusion of the full set of [Staff of the Death Magus](https://web.archive.org/web/20140402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Staff+of+the+Death+Magus) was not an accident, but a successful metagaming move which paid off handsomely.
 

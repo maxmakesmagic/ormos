@@ -88,7 +88,11 @@ archive_source:
   sha256: 4bf47bfaa69ba1be230ccf5ec4191f4c2abab37f4068a5f2098a196ff8809cfe
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As I write these very words, *Guildpact* prereleases are being set up all around the globe. I am excited to get the set out there, as it was the first one on which I was the lone steward of card names and flavor text. But, lots and lots of hard work went into making *Ravnica* the whopper that it is, and I am not yet ready to fully turn the spotlight on *Guildpact* (we'll get that next week, when I force you to eat Gruul). 
+
+</div>
 
 Let's step back a bit and take a last long look at Ravnica from a distance. What is it we see? Beasts? Vampires? Guilds? No. We see tall spires, smoke belching from industry stacks, cathedral steeples… all parts of the great urban hide that skins the plane of Ravnica. I am not saying we won't see some Guildpact stuff this week. I am just saying that we'll be leaving the Guildpact specifics for the upcoming weeks, while we pay some more attention to Ravnica the city, not the card set. 
 

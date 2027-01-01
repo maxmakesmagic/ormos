@@ -71,7 +71,11 @@ render_recovery: []
 ![](https://i.ormos.uk/7b/4d/7b4dd8c13d52367e43a57812eba469a60ef08c8087691006e66ba65d1d59c921.jpg)  
 **Official Hashtag:** [#mtgcube](https://twitter.com/#!/search/%23mtgcube)
 
+<div class="drop-cap">
+
 The Cube format is coming to **Magic Online**! Here's what you need to know.
+
+</div>
 
 "Cube" is a format where players draft from a pool of cards that's specially chosen to be awesome to draft. In this case, Tom LaPille designed a cube of 720 cards and Max McCall developed it, so you'll have the opportunity to draft and play with some of the most powerful cards from across the history of **Magic**.
 

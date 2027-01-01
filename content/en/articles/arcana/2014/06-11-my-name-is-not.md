@@ -74,7 +74,11 @@ render_recovery: []
 
  ![382336](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&MultiverseId=382336&options=)
 
+<div class="drop-cap">
+
 Whoa! Calm down little buddy! I'll explain it to them....
+
+</div>
 
 Hey all! Thought I should clear something up. You know that homunculus depicted on [Provoke](https://web.archive.org/web/20140611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Provoke), the *Conspiracy* reprint? That isn't Fblthp. Fblthp lives on Ravnica, and while this card doesn't have a designated plane, he's different enough, with those meaty hams, that it's obvious they're not the same homunculus. He probably has a name, but no one has told me what it is, so I just call him Kevin. He doesn't seem to mind. I mean, at least it's pronounceable.
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: da37096f532b493f7dd13d7ebea1126731ebd3f9bfe2d285e4ce8878e1cdee97
 render_recovery: []
 ---
-Thetime has come! Over the past few years, we've been updating **Magic** cards to modern creature type standards in dribs and drabs. Rather than continuing to live with inconsistencies for the foreseeable future, we're going all out and updating everything in one fell swoop.
+<div class="drop-cap">
+
+The time has come! Over the past few years, we've been updating **Magic** cards to modern creature type standards in dribs and drabs. Rather than continuing to live with inconsistencies for the foreseeable future, we're going all out and updating everything in one fell swoop.
+
+</div>
 
 ### Why Update?
 

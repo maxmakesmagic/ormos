@@ -76,7 +76,11 @@ archive_source:
   sha256: 791286ea7b1801a69c08f4b7ddb7dd7ea0e1b51405d3ec7cacfbb0e19143fbb4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Iteration. If there is one thing that **Magic** design and development has gotten better at over the years, it is understanding how to iterate our product to better turn the rough ideas and mechanics thought up on whiteboards into playtest cards, and eventually into the printed cards that we put into booster packs. It also leads us, over time, to improve the rules and processes that make up the game to create what we believe is the most fulfilling version of the game as possible, and to open up more design space. While some minor changes happen almost every core set, and generally go unnoticed, every once in a while we hit upon a rule or set of rules that have a larger, more noticeable impact on the player base as a whole. When we do this, I believe it is important to explain what these are, why we have decided to make them, and what they will let us do going forward.
+
+</div>
 
 If this is the first article on this subject you are reading today, I would direct you to first read [Matt Tabak](https://web.archive.org/web/20130808043437/http://www.wizards.com/magic/magazine/archive.aspx?author=matt%20tabak)'s much more comprehensive version of the rules updates [here](/en/articles/makingmagic/2013/05-23-magic-2014-core-set-rules-preview), first. While Matt is covering that "What" of what will be changing in total (including the more rules-driven changes), I will be covering the just the "Why" of the legendary and Planeswalker uniqueness rules, and what brought us to make those changes from a design and development perspective.
 

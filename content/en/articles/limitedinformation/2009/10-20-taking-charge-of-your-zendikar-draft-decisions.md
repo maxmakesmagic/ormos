@@ -77,7 +77,11 @@ archive_source:
 ---
 ![](https://i.ormos.uk/c5/2e/c52e7044d5d10759382d93e3b17dfe0168eeec5cea6d2e3c1b0a3b8423971057.jpg)  
 
+<div class="drop-cap">
+
 Triple *Zendikar* draft is a very fast format, and it's usually better to be attacking than blocking. The abundant number of creatures with landfall, intimidate, high power, and low toughness can make it really easy to come out fast, and really difficult to block effectively.
+
+</div>
 
 While there are certainly opportunities to build an excellent defensive deck in *Zendikar* Limited, it is much easier to put together a powerful aggressive deck than it is to put together something that relies on getting into the late game.
 

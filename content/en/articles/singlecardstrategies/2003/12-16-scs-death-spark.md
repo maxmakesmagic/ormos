@@ -455,7 +455,11 @@ render_recovery:
 ---
 ### The beauty of payback
 
+<div class="drop-cap">
+
 When Monty Ashley asked me to come up with a Single Card Strategy column for Type 1 week I have to admit to being a bit paralyzed with fear and uncertainty. *Type 1?* The format where Broken Things HappenTM? I've played in maybe a half dozen Type 1 tournaments in my 10 years enjoying this game, with most of those occurring back when Type 1 was the only format. Back when I couldn't figure out why I kept losing with my awesome Psychic Venom deck. 
+
+</div>
 
 ![](https://i.ormos.uk/9a/78/9a7875c9d743a13dbd53eff3ad1e905227d4629d15c32bf43f0126299f76483e.jpg)
 

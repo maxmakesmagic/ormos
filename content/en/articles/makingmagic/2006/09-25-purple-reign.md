@@ -92,7 +92,11 @@ archive_source:
   sha256: 2ec09977e4a380f91285e028560891aa8be786540869dce4368a10499aac7e99
 render_recovery: []
 ---
-Sodid you any go to the prerelease? Did you have a good time? Anything unexpected happen? Well, that’s the topic of today’s column. If you have no idea what I’m talking about, you will very shortly.
+<div class="drop-cap">
+
+So did you any go to the prerelease? Did you have a good time? Anything unexpected happen? Well, that’s the topic of today’s column. If you have no idea what I’m talking about, you will very shortly.
+
+</div>
 
 Let’s begin by reviewing the last three weeks of previews.
 

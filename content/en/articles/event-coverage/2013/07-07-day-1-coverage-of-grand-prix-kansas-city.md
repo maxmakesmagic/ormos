@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpkc13/saturday_closing.jpg)
 
+<div class="drop-cap">
+
 Kansas City has seen its fair share of **Magic** today, and the casualty list has come in. From the 958 players that began the day, only 128 made their way through to the second day of play. Standing atop the standings are five players who escaped without a loss: Robert Berni, Ari Lax, and Kevin Peppler at a perfect 9-0, with Stephen Hager and Sean Weihe finishing at 8-0-1. All five undefeated players achieved their records piloting completely different decks, a statement that is becoming one of the hallmarks of Modern.
+
+</div>
 
 Diversity is always the name of the game in Modern, but with the trio of Grand Prix in the past few months, a new narrative has arisen as well. In the wake of Nathan Holiday's victory in San Diego, [Second Sunrise](https://web.archive.org/web/20130707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Sunrise) was banned, clearing room for a new king of the combo hill. With a dominating performance in Portland, Sam Pardee led the Melira Pod players to fill that void. Here in Kansas City, Pod variants are continuing to assert their dominance over the top tables of the tournament. We have also witnessed the decline of Affinity, which, after putting two players in the Top 8 of Grand Prix Portland, wasn't seen at the top tables near the end of the day.
 

@@ -87,7 +87,11 @@ render_recovery:
   - Vorosh, the Hunter
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Mark Zug's **[Vorosh, the Hunter](https://web.archive.org/web/20070309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vorosh%2C+the+Hunter)** from the *Planar Chaos* set. Enjoy.
+
+</div>
 
 
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: c61ddeaea9be67c022888e2906a8876124e1e1f021eea080fac7ddf888901a7f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey! It's 2006…if you're not subscribed to at least one podcast, get your lazy butt out of the 20th Century and into the future! And if you're still looking for that first podcast, we strongly suggest the **Magic: The Gathering** Pro Tour podcast. 
+
+</div>
 
 <table><tbody><tr><td>&#10;						<p><b>WHAT IS PODCASTING?</b></p>&#10;						<p>Podcasting is delivering audio and video content on demand so that it can be enjoyed at the user's convenience. The main benefit of podcasting is that listeners can sync content to their media player and take it with them to listen whenever they want to. But they're not just for iPods…the files are ready to watch or listen to on just about any computer.</p>&#10;					</td></tr></tbody></table>
 

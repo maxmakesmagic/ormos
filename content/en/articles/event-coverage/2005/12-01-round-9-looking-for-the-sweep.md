@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/d5/3d/d53df8447d5c492f958e1022c2acad6dbe8248393ce18d1a0df8faa4a70f97ca.jpg)*Two of Japan's best were battling it out for draft supremacy.*
 
+<div class="drop-cap">
+
 The winner of this match between two of Japan's best young players would receive the honor of sweeping the top draft table and go 3-0 to start Day Two. On top of that, Tomohiro was looking to go 9-0 overall. Katsuhiro had picked up one loss Wednesday and was looking to avoid dropping his second game.
+
+</div>
 
 Kaji's deck was a green-black dredgeathon touching white for [Faith's Fetters](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters). Mori was playing a Dimir deck that had all the cards you could want in a mill deck except for the [Vedalken Entrancer](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Entrancer). Instead Mori had to rely on Duskmantle, [Induce Paranoia](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Induce+Paranoia), and [Psychic Drain](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Drain). Katsumori put the match up somewhere between 60/40 and 70/30 in his favor, although he was not taking into account Kaji's maindeck [Junktroller](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Junktroller).
 

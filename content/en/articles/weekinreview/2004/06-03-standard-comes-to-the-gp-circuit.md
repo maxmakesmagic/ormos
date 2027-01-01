@@ -570,7 +570,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Skullclamp" src="https://i.ormos.uk/39/93/3993058c19152fc36e529341182682747074529914a5948a0a2997ef7104a70f.jpg"></a></figure>
 
+<div class="drop-cap">
+
 I owe Zvi Mowshowitz a dollar.
+
+</div>
 
 About a month ago we were discussing whether or not Wizards would do something about Skullclamp for the June Banned and Restricted announcement. Zvi felt that based on the results of US Regionals they were going to ban it at the next opportunity, while I thought it would survive June 1st in order for DCI to see whether *Fifth Dawn* entering the metagame might take care of the problem without them having to issue a ban. A bet was made.
 

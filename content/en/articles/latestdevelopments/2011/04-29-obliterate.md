@@ -76,7 +76,11 @@ archive_source:
   sha256: 46901dfddda1ecd0ef47eaf4160fec3b78f0f31d908b8783ef1101382b66b0e8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome again to the first of two *New Phyrexia* Preview Weeks. As always, I'll be spending this week and next week talking about all the exciting new cards. Before anything else, though, tradition demands that I introduce the development team.
+
+</div>
 
 Although *New Phyrexia* was one of the most challenging sets to develop in recent memory, the team we had was one of the more impressive ones we could have assembled. We knew what we were up against, but we were ready for action.
 

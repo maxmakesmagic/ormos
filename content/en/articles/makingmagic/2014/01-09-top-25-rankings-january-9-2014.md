@@ -68,7 +68,11 @@ archive_source:
   sha256: 3c97172904055e4b70673464ca671f138d4b276f9c1866cebec9d9cc403a5582
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to our first look at the 2014 **Magic** Top 25 Pro Rankings. With Grand Prix Prague set to open the 2014 premier play calendar, there's been little movement to report over the festive season. However, there's still the small matter of [Grand Prix Shizuoka](https://web.archive.org/web/20140109000000/https://magic.wizards.com/en/events/coverage/nakadas-orzhov-army-marches-victory) to discuss, which ended 2013 with a bang. While no ranked players from outside Japan attended—even inveterate Grand Prix globetrotter Christian Calcano stayed at home—there was still time at this last event of the year for a big-time pro to make a mark. 
+
+</div>
 
 That man was 2006 Player of the Year Shota Yasooka, who marched his way to a seventeenth—yes, you read that right, a *seventeenth*—Grand Prix Top 8, before falling in the semifinals. His reward was a place in the Top 25, entering the chart at No. 23. That pushes David Sharfman, and the aforementioned Calcano, down a slot, meaning Canada's Jon Stern once again falls off our list of current movers and shakers. 
 

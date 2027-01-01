@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 As some of you may have guessed from last week's poll it is mulligan week here at **magicthegathering.com**. In my experience mulliganing in limited is actually a deeper issue than it is in constructed formats. If you've constructed your deck from a huge pool of cards then you've had the option of putting in lands that produce multiple colours of mana and you've had the chance to test the deck to ensure the mana balance is correct. You've also had experience with the deck, giving you some amount of instinctual knowledge about which hands to keep and which to mulligan.
+
+</div>
 
 In limited formats you're often faced with a mana-base that's a little shaky as you're sometimes forced to run three colours from only 17 mana sources and you don't get access to all the mana-fixing luxuries of constructed formats. In addition you have to evaluate your deck's mulligan prospects without the benefit of many test games. Once you factor in cards that can replace themselves – as the Spellbombs can in this cycle – and other abilities that can affect casting costs, such as Affinity, then you can get some very complex situations.
 

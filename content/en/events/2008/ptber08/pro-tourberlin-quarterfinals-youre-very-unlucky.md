@@ -75,7 +75,11 @@ render_recovery:
 ---
 ### Jan Doise vs. Tomoharu Saito
 
+<div class="drop-cap">
+
 I feel like I have a 52% edge in the Elves mirror," Belgian Jan Doise said before the match began. "Unfortunately, the die roll swings things by 6%," he added, jokingly. If his analysis was true, it was good news for him, as he managed to win the roll in his quarterfinals matchup.
+
+</div>
 
 "Good luck!" offered reigning Player of the Year Tomoharu Saito as the two got under way.
 

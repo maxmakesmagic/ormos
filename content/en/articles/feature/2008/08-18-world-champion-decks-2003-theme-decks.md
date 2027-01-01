@@ -93,7 +93,11 @@ render_recovery: []
 
 <h3 id="deck1"><img src="https://i.ormos.uk/7c/21/7c21200526e81745a310148aa6bbfa38f93ef5ebb39ed9b1e0a24420886b74cc.jpg" alt="">Daniel Zink</h3>
 
+<div class="drop-cap">
+
 Daniel Zink's white-blue-green "Wake" deck is a control deck at heart. Once the powerful enchantment [Mirari's Wake](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake) is in play, the deck produces more mana, draws more cards, counters more spells, and makes more Soldiers than opponents can possibly handle.
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h4>Daniel Zink (60)</h4>
@@ -149,7 +153,11 @@ Daniel Zink's white-blue-green "Wake" deck is a control deck at heart. Once the 
 
 <h3 id="deck2"><img src="https://i.ormos.uk/7a/46/7a46bb0916187560b548635aa04954569d41626e06b8dc98618bb7353a250e3c.jpg" alt="">Dave Humpherys</h3>
 
+<div class="drop-cap">
+
 Dave "The Hump" Humpherys' blue-green deck combines the many madness cards from the *Torment* set, including [Basking Rootwalla](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla), [Arrogant Wurm](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrogant+Wurm), and [Circular Logic](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic), with discard-enablers like [Aquamoeba](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba) and [Wild Mongrel](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) for tremendous effect.
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h4>Dave Humpherys (60)</h4>
@@ -204,7 +212,11 @@ Dave "The Hump" Humpherys' blue-green deck combines the many madness cards from 
 
 <h3 id="deck3"><img src="https://i.ormos.uk/ae/a0/aea093e7944d9a82f097e551638086dcf5ba4931519999ac561e6bdbf3e8dbbf.jpg" alt="">Wolfgang Eder</h3>
 
+<div class="drop-cap">
+
 Wolfgang Eder introduced the black-red "Goblin Bidding" deck to the world at the European Championships. The typical Goblin hoard deck gets an incredible midgame play in [Patriarch's Bidding](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patriarch%27s+Bidding), which brings every Goblin in the graveyard back in to play.
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h4>Wolfgang Eder (60)</h4>
@@ -255,7 +267,11 @@ Wolfgang Eder introduced the black-red "Goblin Bidding" deck to the world at the
 
 <h3 id="deck4"><img src="https://i.ormos.uk/89/d0/89d0ac4bc45b3b750451533ea06819521217a37c5e872616d5cd6e2a8abd0f13.jpg" alt="">Peer Kröger</h3>
 
+<div class="drop-cap">
+
 Hometown hero Peer Kröger's "Reanimator" deck was a nightmare for his opponents! This black-red deck excels at putting scary monsters into the graveyard and then bringing them into play.
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h4>Peer Kröger (60)</h4>

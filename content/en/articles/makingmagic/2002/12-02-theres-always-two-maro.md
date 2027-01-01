@@ -84,7 +84,11 @@ archive_source:
   sha256: b3c664afea55c689adea0464974e0a2378eb6ad4cb9fe77a355c6a9dfc44b6a1
 render_recovery: []
 ---
-Welcometo My Favorite Card Week! The idea behind this week is that each author is going to talk about their favorite card. When Aaron informed me of this, I was a bit dismayed. Here’s why: Players have attachments to cards for different reasons. Designers tend to be very attached to the cards they designed. The reason is simple. Creative endeavors require (at least for me) emotional attachment. These are cards that exist because I brought them to life. In many cases they were created because I felt they filled a hole in the game. They were cards I thought were cool and wanted to see in **Magic**. (This, incidentally, is probably the coolest perk of being a designer.)
+<div class="drop-cap">
+
+Welcome to My Favorite Card Week! The idea behind this week is that each author is going to talk about their favorite card. When Aaron informed me of this, I was a bit dismayed. Here’s why: Players have attachments to cards for different reasons. Designers tend to be very attached to the cards they designed. The reason is simple. Creative endeavors require (at least for me) emotional attachment. These are cards that exist because I brought them to life. In many cases they were created because I felt they filled a hole in the game. They were cards I thought were cool and wanted to see in **Magic**. (This, incidentally, is probably the coolest perk of being a designer.)
+
+</div>
 
 In short what this means is that my personal favorites are very tied in to cards I’ve created. Over the years I have designed over a thousand cards. Asking for my favorite card is kind of like asking me to pick out my favorite child. And I have a lot of children. So the task was not easy.
 

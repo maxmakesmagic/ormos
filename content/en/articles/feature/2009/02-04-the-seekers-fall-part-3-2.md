@@ -60,7 +60,11 @@ archive_source:
   sha256: f8065ba92044d68810d5accd963502d0e111064521bc0b30670a8381c78c2abb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hi! Sorry about not having the third chapter of *The Seeker's Fall* for you yesterday. Maybe you'll find that the day's wait just enhanced your anticipation.
+
+</div>
 
 Regardless of whether you buy that feeble excuse, we hope that you enjoy the thrilling conclusion to ... [*The Seeker's Fall*](https://web.archive.org/web/20110512130851/http://www.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/24a)!
 

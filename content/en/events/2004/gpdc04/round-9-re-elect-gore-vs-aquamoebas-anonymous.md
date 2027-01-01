@@ -93,7 +93,13 @@ render_recovery:
   - Grab the Reins
   occurrences: 50
 ---
-![](https://i.ormos.uk/c2/e6/c2e6b4d8cddce57997c4d5915289ffccc5c238a85395edacc8adb8e58f3751b9.jpg) Jon Stern and Steve Wolfman picked up Jon's Kingston classmate Nicholas Leary for this tournament season. Stern is a former member of the Canadian National Team and has numerous high money finishes under his belt. Wolfman was one of the members of the fragmented 2020 that almost upset the Phoenix Foundation in the finals of the 2002 team Pro Tour. Despite not having the credentials of his teammates, Leary more than held his own with a 6-2 record on the day that included beating Alex Shvarstman and Eugene Harvey. One of the great things about the team format is that more experienced players get to pull their friends up from the PTQ ranks into the spotlight of the feature match area.
+![](https://i.ormos.uk/c2/e6/c2e6b4d8cddce57997c4d5915289ffccc5c238a85395edacc8adb8e58f3751b9.jpg)
+
+<div class="drop-cap">
+
+Jon Stern and Steve Wolfman picked up Jon's Kingston classmate Nicholas Leary for this tournament season. Stern is a former member of the Canadian National Team and has numerous high money finishes under his belt. Wolfman was one of the members of the fragmented 2020 that almost upset the Phoenix Foundation in the finals of the 2002 team Pro Tour. Despite not having the credentials of his teammates, Leary more than held his own with a 6-2 record on the day that included beating Alex Shvarstman and Eugene Harvey. One of the great things about the team format is that more experienced players get to pull their friends up from the PTQ ranks into the spotlight of the feature match area.
+
+</div>
 
 ### Game 1
 

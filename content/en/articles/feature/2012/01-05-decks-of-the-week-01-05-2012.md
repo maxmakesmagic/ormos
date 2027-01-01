@@ -68,7 +68,11 @@ archive_source:
   sha256: c95add938a8adad59dd33775ed6f366f920942b2bde4e80d335d25762d836747
 render_recovery: []
 ---
+<div class="drop-cap">
+
 All the PTQ tickets have been punched for Pro Tour *Dark Ascension*, but the new year has brought us a new Pro Tour Qualifier season! PTQs for Pro Tour *Avacyn Restored* are [going on now in the Modern format](https://web.archive.org/web/20120105000000/https://magic.wizards.com/en/node/640181). Take a look at the Modern lists from the prestigious Finals tournament from Japan held in December plus lists from **Magic Online** Daily Events, then find a PTQ near you to earn a trip to Barcelona in May!
+
+</div>
 
 *   **2011 Finals Championship (Modern)**
 

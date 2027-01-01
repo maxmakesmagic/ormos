@@ -867,7 +867,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Can you count, suckers? I don't mess around much with the past (sorry, Sosuke), but I mess around plenty with the future. And the future is the Warriors, if you can count. First, we start with a miracle. We've got the Ceaseless Searblades sitting next to the Lys Alana Huntmasters. We've got the Facevaulters right by the Cloudgoat Rangers. We've got 218 representatives from 26 tribal races in this game (27 if you count the Zombies), and we've got a truce. Nobody is wasting nobody. And that is a miracle. And miracles is the way things ought to be.
+
+</div>
 
 Welcome once again to Warrior Week!
 

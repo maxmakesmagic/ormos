@@ -60,7 +60,11 @@ archive_source:
   sha256: c1bc842a089271673cb5e6a7acadb5c346d6bb443af05ff69e8021007f5052af
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Since we returned to *Ravnica* we have been running the Guild vs. Guild leaderboard on PlaneswalkerPoints.com. More than 100,000 players chose their guild and competed to push their guild to the top of the leaderboards.
+
+</div>
 
 Today, that race ends and we have a winner. Despite the Izzet League taking an early lead with their wild machinations and crazy magical inventions, it was the supremely organized and dedicated Azorius Senate who rose to the top and defeated all nine of Ravnica's other guilds.
 

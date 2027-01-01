@@ -76,7 +76,13 @@ archive_source:
   sha256: 576a37382cd92f8e72733edf0bf0e080801f706b6c9bab95f65bd512f6c7c435
 render_recovery: []
 ---
-![](https://i.ormos.uk/4e/2b/4e2b7d2e9aa35431e10b30aea886a1bdc38b8087ba81b911b1bf22cdfc7335df.jpg)*Von Dutch*It's hard to believe, but [this weekend in Seattle](/en/articles/event-coverage/undated/live-coverage-of-2004-pro-tour-seattle-2) was **Magic's** *fiftieth* Pro Tour! This was also the first time the Pro Tour had returned to Seattle since 1998, [back when the Emerald City was a regular host](/en/articles/event-coverage/2004/07-10-live-coverage-of-2004-pro-tour-seattle-17) for World Championships. Eight years of history kicked off in New York in the winter of '96 and introduced us to names like Tommi Hovi, Mike Long, Andrew Cuneo and Chris Pikula just to name a few… But wait – all of these players actually showed up in Seattle!
+![](https://i.ormos.uk/4e/2b/4e2b7d2e9aa35431e10b30aea886a1bdc38b8087ba81b911b1bf22cdfc7335df.jpg)*Von Dutch*
+
+<div class="drop-cap">
+
+It's hard to believe, but [this weekend in Seattle](/en/articles/event-coverage/undated/live-coverage-of-2004-pro-tour-seattle-2) was **Magic's** *fiftieth* Pro Tour! This was also the first time the Pro Tour had returned to Seattle since 1998, [back when the Emerald City was a regular host](/en/articles/event-coverage/2004/07-10-live-coverage-of-2004-pro-tour-seattle-17) for World Championships. Eight years of history kicked off in New York in the winter of '96 and introduced us to names like Tommi Hovi, Mike Long, Andrew Cuneo and Chris Pikula just to name a few… But wait – all of these players actually showed up in Seattle!
+
+</div>
 
 In addition to the staples like Phoenix Foundation and Your Move Games there were some very exciting teams on hand. Last week I correctly predicted that David Williams would be back. He played with Maher and Reeves as team Bottom Set and they finished 13th. AlphaBetaUnlimited (Fuller, Benafel and Boeken) were also back to reclaim their former glory with a new name of ImpulseMagic.com. They started out doing well and advanced to day two, but failed to win a draft match.
 

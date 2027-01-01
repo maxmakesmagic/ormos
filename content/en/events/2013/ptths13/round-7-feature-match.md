@@ -131,7 +131,11 @@ vs.
 
   
 
+<div class="drop-cap">
+
 I came for the German! Where is he?!" Osyp Lebedowicz bellowed as he sauntered into the feature match area. Kai Budde had yet to arrive. And when he did, he looked at Director of R&D Aaron Forsythe and said, "You know, Aaron, this was a bad person to give a pity invite to." It was more than loud enough for Lebedowicz to hear. 
+
+</div>
 
 "For your information, I won a PTQ! I beat a thirteen year-old to get here, thank you very much." Lebedowicz wasn't taking any of Budde's trash talk.
 

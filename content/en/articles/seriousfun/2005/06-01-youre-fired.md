@@ -77,7 +77,11 @@ render_recovery:
 ---
 **Scriptwriter's Notes On Today's Offering:** 
 
+<div class="drop-cap">
+
 Has anyone out there ever written a script?
+
+</div>
 
 If you have, you know what a pain in the neck it is – even if you never had to work alongside Rosewater during his "Roseanne" salad days. The format is very different from typical prose, such as a novel or article. Even with the slight changes we've made for readability online (so yes, we know, what you're about to read isn't quite by-the-book format-wise), it's clumsy to write in. Why, it's no wonder George Lucas's movie scripts come out half-baked. Poor guy! They probably look killer when they're laid out in normal paragraphs. (Okay, maybe not.)
 

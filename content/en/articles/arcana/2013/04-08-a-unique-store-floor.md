@@ -68,7 +68,11 @@ render_recovery:
   - Lava Axe
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Our fans do all sorts of awesome things, but sometimes we find out about the awesome things our stores do. Check out what California store owner Kyle Fehr did in his store, [The Game Hub](http://www.thegamehub.net/).
+
+</div>
 
 ![](https://i.ormos.uk/62/81/6281167384507109b385173cfc693f5f830f06ad06834699bf09661222485898.jpg) 
 

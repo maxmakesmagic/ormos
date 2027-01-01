@@ -161,7 +161,11 @@ render_recovery:
   - Clique
   occurrences: 135
 ---
+<div class="drop-cap">
+
 It was the best of times, it was the... best of times. At least if you were [Grand Prix Lincoln](/en/events/2012/gplin12/bronson-magnan-grand-prix-lincoln-champion) winner Bronson Magnan or Grand Prix Indianapolis winner Tom Martell. It is hard to keep up with all the Grand Prix winners these days, with a major event every weekend that lacks a Pro Tour or a Prerelease. We talked [to Matt Costa](/en/articles/theweekthatwas/2012/03-02-the-geist-of-magic-future) a couple of weeks back as he crossed the threshold into Platinum status, and our collective hats are off to Zombie horder Richard Parker on [winning Lille](/en/events/2012/gplil12/parker-perfect) without dropping a match and Robert Smith drafting his way to the top of [GP Seattle-Tacoma](/en/events/2012/gpsea12/robert-smiths-cackling-counterpart-wins-gp-seattle). I was struck by the results from Lincoln and Indy as two players with wildly different Pro Tour experiences came at each field with unexpected cards at the center of each of their decks.
+
+</div>
 
 While watching the quarterfinals of Grand Prix Lincoln, one of my favorite moments came when eventual winner Bronson Magnan defeated Samuel Karls in the first rung of the bracket. While there were still two rounds of play on the docket to determine the winner of the event, Magnan had just achieved something he had been thinking about since way back in the mid-90s. "Did I just qualify for the Pro Tour?" whispered an incredulous Magnan to nobody in particular.
 

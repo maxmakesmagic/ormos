@@ -76,7 +76,11 @@ archive_source:
   sha256: 5386c9cd2cabc3a2c3c7dc5008e5d07e1bbfd536589251b77c26541b19b14eac
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I'm commuting home, sliding up the Seattle artery of I-5 one endless summer day in 2008, with a serious work question hanging in my brain:
+
+</div>
 
 Can a [Griffin be a Soldier](https://web.archive.org/web/20090624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&subtype=+%5B%22Griffin%22%5D+%5B%22Soldier%22%5D)? 
 

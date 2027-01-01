@@ -88,7 +88,11 @@ archive_source:
   sha256: 55eeabf5d0d8fa603f2b7f61856f137c9b61e8e3bdc71373e55636bd6e4bf0df
 render_recovery: []
 ---
-Whatwould Blue Week be without a Top 50 list from everyone's favorite MTG.com columnist and [StarCityGames](http://www.starcitygames.com/) employee Ben Bleiweiss? My, it was awfully pretentious of me to not only refer to myself in first person, but to rank my writing talent ahead of the six weekly writers on this site. Then again, it was awfully pretentious of you to play blue, the color of rah-sha-sha and utter aristocratdom. Undoubtedly Mark has [spoken](/en/articles/makingmagic/2003/08-11-true-blue) all about the characteristics of blue earlier this week, so I won't need to mention exactly how blue loves to frustrate you through theft, denial, and trickery. At least, I won't need to mention it for more than one hundred cards!
+<div class="drop-cap">
+
+What would Blue Week be without a Top 50 list from everyone's favorite MTG.com columnist and [StarCityGames](http://www.starcitygames.com/) employee Ben Bleiweiss? My, it was awfully pretentious of me to not only refer to myself in first person, but to rank my writing talent ahead of the six weekly writers on this site. Then again, it was awfully pretentious of you to play blue, the color of rah-sha-sha and utter aristocratdom. Undoubtedly Mark has [spoken](/en/articles/makingmagic/2003/08-11-true-blue) all about the characteristics of blue earlier this week, so I won't need to mention exactly how blue loves to frustrate you through theft, denial, and trickery. At least, I won't need to mention it for more than one hundred cards!
+
+</div>
 
 That's right, this time around we're doing things a little differently folks! When Aaron first approached me to write this article, he held one of my cats hostage. "Write me another Top 50 article for free and I'll think about letting Sir Charles live to sniff more catnip," he threatened. Well, I refused. After all, Sir Charles had woken me up the night before by lowering his ever-fragrant butt onto my face at three in the morning. But when my esteemed editor threatened action against lovely Xialou who would never, ever make me sniff his tush, I knew it was time for action. Summing up all my strength, all my action, all my prowess as a man, I swiftly ran to the computer, did hours of research, and came begging to Mr. Forsythe, sir, to let my cat go in exchange for the document before you.
 

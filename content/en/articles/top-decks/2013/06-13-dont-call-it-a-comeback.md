@@ -213,7 +213,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 R*eturn to Ravnica* block in Standard has proven a fluid and flexible set of sets. At the start of the season, RWU was all about porting miracles from *Innistrad* block and locking down the board with the tag team of Jace, Architect of Thought and Tamiyo, the Moon Sage... Pillar of Flame as a red splash was largely there as a foil to Geralf's Messenger and Gravecrawler. RWU has reinvented itself into a variety of styles... from an aggro deck with Geist of Saint Traft and Thundermaw Hellkite to a flash deck based around two-drop Wizards and permission spells to a variety of Boros Reckoner strategies (including an infinite-life combo deck). 
+
+</div>
 
 Boros Reckoner itself has proven to be an amazing tool in Standard; promoting not just an infinite life sequence but the "brain you for 13" combination with Blasphemous Act. In The Aristocrats, those cards linked arms to give [Tom Martell a PT victory](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour), and that WBR deck has continued to evolve via the good work of [Jake Van Lunen](https://web.archive.org/web/20130630091730/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Jacob%20Van%20Lunen), Brad Nelson, and a host of inheritors. 
 

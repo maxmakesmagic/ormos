@@ -75,7 +75,11 @@ archive_source:
   sha256: 4a12598f33c2f02047a0c4dd8d8cfa12948bc9eab6cb74a8ae8a967d51870bcd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 But Champ, we're from different blocks!" devolves into "no blocks." A willowy-robed Priestess relents to a burly, bow-touting, Champion beneath the intoxicating vines of Eladamri's Vineyard. Mana and the grape flow all around the pair of them in a heady fog of creation and possibilities, at a time when the nature of mana and world itself are fundamentally changing. Together they create something that is a little bit of one, a little bit of the other ... but still too new for any semblance of certainty. The fruits of the fruit of these affections are not yet clear. 
+
+</div>
 
 But for now, we have a look at Elvish Archdruid:
 

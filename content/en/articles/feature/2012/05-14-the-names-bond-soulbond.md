@@ -76,7 +76,11 @@ archive_source:
   sha256: 814061aba34db572f68dfd7a5c7381c4ef4fdae02e367e3ecf8535200ad32326
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I keep saying one of these weeks I'm going to talk about the design of soulbond. Well, it turns out *this* week is that week. Soulbond is a complex mechanic and it had an equally complex trip from idea to print. Today's column will examine some of the many issues we had to face designing (and developing) soulbond.
+
+</div>
 
 ### Not So New
 

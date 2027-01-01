@@ -126,7 +126,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Going into the last draft of [Pro Tour-Prague](/en/events/2006/ptpra06/osawas-wurms-flog-prague), there were two potential stories being written. The first is the one you already know. It is a Sunday featuring breakout performances by players who have been butting up against the glass ceiling for years: Antonino De Rosa, Joe Crosby, Rasmus Sibast, Takuya Osawa, and Quentin Martin, with a sprinkling of Cinderella topping via Aaron Brackmann and Christian Hüttenberger, and topped off with another sparking performance by Shuhei Nakamura.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/be/4a/be4a9f180546e0155a862fd40a6b7bb10a8d66a5dc5de8b236003fe01ad9fe4a.jpg"><br><i>Ahh, sweet memories of Prague ...</i></td></tr></tbody></table>
 

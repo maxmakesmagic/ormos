@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration//mtg/images/daily/events/gpbei14/saturday_closing.jpg)
 
+<div class="drop-cap">
+
 The Chinese have a saying. "Shi Quan Shi Mei", meaning "to be perfect in every way, worthy of a score ten out of ten". This was exactly what we had today at Grand Prix Beijing, with exactly 1010 players, a record-setting high in Mainland China.
+
+</div>
 
 Three players exited Day One with perfection. Nam Sung-Wook from South Korea went undefeated with the very same deck that he won Grand Prix Melbourne with, a testament to his mastery with Mono Black Devotion.
 

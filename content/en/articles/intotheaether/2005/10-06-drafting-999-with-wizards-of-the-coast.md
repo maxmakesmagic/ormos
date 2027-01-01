@@ -622,7 +622,11 @@ render_recovery:
 
 ### Getting 0wned By R&D
 
+<div class="drop-cap">
+
 Have you had a chance yet to jump into an unsanctioned draft with Wizards of the Coast employees? I was online the other night and I got a message from Scott Larabee:
+
+</div>
 
 smlarabee: Hey, wanna draft?  
  IntoTheAether: Sure!

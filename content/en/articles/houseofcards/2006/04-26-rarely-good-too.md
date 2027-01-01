@@ -784,7 +784,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome back, folks! You may have noticed I've been out of sight for a while. It's been a whole week since my last column, and during that time many panicked readers sent me frantic messages, wondering where I was. It turns out that I'm only scheduled for one column a week, so you needn't have worried. Thanks for all the phone calls and the many lovely cards. The flowers were also a nice touch, if slightly disconcerting. Luckily for you (but more importantly, for me), rumours of my demise have been, like, blown way out of proportion. Now that I'm back, I think we ought to continue where we left off last week: having fun with *Guildpact's* lovelorn Rares. First up, Ghost Council of Orzhova. Rejoice, casual mages, because its mana cost is much too strict for tournament play. Two White *and* two Black? In a colour combination not known for its mana-fixing? Impossible to cast, I say. Besides, when I pay mana for something, it'd better win me the game. You'd have to sacrifice twenty creatures (or, I guess, attack five times) for Ghost Council to win the game! Might as well play Mortal Combat, I say.
+
+</div>
 
 Just kidding. Put the Council in a pile with Giant Solifuge and company, we have much smaller fish to fry. Like perch, or small-mouthed bass, or some of the other Guild leaders. Onward!
 

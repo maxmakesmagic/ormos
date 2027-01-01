@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/QF2_Herold_Osawa.jpg)*Jim Herold and Takuya Osawa declare a thumb war.*
 
+<div class="drop-cap">
+
 Welcome back to the Quarterfinals of Pro Tour - Geneva. The flavour of *Time Spiral* is all about creatures from the past slipping into the present through rifts in time, so it's kind of appropriate to see Jim Herold making a Pro Tour Top 8. Herold picked up some Grand Prix wins around the turn of the century but hasn't really been heard of since.
+
+</div>
 
 His opponent is a much more present threat. Takuya Osawa bashed his way to victory at [Pro Tour - Prague](/en/events/2006/ptpra06/osawas-wurms-flog-prague) last year and was in the running for Player of the Year for a while.
 

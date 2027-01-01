@@ -198,7 +198,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Certaines personnes pensent aux plans comme à des planètes – et dans certains cas, elles ont raison. Mirrodin est un plan sphérique autour duquel orbitent cinq ‘soleils’ de mana ; c’est un assez bon modèle d’un système solaire, à l’exception de son étrange géocentrisme (ou, peut-être, ferrocentrisme – un système d’objets de mana avec un morceau de métal en son centre).
+
+</div>
 
 D’un autre coté, je tends à penser que Lorwyn est (plus ou moins) plat. À ma connaissance, il n’y a rien de canon à cela – les romans ne le mentionnent pas, pas plus que le guide stylistique, et je n’ai pas parlé de ce sujet avec mes potes de l’équipe créatrice. Ce serait sans doute également une sphère. Mais j’imagine Lorwyn comme une vielle carte chiffonnée, déployée sur le noir d’encre des Éternités aveugles, avec des montagnes, des arbres, et un occasionnel et encombrant géant placés à divers endroits. C’est un extrait d’un livre de contes de fées, ouvert sur une table de néant. Tandis que le trajet du soleil forme un arc d’un horizon à l’autre, les habitants du plan comptent les heures de leur journée. Et lorsque l’étoile révérée se couche presque au bord de la surface de cuir de cette carte, quelque part au-delà des montagnes qui semblent encercler le plan, elle ralentit et s’arrête, puis revient en arrière. Pas de nuit – ce n’est que matins après matins. Et le soleil ne se montre jamais de l’autre coté de la carte ; toute l’action est au dessus. (Qui sait – peut-être que le plan est d’une forme à deux dimensions et *un seul coté*, une surface plane avec une torsion en trois dimensions à l’intérieur, tel un ruban de Möbius. Vous pouvez vous frayer un chemin sur Lorwyn droit dans une direction et finir là où vous avez commencé, tout en n’ayant marché que sur un seul coté du plan et sans que le plan ne soit sphérique. Est-ce qu’un soleil mobile *fonctionne* sur un tel plan ? Topologistes orbitoplanaires, si vous pouviez me venir en aide, merci.) Quoi qu’il en soit, le sujet est : plat. Lorwyn est comme un extrait de livre ouvert sur une table. 
 

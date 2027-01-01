@@ -87,7 +87,11 @@ render_recovery:
   - Fledgling Dragon
   occurrences: 157
 ---
+<div class="drop-cap">
+
 Antoine Ruel has something to prove. He had been listening to the pregame commentary of Mike Flores and Randy Buehler running him down for missing the Life From the Loam engine. Antoine took umbrage at the suggestion that he somehow missed the powerful card-drawing engine.
+
+</div>
 
 ![Mental Note](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Mental%20Note&options=)
 

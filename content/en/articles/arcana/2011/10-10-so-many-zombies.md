@@ -77,7 +77,11 @@ render_recovery:
   - Click here
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Here's the art description for [Army of the Damned](https://web.archive.org/web/20111010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Army+of+the+Damned).
+
+</div>
 
 > Color: Black spell
 > 

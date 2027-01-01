@@ -85,7 +85,11 @@ Classic ushered in new rules changes for Magic. Here are links that pertain to t
 *   [Portuguesse*Sixth Edition* Checklist](https://web.archive.org/web/20080812000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/PT6EList.html "Click to view 'Checklist'.")
 *   [Spanish*Sixth Edition* Checklist](https://web.archive.org/web/20080812000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/SP6EList.html "Click to view 'Checklist'.")
 
+<div class="drop-cap">
+
 M**agic: The Gathering**® players have something to look forward to with *Classic*™ (Sixth Edition). For the starter-level **Magic**® player ready to make the leap to advanced **Magic** play, the *Classic* two-player game is the logical next step. **Magic** players new to advanced play will enjoy access to cards from earlier expansions and exposure to a richer play environment, while expert players will find *Classic* a cost-effective way to play in sealed-deck tournaments.
+
+</div>
 
 *Classic* features 350 cards, including cards from these **Magic** expansions: *Visions, Mirage, Alliances, and Weatherlight*.
 

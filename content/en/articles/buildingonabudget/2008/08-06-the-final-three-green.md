@@ -292,7 +292,11 @@ render_recovery:
   - Call to the Grave
   occurrences: 360
 ---
+<div class="drop-cap">
+
 Hello everyone, and welcome back to Building on a Budget, the article dedicated to building decks that cost 30 tickets or less using **Magic Online** prices! If you tuned in last week, you'll know that this is one of my last three columns on this web site. In the meanwhile, the current series I'm working on involves taking 35 random budget rares (each of which costs .25 to .5 tickets) in a single color, adding in 25 lands, and seeing where the deck would take me from there. This week's color? Green!
+
+</div>
 
 Before we get started, I will say that this article is a little truncated due to two major factors, the first being that I just spent the entire last week at the U.S. National Championships for **Magic: The Gathering**, working the StarCityGames.com booth with Ken Adams and Wes Moss. The second? My wife Kate and I just celebrated our one-year anniversary yesterday (I love you Kate!), so I didn't have as much time as usual to work on this article. Do not fear! Next week's article will finish up the green evolution, and do the entire red evolution at one time—it'll be a supersized BoaB extravaganza!
 

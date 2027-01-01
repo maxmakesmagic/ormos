@@ -528,7 +528,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I know…I know. 
+
+</div>
 
 I said I was going to play in the [Two-Headed Giant Championships](/en/events/2006/champsmap06/2006-champs-two-headed-giant-limited-map) with Osyp Lebedowicz. I also know that of those two heads that mine would be the one that would be expected to follow through on that plan. As much as I would like to let you believe that Osyp was lying, I cannot. Osyp showed up and I just could not get myself moving on Saturday morning.
 

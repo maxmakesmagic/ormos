@@ -67,7 +67,11 @@ render_recovery:
   - Kor Aeronaut
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Karl Kopinski's Kor Aeronaut art from *Zendikar*. Enjoy.
+
+</div>
 
   
   

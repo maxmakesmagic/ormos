@@ -92,7 +92,11 @@ archive_source:
   sha256: c40950f34d22db87e6f7c002e59112f97c1845a0bfa59a6f96b3fa5bcc9dec8e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the first week of *Dragon's Maze* previews. Today we get to start talking about the third and final set of the *Return to Ravnica* block. There was a lot to pack in a tiny space, so today I'm going to walk you through some of the major challenges that faced the *Dragon's Maze* design team and then walk you through many of our solutions. Sound good? Then let's get started.
+
+</div>
 
 ### The *Maze* Runner (and Her Team)
 

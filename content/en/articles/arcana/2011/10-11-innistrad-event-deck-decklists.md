@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The *Innistrad* Event Decks will be on sale on October 28 at an MSRP of $24.99 each. So we thought you might be interested to know what was in them!
+
+</div>
 
 Event Decks let you enter the world of tournament play knowing you've got a powerful deck designed to let you be immediately competitive. Each Event Deck contains 60 powerful cards and a supplemental 15-card sideboard. Rest assured that each one of these weapons was handpicked to inflict pain upon any opponent who takes you on.
 

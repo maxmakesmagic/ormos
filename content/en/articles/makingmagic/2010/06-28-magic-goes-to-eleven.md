@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: c9b1d54b12d8ff9def5a8dd7256ec21a0f14a83586ac85d0c15ef0a85d7078a6
 ---
+<div class="drop-cap">
+
 Welcome to the first week (of two) of ***Magic** 2011* Previews. This week and next, I'll give you a little insight into how the latest core set was whipped into shape. And if you're extra nice, I might even throw in a preview card or two. Sound good? Well then, let's get going.
+
+</div>
 
 **Don't miss the end of today's column where I'll tell you about a job opportunity on the** Magic **Brand team.**
 

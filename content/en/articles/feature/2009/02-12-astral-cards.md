@@ -78,7 +78,11 @@ archive_source:
   sha256: 353e2b39f1d1c6ced32c385622d12a07fa314e11bbd69cb23826b882fe145dae
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Many years ago, there was a MicroProse game for **Magic: The Gathering**. That game involved wandering around the plane of Shandalar and playing **Magic** against a variety of NPCs.
+
+</div>
 
 The interesting thing about this game (well, *one* of the interesting things, and the specific interesting thing we're talking about today) is that it had its own set of cards created that only existed inside the game. They're not "real" **Magic** cards, but they have sort of a shadowy half-existence. To reflect this, their semi-expansion is named "Astral". Wanna see them?
 

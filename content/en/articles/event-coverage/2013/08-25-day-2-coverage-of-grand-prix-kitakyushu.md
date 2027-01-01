@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gpkit13/Day_1_Open.jpg)
 
+<div class="drop-cap">
+
 Nine rounds of battle have done their work, and 1183 hopefuls have been whittled down to just 161 Sunday competitors. Heading the pack are the five undefeateds: Taiji Urasawa, Tzu-Ching Kuo, Jun Young Park, Kouichi Kudou and Hiroaki Taniguchi. It's a wide-open field, as many big names failed to make the grade, and others like Yuuya Watanabe, Naoki Shimizu, Ken Yukuhiro and Shouta Yasooka will be fighting with their backs against he wall at 7-2.
+
+</div>
 
 Brian Kibler and his Gruul deck cast a long shadow over the Standard metagame. [Domri Rade](https://web.archive.org/web/20130825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domri+Rade) was a regular at the top tables. Still, his presence wasn't overwhelming. It looked like you could be competitive with whatever style of deck you prefered. That is, unless you liked to cast [Sphinx's Revelation](https://web.archive.org/web/20130825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation). Blue-based control decks seem to be on the outs. Or perhaps they're just laying low, waiting out their bad matchups and ready to conquer a more suitable Day 2 field. Six rounds tomorrow will give us our Top 8.
 
@@ -156,7 +160,11 @@ Again the Zombies did short work of Kuo leading Jun Young Park to become the las
 
  
 
+<div class="drop-cap">
+
 Coming into this event Brian Kibler's Gruul deck was the big bad wolf of the format. Netting Kibler with an undefeated Standard record at the World Championships, the Red-Green menace instantly became the deck to beat. For those players opting not to play Gruul, options were numerous. From recent **Magic Online** results to decks played at the World Championships and Grand Prix Warsaw, players had many choices.
+
+</div>
 
 Many players came up with completely new decks to attack this format. I caught up with two, Shouta Yasooka and Yuuta Takahashi, who brought inventive decks this weekend.
 
@@ -242,7 +250,11 @@ The remainder are a mix of Naya Midrange, Elves, White-Blue Humans, Monoblack Co
 
  
 
+<div class="drop-cap">
+
 Yuuya Watanabe and Tzu-Ching Kuo sat down for what seemed to be a regular occurrence. The pair are used to playing around the world together. This time, it was for high stakes. The winner would add another top eight to their mantle, making it either 20 for Yuuya or 10 for Tzu-Ching.
+
+</div>
 
 As Tzu-Ching started shuffling he turned to me and said, "This is a very bad matchup for me." I glanced at Yuuya as he gave a chuckle and nodded. Tzu-Ching was playing Bant Hexproof. A deck he liked against everything in Standard but what Yuuya was playing.
 

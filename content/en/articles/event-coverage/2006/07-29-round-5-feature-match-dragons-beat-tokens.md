@@ -43,7 +43,11 @@ archive_source:
   sha256: 9890394897bf50e8fb3455314996bb5e32c850f8a9f66c6fe08d874612f0c488
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Tom Harle won English Nationals back when it was just a qualifier event for UK Nationals. The best that he has done at the event since was a 2nd place finish back when Invasion and *Odyssey* block were legal. Now it looks like English Nationals is disappearing in the face of UK Nationals' return, and on 4-0, Tom was keen to secure the title that would last for quite a while. ![](https://i.ormos.uk/42/a2/42a27e51fc77daffb9c20eedc8cc1d72f056caefe6dcc8be984e2af915f81064.jpg)*Tom Harle, the biggest Hobbit in town*
+
+</div>
 
 On the other side of the table was Stefano Gattolin, an Italian by birth and World Cup Celebration, but a resident in England for a good few years now. 
 

@@ -67,7 +67,11 @@ render_recovery:
   - Trial/Error
   occurrences: 25
 ---
+<div class="drop-cap">
+
 The Japanese knew going into this match that Willy Edel's Zoo deck was going to be tough to handle. Shota Yasooka has played like a champ thus far in the tournament, but few decks have tested his control deck in such an aggressive fashion.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/7a/5c/7a5cd9bff60ffe925417f43f3f2d28557fa0784fb8037659b98cf9b11e944f38.jpg"></div><div><i>Despite the sour look, Edel was happy to roll over Yasooka in Game 1.</i></div></td></tr></tbody></table>
 

@@ -68,7 +68,11 @@ render_recovery:
   - Pyrite Spellbomb
   occurrences: 11
 ---
+<div class="drop-cap">
+
 While prior to the event there was a lot of talk of beatdown (particularly of the Boros variety) and murmurs of various control decks, be they 'tron-enabled Tooth and Nail or the 'not quite dead yet' Psychatog, one conspicuous area where a lot of Pros were quiet was on the subject of combo, beyond a few footnotes about Heartbeat Mind's Desire.
+
+</div>
 
 ![](https://i.ormos.uk/4c/f7/4cf7f2a6cfe5026d1937e32996b97dd8478411237409efba83a7de026189d2a0.jpg)
 

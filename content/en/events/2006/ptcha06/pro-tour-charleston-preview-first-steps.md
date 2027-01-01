@@ -61,7 +61,11 @@ render_recovery:
   - Lightning Helix
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Team Pro Tours have always gotten something of a bum rap with people often dismissing career stats in regard to trios: *“Sure he has a Top 8 but that was teams… that doesn't count.”*
+
+</div>
 
 I don't see why this would be the case. Look at every single team that has ever won a Team Pro Tour and you will find some of the best players ever to play the game. In fact, you'll barely find a player who has not met the minimum career stats for Hall of Fame eligibility. 
 

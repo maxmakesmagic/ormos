@@ -77,7 +77,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Wondering where the nearest *Morningtide* Prerelease is? Wonder no longer! With the new (and improved!) event locator, you can find out from the comfort of your computer!
+
+</div>
 
 Just use the following form to enter your address and search for stores and events immediately!
 

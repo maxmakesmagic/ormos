@@ -154,7 +154,11 @@ render_recovery:
   - get a look at the card in its full glory
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I ran into a couple of other columnists by the **DailyMTG.com** water cooler last week at an office we all just rent for access to a water cooler so we can gossip about **Magic**, and I was hoping to obliquely compare notes on our various preview cards. [Steve Sadin](https://web.archive.org/web/20130706223423/https://www.wizards.com/Magic/Magazine/Archive.aspx?author=Steve%20Sadin) was not much for chatter as he was distractedly trying to recall the stats on Skittering Skirge and Steel Golem and ticking off a litany of manlands. [Jacob Van Lunen](https://web.archive.org/web/20130630091730/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Jacob%20Van%20Lunen) had a maniacal look in his eyes and was whispering things into the ear of a well-worn and meaningfully underlined Pili-Pala. I have seen that look before and I knew well enough to leave him to his own fiendish devices.
+
+</div>
 
 Fortunately, [Mike Flores](https://web.archive.org/web/20130625073953/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Mike%20Flores) was there and he seemed more than up for a conversation. He was practically jumping up and down, which is pretty much par for the course come spoiler season. Let's face it, Mike has gotten the lion's share of the tournament-defining cards—from Isamaru, Hound of Konda to Lotus Cobra to Knight of the Reliquary—and the list goes on and on.
 

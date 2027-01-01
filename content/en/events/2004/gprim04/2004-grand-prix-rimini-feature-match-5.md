@@ -61,9 +61,15 @@ render_recovery:
   - Mindslaver
   occurrences: 5
 ---
-![](https://i.ormos.uk/4d/50/4d50b7b9336614ee2c696b942b89de4a973b254d01b4f39b297f1e3036d9d73b.jpg) Luca is playing red green while Florian runs mono green Tooth and Nail.  
+![](https://i.ormos.uk/4d/50/4d50b7b9336614ee2c696b942b89de4a973b254d01b4f39b297f1e3036d9d73b.jpg)
+
+<div class="drop-cap">
+
+Luca is playing red green while Florian runs mono green Tooth and Nail.\
  Luca wins the dice roll and elects to play but it is only a small advantage.  
  Indeed, not only does he have to take a mulligan, he also misses land drops on turn three and four.
+
+</div>
 
 Then, not only does Gasparac takes the mana advantage, but also the card advantage, as Luca has to play magma jet on Solemn Simulacrum to try and get a third land, and two turns later, despite he got a third land and played molten rain (on cloud post), one more simulacrum hit the table, only to be killed again, not by the croatian's justice, but by its owner oxidising him in response.  
  Two Reap and sow with entwine in a row get Luca out of red, and tooth and nail (witness and colossus) closed the game on next turn. 

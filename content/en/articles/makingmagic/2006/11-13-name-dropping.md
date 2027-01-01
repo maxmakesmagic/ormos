@@ -206,7 +206,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to Legends of *Time Spiral* Week! This week we're going to be taking a look at some of the memorable characters from the past who ended up as legendary creatures in *Time Spiral*. For my part, I'm going to tell you the story from the very beginning. How did *Time Spiral* come to use famous but as-yet unprinted legends from **Magic**'s past? And how did we choose some of the characters we did? Plus, what about the characters that we thought about doing but that didn't make the cut? All this and more if you keep on reading.
+
+</div>
 
 ### People Who Need People
 

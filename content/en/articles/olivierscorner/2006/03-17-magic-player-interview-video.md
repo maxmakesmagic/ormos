@@ -69,7 +69,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello there! 
+
+</div>
 
 As mentioned before, this page is dedicated to you, players of all horizons. 
 

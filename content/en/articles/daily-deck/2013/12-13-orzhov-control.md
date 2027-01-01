@@ -106,7 +106,11 @@ render_recovery:
   - Wear // Tear
   occurrences: 37
 ---
+<div class="drop-cap">
+
 Mono-Black Control (dubbed Excalibur by Paul Rietzl) took down [Grand Prix Albuquerque](/en/events/2013/gpabq13/owen-runs-it-back) in the hands of Owen Turtenwald, with Paul Rietzl, Joseph Nix, and Todd Anderson also making [Top 8](/en/events/2013/gpabq13/owen-runs-it-back#0), but it failed to repeat its performance at [Grand Prix Vienna](/en/events/2013/gpvie13/staciwa-wins-grand-prix-vienna). Instead, Andreas Ganz made [Top 16](/en/events/2013/gpvie13/staciwa-wins-grand-prix-vienna#2) with an interesting take on Mono-Black, now with less mono and more white cards. 
+
+</div>
 
  ![Blood Baron of Vizkopa](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Blood%20Baron%20of%20Vizkopa&options=) 
 

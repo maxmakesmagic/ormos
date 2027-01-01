@@ -88,7 +88,11 @@ render_recovery:
 ---
 [![Corpse_Connoisseur](https://i.ormos.uk/7d/5b/7d5b8e261df4d881e48fb17ec876f6cfa508ee8ac50b74bc6fa32f64986e9f03.jpg)](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Corpse%2BConnoisseur)
 
+<div class="drop-cap">
+
 I'm feeling much better than [last week](/en/articles/seriousfun/2008/10-14-deck-building-daze) (thanks to everybody who wrote in wishing me well!), and I'm ready to actually *play* some **Magic**. It's rather nice not to feel like a shambling zombie, even if it would have been entirely appropriate for Grixis Week.
+
+</div>
 
 Grixis is—let me put this bluntly—kind of a nasty place. It's got blue, black, and red mana, but no white or green mana to speak of. Without white to impose rules and green to make things flourish, Grixis is a place of unchecked death and decay. Lich-kings rule over crumbling necropolises, zombies and skeletons roam a landscape that is actually—skip the rest of this sentence if you're reading this right before lunch—*made of rotting flesh*. The few living humans have to skulk in the shadows just to keep from having their life energy harvested by some undead necromancer.
 

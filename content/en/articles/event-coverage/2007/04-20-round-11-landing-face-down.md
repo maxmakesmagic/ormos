@@ -43,7 +43,11 @@ archive_source:
   sha256: 8fff7ad59a05143ae7e90f5cdc1124ad897e28d26b1e6dd5eb91b50f30dfc554
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Akira Asahara is a legend in Japan, but his success on the Pro Tour has never really matched his success in his country. In fact, recently he's been taking time off from the game, but he found a Pro Tour at home too inviting to resist. It's a good thing he did, since once again he's in contention for filthy lucre and phat lewt. Yo. His opponent this round is Andre Coimbra, road warrior, goof ball, and professional **Magic** player. Andre and his Blink Riders deck generated a great deal of excitement yesterday, and it's nice to see the Portugueser still doing well with his original creation.
+
+</div>
 
 ![](https://i.ormos.uk/1f/02/1f02a44d8a77e65e689f48aa98d1d401faeef8f25e5c030be19c9d4f436e7f8e.jpg)*Akira Asahara, revered Japanese deckbuilder*
 

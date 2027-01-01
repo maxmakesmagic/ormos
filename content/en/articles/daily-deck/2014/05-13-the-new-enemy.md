@@ -106,7 +106,11 @@ render_recovery:
   - Pharika's Cure
   occurrences: 29
 ---
+<div class="drop-cap">
+
 Ladies and Gentlemen, you have a new deck to beat. Black Devotion decks have been at the top of the Standard pecking order for quite some time. Due to the power of [Temples](https://web.archive.org/web/20140513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&format=+[%22Theros+Block%22]&type=+[%22Land%22]&name=+[Temple]), both white and red have seen success as splashes in Black Devotion. With *Journey into Nyx*, Temple of Malady opens up the option of splashing green. Andrew Tenjum recently won the [StarCityGames Open in Cincinnati](http://www.starcitygames.com/events/030514_cincinnati.html) with a Black Devotion deck with a light splash of green. 
+
+</div>
 
  ![Gray Merchant of Asphodel](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Gray%20Merchant%20of%20Asphodel&options=) 
 

@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 I don't know anything about Type 1.
+
+</div>
 
 I mean I understand the basics. You can play with every set and expansion since Alpha (barring *Portal* and *Unglued*). There is an extensive banned and restricted list. And the games don't last very long.
 

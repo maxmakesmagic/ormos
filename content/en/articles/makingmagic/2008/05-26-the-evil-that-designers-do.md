@@ -203,7 +203,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Hello. "Evil" Mark here. Yes, I’m back. It appears that the powers that be (a.k.a. Scott Johns and Kelly Digges) thought it would be just the most wonderful idea to reflect the duality of the *Lorwyn* / *Shadowmoor* blocks by having an Evil Twin Week. Idiots! You don’t invite evil twins in. Much like vampires, it never ends well. We’re evil. It’s in our name. Why don’t people get this?
+
+</div>
 
 Anyway, next week is Evil Twin Week. Why am I here now? For starters, evil twins don’t exactly follow rules. Also, Monday of next week is Memorial Day (an "American holiday" as Mark always patronizingly calls it every time he mentions it) so there’s no new Making Magic column. They just repeat this week’s. Not only are evil twins evil, we’re also smart. You try and cut us out, and we find a way in regardless. 
 

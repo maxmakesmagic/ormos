@@ -84,7 +84,11 @@ render_recovery:
   - Kiku's Shadow
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Legendary assassin **Kiku, Night's Flower** uses magic instead of messy knives to kill, mystically animating her mark's shadow and forcing it to do the dirty work. She leaves a flower as a calling card; note how she seems to be dropping one on the viewer in her art (meaning the perspective is that of one who's being slain by her):
+
+</div>
 
  ![Kiku, Night's Flower art by Jim Murray](https://i.ormos.uk/00/a9/00a9c82b896816f04acba63295778cdaf73498e4b7604bfd82cfa2959e72fdfa.jpg) 
 

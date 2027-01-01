@@ -60,7 +60,11 @@ archive_source:
   sha256: ba197c2df5d68bce4eeac629a92c21a864c0a941331b43f6883b73f841c57d3e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Is your brain buzzing with new deckbuilding ideas as *Innistrad* approaches? The [Prerelease](https://web.archive.org/web/20110915000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prerelease-facts) is only a week away, so while you're counting the days (and keeping that dark fog from creeping under your door), check out the [*Innistrad* Card Image Gallery](https://web.archive.org/web/20110915000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/innistrad/cig) for the latest info!
+
+</div>
 
 *   **Standard on Magic Online**
 

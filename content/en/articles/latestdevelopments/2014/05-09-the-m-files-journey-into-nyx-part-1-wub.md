@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/b5/69/b56930fc690389f4a31ddc6cc2f9f6adab6bb27f573708aea3383f83e7fa39fc.jpg)
 
+<div class="drop-cap">
+
 It's time once again to return to the Multiverse! Frequent readers of this column will know that Multiverse is our internal database used to track **Magic** cards already printed, early in design, and everything in between. One of the duties of being a designer or developer is making occasional passes on the cards in Multiverse and leaving comments. Looking back on the file a year later provides insights to the design and development processes, and a few laughs. You'll find both here.
+
+</div>
 
 *Journey into Nyx* had a lot of great comments in Multiverse, so I am going to actually break this up into two articles to make sure I can get more of them in.
 

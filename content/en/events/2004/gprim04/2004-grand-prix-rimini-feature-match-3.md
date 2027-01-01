@@ -78,7 +78,13 @@ render_recovery:
   - Annul
   occurrences: 31
 ---
-![](https://i.ormos.uk/35/29/352925001d83dea5ec68091608f1e80404e54cabe0641d5b8a04174ba46dadd8.jpg) Both of these players ran the tables yesterday to leave themselves clear at the top of the standings with 9-0 records. While neither is well known, today should give them a very good chance of making a name for themselves. Rampini is running Affinity while Ottati has blue-green control.
+![](https://i.ormos.uk/35/29/352925001d83dea5ec68091608f1e80404e54cabe0641d5b8a04174ba46dadd8.jpg)
+
+<div class="drop-cap">
+
+Both of these players ran the tables yesterday to leave themselves clear at the top of the standings with 9-0 records. While neither is well known, today should give them a very good chance of making a name for themselves. Rampini is running Affinity while Ottati has blue-green control.
+
+</div>
 
 Rampini didn't get off to a good start in the morning as he mulliganed down to five going first. Ottati went straight for the throat with an Oxidize on Rampini's opening land. Rampini's five cards had fortunately contained a lot of land and he was able to recover with two Seat of the Synod. A Myr Retriever was Condescended but Rampini was able to resolve first an AEther Vial and then a Ravager to go with his first turn Worker.
 

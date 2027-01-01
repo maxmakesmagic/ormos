@@ -83,7 +83,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Mark Tedin's **Phyrexian Colossus** from *Urza's Saga*. Enjoy.
+
+</div>
 
   
   

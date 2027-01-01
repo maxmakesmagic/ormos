@@ -106,7 +106,11 @@ render_recovery:
   - Sever the Bloodline
   occurrences: 44
 ---
+<div class="drop-cap">
+
 Yesterday, [I looked at](/en/articles/daily-deck/2013/01-24-kill-it-with-fire) one of the few decks in Standard that's always the aggressor. Even after sideboarding, it had no way to slow a game down and take control—just more aggressive creatures and ways to push them through. Today, I'm going to look at the other end of the spectrum: a control players' control deck. This is for the **Magic** player who doesn't really have anywhere else to be and is looking to play as much match per round as possible. 
+
+</div>
 
  ![Nephalia Drownyard](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Nephalia%20Drownyard&options=) 
 

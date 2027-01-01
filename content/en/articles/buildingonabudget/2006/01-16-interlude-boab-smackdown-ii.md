@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Oh yeah, baby. It's time. Amidst *Guildpact* fever, I have one more piece of business to mentally wrap up 2005 (yes, I understand that we're almost a month into 2006 at this point), and many of you correctly guessed what it is based on last week's poll...
+
+</div>
 
 <table><thead><tr><td colspan="3"><b>Which recent BOAB deck is your favorite?</b></td>&#10;		</tr></thead><tbody><tr><td>Muted Footsteps (v.1.5)</td>&#10;			<td>839</td>&#10;			<td>33.1%</td>&#10;		</tr><tr><td>Thief of Time (v.2.3)</td>&#10;			<td>663</td>&#10;			<td>26.2%</td>&#10;		</tr><tr><td>Empire Maker (v.1.6)</td>&#10;			<td>531</td>&#10;			<td>20.9%</td>&#10;		</tr><tr><td>Dead World (v.1.6)</td>&#10;			<td>306</td>&#10;			<td>12.1%</td>&#10;		</tr><tr><td>Soul Train (v.1.6)</td>&#10;			<td>196</td>&#10;			<td>7.7%</td>&#10;		</tr><tr><td><b>Total</b></td>&#10;			<td><b>2535</b></td>&#10;			<td><b>100.0%</b></td>&#10;		</tr></tbody></table>
 

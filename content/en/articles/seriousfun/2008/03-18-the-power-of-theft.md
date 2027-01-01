@@ -808,7 +808,11 @@ render_recovery:
 *I enjoy stealing. It's just as simple as that."*  
 *–Jane's Addiction*
 
+<div class="drop-cap">
+
 A while back, I [discussed](/en/articles/seriousfun/2007/08-28-the-power-of-the-dark-side) the strength of the Mono-Black archetype in multiplayer, whose surfeit of removal and lifegain made it darn near impossible to win with creatures. And today, it's time to discuss another of the heavy-hitting archetypes of multiplayer—a deck that *also* makes it hard to win with creatures: 
+
+</div>
 
 Big Stealy. 
 

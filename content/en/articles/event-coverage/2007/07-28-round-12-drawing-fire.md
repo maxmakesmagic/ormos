@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ## Pat Chapin vs. Kyle Sanchez
 
+<div class="drop-cap">
+
 Patrick Chapin is a man who knows his way around a control deck. Between his ingenious designs and tight plays, he can be considered the American Wafo-Tapa before Wafo-Tapa was Wafo-Tapa… if that makes any sense at all. He's piloting an interesting blue-black [Mystical Teachings](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings) deck that splashes green for [Tarmogoyf](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) and white for [Beacon of Immortality](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+of+Immortality).
+
+</div>
 
 ![](https://i.ormos.uk/37/17/3717cb4bb0d2950c8d06276c6581af7f048d67f4de23a03a5e8f69b1c0e50747.jpg)*Kyle Sanchez likes to maintain a relaxed demeanor when playing Magic-and most other times, as far as we can tell.*
 

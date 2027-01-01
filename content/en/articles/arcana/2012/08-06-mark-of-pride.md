@@ -79,7 +79,11 @@ archive_source:
   sha256: d1e4380e8c454909d01c42e324f31ac96231a8734922f009361852b142147db9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here are two related cards in ***Magic** 2013*.
+
+</div>
 
 <table><tbody><tr><td><div><div><img alt="Healer of the Pride" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Healer+of+the+Pride"></div></div></td><td><div><div><img alt="Ajani, Caller of the Pride" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ajani%2C+Caller+of+the+Pride"></div></div></td></tr></tbody></table>
 

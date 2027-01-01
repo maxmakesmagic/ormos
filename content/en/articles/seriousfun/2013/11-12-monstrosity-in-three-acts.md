@@ -93,7 +93,11 @@ render_recovery:
   - Griselbrand
   occurrences: 50
 ---
+<div class="drop-cap">
+
 This week, there are three fairly separate things I want to talk about. If only there was something that could tie all three things together...
+
+</div>
 
   
 

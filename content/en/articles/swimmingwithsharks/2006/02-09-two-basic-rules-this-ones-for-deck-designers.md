@@ -606,7 +606,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Designing a deck is easy; everyone has got ideas. Designing a deck that can actually compete against the first tier of a Constructed metagame is one of the hardest things a player, a thinker, can attempt in the game of **Magic: The Gathering**. If you are interested in executing on the latter, this article will give you two small tips that can make big differences in how your ideas perform.
+
+</div>
 
 Some players specialize in pushing forward proactive agendas and finding the most synergistic combinations of cards. I like to look at the inefficiencies in the existing decks and use my knowledge of old formats to figure out how I can prey on the designs that other competitors think are the best choices. Now when you play the most powerful, oftentimes the most *obvious* strategies, you are rarely bound by the rules that I am going to outline below. Your mana is often borrowed, or better yet, one color. You play the most powerful card drawing spells, or the most aggressive, automatic, creatures and enhancement spells. It's much harder to go your own way, where even when your path is illuminated by the light cast by old masters, the road is often rocky.
 

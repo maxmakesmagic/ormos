@@ -98,7 +98,11 @@ render_recovery:
   - Volcanic Strength
   occurrences: 29
 ---
+<div class="drop-cap">
+
 I write all the decks for each week during the previous week. Right now, I'm on a plane on my way to [Pro Tour Gatecrash](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour) in Montreal.
+
+</div>
 
 Among the most powerful cards in *Gatecrash* is Burning-Tree Emissary. It has played a powerful supporting role in a variety of strategies. Inspired by [smh's deck that went 4–0 in a Daily Event](https://web.archive.org/web/20130521062342/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/4991820), we built and tested our own updated version of Naya Super-Fast Humans, largely adapted by Zvi Mowshowitz. 
 

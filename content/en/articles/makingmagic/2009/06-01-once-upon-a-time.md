@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/8d/42/8d425265bdd5eb085d6ae96050fe377e8c706ee710e780ce8ee70ae5da4deaa6.jpg)
 
+<div class="drop-cap">
+
 This is Origins Story Week, where we're going back to the beginning of **Magic**. Originally, I was going to dedicate my article to the story of how **Magic** came to be, but this week's [feature article](/en/articles/feature/2009/05-25-magic-in-the-air) covers most of that material. So if you don't know how **Magic** came to be, please check it out. After some thought, I decided to turn this into a more personal column and tell the story of how I came to discover **Magic**. A lot of people think I've been with the game from its beginning, but I have not. I started just like all of you as a gamer who stumbled upon what would become my favorite game ever.
+
+</div>
 
 ### The First Buzz
 

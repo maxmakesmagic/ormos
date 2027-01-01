@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/0d/42/0d42aeda782ee90d7a54051dca5a48657d6afffed8428bc589ef33391e94bb64.png)
 
+<div class="drop-cap">
+
 Vans Warped Tour and **Magic** are teaming up again this year! We're proud to be a sponsor for the 2013 Tour! We're teaming up with the band [Man Overboard](http://www.defendpoppunk.com/) this year. Also be sure to watch the Twitter hashtag [#mtgwarped](https://twitter.com/search?q=%23mtgwarped) again!
+
+</div>
 
 You can stop by the **Magic: The Gathering** tent throughout the tour for a chance to challenge Man Overboard to games of **Magic** as well as try out ***Magic** 2014—Duels of the Planeswalkers* on the iPad.
 

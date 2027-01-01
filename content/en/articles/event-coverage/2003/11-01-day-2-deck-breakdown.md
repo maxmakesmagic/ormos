@@ -43,7 +43,11 @@ archive_source:
   sha256: 12b74a61c62e98f2672a96e0ce1374c8d72ed9d3fe28772a3e458fa9b4464bdc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Though we have all the decklists at our fingertips, it's always helpful to take a broader view of things. To this end, our scientists, hungry for raw data like it was so many Halloween "fun size" chocolate bars, have torn into the Day 2 field and extracted the usual counts and descriptors. The numbers tell a tale of fast decks and the men that drive them.
+
+</div>
 
 **Gob-vantage: 27**
 

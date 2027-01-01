@@ -76,7 +76,11 @@ archive_source:
   sha256: e6a0b3e83ecec1191a14eec5e8f43cb544e19037df86f357ddfbf32730065b3c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 One of the really fun things about working on a game with such a deep and diverse history as **Magic** is diving into the lore. Some of us are more into this than others (\*cough\* Vorthos! \*cough\*), and some are so into it that we are asked to submit suggestions for flavor text, which actually gets printed! Like this one:
+
+</div>
 
  ![Divination](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Divination&options=)
 

@@ -70,7 +70,11 @@ render_recovery: []
 ---
 *We're taking a two-week holiday break and will be back with new stuff on Monday, January 2, 2012. Until then, please enjoy our favorite Arcanas of 2011. This article originally ran April 12, 2011.* 
 
+<div class="drop-cap">
+
 We're getting very close to the release of *New Phyrexia*. Would you like to see a gallery of art from the set? If not, you may have come to the wrong place. If so, though, good news!
+
+</div>
 
   
 

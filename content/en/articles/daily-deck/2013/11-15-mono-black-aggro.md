@@ -99,7 +99,11 @@ render_recovery:
   - Nightveil Specter
   occurrences: 32
 ---
+<div class="drop-cap">
+
 Apparently it's monocolor aggro week in Standard, but we might as well close out the week [the way we started it](/en/articles/daily-deck/2013/11-11-heroic-red). With that in mind, today I'm taking a look at Owen Turtenwald's Mono-Black Aggro deck, which he wrote about [at ChannelFireball](http://www.channelfireball.com/articles/owens-a-win-standard-black/). Owen is always one to build focused aggro decks in order to attack the format (both literally and figuratively), so it's always interesting seeing what he comes up with. 
+
+</div>
 
  ![Thrill-Kill Assassin](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Thrill-Kill%20Assassin&options=) 
 

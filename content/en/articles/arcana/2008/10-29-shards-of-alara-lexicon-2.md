@@ -60,7 +60,11 @@ archive_source:
   sha256: dc2fa5bdb3019dce07a8eb2b7113e875701777e81d041f875c09df313f9b247b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the *Shards of Alara* edition of the Lexicon, in which we explore the meanings of some of the more obscure words we use in the names of those cards. While many offbeat names in **Magic** (like "[Woolly Thoctar](https://web.archive.org/web/20081029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Woolly%2BThoctar)") are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration.
+
+</div>
 
 ![Topan Ascetic](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Topan+Ascetic)
 

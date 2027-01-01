@@ -812,7 +812,11 @@ render_recovery:
   - Nuisance Engine
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The early weeks after a set's release has traditionally become a time when I get to focus on those new cards I feel are truly spectacular for group games. This time around is no exception.
+
+</div>
 
 To understand how I rate multiplayer cards, you'll need to recall my “animal elements” – yes, I mention those a lot; but they work as a nice shorthand and I'm not going to stop anytime soon! For quick reference, **rattlesnake** for the aspect of a card that warns off or deflects attention, **gorilla** for that part of a card that smashes, **spider** for when you're looking to bait and trap someone into card advantage, **pigeon** for those times when more people equals more fun, **plankton** for serving as food and thrills for everyone, and **cockroach** for repeatable and/or persistent effects. I rate on a scale of 0 to 8, and I even release overall scores in my annual Multiplayer Card Hall of Fame (next one comes up this autumn, shortly after the next big expansion's release). It's a lot of fun for me to do, and readers seem to go along amiably enough.
 

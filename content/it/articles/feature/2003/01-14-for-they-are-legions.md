@@ -172,7 +172,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Phage e Akroma si stanno preparando alla guerra totale e ciò significa ottime cose per i giocatori di **Magic** che amano le loro creature. Il set *Legioni*stesso è un grande esercito composto da Soldati (e Elfi e Goblin e Maghi) pronti a lottare per la propria causa. Ma ci sono molte cose che accadono nell’ombra, cose che il romanzo può non rivelare, perché gli eventi che stanno sconvolgendo Otaria sono complessi e misteriosi. Questo è il motivo per cui sono qui: per guidarvi attraverso gli eventi di *Legioni* e rivelare qualche dettaglio su ciò che succede nelle carte che giocherete entro poche settimane.
+
+</div>
 
 <table><tbody><tr><td><img alt="Akroma's Devoted by Dave Dorman" src="https://i.ormos.uk/87/c2/87c245266289be7702a85a6a652b3f7f4dd2e0602d717d1abd1832face82c09c.jpg"><br><i>In Legions, all the tribes undergo disturbing changes, including the Clerics shown in the card Akroma's Devoted.</i></td>&#10;</tr>&#10;</tbody></table>
 

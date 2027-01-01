@@ -160,7 +160,11 @@ render_recovery:
   - Ventifact Bottle
   occurrences: 236
 ---
+<div class="drop-cap">
+
 Let me show something most us have never seen in person. 
+
+</div>
 
   
 

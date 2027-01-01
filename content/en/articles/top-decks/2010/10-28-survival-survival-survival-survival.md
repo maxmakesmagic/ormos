@@ -166,7 +166,11 @@ render_recovery:
   - Seachrome Coast
   occurrences: 274
 ---
+<div class="drop-cap">
+
 A few months ago I got to [preview](/en/articles/top-decks/2010/07-01-survival) a little two-drop by the name of Fauna Shaman, a bang-up creature quite reminiscent of a little two-mana enchantment by the name of Survival of the Fittest; I called the preview article "Survival" for obvious reasons. Well this article is *four times* that article's, you know ... title.
+
+</div>
 
 ![](https://i.ormos.uk/48/5e/485ee0b14f133814f2cf52169303443da4100b6ab25702021c2896b2c3188a32.jpg)
 

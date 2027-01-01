@@ -82,7 +82,13 @@ render_recovery:
 ---
 ### Game 1
 
-![](https://i.ormos.uk/f2/d1/f2d165176102b73f496d34034b845c3dae3efbe3784c1322a9f685fe595b07f1.jpg) Haim won the toss and opened the game with a turn three Spikeshot Goblin. All Jeudon could put across that was a Yotian Soldier. Vulshok Battlegear on Haim's side made that Spikeshot Goblin look rather nasty, but Jeudon had a Creeping Mold for it. Lodestone Myr was Haim's next threat, even though he didn't have any artifacts to use with it yet. Jeudon's Electrostatic Bolt finished off the Spikeshot Goblin and Viridian Shaman destroyed the Lodestone Myr, switching the tempo back to Jeudon. Yotian Soldier and Copper Myr were Haim's reply, but Jeudon next play made sure they weren't holding the fort - a Vulshok Battlegear of his own. He equipped the Shaman and beat down on Haim.
+![](https://i.ormos.uk/f2/d1/f2d165176102b73f496d34034b845c3dae3efbe3784c1322a9f685fe595b07f1.jpg)
+
+<div class="drop-cap">
+
+Haim won the toss and opened the game with a turn three Spikeshot Goblin. All Jeudon could put across that was a Yotian Soldier. Vulshok Battlegear on Haim's side made that Spikeshot Goblin look rather nasty, but Jeudon had a Creeping Mold for it. Lodestone Myr was Haim's next threat, even though he didn't have any artifacts to use with it yet. Jeudon's Electrostatic Bolt finished off the Spikeshot Goblin and Viridian Shaman destroyed the Lodestone Myr, switching the tempo back to Jeudon. Yotian Soldier and Copper Myr were Haim's reply, but Jeudon next play made sure they weren't holding the fort - a Vulshok Battlegear of his own. He equipped the Shaman and beat down on Haim.
+
+</div>
 
 ![](https://i.ormos.uk/c0/68/c06825f1096d8d3f4a9ac3826e045225e2d67ae7c9c381131b0e5aa36e61f117.jpg)
 

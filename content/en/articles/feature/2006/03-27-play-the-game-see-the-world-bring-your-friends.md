@@ -409,7 +409,11 @@ render_recovery:
 
 ### Introduction to the Format
 
+<div class="drop-cap">
+
 This past weekend marked the beginning of the first Team Constructed season… *ever.*
+
+</div>
 
 If you've never heard of Team Constructed, you are not alone; like I just said, it's untested waters for tournament play. Briefly, the format works like “regular” Standard, but instead of bringing one deck, played by one player, rounds are three-on-three battles between *teams* of Planeswalking Wizards. Instead of fighting it out by yourself, you bring two friends and try to beat up not just one guy, but his whole posse, every round.
 

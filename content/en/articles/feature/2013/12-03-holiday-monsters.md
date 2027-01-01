@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's an (almost) Christmas miracle! I couldn't help but laugh when seeing this very red and green deck, especially once I saw the name of the pilot. Seriously, I'm not making this up! I'm not one to turn down a gift, and the deck did look pretty sweet. It's got a ton of one-ofs, some helper Elves, and more beasts (literal and figurative) than you can shake a stick at.
+
+</div>
 
 ![Xenagos, the Reveler](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Xenagos%2C+the+Reveler)
 

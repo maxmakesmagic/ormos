@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab. It's just another week drifting through the infinity of Magical deck creations. Churning these lists out is, if anything, like an arduous exploration through these fields of cards, searching for the proper fitting piece of cardboard. Depending on my level of inspiration, the deck meshes either perfectly or a tad imperfectly. During these weeks where I'm waiting with bated breath for *Innistrad* to blow my mind, my focus level ebbs and flows like a schizophrenic river.
+
+</div>
 
 Sometimes, like these non-theme weeks, the deckbuilding muse tends to show up fashionably late. It's like I'm taking her out to dinner, but she always stands me up. I'm definitely used to such behavior by now, but I always go and sit alone anyway. This time, though, she invited me to her own little dinner party. Other guests included three legendary creatures from ***Magic: The Gathering** Commander* which I haven't made use of yet: [Vish Kal, Blood Arbiter](https://web.archive.org/web/20110811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vish+Kal%2C+Blood+Arbiter); [Nin, the Pain Artist](https://web.archive.org/web/20110811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nin%2C+the+Pain+Artist); and [Kaalia of the Vast](https://web.archive.org/web/20110811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaalia+of+the+Vast).
 

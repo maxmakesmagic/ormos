@@ -68,7 +68,11 @@ render_recovery:
   - Gideon Jura
   occurrences: 4
 ---
+<div class="drop-cap">
+
 This week's two desktop wallpapers feature Chippy's Sarkhan the Mad and Aleksi Briclot's Gideon Jura planeswalker artwork from *Rise of the Eldrazi*. Enjoy.
+
+</div>
 
   
 

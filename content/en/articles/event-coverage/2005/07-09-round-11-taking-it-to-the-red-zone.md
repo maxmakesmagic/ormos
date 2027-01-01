@@ -43,7 +43,11 @@ archive_source:
   sha256: 08a909067c30bf6f240c374d148b9ff3785f7461c09bd88f7a0b68a355e2485a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Geoffrey Siron has burst onto the scene recently with a Top 8 at Pro Tour-Columbus and an appearance in the team finals at the World Championships as a member of the Belgian National Team. He's currently 9-1 and would be on top of the standings if it weren't for the undefeated status of his opponent, Arnost Zidek. Zidek is a relative newcomer who put in a lot of preparation for this event on **Magic Online**. Before the match, his wife leaned over from the railing and gave him a kiss for good luck.
+
+</div>
 
 There was some discussion of her coming down into the feature match area, which prompted the following conversation:
 

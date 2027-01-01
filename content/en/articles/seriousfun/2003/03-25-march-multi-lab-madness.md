@@ -2073,7 +2073,11 @@ render_recovery:
 
 ![Multi-Lab](https://i.ormos.uk/fa/75/fa75c03f23ba1d0dbe09246affbc4fd646c6c07222ef2989d507d279b97a5c8e.jpg)
 
+<div class="drop-cap">
+
 Welcome to our monthly installment of Multi-Lab! This is a service for multiplayer decks that readers send in to me. The ones I can help follow fairly specific guidelines, which you can read about in past articles. Before sending in your own request, please make sure your deck is right for Multi-Lab. A request that starts "I know you don't do tournament decks, but..." is stealing time away from those readers who take this seriously. You're still a special guy (or gal), but I simply don't have the time to help you out.
+
+</div>
 
 For those of you readers who have sent in multiplayer requests, thank you so much! As of this writing, I have finished responding to all requests from the first week. (This was the heaviest week, and puts me about two-thirds of the way through all requests. I'll be catching up to the rest within the next month, I expect.) If you wrote to me *by February 18* and have not received *any* response, please resend your request and accept my apologies for somehow missing it. Please, if you wrote to me *after* February 18, do *not* check in with me. It just slows me down and makes me accidentally find and delete your original email. (No, I wouldn't do that last bit! But it does slow me down.) I will get to you. My readers over the years know this: when I say I respond, I mean it.
 

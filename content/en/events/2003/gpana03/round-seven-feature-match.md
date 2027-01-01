@@ -448,7 +448,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/d3/6d/d36d6e961fa365dd507aebdd98a3657df914045f29b7c10a3d279f2ebb0c2917.jpg)
 
+<div class="drop-cap">
+
 Michael Pustilnik has been traveling a lot of late. He was just at Grand Prix: Munich where he just missed making Day Two in a grueling round nine feature match. Mike is qualified for Pro Tour Amsterdam but will fall off the train before it pulls into the Kobe station unless he picks up an invitation here or five Pro Tour points between now and then. Mike was playing with a variant of the deck he last used to win a Grand Prix-The Rock.
+
+</div>
 
 Eugene is debatably the most highly regarded member of CMU/TOGIT-easily a two way debate this weekend between him an Osyp with Mike Turian and Gary Wise absent. He has done well at his last few Pro Tours and the man known as Eubroken was playing with a deck that defeated him the last time he made the Top 8 of a Pro Tour-George W. Bosh.
 

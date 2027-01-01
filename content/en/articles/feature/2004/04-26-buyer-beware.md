@@ -133,7 +133,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 They say imitation is the sincerest form of flattery. Curiously though, our lawyers seem to define imitation as a violation of several federal and international trademark and copyright laws punishable by fines and/or imprisonment, and they requested that I write some information up to help the unsuspecting honest retailers and customers ferret out the truth from the lies. Because despite our efforts, illegal counterfeit boxes of **Magic** as well as counterfeit single cards are being produced and distributed, and you might be the next victim of these criminals.
+
+</div>
 
 ### Counterfeit box product
 

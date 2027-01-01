@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Hi there, folks! I'll give an obligatory welcome back to my maniacal laboratory before delving into my subject matter today, which for once is clearly spelled out in the title. Usually I have some sort of joke or play on words that relates my topic in some way, but since my topic today is serious business, I went with the relatively up-front choice.
+
+</div>
 
 So what's so "serious business" about today? It's simple: Every September, Wizards of the Coast lets loose a new block on the kids. (Yeah, I just said that.) This year, the new block (and this shouldn't be news, since we're currently in the middle of the whopping third preview week for it) is *Zendikar*, with all the adventuring antics it represents. (Speaking of preview cards, if you came here today hoping for a crazy, combo-y, Johnny-tastic one, check [last week's article](/en/articles/from-the-lab/2009/09-17-start-the-quest-tivities), and the [week before that](/en/articles/from-the-lab/2009/09-10-woke-to-find-it-was-agadeem), as I don't have a preview card this week.)
 

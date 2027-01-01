@@ -324,7 +324,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Both players came into the match at 8-1 with six rounds left to play. Masashi Oiso brought a Mind's Desire deck that splashes black for Vampiric Tutor and Nightscape Familiar. After sideboarding, he has the ability to bring in Psychatog although that seems unlikely in this matchup.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/56/b4/56b42908e8c66bcfd7c3daac3c695046524cae66eb712fd0ccb507ef3af7cbd2.jpg"><br><i>Masahi Oiso, left, and Geoffrey Siron</i></td></tr></tbody></table>
 

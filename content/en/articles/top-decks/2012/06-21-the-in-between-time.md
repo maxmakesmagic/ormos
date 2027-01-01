@@ -173,7 +173,11 @@ render_recovery:
   - Plummet
   occurrences: 285
 ---
+<div class="drop-cap">
+
 Last week—Cathedral of War.
+
+</div>
 
   
 

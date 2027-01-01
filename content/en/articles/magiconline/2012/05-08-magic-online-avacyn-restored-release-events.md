@@ -68,7 +68,11 @@ archive_source:
   sha256: f25fe2cb83cba68513ef39a16c6f472bcbafcdeceb3bc1023a5aae43fcf949a8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 **Ignite the Dawn**
+
+</div>
 
 The *Innistrad* and *Dark Ascension* sets showed us a world where humanity is beset on all sides by monsters, including vampires, zombies, and werewolves. Avacyn, a living covenant whose angelic powers protected humans, was imprisoned within the Helvault and feared lost forever. But just as humanity's darkest hour beckons, Avacyn is freed, inspiring hosts of angels to usher in a new dawn. But even though they no longer have the upper hand, the creatures of the night are still a dangerous threat. The struggle continues in this thrilling conclusion to the *Innistrad* block.
 

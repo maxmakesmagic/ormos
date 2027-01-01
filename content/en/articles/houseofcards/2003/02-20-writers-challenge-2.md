@@ -735,7 +735,11 @@ render_recovery:
 
 WRITER'S CHALLENGE
 
+<div class="drop-cap">
+
 I think a lot of people *want* to make cool, creative decks. The problem comes when those people show up to Friday Night **Magic** sporting a red-white Skirk Fire Marshal deck only to face blue-green madness deck after Psychatog deck after monoblack-control deck. A few really good cards can make a few really good decks possible and subsequently squeeze out room for new ideas. Because tournaments put deck ideas to the test, a lot of casual **Magic** players will decide to wait and see what decks rise to the top, and then copy them to play with their friends. A few royal spankings later, and the person with the Skirk deck will be cruising his or her sideboard looking for something that will beat a monoblack control deck. 
+
+</div>
 
 As a result, a lot of small groups of **Magic** players start to take on the appearance of a tournament "metagame" (unnecessarily, in my opinion -- but that's a whole different article). If I had a dime for every time someone complained to me about their friends always copying decks from the Internet for their weekly play sessions and that the decks lack creativity, then . . . well . . . I would have a big stack of dimes. 
 

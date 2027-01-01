@@ -100,7 +100,11 @@ render_recovery:
   reason: The archived link runs JavaScript. The preview kept its text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 In the art of the *Planar Chaos* card [Big Game Hunter](https://web.archive.org/web/20070222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Big+Game+Hunter), the assassin is shown cleaning his sword as he walks away from the corpse of the dragon he's just slain.
+
+</div>
 
 <table><tbody><tr><td>&#10;<div><img src="https://i.ormos.uk/9a/11/9a110e1a1f453ac1bfcb177a1c5183cc5c1dca7d802974e44820c014605f2f9a.jpg"></div>&#10;</td>&#10;</tr>&#10;<tr><td>&#10;<p><i><a href="https://web.archive.org/web/20070222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Big+Game+Hunter">Big Game Hunter</a> art by Carl Critchlow</i></p>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

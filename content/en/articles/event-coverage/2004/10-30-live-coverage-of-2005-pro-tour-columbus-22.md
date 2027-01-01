@@ -43,7 +43,11 @@ archive_source:
   sha256: 42531b0656b42fa5b4beba895fdbdc2172881131bfddccd599dd7fe8c72b49d0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Eight different decks, five countries represented, two first-time Pro Tour players…truly this Extended format has put together as varied a Top 8 as we've seen in recent memory. Here's a look at each player, in seed order:
+
+</div>
 
 ![](https://i.ormos.uk/30/b1/30b1092c4302aae322528918b1b7489d779da1e800900c2ff1c704e92fcbe992.jpg)*Pierre Canali* 
 

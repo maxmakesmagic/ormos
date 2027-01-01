@@ -68,7 +68,11 @@ render_recovery:
   - Aluren
   occurrences: 21
 ---
+<div class="drop-cap">
+
 The 2005 Pro Tour season is entering the home stretch this weekend with the last mono-format event of the year – after this weekend only the three-disciplined World Championship stands between the eventual Player of the Year and the finish line. 
+
+</div>
 
 The format for Pro Tour-Los Angeles is also the big story of the weekend. The 2005 season opened in Columbus on the Extended format, and that will be the format again this time out. But a lot has happened to Extended in the ensuing months. The current format bears as much resemblance to the Columbus one as Hall of Famer Jon Finkel does to Juniors Top 8 competitor Jon Finkel from Pro Tour Columbus 10 years ago. There may something similar in the smile (\*cough\*Psychatog\*cough\*), but that's about it. 
 

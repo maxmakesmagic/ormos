@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Sometimes you take an already reasonable two-color deck and add a five-color card. Cards that require the full five colors of mana are typically powerful, and [Chromanticore](https://web.archive.org/web/20140325000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromanticore) is no exception. As it turns out, splashing [Chromanticore](https://web.archive.org/web/20140325000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromanticore) isn't actually all that difficult!
+
+</div>
 
  ![Chromanticore](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Chromanticore&options=)
 

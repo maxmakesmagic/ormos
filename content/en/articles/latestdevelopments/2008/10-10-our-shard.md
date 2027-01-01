@@ -78,7 +78,11 @@ archive_source:
 *As part of a special series, Latest Developments will be hosting a whole run of guest slots from some of the many people who work on **Magic** development. Enjoy!*  
  –Kelly Digges, **magicthegathering.com** editor 
 
+<div class="drop-cap">
+
 Welcome back!
+
+</div>
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bant+Charm)](https://web.archive.org/web/20081010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bant+Charm)
 

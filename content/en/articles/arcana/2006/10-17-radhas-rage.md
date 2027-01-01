@@ -70,7 +70,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The *Time Spiral* card Undying Rage depicts an important character from the *Time Spiral* novel.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Undying Rage" src="https://i.ormos.uk/7e/94/7e94f8604a28ac21f27c8a2bd1270c34add7464392837d9c3e5cc24dd4be4b9a.jpg"></a></figure>
 

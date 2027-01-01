@@ -70,7 +70,11 @@ render_recovery: []
 ---
 [![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/ld/ld194_logo.jpg)](/en/events/2012/avacynrestored12/pro-tour-avacyn-restored-event-information)
 
+<div class="drop-cap">
+
 Today marks the beginning of [Pro Tour *Avacyn Restored*](/en/events/2012/avacynrestored12/pro-tour-avacyn-restored-event-information), featuring *Innistrad* Block Constructed and *Avacyn Restored* Draft. Make sure to check out all the action with live video coverage here on [DailyMTG.com](/en/events/2004/webcast/magic-the-gathering-webcast-schedule) and at [TwitchTV](http://www.twitch.tv/magicprotour). You can also check out this week's decklists, courtesy of **Magic** Online.
+
+</div>
 
 *   **Standard on Magic Online**
 

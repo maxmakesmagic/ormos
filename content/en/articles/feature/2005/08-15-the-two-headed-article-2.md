@@ -84,7 +84,11 @@ render_recovery: []
 [The First Head: Double the Fun](/en/articles/feature/2005/08-15-the-first-head-double-the-fun)  
  by Laura Mills
 
+<div class="drop-cap">
+
 Something monumental occurred on June 20th, 2005. You might have seen the first rumblings of what is to come in the [announcements](/en/articles/theweekthatwas/2005/08-05-two-is-better-than-one) posted earlier this month – Wizards has released rules on the first multiplayer format to ever be sanctioned: Two-Headed Giant. Two-Headed Giant isn't a new format, but the official rules (which used shared turns) certainly don't match the kitchen-table versions some of you might be used to playing. For those who haven't yet become familiar with the [Official Rules](https://web.archive.org/web/20050815000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer), there are five key concepts that comprise the new Two-Headed Giant format:
+
+</div>
 
 1.  One team consists of two players, each with a 60-card minimum deck. Between the two decks there can be no more than four copies of a single card (not counting basic land of course).
 
@@ -105,7 +109,11 @@ Some of you may be wondering: “How will an official multiplayer format affect 
 [The Second Head: Double the Challenge](/en/articles/feature/2005/08-15-the-second-head-double-the-challenge)  
  by Anthony Alongi
 
+<div class="drop-cap">
+
 As you'll see if you look over by Laura's head, there's a new sanctioned format in town: Two-Headed Giant. We multiplayer **Magic** enthusiasts have been playing for years with two-player teams, and it's nice to see the rest of the community catch up!
+
+</div>
 
 But in addition to all of the fun strategy and deck-building that will go into the new format are some challenges. And believe me, we all have work to do - it doesn't matter whether you're a Pro Tour junkie restless to try the new format, or a casual player who's thinking of going to the next tournament now that there's something more fun to try. What are we facing, now? What do we need to learn...and unlearn?
 

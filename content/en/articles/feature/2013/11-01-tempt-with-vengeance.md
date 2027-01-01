@@ -60,7 +60,11 @@ archive_source:
   sha256: ce9762e3c379be7a09673a6b8c21ed79de072aa18e561adb6eeecfa7d2197de3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 C*ommander* (2013 Edition) releases today! Be sure to go down and pick up your decks and get your game on with some friends!
+
+</div>
 
 With all the cool new cards in *Commander* (2013 Edition), we held a poll last week letting people select which wallpaper we offer next week. Here are the results:
 

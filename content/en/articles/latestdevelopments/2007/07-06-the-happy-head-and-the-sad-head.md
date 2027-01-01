@@ -98,7 +98,11 @@ render_recovery:
 ---
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/a5/69/a56926ee6e3dbf4855cbc1b14237a8df2d7767bb53661d0e21ebc661a31f1811.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>San Diego Champions Jacob Van Lunen and Chris Lachmann</td>&#10;    </tr>&#10;  </tbody></table>
 
+<div class="drop-cap">
+
 Last weekend at [Pro Tour—San Diego](/en/events/2007/ptsdg07/sliver-kids-stun-san-diego) we saw the debut of the Two-Headed Giant Limited format at the highest level of competitive play. I was in attendance and I'm glad I went—it was one heck of a ride. If you haven't checked out the event coverage (especially the video stuff), do so [here](/en/events/2007/ptsdg07/sliver-kids-stun-san-diego), and congratulations to Mssrs. Lachmann and Van Lunen for winning it all.
+
+</div>
 
 Everyone, and I mean everyone, at the event had an opinion on the format, and they varied from "love it" to "hate it" with more of the pro players falling on the "hate" side of the line. I believe that a lot of that frustration comes with a virgin format; they've all been taken out of their comfort zones and don't really appreciate the change. To the pros, the formats we normally run—mainly booster draft, block constructed, and extended—do a great job of testing their skills against one another to determine who the best player is. So why mess all that up by throwing in a "more random" format like Two-Headed Giant Limited?
 

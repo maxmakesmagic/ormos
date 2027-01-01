@@ -84,7 +84,11 @@ archive_source:
   sha256: b76e6d510fd28056dc81c24b928caa985a685aecc343dd2a84d5911ffa9b4cf6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I'm a Commander player. I shuffle more cards and play more games with hundred-card decks than with any other format. I've never been a competitive player. I love to sit down with a handful of friends, pull out our Commander decks, and flip over the commanders. For me, those games aren't about winning (although I do hate losing); they are rather more about the shared joy in the awesome things Commander decks can do.
+
+</div>
 
 ![](https://i.ormos.uk/3b/91/3b91e35948049f0867d013407cc4fec739d9e75d7e43cebabff2f1a203a2cb2b.jpg)
 

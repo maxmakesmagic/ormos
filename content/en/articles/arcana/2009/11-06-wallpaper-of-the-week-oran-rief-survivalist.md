@@ -67,7 +67,11 @@ render_recovery:
   - Oran-Rief Survivalist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Kev Walker's Oran-Rief Survivalist art from *Zendikar*. Enjoy.
+
+</div>
 
   
   

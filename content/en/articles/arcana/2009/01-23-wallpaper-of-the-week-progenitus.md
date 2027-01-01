@@ -60,7 +60,11 @@ archive_source:
   sha256: ee74958afc30ab3cf3fb1c5e508886bdc7153f14470a3f53b2030ce36aee1a00
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Jaime Jones's **Progenitus** from the upcoming *Conflux* set (as seen on the [*Conflux* Product Section](https://web.archive.org/web/20131127111300/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/conflux)). We looked at the sketches in [yesterday's Arcana](/en/articles/arcana/2009/01-22-sketches-progenitus), and thought it would be nice to look at it even larger! Enjoy.
+
+</div>
 
   
 

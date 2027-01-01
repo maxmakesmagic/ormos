@@ -60,7 +60,11 @@ archive_source:
   sha256: a16816afaf87465f52d905d0eb3fababbf39fc5d6f2102e9fe60d604265b4d05
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The 2009 **Magic** season started with a bang at [Pro Tour–Kyoto](https://web.archive.org/web/20160401123900/http://magic.wizards.com/en/events/coverage/nassif-greater-power), and now it's time to see how the dust is settling. The new split-format Pro Tour showcased the best players in Standard and Booster Draft. Is Faeries still public enemy No. 1 in Standard, or did the influx of anti-Fae cards from *Conflux* tip the scales? Paul Jordan crunched the numbers for all the major deck archetypes. If you're looking for the hard numbers on what beat what, you won't want to miss it.
+
+</div>
 
 *   **[Feature: Pro Tour–Kyoto Standard Metagame Analysis](/en/articles/feature/2009/03-09-pro-tourkyoto-metagame-breakdown)**
 

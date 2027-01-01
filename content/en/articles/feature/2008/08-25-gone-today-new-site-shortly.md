@@ -82,7 +82,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Short and sweet today. [Last week,](/en/articles/feature/2008/08-18-the-new-magicthegathering-com) I got to give you a first look at the redesigned **magicthegathering.com** coming soon to a computer screen near you. Toward the end of the article I mentioned that, as things stood at the time, it looked like we were just under two weeks or so from firing the new site up. Well, things are going so well that it looks likely we'll be aiming for launching the site in the next *day* or two rather than the next week or two.
+
+</div>
 
 Given that, we're going to wait on today's content so we can get the new site up as soon as possible. That means that if all goes well, the feature article and all the usual Tuesday articles will go live on Tuesday sometime during Wizards of the Coast business hours (PST). (And if by some chance all doesn't go well, don't worry, you'll still get your Tuesday articles.)
 

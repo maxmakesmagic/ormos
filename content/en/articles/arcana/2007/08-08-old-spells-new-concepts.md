@@ -63,7 +63,11 @@ archive_source:
   sha256: 6d5de509ee72a0f4b96c32516801eecd641db18d1b25ab491d17df93321d413d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As a core set, *Tenth Edition* brings back some old favorite cards and gives them a new mission: teach new players the themes of the five colors, enable new kinds of decks with subtle changes since the last core set, and in some cases, show new perspectives on classic spells with all-new art.
+
+</div>
 
 The new art for [Robe of Mirrors](https://web.archive.org/web/20070808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Robe+of+Mirrors) goes a different direction from the original *Exodus* version. Instead of a literal robe fitted with shiny surfaces, the *Tenth Edition* version represents the slipperiness of the shroud mechanic by showing repeated (mirrored) copies of the spellcaster—an enemy pyromancer will have no idea where to aim his [Shock](https://web.archive.org/web/20070808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock).
 

@@ -2304,7 +2304,11 @@ render_recovery:
   - Wing Shards
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I play Prismatic because it's wacky. Prismatic's deck construction requirements (see my [earlier articles](https://web.archive.org/web/20090602115301/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/authorarchive) if you need background on what Prismatic's about) *enforce* a state of wackiness. The most powerful cards in ***Magic** Online* share the stack with spells you may not have ever heard of. Huge effects turn the battlefield upside down, and themes and mechanics from across years of **Magic** sets leap together into a mishmash of combos and synergies not predictable by those playing sane, shuffleable, one- or two-color decks. 
+
+</div>
 
 And now it's *Fifth Dawn's* turn. Two weeks ago we welcomed *Fifth Dawn* to ***Magic** Online*. For a lot of people that means it's time to draft. But not for me. I've been waiting for *Fifth Dawn*, the most droolworthy set for Prismatic since *Invasion* block, since I first saw the set over a year ago. Can I tell you what kinds of dreams I've been having?
 

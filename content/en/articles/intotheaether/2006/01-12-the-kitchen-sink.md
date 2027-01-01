@@ -582,7 +582,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I know many of you clicked here hoping that maybe, just maybe, we might finally be giving up some more information about ***Magic** Online* 3.0, and I hate to disappoint you—again! Scott asked me to leave some space at the end of this week's article for him, as he felt he had a possible way to speed up the preview schedule and start getting stuff to us now. I can't wait. Actually, I *have* to wait. I don't know what he's going to write!
+
+</div>
 
 ### Hometown Throwdown
 

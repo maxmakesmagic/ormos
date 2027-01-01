@@ -67,7 +67,11 @@ render_recovery:
   - Malfegor
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is the Demon Dragon from *Conflux*, Jason Chan's **Malfegor**. Enjoy.
+
+</div>
 
   
 

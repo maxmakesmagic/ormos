@@ -70,7 +70,11 @@ archive_source:
   sha256: f3b7769ac3b17bd242b034bbf40ad090967216e8f474857a38623d0c3c9ac5ec
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Just look at him.
+
+</div>
 
   
 ![](https://i.ormos.uk/9a/49/9a49d8605f960c7e29d768b6f730fa7c880c1aea10b42a80749c30acd2d6bc03.jpg)

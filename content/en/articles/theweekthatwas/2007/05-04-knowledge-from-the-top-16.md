@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Over the past couple of seasons of writing The Week That Was and working in the webcast booth alongside Randy, I have become increasingly aware of the importance of strong finishes outside of the Top 8. Whether they be Virtual Top 8 finishes, top 16 finishes, or even top 32 finishes that were in contention for the Top 8 in the closing rounds, there are compelling stories to be told, lessons to be learned, and decklists to be perused that were not in play on Sunday.
+
+</div>
 
  
 

@@ -64,7 +64,11 @@ render_recovery: []
 
 ### August 5, 1993: **Magic** Is Released
 
+<div class="drop-cap">
+
 Although **Magic** was first shown at Origins '93, it wasn't until August 5, 1993 that the public was first able to purchase **Magic: The Gathering** at Gen Gon.
+
+</div>
 
 The first printing contained nearly ten million cards, sold in sixty-card decks (containing two cards from the rare sheet, thirteen cards from the uncommon sheet, and forty-five cards from the common sheet) and fifteen-card booster packs (containing one rare, three uncommon, and eleven common cards).
 

@@ -72,7 +72,11 @@ render_recovery: []
 ---
 <table><tbody><tr><td>&#10;						&#10;						<img src="https://i.ormos.uk/d6/1d/d61d4ff012d895595d8da147e658b261d365554df0d1c8d800037ee277ff71a8.jpg"><h3> September 7, 2012</h3>&#10;						&#10;						&#10;						&#10;						<p> Discuss on Twitter: <a href="https://twitter.com/#!/search/%23mtgcelebration">#MTGCelebration</a>&#10;						</p>&#10;					</td>&#10;				</tr></tbody></table>
 
+<div class="drop-cap">
+
 The time has come once again to celebrate with new players as part of the core set's celebration! You can enjoy an event courtesy of Wizards of the Coast at your favorite participating WPN store!
+
+</div>
 
 **Magic** Celebration is happening worldwide on September 7, 2013! Check out our [event locator](https://web.archive.org/web/20130826000000/http://locator.wizards.com/) to find an event near you. You should contact your local store to confirm its participation and the event venue location (in case they're holding it in another venue space).
 

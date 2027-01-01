@@ -1313,7 +1313,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 For the past fifteen years of my life, a lazy Saturday morning has been a rare occurrence. Between coverage assignments, organizing tournaments, various tradeshows, and—with the inevitable last but not least proviso—family gatherings, I don't have many chances to sleep in like the opportunity I had last Saturday. I love me a lazy a Saturday morning.
+
+</div>
 
 So when Saturday rolled around, why was my alarm clock blaring at 5:30 in the morning? I guess it has something to do with loving gaming even more. I wrote a few weeks back about the Barron's Memorial Draft Tournament taking place in Connecticut. Aided and abetted by a couple of other local players, I planned on attending to remember a man who fostered a love of gaming in the players from his store: Barron Vangor Toth. 
 

@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Into the Breach, a *Mirrodin Besieged* Event Deck, is competitive directly out of the box. The deck bears some resemblance to Kuldotha Red, the most aggressive strategy available in the current Standard. Today, I'm going to walk you through an evolution of this powerful preconstructed deck.
+
+</div>
 
 ![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/daily/boab/boab134_event.jpg)  
 

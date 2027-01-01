@@ -68,7 +68,11 @@ archive_source:
   sha256: 8db2b26205d88c7093ee9466a2ab91024460d82fde39edac92d9e6834c85bc4d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Congratulations to Jun'ya Iyanaga, Team Japan (Makihito Mihara, Tomoya Fujimoto, Ryuichiro Ishida), and Reid Duke for their victories at the 2011 **Magic: The Gathering** World Championships last weekend. Iyanaga defeated Richard Bland in Standard to win the individual World Championship, the trio from Japan defeated Team Norway in Standard, Legacy, and Modern to win the team title, and Duke emerged victorious over Florian Pils in the Modern final of the **Magic Online** Championship. You can relive all the action in the [official event coverage](https://web.archive.org/web/20160506045303/http://magic.wizards.com/en/events/coverage/japan-stands-tall-worlds-again).
+
+</div>
 
 *   **2011 World Championships**
 

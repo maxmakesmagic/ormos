@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: b4996904a31745f8ab018e5711458d44528d7748bdd1703989e75d019ad2261b
 ---
+<div class="drop-cap">
+
 You didn't really think it would be over *that* quickly, did you? That, somehow, an entire weekend of some of the best **Magic** I could get my greedy eyes onto would be summarily shared via a singular event—and a few dozen pictures?
+
+</div>
 
 Of course, I didn't think for one second any of you thought the journey through [U.S. Nationals](/en/events/2010/usnat10/utter-leyton-crowned-u-s-champ) was over.
 

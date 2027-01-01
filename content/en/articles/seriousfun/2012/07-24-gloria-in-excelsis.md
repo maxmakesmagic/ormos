@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 I'm a kid of the 90s. This can mean a lot of things depending upon how you slice it, but for me it means I grew up watching cartoons on Saturday mornings. There are many cartoons that are definitive of the time, but the one I recall most is *Captain Planet and the Planeteers*.
+
+</div>
 
 The overarching, and often blunt, message of environmental contentiousness aside, the biggest takeaway I had wasn't about teamwork. It was the same point I found *Might Morphin' Power Rangers* and *Voltron: Defender of the Universe* leaving me with: if you pile up everyone's power you can *always* win.
 

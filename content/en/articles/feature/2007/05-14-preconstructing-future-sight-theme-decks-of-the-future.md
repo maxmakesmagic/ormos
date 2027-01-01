@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Good news! My recent look at [the preconstructed decks of *Planar Chaos*](/en/articles/feature/2007/04-02-preconstructing-planar-chaos) received positive reviews from readers, particularly new players. This has emboldened Scott Johns and me to do it again, this time closer to the set's release when all of that preconstructed feel-good energy is still glittering. Welcome to your primer on all things theme-y and pre-built from *Future Sight*.
+
+</div>
 
 ![Future Sight Expansion Symbol](https://i.ormos.uk/ab/da/abda58c6f82121f3d163bce2a3e00fe84f0d7aa80d1574897fd758af72e5d907.jpg)
 

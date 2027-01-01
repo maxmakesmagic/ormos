@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/00/42/0042f7cd0d430fa6bd052a1036c51c56319737d881906a25c0200ca28013a01c.jpg)
 
+<div class="drop-cap">
+
 Welcome to the *Worldwake* Prerelease Primer. While *Worldwake* won't be on sale until February 5, the follow-up to *Zendikar* is first properly unveiled at tournaments around the globe this weekend. Here, everyone gets a chance to play with the new cards for the first time, in Sealed Deck and Draft play, as a first taste of the set before it goes on sale. In movie terms, think of it as the premiere and the premiere after-party all thrown into one.
+
+</div>
 
 Prereleases are definitely my favourite tournaments to play in. The big payoff is getting to see new cards, but they are also a place where I get to see old friends, and have a lot of fun in events which, while they do have some nice prizes on offer, are typically not as competitive as others.
 

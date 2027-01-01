@@ -67,7 +67,11 @@ archive_source:
   sha256: ae3b15ba545a4fc7fa93b14404ca120f1a106e7d9e931fa99623e63e7d708490
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Extended PTQ season for Nagoya is in full swing. Ten PTQs reported Top 8 deck lists, with eight different archetypes taking home the top spot and invite to the Pro Tour. [Find a qualifier near you](https://web.archive.org/web/20110120000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/nagoya11-qualifiers) and take the first step toward earning a trip to Japan!
+
+</div>
 
 *   **Pro Tour Nagoya Qualifier Season (Extended)**
     *   [All](https://web.archive.org/web/20110120000000/https://magic.wizards.com/en/events/coverage/pro-tour-nagoya-qualifier-season-top-8-extended-deck-lists)

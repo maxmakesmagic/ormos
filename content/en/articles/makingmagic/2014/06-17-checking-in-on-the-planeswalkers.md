@@ -76,7 +76,11 @@ archive_source:
   sha256: 6fcaffa08c22e2166630dc6502f93255fe6c3c683df9874c5aaee2a390c5c1c1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Multiverse is an expanse of countless planes teeming with characters, with Planeswalkers streaking back and forth from world to world in intertwining stories. For those who love detail and variety in storylines, and who enjoy tracking down every last shred of story information, that's grand. But we know that for anyone who seeks simple clarity about the status of their favorite Planeswalker character, following the story can be daunting.
+
+</div>
 
 ![](https://i.ormos.uk/0c/1e/0c1e5b142372a7ad1ac307d1952409b31ec3f6b642ef64e580f7b2c401310de3.jpg)
 

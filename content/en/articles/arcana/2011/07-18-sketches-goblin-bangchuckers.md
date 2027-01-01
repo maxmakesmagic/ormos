@@ -68,7 +68,11 @@ archive_source:
   sha256: e2b66bb706cbe94a0593a1856e2c0ef5d22d6973e08a14ba73f4f44b88e25d63
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to another edition of Sketches! Today we're looking at some explosion-happy goons: Wayne Reynolds's [Goblin Bangchuckers](https://web.archive.org/web/20110718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Bangchuckers)!
+
+</div>
 
 ### Artist Portfolio
 

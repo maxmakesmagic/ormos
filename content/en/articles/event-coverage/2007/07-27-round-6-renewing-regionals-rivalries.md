@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ## Michael Jacob vs. Steven Collett
 
+<div class="drop-cap">
+
 Michael Jacob and Steven Collett both qualified for Nationals at [Regionals in Michigan](/en/articles/event-coverage/2007/06-12-2007-regionals). Now they've put away their Standard decks and are playing each other in Limited at 5-0.
+
+</div>
 
 ### Game 1
 

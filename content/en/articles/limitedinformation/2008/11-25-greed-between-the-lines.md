@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Last week I showed you my pool from [Grand Prix–Atlanta](https://web.archive.org/web/20081125000000/https://magic.wizards.com/en/events/coverage/back-back-lsv) and asked how you would build it. 
+
+</div>
 
 <section class="archive-deck" data-deck id="shards_of_alara_sealed_pool">
 <h2>Shards of Alara Sealed Pool</h2>

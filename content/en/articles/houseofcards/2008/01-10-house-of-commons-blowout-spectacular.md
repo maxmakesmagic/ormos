@@ -1192,7 +1192,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome back, folks! I hope everyone enjoyed the holidays, or as I like to call them, Shovel-apalooza. You see, in Toronto where I live, we had something like 35 centimetres of snow unceremoniously dumped on us. Worse, it seemed like every stop on my holiday tour of duty had been blanketed by more and more snow with less and less ceremony. The heavens just opened up and said, "Deal with it." When I reached my final port of call, I was chagrined to discover that not only was I using terms like "port of call" and "chagrined," but that the poor town had been swallowed up by more than 50 centimetres of the white, fluffy stuff. For those not familiar with the metric system, that's the equivalent of about three miles. It was deep. At a certain point, it would not have surprised me at all if the neighbours started loading various forest creatures onto a snowmobile, two by two.
+
+</div>
 
 Sure, you might counter my bottomless self-pity by pointing out that all of my snow has already melted, and, yeah, my roommate could commit justifiable homicide if I were to take credit for doing any shoveling whatsoever, but the fact remains that, like a certain Boggart dwelling, I am very anti-shovel. (Yes, it took two paragraphs to get to that joke. It's so worth it, though.)
 

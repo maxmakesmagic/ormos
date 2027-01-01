@@ -82,7 +82,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Despite the amount of people working on building **Magic** decks, there is always something that shows up that no one has ever seen before. In this case, I'm talking about the deck that won the [StarCityGames](http://www.starcitygames.com/) Legacy Open in Indianapolis—Jund Depths.
+
+</div>
 
 ![Squee, Goblin Nabob](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Squee,%20Goblin%20Nabob&options=)Kennen uses the new legend rule to take advantage of the interaction between [Dark Depths](https://web.archive.org/web/20140122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Depths) and [Thespian's Stage](https://web.archive.org/web/20140122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thespian%27s+Stage), but in the meantime his deck functions like a normal Lands deck. However, his version also has some Jund elements, with [Liliana of the Veil](https://web.archive.org/web/20140122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil) and [Punishing Fire](https://web.archive.org/web/20140122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Punishing+Fire), plus he uses [Smallpox](https://web.archive.org/web/20140122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smallpox).
 

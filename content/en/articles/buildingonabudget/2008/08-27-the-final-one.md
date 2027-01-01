@@ -70,7 +70,11 @@ render_recovery: []
 ---
 [![Eyes_of_the_Watcher](https://i.ormos.uk/18/f4/18f438be2722fdf748ced7034c4956e083c6d4cfc238f1b1557d4de2706124e5.jpg)](https://web.archive.org/web/20080827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eyes%2Bof%2Bthe%2BWatcher)
 
+<div class="drop-cap">
+
 It all started on March 13th, 2008. That day, I received an e-mail from Scott Johns inviting me to write an audition piece for Building on a Budget, as JMS was leaving the column. Ted Knutson (my friend and site editor at the time) asked me two questions: Was I interested in writing the Building on a Budget column? And would I be able to keep a deadline? The answer to both questions was yes, and after an audition piece, I was chosen as the replacement for fan-favorite Jay Moldenhauer-Salazar.
+
+</div>
 
 When **magicthegathering.com** first launched as a content-based website, I was one of the five original columnists chosen by Mark Rosewater for the site. I had taken a short hiatus from **Magic** during *Nemesis* and *Prophecy*. Tony Sculimbrene had written an article about the meaning of Rarity (as in common, uncommon and rare) within **Magic**'s history, and I wrote a two-part opposition piece, which can be found [here](http://www.starcitygames.com/php/news/article/2080.html) and [here](http://www.starcitygames.com/php/news/article/2389.html). By sheer and complete coincidence, Mark was looking for someone to write a column about **Magic**'s history. I ended up lucking into the [Uncommon Knowledge](https://web.archive.org/web/20080827000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Ben%20Bleiweiss&description=Uncommon%20Knowledge) column at **magicthegathering.com**. By the end of the year, I found myself out of the column partly (and entirely at my fault) because of missing dozens of deadlines for then-editor Aaron Forsythe.
 

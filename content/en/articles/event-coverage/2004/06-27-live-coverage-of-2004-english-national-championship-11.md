@@ -43,7 +43,11 @@ archive_source:
   sha256: eb07a3faca97880983258fc10bd599da7b33d38fa357f27eea38b61dce6a3a93
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This is it. One more game to decide who goes home as champion of England. Despite being relatively unknown Paul Willis is no lummox. He's competed in two Pro Tours, made money in one and has had a lot of success on the country's PTQ circuit. His opponent is the formidable John Ormerod. Despite not putting as much time into the game in recent times John can still hold claim to the most accomplished English player with top 8 finishes on the Pro Tour and at both Worlds and the European championships.
+
+</div>
 
 *Fifth Dawn* was predicted to make a splash but sometimes the script doesn't get followed. No Ironworks decks in the top 8 for some reason (probably some idiot forgetting to make a second land in round 12 I guess) and this matchup sees Affinity (Willis) playing off against a supposedly dead archetype - [Tooth and Nail](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail).
 

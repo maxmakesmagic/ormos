@@ -79,7 +79,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to **Magic** Rules Manager John Carter. Can't find the answer to your question somewhere else? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20041009000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 **Q**: Although they have different 'subnames', [Iname, Life Aspect](https://web.archive.org/web/20041009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iname%2C+Life+Aspect) and [Iname, Death Aspect](https://web.archive.org/web/20041009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iname%2C+Death+Aspect) technically have the same name and would axe each other due to the new Legendary rule. Is this right? --Hyrum T.
 

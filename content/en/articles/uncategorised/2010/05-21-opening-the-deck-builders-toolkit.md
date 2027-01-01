@@ -50,7 +50,11 @@ archive_source:
   sha256: d96ddc099acec3df5ce7462872c678d44221f2c241ef1059f206453cc23d4a81
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We've got this new product coming out today called the [Deck Builder's Toolkit](https://web.archive.org/web/20100729232207/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dbt/productinfo). It's designed for new players who want a base of cards to start building decks from. And as part of the launch (today!) we sent copies out to a few other websites to see what they thought. Because we already know that *we* like it!
+
+</div>
 
  **[Trick Jarrett](http://www.mananation.com/deckbuilders-toolkit-twitter-qa/)** (ManaNation.com)
 

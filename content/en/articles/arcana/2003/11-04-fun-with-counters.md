@@ -520,7 +520,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Power Conduit" src="https://i.ormos.uk/90/bf/90bf0a68ef54d3d031e8753adfeb9ea1ebb6cade7bc4adcad328908c9150f6a7.jpg"></a></figure>
 
+<div class="drop-cap">
+
 No, not counters -- *counters*.
+
+</div>
 
 As [Mark Gottlieb wrote](/en/articles/houseofcards/2003/09-25-you-con-du-it) here on MagicTheGathering.com a few weeks ago, counters got a lot more versatile since the printing of *Mirrodin's* **Power Conduit** (see also *Unglued's* Giant Fan). 
 

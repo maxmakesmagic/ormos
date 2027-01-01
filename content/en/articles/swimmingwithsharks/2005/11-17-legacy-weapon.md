@@ -79,7 +79,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/d4/75/d47587caeaa83b9210e9c21a28e59c0e56519dbe3e3cc8a2b96e133ca14980f8.jpg)
 
+<div class="drop-cap">
+
 Jon Sonne -- a longtime Pro Player and already a Grand Prix Champion -- may have taken the top honors at [last week's big event](/en/events/2005/gpphi05/a-legacy-is-established-2) in Philadelphia, but the story for much of the Grand Prix was the surprising performance of Chris Pikula and his B/W homebrew deck. Eschewing a traditional archetype, Chris, an original member of Team Deadguy, not to mention the smiling face that greets players on Christopher Moeller's [Meddling Mage](https://web.archive.org/web/20051117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage), has spent the last couple of years away from competitive **Magic**, putting his spellcraft aside in favor of "real life" concerns like marriage, family, and career.
+
+</div>
 
 But nobody, as they say, leaves forever.
 

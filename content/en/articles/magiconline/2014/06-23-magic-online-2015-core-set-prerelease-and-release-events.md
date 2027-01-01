@@ -79,7 +79,11 @@ All times are PDT (for UTC, add 7 hours)
 
 Hunt Bigger Game 
 
+<div class="drop-cap">
+
 Push yourself to the limit with **Magic: The Gathering**, the world’s premier trading card game. Customize your own **Magic** deck with potent spells and creatures, then challenge your friends to see who's the fiercest predator! 
+
+</div>
 
 **Quick Links**
 

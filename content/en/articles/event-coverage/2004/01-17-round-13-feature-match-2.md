@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/42/63/4263863e9260a8c47a5e68d2fc88cb2fb032e6cd092723da333c8d9e7edabacd.jpg)
 
+<div class="drop-cap">
+
 There's been a lot of speculation among players about what record will be needed to make the Top 8. The best guesses have thirty-four points as the mark of safety. That's good news to Sweden's Anton Jonsson, who's sitting pretty on thirty-three with three rounds left to play. Likewise for Cornelissen, who hasn't seen Sunday in a while, and for whom a win would mean a return to greatness.
+
+</div>
 
 ### Game 1
 

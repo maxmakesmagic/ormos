@@ -71,7 +71,11 @@ archive_source:
   sha256: 051bf7436bf9209ee4ca44597d0c320ae0d79cd62b104bbee15471311ba3bff5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As should be clear by now, we are immersed in the *Innistrad* preview season. New *Innistrad* cards are popping up every day! And you can see them in the [*Innistrad* Product Section](https://web.archive.org/web/20110831000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/innistrad)!
+
+</div>
 
 It's not just card previews, though. It's also got an exciting look into The World of Innistrad. And there's a brand-new wallpaper that comes complete with a brand-new card preview. Okay, so there are a lot of card previews after all. Are you really complaining about that?
 

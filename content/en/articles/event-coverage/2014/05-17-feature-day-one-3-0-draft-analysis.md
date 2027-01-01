@@ -43,7 +43,11 @@ archive_source:
   sha256: 11d164f581144d6ac703ecbe8f9a9de41800b23d374e9b04ce4fb7b7ff98bd0f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 No. 4 Ranked Player Ben Stark, famously very particular about Booster Draft, said something about the *Theros* block draft format that I don't think I've ever heard him say before, in any form or fashion.
+
+</div>
 
 "I don't mind drafting any of the archetypes. All of the two-color combinations are viable."
 

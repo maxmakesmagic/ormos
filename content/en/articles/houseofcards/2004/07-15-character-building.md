@@ -1040,7 +1040,11 @@ render_recovery:
 ---
 ### Theme decks with personality
 
+<div class="drop-cap">
+
 Over the years, **Magic** has spawned quite a number of memorable fictional characters. Gerrard Capashen. Memnarch. Osyp Lebedowicz. Through their trials and travails, we forge a deeper connection to the game and the underlying fantasy. Who among us could not suppress a wistful smirk when Ertai offered up a delightful quip denigrating a bumbling foe? Or when Glissa served up a witty wisecrack at the expense of a hapless enemy? Or when Jaya Ballard offered up a witty jibe denigrating a hapless foe? Yes, as the characters grew and changed, we grew and changed with them.
+
+</div>
 
 Today, thanks to a flash of inspired insight resulting in the most original idea I've ever had, I'm going to create some decks based on some of the most popular personalities in **Magic**. I can't believe no one has ever thought of this before!
 

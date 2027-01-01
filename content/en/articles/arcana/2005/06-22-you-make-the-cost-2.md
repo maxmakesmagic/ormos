@@ -52,7 +52,11 @@ archive_source:
   sha256: 131b498f8d6360ed4ed84c644d4afbb15e5be30bccfe5bcc851bc360ae351163
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The mechanic is decided, and that means it's voting time again for **You Make the Card 3**! 
+
+</div>
 
 The showdown this time is between four type and mana cost options -- which will you pick? Sorcery or instant? White or white/blue?
 

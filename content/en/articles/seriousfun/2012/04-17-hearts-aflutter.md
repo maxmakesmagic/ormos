@@ -240,7 +240,11 @@ render_recovery:
   - Entreat the Angels
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I'm a meat and potatoes kind of guy: a slab of perfectly cooked animal meat paired with an appropriate amount of vegetables is an idyllic sort of meal for me. And while I share [a similar appreciation for dining quality and epicurean refinement](http://twitter.com/#!/Top8Games/status/190618870682361859) as [Pro Tour Historian](/en/events/2004/webcast/magic-the-gathering-webcast-schedule) and [The Week That Was](https://web.archive.org/web/20130620142218/http://www.wizards.com/Magic/Magazine/Archive.aspx?tag=The%20Week%20That%20Was&description=The%20Week%20That%20Was) writer Brian David-Marshall, there's still something primal and satisfying about just the basics roughly prepared. (Trust me, this metaphor is going somewhere.)
+
+</div>
 
 ![](https://i.ormos.uk/9e/8c/9e8c91860c7e0f6b1867442e72030ef5541bf13134626852da28570a3e805f66.jpg) 
 

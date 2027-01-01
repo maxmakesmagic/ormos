@@ -88,7 +88,11 @@ archive_source:
   sha256: 55488de22b3d2d22f0e86aba025e45f09025e0a352d4e9b5736b5baad23fd7eb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *Onslaught* Week puts me into an interesting position. It's a set that, unlike some of the other older sets that we've based theme weeks on, was released while this web site was up and functioning, so there are tons of articles in the archives from the Fall 2002 era that go into great depth about cards, mechanics, and issues of *Onslaught*.
+
+</div>
 
 I was not writing this column at the time the set released, Randy Buehler was. I wasn't even working in R&D; instead, I was coordinating and editing the articles themselves as a member of the web team. Since those days I've moved to R&D and climbed the ladder there and now have a different perspective on the things I read those few short years ago from Randy and the rest of our columnists about *Onslaught* and **Magic** in general. To that end, I want to share my musings on the topics written about back then filtered through the lens of what I as the R&D director, and we as a community, now know about *Onslaught*.
 

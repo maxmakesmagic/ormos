@@ -68,7 +68,11 @@ render_recovery: []
 
 ### Updates
 
+<div class="drop-cap">
+
 First, I'd like to apologize for the length of yesterday's downtime. The system wasn't able to bounce as it usually does and it wouldn't reset remotely. The delay was due to one of our techs having to go to the server farm and take care of it manually. I don't have any more information on what caused the deadlock yet. I also need to go over the notification system, as we didn't get any word out to you about what was going on. I'll see what I can do about both items in the coming week.
+
+</div>
 
 A couple big issues will be taken care of with this Thursday's update. One is that we'll be updating ***Magic** Online* with a fix for the text change bug that crashes games. The other is that redemption will be available after the system comes back up.
 

@@ -55,7 +55,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Pharika, God of Affliction from *Journey into Nyx* by Peter Mohrbacher. Enjoy. 
+
+</div>
 
   
 

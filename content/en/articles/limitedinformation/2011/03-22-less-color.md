@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: b8de7746c119974fac36298e9d524b11490f66e7f63d5b12d425495ff27aec24
 ---
+<div class="drop-cap">
+
 The artifact-rich world of Mirrodin forces players to adapt in interesting ways. It isn't difficult to get enough playable cards, but you need to make sure that your deck actually does interesting/powerful enough things for it to be able to win consistently.
+
+</div>
 
 Heck, you could be drafting in between two players who are in the exact same two colors that you are in and still get to 22 or 23 playable cards without breaking much of a sweat.
 

@@ -205,7 +205,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Prior to the finals, Kyle Boggemes lamented his tournament life constantly winning "steak knives" as he called them—the joke prize he said everyone who finished second should receive. He joked—well, half joked—that he had won a lot of steak knives in his time.
+
+</div>
 
 This time Boggemes was skipping the knives and taking home the trophy.
 

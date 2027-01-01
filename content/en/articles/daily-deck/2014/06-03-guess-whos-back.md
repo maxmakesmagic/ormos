@@ -107,7 +107,11 @@ render_recovery:
   - Rest in Peace
   occurrences: 46
 ---
+<div class="drop-cap">
+
 During its reign in Standard, Squadron Hawk was an integral part of one of the most feared Standard decks in the history of **Magic**, Caw-Blade. The reason for the deck name is simply the combination of equipping a Squadron Hawk with a Sword of some variety. **Magic Online** user Schutz2kill has brought this basic strategy to Modern, even if Jace, the Mind Sculptor and Stoneforge Mystic are left behind. 
+
+</div>
 
  ![Squadron Hawk](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Squadron%20Hawk&options=) 
 

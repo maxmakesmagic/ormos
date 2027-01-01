@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 When I first got into **Magic**, I spent far too much time working as a tournament organizer, judge, and shopkeeper to play a ton of **Magic**. I almost never played Constructed since I was constantly cherry-picking my decks in a futile attempt to keep pace with the rampant demand for singles at the newly opened Neutral Ground—although later that year I would get a chance to try a new format on a trip out to the Wizards offices called Booster Draft, and I would never go very long between games of **Magic** ever again. 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw229_1_5l6p2zerc4.jpg)
 

@@ -149,7 +149,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Congratulations to Rich Hoaen, Mike Hron, and Alexander Hayne, winners of Grand Prix Kyoto 2013!
+
+</div>
 
 The three foreigners stormed into Kyoto on a whim. After a long break from the game and armed with a weekend off work, Pro Tour Geneva Champion, Mike Hron, paired up with limited master, Rich Hoaen, to play in Kyoto. They needed a third. Recalling his experience in the finals of Grand Prix Montreal 2011, Rich Hoaen asked Alexander Hayne if he would like to join Mike Hron for Kyoto. Hayne obliged, and, after a tense finals match against Makahito Mihara, Kentarou Yamamoto, and Jun'ichiro Bandou, the three became Grand Prix Champions. 
 

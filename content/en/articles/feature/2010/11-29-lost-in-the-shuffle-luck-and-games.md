@@ -82,7 +82,11 @@ render_recovery: []
 
 ![](https://i.ormos.uk/b4/a3/b4a33afa18ec66e914913ba8872cc47c0198e45c9e9f5ad6cf4987ae48b21d80.jpg)
 
+<div class="drop-cap">
+
 Determining if a game is more luck than skill is an exercise game critics and players often engage in. This is even more important in law: there are many places where you can play games of skill for money, but doing so with games of luck is gambling, and so is kept in the capable hands of the state.
+
+</div>
 
 ### I'd Rather Be Lucky Than Skillful
 
@@ -112,7 +116,11 @@ Hence, any game whose outcome is not a foregone conclusion has a degree of luck.
 
 ![](https://i.ormos.uk/72/37/7237844353c20d1a13e18c5e8764ff27c4933099a58d9a55419eca9f48848043.jpg)
 
+<div class="drop-cap">
+
 What is the definition of a game? This question can be quite frustrating to anyone who thinks about the broad variety of games that exist. It is relatively easy to define what a movie or a book is, but the word "game" includes a seeming hodgepodge of semi-related activities. It is difficult to find one definition that covers them all while excluding things that clearly aren't games.
+
+</div>
 
 This is the closest definition I could find, looking in the nearest handy dictionary (*The Random House College Dictionary*, 1980):
 

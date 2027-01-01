@@ -76,7 +76,11 @@ archive_source:
   sha256: 7e5f4e6a0e54c542577b5951dfc9e9996fa0df8d674e9f0663c7e838fe8b3e7f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you're a regular **DailyMTG.com** reader, you probably already know the [***Magic** 2013* Prerelease](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) is this weekend. What you might not know is that if you plan on playing in a Prerelease event this weekend, it's important to call ahead of time to preregister for the event.
+
+</div>
 
 ![](https://i.ormos.uk/75/1e/751ef06c63e1cc74c64348e5c3c62bbce04fc15604c49794847740838c77c27a.jpg)
 

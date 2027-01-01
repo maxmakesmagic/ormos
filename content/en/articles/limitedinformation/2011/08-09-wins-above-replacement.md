@@ -76,7 +76,11 @@ archive_source:
   sha256: 0044c6041af36ba5ba10431f0b149dab02ffa510a01def55675a6dbe196aa334
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You're thumbing through a friend's Sealed deck, and you see a card that you know is (borderline) unplayable. You ask your friend, who has very little experience playing Limited: "Why are you playing that card?"
+
+</div>
 
 Without even thinking about it, your friend is ready with an answer: "Because it does \[insert a description of the card's text, a common application for it, and an excited description of a corner-case scenario in which it absolutely shines and will win you the game on the spot\]."
 

@@ -200,7 +200,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 It's Evil Twin Week, so I'd like to tell you a little about my evil twin, Doug Beyer: hack, spoilsport, and all-around anti-me propagandist.
+
+</div>
 
 As the classic evil twin, Doug enjoys undermining all my plans. I'd like to introduce you to three of these plans today—all of which Doug takes great pleasure in ruining on a daily basis.
 

@@ -159,7 +159,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week’s preview card is about two-for-ones. To begin with, the card itself allows you to draw two cards. Second, in addition to a card preview I am also going to introduce you to the newest mechanic—fresh off of the assembly line—for the *Mirrodin* block.
+
+</div>
 
 During the [last round of *Scourge* previews](/en/articles/learningcurve/2003/05-14-a-little-bit-of-knowledge) I had the opportunity to introduce you to Rush of Knowledge. One of the questions that I addressed in the article was whether or not a five mana sorcery card-drawer would see play in Constructed. I am glad to report that Rush did indeed turn out to be every bit the Limited powerhouse I was expecting it to be, but it has yet to see any high-level tournament play in Constructed and it is unlikely that it will ever happen. 
 

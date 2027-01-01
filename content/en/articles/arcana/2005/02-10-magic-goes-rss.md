@@ -73,7 +73,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 If you have RSS newsfeed reader software, an RSS browser plugin, or another way of reading RSS feeds, point it at
+
+</div>
 
 ![XML news feed](https://i.ormos.uk/74/60/7460ad07356c02490da4f42c62b9d3bd40de18714d1324cc2d1b454ace4d36c5.gif "XML news feed")   **http://www.wizards.com/rss.asp?x=magic**
 

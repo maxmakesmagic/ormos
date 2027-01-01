@@ -191,7 +191,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Stroke of Genius" src="https://i.ormos.uk/52/e4/52e492546963fdc888e462c20cf55a4d2fbfc7d9829ed3bc6914c32c0c4ecfbf.jpg"></a></figure>
 
+<div class="drop-cap">
+
 Bonjour et bienvenue à Magic Academy !
+
+</div>
 
 Cette semaine, nous allons étudier quelques méthodes courantes permettant de revigorer des stratégies familières. 
 

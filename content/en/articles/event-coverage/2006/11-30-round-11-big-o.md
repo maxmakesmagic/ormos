@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/b9/49/b9498dffa1dae74347e0de48c9d114c0ed468aba5ab600aa967103c14bf4be39.jpg)*Olle Råde and Osyp Lebedowicz are full of tricks.*
 
+<div class="drop-cap">
+
 Both players enter this match at 7-3. Though the Hall of Famers haven't had the best results at events prior to this one, here in Paris I think we've got at least three in the running between Olle, Levy, and Gary Wise, all of which are right around that X-3 mark as I write this. Coming into this event Osyp was actually undefeated in feature matches where I'd covered him this season (3-0) but after his loss this morning while I was covering him, perhaps that wind has turned a bit?
+
+</div>
 
 ### Game 1
 

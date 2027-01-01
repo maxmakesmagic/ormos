@@ -265,7 +265,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/b0/17/b017d9eece1419e3c38fe62217f0f8bef472583db07c412fea7ba1ad4a1552ec.jpg)
 
+<div class="drop-cap">
+
 Welcome to *Guildpact* Previews, Week II. Think of it as the sequel to Week One. On second thought, sequels tend to suck. (Although personally I did enjoy *X-Men 2* much more than *X-Men 1*.) How about the second part of a trilogy? Those are usually pretty good. The only problem is that the small sets only get two preview weeks, so the whole trilogy thing kind of falls flat. Ooh, why don't we pull a page from by old stomping grounds and call this a “dramatic conclusion”? I like that. Let's go with that. And now, the dramatic conclusion to *The Wonderful World of Guildpact*.
+
+</div>
 
 ### Hanging Ten
 

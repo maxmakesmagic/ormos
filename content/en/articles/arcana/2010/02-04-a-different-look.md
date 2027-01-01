@@ -71,7 +71,11 @@ archive_source:
   sha256: bcccede6d6ff939b98788e31691d48565cbb643ff4749b55afbe04f11f3c8ae5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Remember that time we [showed you *Path of the Planeswalker,*](/en/articles/arcana/2010/01-05-path-of-the-planeswalker) the new **Magic** Graphic Novel? It included this picture, which showed the title of the previously-unseen comic:
+
+</div>
 
 ![](https://i.ormos.uk/67/60/676021cff84d737a22c84e74eb71b9ee6e03fb145ea685b9e1cbedb4c9e51856.jpg)\
 

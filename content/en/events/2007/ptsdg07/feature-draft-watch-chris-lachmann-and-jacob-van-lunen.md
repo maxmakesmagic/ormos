@@ -622,7 +622,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 New faces Chris Lachmann and Jacob van Lunen stormed Day 1 with a 6-0 record and an unusual draft strategy: forcing double sliver decks. While talking to various competitors on day one, I alternately heard pros say "Drafting Slivers is weak and terrible" and "Drafting slivers is awesome." With Lachmann and van Lunen's draft plan out of the bag in time for Day 2, would they get spooked by the threat of getting hate-drafted or copied? Would they audible to a backup plan or stick to the tried-and-true? And what key points of innovation have kept them above other Sliver players? I went to the source to find out: The top-seeded draft pod for Day 2.
+
+</div>
 
 To Lachmann and van Lunen's right, the other draft teams were Yamamoto/Takahashi, Humpherys/Sadin, and Soh/Soh. The first pack revealed Ancestral Vision, Faceless Devourer, Urborg Syphon-Mage, Fathom Seer, Quilled Sliver, and Strangling Soot. They took Strangling Soot and Urborg Syphon-Mage, whose ability becomes a "drain 4" in two-headed-giant. As they explained afterwards, part of their strategy is to emphasize removal over early Sliver picks, counting on the low-profile Slivers to wheel through the table and come back to them to be scooped up as late drafts. Quilled Sliver was definitely the kind of card they want, but they figured it will still be there when the pack comes back around.
 

@@ -925,7 +925,11 @@ render_recovery:
   - Terror
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hey there, to everyone who has stopped by From the Lab once again on a Wednesday! If you're new to the shenanigans, here's a quick low-down: kooky decks, wacky synergy, the use of forgotten cards, and ...LOOK OUT FOR THAT PREDATOR DRAGON BEHIND YOU!!!!
+
+</div>
 
 ![Don't feed the dragons](https://i.ormos.uk/1f/e7/1fe7f30c428a4b79767b2ba765893e9c159c24069bf9e006c9717f662aaab61c.jpg "Don't feed the dragons")
 

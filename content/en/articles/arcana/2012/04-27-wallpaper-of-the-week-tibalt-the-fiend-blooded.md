@@ -71,7 +71,11 @@ archive_source:
   sha256: e981887ae835836cede4741ed8cdf11cee3a65cba47512f246bc2ce1332fb162
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Peter Mohrbacher's [Tibalt, the Fiend-Blooded](https://web.archive.org/web/20120427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tibalt%2C+the+Fiend-Blooded) from the [*Avacyn Restored*](https://web.archive.org/web/20120427000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/avacynrestored) set. Enjoy.
+
+</div>
 
 <table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/91/db/91db2dd8e05050b9d097a96aa08351bdc97042a47e32f15076ce2ca260806c2c.jpg">&#10;							<img alt="Tibalt, the Fiend-Blooded" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/960_thumb.jpg"></a>&#10;					</td>&#10;					<td> </td>&#10;					<td><div><div><img alt="Tibalt, the Fiend-Blooded" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Tibalt%2C+the+Fiend-Blooded"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 

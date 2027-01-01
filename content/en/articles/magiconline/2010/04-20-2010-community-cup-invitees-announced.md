@@ -70,7 +70,11 @@ archive_source:
   sha256: 5366850a00b0592e33d2ebba3c7c109430e731e3f019f50ae252a53164775f96
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last year's inaugural [Community Cup event](https://web.archive.org/web/20100420000000/https://magic.wizards.com/en/events/coverage/coverage-2009-magic-online-community-cup-challenge) was a smashing good time and a hard fought competition between the Community Team and the **Wizards of the Coast** Team. With the cries of "Multiball!!!" echoing the halls of the **Wizards of the Coast** corporate office, the Community Team eked out a victory and brought glory -- and a free Momir Basic tournament -- back to the **MTGO** players. 
+
+</div>
 
 This year **Wizards of the Coast** will host the 2010 Community Cup between June 7 and June 11 and will once again feature a team of **Magic Online** community members battling against a team of Wizards employees in an attempt to win prizes for the entire **MTGO** community. 
 

@@ -712,7 +712,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Apparently, it's Evil Twin Week on whatever site this is. Not that I care. I'm not that well-versed in your game of swords and sorcery. I don't even have a suitable costume. To be honest, I prefer more skill-intensive, less luck-based games, like pin the tail on the donkey. Then why am I here? As I sit in my home office \[prison cell –CM\], I'm wondering the same thing. To make a long story short, I'm doing this because my English professor \[the parole board –CM\] said that volunteering to write this article would be a good way to earn some extra credit \[become eligible for early parole –CM\]. Trust me, it wasn't my idea.
+
+</div>
 
 If there's one thing I hate, it's themes. \[At least it's not Shiv Week. –CM\] I especially hate themes when they're as forced as this one. I mean, come on! Evil Twin Week? Are you seriously trying to tell me that every single one of these cape-wearing, wizard wannabes has a twin, and, on top of that, it's an evil one? Maybe it's possible. Maybe if [someone](/en/articles/feature/2008/05-26-magicthegathering-combos-shadowmoor-edition) had some kind of cloning machine. Even then, I'm highly dubious.
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: fa820feb815831bf5876fb92922fa329425cadbf096bac3aee7a9b39c5bcb85f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Sequel Week! This is a follow-up to ... I guess every other theme week we've ever done. This week's theme is all about going back and revisiting things players loved the first time around. (Okay, they didn't always love it, but more often than not they did.) Today I'm going to be talking about a number of times we've done that as well as explain why it is that sequels are so pervasive. Also, before this article is done, I am going to be making a major announcement that's going to excite a number of people reading right now (I know because you all keep writing me about it). So perhaps you should keep reading.
+
+</div>
 
 ### Second Time Around
 

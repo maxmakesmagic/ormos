@@ -583,7 +583,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 As this goes to "print" North American **Magic** players are staring down the barrel of their [Regional qualifiers for Canada and U.S. Nationals](https://web.archive.org/web/20080622081208/http://www.wizards.com/default.asp?x=events/magic/regionals). With less than 24 hours to go players are fretting their deck choices ("Is Faeries the right call this weekend or should I play Reveillark?"), hand wringing over their final sideboard spots ("Do I want to play Tivadar of Thorn to kill all those Chameleon Colossus or should I just max out on Faerie Macabre to deal with Reveillark?"), and hoping to fill out those last few missing cards via last-minute trades, purchases, or borrows ("Someone at the tournament site will have extra Mutavaults...right?")
+
+</div>
 
 I decided to look to three players who made the Top 16 at the recently-in-the-books [Pro Tour–Hollywood](/en/events/2008/pthol08/gindy-puts-name-in-lights) for some additional context about the Standard format in the wake of the big weekend. All three players who took part in the roundtable are still looking for their first Top 8 finish and all three came tantalizingly close in Tinseltown. I would not be surprised to find myself doing a post-tournament interview with any of these players in Berlin while they beamed ear-to-ear next to an oversized novelty check. 
 

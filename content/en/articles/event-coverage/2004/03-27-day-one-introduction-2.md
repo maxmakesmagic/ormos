@@ -43,7 +43,11 @@ archive_source:
   sha256: 318b018904fb8ea8b9a2def2cd9ad5894c0edb692185831234835a76ff06d5ee
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Grand Prix Bimingham!
+
+</div>
 
 After being held in London for the last couple of years the Grand Prix has moved back to Birmingham in the heart of England. While not matching the record-breaking turnout of Madrid last month the tournament still boasts a healthy 579 competitors, with a strong turnout from the host nation. The tournament is being held in the cavernous interior of the Pavilion at the Birmingham NEC.
 

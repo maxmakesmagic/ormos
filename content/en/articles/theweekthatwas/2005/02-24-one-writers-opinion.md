@@ -76,7 +76,11 @@ archive_source:
   sha256: 31ec6608a15b4f59be30e5bb6d7641e0e5d3c10b45f7d35d53779117dc99ca0e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week is something of a two-fer in the Invitational category. After Osyp’s landslide victory in the North American balloting, the caucusing moves across the International Date Line for the APAC ballot. This ballot is heavily Japan-centric as players from that country have been experiencing success at every level of the game. 
+
+</div>
 
 [![](https://i.ormos.uk/03/1e/031e234f8bdb8efdc4fbf3cc6dd82de1475935a3444a753bc871cc05c6d73058.jpg)](https://web.archive.org/web/20050224000000/https://magic.wizards.com/en/node/579501)
 

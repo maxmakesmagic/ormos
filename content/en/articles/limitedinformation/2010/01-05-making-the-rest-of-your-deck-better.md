@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 75d837321d9d4551914101434a13143f604a1bc7a397666a36376c888a223d60
 ---
+<div class="drop-cap">
+
 Have you ever gone into the third pack of a draft and still needed to get something to make your deck complete? 
+
+</div>
 
 If you've drafted even a couple of times, your answer is almost certainly yes.
 

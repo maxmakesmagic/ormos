@@ -70,7 +70,11 @@ archive_source:
   sha256: c8c811e130391505f0b838562d99ddca13dbeab6be85601b4c6ff4c3bebbb3cd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M***agic Online**-exclusive sets composed entirely of cards originally printed in previous **Magic: The Gathering** sets and features many of the most popular cards from **Magic**'s past. All cards will appear with their original artwork and original-style card frames.*.
+
+</div>
 
 ### *MASTERS EDITION* SEALED DECK TOURNAMENT I
 

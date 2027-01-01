@@ -70,7 +70,11 @@ We have gathered four of the best decks from the 2002 World Championships held i
 *   [![Raphael Levy](https://i.ormos.uk/b9/2b/b92bed694d11be903484fe380ddca138eda8ca559c6cd510ceb05b519f7e459d.jpg)Raphael Levy](https://web.archive.org/web/20080812000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_champdeck2002_themedeck#deck3 "Click to view 'Raphael Levy'.")
 *   [![Sim Han How](https://i.ormos.uk/79/23/7923fccac6bd1769c1ec217f7d110d729805e5db5600ec2e3b932f858d814835.jpg)Sim Han How](https://web.archive.org/web/20080812000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_champdeck2002_themedeck#deck4 "Click to view 'Sim Han How'.")
 
+<div class="drop-cap">
+
 E**ver wonder how we make these?**
+
+</div>
 
 From the minds of some of the best **Magic** players in the world come four of the best decks in the world: The *2002 World Championship* decks.
 

@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab. Today I'm taking a look at some of the terrifying New Phyrexian Praetors. These Praetors, each jockeying for a piece of Phyrexian leadership, are the ultimate representatives of their color... gone completely twisted. They each take an aspect of **Magic** that's a part of their color's DNA and inject it with pure grief.
+
+</div>
 
 Green has always loved mana, for example. Grief-y green therefore doubles mine and chokes yours, at least according to [Vorinclex, Voice of Hunger](https://web.archive.org/web/20110512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vorinclex%2C+Voice+of+Hunger). As someone who definitely recognizes the power and importance of the "grief combo deck"—y'all should see my Eye of the Storm + coin flip deck that I occasionally bust out in real life—I fully stand behind *New Phyrexia* and its entire "good for me, bad for you" vibe.
 

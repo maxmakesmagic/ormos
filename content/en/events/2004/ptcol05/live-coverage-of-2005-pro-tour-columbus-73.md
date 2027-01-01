@@ -414,7 +414,11 @@ render_recovery:
 ---
 ### Feature: A Judge's View of the Extended Cardpool
 
+<div class="drop-cap">
+
 What wonderful and interesting situations happened at Pro Tour-Columbus as the new sets met the old in a fresh extended environment? Surprisingly few. Overwhelmingly, the problems encountered by the judging staff involved language barriers or asking for the Oracle text of non-English cards (especially Cephalid Illusionist).
+
+</div>
 
 <figure class="card-frame"><a><img alt="Kami of Ancient Law" src="https://i.ormos.uk/51/f1/51f13c84d7445a16cf6e366a3a522773f05734a4f6f4cd34609da3c49ab7db89.jpg"></a></figure>
 

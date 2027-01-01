@@ -685,7 +685,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The Grand Prix train pulled into Shizuoka last weekend and to the surprise of exactly no one, Olivier Ruel had hitched a ride to Japan aiming to add to his historic Grand Prix Top 8 total. Heading into [Shizuoka](/en/events/2008/gpshi08/faeries-fly-high-in-shizuoka), Olivier was tied for the all-time lead in Top 8 appearances with Grand Prix trailblazer Alex Shvartsman at a staggering tally of 21. Once the event was over, Olivier owned the top spot with no signs of slowing down.
+
+</div>
 
 "About two years ago, I reached the point where I was number three in nearly all lifetime categories," said Olivier Ruel when I interviewed him about his historic finish. "I'm very far from Kai \[Budde\] and Jon \[Finkel\] in most of the categories. I'll never catch them in Pro Tour Top 8s but I want to try and chase them in every category I can. For the first time, I'm number one at something, and that's really encouraging. I guess I'm also number one at 'number of Grand Prix played,' which relativizes my achievement, but I don't claim to be the best player in the history of GP or anything. I just am the most regular and that's enough to make me happy and proud. I checked and I've actually played in 86 Grand Prix. Number 100 will be in 2009."
 

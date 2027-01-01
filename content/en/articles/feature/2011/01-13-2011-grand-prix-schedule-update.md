@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ![Grand Prix](https://i.ormos.uk/41/ec/41eca202de4e516b06754ce34fd4d4dcf551260fd3dedaf603f6585fafc3bbf2.jpg)
 
+<div class="drop-cap">
+
 Wizards of the Coast has updated the 2011 Grand Prix schedule with the changes reflected below. Grand Prix Hamburg (scheduled for March 12-13) will no longer be taking place and will not be substituted with another location. Dates have also been set for Grand Prix Amsterdam, which will take place October 22-23. 
+
+</div>
 
 Grand Prix London attendees should be advised that the royal wedding of Prince William and Kate Middleton will be taking place on Friday, April 29 and may affect your travel. Be sure to make your hotel arrangements as early as possible in order to avoid difficulties. Grand Prix London will take place at Old Billingsgate, 1 Old Billingsgate Walk, London, EC3R 6DX. 
 

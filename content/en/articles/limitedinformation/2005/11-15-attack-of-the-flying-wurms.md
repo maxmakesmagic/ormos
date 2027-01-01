@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I have to start this week's column with a little announcement. This will be the last Limited Information column I'll be writing. **Magic** these days is simply not as high a priority for me as it was when I started the column. Since my first column way back in February of 2004 I've switched jobs to a job that is far busier, and requires much more of my attention. I've also gotten married and while my wife is as considerate and undemanding as any wife could be, I still nevertheless want to spend lots of non-**Magic** related time with her. I'm also now in the final stages of our emigration to Canada (where my wife's family live).
+
+</div>
 
 In short, I just don't have the same number of free hours in a week any more to both write the column and play enough **Magic** to be at least fairly competent at it. I can only really do one or the other and there's no way on earth I want to see the quality of the articles decline significantly. With that in mind, I think you, the readers, deserve someone with more time to commit, and who may also bring an entirely fresh perspective on things.
 

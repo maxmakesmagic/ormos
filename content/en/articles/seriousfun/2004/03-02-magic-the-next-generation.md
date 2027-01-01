@@ -76,7 +76,11 @@ archive_source:
   sha256: aa5a5a2d6192817b5d6fe79f55d42d5815b62ab4f9539f1bb02ee0cccb2a0f32
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you've been playing **Magic** for more than a few months, you've probably met someone who hasn't been playing as long as you have. Every month, **Magic: the Gathering** gets a new injection of players – friends of friends who love the game, returning veterans who've heard something new they might like about the game they used to play, and of course kids who just got old enough to figure out the rules.
+
+</div>
 
 ![](https://i.ormos.uk/a1/82/a182028ba108861266633e4a78ad3385a1f7dafb65e3fb84840f90a716356a10.jpg)
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 9014be1dd28ae08df0c3822eb8b625ba3cb3311db1889dc55be5b0d2b6c010db
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Salutations, fellow cardboard dragon aficionados! My name is Timothy James Aten, and I work at Wizards of the Coast in glorious Renton, Washington. I started playing **Magic** during *Fallen Empires*, and I've been going strong for almost twenty years. While I've had some moderate success on the professional level—I made the Top 8 of several GPs ([including a win](https://web.archive.org/web/20140528000000/https://magic.wizards.com/en/events/coverage/b-takes-chicago)) and had several deep runs in Pro Tours, in which I finished one win outside of the Top 8—I'm perhaps better known for my "playfully irreverent" articles and my propensity for sitting back and watching matches rather than actually casting spells myself.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/2014/feat_wk21_301b_hedonist.jpg)
 

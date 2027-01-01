@@ -758,7 +758,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The beginning of a new Constructed season is like Christmas Eve for me. I get all nervous and can't sleep the night before, and then opening the emails that I get from Greg Collins or clicking on the inevitable "Top 8 deck lists" link in the Tournament Center is like unwrapping a brightly colored parcel. What showed up? What did well? Did you see that so and so is back? Playing such and such?
+
+</div>
 
 From a more practical standpoint, the beginning of a new format, with its bundle of new deck lists give us a gauge on the upcoming metagame. Clicking the Top 8 deck lists is a balance between anticipation and premeditation. Half of you is curious because you love **Magic** and you want to see what your fellow Magicians have come up with... but the other half is already running the numbers as to how you will use that knowledge to claw your way to tournament victory later in the season, no matter how ragged your fingernails get along the way.
 

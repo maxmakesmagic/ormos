@@ -81,7 +81,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Venser, for those who've been following the *Time Spiral* Block novel storyline, entered our story as a promising young artificer from gloomy, apocalypse-blasted Urborg. Venser's Sliver, a card from *Time Spiral,* shows off his artifact-construction talents. 
+
+</div>
 
 ![Venser's Sliver -- Sketch](https://i.ormos.uk/47/75/47758b11c0f66c0aaee2c5c186b580c493d0d6d354f4451899069fad382e9b95.jpg "Venser's Sliver -- Sketch")
 

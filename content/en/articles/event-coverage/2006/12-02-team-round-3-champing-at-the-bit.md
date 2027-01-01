@@ -43,7 +43,11 @@ archive_source:
   sha256: d0df43f11f4d72e9167b637665a9c0db51f978f78f484777ad5ca0c89b040ba1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ah, Rochester Draft! The king format of tournament **Magic**: Skill, luck, and preparation (or lack thereof) mesh together in a very tight, very difficult to handle, very thought-provoking game. Trying to follow a Team Rochester Draft feels like running six individual drafts at the same time, and figuring out the different plans just from looking at the cards being picked can be very hard.
+
+</div>
 
 The teams sat down at the draft table, the pairings like so:
 

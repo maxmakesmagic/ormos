@@ -89,7 +89,11 @@ render_recovery:
   - Goblin Snowman
   occurrences: 3
 ---
+<div class="drop-cap">
+
 I feel like I’m timeshifted. They brought back Psionic Blast, Akroma, Goblin Snowman, and all those other purple goodies and threw me back into the mix with them. Cards get retired and occasionally recycled, but I thought as my spell-slinging went, I’d been relegated to the big cardboard box in the basement. 
+
+</div>
 
 ![](https://i.ormos.uk/1d/73/1d737b50e4b09dc862568bd58957537aed2a56ba668e116e3b9c46fd9428c799.jpg)
 

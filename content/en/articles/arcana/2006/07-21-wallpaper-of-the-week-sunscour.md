@@ -87,7 +87,11 @@ render_recovery:
   - Sunscour
   occurrences: 2
 ---
-T this week's desktop wallpaper is Jim Murray's **[Sunscour](https://web.archive.org/web/20060721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunscour)** from the *Coldsnap* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Jim Murray's **[Sunscour](https://web.archive.org/web/20060721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunscour)** from the *Coldsnap* set. Enjoy.
+
+</div>
 
 
 

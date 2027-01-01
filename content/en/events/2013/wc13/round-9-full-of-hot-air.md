@@ -67,7 +67,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 I think it's important to make one thing absolutely clear: The rumors that reigning Player of the Year Josh Utter-Leyton is a robot designed by MIT to acquire Pro Points are false. I'm not saying I don't understand where these people are coming from. You look at a player whose end-of-year ranks for the last three seasons go ninth, seventh, and first, and you start to wonder. Still, you have to look at the facts. Though he plays with precision, focus, and an economy of movement, away from the battlefield he has been seen smiling and laughing on multiple occasions.
+
+</div>
 
 This round he faced off against Dmitri Butakov, one of the few **Magic Online** masters who can legitimately call themselves "grinders." Even among his fellow **Magic Online** Championship Series competitors, he stood out for his dedication and success. Though he's the lone unknown quantity in a room full of Pro Tour regulars, he has acquitted himself well so far, shaking off a disappointing 0-3 start in *Modern Masters* draft to climb to 4-4.
 

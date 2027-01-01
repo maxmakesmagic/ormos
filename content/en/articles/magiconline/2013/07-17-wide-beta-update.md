@@ -68,7 +68,11 @@ archive_source:
   sha256: 71b267e96ea7521d0de0ff8fb0a175a829499d28941257771855c54ac43c7b0c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello **Magic Online** players,
+
+</div>
 
  
 

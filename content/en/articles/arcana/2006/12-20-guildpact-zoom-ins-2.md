@@ -104,7 +104,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 R&D's creative team plus a **Magic** artist is a powerful and sometimes *subtle* combination. Once design and development construct a card's mechanic, the creative team weaves it conceptually into the setting, and the artist realizes that vision in paint and pixels. In the course of all this collaboration, the **Magic** card gets flooded in rich detail, which all gets tucked into a few square inches of cardboard. We'd like to take a moment to zoom in on a few of the more subtle *Guildpact* art pieces so you can appreciate some of that detail.
+
+</div>
 
 ![Vacuumelt](https://i.ormos.uk/b4/a8/b4a800d5e17059ab9243dacb2b01f8f25272911891def8fc1600f307b9a5633d.jpg "Vacuumelt")  
 *Vacuumelt art by Nottsuo*

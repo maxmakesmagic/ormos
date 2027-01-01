@@ -114,7 +114,11 @@ render_recovery:
   - Nykthos, Shrine to Nyx
   occurrences: 48
 ---
+<div class="drop-cap">
+
 If you have been playing **Magic** for a decade or more, you have probably noticed that the contents of the battlefield have shifted somewhat from mostly lands to containing a lot more creatures—and more than just that, the big ones. Some of this is due to Planeswalkers incentivizing both attacking and blocking more, and some of this is just due to us spreading out the power level of the sets to more cards than we used to. This move was done in part to put more of the flavor that makes **Magic** the recognizable brand that it is into play more often. 
+
+</div>
 
 I want to get more into that, but first, I want to rewind a bit. When I opened my first starter deck of *Revised*, I was faced with two rares—a Shivan Dragon and a Birds of Paradise. One was this super-powerful flier who would win most games I would cast it, and the other was a Dragon. Of course, I didn't know that at the time; I assumed in my naïveté that the awesome-looking dragon was the card that I really wanted to be casting, and the Birds was just another way to get to actually cast him. It took a long time of playing with my friends in middle school to realize just how underpowered the Shivan was. It died to Terror and Swords to Plowshares, it could get counterspelled, or—even worse—Control Magiced. 
 

@@ -214,7 +214,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 He's not our dad", Alana 'platy' Burman said as she pointed to Eric "Danger" Taylor. So THAT'S where they got the name. EDT doesn't quite look old enough to have sired her and Chris McDaniel (otherwise known on the 'net as the Star Wars Kid), but perhaps it's the sequined shirt.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/a6/2a/a62a7258461c9728cfa14840fe08bfbc8b17c3b5295cc3d1beb23789afb76b0e.jpg"><br><i>He's Not Our Dad, far, vs. Old School</i></td></tr></tbody></table>
 

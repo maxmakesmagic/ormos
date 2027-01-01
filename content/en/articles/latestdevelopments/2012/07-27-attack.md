@@ -76,7 +76,11 @@ archive_source:
   sha256: f37ced551023ad58aa07cc6fa207cef305bf293cabd1c9a6968a01d5ca64fe03
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I spent the last fifteen minutes earnestly and sincerely trying to come up with enough material to write this week's article about the spotlight-hogging *Exodus* rare [Exalted Dragon](https://web.archive.org/web/20120727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Dragon), but alas, it's not to be. But as much as I want to ditch a land every turn to bash for 5, as much as I know I look to the color *white* to embody the wholesale fury and unchained rage of fantasy's most iconic harbingers of destruction, and as much as I yearn for any *remotely* plausible excuse to drop Trogdor the Burninator jokes—instantly dating my antiquated pop-cultural sensibilities—there just isn't enough there.
+
+</div>
 
 Frown.
 

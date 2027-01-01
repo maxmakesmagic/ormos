@@ -78,7 +78,11 @@ archive_source:
   sha256: ec5e2078e1e6f313bda8d72a27630b296d3944565c17eeb8a3ac8c6f48705a61
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you didn't know it already, Tom LaPille is a stand-up guy. While I had only some brief interactions with him at US Nationals in 2010, it's his work at sharing the Development side of things every week in [Latest Developments](https://web.archive.org/web/20130511013048/https://www.wizards.com/Magic/Magazine/Archive.aspx?tag=Latest%20Developments&description=Latest%20Developments) that has made me a fan.
+
+</div>
 
 It was just the other week when I ran down [a concise directory of busting booster packs](/en/articles/seriousfun/2011/05-17-the-definitive-guide-to-busting-booster-packs) to engage other players. What I didn't know was that Tom already had something Limited-related in the works for that week too, and introduced the world to [Winchester Draft](/en/articles/latestdevelopments/2011/05-20-winchester-draft).
 

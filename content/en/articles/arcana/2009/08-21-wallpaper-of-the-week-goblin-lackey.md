@@ -67,7 +67,11 @@ render_recovery:
   - Goblin Lackey
   occurrences: 2
 ---
+<div class="drop-cap">
+
 In honor of Exiled Week, this week's desktop wallpaper features Christopher Moeller's Goblin Lackey art from *From the Vault: Exiled*. Enjoy.
+
+</div>
 
   
   

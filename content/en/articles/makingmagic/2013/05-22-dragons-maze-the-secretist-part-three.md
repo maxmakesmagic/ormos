@@ -84,7 +84,11 @@ render_recovery: []
 
   
 
+<div class="drop-cap">
+
 The story of *The Secretist*, a three-part e-book series featuring the Planeswalker Jace Beleren and a deep mystery on the world of Ravnica, is nearly complete. The first two parts have already been unveiled, and the third and final part releases in a matter of days. You can read Jace's exploits in Part One and Part Two whenever you're ready—and today you can get a sneak peek at a free sample chapter of Part Three. 
+
+</div>
 
 ![](https://i.ormos.uk/e8/cd/e8cd65e826434b16c67f48dc5acc83de51e325b5ff403827e964d939f498aa99.jpg) 
 

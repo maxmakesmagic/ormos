@@ -43,7 +43,11 @@ archive_source:
   sha256: 0a6b07ee9feb99a53d4eb0fb0a0f512e278248e396212ebe046a1ad42585dc79
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Round 1 of the 2005 Magic World Championships, and fresh off the [Hall of Fame induction ceremony](https://web.archive.org/web/20051129000000/https://magic.wizards.com/en/node/574031), the air is heavy with tension and determination. Antonino De Rosa, this year's U.S. National Champion, found himself matched up against one of the five players just immortalized in this year's Hall of Fame, setting up a grudge match between Magic's past and present. [Olle Råde](/en/articles/event-coverage/2005/11-22-magic-the-gathering), welcome back to the Pro Tour.
+
+</div>
 
 ![](https://i.ormos.uk/85/ee/85eeb528f300c58e4ac700232ea6a4bc2cd37c99165519a3a3e6807c8133f6f8.jpg)*Olle Råde stands in front of his tower of honor.*
 

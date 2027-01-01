@@ -67,7 +67,11 @@ archive_source:
   sha256: f3236a5e2686028ecb8d5350fa8e3278420f7ddb9a96738c19a988bb496f7bb1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 And we're back! Adrian Rosada had a busy weekend, winning the largest **Magic** tournament ever held. Nearly 2,000 players showed up to battle at the [Grand Prix in Paris](https://web.archive.org/web/20091112000000/https://magic.wizards.com/en/events/coverage/trap-secures-rosada%E2%80%99s-monument-paris) and Adrian outlasted the field to take the top slot. Check out his deck list, and the rest of the Top 8, below. Of course, we also have the latest from the world of Pro Tour Qualifiers for San Diego, *Zendikar* Game Day, and of course **Magic Online**.
+
+</div>
 
 Decks of the Week rounds up the biggest events from the digital world week in and week out, but if you can't wait for Thursday to roll around, you don't have to! With the debut of [www.mtgonline.com](http://www.mtgonline.com/), you can check out all the latest **Magic Online** deck lists each day! Plus, there's tons of announcements and other important information to be found on that page. So what are you waiting for? Check out the lists, and check back here and on the new **Magic Online** site often for more!
 

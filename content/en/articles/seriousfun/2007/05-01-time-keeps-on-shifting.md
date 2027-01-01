@@ -76,7 +76,11 @@ archive_source:
   sha256: fd02961f99e22a97836dedab00ce1569df3523829a4ab14b100c1af9cd9b9c81
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week is Timeshifted Week III, a.k.a "Future-Shifted Week." As a hack writer, I'm contractually obliged to start with some whacky "alternate future" introduction so you know that this is *the future*! 
+
+</div>
 
 Hang on, wait a second—lemme try this: 
 

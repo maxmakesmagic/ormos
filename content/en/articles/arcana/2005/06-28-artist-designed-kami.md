@@ -100,7 +100,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 In most cases, a **Magic** card's art description provides the artist with a specific set of instructions on how the spell effect, land, creature, or what-have-you should look. Some such descriptions contain multiple paragraphs of details for the artist. 
+
+</div>
 
 But other art descriptions leave a lot up to the artist. The otherworldly spirit creatures of *Saviors of Kamigawa* provided many opportunities for self-directed artist experimentation. Can you name these *Saviors* spirit cards from their art descriptions? Click the links below each one to reveal the answer.
 

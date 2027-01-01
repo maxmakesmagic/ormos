@@ -52,7 +52,11 @@ archive_source:
   sha256: b79abdf98cf84ef20ce4acdc545ff5f322828f03ac557e44903b6a3c510cdad8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The celebrated and wise planeswalker Teferi made his initial appearance in card names and flavor text way back in *Mirage*, in cards like [Teferi's Imp](https://web.archive.org/web/20041215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%27s+Imp), [Teferi's Curse](https://web.archive.org/web/20041215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%27s+Curse) and [Reality Ripple](https://web.archive.org/web/20041215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Ripple). He was referenced lightly during Urza block ([Stern Proctor](https://web.archive.org/web/20041215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stern+Proctor), [Disruptive Student](https://web.archive.org/web/20041215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disruptive+Student)) and once in Masques block (just [Excavation](https://web.archive.org/web/20041215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Excavation) as far as we can tell), but he didn't show up in earnest in **Magic** *art* until *Invasion*.
+
+</div>
 
 In that set, Teferi was depicted with a characteristic robe, headdress and staff. Check it out:
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: d1d56f407a42e0a7d147d98393c126ff95f8ca7187fc27fc92e7f950e1a39498
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Time is not running out for Lorwyn.
+
+</div>
 
 There is no ultimate struggle for survival there, and Lorwyn's very existence does not hang in the balance.
 

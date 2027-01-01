@@ -616,7 +616,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/94/1f/941f3baf75ac41a9470c67f6025c618062841667cea7aad2eed51af089a19dfe.jpg)
 
+<div class="drop-cap">
+
 It finally happened. We have the first Japanese Pro Tour champion. In those final minutes of [Pro Tour Kobe](/en/events/2004/ptkob04/live-coverage-of-2004-pro-tour-kobe) the Japanese at last got their Champion, and even at a Japanese Pro Tour no less. 
+
+</div>
 
 Those who have been waiting for such an event have had to wait for years, and through several near misses. First there was Tsuyoshi Fujita – the first Japanese player to make a Pro Tour top 8, he lost to Zvi Mowshowitz in the finals of Pro Tour: Tokyo during the 2000-2001 season. Since then four more Japanese players made Pro Tour top 8's. Two of them – Masashi Ooiso in Yokohama and Jin Okamoto at World Championships in Berlin last year – made it to the finals. Enter Masashiro Kuroda.
 

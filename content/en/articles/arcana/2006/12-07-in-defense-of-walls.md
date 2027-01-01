@@ -60,7 +60,11 @@ archive_source:
   sha256: 006a6e4390f0243d229108a4e8c830a47de415907c48a682d10df673ead11001
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *Time Spiral’s* timeshifted cards brought back with them some pretty archaic-looking Wall-matters text.
+
+</div>
 
 ![Evil Eye of Orms by Gore](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evil+Eye+of+Orms+by+Gore)
 

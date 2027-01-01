@@ -148,7 +148,11 @@ Today isn't the last you'll hear from me. I was the lead developer of *Dark Asce
 
 ![](https://i.ormos.uk/8e/c2/8ec2567aa0fb839eac6516851dbb5dc3dede3864c38e270524868b53209b9e2e.jpg) 
 
+<div class="drop-cap">
+
 HOWWWWWWWWWWWWWL.
+
+</div>
 
  
 

@@ -114,7 +114,11 @@ render_recovery:
   - Wear // Tear
   occurrences: 56
 ---
+<div class="drop-cap">
+
 Now *this* is a brew. When looking at Legacy results, I first saw the creatures, and wasn't overly surprised. Four Deathrite Shaman and four Young Pyromancer is an interesting start, but not mind-blowing. I moved on over to the spells, and was instantly intrigued. Opposition? Intangible Virtue?? Battle Screech??? This is not your typical Legacy deck, and it has enough going on that it's definitely worth investigating. 
+
+</div>
 
  ![15162](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&MultiverseId=15162&options=) 
 

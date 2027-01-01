@@ -83,7 +83,13 @@ render_recovery:
   - get set
   occurrences: 1
 ---
-![](https://i.ormos.uk/80/f2/80f2942457b596429175c5af5c130374c6eb12b6fe8c79fe5ece3c97cf028103.jpg) [This weekend](https://web.archive.org/web/20130219105155/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/prerelease/planarchaos) you’ll finally be able to tear open your first packs of *Planar Chaos*. We recommend you find a good, solid chair for when you build your sealed deck, because once you start spreading out those cards, the world is going to seem a little wobbly already.
+![](https://i.ormos.uk/80/f2/80f2942457b596429175c5af5c130374c6eb12b6fe8c79fe5ece3c97cf028103.jpg)
+
+<div class="drop-cap">
+
+[This weekend](https://web.archive.org/web/20130219105155/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/prerelease/planarchaos) you’ll finally be able to tear open your first packs of *Planar Chaos*. We recommend you find a good, solid chair for when you build your sealed deck, because once you start spreading out those cards, the world is going to seem a little wobbly already.
+
+</div>
 
 The *Planar Chaos* prerelease: Leave your expectations at the door. (Look for the convenient expectation-receptacle near the main entrance of a venue near you.)
 

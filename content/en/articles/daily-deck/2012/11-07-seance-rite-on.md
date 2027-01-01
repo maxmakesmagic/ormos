@@ -98,7 +98,11 @@ render_recovery:
   - Zealous Conscripts
   occurrences: 35
 ---
+<div class="drop-cap">
+
 Last week on Twitter, Aaron Forsythe (yes, THAT [Aaron Forsythe](https://web.archive.org/web/20121029153940/http://www.wizards.com/magic/magazine/archive.aspx?author=aaron%20forsythe)!) decided that basically running **Magic** was not enough to keep him occupied. So, the ever-working Aaron took it upon himself to [hint out](https://twitter.com/mtgaaron/status/263525520984113152) today's Daily Deck. At the time Aaron found the deck, it was but a 3–1 finisher in some random Daily Event on **Magic Online** and a whisper from a few different States's Top 8s, but nothing too serious. Since last week, though, [that very list](https://web.archive.org/web/20121108084403/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/4485719&tablesort=4) managed to climb to a [Top 4 finish](/en/events/2012/gpauc12/macmurdos-opponents-get-their-pineapple-lumps#dl) at [Grand Prix Auckland](/en/events/2012/gpauc12/macmurdos-opponents-get-their-pineapple-lumps), so I think we can officially do Aaron proud and give him yet another job title to throw on his resume! 
+
+</div>
 
  ![Craterhoof Behemoth](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Craterhoof%20Behemoth&options=) 
 

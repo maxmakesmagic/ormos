@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 My brain is a busy place. There are lots of unconnected ideas floating around all the time, and distressingly few of them concern vital practical matters like paying bills and getting to work on time. Most of them are about creative pursuits, from my latest RPG character to the book I'm reading to my latest **Magic** deck.
+
+</div>
 
 The practical world always threatens to intervene—most noticeably when I need to do important things like eat, which I enjoy because it keeps me from dying. The actual preparation of food, however, was always an unwelcome chore ... until I learned to cook.
 

@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: a2a9cec2713c01d6d3b32c576cab60e4d49810f9bacbc813462288c035a29a90
 ---
+<div class="drop-cap">
+
 Last time, we saw how Sorin, the grandson to the forefather of all of Innistrad's vampires, [came to create the angel called Avacyn](/en/articles/savortheflavor/2012/01-11-sorins-homecoming).
+
+</div>
 
 Today, we discover just what happened to that angel—and we'll get to see the card that was her downfall. But before we get to that, we have to dive back into the history of Innistrad.
 

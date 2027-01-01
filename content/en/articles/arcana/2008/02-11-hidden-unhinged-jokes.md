@@ -76,7 +76,11 @@ archive_source:
   sha256: 48a3289f96c8fe7add048f871564e93cbbac939305d4ac9585ebf6f771ff5716
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There are many hidden jokes in *Unhinged*, but today we're going to show you some jokes that are so hidden they're barely even in the set.
+
+</div>
 
 These are the five DCI Alternate Art *Unhinged* promos (there's also a foil [Ashnod's Coupon](https://web.archive.org/web/20080211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashnod%27s+Coupon), but that's not alternate-art. Also, it's from *Unglued*).
 

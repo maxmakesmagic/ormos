@@ -793,7 +793,11 @@ render_recovery:
 > *Magnae clunes mihi placent, nec possum de hac re mentiri.*  
 >  – Inscription found outside the walls of an ancient Latin games hall
 
+<div class="drop-cap">
+
 Call me a chubby chaser, if you will. But I need the biggest girls to swing with. 
+
+</div>
 
 It's not my fault, though; it's because of the games I play. See, in the kinds of casual games *I* swing in, a little 4/4 butt won't do it. Someone's gonna bust out a 6/6 or a 9/9 trampler, and at that point you'd better have someone who can go toe-to-toe with the biggest Godzilla in town. 
 

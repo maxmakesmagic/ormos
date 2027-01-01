@@ -80,7 +80,11 @@ render_recovery:
 > *Revved up like a deuce,*  
 > *Another runner in the night!*
 
+<div class="drop-cap">
+
 My ex-roommate Peter Doolan and I have a phone conversation every week or so. He tells me about the newest decks he's working on, and I tell him the newest decks I'm brewin' up. Peter, like the rest of us, doesn't have a lot to work with on **Magic Online**, but he makes do with some pretty spicy numbers.
+
+</div>
 
 Last year before worlds I seriously considered playing a [Wild Pair](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Pair) deck, a.k.a. Kawasaki Ninjas Rule, that Peter and his friend, Rob King, designed. Peter always has a new and outlandish idea. I've always been hyper-skeptical of said idea. It's taken me a while, but I've finally come to realize that it does me a lot of good to listen to Peter's rogue deck ideas. Sometimes I think I'm doing myself a favor by staying inside of a box, but the box is boring.
 

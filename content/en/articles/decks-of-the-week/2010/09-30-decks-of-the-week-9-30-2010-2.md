@@ -52,7 +52,11 @@ render_recovery: []
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;&#10;&#10;&#10;&#10;&#10;<div id="storelocatorsearchbox1643810887">&#10;    <img src="https://i.ormos.uk/c9/e4/c9e41ee7d109d164834d47223df87b017e93a0965ad3d739cbd986da58a03fab.png">&#10;    <div>Find a Launch Party!</div>&#10;    <div>Find a Launch Party!</div>&#10;    <img src="https://i.ormos.uk/aa/2d/aa2d856b8b1852be77c7f1ab5a2a8d77bb1a0a6905da307d9b4e020d21db0d65.png">&#10;    <div id="storelocatorinput1643810887">&#10;        &#10;        <div id="storelocatorsearchbutton1643810887"></div>&#10;    </div>&#10;</div>&#10;&#10;&#10;&#10;<div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 We hope you all had a fantastic time at the *Scars of Mirrodin* Prereleases last weekend, whetting your appetite for the new set and triggering all sorts of deckbuilding ideas. Your first chance to buy the new set is Friday, so make your way to a store near you … and while you're there, you might as well join in the fun by playing in a [Launch Party](/en/events/2008/release-facts/worldwide-launch-parties)! While you're waiting for the weekend to arrive, take a gander at the rest of the Extended decks from the record-setting Pro Tour-Amsterdam and the cavalcade of decks tearing up the **Magic Online** metagames.
+
+</div>
 
 *   **Pro Tour Amsterdam (Extended)**
 

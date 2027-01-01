@@ -102,7 +102,11 @@ render_recovery: []
 
 *This column is written for players that can at least muddle their way through a game of Magic. If you're completely new to the game and don't know how to play at all, we recommend starting with [playmagic.com](http://playmagic.com/) and then returning to Magic Academy. Once you know the basics of getting through a game we'll take it from there!*
 
-Soyou want to build a deck, do you? You say all of your friends are doing it and now it's time for you to hop on the bandwagon. I see. Well, I'm not going to talk you out of it. Far from it, in fact. There's a time when every **Magic** player is required to step up and build a deck on their own. It is part of the long and winding path that every player must take in order to prove him or herself a fine magician. This article won't make you a master deck builder. That comes with practice and experience. But, as a newer player, this article will help you hit the ground running so you can get that experience and practice in the first place.
+<div class="drop-cap">
+
+So you want to build a deck, do you? You say all of your friends are doing it and now it's time for you to hop on the bandwagon. I see. Well, I'm not going to talk you out of it. Far from it, in fact. There's a time when every **Magic** player is required to step up and build a deck on their own. It is part of the long and winding path that every player must take in order to prove him or herself a fine magician. This article won't make you a master deck builder. That comes with practice and experience. But, as a newer player, this article will help you hit the ground running so you can get that experience and practice in the first place.
+
+</div>
 
 ### Find Your Focus
 

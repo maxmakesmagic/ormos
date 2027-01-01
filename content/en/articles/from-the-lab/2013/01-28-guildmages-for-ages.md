@@ -110,7 +110,11 @@ render_recovery:
   - Isolated Chapel
   occurrences: 112
 ---
+<div class="drop-cap">
+
 Hey there, labbies! I hope you all had a great time at the *Gatecrash* Prerelease! Although I'm currently speaking to you from the past, I know I had a blast representing the Boros Legion, and I undoubtedly slaughtered many opponents with the righteous fury of Ravnica's army. *Gatecrash* won't be hitting shelves until Friday, but it's never too early to start brewing up some fun decks. Today, I'll be looking at two of the Guildmages from the set that have been creating a bit of a buzz. Duskmantle Guildmage was quickly seized upon by rabid Johnnies who noticed that if you activate its first ability twice before using the 0 ability on Jace, Memory Adept, your opponent will lose 20 life. Vizkopa Guildmage was also a clear combo card, sharing its second ability with predecessor Sanguine Bond, and similarly combining with Exquisite Blood for an instant win as soon as your opponent loses life or you gain it. 
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Duskmantle Guildmage" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Duskmantle%20Guildmage&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Vizkopa Guildmage" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Vizkopa%20Guildmage&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

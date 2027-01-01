@@ -372,7 +372,11 @@ render_recovery:
   - Stifle
   occurrences: 1
 ---
+<div class="drop-cap">
+
 How to build Sealed decks is a topic that receives a lot of attention, but how to build draft decks is a question that is sadly underexplored.
+
+</div>
 
   
 

@@ -83,7 +83,11 @@ render_recovery:
   - Necroplasm
   occurrences: 54
 ---
+<div class="drop-cap">
+
 This is it - the best player on the best U.S. National Team in years against maybe the best player in the game right now. Masashi Oiso missed a Pro Tour and *still* managed to finish the season mere points away from Player of the Year winner Kenji Tsumura.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/5f/3e/5f3e94cafe2e451d0efce9b7bcf7f65545753ffa6145c2b1922df9f6897be487.jpg"></div><div><i>Reeves and Oiso each liked their draft decks.</i></div></td></tr></tbody></table>
 

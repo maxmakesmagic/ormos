@@ -68,7 +68,11 @@ archive_source:
   sha256: 658fd3f8cc080f8549702fa5052cbc3f78175e1746ddbcc6ca0474943d61a697
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There were no Grand Prix last weekend (Standard or otherwise) but that doesn't mean you can't find Standard decklists to help you navigate the Pro Tour *Theros* PTQ season! Not only do we have some Standard PTQ decks linked to below, but Pro Tour–winner and Perilous Research writer Jacob Van Lunen provided an early April update to his [Standard Deck Compendium](https://web.archive.org/web/20130703185029/http://www.wizards.com/magic/magazine/features.aspx?tag=standard%20deck%20compendium) yesterday. Find a Standard PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#theros)! Good luck; have fun!
+
+</div>
 
 *   **Pro Tour *Dragon's Maze* Qualifier Season (Modern)**
       

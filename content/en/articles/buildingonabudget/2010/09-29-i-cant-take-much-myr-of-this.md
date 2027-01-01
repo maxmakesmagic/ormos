@@ -106,7 +106,11 @@ render_recovery:
   - Island
   occurrences: 95
 ---
+<div class="drop-cap">
+
 I spent the majority of my weekend playing *Scars of Mirrodin* Sealed. The new set seems like it will be incredibly fun in Limited. Throughout the weekend I heard a lot of musing about the state of Constructed after the rotation. It's hard to approach a new format blind, though. 
+
+</div>
 
 We have no decks to work with. We don't know what our opponents will be playing. We have to make assumptions about which cards will or will not find their way to the top tables. There are a lot of things that seem obvious to me. I think it would be best if we started with those.
 

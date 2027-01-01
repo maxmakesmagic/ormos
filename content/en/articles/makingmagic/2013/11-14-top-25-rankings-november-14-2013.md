@@ -68,7 +68,11 @@ archive_source:
   sha256: 28adafe7bf6cc1c35bcefd111628f78b3d0a76761a0b901ab0b80bbba3c278ba
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time for our weekly look at the **Magic** Top 25 Pro Rankings, and this time the focus was on the European [Grand Prix in Valencia](https://web.archive.org/web/20131114000000/https://magic.wizards.com/en/events/coverage/smarty-marti-vanquishes-valencia), where *Theros* Limited was the format battleground. Three of the Top 25 were in attendance—[World Champion](https://web.archive.org/web/20131114000000/https://magic.wizards.com/en/events/coverage/woc13) Shahar Shenhar of Israel; Hall of Famer Raphaël Lévy; and Martin Juza, looking for his nineteenth Grand Prix Top 8. 
+
+</div>
 
 Of the three, Lévy had by far the best performance, with a real rollercoaster ride through the weekend. Following a Round 8 loss to Piero Lombardi of Italy, Lévy had to win his final round just to make it into Day Two. Once there, he could leave Sealed behind and focus on *Theros* Draft. Like with any top-tier pro, letting Lévy into Day Two, even on the minimum 7–2 record, makes him a danger all the way, and he relentlessly marched his way up the standings with win after win, his 5–0 record leaving him a win-and-in for the Top 8... 
 

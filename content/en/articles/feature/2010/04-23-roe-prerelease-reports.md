@@ -68,7 +68,11 @@ archive_source:
   sha256: 0fa7c253227b825dc1ad27135bbba3b493869361791b8bf4ab8499145054665e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last weekend was the worldwide *Rise of the Eldrazi* Prerelease, which makes *this* weekend the worldwide [*Rise of the Eldrazi* Launch Party](/en/events/2008/release-facts/worldwide-launch-parties)! All of which makes right now the perfect time to get the scoop on *Rise of the Eldrazi* Sealed Deck from the folks who got first-hand experience at the Prerelease.
+
+</div>
 
 Chris Jobin at StarCityGames.com [wrote](http://www.starcitygames.com/magic/eldrazilimited/19196_Thirst_for_Knowledge_First_Impressions_of_Rise_of_the_Eldrazi_Sealed.html):
 

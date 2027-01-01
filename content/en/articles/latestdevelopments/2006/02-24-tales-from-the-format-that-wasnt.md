@@ -104,7 +104,11 @@ render_recovery:
 ---
 [![](https://i.ormos.uk/bc/23/bc236b59834efae0334717094533827ef31c97c6d2fb4a5014e7c4acc67452e7.jpg)](https://web.archive.org/web/20060224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Promise%20of%20Bunrei)
 
+<div class="drop-cap">
+
 Before the Izzet copied their first spell, before the Golgari dredged their first corpse or the Selesnya grew their first Saproling, R&D had to figure out just what the *Ravnica* block should bring to the table in Constructed play.
+
+</div>
 
 The time: September 2004. The *Champions of Kamigawa* Prerelease events had not yet happened (they were mere days away), but here in R&D, the whole block was finished. *Ninth Edition* was in its final stages of development, and *Ravnica: City of Guilds* had been handed off by the design team. The core *Magic* playtesters were running regular internal Constructed tournaments using the *Kamigawa* block and *Ninth* just to figure out what Standard had to work with once the dominating *Mirrodin* block was gone. From this bit of data, we hoped to learn which guilds to reinforce in the *Ravnica* block… and which two-color strategies already had a lot going on and wouldn't need much help.
 

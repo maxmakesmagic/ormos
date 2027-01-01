@@ -536,7 +536,11 @@ render_recovery:
 
 ### Two-Headed Giant Champs
 
+<div class="drop-cap">
+
 As a follow-up to my [Swimming with Sharks](/en/articles/swimmingwithsharks/2006/03-16-cue-the-jaws-theme-music) foray, I thought I'd touch on playing in Two-Headed Giant Champs this past weekend. I hope that lots of you were able to give the format a try; it really is a lot of fun! It's also quite skill-testing - while we were playing, I could quickly tell whether my opponents had actually tested 2HG rather than just leaning exclusively on experience playing *Ravnica* block Limited. A common mistake was playing Magemarks on your teammate's creatures without realizing they don't function unless they are on a creature you control.
+
+</div>
 
 Team Jolly Green consisted of myself and longtime friend Josh Adams. In addition to playtesting the format with me, Josh is also a compulsive Limited player on MTGO, and puts in at least one draft a day. He knows *Ravnica* block Limited very well, so I was counting on him to recognize some synergies that might have otherwise gotten missed. One contribution I made was pointing out to him that Cloudstone Curio has the word “may” on it, so that you can use it when you want to. Josh did some ridiculous things with the Curio throughout the day.
 

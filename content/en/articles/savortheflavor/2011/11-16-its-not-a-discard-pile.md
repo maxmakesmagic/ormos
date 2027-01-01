@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 45f81d86ed6ecb1aeb08377a25a854f217fabe1d1b6d2edb770deb1ab700e660
 ---
+<div class="drop-cap">
+
 I mean, it *is* a discard pile. You strip away the layers of flavor and imaginative relabeling and the graveyard is a place where your *cards* simply get *dissed*. It's no different from the already-played, one-and-done discard pile in any other card game. Functionally the graveyard is simply an arbitrarily assigned area of your table where you chuck the not-currently-important cards.
+
+</div>
 
 ![](https://i.ormos.uk/bf/49/bf49f71471aa84f0fb552b8780fa66404236fdc013f672325d9e76d529218937.jpg)
 

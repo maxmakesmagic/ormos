@@ -68,7 +68,11 @@ archive_source:
   sha256: 73688fef8097f20a298b1a858c7866120b6bc488f1f79f397eea19dc5789400b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Equipment was first introduced to **Magic** in *Mirrodin*, and since then it has become a permanent fixture in the game. In the past, the role that equipment plays has been played by the cards that used to be called creature enchantments and are [now known as Auras](/en/articles/latestdevelopments/2005/07-29-aura-hygiene). Every now and then they would see play, but tying them to the creature they were played on made them inherently weak. You use two cards to form one, and if you lose the creature you lose both cards. Equipment solved that problem by letting you move your Equipment to a new target at any time.
+
+</div>
 
 This makes Equipment a long term advantage, potentially making each of your creatures bigger for the entire game. If both sides have armies of similar strength, the player with the best equipment has the advantage. In the extreme case, an [Umezawa's Jitte](https://web.archive.org/web/20050824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte), which costs only two mana to play and two to equip, can allow a group of tiny white creatures to take on an army of legends and win. For Equipment Week, I thought I'd dig into the mailbag and see if anyone had a situation where equipment was important. James Burt sent one in that fit the description, from a match played at a *Kawigawa* Block Grand Prix Trial.
 

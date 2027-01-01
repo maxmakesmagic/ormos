@@ -43,7 +43,11 @@ archive_source:
   sha256: ade2dbd5e16219a8c26ec25b194abdc8dc16b2ce25a818d57e3c8dd1710e0e59
 render_recovery: []
 ---
+<div class="drop-cap">
+
 John is noted English deck builder with a number of top-level decks to his and his team's name. Steve is the first English magic player as he was at Gencon when magic was first released. Both players have high place finishes in the past but nothing recent.
+
+</div>
 
 ### Game 1
 

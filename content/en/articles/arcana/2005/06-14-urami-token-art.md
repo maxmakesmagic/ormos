@@ -78,7 +78,11 @@ archive_source:
   sha256: fe54c1d94ffff13bc10ceb302b4ee0f363f8a1d63f110050d893920f5da1eb91
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In a set full of dramatic game-enders (Epic spells, enormous Maro legends, and the uber-spiritcraft Kirin, to name a few), *Saviors of Kamigawa's* **[Tomb of Urami](https://web.archive.org/web/20050614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tomb+of+Urami)** is right at home. Want to declare the game over right now? Tap some lands, throw all of them into the bin, and say hello to your shiny, new, legendary, flying, black, 5/5, Demon Spirit token.
+
+</div>
 
 ![Tomb of Urami](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tomb+of+Urami)
 

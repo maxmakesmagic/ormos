@@ -78,7 +78,11 @@ render_recovery:
   - Tibalt, the Fiend-Blooded
   occurrences: 2
 ---
+<div class="drop-cap">
+
 We're still a couple of weeks away from the release of *Duel Decks: Sorin vs. Tibalt*. To be precise, it comes out on March 15. That's the Ides of March, for those of you still on the Roman calendar. So we're not quite ready to show you everything in it. But we can show you what it looks like!
+
+</div>
 
   
 

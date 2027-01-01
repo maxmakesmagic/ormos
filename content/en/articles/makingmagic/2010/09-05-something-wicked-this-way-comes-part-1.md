@@ -84,7 +84,11 @@ archive_source:
   sha256: 8a9d1be4ef6460d9600e0dcee54c58f6c8f8f724368b6311419d30c988413533
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the first week of *Scars of Mirrodin* previews. Man, that felt good. This set is the culmination of so many things and I've had to bite my tongue about it for years, so the chance to actually talk about it is making me a little giddy. There are many facets to the set and I'll be talking about most of them during the three preview weeks (and beyond). Today, though, is all about the greatest quest I ever undertook as a designer: to get poison into a set as a major element. This quest has taken sixteen years (fourteen from the first time I tried to get it in a set). This column is that story. Well, at least Part I. Also before the column is over, I'll let you meet a mythic creature with infect.
+
+</div>
 
 ### "If You Build It"
 

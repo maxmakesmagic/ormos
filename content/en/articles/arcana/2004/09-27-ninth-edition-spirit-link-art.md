@@ -97,7 +97,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 In the [Selecting *Ninth Edition* Wrap-up article](/en/articles/selecting9e/2004/09-20-selecting-ninth-edition-wrap-up) you saw the final art for [Dancing Scimitar](https://web.archive.org/web/20040927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dancing+Scimitar) and [Mahamoti Djinn](https://web.archive.org/web/20040927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mahamoti+Djinn). As you can see, they turned out terrific; if you voted on the Selecting *Ninth Edition* sketches over the last few months, they just prove how good an art director you were.
+
+</div>
 
 ![Ron Spears' Dancing Scimitar and Greg Staples' Mahamoti Djinn](https://i.ormos.uk/67/b4/67b455cae7fb3a8d1866b86b8e913a0feaac555da56350b580eef738d70b57ba.jpg)  
 *Ron Spears' [Dancing Scimitar](https://web.archive.org/web/20040927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dancing+Scimitar) and Greg Staples' [Mahamoti Djinn](https://web.archive.org/web/20040927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mahamoti+Djinn)*

@@ -332,7 +332,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 A new year, and with it the promise of a new set. *Planar Chaos* previews begin in earnest next Monday, but those of you who are plugged in have already gotten a taste of the new set. Perhaps you saw our New Year's Damnation [preview](https://web.archive.org/web/20080324135543/http://www.wizards.com/default.asp?x=magic/expansion/planarchaos). Perhaps the [Minisite](https://web.archive.org/web/20080318121057/http://www.wizards.com/default.asp?x=magic/planarchaos/home) has caught your eye. Or perhaps you've gotten your hands on one of the several industry magazines that tease some of the set's many goodies.
+
+</div>
 
 We'll have *plenty* to talk about when the time comes, trust me. *Planar Chaos* really taxed us as developers, as we had to answer a lot of hard questions pertaining to how the set was going to impact play environments for the rest of time, not just during the set's Standard lifespan.
 

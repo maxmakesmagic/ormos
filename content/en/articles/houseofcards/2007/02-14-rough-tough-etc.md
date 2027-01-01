@@ -866,7 +866,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Greetings, all. We've hit the middle of Bluff Week - *or have we*?
+
+</div>
 
 Er, we have. That's pretty tough to deny. There's no hiding the fact that it's Wednesday, unless you live in a part of the world where it isn't actually Wednesday right now. If that's the case, then I say, "Gotcha!"
 

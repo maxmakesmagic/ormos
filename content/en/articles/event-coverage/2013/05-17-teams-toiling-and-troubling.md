@@ -43,7 +43,11 @@ archive_source:
   sha256: 2550a6e2c90d816e552f3e77c3f6084369abe66dffa15f5804f6d03ea8a70053
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The power of testing in teams is a time-honored Pro Tour tradition. Over the past few Pro Tours, the strength and knowledge from numbers has driven teams to the forefront of players' minds. With the longstanding success of ChannelFireball, the Pro Tour Hall of Fame-filled Team SCG, and the infectious mystique of Canadian-born Mana [Deprive](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deprive)d, it seems everyone has a favorite fellowship to follow this weekend.
+
+</div>
 
 Nearing the end of Day One, players began to stratify and fall off the twelve point line for Day Two. With seven rounds in the books, and the eighth almost completed, we took a look down several teams to see how they looked going into the end.
 

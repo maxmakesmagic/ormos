@@ -828,7 +828,11 @@ render_recovery:
   - brian@fightlikeapes.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 One of the most exciting decks to come out of Pro Tour Houston was a reanimation deck called [Angry Hermit: Part 2](/en/events/2002/pthou02/deck-tech-angry-hermit-part-two). This of course prompted the question: What was Part 1?
+
+</div>
 
 Long before Aaron Forsythe became the venerable editor of this very site, he was a **Magic** player with an invite to Nationals. Aaron was associated with some pretty good players in the Pittsburgh area but had yet to achieve any notoriety on the national stage. That would change with his Top 8 performance and his rogue Standard deck, Angry Hermit.
 

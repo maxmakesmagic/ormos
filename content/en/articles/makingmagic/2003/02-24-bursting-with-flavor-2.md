@@ -84,7 +84,11 @@ archive_source:
   sha256: 956e3f542c51219e34969a76e777e9d1219724257f49e06483dcc713f3656ef4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *Okay, I’m tapping permanent #2386 to lower your point value from 20 to 17.”*
+
+</div>
 
 *“Oh, no you don’t. I use non-permanent card #708 to exceed your permanent’s defense variable thus forcing you to put it into your discard pile.”*
 

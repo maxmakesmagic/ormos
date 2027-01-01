@@ -68,7 +68,11 @@ archive_source:
   sha256: 9ceb8d4bc8650220ab6f8f4b443f388e0566bfd83f8e158c3ec43e6d3eb8dfe7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Since we returned to the plane of Ravnica, players have been choosing their guilds on [PlaneswalkingPoints.com](http://www.planeswalkerpoints.com/). Hopefully you've allied yourself with your chosen guild (which should probably be Boros...) and since doing so, your points have been tallied as part of your guild. With those accrued points all ten guilds are in a race to see who will earn the most points! With the release of *Dragon's Maze* this visit to Ravnica begins to wind down and the end of this guild competition nears. 
+
+</div>
 
 [![](https://i.ormos.uk/d8/fb/d8fb36fe228af2c068e184bc7eca667245b629f76d425edd8ec0b5eaf7d735b8.jpg)](http://www.planeswalkerpoints.com/) 
 

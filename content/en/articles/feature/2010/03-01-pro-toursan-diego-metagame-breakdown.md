@@ -84,7 +84,11 @@ render_recovery:
   - Putrid Leech
   occurrences: 1
 ---
+<div class="drop-cap">
+
 San Diego has long been known as a locale with pristine weather conditions, breathtaking sunsets, and easy access to Mexico. On the penultimate weekend of February 2010 it became the site of one of the most dominant performances the game of **Magic** has ever seen. 
+
+</div>
 
 Luis Scott-Vargas, LSV to his fans, put on a display that, while he came up short in the Semifinals, will be one of the things this Pro Tour is remembered for. In much the same way Josh Hamilton's 2008 MLB Home Run Derby display was the highlight of the event, the other things going on at PT–San Diego took a back seat to Mr. ChannelFireball's 17-0 start to the tournament. Sadly, at least for legend's sake, Luis was a little too New England Patriot and not enough Miami Dolphin, falling two match wins shy of the title. 
 

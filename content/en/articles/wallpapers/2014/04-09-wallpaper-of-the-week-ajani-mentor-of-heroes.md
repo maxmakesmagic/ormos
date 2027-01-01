@@ -63,7 +63,11 @@ archive_source:
   sha256: 8c60eaaf0a0955d3b27362ec8b576aa718916ba40e765853252db5bc35bcfa85
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Aaron Miller's Ajani, Mentor of Heroes from *Journey into Nyx*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/ab/13/ab13120c5b82e0d1ebc39771d65e1123fbd5db3fd592ec76430157d43df6f4ae.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/9e/55/9e55161371a7b7f7bec5861a6552aa2bab9caa000795d4533071aa63398af499.jpg"></td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

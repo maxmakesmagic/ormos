@@ -204,7 +204,11 @@ render_recovery:
   - Ajani Vengeant
   occurrences: 304
 ---
+<div class="drop-cap">
+
 We've limited most of our *Mirrodin Besieged* discussions up to this point to Standard ... but there is a PTQ season going on!
+
+</div>
 
 So this week we are going to look at how the new set has impacted Extended, the present PTQ season format.
 

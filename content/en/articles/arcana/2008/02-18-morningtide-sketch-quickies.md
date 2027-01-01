@@ -76,7 +76,11 @@ archive_source:
   sha256: 6184b9cc159ee63e82746d9affa1fc2f0a9f3f171bde7c5321e952c6b3933512
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to another round of *Morningtide* sketches!
+
+</div>
 
 ### Deglamer
 

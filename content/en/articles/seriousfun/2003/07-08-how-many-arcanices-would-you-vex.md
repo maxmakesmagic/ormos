@@ -89,7 +89,11 @@ render_recovery:
 
 ![Vexing Arcanix](https://i.ormos.uk/d3/6b/d36b01e86f2a171e33e5b3f2edbcb35ad1f1e054f218d86f0316d1ff30d83641.jpg)
 
+<div class="drop-cap">
+
 Just what is an arcanix?
+
+</div>
 
 Despite its occasional use in arenas outside of **Magic** (best I can tell it's the name of some obscure computer programming language, and pops up in some web-published fiction), "arcanix" is not in any dictionary you'll easily find - not Mirriam-Webster, not Cambridge, not American Heritage, not even the two or three on-line dictionaries I tried. (The ultimate resource, Oxford English Dictionary, costs money online, and I just don't love all of you that much.) So this feels like a word we've all come to accept, but can't quite define formally.
 

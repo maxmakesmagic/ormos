@@ -93,7 +93,11 @@ archive_source:
 ---
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Talrand%2C+Sky+Summoner)](https://web.archive.org/web/20120801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talrand%2C+Sky+Summoner)
 
+<div class="drop-cap">
+
 The baloth's enormous body convulsed one last time in Kalyntri's jaws, its widened eyes giving way from the rage and fear that had marked its last moments to the stumbling resignations of breath and care. As the beast's eyes dimmed, Kalyntri crunched his jaws through the baloth's torso, thick bony armored plates snapping like sticks as beautiful blood and meat began their hurried passage down the dragon's throat.
+
+</div>
 
 Kalyntri paused from eating to roar his triumph to the sky and sea. He wanted Talrand to hear it, wherever the damnable merfolk might be. Talrand's proclamations had been very clear that all of the Kapsho was now Talrand's kingdom and all of its denizens under Talrand's control. Kalyntri's predations were at an end, claimed Talrand, and the dragon would have to kneel in fealty, leave the Kapsho seas, or die. *His* kingdom? Kalyntri would taste the marrow of Talrand's bones!
 

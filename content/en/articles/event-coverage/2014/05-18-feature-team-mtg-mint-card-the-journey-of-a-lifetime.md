@@ -43,7 +43,11 @@ archive_source:
   sha256: 60a554f96ebfa154975fac19a7f11163942d0086dcae6b0cc979cfa000831ce6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Traditionally, when you think of Asian **Magic**, Japan is the first thing that springs to mind. After all, it's the home of some of the best players to ever play the game, including multiple Hall of Famers. It's served as the venue for numerous Grand Prix and Pro Tours and has hosted some of the most memorable moments in **Magic**'s history. What doesn't immediately spring to mind is Singapore. Or Hong Kong. Or South Korea. 
+
+</div>
 
 The Asian **Magic** community has historically been sort of isolated from the rest of the **Magic** world. Since the majority of the game's focus was initially centered on North America, it was hard for the early Asian players to learn the game at a high level, to get access to the resources needed to succeed, and to generally raise the level of their game to match the level of play seen by the older players in the Americas and Europe. Over time, the growth of the Japanese **Magic** community spawned some of the fiercest competitors ever seen at the Pro Tour level. Yet the level of competition from the rest of Asia lagged behind. 
 

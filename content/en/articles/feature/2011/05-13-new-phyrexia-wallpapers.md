@@ -69,7 +69,11 @@ archive_source:
   sha256: 010f65ff20a75ef0c0fe33dacff8bd60f7e27b61c73b94d2ac8dcdaf6ebbf149
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to "On the Mirrodin Site," where we show off highlights from the [Mirrodin Site](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/). This week, we're going to take a trip into the past to show off all the *New Phyrexia* wallpapers you might have missed. If you like wallpapers, this is a good time to stock up!
+
+</div>
 
 ### Alloy Myr
 

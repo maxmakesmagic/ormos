@@ -68,7 +68,11 @@ archive_source:
   sha256: 1c879b4a19a89bccc122b9fc70d1ca3dc5127e3e7daa7f102c2a42d6fb3c3dcb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time to check in on the guilds! Who's getting the most points? Who's getting the most members? Who, in short, is the best?
+
+</div>
 
 [Two weeks ago](https://web.archive.org/web/20121214000000/http://www.wizards.com/Magic/Magazine/magic/magazine/article.aspx?x=mtg/daily/arcana/1115), the standings looked like this:
 

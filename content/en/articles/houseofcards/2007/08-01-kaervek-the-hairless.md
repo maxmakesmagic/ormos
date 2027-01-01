@@ -955,7 +955,11 @@ render_recovery:
 
 (sniffs)
 
+<div class="drop-cap">
+
 Is that love in the air? I hope so. I can't really tell because of these paint fumes. Either way, I'm feeling a little light-headed. As many of you are well aware, it's summer time so Wedding Season is fully underway in my neck of the woods. It coincides with Kitchen Cabinet Painting Season, apparently. I bring this up because I spent this past weekend attending the wedding of my friend Greg (who you might remember as the Teroh's Faithful lover from my Reject Rare Draft articles) and his lovely wife Sarah.
+
+</div>
 
 As I've mentioned before, my gaming group is unfortunately spread over the province, but we still manage to meet up every few months for an intense weekend of **Magic: The Gathering**, sleep deprivation, and an embarrassing amount of Sneak King. We usually play some kind of tournament (Reject Rare Draft, Highlander, plain-old whatever's-recent booster draft) to give the weekend some structure. To add a little something extra to the proceedings, to sharpen everyone's competitive instincts, we usually establish some kind of prize payout. At our last get together, we played a little *Time Spiral* Sealed Deck, but to keep costs down, we decided that we wouldn't play for prizes. I know, it goes against everything kitchen table **Magic** is supposed to be about. Bragging rights just aren't enough, since we all talk a bit of trash anyway and without permission!
 

@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I've had a number of readers ask for a Standard deck that plays no rares. To be honest, I wasn't sure if this was even possible. Cards like [Jace, the Mind Sculptor](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) are so powerful that it becomes very difficult to compete while confining oneself to commons and uncommons.
+
+</div>
 
 I decided to do a [Gatherer](https://web.archive.org/web/20110323000000/http://gatherer.wizards.com/Pages/Default.aspx) search of Standard [including only commons and uncommons](https://web.archive.org/web/20110323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&rarity=%7C%5BC%5D%7C%5BU%5D&format=%7C%5B%22Standard%22%5D) to see what colors offered the most powerful spells with the rares and mythic rares out of the picture.
 

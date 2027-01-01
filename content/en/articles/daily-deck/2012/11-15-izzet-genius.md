@@ -161,7 +161,11 @@ render_recovery:
   - Wayfarer's Bauble
   occurrences: 93
 ---
+<div class="drop-cap">
+
 Ravnica, both the original and our return there, introduced us to many unique and memorable characters. Perhaps none were as memorable as the Firemind leader himself, Niv-Mizzet. Over at Gathering**Magic**.com, Jules Robins decided to tackle the smartest of all dragons, Niv-Mizzet, Dracogenius[for his Commander column](http://www.gatheringmagic.com/commander-elder-dragon-highlander-edh-niv-mizzet-jules-robins-111212-stroke-of-dracogenius/). And since this is Izzet week, what could be more appropriate?
+
+</div>
 
  ![Niv-Mizzet, Dracogenius](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Niv-Mizzet,%20Dracogenius&options=) 
 

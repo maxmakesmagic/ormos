@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This Friday marks the on sale date for *Champions of Kamigawa*. The next day is the kickoff for the *Champions* Sealed Deck season of Pro Tour Qualifiers (PTQs) for Pro Tour Nagoya. With only a Prerelease and maybe one Friday Night **Magic** tournament under our belts, we have to dive right in to high-level competition with new cards, new mechanics, and cards with actual color requirements in the casting cost.
+
+</div>
 
 Cool.
 

@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Standard has been evolving quite a bit these past few weeks. New decks have come from nothing and become format staples. From Tom "the boss" Ross's Boss Naya deck to Patrick Chapin's White-Blue Control deck, the format really seems to be leveling out into a beautifully varied landscape. A few weeks back I recieved an email from a reader describing his newest creation. I practiced with the deck for a few weeks and was really impressed by the numbers it put up.
+
+</div>
 
 ![](https://i.ormos.uk/3a/8f/3a8f47c15101cc2eea2b773dd35231332ff82c54f32b50fca4d8fef2b793e49a.jpg)  
 

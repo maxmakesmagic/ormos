@@ -60,7 +60,11 @@ archive_source:
   sha256: 66ea991335d638b46bd8f9ed79af752522571c75827a6167cbd5c18f5bb6eac3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The theme week for January 7-11, 2002 was "Nightmare Week". It was the second week of **magicthegathering.com**'s existence and its first theme week.
+
+</div>
 
 ### Monday
 

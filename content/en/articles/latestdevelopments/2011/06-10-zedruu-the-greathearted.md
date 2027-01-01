@@ -76,7 +76,11 @@ archive_source:
   sha256: 0b429af13d7c18ca5c130923103e44c45fcee98f14ee6fbd1a0ba52ec117c4d9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello! I am filling in for Tom LaPille while he cavorts around Japan, spellslinging at Pro Tour Nagoya and doing some sightseeing. Today, I'll be sharing with you our experiences with developing ***Magic: The Gathering** Commander*.
+
+</div>
 
 Let me start off by introducing my crack development team.
 

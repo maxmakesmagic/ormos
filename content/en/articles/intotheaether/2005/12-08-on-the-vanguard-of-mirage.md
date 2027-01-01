@@ -454,7 +454,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I was originally going to be doing an interview with Aaron Alberg this week, but there have been some changes of plans so we'll instead be bringing you a different interview next week. There will be more on that once we get to it, but I'm guessing you'll be happy to know that the planned topic is new info on MTGO 3.0. 
+
+</div>
 
 Also, I'd like to extend my congrats to ***Magic** Online* Worlds Qualifier winner Adam Klein, who placed a respectable 128th out of 286 participants and earned 3 PT points, performing better than over half of the pros in attendance. Not just your garden-variety pros, either—the best of the best that the World has to offer. Three days of top-level **Magic** and a free tip to Japan hopefully added up to a lot of fun for Adam.
 

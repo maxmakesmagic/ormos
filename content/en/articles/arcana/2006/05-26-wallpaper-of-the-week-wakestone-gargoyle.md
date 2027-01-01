@@ -87,7 +87,11 @@ render_recovery:
   - Wakestone Gargoyle
   occurrences: 2
 ---
-T this week's desktop wallpaper is Jim Murray's **[Wakestone Gargoyle](https://web.archive.org/web/20060526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wakestone+Gargoyle)** from the *Dissension* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Jim Murray's **[Wakestone Gargoyle](https://web.archive.org/web/20060526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wakestone+Gargoyle)** from the *Dissension* set. Enjoy.
+
+</div>
 
 
 

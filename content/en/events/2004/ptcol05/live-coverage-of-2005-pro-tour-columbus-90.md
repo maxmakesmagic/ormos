@@ -239,7 +239,11 @@ render_recovery:
 ### East Meets West  
 Semifinals: Nicholas West vs. Shuhei Nakamura
 
+<div class="drop-cap">
+
 Nicholas West, playing in his first Pro Tour, has already assured himself a place in **Magic** history with his Top 8 appearance this weekend. He has also carved out a place for himself on the PTQ circuit as his Scepter Control deck is sure to be a popular choice among tournament players hungry for an exciting control deck. West took down his quarterfinal opponent in three quick games with an Isochron Scepter/Orim's Chant lock each game. When he learned that he would facing off against Red Deck Wins he was disappointed, preferring his matchup with Reanimator.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/a8/6f/a86f650c7ff4c642e5c451f2005be92deeb6cabfd0d4408020687e9d34240386.jpg"><br><i>Shuhie Nakamura, background, and Nicholas West</i></td></tr></tbody></table>
 

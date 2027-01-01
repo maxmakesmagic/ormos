@@ -92,7 +92,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Whew! After much research, we present to you the 2009 Pro Tour–Austin Archetype Breakdown! The most popular strategy on the weekend is, unsurprisingly, Zoo. Of the 418 competitors here this weekend, 53 chose to run a traditional Naya Zoo featuring the best red, green, and white cards the format has to offer. However, there were also a host of Zoo spinoffs: Domain Zoo, powered by Tribal Flames and Might of Alara; Landfall Zoo, powered by Steppe Lynx and Plated Geopede; Meddling Zoo, which splashes blue for Meddling Mage; and Dark Zoo, which utilizes Dark Confidant and Tidehollow Sculler.
+
+</div>
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Steppe Lynx" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Steppe%20Lynx&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Meddling Mage" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Meddling%20Mage&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 

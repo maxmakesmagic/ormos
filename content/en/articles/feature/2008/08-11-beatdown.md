@@ -76,7 +76,11 @@ Ground Pounder](http://magic.wizards.com/en/articles/archive/beatdown-theme-deck
 [![Aerodoom](https://i.ormos.uk/73/f2/73f2e3a49b42ec99ce60996a16ec135c3054f06593f36fdfa2bd9eb23463ac47.jpg)  
 Aerodoom](http://magic.wizards.com/en/articles/archive/beatdown-theme-decks-2008-08-18#deck2 "Click to view 'Arcanis's Guile'.") 
 
+<div class="drop-cap">
+
 G**et ready for a beating!**
+
+</div>
 
 The Beatdown Gift Box for **Magic: The Gathering** is here, and it is ONE BAD-ASS SET. Don't believe us? Take it up with creatures like [Mahamoti Djinn](https://web.archive.org/web/20080811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mahamoti+Djinn), [Erhnam Djinn](https://web.archive.org/web/20080811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erhnam+Djinn), and [Sengir Vampire](https://web.archive.org/web/20080811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sengir+Vampire).
 

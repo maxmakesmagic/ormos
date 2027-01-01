@@ -62,7 +62,11 @@ render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/tcg/products/VMA/VMA_CityInABottle_Header.jpg)
 
+<div class="drop-cap">
+
 Starting with *Vintage Masters*, [City in a Bottle](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+in+a+Bottle) joins **Magic Online**. When it was originally printed, it specifically only recognized cards printed in *Arabian Nights*. It now reads like this: 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/tcg/products/VMA/cityinabottle.jpg)
 

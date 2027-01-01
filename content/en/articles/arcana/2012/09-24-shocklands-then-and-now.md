@@ -79,7 +79,11 @@ render_recovery:
   - Temple Garden
   occurrences: 15
 ---
+<div class="drop-cap">
+
 The shocklands are back! Well, five of them are, anyway. *Return to Ravnica* contains Hallowed Fountain, Steam Vents, Blood Crypt, Overgrown Tomb, and Temple Garden, each of which were first seen in the original *Ravnica* Block. Let's see how they've changed!
+
+</div>
 
 ### Hallowed Fountain
 

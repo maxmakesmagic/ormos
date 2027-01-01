@@ -88,7 +88,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/95/0f/950f2afd7df21b3655195204d140ab756f5872610e0c4469bc808fe5e369c6d9.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Kenji Tsumura might go all the way.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Kenji Tsumura might just be the most transformational **Magic** player alive. Following a heartbreaking near-miss at the Finals in the team competition at Worlds in 2004, he dedicated himself to the game and produced an incredible four Pro Tour Top 8s in the following two seasons. Next, when faced with the fact that he had very little game in Limited, he studied up and won himself a pair of Grand Prix before doing the incredible yesterday and going 8-0 on Day Two here in Kobe. The deck he drafted today was yet another study in how much he has improved. Pack 1 put him solidly in white-red with a splash of blue, but a flood of white and no red in pack 2 forced him to shift gears and draft white weenie with blue and no red, abandoning many of his early picks. His deck appears good enough to win the whole thing, but **Magic** is never won on the basis of decklists alone.
+
+</div>
 
 Tsumura's opponent is youthful Frenchman Bastian Perez. Only 19 years old, Perez is already a veteran of *ten* Pro Tours, though this is his first time in the spotlights of a Pro Tour Sunday. His deck is an interesting one designed to maximize Empty the Warrens and Strength in Numbers, and it is unclear how it will match up against Tsumura's.
 

@@ -78,7 +78,11 @@ render_recovery:
   - Counterspell
   occurrences: 15
 ---
+<div class="drop-cap">
+
 In *Return to Ravnica*, the standard way to counter a spell is Cancel.
+
+</div>
 
   
 

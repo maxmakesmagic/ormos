@@ -70,7 +70,11 @@ archive_source:
   sha256: 9c07c433c76f0b251ba6cf00144f61eb0874e878de2b01f1d2554015a33bb374
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time to take a look at the *Mirrodin Besieged* Intro Packs. Oh boy!
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/629_pack1.jpg)  
 

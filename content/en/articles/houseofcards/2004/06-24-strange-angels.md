@@ -702,7 +702,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Angel Week: A scintillating series celebrating celestial seraphim. Why are we having Angel Week? It might have something to do with the fact that Mark Rosewater, fan of all things Buffyverse, is still upset that the TV show Angel was canceled. (Want to know how big a fan? Take a peek at Repentant Vampire, even though it clearly bears no resemblance to any fictional character from a different intellectual property.) Or it might have something to do with the fact that Angel is one of the most popular, enduring creature types in the game.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Serra Advocate" src="https://i.ormos.uk/34/e9/34e918ff754847dd12906e97a7adb906b3ed64a2e29f008de6e2482fca2cb225.jpg"></a></figure>
 

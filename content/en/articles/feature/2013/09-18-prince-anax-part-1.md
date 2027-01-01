@@ -84,7 +84,11 @@ archive_source:
   sha256: bae2b400a25b94666eb250338a76277f22f42f697bab7cff4475ccfce5e35f12
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Anax ran around the edge of the gymnasium. The scalding summer sun was getting high in the sky. He was sweating and his lungs burned, but it felt good.
+
+</div>
 
 He ran past the rack of spears and swords, past the stand of weighted practice shields, past the leather aprons and piles of stones. He ran past armored soldiers drilling shield walls, past men throwing weights in the sand pit.
 

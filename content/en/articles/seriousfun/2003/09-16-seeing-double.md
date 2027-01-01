@@ -566,7 +566,11 @@ render_recovery:
 ---
 ### Damage so good, once just isn’t enough
 
+<div class="drop-cap">
+
 Perhaps the most productive outcome of the “You Make this Card” contest was not, as one might think, the card itself. Forgotten Ancient is amazing, but it is already a thing of the past. Instead, some of the “alternate” ideas suggested for abilities have worked their way into Wizards R&D. We will likely see one or more of them, on different cards, for some time to come.
+
+</div>
 
 Prime among these is double strike. Until *Mirrodin*, only three creatures had this ability: Ridgetop Raptor, Rockshard Elemental, and Dragon Tyrant.
 

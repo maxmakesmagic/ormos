@@ -83,7 +83,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to **Magic** Rules Manager John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20050115000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20050115000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 The *Betrayers of Kamigawa* previews have started, and the [prereleases](https://web.archive.org/web/20050115000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/prereleases) are coming up on January 22nd and 23rd. That's one short week away! As promised, Saturday School has a preview card from *Betrayers*, and this card is so big I had to use a shoehorn to fit it in (more on that later). Let's hit the books first, and then we'll sneak a look at the next big thing.
 

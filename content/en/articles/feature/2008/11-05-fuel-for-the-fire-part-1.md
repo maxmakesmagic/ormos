@@ -71,6 +71,10 @@ archive_source:
   sha256: 94f49527869821e768fefa25a34c7593c85715e8ae32808a789d30cccc35416e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Web Comic Wednesday returns yet again, for the part one of a new comic. In it, we revisit a friendly flame... but there's more going on here than meets the eye. We hope you enjoy part one of... [*Fuel for the Fire*](https://web.archive.org/web/20081105000000/https://magic.wizards.com/en/node/627906)!
+
+</div>
 
 [![Click to start reading!](https://i.ormos.uk/49/cf/49cf2970621d128a296c7e36e8017cef51e4561e8c183927a134a6d196d96375.jpg)](https://web.archive.org/web/20081105000000/https://magic.wizards.com/en/node/627906)

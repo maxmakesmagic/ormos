@@ -67,7 +67,11 @@ archive_source:
   sha256: 0d5ecc0db953f9500b63f274ac4d3c5159e53b0f6951742f70a315bc63d9265a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The **Magic** world rolled up its collective sleeves and battled across hundreds of locations around the world for ***Magic** 2011* Game Day. Take a look at the Top 8 Standard lists from some of the top Wizards Play Network locations from North America, Europe, Asia/Pacific, and Latin America. Last weekend also featured the [China National Championship](https://web.archive.org/web/20100819000000/https://magic.wizards.com/en/events/coverage/lu-crowned-champ-china), where Lu Chao dusted off a Boros Landfall deck to take home the championship. We're also just two weeks away from Pro Tour–Amsterdam and the new Extended format, so check out **Magic Online** for the latest on that format.
+
+</div>
 
 *   **China National Championship (Standard)**
     *   [Top 8](https://web.archive.org/web/20100819000000/https://magic.wizards.com/en/events/coverage/lu-crowned-champ-china)

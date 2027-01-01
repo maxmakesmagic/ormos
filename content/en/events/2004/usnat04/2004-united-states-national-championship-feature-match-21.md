@@ -78,7 +78,13 @@ render_recovery:
   - Plains
   occurrences: 29
 ---
-![Bill Stead](https://i.ormos.uk/08/62/08629b4dfaa938034ba9622f646f1f9ed6827227612e6579ad5a38cdd647e213.jpg "Bill Stead") Brian Kibler is a name that needs little introduction for most Magic players. He went 9-0 in last year's Nationals before conceding some of his friends into the top 8 with him. Unfortunately, that was where his luck ran out, and he was unable to make the U.S. National team. He has long been respected as an outstanding Constructed deck builder, but few people know that his Limited skills (when he's been practicing) are some of the best the U.S. has to offer.
+![Bill Stead](https://i.ormos.uk/08/62/08629b4dfaa938034ba9622f646f1f9ed6827227612e6579ad5a38cdd647e213.jpg "Bill Stead")
+
+<div class="drop-cap">
+
+Brian Kibler is a name that needs little introduction for most Magic players. He went 9-0 in last year's Nationals before conceding some of his friends into the top 8 with him. Unfortunately, that was where his luck ran out, and he was unable to make the U.S. National team. He has long been respected as an outstanding Constructed deck builder, but few people know that his Limited skills (when he's been practicing) are some of the best the U.S. has to offer.
+
+</div>
 
 Bill Stead, on the other hand, is a name that few fans would know very well. He is a long-time Limited specialist who is frequently in the money, but aside from winning Grand Prix: New Orleans in 2000-2001, and winning Grand Prix: D.C. with his team, he has had few finishes that would cause the more casual fan to sit up and take note. However, all the pros know that when sitting across from him playing forty card decks, they can expect a formidable opponent. 
 

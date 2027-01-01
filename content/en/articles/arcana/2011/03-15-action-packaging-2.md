@@ -76,7 +76,11 @@ archive_source:
   sha256: d4355ff0cb939eff5354fe8146596e79eeee056d1c8a2bfb865c04967cd944af
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here's what we've said about the third set in *Scars of Mirrodin* block:
+
+</div>
 
   
 

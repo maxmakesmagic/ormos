@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 10
 ---
+<div class="drop-cap">
+
  *Theros* is here! And [have you seen](https://web.archive.org/web/20140609081522/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/theros/cig) the monsters roaming out there in the wilds? 
+
+</div>
 
 Some have fangs. Others have multiple heads. Some of them are even shimmering with the essence of Nyx, the land of the gods.
 

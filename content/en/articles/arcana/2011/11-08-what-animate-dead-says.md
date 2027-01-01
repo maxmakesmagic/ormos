@@ -68,7 +68,11 @@ archive_source:
   sha256: 77be60d17a5f54e3bf01c5fb1032b25fbf4063f13602f7a0f7367994442e3f20
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In 1993, *Limited Edition Alpha* introduced **Magic** to the world. And here's one of the cards:
+
+</div>
 
 ![48](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=48)
 

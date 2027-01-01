@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The two players at the feature match this round are among a dozen or so pros who qualified for the NAC. Paul Rietzl's star is definitely on the rise as he enjoyed a series of high finishes in recent professional events, including a pair of Grand Prix top 8's. Pete Guevin has been around forever, and although he keeps a lower profile than his brother Tom, he is an excellent player in his own right. The two players are teammates and friends, so the match promises to be very amicable.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/nac04/aRietzl.jpg)*Paul Rietzl*In fact, the two looked through each other's decks before the game began. Both are playing Ravager Affinity, their deck lists within just a few cards of each other.
 

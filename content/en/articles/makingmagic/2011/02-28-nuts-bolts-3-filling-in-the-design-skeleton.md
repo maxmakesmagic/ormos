@@ -60,7 +60,11 @@ archive_source:
   sha256: b773c15cf441b143f9f7f5871d4efb456a8c947ae1ace2d731e9296e8d6443ea
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Once a year, I write an article in a series I call Nuts & Bolts. The idea behind this series is that while there is a lot of art to **Magic** design, there's also a lot of craft. I spend most of my time talking about the intuitive leaps and creative insights that go into making a set. Behind the scenes, though, there are a lot of minutiae that go into making a design work. The Nuts & Bolts columns cover this area.
+
+</div>
 
 [My first Nuts & Bolts column in 2010](/en/articles/makingmagic/2012/01-13-nuts-bolts-card-codes) was about card codes. [My Nuts & Bolts column for 2011](/en/articles/makingmagic/2010/02-15-nuts-amp-bolts-2-design-skeleton) explained how you used these card codes to create a design skeleton. Today's column is about filling in that skeleton. It's about going from the design skeleton we ended last year's Nuts & Bolts column with (note that we only did the common cards from a small middle set):
 

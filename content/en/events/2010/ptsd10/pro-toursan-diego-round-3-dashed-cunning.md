@@ -78,7 +78,11 @@ render_recovery:
 ---
 ### Alan Comer (Bant) vs. Luis Scott-Vargas (Naya)
 
+<div class="drop-cap">
+
 In the last 45 individual Pro tours, the 45 winners have all won their first rounds. Luis Scott-Vargas accomplished just that in Berlin in 2008, while his opponent, renowned deck builder and Hall of Famer Alan Comer, has yet to contribute to that particular statistic. 
+
+</div>
 
 "So you're 2-0 already," Comer laughed to Scott-Vargas. "It's been a *long* time since I was in a tournament and started 2-0."
 

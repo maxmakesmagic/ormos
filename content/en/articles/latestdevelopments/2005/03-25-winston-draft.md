@@ -102,7 +102,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Last week, Scott had to rerun one of my old articles because I was incapacitated. As late as Tuesday evening I believed, as the disclaimer on the article stated, that I had the flu.
+
+</div>
 
 I wish.
 

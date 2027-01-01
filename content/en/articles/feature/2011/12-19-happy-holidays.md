@@ -60,7 +60,11 @@ archive_source:
   sha256: 8b17a8fa11c18506d8d12d206a377d3be073acd122a318338620cfc2bfff64b5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Happy holidays from all of us here at **magicthegathering.com**!
+
+</div>
 
   
 

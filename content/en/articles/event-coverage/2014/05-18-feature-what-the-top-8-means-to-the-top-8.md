@@ -43,7 +43,11 @@ archive_source:
   sha256: 6c6f9bf4bd0141d8d16bc71436b35cf468097d760c66cd13152873b8e533fbbe
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Before any of the semifinal match-ups get played, before a single Top 8 spell is slung, all of the players who made Sunday's stage have won something – or several things – important to their long-term place in the game: a ton of Pro Points.
+
+</div>
 
 Pro Points provide lasting advantages over both the course of a season and a career, especially when it comes to Pro-level status (Platinum, Gold, and Silver) and invitations to both the World **Magic** Cup and the World Championship, both of which carry more prizes and more opportunities to garner points.
 

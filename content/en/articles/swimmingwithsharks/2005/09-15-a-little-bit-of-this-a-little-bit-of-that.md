@@ -76,7 +76,11 @@ archive_source:
   sha256: 2a96faa4495d720b9cebe37f3b65c0551e5dd712ffa985e5d7deb730d0e5e9ed
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Every block has its own take on the **Magic** classics. You will consistently see a twist on [Lightning Bolt](https://web.archive.org/web/20050915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), whether it's a [Lightning Bolt](https://web.archive.org/web/20050915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) that only hits non-Red creatures at sorcery speed, a [Lightning Bolt](https://web.archive.org/web/20050915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) that costs twice as much mana but consistency kills [River Boa](https://web.archive.org/web/20050915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=River+Boa)s, or a [Lightning Bolt](https://web.archive.org/web/20050915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) that only does two damage. Similarly, every block has got some kind of green combat trick at instant speed for two or less mana; each of these cards skirts constructed playability, with some versions making the cut and others *so close* if they miss. The interesting part about the green cards is that it is often hard to say even within the same block which card is superior. For example, do you want to play the one that gives trample or the one with the team-up potential?
+
+</div>
 
 Every block has a new way for basic Swamps to tap to kill creatures – though usually not their own spawn, mind you -- and every block has some kind of damage prevention. And as far back as I can remember, anyway, every block has had a take on cheap card selection.
 

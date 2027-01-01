@@ -79,7 +79,11 @@ render_recovery:
   - Myojin of Cleansing Fire
   occurrences: 2
 ---
+<div class="drop-cap">
+
 As [mentioned before](/en/articles/arcana/2004/09-07-kami-energy-objects) on **magicthegathering.com**, kami creatures in the Kamigawa block all have floating "energy objects" in their art, as a visual cue that they belong to the spirit world.
+
+</div>
 
 What's the origin of that visual cue? Early in Kamigawa world-building, concept illustrator [Ittoku](https://web.archive.org/web/20050315000000/http://gatherer.wizards.com/default.asp?term=ittoku&fields=%7Cartist&format=Allsets&color=All&output=summary&sort=name&first=1) produced this sketch below. Note the floating heads along the right-hand side.
 

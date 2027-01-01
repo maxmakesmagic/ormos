@@ -52,7 +52,11 @@ render_recovery:
 ---
  
 
+<div class="drop-cap">
+
 A whopping 1,600 entered the tournament yesterday, making this one of the largest Modern Grand Prix of all times. After nine rounds of Swiss play only 202 players remained, with four players sharing the coveted spot atop the standings. Fabrizio Anteri, Ron Cadier, Alexandre Bonneau, and Rasmus Björklund, running Tron, Black-Green Rock, and [Living End](https://web.archive.org/web/20131026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End), went 9-0 yesterday.
+
+</div>
 
 But at the beginning of Day Two one can find several household names not far behind, like French Hall of Famer Raphaël Lévy and World Champion Shahar Shenhar, along with Louis Deltour, Michael Bonde, Arjan van Leeuwen, and Lino Burgold, all sporting respectable 8-1 records. It's going to be interesting to see who will navigate the additional six rounds most succesfully. Just as interesting is going to be our in-depth look at the Modern format which continues to evolve.
 

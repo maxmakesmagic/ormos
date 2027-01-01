@@ -84,7 +84,11 @@ render_recovery:
   - Elspeth, Sun's Champion
   occurrences: 8
 ---
+<div class="drop-cap">
+
 One of the questions I get asked the most about drafting is, "How do I know when to change colors during a draft?" This is a deceptively simple question with an unreasonably long answer. There are simply too many factors in any given draft to warrant a basic answer to this question. [Signals](/en/articles/limitedinformation/2013/03-06-signals) (the ones you are receiving and the ones you are sending), color preference, potential wheel cards, cards already picked, and many other factors affect your decision. 
+
+</div>
 
 I'm going to go over how I approach drafting from a big-picture perspective in the hopes that it may help answer the question above.
 

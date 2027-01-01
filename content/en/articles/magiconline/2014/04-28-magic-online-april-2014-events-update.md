@@ -95,7 +95,11 @@ render_recovery:
 
 [Download ******Magic** Online****](https://web.archive.org/web/20140428000000/https://accounts.onlinegaming.wizards.com/) 
 
+<div class="drop-cap">
+
 Hi everyone, 
+
+</div>
 
 I’m pleased to say that since my last update in March, we’ve made great progress towards restoring paper-linked premier play to **Magic Online**. 
 

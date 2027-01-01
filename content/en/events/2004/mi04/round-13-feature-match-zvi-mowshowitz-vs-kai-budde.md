@@ -63,7 +63,11 @@ render_recovery:
   - Dream's Grip
   occurrences: 11
 ---
+<div class="drop-cap">
+
 Mr. Kai Budde, the best Magic player ever, is way way WAYYY out of the running in this event, with a record so bad it doesn't bear repeating. That will not stop him from playing dream-wrecker, however. Zvi Mowshowitz is in the running and needs a good performance in Online Extended to have a chance at the finals.
+
+</div>
 
 Both are playing oddball decks. Kai is with "Tight Sight," a blue-green Early Harvest-Mind's Desire combo deck that wins with Brain Freeze. His "tech" was to add white for Sunscape Familiar, a card that was put to good use in Type 2 Desire decks. Zvi is running Psychatog with green for Pernicious Deed and artifact hate in the 'board. He figures Deed is almost an auto-win against Affinity and its artifact lands. Since Kai plays online a lot, I imagine he has actually tested his deck, whereas Zvi's is purely a product of theory. Edge to Kai.
 

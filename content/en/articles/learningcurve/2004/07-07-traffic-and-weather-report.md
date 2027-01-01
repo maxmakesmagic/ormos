@@ -67,7 +67,13 @@ render_recovery:
   - Decklist
   occurrences: 16
 ---
-![](https://i.ormos.uk/ea/55/ea55572a511fadf3f75d8a5b74c250f4b383f9e678312724830062312df646ad.jpg)*2004 Canadian National Champion, Jingpeng Zhang*I just got back from covering [Canadian Nationals](/en/articles/event-coverage/undated/live-coverage-of-2004-canada-national-championship-2) and I've got decklists. There were three separate Block Constructed events that were run alongside the big event—two Grand Prix Trials and one PTQ. Each of the events had somewhere between forty and sixty participants and I have each and every one of the decklists spread about my office broken down by event and deck type.
+![](https://i.ormos.uk/ea/55/ea55572a511fadf3f75d8a5b74c250f4b383f9e678312724830062312df646ad.jpg)*2004 Canadian National Champion, Jingpeng Zhang*
+
+<div class="drop-cap">
+
+I just got back from covering [Canadian Nationals](/en/articles/event-coverage/undated/live-coverage-of-2004-canada-national-championship-2) and I've got decklists. There were three separate Block Constructed events that were run alongside the big event—two Grand Prix Trials and one PTQ. Each of the events had somewhere between forty and sixty participants and I have each and every one of the decklists spread about my office broken down by event and deck type.
+
+</div>
 
 When we look at the results from tournaments it is very easy to just focus on the Top 8 but there is a bigger picture to consider. It's not enough to know that blue-green won the tournament. You also want to know how many blue-green decks were in the tournament. What did the rest of the field look like? Was there much Affinity? We throw the term 'metagame' around quite liberally in regards to Top 8 decklists but those eight players are just the tip of the metagame iceberg.
 

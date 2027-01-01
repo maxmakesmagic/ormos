@@ -449,7 +449,11 @@ render_recovery:
 
 *Most articles start out by looking at all the cards that exist, and then assembling a deck from the realm of legal cards. But in the real world, we do not always have access to four-ofs.* 
 
+<div class="drop-cap">
+
 The most exciting part of any multiplayer game is The Switch. You know what I'm talking about; the last game ends, everyone scoops their cards, and then…
+
+</div>
 
 …they get new decks. 
 

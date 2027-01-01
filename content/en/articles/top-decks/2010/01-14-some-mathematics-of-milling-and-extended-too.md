@@ -277,7 +277,11 @@ render_recovery:
   - Serra Angel
   occurrences: 393
 ---
+<div class="drop-cap">
+
 For the Top Decks contribution to Milling Week, I wanted to cast a wide (and hopefully entertaining, and hopefully enlightening) net ... a little bit of historical retrospective, some general **Magic** strategy on the subject of deck exhaustion, and finally a look to the current Extended format. Is a "milling" strategy viable? Why, why not, and what kind of Transmute action might ruin your day?
+
+</div>
 
 Let's go!
 

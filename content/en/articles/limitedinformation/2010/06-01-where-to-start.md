@@ -76,7 +76,11 @@ archive_source:
   sha256: 23b606d7fa9883d37f49c814a7a2297a11652819ce2c9ae26606a42ad71d1567
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Your first pick of the draft is often the most important pick that you will make. When you make that first pick, you aren't tied down by anything other than your own biases. 
+
+</div>
 
 Cards like [Umezawa's Jitte](https://web.archive.org/web/20100601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) and [Masticore](https://web.archive.org/web/20100601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Masticore) are the definitions of ideal first picks. They are insanely powerful bombs that threaten to immediately take over any game that they are a part of, they are cheap to cast, and they require no color commitment. But cards like [Umezawa's Jitte](https://web.archive.org/web/20100601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) and [Masticore](https://web.archive.org/web/20100601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Masticore) only come around once every few years. And even then, they're extremely hard to get your hands on. Usually your first pick will offer you some very good things, but not without a cost.
 

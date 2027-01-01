@@ -105,7 +105,11 @@ render_recovery:
   - Mothdust Changeling
   occurrences: 8
 ---
+<div class="drop-cap">
+
 By now you know the truth: That beautiful, happy, go-lucky *Lorwyn* conceals a sinister, Dark Mirror Image just below the surface: The creepy reversal of *Lorwyn* known as *Shadowmoor*. Magic Art Director Jeremy Jarvis wrote [a great article](/en/articles/feature/2008/04-07-shadowmoor-pays-off) this week showing how *Lorwyn*'s sunlit races, places, look and feel have all taken a menacing turn amidst *Shadowmoor*'s eternal night.
+
+</div>
 
 Modern-day **Magic** blocks have benefited hugely from the careful intertwining together of flavor and mechanics, and the *Shadowmoor* designers wanted to do exactly that. So it wasn't enough for us to make *Shadowmoor*'s flavor a Dark Mirror Image of *Lorwyn*. We made several of *Shadowmoor*'s mechanics a Dark Mirror Image of *Lorwyn* too. Since *Shadowmoor* is a large, standalone base set that kicks off its own 2-set block, it was also important that *Shadowmoor*'s mechanics and keywords be totally new and different from the ones in *Lorwyn*, as indeed they are.
 

@@ -79,7 +79,11 @@ render_recovery:
   - Reanimate
   occurrences: 60
 ---
+<div class="drop-cap">
+
 I'm not sure exactly what to call Glavin's deck. It somehow mixes Life and Cephalid Reanimator in the same sixty-card deck. It looks amazingly difficult to play. Lucas Glavin is America's last hope to keep the trophy at home. His opponent, Masashi Oiso, Japanese superstar, is playing a quite normal Aluren.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/37/83/3783e6dc723e8a626ad3c6ba7c1cbbd92c1f4f785f1678a51d5b54b8dfcaf3c3.jpg"></div><div><i>Looking for loopholes.</i></div></td></tr></tbody></table>
 

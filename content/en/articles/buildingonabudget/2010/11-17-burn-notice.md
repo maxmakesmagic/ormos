@@ -122,7 +122,11 @@ render_recovery:
   - Mimic Vat
   occurrences: 154
 ---
+<div class="drop-cap">
+
 Welcome to Burn Week here on **Magicthegathering.com**. The latest Premium Deck, [*Fire & Lightning*](https://web.archive.org/web/20120520232049/http://www.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/pdsfirelightning/productinfo) is ready to hit the shelves this Friday. *Fire & Lightning* looks pretty awesome from a game play perspective and exceptionally exciting from a collector's perspective. A play set of foil Lightning Bolts is already well worth the purchase of *Fire & Lightning*. The foil copy of Fireblast can be traded for stacks of cardboard. 
+
+</div>
 
 ![](https://i.ormos.uk/e6/f0/e6f02362e9db334f9098e9a486f9536a89a1c4a6d103fc152a31ed614ae08e54.jpg)
 

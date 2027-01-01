@@ -75,7 +75,11 @@ render_recovery:
 amp;channel=magicamp;auto\_play=falseamp;start\_volume=25"/> '; orb = orb.replace('orbject','object'); $('videowrapper').replace(orb); });  
  -->![](https://i.ormos.uk/c9/9f/c99f89130994643c473f021b9a335f4015007662f0072cf84fca2a188f285ea2.jpg)  
 
+<div class="drop-cap">
+
 Matt Sperling may have been unstoppable in the Swiss, but come the Top 8 it was Canadian folk hero Alexander Hayne who could do no wrong. *Theros* Standard had been evolving ever since the Pro Tour, and three decks had established themselves as the pillars of the format: Mono-Blue Devotion, Mono-Black Control, and Blue-White-based Control. They were never overwhelming; each tournament seemed to bring with it new designs and new innovations. Still, they were the Decks to Beat. That evolution seemed to reach its logical conclusion this weekend, when those three archetypes alone made up the entire Top 8. 
+
+</div>
 
 First in was Mono-Black Control, thanks to Matt Sperling's incredible 13-0 run in the swiss. Then came three each of Blue-White and Mono-Blue. Sneaking in at 12-3 was Jon Stern, the other Mono-Black player. He and Sperling clashed in the quarters, and Stern emerged victorious, setting up an All-Canada Grudge Match against Hayne. On the other side of the bracket, Peter Sundholm was the only Mono-Blue player to escape the quarterfinals, and he repeated his victory over Blue-White in the semis. It started to look like he was destined to take home the trophy.
 

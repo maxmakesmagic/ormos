@@ -76,7 +76,11 @@ archive_source:
   sha256: 2c7850e0c6df4a8abe7cd2a5b59272d1e4d00a1760b70876ac7156e4fc403e8a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In the *[Champions of Kamigawa](https://web.archive.org/web/20090603191203/http://www.wizards.com/magic/displayexpansion.asp?set=chk&page=1)* storyline, the Kami War has already devastated the plains surrounding Eiganjo Castle. Attacks by the kami have turned the fields surrounding the castle into a battered, pockmarked plain -- not unlike the surface of the moon -- called the Araba.
+
+</div>
 
 Here's a great look at the blasted Araba in Greg Staples' art of one of the basic Plains from *Champions of Kamigawa*:
 

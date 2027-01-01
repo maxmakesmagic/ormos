@@ -288,7 +288,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Justin Gary defeated Your Move Games teammate and future Hall of Famer Rob Dougherty in the Finals to become the Pro Tour–Houston champion. In the fifth and deciding game, Gary, unable to win via his deck's usual Oath of Druids plan, tapped eight mana to cast a 12/12 flying Cognivore the fair way. Shortly thereafter, Rob was extending the hand.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Oath of Druids" src="https://i.ormos.uk/8d/96/8d96b3bfdf6b0eb6f3ecdf3d7da73b059182c0663c82595a8bb82668ff3af9ef.jpg">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Cognivore" src="https://i.ormos.uk/9b/58/9b58318e4dc4014eee90afc8bdc25afd28c6c518eafb15be664c5ab435761a64.jpg">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;  </td></tr>&#10;</tbody></table>
 

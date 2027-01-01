@@ -182,7 +182,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 En fait, ce n'est pas un article hybride. C'est une rubrique hybride. Une part d'admiration artistique, une part d'enquête sur la signification et l'origine des noms de carte et des textes d'ambiance, une part d'histoire du multivers de **Magic** et environ soixante-dix parts de 'qu'est-ce que ça fait d'être un arpenteur' (c'est ma partie préférée). Et comme j'adore varier le format de mes rubriques, c'est aussi une part d'article d'actualité, une part de nouvelle, une part de diaporama, une part de discussion radio et environs soixante-dix parts d'élucubrations multiverselles vorthosiennes en provenance du subconscient enfiévré d'un croisement entre un joueur de **Magic** et l'idéal de l'arpenteur. Alors, pour moi au moins, ce n'est pas une surprise de parler aujourd'hui du concept 'hybride' d'une façon très 'hybride'.
+
+</div>
 
 ### La saveur de l'alignement de couleur (indice : ça sent le camembert)
 

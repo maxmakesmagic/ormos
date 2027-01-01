@@ -75,7 +75,11 @@ archive_source:
   sha256: 6d09b9183aabc9c676d2cda7a74482851bf18fa54701a3d9cbcda5a9fac5b34c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Oana clutched an armful of scrolls as she sprinted down the echoing halls of New Prahv. She was late. That was almost a given. Her busiest days were scheduled out down to the minute, but never accounted for time to make it from one appointment to the next. By the time the sun had crested the skyline, she had already begun her daily descent, falling further and further behind the relentless march of hours. 
+
+</div>
 
 ![](https://i.ormos.uk/84/72/8472ada6177731b42c3fa86da5c3d5453459427285cde8a74b73619bede363d0.jpg)
 

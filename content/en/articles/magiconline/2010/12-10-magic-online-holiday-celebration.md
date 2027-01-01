@@ -68,7 +68,11 @@ archive_source:
   sha256: f6dcb0cbecbd99c3e5ab81fe83cdefdf435001f0d1ae3c5dafb0556b7e5d226a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With winter in full swing, why not stay inside and celebrate the holidays with some great **Magic** events. Join us on **Magic Online** from December 15 through January 5 for our three week Holiday Celebration.
+
+</div>
 
 This year's Holiday Celebration includes:
 

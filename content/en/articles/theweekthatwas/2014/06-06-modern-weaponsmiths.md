@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 While there is still one more Pro Tour remaining in this current season, the PTQs for Pro Tour ***Magic** 2015* in Portland, Oregon, have come to a conclusion. That makes now the perfect time to get a jump on the 2014–15 Pro Tour season. 
+
+</div>
 
 I hope you have been paying attention to the last few Modern Grand Prix and the most recent Modern Pro Tour. Starting this very Saturday, you can get a jump on next season—could you be the next Rookie of the Year?—by winning [a PTQ for Pro Tour *Khans of Tarkir*](https://web.archive.org/web/20140606000000/https://magic.wizards.com/en/node/640206) , and the accompanying trip to Hawaii(!!!). 
 

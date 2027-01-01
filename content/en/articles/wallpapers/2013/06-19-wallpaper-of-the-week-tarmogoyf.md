@@ -70,7 +70,11 @@ archive_source:
   sha256: e828bfe038fcb5f5e4221f1bf70a3c421e719a9abf124e234904c9f7c0840896
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Ryan Barger's [Tarmogoyf](https://web.archive.org/web/20130619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) from *Modern Masters*. Enjoy.
+
+</div>
 
 [![Tarmogoyf](https://i.ormos.uk/44/5a/445a9b8693aa75b4cae0379f0fd847b8f54476f0448f559e1d48aee6e5cedaea.jpg)](https://i.ormos.uk/45/54/4554e78b2a53745228703fc0090ebd9d648dcd1f097ddfbfdf2f631d8909329f.jpg)
 

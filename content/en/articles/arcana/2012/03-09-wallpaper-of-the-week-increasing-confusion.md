@@ -71,7 +71,11 @@ archive_source:
   sha256: fd72e69983037ef126cb11d5bed2422a54775109d4ab8e25e25140f1a8a66c3f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Dan Scott's kinetic [Increasing Confusion](https://web.archive.org/web/20120309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Increasing+Confusion), from *[Dark Ascension](https://web.archive.org/web/20120309000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/darkascension)*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/22/07/22074164298bd99265ccbc179647538dfbe022404115693e4bbf2c448517464e.jpg">&#10;							<img alt="Increasing Confusion" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/925_thumb.jpg"></a>&#10;					</td>&#10;					<td> </td>&#10;					<td><div><div><img alt="Increasing Confusion" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Increasing+Confusion"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 

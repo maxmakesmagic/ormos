@@ -95,7 +95,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to Level Four Judge John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20060128000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20060128000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 Occasionally judges wonder what would happen if something happened at a prerelease. For people at the prerelease Saturday morning in Seattle, we found out. Evidently *Guildpact* is so hot it set off the fire alarm, and hundreds of players at various stages in their games were hustled outside until the all clear was given. This week we'll start with *Guildpact* questions straight from that prerelease and events around the world.
 

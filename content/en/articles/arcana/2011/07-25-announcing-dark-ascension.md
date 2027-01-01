@@ -71,7 +71,11 @@ archive_source:
   sha256: 08b618f546be280927ac7dd2e7e3267302b8bed380e446bf9dc38c1c056bc07b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 **Magic**'s February 2012 small set, code-named "Rattle," is called *Dark Ascension*.
+
+</div>
 
 ![](https://i.ormos.uk/9e/53/9e53a6179bb664ab5f030cf939c1cc427e55cfcd536bea793366f4218c0d3fe3.jpg)
 

@@ -92,7 +92,11 @@ render_recovery:
   - Decklist
   occurrences: 9
 ---
+<div class="drop-cap">
+
 Hello, everyone! Long time no read. I know many of you have missed me (and some have thrown parties at my absence), but here I am again, fresh for 2003. And what better topic to lead off the first [Uncommon Knowledge](/en/articles/uncommonknowledge) column of the new year than the top fifty white cards of all time? 
+
+</div>
 
 Of course, I've had some practice making lists of [white cards](http://www.starcitygames.com/php/news/expandnews.php?Article=3704).
 

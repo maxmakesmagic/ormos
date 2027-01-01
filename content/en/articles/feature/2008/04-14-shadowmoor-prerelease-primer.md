@@ -158,7 +158,13 @@ render_recovery:
   - Plow Under
   occurrences: 1
 ---
-![](https://i.ormos.uk/92/98/9298bee3ce223759fc8f9e50924f4e5f661a1a3e15c1a98f47e15a5384ddab76.jpg) You're in a house. The lights are off. You flick the switch ineffectually a few times. At least you're locked in. You're safe. The big scary outside world is out there, and you are inside, locked away from the world, in a big... dark... house. You're safe, unless the killer... is... in... the... house... 
+![](https://i.ormos.uk/92/98/9298bee3ce223759fc8f9e50924f4e5f661a1a3e15c1a98f47e15a5384ddab76.jpg)
+
+<div class="drop-cap">
+
+You're in a house. The lights are off. You flick the switch ineffectually a few times. At least you're locked in. You're safe. The big scary outside world is out there, and you are inside, locked away from the world, in a big... dark... house. You're safe, unless the killer... is... in... the... house...
+
+</div>
 
 I should really write these articles during the day. Now when I go to the fridge to get my midnight snack, I'm going to be wondering if it will turn me into a gremlin. 
 

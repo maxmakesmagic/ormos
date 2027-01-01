@@ -149,7 +149,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Les ténèbres sinistres de *Sombrelande* sont désormais sur nous, et j’ai pensé que cela serait une excellente opportunité pour ressusciter ‘Du Lait et des Biscuits’, la série d’entretien de Matt Cavota avec les artistes de **Magic**. Le plus important dans la transmission du passage de l’éternel solstice d’été de *Lorwyn* Lorwyn au crépuscule éternel de *Sombrelande* fut le ton des illustrations. Un artiste qui a débuté son travail sur **Magic** durant *Lorwyn* Lorwyn est rapidement devenu l’un de mes préférés toute époque confondue, et fut critique dans l’illustration de ce changement de ton. Il travaille déjà sur des œuvres pour le bloc *Les éclats d'Alara*, et je suis sûr qu’il sera l’un des piliers des illustrations de **Magic** pour de nombreuses et futures extensions.
+
+</div>
 
 Aidez moi à accueillir l’artiste Jesper Ejsing!
 

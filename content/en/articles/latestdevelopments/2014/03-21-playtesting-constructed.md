@@ -84,7 +84,11 @@ archive_source:
   sha256: 62dd390c7c7f5bc3687be412532507e8e6caf882deced8cf91c5e9a277cfb3c6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A few weeks ago, I talked about playtesting Limited, and this week I want to talk about the corollary in how we playtest Constructed. This article will mostly focus on the structure of how and why we playtest Limited, and not on the actual mechanics of it.
+
+</div>
 
 Playtesting in the Pit differs quite a bit from playtesting in the real world for a few reasons:
 

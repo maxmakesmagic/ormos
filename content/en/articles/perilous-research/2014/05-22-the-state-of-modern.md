@@ -371,7 +371,11 @@ render_recovery:
   - Wrath of God
   occurrences: 716
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research! Last weekend, we all had the opportunity to watch [one of the most exciting Pro Tours](/en/events/2014/ptjou14/chapins-journey-takes-him-to-pro-tour-title) in recent memory. Now, we're all clamoring to qualify for the next Pro Tour so we can be a part of the action. With the [upcoming PTQ season](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#huey) featuring the Modern format, now is a good time to take a big look at the format. 
+
+</div>
 
 Modern is a huge format with countless viable deck themes. The sheer volume of information we need to process to play optimally against all the decks can be daunting, but learning the necessary nuances will put us far ahead of the curve going into our next Modern event. Today, we'll be discussing the current state of Modern by analyzing the decks that seem to define the format going into the PTQ season.
 

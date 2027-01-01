@@ -84,7 +84,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Lorwyn is an idyllic world where nature thrives in its most pristine state. The sun never drops below the horizon, and midsummer never ends. The creatures of fable who dwell there know nothing of gloom or malice—
+
+</div>
 
 —but they are consumed with *rivalry*.
 

@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 **Magicthegathering.com’s** very first [You Make the Card](/en/articles/youmakethecard/2002/12-06-you-make-the-card-wrapup) feature produced Forgotten Ancient, a powerful and fun green elemental creature of increasingly unwieldy size. During its creation, its art concept was selected (“A humanoid elemental of moss supports itself with a hand against a dead tree. From where the elemental touches, it spreads wild regrowth”) and Mark Tedin was selected as the artist for the job. Mark then produced this art of “Mr. Babycakes”:
+
+</div>
 
 ![](https://i.ormos.uk/2d/5c/2d5caca8ef8fd28cdb1464934260037387174234aa99b53a4e80bd27bfc1f97a.jpg)
 

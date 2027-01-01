@@ -43,7 +43,11 @@ archive_source:
   sha256: fbab9b10ea7c058119d630f42433527b41926e8d9e0234e34e94b0ad467dae79
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If there were any questions as to the diversity of the current Extended metagame, you need only look at the chart below for your answers. There were more than 30 different types of decks played on Day One of the Pro Tour-Columbus. When you narrow your focus on the most-played archetypes, you can break the field down into even smaller pieces. ![](https://i.ormos.uk/20/00/2000a3100107fb969a035d76df29a9032dd61de819235fcf25db2bfa5ee59b00.jpg)
+
+</div>
 
 There were almost as many different Rock decks played this weekend as there were players playing it. The decks seemed to come in three flavors: green-black, green-black-blue, and green-black-red. Two things that almost all of them shared were [Pernicious Deed](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed) and [Sakura-Tribe Elder](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder). Most versions were also sporting [Cranial Extraction](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction). Jeroen Remie's build was especially tasty with main-deck [Phyrexian Negator](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Negator)s.
 

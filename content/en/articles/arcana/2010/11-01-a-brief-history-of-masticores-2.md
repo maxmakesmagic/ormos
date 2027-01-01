@@ -118,7 +118,11 @@ render_recovery:
   - Molten-Tail Masticore
   occurrences: 3
 ---
+<div class="drop-cap">
+
 The noble masticore goes back to Urza's Destiny, when Paolo Parente provided this art for the Famous Original Masticore:
+
+</div>
 
 ![](https://i.ormos.uk/21/33/2133377463eb9723d859266743e882e5c12bc95009368b97163a3cf7b765b933.jpg) 
 

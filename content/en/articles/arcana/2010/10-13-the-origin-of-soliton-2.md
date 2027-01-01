@@ -52,7 +52,11 @@ archive_source:
   sha256: 77e5afe85558a9b5c49676716caecea3ae9fa308a4f2cb54eed2551fa30b2237
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's take a look at [Soliton](https://web.archive.org/web/20101013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soliton), a 3/4 Artifact Creature from *Scars of Mirrodin*.
+
+</div>
 
 ![Soliton](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soliton)
 

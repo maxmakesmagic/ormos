@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Let's talk ***Magic** 2010* Intro Packs! As you remember, each Intro Pack contains a ready-to-play 41-card deck featuring a foil premium rare, a sealed 15-card booster pack, a strategy insert, "learn to play" guide. We're guessing you're most interested in the contents of the decks. So let's get to it!
+
+</div>
 
 ### We Are Legion
 

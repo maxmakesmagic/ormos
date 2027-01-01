@@ -81,7 +81,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The full [*Dark Ascension* spoiler](https://web.archive.org/web/20140428184513/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/darkascension) is up! Today, I'd like to discuss some of the most exciting interactions I've found with the new cards. A lot of you are probably excited about fateful hour and undying. I'm going to help find the best home for these mechanics in Constructed. I am also going to discuss some of the more interesting combos available involving cards from *Dark Ascension*.
+
+</div>
 
 Undying is similar to persist, but it adds +1/+1 counters rather than -1/-1 counters. I suspect a lot of the undying cards will make a huge impact on Constructed. A card like Geralf's Messenger is absurdly powerful in a vacuum. If its mana cost weren't so prohibitive, it would be better than [Kitchen Finks](https://web.archive.org/web/20120125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks).
 

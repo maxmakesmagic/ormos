@@ -84,7 +84,11 @@ render_recovery:
 
 [Download ******Magic** Online****](https://web.archive.org/web/20140325000000/https://accounts.onlinegaming.wizards.com/) 
 
+<div class="drop-cap">
+
 April First coming, but we won't be fooling around on this day. 
+
+</div>
 
 Phooling around, though? Well, that's a different story! Behold, April Phool's! 
 

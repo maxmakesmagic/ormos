@@ -71,7 +71,11 @@ archive_source:
   sha256: a562560f45ef880ce328a046e6a77cc28b055b027b9ffe7e8dc89fb1f38c66a5
 render_recovery: []
 ---
-Hhere's the art for the [Avacyn, Angel of Hope](https://web.archive.org/web/20120517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%2C+Angel+of+Hope) avatar in **Magic Online**:
+<div class="drop-cap">
+
+Here's the art for the [Avacyn, Angel of Hope](https://web.archive.org/web/20120517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%2C+Angel+of+Hope) avatar in **Magic Online**:
+
+</div>
 
 ![](https://i.ormos.uk/dc/54/dc547f1883388a7e919f6804b8512fa5de0b4e199d81afd3cfa22c8cf4d22534.jpg)\
 

@@ -70,7 +70,11 @@ archive_source:
   sha256: 4e248ad62e0b50bfe88fcc87c01d86fd7ea284015bb9ebe79d81b82f0ac2e30c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**agic** R&D attracts people with a wide variety of interests and skills. Today, **Magic** Arcana takes a look at the hidden skills of Mr. Tom LaPille. Tom, whaddya got?
+
+</div>
 
 ![](https://i.ormos.uk/62/97/6297b59270a8a185bb01981160b17b8e5b5589d5c46483e9b26e9d851cd359d8.jpg)  
 

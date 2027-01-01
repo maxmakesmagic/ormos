@@ -201,7 +201,11 @@ render_recovery:
   - Fog
   occurrences: 221
 ---
+<div class="drop-cap">
+
 This weekend marks the first Standard PTQs that we will see—and in some cases *play in*—featuring ***Magic** 2010*.
+
+</div>
 
 ![](https://i.ormos.uk/02/e9/02e98223773abd8ce1c161727b465ac0256b54dc9e4e0a366ea17611dc0bf4a9.jpg) 
 

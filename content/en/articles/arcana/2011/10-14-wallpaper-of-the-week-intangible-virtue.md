@@ -71,7 +71,11 @@ archive_source:
   sha256: 478f0808b4c753ea429b1ce33f068a39a71453e4c4b6545b45472a176bd37dc8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Clint Cearley's untouchable [Intangible Virtue](https://web.archive.org/web/20111014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intangible+Virtue), from [*Innistrad*](https://web.archive.org/web/20111014000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/innistrad). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

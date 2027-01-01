@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 With the release of *Vintage Masters* on **Magic Online**, the format that really got me into competitive **Magic** is now going to be much more widely accessible, and that's enough of an excuse to write about it. 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/td/2014/td_wk23_303_cardart_forgottencave.jpg)
 

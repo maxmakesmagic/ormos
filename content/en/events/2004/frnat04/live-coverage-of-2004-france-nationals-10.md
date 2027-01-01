@@ -86,7 +86,11 @@ render_recovery:
   - Fleshgrafter
   occurrences: 37
 ---
+<div class="drop-cap">
+
 Franck was one of only three players with a perfect record coming into this draft. The others, Olivier Ruel and Alexandre Peset were also at his table, which was as follows
+
+</div>
 
 Yann Hamon - Steven Gouin - Emilien Barth - Olivier Ruel - Remi Lacorre - Franck Canu - Romain Clere - Alexandre Peset
 

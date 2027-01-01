@@ -71,7 +71,11 @@ archive_source:
   sha256: d12bfa92d7b9a612ece1bdfd93ba2bdcfc5326893365cb9aa81ffb7a963bd19f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Inside the Wizards of the Coast offices, in a hallway near the department known as **Magic** R&D, there's a whiteboard. On this whiteboard, deep questions are posed and then answered by passersby and their multicolored, dry-erase wisdom. In the past, for example, this whiteboard sought answers to the question, "[Is gum food?](/en/articles/faq/2004/11-15-unhinged-faqtiwdawcc-frequently-asked-questions-that-if-we-didnt-answer-would)" 
+
+</div>
 
 Here's a photo of the R&D whiteboard's current question: "What is the lamest superpower you can think of?"
 

@@ -155,7 +155,11 @@ render_recovery:
   - latestdevelopments@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 In honor of tomorrow’s prerelease, where you’ll start collecting your own stories of playing with *Mirrodin* cards, I would like to offer up one of my favorite moments from my own experiences playing with and developing *Mirrodin* cards.
+
+</div>
 
 We always make a lot of changes to the cards during the development of any set. Sometimes we make things better or more interesting or cooler, and sometimes we make things worse. The most common reason for us to lower the power level of a card (aka “make it worse” or “nerf it”) is because someone built a deck where the card looks too good. My favorite *Mirrodin* story, however, is a case where Rules Manager Paul Barclay built a deck that “broke” a *Mirrodin* card, and we responded by making the card *better*.
 

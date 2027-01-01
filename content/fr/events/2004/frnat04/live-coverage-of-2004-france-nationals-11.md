@@ -52,7 +52,11 @@ archive_source:
   sha256: 6fad5a8324307e9de08b92c4bc7ed2384b73d827c103e67538d8ef9a05208b99
 render_recovery: []
 ---
+<div class="drop-cap">
+
 En tant que joueur sérieux, il a beaucoup testé. Pour le draft et le construit. Si si, il a testé les deux formats !
+
+</div>
 
 En construit il joue modular/affinity.  
  Sa liste : 3 blinkmoth nexus  

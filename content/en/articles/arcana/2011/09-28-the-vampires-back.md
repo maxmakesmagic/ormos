@@ -60,7 +60,11 @@ archive_source:
   sha256: 1ee23300b24edd44ae3fe04a2025876438581b1f2d24f1aaf3690e4b87db0803
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You know, of course, what [Olivia Voldaren](https://web.archive.org/web/20110928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Olivia+Voldaren) looks like.
+
+</div>
 
 ![Olivia Voldaren](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Olivia+Voldaren)
 

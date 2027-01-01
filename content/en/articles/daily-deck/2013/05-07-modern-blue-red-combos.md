@@ -92,7 +92,11 @@ render_recovery:
   - Negate
   occurrences: 44
 ---
+<div class="drop-cap">
+
 This is a raw sketch for a Modern deck that basically just mashes a bunch of combos together and hopes to hit any of them. 
+
+</div>
 
  ![Emrakul, the Aeons Torn](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Emrakul,%20the%20Aeons%20Torn&options=) 
 

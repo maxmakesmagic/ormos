@@ -96,7 +96,11 @@ render_recovery: []
 
 *How many [Scryb Sprites](https://web.archive.org/web/20060217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scryb+Sprites) does it take to kill a first-striking [Sengir Vampire](https://web.archive.org/web/20060217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sengir+Vampire) in combat?*
 
+<div class="drop-cap">
+
 Classic stuff, that question. I hear it was on the first judge test ever issued. The answer? Twelve. The Vampire kills four of them straight off, and grows to 8/8 in the process. The other eight Sprites then gang up on the fanged one and crush him.
+
+</div>
 
 [Sengir Vampire](https://web.archive.org/web/20060217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sengir+Vampire) makes such a great focal point for that question because he is what we call *iconic*—a card that has transcended his abilities and numbers and become something greater in the minds of players. But how did he get there? And does he still have that “special something,” even in the eyes of today's newer players?
 

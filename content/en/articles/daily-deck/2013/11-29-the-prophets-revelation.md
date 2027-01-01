@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 If I were to name the most powerful Standard card that isn't seeing much play, [Prophet of Kruphix](https://web.archive.org/web/20131129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophet+of+Kruphix) might just be at the top of the list. The Prophet doubles your mana and lets you play almost every card at instant speed, so to see it languish on the sidelines is very strange to me. Luckily, Ben Seck has a sweet and profitable brew for us, and it's not just any Ben Seck either: it's The Ben Seck, or TBS, as he's known.
+
+</div>
 
 TBS has been testing various devotion decks, all of which involve Prophet, and after getting trounced in an eight-player queue by him on **Magic Online**, I threw together my take on his decklist. The focus isn't quite as strongly on devotion as some versions of the deck, which the lack of [Burning-Tree Emissary](https://web.archive.org/web/20131129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning-Tree+Emissary) and less-than-four Nykthos can attest to. What it does do is maximize how much mana Prophet generates, turn that mana into cards, and repeat the process until the opponent is dead.
 

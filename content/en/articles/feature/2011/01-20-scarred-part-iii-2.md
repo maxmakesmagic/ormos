@@ -69,7 +69,11 @@ render_recovery:
   - Elspeth Tirel
   occurrences: 3
 ---
+<div class="drop-cap">
+
 The conclusion is at hand! Koth of the Hammer; Venser, the Sojourner; and Elspeth Tirel continue their journey in [Scarred, Part III](https://web.archive.org/web/20110425030830/http://www.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/126a) and they run into what can only be described as Phyrexian Trouble. Hurry! Read [Scarred, Part III](https://web.archive.org/web/20110425030830/http://www.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/126a) now!
+
+</div>
 
   
 

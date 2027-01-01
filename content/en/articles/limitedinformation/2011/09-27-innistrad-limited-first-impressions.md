@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This past weekend I played in the *Innistrad* Prerelease at [Jim Hanley's Universe](http://www.jhuniverse.blogspot.com/) (JHU) in Manhattan, and I had an absolute blast. I'm looking forward to going back there for some Saturday afternoon drafts as soon as the set gets released.
+
+</div>
 
 It's interesting to go from playing ***Magic** 2012*, where players would jump through hoops to be able to block and trade with creatures early because of bloodthirst, to *Innistrad*, where players are incentivized to go out of their way to keep their opponents' creatures alive because of morbid (and because of cards like [Stitched Drake](https://web.archive.org/web/20110927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stitched+Drake) that require you to exile creatures from your graveyard).
 

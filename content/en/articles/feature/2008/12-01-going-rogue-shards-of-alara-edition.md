@@ -550,7 +550,11 @@ render_recovery:
   - Spawnwrithe
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome back to the latest installment of Going Rogue, the column that doesn't just play to win—it likes to win in surprising new ways, turning some of the cards sat at the back of your binder straight from zero to hero at a local tournament near you.
+
+</div>
 
 Between the release of *Shards of Alara* and some fun times at [Pro Tour–Berlin](/en/events/2008/ptber08/lsv-elves-equals-champion) last month, there have been a lot of ideas buzzing around this rogue's head as to how best to attack my local FNM. Standard is the format, and while Faeries and Five-Colour Control are busy battling to rule the roost, there are plenty more options open to the wily, some of which are an awful lot of fun.
 

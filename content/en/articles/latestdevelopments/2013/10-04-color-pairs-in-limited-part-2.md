@@ -76,7 +76,11 @@ archive_source:
   sha256: 64db94cfad75c292a5cceb60996a7789812c91b8f7066201791db25637a47e62
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last week, I talked about [the color pairs in Limited in general](/en/articles/latestdevelopments/2013/09-27-color-pairs-in-limited-part-1), now it's time to get into more of the specifics when it comes to *Theros*. Hopefully, you have had a chance to draft at your local [FNM](/en/articles/event-coverage/undated/friday-night-magic-6), with friends, or on [**Magic Online**](https://web.archive.org/web/20131004000000/https://accounts.onlinegaming.wizards.com/). Let's talk about the various major strategies that the color pairs are providing in this set.
+
+</div>
 
 ### White-Blue: Heroic Synergy
 

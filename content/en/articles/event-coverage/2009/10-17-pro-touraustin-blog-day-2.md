@@ -135,7 +135,11 @@ Welcome to [Pro Tour–Austin](/en/events/2009/ptaus09/kibler-completes-comeback
 
 *by Bill Stark*
 
+<div class="drop-cap">
+
 Raphael Levy is one of the world's best **Magic** players, and one of at three French superstars in the Pro Tour Hall of Fame (once Antoine Ruel is inaugurated at this year's World Championships). Pro Tour–Austin saw him starting off very strongly, and his second draft pod of the weekend had Raph pulling a chair up to Table 1. Many pros were of the opinion that black and red had the strongest individual cards, naturally leading to the black-red draft archetype being considered one of the most powerful.
+
+</div>
 
 ![](https://i.ormos.uk/4a/ac/4aacde9c29d0a918f98fc934fd38588b8f55804f9cf6efbba41d0b843277fbe4.jpg)*Raphael Levy is just one of the big names drafting at Table 1.*
 
@@ -167,7 +171,11 @@ Three more rounds of Draft play will determine whether the Hall of Famer's analy
 
 ![](https://i.ormos.uk/16/a2/16a25143dc71cc47bc8fe2fa27704e18815f8471e54361a62adaef53a00e5469.jpg)*Samuele Estratti hasn't fared as well in Limited as in Constructed this weekend, but he's still a player to keep an eye on.*
 
+<div class="drop-cap">
+
 Samuele Estratti had a fantastic Day One. Anyone ending a day at 7-1 playing a Constructed deck full of Seething Songs and Deus of Calamity has to be feeling pretty good. And Estratti is no exception. Draped in a fashionable red Italian scarf (oh, how I love the Italians; you can always pick them out in a crowd), Estratti came into the Saturday draft with visions of burn and haste. However, the only pull-away quote I could get after the draft was: "I hope, I hope, I can go 1-2." And that's the problem in the All-In strategy, isn't it? Sometimes, you just have to hope.
+
+</div>
 
 We'll see if he can live up to those 1-2 dreams. He's got the non-creature spells to 3-0—three [Hideous End](https://web.archive.org/web/20091017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hideous+End), two [Mind Sludge](https://web.archive.org/web/20091017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Sludge), [Burst Lightning](https://web.archive.org/web/20091017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burst+Lightning), [Inferno Trap](https://web.archive.org/web/20091017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Trap), [Mark of Mutiny](https://web.archive.org/web/20091017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mark+of+Mutiny), and two [Unstable Footing](https://web.archive.org/web/20091017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unstable+Footing)—but his creatures that might have issues closing the game. He's got the requisite shoddy-to-mediocre red and black creatures (he drafted three, count 'em, three [Mindless Null](https://web.archive.org/web/20091017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindless+Null)s), but none of the mediocre-to-good ones to back them up. One [Heartstabber Mosquito](https://web.archive.org/web/20091017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartstabber+Mosquito), one [Goblin Guide](https://web.archive.org/web/20091017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide), and one [Bladetusk Boar](https://web.archive.org/web/20091017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bladetusk+Boar) hardly constitute an all-out aggro assault.
 
@@ -179,7 +187,11 @@ It's clear Estratti feels comfortable in his aggro skin. So he wears it with pri
 
 *by Richard Hagon*
 
+<div class="drop-cap">
+
 So, is my phone number 441555369564?"
+
+</div>
 
 "No, it's 04401555369564."
 
@@ -235,7 +247,11 @@ It's quickly apparent that Booker understands more about all those wires and pro
 
 *by Bill Stark*
 
+<div class="drop-cap">
+
 For even the world's very best players, sometimes it's just not your Pro Tour day. We spoke with eight prominent individuals who came to Austin with high hopes but found themselves forced to watch from the sidelines for the second day of competition. However, there's way more to do at a Pro Tour than simply playing the main event! This is what they're up to today:
+
+</div>
 
 ![](https://i.ormos.uk/8a/4b/8a4bbc927b4292f6c16df4309f47d0b942576f96788f9442748ca8c2b2b796bd.jpg)
 

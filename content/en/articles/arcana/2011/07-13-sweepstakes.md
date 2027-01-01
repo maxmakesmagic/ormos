@@ -71,7 +71,11 @@ archive_source:
   sha256: c777ea97cb4c7ed6a698e6f6b4fb59cc7a69c7ef2403d4ce7606fa0f5e625c1a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We're going to make this one short and sweet. Do you like **Duels of the Planeswalkers** 2012? Do you like fabulous prizes? Do you like *winning* fabulous prizes?
+
+</div>
 
 Then you may well be interested in [this sweepstakes](http://wizards.promo.eprize.com/duelsoftheplaneswalkers/) by ePrize LLC, which offers prizes that some have described as fabulous!
 

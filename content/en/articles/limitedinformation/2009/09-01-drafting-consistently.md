@@ -76,7 +76,11 @@ archive_source:
   sha256: 2d6b2cd54db11fb9191f32f539f6e7af649eb4f75968f08ee89d63da0bc14662
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You're in the Top 8 of a ***Magic** 2010* Premier Event on **Magic Online**.
+
+</div>
 
 ![Nightmare](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nightmare)
 

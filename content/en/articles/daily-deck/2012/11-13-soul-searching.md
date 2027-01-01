@@ -114,7 +114,11 @@ render_recovery:
   - Thundermaw Hellkite
   occurrences: 52
 ---
+<div class="drop-cap">
+
 So, one thing we all like to do, at one level or another, is "go deep." This bit of terminology, which can technically mean just about anything, is generally characterized by someone doing something out of the ordinary—and sometimes even convolutedly. Instead of winning with Grapeshot in Storm, maybe you try to win with Dingus Egg plus Volcanic Awakening. You, my friend, have just gone deep. A few weeks ago, we featured a deck that I thought did a lot of digging to come up with its concept—[one featuring](/en/articles/daily-deck/2012/10-25-blinking-with-a-deadeye) Deadeye Navigator. But, as we discover today, there was an entirely different level of deep to be had! 
+
+</div>
 
  ![Deadeye Navigator](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Deadeye%20Navigator&options=) 
 

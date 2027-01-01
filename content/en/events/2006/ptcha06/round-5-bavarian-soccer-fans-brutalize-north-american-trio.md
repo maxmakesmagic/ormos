@@ -72,7 +72,11 @@ render_recovery:
   - Wreak Havoc
   occurrences: 36
 ---
+<div class="drop-cap">
+
 Prior to the beginning of this event, there was a rumor floating around the Pro community that Austrian Grand Prix superstar Helmut Summersberger was able to drag Kai Budde -the German Juggernaut, the man with seven Pro tour titles, the man with the most lifetime winnings - out of retirement to be on his team. While Budde fans may be sad to realize that didn't happen, Summersberger can't be dissatisfied with the results his actual team - "Servus", featuring former European champion David Brucker and GP Barcelona Top 8'er Sebastian Aljiaj - were putting up: four wins, zero losses.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/d9/ba/d9ba5a2d0be090d2cbdcfb21be7811d6ad5147a4314635f1166c8520110ea4ed.jpg"></div><div><i>Servus's face paint shows off their national pride.</i></div></td></tr></tbody></table>
 

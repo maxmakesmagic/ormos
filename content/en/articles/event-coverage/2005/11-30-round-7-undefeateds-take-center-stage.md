@@ -43,7 +43,11 @@ archive_source:
   sha256: cdf9943314752f2f43cc9043581e679ed7e86e3397abf0c5caf1bdfe179e613d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Ruel brothers are approaching legendary status with the impressive results they put up tournament after tournament. In fact, it almost seems like they take turns slicing through fields with careful precision. On Wednesday, Antoine managed to win all six matches, and he's looking to continue that streak here.
+
+</div>
 
 ![](https://i.ormos.uk/9d/c5/9dc58393f5752e9bee1b99076e33783b3bc6de87fc6463089f393c4bbf0cdc52.jpg)*Werner Cloete was one of four undefeateds on Day One.*
 

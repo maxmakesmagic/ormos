@@ -103,7 +103,11 @@ render_recovery:
   - Zealous Conscripts
   occurrences: 40
 ---
+<div class="drop-cap">
+
 Despite Standard being on the brink of rotation, there are still Friday Night **Magic** events taking place each week, the **Magic Online** queues are still firing, and even the big events were serving up a healthy dose of Standard. This past weekend, there was quite the party down in Atlanta with a StarCityGames Invitational and Open in the same weekend. This meant high-level play for a format that had grown slightly stale over the past month or so, as everyone waited for Ravnica to return. Well, it turned out that when prizes and pride are on the line, brewing once again begins.
+
+</div>
 
  ![Sulfur Falls](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Sulfur%20Falls&options=) 
 

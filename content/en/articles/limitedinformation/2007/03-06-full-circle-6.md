@@ -84,7 +84,11 @@ archive_source:
   sha256: a8fa3d238e7e98856fc2e4d0d16e5b569509ef7992faab2a895e8153ee8d8758
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Unfortunately, my time with this column has come to an end. For those wondering why, I’m stepping down due to a new position with the Wizards of the Coast R&D department. Being an employee prevents any kind of sanctioned event, online or otherwise. The column has continued with some theory and non-sanctioned drafting fun, but that’s a tough pace to keep up. You guys deserve someone who can stay current with new sets and new technology, and as I move further into the Wizards position, it’s going to become apparent that person isn’t me. That being said, I would like to end on a high note. While being a company man prevents your run-of-the-mill drafting, it does come with a few perks as well. Example? Well, [click here](https://web.archive.org/web/20070306000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=3_6_2007) to see… 
+
+</div>
 
   
   

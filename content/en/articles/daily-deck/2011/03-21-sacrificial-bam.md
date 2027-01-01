@@ -153,7 +153,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Since it's Mirrodin Week, how about a *Mirrodin* Theme Deck, straight from 2003? Here's the description of the deck from the Theme Deck insert:
+
+</div>
 
 > The "Sacrificial Bam" deck appeals to your self-destructive side - it encourages you to smash your own artifacts. The deck is filled with artifacts that sacrifice themselves for some cool effect, cards that get very happy when you feed them artifacts, and even ways to get those abused artifacts back from the graveyard.
 > 

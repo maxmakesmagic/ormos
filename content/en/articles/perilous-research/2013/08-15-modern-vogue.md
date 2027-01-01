@@ -294,7 +294,11 @@ render_recovery:
   - Strip Mine
   occurrences: 534
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research, DailyMTG's exclusive [**Magic Online**](https://web.archive.org/web/20140217125411/http://www.wizards.com/Magic/Digital/MagicOnline.aspx?x=mtg/digital/magiconline/download) column. Last week, the Standard Pro Tour Qualifier season came to an end. On **Magic Online**, this heralded a huge boost in popularity for the game's other major formats, especially Modern. The [**Magic** World Championship](/en/events/2013/wc13/youth-served-in-a-flash) showcased Modern and offered up a taste of the format's mainstream. The decks, while powerful, weren't as wacky or innovative as most people expected. After all, Shouta Yasooka's innovative Eternal Command deck [from last year](/en/events/2012/tpc12/watanabe-wins-magic-players-championship) completely dominated the tournament. It seems that the masses on **Magic Online** have taken it upon themselves to be the innovators. The format has undergone some major changes and a swath of innovative archetypes have been birthed in just the last two weeks. 
+
+</div>
 
 ![](https://i.ormos.uk/3e/8a/3e8a04975ee761928f101e8917e23aadc876ce986bb207449adb991ee232cdc0.jpg)
 

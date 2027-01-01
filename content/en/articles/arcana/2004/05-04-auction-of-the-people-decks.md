@@ -1618,7 +1618,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Next week (May 11-13) is the Eighth Annual [**Magic** Invitational](/en/articles/feature/2004/03-25-formats-for-the-2004-magic-invitational), **Magic's** equivalent of the all-star game. The following sixteen players will be meeting at the E3 (Electronic Entertainment Expo) Convention to play a 15 round round-robin tournament to see who will earn the honor of designing their very own **Magic** card:
+
+</div>
 
 ![Magic Invitational](https://i.ormos.uk/77/c3/77c3bbc7eb3ee841f071b57fa63e65d6007d4d79aaca0ed8c287e1b93877dd94.jpg)
 

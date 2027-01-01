@@ -60,7 +60,11 @@ archive_source:
   sha256: f52eb28355191615ad04f908518352c8da3f8095119eba1abcbc7142f1e983f2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Remember *Unglued*? If you do, don't admit to it, you are showing your age.
+
+</div>
 
 [![](https://i.ormos.uk/56/f1/56f174a2b54a9d35f86279adb2ebeec88a8b2540faebfee4f8bc4f7c132a8a89.jpg)](/en/articles/feature/2002/11-12-worldwide-prerelease-fact-sheet)
 

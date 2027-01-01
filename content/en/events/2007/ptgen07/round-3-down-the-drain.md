@@ -81,7 +81,11 @@ render_recovery:
   - Triskelavus
   occurrences: 33
 ---
+<div class="drop-cap">
+
 This match-up pitted Makihito Mihara's 2-0 blue-white deck against André Coimbra's absurdly powerful 2-0 monoblack deck splashing one Mountain and a Terramorphic Expanse for Strangling Soot flashback. 
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/de/c0/dec058e64ec4dca1c79d1be39f8fd918a70bcef9617fc5671f5ecaf681a9224e.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Makihito Mihara packs a blue-white deck, widely considered one of the best decks before Planar Chaos…</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

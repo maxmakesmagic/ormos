@@ -71,7 +71,11 @@ render_recovery:
   - Memnarch
   occurrences: 17
 ---
+<div class="drop-cap">
+
 Nine months ago at Grand Prix-Chicago, Antonino De Rosa introduced me to teammate Alex Lieberman with the words, "You probably don't know him yet, but he's going to be great."
+
+</div>
 
 About a month ago in Minneapolis, the world was introduced to Alex as well as he took first in that particular Grand Prix, and Alex has a real chance to put his mark on the **Magic** world this weekend if he can just get one more win and make it to the Top 8 of U.S. Nationals. 
 

@@ -58,7 +58,11 @@ archive_source:
   template: drupal
   sha256: 7cfde7e9b2745937e8350d3c1a2dde1b7429c772d9d729de777c0c432e4a69a6
 ---
+<div class="drop-cap">
+
 Welcome, dear readers, to a small look behind the curtain, under the hood, and betwixt the metaphors. With every new expansion, the Oracle team and I spend some time working on perfecting the wordings of older cards and tweaking the Comprehensive Rules. After the more substantial update that took place with the ***Magic** 2014* core set, I knew the *Theros* update would be a little lighter. 
+
+</div>
 
 It's possible that this is just the natural progression toward a more perfect Oracle. But I believe that's a moving target that can't quite be hit. We'll always innovate with new terms like *fight* to make cards read as resonantly and intuitively as possible. There will always be new mechanics. Our game is always growing, and I can't wait to see what comes next. (Full disclosure: I know what comes next. And next after that. But a few nexts down the road I'm completely in the dark.) 
 

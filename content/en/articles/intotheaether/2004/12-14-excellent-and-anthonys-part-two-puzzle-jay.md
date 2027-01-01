@@ -85,7 +85,11 @@ render_recovery:
   - Reveal
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Welcome to part four of four, the last hurrah of my “[preconstructing contructed](/en/articles/intotheaether/2004/11-23-way-of-intotheaether)” experiment on Way of the Warrior. I hope you've had fun up until this point. Also welcome to Tuesday's edition of Puzzle Week. I'll be dropping a few clues throughout today's article, but they won't make much sense unless you first read [Anthony's explanation](/en/articles/seriousfun/2004/12-14-puzzle-and-jays-anthony-part-one-excellent) of all the puzzles you're facing here. 
+
+</div>
 
 In fact, let's kick things off with part of the puzzle, shall we?
 

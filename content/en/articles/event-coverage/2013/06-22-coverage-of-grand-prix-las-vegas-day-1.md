@@ -145,7 +145,11 @@ render_recovery: []
 
  
 
-Y ou only get one shot at this. Just one. Two days, 4,500 players, and one very much unexplored format. There is no next *Modern Masters* Grand Prix, no PTQ season, no second chances to learn more about *Modern Masters*.
+<div class="drop-cap">
+
+You only get one shot at this. Just one. Two days, 4,500 players, and one very much unexplored format. There is no next *Modern Masters* Grand Prix, no PTQ season, no second chances to learn more about *Modern Masters*.
+
+</div>
 
 In other words, you better know your stuff.
 
@@ -386,7 +390,11 @@ Hopefully, the realm of the unexpected is just a little bit smaller now.
 
  
 
+<div class="drop-cap">
+
 M*odern Masters* sealed is a strange animal.
+
+</div>
 
 On one hand, as the set is still relatively new, most players won't have had a chance to do many, if any, sealed practice. Most players are coming in with a lot of theory, but not a lot of experience.
 
@@ -489,7 +497,11 @@ And Hagon's own pool? We won't tell you what's in it, but he's pretty happy with
 
  
 
-I 'm walking through the largest **Magic** tournament in history, taking in the sheer scope of it as I pass through row after row of players when I see a hand shoot up, waving. Most pros opted for the sleep in special, so I was a bit surprised to see Sam Black smiling back at me, chomping at the bit to build his deck long before he realistically had to.
+<div class="drop-cap">
+
+I'm walking through the largest **Magic** tournament in history, taking in the sheer scope of it as I pass through row after row of players when I see a hand shoot up, waving. Most pros opted for the sleep in special, so I was a bit surprised to see Sam Black smiling back at me, chomping at the bit to build his deck long before he realistically had to.
+
+</div>
 
 He was clearly ready to go. He excitedly chatted about his experience drafting the format, what archetypes beat which (Thallids beats Rebels, natch), how much success he's had (hint: a lot), and how that experience would translate to sealed.
 
@@ -551,7 +563,11 @@ Stay tuned all weekend to see if Sam's strategy paid off.
 
  
 
-W ith so many eras of **Magic** represented in *Modern Masters*, there are bound to be interactions that weren't available the first time around. Combinations of cards from one set with those in another block entirely can rise up and actually be incredibly strong, even in this limited format. For example, [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20130622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker) has been spotted paling around with [Pestermite](https://web.archive.org/web/20130622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite) on more than one occasion over the first few rounds.
+<div class="drop-cap">
+
+With so many eras of **Magic** represented in *Modern Masters*, there are bound to be interactions that weren't available the first time around. Combinations of cards from one set with those in another block entirely can rise up and actually be incredibly strong, even in this limited format. For example, [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20130622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker) has been spotted paling around with [Pestermite](https://web.archive.org/web/20130622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite) on more than one occasion over the first few rounds.
+
+</div>
 
 So we took a trip around the hall to see what sweet interactions players were pulling off. And, speaking of Kiki-Jiki...
 
@@ -605,7 +621,11 @@ These things are all sweet, but there's so much more you can do with *Modern Mas
 
  
 
+<div class="drop-cap">
+
 I have been around for some of the more infamous moments in **Magic** history. I was there at Pro Tour Valencia, where a flood of biblical proportions forced us to cancel Day 1 of a Pro Tour for the first time ever. I got stuck up in Quebec City during the record-breaking Grand Prix Charlotte, but the immediate next weekend I found myself in Yokohama, presiding over the second-largest tournament ever held. I was the coverage reported for both Gabriel Nassif's called [Cruel Ultimatum](https://web.archive.org/web/20130622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Ultimatum) at Pro Tour Kyoto and Jon Finkel's return to triumph in Kuala Lumpur. I've seen a lot of things, but I've never seen anything like this.
+
+</div>
 
 A great deal has been made of the sheer scope and size of this event. Even with all of the insane statistics going around, it's still hard to grasp how big this event actually is. It feels more like wandering the expo hall at Gen Con than a Grand Prix to me. There is an actual artist's row, stocked with ten of the most talented artists ever to grace a **Magic** card. There's even an entire gallery of some of the best-looking pieces of art from *Modern Masters*. There are enough vendors to fill four strip malls, hawking everything from cards and sleeves to articles of clothing and playmats.
 
@@ -682,7 +702,11 @@ That being said, he would love a shot at Day 2, even better, to hoist the trophy
 
  
 
+<div class="drop-cap">
+
 A[Riftwing Cloudskate](https://web.archive.org/web/20130622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftwing+Cloudskate) and a pair of [Pestermite](https://web.archive.org/web/20130622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite) s secured Scott Seville's tight game three victory over Reid Duke in a match that hung in the balance until the very last turn.
+
+</div>
 
 Seville, a longtime player and former Grand Prix Top 8 competitor from back in the late 90s, won by the slimmest of margins, forced to sweat out his early game three lead as Duke fought back with [Cloudgoat Ranger](https://web.archive.org/web/20130622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudgoat+Ranger) , [Mulldrifter](https://web.archive.org/web/20130622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) , and [Kitchen Finks](https://web.archive.org/web/20130622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) only to fall a topdeck short.
 
@@ -808,7 +832,11 @@ And those push-ups? Their Sin City Pushup Challenge (heretofore trademarked. Or 
 
  
 
-E ven as everyone focuses on the [eye-popping numbers](#5) of Grand Prix Las Vegas, players are finding themselves face-to-face with an honest to goodness **Magic** experience this weekend. And no **Magic** experience is complete without opportunities to interact with players' favorite art and artists.
+<div class="drop-cap">
+
+Even as everyone focuses on the [eye-popping numbers](#5) of Grand Prix Las Vegas, players are finding themselves face-to-face with an honest to goodness **Magic** experience this weekend. And no **Magic** experience is complete without opportunities to interact with players' favorite art and artists.
+
+</div>
 
 But like everything else this weekend, Grand Prix Las Vegas did things a little bit bigger.
 
@@ -916,7 +944,11 @@ Want more sweet art? Of course you do! But we're out of pretty pictures of prett
 
  
 
-I t takes a lot to make a **Magic** event run, regardless of the number of players involved. Tournament organizers, like Cascade Games's Tim Shields, work for many months in advance preparing for an upcoming Grand Prix. The event site needs to be picked out, hotels need to be reserved, product needs to be purchased, artists and vendors need to be booked, the judging staff needs to be assembled... It's basically like planning a wedding.
+<div class="drop-cap">
+
+It takes a lot to make a **Magic** event run, regardless of the number of players involved. Tournament organizers, like Cascade Games's Tim Shields, work for many months in advance preparing for an upcoming Grand Prix. The event site needs to be picked out, hotels need to be reserved, product needs to be purchased, artists and vendors need to be booked, the judging staff needs to be assembled... It's basically like planning a wedding.
+
+</div>
 
 ![](https://i.ormos.uk/1e/70/1e70a2c21823047df1a617358a4b03736c4792c272a22d083094d381cafda21b.jpg)  
 *Tournament Organizer, Cascade Games's Tim Shields* 
@@ -1005,7 +1037,11 @@ Many of these players were among the 105 Level 2 judges making up the bulk of th
 
  
 
-I t seems as though Dusty Ochoa has the same gun control policy that Clint Eastwood has: if there's a gun around, he wants to be in control of it.
+<div class="drop-cap">
+
+It seems as though Dusty Ochoa has the same gun control policy that Clint Eastwood has: if there's a gun around, he wants to be in control of it.
+
+</div>
 
 Pro Tour *Dragon's Maze* Top 8 competitor Dusty Ochoa defeated Jeremy Quinn in two games on the back of his stellar control deck. This moved Ochoa to a perfect 6-0 record in the tournament, one more win away from guaranteeing himself a spot at the Draft tables tomorrow. Between [Vedalken Shackles](https://web.archive.org/web/20130622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Shackles) and [Meloku the Clouded Mirror](https://web.archive.org/web/20130622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meloku+the+Clouded+Mirror) , Ochoa was always in control of the games, even after Quinn tried to pull a little switcheroo of his own.
 
@@ -1041,7 +1077,11 @@ He perked up a little bit a couple of turns later, as he managed to [Traumatic V
 
  
 
-O ne of the coolest and innocuously powerful inclusions in ModernMasters is the Changelings. In *Lorwyn* Block Limited, the fact that these [Shapeshifter](https://web.archive.org/web/20130622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shapeshifter) s have every creature type really helped to fill out the heavy tribal element of the format. Since Tribal is a purely linear mechanic, decks were rewarded for sticking to one variety of creature type above all else. Since players were often forced into two creature types to build their decks, Changelings helped shore up your numbers of both. This meant that the Giant Soldiers in your Giant Warrior deck didn't hurt your ability to play cards that key off of your Warriors by that much.
+<div class="drop-cap">
+
+One of the coolest and innocuously powerful inclusions in ModernMasters is the Changelings. In *Lorwyn* Block Limited, the fact that these [Shapeshifter](https://web.archive.org/web/20130622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shapeshifter) s have every creature type really helped to fill out the heavy tribal element of the format. Since Tribal is a purely linear mechanic, decks were rewarded for sticking to one variety of creature type above all else. Since players were often forced into two creature types to build their decks, Changelings helped shore up your numbers of both. This meant that the Giant Soldiers in your Giant Warrior deck didn't hurt your ability to play cards that key off of your Warriors by that much.
+
+</div>
 
 Here in *Modern Masters*, a few of the Tribal themes from *Lorwyn* have made the transition. Faeries are a major part of the set. Changelings let you counter more expensive spells with [Spellstutter Sprite](https://web.archive.org/web/20130622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellstutter+Sprite) . They get +1/+1 and shroud thanks to [Scion of Oona](https://web.archive.org/web/20130622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scion+of+Oona) . You draw cards off of [Peppersmoke](https://web.archive.org/web/20130622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peppersmoke) , while you have a wider selection of cards to discard with [Thieving Sprite](https://web.archive.org/web/20130622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thieving+Sprite) . They even shrink the cost for your [Latchkey Faerie](https://web.archive.org/web/20130622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Latchkey+Faerie) s.
 
@@ -1063,7 +1103,11 @@ What I find most interesting, though, are the hidden uses for the Changelings. T
 
  
 
+<div class="drop-cap">
+
 M*odern Masters* is chock full of some of the best cards to ever grace Limited, cards that have gone on to become Cube all-stars as well. There are absolutely zero unplayable cards in *Modern Masters*, making the card pools in this format ridiculously deep. The combination of these two factors has led to some of the sickest decks I've seen in a Sealed Deck tournament.
+
+</div>
 
 With 4500 players in the field, scouring the decklists for the sweet ones was, shall we say, not happening? Instead, we resorted to the futuristic technology that birds have ben perfecting for millions of years: Twitter. After sending out a tweet to show me your sick decks, I got a bunch of people willing to display their sick decks for the world to see.
 
@@ -1126,7 +1170,11 @@ Jůza admitted that his aggressive BW deck may have been better than the [Dampen
 
  
 
-W hen you leave arguably the best limited player in the world shaking his head wondering what he could have done differently, you're having a good day.
+<div class="drop-cap">
+
+When you leave arguably the best limited player in the world shaking his head wondering what he could have done differently, you're having a good day.
+
+</div>
 
 When that win vaults you to a perfect 8-0 record, you're having a great day.
 

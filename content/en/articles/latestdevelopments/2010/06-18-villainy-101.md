@@ -90,7 +90,11 @@ render_recovery:
   - Forgotten Ancient
   occurrences: 22
 ---
+<div class="drop-cap">
+
 Hello, class. Welcome to Villainy 101.
+
+</div>
 
   
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: 5b0963692fd36daaea582fe300e0e6797fa08fd0a894110f0979043fb1a07a7d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I*nnistrad* has some great art. Here's some now!
+
+</div>
 
 ![](https://i.ormos.uk/f4/25/f4259f3b249d6e6e71eb0bdd9398b1f02697b9906e9b35d03e6d9851923a34c4.jpg)
 

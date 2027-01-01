@@ -60,7 +60,11 @@ archive_source:
   sha256: 98a2a618183f424e87ec9b0c9dae9922ee6202e671860f9de3d2baba0cef1737
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Jaime Jones's Uril, the Miststalker from *Alara Reborn* (as seen on the [Visual Spoiler](https://web.archive.org/web/20090424000000/https://magic.wizards.com/en/node/641856)). Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/91/c9/91c907b70038fde46a426c393992eab0b5d495883cb8f3823c6c1bf25a14efb1.jpg)
 

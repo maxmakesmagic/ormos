@@ -77,7 +77,11 @@ archive_source:
 ---
 [![](https://i.ormos.uk/dd/1c/dd1c3cf8cb5ba3fc2cbc7740944f01c7a1eb2c49e36f2d40d5708d1e625e55a2.jpg)](https://web.archive.org/web/20120727000000/https://magic.wizards.com/Magic/Magazine/HallOfFame.aspx?x=mtgevent/hof/welcome)
 
+<div class="drop-cap">
+
 I love my involvement with Wizards of the Coast. I love the weekly platform they give me so that I can talk to you about the best and the brightest players in the game. I have the best seat in the house for all the biggest tournaments in the game. Yet more than anything, I enjoy my role as the Pro Tour Historian, because I get to help usher the game's greatest players onto center stage each year as they take their place among the all-time greats in the [Pro Tour Hall of Fame](https://web.archive.org/web/20120727000000/https://magic.wizards.com/Magic/Magazine/HallOfFame.aspx?x=mtgevent/hof/welcome).
+
+</div>
 
 It can also be a bittersweet job when you see the likes of William Jensen fall just short of the mark—by the slimmest of margins—and have to wait for next year for his chance at induction. He was the fifth tick mark on my ballot, and the other four players who finished on the other side of the 40% threshold were all similarly marked down on the virtual ballot I cast for this year's class. Without any further ado, let's dig in and meet the 2012 Class of the Pro Tour Hall of Fame.
 

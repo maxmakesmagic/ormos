@@ -364,7 +364,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 After[watching Nicolai Herzog select](/en/events/2005/worlds05/draft-report-nicolai-herzog) during the first draft and talking to him about some of the decisions he had to face, it was time to see how the deck fared - and how the other decks he'd be facing had come together.
+
+</div>
 
 For Round 7, Nicolai was matched up against Tiago Chan of Portugal, an up-and-comer who has put in some solid finishes lately. For his opening hand Herzog opened up five land, Elves of Deep Shadow, and Bathe in Light. After just a brief moment of consideration he tossed it back, peeking at the next three cards, which turned out to be an unimpressive Plains, Elves of Deep Shadow No. 2, and Last Gasp. 
 

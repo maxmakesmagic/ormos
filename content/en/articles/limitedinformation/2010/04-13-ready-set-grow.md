@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: b7f0184fb9a2694ed50897b191112e59115b9a508849dd7de93fa7c8ba8c1181
 ---
+<div class="drop-cap">
+
 Whether the *Rise of the Eldrazi* Prerelease will be your two-thousandth tournament or your first, you should do your best to try to make it out to a Prerelease event this weekend. While competitive tournaments like Pro Tour Qualifiers are admittedly not for everyone, Prereleases are tons of fun for longtime pros and first-time tournament entrants alike. 
+
+</div>
 
 Prereleases are very exciting events. While I'm on a bit of a break from competitive **Magic** because of school commitments, there's almost nothing that can keep me away from a Prerelease. Heck, I haven't missed a Prerelease since I showed up at the *Prophecy* Prerelease looking to get copies of [Spore Frog](https://web.archive.org/web/20100413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spore+Frog) for my mono-green [Force of Nature](https://web.archive.org/web/20100413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Nature) deck. If I got the chance, I was going to try to trade for as many [Dawnstrider](https://web.archive.org/web/20100413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawnstrider)s as I could get my hands on (that's a [Fog](https://web.archive.org/web/20100413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog) every turn for you folks keeping score at home), but I didn't feel like I needed to get greedy. I figured as long as I got a playset of [Spore Frog](https://web.archive.org/web/20100413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spore+Frog)s I'd be ready to put some serious hurt on my friends.
 

@@ -79,7 +79,13 @@ render_recovery:
   - Clockwork Vorrac
   occurrences: 23
 ---
-![](https://i.ormos.uk/7d/9b/7d9b818288a35a4c477904d0a7f5eba89828c55b1a267af3c027dcc35970a94f.jpg) Both players are known in Germany, even if none of them managed to put an international success on their record - both are still amateurs - and were in a good position to get some of the winnings. Kolja has been playing since 1993 and is from Saarbruecken. Hannes usually plays Magic Online - since there are not many Magic-players in his hometown, Hof an der Saale. At 31 points both players need two more wins to make it into top eight.
+![](https://i.ormos.uk/7d/9b/7d9b818288a35a4c477904d0a7f5eba89828c55b1a267af3c027dcc35970a94f.jpg)
+
+<div class="drop-cap">
+
+Both players are known in Germany, even if none of them managed to put an international success on their record - both are still amateurs - and were in a good position to get some of the winnings. Kolja has been playing since 1993 and is from Saarbruecken. Hannes usually plays Magic Online - since there are not many Magic-players in his hometown, Hof an der Saale. At 31 points both players need two more wins to make it into top eight.
+
+</div>
 
 Kolja plays a red/black deck, that features 14 good creatures, a lot of removal and a Bosh, Iron Golem! Hannes drafted a very fast white deck, with splashes of green for One Dozen Eyes and red for Spikeshot Goblins. He only lacks equipment for his Spikeshots, Den-Guards and Sky Cubs, with only one Loxodon Warhammer and one Golem-Skin Gauntlet.
 

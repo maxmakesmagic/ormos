@@ -79,7 +79,11 @@ archive_source:
   sha256: 7903a89c5fbf771fc725877653b1742cb616caf79739f698a635a29a1948f853
 render_recovery: []
 ---
-T this week's desktop wallpaper is Scott M. Fischer's **Serra Avenger** from the *Time Spiral* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Scott M. Fischer's **Serra Avenger** from the *Time Spiral* set. Enjoy.
+
+</div>
 
   
 

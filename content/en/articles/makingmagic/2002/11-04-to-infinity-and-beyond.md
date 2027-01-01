@@ -84,7 +84,11 @@ archive_source:
   sha256: 654f6021e170f862b4e812060f4d18499f3fdc2cde863e4a53eb8ef0f3cf3c56
 render_recovery: []
 ---
-Welcometo Mana Engine Week! This week we’ll be exploring card combinations that allow you to create an endless amount of mana. As many of our other writers will explore this week, there’s quite a number of such combos. As for me, I thought I’d use my column to answer a number of common design questions connected to "infinite" mana engines.
+<div class="drop-cap">
+
+Welcome to Mana Engine Week! This week we’ll be exploring card combinations that allow you to create an endless amount of mana. As many of our other writers will explore this week, there’s quite a number of such combos. As for me, I thought I’d use my column to answer a number of common design questions connected to "infinite" mana engines.
+
+</div>
 
 <table><tbody><tr><td><br><i><a href="https://web.archive.org/web/20021104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+Artifact">Power Artifact</a>/<a href="https://web.archive.org/web/20021104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Monolith">Grim Monolith</a>: One of the easiest mana engines to play.</i></td></tr></tbody></table>
 

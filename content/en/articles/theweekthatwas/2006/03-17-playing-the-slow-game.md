@@ -99,7 +99,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/37/2a/372a3a072046758f06000cbea5a0ecc1d1e63428e0565076f1a34fdd4e3fc8f6.jpg)
 
+<div class="drop-cap">
+
 I got somewhat lucky with this whole “Swap Week” thing. Other writers were forced to dive headfirst into very uncomfortable territory, but my opposite—Brian David-Marshall—writes about the goings-on in the world of Organized Play. I know that stuff! I was a regular event coverage man back in the day, just as BDM is now, jetting around the globe to bring news to you, the online reader. Now that I am the proud owner of a Small ChildTM, I've cut way back on my traveling, limiting myself to big events that have some higher-than-usual significance to R&D. Fate would have it that the last two Pro Tour stops—Worlds in Japan and the Standard event in Honolulu—were ones that I attended, so I'm more in touch with the sights and sounds of OP for this theme week than I was at any time in the previous year.
+
+</div>
 
 Sadly, I'm not half the journalist that BDM is. I had pie-in-the-sky aspirations about having some kind of round table discussion regarding control decks in the current Standard environment, but the logistics of such an undertaking were a bit much for me considering I'm out of the office on vacation this week. But not all is lost! I actually did get in touch with a couple players and was able to get some answers from them about current control decks.
 

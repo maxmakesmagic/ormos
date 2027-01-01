@@ -86,7 +86,11 @@ render_recovery:
   - Vampire Bats
   occurrences: 3
 ---
+<div class="drop-cap">
+
 During Selecting [*Tenth Edition*](https://web.archive.org/web/20121020115609/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/selecting10e/home), you selected Chippy's sketch of [Vampire Bats](https://web.archive.org/web/20061108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Bats) for the card's *Tenth Edition* printing. The final art is done-and we thought you'd like to see it way, way in advance of *Tenth's* release in Summer 2007.
+
+</div>
 
 First, here was Chippy's original sketch:
 

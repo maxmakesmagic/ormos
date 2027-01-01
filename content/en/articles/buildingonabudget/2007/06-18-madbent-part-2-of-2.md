@@ -820,7 +820,11 @@ render_recovery:
 
   
   
+<div class="drop-cap">
+
 Hello everyone, and welcome back to Building on a Budget! This week is part two of my Madbent! deck evolution. [Last week](/en/articles/buildingonabudget/2007/06-11-madbent-part-1-of-2) I went step-by-step through my choices for the deck, and ended up with this 75-card concoction:
+
+</div>
 
   
   

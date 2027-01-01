@@ -83,7 +83,11 @@ render_recovery:
 
 ### Recap: Last Week
 
+<div class="drop-cap">
+
 The biggest news of last week was the sudden appearance of product in players' accounts. When we started running the script to compensate players for drafts that crashed during the *Darksteel* Release Events, something went wrong. Our mistake resulted in us, as one person put it, “carpet-bombing” players with product. With no rhyme or reason, some players just got stuff.
+
+</div>
 
 As we'd done mass grants before, we were concerned with what seemed a well-formed process going so wrong. The reality was, while we'd run scripts to compensate players for leagues and tournaments before, we'd never done so for 8-player queues. Evidently things don't work quite the same in both situations.
 

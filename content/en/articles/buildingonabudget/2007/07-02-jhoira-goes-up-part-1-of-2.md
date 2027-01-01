@@ -502,7 +502,11 @@ render_recovery:
 
 <table><tbody><tr><td>&#10;<ul>&#10;<li>Building on a Budget is dedicated to making decks that cost 30 tickets or less on <b>Magic Online</b>. Weekly deck testing is done using <b>Magic Online</b>.</li>&#10;<li>This week's format? <i><i>Time Spiral</i></i> Block Constructed. This means only <i><i>Time Spiral</i></i>, <i><i>Planar Chaos</i></i> and <i>Future Sight</i> are allowed!</li>&#10;<li>The Jhoira Vanguard avatar-get it now!</li>&#10;</ul>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Hello everyone and welcome back to Building on a Budget! A couple of weeks ago, I polled you, the reader, about which of four cards I should build a deck around. It was a close vote, but in the end, the card chosen was Jhoira of the Ghitu. Jhoira is what was wanted, and so Jhoira will be gotten!
+
+</div>
 
 <table><tbody><tr><td colspan="3"><b>Which card would you most like to see Ben build a deck around in two weeks? </b></td>&#10;</tr>&#10;<tr><td><a>Jhoira of the Ghitu</a> - The real Suspended Sentence! </td>&#10;<td>2663</td>&#10;<td>33.3%</td>&#10;</tr>&#10;<tr><td><a>Barren Glory</a> - Look ma, no hands!</td>&#10;<td>2456</td>&#10;<td>30.7%</td>&#10;</tr>&#10;<tr><td><a>Pyromancer's Swath</a> - Pure 100% Octane Burn! </td>&#10;<td>1641</td>&#10;<td>20.5%</td>&#10;</tr>&#10;<tr><td><a>Cloud Key</a> - Combing you out since aught-seven! </td>&#10;<td>1233</td>&#10;<td>15.4%</td>&#10;</tr>&#10;<tr><td><b>Total</b></td>&#10;<td><b>7993</b></td>&#10;<td><b>100.0%</b></td>&#10;</tr>&#10;</tbody></table>
 

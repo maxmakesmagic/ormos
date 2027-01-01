@@ -79,6 +79,10 @@ archive_source:
   sha256: 4d31d3101cc9d41a56589bf46d604b4b69a6933eed78dee4d3f18f6a6662c026
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's another Wednesday, and that means another update to the Shadowmoor minisite! There's a brand new Explore Shadowmoor piece ("Tales Grim and Ghostly"—ooh, spooky!), with new Shadowmoor art. There's also a new puzzle, new wallpaper, and, or course, the constantly-updated Card Preview Archive.
+
+</div>
 
 So what are you waiting for? The [*Shadowmoor* Minisite](https://web.archive.org/web/20080416000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/shadowmoor/home) is waiting! Go!

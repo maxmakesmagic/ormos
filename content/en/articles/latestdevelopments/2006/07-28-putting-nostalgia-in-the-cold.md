@@ -529,7 +529,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 *Coldsnap* is **Magic's** 39th tournament-legal expansion. A quick look over all those sets' contents should lead you to believe that the game has lasted as long as it has because we constantly come up with *new* things to add. But the truth is that we have also been very good about reusing cards, mechanics, and creative concepts from the game's past where they make sense.
+
+</div>
 
 We have done nods to the past in many ways throughout the lifetime of the game; here are a few examples:
 

@@ -78,7 +78,11 @@ archive_source:
   sha256: 85defe87a5a3203de0c938f0f42e984cb6c4c4384f498cf19e021b7e41abcca6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 H**ello, and welcome to Magic Academy!** This week we’ll look at the actual in-game protocol used in Organized Play events and elsewhere. 
+
+</div>
 
 ![](https://i.ormos.uk/14/42/1442a67ec8cef36045dbe5ed663b82e972f9a2181f4549346456e7e9850639ca.jpg) In tournament Chess players’ turns are so defined that it is possible to use a clock to measure how much time usage each player is responsible for. Simply, it is either your turn or it’s not, and the turns take a fair amount of time. In **Magic**, priority is much more difficult. For each player’s turn there are several of what play like mini-turns, since both players have chances to respond to each others’ spells at every phase and step and, in addition, each player has varying strategic incentive to play their spells during particular phases. While it is possible to manage this very efficiently on **Magic** Online, with a digital set of stops and a clock that can effectively count increments of only a few seconds, in a physical game a system of mutually understood efficiency is used. 
 

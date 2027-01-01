@@ -70,7 +70,11 @@ archive_source:
   sha256: 3039ad9fb9f7a3fd1330db768f0e7b9e1c2ea0daba6aa160ec852662a1dc2096
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Selvala, Explorer Returned from *Vintage Masters* by Tyler Jacobson. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/c7/1c/c71cc32bc8c474f0a03e9b6ab3796dfbfe85d39988d8931e16762c4e60c94409.jpg"></td>&#10;			<td></td>&#10;		</tr></tbody></table>
 

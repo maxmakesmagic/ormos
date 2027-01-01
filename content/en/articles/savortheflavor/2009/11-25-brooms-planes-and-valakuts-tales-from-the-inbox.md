@@ -76,7 +76,11 @@ archive_source:
   sha256: d2ff598f26e9cbca3ac95aa8bd8601a7ef1d68663f9467004fbab5d52a4b58f0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Every once in a while I root through the inbox looking for good letters. Today is one of those onces. My emails, let me show you them.
+
+</div>
 
 ### Beware the Spreading Seas
 

@@ -77,7 +77,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/9e/4b/9e4b7cabf9e1f2d6db4b0cdd1c68499ad4e7b7482d2d5765175769638296dbdf.jpg)  
 
+<div class="drop-cap">
+
 A few years ago, when *Planar Chaos* was the new set, I liked a card that went on to have a reasonably impressive career (Pro Tour Top 8 and so on), [Blood Knight](https://web.archive.org/web/20090423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Knight). I went so far as to say that "Basically \[[Blood Knight](https://web.archive.org/web/20090423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Knight) was\] the best ever two drop in a Red Deck."
+
+</div>
 
 ![Blood Knight](https://i.ormos.uk/ad/6a/ad6a9ae358311ccc2a0a6adf0474be5dd3fac6889d6bbcab3a4426bc23918aa9.jpg)
 

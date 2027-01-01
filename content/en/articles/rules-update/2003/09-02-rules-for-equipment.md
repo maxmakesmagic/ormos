@@ -83,7 +83,11 @@ render_recovery: []
 ---
 *The most current version of the **Magic** Comprehensive Rules is always available at **[www.wizards.com/magic/comprules](https://web.archive.org/web/20030902000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/comprules).***
 
+<div class="drop-cap">
+
 The *Mirrodin* expansion introduces **Magic** cards unlike any you’ve seen before: Equipment cards. This new kind of artifact represents weapons, armor, and other items your creatures can use. When you play an Equipment card, it comes into play like any other artifact. Once it’s in play, you can pay its equip cost to attach it to a target creature you control. The Equipment then has some effect on that creature, like making it more powerful in combat. If the equipped creature leaves play, the Equipment “drops to the ground” and stays in play, waiting for you to attach it to another creature.
+
+</div>
 
 ### What's an Equipment, anyway?
 

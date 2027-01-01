@@ -118,7 +118,13 @@ render_recovery:
   - Death-Mask Duplicant
   occurrences: 91
 ---
-![](https://i.ormos.uk/43/40/43405a99c78c01c534f79ed0441f56f7b872d88f6ba86fda272006e7d9671bc3.jpg) Eugene Harvey and Mike Turian are two of the more recognizable names in Magic today. Both have multiple tournament successes, and both came out of Pittsburgh as part of team CMU, although Eugene is more recent. Today they would be sitting next to each other for the draft, and Matt Linde, across the table from them, shook his head when he saw this. In booster draft, though, drafting with a teammate to your right is not necessarily the best thing - if they share your card valuations, they can easily end up drafting the same colors to your right, taking the best cards before you can get to them. Eugene was doubtless hoping this did not happen. There were no other big-name players at table 1, but each of them got here with a very good performance yesterday.
+![](https://i.ormos.uk/43/40/43405a99c78c01c534f79ed0441f56f7b872d88f6ba86fda272006e7d9671bc3.jpg)
+
+<div class="drop-cap">
+
+Eugene Harvey and Mike Turian are two of the more recognizable names in Magic today. Both have multiple tournament successes, and both came out of Pittsburgh as part of team CMU, although Eugene is more recent. Today they would be sitting next to each other for the draft, and Matt Linde, across the table from them, shook his head when he saw this. In booster draft, though, drafting with a teammate to your right is not necessarily the best thing - if they share your card valuations, they can easily end up drafting the same colors to your right, taking the best cards before you can get to them. Eugene was doubtless hoping this did not happen. There were no other big-name players at table 1, but each of them got here with a very good performance yesterday.
+
+</div>
 
 Eugene's first pack contained a Myr Enforcer and a Tel-Jilad Archers as the obvious best cards, and Eugene took the Myr Enforcer. Mike had opened a much deeper pack, with Electrostatic Bolt, Arc-Slogger, Wizard Replica, Skyhunter Patrol, Myr Enforcer and Altar's Light all being very playable. Mike grabbed the Arc-Slogger, the most powerful card, and passed the pack over to Eugene. Eugene picked up his second Enforcer, aiming him towards an Affinity deck of some kind, but many of the affinity cards are blue, and on his right Mike was taking a Looming Hoverguard for his second pick.
 

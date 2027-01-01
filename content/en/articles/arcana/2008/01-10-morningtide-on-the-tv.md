@@ -63,7 +63,11 @@ archive_source:
   sha256: 42192c6d21c114d1effce421c417c1de1b1e68089865ff166e643797a1e40eac
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Having trouble remembering when the [*Morningtide* prerelease](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3) is? Do you wish you could see some sort of televised reminder?
+
+</div>
 
 Well, we have some good news!
 

@@ -649,7 +649,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/e7/1a/e71ab87d14047d1f50cc67adb080004aa02a151d8437cedf9de47627e1e763a8.jpg)
 
+<div class="drop-cap">
+
 After countless feature match photos where Ben Stark appeared stoic he attempted to change up his image this round, "I tried to think of something funny so I would smile in the picture."
+
+</div>
 
 Anton laughed and suggested "You should think of Gabe Walls."
 

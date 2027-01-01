@@ -60,7 +60,11 @@ archive_source:
   sha256: f1f10db6f03767777e83cc2895f311bdf5ebad2420970b4f40a0d2378f45a7fc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The *Saviors of Kamigawa* sorcery **[Rally the Horde](https://web.archive.org/web/20050621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Horde)** adds a potentially enormous horde of angry Warrior tokens to your team. 
+
+</div>
 
 ![Rally the Horde](https://i.ormos.uk/9b/1c/9b1c2419d65344b899058dbf13b30830c9b37bd3a1096536ef3d60a9aa96b8c5.jpg)
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 563c4bf001e779752237d28f248107f7f8b8042eb4943ea7d5a227c345c5f61e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This Player of the Year race just keeps getting more intense. Just one week after three of the players vying for the Player of the Year title made the Top 8 of [Pro Tour–Austin](https://web.archive.org/web/20091030000000/https://magic.wizards.com/en/events/coverage/ptaust09), Martin Juza and Gabriel Nassif both sat at the final draft table of [Grand Prix–Tampa](https://web.archive.org/web/20091030000000/https://magic.wizards.com/en/events/coverage/vidugiris-triumphant-tampa). Juza continued his relentless pursuit of Yuuya Watanabe's lead with his third Grand Prix Top 8 this season, although this was the first of the three in which he did not advance past the Quarterfinals. It was Nassif's second Top 8 of the season including his win in Chicago early in the season. GP–Tampa winner Gaudenis Vidugiris locked up Level 7 Players Club status and pulled to within a Pro Tour win of the PoY lead with his third GP Top 8 finish of the season. You can find the most updated Player of the Year standings [here](https://web.archive.org/web/20091030000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=protour/standings/poy09), with only three GPs, Worlds, and the Worlds Team Championship left for players to earn points.
+
+</div>
 
 ![](https://i.ormos.uk/6d/96/6d9672a14d194231c048da0c7902ee0e777d14817b706a6b982a613abb850afe.jpg)*Conley Woods*
 

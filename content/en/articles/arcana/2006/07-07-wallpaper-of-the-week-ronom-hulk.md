@@ -79,7 +79,11 @@ archive_source:
   sha256: fa7294fdff93c739bb826b214488bff424d2dcb2190d8cd294164dd071b06f51
 render_recovery: []
 ---
-T this week's desktop wallpaper is Boros & Szikszai's **Ronom Hulk** from the *Coldsnap* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Boros & Szikszai's **Ronom Hulk** from the *Coldsnap* set. Enjoy.
+
+</div>
 
 
 

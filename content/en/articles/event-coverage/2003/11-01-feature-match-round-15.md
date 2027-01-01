@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Feature Match: Oiso vs. Walls](https://i.ormos.uk/64/3c/643cbb0435b8706d5e803448c9318268e65c9cb658ffd10832263905d618eb36.jpg)
 
+<div class="drop-cap">
+
 Both players need a win here, and a win next round to make Top 8. If Walls pulls it off, it will be his third Top 8 in a major individual event in a row- he did it at U.S. Nationals, then at Worlds.
+
+</div>
 
 ### Game 1
 

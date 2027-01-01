@@ -132,7 +132,11 @@ render_recovery:
   - Geist of Saint Traft
   occurrences: 106
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research, DailyMTG.com's exclusive **Magic Online** column. Today, we're going to take a look at an exciting new card from *Dragon's Maze*. I would like to start our discussion with a bit of a history lesson. 
+
+</div>
 
 Aggressive Red strategies have been a part of **Magic** since the beginning. These decks aim to win the game quickly and consistently, preying on opponents with slower strategies or suboptimal draws. Traditionally, the most effective way to combat aggressive strategies has been to aggressively trade one card for one card whenever the opportunity presents itself. This forces the game to go longer and ensures you'll be winning once you start resolving card draw or other card-advantageous spells. 
 

@@ -86,7 +86,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Over the next few weeks, I'm going to take a look at the top archetypes in *Dark Ascension* Limited and go over some of the most important cards that lend to their success.
+
+</div>
 
 ![](https://i.ormos.uk/b8/b7/b8b7536228e7a993c2ef2ca030c7c1b2d471871c4d08cfbf6d2aca3fd03963e7.jpg)
 

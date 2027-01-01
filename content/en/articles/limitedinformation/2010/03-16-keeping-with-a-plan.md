@@ -112,7 +112,11 @@ render_recovery:
   - Plains
   occurrences: 119
 ---
+<div class="drop-cap">
+
 What happens when someone asks you a question about a play decision? Do you know how to explain your answer in a way that your less experienced friend or acquaintance will understand? Are you explaining your answer in a way that they will actually learn the correct lesson from it?
+
+</div>
 
 When you are formulating your answer to your friend's question, you must ask yourself: Are you actually answering the right question?
 

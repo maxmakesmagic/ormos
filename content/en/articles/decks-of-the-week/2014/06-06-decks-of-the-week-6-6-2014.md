@@ -52,7 +52,11 @@ archive_source:
   sha256: 633da91ba6ec6759a120d41af3fc6e48459030392ddfefd53293d31019a8da5e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Block Constructed returned to the spotlight last weekend at [Grand Prix Manchester](/en/articles/event-coverage/undated/anteri-strikes-gold-in-manchester), won by Fabrizio Anteri—whose name might sound familiar, as this was his second victory in as many [Grand Prix](https://web.archive.org/web/20140606000000/https://magic.wizards.com/en/events/coverage/anteri-completes-his-3-2-1-warsaw). Meanwhile, in Brazil, [São Paulo](https://web.archive.org/web/20140606000000/https://magic.wizards.com/en/events/coverage/gods-have-spoken-s%C3%A3o-paulo) played host to *Theros* Block Team Sealed, with the trophy going to the team of Tulio Jaudy, Guilherme Merjan, and Carlos dos Santos Esteves. Congratulations on your victories, Fabrizio, Tulio, Guilherme, and Carlos! This week (with advice in [Perilous Research](/en/articles/perilous-research/2014/06-05-the-modern-canon) and [Top Decks](https://web.archive.org/web/20140606000000/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/td/302)), we turn our attention to Modern and the start of the new PTQ season! Find a Pro Tour Qualifier near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#huey). Good luck; have fun!
+
+</div>
 
 *   **Grand Prix São Paulo (*Theros* Block Team Limited)**
     *   [Final Draft Decklists](https://web.archive.org/web/20140606000000/https://magic.wizards.com/en/events/coverage/gods-have-spoken-s%C3%A3o-paulo)

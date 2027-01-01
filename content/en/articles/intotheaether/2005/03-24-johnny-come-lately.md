@@ -346,7 +346,11 @@ render_recovery:
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/0f/f9/0ff931f98791479a2dd3bdc9de291c7ea2a746aa999a18fa8b48e2f7c28fae1d.jpg"><br><i>Welcome to the team Bennie!</i></td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Greetings and welcome to the new incarnation of Into The Aether, now on Thursdays! As you know by now, [Jay Moldenhauer-Salazar has jumped ship to Building on a Budget](/en/articles/buildingonabudget/2005/03-21-ninjutsu-from-samurai-to-ninja) and has left his rather daunting size 14 high top tennis shoes behind here in the Aether. Never fear, my friend—I pledge to do my best to pick up the... eh, shoe and run with it.
+
+</div>
 
 So, a little about who I am. I've got a long history playing **Magic**. 2005 marks my eleventh year playing Dr. Richard Garfield's insanely addictive pastime. I first heard about the game reading an old White Wolf magazine, and fell in love when I cracked open my first Unlimited starter deck and saw Force of Nature—which looked like an incredibly buff Swamp Thing—staring back at me, urging to be shuffled up into a deck and given the opportunity to smash my puny opponents. And who am I to argue with a Force? 
 

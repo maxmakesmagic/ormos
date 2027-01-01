@@ -79,7 +79,11 @@ archive_source:
   sha256: 45d3871c6fbaa27a1d4d9dfdad0a756128d5544b10d6ba5136d18417b0b1ed48
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Oh, we tease. We tease because we love.
+
+</div>
 
 It's the *Ninth Edition* of **Magic**'s Core Set, it was created with [your help](/en/articles/selecting9e/2004/09-20-selecting-ninth-edition-wrap-up), and it's coming this summer. Here are some product shots.
 

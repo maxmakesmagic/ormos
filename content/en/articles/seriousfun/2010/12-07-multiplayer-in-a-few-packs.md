@@ -771,7 +771,11 @@ render_recovery:
   - Mimic Vat
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Multiplayer is a curious beast. While we often spend time putting particular effort into "[multiplayerizing](/en/articles/seriousfun/2009/02-17-multiplayerizing)" our deck ideas, how often are these decks the sixty card size? Have you ever had to craft and coax a deck "for multiplayer" out of something a bit more restricted like, say, six booster packs?
+
+</div>
 
 ![](https://i.ormos.uk/84/ea/84ea032790bad299c3d5ba8d304649609bb30e8b5ffe7e412b71733796ff404d.jpg)
 

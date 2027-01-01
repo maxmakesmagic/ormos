@@ -94,7 +94,11 @@ render_recovery: []
 *   **Redemption Guarantee:** October 31, 2015
 *   **Redemption Cutoff:** November 2, 2016
 
+<div class="drop-cap">
+
 We are only days away from *Born of the Gods!* We want to make sure that you have all the information you need so you're ready to Awaken the Myth for yourself when the Prerelease events begin on February 14.
+
+</div>
 
 Read on and prepare yourself for the next chapter in the *Theros* Block.
 

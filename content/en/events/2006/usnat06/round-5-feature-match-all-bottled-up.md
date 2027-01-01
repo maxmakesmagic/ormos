@@ -80,7 +80,11 @@ render_recovery:
   - Gruul Nodorog
   occurrences: 53
 ---
+<div class="drop-cap">
+
 Coming off his 8th-place finish at last year's U.S. Nationals and 15th-place finish at the 2005 World Championships, Josh Ravitz had his choice to qualify on rating or by his Pro Club level. Tim Aten's team :B won Grand Prix-Chicago in 2004, and is here on the same gravy train combo as Ravitz.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/77/92/7792d972e6d0243752138b9fb1e5f4d170543fc4d9ed5f082b5b099449a40385.jpg"></div><div><i>Is that a smile on Josh Ravitz's face?</i></div></td></tr></tbody></table>
 

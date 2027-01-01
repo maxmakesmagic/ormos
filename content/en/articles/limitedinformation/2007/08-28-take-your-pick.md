@@ -76,8 +76,14 @@ archive_source:
   sha256: 55ab8158ad7ef03e9c4e73e286dbf505bfe3bdbb61ee755c4fe3fb5665feb9f7
 render_recovery: []
 ---
-![Tenth Edition Booster Packs](https://i.ormos.uk/c2/f3/c2f358ca276fa371702a9b9a7584dd1bb3cc30298b17e12237ae22d6e3b6e517.jpg)*Tenth Edition* has been out online for a few weeks now and it's given us enough time to make the needed changes, although not too many, from what we learnt from drafting *Ninth*. The most important factors are still removal, card advantage, and fatties. It is still a very slow format where games are often determined by who floods first, meaning it is not so important to be the first person to get to your good stuff, but to be the person with more.  
+![Tenth Edition Booster Packs](https://i.ormos.uk/c2/f3/c2f358ca276fa371702a9b9a7584dd1bb3cc30298b17e12237ae22d6e3b6e517.jpg)
+
+<div class="drop-cap">
+
+*Tenth Edition* has been out online for a few weeks now and it's given us enough time to make the needed changes, although not too many, from what we learnt from drafting *Ninth*. The most important factors are still removal, card advantage, and fatties. It is still a very slow format where games are often determined by who floods first, meaning it is not so important to be the first person to get to your good stuff, but to be the person with more.\
  I've only done a few drafts, including a crazy 2HG one at Nationals, but these few games, and the observations I've made whilst watching others, have given what I feel is enough to share with you. When I get back, I'll bring you a *Tenth* draft walkthrough to put some of this theory into action. All these pick orders are a work in progress and, if mentioned, susceptible to colour combination alterations.
+
+</div>
 
 ### White
 

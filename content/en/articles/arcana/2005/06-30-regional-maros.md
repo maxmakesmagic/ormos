@@ -134,7 +134,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Top 8 decklists for the 2005 Regionals tournaments [are up](/en/events/2005/regionals05/2005-regionals-2); go check them out.
+
+</div>
 
 You'll note that the contributions from *Saviors of Kamigawa* to the Standard scene so far isn't just the flexible Pithing Needle and the occasional Arashi. [Alex Etzel](https://web.archive.org/web/20050630000000/http://www.wizards.com/default.asp?x=mtgevent/regionals05/phoenix) ran Shifting Borders in his Monoblue 'Tron deck to meddle with Boseijus and opposing Urzatrons. [Clay Pierce](https://web.archive.org/web/20050630000000/http://www.wizards.com/default.asp?x=mtgevent/regionals05/duluth) ran Sunder from Within to complement his land destruction strategy, and [Arthur Morris](https://web.archive.org/web/20050630000000/http://www.wizards.com/default.asp?x=mtgevent/regionals05/arlington) qualified for Nationals on Infernal Kirin's contribution to his Monoblack control deck, to name a few. 
 

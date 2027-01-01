@@ -52,7 +52,11 @@ archive_source:
   sha256: 92d6d3cc7acd98a3e439389332d55f426eb71dd39b1dc38e0a928eb518f88ef0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In almost every constructed format and in most limited formats, if a player is given the choice between playing first and drawing first, the automatic response is "Play." The tempo advantage gained from being the first player on the board will far outweigh the advantage your opponent gains from the extra card. In sealed deck, though, this has not always been the case. Some players choose the extra consistency granted by drawing over the possible tempo advantages. We asked some of the pro players for their opinions on the subject.
+
+</div>
 
 **Darwin Kastle** is a big fan of playing. In this format, he believes that many people will play too little mana or too many colors, and it is important to be in a position to punish people quickly when they stumble as a result of this.
 

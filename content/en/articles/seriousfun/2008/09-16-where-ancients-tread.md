@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 4fa52d70184c7713b9e2f39cb763f749da09271b07bf279018cc81359ed50168
 ---
+<div class="drop-cap">
+
 Maybe I'm showing my age here, but today's preview card makes me think of *Jurassic Park.* No, it's not because it's a dinosaur, although my extra bonus preview card kind of looks like one.
+
+</div>
 
 It reminds me of a particular scene in *Jurassic Park*, when one character notices a strange, periodic ripple in a glass of water. Each ripple is accompanied by a reverberating thump that's imperceptible to begin with but gets louder each time. It's a sublime moment of mounting dread, and the take-home point is this:
 

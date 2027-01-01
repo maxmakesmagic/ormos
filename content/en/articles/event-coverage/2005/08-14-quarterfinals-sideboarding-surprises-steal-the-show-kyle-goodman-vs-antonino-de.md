@@ -46,7 +46,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/f7/f0/f7f0dface346c0935d84f3e376728d3df2ee7489cf417a1e28d3e70eac293ef4.jpg)*Goodman, left, jumped the JSS aisle from last year to face De Rosa in the main event.*
 
+<div class="drop-cap">
+
 Antonino De Rosa just keeps getting better at professional card games. He has enjoyed increased success on the Pro Tour and Grand Prix circuit this year, his close friends on the Pro Tour consistently finish in the money, and he is a bona fide superstar in another Collectible Card Game of note, meaning Ant is on fire. That trend was further backed up this weekend, where the Italian Stallion finished Day One undefeated and is now playing in his first U.S. Nationals Top 8. It also helps that he's one of the biggest and most loveable goofballs on the Tour, meaning he has a heavy fan following here this weekend.
+
+</div>
 
 Sitting across from him is budding star Kyle Goodman. Goodman typically does very well at U.S. Nationals, but it's usually from the other side of the aisle where he finished second and fourth in the Junior Super Series over the last two years. Since then, he has put up a 10th-place finish at his first Pro Tour in Columbus, and finished in the money in Philadelphia. Combine that with his Top 8 here this weekend, and he's 100 percent lifetime for Top 64 or better at Pro Tours or Nats.
 

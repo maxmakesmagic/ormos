@@ -60,7 +60,11 @@ archive_source:
   sha256: 6aa8659f108333d289463c5a1ca3b5972d7a4df10b2fcda9b64bf53ce2d5ffa7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Chippy's **[Plague Spitter](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Spitter)** from the *Invasion* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/66/d2/66d2fe560e500420400d1cf456e864a79b0eb220586b24f0b3183d6dad8e2014.jpg)
 

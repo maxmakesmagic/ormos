@@ -69,4 +69,8 @@ archive_source:
   sha256: 7703ebca59b1b2910057b294b0e9f4b80e92d400ef3fdc523aeb07bd41710cea
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The legendary dragon planeswalker Nicol Bolas has come out of hiding, and now he's more powerful than ever! This expansion pack for **Magic: The Gathering** – **Duels of the Planeswalkers** features new cards and new decks to add to your arsenal. Now you can wield the power of Tezzeret's "Relics of Doom" deck, unlock three new cards for each of the eight original decks, or defeat the new single-player campaign to unlock Jace Beleren's "Mind of the Void" and Sarkhan Vol's "Cries of Rage" decks. This expansion pack also contains four new opposing teams for Two-Headed Giant play as well as three new puzzling challenges to test your **Magic** skills. Are you ready to duel the dragon?
+
+</div>

@@ -82,7 +82,11 @@ render_recovery:
   - Click here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When R&D was putting together the [five decks](/en/articles/arcana/2011/04-06-commander-decks) that make up [***Magic: The Gathering** Commander*](https://web.archive.org/web/20130412021121/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/commander/productinfo), they had a lot of things to keep in mind. A lot of rules, if you will, for making good Commander decks. And one of the most common deckbuilding rules goes like this:
+
+</div>
 
 Sol Ring goes in every Commander deck.
 

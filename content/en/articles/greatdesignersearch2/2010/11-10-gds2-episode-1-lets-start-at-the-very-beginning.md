@@ -78,7 +78,11 @@ archive_source:
   sha256: f0a19ed1cc35a1292b28b3e94750588ee5c8f3c12e43c7a79f7d9cb8d45e6c41
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We began with over one thousand applicants all vying for the chance to become **Magic**'s next design intern. When the dust settled, eight remained. We introduced them to you [last week](/en/articles/greatdesignersearch2/2010/11-03-the-great-designer-search-2-meet-the-finalists). This week we'll begin putting them through their paces. We are going to start by having the judges take a look at all the finalist's design tests. Then we will tell them (as well as all of you) what the first Design Challenge is going to be.
+
+</div>
 
 ![](https://i.ormos.uk/5e/de/5ede02836f681b499142a989409534b5e633bdfce12af1d7a533cf9ddafea3ea.jpg)
 

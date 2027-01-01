@@ -84,7 +84,11 @@ archive_source:
   sha256: 06ebd6d7b6bd3c0d4224802f5006fcd7644aa56be5527cb63d18896d01f7dc47
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Timeshifted Week, Part Deux! Yes, we had a Timeshifted Week before, but that was about *Time Spiral* "timeshifted" cards. You know, the blasts from the past with the purple expansion symbol. This week is all about *Planar Chaos* timeshifted cards. You know, the "almost but not quite" blasts from the past with the black, silver and gold expansion symbols. By the way, and you didn't hear it from me, word on the street is that there might be a third Timeshifted Week shortly after our *Future Sight* previews. Of course that week will be about the crazy… I'm getting ahead of myself. Let's focus on the present. The alternate present, that is.
+
+</div>
 
 ![Brute Force](https://i.ormos.uk/fc/a7/fca7b518fd139d49333cf12f530ec103424f8f2c2f5eaa2e6a80557bc3513035.jpg)
 

@@ -43,7 +43,13 @@ archive_source:
   sha256: 5b701877b4c28fedfbf48947e6ba1a8a12652a67d880dcd8592896f664936360
 render_recovery: []
 ---
-![](https://i.ormos.uk/94/0e/940e48220cd127d23590aba20b64096a9ec20c62f4700f73c1e585fd76dbfbeb.jpg)*Takuya Osawa is undefeated heading into this round.*Are you still undefeated?" asked the 30-year-old German. "Oh, we have to end that."
+![](https://i.ormos.uk/94/0e/940e48220cd127d23590aba20b64096a9ec20c62f4700f73c1e585fd76dbfbeb.jpg)*Takuya Osawa is undefeated heading into this round.*
+
+<div class="drop-cap">
+
+Are you still undefeated?" asked the 30-year-old German. "Oh, we have to end that."
+
+</div>
 
 Osawa has run roughshod over a Limited Pro Tour before, most notably when he burst on the scene to win last year's Pro Tour - Prague, and his undefeated run thus far shows that he's more than capable of doing it again. Sitting across from him is Jim Herold, a three-time Grand Prix winner who has almost never been heard of outside of Europe. The name itself rung a bell with me, but the coverage room had to look him up to figure out exactly why. His GP achievements clearly show he has game, as does his 8-1 record here in Geneva thus far. He'd need every bit of it to overcome Osawa and hand the Pro Tour winner his first loss of the tournament.
 

@@ -52,7 +52,11 @@ archive_source:
   sha256: 64dd130a51316e50989793f44fa00f143b246eff93e4255ec2c0cb0fbbec515b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There are Vedalken on Mirrodin, which means that they show up in both *Mirrodin* and *Scars of Mirrodin.* But they exist in other planes, sometimes in radically different forms. So they've been in a lot of sets.
+
+</div>
 
 How many of these Vedalken can you identify?
 

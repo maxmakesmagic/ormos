@@ -60,7 +60,11 @@ archive_source:
   sha256: f6f1613ace9882ab3b62903f84ba834038fc3b0ae284d65cb009c7e2ec318663
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Ray Lago's **[When Fluffy Bunnies Attack](https://web.archive.org/web/20041119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=When+Fluffy+Bunnies+Attack)** from *Unhinged*, which releases TODAY! Enjoy.
+
+</div>
 
 [![Unhinged release events](https://i.ormos.uk/56/f1/56f174a2b54a9d35f86279adb2ebeec88a8b2540faebfee4f8bc4f7c132a8a89.jpg)](https://web.archive.org/web/20041119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/prereleases)
 

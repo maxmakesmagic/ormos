@@ -147,7 +147,11 @@ render_recovery:
   - Basking Rootwallas
   occurrences: 249
 ---
+<div class="drop-cap">
+
 M*irrodin Besieged* is upon us! Make sure to check the Prerelease schedules at your local shop if you aren't attending one of the bigger events. Today, I'd like to talk about one of my favorite decks to play. I've received a number of emails asking me to write more about Pauper, which uses only common cards.
+
+</div>
 
 Pauper is a wide-open format. There is a metagame, but playing a deck of your own design can be both fun and profitable. I love the ability to emulate my favorite decks from years past by recreating them with new and innovative card choices, which, of course, are strictly commons. This makes Pauper the perfect format for Building on a Budget. Without a large investment, we can play a deck full of our favorite commons against a huge variety of competitive decks. There is a steady stream of two-person tournaments firing on **Magic Online**. If you are looking for a cheap way to play competitive **Magic**, look no further than Pauper. 
 

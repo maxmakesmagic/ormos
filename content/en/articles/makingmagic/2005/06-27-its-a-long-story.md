@@ -84,7 +84,11 @@ archive_source:
   sha256: 445c9a4c899cf32c96650913a6be34e77dcd4f25686ac801d8b41663d0b5862b
 render_recovery: []
 ---
-It'sBeatdown Week! Which is funny because the thread from my previous column seemed to imply that last week was beatdown week. Man, I honestly did not expect the emotional walloping that was last week's thread. I knew that my inclusion of Mike Long would raise a few eyebrows and perhaps a wayward fist or two, but I did not expect the vein of raw emotion that I tapped into.
+<div class="drop-cap">
+
+It's Beatdown Week! Which is funny because the thread from my previous column seemed to imply that last week was beatdown week. Man, I honestly did not expect the emotional walloping that was last week's thread. I knew that my inclusion of Mike Long would raise a few eyebrows and perhaps a wayward fist or two, but I did not expect the vein of raw emotion that I tapped into.
+
+</div>
 
 Because of this I felt obligated to write a column to better clarify my position and reasoning. No, I'm not changing my mind, so if you joined in only for that, I'd just jump right to this week's thread and continue the bashing. But if you'd like to understand *why* I'm doing something that seems to be meeting with such negative feedback, continue reading.
 

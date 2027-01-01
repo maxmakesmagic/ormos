@@ -84,7 +84,11 @@ archive_source:
   sha256: 75ecc07bac828753ef040c7d5146b9dcc29dfc7214be70d8b801277a38f3f848
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With experience under my belt, it's time to delve deeper into *Lorwyn*. I managed to get several drafts done in [Valencia](/en/articles/event-coverage/undated/fortier-reigns-in-spain-2), as well as watching many more and hovering over the shoulders of some of the best players in the world to see what I could glean. Tribes, unsurprisingly, play a large part. Decks seem to fall into two main categories, with a few exceptions already beginning to appear.
+
+</div>
 
 ### Tribal Archetypes
 

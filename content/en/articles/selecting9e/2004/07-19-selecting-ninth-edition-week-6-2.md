@@ -52,7 +52,11 @@ archive_source:
   sha256: f72bb3ab398824170fb3dc4dfa7cf7d9b4769a9c41697ca2502119e88418702e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the sixth week of [Selecting *Ninth Edition*](https://web.archive.org/web/20040719000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/selecting9e/home)! [Last week](/en/articles/selecting9e/2004/07-12-selecting-ninth-edition-week-5) saw the battle of [Persuasion](https://web.archive.org/web/20040719000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Persuasion) vs. [Rewind](https://web.archive.org/web/20040719000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rewind) and [Confiscate](https://web.archive.org/web/20040719000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confiscate). Though the dialogue was heated on both sides on the message boards, the actual result was a blowout!
+
+</div>
 
 ![Confiscate and Rewind win](https://i.ormos.uk/04/00/0400c7df35308bc5960cae0ef8b3c64620a7a437bcd3ae9f43d90c893738f1a0.jpg)  
 **[Confiscate](https://web.archive.org/web/20040719000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confiscate) and [Rewind](https://web.archive.org/web/20040719000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rewind) win the vote!**  

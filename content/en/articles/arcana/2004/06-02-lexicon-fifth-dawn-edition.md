@@ -111,7 +111,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The goal of [The Lexicon](/en/articles/thelexicon) is to teach players the meanings of some of the more obscure words we use in card names. While many of the offbeat names (like "[Tyrranax](https://web.archive.org/web/20040602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tyrranax)") are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration. Check out these Lexicon entries drawn from *Fifth Dawn* cards.
+
+</div>
 
 * * *
 

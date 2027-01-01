@@ -166,7 +166,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 During tempo week, it's important for an article to get to a prompt start so that we don't lose momentum to our opponents. Let's look at two alternative formats, each with a few easy variants, that stress ideas of tempo.
+
+</div>
 
 ### Format #1: The Four-Turn Game
 

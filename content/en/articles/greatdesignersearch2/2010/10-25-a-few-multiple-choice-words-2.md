@@ -94,7 +94,11 @@ archive_source:
   template: drupal
   sha256: 11b7563fdbf31d79e71f599382bb66efc0a0e1f91cf4996e9c66eb65a17b3823
 ---
+<div class="drop-cap">
+
 When Development wants an intern, they tend to check on the Pro Tour and see if there are any players that fit a certain profile that has proven successful in the past to find new developers. When Design wants an intern, we run a reality show. (This is partly because finding a design intern is a bit harder than finding a development intern and partly because I'm a fan of reality shows—not all of them, but the good ones.)
+
+</div>
 
 For those of you who have been living under a rock, a few weeks ago we [began The Great Designer Search 2](/en/articles/greatdesignersearch2/2010/09-29-the-great-designer-search-2-this-time-its-personal) (GDS2) where any qualified applicant has a chance to become the next **Magic** design intern. Only eight people are going to compete in the "show" portion of the GDS2. To narrow down from over a thousand applicants to eight, we had to have a few qualifying tests.
 

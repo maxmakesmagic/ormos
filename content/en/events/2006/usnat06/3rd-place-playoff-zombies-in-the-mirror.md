@@ -75,7 +75,11 @@ render_recovery:
   - Fear
   occurrences: 73
 ---
+<div class="drop-cap">
+
 This third-place playoff would determine who goes to Paris as part of the US National Team, and who takes 4th as the alternate. It was a Solar Flare mirror match, pitting two black-white-blue, dragon-packed reanimator decks, piloted by Luis Scott-Vargas and Ben Zoz, against one another. Zoz knew that Scott-Vargas would love to make the team to join his friend Paul Cheon, but Zoz had a few dragons of his own to put in the way of that dream.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/63/0b/630bddceb0b82b30bc38c4543aefcfc3a89b58aac1d783d40d6257ec5ddc1f08.jpg"></div><div><i>Ben Zoz and Luis Scott-Vargas battle for a spot on the U.S. National Team.</i></div></td></tr></tbody></table>
 

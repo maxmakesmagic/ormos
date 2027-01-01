@@ -72,7 +72,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Salut, mon nom c’est Doug. Quoi de neuf ? 
+
+</div>
 
 Bon, ça devrait suffire pour me présenter, tout du moins pour le moment. Finalement, on est là pour sonder les royaumes infinis de **Magic**, explorer les destins entrelacés de personnages et de lieux dans ce monde miroir bien au delà des bouts de carton et pour entrapercevoir les œuvres d’art et tous les aspects de la création des cartes de **Magic**, non? Bien. Et pour ceux qui meurent d’envie d’en apprendre plus sur la petite histoire de Doug –– eh, salut maman–– et bien, ‘un avant-goût pour Magic’ ne sera pas pour vous aujourd’hui. Je suis surexcité ! *Lorwyn* a fait déborder la marmite créative depuis plus d’un an maintenant et je suis prêt à exploser. Alors n’attendons plus pour déguster un peu de Magic.
 

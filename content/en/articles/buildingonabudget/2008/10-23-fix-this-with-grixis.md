@@ -122,7 +122,11 @@ render_recovery:
 ---
  ![Cruel Ultimatum](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Cruel%20Ultimatum&options=) 
 
+<div class="drop-cap">
+
 Hello and welcome back to Grixis Week here on **magicthegathering.com**. It seems that everyone is talking about five-color "Quick 'n Toast" control decks nowadays. The Grixis-stamped Cruel Ultimatum is as unbelievable as everyone thinks and says. I went and played at my local shop this week, and everyone was playing some concoction with tons of Vivid lands and card advantage. But five-color control decks don't break the format to pieces. The situation is definitely remediable. I was there two hours early, so I decided to brew up a budget deck and see how I fared. Being that it's Grixis Week, I decided to make a Grixis deck focused on beating the five-color control decks that are dominating Standard right now.
+
+</div>
 
 The first card that I thought of when deciding the best way to beat the five-color toast variants was Glen Elendra Archmage. I wasn't 100%, but I figured this card had to be unbelievably powerful in the current Standard metagame. After a little thought I decided a Makeshift Mannequin deck would probably be the best home for our flying anti-Toast friend.
 

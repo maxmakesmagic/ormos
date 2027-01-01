@@ -85,7 +85,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Born in the ancient days of **Magic**'s *Alpha* set, Fireball has been scorching armies, finishing off blockers, and of course, directly roasting opponents for a decade. 
+
+</div>
 
 Now, thanks to *[Darksteel](https://web.archive.org/web/20080506160149/http://www.wizards.com/default.asp?x=magic/expansion/darksteel)*, Fireball is back.
 

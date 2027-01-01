@@ -63,7 +63,11 @@ archive_source:
   sha256: 4b70eba8d6ba73fa49a9668e709e0762666e3bd8563c86c4d350e0e2af731013
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Every new set brings new cards into Standard. But not every new set brings *old* cards into Modern! Here's a handy guide to help you see which ***Magic** 2013* cards already existed, but are making their Modern debut. For each card, we'll show the most recent printing in a core set or an expansion, and the ***Magic** 2013* version.
+
+</div>
 
 <table><tbody><tr><td>&#10;			<div>&#10;			<div><a href="https://web.archive.org/web/20120731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?MultiverseId=19861"><img alt="19861" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;multiverseid=19861"></a></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><a href="https://web.archive.org/web/20120731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?MultiverseId=265719"><img alt="265719" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;multiverseid=265719"></a></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 

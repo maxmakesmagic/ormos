@@ -120,7 +120,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Bonjour et bienvenue à Magic Academy ! 
+
+</div>
 
 Cette semaine, nous allons à nouveau nous pencher sur le metagame. Cette fois, nous allons étudier les conclusions pratiques qu'on peut tirer d'une évaluation du metagame.
 

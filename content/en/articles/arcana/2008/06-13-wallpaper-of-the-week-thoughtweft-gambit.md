@@ -82,7 +82,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Steve Prescott's **Thoughtweft Gambit** from the *Shadowmoor* set. Enjoy.
+
+</div>
 
   
 

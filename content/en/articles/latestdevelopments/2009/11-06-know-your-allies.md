@@ -97,7 +97,11 @@ render_recovery:
   - Makindi Shieldmate
   occurrences: 32
 ---
+<div class="drop-cap">
+
 Welcome to the end of Ally Week! Today, I'll be telling the story of the overall development of the Allies, and then I'll tell the stories of a few Allies in particular.
+
+</div>
 
 ### The Allies Developers Tell
 

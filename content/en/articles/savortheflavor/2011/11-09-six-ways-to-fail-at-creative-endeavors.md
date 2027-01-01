@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 95b1fb22eda0bb01aaebc29455bce6e3d890bb3c19602e9080e6a7603233de10
 ---
+<div class="drop-cap">
+
 Are you succeeding at too many creative endeavors? Do you keep dashing off absurdly excellent novels in your spare time? Do you wake up to find yourself surrounded by genius-level sculptures, format-altering decklists, and functional ornithopters? Good news! Today I'm going to tell you how to grind that overflowing creative impulse to a halt and get your procrastination back on track. Get ready to return to the halcyon days of wistfully hoping that someday you would get up the gumption to accomplish what you've dreamed, because today we're talking about *failing*.
+
+</div>
 
 ![](https://i.ormos.uk/e4/27/e42757d12487e62c05eb624cbcd820fde6a924fc3c51a8c2324b89596fcd5656.jpg)  
 

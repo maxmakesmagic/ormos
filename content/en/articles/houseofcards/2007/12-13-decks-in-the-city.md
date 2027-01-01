@@ -2220,7 +2220,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/7b/07/7b07fe4f1e64be7bf9f7fc9049197943710ff5903f30bbdc44ad144b0e512950.jpg)
 
+<div class="drop-cap">
+
 With [Worlds 2007](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds-3) set to take place in New York City, I knew I would have to attend. A common misconception is that because I have a column on this site, people think that I work at the Wizards of the Coast offices in Renton. I do not. I am merely a contract writer who lives far, far away. I had nothing to do with making Tarmogoyf, I can't ban Goblin Ringleader, and I don't get to talk to **Magic** Head Designer Mark Rosewater, Director of **Magic** R&D Aaron Forsythe, or **magicthegathering.com** editor Kelly Digges on a daily basis. In fact, until this weekend, I had never even met any of them before, a sad fact which provided further incentive for my trip.
+
+</div>
 
 As is my wont, I made all of my arrangements at the last minute, getting my passport and booking my flight and hotel just days before the event. As a result, I couldn't find a Manhattan hotel that had rooms available for the entire week and didn't cost upwards of a million dollars. On a tip from [The Week That Was](/en/articles/theweekthatwas)'s Brian David-Marshall, I ended up staying in lovely Edgewater, New Jersey, only a short bus ride away from Times Square. 
 

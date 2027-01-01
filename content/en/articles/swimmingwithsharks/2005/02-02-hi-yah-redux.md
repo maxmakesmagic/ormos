@@ -80,7 +80,11 @@ archive_source:
   sha256: ef02bc1046488ebe4acbfc846b26e9a122744cf733928bd6738594e23211c696
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's Swimming With Sharks asks a simple question: "which Ninja cards are viable in constructed?" As is often the case with simple questions, the answer is actually pretty complex.
+
+</div>
 
 When we evaluate new cards for constructed, there are a couple of different roles that we look to fill. The most obvious is finding replacements for old staples when they rotate out (like [Maro](https://web.archive.org/web/20050202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maro) for [Erhnam Djinn](https://web.archive.org/web/20050202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erhnam+Djinn) in G/W Armageddon) or improving a deck by replacing a card with a more efficient version of the same (like [Shock](https://web.archive.org/web/20050202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) replacing [Kindle](https://web.archive.org/web/20050202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kindle) in Deadguy Red). Least common is a card, like [Mind's Desire](https://web.archive.org/web/20050202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire), that can serve as the cornerstone of a whole new deck; though when such a deck appears, yet another category opens up... the cards that are made constructed quality by such a deck, and usually only in that deck (say [Task Force](https://web.archive.org/web/20050202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Task+Force) or [Myr Enforcer](https://web.archive.org/web/20050202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer)). From my first blush, I would say that the Ninja fall mostly into the last two categories.
 

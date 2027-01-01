@@ -99,7 +99,11 @@ render_recovery:
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>SUNDAY VIDEO ARCHIVES</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  &#10;                  <ul>&#10;                    <li>&#10;                      <a href="https://media.ormos.uk/d4/5e/d45ed3c908f6129754e7c659e171dcd3b6984a1b971d556dae983abd84419ece.mp4">Finals and Awards Ceremony (402 MB)</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="https://media.ormos.uk/c2/bb/c2bb553519cb45d1bb73323a85abab376b4807dd0a99d92aec86c791921ed90f.mp4">Semifinals (345 MB)</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="https://media.ormos.uk/fb/b6/fbb602a4a9914e8dea45e917ab3a6b56999ecca8df1a9cfede486a74c919cd0a.mp4">Quarterfinals (276 MB)</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="https://media.ormos.uk/1b/dd/1bdd6ccdd6c2e92acd82d1c3c161d74dfde97645040a95ecab8e1022f0d91ded.mp4">Sunday Preview (55 MB)</a>&#10;                    </li>&#10;                  </ul>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 When Pro Tour Philadelphia opened, combo decks dominated the discussion of the Modern metagame. Italy's Samuele Estratti concluded the weekend proving that talk was warranted, piloting Splinter Twin to defeat Josh Utter-Leyton and Counter-Cat Zoo 3-1 in the finals.
+
+</div>
 
 As the second-most played deck archetype here in Philadelphia, Splinter Twin was one of the known commodities heading into the Pro Tour debut of the Modern format. Estratti, a two-time member of the Italian National team, fought through Andrejs Prost and Ascension Storm in the quarterfinals and Chikara Nakajima (Affinity) in the semifinals en route to the first Pro Tour title ever for Italy.
 

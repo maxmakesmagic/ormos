@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Welcome, Laboratorians! It's time for Simic Week, and I've got a pair of awesome decks for you today. The Simic may be the most combo-loving guild in all of Ravnica, and I had no shortage of suitable cards to work with. The hard part was paring down all the fun ideas into two decks. (In fact, you might see a few more Simic-based decks in the coming months.) Eventually, I managed to create two beautiful feats of biomancy, thanks to some help from an old graftmage's notebook.
+
+</div>
 
 ![](https://i.ormos.uk/91/44/9144ec0015a33ebd2c12af0bd3b8b5b7c76e6e508de062709adc56dbe180af39.jpg)
 

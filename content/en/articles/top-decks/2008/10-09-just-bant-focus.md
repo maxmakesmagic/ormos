@@ -183,7 +183,11 @@ render_recovery:
   - Archangel
   occurrences: 186
 ---
+<div class="drop-cap">
+
 Years before there was an organized Bant shard with its exalted keyword, some of the best deck designers and players in the world were composing green-white-blue decks designed to attack with one creature. After the **Magic** Pro Tour Hall of Fame's Alan Comer made his thundering first appearance on the Extended scene with Miracle Grow, Hall of Famer Ben Rubin and Dragonmaster Brian Kibler updated Miracle Grow with sickestever.dec, adding white to the Miracle Grow shell in order to better disrupt the dominant combination deck Trix with Meddling Mage, and of course add Swords to Plowshares just to force through their big threat.
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>sickestever</h2>

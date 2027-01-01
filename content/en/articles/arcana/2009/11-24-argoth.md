@@ -70,7 +70,11 @@ archive_source:
   sha256: 3b87b09ab86fb5e5ec8421d95ac14e1c4459761ab7da9d2fe5ef4470eb46a83e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 At Wizards of the Coast, we have a tendecy to hold on to things long after they're useful. We'll stash things in cupboards or file cabinets and forget them for years at a time. And then there will come a time (like right now!) when we'll open one of those cabinets and find something awesome from the distant past. Observe!
+
+</div>
 
 ![](https://i.ormos.uk/5f/4a/5f4af89143db1cc9baa393037ab1b34ebe05312f7d115fff4d0186534266f110.jpg) 
 

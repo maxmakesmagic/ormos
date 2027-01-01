@@ -63,7 +63,11 @@ archive_source:
   sha256: 039b15b9fdb52b8eb0fb519681831e3fbdcae5632869b0b66d18e8ed5df34ddf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *Future Sight's* [Zoetic Cavern](https://web.archive.org/web/20070611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zoetic+Cavern) has a unique perspective among cards with morph. Although many morph creatures depict [the morph shell](/en/articles/arcana/2006/10-24-hidden-morph-spiders), [Zoetic Cavern](https://web.archive.org/web/20070611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zoetic+Cavern) shows what it might be like on the *inside* of a morph crawler! When it's face down, it would look like just another 2/2 "morph spider," indistinguishable from an [Exalted Angel](https://web.archive.org/web/20070611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel) or even a [Whetwheel](https://web.archive.org/web/20070611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whetwheel). Once you see it face-up, the morph shell has become a *location* instead of a creature—the hollowed-out shell, empty of life, forms an eerie, organic cave. Check out the full art below, in which you can see the organ-like structures of the cavern.
+
+</div>
 
 ![Zoetic Cavern](https://i.ormos.uk/1f/29/1f294e004f6fdbe9dc7aa181a175abdbbd6f0dad543c23df1a9c948ec73b9e6f.jpg)
 

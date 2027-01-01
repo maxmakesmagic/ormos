@@ -76,7 +76,11 @@ archive_source:
   sha256: 98624c1c460b39d055dd2346e6cdd82695c00fff6ce6fec52551190876af87ab
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Seventeen players.
+
+</div>
 
  
 

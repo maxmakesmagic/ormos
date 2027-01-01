@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Welcome back to the Lab. Today, as mentioned in last week's article, I will focus on the *Scars of Mirrodin* block, soon to rotate out of Standard (to make way for the looming *Return to Ravnica*). Sequel sets are enjoying a recent surge, it seems, and I'm totally okay with that. Jaunting around the Multiverse's infinite planes is fun and all, but there's something especially crackling about returning to a much-loved plane like Mirrodin or Ravnica.
+
+</div>
 
 *Scars of Mirrodin* and its follow up sets, *Mirrodin Besieged* and *New Phyrexia*, operated on a template of nostalgia-based design that succeeded in evoking memories of the original Mirrodin. This residual approach to a block sequel gives me high hopes for *Return to Ravnica*, as well as any future plane revisits. (One vote for Kamigawa here.)
 

@@ -79,7 +79,11 @@ render_recovery:
 ---
  
 
+<div class="drop-cap">
+
 If the thick haze of a smoldering, pock-mark littered battlefield didn't tip you off already, it's Burn Week and you should be warned: it gets hotter than the kitchen in here.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/sf/sf117_waiters.jpg)
 

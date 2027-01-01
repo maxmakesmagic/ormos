@@ -76,7 +76,11 @@ archive_source:
   template: drupal
   sha256: cb7e6daf014cd3235ab148db570ca0e11ee80e7761a4e1b120fb300017e1091b
 ---
+<div class="drop-cap">
+
 Summer means different things to different people. For some, it's a herald of adventure, of long days and gorgeous nights. For others, it might mean evenings with the barbeque, getting that infamous burger of yours just right. But for many of you this year, it highlights something else entirely: Modern season!
+
+</div>
 
 Yes, that's right. The Modern PTQ season just kicked off last weekend and it's time for attention to swing around to one of the most interesting and diverse formats in **Magic**'s history. 
 

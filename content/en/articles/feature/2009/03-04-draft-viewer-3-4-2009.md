@@ -60,7 +60,11 @@ archive_source:
   sha256: 121d835535fc9f4b6fee7219b50c901e3aaa7e70ff38c170ac3fccc560fe884f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to the Draft Viewer! This time, we're going to temporarily leave the world of **Magic Online** and journey to Japan for two drafts from Pro Tour–Kyoto!
+
+</div>
 
 First up is Draft One, Table Three: Marcio Carvalho, Shouta Yasooka, Peter Wimmer, Joel Calafell, Cedric Phillips, Taichi Fujimoto, Yuuichi Kishimoto, and Luis Scott-Vargas. This is the draft that happened before Round Five. Click on the screenshot to launch the Draft Viewer!
 

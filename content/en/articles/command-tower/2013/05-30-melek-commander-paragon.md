@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's no secret that Izzet is among the most popular of guilds to align with. While I'll never fathom why so many choose something other than the swift, fiery justice of the Boros, my duty is to adhere to the vision so many of you want to realize: a Commander deck led by the fashionably odd [Melek, Izzet Paragon](https://web.archive.org/web/20130530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Melek%2C+Izzet+Paragon). 
+
+</div>
 
 ![](https://i.ormos.uk/9f/98/9f98bfebc0ca927cf1841e8812e1a51f9c381362f72c5d58489d9f842ca0d6ea.jpg)  
 

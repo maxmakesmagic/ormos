@@ -82,7 +82,11 @@ render_recovery:
 
 *This article originally ran on November 11, 2009.*
 
+<div class="drop-cap">
+
 Last week we explored how an Ally deck might function in the current Standard. I received a lot of emails on the subject and it seemed to be one of the most diverse responses ever. Some of you want to make a black-red Ally deck, while others want to make a green-white aggro-control version. I'm excited to see what the next expansion brings to the table for the Ally deck. The best suggestion I can give to people who want to play an Ally deck is probably to keep an eye out for playable Ally cards that help fill in the awkward parts of last week's mana curve.
+
+</div>
 
 This week I was surfing the web pages of a few different local card shops. I saw an upcoming Extended tournament and decided I should brew up something special. I really enjoy designing budget Extended decks; the possibilities are endless and there always seems to be room for innovation and improvement. I asked around and read some tournament coverage and decided that I needed to make a deck that aimed to beat three major archetypes:
 

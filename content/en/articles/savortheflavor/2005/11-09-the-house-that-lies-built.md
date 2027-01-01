@@ -99,7 +99,11 @@ render_recovery:
   - email me
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Dimir Week. What is that? The idea of dedicating a whole week of articles to a guild that does not exist is foolish. One would think that this is early April and **magicthegathering.com** is up to its usual shenanigans. Sure, I understand that they have to pay equal attention to all the color pairs, and that Blue/Black deserves its moment in the spotlight. We can blab all day about blue/black deck archetypes and blue/black card combos and all that. But how do you devote an article to the flavor of something that does not exist? I am a little bummed that they would put me in this position.
+
+</div>
 
 So, in protest, I will NOT be pounding out an article on the "Dimir" today. How cool is that?! However, I will leave you with an excerpt from a *Ravnica* card and two from the *Ravnica* novel. These should pretty much hammer home the lunacy of this "Dimir Week" tomfoolery.
 

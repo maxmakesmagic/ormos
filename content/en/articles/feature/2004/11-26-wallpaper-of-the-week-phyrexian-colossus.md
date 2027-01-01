@@ -60,7 +60,11 @@ archive_source:
   sha256: 4febc5b234df5b0833ae1c8ccca73def353ecefc091e1888801433b6df0faa88
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Mark Tedin's **[Phyrexian Colossus](https://web.archive.org/web/20041126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Colossus)** from *Urza's Saga*. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/37/f1/37f1b3660a6d4434450c62620b60a9645cd29d5c14b5caa0b49a706e55ace7ce.jpg)
 

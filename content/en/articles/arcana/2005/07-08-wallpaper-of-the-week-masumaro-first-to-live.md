@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Adam Rex's **Masumaro, First to Live** from the *Saviors of Kamigawa* set. Enjoy.
+
+</div>
 
   
 

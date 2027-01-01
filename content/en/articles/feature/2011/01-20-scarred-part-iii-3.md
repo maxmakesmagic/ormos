@@ -60,6 +60,10 @@ archive_source:
   sha256: e95e27b9975cfd58a7ef014137891982287442a815f3b207667eece800027002
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The conclusion is at hand! [Koth of the Hammer](https://web.archive.org/web/20110120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Koth+of+the+Hammer); [Venser, the Sojourner](https://web.archive.org/web/20110120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venser%2C+the+Sojourner); and [Elspeth Tirel](https://web.archive.org/web/20110120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth+Tirel) continue their journey in [Scarred, Part III](https://web.archive.org/web/20110120000000/https://magic.wizards.com/en/node/626551) and they run into what can only be described as Phyrexian Trouble. Hurry! Read [Scarred, Part III](https://web.archive.org/web/20110120000000/https://magic.wizards.com/en/node/626551) now!
+
+</div>
 
 [![](https://i.ormos.uk/6c/59/6c59337bfa4996da6b997bd47ae725b196739ec2465ddef81df5dd29c05805e0.jpg)](https://web.archive.org/web/20110120000000/https://magic.wizards.com/en/node/626551)

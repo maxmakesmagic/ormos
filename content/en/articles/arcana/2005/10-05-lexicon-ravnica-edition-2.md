@@ -60,7 +60,11 @@ archive_source:
   sha256: 4a8ec704bccdd46254a10b8635ee7a35d6b89be8fd94e56751c96d0ec2cb0b41
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The goal of the Lexicon is to teach players the meanings of some of the more obscure words we use in card names. While many of the offbeat names (like "[Drooling Groodion](https://web.archive.org/web/20051005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drooling%2BGroodion)") are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration. Check out these Lexicon entries drawn from *Ravnica: City of Guilds* cards.
+
+</div>
 
 ![Cloudstone Curio](https://i.ormos.uk/f8/69/f869a8798bbec894e20c357dff89fca4e6fae2122d2cb6d0608df428b0bb1519.jpg)
 

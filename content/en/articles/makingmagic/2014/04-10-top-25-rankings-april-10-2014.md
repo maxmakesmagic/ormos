@@ -68,7 +68,11 @@ archive_source:
   sha256: 993dc31a4f590b4d8c1b3a86f75f195c94bfb7441b12e86581c158a9e62c4fe4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Grand Prix Phoenix [took place last weekend](https://web.archive.org/web/20140410000000/https://magic.wizards.com/en/events/coverage/bernis-devotion-pays-phoenix), and ten of the **Magic** Top 25 were in action. The highest finisher was Eric Froehlich, who made it all the way to the Top 8. It's no small achievement to have GP Top 8s into double figures, and Froehlich has proved himself time and again to be among the world's very best. With his progress halted in the quarterfinals, he moves up in the rankings to tie for No. 19, pushing down Chris Fennell, Martin Juza, and Raphaël Lévy in the process. 
+
+</div>
 
 Further down the standings in Phoenix, Alexander Hayne sneaked into the Top 32, while Shahar Shenhar and Paul Rietzl also finished in the 30s. Tom Martell, meanwhile, finished in the tedious 65th spot, just one place shy of a Pro Point. Also missing out on points were reigning Player of the Year Josh Utter-Leyton, Ben Stark, Owen Turtenwald, Martin Juza, and Shuhei Nakamura.
 

@@ -107,7 +107,11 @@ render_recovery:
   - Vendilion Clique
   occurrences: 36
 ---
+<div class="drop-cap">
+
 It was inevitable.
+
+</div>
 
   
 

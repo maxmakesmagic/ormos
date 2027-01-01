@@ -80,7 +80,11 @@ render_recovery:
   - Ludevic's Abomination
   occurrences: 13
 ---
+<div class="drop-cap">
+
 Math and numbers are obviously important in **Magic**, though much of it is simple arithmetic on the table there is a great deal more math underlying it. Today is November 12, 2013, which in American notation is written 11/12/13. With that realization I set out to look at numbers for today's Arcana. More specifically I looked at powers on creatures.
+
+</div>
 
 There's nothing quite so satisfyng as slamming down a giant creature on the table. Am I right? (Hint: I'm right.)
 

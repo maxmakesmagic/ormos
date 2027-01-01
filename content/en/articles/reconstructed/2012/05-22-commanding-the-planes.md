@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 **Author's Note to the Reader**: I am not involved with **Magic**'s creative team. All of the story and how magic works below is completely non-canonical in the **Magic** Multiverse and just serves as a unique way to feature everything this week has to offer.
+
+</div>
 
 Enjoy!
 

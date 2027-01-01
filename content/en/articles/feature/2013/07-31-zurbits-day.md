@@ -88,7 +88,11 @@ render_recovery: []
 
  
 
+<div class="drop-cap">
+
 Relno looked nervously at the floor and fidgeted with his staff. It was all he could do to keep from melting into a puddle of insecurity and self-doubt. He needed her backing; he hated having to ask, because he could see the way she looked at him. "Withering" was a good word for the look she gave him—a withering look.
+
+</div>
 
 [![](https://i.ormos.uk/a0/1d/a01daa81d084bd3240bd21e79a3eb49ba5afc645e6cf3e3d5681f79813eac2f3.jpg)](https://web.archive.org/web/20130731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370770)
 

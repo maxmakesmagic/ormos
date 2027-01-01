@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: c6a1fa35b4fb58c35f1888eb65dc2f36efa7c2a34477ff8f24ef9f177fecc5a9
 ---
+<div class="drop-cap">
+
 If you draw and cast [Bloodcrazed Neonate](https://web.archive.org/web/20111018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodcrazed+Neonate) at the wrong time, it will do next to nothing.
+
+</div>
 
   
 

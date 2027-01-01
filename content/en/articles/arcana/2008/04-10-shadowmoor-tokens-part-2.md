@@ -76,7 +76,11 @@ archive_source:
   sha256: baa0cf36f31c513932db1e97f8682502162e2a3578a88000598b1d654a85eff7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As *Shadowmoor* card previews continue, we thought we'd spend a little more time with card's little brother, the token. Here are the remaining tokens, soon to be appearing in boosters everywhere!
+
+</div>
 
   
 

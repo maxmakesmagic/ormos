@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 17
 ---
+<div class="drop-cap">
+
 Death is no reprieve from the Orzhov Syndicate's debts.
+
+</div>
 
 Everyone pays up eventually. Whether human, thrull, vampire, or even zombie (no, I don't know how that works, either), the Orzhov will force you to work for them long after your flesh has rotted and your spirit has sprung free.
 

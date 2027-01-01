@@ -52,7 +52,11 @@ render_recovery: []
 ---
 ### April 4-10: A History of Arcanas
 
+<div class="drop-cap">
+
 We'll level with you: not much happened this week in **Magic** history. So instead of telling you all about the 2001 Mexico National Championships (which was won by [Francisco Barboza Garcia](https://i.ormos.uk/8f/9c/8f9cc7ac6b3e7ff1ad80ff5dc0f32fd7f7ef075b200d17e2a0f526f67f2c5bea.jpg), if you're curious), we're going to show you a selection of our favorite **Magic** Arcanas that showed up during this week. Ready? Go!
+
+</div>
 
 *   **April 8, 2002:** [*Ice Age* Plains](/en/articles/arcana/2002/04-08-ice-age-plains)
 *   **April 10, 2003:** [Alpha Artifacts](/en/articles/arcana/2003/04-10-alpha-artifacts-2)

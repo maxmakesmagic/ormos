@@ -64,7 +64,11 @@ render_recovery: []
 
   
 
+<div class="drop-cap">
+
 Next week we will be hosting a Twitch.tv stream with R&D Developer Dave Humpherys and R&D's Head Designer Mark Rosewater, along with Sean Gibbons (who you might remember from the Wizards team of the Community Cup). 
+
+</div>
 
 They will be talking about *Theros*, answering your questions, and talking about some of the stories from within R&D during the set's design and development. 
 

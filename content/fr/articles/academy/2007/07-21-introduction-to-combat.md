@@ -211,7 +211,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Bonjour et bienvenue à Magic Academy ! Cette semaine, nous allons revoir les bases du combat et étudier certains scénarios courants.
+
+</div>
 
 Le combat est la pièce de résistance tactique du tour. Même si chaque cas est très spécifique, des situations générales similaires se produisent avec une certaine régularité. Il est important de se familiariser avec ces situations pour déterminer quelle est la meilleure approche stratégique.
 

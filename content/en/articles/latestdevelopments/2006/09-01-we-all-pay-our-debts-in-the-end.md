@@ -92,7 +92,11 @@ archive_source:
   sha256: e7b28d2aa0ca733d7c95dee07ba3dcbbbe3dae53439b6dff60b7e4c3d605a514
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hi. I'm Mike Turian. Your usual developer Aaron Forsythe has the week off, so Scott brought me in to entertain you with some harrowing “End of Turn” stories.
+
+</div>
 
 Let me introduce myself. I've been playing *Magic* since *The Dark*. I started playing the summer before my sophomore year of high school in 1994. I haven't been playing *Magic* for half of my life, but it is pretty close.
 

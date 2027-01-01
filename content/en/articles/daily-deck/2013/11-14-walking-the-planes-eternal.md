@@ -67,7 +67,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When Richard Garfield created **Magic: The Gathering**, he made a few mistakes. Some spells were so powerful, so dominant, that they were never printed again. Those who wield the remaining few still battle with them. They feel an unparalleled power coursing through their veins. Some call it "broken." They call it "Vintage." 
+
+</div>
 
   
 

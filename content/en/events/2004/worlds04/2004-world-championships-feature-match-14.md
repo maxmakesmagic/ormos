@@ -107,7 +107,13 @@ render_recovery:
   - Moriok Scavenger
   occurrences: 84
 ---
-![](https://i.ormos.uk/83/61/83615e67f5294792a720339d6b49a780e28e7ccba3f2870d64fc53f0cca84f6d.jpg) As Germany sat down to play, Sebastian Zink yelled, "Go Denmark!" Germany would lock up a final appearance with a win; otherwise they need Denmark to beat Belgium. If both Japan and Belgium win, however, then Germany would end up in 3rd place. Japan had complete control over its fate: beat Germany and the Japanese would be in.
+![](https://i.ormos.uk/83/61/83615e67f5294792a720339d6b49a780e28e7ccba3f2870d64fc53f0cca84f6d.jpg)
+
+<div class="drop-cap">
+
+As Germany sat down to play, Sebastian Zink yelled, "Go Denmark!" Germany would lock up a final appearance with a win; otherwise they need Denmark to beat Belgium. If both Japan and Belgium win, however, then Germany would end up in 3rd place. Japan had complete control over its fate: beat Germany and the Japanese would be in.
+
+</div>
 
 The Japanese drafted in the same style that got them to this point. Tsumara once again focused on a heavy white deck. This time, instead of blue he added red to finish up the deck. His deck's two best cards were Spikeshot Goblin and Blinding Beam. Fujita once again went with a control deck. This time he played black-blue. Fujita's deck had Devour in Shadow along with two Essence Drains. He splashed white for a late pick Auriok Salvagers. The only strange twist to their draft this round was Nakamura's deck was also white. He ended up with a five-color white deck. Purge, Auriok Champion, Fangren Hunter and Fireball rounded out his colorful deck.
 

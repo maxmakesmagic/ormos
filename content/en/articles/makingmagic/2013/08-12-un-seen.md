@@ -103,7 +103,11 @@ render_recovery:
   occurrences: 1
 display_title: <i>Un</i>-Seen
 ---
+<div class="drop-cap">
+
 A few months ago, I did a podcast (one from [Drive to Work](/en/articles/makingmagic/undated/drive-to-work-podcast-archive), if you've never heard it) about [the design of *Unglued 2*](https://media.ormos.uk/4e/30/4e30a2b683e1f9863a6270dfb4a8e52de89fb34f7721e3b976d1ccacbcb86020.mp3). Note that I'm not talking about *Unhinged*, but rather a set tentatively called *Unglued 2: The Obligatory Sequel* that never got made. Interestingly, the design was mostly done and all the artwork was finished. The cards, though, never got laid out. 
+
+</div>
 
 While talking about the design of the set, I realized that there was an interesting article where I could show you some of the cards along with the art to give a glimpse of what never came to be. I should note that a decent amount of *Unglued 2* got used for *Unhinged*, so what I'm showing you today are things that for different reasons didn't make sense to use in *Unhinged*. Some of this has to do with mechanical themes while others have to do with flavor that was out of date by the time *Unhinged* got made. I'm going to walk you through a number of cards and I'll explain why these ones never ended up getting made. Obviously, as the best stuff was moved over, what remains is of below-average quality for what would have appeared in the set. 
 

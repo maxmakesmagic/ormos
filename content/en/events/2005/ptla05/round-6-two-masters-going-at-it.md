@@ -75,7 +75,11 @@ render_recovery:
   - Gempalm Incinerator
   occurrences: 65
 ---
+<div class="drop-cap">
+
 Those were the words of Dave Williams after the match, who was in good spirits Friday. This is as it should be; given all of his exploits in this and other games; he has earned himself the right to kick back and have some fun.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/dc/f9/dcf96f81c42b8f48859084e50bf6024739e7f2d994a57afb32d13d3316814941.jpg"></div><div><i>Williams and Pacifico faced with elimination on the line.</i></div></td></tr></tbody></table>
 

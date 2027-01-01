@@ -60,7 +60,11 @@ archive_source:
   sha256: d1f8a449de4e7c9a38726a3dff6e899c802ec151109fa3842c66bc008a051ba3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Dan Scott's **[Nova Chaser](https://web.archive.org/web/20071214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nova+Chaser)** from the *Lorwyn* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/b2/eb/b2ebaa5a0528a6c91b6f26991f383130a23c511fc7fcc83b4fa43eb716ea7ddb.jpg)
 

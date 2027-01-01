@@ -97,7 +97,11 @@ render_recovery:
   - Savageborn Hydra
   occurrences: 42
 ---
+<div class="drop-cap">
+
 M**agic** players use a lot of slang words. Sometimes it can sounds like a completely different language, especially to the uninitiated. We throw around all types of words and, as long as everyone is on the same page, we even communicate well sometimes. 
+
+</div>
 
 One word that is so old now in **Magic** parlance that it's universally accepted is "bomb." Usually referring to Limited, a bomb is difficult to define. As it turns out, everyone has a different take on it. When I think of a bomb, I think of something explosive and powerful. Keeping it simple, bombs tend to do powerful things. 
 

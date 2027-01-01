@@ -89,7 +89,13 @@ render_recovery:
   - Electrostatic Bolt
   occurrences: 69
 ---
-![](https://i.ormos.uk/04/8c/048c4af4c51034789e6b13d9d5a687a28d4041b024624131da46da3e89f0a03d.jpg) Think fast, what was the last Limited Pro Tour to feature an American player in the finals?
+![](https://i.ormos.uk/04/8c/048c4af4c51034789e6b13d9d5a687a28d4041b024624131da46da3e89f0a03d.jpg)
+
+<div class="drop-cap">
+
+Think fast, what was the last Limited Pro Tour to feature an American player in the finals?
+
+</div>
 
 You have to go back to Alan Comer's performance at PT Barcleona and before that Mike Pustilnik in Los Angeles. The performance of players outside of the United States has seen a steady increase over the intervening years with a steady stream of European, Japanese, and Latin American players elbowing their way into the narrow beam of the Sunday spotlight.
 

@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's an innocent sound heard hundreds of thousands of times across card stores and kitchen tables. *Flip, flip, flip*. Cards, tumbling gently over, reveal something new to those watching. Sometimes it's for a [Genesis Wave](https://web.archive.org/web/20111025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave), other times during a [Winchester Draft](https://web.archive.org/web/20220126052046/https://magic.wizards.com/en/articles/archive/serious-fun/lunch-gathering-magic-2011-10-11).
+
+</div>
 
 ![](https://i.ormos.uk/d5/3a/d53ad3e8ff27e7b30f1b0a2e8b954923bfaad653f9c5c6f47b863b6764210757.jpg)  
 

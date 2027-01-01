@@ -679,7 +679,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 It's a bird! It's a plane! It's … the Azorius, those wacky Legislators of the Skies!
+
+</div>
 
 I had intended to write this article entirely in legalese, as a tribute to the lawmakers of the Azorius Senate. Then I thought, “What kind of person would want to read a **Magic** article written entirely in legalese?” In law, there is term for such people: *Dr. Zaius ex machina*. Literally, monkeys out of the machine. Er … maybe I shouldn't have translated that. Thankfully, common sense precludes me from pursuing the legalese angle for this article. 
 

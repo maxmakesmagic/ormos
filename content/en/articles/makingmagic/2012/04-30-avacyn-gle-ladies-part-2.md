@@ -83,7 +83,11 @@ archive_source:
   template: contentful
   sha256: d65a08878f255bcfb59958e2331f4c36927bf5008ee60eb1babb88f6eecf6b43
 ---
+<div class="drop-cap">
+
 Last week, [I started telling stories](/en/articles/makingmagic/2012/04-23-avacyn-gle-ladies-part-1) about individual *Avacyn Restored* cards and cycles. I only got to F, which means I have more stories to tell. Gee. No, G. Get to it.
+
+</div>
 
 ![](https://i.ormos.uk/bc/74/bc7441b28c684eef6f9ca3eea45e17080d6c51bb8b74e2853475cd39cfa78198.jpg)![](https://i.ormos.uk/b2/e0/b2e0c8350b5049dc114c7d0d48a2a54d614ed11928488962fe6907c86850987a.jpg)
 

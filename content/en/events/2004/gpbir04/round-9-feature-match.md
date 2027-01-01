@@ -72,7 +72,13 @@ render_recovery:
   - Savage Beating
   occurrences: 25
 ---
-![](https://i.ormos.uk/93/5f/935fa8ebf488e280c81fdab2839e9b1a514b2cf641e29078712984b59d4931fc.jpg) Both Mattias Jorstedt and Richard Moore ended yesterday with perfect records. Jorstedt is the winner of PT Yokohama while Moore is an amateur. To his credit Moore has put in some steady performances on the PTQ circuit in England but this will be a tough test for him as Jorstedt has a fairly strong black-red deck while Moore is stuck with an ungainly lumbering green-white deck.
+![](https://i.ormos.uk/93/5f/935fa8ebf488e280c81fdab2839e9b1a514b2cf641e29078712984b59d4931fc.jpg)
+
+<div class="drop-cap">
+
+Both Mattias Jorstedt and Richard Moore ended yesterday with perfect records. Jorstedt is the winner of PT Yokohama while Moore is an amateur. To his credit Moore has put in some steady performances on the PTQ circuit in England but this will be a tough test for him as Jorstedt has a fairly strong black-red deck while Moore is stuck with an ungainly lumbering green-white deck.
+
+</div>
 
 ### Game 1
 

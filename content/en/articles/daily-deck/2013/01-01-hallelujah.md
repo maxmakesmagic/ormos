@@ -83,7 +83,11 @@ render_recovery:
   - Snapcaster Mage
   occurrences: 25
 ---
+<div class="drop-cap">
+
 Alexander Hayne won the second Pro Tour of the year, [Pro Tour *Avacyn Restored*](/en/events/2012/ptavr12/angels-carry-hayne-to-miraculous-victory) in Barcelona, with an innovative deck most players hadn't considered or tested against. 
+
+</div>
 
  ![Temporal Mastery](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Temporal%20Mastery&options=) 
 

@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/4c/81/4c81450d3c852cbc70cb7156a4a3ccfc833048d91d6dbc650738e811be332183.jpg)*Yasooka took the title after a close scare Sunday.*
 
+<div class="drop-cap">
+
 It's been a pretty big day for the Japanese **Magic** scene. Not only did they finish second in the team competition and dominate the Top 8 in this year's World Championships, but the Pro Player of the Year is also from Japan. In the midst of the deconstruction of the feature match area, while our photographer Craig Gibson was snapping his pictures, I found a short while to sit down with Player of the Year Shouta Yasooka.
+
+</div>
 
 The 22-year old put down his trophy with care as he sat down at the table. The cup was at the center of his mind. When asked what he thought when the goblet was handed to him, he answered: "It's actually very light! And I'm very happy!" And it is, but of course the trophy only represents the benefits that Shouta will receive as Player of the Year. In addition to invites, Shouta will receive free airfare to every Pro Tour of the season as well as his own paid hotel room at each of those events. "I am also a Level 6 mage now," he said while tapping his trophy, as if to make sure it was real and not part of some wild dream. As a Level 6, Shouta will receive a $2,000 appearance fee for each Pro Tour he goes to, and even $500 for every Grand Prix. And that's *before* any prize money of course. 
 

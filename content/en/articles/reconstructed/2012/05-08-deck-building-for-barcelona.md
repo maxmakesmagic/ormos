@@ -86,7 +86,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/af/44/af444de7a78dbbdb3f580c47c8f6c5da85d54920a7546ad2c3bbe88b4a6cf3b5.gif)
 
+<div class="drop-cap">
+
 The blinding sunlight sends your body into sunshock as you step outside of the airport. It's about 70 degrees, or at least that's what the sweat rolling down your brow would have you believe. The air smells like a mix of blue ocean and copper city stench rolled into one.
+
+</div>
 
 You squint—hand blocking the sun—toward the landscape, dotted with older brown buildings and newer gray buildings, each swirling together to form a mental cacophony of past and present. A rich green of bushes and trees is what glues the two together, filling in the horizon's holes.
 

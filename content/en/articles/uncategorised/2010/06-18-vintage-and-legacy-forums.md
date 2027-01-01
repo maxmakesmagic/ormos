@@ -50,7 +50,11 @@ archive_source:
   sha256: 4e033538e87c68098ce911cda55ae25df85ce5f741942c51f83217d4c53d900e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We sometimes feel bad that we don't talk enough about Vintage and Legacy. We really do care about them, but we don't get enough opportunities to bring them up.
+
+</div>
 
 So let's say you love the Eternal formats. Where do you go to get your daily fix? Who will talk to you about the latest news and decks? Well, may we introduce you to a couple of good forums? Yes, we may!
 

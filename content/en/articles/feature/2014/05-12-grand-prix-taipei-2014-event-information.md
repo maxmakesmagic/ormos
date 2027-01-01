@@ -102,7 +102,11 @@ Many Grand Prix offer additional services to participants, such as Sleep-In Spec
 
 ![](https://i.ormos.uk/fc/56/fc56e675557ef92063e8a461daf557e6f3a3d37fbcfde13eb0f38c6849cd8ccb.jpg)*Get your promo card by playing in the Grand Prix (while supplies last).*
 
+<div class="drop-cap">
+
 Welcome to Taipei! Situated at the northern tip of Taiwan, Taipei is the political, economic, and cultural center of Taiwan. Besides being known for its various thriving shopping and entertainment areas and many night markets featuring gastronomic varieties of local eats, Taipei is rich in beautiful ornate temples and maintains an extensive system of parks, green spaces, and nature preserves. Taipei is also home to Taipei 101, a 101-floor landmark skyscraper that claimed the title of world's tallest building when it opened in 2004, a title it held for six years. 
+
+</div>
 
 Grand Prix Taipei is open to the public and all players are invited to participate. Taking place only a week after the release of **Magic** 2015, there is no better way to 'Hunt Bigger Game' than Grand Prix Taipei! In addition, the side event schedule will be jam-packed with exhilarating events with multiple formats. With Planeswalker Points multipliers of 8x for the main event and 3x for all side events, there is no better way to chalk up those Planeswalker Points! A Sleep-In Special will be available (for a fee) allowing players with byes to have more snooze time on Saturday. Local and international dealers will be on hand, whether you are searching for that elusive card for your Commander deck or looking to barter or offload your cards. 
 

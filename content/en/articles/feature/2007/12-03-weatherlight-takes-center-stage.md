@@ -76,7 +76,11 @@ archive_source:
   sha256: 48138870f8649d7f201a47084cc996b2997fc0200e5027f1434cfc1fecf6da48
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As you probably know by now, **Magic** has a brand-new story called The *Weatherlight* Saga. Each expansion will continue the epic story until it reaches its conclusion some time from now. Last issue, we introduced you to the planning of the tale, the characters, and the first short story to get the saga rolling. This issue we present you with a summary of the story behind the *Weatherlight* expansion, plus another short story that serves as a bookend to last issue's fiction. 
+
+</div>
 
 *Enter the flying ship* Weatherlight *and Sisay, her captain...* 
 

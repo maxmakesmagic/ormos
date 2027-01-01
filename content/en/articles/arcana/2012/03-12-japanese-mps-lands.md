@@ -71,7 +71,11 @@ archive_source:
   sha256: 3edb7acf06e65bab7e1125ad8176cf171af895378d865c85ef08f470dfbcca2e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In Japan, Wizards distributes provides extra prize support for "**Magic** Premier Shops" that contribute to the game and the community above and beyond the level of a normal retail store. That means keeping a certain level of inventory on hand, running more than the usual number of in-store events, and periodically pulling in new players.
+
+</div>
 
 ![](https://i.ormos.uk/8f/6f/8f6ff9806d85a1b97550042697810b24d43d4020f50fb9a0b19fcaffe69fe6f5.jpg)  
 

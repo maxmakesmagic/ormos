@@ -52,7 +52,11 @@ render_recovery:
 ---
 ### Lucas Florent (Eldrazi Green) vs. Daniel Gardner (Bant)
 
+<div class="drop-cap">
+
 It’s always a great thing when we get towards the last stretch of the Swiss rounds and find two of the big young stars of the game battling it out for a spot on Sunday. Daniel Gardner and Lucas Florent are two of the best young players in the world right now, representing Europe here in San Diego. Gardner was this past year’s Great Britain National Champ, and his Bant deck is a pseudo-update of the Barnslayer deck he used to win that tournament. Lucas Florent is an up-and-coming French pro who has recently integrated himself into “the” group of French pros, and his ability to test and work with them on his game has borne measurable fruit.
+
+</div>
 
 **Game 1**
 

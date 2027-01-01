@@ -82,7 +82,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/99/3d/993d0b94067681f679ebe1624bfd0eec42d5fcdca51ca96b8d8fe73219901232.jpg">&#10;      </div>&#10;      <div>&#10;        <i>A throwback jersey merits a throwback color scheme.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 The highly anticipated U.S. Team has had quite a ride so far at this year's World Championships. They started off with an embarrassing 0-3 first round, but then went on to post a phenomenal 12-3 to finish out Thursday. Neil Reeves has been leading the charge with 5-0 performance in draft going into the final round of a day that has seen the U.S. go from fourth place to a commanding first (with breathing space).
+
+</div>
 
 ### Game 1
 

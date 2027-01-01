@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpba14/sunday_opening.jpg)
 
+<div class="drop-cap">
+
 It's the start of Day Two here at Grand Prix Buenos Aires! 128 players have returned today for six more rounds of swiss with their Standard decks.
+
+</div>
 
 Among those returning are undefeated players Sergio Ramadan, Mateus Dos Anjos, and the reigning King of the Hill player, Axel Rodriguez, who has not lost a match since earning his place at the King of the Hill table yesterday with his Esper Mid-Range deck. Right behind these players is Hall of Famer Paulo Vitor Damo da Rosa, who has made an impressive run in Day One with his Esper Control deck.
 

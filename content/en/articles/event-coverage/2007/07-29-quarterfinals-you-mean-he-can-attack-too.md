@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ## Luis Scott-Vargas vs. Craig Krempels
 
+<div class="drop-cap">
+
 I wish they'd start these things at like noon," Luis said with a yawn.
+
+</div>
 
 "I wouldn't have been able to sleep anyway. I haven't been able to sleep well the last couple of nights. My normal schedule's got me going to bed at like 5 a.m.," Craig responded.
 

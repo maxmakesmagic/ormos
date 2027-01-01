@@ -67,7 +67,11 @@ render_recovery:
   - Stirring Wildwood
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Eric Deschamps's Stirring Wildwood art from *Worldwake*. Enjoy.
+
+</div>
 
   
 

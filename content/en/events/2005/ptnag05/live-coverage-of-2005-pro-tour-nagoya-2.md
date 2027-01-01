@@ -238,7 +238,11 @@ render_recovery:
 ---
 ### Quarterfinals: Masashiro Kuroda vs. Anton Jonsson
 
+<div class="drop-cap">
+
 All the spectators hoped for a climactic struggle between Japan's sole Pro Tour winner to date, Masashiro Kuroda, and Anton Jonsson, who tore up Day 1 before struggling to advance to Sunday. Jonsson managed to draft a solid blue-red concoction. Multiple copies of Teller of Tales, Yamabushi's Flame, and a diverse mix of Soratami gave him a solid, versatile force to field. The Soratami tribe's many abilities gave Jonsson a wealth of on-board tricks to exploit.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/60/b4/60b4d9a036dac0ef30f345f008bb0940860d5833189fd0fda396e64234e6374e.jpg"><br><i>Masashiro Kuroda entered the Top 8 as the No. 1 seed.</i></td></tr></tbody></table>
 

@@ -463,7 +463,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to my contribution to the Halloween Special. The focus of each column this week is supposed to be on frightening **Magic** cards. Whenever there is a theme week a Ben Bleiweiss column is sure to follow and this week was no exception. In Ben's Halloween 31 he took his readers on a graveyard tour of **Magic**; highlighting the [31 scariest **Magic** cards](/en/articles/feature/2003/10-27-the-october-31) in terms of art and flavor. 
+
+</div>
 
 Overlooked in his list are fifteen cards that are perhaps the most terrifying to **Magic** players-especially newer players. Fifteen cards that are so scary that they demand their own column. Don't be mad with Ben for overlooking them since these cards are terrifying as a collective whole and not for their flavor or art. I am talking, of course, about **Constructed Deck Sideboards**!
 

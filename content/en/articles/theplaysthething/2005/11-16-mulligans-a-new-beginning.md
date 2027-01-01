@@ -80,7 +80,11 @@ archive_source:
   sha256: 3640d85ffa75155d0da5f3212b99c12722262248839a491c734eae2316854b54
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last week I mentioned that Scott Johns and I were going to be making some adjustments to how this column is put together. That's still true, but this week we're going to try something. Rather than tell you what's different, I'm going to just write the new article. Next week I'll go into more detail regarding what changes we're making and why. For now, I hope you'll read this article on its own merits and then take a moment in the message boards to let us know how you liked it. Ready?
+
+</div>
 
 Knowing when to mulligan and when not to mulligan is probably the hardest and least understood decision in **Magic**. When the modern mulligan rule was introduced, players instinctively kept all but the worst hands. Over time it became clear that the proper mulligan strategy was far more aggressive. Aggressive mulligans are often counterintuitive but they all work on the same principle: Your primary goal is not making your first few land drops, it's winning the game. It also doesn't matter how badly you lose or convincingly you win. All that matters is whether a random hand with one less card would have a better chance of winning you the game then your current hand. I'll start with the basics, then move on to the logic I use to deal with most mulligan decisions. 
 

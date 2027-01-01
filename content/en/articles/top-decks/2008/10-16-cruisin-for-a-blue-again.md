@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
+<div class="drop-cap">
+
 This past weekend our friends at Star City Games held a "Cruise Qualifier" for the upcoming Game in the Gulf event. This event marks one of our first serious opportunities to use tournament results to metagame for the upcoming State Championships... but before we get there... C*ruise Qualifer*? Don't worry, Top Decks has you covered.
+
+</div>
 
 Tournament organizer Steve Port of Legion Events took the time to talk to us about Game in the Gulf.
 

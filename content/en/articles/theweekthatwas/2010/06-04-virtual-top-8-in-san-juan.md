@@ -76,7 +76,11 @@ archive_source:
   sha256: e3142d9fe3bbbd9da3a583fa4696e04ab598afdc63086f4d3a8e600696d64b24
 render_recovery: []
 ---
+<div class="drop-cap">
+
 One of the things I enjoy most about this column is when we can follow a player's career from the Pro Tour Qualifier ranks through to actual Pro Tour success. Last year I got to interview rogue deckbuilder Conley Woods about a wacky land destruction deck that earned him an invite to Honolulu. Tim Aten urged me to interview a young midwestern player named Adam Yurchick many years before he would reach the finals of PT–Hollywood and eventually win Grand Prix–Houston. I am always happy when players breaking through to the Top 8 for the first time have already been featured in my column. I have interviewed or discussed half of the Top 8—Paulo Vitor Damo da Rosa, Guillaume Matignon, Brad Nelson, and Josh Utter-Leyton—in past columns. 
+
+</div>
 
 [![](https://i.ormos.uk/e0/83/e08331a03bf55ed1493380bb7f65ef04f959c0608fb7680228cbd4804179e536.jpg)](https://web.archive.org/web/20211130192833/https://magic.wizards.com/en/events/coverage/ptsaj10)  
 

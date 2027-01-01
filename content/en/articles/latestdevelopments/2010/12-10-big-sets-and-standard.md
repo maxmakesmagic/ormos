@@ -96,7 +96,11 @@ render_recovery:
   - Valakut
   occurrences: 21
 ---
+<div class="drop-cap">
+
 The release of the first set in a block is always an exciting time for us. What will players think of the new block? Which cards will they latch onto? What will Standard look like?
+
+</div>
 
 Sometimes, a set's introduction goes well. Players adopt the new cards, and Standard has lots of interesting decks that use them. The new decks combined with last year's decks create a healthy mix of things to do, and everything is great.
 

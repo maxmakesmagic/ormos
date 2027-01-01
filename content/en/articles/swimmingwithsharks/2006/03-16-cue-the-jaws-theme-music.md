@@ -694,7 +694,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Oath of Ghouls" src="https://i.ormos.uk/fd/ea/fdea60bafcf8101050e6e5059c7c7170d344a6c984ce68de7945e57fadceb907.jpg"></a></figure>
 
+<div class="drop-cap">
+
 While we may not be as Shark infested as Flores's New York City (*New York City!?*), Virginia has had its share of Pro Tour predators and I've rubbed up against a few. I've recurred Spike Feeder every turn with Oath of Ghouls against Kyle Rose's Sligh deck. I've Plowed Under Pete Lieher's Hoodwink deck into oblivion, and I've Aura Mutated Donnie Gallitz's Parallax Wave during combat to turn his assault into an ambush. Looking back, I've actually had fair success against pro players when I've played them on a local level, but obviously these guys knew how to take it up a notch and play at a higher level when they wanted to.
+
+</div>
 
 When Scott announced that this week would be “Swap Week” and I realized I would be swapping columns with Mike Flores, I found it a little amusing. I used to dabble in strategy writing way back in the wild and wooly days of Usenet, on rec.games.trading-cards.magic.strategy, and I'm fairly certain Mike concluded I was a complete idiot based on those old musings.
 

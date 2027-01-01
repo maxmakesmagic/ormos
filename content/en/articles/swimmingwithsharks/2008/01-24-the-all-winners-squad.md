@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 11
 ---
+<div class="drop-cap">
+
 Welcome back to Swimming with Sharks!
+
+</div>
 
 Now that the *Morningtide* previews are out of the way (how about that [Countryside Crusher](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Countryside+Crusher)?) it's time to roll up the old sleeves and sink our collective sharks' teeth into the 2008 Extended PTQ metagame. Thanks to last week's *Morningtide* Prereleases, we are only about two weeks behind... *Let's get to it!*
 

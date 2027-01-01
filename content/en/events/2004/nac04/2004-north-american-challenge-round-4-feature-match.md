@@ -374,7 +374,11 @@ render_recovery:
 ---
 ### Raymond Clavette (Card Empire) vs. Gerard Fabiano (Gray Matter Conventions)
 
+<div class="drop-cap">
+
 Fabiano had a perfect 3-0 record coming into round 4. Clavette did not have as great a start – he was 2-1, but got paired up against the undefeated Fabiano. It was a rare match at the NAC where neither deck featured Arcbound Ravagers, but this was one such matchup. Fabiano played a monored Goblins deck, while his opponent brought a March of the Machines Blue-White build to the table.
+
+</div>
 
 <table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/nac04/aFabiano.jpg"><br><i>Gerard Fabiano</i></td></tr></tbody></table>
 

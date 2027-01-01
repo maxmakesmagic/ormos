@@ -154,7 +154,11 @@ render_recovery:
   - Howling Mine
   occurrences: 199
 ---
+<div class="drop-cap">
+
 I have spent the majority of my career in **Magic**, both as a player and as a commentator, more in the "stand out" camp rather than the "blend in" one. I have never summoned a Mistbind Clique, for example, and once Savage Lands became popular, I considered myself too cool for them despite being an early adopter. In a greater sense, I have mostly used this column to celebrate the diversity of decks and strategies that people can play—and that players have been successful with, in real tournaments—and shared them with you, especially as we have progressed through the dangerous (and frequently shifting) waters of Constructed **Magic** metagames.
+
+</div>
 
 But for today, and across a couple of different formats, I am tickled and I suppose delighted to present an argument made by my good friend Joshua Ravitz after a recent near-miss:
 

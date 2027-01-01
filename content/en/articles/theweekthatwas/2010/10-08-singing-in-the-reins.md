@@ -672,7 +672,11 @@ render_recovery:
   - Withstand Death
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I always enjoy playing in high-level Sealed Deck events just after a set is released. The cards are still new and their power levels are still unproven. These events have always treated me well—the bulk of my Limited Pro Tour Qualifier Top 8s have come in the opening weeks of a new set—and I made a point of setting this past Sunday aside to play in the $5K event that I wrote about [last week](/en/articles/theweekthatwas/2010/10-01-scars-standard-and-sealed-for-5k). 
+
+</div>
 
 ![](https://i.ormos.uk/79/61/7961edaa0013670f9df0ee93a01e3a7b85844d435ffa5a11944cde32515091e7.jpg)
 

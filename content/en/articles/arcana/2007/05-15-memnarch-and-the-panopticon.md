@@ -118,7 +118,11 @@ render_recovery:
   - Serum Tank
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The *Fifth Dawn* card Eyes of the Watcher depicts Memnarch in his scrying tower.
+
+</div>
 
   
 

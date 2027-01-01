@@ -82,7 +82,11 @@ render_recovery:
   - Click here
   occurrences: 3
 ---
+<div class="drop-cap">
+
 The guilds of *Return to Ravnica* cards are Azorius, Izzet, Rakdos, Golgari, and Selesnya. But because all ten guilds exist on Ravnica, you can sometimes see the influence of the other five guilds.
+
+</div>
 
 For example, take Dispel.
 

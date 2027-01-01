@@ -76,7 +76,11 @@ archive_source:
   sha256: e191b4028a98a20e8dd4d5808112aa6b6a3375317119a28069d5993d7a816e05
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Every new set is accompanied by changes to the **Magic** Comprehensive Rules. And, for the most part, you shouldn’t care. The rules are like the sewer system: It’s really important to society and keeps everything running smoothly, but as long as it’s doing its job behind the scenes, there’s no reason for you to poke your head in there. (In this analogy, I’m the plumber.)
+
+</div>
 
 *Time Spiral* is a bit different. Besides the new keywords (which are reasonably complex), there are a couple of other things going on. One is the introduction of a pair of new rules. That’s not too strange, but these are rules you might want to check out. The other is the fact that we’re monkeying around with old keywords. (In this analogy, I’m the monkey.) We’re changing how echo works, for Pete’s sake! (In this analogy, I’m Pete.)
 

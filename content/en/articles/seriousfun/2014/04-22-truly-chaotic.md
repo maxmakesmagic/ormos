@@ -86,7 +86,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 Part of the reason I love multiplayer games is the chaotic nature of the games. When you add more players, there are more options, more permanents to track, and more opportunities for mistakes.
+
+</div>
 
 There are times when your usual game still isn’t chaotic enough. There are times when you want to ramp up the randomness dial from three to eight. For those times, you want Chaos Magic.
 

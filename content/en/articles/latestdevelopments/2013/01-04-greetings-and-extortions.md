@@ -76,7 +76,11 @@ archive_source:
   sha256: eea08dc4ae9b29f565416bc27bb0f119dd24a1ee4f5fa9c60d3f288018831177
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Gavin Week here on DailyMTG.com!
+
+</div>
 
   
   

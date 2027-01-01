@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Welcome to From the Lab, folks! It's Conspiracy Week here on DailyMTG, but rather than previewing a new card, I'll be talking about one that's already been revealed. This card excites me more than any other in the set, and I couldn't wait to start building decks around it. It's definitely designed with Johnnies in mind, and there's no end to the craziness you can create with it.
+
+</div>
 
 ![](https://i.ormos.uk/56/34/5634c2db8770bcca55577d98a9645859a737416acf8785f6bcd6e71325ed644b.jpg)
 

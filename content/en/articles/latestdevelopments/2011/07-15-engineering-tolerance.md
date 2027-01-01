@@ -135,7 +135,11 @@ render_recovery:
   - Barony Vampire
   occurrences: 71
 ---
+<div class="drop-cap">
+
 Have you ever seen a skyscraper?
+
+</div>
 
   
 

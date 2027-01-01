@@ -68,7 +68,11 @@ archive_source:
   sha256: 9ed7e5dd7af806f1d4c8a3b2955af3908918f9b923647624997372074f78d9d0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**agic** has not always been the simple game it is today. That may sound funny, since one of the most common complaints I hear is that **Magic** rules are simply too complicated. The rules have always been complex; however, over five years the game has evolved from a jumbled beginning to a more orderly—though still maddening—formal system.
+
+</div>
 
 ### Out of Chaos
 

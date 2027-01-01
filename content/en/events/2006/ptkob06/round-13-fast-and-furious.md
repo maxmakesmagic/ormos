@@ -68,7 +68,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/66/de/66de2785d0e44e682436553e0a31edfd2108c590134f6e0e57a77395d028b1da.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Masami Ibamoto and Bastien Perez reprise their match-up from Round 12.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Coming into this round, Perez was leading the pack at 11-1, while Ibamoto was trailing by just one match at 10-2. These guys actually played each other last round for the end of the previous draft, and it was winning that match that put Perez into the lead. 
+
+</div>
 
 ### Game 1
 

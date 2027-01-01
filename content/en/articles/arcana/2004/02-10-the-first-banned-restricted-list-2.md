@@ -280,7 +280,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 As **Magic** changes, the [DCI Floor Rules](https://web.archive.org/web/20080418071009/http://www.wizards.com/default.asp?x=dci/utr/intro), a set of documents governing how **Magic** tournaments are played, adapt to the new cards and new environments created. 
+
+</div>
 
 Part of the Floor Rules is the [Banned / Restricted List](https://web.archive.org/web/20080501082329/http://www.wizards.com/default.asp?x=judge/resources/banned), the list of famous power cards that have proved too strong or problematic to be allowed in tournament play.
 

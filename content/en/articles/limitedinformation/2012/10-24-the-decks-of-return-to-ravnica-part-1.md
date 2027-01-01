@@ -68,7 +68,11 @@ archive_source:
   sha256: e4b37842fa4084ca275ad2cc2b7b2eb2dd6f2742d7e2d9f71d146318fd8b7367
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When you're drafting *Return to Ravnica*,simply picking a guild and sticking to it isn't enough to guarantee you'll have a good deck. 
+
+</div>
 
   
 

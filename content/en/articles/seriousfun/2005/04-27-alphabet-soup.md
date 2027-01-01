@@ -195,7 +195,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Card names, like flavor text and artwork, are part of the "parallel **Magic** universe" that casual players have occupied for some time. While tournament-based **Magic** remains (necessarily) focused on elements like efficiency and power, most kitchen-table players have dabbled with **Magic** formats and decks that use entirely different criteria.
+
+</div>
 
 For this special "Card Name Week" I will offer **Magic** players four different formats that use card names as the basis for building decks. The Serious Fun column's mission is, after all, exploration of alternative formats! It's been a while since we've done that.
 

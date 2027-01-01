@@ -87,7 +87,11 @@ render_recovery:
   - Terramorphic Expanse
   occurrences: 2
 ---
-T this week's desktop wallpaper is Dan Scott's **[Terramorphic Expanse](https://web.archive.org/web/20070105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terramorphic+Expanse)** from the *Time Spiral* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Dan Scott's **[Terramorphic Expanse](https://web.archive.org/web/20070105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terramorphic+Expanse)** from the *Time Spiral* set. Enjoy.
+
+</div>
 
 
 

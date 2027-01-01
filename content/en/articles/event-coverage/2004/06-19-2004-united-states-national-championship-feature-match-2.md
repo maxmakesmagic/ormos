@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Dave Humpherys](https://i.ormos.uk/cd/a5/cda52b77bea37e86d80a7c8aadec81ac0549c8dee153208c91b2e5dfdd49fa48.jpg)
 
+<div class="drop-cap">
+
 Last year, Brian Kibler tore up the swiss rounds of Nationals, only to fall to a bad matchup in the Quarterfinals of the Top 8. He's on track to play on Sunday again, coming into this round with a 9-2 record. Despite all his Top 8 finishes and tournament titles, Humpherys has never made an impact at Nationals, and this is his opportunity to do so.
+
+</div>
 
 With a win here, a Top 8 spot is likely for either player, although a loss won't put anyone out of contention.
 

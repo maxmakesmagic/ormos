@@ -57,7 +57,11 @@ render_recovery: []
 
 [Anssi Alkio vs. Jacob Wilson](/en/events/2014/ptbng14/semifinals-the-perfect-crime)
 
+<div class="drop-cap">
+
 Right now, before the match even starts, Christian Seibold must be pretty happy with Patrick Dickmann.
+
+</div>
 
 Dickmann and Seibold, you see, are friends and teammates on Team Austria, and Dickmann, playing a unique U/R/G Twin deck, gave Seibold the Affinity deck he used to Top 8.
 

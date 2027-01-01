@@ -81,7 +81,11 @@ render_recovery:
   - Purge the Profane
   occurrences: 22
 ---
+<div class="drop-cap">
+
 We were just handed the most complex and interesting format we have had in quite a while. The natural course of action is to dive in head first, draft four- or five-color decks, and spew value all over the table. Heck, if you felt like backing off a bit, there are tame three-color variants available, right?
+
+</div>
 
 The answer isn't that simple. With every deck we build in *Dragon's Maze*, we have to make key decisions about how many colors to include and how we are going to support those colors. Since the majority of the mana-fixing—a Guildgate in every pack and the Cluestone cycle—comes in the first pack, we are forced to make those decisions up front. 
 

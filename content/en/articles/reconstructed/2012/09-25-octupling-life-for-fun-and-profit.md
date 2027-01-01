@@ -81,7 +81,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Ah, can you smell that? No, not the indrik droppings carried down the street by last night's downpour. I mean the pungent smell of singed hair from an Izzet chronarch's head, the putrid whiff of dried blood from a Rakdos party, and the petrichor of the churned Golgari soil.
+
+</div>
 
 It can only mean one thing: we're officially back in Ravnica.
 

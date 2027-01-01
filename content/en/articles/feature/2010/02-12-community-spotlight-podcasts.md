@@ -68,7 +68,11 @@ archive_source:
   sha256: ac78df4698dbfa21e3a2bf88ff60d768e38491eea544cc7c004b2af0519cc47b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Since you're here, we can assume that you enjoy reading words written about **Magic**. But what about *listening*? Have you ever tried that? It's pretty relaxing, and it leaves your eyes free for other tasks. And one of the best ways to listen to people talking about **Magic** is to listen to a **Magic** podcast!
+
+</div>
 
 [![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/activity/act385_mtgcast.jpg)](http://www.mtgcast.com/)
 

@@ -83,7 +83,11 @@ render_recovery:
   - Leaden Fists
   occurrences: 45
 ---
+<div class="drop-cap">
+
 This round was going to be a pivotal one for all of the players involved. At a record of 2-2, both teams had to win out in order to play on the second day. Before the match had even started, however, Top8**Magic**.com co-owner Matt Wang conjectured the coverage team had conspired to pick this match simply so they could pruriently announce his last name next to Martin's and Nick's.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/ab/91/ab917fd1d496f0f3bbc42ca38f5790d44f33d5ed21b3d2ec833828b891cd945f.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Our high level of maturity and journalistic standards mean we won't giggle when we see this.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

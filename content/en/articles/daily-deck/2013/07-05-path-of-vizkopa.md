@@ -90,7 +90,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Black/White decks based around lifelink are something I try to build as each new set comes out. With ***Magic** 2014*, I think there’s a chance I might finally have the cards to do it, thanks to Archangel of Thune, Fiendslayer Paladin, and Path of Bravery.
+
+</div>
 
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/a6/03/a603b1b9dd1d94032a57345ec86db747cf401773535b0dd8191438bca1c6593d.jpg"></td><td><img alt="" src="https://i.ormos.uk/dc/2d/dc2d530467c2f318f9b55c2790bef86b5fea02aa64c6734903dc295aa2e0078f.jpg"></td></tr></tbody></table>
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: b296510530d071568f282c4f7fa035535210d51ad117594d9c9f0080b413aef1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Have you already figured out your plans for the weekend? And by "plans for the weekend" I mean, "which Prerelease you will be going to and how many events you are going to squeeze in." I am going to be in Boston as the gunslinger at Rob Dougherty's Prerelease tournament, so if you in the Boston area you should swing by and say hello. Play me with your Prerelease deck, and if you win you will get an extra pack of *Alara Reborn*. I am going to need to get a lot of matches under my belt because there are a bunch of things I want to try this weekend with the cards revealed in the *Alara Reborn* [Visual Spoiler](https://web.archive.org/web/20090424000000/https://magic.wizards.com/en/node/641856)—not to mention all the cards we have not gotten a look at yet. 
+
+</div>
 
 <table><tbody><tr><td><img alt="Igneous Pouncer" src="https://i.ormos.uk/7c/ef/7cefae807bd4e5a4f3f79266a980618245cdf996b7b0b82814b212a24df954b7.jpg"></td><td><img alt="Wildfield Borderpost" src="https://i.ormos.uk/19/72/19729352badbdc2f27886e66250214c2badddf849ea1f8c20465ea0f78790f65.jpg"></td></tr></tbody></table>
 

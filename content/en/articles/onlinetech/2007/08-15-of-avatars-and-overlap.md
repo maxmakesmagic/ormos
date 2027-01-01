@@ -940,7 +940,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I was highly surprised by the amount of responses I got after mentioning the old Shandalar game in last week's installment. Apparently, there are still many players out there who loved that game and who started playing again last week. Despite the mediocre AI, it was so much fun to make crazy decks and to constantly scrounge for new cards. It was easy to get addicted and waste a whole week on that game. Strangely enough, to me it often seems like the games that were made a decade ago are still more fun to play than games that are made for the present day (this comes from someone who was also happily playing Final Fantasy VII last week).
+
+</div>
 
 ### *Time Spiral* Block Constructed Online Metagame
 

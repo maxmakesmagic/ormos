@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Hello again everyone, it's been a while, I know. I don't want to bore you all with the gory details but suffice to say the last month or so hasn't been the most fun for me. A slipped disk in my neck and a trapped nerve in my shoulder meant that even sitting at a desk hasn't been too easy lately. Things are however on the mend, and hopefully I'll be back on board for the foreseeable future. A big thank-you to the writers who filled in during my absence and thanks also to Scott Johns for keeping the job open during that time too! 
+
+</div>
 
 Although there are lots of exciting *Champions of Kamigawa* previews going on it's still going to be a few weeks before we get to play with those cards and so today I'm going to re-visit the newest Limited mechanic we're currently still playing with: Sunburst.
 

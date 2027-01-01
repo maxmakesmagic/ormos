@@ -79,7 +79,11 @@ render_recovery:
   - Sacred Foundry
   occurrences: 101
 ---
+<div class="drop-cap">
+
 Michael Jacob earned his way to the semifinals by rallying to beat Conrad Kolos in the quarterfinals. Thomas Drake got past 2005 U.S. National Champion Antonino De Rosa to earn his seat at this table. While those victories earned each player a spot on the U.S. National Team, they still had eyes on the grand prize.
+
+</div>
 
 Before the match, the players talked about their earlier games, and the testing they did into the wee hours. When Michael presented his deck, Thomas admitted he received a warning in the quarterfinals for accidentally flipping up a card while shuffling his opponent's deck. He didn't want to have it happen again and lose a semifinal game because of that. Thomas was mollified by the table judge, though he did avert his eyes when shuffling Michael's deck. He would do this the entire match.
 

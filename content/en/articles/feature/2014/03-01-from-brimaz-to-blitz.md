@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Gavin was feeling a little under the weather, so I offered to cover for him this week.
+
+</div>
 
 A few weeks ago, Gavin challenged all of you to put together a Modern-legal theme deck that would compete on the FNM level. You responded with a mountain of decks that I found overwhelming. The creativity and just sheer volume of decks was amazing!
 

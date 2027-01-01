@@ -206,7 +206,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Josh Rider was two of this tournament's pleasant surprises. The first was that he showed up and played. Despite being only one year removed from the glory of being the Canadian National Champion, Josh has found that between school and other demands on his time, he has had precious little of that commodity left for Magic. Josh is one of the most endearing personalities on (or off) the Pro Tour and it is always good times to have him around.
+
+</div>
 
 The other pleasant surprise has been his blue/red control deck that he is hoping will be renamed Cheesequake. "We passed the town of Cheesequake coming here and that seemed odd enough that I wanted it to be the deck name." Yes, as if there weren't enough things about New Jersey to make fun of, it also has a town that is inexplicable named Cheesequake.
 

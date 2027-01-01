@@ -68,7 +68,11 @@ render_recovery:
   - Urza's Rage
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Jim Murray's Phyrexian Negator and Urza's Rage from *[Duel Decks: Phyrexia vs. the Coalition](https://web.archive.org/web/20130809020542/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/phyrexiavsthecoalition/productinfo)*, which coincidentally comes out today. Enjoy.
+
+</div>
 
   
 

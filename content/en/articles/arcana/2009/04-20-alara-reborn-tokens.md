@@ -71,7 +71,11 @@ archive_source:
   sha256: 86c08d3f7d0500667ab8ad921142ce6428b2bc206801f1103c40f97476561826
 render_recovery: []
 ---
+<div class="drop-cap">
+
 So let's say you've got a Dragon Broodmother.
+
+</div>
 
 ![](https://i.ormos.uk/46/27/46273f2b41f08801d2623c3a02d152c8cb7f0c5bc949f0f03029e65ff047022f.jpg)  
 

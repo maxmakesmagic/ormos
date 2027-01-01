@@ -111,7 +111,11 @@ render_recovery:
   - Defiant Vanguard
   occurrences: 18
 ---
+<div class="drop-cap">
+
 The first thing I will do this week is briefly go over what I didn't cover in [last week's article](/en/articles/latestdevelopments/2005/03-04-eight-plus-one), then I'll revisit the topic of the Standard bannings at the end to clear up what seem to be a few misconceptions.
+
+</div>
 
 ### Portal in Vintage and Legacy
 

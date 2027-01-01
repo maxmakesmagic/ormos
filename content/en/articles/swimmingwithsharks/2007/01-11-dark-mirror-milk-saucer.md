@@ -82,7 +82,11 @@ render_recovery: []
 ---
 ![Blazing Specter](https://i.ormos.uk/e2/fd/e2fd5aace151fecd6a2a67410134d08d794ffcedb6eff4e494bade2ec0cac402.jpg)
 
+<div class="drop-cap">
+
 I was trying to brainstorm for an angle on this preview article and decided to go with “see how screwed up the color pie is?” because we don’t normally think of black as the haste color. The only relevant black creature I could think up off the top of my head was [Blazing Specter](https://web.archive.org/web/20070111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blazing+Specter) (which is also red, the default haste color, which actually strengthened my argument), but as usual, Gatherer beat me down like a hapless control deck in a room full of [Jackal Pup](https://web.archive.org/web/20070111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup)s. It turns out that there are actually a fair number of hasty black fellows that have seen tournament play, including [Akuta, Born of Ash](https://web.archive.org/web/20070111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akuta%2C+Born+of+Ash); [Ashen Ghoul](https://web.archive.org/web/20070111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashen+Ghoul); and – wait for it – *[Ichorid](https://web.archive.org/web/20070111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ichorid)* (yeah, I know, I know). So not only is black a reasonable haste color, it also has a soft spot for the four-slot.
+
+</div>
 
 So haste was a no-go for “unusual angle.” Black might not be our go-to color for haste, but especially at four mana, there is more than enough precedent for it to at least be unremarkable. So I reached, grasped, stretched, and ended up with… a pun?
 

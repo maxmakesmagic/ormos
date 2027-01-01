@@ -68,7 +68,11 @@ Find an FNM Near You!
 
 ![](https://i.ormos.uk/aa/2d/aa2d856b8b1852be77c7f1ab5a2a8d77bb1a0a6905da307d9b4e020d21db0d65.png)
 
+<div class="drop-cap">
+
 Each month, at [Friday Night **Magic**](/en/articles/event-coverage/undated/friday-night-magic-6), a different FOIL card will be given out. The cards feature the FNM logo in the text box and many have original flavor text and updated wordings.
+
+</div>
 
 It's a new month, so here's November's prize foil!
 

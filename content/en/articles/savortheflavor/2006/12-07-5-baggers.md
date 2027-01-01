@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## Time Spiral makes it even tougher to hit a flavor home run. Which cards knocked one out of the park?
 
+<div class="drop-cap">
+
 Well, the *Time Spiral* cat has been out of the bag for a while now, but we’ve barely begun to explore its flavor. It’s just this time in a set’s young life that I like to dig in and hunt down some heavy hitters. *Time Spiral* is a big set, with 301 cards. There’s bound to be some home run hitters in that large talent pool. The thing is – we’re changing the rules of baseball with regard to this Home Run challenge. This time, there are 5 bases on the field. Normally, a card must hit strong on art, name, flavor text, and creative/mechanic synergy. But in post-apocalyptic Dominaria, home plate is all about nostalgia. If the card does not also have a strong nostalgic tie to an old card, then the runner holds up at fourth base. At the point in which I have typed these very words, I have not yet looked through the file to see if anything can possibly put one over the fence under these circumstances. Let’s see who’s carrying the heavy lumber…
+
+</div>
 
 (It’s been a few minutes of looking at the set and no one has stepped to the plate yet. Wow, 5 bases might be tough.)
 

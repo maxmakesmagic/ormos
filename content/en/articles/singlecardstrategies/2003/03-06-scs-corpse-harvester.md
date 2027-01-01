@@ -500,7 +500,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 *Some zombies are natural-reborn leaders.* 
+
+</div>
 
 I'm pleased that Single Card Strategy gets a spot in Zombie Week! Since printing Lord of the Undead in the *Planeshift* set, Wizards of the Coast has churned out lots of quality Zombies for theme decks to be built around. The *Onslaught* set kicked it up a notch with great cards like Rotlung Reanimator and Undead Gladiator. Can things get any better in *Legions*?
 

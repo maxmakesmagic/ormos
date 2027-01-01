@@ -68,7 +68,11 @@ archive_source:
   sha256: 35c0618602759bc7588a468aa2d24bebd0ddcfe3c8c78630222d6dd23b0e1e08
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Wow.
+
+</div>
 
 I received more feedback on my "[Ancient Art of Decking](/en/articles/learningcurve/2003/02-26-the-ancient-art-of-decking)" column than any two of my previous columns combined. Almost all of my correspondents wondered why I had overlooked their favorite methods of decking. According to my utterly unscientific polling, **MagicTheGathering.com** readers feel the top five overlooked methods, in order, were: 
 

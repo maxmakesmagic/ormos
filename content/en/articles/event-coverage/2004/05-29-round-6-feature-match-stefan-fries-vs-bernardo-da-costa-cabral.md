@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/99/58/9958539a38128883f5411742a1a0b7bed7acf2dbcab253d83ff38ac50c94e5be.jpg)
 
+<div class="drop-cap">
+
 Bernardo da Costa Cabral is currently Belgium's top player and came the closest to providing them a title when he made the final of GP Madrid at the start of the year. The host nation's finest on display warranted a visit from a roving TV camera. Unfortunately someone appeared to have fed him some defective information as he's bravely turned up with blue-white control today. His opponent, Stefan Fries of Germany, is running the dreaded Affinity deck and will provide a stern challenge.
+
+</div>
 
 Da Costa Cabral had to mulligan and after Fries started with a familiar artefact land Da Costa Cabral played an [Island](https://web.archive.org/web/20040529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island). Yes an island, you might remember them. They're like [Seat of the Synod](https://web.archive.org/web/20040529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seat+of+the+Synod) but they're not an artefact. Fries continued with the ever popular Arcbound Ravager while Da Costa slammed the brakes on with [Damping Matrix](https://web.archive.org/web/20040529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damping+Matrix). Unfortunately this doesn't stop creatures from attacking and Fries added a chunky [Myr Enforcer](https://web.archive.org/web/20040529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer) to the assault.
 

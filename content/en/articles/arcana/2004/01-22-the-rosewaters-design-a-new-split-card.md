@@ -73,7 +73,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 **Magic** rules manager Paul Barclay would like to announce an unofficial Oracle rules revision for the *Invasion* and *Apocalypse* split cards:
+
+</div>
 
 > *"If you need to know a split card's characteristic (like its birth weight or gender), you get two answers -- one for each twin on the card. But if you need to know whether or not a split card *has* a certain characteristic (such as whether it was over 18" long at birth or whether it's an Infant), you get a single yes or no answer based on the answers each half would give independently."*
 

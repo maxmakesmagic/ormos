@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 624f7dfc9abf993ee65e7e5bcde6591e0e5016ab149ffbf0c86f2e593f2268c0
 ---
+<div class="drop-cap">
+
 Angels! Demons! The torrent of hope and battle sweeps Innistrad!
+
+</div>
 
   
   

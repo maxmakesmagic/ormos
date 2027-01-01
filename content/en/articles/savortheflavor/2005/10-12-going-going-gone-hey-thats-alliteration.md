@@ -80,7 +80,11 @@ archive_source:
   sha256: a30a648f50eaefd9326889234250686e64bd2d8d200012b2ece82356eeb6cfc4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last night I saw an 18 inning baseball game in which one team was down by 5 runs until they hit a grand slam to make it a game, and a homer in the bottom of the ninth to send it to extra innings, and another one in the 18th to win it. Then it occurred to me, October means baseball, and Home Runs are a hoot. So, I've decided to follow the spirit of October with some *Ravnica* Home Runs (cards that have great names, flavor text, and art- and all three compliment the card mechanic.) 
+
+</div>
 
 *Ravnica* has a bunch of potential Home Run hitters. We're not going to look at them all. After taking a jaunt through the set, I found an interesting link between a handful of the cards I thought were heavy hitters. They all have alliterative names- like Barry Bonds, but without the controversy.
 

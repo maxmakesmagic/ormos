@@ -738,7 +738,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 House Dimir—the blue-black guild—presented some hard questions to the *Ravnica* development team. Were we seriously going to promote "milling" at such a high level? Was transmute too crazy of an idea to print? How could we make the guild feel like traditional blue-black without creating another Psychatog-style deck?
+
+</div>
 
 ### Bringing Down the House… of Cards
 

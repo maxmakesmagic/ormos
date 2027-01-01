@@ -75,7 +75,11 @@ render_recovery:
   - Arena
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The stories of **Magic** are well known, as they are told on cards, in art, on the web, and in books! Most recently we had *The Secretist* by Doug Beyer, a three-part novella released in e-book form.
+
+</div>
 
 Do you know what the first novel about **Magic** was? It's been a while, so it is likely many of you weren't playing when it came out. It was *Arena* by William R. Forstchen. And it was released in November of 1994!
 

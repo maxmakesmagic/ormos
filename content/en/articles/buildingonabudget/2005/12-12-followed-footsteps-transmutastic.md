@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 It's shame that I've been so busy in my non-**Magic** life of late, because there has been a tremendous outpouring of feedback on the Message Boards, feedback to which I'd like to respond. There isn't enough room in today's article to address all the suggestions brought up over the past two weeks, but I'll try today to cover what I consider to be the key discussion points. 
+
+</div>
 
 What? Just joining the column now and not sure what the heck I'm talking about? See, I wanted to build a fun, respectable House Dimir budget deck. The readers chose [Followed Footsteps](https://web.archive.org/web/20051212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Followed+Footsteps) as the card around which I would build [my deck](/en/articles/buildingonabudget/2005/11-28-followed-footsteps-dimirs-pitter-patter). [Last week](/en/articles/buildingonabudget/2005/12-05-followed-footsteps-gasps-guards-and-gods) I continued the evolution of the deck by settling on a “toolbox” transmute deck that can do lots of weird and unexpected things. Here is the deck as I left off last week: 
 

@@ -163,7 +163,11 @@ render_recovery:
   - Bellowing Tanglewurm
   occurrences: 116
 ---
+<div class="drop-cap">
+
 Having spent a fair amount of time playtesting with updated versions of Chris Cannon's winning deck list and getting my face smashed by various incarnations of Weenie Quest decks in the Tournament Practice room on **Magic Online**, I know that I want to get my hands on a play set of extended art Memnites by rk post. I am going to try and get a quarter of the way there by playing in Game Day this weekend. Everybody gets one just for signing up and if you make it to the Top 8 you also get a pretty dynamic looking extended art Tempered Steel.
+
+</div>
 
 ![](https://i.ormos.uk/78/e8/78e86c2071a809595db7c8c7111906d634256f72d96ddcc8709ddcf95b3433d0.jpg)
 

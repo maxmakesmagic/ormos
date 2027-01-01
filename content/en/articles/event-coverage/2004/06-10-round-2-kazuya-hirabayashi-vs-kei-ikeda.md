@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/64/63/64633b8a7949d59825bc849a9c7489a5f0009af88a740b818a379da2b20dcd0e.jpg)
 
+<div class="drop-cap">
+
 Mr. Kazuya Hirabayashi is a Constructed specialist, and lately has been putting up finishes that show he has the playskill to go along with his deckbuilding reputation. He made the Top 8 of Grand Prix Okayama, and came in ninth and Pro Tour San Diego a few weeks ago, missing the Sunday stage on tiebreakers. This round, he has an affinity mirror match against Kei Ikeda.
+
+</div>
 
 ### Game 1
 

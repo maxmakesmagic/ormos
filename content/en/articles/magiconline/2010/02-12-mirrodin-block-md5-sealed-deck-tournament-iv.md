@@ -68,7 +68,11 @@ archive_source:
   sha256: 81d1e0ce90373593c40f97d847128b104c3aa62a7c7c54700491bad6f070ca6b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 F*ar from Dominaria, in a distant corner of the Multiverse, lies Mirrodin, a plane made entirely of metal. Blades of golden grass in the Razor Fields chime in the wind. Huge misshapen boulders are magnetically suspended above the peaks of rusted iron mountains. Elsewhere, a wide sea of silvery liquid reflects the sky like a rippled mirror. On the horizon, four suns rise and set in strange orbits: white, blue, red, and a black sphere of void. It is here that Magic finds a unique story.* 
+
+</div>
 
 Play with a favorite classic block and compete for great prizes
 

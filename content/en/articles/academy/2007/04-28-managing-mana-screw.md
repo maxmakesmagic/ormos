@@ -78,7 +78,13 @@ archive_source:
   sha256: 7166abe01a5fc7acfa4f4ce6f170158e1dcd79830b2f3dc6205e2ded5483bcb2
 render_recovery: []
 ---
-[![Mana_Screw](https://i.ormos.uk/e7/0d/e70dcbd2d0e5f8e75e53b76928780c914606f37407511f3008530665e7354425.jpg)](https://web.archive.org/web/20070428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BScrew)Hello, and welcome to Magic Academy! This week we'll be looking at how best to handle a frustrating situation familiar to any **Magic** player—mana screw. It's an important aspect of the game, but it sure can be annoying, can't it fellas?
+[![Mana_Screw](https://i.ormos.uk/e7/0d/e70dcbd2d0e5f8e75e53b76928780c914606f37407511f3008530665e7354425.jpg)](https://web.archive.org/web/20070428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BScrew)
+
+<div class="drop-cap">
+
+Hello, and welcome to Magic Academy! This week we'll be looking at how best to handle a frustrating situation familiar to any **Magic** player—mana screw. It's an important aspect of the game, but it sure can be annoying, can't it fellas?
+
+</div>
 
 Mana screw takes three main forms: proportional lack of mana (*mana screw*), proportional flood of mana (*mana flood*), and absence of a main color (*color screw*). To some degree mana screw can be avoided by making good mulligan decisions, and by building your deck with mana considerations in mind. But everyone runs into mana trouble sooner or later. The question is how to manage as best as possible.
 

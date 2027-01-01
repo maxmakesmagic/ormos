@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 First off, today's title is a respectful and final salute to [Brian Jacques](http://www.redwall.org/), who passed away two days ago. The epic books of *Redwall* should be a focal point of any psychological analyzing documentary made about my childhood (and all the other –hoods, too.) RIP.
+
+</div>
 
 In case anyone's unaware, "Eulalia" was a battle cry popularized by the series. There aren't many other phrases that make my blood *charge* through my veins, not just flow. I may be slightly biased towards the furry warriors of Salamandastron, though, so I'm curious: What's a favorite battle cry of yours? (Fictional ones obviously apply.)
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: b44459f1da521021a80d80c7ad6fcd5aa8570cb706e069711403e2f471f1e59a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As I write this week's article [the full card-list for *Betrayers of Kamigawa*](/en/articles/card-checklists/2005/01-22-betrayers-of-kamigawa) has yet to hit the streets, but as you read it you'll hopefully have not only had the opportunity to read about all the new cards, but also play with them at one of the prereleases too. I will hopefully be attending the prerelease in London as I just love getting my hands on a set for the first time and discovering how it plays out. It will be interesting to see which colours and archetypes benefit the most.
+
+</div>
 
 I'm sure I'll be discussing *Betrayers* a lot in the coming months so if there's something specific you'd like me to tackle with respect to the new set then please do use the e-mail link at the bottom of this article to let me know. I read every e-mail you guys send even if I don't always have time to reply to them all, and numerous articles over the last year have come about in part, and sometimes in whole, because of a reader's request.
 

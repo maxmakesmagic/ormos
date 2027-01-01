@@ -66,7 +66,11 @@ render_recovery:
   - Withstand
   occurrences: 21
 ---
+<div class="drop-cap">
+
 For round one of the Pro Tour, we have two former PT winners paired up in the very first round. Each won their trophy in Constructed, but while Antoine Ruel is a regular on the Tour, Justin Gary hasn't played since Pro Tour-Philadelphia. These days he contents himself with working in game design, and has been drawn back into the Pro Tour by the lure of the Hall of Fame, for which he will be eligible soon.
+
+</div>
 
 "I don't think we co-operated as well as I might have liked," remarked Justin dryly.
 

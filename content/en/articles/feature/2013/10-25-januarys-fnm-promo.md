@@ -60,7 +60,11 @@ archive_source:
   sha256: b391c445ba780c785239bf4344d0ceb8adaf8559b59a26bfb7534a4cea6c3387
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There is one night that is clearly the best night of the week. That night is Friday. Head down to your local card shop and get together with friends to battle in **Magic**! Just for playing you could get a very cool premium promo!
+
+</div>
 
 Here's a peek at the upcoming promos for Friday Night **Magic**:
 

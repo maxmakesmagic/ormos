@@ -75,7 +75,11 @@ render_recovery:
   - Suntouched Myr
   occurrences: 22
 ---
+<div class="drop-cap">
+
 Both of these PT Stars were undefeated going into today's final round. The second draft is held today at the end of the round, but round seven is tomorrow. Most of France's top players are either undefeated or have one loss, so the top few pods look like they'll be tough.
+
+</div>
 
 ### Game 1
 

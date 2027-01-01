@@ -91,7 +91,11 @@ render_recovery:
   - Click here to see what Unhinged card it inspired.
   occurrences: 8
 ---
-Welcometo Throwback Week! This week we'll be exploring how **Magic's** present pays homage to its past. And what better expansion to explore this with than the recently released *Unhinged*? And as *Unhinged* is a fun set and throwback week is a fun topic, I thought I should have a fun column. No deep thinking today.
+<div class="drop-cap">
+
+Welcome to Throwback Week! This week we'll be exploring how **Magic's** present pays homage to its past. And what better expansion to explore this with than the recently released *Unhinged*? And as *Unhinged* is a fun set and throwback week is a fun topic, I thought I should have a fun column. No deep thinking today.
+
+</div>
 
 Here's how it's going to work. I'll name a card from **Magic's** past that inspired an *Unhinged* card and your job is to guess the *Unhinged* card. Then I'll tell you which one it is and explain how it inspired the card in question.
 

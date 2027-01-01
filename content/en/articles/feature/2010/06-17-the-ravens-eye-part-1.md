@@ -71,6 +71,10 @@ archive_source:
   sha256: c0311305081e2838df10b5dd7b77ab1c69bd66a9ce0516b63d7c9c25e9e22b75
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M***agic** 2011* is coming soon! And that means it's time for another comic. Journey with us now, through the medium of sequential art, as we check in on an old friend in [The Raven's Eye](https://web.archive.org/web/20100617000000/https://magic.wizards.com/en/node/629581)!
+
+</div>
 
 [![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/features/feature95a_thumb.jpg)](https://web.archive.org/web/20100617000000/https://magic.wizards.com/en/node/629581)

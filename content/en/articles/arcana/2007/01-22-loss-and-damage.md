@@ -117,7 +117,11 @@ render_recovery:
     card text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 You know from cards like [Worship](https://web.archive.org/web/20070122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worship) that damage is not exactly the same in **Magic** as losing life. At 1 life with [Worship](https://web.archive.org/web/20070122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worship) and a durable creature in play, you know to fear no [Shock](https://web.archive.org/web/20070122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)s to the face or enemy [Grizzly Bears](https://web.archive.org/web/20070122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Bears) on the rampage (thanks, classic example cards!).
+
+</div>
 
 But damage and loss of life are related. Any time you take damage, you lose life -- a rule that matters in several situations, and for a couple of cards in particular that care about amounts of life lost.
 

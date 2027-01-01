@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 10
 ---
+<div class="drop-cap">
+
 Yesterday, 984 players entered Day 1 of Grand Prix Warsaw 2013 to show off their skills in Standard Constructed. It was a day of intense competition, of great **Magic**, and exciting stories. We saw the rise of Gruul Aggro, the continued dominance of Jund Midrange and UWR Flash, and the surprising revitalization of Bant Hexproof. At the end of the day, 5 players were sitting on top of the standings with perfect 9-0 records: Sébastien Wilmotte from Belgium, Jens Brouwer from Germany, Niklas Ramquist from Sweden, Wenzel Krautmann from Germany, and Tomas Kuchta from the Czech Republic.
+
+</div>
 
 Today, they and 157 others have earned the right to compete for the title of Grand Prix Warsaw Champion. Join us here for more text and video coverage as we see who can successfully navigate through six more rounds of Standard to make it to the Top 8!
 
@@ -133,7 +137,11 @@ Standings
 
  
 
+<div class="drop-cap">
+
 Five players escaped yesterday's competition with unblemished records of nine wins, zero losses. The big story Friday evening was the rise of Brian Kibler's Gruul deck, which took down half of all Grand Prix Trials. The big news Saturday evening, however, was the resurgence of Bant Hexproof . Of the five undefeated players, more than half got to their perfect 9-0 scores by enchanting [Invisible Stalker](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invisible+Stalker) and its ilk.
+
+</div>
 
 <section class="archive-deck" data-deck id="niklas_ramquist_-">
 <h2>Niklas Ramquist, 9-0</h2>
@@ -486,7 +494,11 @@ Five players escaped yesterday's competition with unblemished records of nine wi
 
  
 
+<div class="drop-cap">
+
 So first Brian Kibler's Gruul surged in popularity, and now you find all of these Bant Hexproof decks at the top? How come? Could it be that Hexproof has a good matchup against Gruul? Gruul mage Wenzel Krautmann didn't think so. His opponent, Niklas Ramquist, playing Hexproof, claimed, "The matchup's about even," to which Krautmann replied, "Well, I won against two already."
+
+</div>
 
 However, the first game saw Krautmann stranded on three basic [Forest](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s, while Ramquist's deck at least delivered on the Aura part of the Hexproof/Aura package. He put [Unflinching Courage](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unflinching+Courage) and [Rancor](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor) on one [Avacyn's Pilgrim](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%27s+Pilgrim) and another Courage on another Pilgrim. When Krautmann was about to stabilize by trading away his [Arbor Elf](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Elf) and [Flinthoof Boar](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flinthoof+Boar) and turning his [Scavenging Ooze](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze) 5/5, Ramquist redoubled with a third [Unflinching Courage](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unflinching+Courage), putting Krautmann at 3. Krautmann was forced to trade away his Ooze, but rebuild reasonably well with [Strangleroot Geist](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangleroot+Geist) and [Arbor Elf](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Elf). Meanwhile, Ramquist was left with no creature at all.
 
@@ -516,7 +528,11 @@ Ramquist followed it up with [Spectral Flight](https://web.archive.org/web/20130
 
  
 
+<div class="drop-cap">
+
 Day 2 of Grand Prix Warsaw has begun, and we've got a metagame breakdown of what the field looks like here today. Here are the raw numbers:
+
+</div>
 
 <table><tbody><tr><td>Deck archetype</td>&#10;			<td>Number of players</td>&#10;		</tr><tr><td>Jund Midrange</td>&#10;			<td>37</td>&#10;		</tr><tr><td>Gruul Domri Aggro</td>&#10;			<td>35</td>&#10;		</tr><tr><td>Azorius-based Flash</td>&#10;			<td>23 (17 U/W/R, 6 U/W)</td>&#10;		</tr><tr><td>Bant Hexproof</td>&#10;			<td>13</td>&#10;		</tr><tr><td>Aristocrats</td>&#10;			<td>11 (9 B/W/R, 2 B/W/G)</td>&#10;		</tr><tr><td>Red Aggro</td>&#10;			<td>9 (5 mono-red, 4 splashing green)</td>&#10;		</tr><tr><td>Naya Midrange</td>&#10;			<td>7</td>&#10;		</tr><tr><td>Golgari Midrange</td>&#10;			<td>6</td>&#10;		</tr><tr><td>Esper Control</td>&#10;			<td>5</td>&#10;		</tr><tr><td>Zombies</td>&#10;			<td>4 (2 B/R, 1 B/G, 1 B/G/R)</td>&#10;		</tr><tr><td>Selesnya Aggro</td>&#10;			<td>4</td>&#10;		</tr><tr><td>Rapid Hybridization</td>&#10;			<td>2 (1 G/U/W; 1 G/W)</td>&#10;		</tr><tr><td>Reanimator</td>&#10;			<td>2</td>&#10;		</tr><tr><td>Conjurer's Closet</td>&#10;			<td>1</td>&#10;		</tr><tr><td>Selesnya Elfball</td>&#10;			<td>1</td>&#10;		</tr><tr><td>Prime Speaker Bant</td>&#10;			<td>1</td>&#10;		</tr></tbody></table>
 
@@ -534,7 +550,11 @@ And here's a graphical overview:
 
  
 
+<div class="drop-cap">
+
 Maciej Jampula is a 45-year cake baker from Poland who showed up with one of the coolest decks at the tournament this weekend: he's battling [Conjurer's Closet](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conjurer%27s+Closet) and [Tyrant of Discord](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tyrant+of+Discord). Let me tell you, blinking [Tyrant of Discord](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tyrant+of+Discord) with [Conjurer's Closet](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conjurer%27s+Closet) is not even close to fair.
+
+</div>
 
 I looked to find out a little more, sitting down with Jampula to ask him a few questions on the deck. For reference, here's his list.
 
@@ -633,7 +653,11 @@ If you've been looking for a fun and powerful deck to play for Friday Night **Ma
 
  
 
+<div class="drop-cap">
+
 Once again, Jund and Blue-White-Red Control clashed in the feature match area and once again the control deck prevailed. A true veteran of the game, Portugal's Frederico Bastos has two Pro Tour Top 8s to his name from more than ten years ago. Sweden's Rasmus Björklund on the other hand had just finished in his first Top 8 two weeks ago at Grand Prix Rimini. Going into the round both had two losses already and, for another Top 8 berth, desperately needed to avoid any more.
+
+</div>
 
 The first game went at a very sedate pace, clearly favoring Bastos's UWR. And indeed, after [Think Twice](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice), Bastos seemed to have an answer for everything: [Syncopate](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate) for [Thragtusk](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thragtusk), [Supreme Verdict](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) for [Olivia Voldaren](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Olivia+Voldaren), [Searing Spear](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Spear) for [Scavenging Ooze](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze). At one point, Björklund peeked at Bastos's hand with [Lifebane Zombie](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie) and saw [Izzet Charm](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Charm), another [Syncopate](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate), [Snapcaster Mage](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage), [Ætherling](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling), [Dissipate](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissipate), and [Sphinx's Revelation](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation). This wasn't looking good for Björklund and continued to get worse later on with [Sphinx's Revelation](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) for five.
 
@@ -659,7 +683,11 @@ Game two went quite differently, starting with Bastos's two mulligans. Though, a
 
  
 
+<div class="drop-cap">
+
 Yesterday I spoke to Steve Hatto about his experience at and thoughts about the World **Magic** Cup where he had led Luxembourg's team to a Top 32 finish. During our talk he mentioned an interesting deck that he played in that tournament's Unified Standard portion (where his team went undefeated). In fact, he was so impressed with the deck, he was playing it again this weekend.
+
+</div>
 
 ![](https://i.ormos.uk/ef/71/ef716ab448d9db48d62c59b2ce8c1e5f45357f1117c9582e709e41f06c54a53c.jpg)  
 *Steve Hatto* 
@@ -741,7 +769,11 @@ So how did that deck come about? "Well, in our testing for Unified Standard we q
 
  
 
+<div class="drop-cap">
+
 Wolves, Wurms, even an Octopus---this match was like a zoo.
+
+</div>
 
 ### The Players and the Decks
 
@@ -783,7 +815,11 @@ Floch showed that he took out [Rakdos's Return](https://web.archive.org/web/2013
 
  
 
+<div class="drop-cap">
+
 Everyone's talking about the more popular Blue-White-Red, but for traditionalists Blue-White Control appears to be a viable option in the current Standard metagame too. And there's still some room left to explore within the confines of the archetype.
+
+</div>
 
 Take for example Stanislav Cifka's version which eschews all creatures, including the popular [Ætherling](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling), and kills only via planeswalkers, [Elixir of Immortality](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elixir+of+Immortality), or [Haunted Plate Mail](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunted+Plate+Mail) out of the sideboard. [Haunted Plate Mail](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunted+Plate+Mail) in a creatureless deck? Sure sounds interesting. Also interesting here is [Render Silent](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Render+Silent) instead of [Dissipate](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissipate) for the hard lock with [Tamiyo, the Moon Sage](https://web.archive.org/web/20130811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tamiyo%2C+the+Moon+Sage)'s ultimate.
 

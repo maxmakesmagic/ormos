@@ -76,7 +76,13 @@ render_recovery:
   - Plains
   occurrences: 75
 ---
-![Craig Kempels](https://i.ormos.uk/58/83/5883dda5a9d640f130d38c2f4377dbe241c0808bd0786d6cb10a86a90382e855.jpg "Craig Kempels") This was it, the finals of US Nationals, 2004. Bragging rights, a big trophy, and an even bigger check were all waiting for whichever player pulled out of this one victorious.
+![Craig Kempels](https://i.ormos.uk/58/83/5883dda5a9d640f130d38c2f4377dbe241c0808bd0786d6cb10a86a90382e855.jpg "Craig Kempels")
+
+<div class="drop-cap">
+
+This was it, the finals of US Nationals, 2004. Bragging rights, a big trophy, and an even bigger check were all waiting for whichever player pulled out of this one victorious.
+
+</div>
 
 Stead won the coin flip and chose to play. He took some time to consider what to do with his opening hand before choosing to Paris. After looking at the lands on the top of his deck, he let out a huge groan. 
 

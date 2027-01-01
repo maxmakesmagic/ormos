@@ -59,7 +59,11 @@ archive_source:
   sha256: 5f8e998cb11c0650b8189834af66ffaaa9da834b3b211f233299a175bfc62d17
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Well, that was an interesting *Modern Masters* Booster Draft. Here's a little rundown on what everyone played and how they did.
+
+</div>
 
 ![](https://i.ormos.uk/0f/bb/0fbbcfa739250788bdeb2d484ea41eb027e14dfbd095360532a7e159e606ebf6.jpg)
 

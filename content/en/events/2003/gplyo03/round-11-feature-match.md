@@ -80,7 +80,11 @@ Olivier commented before the match that things weren't as good today as they wer
 
 ### Game 1
 
+<div class="drop-cap">
+
 Olivier won the toss and started with a first turn Bonesplitter. A Copper Myr came down for him on his second turn, but he only had a 3 drop to play on his third turn – a Wizard Replica. Kai Shattered Olivier's Bonesplitter and played a Goblin Replica. Silver Myr was on the top of Olivier's library and he smashed it on the table. Kai added a Clockwork Condor to his side of the table but Olivier would have none of it and played a Loomering Hoverguard, putting Kai's Condor back on top of his library. A Consume Spirit would deal with the blue flier though.
+
+</div>
 
 ![](https://i.ormos.uk/6e/8d/6e8de2c4f60534d08fd415cb92cf2ef414693c4dfcd80da61d97c7e893a3e088.jpg)
 

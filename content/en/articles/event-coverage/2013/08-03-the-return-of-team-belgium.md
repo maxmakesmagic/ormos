@@ -51,7 +51,11 @@ archive_source:
   sha256: 0ebfe28a8dac27c145ca15cde8800893a66d6e28e1ba1137d69759be158450a1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 At last year's World **Magic** Cup, Team Belgium was one of the early favorites. The Belgian squad featured a full complement of players with Pro Tour experience: Vincent Lemoine, Marijn Lybaert, Peter Vieren, and Christophe Gregoir. Nevertheless, despite their experience, they didn't manage to win enough matches to lock up a Day 2 berth. 
+
+</div>
 
 But that was last year. This year, two of the players from last year's team – four-time Pro Tour Top 8 competitor Marijn Lybaert and Pro Tour Paris 2011 semifinalist Vincent Lemoine – found their way onto the Belgian team once again, and they were looking for redemption. I sat down with them and asked whether they had identified any mistakes from last year that they had tried to avoid this time around.
 

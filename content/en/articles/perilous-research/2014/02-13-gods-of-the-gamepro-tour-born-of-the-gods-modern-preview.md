@@ -92,7 +92,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research, DailyMTG.com's exclusive [**Magic Online**](https://web.archive.org/web/20140213000000/https://accounts.onlinegaming.wizards.com/) column. Pro Tour *Born of the Gods* is just nine days away. We'll all be tuning in to [the live coverage here](https://web.archive.org/web/20140213000000/https://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/bornofthegods14#viewer), but we can get a lot more out of our viewing experience if we have a strong understanding of the format. [Last week](/en/articles/perilous-research/2014/02-06-modern-love), we discussed the changes to the Modern banned list and their implications. Today, we'll be taking a look at the Modern format in its final iteration before the new Pro Tour format. 
+
+</div>
 
 ![](https://i.ormos.uk/61/14/61142c55a59b9137ac094b499d0fd174b87722519f84ac0d9614eeb475750438.jpg)
 

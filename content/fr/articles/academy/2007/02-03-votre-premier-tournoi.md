@@ -62,8 +62,12 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 Bonjour et bienvenue à Magic Academy !  
 Aujourd'hui, nous allons aborder les bases du jeu en tournoi.
+
+</div>
 
 Le jeu en tournoi est un aspect particulièrement excitant de Magic. Si vous avez uniquement l'habitude de jouer avec vos amis, les tournois sont une possibilité de jouer contre de nouveaux adversaires et d'expérimenter de nouvelles idées et stratégies. C’est aussi l'endroit parfait pour améliorer votre jeu. Dans un cadre officiel comme celui-ci, les joueurs arrivent à l'heure, prêts à jouer, ils suivent des règles strictes et jouent pendant un temps déterminé, le tout dans une ambiance à la fois sérieuse et détendue. Tout le monde ayant le même but, cela crée une synergie et chacun fait de son mieux. Avec une telle dynamique de groupe, même si vous perdez, le tournoi vous donne matière à réfléchir, et cette réflexion vous permet de progresser. En plus, la plupart des joueurs trouvent que le jeu en compétition, c'est l’éclate !> 
 

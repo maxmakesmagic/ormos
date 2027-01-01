@@ -68,7 +68,11 @@ archive_source:
   sha256: 64b7eb60175232dc4bcff36604b3e59cbb1dbc7b430b6e956938479a316fbcb2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The 2012 Community cup is perilously close! On October 24-26, a team of players will face off against a team from Wizards of the Coast for glory and bragging rights.
+
+</div>
 
 [Last month](/en/articles/arcana/2012/09-19-the-2012-community-cup-team), we announced the community team: Jon Loucks, Neale Talbot, Jesse Smith, Heath Newton, Jackie Lee, Conley Woods, Walter Kolczynski, and James Turner.
 

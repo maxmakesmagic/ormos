@@ -75,7 +75,11 @@ render_recovery:
   - Dawn Charm
   occurrences: 53
 ---
+<div class="drop-cap">
+
 Michael Jacob and Steven Collett both qualified for Nationals at [Regionals in Michigan](/en/events/2007/regionals07/2007-regionals-10). Now they've put away their Standard decks and are playing each other in Limited at 5-0. 
+
+</div>
 
 ### Game 1
 

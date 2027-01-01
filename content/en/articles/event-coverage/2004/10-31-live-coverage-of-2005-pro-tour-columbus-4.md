@@ -43,7 +43,11 @@ archive_source:
   sha256: 2a1b2f86c7f66db5b5e22405234feaf85549a7abe4f279c03ce778aec88936b5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Geoffrey Siron and his Blue-green Madness deck had won this matchup earlier in the tournament. In round 15 he defeated Pierre Canali's Affinity in Game 3 by top-decking a [Wonder](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder) and an [Oxidize](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oxidize) two turns in a row. The win moved Siron to 36 points, where even a last-round loss to Ryuichi Arita didn't remove him from the Top 8. ![](https://i.ormos.uk/69/71/69716a51c3b55c06a142050f86cfd1425b697f66395219aca3f5f5d7e7ca9995.jpg)*Pierre Canali, left, and Geoffrey Siron*
+
+</div>
 
 Pierre Canali was the only undefeated player at the end of Day 1. Gadiel Szleifer ended the Frenchman's streak when he reanimated a turn-one [Rorix Bladewing](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rorix+Bladewing) to defeat Canali in round 9. That loss was one of three Canali had the entire weekend. His 13-3 record left him in first place after the Swiss rounds were complete.
 

@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 11
 ---
+<div class="drop-cap">
+
 This week hundreds of players are preparing for the 2006 United States National Championship, and thousands more are awaiting the results. U.S. Nationals is a storied tournament whose past champions have included some of the biggest names in **Magic**, from technical masters like Eugene “Eugenius” Harvey, Pro Tour *Champions* like Justin Gary, and the **Magic** Hall of Fame's shining star Jon Finkel. Those who have been approaching at least the Constructed portion of U.S. Nationals have quite a firmly established metagame to work with. This format is essentially the same format as the Regional Championships (pre-*Coldsnap* Standard with the Core Set and full *Kamigawa* and full *Ravnica* Blocks), which varied little from the decks coming out of Pro Tour--Honolulu, but for minor injections from the Azorius and Simic.
+
+</div>
 
 Even when formats seem to hold constant over extended periods of time, the introduction of sets – specifically *Dissension*, which has to this point had less direct impact in Standard but for the admittedly relevant [Simic Sky Swallower](https://web.archive.org/web/20060727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Sky+Swallower) – leaves room for innovation, given sufficient time. As such, and as with last year, those hundreds of American players preparing for their National Championship look to predecessor *French* Nationals for their cue, and to listen at the door to learn if there will be any drastic changes in the Standard metagame. This year, as with last year, the French forerunners stand to leave a mark on a pre-*Coldsnap* Standard not long for the tournament set.
 

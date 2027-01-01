@@ -84,7 +84,11 @@ render_recovery: []
 
 ![](https://i.ormos.uk/d5/44/d5448474795ae863565288183a480c3a2b7b24cfc33ae7213244adbac58fa474.jpg)
 
+<div class="drop-cap">
+
 As we set out to create the forthcoming ***Magic** 2010* core set—which is a completely new approach to the core set ideal, as [announced](/en/articles/feature/2009/02-23-recapturing-the-magic-with-magic-2010) earlier this year—we opened up everything about how we make **Magic** cards to scrutiny in an attempt to make that set, and the game as a whole, more accessible.
+
+</div>
 
 Every **Magic** set we release—perhaps each individual card—adds complexity to the game. New terms are introduced, new bits of lingo, new names to memorize, new potential gameplay scenarios that hadn't existed before. This "complexity creep" is all but impossible to stop; it is the nature of a game with ever-expanding content. Just because we can't stop the constant addition, however, doesn't mean that we shouldn't take occasional long hard looks at everything and try to find ways to strip complexity out of the system. As we can't "unprint" cards, the best way to accomplish that goal is through updating the rules—clearing out and cleaning up overly confusing bits.
 

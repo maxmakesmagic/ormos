@@ -80,7 +80,13 @@ render_recovery:
   - Crystal Shard
   occurrences: 34
 ---
-![](https://i.ormos.uk/d2/c3/d2c3355ea1da01d2cedd25eabd372d2aa709562b8b00e4e59285746ed89b6a6d.jpg) This is it. One more match for all the marbles. Kraft is currently 16-0 and on a seemingly unstoppable rampage. Standing in his way is the young Austrian Stefan Jedlicka. Jedlicka isn't inexperienced though, he's already got a GP title under his belt and knocked out Kai Budde to reach the top 8 here.
+![](https://i.ormos.uk/d2/c3/d2c3355ea1da01d2cedd25eabd372d2aa709562b8b00e4e59285746ed89b6a6d.jpg)
+
+<div class="drop-cap">
+
+This is it. One more match for all the marbles. Kraft is currently 16-0 and on a seemingly unstoppable rampage. Standing in his way is the young Austrian Stefan Jedlicka. Jedlicka isn't inexperienced though, he's already got a GP title under his belt and knocked out Kai Budde to reach the top 8 here.
+
+</div>
 
 Kraft has a solid black-red deck while Jedlicka is running a bomb-laden but slow green-blue deck.
 

@@ -283,7 +283,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research, DailyMTG's exclusive [**Magic Online**](https://web.archive.org/web/20140217125411/http://www.wizards.com/Magic/Digital/MagicOnline.aspx?x=mtg/digital/magiconline/download) column. ***Magic** 2014* hits the shelves tomorrow night. There's a lot of speculation about the Standard metagame and how it will look once ***Magic** 2014* becomes legal. Let's take a moment to discuss the implications 
+
+</div>
 
 ![](https://i.ormos.uk/80/f9/80f9e8686f863d434540c42db7a2689d42adcd62e7b04229e8ca1bcdfefaa14f.jpg)
 

@@ -92,7 +92,11 @@ archive_source:
   sha256: 5d50d8efc08e3bba3c610e5297736e7d7e7633f3c56f6b05e181230ff6e7ca2d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We've reached the final chapter in our hero's journey. Elspeth has fought her way into Nyx, and she's got deicide on her mind. The *Godsend* novel contains the whole story, from Elspeth's arrival on Theros to the culmination of her battle with the gods in Nyx. If you want to read the novel and get all the details in narrative form, that's great. Here are the links:
+
+</div>
 
 [![](https://i.ormos.uk/54/87/5487e11fb515246b6160b5115655c77d79a2c667beb2dbf9a9f2c7d2a2340810.jpg)](http://www.amazon.com/Theros-Godsend-Part-Jenna-Helland-ebook/dp/B00FUZNL7O/ref=sr_1_1?ie=UTF8&qid=1389991470&sr=8-1)
 

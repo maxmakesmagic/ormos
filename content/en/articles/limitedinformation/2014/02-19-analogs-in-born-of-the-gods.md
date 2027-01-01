@@ -76,7 +76,11 @@ archive_source:
   sha256: b4b1463089667fe87e879cca0f3509f9b623c9781463011e1a4656b1b8c87c85
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Now that we have *Born of the Gods* fully released, the real fun begins. For us Limited specialists, it means drafting. And more drafting. Just keep me drafting, and I'll be happy. The first order of business when a new set comes out is to figure out how the new set affects the existing environment.
+
+</div>
 
 Sometimes, we get a brand-new block or standalone set, in which case we are starting from scratch. Other times—*Born of the Gods* included—we get a set that is simply being injected into an already-existing block. The changes are often subtle. In fact, it often takes a scientific eye to come to the scientific conclusion that things haven't changed much.
 

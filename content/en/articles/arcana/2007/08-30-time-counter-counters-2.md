@@ -52,7 +52,11 @@ archive_source:
   sha256: 255050a4f0e18e020926d614599e999fdaacc7a6096366b937a67ab7d1acf7c0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Cards like [Clockspinning](https://web.archive.org/web/20070830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clockspinning), [Paradox Haze](https://web.archive.org/web/20070830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paradox+Haze), [Dust of Moments](https://web.archive.org/web/20070830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dust+of+Moments), and [Rift Elemental](https://web.archive.org/web/20070830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Elemental) are great cards in the *Time Spiral* Block for manipulating time counters. And there are plenty of ways to abuse them: speed up your [Greater Gargadon](https://web.archive.org/web/20070830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Greater%2BGargadon), slow down the vanishing of [Waning Wurm](https://web.archive.org/web/20070830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Waning%2BWurm) or [Reality Acid](https://web.archive.org/web/20070830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Reality%2BAcid), keep bad things [Delay](https://web.archive.org/web/20070830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Delay) or hasten [Jhoira of the Ghitu](https://web.archive.org/web/20070830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jhoira%2Bof%2Bthe%2BGhitu).
+
+</div>
 
  
 

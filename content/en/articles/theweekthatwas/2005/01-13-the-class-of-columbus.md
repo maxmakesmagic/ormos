@@ -282,7 +282,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This past week saw the last major event before the bulk of the **Magic** community begins to turn its attention to 60-card decks for two months. Grand Prix–Osaka all but closes the books on the Team Limited season, with just one more weekend of PTQs to go. The week after that is the always exciting Prerelease weekend, but a scant seven days later the Extended PTQ season will kick off while the pros are busy drafting in Japan. 
+
+</div>
 
 <table><tbody><tr><td><b>Extended PTQ season</b><br> If you're looking to flex your Extended muscles, there are plenty of opportunities over the next few months. In addition to the <a href="/en/events/2005/philadelphia05/pro-tour-tm-philadelphia-05-qualifiers">PTQ season starting Jan. 29</a> that feeds Pro Tour–Philadelphia, <a href="https://web.archive.org/web/20080501143401/http://www.wizards.com/default.asp?x=grandprix/schedule">Grand Prix</a> in Boston, Eindhoven, Seattle, and Singapore offer the format. </td>&#10;</tr>&#10;</tbody></table>
 

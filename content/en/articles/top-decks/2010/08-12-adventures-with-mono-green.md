@@ -212,7 +212,11 @@ render_recovery:
   - Leyline of Sanctity
   occurrences: 388
 ---
+<div class="drop-cap">
+
 I have been practicing ***Magic** 2011* Standard like crazy on **Magic Online**.
+
+</div>
 
   
 

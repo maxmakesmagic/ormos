@@ -87,7 +87,11 @@ render_recovery: []
 ---
 ![magicthegathering.combos](https://i.ormos.uk/c2/ea/c2ea6d646657dda212cf881ad4bc801e0e3e6a3ce6f9dd3ce0b178d6ed44364a.jpg)
 
+<div class="drop-cap">
+
 *Dr. Wombat is the only licensed adviceologist who illustrates each piece of advice with a **Magic** combo, just to drive home the point. Dr. Wombat is the only licensed adviceologist who was licensed by himself, that's how smart he is. Dr. Wombat is not a real doctor. Dr. Wombat's advice is for entertainment purposes only and should not actually be followed. Dr. Wombat is an alias. Dr. Wombat is a wanted fugitive in seventeen states and the FBI urgently requests you to call their Dr. Wombat Hotline if you've seen him.* 
+
+</div>
 
 *Special thanks to Ken Nagle for suggesting some of the combos below.*
 

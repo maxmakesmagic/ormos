@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab. This week it's officially Commander Week, although it's kind of been like that for a fortnight at least. This week I'll examine some actual commanders, instead of tinkering around with [Martyr's Bond](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyr%27s+Bond), [Crescendo of War](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crescendo+of+War), [Chaos Warp](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chaos+Warp) (which I'm very aware doesn't combo with [Psychic Surgery](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Surgery). I thought "What likes it when my opponent's library is shuffled?"), and [Stranglehold](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stranglehold).
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/ftl/ftl148_mentalNote.jpg)  
 

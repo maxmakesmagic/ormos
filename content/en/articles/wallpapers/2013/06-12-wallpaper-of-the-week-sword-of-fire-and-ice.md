@@ -63,7 +63,11 @@ archive_source:
   sha256: 3dc47cb2527463e0f761987769b26c55b9b76213048fc9020b7dee847b32b080
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Chris Rahn's [Sword of Fire and Ice](https://web.archive.org/web/20130612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Fire+and+Ice) from *Modern Masters*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><a href="https://i.ormos.uk/ab/e1/abe126c8fb682c2d7199971f1155a03fcf5d5847318fa3180fb97b5f7d90ac1d.jpg"><img alt="Sword of Fire and Ice" src="https://i.ormos.uk/ff/f7/fff714ecf36bbcd11fa8b5353291202a665a457f1581da3fe8499b0df73d7f89.jpg"></a></td>&#10;			<td> </td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

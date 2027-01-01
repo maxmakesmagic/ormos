@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/f8/f6/f8f660853f7c02b6a546f2ac8493389d1054b24fd90ec058766e0d200fe13743.jpg)*A seat on the U.S. National team stood in the balance between Patnik, left, and De Rosa.*
 
+<div class="drop-cap">
+
 The winner of this match advances to the finals and the right to face Neil Reeves for the title of U.S. National Champion 2005. The matchup is one of the most important in the evolving metagame: Blue UrzaTron, unquestionably the breakout archetype of the tournament, put *three* players in the Top 8… but if this juggernaut has a kryptonite, a silver bullet, a garlic-encrusted wooden stake, it may be White Weenie.
+
+</div>
 
 Antonino De Rosa has acquired a stack of Grand Prix Top 8s over the course of his career, and the title of U.S. National Champion would be a fine feather to add to his already nicely decorated cap. He is confident in his deck, tuned by Gerard Fabiano and the rest of their team to hammer a metagame previously defined by [Tooth and Nail](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail).
 

@@ -70,7 +70,11 @@ archive_source:
   sha256: b3e8a600aedc032b871771ca9ad95b9351be784a0f44606954ea3c2591c14a79
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Michael Komarck's [Rise of the Dark Realms](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise+of+the+Dark+Realms). Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="Rise of the Dark Realms" src="https://i.ormos.uk/cd/53/cd53ba6df82a21330b66e40e9d2a09850604e74ace83748e57267071cf7a2503.jpg"></td>&#10;			<td> </td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

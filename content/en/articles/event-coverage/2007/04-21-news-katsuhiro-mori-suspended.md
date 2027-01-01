@@ -43,7 +43,11 @@ archive_source:
   sha256: b9acb803f3963d8551016381e0c0708ff347275d7e7f3acc6a0d37502544b358
 render_recovery: []
 ---
+<div class="drop-cap">
+
 At the end of Day Two at Pro Tour–Yokohama, Japan's Katsuhiro Mori was informed that he would be suspended from sanctioned **Magic** play for the next six months (effective immediately) for accumulated penalties. This came as a result of Mori receiving another game play error warning on the second day here and also after considerable deliberation on the part of Head Judge Sheldon Menery and DCI Judge Manager Andy Heckt. 
+
+</div>
 
 Late last year, the DCI became aware that Mori was accumulating warnings for game play errors at a rate inconsistent with what they would expect from a player of Mori's stature. Then at Pro Tour–Geneva, Katsuhiro got another three warnings for unrelated errors and received an official warning from Heckt in person, informing him that further sloppy play on his part could have long-term repercussions. He then received a warning the very next day, but that was attributed to possible nerves from his discussion with Mr. Heckt. Unfortunately, Mori received yet another game play warning here in Yokohama, forcing the DCI's hand. Mori was deemed not to have heeded the previous official warning to play more carefully, and a suspension was handed down.
 

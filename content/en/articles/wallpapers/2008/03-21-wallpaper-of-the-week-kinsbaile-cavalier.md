@@ -59,7 +59,11 @@ archive_source:
   sha256: e9be6f46489ee34645de37056a98dbec87f1d7d2ef96426eeb82d44b630b3853
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Wayne Reynolds's **[Kinsbaile Cavalier](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kinsbaile+Cavalier)** from the *Morningtide* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/5b/1a/5b1a62cb3b62e67cefa45fcac9f46c0e4244f5a49eaa9a92335adf3db07e0816.jpg)
 

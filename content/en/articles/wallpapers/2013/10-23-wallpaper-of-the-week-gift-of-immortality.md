@@ -63,7 +63,11 @@ archive_source:
   sha256: bef30ae7952d44ccbe54af55deb10bf4532efff2ad85285b801fe87ff59dd5b8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Matt Stewart's [Gift of Immortality](https://web.archive.org/web/20131023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gift+of+Immortality) from *Theros*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="Gift of Immortality" src="https://i.ormos.uk/26/07/26072d36500928d45fe6212ab0bb056e365a3711cc3c5b23f0ea51d748130c05.jpg"></td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Gift of Immortality" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Gift+of+Immortality"></div>&#10;			</div>&#10;			</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

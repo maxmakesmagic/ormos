@@ -43,7 +43,11 @@ archive_source:
   sha256: a69ca5ebe16ffd6d8ab18340bd272cc609fd06343140f89b2d79bac644938c84
 render_recovery: []
 ---
+<div class="drop-cap">
+
 One Spin have come a long way since their Top 4 at Grand Prix-Osaka in January. This team of close friends seems to love to game together, and they had an awesome instructor for this tournament in Japanese Team Rochester master Itaru Ishida. ![](https://i.ormos.uk/e5/ad/e5ad7d0531d5987a3a4522f27c4e8ea3dbfe8cc75aed95b15746fe9eaa8459db.jpg)*Tomoharu Saito had a tough matchup against Nassif.*
+
+</div>
 
 However, coming out of the draft, they found themselves in a very difficult position. Gabriel Nassif's green-red deck looked to be a near lock for victory over Tomoharu Saito and his underpowered black-green deck, and David Rood's blue-red double-[Glacial Ray](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Ray) deck looked to have a large advantage over Kenji Tsumura's blue-white deck. The only place where they managed to put Nova into a tough spot was giving [Kumano, Master Yamabushi](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kumano%2C+Master+Yamabushi) to Tomohiro Kaji against Gab Tsang and his black-white deck that had precisely zero answers to a resolved red Masticore.
 

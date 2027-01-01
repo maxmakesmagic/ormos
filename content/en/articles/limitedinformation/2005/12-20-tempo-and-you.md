@@ -78,7 +78,11 @@ render_recovery: []
 ---
 One of the most misunderstood concepts in **Magic** is that of tempo. This article is a nice introduction to one of Limited **Magic's** more advanced concepts. Although a lot of its concepts are explained using cards from the last block, I think that will actually be useful when reading the article again. It makes a good exercise for you, the readers, to see how the examples in this article can be transposed to cards from *Ravnica*.
 
+<div class="drop-cap">
+
 Many times over the last few months you will no doubt have read various writers, including myself, talking about the *Kamigawa* limited format as one which is very tempo oriented. For some **Magic** players that phrase is an obvious one, and one which they feel they understand well. I have had a few e-mails recently asking for a more in depth explanation of what tempo is, and how it can be used, gained and lost. That will be the topic of today's article.
+
+</div>
 
 ### What is tempo?
 

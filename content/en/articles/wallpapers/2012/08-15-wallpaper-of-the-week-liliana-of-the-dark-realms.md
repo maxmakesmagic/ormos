@@ -70,7 +70,11 @@ archive_source:
   sha256: 830d0f67d38bceaa0eb9c90308e63a8ed06f09e0b75292c8713b6d4e21c96970
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features D. Alexander Gregory's [Liliana of the Dark Realms](https://web.archive.org/web/20120815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Dark+Realms) from the [***Magic** 2013*](https://web.archive.org/web/20120815000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2013) set. Enjoy.
+
+</div>
 
 [![Liliana of the Dark Realms](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/activity/da1038_thumb.jpg)](https://i.ormos.uk/24/65/24659bb45ad71166727183be3dabb0523a38845531bf3fab876151ff0976dab0.jpg)
 

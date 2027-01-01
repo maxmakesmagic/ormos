@@ -846,7 +846,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Happy Thanksgiving, everyone! In the spirit of the holiday, I thought I'd…
+
+</div>
 
 Huh?
 

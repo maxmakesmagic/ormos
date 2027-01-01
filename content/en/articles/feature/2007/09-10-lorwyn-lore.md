@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## A new story, a new plane, a new atmosphere.
 
+<div class="drop-cap">
+
 From darkness to sunshine, from destruction to idyll... The contrast in setting between the new block, *Lorwyn*, and the previous block, *Time Spiral*, couldn't be bigger. You'll be introduced to a world that is sun drenched and idyllic, but that hardly means it's peaceful. **Magic** creative set out to show that it was possible to have an interesting setting and cards without giant armies or impending cataclysms casting a shadow over everything, and they've succeeded with *Lorwyn*. If you think a world without a Yawgmoth or a Karona must be boring, this block will shatter your preconceptions.
+
+</div>
 
 ![](https://i.ormos.uk/c5/ad/c5ad8a8f52dcd389ac58dd87f70440288f05b6881d0eee683fb1018ff713b03e.jpg)
 

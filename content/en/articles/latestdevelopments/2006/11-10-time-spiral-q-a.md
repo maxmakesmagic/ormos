@@ -548,7 +548,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This article - a series of Q&A on *Time Spiral* design/development - was meant to use emails from a variety of readers. I began answering questions sent in by Matthew Lubich, and by the time I was done answering what he asked, I had enough material for an entire column!
+
+</div>
 
 If anyone else has question about this set, drop me a line using the email link at the end of the article. I'll hope to answer them - along with any from the first batch that I didn't get to - in a subsequent column.
 

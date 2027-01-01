@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I've heard some rumblings of Mono-Green Aggro decks with the potential to compete against the big boys of Standard, but I was skeptical. After all, there are problematic cards like [Supreme Verdict](https://web.archive.org/web/20140414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) around, but they don't always have it. Even if they do, you can kill them on turn three with a great draw. Barring that, you have Gods, [Boon Satyr](https://web.archive.org/web/20140414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+Satyr), and [Experiment One](https://web.archive.org/web/20140414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Experiment+One) to give you some resiliency.
+
+</div>
 
 ![Aspect of Hydra](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Aspect%20of%20Hydra&options=)The one question you are probably asking yourself (since I asked myself the same thing) is "Where are the [Reverent Hunter](https://web.archive.org/web/20140414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reverent+Hunter)s?" First of all, three mana is a lot to ask, even for a creature as large as [Reverent Hunter](https://web.archive.org/web/20140414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reverent+Hunter). Instead, the deck plays [Witchstalker](https://web.archive.org/web/20140414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Witchstalker) as a great target for [Ghor-Clan Rampager](https://web.archive.org/web/20140414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghor-Clan+Rampager) and [Aspect of Hydra](https://web.archive.org/web/20140414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aspect+of+Hydra). In a format where nearly every deck has a way to stop you when you're trying to Aspect it out, having access to [Witchstalker](https://web.archive.org/web/20140414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Witchstalker) can be a godsend.
 

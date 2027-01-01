@@ -94,7 +94,11 @@ render_recovery:
   - Lhurgoyf
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The innocent-looking Tarmogoyf has been chewing enormous, ragged holes in tournament formats from [Block](/en/events/2007/valencia07ptq/pro-tourvalencia-qualifying-season-top-8-decklists-28), to [Standard](/en/events/2007/usnat07/feature-sights-of-round-one), [Extended](/en/articles/onlinetech/2007/08-29-extended-education), and even [Legacy](/en/articles/theweekthatwas/2007/08-31-gen-con-2007-legacy-championships-top-32). (It's even found sideboard and maindeck space in Vintage Flash and Gro-A-Tog decks.)
+
+</div>
 
 So what *is* a tarmogoyf, anyway?
 

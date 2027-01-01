@@ -52,7 +52,11 @@ archive_source:
   sha256: 98058f187d7a47ae389d0b14afff59c51218d579263764227b412b44e9b7d99e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Scott M. Fischer illustrated a cycle of cycling cards (that's right, a group of related cards, each of which bears the cycling ability) that all featured a similar woman in the art.
+
+</div>
 
 Do you know on what cards this art appears? *(Give up? Scroll down to see the answer.)*
 

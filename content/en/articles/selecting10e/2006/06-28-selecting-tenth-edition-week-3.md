@@ -68,7 +68,11 @@ archive_source:
   sha256: d364f8b77074063234d6f248d797569319d54580b6a75ac735c0e7fd0fb2fa37
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last week's card vs. card was hotly debated on the message boards, and a vote that some thought would (or should) be a blowout came in even closer than [Hurricane](https://web.archive.org/web/20060628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hurricane) vs. [Earthquake](https://web.archive.org/web/20060628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthquake), showing once again that just because a card doesn't work for some players doesn't mean there aren't others that love it.
+
+</div>
 
 ![](https://i.ormos.uk/4b/22/4b2203b938ab7f5b1506be8b71ee4f68f7e1c2bc9c5cfaa7fd11f6be4d761769.jpg)  
 **Paladin *en*-Vec wins against Auriok Champion!**

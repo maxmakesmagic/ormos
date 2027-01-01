@@ -76,7 +76,11 @@ archive_source:
   sha256: c4f3e07eb88be4e8cced5f05020cbe25272221ece07e4c8d5010633ca0b27536
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let us confirm your suspicions: R&D is very fond of liches.
+
+</div>
 
 The word "lich" (pronounced "litch") literally means "corpse," but in the fantasy genre it means more than that: a lich a corpse that, through powerful magic, has risen from the dead to carry out foul deeds.
 

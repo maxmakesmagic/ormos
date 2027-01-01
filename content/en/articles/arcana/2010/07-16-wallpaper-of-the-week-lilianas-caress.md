@@ -67,7 +67,11 @@ render_recovery:
   - Liliana's Caress
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Steve Argyle's Liliana's Caress artwork from *[**Magic** 2011](https://web.archive.org/web/20130809020713/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/magic2011)*. Enjoy.
+
+</div>
 
   
 

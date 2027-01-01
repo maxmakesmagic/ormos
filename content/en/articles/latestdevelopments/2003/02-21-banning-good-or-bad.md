@@ -95,7 +95,11 @@ render_recovery:
   - latestdevelopments@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 There has been an argument running around R&D for years that it’s actually a *good* thing that we have to occasionally ban cards in Standard and Block play.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img alt="Mind Over Matter" src="https://i.ormos.uk/57/fd/57fd67f132e8fb1385b9239ef3ea90015217ab5e208088d890f6281bc0acf052.jpg">&#10;      <br>Exodus' <i>Mind Over Matter, the last card banned in Standard, was put on the list in July 1999.</i></td>&#10;  </tr>&#10;</tbody></table>
 

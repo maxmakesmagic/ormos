@@ -102,7 +102,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/83/89/838910b50e81b0b487ad3a31bc58d33eaf76d0569ead5a94a7c82e30f5c5a628.jpg)  
 
+<div class="drop-cap">
+
 The home was more ornate than it needed to be. Marchesa's mansion towered over the palatial homes of her neighbors, each extra story a mark of her success. While the rich afforded three to four stories on their homes, Marchesa had nine, seven of which were mostly unused, although they served their purposes.
+
+</div>
 
 Situated among the elite of Paliano, the High City, Marchesa was entertaining a guest and business partner from the lowlands, Ervos Trax.
 

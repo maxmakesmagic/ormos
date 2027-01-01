@@ -65,7 +65,11 @@ render_recovery:
   - Naturalize
   occurrences: 12
 ---
+<div class="drop-cap">
+
 Jelger Wiegersma and Jeroen Remie are two of the Netherlands' most accomplished players. They test together, they won a team Pro Tour together, they've lived in a beach house on the North Shore of Oahu for the last month together preparing for this event. And now they have to face off in Round One wielding decks that are identical save three cards.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/dd/d2/ddd2ed1c56e4b9192283201465aef5e62281765e730b27f74ba80ddca7a5b22c.jpg"></div><div><i>Wiegersma ran with a black/white control deck</i></div></td></tr></tbody></table>
 

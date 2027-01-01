@@ -100,7 +100,11 @@ render_recovery:
   - Rapid Hybridization
   occurrences: 39
 ---
+<div class="drop-cap">
+
 I think it's safe to say that Sphinx's Revelation is still the defining card of *Return to Ravnica* Block Constructed. At a glance, it looked to me like straight white-blue was the most popular Sphinx's Revelation deck, but it's not hard to find someone playing white, blue, and any third color. 
+
+</div>
 
  ![Gyre Sage](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Gyre%20Sage&options=) 
 

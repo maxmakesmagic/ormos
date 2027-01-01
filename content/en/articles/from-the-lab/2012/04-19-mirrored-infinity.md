@@ -81,7 +81,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome back to the Lab. The second week of *Avacyn Restored* previews are officially upon us, and the themes and mechanics of the new set have been truly unleashed on the public. To be fair, I've only seen a mere glimmer of the set thus far, but I can already tell this set is going to make waves, in both tournament play and real play (er... casual play). Every time I've loaded up the [Card Image Gallery](https://web.archive.org/web/20120419000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/avacynrestored/cig) (on a daily basis these days) I've had to take some deep breaths to prevent an overexcited and slightly psychotic fit. (Griselbrand sent me over the top, though. Sorry about the yelling, nearby residents.)
+
+</div>
 
 ![](https://i.ormos.uk/ea/f7/eaf7a44a4c3993937f037b3dfa226df73a61d2f0a8fdfb2ee4e0a410a77b5e28.jpg)
 

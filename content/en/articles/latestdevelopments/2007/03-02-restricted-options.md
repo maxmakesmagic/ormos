@@ -93,7 +93,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 March 1st, here we go again. This time, the set on the Restricted List chopping block is *Betrayers of Kamigawa*. As usual, I'll present the Restricted List changes in five segments: cards to be restricted from the most recent set that has aged past the two-year mark, cards from that set that were considered for restriction but are now on the official "Watch List," cards to be restricted from the set previous that we had overlooked or were on the Watch List, cards from older sets that require "sudden restriction" due to recent increases in popularity, and finally a few cards that are being taken off the list.
+
+</div>
 
 ### Restricted *Betrayers of Kamigawa* Cards
 

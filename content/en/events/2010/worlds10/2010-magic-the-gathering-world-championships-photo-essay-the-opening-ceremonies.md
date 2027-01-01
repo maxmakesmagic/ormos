@@ -51,7 +51,11 @@ archive_source:
   sha256: 657f080477c973904d3540a6b41c1ce1872aeedc9f463198b3aae2f567944cf9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The 2010 **Magic: The Gathering** World Championships kicked off in traditional fashion with the opening ceremonies, which were emceed by Rich Hagon in English and Koichiro Maki in Japanese.
+
+</div>
 
 ![](https://i.ormos.uk/f9/97/f9972caec39c07c4261f446e8ccc9084a6526d9bb27f0dc132b00b4a80b23ba0.jpg) 
 

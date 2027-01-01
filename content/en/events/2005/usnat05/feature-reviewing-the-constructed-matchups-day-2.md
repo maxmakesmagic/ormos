@@ -124,7 +124,11 @@ render_recovery:
   - Eternal Witness
   occurrences: 150
 ---
+<div class="drop-cap">
+
 Just like Friday, we are doing top-level recaps of all the day's constructed feature matches. Once again a huge diversity of decks showed up in the feature match section, and once again… Tooth and Nail was nowhere near the winning sides.
+
+</div>
 
 ### Round 11
 

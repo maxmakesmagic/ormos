@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Would you open [Pandora's Box](http://en.wikipedia.org/wiki/Pandora%27s_box)? You know you're not supposed to, but who knows what could be in there!? Admittedly, in hindsight, things didn't really work out for Pandora, but the allure of the unknown is strong, and resisting isn't easy. 
+
+</div>
 
 Oh, so you think Pandora just lacked willpower? If it had been you, the world would not be inflicted with all the ills that were released when she opened the box, huh? Well, I bet that many of you only clicked on this article to see the preview card, so in a way, you already opened the box. So much for all that willpower!
 

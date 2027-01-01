@@ -65,7 +65,13 @@ render_recovery:
   - Electrostatic Bolt
   occurrences: 15
 ---
-![](https://i.ormos.uk/07/2a/072a1ebfac4c784a9858b7fcf0038b9ee894938bb6b586366363bd9b5d72af88.jpg) Welcome back to GP Goblins! Even though only four of the top eight players are running the little green men here in Brussels, this quarterfinal sure is full of them. Stefano and his boys have had a great weekend so far, losing only once in the swiss. You might know him from his two GP top 8s in Lisbon and Genoa. Stefano's philosophy seems to lie in all in his deck names, as he top 8ed Genoa with virtually the same deck which he named 'Goblins go to New Orleans'. This weekend he named his deck 'Goblins go to Columbus'. Might be an interesting anecdote for all those aspiring PTQ players out there…
+![](https://i.ormos.uk/07/2a/072a1ebfac4c784a9858b7fcf0038b9ee894938bb6b586366363bd9b5d72af88.jpg)
+
+<div class="drop-cap">
+
+Welcome back to GP Goblins! Even though only four of the top eight players are running the little green men here in Brussels, this quarterfinal sure is full of them. Stefano and his boys have had a great weekend so far, losing only once in the swiss. You might know him from his two GP top 8s in Lisbon and Genoa. Stefano's philosophy seems to lie in all in his deck names, as he top 8ed Genoa with virtually the same deck which he named 'Goblins go to New Orleans'. This weekend he named his deck 'Goblins go to Columbus'. Might be an interesting anecdote for all those aspiring PTQ players out there…
+
+</div>
 
 Julien is the youngest rising star in The Netherlands and seems to be on fire lately, winning nearly every tournament he plays in. After winning a trial and making money with his team at GP Bochum this is his individual break out performance. His Goblin friends have done him well this weekend with a little help of his sideboarded Furnace Dragons.
 

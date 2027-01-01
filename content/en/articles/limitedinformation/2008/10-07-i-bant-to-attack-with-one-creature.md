@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When I was at the Prerelease, I was fortunate enough to get to play with the new "[Exalted Angel](https://web.archive.org/web/20081007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel)," [Battlegrace Angel](https://web.archive.org/web/20081007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlegrace+Angel). I had been keeping up with the cards that were being spoiled on **magicthegathering.com**, so I was already familiar with the 4/4 and I knew that it would be awesome. What I hadn't done was give much thought to the exalted mechanic. At least not yet.
+
+</div>
 
 ![Battlegrace Angel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlegrace+Angel)
 

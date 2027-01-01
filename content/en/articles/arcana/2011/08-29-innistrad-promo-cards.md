@@ -88,7 +88,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hey you! Yes, *you*! You look like someone who'd be interested in seeing what various *Innistrad* promo cards are going to look like! But first, you probably want to look at [our coverage of **Magic** stuff at PAX](/en/articles/feature/2011/08-29-innistrad-at-pax), because it's full of *Innistrad* news, and will also explain some of the things you're about to see.
+
+</div>
 
 Done? Good. *Now* let's look at promo cards!
 

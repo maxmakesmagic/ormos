@@ -105,7 +105,11 @@ render_recovery:
   - Valakut, the Molten Pinnacle
   occurrences: 36
 ---
+<div class="drop-cap">
+
 This weekend, [Grand Prix Las Vegas](/en/events/2013/lasvegas13/grand-prix-las-vegas-event-information) with *Modern Masters* Limited will break the record for the largest Grand Prix of all time—and that's just preregistration. It shows both how popular the Limited format is and how excited people are for the cards in *Modern Masters*. Modern is a format that we are very excited about internally, and we hope *Modern Masters* helps to provide enough of an influx of cards to open the format to more people, even as **Magic** as a whole continues to grow. From everything I've seen, it looks to be doing that job admirably. 
+
+</div>
 
 ![](https://i.ormos.uk/85/f1/85f168b254da257c00e74bd041d0470a209090159acfab1d52d533b282a70743.jpg) 
 

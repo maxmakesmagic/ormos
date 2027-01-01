@@ -76,7 +76,11 @@ archive_source:
   sha256: 48f7eb01b074e5737979ecc4a2a726ff1bc4797bfded5830efbe61786905d2c2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Mark likes to invent conversations that happened at Wizards, so here goes:
+
+</div>
 
 \*\*phone rings\*\*
 

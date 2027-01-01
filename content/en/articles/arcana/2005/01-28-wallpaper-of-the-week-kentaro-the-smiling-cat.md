@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Donato Giancola's **Kentaro, the Smiling Cat** from *Betrayers of Kamigawa*. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

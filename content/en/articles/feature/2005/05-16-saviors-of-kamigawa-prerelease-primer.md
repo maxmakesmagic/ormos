@@ -90,7 +90,11 @@ archive_source:
   sha256: 9a94c9d223a405227373c46fa7e0dc121b84de3b6049e4c3e6aa8d8154116d04
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It is ![Saviors of Kamigawa](https://i.ormos.uk/78/b8/78b8ee7dd282cd02d726196a2f668e84a10b300e1b12b256ba1449646867baab.jpg)that time of year again. *Saviors of Kamigawa* is looming on the horizon to change whatever we learned about Block Constructed this past weekend, further shuffle the Standard decks for Regionals, and close the books on the Kamigawa storyline. This weekend there will be worldwide Prerelease tournaments that will allow players to try the new cards out for the first time in a Limited format.
+
+</div>
 
 Mainly I am here to give you a basic run through if you are attending your first Prerelease tournament – the first type of tournament many players ever attend. Now for all you tournament veterans I'll also be showing a preview card, but aside from that this article is mostly intended for players who do not normally attend tournaments and are interested in potentially coming out for the prerelease events (and may not have already read other primers I have done).
 

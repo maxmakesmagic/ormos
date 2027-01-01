@@ -384,7 +384,11 @@ render_recovery:
 ---
 ### Two combat-ready cards you may be overlooking
 
+<div class="drop-cap">
+
 In this week of “overlooked cards”, a casual column has a pretty hard time – but not impossible. While the readership of this column is incredibly diverse and willing to explore most nooks and crannies of a given set, there are still always a few cards that generate less buzz than the others. I've picked a couple today that seem to have slipped off of the radar screen.
+
+</div>
 
 Before zinging me with emails telling me how you always knew these cards were great, let me give you my response now: “I'm proud of you for seeing what others didn't. Congratulations.”
 

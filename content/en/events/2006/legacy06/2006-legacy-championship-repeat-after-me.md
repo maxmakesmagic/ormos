@@ -1885,7 +1885,11 @@ render_recovery:
   - Wild Mongrel
   occurrences: 1
 ---
+<div class="drop-cap">
+
 On Friday, August 11 one man stepped to the forefront to claim the title of best “Eternal” player in the world. Who was this masked man and how did he become the first person ever to hold the titles of Vintage and Legacy World Champion at the same time? Read on, my friends, read on. 
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <h3>LEGACY FORMAT</h3>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td> More than 8,000 thousand cards are legal in Legacy tournaments, dating all the way back to the creation of <b>Magic</b>. For a recap of the 63 banned cards for Legacy format, click <a href="https://web.archive.org/web/20101106222653/http://www.wizards.com/Magic/Magazine/Article.aspx?x=judge/resources/sfrlegacy">here</a>.</td>&#10;  </tr>&#10;</tbody></table>
 

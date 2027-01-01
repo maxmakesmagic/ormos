@@ -73,7 +73,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 W**orld of Innistrad**
+
+</div>
 
 Innistrad is a dangerous plane filled with powerful magic. If you can overcome—or overpower—the evil here, you'll reap the rewards, unleashing those horrors on any who stand before you. How will your decks embrace this chilling new world? 
 

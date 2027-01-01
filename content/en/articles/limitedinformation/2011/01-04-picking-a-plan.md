@@ -591,7 +591,11 @@ render_recovery:
   - before
   occurrences: 1
 ---
+<div class="drop-cap">
+
 During my first few weeks drafting *Scars of Mirrodin,* Chrome Steed was one of my favorite cards in the set. I never had any trouble getting a ton of good artifacts to fill out my metalcraft decks. I would take cards like Chrome Steed, Auriok Sunchaser, and even Carapace Forger quite early because I felt very confident that I would get the support cards I needed to make them great. 
+
+</div>
 
 Cards like the [Spellbombs](https://web.archive.org/web/20110104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&name=+[spellbomb]&set=[%22Scars+of+Mirrodin%22]) were being passed around like it was nothing. Equipment like Accorder's Shield and Sylvok Lifestaff were very easy to come by. And even cards like Wall of Tanglecord and Glint Hawk Idol had a good chance of getting passed around for quite a while.
 

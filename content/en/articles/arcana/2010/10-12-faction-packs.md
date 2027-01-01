@@ -70,7 +70,11 @@ archive_source:
   sha256: dc7efcd16fd58b7f44222e5b2c6374fd6c475b75001d839d958e0adae086fbb4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Cast your eyes forward, if you would, and contemplate the *Mirrodin Besieged* Prerelease Event. It's not happening for awhile (not until January 29-30, 2011, in fact), but there's something happening that might be of interest. Check this out!
+
+</div>
 
 ![](https://i.ormos.uk/94/e0/94e02335e35976c6e1f78e4e40737031b88095577c0ad313c46f5488b283b4ff.jpg)  
 

@@ -106,7 +106,11 @@ render_recovery:
   - Pyroclasm
   occurrences: 46
 ---
+<div class="drop-cap">
+
 There have been few things in this world as imperfect as **Magic** deck naming. If we were to make the distinction, it is certainly an art, and nowhere close to a science. Over the years, decks have been named after cereal brands, fast food chains, imaginary places, puns involving birds, and professional wrestlers. Still, other common methods exist that are more reasonable, such as naming a deck after its colors or a signature card within it. Usually in the latter case, the card plays a big role and is a four-of stand out, such as Enduring Ideal, Dragonstorm, or Splinter Twin. That is why today's deck is a little strange, because it too is named after its central card, but in this case, it's a one-of.
+
+</div>
 
  ![Ad Nauseam](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Ad%20Nauseam&options=) 
 

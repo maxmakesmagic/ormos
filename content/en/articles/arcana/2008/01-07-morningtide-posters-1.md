@@ -79,7 +79,11 @@ archive_source:
   sha256: c62455b132f398e1c142e5341c3bbe735305fb08941eab8876d9dbaa6018efd3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Morningtide, as you may have heard, is a class-based set. We don't mean that in the sense of "snooty, monocle-wearing creatures", but in the sense of "everyone's got a job".
+
+</div>
 
 Three of those jobs are Rogue, Shaman, and Warrior. Rogues look like this:
 

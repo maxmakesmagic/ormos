@@ -109,7 +109,11 @@ render_recovery:
   - Zealous Conscripts
   occurrences: 47
 ---
+<div class="drop-cap">
+
 Over the past two years, we have seen ramp decks do just about everything. First came Valakut, the Molten Pinnacle, to set the stage for us and pave the long road ahead for ramp decks. Eldrazi Green was a neat one somewhere along the way as well. With *Innistrad*, Kessig Wolf Run breathed new life into an archetype that seemed like it would die without Valakut hanging around to wreak a little more havoc.
+
+</div>
 
  ![Kessig Wolf Run](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Kessig%20Wolf%20Run&options=) 
 

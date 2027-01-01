@@ -76,7 +76,11 @@ archive_source:
   sha256: 51589fc5589554ff9e05204fb6907160039f72548ee6fb2cb23c366ae69ef05a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Pro Tour *Theros* is on the horizon and I caught up with some members of the coverage team to see which players they were expecting big things from, which cards from the new set will be shuffled to the front of the draft packs, and which cards will fill the void in Standard left by the departure of *Innistrad* and ***Magic** 2013*. Sitting down for the discussion were my Sunday boothmate Richard Hagon, newsdesk anchor Marshall Sutcliffe, Walking the Planes auteur Nathan Holt, returning video commentator Tim Willoughby, and text reporter Marc Calderaro.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw267_bdm.jpg)
 

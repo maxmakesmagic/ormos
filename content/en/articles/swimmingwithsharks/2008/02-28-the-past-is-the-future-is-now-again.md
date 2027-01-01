@@ -1345,7 +1345,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This is shaping up to be an exciting and innovative Constructed PTQ season. There are a lot of viable decks due to the "Tarmogoyf and Tier Two" nature of the format, and even this week, Domain Zoo and Dredge have continued to rack up wins, but it seems like every week new and old-new rediscovered decks crop up in the Top 8 lists, and once in a while, they even go home with the envelope.
+
+</div>
 
 Curious as to what the Top 8 universe looked like the weekend of 2/23? 
 

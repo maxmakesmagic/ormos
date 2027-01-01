@@ -54,7 +54,11 @@ render_recovery:
 
  
 
+<div class="drop-cap">
+
 The largest Canadian Grand Prix in history - 1,622 players building and battling *Born of the Gods* Limited - has reached its halfway mark. 170 players will return tomorrow for more, this time testing their mettle by drafting *Born of the Gods* - *Theros* - *Theros*.
+
+</div>
 
  
 

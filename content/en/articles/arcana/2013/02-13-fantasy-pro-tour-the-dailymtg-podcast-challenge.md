@@ -71,7 +71,11 @@ archive_source:
   sha256: 37556da4554d1982445a131731a3822a65e7810e6a9e7074fd3fef72e864e460
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Have you made your picks for [Fantasy Pro Tour *Gatecrash*](http://apps.facebook.com/magicfantasyprotour/)? Well, the cast of the DailyMTG Podcast (Trick Jarrett, Tifa Meyen, and Mike Robles) has, and they think they're better than you! You're not going to put up with that kind of smack talk, are you?
+
+</div>
 
 Here's what each of them picked.
 

@@ -303,7 +303,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 We are less than a week away from the [prerelease tournaments](https://web.archive.org/web/20050403211035/http://www.wizards.com/default.asp?x=events/magic/prereleases) for *Legions*. 
+
+</div>
 
 I can’t wait. 
 

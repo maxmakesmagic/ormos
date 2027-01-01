@@ -43,7 +43,11 @@ archive_source:
   sha256: db817572180f1c9ae71c4a5f1227d16f32ea0c820e954a97b6cdfba27f89bbc1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's certainly one of the big stories at Grand Prix Boston today: The Japanese are taking over the world! Ok, at least they decided to cross the Pacific and test their game against the Americans. Some of the biggest names in Asian Magic are here today, stringing a few English sentences together to explain to their opponents what the hell they are trying to do. ![](https://i.ormos.uk/c1/c2/c1c28c07cc737b042d53e86b855b4245e8a61497e71249e3c774d3a9c6fd63eb.jpg)*Masashi sets up his combo.*
+
+</div>
 
 Fabiano was clearly unhappy with his first hand and hardly glanced at Oiso before sending it back. Oiso's [Aluren](https://web.archive.org/web/20050205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren) deck came out with a first turn [Birds of Paradise](https://web.archive.org/web/20050205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) before losing it's name card to [Duress](https://web.archive.org/web/20050205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress). Gerard tried to destroy Masashi's hand further with [Cabal Therapy](https://web.archive.org/web/20050205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) but the Japanese had found [Brainstorm](https://web.archive.org/web/20050205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) and used it to protect his best spells.
 

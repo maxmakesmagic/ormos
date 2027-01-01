@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![You'd be smiling too if you were 10-0-1](https://i.ormos.uk/bc/5b/bc5ba17dab1d6c950e4196ac90d579fcae5471bbed29b1f50f851949a5816c33.jpg)
 
+<div class="drop-cap">
+
 Dan Cahir is a young student from the Settle area who used to tear up the JSS circuit. He was also an intern in the Renton offices at Wizards a few summers ago. While he has qualified for a fair number of Pro Tours he has only recently started attending them. When asked if he was attending PT Kobe the young Washingtonian smiled, "I sold out in the finals of a PTQ."
+
+</div>
 
 Mike Turian was homing in on yet another Top 8 appearance as his farewell tour rolled into Oakland. He was undefeated yesterday and his draw with Ben Rubin-of the unintentional variety-left only him and Rubin as the remaining undefeated players with a pair of 9-0-1 records.
 

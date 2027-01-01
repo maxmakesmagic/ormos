@@ -68,7 +68,11 @@ archive_source:
   sha256: ded939a71e3518f5f42294af04ddd15edc09e22cdf4a065597d9a284bfe807bb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As one of **Magic**'s most well known spells, [Wrath of God](https://web.archive.org/web/20140325000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) (or just "Wrath") seems like a fitting topic to discuss during God Week here on DailyMTG. Let's take a trip through history as we look at each artwork that has appeared on the card.
+
+</div>
 
 ### *Limited Edition* Alpha through *Sixth Edition*
 

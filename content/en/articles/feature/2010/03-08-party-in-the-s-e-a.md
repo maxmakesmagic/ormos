@@ -68,7 +68,11 @@ archive_source:
   sha256: 3025dc3a3f060ff9a9fc83a01281737f342b4c7d31463c5a63e878ed99c49df4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This year was the second annual voyage of the **Magic** Cruise, on the immense *Carnival Freedom*. The **Magic** Cruise departs from port and sets sail to beautiful vacation spots, loaded with gamers ready to have a good time. If you love **Magic** and you love traveling and you love having fun, then you are missing out if you aren't onboard. And I didn't want to miss out!
+
+</div>
 
 ![](https://i.ormos.uk/32/ed/32ed4f18c177ef2643fd2bb135c360c87b4333e3078069d69eb557b3ff6539fc.jpg)  
 

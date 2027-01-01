@@ -343,7 +343,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Have you got a **Magic** card handy? Doesn't matter which one.
+
+</div>
 
 Okay, flip it over and look at the back.
 

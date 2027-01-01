@@ -60,7 +60,11 @@ archive_source:
   sha256: 7a5136c359b24c8a49640e6c906f25f43dcb4cce7125689dea8dd29d3a9eee87
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to our latest look at the **Magic** Top 25 Pro Rankings. [Grand Prix Melbourne](https://web.archive.org/web/20140306000000/https://magic.wizards.com/en/events/coverage/nam-annihilates-melbourne), Australia, set a record attendance of 900. The majority of the Top 25 had stayed in Spain following [Pro Tour *Born of the Gods*](https://web.archive.org/web/20140306000000/https://magic.wizards.com/en/events/coverage/ptbngs14) and were ready to do battle in [Team Limited play](https://web.archive.org/web/20140306000000/https://magic.wizards.com/en/events/coverage/bold-band-brothers-best-barcelona). Teams of three meant that there were some true powerhouse lineups, including (3) Owen Turtenwald, (4) Reid Duke, and William Jensen representing a US tour de force; Jon Stern, (11) Alexander Hayne, and Josh McClain for a North American alliance; Raphaël Lévy, Melissa DeTora, and (1) Jérémy Dezani as a transatlantic partnership; and (18) Martin Juza, (9) Shuhei Nakamura, and Paulo Vitor Damo da Rosa encompassing the globe. 
+
+</div>
 
 Throughout the event, it was Turtenwald, Duke, and Jensen who set the agenda, dominating Day One with a perfect record and making the Top 4 despite a brief decline on Day Two. Jérémy Dezani finished 7th alongside DeTora and Lévy, and that was enough to return the French Hall of Famer Lévy to the Top 25, knocking 2006 Player of the Year Shota Yasooka from the list once more. Both Juza and Nakamura finished in the Top 16, while McClain and the Canadians couldn't force their way into Day Two. That left the US trio to do battle in the Top 4, where they were unexpectedly defeated by the three Swiss amateurs Olivier Duport, Wilson Lam, and Louis Ballivet, who would in turn fall in the final to Christian Seibold and the Gräfensteiner brothers, Tobias and Daniel. That capped a brilliant week for Seibold, who featured in Sunday action at Pro Tour *Born of the Gods* a week earlier. 
 

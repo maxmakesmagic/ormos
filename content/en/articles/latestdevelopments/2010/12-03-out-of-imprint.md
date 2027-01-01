@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 30b034eaa13fd4d35cbba83bf11599c1b78c11e7debb8bed5cc317d8d54ea30f
 ---
+<div class="drop-cap">
+
 As of *Scars of Mirrodin*, there are only eighteen imprint cards in **Magic**. That's not so many cards, but imprint cards are hard to make. I know this because I was on the development teams of two sets that included imprint—*Mirrodin Besieged* and "Action"—and we had to look hard to find designs that were fun, interesting, and balanced. You might have been able to guess that based on looking at *Scars of Mirrodin* and seeing that there are only five imprint cards in the set!
+
+</div>
 
 Why is it so hard? The first reason is text length. Each imprint card requires a line of text explaining how a card gets exiled, then a second line of text that references it in some way. That's two sentences, each of which may take two or three lines in the text box. That doesn't leave much room for the cards to do anything else. As it happens, the only two imprint cards that have any text other than those two sentences are Equipment, and the only other text is the equip ability. Because of this, imprint cards must be pretty simple in terms of their basic idea to fit inside an actual **Magic** text box.
 

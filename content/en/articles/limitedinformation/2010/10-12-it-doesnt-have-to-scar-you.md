@@ -76,7 +76,11 @@ archive_source:
   sha256: c87882383c6b54b1c365eb410be5015b3a7d5a8edb6e32f968b2d0a009ecdda6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Getting ready to dive into *Scars of Mirrodin* Limited? Well, then you've come to the right place!
+
+</div>
 
 As a Limited format develops and as we get more experience playing it we will be able to develop a very deep and intricate appreciation for the many different strategies that we can pull off.
 

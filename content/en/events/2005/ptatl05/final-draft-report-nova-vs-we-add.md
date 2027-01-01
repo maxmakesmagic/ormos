@@ -244,7 +244,11 @@ render_recovery:
   - Vine Kami
   occurrences: 273
 ---
+<div class="drop-cap">
+
 Nova and We Add are two teams with very different stories. The former boasts lots of Sunday experience in Team Limited -- Gabriel Nassif burst onto the pro **Magic** scene as a part of Les Plus Class, the PTNY 2001 finalists, and B-seater David Rood finished second at Pro Tour-Boston the next year with the Canadian team 2020 (both teams were defeated by Kai Budde's Phoenix Foundation). Nova's third, Gab Tsang, is one of the game's grizzled veterans, and was playing in Top 8's before his teammates had even thought of the Pro Tour
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/8a/22/8a2257c7f7c3b5e8ed3c553a30b570d32b06cbf607dc965d4db1a890c9051c72.jpg"></div><div><i>The six players squared off for their final draft of the weekend.</i></div></td></tr></tbody></table>
 

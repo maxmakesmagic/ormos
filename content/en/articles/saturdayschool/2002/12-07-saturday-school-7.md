@@ -636,7 +636,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The first few questions each week will now be labeled "Basic Questions," and will cover rules that most experienced players already understand. Fear not, for the tough questions follow.
+
+</div>
 
 Oh, if you're interested, Rune's favorite card is Mother of Runes, even though he says it doesn't really look like his mother.
 

@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/a6/44/a6447ddd3ce77c0c5989713a4ae06828a8b9a516b35deb79c9e78a00a2afe97d.jpg)
 
+<div class="drop-cap">
+
 Matteo Cirigliano made it to the finals in GP Zurich, piloting a then kind of original blue-green deck featuring [Crystal Shard](https://web.archive.org/web/20040911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Shard) and [Eternal Witness](https://web.archive.org/web/20040911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness). Both players are 5-2 right now meaning the loser will be out while the winner still will have to win his last round to advance to day two.
+
+</div>
 
 Delere was wondering why they had been featured as he seemed to ignore the recent accomplishment of his Italian opponent.
 

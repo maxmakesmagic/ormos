@@ -158,7 +158,11 @@ render_recovery:
   - Isleback Spawn
   occurrences: 164
 ---
+<div class="drop-cap">
+
 Welcome back to the Lab. With one theme week to go before the unveiling of *Avacyn Restored*'s previews, all the columnists have a giant shiny rock of mysteries on their minds. I of course speak of the Helvault, the touted legendary prison that plays a pivotal role in the saga of Innistrad.
+
+</div>
 
 ![](https://i.ormos.uk/8e/a3/8ea31ec2e9b5c748a3da8c158094bbb875d3e277972f6ca3ddb088dbf2c1a4e7.jpg)
 

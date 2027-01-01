@@ -70,7 +70,11 @@ archive_source:
   sha256: c462c88aa0af7dccab6727ca504f8dcfa25e67244dcac4adecdb08fd05be6271
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to another edition of Sketches! Today we look at the process behind illustrating that potentially unending source of lizards, [Predatory Advantage](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predatory+Advantage)!
+
+</div>
 
 ### Artist Background
 

@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Travis Woo is not one to shy away from crazy decks, and he would be first on my list if I had to guess who made a deck with [Worldfire](https://web.archive.org/web/20131204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldfire), [Spellweaver Helix](https://web.archive.org/web/20131204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellweaver+Helix), and [Reforge the Soul](https://web.archive.org/web/20131204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reforge+the+Soul) (much less four of all of them). 
+
+</div>
 
 ![Worldfire](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Worldfire)
 

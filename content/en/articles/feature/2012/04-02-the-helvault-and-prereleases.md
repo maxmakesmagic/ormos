@@ -68,7 +68,11 @@ archive_source:
   sha256: 6e012a4902b2f9b48229e2d392e225832fb7f224ecb71fc731dc294355bb585a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week was originally going to be Confusion Week—a nod to both the *Dark Ascension* card [Increasing Confusion](https://web.archive.org/web/20120402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Increasing+Confusion) as well as to the fact that this year, April 1 falls on a Sunday, and as such is awkward for us to get up to our normal hijinx.
+
+</div>
 
 The purpose of theme weeks are to give writers a unifying theme to draw inspiration from. A lot of the early feedback I got from the writers was that the theme of "confusion" was, well, confusing. They weren't sure where to go with it. After enough expressed this concern I began looking for a different theme. I still plan to have a Confusion Week eventually, just not right now.
 
@@ -82,7 +86,11 @@ So...
 
   
 
+<div class="drop-cap">
+
 Welcome to Helvault week. This week is all about the [Helvault](https://web.archive.org/web/20120402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helvault), but also about Prereleases as a whole. We announced last week the awesome Prerelease event where players will get the [chance to open a Helvault in their stores](https://web.archive.org/web/20120402000000/https://magic.wizards.com/en/node/662906). As you'll notice over the coming weeks, in case you haven't already, we're really excited about this event. We want to make sure you realize this is going to be a cool event, and if you're interested in participating we don't want you caught off guard. That means that if you want to play, be sure to talk with your local store to see if it offers the option to preregister for the event.
+
+</div>
 
 ![](https://i.ormos.uk/0f/f5/0ff56de4a56b1978a5ff8ef6e4dfcdf14cffaefe56f6a720040d065d72cda3a4.jpg)  
 

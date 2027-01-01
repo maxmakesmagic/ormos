@@ -68,7 +68,11 @@ archive_source:
   sha256: 3bb46ebdcecf808694833388ca8c9382860591cbaff2ae4fc48c28d46f258331
 render_recovery: []
 ---
+<div class="drop-cap">
+
 San Diego bore many fruits from our **Magic: The Gathering** panel this past weekend. One such exciting thing was to officially announce the follow-up to our 2011 release of ***Magic: The Gathering** Commander* with this year's ***Magic: The Gathering** Commander (2013 Edition)*.
+
+</div>
 
 ![](https://i.ormos.uk/fa/ad/faada90792f33466b28447dd3d8deeefbaa5b76829ef5cb18e1372f58ca6e8bf.jpg) 
 

@@ -86,7 +86,11 @@ archive_source:
   sha256: e4a3f91e631fe1e195d3b05c7428afbaccc661beb3fd150435c26b0eeb7d0dc6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A reader sent this email in: 
+
+</div>
 
 > "Ferrett, I love your articles, because big chaos multiplayer games are my favorite. However, my friends and I are slightly card-challenged, and an ordinary game will not feature more than a board sweeper or two between all the decks combined. A lot of your advice often ends with 'Of course, you need something to recover from the [Wrath of God](https://web.archive.org/web/20080212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God),' which I totally understand is critical in your play group. Would you consider having your play group, as an experiment for readers like me, institute a week-long ban or restricted list on any and all board sweepers? I'm curious what your metagame would become, and what sort of decks/play advice your column could offer if you went a few games without fearing the WOG. Thanks!"
 

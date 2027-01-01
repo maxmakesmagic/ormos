@@ -374,7 +374,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/b0/a7/b0a775132c0e336499b0b6ac6b97ca52ee53e57d11a9d22e549a3582f3f4309e.jpg)
 
+<div class="drop-cap">
+
 The 2008 World Championship qualifier on **Magic Online** is complete, and congratulations go out to Toshinori Shigehara of Japan, who (as "SGGK") fought through the top 8 like this:
+
+</div>
 
   
   

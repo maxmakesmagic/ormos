@@ -68,7 +68,11 @@ archive_source:
   sha256: 2631d0f29610fe170050621010981f7d7492d5ed811c3ec35ddc850039e8192d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The dust has settled on the Modern Pro Tour Qualifier season, sending hundreds of players to Pro Tour *Avacyn Restored* in Barcelona. But don't worry, the [new PTQ season starts this weekend](/en/articles/feature/2012/03-15-qualifiers-for-pro-tour-return-to-ravnica-in-seattle)! The format is Standard and winners will earn an invitation and airfare to Pro Tour No. 3 in Seattle. Check out the Top 8 decks from the Standard Grand Prix in Salt Lake City and **Magic Online** decks below for a look at the current metagame and get to work earning your spot on the Pro Tour! 
+
+</div>
 
 *   **Grand Prix Salt Lake City (Standard)**
 

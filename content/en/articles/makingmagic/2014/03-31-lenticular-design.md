@@ -105,7 +105,11 @@ render_recovery:
   - Urza's Contact Lenses
   occurrences: 36
 ---
+<div class="drop-cap">
+
 Over the last few years, I've used a term called "lenticular design." Each time I've used it, I promised that one day I would write an article all about it, explaining what exactly it is and how design uses it to make **Magic** a better game. Well, today is that day. If you like articles that dig deep into the nitty-gritty of design, you're in luck, because today I'm going to illuminate a very interesting but somewhat complex concept. Enjoy! 
+
+</div>
 
 ### It Depends on How You Look at It
 

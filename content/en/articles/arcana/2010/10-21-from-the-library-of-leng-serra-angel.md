@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's time for another installment of **From the Library of Leng**! This was a series of articles in *Duelist* Magazine which explored **Magic** cards from three perspectives at once: flavor, play, and art. The twist was that each perspective was written by a different person, and the art was described by the artist who drew the piece. Remember, this was all written in 1996, so details of the **Magic** storyline may have changed. And deckbuilding standards definitely have.
+
+</div>
 
 **Previous Installments:** 
 

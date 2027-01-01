@@ -69,7 +69,11 @@ render_recovery:
   - Elspeth Tirel
   occurrences: 3
 ---
+<div class="drop-cap">
+
 It's time to return to the adventures of Koth of the Hammer; Venser, the Sojourner; and Elspeth Tirel! Venser and Koth are trekking through the Mephidross, while Elspeth has an encounter with one of the Vulshok. Follow all the action in [Scarred, Part II](https://web.archive.org/web/20110416014842/http://www.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/125a)!
+
+</div>
 
   
 

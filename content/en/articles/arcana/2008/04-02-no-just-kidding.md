@@ -76,7 +76,11 @@ archive_source:
   sha256: d93d5da9235bb9362d3d0c539dddcbd9403d1238aa8c2a6f415c4d00578d5da9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Remember yesterday's [Arcana](/en/articles/arcana/2008/04-01-a-special-product-announcement)? About the Duel Decks: Pirates vs. Ninjas? It was a joke. There were certain clues to that effect, if you read carefully.
+
+</div>
 
 As usual with this sort of thing, we spent an inordinate amount of time on a relatively inconsequential part: the poll at the end. So naturally, we were curious what the results would be. And on the off-chance that you are too, here you go:
 

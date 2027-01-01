@@ -656,7 +656,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/af/31/af31e44368774acd8edea9913a33edb501fce516722a2e9e47530af9971fb0d6.jpg)
 
+<div class="drop-cap">
+
 Mutants. Freaks of nature. Unnatural lifeforms augmented through rampant experimentation. No, I'm not talking about the contestants on Canadian Idol. I'm talking about the creations of those creepy bio-mancers of the Simic Combine. Led by **Magic's** first Elf Chimp Wizard, Momir Vig, the Simic hold a lot of appeal for those of us who spent part of our youths pulling the wings off of flies (and putting them back on) (their heads). Of all the jobs a kid could want to have when he grows up, bio-mancer was third on my list, after professional baseball player and computer programmer. (Since I check the Toronto Blue Jays' box scores online, I figure I'm halfway there.) I'm pretty sure that any job sounds better if you tack “mancer” on to the end of it. For a while, I was what is commonly called a “gas jockey,” but from now on my resume will say that I was a “petro-mancer.” My plans to work my way up to CEO of Shell Corp. fell through, so instead I “grew up” to become a logo-mancer. A word magician. Watch me make good grammar *disappear*! 
+
+</div>
 
 Instead of actually writing an article from scratch, I decided that this week I would pay homage to the Simic and “graft” together a bunch of different words I selected at random from the dictionary. I hope it turns out well!
 

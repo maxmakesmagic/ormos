@@ -113,7 +113,11 @@ render_recovery:
 ---
 <figure class="card-frame"><a><img alt="Sudden Shock" src="https://i.ormos.uk/8b/73/8b73c45d32dfc7e425dc5e5746a080d18aab8fb879d55eed903bdf1eed94e5e2.jpg"></a></figure>
 
+<div class="drop-cap">
+
 The art of a **Magic** card doesn’t show one moment of action, or even a second of action—it shows one time-slice, one frame of film, one frozen nano-instant. The strongest art represents the decision to show either the before, the during, *or* the after—anything else tends to muddy the presentation and look lousy in the medium.
+
+</div>
 
 If that’s the case, then how should the concept of “sudden change in state” be illustrated? You’d need to represent both the before and the after to *show change*, so how should that be accomplished?
 

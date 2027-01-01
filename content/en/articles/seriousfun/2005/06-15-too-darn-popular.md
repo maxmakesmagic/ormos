@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## What to do about overplayed cards
 
+<div class="drop-cap">
+
 Having spent several weeks dealing with off-game topics, I feel it's about time to return to some strategic considerations for casual **Magic** – particularly multiplayer **Magic**.
+
+</div>
 
 In my time on ***Magic** Online*, and my time in our play group with real cards, I've seen five cards maintain overly high popularity. Most, but not all, of them are coveted rares. These are not the only five cards to pay attention to; but they are cards to watch for in your own group. My bias happens to be a lot of time spent in two-headed giant games; I'm sure other formats have their bugbears.
 

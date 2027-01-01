@@ -682,7 +682,11 @@ render_recovery:
 
 ![Lord of Atlantis](https://i.ormos.uk/6e/45/6e4507e2247b3aadd01670f1e3f8bd99c47f4b1a2974ab5bcb180582d9843d15.jpg)
 
+<div class="drop-cap">
+
 Until*Time Spiral*‘s temporal craziness changed everything, there had not been a new Merfolk card since *Apocalypse* (except, of course, for Mistform Ultimus). What's the deal with that? For that matter, what's the deal with airline food? While I'm at it, what's the deal with *Deal or No Deal*? Basically, there are a lot of deals that I'm questioning right now.
+
+</div>
 
 Maybe they were on strike, fighting to raise their pay scale. Maybe they were finding themselves while backpacking through Europe (mostly Venice, I assume). Maybe they've spent the last few years recording their much-anticipated album, *Phyrexian Democracy*. I don't know and I don't particularly care what has prevented the likes of Gill McHalibut, Catfish Hunter, or even the Lord Cod Almighty from showing their finny faces. The important thing is they're back and they're better than... recently.
 

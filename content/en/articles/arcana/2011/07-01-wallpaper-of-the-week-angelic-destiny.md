@@ -71,7 +71,11 @@ archive_source:
   sha256: 6c852cef08e290b733054e21fae7a9d0c4ffc8f570a6a6ce07f88d9ade00ae9b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features a card previewed in [today's The Week That Was](/en/articles/theweekthatwas/2011/07-01-destined-for-greatness): Jana Schirmer and Michael Voss's Angelic Destiny from the [***Magic** 2012* Core Set](https://web.archive.org/web/20110701000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2012). Enjoy.
+
+</div>
 
 <table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/d0/0b/d00bc4cb6f3ad51ba0c040c72d725b0b2721c0d04e09a2ab2b94b1969192a8a0.jpg">&#10;							<img alt="Angelic Destiny" src="https://i.ormos.uk/e0/05/e005ae38308809b53f38ed30f8ef908c93c49b3c6138920996e47bf2a1724d5c.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/0b/60/0b60af56d010e3b1f5b888a00ec2d1c428244e431d63eb0ed9d1db92847f4e25.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/d0/0b/d00bc4cb6f3ad51ba0c040c72d725b0b2721c0d04e09a2ab2b94b1969192a8a0.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/b0/4d/b04dced0e88bc4d0172ef1d5d19d5dc47dfa870b8f263c93d55f06fb8f8f442f.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/77/80/7780192300ae9e8e83121e1bc0b21899a8c395b83958817c45efd33d374f19bc.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/9d/9f/9d9f7ec793ba08d8eee2aeffb41423edaf3b7477d97beee21199228a5ab3a309.jpg">640x960 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td> To see today's card, read <a href="/en/articles/theweekthatwas/2011/07-01-destined-for-greatness">The Week That Was</a>! </td>&#10;				</tr></tbody></table>
 

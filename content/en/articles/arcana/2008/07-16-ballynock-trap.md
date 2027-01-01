@@ -52,7 +52,11 @@ archive_source:
   sha256: 074b7c7496b39154d20a7d8aecb011ef0838ba842d555c46920bb32313bf1f7c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Consider the case of the humble [Ballynock Trapper](https://web.archive.org/web/20080716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ballynock+Trapper):
+
+</div>
 
 ![Ballynock Trapper](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ballynock+Trapper)
 

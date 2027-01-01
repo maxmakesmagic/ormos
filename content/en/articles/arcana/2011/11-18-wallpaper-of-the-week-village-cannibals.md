@@ -71,7 +71,11 @@ archive_source:
   sha256: 96c3293421457954dbccd06b7c928e519421db8f4de77b9a12bbed9ca1e4e5ed
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Bud Cook's delicious [Village Cannibals](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Village+Cannibals), from [*Innistrad*](https://web.archive.org/web/20111118000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/innistrad). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

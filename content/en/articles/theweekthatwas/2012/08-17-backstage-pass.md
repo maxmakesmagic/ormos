@@ -68,7 +68,11 @@ archive_source:
   sha256: d996bf2406bb23d372f8aa65964e4040f30a25301f41b1d45fd8f0c839a2e284
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Honey, can I call you back? I am in a meeting."
+
+</div>
 
 "It is 10:30 at night. What kind of meeting takes place at 10:30 at night? Are you playing **Magic** or in a meeting?"
 

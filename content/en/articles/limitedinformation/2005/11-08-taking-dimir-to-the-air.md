@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Now that *Ravnica* has finally arrived online we can at last get down to some real drafting. The triple *Ravnica* format will be the format of choice for the next four months online and with everyone scrambling to find *Ravnica* cards for their new standard format decks the format is going to very popular.
+
+</div>
 
 I've already expressed my appreciation of the format in previous columns, but I am still enjoying *Ravnica* drafts immensely and continue to believe this is one of the better Limited formats we've had in the last few years.
 

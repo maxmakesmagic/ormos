@@ -76,7 +76,11 @@ archive_source:
   sha256: 78f5c5262465a50503a0ca43c3c25af77e6142d0a42eec12cb31484d7cddb201
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Each passing holiday season turns a page for all of us; we all get a year older and a year better, and we're afforded the opportunity to look back at all we've accomplished in the recent past while at the same time plan and dream for the near future. As I sat by the fire sipping eggnog and watching my children enjoy their new toys, I felt very content—not just for my home life, which is as pleasant as it has ever been, but for the state of my other top priority, **Magic: The Gathering**. The past year was more than just exciting for myself and my cohorts in R&D—it was amazing.
+
+</div>
 
 ![](https://i.ormos.uk/7f/dc/7fdceb4818b06ef97d99fcf80cb0a848fdceffae1b91ff492121d981e7ec2856.jpg)
 

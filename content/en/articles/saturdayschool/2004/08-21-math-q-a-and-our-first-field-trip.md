@@ -68,7 +68,11 @@ archive_source:
   sha256: e9560786c3c99f83cb6cb3e1a190b0cc007e7a41ae41195a56e58a8c92686e6e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Now that I've had a chance to say hello, let's start hitting the books.
+
+</div>
 
  
 

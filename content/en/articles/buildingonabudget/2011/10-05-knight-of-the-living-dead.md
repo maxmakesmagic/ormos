@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Earlier this week, I logged onto one of my message boards and was surprised to see a Zombie deck from "The Doctor," Chris Lachmann. Chris is well known for brewing a tight control list; to see a deck like Zombies from him was unexpected to say the least. His comments on the deck were simple:
+
+</div>
 
 "Do you think anyone can beat a [Phyrexian Crusader](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Crusader) in this format?"
 

@@ -501,7 +501,11 @@ render_recovery:
   - brian@fightlikeapes.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Have you ever gotten an idea for a deck stuck inside your head? I don't mean a simple moment of inspiration that leads you to build a deck. I'm talking about a weed on your otherwise manicured mental landscape that won't go away. It doesn't matter that the window for a format may have closed and will not be relevantly opened again for months-the idea for the deck is just sitting there waiting for you to nurture it.
+
+</div>
 
  ![Words of Wind](https://i.ormos.uk/d3/aa/d3aa32a58dc8174fca11a84612a4a3ae1e0213f68edd401c6985148cfb7872db.jpg) 
 

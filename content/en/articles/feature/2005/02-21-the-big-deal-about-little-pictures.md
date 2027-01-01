@@ -76,7 +76,11 @@ archive_source:
   sha256: 2097623a1269b5f7690e6c9340a86120ba834c0d22b1a283dc9ff47799f2b44c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A few weeks back, Mark Rosewater introduced the Creative Team in his article, "[Ninjas & Pirates & Myrs… Oh My!](/en/articles/makingmagic/2005/01-31-ninjas-pirates-myrs-oh-my)" Now that my Creative Team cohorts and I are in the public eye, we thought it would be interesting to rear our ugly heads from time to time with stories and information on Creative Team issues like world building, card concepting, flavor text, style guides, art direction, and silly putty. Once I shed my green horns I'll bust into these subjects, but for now let's dive into a subject with which I have had experience long before I donned my Wizard's cap. To kick off the Creative Team babble I have chosen to write about **Magic** art.
+
+</div>
 
 ![That little 2-inch box](https://i.ormos.uk/d2/8b/d28ba1ce9c973270fbd5078a140d97d5e32cc4df40574916acf994ddd54fcf7a.jpg) The subject of **Magic** art is vast. It's a fat can of Wurms. For the purposes of this article, I'm going to pare it down to one little thing that influences **Magic** art more than anything else I can think of; the 2" x 1.5" box. "What is this tiny quadrilateral?" you ask. It is the little place on your **Magic** cards where the art lives. "And why is it a big deal?" Well, that one takes a little more explanation.
 

@@ -70,7 +70,11 @@ render_recovery:
   - Izzet Boilerworks
   occurrences: 35
 ---
+<div class="drop-cap">
+
 Damn these Grozoth-ic fingers!' lamented Calum as he deftly failed to shuffle his deck with a great deal of finesse.
+
+</div>
 
 He had successfully taken down Stuart Wright in the quarter finals, and now faced Paul Gower, a Cambridge player who is, up to this point, undefeated in Standard on the weekend. 
 

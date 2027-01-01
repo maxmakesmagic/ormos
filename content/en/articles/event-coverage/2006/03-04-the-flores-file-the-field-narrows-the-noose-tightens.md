@@ -43,7 +43,11 @@ archive_source:
   sha256: 2a937305940fac5c8c2403b3159c5cf00e5af4e97f652eb1ae94679ae9c25849
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Playing on Day Two of a Pro Tour, let alone Day Three, is a totally different animal than Day One. Even as certain decks move forward at whatever rates, and we can track them across major archetypes, by advancement percentage, specialization and differentiation become increasingly important. Subtle differences between similar seeming archetypes can yield devastatingly different matchup results. "Are you the Shoal guy?" was heard in the Feature Match area more than once.
+
+</div>
 
 ![Promise of Bunrei](https://i.ormos.uk/bc/23/bc236b59834efae0334717094533827ef31c97c6d2fb4a5014e7c4acc67452e7.jpg)
 

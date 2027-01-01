@@ -104,7 +104,11 @@ render_recovery:
     card text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 A card's art description is an all-important bit of text that tells the artist how to illustrate the card. It's like a bridge between the mechanics of the card and the flavor of the setting—it expresses the creative concept behind the spell in visual terms.
+
+</div>
 
 Today we take a look at a few art descriptions of *Lorwyn* cards. But like [last time](/en/articles/arcana/2007/10-18-mystery-art-descriptions), we're going to leave it up to you to figure out what cards they're for! Click the links at the bottom of the page if you're stumped.
 

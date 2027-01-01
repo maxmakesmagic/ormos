@@ -1063,7 +1063,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to the first week of *Shadowmoor* previews! I hope you've been enjoying them so far. Since I have a Timmy streak a million miles wide, I know I'll be able to find room for a [Mossbridge Troll](/en/articles/seriousfun/2008/04-01-a-very-angry-troll) in my green Elder Dragon Highlander decks. Probably alongside Defense of the Heart and, I don't know, Hearthcage Giant. If you're looking for something a little more Johnny-licious, and the current crop of preview cards haven't whetted your appetite, you'll have to wait until next week to satisfy your unnatural hunger. Until then, relax, rest your scrolling finger (or tune into [Swimming with Sharks](/en/articles/swimmingwithsharks/2008/04-03-the-end-of-the-debate)), and let's see if we can't make some more hay while the Lorwyn sun shines.
+
+</div>
 
 I usually like to have some unifying theme to my articles, even when it's not required, so consider these decks Ideas I Stole From Mark Gottlieb's [**magicthegathering.combos** — *Morningtide* Edition](/en/articles/feature/2008/03-17-magicthegathering-combos-morningtide-edition). "Stole" is probably too harsh a term. "Pirated" or "ninja'd" would no doubt conjure images of Mistform Ultimus, something I'm usually up for avoiding. I'd use "purloined" but that sounds too, uh, suggestive. The thesaurus turns up "defalcate," my new favourite word of all-time, but that one probably doesn't apply in this context. How about I say "extrapolated" instead? 
 

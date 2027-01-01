@@ -69,6 +69,12 @@ archive_source:
   sha256: d59c0f5b6f988479d1f499a7ab39104f82bc4a37ea6e671f884b68f0c721bb3f
 render_recovery: []
 ---
-![](https://i.ormos.uk/80/f2/80f2942457b596429175c5af5c130374c6eb12b6fe8c79fe5ece3c97cf028103.jpg) As is our tradition for the Monday after a new set's prerelease events, today we post the full card list for a set right here on the front page of **magicthegathering.com**. Here is the sortable spoiler list for *Planar Chaos*. Enjoy! 
+![](https://i.ormos.uk/80/f2/80f2942457b596429175c5af5c130374c6eb12b6fe8c79fe5ece3c97cf028103.jpg)
+
+<div class="drop-cap">
+
+As is our tradition for the Monday after a new set's prerelease events, today we post the full card list for a set right here on the front page of **magicthegathering.com**. Here is the sortable spoiler list for *Planar Chaos*. Enjoy!
+
+</div>
 
  **[Launch the *Planar Chaos* card list](https://web.archive.org/web/20090602115607/http://www.wizards.com/Magic/TCG/Article.aspx?x=magic/cardlist/planarchaos)**

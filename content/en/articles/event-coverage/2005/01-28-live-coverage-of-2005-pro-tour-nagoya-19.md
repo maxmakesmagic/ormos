@@ -43,7 +43,11 @@ archive_source:
   sha256: 5c0f9d0ed838615ec912b68421b272c6c428d49593e05ad5517d6e3bba57db84
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Sweden's hottest player, Anton Jonsson, has been tearing up the tables, preserving his undefeated streak into round 10. He wasn't happy with his red/blue draft deck. Unfortunately for him, across the table sat proud father Masashiro Kuroda. Though he claims to have invested less time into his game than in the past due to his growing family, Kuroda has manifested an uncanny ability to win in his home country, winning last year's Pro Tour Kobe and recently won Grand Prix-Osaka as a key member of P.S.2.
+
+</div>
 
 Jonsson boasted a wall of blue spirit defenders, Soratami flyers, and red removal highlighted by a pair of [Earthshaker](https://web.archive.org/web/20050128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthshaker)s. In order to win the match, he would have to fend off Kuroda's savage beats. Kuroda boasted a tight curve of cheap, efficient black and green beaters backed by [Kodama of the South Tree](https://web.archive.org/web/20050128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama+of+the+South+Tree) and prime removal.
 

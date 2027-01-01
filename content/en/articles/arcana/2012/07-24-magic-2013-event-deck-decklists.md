@@ -124,7 +124,11 @@ render_recovery:
   - Rolling Temblor
   occurrences: 98
 ---
+<div class="drop-cap">
+
 The ***Magic** 2013* Event Decks are coming! And here's more specific information about what they will contain!
+
+</div>
 
   
 

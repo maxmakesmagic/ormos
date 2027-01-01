@@ -63,7 +63,11 @@ render_recovery:
   - Ember-Fist Zubera
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Masashi Oiso is the Japanese Gabriel Nassif. His deckbuilding skills and four Pro Tour Top 4 appearances have earned him respect both at home and abroad, with many Americans saying that they'd like to work with him more than anyone else.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/c1/13/c1130fd57be69c20a8b6a9b788583320edd9bc0e7df994a8428ed5e67a9f045b.jpg"></div><div><i>Oiso dispatched Gadiel with great speed.</i></div></td></tr></tbody></table>
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: 0ecd27c78806885976c38bd5c56be068c539f4e7060dc7f3d2a09703880bb6c7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Thursday, which means that tomorrow is Friday. And *that* means that tomorrow night is [Friday Night **Magic**](/en/articles/event-coverage/undated/friday-night-magic-6)! Since we're now in March, there's a new card being given out at FNM. Check it!
+
+</div>
 
 ![Wall of Omens](https://i.ormos.uk/68/ef/68efd4dbf321a1e4d97bf6c8eba819900bd9964dd4d0d949b478504f3185bc5c.jpg "Wall of Omens") 
 

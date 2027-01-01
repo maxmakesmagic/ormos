@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Hello, and welcome to From the Lab! We're coming off Prerelease weekend this fine Monday, and I hope you all had a blast getting your first taste of this interesting Limited format. Whenever a new set is released, I start by looking through all the cards in the set for potential combos. Although I don't always catch everything (I missed the combo with [Scapeshift](https://web.archive.org/web/20130715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) and [Valakut, the Molten Pinnacle](https://web.archive.org/web/20130715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut%2C+the+Molten+Pinnacle) due to one misplaced word), I can generally dig up a few gems out of any set. I took a long look at [Strionic Resonator](https://web.archive.org/web/20130715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strionic+Resonator)[last week](/en/articles/from-the-lab/2013/07-08-resonant-frequency), and today I have two more cards to take advantage of. Each of them has the potential to create a never-ending stream of creature tokens, and neither requires very many cards to accomplish the feat.
+
+</div>
 
 ### Human Zombies
 

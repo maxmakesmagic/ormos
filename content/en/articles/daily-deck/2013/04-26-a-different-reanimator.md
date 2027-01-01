@@ -101,7 +101,11 @@ render_recovery:
   - Sigarda, Host of Herons
   occurrences: 41
 ---
+<div class="drop-cap">
+
 Junk Reanimator has become the dominant deck in Standard, and it's well known enough that I wouldn't write about it, so I've become used to seeing Unburial Rites and skimming past to the next deck. Matsumoto Yuuki has taken his deck in a different direction, though. 
+
+</div>
 
  ![Unburial Rites](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Unburial%20Rites&options=) 
 

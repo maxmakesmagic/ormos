@@ -76,7 +76,11 @@ render_recovery:
   - Thragtusk
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Back in 2011, the combined forces of the **Magic** web team, R&D, organized play, and the brand team took a long look at our live event coverage. As the event coverage manager, I took up the challenge of blending all these groups' priorities—along with results from an in-depth viewer survey and hordes of anecdotal feedback from **Magic** fans—into a coherent vision for the future of coverage. We had seen great growth in our Top 8 webcasts and many of us knew we needed to take the big step of streaming live video all three days—and to do it at the high production level we'd been doing Top 8s at for the last ten years. 
+
+</div>
 
 ![](https://i.ormos.uk/70/b7/70b74cc931a0052719b364038c5f145c89a93039131acede60eeb4ffe5f2e56d.jpg) 
 

@@ -143,7 +143,11 @@ render_recovery:
   - Last Word
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The color blue has the enviable position of hogging the ability to counter spells, but on the other hand, it then has the unenviable position of occasionally staring down a host of uncounterable creatures and other spells. Blue's enemy colors, green and red, have both led the charge in cards that can't be knocked off of the stack, but green is the only color to have had creatures attached to the property of uncounterability.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Scragnoth" src="https://i.ormos.uk/06/db/06dbd34bfc4c43f6a23795d6d395e750d9ee740b6eda3504c2bfeb7e7468f833.jpg"></a></figure>
 

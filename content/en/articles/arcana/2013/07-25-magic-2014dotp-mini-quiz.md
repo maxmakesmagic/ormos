@@ -60,9 +60,17 @@ archive_source:
   sha256: 20fb4b6a29fef459e6d514583d7eaa0bdc1222ab920b5c644650f0bd8b826ff0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today's quiz is all about ***Magic** 2014—Duels of the Planeswalkers*—you don't have to have played it to be able to answer these questions about it, but... playing it will obviously help. There is also a prize at the end, but it's only useful to those who have already bought the game.
 
+</div>
+
+<div class="drop-cap">
+
 Q**1.** What was the new platform introduced with this year's release of *Duels of the Planeswalkers*?
+
+</div>
 
   
 
@@ -76,7 +84,11 @@ Q**1.** What was the new platform introduced with this year's release of *Duels 
 
 * * *
 
+<div class="drop-cap">
+
 Q**2.** Which of the following is the new play mode introduce this year?
+
+</div>
 
   
 
@@ -88,7 +100,11 @@ Q**2.** Which of the following is the new play mode introduce this year?
 
 * * *
 
+<div class="drop-cap">
+
 Q**3.** Which of the following cards is in ***Magic** 2014—Duels of the Planeswalkers*?
+
+</div>
 
   
 

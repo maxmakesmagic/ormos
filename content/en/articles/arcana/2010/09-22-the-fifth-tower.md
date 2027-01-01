@@ -60,7 +60,11 @@ archive_source:
   sha256: b621c270f508823108b6475da9aa9d1f3091cae6192883dca1d5e6a04c6d02d5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Before we get into today's Arcana, here's some news: **all of *Scars of Mirrodin*** is now visible on [the Visual Spoiler](https://web.archive.org/web/20100922000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/scarsofmirrodin/spoiler). Every card! Go look at it! Prepare for the Prerelease this weekend!
+
+</div>
 
 Okay, assuming that you've come back and you're still interested in a little *Scars of Mirrodin* trivia, here we go. Back in the days of *Mirrodin*, the ur-golems had four mighty towers.
 

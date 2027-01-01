@@ -152,7 +152,11 @@ render_recovery:
   - Rakdos Cackler
   occurrences: 91
 ---
+<div class="drop-cap">
+
 Sixteen players are poring over the latest iteration of the **Magic Online** Cube as they prepare for the [**Magic Online** Championship](/en/events/2013/mocs2012/2012-magic-online-championship-event-information), which will be taking place at PAX East next weekend—which we will be streaming to you live—to see if they can wrest the trophy from the hands of reigning champion Reid Duke. We caught up with a handful of the competitors [a few months back](/en/articles/theweekthatwas/2012/12-07-meet-the-mocs-2013-edition), but with the full roster set, all the formats laid out in front of us, and the event looming on the horizon, it seemed like a fine time to check in with more of the people we will be getting to know throughout the coverage next weekend. 
+
+</div>
 
 ![](https://i.ormos.uk/1f/3c/1f3c20c5f4875e30170ea3f49be421a1b39a694bd8a31c3d8c82688cce91dceb.jpg)
 

@@ -486,7 +486,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 One of the most important decisions you make every game is whether or not to keep your opening hand. Rushing the decision or making a mistake will often lose you the game on the spot. Keeping the wrong hand can be devastating, but so can losing a card from mulliganning.
+
+</div>
 
 There are two schools of thought on how aggressively to mulligan: you can throw back any hand that isn't amazing, or you can keep almost any hand that has the potential to get there. In Two-Headed Giant, you can mulligan very aggressively as you have a free mulligan. This means that you have the luxury to ship almost every starting seven that isn't to your liking. If the hand isn't great, you can send it back. However, in normal **Magic** you are put under pressure right from the word "go." 
 

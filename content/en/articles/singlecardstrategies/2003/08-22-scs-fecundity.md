@@ -556,7 +556,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I was excited to have Fecundity as the next card for [Single Card Strategy](https://web.archive.org/web/20050301090513/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=SingleCardStrategy). I've gotten plenty of mileage out of the card since it was originally printed in *Urza's Saga*; now it returns in *Eighth Edition* for a whole new batch of players to try out.
+
+</div>
 
 ![Single Card Strategy by Bennie Smith](https://i.ormos.uk/9a/78/9a7875c9d743a13dbd53eff3ad1e905227d4629d15c32bf43f0126299f76483e.jpg)
 

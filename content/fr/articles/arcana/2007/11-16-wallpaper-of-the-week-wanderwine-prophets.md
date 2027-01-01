@@ -69,7 +69,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Cette semaine, célébrez le retour des Ondins avec ce dessin d'Alex Horley-Orlandelli's. Enjoy.
+
+</div>
 
   
 

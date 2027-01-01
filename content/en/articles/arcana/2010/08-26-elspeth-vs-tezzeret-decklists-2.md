@@ -137,7 +137,11 @@ render_recovery:
   - Tezzeret the Seeker
   occurrences: 71
 ---
+<div class="drop-cap">
+
 You know what's getting closer? *Duel Decks: Elspeth vs. Tezzeret*. It goes on sale September 3! And with that in mind, we thought you might like to know what's in the decks. The answer: cards!
+
+</div>
 
 For example, the Elspeth deck has three cards with brand new art.
 

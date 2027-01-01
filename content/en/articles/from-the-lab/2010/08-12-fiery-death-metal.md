@@ -966,7 +966,11 @@ render_recovery:
   - Pentavus
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hey all, and welcome back to the Lab. Today's title is a bit more ... gripping than usual, but it'll work as a template. (I'm sure my psychiatrist will see it as *another* subconscious cry for help in the wake of Dio's death\*, which totally isn't true ... really.) Three intimidating words will shortly lead to three interesting decks, based around three intriguing cards from ***Magic** 2011*. All of these three are, in my eyes, bluntly straightforward and yet, deliciously exciting at the same time. 
+
+</div>
 
 ![](https://i.ormos.uk/de/96/de968421992d99f05cc12350ae8fb2226d56de11357666129bd0475f729695cb.jpg)
 

@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I recently did coverage at the Star City Games event in Baltimore, Maryland. I was approached during one of my breaks.
+
+</div>
 
 "Are you the Building on a Budget guy?"
 

@@ -67,7 +67,11 @@ render_recovery:
   - DailyMTGCast@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 In today's episode, hosts Trick, Tifa, and Gavin talk to none other than **Magic** Head Designer Mark Rosewater! They talk to Mark about top-down design in general and the design of *Theros* in particular.
+
+</div>
 
 **[Episode 23 - Talking to Maro](https://media.ormos.uk/06/50/0650003f00d3861d5c846530dd4c6337574706fd08a989ba10d2f461abf01826.mp3)** - *(26:38)* (12.1 MB)
 

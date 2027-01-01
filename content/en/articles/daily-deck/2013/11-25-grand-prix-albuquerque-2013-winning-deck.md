@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Congratulations to (16) Owen Turtenwald on winning [Grand Prix Albuquerque](https://web.archive.org/web/20131125000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpabq13/welcome)! 
+
+</div>
 
   
   

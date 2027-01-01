@@ -83,7 +83,11 @@ render_recovery:
   - indestructible 20/20
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Marit Lage: an epic sorcerer frozen in a glacier's heart. Her thundering steps haven't been felt on Terisiare since she was locked in the glacier, but you already know that she waits, not dead, in those Dark Depths.
+
+</div>
 
  ![Dark Depths](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Dark%20Depths&options=) 
 

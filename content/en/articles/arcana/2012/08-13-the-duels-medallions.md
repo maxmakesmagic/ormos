@@ -71,7 +71,11 @@ archive_source:
   sha256: 1c9c490a1e80a404c2745e7867088d7dbbf8d2ac600dfabaff9ece39a4ea1722
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you've played **Duels of the Planeswalkers** 2013, you've probably noticed that it includes the Medallions from *Tempest*. But unless you were looking closely, you might not have spotted that they have new art!
+
+</div>
 
 <table><tbody><tr><td><div><div><img alt="Ruby Medallion" src="https://i.ormos.uk/66/6c/666c866f55603ee00738223569d9e51d8ab4b973e8a149f4163662ba9771bac2.jpg"></div></div></td><td><img alt="" src="https://i.ormos.uk/44/d9/44d926cbb0f1659a65d3c220085b3382cdb6b6af0d40e4d49ae0951c3fa72736.jpg"></td></tr></tbody></table>
 

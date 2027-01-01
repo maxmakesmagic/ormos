@@ -77,7 +77,11 @@ render_recovery:
   - Detail 2
   occurrences: 3
 ---
-The*Lorwyn* artifact Twinning Glass is all about duality. Mechanically, if if a spell is played, the Glass lets you play a second copy of it. The flavor text tells a little story about the duality behind the construction of this kind of magical mirror. And Franz Vohwinkel’s art of the card bears some secret duality too. Check out the high-resolution art below.
+<div class="drop-cap">
+
+The *Lorwyn* artifact Twinning Glass is all about duality. Mechanically, if if a spell is played, the Glass lets you play a second copy of it. The flavor text tells a little story about the duality behind the construction of this kind of magical mirror. And Franz Vohwinkel’s art of the card bears some secret duality too. Check out the high-resolution art below.
+
+</div>
 
 ![](https://i.ormos.uk/c6/56/c656238547416bb6dc8a6acbe4d8646cd780b0a35fd54c6747e54ad2dc457aa3.jpg)  
 *Twinning Glass art by Franz Vohwinkel*

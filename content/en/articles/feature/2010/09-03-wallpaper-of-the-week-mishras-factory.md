@@ -60,7 +60,11 @@ archive_source:
   sha256: 90ee43075a2cc433f7e802d19caa89e1e348a9a4d23360503037b482dd1a081d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Scott Chou's [Mishra's Factory](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Factory) artwork from *[Elspeth vs. Tezzeret](https://web.archive.org/web/20100903000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/elspethvstezzeret)*, which goes on sale today. Enjoy.
+
+</div>
 
 ![Mishra's Factory](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/530_thumb.jpg)
 

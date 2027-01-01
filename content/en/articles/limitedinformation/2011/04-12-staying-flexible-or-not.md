@@ -76,7 +76,11 @@ archive_source:
   sha256: 3d3af2e40c80a7344505d2e7ad400a6a5be7ba04e4ec6056649a46146f920039
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Sometimes I will go into a draft with a specific plan in mind, such as "I am going to force infect unless it becomes absolutely clear that it isn't open." Other times I will go into a draft with a couple of different plans in mind, start working towards one (or more) of those plans with my first few picks, and then fully commit at some point in the second pack.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/li138_cyst.jpg)  
 

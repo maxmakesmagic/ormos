@@ -74,7 +74,11 @@ render_recovery:
 ---
 *What Makes a Great Creature?* 
 
+<div class="drop-cap">
+
 While answering this question has probably been important throughout the history of competitive **Magic: The Gathering**, it has perhaps never been more fundamental to success than today. Whole formats are defined by their great creatures—their [Stoneforge Mystic](https://web.archive.org/web/20130117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic)s, [Insectile Aberration](https://web.archive.org/web/20130117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insectile+Aberration)s, [Primeval Titan](https://web.archive.org/web/20130117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan)s, and [Deathrite Shaman](https://web.archive.org/web/20130117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman)s—with creatures often the central components of even permanents-poor control strategies. So what, in fact, makes for a great creature? 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/td/td230_1_s7u62bha8p.jpg)
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: cf6fca972b53234808405f3b320e7f32c70f906c1d366e0791e1e8899c98ef52
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Organized Play events have always been a huge part of the **Magic** experience, and Wizards of the Coast has always used a single system to rate and rank players' success in sanctioned play—until now.
+
+</div>
 
 As of today, we'll be using a new system called Planeswalker Points. But it's not just a new rating system. Planeswalker Points is designed to let all players, from casual to competitive to pro, track and show off how much they play—and win!—in **Magic** events.
 

@@ -87,7 +87,11 @@ render_recovery:
 ---
 ![Forest](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
 
+<div class="drop-cap">
+
 Almost since the first draft I have done with *Champions of Kamigawa* I've held the opinion that green is one of its weakest colours for limited. Unfortunately this often seems to be the case in limited formats in general, as green doesn't usually get any removal spells or any evasion creatures and those are the sorts of cards that you tend to value highly in limited formats. It usually takes some ridiculously powerful creature along the lines of [Wild Mongrel](https://web.archive.org/web/20041108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) or [Timberwatch Elf](https://web.archive.org/web/20041108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timberwatch+Elf) before you get people clamouring for green.
+
+</div>
 
 Even in this sealed format green seems to be chosen less frequently than the other colours due to its lack of powerful commons. Fellow brit Craig Stevenson recently ran a series of sealed deck builds over at StarCityGames and in his summary article he listed how often the colours were chosen. 
 

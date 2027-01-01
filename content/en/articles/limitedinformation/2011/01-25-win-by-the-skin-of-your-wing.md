@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 3e8a2ac40e543ed91a5ff21882c6fcc36970921122319045f82081aee1b4fdbc
 ---
-T raditionally, one of the biggest problems with Equipment is the fact that it really sucks when you don't have a creature to put it on. 
+<div class="drop-cap">
+
+Traditionally, one of the biggest problems with Equipment is the fact that it really sucks when you don't have a creature to put it on.
+
+</div>
 
 The other big problem with Equipment is that you have to spend two chunks of mana before you get any use out of it ... And if your opponent has a removal spell—or even just a bounce spell—he or she could easily undo two or three of your turns in one fell swoop (you would lose out on the turn you cast the creature, the turn you cast the Equipment, and the turn you physically equipped the Equipment to your creature). 
 

@@ -84,7 +84,11 @@ archive_source:
 *   [**Constructed Championship:**](#constructedchamp) January 18, 2014, @8 AM
 *   [**Limited Championship:**](#limitedchamp) January 25, 2014, @8 AM
 
+<div class="drop-cap">
+
 We announced at the the launch of *Theros* a forthcoming *Theros* Limited Championship and a *Theros* Standard Constructed Championship, happening before *Born of the Gods* is released. Now that we're at the end of 2013, and *Born of the Gods* is on the horizon, the *Theros* Championships are imminent! Both of these championships have dedicated qualifier events during the week leading up to them, and both award more prizes to the top finishers and players overall than in the past. So, during the holiday break, we wanted to post a *Theros* refresher to make sure everyone is in the know!
+
+</div>
 
 In this article:
 

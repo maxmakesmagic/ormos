@@ -70,9 +70,17 @@ archive_source:
   sha256: 3da7e717d00717e174c1c97f22ab37a115bce84760a755773742c33e07cd5afc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Time for another quiz! Last time it was all about artifacts and some of you did quite well on that one! This time it's all about ***Magic** 2014* Core Set, and I hope you're prepared because tomorrow is [the Prerelease](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3) and you'll need to [know the cards](https://web.archive.org/web/20130712000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&set=+%5b%22Magic+2014%22%5d) in the set!
 
+</div>
+
+<div class="drop-cap">
+
 Q**1.** Which two cards with “Giant” in their name are both printed in ***Magic** 2014*?
+
+</div>
 
 *(Difficulty: Easy)*
 
@@ -83,7 +91,11 @@ Q**1.** Which two cards with “Giant” in their name are both printed in ***Ma
 *   [Blind-Spot Giant & Giant Dustwasp](#) - WRONG - Both of these cards were printed in *Modern Masters* but neither appear in ***Magic** 2014*.
 *   [Giant Solifuge & Oathsworn Giant](#) - WRONG - Both cards appeared in the original *Ravnica* block, but not in any recent sets.
 
+<div class="drop-cap">
+
 Q**2.** How many cards are in ***Magic** 2014*?
+
+</div>
 
 *(Difficulty: Medium)*
 
@@ -94,7 +106,11 @@ Q**2.** How many cards are in ***Magic** 2014*?
 *   [249 cards](#) - RIGHT! - Spot on!
 *   [290 cards](#) - WRONG - There were 290 cards in **Magic**'s first set, Alpha.
 
+<div class="drop-cap">
+
 Q**3\.** [Colossal Whale](https://web.archive.org/web/20130712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Colossal+Whale) is a rare from ***Magic** 2014*. It is one of only four creatures in **Magic** with the creature-type “Whale.” What is the largest power among the Whales?
+
+</div>
 
 *(Difficulty: Medium)*
 
@@ -105,7 +121,11 @@ Q**3\.** [Colossal Whale](https://web.archive.org/web/20130712000000/https://gat
 *   [6](#) - WRONG - There are no whales with a six power, though you could get three [Narwhal](https://web.archive.org/web/20130712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narwhal), which would be 6 power.
 *   [7](#) - WRONG - Sorry, but no. There aren't a lot of [7 power creatures in blue](https://web.archive.org/web/20130712000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&color=+@%28+%5BU%5D%29&power=+=%5B7%5D).
 
+<div class="drop-cap">
+
 Q**4.** Which Planeswalker in ***Magic** 2014* has the same starting loyalty as his or her counterpart from *Lorwyn*?
+
+</div>
 
 *(Difficulty: Medium)*
 
@@ -121,7 +141,11 @@ Of the Planeswalkers in ***Magic** 2014* and *Lorwyn*, the only pair which have 
 
 [Ajani, Caller of the Pride](https://web.archive.org/web/20130712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%2C+Caller+of+the+Pride), [Chandra, Pyromaster](https://web.archive.org/web/20130712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Pyromaster), [Garruk, Caller of Beasts](https://web.archive.org/web/20130712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%2C+Caller+of+Beasts), and [Jace, Memory Adept](https://web.archive.org/web/20130712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Memory+Adept) have a starting loyalty of 4.
 
+<div class="drop-cap">
+
 Q**5.** Which of the following is the oldest first-time reprint in ***Magic** 2014*? That is, before ***Magic** 2014*, this card had only been printed one time.
+
+</div>
 
 *(Difficulty: Hard)*
 

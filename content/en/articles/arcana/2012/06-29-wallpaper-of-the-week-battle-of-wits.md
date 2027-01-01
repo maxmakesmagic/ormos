@@ -60,7 +60,11 @@ archive_source:
   sha256: 28b4dda04b860ed88fc55982da213d10bb4cc881b02eb3e875b61e74a189d0ba
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Jason Chan's Battle of Wits from the [***Magic** 2013*](https://web.archive.org/web/20140218014532/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/magic2013) set. Enjoy.
+
+</div>
 
   
 

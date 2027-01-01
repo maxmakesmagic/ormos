@@ -60,7 +60,11 @@ archive_source:
   sha256: f5c129af438cf5f013b8a1c8f293e182a49008f46677fd7c7921ebf81340dca8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This weekend players around the world will take part in the [*Born of the Gods* Game Day](/en/events/2009/gameday-facts/world-wide-game-day). Not only will they be able to compete in the Standard tournament at the heart of the Game Day events, but also they'll have the chance to complete the sixth step on the [Hero's Path](http://www.mtgherospath.com/).
+
+</div>
 
 ![](https://i.ormos.uk/c3/ab/c3ab6923dfa82e37d70805dd2614cc37f50aaa00b924720faabb4b4f951b28bb.jpg)
 

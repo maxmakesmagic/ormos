@@ -68,7 +68,11 @@ archive_source:
   sha256: 3b53ccb31df0d54ccf0746b341925d19b7c9dd0455b8aa3166c22a21cd121b53
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M*irrodin Besieged* Game Day is March 5-6. And on that day, you'll have a chance to get your first card from Action. Exciting!
+
+</div>
 
 Before we get into that, [a reminder](/en/articles/arcana/2010/12-09-announcing-action). Action will be either *Mirrodin Pure* or *New Phyrexia*. Not both. And it's already decided. We're not telling you which it is because it's fun to pick a side without knowing who's going to win.
 

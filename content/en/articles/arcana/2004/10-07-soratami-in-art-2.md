@@ -107,7 +107,11 @@ render_recovery:
   - Counsel of the Soratami
   occurrences: 1
 ---
+<div class="drop-cap">
+
 From the [Kamigawa Glossary](/en/articles/arcana/2004/09-14-a-kamigawa-glossary-part-1):
+
+</div>
 
 > **soratami** (soh-rah-TAH-mee) “Skyfolk.” Kamigawa's race of aristocratic cloud-dwellers.
 

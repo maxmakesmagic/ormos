@@ -78,7 +78,11 @@ render_recovery: []
 ---
 [![Mind_Extraction](https://media.magic.wizards.com/image_legacy_migration/magic/images/cardart/AP/Mind_Extraction.jpg)](https://web.archive.org/web/20070515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mind%2BExtraction)
 
+<div class="drop-cap">
+
 Last Wednesday, I sat in a chair, had an IV put into my arm, and passed out. When I woke up three hours later, I was missing ten teeth. 
+
+</div>
 
 That's right; I had to go in for major dental surgery. Turns out my gums are so bad the underlying bone structure had been dissolving, so not only did I have to have several teeth extracted to prevent infection, but they *also* had to do some reconstructive incisions on my gums to try to patch things together to keep the remaining twenty or so teeth in.
 

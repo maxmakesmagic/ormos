@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/48/08/4808ac338a6bbfbe86a27d802ace3b7aabb708112a427c088b4f2ea2a2a34eb6.jpg)
 
+<div class="drop-cap">
+
 Well, these two are certainly not used to the Feature Match playmat. Comparing it to **Pokémon** didn't help. They are virtually unknown as far as premier events go but right now they are very much in the hunt for this Grand Prix Top 8. And that is all that counts.
+
+</div>
 
 ### Game 1
 

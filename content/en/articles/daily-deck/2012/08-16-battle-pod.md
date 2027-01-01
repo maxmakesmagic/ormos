@@ -151,7 +151,11 @@ render_recovery:
   - Spider Spawning
   occurrences: 99
 ---
+<div class="drop-cap">
+
 Let it be known that, if you put up a successful result with a Battle of Wits list, and I manage to stumble upon it in the vast world of the Internet, chances are you will be appearing in this very column soon thereafter. I have already told [my story of Battle of Wits](/en/articles/daily-deck/2012/07-30-battle-of-wits) before, but I am far from the only lover of the card. Battle of Wits seems to stir up the brewer inside of us all, filling our heads with dreams of giant decks, untapping and announcing the trigger from our five-mana enchantment. One of the beautiful things about Battle of Wits, though, and perhaps the reason everyone loves the card, is that outside of requiring an abnormally large deck, restrictions to your deck are nonexistent. You can build a Battle of Wits deck that fits your play style or contains your favorite colors pretty easily.
+
+</div>
 
 Rich Lisitza decided that he wanted to put his own spin on the deck for a recent TCGPlayer.com Qualifier tournament in Illinois. Rich took another popular card among players, Birthing Pod, and combined it with Battle of Wits for an awesome brew. Birthing Pod is at its best when it is increasing consistency in your deck by providing a reusable tutor effect, and if you have ever played Battle of Wits, one thing you certainly know is that the deck can always use more consistency. Birthing Pod had some influence on the creatures that Rich ended up running, such as Balefire Dragon, but outside of some minor concessions to curve, Birthing Pod fits into most Battle of Wits shells.
 

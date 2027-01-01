@@ -70,7 +70,11 @@ archive_source:
   sha256: 5567b59ae5a2cc0c42bf6cbcf1b2799f65575a2a7f6e4632c659976e6a5929ee
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last year, we ran an experiment where [I shared DailyMTG's upcoming theme weeks](/en/articles/feature/2012/09-21-theme-weeks-for-all). Whereas, previously, theme weeks had been kept secret until they arrived, we decided to see how the community would react and make use of this information. 
+
+</div>
 
 What we found was a plethora of **Magic** sites hopping on board and taking part in the planned schedule for theme weeks. From individual blogs to the largest **Magic** websites out there, they joined us in recognizing and discussing the guilds of *Return to Ravnica*. Once again, we are asking you all to join us as we discuss the *Gatecrash* guilds. 
 

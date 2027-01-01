@@ -76,7 +76,11 @@ archive_source:
   sha256: 1fb0f5637e8a7cccd7a2778a01d36fc48d482d9d6872f8947504ccf1861f0361
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You might not have noticed and, well, that's actually kind of the point. There's been a puzzle hidden inside *Return to Ravnica*, *Gatecrash*, and *Dragon's Maze*. A puzzle not unlike the one Jace has been unraveling. But this puzzle lives in the flavor text of the Guildgates.
+
+</div>
 
 ![](https://i.ormos.uk/10/5f/105f6365358d96c0c61ec150d23632d6d12448d9ea633ee9b50d5af7e9244eec.jpg)
 

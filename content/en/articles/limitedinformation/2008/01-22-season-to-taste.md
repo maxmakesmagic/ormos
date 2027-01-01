@@ -433,7 +433,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 No video this week, no dulcet tones to soothe a savage breast or quench a multimedia thirst. But before we get into this week's low-tech topic, I'd like to give the results of the video experiment, and how the format may be integrated into weeks ahead.
+
+</div>
 
 First off, speaking of visceral, people really have opinions on this video walkthrough thing. Responding parties either loved the idea and execution, loved the idea but didn't like the execution, or did not care for any part of the video presentation. Reactions alone made us Wizards media folk happy in going forward on the presentation, technical issues notwithstanding (more on that in a bit). Video is a pervasive format these days; knowing that people will not be *bored* by its introduction to the column, one way or another, is great information. To anyone who thinks emails or forum posts don't get read, please disabuse yourself of the notion. As far as this web site is concerned, what the readers say absolutely matters. 
 

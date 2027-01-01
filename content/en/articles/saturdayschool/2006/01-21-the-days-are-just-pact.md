@@ -87,7 +87,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to Level Four Judge John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20060121000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20060121000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 In case you've been in a medically induced coma lately, the *Guildpact* prerelease is this weekend. If you're reading this early, you still have time to [check your local listings](https://web.archive.org/web/20060121000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/prerelease/guildpact) for when and where to get yer Guild on.
 

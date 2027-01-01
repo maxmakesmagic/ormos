@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 475182eee3c88ab41164cc44cd074bfdb289e1c34549a949225f726b2249e3a8
 ---
+<div class="drop-cap">
+
 It is clear that the infection has spread across the land. The Phyrexians have already taken over, and we would all do well to welcome our overlords with open arms into our hearts, our homes, and our decks.
+
+</div>
 
 ...
 

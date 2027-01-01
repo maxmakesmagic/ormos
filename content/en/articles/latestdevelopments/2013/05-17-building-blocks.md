@@ -87,7 +87,11 @@ render_recovery:
   - Steel Overseer
   occurrences: 20
 ---
+<div class="drop-cap">
+
 Later today, players from across the world will meet at the San Diego Concourse to test their skills at full-block *Return to Ravnica* Constructed and Draft at [Pro Tour *Dragon's Maze*](/en/events/2013/dragonsmaze13/pro-tour-dragons-maze-event-information). I am excited to see how the pros enjoy the Draft and Constructed formats, and to see how close our evaluations of card strength are to theirs. I've got my predictions for what kinds of decks will reach the Top 8 of the Pro Tour, but I am prepared to be surprised. 
+
+</div>
 
 ![](https://i.ormos.uk/82/db/82db440101ff529128594f6261d9c6aa3b116bea9a62abb4f6fe91daf9de3489.jpg)
 

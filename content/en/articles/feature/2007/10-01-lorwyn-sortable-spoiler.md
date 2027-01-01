@@ -81,6 +81,10 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/ed/58/ed58c20be26a02e50ef86ab7b76764e2e427753786822b4da7ac87be2b3eec19.jpg)
 
+<div class="drop-cap">
+
 As is our tradition for the Monday after a new set's prerelease events, today we post the full card list for a set right here on the front page of **magicthegathering.com**. Here is the sortable spoiler list for *Lorwyn*. Enjoy! 
+
+</div>
 
 **[Launch the *Lorwyn* card list](/sets/lorwyn/spoiler)**

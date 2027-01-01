@@ -71,7 +71,11 @@ archive_source:
   sha256: c44cc748723d145d1cc0c6585b61f88d60a65d3d9458208024e66a146b33e1fe
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last week in [Rei Nakazawa’s storyline article](/en/articles/feature/2004/05-03-the-breaking-fifth-dawn) we previewed the Legendary cat soldier Raksha Golden Cub. 
+
+</div>
 
 ![](https://i.ormos.uk/1b/47/1b471d3b4aaf9b5f670c5c17c92aed1ca85542826809cac893e4a1d71cc58254.jpg)
 

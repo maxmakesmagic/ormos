@@ -50,7 +50,11 @@ archive_source:
   sha256: 4c8bfe0d246385665c1a28692875cdc5c92dd640fd4cf6e54a99323659000fca
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's National Championship season, and those of you who qualified for your respective countries' Nationals events no doubt busy prepping your decks and strategies (if, like most of them, it's still to come), or maybe even, depending on when you read this, battling it out for your country's Nationals title *right now* (in which case you should really focus on the game).
+
+</div>
 
 But what about those of you who aren't qualified for Nationals? Planning on staying home?
 

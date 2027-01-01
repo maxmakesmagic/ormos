@@ -76,7 +76,11 @@ archive_source:
   sha256: 43377c7888edecc6119c58f0173ad4caf8898cef436aa5dadda9a2d77f6a1cb7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 For a names and flavor text writer, *Champions of Kamigawa* was a dream come true. Recall that my first set as [a creative writer](https://web.archive.org/web/20041004000000/https://magic.wizards.com/en/articles/archive/perspectives-writing-grunt-2004-06-07) was *Fifth Dawn*. For *Fifth Dawn* my goal was to learn as much about the metallic setting of *Mirrodin* as possible, to stay true to the world-building done in the previous two sets while trying to solve whatever creative puzzles I could find. In many ways, *Fifth Dawn* was about putting the (hopefully satisfying) finishing touches onto an already-detailed world.
+
+</div>
 
 *Champions of Kamigawa*, in contrast, felt like a blank canvas. The canvas wasn't blank at all of course, since Brady Dommermuth, Brandon Bozzi, [Jeremy Cranford](https://web.archive.org/web/20041004000000/https://magic.wizards.com/en/node/631256), and the other creative folks at Wizards had done a lot to create a compelling Sengoku-era (late 15th and early 16th century Japan) fantasy setting in which Shinto had gone terribly wrong. By the time I and the other writers arrived on the scene, Kamigawa (initially called “Inrekai”) was already a living, vibrant setting. 
 

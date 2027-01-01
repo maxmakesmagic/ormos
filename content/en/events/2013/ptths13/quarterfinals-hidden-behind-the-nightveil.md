@@ -102,7 +102,11 @@ Kamiel Cornelissen
 
   
 
+<div class="drop-cap">
+
 One day of preparation for Standard, and no preparation beforehand for Limited would usually be enough to deny any Pro Tour competitor the chance at a Day Two finish, especially given the high level of competition and time put into beating the format by many attendees here this weekend.
+
+</div>
 
 However, Kamiel Cornelissen is not one of those players who can be beaten by lack of time to prepare for the event. The Hall of Famer from the Netherlands came to Pro Tour **Theros** with little preparation, and yet was storming through the tournament with an impressive finish. His Standard deck of choice? A Mono-Red Devotion deck Frank Karsten built for him at the **Theros** Prerelease. His first game of **Theros** Limited? Friday, when the Pro Tour competitors sat down for Round 1 of the event. Cornelissen has, without question, shown *why* he is in the Hall of Fame. 
 

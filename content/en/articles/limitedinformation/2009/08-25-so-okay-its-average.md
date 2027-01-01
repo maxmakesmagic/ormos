@@ -140,7 +140,11 @@ render_recovery:
   - Clone
   occurrences: 115
 ---
+<div class="drop-cap">
+
 Your are playing in Game 1, Round 1 of a ***Magic** 2010* draft with the following deck:
+
+</div>
 
   
 

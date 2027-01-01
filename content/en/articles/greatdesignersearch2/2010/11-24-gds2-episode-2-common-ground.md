@@ -78,7 +78,11 @@ archive_source:
   sha256: f08d1c763f2a7212ef54f6fdc9935b6712179ef33db01245f0ca7725cbf7e0e3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Episode #2 of the Great Designer Search 2. Last [episode](/en/articles/greatdesignersearch2/2010/11-10-gds2-episode-1-lets-start-at-the-very-beginning) the judges reviewed the design tests of the Final 8 and we gave them the first [Design Challenge](/en/articles/greatdesignersearch2/2010/11-10-gds2-episode-1-lets-start-at-the-very-beginning-2). Today we're going to be judging the submissions for that Challenge. After that, I will eliminate the first applicant, and then I'll give the remaining seven candidates the second Design Challenge. There's a lot to do, so let's get started.
+
+</div>
 
 I'll begin by introducing the judges for this week. I will then let the judges introduce themselves. Note that the color box the judge appears in will be the color that they will be using throughout today's show. I, for example, am in a green box.
 

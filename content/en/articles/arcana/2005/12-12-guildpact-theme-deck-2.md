@@ -71,7 +71,11 @@ archive_source:
   sha256: bf0a5d0152ae69a36d65928aa630616c56faf1092459ddd6e24555cc0df218d8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The upcoming *[Guildpact](https://web.archive.org/web/20080509092701/http://www.wizards.com/default.asp?x=magic/expansion/guildpact)* set features three pre-constructed theme decks, each themed around one of *Guildpact's* guilds.
+
+</div>
 
 The second one is called **Gruul Wilding**, and it looks a little something like this:
 

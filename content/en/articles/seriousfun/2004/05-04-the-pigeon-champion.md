@@ -87,7 +87,11 @@ render_recovery:
 ---
 ## Soul Warden gets a face lift
 
+<div class="drop-cap">
+
 If we took all of the multiplayer decks in the world and smooshed them together…well, we'd probably bust a bunch of those really weak card sleeves you pay $8 per pack of 50 for. Then, after that, we'd sort out all the cards and put them into piles by card title. And once we were done and took away the basic lands, I'll bet you that one of the ten highest piles would be this card:
+
+</div>
 
 ![Soul Warden](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soul+Warden)
 

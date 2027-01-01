@@ -80,7 +80,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/5e/de/5ede02836f681b499142a989409534b5e633bdfce12af1d7a533cf9ddafea3ea.jpg)  
 
+<div class="drop-cap">
+
 Welcome to the Great Designer Search 2! I'm sure most of you are here eager to start on the first test, but that won't be happening today. Why? Because the GDS2 is going to work a bit differently from the GDS1. (That's sort of a theme for today's article.)
+
+</div>
 
 Instead of just jumping right into the tests, we're going to spend today talking about what the GDS2 is going to be. As you will see, there are some significant changes from GDS1. Don't worry, there is a lot for potential applicants to think about, and I promise you will leave today with more than enough to keep you busy.
 

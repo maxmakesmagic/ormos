@@ -71,7 +71,11 @@ archive_source:
   sha256: 19698e0598005849737c0da1a6656231feffd2e96b97e4bf63d25a485027eb10
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features an enormous monster: Chris Rahn's [Blightsteel Colossus](https://web.archive.org/web/20110211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightsteel+Colossus) artwork from [*Mirrodin Besieged*](https://web.archive.org/web/20110211000000/http://magic.wizards.com/en/node/703811). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

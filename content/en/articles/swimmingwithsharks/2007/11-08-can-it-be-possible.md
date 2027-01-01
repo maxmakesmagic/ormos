@@ -959,7 +959,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Can it be possible that even after the Champs-driven events of [Too Many Archetypes!](/en/articles/swimmingwithsharks/2007/11-01-too-many-archetypes) there are *even more archetypes* available in this fledgling *Lorwyn* Standard? Can it be possible that some or even *most* of them seem even better tuned to Standard domination? 
+
+</div>
 
 Throw a couple of Pros into the Standard mix, and the answers to the above questions are probably yes and yes.
 

@@ -1022,7 +1022,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 You can read part 1 [here](/en/articles/limitedinformation/2006/08-22-draft-extravagance-part-1).
+
+</div>
 
 Lunch comes and the tourney players break up into small groups. All the attendees are laughing and swapping stories, talking about upcoming strategies; generally having a good time at a very relaxed **Magic** tournament. I'm sitting at a table with Mark Gottlieb, Eric Reasoner and Devin Low and the conversation, appropriately, turns to food. Most of us are eating chicken teriyaki, as that has the nearest take-out. MaGo is eating something else entirely. When asked, Mark explains that he's a vegetarian. This prompts some discourse on how food tastes better when it's well prepared, as opposed to just being representative of what you're eating. For example, I like tuna and I don't like mushrooms, but a well-made mushroom dish will beat any overcooked or low-quality tuna. The conversation turns to scallops, where Mark mentioned that all that scallops he had eaten pre-vegetarianism tasted terrible. I make a slightly flippant remark about how Mark might not be a vegetarian today if his family had ever made well-prepared scallops. 
 

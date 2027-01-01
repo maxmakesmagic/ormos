@@ -68,4 +68,8 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 How badly do you want to play on the Pro Tour? Enough to live out of your suitcase as you travel from tournament to tournament? If your love of the game is so strong that sacrifice and setbacks don't diminish your desire, then competitive **Magic** may be more than a hobby. It may be your calling. You may be a grinder.
+
+</div>

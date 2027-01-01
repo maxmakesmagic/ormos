@@ -1486,7 +1486,11 @@ render_recovery:
 ---
 ### Checking Out the Sunday Night FFA
 
+<div class="drop-cap">
+
 For some time now, Gloinoin and a couple other organizers have been inviting me to come check out the Sunday Night FFA (Free For All) multiplayer tournament that's held each Sunday at 2pm Eastern Time. 
+
+</div>
 
 Player-run events are one aspect of MTGO that I definitely wanted to provide some coverage on, and the FFA has been run for a while now and appeared to be very well-organized. Last Sunday I finally had the chance to make it, and let me tell you I had a great time. I sent some questions to Gloinoin to give us some more info on the FFA.
 

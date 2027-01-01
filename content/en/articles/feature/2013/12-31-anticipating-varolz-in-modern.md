@@ -87,7 +87,11 @@ Wizards of the Coast Staff
 
   
 
+<div class="drop-cap">
+
 Recently, osmanozguney finished 3–1 in a Modern Daily event with a black-green aggro deck with [Death's Shadow](https://web.archive.org/web/20131231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow) that used [Dark Confidant](https://web.archive.org/web/20131231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant), [Overgrown Tomb](https://web.archive.org/web/20131231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Tomb), fetch lands, [Putrid Leech](https://web.archive.org/web/20131231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrid+Leech), [Thoughtseize](https://web.archive.org/web/20131231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), and [Dismember](https://web.archive.org/web/20131231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember) to pay life to make it big early in the game. 
+
+</div>
 
 ![Varolz, the Scar-Striped](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Varolz%2C+the+Scar-Striped)
 

@@ -582,7 +582,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Ah, the Writer's Vote for the [2005 **Magic** Invitational](/en/events/2005/mi05/event-coverage-daily-mtg-magic-the-gathering). The Invitational is one of the coolest events in **Magic** and I've always looked forward to seeing the special twists and surprises that always seem to accompany the event. To the best of my knowledge, two of my favorite formats were born from the Invitational: Block Party and Build Your Own Block. To this day, I'd still love to see some form of those formats made into a format that sees larger tournament play (and potentially sanctioning!). One of the new twists for this year's Invitational are all of the new categories for qualifying. Hear, hear, I say! 
+
+</div>
 
 First of all, my thanks to Scott Johns for giving me a vote in the Writer's Vote. There were a lot of excellent candidates to choose from, but in the end I, could only choose five people. What are our criteria, really? Well, the official guideline for this vote was “best combination of play skill and personality”. Each writer will handle that differently, but for me, within that broad guideline, I'm simply going to go with the people I think might make the event the most fun for everyone, competitors and spectators alike. With that in mind, here are my picks for this year's **Magic** Invitational:
 

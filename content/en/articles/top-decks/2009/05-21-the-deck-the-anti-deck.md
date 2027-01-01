@@ -155,7 +155,11 @@ render_recovery:
   - Mistbind Clique
   occurrences: 210
 ---
+<div class="drop-cap">
+
 Before this year's Regional Championships, about the same time I wrote [last week's Regionals preview article](/en/articles/top-decks/2009/05-14-all-about-the-windbrisk-heights), I bet my good friend Jon Becker that more than half the decks claiming places at the 2009 US National Championship would feature both Spectral Procession and Windbrisk Heights. That's how confident I was in the popularity of what we talked about as the best strategy, featuring the format's best card. An aggressive bet, I know! The cagey Becker accepted my bet based on the absence of any such dominance of a single strategy since at least the days of Tooth and Nail.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Spectral Procession" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Spectral%20Procession&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Tooth and Nail" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Tooth%20and%20Nail&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

@@ -78,7 +78,11 @@ archive_source:
   sha256: b8e712b39807aa63249a7171b184e0c46524304c9137b6e58b7d3a6839dd9d11
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It all began with a ten-question [essay test](https://web.archive.org/web/20101103000000/https://magic.wizards.com/en/articles/archive/great-designer-search-2-essay-questions-2010-10-06-0), which led to 1120 submissions. Then 790 applicants took a fifty question [multiple-choice test](/en/articles/greatdesignersearch2/2010/10-25-a-few-multiple-choice-words-2), which resulted in 101 applicants advancing to the third round, where they were given a design test that required them to create and then preview a brand new world.
+
+</div>
 
 ![](https://i.ormos.uk/5e/de/5ede02836f681b499142a989409534b5e633bdfce12af1d7a533cf9ddafea3ea.jpg)  
 

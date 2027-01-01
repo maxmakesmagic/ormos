@@ -73,7 +73,11 @@ render_recovery: []
 ![](https://i.ormos.uk/c4/af/c4afa1c7b8eac688133a13620b6c4256b5a7407fc6938e5f1bc4ed8dcefc6499.png) [![](https://i.ormos.uk/0c/0c/0c0cadcc380896b6414747f5267595075fda0801edd14131346f5ca23f52235f.png)](http://store.steampowered.com/app/97330) [![](https://i.ormos.uk/59/a0/59a0c660d259b0f9af97d6cf339d1f87fcfd0a1d205e177a8f48ee5c89403d52.png)](http://marketplace.xbox.com/en-US/Product/Magic-2013/66acd000-77fe-1000-9115-d80258411213) [![](https://i.ormos.uk/7b/42/7b42f06d41981938c9f048fa14190e1cfb780631ed1c7d0905a33e5c24c0dcbc.png)](http://us.playstation.com/games-and-media/games/magic-the-gathering-duels-of-the-planeswalkers-2013-ps3.html) [![](https://i.ormos.uk/80/43/80431a86b0b10dd9a6e44d6c1e03d477be611d0bd0aa8f4eb3cbc34eb8b0e69e.png)](http://itunes.apple.com/us/app/magic-2013/id502588466?mt=8)  
  
 
+<div class="drop-cap">
+
 Let's say you've been holding off on buying **Duels of the Planeswalkers** 2013. That's okay. You've probably just been waiting for a big sale. And your time has come! Because **Duels of the Planeswalkers** 2013 and the expansion are both 50% off on all four platforms right now! The sale lasts until November 26, 2012, on XBox Live Arcade, and until November 27, 2012, on Playstation Network, Steam, and iOS!
+
+</div>
 
 Okay, now that that's out of the way, let's quickly recap what exactly **Duels of the Planeswalkers** 2013 is. The first thing you should know is that it might be called "**Magic** 2013" on your platform. This is because it's got a lot of crossover with the ***Magic** 2013* Core Set!
 

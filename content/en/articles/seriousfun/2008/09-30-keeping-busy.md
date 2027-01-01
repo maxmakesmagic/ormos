@@ -87,7 +87,11 @@ render_recovery:
 ---
 [![Shards of Alara](https://i.ormos.uk/ca/63/ca63726608bd6692a8d76a742f86f9fc597ab7d752212b1ac531614b75a6c096.jpg)](https://web.archive.org/web/20080930000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/shardsofalara/spoiler)
 
+<div class="drop-cap">
+
 I had a really full, really fun weekend.
+
+</div>
 
 Somewhere in between getting together with some friends Friday night to watch the first U.S. Presidential debate, heading into Seattle to watch my favorite sketch comedy troupe perform at Sketchfest Saturday night, playing in my weekly roleplaying session on Sunday, and, oh yeah, writing an article, I found the time to get in several hours of gunslinging at the *Shards of Alara* Prerelease Sunday afternoon.
 

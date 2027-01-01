@@ -79,7 +79,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to Level Four Judge John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20050917000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20050917000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 Next Saturday is the [*Ravnica: City of Guilds* Prerelease event](https://web.archive.org/web/20050917000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/prereleases). If you've been following the previews here at **magicthegathering.com**, you already know that the world of *Ravnica* turns other worlds on their collective ears. In fact, there's so much going on with the previews you've already seen that we're going to use this space to help you get a leg up before next weekend's festivities. After the prerelease we'll talk about whatever cards you have in mind, but for now, let's look at the previewed cards.
 

@@ -391,7 +391,11 @@ render_recovery:
   - Arcum Dagsson
   occurrences: 393
 ---
+<div class="drop-cap">
+
 Some of us have a go-to color in every situation—a color that's always the story we want to tell. 
+
+</div>
 
   
 

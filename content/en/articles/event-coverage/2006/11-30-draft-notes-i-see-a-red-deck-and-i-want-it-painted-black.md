@@ -43,7 +43,11 @@ archive_source:
   sha256: 3c280602db405b31067329c9dd1f19af39f01aeaf4a17ccf9d469f0af4d4c50a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I had the chance to walk the floor during deck construction for the first draft. The first player who caught my eye was Antoine Ruel from France, sitting in front of a black and red removal pile. He had [Dark Withering](https://web.archive.org/web/20061130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Withering), [Rift Bolt](https://web.archive.org/web/20061130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Bolt), [Sulfurous Blast](https://web.archive.org/web/20061130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfurous+Blast), [Tendrils of Corruption](https://web.archive.org/web/20061130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Corruption), [Assassinate](https://web.archive.org/web/20061130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assassinate), a [Fire Whip](https://web.archive.org/web/20061130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire+Whip) and other assorted goodies, but Antoine was sitting there and shaking his head. "These decks never win," he claimed.
+
+</div>
 
 ![Sulfurous Blast](https://i.ormos.uk/f0/df/f0dff917138dcaaad4d466e3aae4a00574f3990047b40a7f3891681f01018cd7.jpg)
 

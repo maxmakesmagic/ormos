@@ -86,7 +86,13 @@ render_recovery:
   - Wizard Replica
   occurrences: 73
 ---
-![](https://i.ormos.uk/e2/ea/e2eafc1765f96d6eb305ddd644d07f0e83fc038abf92d34c10c664d7de609052.jpg) There was a time when the Magic community was waiting for a Japanese Magic player to make a Top 8, and it finally happened when Tsuyoshi Fujita reached the finals of Pro Tour Tokyo. After that, the country went through another dry spell where Sunday finishes are concerned, but as of late Japanese Magic has absolutely exploded. This is the fifth, count 'em, fifth individual Pro Tour in a row where a Japanese player has made the Top 8. Not only that, but it's been a new player every time, except when Masashi Ooiso did it twice. This time around, it's Osamu Fujita representing Japan on the Sunday stage. Fujita is best known as a "Silver Collector", because he has made the finals of numerous tournaments, but has never managed to win the whole thing. He had to settle for second place at Grand Prix Hiroshima, Grand Prix Taipei, the APAC Championships, and Japanese Nationals.
+![](https://i.ormos.uk/e2/ea/e2eafc1765f96d6eb305ddd644d07f0e83fc038abf92d34c10c664d7de609052.jpg)
+
+<div class="drop-cap">
+
+There was a time when the Magic community was waiting for a Japanese Magic player to make a Top 8, and it finally happened when Tsuyoshi Fujita reached the finals of Pro Tour Tokyo. After that, the country went through another dry spell where Sunday finishes are concerned, but as of late Japanese Magic has absolutely exploded. This is the fifth, count 'em, fifth individual Pro Tour in a row where a Japanese player has made the Top 8. Not only that, but it's been a new player every time, except when Masashi Ooiso did it twice. This time around, it's Osamu Fujita representing Japan on the Sunday stage. Fujita is best known as a "Silver Collector", because he has made the finals of numerous tournaments, but has never managed to win the whole thing. He had to settle for second place at Grand Prix Hiroshima, Grand Prix Taipei, the APAC Championships, and Japanese Nationals.
+
+</div>
 
 If anyone can sympathize with Fujita's plight, it's Kamiel Cornelissen. Cornelissen burst upon the Magic scene a few years back, coming in second place in back-to-back Pro Tours. Since then, this is his first return to the Top 8. People had huge expectations for Kamiel after his big two event run, and they were likely too unrealistic. Despite the fact that it's taken him a while to return to this point, Cornelissen has been a strong force on the Pro Tour during that time. The only question left to be answered is if one of these players will make the finals again, and if so, can they break the curse?
 

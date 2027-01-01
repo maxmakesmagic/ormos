@@ -43,7 +43,11 @@ archive_source:
   sha256: d37cec0132f334b4c5edd01ceb75b14c0a380f64e7db93f85c83e0d299be7932
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In what was quickly shaping up to be the fastest Pro Tour Sunday of all time, the Sliver decks of Chris Lachmann and Jacob Van Lunen would be pairing off against the more traditional color archetypes of Kentaro Yamamoto and Yuuta Takahashi.
+
+</div>
 
 ![](https://i.ormos.uk/c7/c0/c7c09682509ae2767cfaae04318bb8180ec8d5c3aa582ea8c14528709b5d0f0c.jpg)*Chris Lachmann and Jacob Van Lunen have come this far on the backs of Slivers, but Kentaro Yamamoto and Yuuta Takahashi will not go down quietly.*
 

@@ -75,7 +75,11 @@ render_recovery:
   - Disenchant
   occurrences: 2
 ---
+<div class="drop-cap">
+
 There are thousands of **Magic** cards, which means sometimes, rather than creating a new card, R&D simply pulls one that already exists. Today, we're taking a look at a reprint from *Scars of Mirrodin*.
+
+</div>
 
  ![194123](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&MultiverseId=194123&options=) 
 

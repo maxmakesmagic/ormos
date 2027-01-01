@@ -87,7 +87,11 @@ render_recovery:
   - 'Circle of Protection: Black'
   occurrences: 57
 ---
+<div class="drop-cap">
+
 Bob Maher, the newly-appointed Juggernaut, took his undefeated record into battle with Brian Kibler in Round 9. Maher's black-blue deck is nothing short of insane, loaded with removal, card advantage in the form of multiple Gravediggers and Thieving Magpie, and all-around solid creatures. Kibler's red-white deck is also good, and luck gave him a Shivan Dragon in the very last pack. Kibler's main deck Karma (due to the five black drafters at the table) could blindside Bob.
+
+</div>
 
 ### Game 1
 

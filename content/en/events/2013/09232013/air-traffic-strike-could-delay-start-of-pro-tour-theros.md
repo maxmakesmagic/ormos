@@ -58,7 +58,11 @@ render_recovery:
   - ProTourTheros@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 In reaction to the European air traffic controller strike scheduled for October 10, Wizards of the Coast is prepared to adjust the schedule for Pro Tour *Theros* in Dublin to accommodate for player travel delays. The Pro Tour is October 11-13.
+
+</div>
 
 Because player arrival times may be severely affected on Thursday when most players typically arrive for a Pro Tour, contingent schedules have been developed for changing the start of the tournament either to later on Friday or Saturday morning. The alternate schedules preserve a 16-round tournament as much as possible—cutting rounds is considered a last option and all efforts will be made to maintain a complete tournament.
 

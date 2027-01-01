@@ -99,7 +99,11 @@ render_recovery:
   - Timely Reinforcements
   occurrences: 31
 ---
+<div class="drop-cap">
+
 It took quite a while for infect to branch out, but over the last few months, with the *Scars of Mirrodin* block on the brink of rotation, infect has poked its head into the game. Over the last few weeks, we have gone over everything from [Mono-Blue Infect](/en/articles/daily-deck/2012/07-10-double-trouble) to [Mono-Black Infect](/en/articles/daily-deck/2012/07-25-stung) to an [Infect list](/en/articles/daily-deck/2012/07-06-back-in-mono-black) that wanted to go all in on the third turn. One thing we certainly have not seen as of yet, though, are any white infected creatures....
+
+</div>
 
  ![Lost Leonin](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Lost%20Leonin&options=) 
 

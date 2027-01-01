@@ -89,7 +89,11 @@ render_recovery:
   - Ghost Council of Orzhova
   occurrences: 61
 ---
+<div class="drop-cap">
+
 I cruised around the MSS Quarterfinals tables to catch the highlights. Here's a quick roundup:
+
+</div>
 
   
   

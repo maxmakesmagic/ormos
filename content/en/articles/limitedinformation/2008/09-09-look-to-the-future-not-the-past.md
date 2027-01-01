@@ -76,7 +76,11 @@ archive_source:
   sha256: e538298d256fc1e1c8765810d627c68985f1bb53f85fcce2d4e0b5d0557c53b6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In Limited, it doesn't matter how you got there; all that matters is where you're at and where you're going.
+
+</div>
 
 So what if you made a mistake? If the situation dictates that you should go a certain way, then do it. You shouldn't let your past mistakes or ultimately wrong judgment calls get in the way of pursuing the correct course of action.
 

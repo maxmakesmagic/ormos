@@ -44,7 +44,11 @@ archive_source:
   sha256: 786c3b82da969f7abc22f103a3e3106ea4c29d27e6c037b7e3f24ebc166ecd33
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A robust hall of 410 players showed up in paradise to get their game on this weekend, which is great for attendance statistics, but hell on your friendly neighborhood metagame guru. With attendance supersized, there were another 100 or so decklists to pore over and categorize Friday so that you, the loyal reader and fan, can know exactly what the field looked like on Day One.
+
+</div>
 
 Also of note this weekend is that I must use the phrase "metagame guru" loosely (goofru is more like it), because I whiffed on just how many people would run Orzhov aggro decks here in Hawaii. We'll get to the analysis part in just a bit though - first, I present to you… the numbers!
 

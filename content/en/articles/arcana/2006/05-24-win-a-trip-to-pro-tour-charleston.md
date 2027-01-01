@@ -71,7 +71,11 @@ archive_source:
   sha256: 8c736e67b567456227833e54e6cf93b2d0fe428e5dc6570636ea47ad5cfdc016
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today's Magic Arcana is proud to introduce Jake Theis with a special announcement.
+
+</div>
 
  
 

@@ -60,6 +60,10 @@ archive_source:
   sha256: 64229aea49416c652c451ec3a913f0a1cda6454de3948793f178bbe07aa38ce3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The focus of our story changes as we take a look at Sarkhan Vol in Part 2 of [Enter the Eldrazi](https://web.archive.org/web/20100415000000/https://magic.wizards.com/en/node/629476). Has he found the answers he was looking for? Or is it just leading to more questions?
+
+</div>
 
 [![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/features/feature86a_thumb.jpg)](https://web.archive.org/web/20100415000000/https://magic.wizards.com/en/node/629511)

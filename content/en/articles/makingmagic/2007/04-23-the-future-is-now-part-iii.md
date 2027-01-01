@@ -84,7 +84,11 @@ archive_source:
   sha256: 8ac5db61edc9a14cb292514bee84c4f60cb7eed09751da62c342b9fc7fa783c4
 render_recovery: []
 ---
-Welcometo the third week of *Future Sight*... What? There's only two weeks of previews for the small sets. The Prerelease was last weekend. The feature article on the front page is a [sortable spoiler](https://web.archive.org/web/20070423000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/cardlist/futuresight). Everyone who wants to know what's in *Future Sight* knows. All right, give me a minute.
+<div class="drop-cap">
+
+Welcome to the third week of *Future Sight*... What? There's only two weeks of previews for the small sets. The Prerelease was last weekend. The feature article on the front page is a [sortable spoiler](https://web.archive.org/web/20070423000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/cardlist/futuresight). Everyone who wants to know what's in *Future Sight* knows. All right, give me a minute.
+
+</div>
 
 [![Reality_Strobe](https://i.ormos.uk/0a/bb/0abb88296870921568079089f1af7e45fb8a04d00ff2cc2c8aa0196b5315b7eb.jpg)](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Reality%2BStrobe)
 

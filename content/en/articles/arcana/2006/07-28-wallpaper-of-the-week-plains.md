@@ -92,7 +92,11 @@ render_recovery:
   reason: The archived link runs JavaScript. The preview kept its text.
   occurrences: 1
 ---
-T this week's desktop wallpaper is Richard Wright's **[Plains](https://web.archive.org/web/20060728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains)** from the *Ravnica: City of Guilds* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Richard Wright's **[Plains](https://web.archive.org/web/20060728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains)** from the *Ravnica: City of Guilds* set. Enjoy.
+
+</div>
 
 
 

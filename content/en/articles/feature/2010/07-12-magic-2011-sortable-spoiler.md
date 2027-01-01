@@ -73,7 +73,11 @@ render_recovery: []
 ---
 ![Magic 2011](https://i.ormos.uk/2d/03/2d033d10fa4c5fb2a265ad137ffadd77d239fdce381c6ef06cd60649a6901531.jpg)
 
+<div class="drop-cap">
+
 As is our tradition for the Monday after a new set's Prerelease events, today we post the full card list for the latest set right here on the front page of **magicthegathering.com**. Here is the sortable spoiler list for ***Magic** 2011* and the complete visual spoiler for the entire set, in each of the ten languages it was printed in! Enjoy! 
+
+</div>
 
 **[Launch the ***Magic** 2011* card list](/en/articles/feature/2010/07-08-magic-2011-sortable-spoiler)**
 

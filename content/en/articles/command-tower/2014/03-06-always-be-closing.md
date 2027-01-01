@@ -90,7 +90,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 If you've ever been in job where you sell things, even for just a day, you're probably familiar with a scene from the movie *Glengarry Glen Ross* where Alec Baldwin's character delivers a powerful, vulgar speech about sales. The mantra "Always be closing" took on a life of its own, as it's a compelling idea: If every step you make is toward completing the sale then you should be completing *more* sales than if you weren't.
+
+</div>
 
 ![](https://i.ormos.uk/25/65/2565c03adb1e693f06898c32866f90283b0cfe16d50e2579010a301f0ec3689f.jpg)
 

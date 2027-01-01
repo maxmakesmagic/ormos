@@ -605,7 +605,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 From time to time, various members of Wizards of the Coast's crack team of card designers give us a glance behind the curtain into their secret world. In a way, though, I always imagine that the picture they show us isn't the real one. Instead, for some reason, I like to think that the way things really work is more akin to some kind of wacky sitcom. There's a part of me that will always picture “wacky neighbor” Mark Rosewater sneaking cards into each and every set. In my reality, he's never actually been on the Design Team for *any* set. Instead, I see him sneaking into Aaron Forsythe or Randy Buehler's cubicles and slipping in a bunch of extra cards. The actual Design Team always give each other little winks when Mark isn't looking, pretending not to notice the extra cards, and Mark gets a kick out of seeing his cards actually get made. It's a weird system, but it works. 
+
+</div>
 
 If it wasn't for this system, we probably wouldn't see half of the Johnny cards that we do. Instead, we'd be stuck with a bunch of Call of the Herds, Wrath of Gods, and Diabolic Edicts made for the pleasure of serious **Magic** players like Randy. Mark's hijinks bring us the cards that require a little bit of massaging to get them to work. Over the years, his love of clever cards have even begun infecting R&D - new recruits like Nate Heiss get so enamored with the spirit of Johnny that by the time they've become more experienced Brian Schneiders, even they can't help but be swept up in Mark's sense of fun. So, three cheers and a hearty thank you to Mark for Johnny-ism.
 

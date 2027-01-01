@@ -64,7 +64,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The LoadingReadyRun crew gets ready for Game Day and the Battle the Horde Challenge Deck. Alex and Cam work out the ultimate tribute card, then join Graham to battle the minotaur horde. Kathleen takes her mono-black deck to face the horde alone. 
+
+</div>
 
   
 

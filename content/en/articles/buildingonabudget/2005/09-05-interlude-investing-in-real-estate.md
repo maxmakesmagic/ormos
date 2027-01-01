@@ -88,7 +88,11 @@ render_recovery:
 
 *Scott Johns, **magicthegathering.com** Content Manager*
 
+<div class="drop-cap">
+
 *Ninth Edition* officially has me stirred up. It is unequivocally my favorite Core Set ever, and I'm someone who's been hard on Core Set card choices. I'm completely excited about it and what it's going to do to Standard. Start the cheers! Rah rah shisboombah! Yaaaay *9th*!
+
+</div>
 
 In addition, I'm surprised to find that *9th Edition* has uncovered a deep conviction I have about **Magic**, and one that's sure to be controversial in this column. For a long time I thought maybe I would just keep my mouth shut, but the more I thought about it the more I felt this was a message all budget deck builders needed to hear. 
 

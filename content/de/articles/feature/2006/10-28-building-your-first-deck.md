@@ -220,7 +220,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Du möchtest also dein erstes Deck zusammenstellen? Deine ganzen Freunde haben das schon gemacht und nun ist es also Zeit, dass auch du auf diesen Wagen aufspringst? Ich werde es dir sicher nicht ausreden. Im Gegenteil – für jeden Magic-Spieler kommt irgendwann die Zeit, sein eigenes Deck zusammenzustellen. Es gehört zu dem langen und steinigen Weg, den jeder Spieler bewältigen muss, um zu zeigen, dass er ein würdiger Magier ist. Dieser Artikel wird vermutlich aus dir keinen Meister-Deckbauer machen (dazu bedarf es viel Übung und Erfahrung), aber als neuen Spieler wird dir dieser Artikel helfen, deine ersten Gehversuche zu machen, so dass du überhaupt Übung und Erfahrung bekommen kannst. 
+
+</div>
 
 ### Finde deinen Fokus
 

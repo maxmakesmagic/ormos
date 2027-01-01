@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![Psychatog](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Psychatog)
 
+<div class="drop-cap">
+
 All eyes were on the first day of competition, as we got the first glimpse of the new Extended at a high level tournament. After eight rounds, the field has whittled down to the Top 64, providing a more focused perspective regarding what we should expect from the new metagame. Here's the breakdown, and what the top players are using.
+
+</div>
 
 **Psychatog -16**  
  Jinpei Hassaku, Tsuyoshi Douyama, Shinji Mihara, Shuuhei Nakamura

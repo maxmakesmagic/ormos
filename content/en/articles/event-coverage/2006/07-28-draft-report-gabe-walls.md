@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 You are Gabe Walls. You are young, brilliant, and one of the most popular players on the Pro Tour due to your jovial nature and lightning-fast wit. Scruffy is your middle name. In spite of the fact that you made $91,000 at the World Series of Poker last year, you chose to skip the main event this year and play in U.S. Nationals with your friends. The Japanese love you. You also managed to post a 3-0 in the first half of Constructed and are poised to make a run at another national team appearance.
+
+</div>
 
 To get in the right frame of mind for the draft, you walk up to Osyp Lebedowicz, who has just sat down at his draft pod and embarrass him by "bare assing" him, causing the Ukrainian to run screaming from his table, and later swear about the things he would do to avenge such em-bare-ass-ment. Having witnessed this first hand, I wish I could say I was joking. Anyway, this is what your pod looked like and how your *Ravnica* Block Draft unfolded.
 

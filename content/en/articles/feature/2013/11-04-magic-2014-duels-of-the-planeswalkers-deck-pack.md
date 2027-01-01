@@ -69,7 +69,11 @@ render_recovery:
 ---
 [![](https://i.ormos.uk/ab/b3/abb38b7f5f99cf32e963e3c6247e2749929868f3709b228f9ffc6457db042ee3.png)](https://web.archive.org/web/20131104000000/http://magic.wizards.com/en/node/632136)
 
+<div class="drop-cap">
+
 This week we will be rolling out Deck Pack 1 (of three) for all platforms for [***Magic** 2014—Duels of the Planeswalkers*](https://web.archive.org/web/20131104000000/http://magic.wizards.com/en/node/632136). You can buy Deck Pack 1 for $2.99 once it becomes available on your platform and in your region. Deck Pack 2 will launch later this winter.
+
+</div>
 
 Roll outs for this deck pack will take place as follows:
 

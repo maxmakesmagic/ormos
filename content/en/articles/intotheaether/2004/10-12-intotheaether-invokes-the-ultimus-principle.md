@@ -1344,7 +1344,11 @@ render_recovery:
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/76/94/769430f14ab14a4a31a6b626eab8423c361399152b9d3fa63a4b6ef466835dda.jpg"><br><i>Mistform Ultimus, recently sighted in a field of forget-me-nots</i></td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 I issued a (small, admittedly) challenge, and you rose from your computer chairs to meet that challenge. Thanks to you, I played a thoroughly enjoyable week of Tribal Wars games versus a menagerie of kooky decks. I saw monoblack-Beasts, Spiders, Cephalids, Illusions, Kavu, Dwarves, and Battlemages, just to name a few. Well done, folks! 
+
+</div>
 
 [Last week](/en/articles/intotheaether/2004/10-05-men-vedalken-and-rachelr) I tackled two tribes spawned by *Mirrodin* block, Humans and Vedalken. Several readers pointed out to me that although only five different Vedalken exist, in Tribal Wars there is *always* Mistform Ultimus. The Ultimus is a great addition to otherwise anemic tribes of any kind, and it's something that often helps you against other tribes (imagine facing Slivers, for example, or Elvish Champion). You'd think I would remember Mistform Ultimus, since I said these exact same things in [my preview of him](/en/articles/houseofcards/2003/01-16-the-ultimate-octopus) many moons ago. Anyway, in my Vedalken deck I think dropping Synod Artificer for Mistform Ultimus is a terrific idea. Let's all agree that from now on, any deck that needs an extra boost to its tribe can invoke the Ultimus Principle.
 

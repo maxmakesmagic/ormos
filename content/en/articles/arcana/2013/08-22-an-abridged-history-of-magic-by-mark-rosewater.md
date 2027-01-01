@@ -65,7 +65,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Mark Rosewater talked with Pro Tour commentator and Limited Information author Marshall Sutcliffe, during which time he dove into the twenty year history of Magic. This segment originally aired during the World **Magic** Cup coverage.
+
+</div>
 
 Enjoy this fast-moving history for our favorite game:
 

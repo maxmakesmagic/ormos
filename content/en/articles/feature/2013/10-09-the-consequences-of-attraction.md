@@ -84,7 +84,11 @@ archive_source:
   sha256: d4b9819636c860362b932f9824e948b7322b64a7788bd16384ea803747e52eae
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The vole had crept too close. Xandria had been waiting for most of the day and night and through the rain. The rain was cold and lashing, but comforting in a way. It was like being touched by someone. Besides, she would not die from sickness. She would not die at all. The same could not be said of the vole.
+
+</div>
 
 The hunger was constant. There was no large game on the islands, but the others rarely deigned to feast on the smaller creatures. Those were mostly left to her. She had wondered what would happen if she stopped eating, but at some point the hunger became compulsory. She must eat.
 

@@ -91,7 +91,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 S[plit cards](https://web.archive.org/web/20070306000000/http://ww2.wizards.com/gatherer/index.aspx?term=//&Field_Name=on&setfilter=All%20sets) debuted in *Invasion*. In most split cards, the mini-cards on each side do something quite different from each other, so their illustrations are correspondingly unrelated.
+
+</div>
 
 <table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Fire // Ice" src="https://i.ormos.uk/b8/21/b821ab8010cdb66ebe1a750f4522f58cf91907e61a48b36fc334ff178bea8f79.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Crime // Punishment" src="https://i.ormos.uk/ff/43/ff43b5555cd2250f51d92634c3765ddb07a3e10d4d85a90e909a57aae8696417.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

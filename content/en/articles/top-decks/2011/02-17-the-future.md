@@ -225,7 +225,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Last week I had reason to revisit probably my favorite article from my second or third run at The Dojo (Sci-Fi Channel version, Chris Senhouse's), which was entitled "The Rogue Theory." It opened with this imaginary vignette:
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/0e/4f/0e4f89f060a1759ceedf10c53c62f04fcff16a73e9ebf38151275ecf8e9e1e62.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Bob Maher, Jr.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

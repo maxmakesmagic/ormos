@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/97/0e/970e9ffdd72b1021dd743e4f9d7eaf07994fde95886faff0bb94104a33fe9122.jpg)
 
+<div class="drop-cap">
+
 The World Championships of Magic is always an incredible experience for spectators, and not just because of the high-powered Magic being decided across the top tables. As with so many other premier events, Worlds tends to have other great things going on in addition to the main event. This year, perhaps the most buzz is about artist Seishiro Ookubo.
+
+</div>
 
 Invited to the event as a special guest of Wizards of the Coast, Ookubo is getting a lot of attention because of his unique form of artwork. He starts with six identical copies of a card, and then systematically slices out various pieces of the artwork from each. He uses these pieces to add physical layers to the base card's art, giving it a three-dimensional feel and detail that reaches right up out of the card. Each final card takes him two or three hours on average, though some have taken much longer. As a special treat, Ookubo is working at his booth throughout the weekend crafting more 3-D cards while the fascinated spectators get to watch the process.
 

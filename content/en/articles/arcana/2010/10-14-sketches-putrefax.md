@@ -60,7 +60,11 @@ archive_source:
   sha256: 28a77c481fd7cd80cb904737b042a408e7573fbfa32da7a66c0d38f0c33eada7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back once to again to Sketches! Today's card is *Scars of Mirrodin*'s [Putrefax](https://web.archive.org/web/20101014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrefax)!
+
+</div>
 
 ### Artist Portfolio
 

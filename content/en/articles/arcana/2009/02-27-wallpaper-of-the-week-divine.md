@@ -68,7 +68,11 @@ render_recovery:
   - Luminous Angel
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is *two* wallpapers! As a special preview of *Duel Decks: Divine vs. Demonic* (which is going to hit the stores on April 10, incidentally), we're going to show you two angels: Akroma, Angel of Wrath (by Chippy) and Luminous Angel (by Jason Chan)! Not demonic enough for you? Come back next week!
+
+</div>
 
   
 

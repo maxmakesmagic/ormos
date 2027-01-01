@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Pro Tour–Amsterdam is right around the corner. Unfortunately, I failed to win a Pro Tour Qualifier this time around. I just can't help myself, though. I've been spending a good amount of time brewing up new decks.
+
+</div>
 
 I have always enjoyed working on new decks in a new format in the midst of many other talented players with the same goal. For example, the next couple of weeks will be an amazing time to play Extended on **Magic Online**. The format is very ripe. Every pro in the world is looking for the latest and greatest strategy. This is a time where every little bit of innovation goes a long way.
 

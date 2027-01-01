@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/78/59/7859f1dc7a5bc5578c2b66d390c29e75c4b198a34a30d123d49cd43cd1f53d1c.jpg)*The pros tackle Time Spiral.*
 
+<div class="drop-cap">
+
 For the first draft of Pro Tour-Kobe, we sent our crack team of reporters onto the floor to determine what the pros think of this intricate new format. Did the pros have a plan for Time Spiral draft? Did they believe in a best archetype or color combination? We watched the drafts of Osyp Lebodwitcz, Billy Moreno, Johan Sadeghpour, Rich Hoaen, Masashiro Kuroda, and Anton Jonsson, all at different tables, to see what ideas these respected pros brought to the table. From the results we can see that these players definitely have opinions on Time Spiral draft, but there's certainly no consensus amongst Magic's elite. 
+
+</div>
 
 Osyp started with a booster entirely weak but for [Serra Avenger](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Avenger) and [Soltari Priest](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soltari+Priest). Clearly annoyed to take a double-white card and pass a double-white card, he nonetheless first-picked the 3/3 Angel. One of Osyp's most interesting picks came in the very next pack. A booster with [Watcher Sliver](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watcher+Sliver) and [Icatian Crier](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icatian+Crier) offered adequate white, sandwiched between a touch of red and some black. Osyp strongly considered the [Funeral Charm](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Funeral+Charm) here but in the end took the 2/2 [Blazing Blade Askari](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blazing+Blade+Askari). Did Osyp have a preference for a white-red aggro deck? Possibly, but the red was being uncooperative at the table.
 

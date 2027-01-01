@@ -94,7 +94,11 @@ archive_source:
   sha256: 318ee268903dd41f27e0a0e6afbde11a267618065f843eb121531ee3e65ae5dd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Believe it or not, the plane of Zendikar was once a tranquil world.
+
+</div>
 
 Mana-rich landscapes of rugged beauty. Vast, unspoiled tracts of magic-infused wilderness. An ecology of gentle creatures and primitive humanoid cultures.
 

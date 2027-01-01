@@ -153,7 +153,11 @@ render_recovery:
   - Talisman of Indulgence
   occurrences: 120
 ---
+<div class="drop-cap">
+
 Welcome to the Promised Land. Welcome to the Golden Age. Welcome to *Fifth Dawn*, possibly the greatest Johnny set of all time. 
+
+</div>
 
 Some people can't handle the combo power. Whenever a new set comes out (or whenever a new set doesn't come out, or whenever it rains, or whenever plums are purple) Mark Rosewater receives email proclaiming that the end is nigh, Armageddon (uh, the Biblical catastrophe, not the card) is coming, and he has ruined **Magic** forever. It's not a question of whether he receives email like this or not. It's only a question of how many he gets per day and how fevered their collective pitch is. Lately they've been on Panic Factor 8, which is highly amusing.
 

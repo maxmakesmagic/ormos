@@ -52,7 +52,11 @@ archive_source:
   sha256: ee780e9bc19900ab75ce28771b7bd6a1694e9f87d6a3d5d24ec6ad75f6cac0c6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the week of the 2010 World Championships! Over the next three days, the shape of the Constructed metagame will be set as we head into 2011. Standard kicks off the bash in Chiba with six rounds on Day One, so [check out the coverage](https://web.archive.org/web/20160325102524/http://magic.wizards.com/en/events/coverage/theres-no-jace-guillaume) to see what decks have sprung from the minds of the top players in the game. Then be sure to tune in again on Saturday to see what six rounds of Extended has to offer. The next Pro Tour Qualifier season is Extended and begins in January, so this is your chance to get a head start on earning your trip to the Pro Tour.
+
+</div>
 
 *   **Pro Tour-Paris Qualifier Season (*Scars of Mirrodin* Booster Draft)**
     *   [All](https://web.archive.org/web/20101209000000/https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93paris-qualifier-season-top-8-booster-draft-deck-lists)

@@ -80,7 +80,11 @@ render_recovery:
   - 'here''s how it actually turned out:'
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Before I get to the puzzles, I'd like to spotlight the following e-mail I received from a man named Stephen. I found it highly amusing:
+
+</div>
 
 > Dear Zvi Mowshowitz,
 > 

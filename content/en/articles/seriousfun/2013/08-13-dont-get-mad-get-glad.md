@@ -98,7 +98,11 @@ Frank sees an opportunity and digs back, "Why do you have to whine all the time 
 
   
 
+<div class="drop-cap">
+
 MAD is a strategy I see many players use. They sit there and never attack anyone. They build up their defenses, piling lands on top of each other and try to make it almost impossible to attack them. They make it clear to their opponents that the first person to attack them will die, even if they themselves have to die to make that happen. This threat of Mutually Assured Destruction (MAD)[1](#1) leaves the other players to fight among themselves until there is only one opponent remaining. The MAD player, who has been stockpiling powerful cards and setting up his or her defenses all game, makes short work of the remaining player and scores the win. 
+
+</div>
 
 [![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/sf/sf260_maddog.jpg)](https://web.archive.org/web/20130813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=31818)  
 

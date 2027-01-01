@@ -68,7 +68,11 @@ archive_source:
   sha256: 2c4e5f7b588a2b1931197c34139f4553d41d7f28c4968f0bcec2ecafdf0a2347
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With the Big One—Pro Tour *Journey into Nyx* in Atlanta, Georgia—just a few days away, the **Magic** Top 25 Pro Rankings are set. The Top 10 remain unaltered, with Frenchman Jérémy Dezani leading the way, with Reid Duke at No. 2, and three more Americans—Owen Turtenwald, Ben Stark, and Sam Black—rounding out the top 5. Then there's Shahar Shenhar of Israel, just ahead of Tom Martell, the Japanese pair of Yuuya Watanabe and Shuhei Nakamura, and Hong Kong standout Lee Shi Tian. 
+
+</div>
 
 From No.11 downwards, however, a weekend of Grand Prix action in [Minneapolis](https://web.archive.org/web/20140515000000/https://magic.wizards.com/en/events/coverage/parks-great-scape-minneapolis) and [Warsaw](https://web.archive.org/web/20140515000000/https://magic.wizards.com/en/events/coverage/anteri-completes-his-3-2-1-warsaw) saw plenty of movement. The headline act was undoubtedly reigning Pro Tour "King of the Hill" Shaun McLaren. His [Modern Pro Tour](https://web.archive.org/web/20140515000000/https://magic.wizards.com/en/events/coverage/ptbngs14) victory converted in Minneapolis to a Grand Prix Top 8, allowing him to leap eight places up the table to No. 11. Plenty of other ranked players were in action. Willy Edel finished 10th, while Eric Froehlich, David Ochoa, Lee Shi Tian, and Josh Utter-Leyton all finished in the money. 
 

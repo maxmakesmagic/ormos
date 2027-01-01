@@ -1885,7 +1885,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Before we get started, I must confess: I haven't played with *Coldsnap* yet. A wedding forced a missed prerelease, and neither my playgroup nor ***Magic** Online* has integrated the new set yet. While *Coldsnap* will get its due scrutiny, this won't be the week for it. However, for all you themea'holics out there, Mouth of Ronom is good.
+
+</div>
 
 Two weeks ago we had a poll about what the readers wanted to see in LI. Here are the results:
 

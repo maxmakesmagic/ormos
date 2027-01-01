@@ -60,7 +60,11 @@ archive_source:
   sha256: 75b0e631e6151460733de08b0cf71abcfdea5377d6648e0a87930aefe4f3cf53
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You like Steve Argyle's [Admonition Angel](https://web.archive.org/web/20100324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Admonition+Angel), right?
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/arcana/413_final.jpg)
 

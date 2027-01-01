@@ -105,7 +105,11 @@ render_recovery:
   - Vendilion Clique
   occurrences: 39
 ---
+<div class="drop-cap">
+
 With Modern and Standard being the focal points of the competitive **Magic** world recently, it can be easy to forget that Legacy has been holding strong and evolving this whole time as well. Legacy may not have been featured at the highest level recently, but [Grand Prix Denver](/en/events/2012/denver13/grand-prix-denver-2013-trials) is fast approaching and the format will once again be in the spotlight. In the meantime, taking a glance over at the ever-evolving metagame in Legacy can keep you up to speed for when the heavy testing comes. 
+
+</div>
 
  ![Deathrite Shaman](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Deathrite%20Shaman&options=) 
 

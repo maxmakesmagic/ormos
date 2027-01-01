@@ -134,7 +134,11 @@ render_recovery:
   - Violent Eruption
   occurrences: 99
 ---
+<div class="drop-cap">
+
 T*he pounding on the door grew insatiable. From a few staccato knocks it began; now, a resounding crescendo of demanding hands, each one hungry for the same thing: knowledge of the future.*
+
+</div>
 
 *And it was time.* 
 

@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 It’s not very often that a **Magic** card changes your life, but that’s exactly what [Necropotence](https://web.archive.org/web/20021206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence) did for me. How could anything else be my favorite card?
+
+</div>
 
 My relation ship with “the skull” began shortly before the first Pro Tour qualifier I ever played in. A buddy of mine had discovered that there were these Usenet newsgroups where people talked about **Magic** and something called a “Necro deck” was all the rage. He printed out a decklist and I put it together and the first time I played it was like a revelation. The deck was amazingly powerful yet at the same time it was incredibly interesting. There were all these cool situations that would come up where you had to look ahead to future turns in order to figure out what the right play was and the deck really opened my eyes in a lot of ways, teaching me how skill-testing **Magic** could be.
 

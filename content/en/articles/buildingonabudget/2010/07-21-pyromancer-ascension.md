@@ -117,7 +117,11 @@ render_recovery:
   - Qasali Pridemage
   occurrences: 229
 ---
+<div class="drop-cap">
+
  ***Magic** 2011* is on the shelves! Everyone is brewing up new Standard decks to see how they match up against the existing metagame. I wrote about a Pyromancer Ascension deck a [few months ago](/en/articles/buildingonabudget/2010/05-26-surreal-ascension). The response to this deck was overwhelming; I received emails from hundreds of players looking to improve on the archetype and help it reach tier one status. 2011's core set gives the deck a number of huge improvements that I would like to talk about today. Don't worry, guys, you will be taking infinite turns in no time at all. 
+
+</div>
 
 ![](https://i.ormos.uk/0d/f3/0df3c4965bf87dca9f3d63dbd004aec92f7ccc9de662ad45776f3c1e6cb87911.jpg)
 

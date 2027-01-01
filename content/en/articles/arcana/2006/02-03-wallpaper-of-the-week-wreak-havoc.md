@@ -87,7 +87,11 @@ render_recovery:
   - Wreak Havoc
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Wayne Reynolds's **[Wreak Havoc](https://web.archive.org/web/20060203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wreak+Havoc)** from the *Guildpact* set. Enjoy.
+
+</div>
 
 
 

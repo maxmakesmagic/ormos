@@ -71,7 +71,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello and welcome back to Perilous Research, DailyMTG.com's exclusive **Magic Online** column. Every month, I scour Daily and Premier Event results on **Magic Online**, finding appropriate decklists of every archetype that 4–0ed a Daily or Top 8ed a Premier. In doing so, we're able to get a vivid snapshot of the current state of Standard. This month, I also have another *Gatecrash* preview to introduce. 
+
+</div>
 
 Having complete knowledge of the current Standard format gives you a big advantage over less-informed opponents. It shouldn't be too difficult to infer the remaining cards in an opponent's hand after turn five if you're familiar enough with everyone's decklist. You can run over an opponent and not see much from him or her in the first game and still be able to sideboard correctly. A strong understanding of the current format will give you a huge edge in any competitive Standard environment.
 

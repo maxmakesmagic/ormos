@@ -1504,7 +1504,11 @@ render_recovery:
 
 Blah@Blah.com
 
+<div class="drop-cap">
+
 I can't *stand* that guy. He always has some pithy request or comment to make. Lately, he's been getting particularly demanding about a column topic.
+
+</div>
 
 "Can you do a *Time Spiral* walkthrough?"
 

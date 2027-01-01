@@ -70,7 +70,11 @@ archive_source:
   sha256: 31ab9dc17dee7267157b2f4ce4f30f2f89bd8ea6f355b62005440460f8598b70
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to You Make the Card 4, the process in which you, the readers of this website, create a **Magic** card together, to appear in a future set! We've completed the design work for the card and are now working on its creative aspects. Here's what our card looks like so far:
+
+</div>
 
 ![](https://i.ormos.uk/a6/00/a600a32dc7f29c7bff9c8af9a3bc17297e91b564de9431e42f54863017a01c90.jpg)
 

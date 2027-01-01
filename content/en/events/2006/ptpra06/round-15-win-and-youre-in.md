@@ -68,7 +68,11 @@ render_recovery:
   - Novijen Sages
   occurrences: 22
 ---
+<div class="drop-cap">
+
 Do you know how nervous I am? I went to pee last round and I couldn't zip up my zipper, my hands were shaking so bad." That was the opening salvo from Antonino "The Italian Stallion" De Rosa, as he looked to overcome his longstanding curse, and finally play on a Pro Tour Sunday after something like 40 Pro Tours.
+
+</div>
 
 De Rosa's opponent is youthful Australian Justin Cheung, who described himself as "just happy to make Day Two." Now he was in the feature match area, ready to play dream wrecker against the U.S. National Champion, and he looked considerably more relaxed than De Rosa.
 

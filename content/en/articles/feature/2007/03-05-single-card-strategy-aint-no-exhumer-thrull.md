@@ -708,7 +708,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 When the spoiler came out for *Planar Chaos*, I quickly turned to the batch of green cards and scanned them over. Yeah, my eyes popped at Magus of the Library, Groundbreaker, and Harmonize, but I have to admit that Damnation weighed heavily on my mind. See, I'm a big fan of creatures that sit out on the board and do cool things in addition to turning sideways into the Red Zone. Wrath of God is not my friend, and now I've got another one to worry about. As I was lamenting the fact that all these cool new green creatures are all just going to get tossed into the graveyard, a high-mana cost uncommon caught my eye: Deadwood Treefolk.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Deadwood Treefolk" src="https://i.ormos.uk/f4/bf/f4bfd13128acff6077bd50be61c525a258063103393c9987e2d097399631d615.jpg"></a></figure>
 

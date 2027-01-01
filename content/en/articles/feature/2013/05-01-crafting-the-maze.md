@@ -88,7 +88,11 @@ render_recovery:
   - Ral Zarek
   occurrences: 25
 ---
+<div class="drop-cap">
+
 Hey, y'all!
+
+</div>
 
   
   

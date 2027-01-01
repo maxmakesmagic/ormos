@@ -74,7 +74,11 @@ render_recovery:
   - Mountain
   occurrences: 29
 ---
+<div class="drop-cap">
+
 Tiago Chan is the current Portuguese National Champion and a frequent visitor to the European Grand Prix circuit. David Grant is one of the better English players. He has a couple of Pro Tour appearances under his belt and represented the national team back in Sydney 2002. Both have two losses and really need to win the next two to be able to advance to the final table.
+
+</div>
 
 ### Game 1
 

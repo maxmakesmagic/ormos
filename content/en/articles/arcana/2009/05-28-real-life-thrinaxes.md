@@ -79,7 +79,11 @@ archive_source:
   sha256: 6cd00ae4f4e968c05fd3d4c61fb8e44b9f1884fe4effe64e5473766f67b0b482
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You are, of course, familiar with the Thrinax. In *Shards of Alara*, it looked like this:
+
+</div>
 
 ![Sprouting Thrinax](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sprouting+Thrinax)
 

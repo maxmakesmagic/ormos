@@ -52,7 +52,11 @@ archive_source:
   sha256: 28751f9547496f6afe91f2e0bd311f0b284261cdc1fa10efb79cc19eadcb6dde
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Not all games of **Magic** are one-on-one duels, and R&D creates cards with that in mind. Several *Fifth Dawn* cards get better in multiplayer, increasing in power the more opponents you have.
+
+</div>
 
 *   The more artifacts your opponents have, the more **[Viridian Lorebearers](https://web.archive.org/web/20040527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Lorebearers)** can pump your creatures. And the more chances you could **[Acquire](https://web.archive.org/web/20040527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acquire)** something good from an opponent's deck. And the more times your **[Battered Golem](https://web.archive.org/web/20040527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battered+Golem)** will untap.
 

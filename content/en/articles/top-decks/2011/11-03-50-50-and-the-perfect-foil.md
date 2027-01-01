@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 9
 ---
+<div class="drop-cap">
+
 Once upon a time there was a deck called Caw-Blade.
+
+</div>
 
 Caw-Blade erupted onto the scene in a flurry of Feast, Famine, feathers, and finishes. At [Pro Tour Paris](https://web.archive.org/web/20111103000000/https://magic.wizards.com/en/events/coverage/ptparis11), Caw-Blade scratched a line in the sand with the crooked claw of the [Squadron Hawk](https://web.archive.org/web/20111103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk), mayhap the edge of a newly minted black-green Sword; haves on one side, everyone else on the other. 
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 4271ad5ff972530b2721fbc82287f0a490bbef3f369247e89ebdf0640aa089d5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When we show you sketches, we frequently gravitate to art that had to be redone for one reason or another, or art that has details that aren't readily visible at card size. This time, we're going to go the other way: the sketch for Progenitus was awesome to begin with, and that's what appears (with very minor changes) in *Conflux*. Let's get to it.
+
+</div>
 
 ### Artist Portfolio
 

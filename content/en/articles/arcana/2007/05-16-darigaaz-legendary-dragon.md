@@ -52,7 +52,11 @@ archive_source:
   sha256: bd55eaabdbbbad537845fc8efea8d61531d67a0759aefb46e7cc3f61fad58c27
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The legend of [Darigaaz, the Igniter](https://web.archive.org/web/20070516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darigaaz%2C+the+Igniter) began long before his card was printed in *Invasion*, and his story continued throughout the *Invasion* block.
+
+</div>
 
 [![Darigaaz, the Igniter](https://i.ormos.uk/f0/9a/f09a0820b50a59d45c75eed7569b6bcb56c3e92143691a3929c76622e2001319.jpg)](https://web.archive.org/web/20070516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Darigaaz%252C%2Bthe%2BIgniter) *Darigaaz, leader of the dragon nations of Shiv.  
 [Darigaaz, the Igniter](https://web.archive.org/web/20070516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darigaaz%2C+the+Igniter) art by Mark Zug*

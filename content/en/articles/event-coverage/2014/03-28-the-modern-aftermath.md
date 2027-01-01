@@ -43,7 +43,11 @@ archive_source:
   sha256: 54ad9933931e2f4b5ba2ec818467f275661560f35332302aae3bc8c5813e4e35
 render_recovery: []
 ---
+<div class="drop-cap">
+
 At the end of four rounds of Modern, it is Melira Pod that stands above the rest of the field. Lars Dam swept through his opponents, emerging as the only undefeated player in Modern at the end of the day. 
+
+</div>
 
 Following behind him are Tamas Glied, Bing Luke, and Paul Nemeth, each earning 3-1 in their Modern rounds. While Glied and Luke each brought Jund to these past four rounds, Nemeth was running a unique take on White-Blue-Red as an archetype, sporting a few copies of [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20140328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker) to set up a combo kill with [Restoration Angel](https://web.archive.org/web/20140328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel), differentiating it from the [Splinter Twin](https://web.archive.org/web/20140328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) decks as it skips on all the combo pieces to enable the popular enchantment-based kill. 
 

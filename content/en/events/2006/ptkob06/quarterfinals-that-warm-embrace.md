@@ -310,7 +310,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 After the rush of making the final cut on Saturday, many players say they have trouble getting a good night's sleep before the Top 8. Showing up Sunday, nerves can become an even bigger issue as the bright lights, pictures, interviews, and countless other little things impress on you that *this is it.* Having watched a lot of Top 8s by now, in my experience a slow opening match can go a long way toward settling those nerves. Unfortunately for these guys, this match came on fast and furious.
+
+</div>
 
 ### Game 1
 

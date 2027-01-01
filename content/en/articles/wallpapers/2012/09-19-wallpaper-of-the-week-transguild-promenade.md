@@ -70,7 +70,11 @@ archive_source:
   sha256: 58c4f63b188a6cb9815e78b2ae60262f5c30fd9b0e5968b7fa26511eae55e7fe
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Noah Bradley's Transguild Promenade from [*Return to Ravnica*](https://web.archive.org/web/20120919000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/returntoravnica). Enjoy.
+
+</div>
 
 [![Transguild Promenade](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/activity/1063_thumb.jpg)](https://i.ormos.uk/19/84/198471f535635d5e5d23d2a69ef05d774bcbe155e02d2024411207fd89d00316.jpg)
 

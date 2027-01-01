@@ -80,7 +80,11 @@ archive_source:
   sha256: 59e7621196c9768af2185db758d4ea7b6eed4fa540e16535450cad71f95cbc45
 render_recovery: []
 ---
-Runeis back to answer more of your questions, including one that's on everyone's mind… "Do token creatures go to the graveyard?"
+<div class="drop-cap">
+
+Rune is back to answer more of your questions, including one that's on everyone's mind… "Do token creatures go to the graveyard?"
+
+</div>
 
 ### General / Older Card Questions
 

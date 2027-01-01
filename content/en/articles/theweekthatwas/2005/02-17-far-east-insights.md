@@ -76,7 +76,11 @@ archive_source:
   sha256: b44a6d7c3dc45b4e015398dec412d9b8a20fe3dc1ac3b58a9b1abf1a89b44aee
 render_recovery: []
 ---
+<div class="drop-cap">
+
 For the last few years, it has seemed like every week here at **Magicthegathering.com** has been Japan Week as Japanese players continue to dominate the tournament headlines week after week. From Tsuyoshi Fujita’s Worlds-bending Goblin Bidding deck to Masahiro Kuroda finally bursting past the silver medal round on Sunday to Shu Komuro joining the ranks of Pro Tour victors, Japanese players are here to stay.
+
+</div>
 
 I had the opportunity to talk to four of the hottest names on the Japanese **Magic** scene (with the invaluable translation assistance of Ron Foster) about the history, current state, and future of the game in Japan. Both Pro Tour winners from that country, Kuroda and Komuro, were joined by recent Grand Prix winner Masashi Oiso and Grand Prix superstar Masahiko Morita.
 

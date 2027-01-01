@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 So what is my preview card for this week? What sort of goodness do I have to share with you? Check out Daring Thief!
+
+</div>
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Merfolk%20of%20the%20Pearl%20Trident&options=)
 

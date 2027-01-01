@@ -81,7 +81,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Finally, we get to Flashback Week. I had this whole column all prepared. I was going to rerun my column from the original Flashback Week and then add in a whole article's worth of comments about the article. What could be more fun than flashbacking my own flashback column? Turns out there was one problem with the idea, one I didn't realize until I sat down to write it: I never wrote a flashback column.
+
+</div>
 
 See, **MagicTheGathering.com** started in January of 2002 (yes, we're coming up on our tenth anniversary—the first Monday after the break, I'll have a column dedicated to it) which coincided with the release of *Torment*. Flashback, of course, premiered in *Odyssey*, the set before *Torment*, so no Flashback Week when it premiered. Flashback came back in *Time Spiral* (nothing says the past like flashback), but there were so many mechanics that flashback never got its own theme week.
 

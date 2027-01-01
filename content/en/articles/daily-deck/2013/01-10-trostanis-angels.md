@@ -99,7 +99,11 @@ render_recovery:
   - Sundering Growth
   occurrences: 34
 ---
+<div class="drop-cap">
+
 As Friday approaches, it becomes time to scour **Magic Online** results for sweet decks to play at [Friday Night **Magic**](/en/articles/event-coverage/undated/friday-night-magic-6). Toward the end of a season, it can be hard to find something new to surprise the competition with, but when you're out of ideas, there's almost always someone doing something cool on **Magic Online**. 
+
+</div>
 
  ![Trostani, Selesnya's Voice](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Trostani,%20Selesnya%27s%20Voice&options=) 
 

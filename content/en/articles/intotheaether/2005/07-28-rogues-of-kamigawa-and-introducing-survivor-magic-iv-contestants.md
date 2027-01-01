@@ -768,7 +768,11 @@ render_recovery:
 
 ### Rogues of Kamigawa
 
+<div class="drop-cap">
+
 I was sad to see that the only *Kamigawa* Block Constructed tournament here in Richmond VA was being held on my son's three-year birthday, and since it was unlikely I'd be able to travel to any out of town PTQs, KBC in the world of paper **Magic** was over for me before it started!
+
+</div>
 
 Thankfully, there's always ***Magic** Online*. Anytime, anywhere, anyhow. You want **Magic**? You got it!
 

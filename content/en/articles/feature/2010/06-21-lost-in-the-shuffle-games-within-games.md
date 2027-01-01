@@ -108,7 +108,11 @@ Daily MTG Editor
 
 ![](https://i.ormos.uk/64/cf/64cfa180616ac0d1304acb8c277ce95b97b0ea0f231c6161c532a1713b0d9697.jpg)
 
+<div class="drop-cap">
+
 When I was about sixteen, I stopped backstabbing my allies in **Diplomacy**. I had noticed that breaking my word repeatedly was weakening it, and though it helped me win on occasion, it ended up costing me games. No one would risk an alliance with me or think twice about betraying me—after all, I'd done it to them before. Whether I liked it or not, I couldn't afford to treat each battle as something separate; each game of **Diplomacy** was connected, and my actions in one were bound to affect the outcome of others. This realization was my first introduction to the challenging and often bewildering arena of the metagame.
+
+</div>
 
 When you play a number of games, not as ends unto themselves but as parts of a larger game, you are participating in a metagame. Take chess as an example. When you think of chess, you usually think of a single game or match against a single opponent. To a chess player in a competition, however, each game is a small part of a bigger game.
 

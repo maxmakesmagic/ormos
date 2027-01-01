@@ -90,7 +90,13 @@ render_recovery:
   - Darksteel Colossus
   occurrences: 92
 ---
-![](https://i.ormos.uk/49/08/4908eaca55e4a73b3d24ac7c58dbf8591c532c19a328f588f7b20c476fb7a5e5.jpg) With only two rounds left to go for all but eight players, both Gabriel and Hans were fighting for the chance to play on Sunday. Gabriel only needed one win over the final rounds while Hans needed them both--and could still miss on his tiebreakers.
+![](https://i.ormos.uk/49/08/4908eaca55e4a73b3d24ac7c58dbf8591c532c19a328f588f7b20c476fb7a5e5.jpg)
+
+<div class="drop-cap">
+
+With only two rounds left to go for all but eight players, both Gabriel and Hans were fighting for the chance to play on Sunday. Gabriel only needed one win over the final rounds while Hans needed them both--and could still miss on his tiebreakers.
+
+</div>
 
 Gabriel was piloting the TwelvePost deck that he designed while Hans was running Atog Affinity.
 

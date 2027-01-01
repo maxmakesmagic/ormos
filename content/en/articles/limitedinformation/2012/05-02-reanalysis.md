@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The *Avacyn Restored* Prerelease was this past weekend, and I learned that a lot of the assumptions I made during my first few passes over the [*Avacyn Restored* Card Image Gallery](https://web.archive.org/web/20120502000000/https://magic.wizards.com/en/node/642891) were completely off base.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/li193_kru.jpg)
 

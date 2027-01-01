@@ -67,7 +67,11 @@ archive_source:
   sha256: 3b9228bda02705712acda70109ec1d375cc77096fee3dfbe6704634c7ba748c0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the calm before the Eldrazi storm. The new set [hits shelves on Friday](https://web.archive.org/web/20100422000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/release-facts) and is immediately legal to play in Constructed formats. Get a jump on your deckbuilding by perusing the top decks across mutliple formats in **Magic Online** and see where new [*Rise of the Eldrazi* cards](https://web.archive.org/web/20100422000000/http://archive.wizards.com/magic/tcg/Article.aspx?x=mtg/tcg/riseoftheeldrazi/spoiler) might fit in to push a deck over the top!
+
+</div>
 
 *   **Standard on Magic Online**
 

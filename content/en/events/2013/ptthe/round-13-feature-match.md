@@ -66,7 +66,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 One of the things that makes **Magic** such a skill-testing game is the lack of complete information. Each player has cards in their hand that are known to them and them alone. That's why discard can be so key in **Magic**, as it allows you to play with perfect information, effectively planning for the game plan you expect your opponent to implement. It gives you an incredible advantage.
+
+</div>
 
 The two players in this match are both experts at using that information to their advantage, and they're playing decks that enable them to frequently acquire it. Patrick Chapin, Hall of Famer and deck-building mastermind, came to fight with an Orzhov Midrange deck of his own design, packed to the brim with discard spells and spot removal. This incredibly disruptive deck carried both him and Paul Rietzl to near the top of the standings after one day of play, and they have both started strong again today. Chapin's opponent, Grand Prix Champion Christian Calcano, came with the most-played deck in the tournament: Esper Control. This new iteration of Esper Control plays out much like the old one did, using an incredible amount of disruption, removal, and permission to extend the game, closing things out with high-powered threats and crushing opponents under the card advantage of [Sphinx's Revelation](https://web.archive.org/web/20131012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation).
 

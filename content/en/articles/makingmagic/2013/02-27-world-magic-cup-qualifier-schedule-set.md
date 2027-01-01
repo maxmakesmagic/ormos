@@ -68,7 +68,11 @@ archive_source:
   sha256: 352fe2c873b4ea0a063a63564a754366d6bb413d2f926d3566ce48fe7f52424a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Qualifiers for the 2013 World **Magic** Cup will be run across the world on three weekends in the coming months, providing thousands of players the opportunity to represent their countries on **Magic**'s biggest stage. To make the experience even better, an alternate-art [Vengevine](https://web.archive.org/web/20130227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengevine) will be given to all participants (while supplies last) and Top 8 players will earn an exclusive World **Magic** Cup Qualifier Top 8 playmat. 
+
+</div>
 
 ![](https://i.ormos.uk/05/1e/051e482f115ef94abd688d57e87405cd787b87afb32c68f5185cf08dc04d294a.jpg)
 

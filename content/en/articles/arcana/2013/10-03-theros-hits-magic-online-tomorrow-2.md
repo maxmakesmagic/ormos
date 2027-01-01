@@ -66,7 +66,11 @@ render_recovery: []
 
 [Download **Magic Online**](https://web.archive.org/web/20131003000000/https://accounts.onlinegaming.wizards.com/) 
 
+<div class="drop-cap">
+
 Tomorrow the world ends. Well, no, it doesn't really. I mean, that's a little dramatic. Tomorrow, the world could end and thousands of players wouldn't know because they will be attached to their computers playing in *Theros* Prereleases on **Magic Online**.
+
+</div>
 
 At 10 a.m. Pacific tomorrow (Friday, October 4, 2013) the events will come online. Good luck and have fun!
 

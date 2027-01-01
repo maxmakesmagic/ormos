@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 As a dedicated lover of all things green, I'm a huge fan of [Overrun](https://web.archive.org/web/20080923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun) and its ilk, as you'd probably guess.
+
+</div>
 
 <table><tbody><tr><td><div><div><img alt="Overrun" src="https://i.ormos.uk/8e/c8/8ec83d49de1aafb982ae43db9a5046c13881f7405abc65ee9cc85727965c7f11.jpg"></div></div></td><td><div><div><img alt="Tromp the Domains" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Tromp+the+Domains"></div></div></td></tr></tbody></table>
 

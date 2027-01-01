@@ -186,7 +186,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab, after a nice break from my weekly efforts. And I leapfrogged a nontheme week in the process! Win-win. I pick up on miniscule triumphs like that. Little intricacies zoom through my mental landscape like on a hyperactive side ticker. Hallucinations are infrequent but vivid. Catching colors. The slits in the fabric.
+
+</div>
 
 What?
 

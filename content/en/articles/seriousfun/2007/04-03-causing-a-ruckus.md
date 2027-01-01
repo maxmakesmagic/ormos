@@ -424,7 +424,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello, readers – I.....
+
+</div>
 
 \*zzzznaw\*
 

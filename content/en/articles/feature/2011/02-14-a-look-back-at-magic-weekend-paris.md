@@ -68,7 +68,11 @@ archive_source:
   sha256: 4dd8ce245370e3af878961572d414fd1dc18cfff10891da4e84fee064a102d48
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**agic** Weekend Paris set a new standard for major **Magic** events. Combining the top-level play of the Pro Tour with the wide-open competition of the Grand Prix, it offered mages from around the world a chance to come together for four solid days of the game we all love.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/feature130_Banner2.jpg)  
 

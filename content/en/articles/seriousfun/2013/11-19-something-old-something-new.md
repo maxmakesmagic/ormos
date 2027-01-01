@@ -90,7 +90,11 @@ render_recovery:
   - Rabid Wombat
   occurrences: 10
 ---
+<div class="drop-cap">
+
 A handful of readers have contacted me, asking me to discuss a problem that their playgroup is having. This is a problem that has been growing for some time. I have been lucky enough to be mostly insulated from the problem until just recently. To really understand the problem, we need to travel back to the early days of **Magic**. 
+
+</div>
 
 In the early days of **Magic**, and even today, new players learned to play with friends. Your friends would excitedly show you the cards they had, and would give you the basic rules of the game. You would play for a while, introducing more and more of your friends to your game. It was unlikely that you would ever play with anyone you didn't know if you didn't go to tournaments. It was just you and your friends. 
 

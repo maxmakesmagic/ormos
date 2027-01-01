@@ -68,7 +68,11 @@ archive_source:
   sha256: 8d8fd10dc9c6bbea2a1ff74ac0678d7cb2d8bc9d1c08260cfb74f1e6feb7996d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Seven more players punched their tickets to Pro Tour *Avacyn Restored* by winning Pro Tour Qualifiers, with six archetypes represented among the winning decks. Take a spin through the Modern format to see if there's a deck for you, then [get out to play in a PTQ near you](https://web.archive.org/web/20120126000000/https://magic.wizards.com/en/node/640181)! 
+
+</div>
 
 *   **Pro Tour *Avacyn Restored* Qualifier Season (Modern)**
 

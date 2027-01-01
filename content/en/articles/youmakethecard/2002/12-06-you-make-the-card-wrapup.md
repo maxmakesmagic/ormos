@@ -77,7 +77,11 @@ archive_source:
   sha256: f62ce3594175d4001cf8189d88e7c17b96ba9849ed160c0e9071be7959ac823e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Well, it’s official. The very first “[You Make the Card](/en/articles/youmakethecard)” is now over. After twenty four steps, you, the **Magic** playing public/MagicTheGathering.com faithful readers have designed your very own **Magic** card: Forgotten Ancient. So without any further ado, here is the card you will see print in the 2003 spring expansion: (Be aware that there will be a few changes such as adding an expansion symbol).
+
+</div>
 
 As we wrap up our first “You Make the Card,” I thought it might be fun to run through all the decisions you made.
 

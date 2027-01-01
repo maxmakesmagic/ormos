@@ -101,7 +101,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Dominaria, Rabiah, Phyrexia, Ulgrotha, Mercadia, Rath. Das Multiversum ist weitreichend aber alle bisherigen **Magic** Sets haben nicht besonders viel dieses Multiversums vorgestellt und erkundet. Die neueste Erweiterung macht den ersten Schritt, um dies zu ändern! *Mirrodin* ist der Anfang einer neuen, aufregenden Ära kreativer Elemente in **Magic**, wir entfernen uns von den Traditionellen Orten und erforschen das wahre Potential des Multiversums. Wizards of the Coast hat einige wunderbare Ideen für neue Welten und so hoffen wir, dass zukünftige neue Sets jeweils einen eigenen "Geschmack" haben werden. Aber alles beginnt hier, auf Mirrodin.
+
+</div>
 
 Oh Ja, und die Artefakte erstrahlen in neuem Glanz.
 

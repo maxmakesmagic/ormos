@@ -76,7 +76,11 @@ archive_source:
   sha256: b1540e241951f88c6af7cb88dd4a97f4cc2b8c8ded5fde06dcdd1bf57284756e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You Make the Card 4 has returned! This is the process by which you, the readers of this website, create a **Magic** card, to appear in a future **Magic**:The Gathering set. So far, you've decided what color and type our card will be, and what rules text it should have. We've begun "sneak-preview playtesting" of the card in the [Future Future League](/en/articles/latestdevelopments/2013/06-14-days-of-future-future). If there are problems with the card, we'll be sure to include you all in the process of making changes.
+
+</div>
 
 ![](https://i.ormos.uk/a6/00/a600a32dc7f29c7bff9c8af9a3bc17297e91b564de9431e42f54863017a01c90.jpg)
 

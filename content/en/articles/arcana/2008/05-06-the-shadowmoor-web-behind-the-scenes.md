@@ -86,7 +86,11 @@ render_recovery:
   - click here
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Remember a couple of weeks ago when Devin Low had that [slowly developing web of *Shadowmoor* mechanics](/en/articles/latestdevelopments/2008/04-25-shadowmoors-mechanic-web)? Wasn't that neat?
+
+</div>
 
 First, let's refresh our memory. Click on the completed image below to see the web unfold itself in a few seconds!
 

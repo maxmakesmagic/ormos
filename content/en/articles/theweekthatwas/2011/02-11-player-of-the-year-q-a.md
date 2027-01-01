@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: beebf2610a215ebc40b6eeaa9d13eb8cfc3baf4b1d5864cf5d964ef66df0d83b
 ---
+<div class="drop-cap">
+
 There are many events going on during **Magic** Weekend Paris. The Pro Tour is the largest event of its kind with nearly 500 players signed up for the inaugural PT of the 2011 season. The Grand Prix taking place here on Saturday is likely to set a record for pairs of players taking part in a card game tournament with attendance expectations hovering just around the 2700 - 2800 mark.
+
+</div>
 
 Then there is the Player of the Year showdown—the Unfinished Business from the 2010 season between Brad Nelson and World Champion Guillaume Matignon. It will be the smallest tournament ever held, with only two players in the contest and the title of Player of the Year on the line. The match has taken on the feel of a heavyweight bout. You can even watch the match on Pay per View when we webcast in on Saturday morning for the low, low price of you getting up at some unholy hour to watch it.
 

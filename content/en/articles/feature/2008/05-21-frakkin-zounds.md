@@ -84,7 +84,11 @@ archive_source:
   sha256: c059fc0dede0c026fd6e833ee609a3ddae9560d1bd0095c76f7cdc703f6c40e8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You're a hoodlum of the Gruul Clans, belching out a string of frank profanities at priggish Azorius passersby.
+
+</div>
 
 You're a Benalish paladin uttering a surprised, sacred oath after seeing a sea of undead abominations swarming at the city gates.
 

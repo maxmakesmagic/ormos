@@ -1339,7 +1339,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 G’day, Johnnies and preview-seeking interlopers. It’s Day Three of Week One of Set Sixty-Something Previews. That’s *Lorwyn*, by the way. I figured it out from the banner. 
+
+</div>
 
 On Monday, Rei Nakazawa started things off by [showing you Gaddock Teeg](/en/articles/feature/2007/09-10-lorwyn-lore), the most powerful Tribal Unity hoser ever printed, while Mark Rosewater [gave you Timber Protector](/en/articles/makingmagic/2007/09-10-a-lorwyn-lorwyn-situation) a Treefolk “lord” whose flavour text—”*Life’s a birch*.”—heralds a new golden age of italicized puns. Okay, that’s not its real flavour text, but a guy can dream, can’t he? Then on Tuesday, The Ferrett [previewed](/en/articles/seriousfun/2007/09-11-that-sinking-feeling) the least merciful black fatty since Kaervek the Merciless. There’s not a shred of mercy between the two of them. Finally, on Wednesday, that overly silly casual magician at House of Cards previewed... 
 

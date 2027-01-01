@@ -76,7 +76,11 @@ archive_source:
   sha256: 6a7b4c36ec151ee1f385c1557ed5ab3f3bcb9eb8fe049ee0c8727594e5a79609
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The State/Province/Island/Territory Championships (Champs for short) is coming up this Saturday, October 25th. After reading some initial reader feedback about the event, I've decided to clear up some of the confusion about how Champs works. One reader in particular asked some very good questions that I would like to address.
+
+</div>
 
 > Hi! My name is Liz and I read your article and now have 3 questions.
 > 

@@ -77,7 +77,11 @@ archive_source:
   sha256: c2c6b297cc5fbaf1775bad5070a130439787f4967ea7bd355f166e489dfa201b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We design **Magic** sets so far in advance these days that I have to dig through my notes from 2001 to come up with the story of what happened with *Legions* design, and even that is a challenge. First, I have to remember what the codename of the set was. After staring at a scrambled directory full of such odd names as Argon, Bacon, Beijing, and Bogavhati, I finally figured out that *Legions* was one of the “Pep Boys” block. Then I just had to figure out who the second “Pep Boy” was to figure out what the folder name was for the set. Eventually I figured out it was Moe. Someday I will come up with a file system that is better than a thousand monkeys randomly filing could come up with.
+
+</div>
 
 ![Ward Sliver](https://i.ormos.uk/bf/75/bf7596c7e6e97df7f12b21e8a072598c2eb46adb3b02f2bb518788706071ca42.jpg)
 

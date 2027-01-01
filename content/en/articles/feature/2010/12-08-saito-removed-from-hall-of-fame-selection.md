@@ -73,6 +73,10 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)
 
+<div class="drop-cap">
+
 Tomoharu Saito’s status as a **Magic: The Gathering** Pro Tour Hall of Fame member-elect has been rescinded and he will not be inducted into the Hall of Fame at the 2010 World Championships. 
+
+</div>
 
 Wizards of the Coast continually strives to apply consistent standards within the Pro Tour system and throughout all of our organized play programs.

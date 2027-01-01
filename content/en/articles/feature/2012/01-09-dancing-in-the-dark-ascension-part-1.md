@@ -81,7 +81,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to the first *Dark Ascension* Preview Week. It's time to start giving you some sneak peeks of the follow-up to *Innistrad*, as things get worse for the humans when the monsters step it up. I'm going to introduce you to the *Dark Ascension* design team, talk about what it takes to design a winter expansion in general and *Dark Ascension* in particular, and then show off a pretty cool preview card—a double-faced card, one side of which is neither a creature nor a planeswalker. If that sounds like fun, sit back, because it's time to talk *Dark Ascension*.
+
+</div>
 
 ### The Dark Avengers
 

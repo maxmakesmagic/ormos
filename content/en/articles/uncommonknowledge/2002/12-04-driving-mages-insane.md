@@ -135,7 +135,11 @@ render_recovery:
   - bleiweiss1@cox.net
   occurrences: 1
 ---
+<div class="drop-cap">
+
 *Back in the summer of 1843, when I first arrived in the new world from yon foreign country, many a strange sight awaited me in this You Ess of Aye. Men cavorted down the street in their pantaloons, and women wore their hair with curls and twirls. The local pubs and eateries assaulted my senses with the promise of fresh meats, fine drinks, and perhaps even the rare chance to hear the fancy nattering of piano music that was all the rage in the new world.
+
+</div>
 
 I was warned by the local gentry to avoid one such of these establishments known as The Greasy Spoon. Curiosity immediately got the better of me, so I gathered up my hard-earned pennies and headed over to said location. When I entered, all seemed fine. The barkeep greeted me with a grin and a bottle of my favorite beverage, as if he knew exactly what I'd want before I e'en entered the door. The serving wench, as such, brought an unsavory, if momentarily nourishing, meal of pig parts and some sort of vegetable that had been stewed past recognition. 
 

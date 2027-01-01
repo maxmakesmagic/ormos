@@ -130,7 +130,11 @@ render_recovery:
   - Transguild Courier
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to Suspend Week! Join me next week when the column actually begins…
+
+</div>
 
 ![](https://i.ormos.uk/9f/a8/9fa8b01e1dab4da767cd1ed68761755942e161c20f110ff25c022f87ade5c983.jpg)
 

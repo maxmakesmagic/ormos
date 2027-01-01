@@ -114,7 +114,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Kuon, Ogre Ascendant" src="https://i.ormos.uk/0a/1a/0a1abead2567bf36f767cc1744bfe8d4b0c77a66fb7061a30ddaa67d16bf6b20.jpg"></a></figure>
 
+<div class="drop-cap">
+
 The *Saviors of Kamigawa* flippers, the [ascendants](https://web.archive.org/web/20051227000000/http://gatherer.wizards.com/default.asp?first=1&last=100&term=ascendant&Field_Name=on&Field_Rules=on&Field_Type=on&setfilter=SaviorsofKamigawa&colorfilter=All&output=summary&sort=name&x=51&y=17), begin their lives as mortal creatures like the other Kamigawa block flippers. But these enlightened beings don't just gain in skill like some self-important graverobber, and they don't betray their mortal allies like some spirit-loving squire. 
+
+</div>
 
 These guys *ascend*. Once they flip, they aren't even creatures anymore -- they become powerful, legendary enchantments that represent the focused essence of their mortal forms, reminiscent of *Judgment's* [incarnations](https://web.archive.org/web/20051227000000/http://gatherer.wizards.com/default.asp?first=1&last=100&term=incarnation&Field_Name=on&Field_Rules=on&Field_Type=on&setfilter=Judgment&colorfilter=All&output=summary&sort=name). 
 

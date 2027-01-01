@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Okay! It's time to talk about the *Mirrodin Besieged* Event Decks, which will be available for sale (MSRP $24.99) on February 25. That's plenty of time to get one in time for *Mirrodin Besieged* Game Day, which is March 5-6. You'll want to look for something like this.
+
+</div>
 
 ![](https://i.ormos.uk/04/3e/043eff41551ed2959d964879dbf761c774b2fb336ecae9c38050efcc8a1beb7f.jpg)  
 

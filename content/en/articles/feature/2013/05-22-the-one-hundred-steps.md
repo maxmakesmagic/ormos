@@ -84,7 +84,11 @@ archive_source:
   sha256: cae84f6b3280ddf3e79640fd373f9bb2a57a5334a00b3747765961cf55b11ca3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 They were trapped.
+
+</div>
 
 Jek knew the key was critical but he didn't realize to what lengths the Dimir would go to get it back. Now, he and his sister, Vinni, crouched within the walls of the small apartment; they both knew help was not coming—not this far into the Ninth District. They were on their own.
 

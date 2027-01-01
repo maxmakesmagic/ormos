@@ -203,7 +203,11 @@ render_recovery:
   - Bloodbraid Elf
   occurrences: 335
 ---
+<div class="drop-cap">
+
 In theme for Simic Week, we're going to experiment plenty today.
+
+</div>
 
 As I write this, the [Pro Tour](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour) hasn't happened yet. And while I may dabble as a time traveler in my free time, checking ahead to see the results of the Pro Tour would be cheating. Spoilers, and all that.
 

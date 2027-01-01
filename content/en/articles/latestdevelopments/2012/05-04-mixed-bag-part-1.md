@@ -76,7 +76,11 @@ archive_source:
   sha256: 1ba83e14d4c57ba18cba843e78bbec7e844b21e5e0a7a245557bcd83e08ea958
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey, y'all.
+
+</div>
 
 I hope everybody enjoyed your *Avacyn Restored* Prerelease and managed to escape with some cool goodies courtesy of the [Helvault](https://web.archive.org/web/20120504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helvault). It was the first time in a long time I didn't find myself spellslinging anywhere outside of Seattle, but I did make sure to draft plenty of [Joint Assault](https://web.archive.org/web/20120504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Joint+Assault)s later on in the day to ensure maximum soulbond blowout potential. Almost everyone in R&D (myself foremost among them) gets way worse at **Magic** the longer we've been "inside," so I kind of have to take my victories where I can get them nowadays, e.g.:
 

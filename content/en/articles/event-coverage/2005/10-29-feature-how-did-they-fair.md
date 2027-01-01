@@ -43,7 +43,11 @@ archive_source:
   sha256: 5829fb942a8ca02aabd20b114c15904596dff62395c1de64cb6087e403fc1fbc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We have a tendency to focus on the most unusual, most crazy, or most *broken* decks that show up at each new Constructed Pro Tour. However many players - myself included - shy away from solitaire 60s that draw their whole decks, untap their lands repeatedly, or generate nigh-infinite sums of mana. We love the so-called *fair* decks. We cheer for regular decks with interactive elements. We love attacking for two.
+
+</div>
 
 So how is it that players who are running regular old two-power creatures can compete in a format against [Gifts Ungiven](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven), [Dredge](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dredge) engines, or the almighty Dr. Teeth?
 

@@ -75,7 +75,11 @@ render_recovery:
   - Grasp of Phantoms
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Welcome back to another edition of Sketches! Today we're looking at a ghostly example from *Innistrad*: Izzy's Grasp of Phantoms.
+
+</div>
 
 ### Artist Portfolio
 

@@ -265,7 +265,11 @@ render_recovery:
   - Day of Judgment
   occurrences: 475
 ---
+<div class="drop-cap">
+
 This past weekend saw quite the diverse Top 8 for [Grand Prix Chicago](/en/events/2012/gpchi12/jacob-wilson-is-first-in-the-second-city) and its featured Modern format. In fact, there was only one duplicate archetype in all the Top 8! 
+
+</div>
 
 Like so:
 

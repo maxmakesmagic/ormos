@@ -98,7 +98,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 This Friday, *Duel Deck: Jace vs. Vraska* releases, giving us our final look back at the most recent visit to Ravnica. A few weeks ago, [we unveiled the deck lists and the new art](/en/articles/arcana/2014/02-26-decklists-and-new-art-for-duel-decks-jace-vs-vraska) on cards, and today, we're taking a closer look at a couple of those pieces of art.
+
+</div>
 
 First, here's Night's Whisper.
 

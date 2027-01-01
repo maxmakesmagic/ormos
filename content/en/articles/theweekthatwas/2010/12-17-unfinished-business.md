@@ -80,7 +80,11 @@ render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw121_worlds.jpg)
 
+<div class="drop-cap">
+
 Every year, The **Magic: the Gathering** World Championships provide closure to the season, a final chapter to all the storylines that have woven their way throughout the schedule, and etch names on all the trophies that the players contend for all year long. 
+
+</div>
 
 Except for this year. 
 

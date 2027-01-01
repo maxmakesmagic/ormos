@@ -60,7 +60,11 @@ archive_source:
   sha256: 9705deffe8ab8c7ae96a9e46caafbfc9d66c730e93da4ee9ed488a0f0c2a3ef5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Daarken's **Sarkhan Vol** from the upcoming *Shards of Alara* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/6c/eb/6cebca4f5289e3f51eb55fc13e62b83d4033bc821158fc07b3afc46ac8b692eb.jpg)
 

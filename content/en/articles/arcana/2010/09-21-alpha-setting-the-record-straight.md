@@ -68,7 +68,11 @@ archive_source:
   sha256: 9912bfddbd220746ed776f4a8960c9dd2c0a66406bed454f84e0a8dcecb8a154
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's confession time. You know those arcanas with the Alpha Playtest Cards? Those are always fun, right? Here are a few links if you'd like to reacquaint yourself.
+
+</div>
 
 *   **[Alpha Playtest Cards](/en/articles/arcana/2003/05-22-alpha-playtest-cards)** (May 22, 2003)
 *   **[More Alpha Playtest Cards](/en/articles/arcana/2008/06-09-more-alpha-playtest-cards)** (June 9, 2008)

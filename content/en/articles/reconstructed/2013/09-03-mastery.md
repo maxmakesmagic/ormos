@@ -123,7 +123,11 @@ render_recovery:
   - Master of Waves
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Every now and then, a mechanic comes along that causes you to fundamentally reevaluate how you look at cards. With evolve, suddenly you cared a lot about the specific power and toughness of your creatures. With proliferate, suddenly every counter in the history of **Magic** could be ticked up over and over again. 
+
+</div>
 
  **Theros** does this yet again, turning how you traditionally look at **Magic** completely on its head. 
 

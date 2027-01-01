@@ -71,7 +71,11 @@ archive_source:
   sha256: 5b0d7455039407b1daa16cdebb94ec05e338b1e2c387c9f7d5e54e03c51da5d6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's neat to look at **Magic** art. And it's also fun to look at the sketches the artists turn in before the art is finalized. So let's do that! For each sketch, just move your mouse over the art to see the final version.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1106_sketch1a.jpg)
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: d8a7d0c96c6e624927df46c7ac7cce8329da4b8c532bb99cafe50ae3bfd160c2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Back in Lorwyn, there was a pleasant little place called [Mosswort Bridge](https://web.archive.org/web/20080401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mosswort+Bridge). You may remember it. It spawned happy little spells for you if you had many men.
+
+</div>
 
 But that was Lorwyn.
 

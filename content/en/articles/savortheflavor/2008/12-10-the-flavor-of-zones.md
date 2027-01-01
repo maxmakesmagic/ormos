@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 9b40bea896ac5b8d07eaa79269d49546abc2e4c9b9b61521f55a454a190eba08
 ---
+<div class="drop-cap">
+
 Like an organism, a spell has a life cycle. It's conceived, it's born into the world, it lives for some amount of time, and it dies. As it does so, it passes through several states of being—in the **Magic** rules, we call these zones, and there are six of them. (We're leaving aside such oddballs as the phased-out zone and the ante zone. Frankly I'm not even sure the rules even count those as separate zones these days—that's a question for the Gottliebs of the world.) Today we take a look at these zones from a flavor perspective as we follow a spell's path from life to death—cue announcer voice—*and beyond*.
+
+</div>
 
 Library
 

@@ -109,7 +109,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome back to the Lab. Ahh... another non-theme week to sink into. For the sake of my personal organization scaffolding, I like to set up quasi-themes for these weeks, even though I'm technically free to discuss any aspect of *Dark Ascension*. As long as I don't step on my own toes and bury a future theme week.
+
+</div>
 
 Fortunately, this site has already had Transformation Week, so I think I'm comfortable spending today's article on the innovative cards with two faces in *Dark Ascension*. There's a lot to like among the new crop. The mechanic allows for a fair amount of story scribing, as evidenced by cards like [Loyal Cathar](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loyal+Cathar) and [Chosen of Markov](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chosen+of+Markov), which tell horrific tales. 
 

@@ -98,7 +98,11 @@ render_recovery:
 ---
 [![](https://i.ormos.uk/71/5d/715d6aeaf2100f25708e57122234f2cb76b132f901283f65ba2902725904e050.jpg)](/en/events/2012/qualifiers/2012-world-magic-cup-qualifiers)
 
+<div class="drop-cap">
+
 Fernando Solorzano secured his spot on the Costa Rican national team by winning his [WMCQ](/en/events/2012/qualifiers/2012-world-magic-cup-qualifiers) with the Brad Nelson–designed update of The Aristocrats called Act 2. 
+
+</div>
 
 Act 2 turns the aggressive midrange strategy of The Aristocrats into much more of a combo/aggro deck. It often tries to win by killing the opponent with Blasphemous Act because of a combination of Boros Reckoners and Blood Artists that it controls. Sometimes the game never gets to that point, because Skirsdag High Priest has already summoned an army of Demons that have won the game, or maybe it was something as simple as a Falkenrath Aristocrat. 
 

@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/d3/fa/d3fa931ca8b36f440ccd8fafecb7d52cebe23dba1bc052bae3fd430aafdeb698.jpg)
 
+<div class="drop-cap">
+
 Welcome to ***Magic** 2013* Preview Week. Normally during the first preview week, we begin showing you cards from the upcoming set, but two weeks ago was **Duels of the Planeswalkers** 2013 Preview Week and all the previews for that were also from ***Magic** 2013*. Don't worry, though, we've saved some good previews for this week. My card today is something I teased about a while back. Today, I'll finally get a chance to show it to you.
+
+</div>
 
 But first, I want to introduce you to the design team of ***Magic** 2013*.
 

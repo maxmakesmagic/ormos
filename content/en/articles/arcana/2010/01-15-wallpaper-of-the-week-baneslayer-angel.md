@@ -67,7 +67,11 @@ render_recovery:
   - Baneslayer Angel
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Greg Staples's Baneslayer Angel art from ***Magic** 2010*. Enjoy.
+
+</div>
 
   
 

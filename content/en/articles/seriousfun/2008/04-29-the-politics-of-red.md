@@ -505,7 +505,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Psst. Wanna see a deck that has a 3-1 record in group games?
+
+</div>
 
 Now, 3-1 might not *sound* spectacular to tournament players.... but when you realize that I had to defeat an average of four other opponents in each of those games to win, it becomes more impressive. And none of those games were mop-up operations, either; near the end in each game, I had at *least* two players ganging up to take me out.
 

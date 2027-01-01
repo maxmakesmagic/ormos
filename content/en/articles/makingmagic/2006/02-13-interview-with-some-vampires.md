@@ -92,7 +92,11 @@ archive_source:
   sha256: c19d90915eb48754465d9a74ff1e336f6658be94d6bb11c97fc09e5c3b9e71b8
 render_recovery: []
 ---
-Welcometo Vampire Week!
+<div class="drop-cap">
+
+Welcome to Vampire Week!
+
+</div>
 
 Okay, I'm sure most of you (at least the ones that bother to read my little teasers for the following week and then bother to remember what I said) are saying, Vampire Week? What's black and white about Vampire Week? To which I reply, um, well I was going to do an in depth analysis of *Odyssey*'s [Repentant Vampire](https://web.archive.org/web/20060213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repentant+Vampire) that has the distinction of being Black and White (although at different times). All right, all right. That's a blatant lie. I… well, I thought it was Orzhov Week this week. Why? I don't know. Scott sent out the list of upcoming theme weeks and I didn't look at it as thoroughly as I should of.
 

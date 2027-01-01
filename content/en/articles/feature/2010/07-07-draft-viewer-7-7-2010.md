@@ -59,7 +59,11 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
+<div class="drop-cap">
+
 Welcome back to the Draft Viewer! This week we've got a triple *Rise of the Eldrazi* draft from the Top 8 of a Judge Open Sealed Deck event. This event, along with [another like it](https://web.archive.org/web/20100707000000/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/1351196), was free to certified judges to thanks them for all their hard work. The winners received sponsorships to judge a Pro Tour in 2011.
+
+</div>
 
 Enjoy!
 

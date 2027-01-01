@@ -60,7 +60,11 @@ archive_source:
   sha256: 44194e032e18ffbcf6b7db60de2acb7b2e9b910b5e047abeb8224089a506b941
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Whenever a new set releases I spend a lot of time looking at the cards. I mean, a lot. So when I have something pointed out to me about the art on cards I get legitimately excited. In this case, let's look at the [Returned Phalanx](https://web.archive.org/web/20131205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Returned+Phalanx).
+
+</div>
 
 ![Returned Phalanx](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Returned+Phalanx)
 

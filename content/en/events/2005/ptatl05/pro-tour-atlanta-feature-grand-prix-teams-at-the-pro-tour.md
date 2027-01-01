@@ -44,7 +44,11 @@ archive_source:
   sha256: d4a91211dba5b5832991ad947127be6f463b9ad13420dcec381c27dd66ee6649
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Team Grand Prix are not always indicators of future team success, but there's usually a strong correlation between Team Limited ability and how well those teams have done at recent GPs. So we figured we'd check in on this year's Team GP notables and peek at the stories of how they got there and look at their spots in the standings.
+
+</div>
 
 <table><tbody><tr><td><b>Round 4 Records</b></td></tr><tr><td>Team Name</td><td>Record</td></tr><tr><td>: B</td><td>2-2</td></tr><tr><td>Thaaaat's Me!</td><td>2-2</td></tr><tr><td>The Max Fischer Players</td><td>2-2</td></tr><tr><td>Shonichide Pon</td><td>3-1</td></tr><tr><td>Gatas Brihantes</td><td>3-1</td></tr><tr><td>Fireball.Pros</td><td>2-2</td></tr><tr><td>One Spin</td><td>3-1</td></tr></tbody></table>
 

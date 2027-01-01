@@ -528,7 +528,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/9a/78/9a7875c9d743a13dbd53eff3ad1e905227d4629d15c32bf43f0126299f76483e.jpg)
 
+<div class="drop-cap">
+
 And so we come to the final Single Card Strategies article. What I want to leave you with is something that is most suited to my own strengths as a writer. I think it comes as no surprise to many of you that there is a strong casual element to this column's readership. Many casual players take a great amount of interest in finding a card to bend to their will and surprise, beat, or show off to their friends. I think the closest I come to being this kind of player and deckbuilder in **Magic** is with my penchant for creating and playing rogue decks. In another recent column, I already briefly mentioned why I was chosen by Scott Johns to write this column. He had seen me create so many rogue decks in a short amount of time, he believed that it would allow me to bridge that gap between the competitive player who wanted insight into building cards around a deck and that casual player hungry for a special zing in their fun. While I have tried to do something about appealing to both kinds of readers (and those in between), at heart, I'm always trying to make what I know, the competitive deck, even if I'm supposed to be making a casual one. 
+
+</div>
 
 With all of that in mind, I'm using this last column to explore a bit of how one goes about looking at a card and deciding when it deserves to be focused on, whether it can sneak in for a nice supporting role, and how to go about making it go as far as it can.
 

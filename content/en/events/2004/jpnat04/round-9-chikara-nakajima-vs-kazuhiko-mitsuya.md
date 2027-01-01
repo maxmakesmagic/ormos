@@ -52,7 +52,13 @@ archive_source:
   sha256: a595e9323869f61198d40188303f1c2f27c3416689a641e65e7fab8ec9dfb390
 render_recovery: []
 ---
-![](https://i.ormos.uk/26/b7/26b70c154f4886d577cc15e9062f5a10fb8edc0c5373292d02852d6f1a7715b4.jpg) Mr.Kazuhiko Mitsuya has been here before. He has won the National Championship and is seeking to represent Japan again. But he's pitting off against his good friend Chikara Nakajima. Both players were smiling and jovial, though both wish they weren't facing each other. Mitsuya's Black/Blue deck has many of Fifth Dawn's powerful Sunburst Cards, as does Nakajima. With such a recent release, this match will be a good opportunity to see the mechanic at its best.
+![](https://i.ormos.uk/26/b7/26b70c154f4886d577cc15e9062f5a10fb8edc0c5373292d02852d6f1a7715b4.jpg)
+
+<div class="drop-cap">
+
+Mr.Kazuhiko Mitsuya has been here before. He has won the National Championship and is seeking to represent Japan again. But he's pitting off against his good friend Chikara Nakajima. Both players were smiling and jovial, though both wish they weren't facing each other. Mitsuya's Black/Blue deck has many of Fifth Dawn's powerful Sunburst Cards, as does Nakajima. With such a recent release, this match will be a good opportunity to see the mechanic at its best.
+
+</div>
 
 Nakajima won the die roll and took a mulligan, and kept a hand that included two Blind Creepers, but only a single swamp and no forests. He rapped his deck and drew a Forest, playing a Blind Crawler. Mitsuya played a Vault of Whispers and Talisman of Domination. Nakajima attacked for 3 and played the second Creeper. Mitsuya's face fell. "Sugoi, ne!" ("Wow, that's good!") 
 

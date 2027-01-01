@@ -894,7 +894,11 @@ render_recovery:
 
 ![Beta Bayou](https://i.ormos.uk/32/a1/32a1a5db6b0de475b06423a0a3b04c242c39320d9319ca491613286a907ef57b.jpg)
 
+<div class="drop-cap">
+
 **Magic** Memory Week? Why, oh why, did I get that lobotomy? I knew it would come back to haunt me.
+
+</div>
 
 That’s a joke of course. I didn’t have any idea it would come back to haunt me.
 

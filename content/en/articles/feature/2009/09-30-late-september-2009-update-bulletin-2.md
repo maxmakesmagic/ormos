@@ -61,7 +61,11 @@ archive_source:
   sha256: e1bf8254926bcea7238fc8ff837b6fd2950c95f7a5717e20d35a71c634552287
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hi folks! I hope everyone had a great time at the *Zendikar* Prereleases last weekend, and will have a great time at the *Zendikar* Launch Parties this weekend. My secret volcano lair has been showered with balloons and get well cards due to my recent bout with swine flu. Of course, most of them are from my enemies and have the inconvenient tendency to explode, but attention is attention. I'm mostly recovered except for the corkscrew tail. (It's not even fair that I got swine flu. I'm a vegetarian!)
+
+</div>
 
 Now that I'm back at work, I'm completing the slightly delayed Oracle and Comprehensive Rulebook updates. The biggest additions this time out are the expansion of the Casual Variants section of the Comp Rules. This section was created to cover the Planar Magic (i.e., *Planechase*) rules. Well, as long as we've got a whole section dedicated to casual variants, we may as well put some stuff in it—the *Planar Magic* rules would get lonely otherwise. This update features rules for Vanguard and Elder Dragon Highlander.
 
@@ -79,7 +83,11 @@ Mark
 
 ### Vanguard Cards
 
+<div class="drop-cap">
+
 As stated, all 32 physical vanguard cards and all 74 digital vanguard cards are being entered into Oracle (and thus Gatherer). Nearly all of the physical cards are getting template updates to their modern template equivalents, but this is pretty straightforward stuff in just about all cases. (Unlike the crazy **Magic Online** vanguard cards, the physical ones had relatively simple abilities.) Note that although the printed cards had the word "character" on their type lines, we've decided that "vanguard" is the more appropriate card type.
+
+</div>
 
 We're also renaming the characteristics that appear only on vanguard cards. These are the modifiers that adjust your starting and maximum hand size and your starting life total. On the printed cards, these were called "Starting & Max. Hand Size" and "Starting Life," respectively. This is entirely inaccurate! Let's take the latter characteristic. It's a number with an operator that's applied to your starting life total, like "-1" or "+3." To be accurately described as the "starting life," it'd be a straight-up number like "19" or "23" instead. For that reason, these will be called "hand modifier" and "life modifer," respectively.
 

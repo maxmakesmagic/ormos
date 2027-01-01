@@ -68,7 +68,11 @@ archive_source:
   sha256: 963e6b3c76a40b766bbf67f1bb16936958d38b6a2a927d615ec5b7cbb68d9280
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We're a day away from the July 1 bannings taking effect and a week away from the [***Magic** 2012* prereleases](https://web.archive.org/web/20110630000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prerelease-facts), so it's time to put on your deckbuilding hats! Along with a fresh batch of Pro Tour Qualifiers, we have six National Qualifiers from Japan that can provide plenty of non-Jace/Stoneforge ideas as the Standard metagame heads into uncharted waters.
+
+</div>
 
 *   **Pro Tour Philadelphia Qualifier Season (Standard)**
 

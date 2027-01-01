@@ -138,7 +138,11 @@ render_recovery:
   - Scalding Tarn
   occurrences: 115
 ---
+<div class="drop-cap">
+
 Hello. Come, have a seat. I've been expecting you. Yes, you. You may think you came here on a whim, but this moment was foretold long ago. You see, it is my destiny to help you in your quest, just as it was yours to find me here. What do you mean? Just because you don't know about your quest doesn't mean you aren't on one. The thread of your life is interwoven with all those around you, and you can no more change your path than you could extract a single thread from the middle of a tapestry.
+
+</div>
 
 You will need weapons for the battles ahead. Not the plain, ordinary weapons you have grown used to, but tools of arcane magic, mysterious and mercurial. I have prepared two such weapons, but you may only take one. The choice I must leave to you.
 

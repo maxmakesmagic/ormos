@@ -68,7 +68,11 @@ archive_source:
   sha256: dc1edb09265f2e35e18a77b349410a07197da281d49b2c2a08e977c3036e59ff
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I was born in New York City. To this day, that is one of my proudest accomplishments. 
+
+</div>
 
   
   

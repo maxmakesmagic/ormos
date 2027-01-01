@@ -91,7 +91,11 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
+<div class="drop-cap">
+
 Back in [mid-December](/en/articles/houseofcards/2002/12-12-a-card-for-doctorjay), I started the process of building my next ***Magic** Online* Standard deck. I brainstormed a list of 100 cards—4 of each color in *Seventh Edition, Odyssey, Torment, Judgment,* and *Onslaught*—and asked you to vote for which card you would like to see as the centerpiece of my new deck. Over the last three weeks, I have slowly (dang you, *Legions* previews!) unveiled vote-getters 100 through 4. Here are the top 3:
+
+</div>
 
 In third place, with 517 votes, was [Scalpelexis](https://web.archive.org/web/20030130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scalpelexis). Apparently the lure of running an opponent out of cards is still alive and well. Maybe someday soon I can dedicate an article to [Millstone](https://web.archive.org/web/20030130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Millstone)-like deck strategies.
 

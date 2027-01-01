@@ -71,7 +71,11 @@ We're all just stories in the end. Here are some of mine.*
 
   
 
+<div class="drop-cap">
+
 Two weeks ago, [I put up two polls](/en/articles/reconstructed/2013/03-19-this-article-doesnt-exist), one with ten options for a **Magic** deck-building topic, and another with ten options for an entirely non-**Magic** topic. The end result? I'm going to take the top voted topic in each category—then find a way to talk about both of them in one article. 
+
+</div>
 
 Ready to see the results? Check it out!
 

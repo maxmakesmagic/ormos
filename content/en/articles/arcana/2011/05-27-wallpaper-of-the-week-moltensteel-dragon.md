@@ -71,7 +71,11 @@ archive_source:
   sha256: a4c588a0d5fdd54155752bd472f1a357984b2e78276fc24ab7b9f5003b2d136a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features James Ryman's apocalypse in dragon form: [Moltensteel Dragon](https://web.archive.org/web/20110527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moltensteel+Dragon) from *New Phyrexia*. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

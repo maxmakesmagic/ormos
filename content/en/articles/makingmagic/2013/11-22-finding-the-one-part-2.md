@@ -59,7 +59,11 @@ archive_source:
   template: drupal
   sha256: cb7014c7e36967376b3c6dc748f60795f25fb76ce4640acc024441d50d9a6753
 ---
+<div class="drop-cap">
+
 Last week, I started another one of my "Rosewater Files" articles where I intertwine stories from my personal life with those from my professional one. This time, I am intertwining my discovery of mechanics in sets I have led with the story of how I ended up with my wife Lora. As always, if you haven't read [Part 1](/en/articles/makingmagic/2013/11-18-finding-the-one-part-1), I recommend that you do, as this article assumes you have. 
+
+</div>
 
   
 

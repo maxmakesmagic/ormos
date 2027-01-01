@@ -91,7 +91,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/74/00/7400bfc280a4d3eb4d622a8fbb20b35845d918c7deb628361a6d8c0c895e8d51.jpg)
 
+<div class="drop-cap">
+
 I recently realized that I had not played in a PTQ in almost a year—maybe even longer than that. I had been looking forward to playing in the [Pro Tour–Kyoto](https://web.archive.org/web/20100101000000/https://magic.wizards.com/en/events/coverage/ptkyoto09) qualifiers but the scheduling did not work out for me. Up until 2003 I would play in multiple Limited qualifiers a season, multiple team qualifiers, and more than a few Constructed ones. I would even qualify once in a blue moon. My last Pro Tour was Boston in 2003 when I played with Mike Flores and Tim McKenna in team Limited. We scrubbed out early in that one and ended up getting conscripted by the coverage team to help out. I have been to every Pro Tour but one—[Kuala Lumpur](https://web.archive.org/web/20100101000000/https://magic.wizards.com/en/events/coverage/magic-back), which I missed due to illness—doing feature match coverage, blogging, [Twittering](http://twitter.com/magicprotour), introducing the game's greatest players as they are inducted into the Hall of Fame, providing video coverage from the Tournament Center, and ultimately commentating on Sundays alongside Hall of Famer Randy Buehler. 
+
+</div>
 
 Its been a pretty amazing ride around the world and I can't wait to see what amazing places the Pro Tour will take me next year. Not that I wouldn't like to get there again riding the fabled blue envelope (back in the early days of the PTQ scene the paperwork for the invite was contained in a blue envelope, in case you ever wondered about the origins of that particular phrase). I decided that with the release of ***Magic** 2010* I would play in the first Standard PTQ that was within easy traveling distance. In the past year the PTQ scene in my area has swelled from the mid 100's to the mid 200s. We even had one PTQ that crossed the 300-player mark this season. I wanted to dive in and see what the average Northeast PTQ was like and what went into pulling it together. Mike Errante is an event manager for Gray Matter Conventions and he agreed to keep some notes for me about the event so I could provide some additional insight about what it takes to get through a nine-round PTQ from both sides of the event registration table. 
 

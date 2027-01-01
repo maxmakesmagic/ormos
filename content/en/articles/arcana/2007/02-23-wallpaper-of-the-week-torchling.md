@@ -89,7 +89,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is rk post's **[Torchling](https://web.archive.org/web/20070223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torchling)** from the *Planar Chaos* set. Enjoy.
+
+</div>
 
   
 

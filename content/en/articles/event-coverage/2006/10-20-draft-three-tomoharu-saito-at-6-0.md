@@ -43,7 +43,11 @@ archive_source:
   sha256: 6fdd2e08eb72fd9b024c5ee4497286dec0cee5be0dede2dcb7888183e61285d5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Tomoharu Saito entered his third draft with a perfect 6-0 record and started the second half of competition with a strong chance at Sunday, and the slap-slap-slap of Mr. Saito striking himself told the world he knew it. A big finish here would all but guarantee Day Three play.
+
+</div>
 
 ### Pack 1
 

@@ -66,7 +66,11 @@ render_recovery:
   - Umezawa's Jitte
   occurrences: 32
 ---
+<div class="drop-cap">
+
 Teammates and close friends. Playing for Top 8. Perhaps it could be worse, although "bittersweet" suddenly has no equal at this point, at least for these gutsy competitors. Both L.A.-area players come in at 9-3, and while a loss might not mean the dreams of Sunday are over, it certainly wouldn't help matters.
+
+</div>
 
 One could feel the frustration between the players, although they've been there and done that and know that it's better than them both being 3-9. With them apples aside, Paul and Sam, who have tested and teamed together ad nauseum, let the good times roll. 
 

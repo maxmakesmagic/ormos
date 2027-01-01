@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 As you remember, we're changing the way theme decks work for *Shards of Alara*. They're now "intro packs", and each one comes with a 41-card preconstructed deck (including a foil rare!) and include a strategy insert, a learn-to-play insert, and a 15-card random booster pack from *Shards of Alara*.
+
+</div>
 
 Ah, but what's *in* them? Let's look at three of them and find out!
 

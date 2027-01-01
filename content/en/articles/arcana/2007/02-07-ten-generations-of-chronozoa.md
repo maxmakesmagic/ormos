@@ -71,7 +71,11 @@ archive_source:
   sha256: a5fd7c8a5abfbf1a0f9c3b830035550a28818dbb7de37dd431d27830cf5c31b3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You first saw [Chronozoa](https://web.archive.org/web/20070207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chronozoa) as Mark Rosewater’s [example](/en/articles/makingmagic/2007/01-15-utter-chaos) of the vanishing mechanic during *Planar Chaos* previews. Its similarity to a single-celled eukaryote is significant—if left unchecked, its growth potential is exponential. But what does exponential growth mean, really? If you had plenty of turns for [Chronozoa](https://web.archive.org/web/20070207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chronozoa) to do its thing, what would it look like? 
+
+</div>
 
 ### Generation 0
 

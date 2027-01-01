@@ -76,7 +76,11 @@ render_recovery:
   - Savra
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Monty's taking a week off so I offered to mind the Arcanas for the week. The wallpaper is already set for Friday so just four days to talk about...
+
+</div>
 
   
 

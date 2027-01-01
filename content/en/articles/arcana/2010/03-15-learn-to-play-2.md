@@ -65,6 +65,10 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 We have some news! Our new [Learn to Play](https://web.archive.org/web/20100322200155/http://www.wizards.com/magic/tcg/newtomagic.aspx?x=mtg/tcg/newtomagic/learntoplay) application is now online! So if you've got someone who wants to know how to play **Magic**, send 'em [here](https://web.archive.org/web/20100322200155/http://www.wizards.com/magic/tcg/newtomagic.aspx?x=mtg/tcg/newtomagic/learntoplay).
+
+</div>
 
 And in addition to the interactive application, we've also got the "Planeswalker Primer" videos to help the process along. And here they are!

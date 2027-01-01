@@ -87,7 +87,11 @@ render_recovery:
 ---
 ## An early multiplayer favorite from Saviors
 
+<div class="drop-cap">
+
 We don't always get what we want in life. Card previews go out to many different people, and what one person may love, another may love less. That's why Wizards is smart enough to give us writers a "free week" after each set's previews – which gives some of us a chance to talk about the card(s) that really excite us.
+
+</div>
 
 I haven't analyzed the set long enough to know anything like a "Top Ten" yet – but I did see one fellow who I believe will have a lasting impact on multiplayer games:
 

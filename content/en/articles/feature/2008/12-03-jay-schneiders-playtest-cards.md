@@ -60,7 +60,11 @@ archive_source:
   sha256: 53319b58b9e800dac139ce0d4711aab157a6025c5cdc473a71dc46ad29cf9787
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Playtest cards in R&D range from the minimalist to the complex. Sure, there are the stickered cards, but what if you're in a hurry? Some prefer to just scribble on a blank card and rely on their memory:
+
+</div>
 
 <table><tbody><tr><td><a href="/en/articles/latestdevelopments/2004/05-07-hats-off"><img alt="HAT" src="https://i.ormos.uk/a0/9b/a09b103f6aca9d90a1e0a5f92a6b2617f9cae0ce55a84693017537c91de03a4c.jpg"></a></td>&#10;			<td><a href="/en/articles/arcana/2008/03-04-braincat"><img alt="Braincat" src="https://i.ormos.uk/14/cb/14cb585b1fbd58f77d2ec381e2eef491cfe91aa2f712a03c1788d4780784bb47.jpg"></a></td>&#10;		</tr></tbody></table>
 

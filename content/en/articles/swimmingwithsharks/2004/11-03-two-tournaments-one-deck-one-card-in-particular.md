@@ -182,7 +182,11 @@ render_recovery:
   - Shatter
   occurrences: 203
 ---
+<div class="drop-cap">
+
 The sad fact is not that Affinity seems to be the best deck in every format from *Mirrodin* Block Constructed to Standard to Extended, but that a disturbing number of players aren't approaching it correctly. When you have a deck of such sheer power, such boundless *forgiveness*, as Affinity, not playing it yourself can be thought of as a handicap (in making a dissenting archetype choice, you are simply denying yourself the best tools for the job of winning a tournament). That said, it is one thing to object to playing Affinity -- there are certainly other viable decks -- but it is another thing entirely to handicap yourself once you have already chosen the dark path of artifice by not playing the basic cards that everyone else has. 
+
+</div>
 
 Before I get too far ahead of myself, here are the Top 4 decks from last week's Columbus Last Chance Qualifier:
 

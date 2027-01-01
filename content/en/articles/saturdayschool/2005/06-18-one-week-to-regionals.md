@@ -79,7 +79,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to Level Four Judge John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20050618000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20050618000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 [![](https://i.ormos.uk/d2/7f/d27f5368c08878c0274dd30aef983092bec46c30e5c324c47337fb83c4ca4941.gif)](https://web.archive.org/web/20050618000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/regionals)[Regionals](https://web.archive.org/web/20050618000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/regionals) is almost upon us! Rather than cut into your deck tech testing time, let's hit the questions right away.
 

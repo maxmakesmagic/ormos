@@ -43,7 +43,11 @@ archive_source:
   sha256: 48b131d42077afc020de01356fce8d3b77a5e24070df2b2d1f5241d349c46122
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Jake has a 2nd place finish at Pt Boston, while Mark won the 1999 UK nationals.
+
+</div>
 
 The match is u/w control Vs incubator ironworks. The match favours the works deck Game 1 but after side-boarding, stifle and [March of the Machines](https://web.archive.org/web/20040626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=March+of+the+Machines) are hard to overcome.
 

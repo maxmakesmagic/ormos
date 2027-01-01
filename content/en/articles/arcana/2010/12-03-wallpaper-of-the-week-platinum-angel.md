@@ -71,7 +71,11 @@ archive_source:
   sha256: 9a9425c3b6e3c7991b66825b6ff4b5fb98a0a2e5b0096bea9b9b1ea2ed93ff1f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Brom's [Platinum Angel](https://web.archive.org/web/20101203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel) artwork from *[**Magic** 2011](https://web.archive.org/web/20101203000000/http://archive.wizards.com/magic/tcg/ProductArticle.aspx?x=mtg/tcg/magic2011/productinfo)*. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

@@ -68,7 +68,11 @@ archive_source:
   sha256: 02803e412fec220acd899b981382b1349d5673762bb9c017106bc5e5837f2753
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's say you're a fan of the Izzet guild. So you go to the [Fan Kit page](https://web.archive.org/web/20140218115654/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/guilds/fankits) to download the fan kit. But you stop. Why? What made you do that? Was it that you were wondering what exactly is *in* the fan kit? Well, wonder no more!
+
+</div>
 
 The Izzet Fan Kit contains everything you need to make an entire Izzet website. Or just make your existing web presence a little more Izzet-y. You can go small and just grab an avatar.
 

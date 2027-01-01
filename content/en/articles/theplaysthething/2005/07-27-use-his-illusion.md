@@ -85,7 +85,11 @@ render_recovery:
   - Now what?
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Before I get to this week's topic, I need to tie up a loose end from last week. Many of you wrote in to say that you would have gone after the Forest rather than any of the Urza's lands in some of the examples. There are good reasons to do this, but in general I believe that it is wrong. It is far too easy for your opponent to be holding another Forest, and you are giving too much away if he does have that Forest. You also have to give up the two damage from [Molten Rain](https://web.archive.org/web/20050727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Rain), which could prove important; in the example you are playing a deck whose plan is to burn the opponent to death. If you had a particularly poor hand, this play could be considered because there is a chance that it wins the game outright against an opponent without another green source, but if your hand is good I feel this play is a poor choice. 
+
+</div>
 
 With that out of the way, let's get to today's problems.
 

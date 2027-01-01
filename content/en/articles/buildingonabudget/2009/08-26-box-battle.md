@@ -131,7 +131,11 @@ render_recovery:
   - Path to Exile
   occurrences: 129
 ---
+<div class="drop-cap">
+
 Hello, and welcome to another edition of Building on a Budget. Last week I explored a deck that abused the cascade mechanic with an underappreciated card from *Time Spiral*, Restore Balance. There was a good amount of positive feedback and I'd like to continue working on that deck in the near future. I want to wait for some *Zendikar* previews to roll around so that we might be able to find some new tech for the offbeat combo deck.
+
+</div>
 
 ![](https://i.ormos.uk/2e/b1/2eb13eb7c685b1bee7cec9249d48f15edc0d7685be9bdda2e705f7ec7cab83b9.jpg)
 

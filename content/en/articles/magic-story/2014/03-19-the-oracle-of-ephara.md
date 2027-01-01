@@ -99,7 +99,11 @@ archive_source:
   sha256: 2c4de0a48620919477ca9f5615837b61873b1a929780d5af8fa6c27876342c42
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Iris, the Oracle of Ephara, leaned forward in the wooden armchair and carefully probed the small side table until her fingertips touched the clay drinking vessel. She gingerly lifted the cup to her mouth, a thin stain of purple remaining on her lips as she tentatively placed the cup back on the table.
+
+</div>
 
 "I do not want to run and hide like a fawn," she said. "If we are to avoid war with those who have sided with the other gods, then I must be here to interrogate captives. You know my gift of foresight only comes from a touch. I cannot be of help if I am hiding far away."
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: 6dc4f42b5481e090845d865a2e07e71124079328eb3e5c1a5be8f3250e817682
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Abstract art has been a part of **Magic** all the way back to [Stasis](https://web.archive.org/web/20110822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis). And all the way up to the present day! So here are a few of the more abstract pieces we've seen, and we'll end with a ***Magic** 2012* card.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/781_MI_Chaosphere.jpg)
 

@@ -85,7 +85,11 @@ archive_source:
 
   
 
+<div class="drop-cap">
+
 In the benighted, vampire-afflicted province of Stensia, there was a man called Traft, and the creatures of the night feared him.
+
+</div>
 
 ![](https://i.ormos.uk/f8/e1/f8e11f2604712dd4a0ce97cae81e59fda53515471f94432e24c917bdf2fae4c2.jpg)
 

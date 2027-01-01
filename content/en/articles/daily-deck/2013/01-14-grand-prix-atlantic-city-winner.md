@@ -91,7 +91,11 @@ render_recovery:
   - Rootborn Defenses
   occurrences: 26
 ---
+<div class="drop-cap">
+
 Congratulations to Jon Stern, your Grand Prix Atlantic City champion. You can find complete coverage of [Grand Prix Atlantic City](/en/events/2013/gpatl13/sterns-bant-auras-take-atlantic-city) on the official event coverage page. 
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Jon Stern - Bant Auras</h2>

@@ -61,7 +61,11 @@ render_recovery:
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gppar14/opening2.jpg)  
   
 
+<div class="drop-cap">
+
 Play on Day Two of Grand Prix Paris 2014 has commenced. Yesterday, we saw 1,587 hopefuls enter the tournament with dreams of fame and glory, however all but 186 of them were eliminated in the carnage of the first nine rounds. 186 managed to go 7-2 or better and return today for another six rounds of Legacy.
+
+</div>
 
 Among them, Hall of Famer Paulo Vitor Damo da Rosa, Kasper Euser, Maxime Gilles, Philipp Schönegger, and Gregorio Soriente led the field overnight with unblemished records of 9-0. Close behind in the standings, however, placed players like Andreas Ganz, Elias Klocker, and Carlos Moral, all on 8-1, and 7-2s like Joel Larsson, Alexandre Darras, Pierre Dagen, (25) Christian Calcano, Marijn Lybaert, and Jan van der Vegt certainly can't be discounted either.
 

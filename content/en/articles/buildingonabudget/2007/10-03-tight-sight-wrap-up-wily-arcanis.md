@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Hello everyone and welcome back to Building on a Budget!
+
+</div>
 
 [Last week's Tight Sight deck](/en/articles/buildingonabudget/2007/09-24-tight-sight-07) was doing great in the casual room, but it wasn't very interactive (or fun to play against), and it seemed overmatched against decks that weren't as geared towards stopping a combo deck in a game-one only situation. Many tournament decks would have ways to hose Tight Sight (such as [Tormod's Crypt](https://web.archive.org/web/20071003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormod%27s+Crypt), or [Leyline of the Void](https://web.archive.org/web/20071003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+the+Void)), so it only seemed fair to take Tight Sight into the tournament practice room and build a sideboard. Here were the cards (with ticket prices) I decided to go with:
 

@@ -69,7 +69,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 For me, **Magic** moments have always been most satisfying when shared with friends. Whether it's playing casually up at the local game shop, or getting up at some unreasonable time and road tripping to Regionals, it's your friends that add something special to the games. They're there to share your highs and they're there to help you laugh away the lows.
+
+</div>
 
 ![Rose, at PT Barcelona '01](https://i.ormos.uk/d3/64/d3641c7b5c1c99f5445767f3ac489ddfa7470a374037def0aa4e53db0745e0ba.jpg)*Rose, at PT Barcelona '01* My hometown of Richmond, Virginia has spawned a few **Magic** pros. Likely the most notable so far was Kyle Rose (who would probably insist he's actually from Chester but don't be fooled—Chester is a spoke in the hub of Greater Richmond). I never really knew Kyle well enough to get any special pleasure from his success; it wasn't until Kevin Davis qualified for Pro Tour Lin-Sivvi that I got to experience the thrill of following the online coverage to see how a friend was doing and who he was facing. Kevin was there with me when I won State Champs in '99, and I remember stopping after a funeral in time to see the finals at the PTQ and watch Kevin decimate his White Weenie-wielding opponent with his Necro deck. Sadly, Kevin dropped out of playing **Magic** not long after. We miss you round the way, bud.
 

@@ -113,7 +113,11 @@ render_recovery:
   - Journey of Discovery
   occurrences: 83
 ---
+<div class="drop-cap">
+
 Heading into the draft for round 8, S.A.I. sat on the top of the standings at a mighty 7-0. Named after their players' initials (Ichirou Shimura, Masami Arita, and Ryuuichi Ibamoto), S.A.I. really only has one well-known player -- Shimura won Grand Prix Sendai. Ibamoto played on the Pro Tour around the time of Pro Tour Mainz, but he retired when he began to work for Hoppy Japan only to return to the Pro Tour Magic scene after leaving the company last year. Arita doesn't have any Top 8's to his name, but with the steamrolling performance of S.A.I. so far, that may soon change.
+
+</div>
 
 Tim Aten is the best-known player on :B, but most of his fame comes from his Magic writing and not his playing. Aten did finish 17th at Pro Tour San Diego while :B finished 10th at Grand Prix Washington, D.C. Teammate Gadiel Szleifer has an outside chance of being Rookie of the Year. When I asked third member John Pelcak what Magic accomplishments he had to his name, he just shrugged. The two unknowns, Arita and Pelcak, will face each other.
 

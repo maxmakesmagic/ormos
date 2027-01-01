@@ -69,7 +69,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Standard right now is a busy format. With Regionals, Pro Tour Qualifiers, [Grand Prix–Barcelona](https://web.archive.org/web/20090608000000/https://magic.wizards.com/en/events/coverage/calafell-cascades-victory), and [Grand Prix–Seattle/Tacoma](https://web.archive.org/web/20090608000000/https://magic.wizards.com/en/events/coverage/massicard-masters-mulligan-madness), everyone is looking for the hot tech. A lot of people seem to be finding it too. From Regionals, the big story was Black-White Tokens. The Fog deck attracted some attention, before Grand Prix–Barcelona fully thrust Cascade Swans on the world's attention. Since then Faeries have resurfaced, and Five-Colour Blood, the cascade aggro deck of choice has flourished into a formidable foe. Meanwhile, Bant Aggro is casting [Shorecrasher Mimic](https://web.archive.org/web/20090608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shorecrasher+Mimic) and [Cephalid Constable](https://web.archive.org/web/20090608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Constable) now.
+
+</div>
 
 Where does this leave those looking to do something fresh and new in the format? There's an argument to say that everyone is being fresher and newer than ever before anyway. Are all the good decks taken? No. The challenge to the rogue deck-builder now is a tough one, though. As is typical of a format full of cards at the end of a block, decks right now are *powerful*. If we're building something new, we need to find something powerful to compete.
 

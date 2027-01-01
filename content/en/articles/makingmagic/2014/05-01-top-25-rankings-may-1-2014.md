@@ -60,7 +60,11 @@ archive_source:
   sha256: 6f0cf0ced589094efa124ae7fe1177149c95fb8857d99bdb888716ced719ff19
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to our latest look at the **Magic** Top 25 Pro Rankings. We're into a quiet period, with no major points-scoring events scheduled, and that means our Top 25 remains unchanged from last week. Jérémy Dezani of France continues to set the pace, with the US claiming five of the next six spots and Israel's reigning [World Champion](https://web.archive.org/web/20140501000000/https://magic.wizards.com/en/events/coverage/woc13), Shahar Shenhar, separating them at No. 6. The Asia-Pacific region rounds out the Top 10, with former Players of the Year Yuuya Watanabe and Shuhei Nakamura at No. 8 and No. 9, while Hong Kong's Lee Shi Tian continues to demonstrate he's among the world's best. 
+
+</div>
 
 Defending Player of the Year Josh Utter-Leyton sits at No. 11, ahead of the Canadian pair of Alexander Hayne and [Pro Tour *Born of the Gods*](https://web.archive.org/web/20140501000000/https://magic.wizards.com/en/events/coverage/ptbngs14) finalist Jacob Wilson. From there, it's a real scrum, with a mere 7 points covering Stanislav Cifka at No. 14 all the way down to his Czech compatriot Martin Juza at No. 25. 
 

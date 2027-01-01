@@ -71,7 +71,11 @@ archive_source:
   sha256: bb7fcdbe24b08148d9de98fc7f48c80889951bf3063683519dfaf1e063e5e4cd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The *Avacyn Restored* Prereleases are this weekend, April 28-29,2012! You should go. They're fun. And here are some of the challenges that have been set for you!
+
+</div>
 
 
  ![](https://i.ormos.uk/32/9f/329f7653ed49f0ac9d46af914143e0a02527467870b58d0cf5b680307975248c.jpg)\

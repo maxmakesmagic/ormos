@@ -93,7 +93,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 *Lorwyn*'s **Magic Online** release is sadly still in the future so I've decided to take a look at a *Lorwyn* Sealed Deck which should be particularly relevant for the upcoming PTQ season. It was a bizarre experience for me, writing this. I had to crack actual packs open and then update it all manually. I've been very spoilt by the ease that **Magic Online** brings to the game.
+
+</div>
 
 In retrospect, I think this is a really fun pool. It doesn't bring with it the difficult choices that I hoped to bring to the table. There is no real clash between colours or tribes. But there are difficult deck building decisions to be made and for that, this brings a lot of spice. I am getting ahead of myself, though. Here is the pool we have to work with today:
 

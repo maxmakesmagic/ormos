@@ -43,7 +43,11 @@ archive_source:
   sha256: 4f608ddfaefffb6dd212393714d3b4a0897db33a4161c23e70a5eafd30238d04
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Those were the words of Dave Williams after the match, who was in good spirits Friday. This is as it should be; given all of his exploits in this and other games; he has earned himself the right to kick back and have some fun. ![](https://i.ormos.uk/dc/f9/dcf96f81c42b8f48859084e50bf6024739e7f2d994a57afb32d13d3316814941.jpg)*Williams and Pacifico faced with elimination on the line.*
+
+</div>
 
 Andrew Pacifico also had a good outlook. I may have covered consummate professionals in [Round 3](/en/articles/event-coverage/2005/10-28-round-3-silence-marks-the-match), but this is my kind of **Magic**: Everyone cracking jokes, smiling, chatting about previous rounds. At the end of day, we have to remember that we're here getting paid to play a game and we forget it at our own peril.
 

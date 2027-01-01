@@ -207,7 +207,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 C'était en 1997, et j'étais un joueur du dimanche tout ce qu'il y avait de plus banal. Ma grande fierté était mon deck Élémental, un deck bleu-rouge qui contenait — vous l'aurez deviné — des élémentaux. Et pas *n'importe quels* élémentaux, ou même mes élémentaux *préférés*. Non. Le deck Élémental contenait Les Élémentaux. Tous. Tous ceux de **Magic**. Qu'ils soient bons, mauvais ou quelconques. 
+
+</div>
 
 ### Élémental, mon cher
 

@@ -406,7 +406,13 @@ render_recovery:
 ---
 * * *
 
-[![](https://i.ormos.uk/d2/7f/d27f5368c08878c0274dd30aef983092bec46c30e5c324c47337fb83c4ca4941.gif)](https://web.archive.org/web/20060706130327/http://www.wizards.com/default.asp?x=events/magic/regionals)Many of you might be heading out for [the Regional Championships](https://web.archive.org/web/20060614225316/http://www.wizards.com/default.asp?x=events/regionals/us) this Saturday. I'm hoping to do the same (provided I can catch a ride). If any of you attend the Mid Atlantic Regionals at the University of Maryland, come by and say hello, wish me luck and a happy birthday!
+[![](https://i.ormos.uk/d2/7f/d27f5368c08878c0274dd30aef983092bec46c30e5c324c47337fb83c4ca4941.gif)](https://web.archive.org/web/20060706130327/http://www.wizards.com/default.asp?x=events/magic/regionals)
+
+<div class="drop-cap">
+
+Many of you might be heading out for [the Regional Championships](https://web.archive.org/web/20060614225316/http://www.wizards.com/default.asp?x=events/regionals/us) this Saturday. I'm hoping to do the same (provided I can catch a ride). If any of you attend the Mid Atlantic Regionals at the University of Maryland, come by and say hello, wish me luck and a happy birthday!
+
+</div>
 
 Once you get back from a day full of **Magic** fun (and if you're lucky, an invite to Nationals for your trouble), you'll get a full day's rest before Monday rolls around. What happens Monday? *Saviors of Kamigawa* releases on ***Magic** Online* Monday, that's what! It becomes available to buy from the ***Magic** Online* Store, and it becomes legal in all casual rooms and constructed queues. You can bet trading for the rares that made appearances at Regionals will be red *hot*! 
 

@@ -248,7 +248,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week, we take a look into the darker side of *Champions*. [A few weeks back](/en/articles/buildingonabudget/2005/01-07-rats-without-honor) I talked about a monoblack Rat deck, but they are not the only cool black things happening in *Champions*. First we have this Spirit/Discard aggressive deck, and once *Betrayers* becomes online legal, I am going to talk about a really powerful Ogre/Demon deck. This week's deck is close to my heart because of one particular card, Jade Idol.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Jade Idol" src="https://i.ormos.uk/6e/93/6e93cba4cb0cf8c73185eb302966c80cb095be77c623d2f152d48957170c8a38.jpg"></a></figure>
 

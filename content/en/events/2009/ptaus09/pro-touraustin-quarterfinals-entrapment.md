@@ -61,7 +61,11 @@ render_recovery: []
 ---
 ## Hunter Burton (Molten Zoo) vs. Yuuya Watanabe (Dredge)
 
+<div class="drop-cap">
+
 Yuuya Watanabe is on a tear. In something like the past half dozen tournaments he's played, he has finished no worse than 10th. That includes *four* Grand Prix Top 8s—an unprecedented back-to-back-to-back-to-back run—and now a Pro Tour. It was all part of his effort to put a hammer lock on the Player of the Year race. To do that, he'd need to score higher than both Martin Juza and Paulo Vitor Damo da Rosa at this event, and both were fellow members of the Austin Top 8.
+
+</div>
 
 Hunter Burton was not about to let that happen. He was defending his home turf, the only native Texan to make the cut through the Swiss and one of just two Americans. Yuuya and his Japanese countrymen had the host nation outnumbered three to two.
 

@@ -986,7 +986,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Welcome, Johnnies. It's not every day that a particular card inspires a whole bunch of readers to build crazy decks. Often when that happens, the decks end up being riffs on the same basic concept. I'm looking at you, Ink-Treader Nephilim. So it's even rarer when a card inspires crazy decks that are both wild and wildly different. The card I'm going to look at today is one such card. It's flying pretty far under the radar right now, so you won't have to pay an arm and a leg for a playset. Just a leg will do.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Life and Limb" src="https://i.ormos.uk/7e/12/7e12430f8820834cb78e146e7aa6c01654258984ff3b7c6d9091695d700341d8.jpg"></a></figure>
 

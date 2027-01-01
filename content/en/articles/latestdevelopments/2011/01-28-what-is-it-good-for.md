@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: aff32443eefd69b8e8d35ef6a42850830461b1cc5e91a675963c05ddc78aadfa
 ---
+<div class="drop-cap">
+
 Tomorrow is the *Mirrodin Beseiged* Prerelease. When you get there, you'll be dropped into the middle of a war between the people who call Mirrodin home and the Phyrexians who want to take it over. In *Scars of Mirrodin*, the Mirran natives had not yet come to understand what they faced. They know now, and they've mobilized. The resources that they developed to fight the Phyrexians, as well as the invading Phyrexian forces, will be yours to harness.
+
+</div>
 
 ![](https://i.ormos.uk/9d/dc/9ddce6104542cf07e6c89ded57b03a4f68c2329f403a132624d5d78ca46d0b85.jpg)  
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 3b5340758c9d9b4012215226b5a6660386ba3d54ead79f8a1ab3291730274fa7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's take a look at Warren Instigator today. Here's the card, in case you haven't been keeping up on your *Zendikar* previews.
+
+</div>
 
 ![Warren Instigator](https://i.ormos.uk/51/9c/519c81bb0ded7a0dcfb653369b6e6723cadff87a73c1fac4ec7ce87786a684ee.jpg "Warren Instigator") 
 

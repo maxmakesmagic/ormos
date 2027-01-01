@@ -76,7 +76,11 @@ render_recovery:
   - Cytoplast Root-Kin
   occurrences: 25
 ---
+<div class="drop-cap">
+
 For readers of the **Magic** website Brainburst, it seems like Paolo Vitor Da Rosa has been writing forever, but in reality he's only an 18-year-old college student from Brazil. He was in contention for a Top 8 slot in Hawaii right up until the last round, and is once again in the hunt here in Prague, proving at least when it comes to **Magic**, he swings both ways. Da Rosa's opponent is the ubiquitous Frenchman Olivier Ruel, who hasn't been outside a Top 8 hunt in the final rounds of a Pro Tour since about the time the Mayflower landed.
+
+</div>
 
 ### Game 1
 

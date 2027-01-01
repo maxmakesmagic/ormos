@@ -87,7 +87,11 @@ render_recovery:
   - Skeletal Vampire
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Wayne Reynolds's **[Skeletal Vampire](https://web.archive.org/web/20060217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skeletal+Vampire)** from the *Guildpact* set. Enjoy.
+
+</div>
 
 
 

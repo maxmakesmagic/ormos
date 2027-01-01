@@ -658,7 +658,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Lorwyn's planeswalkers were the most challenging cycle I've ever seen us develop. One of our most reliable development tools is comparing new cards to benchmarks from the past, then analyzing how the new cards' changes make them different. Wren's Run Vanquisher is like Watchwolf but costs ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) and gains deathtouch in exchange for requiring some Elves. Cloudgoat Ranger is like a jumping Deranged Hermit without echo. Dauntless Dourbark is like a Jade Leech that gets much bigger, doesn't tax your other spells, and often tramples. Weird cards like Rebellion of the Flamekin are harder to compare directly to benchmarks of the past, but at least we have a good sense of how fragile or resilient an enchantment is going to be.
+
+</div>
 
 ![Jace Beleren = ?](https://i.ormos.uk/71/20/7120eefb115e002ff0895f91fe79baf86bf3f2bc47fa17b5c3c2831f91174683.jpg)
 

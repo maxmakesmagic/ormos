@@ -43,7 +43,11 @@ archive_source:
   sha256: a28f3b62ada1271dfef01862037e6a790353f2dc7fd1d99fce6394f548b3eb4d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 At the start of Saturday, the coverage squad blanketed the draft floor looking for tidbits and draft stories.
+
+</div>
 
 ### Ted Knutson
 

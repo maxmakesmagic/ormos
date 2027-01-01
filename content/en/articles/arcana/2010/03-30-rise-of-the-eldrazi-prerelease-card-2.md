@@ -68,7 +68,11 @@ archive_source:
   sha256: 8045189917a3f21adb87f12ed65f25874c52618af7437bd2d290e4c63f8fe8a3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As you may already know (and if you don't, we're making it our business to inform you right now), the *Rise of the Eldrazi* Prerelease will be on the weekend of April 17-18. And if you go to one and play in the event, and if supplies hold out, you'll get one of these lovely alternate-art foil cards:
+
+</div>
 
 ![Emrakul, the Aeons Torn](https://i.ormos.uk/c2/33/c2332eb6f3cd011e2b58df2009840331c759e0ab05817da394f41af30585593b.jpg "Emrakul, the Aeons Torn") 
 

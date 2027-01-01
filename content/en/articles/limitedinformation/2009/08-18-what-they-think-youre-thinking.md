@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When you're trying to figure out your attacks for the turn, you need to consider what your opponent is capable of doing not just on this turn, but on subsequent turns. If your opponent is tapped out, it's pretty easy for you to figure out everything that he or she is capable of doing on this turn as you only have to consider a finite number of potential blockers and activated abilities.
+
+</div>
 
 But once your opponent untaps, any number of things can happen.
 

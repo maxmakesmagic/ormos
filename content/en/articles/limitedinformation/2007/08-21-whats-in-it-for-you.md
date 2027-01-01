@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/ee/03/ee03a14509a325605e68582470761f6215b0299326c35121eca4e0fc198f55c2.jpg)
 
+<div class="drop-cap">
+
 This article is brought to you from a sweat-filled, mosquito-infested Internet cafe in Chiang Mai. I was trying to think of some clever way to bring up this fact whilst writing this article, but I couldn't think of any real way of doing it. Subtle references along the lines of 'first picking a [Disintegrate](https://web.archive.org/web/20070821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disintegrate) is as sweet as a Thai soft drink', but they hardly roll off the tongue well, nor do we learn anything from them. But I've been thinking. I'm here on holiday purely from recent **Magic** winnings. This is an awesome fact. **Magic** has taken me to many places and brought so many new and exciting things into my life. I have so many friends and have met so many great people all because I play this game. The same game that had I used to explain to bemused colleagues, instead now impresses high-rolling employees at dinner parties. In fact, I would never have met my two travel companions if it were not for the game.
+
+</div>
 
 This moment of reflection left me wondering what else **Magic** has done for me. I've recently decided to enter the 'real world' and get a job. This has been a monumental decision for me, and the first step I took was to update my CV (that's my resume for you people across the pond). When I had to fill out my job history, at first I felt a little awkward because all I could contribute was 'professional card player' for the last three years. Then I had to think about what skills my future employers might desire from me that gaming had provided. This was a long thought process, foiled at many a turn by clichéd sentences such as 'vastly helped improve my people skills' and other such nauseatingly vague business lingo, but I unearthed a lot and I want to bring that to the table here for discussion, rather than bring you the usual Limited advice. 
 

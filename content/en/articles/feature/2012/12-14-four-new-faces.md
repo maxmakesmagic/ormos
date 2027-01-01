@@ -70,7 +70,11 @@ archive_source:
   sha256: 19b1e4c3e639b5c934358a3b43683b610594ade4c1eccb6860b8dcd68372e4c5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's hard to believe, but it's been just over a year since [I](https://web.archive.org/web/20121214000000/http://archive.wizards.com/://www.wizards.com/Magic/Magazine/Archive.aspx?author=Trick%20Jarrett), and [Mike McArtor](https://web.archive.org/web/20140227044618/http://www.wizards.com/magic/magazine/archive.aspx?author=mike%20mcartor), took over DailyMTG.com from [Kelly Digges](https://web.archive.org/web/20140327064203/http://www.wizards.com/magic/magazine/archive.aspx?author=kelly%20digges). Oh how time flies when you're having fun! 
+
+</div>
 
 I wanted to share with you all the changes to the lineup for DailyMTG.com next year.
 

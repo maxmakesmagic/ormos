@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Last weekend was *Worldwake* Game Day, and more than 15,000 players came together at over 800 locations all around the world to play Standard, get a cool promo card for participating, win even cooler promo cards in the Top 8, and, for one player at each location, earn the title of Game Day Champion. I caught up with some tournament organizers from all over the world to see how their events went.
+
+</div>
 
 **Venue:**[Kaissa Amarousiou](http://www.kaissa.gr/)  
 **Location:** Athens, Greece  

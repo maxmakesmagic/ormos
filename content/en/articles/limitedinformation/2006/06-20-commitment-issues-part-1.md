@@ -91,7 +91,11 @@ render_recovery: []
 >  …  
 >  “I want to see other people.”
 
+<div class="drop-cap">
+
 Has this ever happened to you? Not the conversation, that's just weird. No, I mean the losing all of ones' creatures to some big spell. I'm willing to bet everyone reading this has been the victim of a mass destruction effect at some point in their Limited career. Whether it's the [Savage Twister](https://web.archive.org/web/20060620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Twister) mentioned above, or [Volcanic Wind](https://web.archive.org/web/20060620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Wind), [Plague Wind](https://web.archive.org/web/20060620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Wind), or even just the gold standard [Wrath of God](https://web.archive.org/web/20060620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God), these multi-kill cards are some of the most powerful cards available. 
+
+</div>
 
 Why are these spells so good? Well, play a little draft or sealed and you'll realize soon enough: creatures are the lifeblood of Limited. Creatures are your victory condition and your shield. 98% of the time, your wins will come from combat damage. Their necessity to the realms of Limited mean it's in your opponent's best interest to excise creatures from play. 
 

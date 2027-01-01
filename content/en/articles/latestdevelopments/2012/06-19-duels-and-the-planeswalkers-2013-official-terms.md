@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 What it is, y'all.
+
+</div>
 
 This article is something of a two-parter for a two-parter. Today, I want to talk about (a) the **Magic** card Liliana of the Dark Realms and (b) the Liliana deck for **Duels of the Planeswalkers 2013**. Next week, I want to talk more broadly about **Duels of the Planeswalkers 2013**, **Duels** in general, and how we develop both **Duels** and the sets (like ***Magic** 2013—*my first lead!) that tie in with it.
 

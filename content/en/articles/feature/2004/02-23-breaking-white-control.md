@@ -442,7 +442,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 As far back as 1996, onetime great George Baxter transitioned the Titania's Song deck that he used to claim a spot on that year's US National Team to the monochromatic "White Trash" Prison that bought him a Top 8 at PT Dallas. In *Masques* Block, Mageta the Lion and Blinding Angel proved that a pair of slow five drops could keep the board clean while ensuring the opponent could never counterattack. As recently as last summer players combined the power of Eternal Dragon with the tenacity of Dawn Elemental to punch through Goblins and cycling enchantments both in a fairly successful effort to diversify the *Onslaught* Block's constructed format. For years before Baxter to the present day, White Control has been a favorite for players who want to win using explosive effects to dominate the board.
+
+</div>
 
 > *"I fear Mike McGee may have broken White Control*."  
 > -Seth Burn

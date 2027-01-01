@@ -79,7 +79,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to **Magic** Rules Manager John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20050122000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20050122000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 Welcome to Saturday School. I hope your prerelease went well. What? You haven't been yet!? Ok, if you haven't been to [your local *Betrayers of Kamigawa* prerelease](https://web.archive.org/web/20050122000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/prereleases), I'll wait… Go on… Back yet? This week's Saturday School is all about *Kamigawa*, both *Betrayers* and *Champions*. Let's get started.
 

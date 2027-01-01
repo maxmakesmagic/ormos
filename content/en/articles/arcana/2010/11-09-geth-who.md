@@ -140,7 +140,11 @@ render_recovery:
   - Terror
   occurrences: 1
 ---
+<div class="drop-cap">
+
 You are, of course, aware of Geth, the mighty legend from *Scars of Mirrodin*. He and his throne both appear in the set.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Geth, Lord of the Vault" src="https://i.ormos.uk/ee/61/ee61738968d66c4ae000de05f9b476d82b396e6760e87b1e68160c6c7e24d241.jpg">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Throne of Geth" src="https://i.ormos.uk/93/55/935530845d84d82d0a35a3d7c0ee9fcc8421af0503cc026460215a7d57ee5723.jpg">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

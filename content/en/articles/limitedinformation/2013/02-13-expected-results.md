@@ -84,7 +84,11 @@ archive_source:
   sha256: d7d1189e58646b5ad918d78c70734557a9182a216d36a1aac6598d156c0a9b53
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With the new Limited format still in its infancy, questions abound about which cards, archetypes, and strategies will prove most effective going forward in the land of *Gatecrash*.
+
+</div>
 
 Thankfully, we have a great way to take a huge knowledge chunk out of this problem. It's called the Pro Tour.
 

@@ -83,7 +83,11 @@ render_recovery: []
   
 ![](https://i.ormos.uk/4f/b6/4fb6abd135c0860b8e99c5fccb7bca81ba9d251121e0f6f8bfbc2ea799839593.jpg)  
 
+<div class="drop-cap">
+
 When a **Magic** set gets released, what's the first thing you look at?
+
+</div>
 
 If you answered anything but "the art," you're either: a) a tournament player who scans the spoiler list for abusable cards as soon as it hits the Web; or b) a big fat liar. It's academic—you need a few days and a playtest marathon before you can fully appreciate the cool new rules and game mechanics, but the art's appeal is immediate.
 

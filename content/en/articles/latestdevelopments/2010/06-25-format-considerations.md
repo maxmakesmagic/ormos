@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Last week, we [announced a few changes](/en/articles/feature/2010/06-18-june-18-2010-dci-banned-restricted-list-announcement) to some of our formats. Legacy had one banning and two unbannings, Extended changed entirely, and Vintage didn't change even though by some chains of logic indicated that it should have. Today I'll spend a few words on each of these topics.
+
+</div>
 
 ### Begin at the Beginning
 

@@ -81,7 +81,11 @@ render_recovery:
   - Precinct Captain
   occurrences: 10
 ---
+<div class="drop-cap">
+
 We are deep into preview season, and as such, I've decided to take advantage of that by building a deck for the new Standard. I may not have a reputation as a beatdown player, but my greatest tournament finishes have just about all been with attacking decks, so I've attacked for 2 often enough to take a stab at making a sweet Boros deck.
+
+</div>
 
 ![](https://i.ormos.uk/de/7e/de7e2f9f490fae76626dddbd3e325e690d50f11d65cfe5b1854ab60b560583d8.jpg)
 

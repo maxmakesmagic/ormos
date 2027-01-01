@@ -110,7 +110,11 @@ Urza continues to build a collection of artifacts that will defeat the Phyrexian
 *   [Radiant's Revenge](/en/articles/feature/2008/08-19-urzas-legacy-theme-decks#deck3 "Click to view 'Radiant's Revenge'.")
 *   [Time Drain](/en/articles/feature/2008/08-19-urzas-legacy-theme-decks#deck4 "Click to view 'Time Drain'.")
 
+<div class="drop-cap">
+
 In this follow-up to the *Urza's Saga* set, the obsessed planeswalker continues his quest across Dominaria for artifacts capable of holding off the Phyrexian invasion. The Yavimaya forest reluctantly provides the seed to grow a flying ship which, along with the artifacts, are to become *Urza's Legacy*.
+
+</div>
 
 **Urza's Legacy. The resistance is building.** 
 

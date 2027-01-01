@@ -292,7 +292,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Neither of the two American players in this quarterfinal match felt they had an overwhelming advantage. Mark Herberholz played about 30 practice games on Saturday night and felt that at best he had a 55/45 advantage.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/bf/18/bf18c3f86b38cf4aa1451272c07980649e8db8205ff7867eb5e04a4729ba0277.jpg"><br><i>Two of America's finest battled in the quarterfinals</i></td></tr></tbody></table>
 

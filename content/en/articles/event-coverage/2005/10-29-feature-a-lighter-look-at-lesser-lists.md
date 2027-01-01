@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 12
 ---
+<div class="drop-cap">
+
 With most of the most popular decks out of the way, I thought I'd take a walk on the wacky side. [Wonder](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder)ing what those one-of decks are in the breakdown? Want to remember all those lesser-known strategies that are still looking for their big Extended break? Look no further!
+
+</div>
 
  
 

@@ -263,7 +263,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Welcome back to Perilous Research, DailyMTG.com's **Magic Online** column. Every second week of the month I break down the entirety of the Standard format, providing decklists for every archetype that goes 4–0 at a Daily Event or Top 8s a Premier Event. Having complete knowledge of the contents of every archetype gives players a huge advantage over less-exposed opponents. Those players will be able to make certain plays against specific opponents with full knowledge of the possibility of outcomes. I strongly recommend reading and rereading this column if you intend on mastering the current Standard format. 
+
+</div>
 
 Standard is more diverse than it has been in years. There are no longer unwinnable matchups. Every deck seems to be strong enough that it's able to overcome the hate intended for it with tight play. I'm going to loosely categorize decks as Midrange, Unburial Rites, Combo, Aggro, or Control. 
 

@@ -169,7 +169,11 @@ render_recovery:
   - Detention Sphere
   occurrences: 210
 ---
+<div class="drop-cap">
+
 It's been a while since I've played Standard. Because of [Pro Tour *Journey into Nyx*](/en/events/2014/ptjou14/chapins-journey-takes-him-to-pro-tour-title), my last couple weeks have been focused on *Theros* Block Constructed (with a brief interlude for some Modern at [Grand Prix Minneapolis](/en/events/2014/gpmin14/parks-great-scape-in-minneapolis), where we cut Melira from our Melira Pod deck). *Theros* Block has some interesting things going on that may inform current and future Standard, although there are some format-specific constraints that are unlikely to carry over to any version of Standard, chief of which is the mana. 
+
+</div>
 
 ![](http://upload.wikimedia.org/wikipedia/commons/1/1e/USACE_Santa_Rosa_Lake_and_Dam.jpg) 
 

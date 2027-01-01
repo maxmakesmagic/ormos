@@ -84,7 +84,13 @@ archive_source:
   sha256: 64d0d3236fbf9cbb993e592e6d7c5bdc9d03519c05719b270c9dcee184bddf70
 render_recovery: []
 ---
-![](https://i.ormos.uk/c8/34/c834652b42a642a4dcf7f26159dc0bd86ac94ed1cb4631c781cb6f0085f2a3ab.jpg)*William 'Baby Huey' Jensen*Flash back about a year and a half ago. March 23, 2003. Venice, Italy. The format: *Onslaught* Block Constructed. The players: Billy Jensen and eventual tournament winner Osyp Lebedowicz. [Pro Tour Semifinals](/en/events/2003/ptven03/semifinals-william-jensen-vs-osyp-lebedowicz). Jensen loses to the massive [Akroma, Angel of Wrath](https://web.archive.org/web/20040910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath) while holding multiple copies of the same card in his hand.
+![](https://i.ormos.uk/c8/34/c834652b42a642a4dcf7f26159dc0bd86ac94ed1cb4631c781cb6f0085f2a3ab.jpg)*William 'Baby Huey' Jensen*
+
+<div class="drop-cap">
+
+Flash back about a year and a half ago. March 23, 2003. Venice, Italy. The format: *Onslaught* Block Constructed. The players: Billy Jensen and eventual tournament winner Osyp Lebedowicz. [Pro Tour Semifinals](/en/events/2003/ptven03/semifinals-william-jensen-vs-osyp-lebedowicz). Jensen loses to the massive [Akroma, Angel of Wrath](https://web.archive.org/web/20040910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath) while holding multiple copies of the same card in his hand.
+
+</div>
 
 Somewhere in the crowd, members of **Magic** R&D groaned.
 

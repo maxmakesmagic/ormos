@@ -52,7 +52,11 @@ archive_source:
   sha256: 866f2605b4ef506f2661def8c88f8e39d0d20c2a3a4d530d67859dbd85b57cfb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 **Magic** got a breath of fresh air in *Ninth Edition*, in more than one way. It's not just that these cards appear into a novel environment, giving them a chance to interact in new ways with other cards that have existed for years, and a chance to find new life together with modern card sets.
+
+</div>
 
 It's also about new art. When a **Magic** card gets its art recommissioned, it's more than a fresh coat of paint. It's an intriguing new perspective on the card. It brings out a previously unexplored aspect of the card's flavor. And it helps bridge the gap between a card's original printing and today's **Magic** environment.
 

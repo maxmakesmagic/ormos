@@ -76,7 +76,11 @@ archive_source:
   sha256: 07e0af67b850307f51bf1f51e108da2088fe98cfe0d25a4904ed0b6e67cdc1d5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Matt Cavotta wasn't able to complete his article this week due to several unexpected personal issues that came up over the weekend, but he'll be back in time for next week. 
+
+</div>
 
 In the meantime, we thought you might like a sneak preview of one of the amazing things waiting for you in *Guildpact* (and we don't mean just the art). In yesterday's [Magic Arcana](/en/articles/arcana/2005/11-15-evidence-of-the-other-guilds) we pointed out some of the *Ravnica* cards which offer hints to the mysterious guilds yet to be met. Today we're ready to give you a little more, courtesy of the Izzet. 
 

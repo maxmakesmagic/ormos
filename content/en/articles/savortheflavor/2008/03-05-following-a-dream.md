@@ -88,7 +88,11 @@ archive_source:
   sha256: cb7cf458070410d2fb51f4842334fdaa9d90885cbabf1518d8ffb30513b6cc89
 render_recovery: []
 ---
-Planeswalker[Jace Beleren](https://web.archive.org/web/20080305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren) would take special interest in the plane of Lorwyn. Not because the sun never goes down completely. Not because the blue mana sources are picturesque streams and babbling waterfalls. As a prodigy of the magic of the mind, he'd be interested in the trafficking of dreams that goes on there. Faeries transport precious dreams to their Queen. Giants collect fossils from mountainsides that they believe to be frozen dreams. Elementals are *made* of dreamstuff. If Jace could "tune in" on one dream in particular, he might be fascinated at how frequently it gets exchanged from being to being, mind to mind, throughout the day on Lorwyn. He might even record the thoughts of the beings it touched, and file that record away for future research.
+<div class="drop-cap">
+
+Planeswalker [Jace Beleren](https://web.archive.org/web/20080305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren) would take special interest in the plane of Lorwyn. Not because the sun never goes down completely. Not because the blue mana sources are picturesque streams and babbling waterfalls. As a prodigy of the magic of the mind, he'd be interested in the trafficking of dreams that goes on there. Faeries transport precious dreams to their Queen. Giants collect fossils from mountainsides that they believe to be frozen dreams. Elementals are *made* of dreamstuff. If Jace could "tune in" on one dream in particular, he might be fascinated at how frequently it gets exchanged from being to being, mind to mind, throughout the day on Lorwyn. He might even record the thoughts of the beings it touched, and file that record away for future research.
+
+</div>
 
 **Lorwyn Mind Study, Day 4**  
 **Subject:** Calydd  

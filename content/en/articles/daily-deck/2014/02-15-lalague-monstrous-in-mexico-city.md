@@ -60,7 +60,11 @@ render_recovery:
 ![](https://i.ormos.uk/98/b5/98b575c8990e4ed2b5fd5bae350de5e5689070b584a56095ea5870e9d6a2331b.jpg)  
   
 
+<div class="drop-cap">
+
 It's going to be one more week before we get to see how the best players in the world adapt to *Born of the Gods* at the Pro Tour, but we got a nice taste of what's to come here this weekend in Mexico City. All weekend long, Marc Lalague had been putting on a clinic of how to approach the format now that *Born of the Gods* is in the mix, and he continued his free lessons all the way to the Top 8. Once there, he managed to navigate an incredibly difficult draft and ended up with a deck that he was quite pleased with. It was easy to see why he was so pleased as he steamrolled his way to the title, only dropping one game on his way to capturing his second Grand Prix title. 
+
+</div>
 
 One of the biggest winners of the weekend was the aggressive white/red deck that gained an immense boost from *Born of the Gods*. Finalist Marcelino Freeman championed the deck all weekend long, using it to both earn his spot in the Top 8 and his eventual spot in the Finals. Powered by new cards like Loyal Pegaus, [Impetuous Sunchaser](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impetuous+Sunchaser), and the common Nyxborn cycle, this deck is capable of putting out aggression that mirrors the fastest decks in Standard. It is a big reason that many of the players that made Top 8 listed [Phalanx Leader](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phalanx+Leader) as the card from *Theros* that improved the most, and it will certainly be a strategy to consider for the upcoming Pro Tour. 
 

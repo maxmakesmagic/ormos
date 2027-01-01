@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## Behind the scenes plus the voting results
 
+<div class="drop-cap">
+
 First, let's start right off by making it clear that this was indeed an April Fool's joke. The vast majority of readers clearly got this, but there's still the occasional email despairing the loss of one of their favorite cards. **So, just to be absolutely clear, [Mindslaver](https://web.archive.org/web/20040405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver) is most definitely not banned.**
+
+</div>
 
 Now that the joke's out and the vote's completed, I'm going to give you a look behind the scenes of "You Decide!", how it was created, the decisions that went into it, and of course the voting results. Before we get started however, consider this a quick note that you should make sure to read [Mark Rosewater's article](/en/articles/makingmagic/2004/04-05-unhinged-or-no) today before diving any further into this one, so I don't spoil any of your fun regarding *Unhinged*.
 

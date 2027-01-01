@@ -84,7 +84,11 @@ archive_source:
   sha256: ba87d442e512dba0920b3de3136015fd2d6319931e431575af57b861197df818
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Multikicker Week. This week we'll be talking about *Worldwake*'s spin on the kicker mechanic. Rather than spin perhaps I should say spin-off. Yes, multikicker is one in the ever-growing list of spin-off mechanics. Today I'm going to talk about what exactly makes a mechanic a spin-off, how we do them and why we do them. For those of you hoping I was going to spend Multikicker Week explaining how multikicker came to be and stories of its design, too late—I did that article four weeks ago (called [A Multikick in the Seat of the Pants](/en/articles/makingmagic/2010/01-25-a-multikick-in-the-seat-of-the-pants)—a reference to *A Kick in the Seat of the Pants* the sequel to my favorite book *A Whack on the Side of the Head*). Feel free to click the link if you missed it.
+
+</div>
 
 **Spin-Off We Go**
 

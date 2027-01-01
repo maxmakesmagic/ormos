@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 I like looking at new ideas.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/ct/2014/ct_wk05_285_inspiration_cardart.jpg)
 

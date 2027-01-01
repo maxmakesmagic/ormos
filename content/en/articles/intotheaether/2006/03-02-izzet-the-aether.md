@@ -716,7 +716,11 @@ render_recovery:
   - Conjurer's Ban
   occurrences: 5
 ---
+<div class="drop-cap">
+
  **Magicthegathering.com** has a wide variety of weekly columns, and each theme week, many turn their focus on the theme at hand. Since ***Magic** Online* mirrors the paper **Magic** world, it's tough sometimes to distinguish an approach to the theme that's exclusively MTGO in flavor. That's why I turn so often to Vanguard, an (almost) uniquely ***Magic** Online* experience, so this week The Izzet guild gets the [Vanguard](/en/articles/askwizards/2006/02-01-ask-wizards-february-2006) treatment.
+
+</div>
 
 What I thought I'd do was to take two decks made possible by *Guildpact's* Izzet Guild and determine what might be the “best” Vanguard avatar to make the deck competitive in Vanguard Standard. First up is the Izzet's Big Daddy, the Master of Disaster, the Myth, the Legend: Niv-Mizzet, the Firemind. Sadly for combo enthusiasts, Curiosity was not reprinted into *9th Edition*, so we'll need to break our lovable dragon another way. Here's one for size:
 

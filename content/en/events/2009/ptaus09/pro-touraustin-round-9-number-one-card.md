@@ -61,7 +61,11 @@ render_recovery: []
 ---
 ## Brian Kibler vs. Yuuya Watanabe
 
+<div class="drop-cap">
+
 Nobody had to tell these two that they'd be fighting in the Arena this round. Kibler's pure 8-0 start and Watanabe's 7-0-1 meant they'd be paired up, and everyone wants to see the undefeateds duke it out. Both were excited about their decks, and anticipated a repeat of their Draft 1 sweep. Kibler had an aggressive red-black deck, his favorite archetype in the format. Watanabe was green-blue.
+
+</div>
 
 ### Game 1
 

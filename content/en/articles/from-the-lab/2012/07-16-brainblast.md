@@ -158,7 +158,11 @@ render_recovery:
   - Sphere of the Suns
   occurrences: 159
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab. It's a Lab on wheels this time around; I'm typing this nearly halfway through a personally charged road trip across the US. Accordingly, I'm currently flush with adventure. There's something truly liberating about traveling.
+
+</div>
 
 I've met some friendly folks so far on my literally coast-to-coast journey. I'll throw a quick shout-out to [Games +1](http://gamesplus1.com/) of Davenport, Iowa, where I participated in a ***Magic** 2013* Prerelease event, which was a blast. It reminded me of how fun Prereleases can be (it was my first proper one in quite a while). The Limited experience (opening packs, building a forty-card deck, playing it against similar from-scratch decks, making the tiniest modifications throughout) remains a thrilling mind-whirl. I went with a white-blue deck filled with little beaters and topped off with a Captain of the Watch, which turned out to play extremely well with Griffin Protector and Healer of the Pride (the Healer was best buds with my Rhox Faithmender). Sleep handed me a few tight games also.
 

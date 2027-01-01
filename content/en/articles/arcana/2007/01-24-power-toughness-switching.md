@@ -167,7 +167,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Although black cards and even artifact creatures have dabbled in power and toughness switching from time to time, it's usually been blue and red trading the "switch target creature's power and toughness" ability throughout the ages.
+
+</div>
 
 <table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="About Face" src="https://i.ormos.uk/ec/78/ec78e24f45c2090462723b360b4eee2d9266f9b1aea27a66870b724e4eb1c91b.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Aquamoeba" src="https://i.ormos.uk/83/36/8336d5b10c98a9c7d8de1152b00700bfbc16fcd49fc21cf96b8212d0765eb7c9.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Mannichi, the Fevered Dream" src="https://i.ormos.uk/46/6e/466e35e479d9cfb67a9524f0c1f648ce9714110d548fdbf442b2a0bad775744a.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

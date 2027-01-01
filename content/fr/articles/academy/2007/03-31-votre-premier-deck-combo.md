@@ -649,7 +649,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Savannah Lions" src="https://i.ormos.uk/6c/c2/6cc2068b4ee5375e881d453762298001e49f3087508adcd0e0c7b634ba43457b.jpg"></a></figure>
 
+<div class="drop-cap">
+
 Imaginez que votre adversaire joue un deck agro - un casseur beatdown blanc/rouge, par exemple. Il balance des Lions des savanes au premier tour, et deux de plus au suivant. Sa main déborde de sorts de brûlure alors que vous n'avez rien au premier tour... ni au deuxième. Vous ne faites rien au troisième tour non plus. Vos points de vie sont en chute libre, et votre adversaire ne doute pas un seul instant de votre agonie et de sa victoire.
+
+</div>
 
 La partie est terminée... Pour lui !
 

@@ -79,7 +79,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/a4/64/a464c9c177a3d03d505405d1b295bd19a26429d23dca7f2ddb407bb529dc7a0d.jpg)
 
+<div class="drop-cap">
+
 A long time ago, in a galaxy far, far better off economically, a brilliant young man named Garfield, who sought neither the presidency nor an oven-baked lasagna, created a game called **Magic: The Gathering** that took the gaming world by storm and shook it to its very core.
+
+</div>
 
 Ah, **Magic: The Gathering**. Like a regurgitated marble, the name rolls effortlessly off the tongue. Also like a regurgitated marble, the game was portable and could fit easily into the pocket of a trench coat or replica Starfleet uniform. I have no doubt that it was these similarities to a regurgitated marble that led to the game's breakout success, although it was the differences that made it a permanent fixture of the modern gamescape. You see, unlike a regurgitated marble, **Magic** presented gamers of all kinds with a near-limitless set of starting parameters, permutations and combinations for as far as the mind could see, like a box of five-coloured Legos that could be used to launch fireballs at your buddies or launch your career as a guy who writes about land-fetchers in his basement. 
 

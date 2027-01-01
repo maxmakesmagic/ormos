@@ -1400,7 +1400,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 How many of you out there have played in a PTQ? Now, out of that group how many of you have reached the Top 8 of a PTQ? One last cull. How many of you have won the whole thing?
+
+</div>
 
 [![](http://www.wizards.com/protour/images/qt_lg.jpg)](/en/events/2006/prague06/pro-tourprague-06-qualifiers-4)
 

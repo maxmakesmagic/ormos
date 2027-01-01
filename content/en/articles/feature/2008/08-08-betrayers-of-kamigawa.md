@@ -82,7 +82,11 @@ The war against the spirits rages on, and the *Betrayers of Kamigawa* set thicke
 
  
 
+<div class="drop-cap">
+
 As the spirit war raged in Kamigawa, those close to the daimyo Konda began to fear for his sanity. He remained high above the world, locked away in Eiganjo Castle, and none save his most trusted advisors were given audience. His isolation drove his willful daughter Michiko away from Eiganjo; she sought the truth regarding the war’s beginnings, as well as why her father shut himself off from everything—even his only child.
+
+</div>
 
 Meanwhile, the rogue samurai Toshiro Umezawa traveled a winding path across the realm, from Numai—where he survived a soratami assassin’s ambush—to the high reaches of Shinka Keep, then through the orochi colonies deep within Jukai Forest, his fate on a collision course with that of Konda’s daughter. Coerced into servitude by the dread Myojin of Night’s Reach, yet sworn to protect Lady Michiko, Toshiro had to rely solely on his cunning to stay alive.
 

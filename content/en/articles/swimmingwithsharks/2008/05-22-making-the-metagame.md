@@ -1158,7 +1158,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I'd like to thank Reece Perry and the folks over at MTGParadise for the results from last week's Perth, Australia Regionals. The format was Standard, and the Top 8 was...
+
+</div>
 
 <table><tbody><tr><td>Red Decks</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;<tr><td>Elf Variants</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;<tr><td>Faeries</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;<tr><td>Merfolk</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;<tr><td>Mannequin / Reveillark</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

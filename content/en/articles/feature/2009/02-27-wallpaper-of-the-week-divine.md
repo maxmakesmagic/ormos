@@ -60,7 +60,11 @@ archive_source:
   sha256: 2c932d1a1ab1c0b63cf93aa8ba82ef9d815e1eea956e58df82314db90b34bf23
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is *two* wallpapers! As a special preview of *Duel Decks: Divine vs. Demonic* (which is going to hit the stores on April 10, incidentally), we're going to show you two angels: [Akroma, Angel of Wrath](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath) (by Chippy) and [Luminous Angel](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Luminous+Angel) (by Jason Chan)! Not demonic enough for you? Come back next week!
+
+</div>
 
 ![](https://i.ormos.uk/3e/09/3e09b3a29d979dcb7e7667b65049df1ddb030cb05f1ea9b7cc71e342543b4aa3.jpg)
 

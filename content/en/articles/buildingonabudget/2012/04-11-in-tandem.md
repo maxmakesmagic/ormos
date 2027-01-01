@@ -101,7 +101,11 @@ render_recovery:
   - latest Ophidian
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to the first week of *Avacyn Restored* previews here on DailyMTG.com. Today, I've got an exciting creature that works well with some of the most powerful cards in the current Standard format.
+
+</div>
 
 A very long time ago, Ophidian was considered one of the best creatures in the game. Control players would grind the game to a stalemate, cast Ophidian, protect it, and ride the card advantage to victory. Forbid was especially powerful with this engine. The player with the Ophidian would draw two cards per turn and guarantee to be able to afford the buyback on the counterspell.
 

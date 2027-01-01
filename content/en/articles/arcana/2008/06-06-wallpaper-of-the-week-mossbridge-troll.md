@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Jeremy Jarvis's **Mossbridge Troll** from the *Shadowmoor* set. Enjoy.
+
+</div>
 
   
 

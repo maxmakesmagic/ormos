@@ -87,7 +87,11 @@ Wizards of the Coast Staff
 
   
 
+<div class="drop-cap">
+
 I'm going to try to post roughly one reader submission per week. This week's deck was sent to me by Francisco Jose Ronquillo Marroquin of Guatemala.
+
+</div>
 
   
 

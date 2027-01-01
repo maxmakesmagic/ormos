@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Many would say that the advantage of playing Kiki Pod over Melira Pod is the ability to combo quickly. However, Melira Pod is generally considered the version with the best ability to grind people out. The best Pod deck is likely one that can capitalize on having the best of both worlds. Today's deck, or rather a tuned version of it, could be that deck.
+
+</div>
 
 ![Birthing Pod](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birthing+Pod)
 

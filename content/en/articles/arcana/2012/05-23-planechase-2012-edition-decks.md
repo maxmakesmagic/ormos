@@ -68,7 +68,11 @@ archive_source:
   sha256: 6b91a818deec6000744f3ad6adada078a4871dfe6d36165925999f25cfd9f9ce
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Enough fooling around! Let's look at all four [*Planechase* (2012 Edition)](https://web.archive.org/web/20130511091413/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/planechase2012edition/productinfo) decks! Each of these contains 10 new *Planechase* cards plus a 60-card **Magic** deck.
+
+</div>
 
   
 

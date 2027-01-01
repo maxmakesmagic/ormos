@@ -81,7 +81,11 @@ The very last round today sees two more than accomplished players fighting for a
 
 ### Game 1
 
+<div class="drop-cap">
+
 Rafael won the toss and chose to play.
+
+</div>
 
 ![Nicolas Labarre](https://i.ormos.uk/89/7d/897de2b6358e6f387c06d4dadae9cc6e80a4900f5ded3180340afccd25e4faff.jpg "Nicolas Labarre")
 

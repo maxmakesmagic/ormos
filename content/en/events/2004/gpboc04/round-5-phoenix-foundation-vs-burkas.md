@@ -81,8 +81,14 @@ render_recovery:
   - Screams from Within
   occurrences: 38
 ---
-![](https://i.ormos.uk/7e/76/7e767c32d7803f599551fa2826f00fc0862f1bf25ef27103f2a7892517a3ea13.jpg) It probably won't get any better than this for round 5, when 1141 Lifetime Pro Tour Points show up at the feature match area. Phoenix Foundation needs no further introduction, so we'll advance straight ahead to Burkas. Burkas are Nicolai Herzog, Tuomo Nieminen and Anton Jonsson, the star-packed team from Scandinavia that are more than able to stop Marco, Kai and Dirk now and here before things will get out of hand again…  
+![](https://i.ormos.uk/7e/76/7e767c32d7803f599551fa2826f00fc0862f1bf25ef27103f2a7892517a3ea13.jpg)
+
+<div class="drop-cap">
+
+It probably won't get any better than this for round 5, when 1141 Lifetime Pro Tour Points show up at the feature match area. Phoenix Foundation needs no further introduction, so we'll advance straight ahead to Burkas. Burkas are Nicolai Herzog, Tuomo Nieminen and Anton Jonsson, the star-packed team from Scandinavia that are more than able to stop Marco, Kai and Dirk now and here before things will get out of hand again…\
  Both teams are 4-0.
+
+</div>
 
 We sat down at Marco's and Nicolai's table to watch a match that would be short but sweet.
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: 20662fead4141b6005a9fbd60985171cfc068a4c020b110491adbd44b725ea46
 render_recovery: []
 ---
+<div class="drop-cap">
+
 These two players know each other very well. They are both French, and have played a lot of Pro Tours and Grand Prix together.
+
+</div>
 
 ![](https://i.ormos.uk/0b/0b/0b0b44f3d06c3fb18b4bd38352fd2436ba5ea22a3f3b64fab71c03db3005434d.jpg)*Magic: Bringing the world closer together at 10 a.m. on a Saturday*
 

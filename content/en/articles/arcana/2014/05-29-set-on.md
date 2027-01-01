@@ -70,7 +70,11 @@ render_recovery:
   - Mortify
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Although *Conspiracy* takes place on Fiora, not all of the art in the *Conspiracy* set was limited to that plane. An obvious example would be the new art for Rout. 
+
+</div>
 
   
 

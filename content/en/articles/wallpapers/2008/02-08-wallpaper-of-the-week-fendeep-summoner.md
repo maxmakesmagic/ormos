@@ -59,7 +59,11 @@ archive_source:
   sha256: b0d2b3522df6cd1b5c7f3e2c2467f8c7f5ecec07aa07e1991a200198d98ece77
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Jesper Ejsing's **[Fendeep Summoner](https://web.archive.org/web/20080208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fendeep+Summoner)** from the *Morningtide* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/ec/24/ec24bcd5eac82692c2cdf04b8acd8a448b401d23224d41117ad26584c8150504.jpg)
 

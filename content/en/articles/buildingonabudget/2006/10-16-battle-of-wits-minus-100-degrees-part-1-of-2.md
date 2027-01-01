@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Hello everybody! Welcome back to Building on a Budget. I'll be your host today (and most other days), and my name is Ben Bleiweiss. At least, that's what they tell me to put on the dotted line. In the big house, they know me as Big Budget B.
+
+</div>
 
 Word.
 

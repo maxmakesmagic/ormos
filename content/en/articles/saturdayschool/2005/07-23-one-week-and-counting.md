@@ -79,7 +79,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to Level Four Judge John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20050723000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20050723000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 *Ninth Edition* hits stores on July 29th-- that's next Friday. Many stores all over are hosting special [Release Events](https://web.archive.org/web/20050723000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/release) that Friday, Saturday, or Sunday to celebrate the latest generation of the Core Set. Of course Wizards of the Coast has hooked them up with goodies for the players who want to join the party. For now, on to the questions…
 

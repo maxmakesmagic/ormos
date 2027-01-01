@@ -1310,7 +1310,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 A few weeks ago, I asked you folks what [The Best Multiplayer Card in *Time Spiral*](/en/articles/seriousfun/2006/10-10-the-best-multiplayer-card-in-time-spiral) was. And over two hundred of you responded with your picks for power, sending in impassioned essays by the score to fight for your right to get a free card!
+
+</div>
 
 The results were surprisingly varied, which is a good sign for *Time Spiral*. (If all of you had said, "Stuffy Doll!" then I would know that Wizards had printed either a *really* boring set or a ludicrously overpowered card.)
 

@@ -169,7 +169,11 @@ render_recovery:
   - Sylvan Library
   occurrences: 109
 ---
+<div class="drop-cap">
+
 I used to be a devout casual **Magic** player. I spent most of junior high, high school, and college playing multiplayer games with friends, and while Commander didn't exist yet as a format, I played a lot of **Magic** with big decks. 
+
+</div>
 
 These days, I don't get a lot of chances to play casual formats, but I have several Commander decks on **Magic**Online and one physical Commander deck. 
 

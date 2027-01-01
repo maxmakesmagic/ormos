@@ -78,7 +78,11 @@ render_recovery: []
 ---
 [![](https://i.ormos.uk/22/33/223394d4b55076e86c82cf0871c9d7e375116519242c0efce867084263540496.jpg)](https://web.archive.org/web/20090603000000/https://magic.wizards.com/en/articles/archive/mtgdigitaldotpwhatis-2008-12-09-0)
 
+<div class="drop-cap">
+
 Welcome! You're about to be introduced to **Duels of the Planeswalkers** (**Duels**), an awesome new game that brings the game play of **Magic: The Gathering** to the Xbox starting June 17. You read that right, we have an official launch date and it's just two weeks away! Ready to see what you'll be able to get? 
+
+</div>
 
 **Duels**' graphics and animation are simply better than you've ever seen for **Magic** or any other digital trading card game (TCG). One glance at **Duels** on a high definition (up to 1080i) screen, and the evidence is clear.
 

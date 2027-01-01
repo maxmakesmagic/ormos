@@ -71,7 +71,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/1b/e9/1be9a26a24142e415a10fa78df932e756c7d6b6e3eb5126e7f8aced18953f2ed.jpg)
 
+<div class="drop-cap">
+
 On May 12, **Magic: The Gathering** and video game fans worldwide can play with new decks, experience never-before-seen challenges, and battle new adversaries on Xbox LIVE Arcade with the second expansion for **Magic: The Gathering – Duels of the Planeswalkers**. 
+
+</div>
 
 Duel **Magic**'s ancient vampire Sorin Markov with this brand-new downloadable content featuring:
 

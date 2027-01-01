@@ -77,7 +77,11 @@ render_recovery:
   - Goatnapper
   occurrences: 3
 ---
+<div class="drop-cap">
+
 There are tokens in ***Magic** 2013*. That can't come as a surprise. But who knew they'd look this good? Us! We did! That's who! So it's time to look at some tokens and also marvel at how nice the art looks without the card frame around it. Hooray!
+
+</div>
 
   
 

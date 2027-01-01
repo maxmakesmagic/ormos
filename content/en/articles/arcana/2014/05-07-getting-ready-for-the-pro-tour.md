@@ -73,7 +73,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Some of you may not know this about me but I'm a Georgia boy. I was born in a suburb of Atlanta called Roswell (note: not where the aliens landed... or at least that's what we want you to think). I did most of my growing up in Florida but I also went to college in Atlanta when I attended Georgia Tech.
+
+</div>
 
 The fact that the Pro Tour is returning to Atlanta is a bit more exciting for me as it gives me a chance to take a quick vacation before the event to spend time with family as well as show my wife around the city.
 

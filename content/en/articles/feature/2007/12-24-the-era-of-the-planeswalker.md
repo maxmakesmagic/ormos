@@ -98,7 +98,11 @@ render_recovery: []
 
 *This article originally ran on September 10, 2007*
 
+<div class="drop-cap">
+
 Planeswalkers are the prime movers of the Multiverse, beings who got a little more of the dust of destiny swirled into their souls than the average populace. They're wandering sculptors who wreak great and terrible things from the clay of æther and raw mana. They're among the most important protagonists—and antagonists—in every chapter of **Magic**'s greater story. But they're about to become even more than that.
+
+</div>
 
 Here on this minisite, you've read about [the history and flavor of being a planeswalker](https://web.archive.org/web/20071224000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/planeswalkers/week1), and you've learned [how the cards work](https://web.archive.org/web/20071224000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/planeswalkers/week4). Today is all about merging the two. Planeswalkers are the perfect way to bridge the gap between flavor and mechanics; they're the players of **Magic** as a trading card game *and* the stars of the storyline of **Magic,** in the saga of powerful dueling mages.
 

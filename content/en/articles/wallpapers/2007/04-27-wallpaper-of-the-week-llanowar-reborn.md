@@ -59,7 +59,11 @@ archive_source:
   sha256: d5b500fb985f827b70dab4b394b6689fb1e4954bc2d778fd842586bacf6eaca1
 render_recovery: []
 ---
-T this week's desktop wallpaper is Philip Straub's **[Llanowar Reborn](https://web.archive.org/web/20070427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Reborn)** from the *Future Sight* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Philip Straub's **[Llanowar Reborn](https://web.archive.org/web/20070427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Reborn)** from the *Future Sight* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/ae/56/ae5624f4b4fad8c868ccbafce7e5a593798a0002a0fd9af464ccfdf63b001dc7.jpg)
 

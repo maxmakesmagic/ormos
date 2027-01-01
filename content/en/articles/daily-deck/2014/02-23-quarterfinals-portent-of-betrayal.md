@@ -89,7 +89,11 @@ Shaun McLaren
 
   
 
+<div class="drop-cap">
+
 This match-up is another perfect example of how two decks that share an identical set of colors can have such a different approach to winning the game. Canadian Shaun McLaren's W/U/R Control deck is heavy on the control, with a full suite of countermagic, [Sphinx's Revelation](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) for the long game, and an arsenal of removal spells. Las Vegas native Tim Rivera, on the other hand, is playing W/U/R Twin, which essentially outfits the [Splinter Twin](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) combo into a W/U/R Flash shell, allowing it to have a bit of redundancy to the combo, additional interaction, and the possibility of attacking people to death without relying on the combo. 
+
+</div>
 
 This is the second time these two players have faced off in the last twenty-four hours.
 

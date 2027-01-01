@@ -68,7 +68,11 @@ archive_source:
   sha256: b2e5ba5facfae9dcde589365ef89238a89c65d5794a273f08c3cd865ec2e2b5e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello **Magic** Players!
+
+</div>
 
  
 

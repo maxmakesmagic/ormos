@@ -84,7 +84,11 @@ archive_source:
   sha256: 3e0f87bb65c0160eed8edecd000cf3e8f72c4cbc3547cf2e741fe173658cdcd8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ithought I'd use my column today to address the following letter:
+
+</div>
 
 > **Dear Maro,**
 > 

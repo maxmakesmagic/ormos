@@ -67,7 +67,11 @@ render_recovery:
   - Tezzeret the Seeker
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Anthony Francisco's **Tezzeret the Seeker** from the *Shards of Alara* set. Enjoy.
+
+</div>
 
   
 

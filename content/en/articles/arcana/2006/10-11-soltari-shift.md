@@ -97,7 +97,11 @@ render_recovery:
   reason: The archived link runs JavaScript. The preview kept its text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The *Time Spiral* timeshifted cards carefully straddle **Magic’s** past and present. They appear in old-style *Seventh Edition* frames but with modern Oracle text and templating. They preserve the intent of their original designs but surge with new interactions in the contemporary environment. They keep their original art, but in some cases it’s been tweaked.
+
+</div>
 
 For example, let’s look at the art of [Soltari Priest](https://web.archive.org/web/20061011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soltari+Priest). Here’s the full art by Janet Aulisio.
 

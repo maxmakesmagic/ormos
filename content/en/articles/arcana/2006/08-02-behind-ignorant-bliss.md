@@ -81,7 +81,11 @@ render_recovery:
 ---
 <figure class="card-frame"><a><img alt="Ignorant Bliss" src="https://i.ormos.uk/38/b5/38b5398a7c3ed9005e33272bf2575d4784652eb94f86c7f98e5b8930882d7131.jpg"></a></figure>
 
+<div class="drop-cap">
+
 The *Dissension* spell **[Ignorant Bliss](https://web.archive.org/web/20060802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ignorant+Bliss)** was [designed](/en/articles/makingmagic/2006/04-24-in-the-cards) as a hellbent enabler, with the twist that it actually fills up your hand after its effect goes off. It doesn’t give a lot of impact even in a hellbent deck, but small and narrow effects like this can often make narrow cards worth playing if the cantrip “draw a card” effect is added.
+
+</div>
 
 But how do you illustrate an abstract concept like “you temporarily lose access to your spells”? The creative team’s art description left it up to artist Jeff Miracola, giving him only the abstract idea of what the card did. What Jeff came up with is this mage floating out of the normal world into weirdo-space:
 

@@ -58,7 +58,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Gather around everyone, and let me tell you a tale. A tale of a Platinum Pro who stuck to his guns against all odds and won a Pro Tour with four copies of [Judge's Familiar](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Judge%27s+Familiar) in his deck. A man so devoted to white, that he activates Heliod all on his own. A man so dedicated to attacking with small white creatures that he's on his own personal Crusade. A man so successful with similar – or outright the same – styles of deck, that he's become synonymous with the archetype.
+
+</div>
 
 Let me tell you a tale of Craig Wescoe.
 

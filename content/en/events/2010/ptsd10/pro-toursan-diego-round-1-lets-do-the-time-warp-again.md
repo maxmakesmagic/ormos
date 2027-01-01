@@ -102,7 +102,11 @@ render_recovery:
 ---
 ### Zvi Mowshowitz (Bant) vs. Olivier Ruel (Turbo-Fog)
 
+<div class="drop-cap">
+
 Pro Tour–San Diego kicked off with a bang in the feature match arena as two hall of famers sat down to do battle: American Zvi Mowshowitz and French player Olivier Ruel. Zvi—wearing a cheeky shirt that read "Question authority ... Ask me anything"—recently released a book about **Magic** called *My Files, Part I*. Olivier, whose brother Antoine became a member of the Pro Tour Hall of Fame in 2009, one year after Olivier, was late to the table but made it in time to avoid any game penalties. The two players, long-time opponents on tour, quickly fell back into the pace of competing, joking with one another and discussing the game.
+
+</div>
 
 ### Game 1
 

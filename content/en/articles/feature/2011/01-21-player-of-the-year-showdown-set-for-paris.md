@@ -70,7 +70,11 @@ archive_source:
   sha256: bbd6ff526d45718694825633c8c682a4b04d83f7fb93b92c8f63e4e81a4f85e2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Brad Nelson and Guillaume Matignon will battle at [**Magic** Weekend Paris](/en/events/2010/paris11/magic-weekend-paris-event-information) in a best-of-seven match featuring Constructed and Limited formats for the honor of joining such luminaries as Kai Budde, Jon Finkel, Gabriel Nassif, and Kenji Tsumura as the Pro Tour Player of the Year.
+
+</div>
 
 The showdown will take place Saturday, February 12 starting at 9 a.m., during the three-round bye period of Grand Prix Paris. Here's how the schedule breaks down:
 

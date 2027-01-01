@@ -43,7 +43,11 @@ archive_source:
   sha256: e2d1526193bbe651e17e449000935174f903c3fbac8317df133d30d7aa793663
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I've been flaky in this position before," lamented Craig Jones. The Brit was atop the standings again, just as he was at PT-Los Angeles several months ago. Jones collapsed in that event, however, and failed to make the Top 8 despite his 8-0 start. ![](https://i.ormos.uk/ee/58/ee5897e754b71e0f0387bc537afb40b6c2a1b14933b6a3da6ab3e8d87de3c2a8.jpg)*The mean look won't help you against the Zoo, Antoine*
+
+</div>
 
 He shouldn't have trouble improving his record in this matchup, as his opponent, Antoine Ruel, is running the Owling Mine deck, which most pundits claim is an auto-win for Jones's Zoo deck.
 

@@ -694,7 +694,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Last Wednesday was the first day of summer around these parts. By the weekend, my bachelor igloo had completely melted. No longer beholden to my Snow-Covered Landlord, I made the trek southward, to Toronto's historic Fort York, where I went to see Canadian rock Legends (Legendary Creatures) The Tragically Hip in concert, as mandated by Canadian law. It was a great show, and I had a blast punching teenagers in the mosh pit. For whatever reason, perhaps it was the fresh summer air, the concert had me thinking of Plants. Plant Hydras to be specific. So when I got home, I set about building some decks.
+
+</div>
 
 ### Little Shop of Hydras
 

@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: a0d2066f85ac13ec93a470f8cc12e72d13ef2143e4de6ac9555c6f6a54996793
 ---
+<div class="drop-cap">
+
 It's Adventure Week, and we're going to get to some of the creative ventures you guys sent in. But first I thought we'd go on a little scavenger hunt.
+
+</div>
 
 **Savor the Flavor Scavenger Hunt!**
 

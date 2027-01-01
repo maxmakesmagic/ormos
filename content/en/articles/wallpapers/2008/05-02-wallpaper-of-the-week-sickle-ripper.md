@@ -59,7 +59,11 @@ archive_source:
   sha256: 0c7856ec24ee036083b21789220e7935dcbf47f10bbbd312141c32e6df86d7d9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Dan Scott's **Sickle Ripper** from the *Shadowmoor* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/ec/33/ec3363bdc646b955df8477a85e35258e88d5413574e04e0e30b95c6316c1a0a4.jpg)
 

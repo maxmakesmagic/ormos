@@ -87,7 +87,11 @@ render_recovery:
 > 
 > *"We are the last defense. If we fail, they reach the tower. We must not fail." Jerdol stood, strapping his shield to his arm. "Ready yourselves, men. THE BEEBLES COME."*
 
+<div class="drop-cap">
+
 M**agic** is, at its core, a game based on stories; a veritable plethora of tales, forged in the white-hot furnace of fantasy. When you play the game, you are more than a mere human. You are a powerful, godlike being, wielding magic and mayhem across multiple worlds in a never-ending search for power and glory. Your spells are the trapped essence of countless creatures and rituals born of strange and alien places, spinning in an eternal multiverse. And nothing quite captures this essential part of the **Magic** universe better than theme decks. 
+
+</div>
 
 ![](https://i.ormos.uk/b6/e8/b6e8f3fe256ac0b22cb0fb94ce25df366584715939e72e73752af94a4ce0cb17.jpg)  
 

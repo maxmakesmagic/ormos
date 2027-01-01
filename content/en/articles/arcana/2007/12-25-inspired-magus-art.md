@@ -100,7 +100,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 The background of Magus of the Future shows the Escherian landscape of multidirectional stairs also seen on the Magus's inspiration card, Future Sight. In the art of that enchantment, Ixidor is shown in his castle seeing visions of future actions: pleading with Akroma, battling the furious Kamahl, facing Phage.
+
+</div>
 
 ![Magus_of_the_Future_640](https://i.ormos.uk/0d/40/0d40f0d9d952317019689b24c548a32f3db8f1876a8afd2864fe425c21ae04d9.jpg)  
 *Magus of the Future art by Anthony Francisco*

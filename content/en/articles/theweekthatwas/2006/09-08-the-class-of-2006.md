@@ -89,7 +89,13 @@ render_recovery:
   - Mind Warp
   occurrences: 9
 ---
-[![](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2) The ballots are all in and the votes have been tabulated. I am proud to introduce you to the 2006 inductees into the [**Magic** Pro Tour Hall of Fame](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2). This year's class includes a couple of Year One holdovers with mighty impressive statistics, putting all three members of the game's first superstar team into the Hall. The remaining three players were all first-ballot inductees with diverse relationships to the game. One player led the balloting, which should come as no surprise as he has won just about everything else there was to win in this game. Another inductee was as well regarded for his work commentating on the game we all love as much as his Pro Tour play. The final inductee is a Pro Tour first; an active player with the longest running streak of Pro Tours attended.
+[![](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2)
+
+<div class="drop-cap">
+
+The ballots are all in and the votes have been tabulated. I am proud to introduce you to the 2006 inductees into the [**Magic** Pro Tour Hall of Fame](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2). This year's class includes a couple of Year One holdovers with mighty impressive statistics, putting all three members of the game's first superstar team into the Hall. The remaining three players were all first-ballot inductees with diverse relationships to the game. One player led the balloting, which should come as no surprise as he has won just about everything else there was to win in this game. Another inductee was as well regarded for his work commentating on the game we all love as much as his Pro Tour play. The final inductee is a Pro Tour first; an active player with the longest running streak of Pro Tours attended.
+
+</div>
 
 ### Bob Maher, Jr.
 

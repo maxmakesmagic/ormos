@@ -120,7 +120,11 @@ render_recovery:
   - Court Archers
   occurrences: 132
 ---
+<div class="drop-cap">
+
 You lost a close Game 1 to your opponent's Jund deck when, after the board was stabilized, he made a bunch of tokens with Necrogenesis that pummeled you and sent you reaching for your sideboard to bring in Relic of Progenitus.
+
+</div>
 
 You won the second game on the back of a turn-three Sedraxis Specter followed by Sedraxis Alchemist. Your opponent didn't draw any removal for Sedraxis Specter and quickly died to it.
 

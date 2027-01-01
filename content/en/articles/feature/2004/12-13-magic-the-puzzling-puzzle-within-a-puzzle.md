@@ -83,7 +83,11 @@ render_recovery:
   - Click here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 At its most fundamental level the game of **Magic** is ultimately just one large puzzle made up of several smaller puzzles. Which are the correct pieces to use for deck construction? In what way do I need to use my cards to turn these pieces into a winning game? And because of that nature, **Magic** (like chess and other great games) lends itself well to puzzle creation.
+
+</div>
 
 One of my favorite kinds of **Magic** puzzles are those that Mark Rosewater originally put together in a Duelist magazine series called "Magic: the Puzzling." The idea is to look at a given **Magic** scenario and find a way to win, even if it is a bit tricky. While these types of puzzles are interesting (and educational), Scott Johns and I felt that we needed to find a way to go above and beyond that level for Puzzle Week. After all, **Magic** itself is a puzzle made up of smaller puzzles, not just one simple problem.
 

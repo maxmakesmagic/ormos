@@ -51,7 +51,11 @@ archive_source:
   sha256: 091033ead71935925e00dbe353256be4aca75f6afb9d863319cfd1f57c1820a1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 On each step up the **Magic** mountain, players look up to the next level and privately wonder whether they've got what it takes to get there. It might begin with something as "simple" as your first match win at Friday Night **Magic**, or EDH, or *Archenemy*. The journey continues with your first Prerelease, your first winning draft, the first time you attend a PTQ. Then the road ahead starts to come into focus. You attend PTQs regularly, you claim your first Top 8 but get knocked out in the quarters, the semis, you reach your first final but can't quite get there. Finally, you make it across the line, and a berth at the Pro Tour is yours.
+
+</div>
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        &#10;        &#10;        <div id="magic1">Multi&#10;            </div>&#10;        &#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;        <ul>&#10;          <li>&#10;            <a href="https://media.ormos.uk/30/64/306435d166efb1f3cf507ae6f506864cc058971ec215f9d8321023ee57d79c13.mp3">Download (8.7 MB)</a>&#10;          </li>&#10;        </ul>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 

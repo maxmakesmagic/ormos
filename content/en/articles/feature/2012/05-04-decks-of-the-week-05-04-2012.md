@@ -68,7 +68,11 @@ archive_source:
   sha256: 77a4d679e52546ba46e58b648c4702fc2803189274bc7d37351888bc36e26dfc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week, with Pro Tour *Avacyn Restored* looming our decks all come from **Magic Online** events. Be sure to watch the live video coverage of the Pro Tour here on DailyMTG.com beginning May 11th, 2012. Featuring *Innistrad*/*Avacyn Restored* Block Constructed and *Avacyn Restored* Draft it's sure to be an exciting event!
+
+</div>
 
 *   **Standard on Magic Online**
 

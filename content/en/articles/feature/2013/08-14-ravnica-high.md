@@ -92,7 +92,11 @@ render_recovery: []
 
 [Tablet of the Guilds](https://web.archive.org/web/20130814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tablet+of+the+Guilds) | Art by [Nic Klein](https://web.archive.org/web/20130814000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Nic%20Klein%22%5D)
 
+<div class="drop-cap">
+
 Welcome to Ravnica High! I'm Skrygix, and I'll be your mentor during this orientation session. Don't hesitate to ask me questions while we tour the grounds.
+
+</div>
 
   
 

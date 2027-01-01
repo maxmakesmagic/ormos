@@ -91,7 +91,11 @@ render_recovery:
   - Assassin's Strike
   occurrences: 14
 ---
+<div class="drop-cap">
+
 It is hard not to look at today's preview card and think back on the glory days of an analogous card from an era of combo decks—much like it is hard to look at Sylvester Stallone in *[The Expendables](http://en.wikipedia.org/wiki/The_Expendables_%282010_film%29)* and not think back to his heyday in movies like *[First Blood](http://en.wikipedia.org/wiki/First_Blood)* and *[Nighthawks](http://en.wikipedia.org/wiki/Nighthawks_%28film%29)*. I have spent a lot of money going to see Stallone movies over the years looking for him to recapture the magic of those early efforts. Needless to say, it has been a long time since I was in a movie theater for a midnight Thursday showing on a Stallone opening weekend. 
+
+</div>
 
 How does my movie-going habits relate to the ***Magic** 2014* preview card you are impatiently waiting to see? While it might not be able to do all the same stunts as its younger self, I think this Expendable holds up a lot better than the above-the-title star of the film version. 
 

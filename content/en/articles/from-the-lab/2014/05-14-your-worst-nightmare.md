@@ -100,7 +100,11 @@ render_recovery:
   - Perplex
   occurrences: 158
 ---
+<div class="drop-cap">
+
 Everything you feared is about to come true. For sixteen years, one card has haunted the dreams of players around the world. When it enters the battlefield, it induces sheer terror in the hearts of your opponents. With *Vintage Masters* soon to be released on **Magic Online**, the nightmare is returning. Of course, you always knew it would. 
+
+</div>
 
 ![](http://media.wizards.com/images/magic/daily/ftl/2014/RecurringNightmare.jpg) 
 

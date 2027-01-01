@@ -90,7 +90,11 @@ archive_source:
   sha256: 89db02672534f75c3f95f7d6bb7820356818528a7a6995339d0fdb0c1b1dd8f9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I have to admit I was stubborn at first. I love playing *Ravnica* block Limited and I was not prepared to stop for anything – not even the next set. Besides, what could those fiends inside of R&D to possibly top the crazy 5-color goodness that is RGD Limited?
+
+</div>
 
 How about the return of some beloved friends, favorite themes, tantalizing keywords, as well as the addition of plenty of new themes, ideas, and keywords? Welcome to the *Time Spiral*. Don't try and fight it… just let yourself be pulled into the vortex.
 

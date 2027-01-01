@@ -76,7 +76,11 @@ archive_source:
   sha256: 376e4cbae82d7a3faf915e08a543a6e4e464d033b9fe34b73bcc1d2658233eed
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Another fantastic year in the books... Are you tired of hearing me say that yet? Because I'm certainly not tired of saying it. You all turned up in record numbers to all kinds of events, and you made the sets we released in 2012 the most popular of all time.
+
+</div>
 
 As a nod to you, gamers extraordinaire, I decided that I wouldn't focus this review on the things *I* found most important or impressive in 2012, but instead I'd open it up to your input. So I went on Twitter and [asked my followers](https://twitter.com/mtgaaron/status/275986277533351936) for their highs and lows of **Magic** in 2012. (Don't worry, the "high" list was way longer than the "low".) 
 

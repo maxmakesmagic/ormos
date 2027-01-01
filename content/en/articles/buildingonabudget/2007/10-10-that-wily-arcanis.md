@@ -890,7 +890,11 @@ render_recovery:
 
 <table><tbody><tr><td>&#10;<ul>&#10;<li>Building on a Budget is dedicated to making decks that cost 30 tickets or less on <b>Magic Online</b>. Weekly deck testing is done using <b>Magic Online</b>.</li>&#10;<li>This week's format? Standard. This means only <i>Ravnica</i>, <i>Guildpact</i>, <i>Dissension</i>, <i>Coldsnap</i>, <i>Time Spiral</i>, <i>Planar Chaos</i>, <i>Future Sight</i>, and <i>Tenth Edition</i> are allowed!</li>&#10;</ul>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Hello everyone, and welcome back to Building on a Budget! When we left off [last week](/en/articles/buildingonabudget/2007/10-03-tight-sight-wrap-up-wily-arcanis), I had built the following deck by opening the Arcanis's Guile theme deck from *Tenth Edition* and adding in twenty cards:
+
+</div>
 
   
   

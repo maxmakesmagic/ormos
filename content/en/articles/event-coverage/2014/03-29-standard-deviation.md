@@ -43,7 +43,11 @@ archive_source:
   sha256: 8b9aba542f6a3090ebb246e2365a8e928e3f3e39c1a8e8432f6dd0816745393b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's not every day that you see players risking a rogue deck or larger scale deviations in a tournament with $25,000 and an invitation to two large-scale tournaments on the line, but that is exactly what is happening in today's Standard rounds today. Let's start off today's Standard rounds with a look on what people have done to change an already established idea into something fresh, along with some of the fringe decks that have seen a resurgence today. 
+
+</div>
 
 ### Black Devotion
 

@@ -70,7 +70,13 @@ render_recovery:
   - Barbed Lightning
   occurrences: 21
 ---
-![](https://i.ormos.uk/11/2f/112f166f46cabfe4bc8de88f57c176dcfc6fdab408d220647d3c34cf19cc4285.jpg) Masashi Oiso is on a tear, and is showing no signs of slowing down. He made the Top 8 in Extended and Limited Pro Tours this season, and that multi-format skill should suit him well this weekend. Thus far, he's gone a perfect 3-0 in the day's Standard rounds, and is looking to follow up strong in the Limited rounds to set up a run at the Top 8 tomorrow. His opponent this round is Ryou Ogura, who qualified for Nationals by winning the Toukai Regional tournament.
+![](https://i.ormos.uk/11/2f/112f166f46cabfe4bc8de88f57c176dcfc6fdab408d220647d3c34cf19cc4285.jpg)
+
+<div class="drop-cap">
+
+Masashi Oiso is on a tear, and is showing no signs of slowing down. He made the Top 8 in Extended and Limited Pro Tours this season, and that multi-format skill should suit him well this weekend. Thus far, he's gone a perfect 3-0 in the day's Standard rounds, and is looking to follow up strong in the Limited rounds to set up a run at the Top 8 tomorrow. His opponent this round is Ryou Ogura, who qualified for Nationals by winning the Toukai Regional tournament.
+
+</div>
 
 ### Game 1
 

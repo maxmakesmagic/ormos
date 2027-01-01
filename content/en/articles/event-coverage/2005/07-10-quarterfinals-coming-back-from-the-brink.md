@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ### Game 1
 
+<div class="drop-cap">
+
 Arnost Zidek won the roll for the opening game and chose to go with the play. His starting hand had only two lands, and both of them swamps, but it also had [Nezumi Cutthroat](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Cutthroat) and [Kuro's Taken](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kuro%27s+Taken). He spent some time to weigh the options and decided to it was a keeper. As soon as this news was delivered, Tsuyoshi Fujita sent his hand back for another try. His six-card hand was declared a keeper almost as soon as he'd checked its contents, and it was time to get down to business. ![](https://i.ormos.uk/9a/b6/9ab651adf01db8e9563bb09e5bd4adea214964453ed31b551c5760ed443e1e1a.jpg)*Arnost Zidek started the tournament 10-0.*
+
+</div>
 
 Despite going second, it was Fujita with the quicker draw, playing out [Child of Thorns](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Child+of+Thorns) followed by [Shinen of Life's Roar](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shinen+of+Life%27s+Roar). Zidek played his Cutthroat turn two and got that guy going in every turn, but had to play [Kuro's Taken](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kuro%27s+Taken) turn three rather than the [Hired Muscle](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hired+Muscle) he probably would have played had the Shinen not been in play. Fujita took a moment to think, and evidently decided that he'd better kill off the regenerator while he had the chance. Both green creatures attacked, and [Child of Thorns](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Child+of+Thorns) was sacrificed to help the Shinen take down the Taken and live to tell the tale. However, Fujita had no other creature to play, just dropping a land and passing the turn.
 

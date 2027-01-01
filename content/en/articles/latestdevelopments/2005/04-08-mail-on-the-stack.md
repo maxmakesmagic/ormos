@@ -254,7 +254,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Ah, the no-theme week. I can write whatever I want! (Actually, with Scott Johns out of the office due to the birth of his second child—congrats!—I could probably write whatever I wanted anyhow.) This week, I'll be tackling that ever-growing monster of an Inbox that stares back at me from the screen every morning. That's right, it's mail bag week.
+
+</div>
 
 First, a sanity check on last week's shenanigans:
 

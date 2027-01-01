@@ -71,7 +71,11 @@ archive_source:
   sha256: 20bcc1203eedcdc67160478a5ee39f15ef58ca02dbf67bb37d0be77a51b15c16
 render_recovery: []
 ---
+<div class="drop-cap">
+
 All Esper knowledge is encoded in twenty-three tomes called "The Filigree Texts", kept at the Sanctum Arcanum. The texts can be seen in the art for [Brilliant Ultimatum](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brilliant+Ultimatum), but unfortunately we don't have a filigree-to-English dictionary handy. Phooey! Still, they look pretty cool all blown up like this:
+
+</div>
 
 ![Brilliant Ultimatum](https://i.ormos.uk/ef/42/ef42876a4fe5212ca59fee6632b5c0e6c874a48ef39c6ce8f804c0cfccf4c031.jpg)\
 

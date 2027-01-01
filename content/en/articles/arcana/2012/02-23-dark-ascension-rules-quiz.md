@@ -60,7 +60,11 @@ archive_source:
   sha256: 01297cd066259968e16d6385d08f10217f2db000513196d2507ce0e50cf88ac8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In the *Dark Ascension* set, darkness is definitely... um, rising. Okay, I'm not taking over Savor the Flavor any time soon, but I'm the rules guy, okay? Here's a short quiz designed to test your knowledge of *Dark Ascension* and a few of its more peculiar interactions.
+
+</div>
 
 **1\. Holding on to the good old days, before the leader of your faith turned into a horrific Zombie, you control [Mikaeus, the Lunarch](https://web.archive.org/web/20120223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mikaeus%2C+the+Lunarch) enchanted with [Call to the Kindred](https://web.archive.org/web/20120223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+to+the+Kindred). Which of the following cards could you NOT put onto the battlefield using [Call to the Kindred](https://web.archive.org/web/20120223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+to+the+Kindred)'s triggered ability?**
 

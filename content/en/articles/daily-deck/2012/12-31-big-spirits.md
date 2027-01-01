@@ -101,7 +101,11 @@ render_recovery:
   - Surgical Extraction
   occurrences: 41
 ---
+<div class="drop-cap">
+
 As we wrap up 2012 and start 2013, I'll begin my term as author of Daily Decks with a look back on some of the most successful decks of 2012. As my way of introducing myself, I think it's most fitting to lead off with a deck I helped design, and since this is the first day of a "year in review"–style retrospective, I think it's most fitting to start with the first Pro Tour of the year, [Pro Tour *Dark Ascension*](/en/events/2012/ptdka12/kibler-triumphs-in-epic-pro-tour), in February. 
+
+</div>
 
  ![Lingering Souls](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Lingering%20Souls&options=) 
 

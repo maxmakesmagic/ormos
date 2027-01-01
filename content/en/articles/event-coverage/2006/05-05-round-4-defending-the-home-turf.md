@@ -43,7 +43,11 @@ archive_source:
   sha256: d758a478aa22079c5c7372d1bd7bdda48b3349c6d52d8fd6ed0267669a70df22
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Osyp Lebedowicz is one of the personalities of the Pro Tour; as known for his stories as his tournament accomplishments - both of which are stellar. Local boy Arnost Zidek meanwhile, is looking to repeat his performance from Pro Tour-London, where he hit the Top 8. He's probably even looking to do slightly better here in his home country. Each player went into pod two 2-1, so already there is the feeling that losing here means that some kind of a winning streak will be necessary to compete for Sunday action.
+
+</div>
 
 ### Game 1
 

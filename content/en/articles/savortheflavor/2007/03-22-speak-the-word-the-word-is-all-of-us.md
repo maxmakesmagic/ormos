@@ -82,7 +82,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/46/01/4601008c36460ed4214044398efce0cc18c8b61b9499286bc05347956dbe0e46.jpg)
 
+<div class="drop-cap">
+
 I am over three thousand years old, and like a lot of Magic players who are getting along in age, I play a good portion of my games online these days. Not only do I find it extremely convenient, but it's also a welcome respite from the usual living hell I endure whilst playing Magic in person. You see, Magic Online gives me sweet, sweet relief from the phonetic butchery I witness when playing one random human or another. 
+
+</div>
 
 So I was playing a little Friday Night Magic recently and, after the one-millionth mispronunciation of the word "Magus," I quickly conceded the match to my opponent and fled... straight to Matt Cavotta's house, where I pleaded with him for another opportunity to squat on Taste The Magic and school some misguided humans. I should not have been surprised when he quickly agreed – humans are notoriously lazy, and he was happy to let me do his work for him. 
 

@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## Some soothing balm for those burning questions.
 
+<div class="drop-cap">
+
 I spend a lot of time each week reading and responding to the emails I get in response to my Taste The Magic ramblings. Sometimes I just sling back a one or two word response to an email that looks something like, "Dude, was that a Weird Al Yankovic reference?" or "You like Queensryche too!" Each of these are real, and the answer to each is yes. (Brief aside: I was astonished at how many folks out there decided to email me because of the little Weird Al and Queensryche references in my last two articles. Apparently, the Iron Maiden, Pantera, Pat Benatar, Duran Duran, Judas Priest, and Manowar fans out there just don't enjoy typing as much as the Weird Al and Queensryche crazies. Yes, you can find references to all of these musical groups in TTM articles.)
+
+</div>
 
 Anyway, I spend a lot of time reading through the many "You ain't fat" emails as well as the serious **Magic**-related messages. Often I will run across a question that deserves the sort of response that I just don't have time to properly deliver. I sometimes reply to those questions with "Hey, that's a great question. I don't really have time to get into it, but here's a quick-hitter answer..." Other times the question languishes, unanswered, in the Blind Eternities of Gmail. Until now. I am going to reach back into my email folder and pull out some of the questions that I think deserve an answer and whose answers I think you might find interesting.
 

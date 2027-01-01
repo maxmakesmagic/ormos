@@ -64,7 +64,11 @@ render_recovery: []
 
 [![Saviors of Kamigawa - Click for prerelease info](https://i.ormos.uk/bc/ac/bcacf471becff715a5a7143396636f785912620f66f5a88d16f40b3c5631302d.jpg "Saviors of Kamigawa - Click for prerelease info")](https://web.archive.org/web/20080416125625/http://www.wizards.com/default.asp?x=events/magic/prereleases)
 
+<div class="drop-cap">
+
 [Last week](/en/articles/arcana/2005/04-20-saviors-of-kamigawa-product-shots) we saw a wide shot of all the *Saviors of Kamigawa* products that will be available on June 3, and a close-up shot of the booster display packaging.
+
+</div>
 
 Today we take a closer look at the booster art. Check it out.
 

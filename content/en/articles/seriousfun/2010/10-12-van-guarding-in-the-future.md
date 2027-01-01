@@ -956,7 +956,11 @@ render_recovery:
   - Primal Growth
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Sometimes I get a little nostalgic. And by "a little" I really mean "deeply and distractingly." Enjoying something for a few years will do that to anyone. Yet while *Scars of Mirrodin* has been quite a trip down my fond memories of experiencing *Mirrodin*, my brain has, apparently, decided that it's not enough.
+
+</div>
 
 It wanted something more. Something older. Something no longer borrowed. And I'm not talking about a wedding.
 

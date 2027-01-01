@@ -84,7 +84,11 @@ archive_source:
   sha256: 7dd03a86cc2875ff49856a6268429df85936572cb5f50af36f3be8cadcdcb227
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Surrounded by cheering fans, two combatants enter the pillar-lined ring. Their weapons carefully chosen and a lifetime of experience at their backs, they are prepared for only one outcome: victory. They know not what awaits them. It could be Knights and Rangers fighting for the [Honor of the Pure](https://web.archive.org/web/20091202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honor+of+the+Pure). It could be a [Noble Hierarch](https://web.archive.org/web/20091202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch) come to mete out the justice of their god. It could be a collection of wild animals. The only thing that's certain is that preparation, experience, and their wits are all the competitors have to rely on. They take their place in the ring, wait for the signal, and await their fate.
+
+</div>
 
 ![](https://i.ormos.uk/4f/f6/4ff61dd084f18793a804127253dd36cfdf601bb187654931f990fc52b02facbb.jpg)
 

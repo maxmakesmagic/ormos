@@ -89,7 +89,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 In honor of Swap Week, this week's desktop wallpaper is Daren Bader's **[Cultural Exchange](https://web.archive.org/web/20060317000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cultural+Exchange)** from the *Odyssey* set. Enjoy.
+
+</div>
 
   
 

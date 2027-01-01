@@ -253,7 +253,11 @@ render_recovery:
   - Tormod's Crypt
   occurrences: 371
 ---
+<div class="drop-cap">
+
 The 2009-2010 Extended PTQ season hasn't wound down yet, but it sure is winding. It is during long stretches like this one that we can be particularly grateful that **Magic** is a dynamic game that changes in near-fundamental ways several times per year. And while we are at a point where most of the oohs and ahs of deck design have already been exhaled by an adoring fan base, **Magic** can still remind us of what we love—both as players and as fans of the game—with its sparkly-shiny surprises.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/06/33/0633ad12cb11cb06871c65ccd107912e5baeb49961b7549e01580e921e55a26f.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Katsuhiro Mori</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

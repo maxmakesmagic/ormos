@@ -75,7 +75,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It was no surprise to see Josh Utter-Leyton attacking with [Tarmogoyf](https://web.archive.org/web/20140107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) and [Dark Confidant](https://web.archive.org/web/20140107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) at the [World Championship](https://web.archive.org/web/20140107000000/https://magic.wizards.com/en/events/coverage/youth-served-flash), as he's played Jund at almost every Modern tournament he's played in. The strange part was seeing him playing straight BG, eschewing the red from the deck entirely. As a replacement for [Lightning Bolt](https://web.archive.org/web/20140107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), Josh turned to [Dismember](https://web.archive.org/web/20140107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember) and... [Deathmark](https://web.archive.org/web/20140107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmark)? 
+
+</div>
 
 ![Deathmark](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deathmark)
 

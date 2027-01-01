@@ -71,7 +71,11 @@ archive_source:
   sha256: 3f0cf5dae2610702c89dbb320e04518bb5e0277757a3e4194b0764669cf71748
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Terese Nielsen's perfect (ghost) storm [Sturmgeist](https://web.archive.org/web/20120106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sturmgeist), from *[Innistrad](https://web.archive.org/web/20120106000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/innistrad)*. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

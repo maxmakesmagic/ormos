@@ -43,7 +43,11 @@ archive_source:
   sha256: 384de2c357e3c498802452abf32efff7e2035086c79e966e176b76d0680c87dc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Day One's Feature Match area here in sweltering Baltimore showcased a rare diversity in decks, strategies, and play styles. All five colors were represented. Beatdown, control, burn, and the strangest of rogues were represented … and the format's leading deck coming into the tournament - [Tooth and Nail](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) - was run by only one of the 12 players who appeared under the hot lights of the front tables.
+
+</div>
 
 **The Weapons of Choice, and the Marksmen What Brung 'Em:**
 

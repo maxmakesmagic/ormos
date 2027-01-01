@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
+<div class="drop-cap">
+
 M***agic** 2013* brings back the exciting mechanic exalted. It might seem a bit at odds—especially with exalted triggers stacking all over each other—to commit lots of dudes to the battlefield, only to attack with one at a time. Yet, for so young a mechanic, exalted actually has a pretty long and storied history of super success at the highest levels and in the hands of some of the best players in recent years... National and World Champions, legendary deck designers (even "the best of the best"), and the rising stars of **Magic Online**.
+
+</div>
 
 In this article, we will briefly examine five historical exemplars of high-impact exalted cards and some of the decks where they were interesting difference-makers... and then move on to the eleven exalted cards from ***Magic** 2013*. Which ones stand to crack tables in Standard now, through *Return to Ravnica*, and the next year.
 

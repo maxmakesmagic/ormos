@@ -645,7 +645,11 @@ render_recovery:
   - adrianlsullivan@yahoo.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When Antiquities came out, the game was washed over by a ton of Artifacts. In a sense, what we have with *Mirrodin* Block is a return to a simple but exciting time. Back when *Antiquities* came out the Urza's Lands had just made their first showing, and for the most part, people were pretty excited about them. They weren't necessarily the greatest at the time, though. *Antiquities* also brought Strip Mine, and it isn't the easiest task to assemble a full Urza-Tron set when people can easily pack Strip Mine in nearly any deck. Also making their first showing were cards like Triskellion (a card that has continuously been a favorite of mine) and Tetravus. Tetravus was a crazy card. If you look at what the card does (even under the currently official Oracle wording), it actually allows you to eat your *opponent's* Tetravites (the little men a Tetravus makes).
+
+</div>
 
 These days, those cards are back. *8th Edition* gives us back the Urza's lands, and *Mirrodin* returns Triskellion while giving Tetravus the best makeover it has ever had: Pentavus. They almost remade the card once before (as Thopter Squadron), and while they took the ability of the card out of the upkeep and into the main phase, it was slow: Sorceries are like that… slow and unwieldy. Pentavus is not only a little bit bigger than that old clunky chopper from *Exodus*, it's also full of a lot more tricks.
 

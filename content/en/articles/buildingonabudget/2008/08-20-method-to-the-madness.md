@@ -325,7 +325,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 On any given week, there are probably sixty articles written about **Magic** strategy. I, like many of you, find myself reading just about every one of them. Not necessarily because of the strategies I might learn, though I do learn a great deal, but the major reason I end up reading all these articles is out of boredom. When I was first presented with the opportunity to write about **Magic** I wanted to do more than show you the excel spreadsheets my team made for [Pro Tour–Hollywood](/en/events/2008/pthol08/gindy-puts-name-in-lights). I'm a storyteller. I miss reading Zvi Mowshowitz's articles because they weren't just piles of information. To Zvi, every deck list was a story, every draft was an epic tale. I've tried to capture that spirit in my articles.
+
+</div>
 
 When I was offered a chance to write Building on a Budget this week, I decided to give you the big picture. I don't think people can really learn anything from me saying, "I can replace this good card with this slightly worse inexpensive card." I think people can get a great deal of useful information if I walk them through one of my experiences with budget deck-building out of necessity. 
 

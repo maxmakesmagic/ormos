@@ -65,7 +65,11 @@ render_recovery:
   - Kataki
   occurrences: 20
 ---
+<div class="drop-cap">
+
 With 160 decks still being shuffled and cut here on Day Two, you would naturally expect a bucketload of duplication, and you'd be right. But for every copy of another tired Zoo list, or yet another 'we've-got-a-secret-Elf-deck-that's-like-everyone-else's-secret-Elf-deck' there are players who are plowing a lone furrow. Here's four of them.
+
+</div>
 
 Johan Sadeghpour of Sweden is used to being the highest-placed representative from his Scandinavian country. Not here in Berlin, where Kenny Öberg came into Day Two with a perfect record.
 

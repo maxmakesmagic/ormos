@@ -76,7 +76,11 @@ archive_source:
   sha256: c0dcc263b0f4274fe3c5070de6067c1da78cef58f5928461b3ed7eabeab799fa
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Magic works best when it encourages players to make choices. The nature of the game's core mechanics provide a ton of choices—Do I mulligan? Which land do I play? How do I attack? When do I cast this spell? Do I play it now or wait one more turn to see what I draw? Keeping Magic interesting, though, means constantly giving players new and different choices to make. Having a block that cares more about the graveyard, and creatures dying, as well as playing two spells a turn, helps to change how we evaluate the basic decisions in the game. The constant churn of the decisions in Magic is one of the things that keeps it interesting, and fun, for both players in the game. This part is important, because as we design and develop sets, we have to think both about how cards feel to play and play against—and playing cards that make your opponent feel like he or she can play around them does make the powerful cards feel more satisfying for everyone.
+
+</div>
 
 One of my favorite cards of all time is [Menacing Ogre](https://web.archive.org/web/20140228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Menacing+Ogre), because it provided a mini-game for the players to play. As the player casting [Menacing Ogre](https://web.archive.org/web/20140228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Menacing+Ogre), my goal is generally to try and guess the exact number that my opponent is guessing. My opponent's goal is to find a number that is one above what I named—assuming I name something rational. There is a good chance that 20 would win—but I found most games came down to players guessing 0,1,2, or 3. While guessing right or wrong on a card like this was sometimes the only deciding factor in a game, that was rare.
 

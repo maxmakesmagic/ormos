@@ -150,7 +150,11 @@ render_recovery:
   reason: The archived link runs JavaScript. The preview kept its text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's no secret that there were some misprints in *Alpha*. These ranged from cards with incorrect or missing mana costs to cards that accidentally didn't make it into *Alpha* at all.
+
+</div>
 
 But there were a couple of other typos that did get fixed until *Revised*, and they mostly had to do with the problems that arise from nonexistent templating and rules for creature types. Lord of Atlantis made sense and didn't present any problems:
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: 869ee6d84fe16927f4be442bc5e0a5973cec46a083c39b0658d03d7b41d10da0
 render_recovery: []
 ---
-Welcometo Nonbasic Land Week! This week is dedicated to the card type that does the most amount of work and receives the least amount of attention. And as this is a design column, I thought I'd take my time today to explain how land is designed.
+<div class="drop-cap">
+
+Welcome to Nonbasic Land Week! This week is dedicated to the card type that does the most amount of work and receives the least amount of attention. And as this is a design column, I thought I'd take my time today to explain how land is designed.
+
+</div>
 
 ### Land Ho
 

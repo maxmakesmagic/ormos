@@ -52,7 +52,11 @@ archive_source:
   sha256: f989aa0c9012b9ad27b29d69c8eb7ececefe16083da7740e547937f46845d036
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Y[esterday](/en/articles/arcana/2004/03-08-sliver-art-gallery) we looked at the art of *Stronghold's* cycle of multicolored Slivers. Get set for more: today we look at some of *Tempest's* adaptable nasties.
+
+</div>
 
 *Tempest* has two cycles of Slivers: a common cycle of 1/1 Slivers for converted mana cost of ![2 generic mana](/assets/mana/colorless2.svg) (plus [Metallic Sliver](https://web.archive.org/web/20040309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metallic+Sliver) for ![1 generic mana](/assets/mana/colorless1.svg)), and an uncommon cycle of 2/2 Slivers for ![3 generic mana](/assets/mana/colorless3.svg). Today we present the art for the 2/2 uncommons. Enjoy.
 

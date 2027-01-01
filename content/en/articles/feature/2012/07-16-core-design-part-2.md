@@ -78,7 +78,11 @@ render_recovery: []
 ---
  
 
+<div class="drop-cap">
+
 Last week, [I had a mailbag column](https://web.archive.org/web/20120716000000/https://magic.wizards.com/en/node/655671) where I answered players' questions about ***Magic** 2013*. I got so many questions and was having such fun I decided, why stop. Today is part two of that mailbag column.
+
+</div>
 
 > ![](https://i.ormos.uk/c6/81/c6816732a41b9b725e9bdb4e0e6f435f889819a1ef0469ace7df177a4a78986e.jpg)
 > 

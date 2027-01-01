@@ -59,7 +59,11 @@ archive_source:
   sha256: b44495cbd776c8f81df2e2a1601b15077d8ed5a8a66a6ae8c64ec0937708f6e1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Alex Horley-Orlandelli's **[Wanderwine Prophets](https://web.archive.org/web/20071116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wanderwine+Prophets)** from the *Lorwyn* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/3f/ed/3fedac4687b7e745055f129124a92e65b4848ee10f38c1019b137d14edabd356.jpg)
 

@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 15
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research. The new Standard season is in full swing and this weekend we'll have an opportunity to watch the format be played on a grand scale in Cincinnati, Ohio. [Grand Prix Cincinnati](/en/events/2014/cincinnati14/grand-prix-cincinnati-event-information) comes on the heels of the largest Constructed Grand Prix ever, and it's sure to be an exciting event. Standard has been evolving since the release of *Born of the Gods*. Cards like [Pack Rat](https://web.archive.org/web/20140320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat) have become less format defining, and a number of new aggressive strategies have entered the fray. Today, we'll be taking a look at the new face of Standard in preparation for Grand Prix: Cincinnati. 
+
+</div>
 
 Standard is in a good place right now. The Black Devotion decks, while still successful, are significantly less of a factor than they were a few weeks ago. Red-Green Monsters has become the most successful deck in the format on **Magic Online**, but new breeds of aggressive burn strategies are becoming more prevalent every day. Let's take a look at what's been winning in Standard recently. 
 

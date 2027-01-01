@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 We've reached that special time of the season where I look at the cards from the latest set, searching for ones that are particularly good in multiplayer formats. I'm not looking for cards that are good, no matter what format you play, but cards that are better because there are more players in the game. This list isn't going to provide you with the cards from this set that are going to see play at your kitchen table, but it will show off the cards that offer something extra in group-games multiplayer EV.
+
+</div>
 
  ![King Macar, the Gold-Cursed](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=King%20Macar,%20the%20Gold-Cursed&options=)
 

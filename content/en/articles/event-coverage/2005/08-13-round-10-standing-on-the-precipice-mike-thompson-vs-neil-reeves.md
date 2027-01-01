@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/4d/18/4d181e4cd73f78108fef8b0d1da6189a6353cd675369d525af0e08fc70a62ecf.jpg)*Neil Reeves locks in the death stare.*
 
+<div class="drop-cap">
+
 Neil Reeves has done this a few times before, including last year. He's familiar with sitting at or near the top of the U.S. Nationals field, in spite of the fact that his occupation of professional card player doesn't leave him with as much time to sling spells as it once did.
+
+</div>
 
 Sitting across the table (and also with only one loss thus far on the weekend) is Mike Thompson, a Pacific Northwest pro who has been a consistent performer at Pro Tours and Grand Prix, but who has never broken through with a big finish. After a 6-1 Day One, I told Mike that it was now time for him to have a really good Day Two as well, and he hasn't disappointed yet, going 2-0 thus far in a very tough pod 1.
 

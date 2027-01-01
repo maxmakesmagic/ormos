@@ -88,7 +88,11 @@ archive_source:
   sha256: 00839e1242e7671106e9f4935b094ce70dea674aa2af5b2bc2890621ace4eeba
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In the last few weeks I have received many many emails asking where to go to see and/or buy **Magic** art. After typing out the same reply a handful of times, I decided to rent a bus and take all the Taste The Magic folks on a field trip to artville! Don’t worry about your permission slips, Rorix is driving, and he doesn’t care what your parents think! 
+
+</div>
 
 If you would normally take ten or fifteen minutes to read my nerdly ramblings on **Magic** art- I say hop on the bus and spend ten to fifteen looking at the amazing creations of **Magic** artists from the old days all the way up ‘til now. If you’re anything like me, you’ll probably find yourself drooling at sweet hi-res images ‘til your eyes start drying out and your chin is soaked. 
 

@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/94/2d/942d6bb616e63db07f9aecf1fd24b56d2d1393f9f88392c3f49d6d0fc4874ec2.jpg)
 
+<div class="drop-cap">
+
 Finally the "three byes" players come out to play. Farid, Magic's example that practice can make perfect after capping a 1000+ DCI event year with a Limited Pro Tour win a while ago, squares off against Bram, the quiet giant who showed the world Kai CAN be stopped on Sunday. More than once, in fact.
+
+</div>
 
 With such a long event, nine rounds, the three byes aren't as decisive as usual. They both know they want at least a 7-1-1 by the end of the day so a win here gets them to the midway point in perfect shape.
 

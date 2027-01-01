@@ -704,7 +704,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 My esteemed colleague BDM scooped me on this topic but to reiterate, Two-Headed Giant formats are some fun. Back at Pro Tour--Charleston, Randy Beuhler was grabbing people off the street, getting them to test his newest of Limited formats, Two-Headed Draft. 
+
+</div>
 
 After participating in the third or fourth said draft, I innocently asked Randy, “Will this become a supported format? 
 

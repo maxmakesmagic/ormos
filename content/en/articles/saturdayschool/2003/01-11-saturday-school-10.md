@@ -72,7 +72,11 @@ archive_source:
   sha256: 6913103cc94f24f6e35488c7ef7ff2d21c20be60562ca63b0249214ca1d836b3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Rune is back and rested from the holidays and ready to answer your questions. Send them to ask@wizards.com.
+
+</div>
 
 If you don't see an answer to your question here, try our [Searchable Rules Database](https://web.archive.org/web/20030111000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
 

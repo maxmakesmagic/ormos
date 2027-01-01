@@ -43,7 +43,11 @@ archive_source:
   sha256: a661f4f9b59e68d19b7205da6505981a66111755107fe8c0f7cd94baa3323faa
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The names might not be familiar but both Paul Willis and Steve Easton have played on the Pro Tour and had money finishes. Willis made money in PT Kobe while Easton finished 28th at a Pro Tour a long time ago. Both players have been playing a long time. Easton was even buying boosters back when Unlimited was around!
+
+</div>
 
 Willis is running Affinity while Easton is proof that rumours of [Tooth and Nail](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail)'s demise are unfounded.
 

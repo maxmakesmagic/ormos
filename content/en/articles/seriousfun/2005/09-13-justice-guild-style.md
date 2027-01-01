@@ -103,7 +103,11 @@ render_recovery:
   - JENNIFER SCALES AND THE ANCIENT FURNACE
   occurrences: 1
 ---
+<div class="drop-cap">
+
 We'll start right up with the preview card:
+
+</div>
 
   
 

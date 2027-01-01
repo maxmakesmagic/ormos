@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Extended season is approaching very quickly and many players are starting to ask themselves what type of deck they want to play. I've always been a huge fan of Extended, and I feel like there's a lot to learn when a new format is created. Sure, the World Championships in Chiba will inundate players with new lists to wrap their heads around, but simply seeing a bunch of deck lists never allows you to truly understand a format. 
+
+</div>
 
 Extended is, in my opinion, the best Constructed format of **Magic**. The available card pool is large enough to allow room for innovation and new decks. The same card pool remains small enough to prevent too much degeneracy and allow newer players with newer collections to compete. 
 

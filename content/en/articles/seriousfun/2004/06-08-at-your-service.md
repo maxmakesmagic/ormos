@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## Myr-made formats
 
+<div class="drop-cap">
+
 Myr feel a bit young to many of us, which can make a creature theme week pretty hard. After all, so many articles focused on *Mirrodin* block have already extolled the virtues of "mana myrs", told stories about [Myr Enforcer](https://web.archive.org/web/20040608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer)s pounding away in affinity decks, and even looked at quirky cards like [Myr Incubator](https://web.archive.org/web/20040608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Incubator). I'm sure by the time you read this, someone will have come to use [Myr Moonvessel](https://web.archive.org/web/20040608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Moonvessel) as a "cog" in some machine deck.
+
+</div>
 
 And that doesn't leave a heck of a lot left to talk about, does it? Just a few hopeless cases like [Myr Prototype](https://web.archive.org/web/20040608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Prototype), and some I've tried in various decks with unimpressive results (I'm looking at you, [Lodestone Myr](https://web.archive.org/web/20040608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lodestone+Myr)!).
 

@@ -237,7 +237,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The Standard format is taking shape and competitive players everywhere are scouring the **Magic Online** event results in search of the best deck. [Grand Prix Charleston](/en/events/2012/charleston12/grand-prix-charleston-event-information) and [Grand Prix Bochum](/en/events/2012/bochum12/grand-prix-bochum-event-information) are just a few days away and the format's diversity offers a complex problem to be solved. Today, I'm happy to introduce a **Magic Online** Standard deck compendium. Readers have been asking for this type of comprehensive breakdown since the column's inception. From this point forward, every column on the second week of the month will be an updated breakdown of Standard in its current state. 
+
+</div>
 
 Leaving no stone unturned, I will dissect every archetype you can expect to see in competitive Standard play.
 

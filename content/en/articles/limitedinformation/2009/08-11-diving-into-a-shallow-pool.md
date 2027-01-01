@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 You sit down to build your Sealed Deck at [Grand Prix–Boston](/en/articles/event-coverage/undated/egolf-wins-big-in-boston), and you are greeted with the following pool.
+
+</div>
 
 <section class="archive-deck" data-deck id="gp-boston_sealed_deck_pool">
 <h2>GP-Boston Sealed Deck Pool</h2>

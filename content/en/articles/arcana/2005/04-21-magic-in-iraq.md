@@ -71,7 +71,11 @@ archive_source:
   sha256: 468c57d41fe681a18b3c1db7863baf0544bb2f82f94b6fdd4454ea12fc5be239
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Sun. Sand. Boredom.
+
+</div>
 
 And then: air-conditioning and a **Magic** draft.
 

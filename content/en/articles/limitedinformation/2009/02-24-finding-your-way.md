@@ -76,7 +76,11 @@ archive_source:
   sha256: 50b49d8e84d1fa4b3039a2fb0586ea50a99a82b88b6823122b4fb2bf4434addb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You're playing in [Pro Tour–Kyoto](https://web.archive.org/web/20090224000000/https://magic.wizards.com/en/node/640936), and you just started off the tournament with a 3-1 record in Standard. You sit down for your first draft pod and open up a pack that contains:
+
+</div>
 
 [![](https://i.ormos.uk/f1/52/f152f6c73aa734d40a84c4e9193c79fec374b931d7b465075734cf2ea8ff4168.jpg)](https://web.archive.org/web/20090224000000/https://magic.wizards.com/en/node/640936)
 

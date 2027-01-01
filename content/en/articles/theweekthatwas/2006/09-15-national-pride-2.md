@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 14
 ---
+<div class="drop-cap">
+
 If the composition of the various National teams is to be any indication, we should be in for a heck of a show at Worlds this year. There has been a consistent thread of quality weaving its way through all of the Nationals rosters that includes three World *Champions* and multiple Pro Tour Top 8 competitors. 
+
+</div>
 
 ![](https://i.ormos.uk/35/81/35817ed15edd39eef30dfead3722ceb668f9b76fa4b8c05ef36671809ed748bd.jpg)*A much-younger Carlos Romão after he became the 2002 World Champion.*Carlos Romão first became a **Magic** superstar when he piloted [Psychatog](https://web.archive.org/web/20060915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) – utilizing an innovative strategy of not fighting over card-drawing spells in the mirror match – to the [World Championships in 2002](/en/articles/event-coverage/2002/08-18-2002-world-championships-coverage). He was the first Latin American player to win a Pro Tour. Many suspected that Carlos' best days were behind him, but perhaps spurred on by losing out on the Latin American Invitational Ballot for the first time in years, he has been playing recently with the fire of old. 
 

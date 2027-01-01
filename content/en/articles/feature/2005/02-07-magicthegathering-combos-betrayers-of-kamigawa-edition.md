@@ -790,7 +790,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to the next installment of [magicthegathering.combos](https://web.archive.org/web/20070624103754/http://www.wizards.com/default.asp?x=mtgcom/fullarchive)! This time I'll be focusing on Betrayers of Kamigawa, which continues the combolicious flavor of *Champions* quite nicely but with its own style (hi-YA!) and finesse (WAA!). These are ideas that tickle my fancy, and will come from things I've seen, read or cooked up on my own. Hopefully you'll find them fun too and maybe they will inspire some cool deck ideas for you. Let's get right down to it!
+
+</div>
 
 ![magicthegathering.combos](https://i.ormos.uk/c2/ea/c2ea6d646657dda212cf881ad4bc801e0e3e6a3ce6f9dd3ce0b178d6ed44364a.jpg)
 

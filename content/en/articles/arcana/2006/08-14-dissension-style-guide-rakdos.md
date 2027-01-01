@@ -110,7 +110,11 @@ render_recovery:
   - Kill-Suit Cultist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When Red’s reckless, shortsighted glee collides with Black’s penchant for stepping on others to get what it wants, the result is the Cult of Rakdos, Ravnica’s giggling pack of demon-may-care sadists. Today we take a look at *Dissension's* style guide to see how the style of the Rakdos expresses these principles—or lack thereof!—visually.
+
+</div>
 
 *A style guide is a document of text and reference illustrations used to guide artists who work on a **Magic** set. Anthony Waters, Dan Scott, Greg Staples, Jim Nelson, Kev Walker, Martina Pilcerova, Matt Cavotta, Matt Wilson, and Tomas Giorello all worked as concept illustrators for Dissension.* 
 

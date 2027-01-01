@@ -43,7 +43,11 @@ archive_source:
   sha256: cb1518559dd5459543e503052f6477baab65276207ed61445e90d29776665b81
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Unlucky Rocco Palumbo. One turn from being Top 8 on the previous round, he has to face his worst match up as Luca Cialini and his blue Green deck stand in front of him on this last round's feature match.
+
+</div>
 
 ![Rude Awakening](https://i.ormos.uk/06/40/064030e9dd249c7ee3535d47c50c02072ab4642267e82cb09ddf6c83477d5aa6.jpg)
 

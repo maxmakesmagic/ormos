@@ -76,7 +76,11 @@ archive_source:
   sha256: bcb84e100bb3793fa055d98042e7fe3b9663806411e1dc808b1be678cde662cb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Before I show you today's preview card, I'd like to introduce you to the development team for *Rise of the Eldrazi*.
+
+</div>
 
 ![](https://i.ormos.uk/ea/a3/eaa36db8b94a55ec752ca93412586ac318b349d51a69f2f46c61d00f9c6668ab.jpg)
 

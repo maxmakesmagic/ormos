@@ -1148,7 +1148,11 @@ reprint_of:
 
 * * *
 
+<div class="drop-cap">
+
 The online players have now had over a week to digest the results of the [**Magic** World Championships](/en/events/2006/worlds06/mihara-dutch-crowned-world-champions) and try out the new decks that were introduced in that tournament. What decks have come out on top since? Let's find out!
+
+</div>
 
 ### Boros Deck Wins and Wins and Wins in Standard
 

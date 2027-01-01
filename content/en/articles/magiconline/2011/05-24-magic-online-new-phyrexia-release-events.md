@@ -75,7 +75,11 @@ render_recovery:
   - Phyrexian Metamorph
   occurrences: 1
 ---
+<div class="drop-cap">
+
 A**World Reborn**
+
+</div>
 
 It came not in the form of a noble struggle, a fair contest of warriors clashing will against will, but as a wave of unstoppable slaughter. Mirran partisans resisted bravely, using their wits and magic to fend off the onslaught that originated from inside their own world.
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 81a2d8498c75a6bf3b09c9bad72fb099ae647a92e96346db05b94b8a370097c0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hi everyone! It's been a while since I've written any kind of major update regarding MTGO, and I wanted to let you all know that there are some pretty exciting features returning to MTGO in the very near future. 
+
+</div>
 
 We are about to deploy redemption, recently added the ability to replay tournament games back to the system, and the free trial server is currently slated for a return early in 2009. We know these features are high at the top of everyone's list of desired functionality, and we've worked hard over the past few months to bring these back.
 

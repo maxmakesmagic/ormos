@@ -128,7 +128,11 @@ render_recovery:
   - Doran, the Siege Tower
   occurrences: 233
 ---
+<div class="drop-cap">
+
 How many of you made it to Regionals this weekend? I myself drove down to Edison, New Jersey to get in a few drafts in the afternoon. One thing was obvious to me as I wandered around the top tables: aggro is the name of the game right now in Standard. Decks with thirty or more creatures (I'm counting Spectral Procession and Bitterblossom) are consistently doing well in the new Standard. This is pretty odd if you think about it, but I'm chalking it up to the natural progression of the game. I don't think there's ever been a Standard that required so much combat math.
+
+</div>
 
 Today I'm going to talk about a deck that beats all these pesky creatures.
 

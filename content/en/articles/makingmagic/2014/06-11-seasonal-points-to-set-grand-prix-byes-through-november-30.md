@@ -60,7 +60,11 @@ archive_source:
   sha256: 113206c353a83958565c4756dbaa4f14ae0e038abac49ecd147600de818df4d1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In response to player feedback, Grand Prix byes will continue to use Seasonal Award Season levels to determine byes through November 30, as opposed to August 30, as previously announced.
+
+</div>
 
 In order to ease the transition to the new system, seasonal points will still determine one-, two-, and three-round byes from June 2 through August 24 using the existing thresholds:
 

@@ -172,7 +172,11 @@ render_recovery:
   - Plague Stinger
   occurrences: 234
 ---
+<div class="drop-cap">
+
 I*nnistrad* Standard continues to barrel forward with transforming double-faced cards... and you might flip out at the *Transformers*-like choices being made by some of the top decks in this metagame.
+
+</div>
 
 *For serious.* 
 

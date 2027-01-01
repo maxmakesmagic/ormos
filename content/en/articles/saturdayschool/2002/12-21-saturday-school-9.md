@@ -72,7 +72,11 @@ archive_source:
   sha256: 9815be4546d36179cfb089481417ae880b2965ea16b29d217b9d92d02f7b7283
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Rune will have the next two weeks off for the holidays, but keep sending your questions in to ask@wizards.com. He'll be back in January with more answers.
+
+</div>
 
 ### Beginner Questions
 

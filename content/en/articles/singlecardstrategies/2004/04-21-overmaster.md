@@ -72,7 +72,11 @@ archive_source:
   sha256: 035c4caa88110e92756178f358985e3d490b9e648f630ef65151073f16fc3ed6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We're already well into Sorcery week at this point. I looked at every Sorcery that has ever been printed, trying to find that certain special someone that would really make me take notice. In a sense, it was a lot like going through the personals. There would be some title or other (“Misguided Rage!”, “Cultural Exchange”, or “Saproling Symbiosis”) that might draw my attention, and then as I read or reread the description of the card, I'd start making my judgments about the card. Some of the cards would be too fat, others too boring, others not titillating enough. And of course, even if I thought the card seemed just right, I knew that in the end, I would have to introduce the card to all of you. In a sense, it was kind of like the pressure of introducing them to your parents or good friends.
+
+</div>
 
 After a lot of flirting with different cards, I literally stumbled across an old flame:
 

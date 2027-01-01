@@ -78,7 +78,11 @@ archive_source:
   sha256: cccef22f4a31cdfa00076751736f4ee40a41aa1e2cb573d1f2000f71439b36b8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Congratulations to Patrick Chapin, [Pro Tour *Journey into Nyx*](/en/events/2014/ptjou14/chapins-journey-takes-him-to-pro-tour-title) champion! Patrick overcame an impressive Top 8 that featured three Top 25 regulars—reigning Player of the Year Josh Utter-Leyton, [Pro Tour *Return to Ravnica*](/en/events/2012/ptrtr12/cifka-savors-pro-tour-breakfast-of-champions) Champion Stanislav Cifka, and now-No. 1-ranked player Reid Duke—and recent Grand Prix powerhouse Nam Sung Wook. The Top 8 also included relative newcomer Yuuki Ichikawa and [longtime King of the Hill](/en/articles/event-coverage/2014/05-18-feature-the-andrea-mengucci-story), Andrea Mengucci. If you dream of Pro Tour glory yourself, head to a Pro Tour Qualifier (PTQ) near you for Pro Tour ***Magic** 2015*. Find one with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#m15). Good luck and have fun!
+
+</div>
 
 *   **Pro Tour *Journey into Nyx* (Block Constructed)**
     *   [Top 8 Decklists](/en/events/2014/ptjou14/top-8-decklists)

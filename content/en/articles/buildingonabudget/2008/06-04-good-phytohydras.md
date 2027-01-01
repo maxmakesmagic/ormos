@@ -616,7 +616,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello everyone, and welcome back to Building on a Budget! I'm the real Ben Bleiweiss, not [some evil undead non-budget building so-and-so](/en/articles/buildingonabudget/2008/05-28-evil-phytohydras) who left me defenseless against a horde of crazed weasels last week! How I escaped is a story of MacGyveresque proportions, and is too long to relay in this column. Let's just say that I hope my eyebrows can grow back after being nibbled off ferociously.
+
+</div>
 
 So I leave you for one week, and what do I find? The Rotten Tomatometer for my column...*my column!*... is at 100% for a deck that uses the lowest poll choices, goes so far off a budget that the ticket-total hits three digits, and barely breaks even at 50/50. Yes, you all loved this monstrosity:
 

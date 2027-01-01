@@ -73,7 +73,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/07/9e/079e25d137141a70f7f5b7282d7c1d233899caf3ea36a3d73f6a00725e8690f0.jpg)
 
+<div class="drop-cap">
+
 Welcome again to Mistform Ultimus Watch! In this recurring sub-feature of Magic Arcana we keep track of everybody's favorite legendary illusion (and bane of trivia enthusiasts everywhere) to see what creature types it has gained and/or lost.
+
+</div>
 
 We last [checked in](/en/articles/arcana/2006/07-31-mistform-ultimus-watch-coldsnap-edition) with the Ultimus after the release of *Coldsnap*. Since then, *Time Spiral* and its associated set of [timeshifted cards](/sets/time-spiral/timeshifted) have released. Although those hourglass-marked cards are themed around **Magic’s** past, [Mistform Ultimus](https://web.archive.org/web/20061003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Ultimus) has picked up an interesting set of new types.
 

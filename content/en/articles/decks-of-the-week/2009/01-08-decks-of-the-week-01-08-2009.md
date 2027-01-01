@@ -67,7 +67,11 @@ archive_source:
   sha256: 4f952d33907b60db4b4495c280f53cfa1989832335e449ae951f8de01770793e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 And... we're back! Hope everyone enjoyed their holiday break. With the end of 2008 we saw the final Pro Tour Qualifiers for Kyoto come and go. Fortunately for you, we've got the decklists to show you which draft strategies reigned supreme, nabbing the final few tickets to Japan. 
+
+</div>
 
 Of course, the end of one year marks the beginning of another, and that means a whole new PTQ season. Next up? Extended for Pro Tour-Honolulu. You can bet plenty of players will be gunning for a free ticket to the Hawaiian tropical paradise. Being the helpful type, Decks of the Week is happy to give you a head start on your Extended testing with some **Magic Online** Premier Events featuring the Extended format. For more information on the PTQ Honolulu schedule, visit [here](https://web.archive.org/web/20090108000000/https://magic.wizards.com/en/node/640716).
 

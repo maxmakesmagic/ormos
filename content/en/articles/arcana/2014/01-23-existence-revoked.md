@@ -71,7 +71,11 @@ archive_source:
   sha256: d26ad6133428493f27aab5f80ad72d4110c92a43a6fc3de88e0f1f1e9c373a44
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There are thousands of Magic cards, which means sometimes, rather than creating a new card, R&D simply pulls one that already exists. Today, we're taking a look at a reprint from *Scars of Mirrodin*.
+
+</div>
 
  ![194123](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&MultiverseId=194123&options=)
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: 44aef53c019a75a79f3abdd48b4f2d4a65c9c20eca0964b93b868f760d0f5abd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's always exciting when art starts to arrive at the Wizards of the Coast offices. All of a sudden, walls that were once bare and uninspiring bristle with the first images of the new set.
+
+</div>
 
 Now, obviously we can't show you what the art wall looks like right now (although you might be interested to know that the future looks *awesome*), but we can give you a peek at what it looked like when the *Lorwyn* art started showing up.
 

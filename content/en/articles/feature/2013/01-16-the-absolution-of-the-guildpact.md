@@ -83,7 +83,11 @@ archive_source:
   template: contentful
   sha256: 63d1f888278c1e2695f55ec609b40c1038c28fbe0aa94c5d1e94a6b3955cb79b
 ---
+<div class="drop-cap">
+
 Gorev Hadszak leaned back in his chair and rubbed the white stubble of his chin while he watched the crowd file in and the people take their places in front of the stage. Gorev was grizzled in every sense of the word—his face, his clothing, his demeanor. He had been a Wojek, and even though he was many years into his retirement, he would tell you he was *still* a Wojek. No one knew exactly how old Gorev was, as Boros magic could sustain a Wojek's life far beyond the average person. In spite of his age, gray hair, and weathered features, Gorev still looked like he could wrestle a drunken ogre out of a bar or knock out a Rakdos spiker. His wrists were as thick as most men's calves and his arms were covered in scars. He had a face that looked like you could hit it with a wooden plank and not leave a mark... well, at least not a new mark. Besides, Gorev's face had been hit by things *much* harder than a plank.
+
+</div>
 
 ![](https://i.ormos.uk/a4/d5/a4d51ec7bc46ccbf8ce943ccf323d69ff9d55330abc735e0e9e5ec81504a00cd.jpg)
 

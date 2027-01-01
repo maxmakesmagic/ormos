@@ -606,7 +606,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 We all know what you're dying for; so let's jump right into it, shall we?
+
+</div>
 
 ![](https://i.ormos.uk/e2/ad/e2adeb6e1ba6a4a16de76888360688ea4f91433dd4692bdcb7e6c50690ad2c4c.gif)**IntoTheAether**: Since [the announcement](/en/articles/intotheaether/2005/06-30-really-really-big-news-no-bigger-than-that) of *Mirage* for ***Magic** Online*, the buzz has been huge and overwhelmingly positive. Have you all started looking at any other classic sets to follow up *Mirage*?
 

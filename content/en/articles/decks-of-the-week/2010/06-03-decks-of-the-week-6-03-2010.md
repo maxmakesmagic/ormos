@@ -59,7 +59,11 @@ archive_source:
   sha256: cdbbcd676aa991c3a337f68438431f4d63c91fe0ccd62f5813593c6c5c579313
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Congratulations to Paulo Vitor Damo da Rosa, your newest Pro Tour champion. Paulo made his sixth Top 8 at [Pro Tour-San Juan](https://web.archive.org/web/20100603000000/https://magic.wizards.com/en/events/coverage/paulo-celebrates-six-beach-san-juan) thanks to an 8-2 record with his Blue-Red-Green *Zendikar* Block Constructed deck and his 5-1 record in Booster Draft. Check out the Block Constructed decks of each player who recorded at least 18 points over the 10 rounds of Swiss, along with the Top 8 Booster Draft decks and a few San Juan Public Event deck lists from the weekend as well. 
+
+</div>
 
 *   **Pro Tour-San Juan Decks**
 

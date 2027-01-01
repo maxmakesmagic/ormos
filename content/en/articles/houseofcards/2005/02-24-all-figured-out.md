@@ -588,7 +588,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Today I think I'll reveal the mystery of life.
+
+</div>
 
 Sure, a **Magic** column on the Internet isn't the most likely place to make such an earth-shaking philosophical revelation, but since over 2.3 billion people read this column each week, it's the best way to get word of mouth going. Who do you trust more: CNN, or me?
 

@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gpval13/opening.jpg)
 
-N ine rounds of *Theros* sealed have sorted the heroes from the monsters, and the most heroic have graduated to drafting on Sunday here in Valencia, Spain. Leading the pack are two Spaniards, Alvaro Sanchez Lopez and Alexis Cortes, along with Portuguese pro Frederico Bastos. With perfect records in the tournament thus far, they have set the pace for the format with a mix of deck archetypes.
+<div class="drop-cap">
+
+Nine rounds of *Theros* sealed have sorted the heroes from the monsters, and the most heroic have graduated to drafting on Sunday here in Valencia, Spain. Leading the pack are two Spaniards, Alvaro Sanchez Lopez and Alexis Cortes, along with Portuguese pro Frederico Bastos. With perfect records in the tournament thus far, they have set the pace for the format with a mix of deck archetypes.
+
+</div>
 
 Not far behind these three is are a whole mess of Grand Prix regulars keen to expunge the small number of losses they've incurred thus far with smart drafting and tight play. Nico Bohny, Tiago Chan, Florian Koch and Dmitry Butakov are just one win off the pace thus far.
 

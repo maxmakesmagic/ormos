@@ -43,7 +43,11 @@ archive_source:
   sha256: 88c5c78ef28acb0d3634d7c31efd8faa26094c5cf650b368914fa93ba05f6577
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Von Dutch -- Jeroen Remie, Kamiel Cornelissen, and Jelger Wiegersma -- were a lock to make Day 2 after Round 4, they started 4-0 but now have found themselves on a slide. They have lost their last two rounds and now sit at a 4-2 record. Shonichide Pon -- Masashi Oiso, Katsuhito Mori, Masahiko Morita -- need to win out to keep the dream of a Top 4 alive. Only three Japanese teams made Day 2 but they have come to own the Rochester Draft format in the past year. ![](https://i.ormos.uk/ec/62/ec62d0fd965aacb90dd347561be493e9d7a76b09b90b182313c99e707871004c.jpg)*Von Dutch had their work cut out for them.*
+
+</div>
 
 Shonichide Pon won the die roll and elected to draft second. That seems to be the consensus among the pros in this format: let your opponent place his colors first and then you change your color choices to form the good matchups. The black removal of [Rend Spirit](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rend+Spirit) and [Rend Flesh](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rend+Flesh) puts a strain on what type of deck it wants to face off against.
 

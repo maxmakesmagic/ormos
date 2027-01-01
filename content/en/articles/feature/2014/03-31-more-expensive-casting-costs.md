@@ -87,7 +87,11 @@ render_recovery:
 > 
 > —me, "[\[Common\] Casting Costs](/en/articles/makingmagic/2014/02-24-common-casting-costs)"
 
+<div class="drop-cap">
+
 We left "[\[Common\] Casting Costs](/en/articles/makingmagic/2014/02-24-common-casting-costs)" with the notion, first popularized by Hall of Famer Zvi Mowshowitz, that most playable cards *can* win a game of **Magic** by themselves. This doesn't mean, necessarily, that a card says "win the game" explicitly... but good cards that cost four or more will often effectively end the opponent's dreams—even if it takes a while, or a circuitous route.
+
+</div>
 
 For example:
 

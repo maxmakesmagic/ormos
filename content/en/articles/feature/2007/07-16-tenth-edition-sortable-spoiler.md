@@ -221,7 +221,11 @@ render_recovery:
   - Citanul Flute
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome back! For those returning from **Magic** Game Day, we hope you had an awesome time! First off, here are the answers from [last week](/en/articles/feature/2007/07-09-countdown-to-tenth-edition-5)’s final Countdown to *Tenth Edition* art quiz:
+
+</div>
 
 <table>&#10;    <tbody><tr>&#10;      <td>1.</td>&#10;      <td>&#10;        <a>Diabolic Tutor</a>&#10;      </td>&#10;      <td>2.</td>&#10;      <td>&#10;        <a>Benalish Knight</a>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>3.</td>&#10;      <td>&#10;        <a>Anaba Bodyguard</a>&#10;      </td>&#10;      <td>4.</td>&#10;      <td>&#10;        <a>Commune with Nature</a>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>5.</td>&#10;      <td>&#10;        <a>Bloodrock Cyclops</a>&#10;      </td>&#10;      <td>6.</td>&#10;      <td>&#10;        <a>Air Elemental</a>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>7.</td>&#10;      <td>&#10;        <a>Dragon Roost</a>&#10;      </td>&#10;      <td>8.</td>&#10;      <td>&#10;        <a>Cho-Manno, Revolutionary</a>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>9.</td>&#10;      <td>&#10;        <a>Bog Wraith</a>&#10;      </td>&#10;      <td>10.</td>&#10;      <td>&#10;        <a>Colossus of Sardia</a>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>11.</td>&#10;      <td>&#10;        <a>Angelic Chorus</a>&#10;      </td>&#10;      <td>12.</td>&#10;      <td>&#10;        <a>Angel of Mercy</a>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>13.</td>&#10;      <td>&#10;        <a>Cloud Elemental</a>&#10;      </td>&#10;      <td>14.</td>&#10;      <td>&#10;        <a>Cone of Flame</a>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>15.</td>&#10;      <td>&#10;        <a>Ambassador Laquatus</a>&#10;      </td>&#10;      <td>16.</td>&#10;      <td>&#10;        <a>Denizen of the Deep</a>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>17.</td>&#10;      <td>&#10;        <a>Doomed Necromancer</a>&#10;      </td>&#10;      <td>18.</td>&#10;      <td>&#10;        <a>Arcane Teachings</a>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>19.</td>&#10;      <td>&#10;        <a>Citanul Flute</a>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 

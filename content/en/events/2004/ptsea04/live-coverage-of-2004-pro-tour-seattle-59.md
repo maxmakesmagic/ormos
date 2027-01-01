@@ -1000,7 +1000,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/a9/e7/a9e7255ad0bf26ce9067a1a31eb01c7e3c394cf3f2e95f30ed721bea4b3a149e.jpg)
 
+<div class="drop-cap">
+
 Having never made a Day 3 Team appearance before, Japan's Magic community took a giant step forward at Pro Tour Seattle as one was guaranteed to make Sunday's final. Ichirou Shimura, Masami Ibamoto and Ryuuichi Arita of S.A.I. were friendly with countrymen Itaru Ishida, Tsuyoshi Ikeda and Jin Okamoto of www.shop-fireBall.com2 as they pile-shuffled before the start of Game 1, although they grew more serious as they were wired for the cameras.
+
+</div>
 
 ### Game 1
 

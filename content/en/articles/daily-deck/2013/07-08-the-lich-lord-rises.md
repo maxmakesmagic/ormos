@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I've often been asked if I play Commander, and the answer is actually yes! I've had the same deck built for years now, although I modify it every couple sets.
+
+</div>
 
 It probably isn't a huge surprise to anyone that I'm running a blue commander, specifically [Dralnu, Lich Lord](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dralnu%2C+Lich+Lord) (I am Dimir, after all). 
 

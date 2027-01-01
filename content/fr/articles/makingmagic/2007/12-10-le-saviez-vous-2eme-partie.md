@@ -925,7 +925,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Bienvenu pour la 2ème partie. Si vous vous demandez quelle 2ème partie de quoi, je dois vous renvoyer à ma chronique d’il y a deux semaines (de toute évidence [Le saviez-vous, 1ère partie](/en/articles/makingmagic/2007/11-26-what-do-you-know-part-i) ).Aujourd’hui, je finirai ma chasse aux trivia à travers les extensions. Mais tout d’abord, je voudrais clarifier quelques détails de la première partie.
+
+</div>
 
 C’est parti :
 

@@ -70,7 +70,11 @@ archive_source:
   sha256: d30c39c36c66a50267588081ad392f7d8306312b43d84d371496a9999ccf0e5d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Summer is heating up, and so are the 2009 **Magic** National Championships! This week saw three more events covered by official **magicthegathering.com** reporters. You'll find the Top 8 deck lists from France, Italy, and the United States posted below! Also included in this week's installment: your weekly dosage of Pro Tour Qualifier decklists as well as all that's hot on **Magic Online**.
+
+</div>
 
 Now why not take a minute to cool off with some hot tech?
 

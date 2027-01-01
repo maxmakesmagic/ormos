@@ -82,7 +82,11 @@ render_recovery:
   - Trespasser il-Vec
   occurrences: 76
 ---
+<div class="drop-cap">
+
 Coming into the second day at a disappointing 4-3 Mike Hron and Billy "the hawk" Moreno certainly aren't happy about this pairing. One loss for either of them will put them out of Top 8 contention, but they really won't be that disappointed since rattling off seven straight wins will not be easy in a field such as this.
+
+</div>
 
 Billy has drafted a solid blue-black deck with very little removal, while Mike has a white-red deck splashing blue off of three Calciform Pools (which will also help him get to eight mana so that he can play his *Scourge* of Kher Ridges).
 

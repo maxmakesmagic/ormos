@@ -110,7 +110,11 @@ render_recovery:
   - Lumengrid Drake
   occurrences: 123
 ---
+<div class="drop-cap">
+
 Unfortunately, I couldn't play in [States](http://www.the2009s.com/) last Saturday. I did, however, get a chance to go down and take a look at what decks were doing well. It seemed like a huge portion of players decided to bring green Eldrazi Ramp decks to the table. My guess that the format would be removal light was spot on. Even the Naya decks topped out at three copies of Journey to Nowhere. 
+
+</div>
 
 I'd like to keep pushing the limits of decks that take advantage of just how removal light the format currently is. I've had a lot of requests for Kiln Fiend decks since the release of *Rise of the Eldrazi* and I'd like to make good on promises I made to a few readers. 
 

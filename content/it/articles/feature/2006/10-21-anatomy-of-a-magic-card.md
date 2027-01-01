@@ -204,7 +204,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Ciao a tutti, amici. [L'articolo della scorsa settimana](/en/articles/academy/2006/07-15-instant-gratification) era una sorta di anticipazione degli argomenti che tratteremo nelle prossime settimane. Ora, però, faremo un passo indietro per darvi un approfondimento su tutte le informazioni disponibili sulle carte di **Magic** .
+
+</div>
 
 ### ![](https://i.ormos.uk/24/00/2400a0777a8dc34f25363607c2d3b7223cd8a90b182aba487713c4b8e7d928a4.jpg)Nome
 

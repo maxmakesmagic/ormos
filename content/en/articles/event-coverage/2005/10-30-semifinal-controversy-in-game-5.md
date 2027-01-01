@@ -45,7 +45,13 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/d8/cd/d8cd9b3151471e0b8f21b0e7b123fc4abff46b3e6c7fea9752fcc2a54614a48d.jpg)
 
-The stage was set for one of these newcomers to make the finals.Billy Moreno sent back his first hand and said, "Two [Chrome Mox](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox), no creatures." Chris responded with a grin and a wry "sounds like a keeper." Billy's second hand was little better, having all blue spells and a single [Forest](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest).
+The stage was set for one of these newcomers to make the finals.
+
+<div class="drop-cap">
+
+Billy Moreno sent back his first hand and said, "Two [Chrome Mox](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox), no creatures." Chris responded with a grin and a wry "sounds like a keeper." Billy's second hand was little better, having all blue spells and a single [Forest](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest).
+
+</div>
 
 Billy played a Blue-green splash black Madness deck. The deck relied on quick creature damage from [Basking Rootwalla](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla), [Wild Mongrel](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) and [Psychatog](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog), all the while trying to use its permission to keep his opponent on his back foot.
 

@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Hey there, and welcome to the latest addition in the From the Lab series! I guess that would technically make this a sequel, right? I mean, one of about five hundred, but still. Actually, since columns usually have nothing specifically in common with each other, they're more like installments. Kind of like the James Bond movies ... minus the last two. (Okay, I loved *Casino Royale*, but *Quantum*? Not so much.)
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/ftl/ftl106_noel.jpg)
 

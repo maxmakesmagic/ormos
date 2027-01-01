@@ -71,7 +71,11 @@ archive_source:
   sha256: 641ca9133759725d5117f569972c2fef98233128d240d283bc95884f28579201
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Erica Yang's [Darksteel Sentinel](https://web.archive.org/web/20101105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Sentinel) artwork from *[Scars of Mirrodin](https://web.archive.org/web/20101105000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/scarsofmirrodin)*. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

@@ -62,7 +62,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 The upcoming *Ravnica: City of Guilds* set features four pre-constructed theme decks, each themed around one of Ravnica's guilds.
+
+</div>
 
 The first one is called **Golgari Deathcreep**, and it looks a little something like this:
 

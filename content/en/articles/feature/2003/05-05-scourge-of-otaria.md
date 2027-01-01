@@ -149,7 +149,11 @@ render_recovery:
   - editor@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The world of Dominaria has been the home base of the **Magic** game ever since its earliest days. Shiv, Llanowar, Lat-Nam . . . All of these names are well known and well loved. Prepare to leave it all behind. As you know from previous articles, the *Scourge* set will be the last expansion to take place on Dominaria for a while. After this, you'll be seeing whole new worlds, with entirely new inhabitants, which I think is pretty exciting. Though Dominaria always appears in the core set, we'll be saying a temporary good-bye to it as a story setting. Just hope we leave it in one piece. 
+
+</div>
 
 ![Karona, False God by Matthew D. Wilson](https://i.ormos.uk/9e/f1/9ef1b02d30d80acd81b1fc67949eccff72575589e4f143d4d2707d3415fb8e62.jpg)
 

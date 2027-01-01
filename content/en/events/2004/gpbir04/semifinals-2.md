@@ -79,7 +79,13 @@ render_recovery:
   - Looming Hoverguard
   occurrences: 30
 ---
-![](https://i.ormos.uk/e5/f6/e5f640885d50cf1a40df9b6497ff8cf02c31b997bedf7ec5c6dd1653e0948cf8.jpg) Jedlicka disposed of his kid brother in the Quarter's and now faces the host nation's last chance to take the title in David Grant.
+![](https://i.ormos.uk/e5/f6/e5f640885d50cf1a40df9b6497ff8cf02c31b997bedf7ec5c6dd1653e0948cf8.jpg)
+
+<div class="drop-cap">
+
+Jedlicka disposed of his kid brother in the Quarter's and now faces the host nation's last chance to take the title in David Grant.
+
+</div>
 
 ### Game 1
 

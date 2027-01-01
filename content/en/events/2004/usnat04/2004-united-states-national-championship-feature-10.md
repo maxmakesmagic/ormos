@@ -136,7 +136,13 @@ render_recovery:
   - Anodet Lurker
   occurrences: 103
 ---
-![Gabe Walls](https://i.ormos.uk/48/1f/481f3d12cda7044f4b3ff58290776253fcabb0ae8b3dad074dd03f034d891d7f.jpg "Gabe Walls") The*Fifth Dawn* Limited format is a newborn, but players are rapidly developing draft strategies to force, in order to achieve optimal forty-card decks. Many of the TOGIT team feel that forcing B/R is the way to go, as the quality of removal in those decks tends to be such that you can win even with mediocre men. On the other side of the coin, a few players are starting to recognize something else: Sunburst is underdrafted right now. Gabe Walls is one such player, so we chose to follow his second draft of U.S. Nationals and see exactly how he was executing this new strategy.
+![Gabe Walls](https://i.ormos.uk/48/1f/481f3d12cda7044f4b3ff58290776253fcabb0ae8b3dad074dd03f034d891d7f.jpg "Gabe Walls")
+
+<div class="drop-cap">
+
+The*Fifth Dawn* Limited format is a newborn, but players are rapidly developing draft strategies to force, in order to achieve optimal forty-card decks. Many of the TOGIT team feel that forcing B/R is the way to go, as the quality of removal in those decks tends to be such that you can win even with mediocre men. On the other side of the coin, a few players are starting to recognize something else: Sunburst is underdrafted right now. Gabe Walls is one such player, so we chose to follow his second draft of U.S. Nationals and see exactly how he was executing this new strategy.
+
+</div>
 
 Gabe: "I knew going into the draft that my daddy was drafting B/U no matter what, so I basically had three colors to choose from. I got some very good G/W cards early and passed some huge Red bombs.
 

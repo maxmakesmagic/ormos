@@ -43,7 +43,11 @@ archive_source:
   sha256: 4273a4a2bbf6f8c8a8a84ccab6cc441ff07df7fcbb16b1c09dfc169f72b82d1c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The second leg of the 2006 Pro Tour season gets under way May 5 with [Pro Tour-Prague](https://web.archive.org/web/20060428000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/prague06/facts). I decided to steal a page from Bill Simmons, who recently did an NBA playoff preview using the music of Pearl Jam. I always find myself associating songs with **Magic** cards and this seemed like a good opportunity to shake off the standard Pro Tour preview format and trot out some songs that would be ineligible for JSS competition. 
+
+</div>
 
 ![](https://i.ormos.uk/b9/5f/b95f5ed431cefe612bd3839b25ef5cd9126a9459c93daf16b17e2a91015c13c9.jpg)
 

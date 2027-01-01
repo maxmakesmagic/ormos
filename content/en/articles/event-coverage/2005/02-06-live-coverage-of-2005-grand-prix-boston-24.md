@@ -43,7 +43,11 @@ archive_source:
   sha256: 1f0a46c9b4d36c2cbccdda17324cd7379446d1fc2bf11a5f7cd1292c3bfa6b74
 render_recovery: []
 ---
+<div class="drop-cap">
+
 McLaughlin has a very cool deck and is no stranger to Top 8s, having made one at Grand Prix Atlanta. Still he puts his chances against Oiso's deck at "None. At all." According to him there is no way he can stop the Japanese from comboing him out. If he's correct he will - again - lose in the Top 4 of a Grand Prix. ![](https://i.ormos.uk/ab/fe/abfee36ccca2baf07ab5a07230c3a7cc50c092a139fd82d662f39f5304579d9f.jpg)*Keith Smiles his way through the semifinals.*
+
+</div>
 
 Things certainly didn't start well for the American: he had to send his first hand back. For the crowd, especially after his glooming prediction the buzz seemed to be all about Oiso making the final.
 

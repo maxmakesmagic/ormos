@@ -93,7 +93,11 @@ render_recovery:
   - editor@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Dominaria, Rabiah, Phyrexia, Ulgrotha, Mercadia, Rath. The multiverse is vast, but **Magic** sets haven't explored a lot of different worlds. The latest expansion is the first step in changing that. *Mirrodin* is the start of what we hope to be a new, exciting era for creative elements in **Magic**, in which we get away from the traditional locations and explore the true potential the multiverse has to offer. Wizards of the Coast has some great ideas for other planes, and we hope that they'll lend an interesting, unique flavor to sets to come. But it all starts here, on Mirrodin.
+
+</div>
 
 Oh yeah, and artifacts are back in force too.
 

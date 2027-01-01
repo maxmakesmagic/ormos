@@ -906,7 +906,11 @@ render_recovery:
 ---
 ### Updating the best decks from PT Kobe
 
+<div class="drop-cap">
+
 Last week [I briefly touched upon Mirrodin Block Constructed](/en/articles/swimmingwithsharks/2004/06-09-half-and-half-and-half). This week we will move up to full contact as we look at the top decks of each major archetype from Pro Tour Kobe. While *Fifth Dawn* will enable some brand new archetypes (\*Cough\*Ironworks\*cough\*) it will also enhance the existing decks that were proven in three days of battle during the last constructed Pro Tour event.
+
+</div>
 
 The top deck to emerge in Japan was a Big Red deck that was wielded by Masashiro Kuroda. Kuroda's victory was one of the feel good stories of the year as he was the first Japanese player to win a Pro Tour. The fact that he did so in front of a hometown crowd with his wife watching on the rails only made it sweeter. It was that victory-and the high finish of several other red decks and Tooth and Nail decks-which likely forestalled the banning of Skullclamp.
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 23935a48b41a3987468839a491a2471c282220570d546a2b2d341524d770d22e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's been a long journey for **Magic**. Like many players, my relationship with the game started with mere flirtation and ended with inevitable commitment. When I first started playing, Limited as we know it today didn't really exist. I had never seen or heard of people drafting just for fun back then. It just wasn't something that happened very often, if ever. 
+
+</div>
 
 Years later, Limited play is an essential slice of what has become a large and diverse pie. Limited gives new players a chance to fight on an even playing field. In a Sealed Deck tournament, everyone gets the same resources to start off with: six booster packs. In a draft, everyone is on the same footing as well. There is some comfort in this. The arms race feel of starting out in Constructed can be stressful.
 

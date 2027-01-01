@@ -221,7 +221,11 @@ render_recovery:
   - Eldrazi Monument
   occurrences: 346
 ---
+<div class="drop-cap">
+
 Six weeks have passed since the release of *Zendikar*. Two weeks ago, *Zendikar* Game Day took place in local shops worldwide. Many players took the opportunity to play Standard with the cards from *Zendikar* on a global scale. This constituted the first big influx of Standard decks after *Zendikar* came out and should give us a starting point for the post-*Zendikar* Standard format. In this article, I will be doing an in-depth analysis of the metagame and Top 8 deck lists from these tournaments. I will highlight the strongest deck archetypes and let the deck lists from *Zendikar* Game Day (which you can find [here](/en/events/2009/zendikargameday/zendikar-game-day-2)) be my guide as I explore the Standard environment.
+
+</div>
 
 ![](https://i.ormos.uk/04/e3/04e36472f25a854c8d0aade81a5c11e5bf798719e40f041ad520cfd108c783e2.jpg) 
 

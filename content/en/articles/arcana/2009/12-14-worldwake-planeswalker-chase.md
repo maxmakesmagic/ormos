@@ -73,7 +73,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/d2/35/d235d8be9d1e1484d75d1898e8ed6143d1163893a961b68ff377fd5433d7577a.jpg)
 
+<div class="drop-cap">
+
 The [*Worldwake* Planeswalker Chase](https://web.archive.org/web/20091214000000/http://archive.wizards.com/magic/tcg/ProductArticle.aspx?x=mtg/tcg/worldwake/planeswalkerchase) has started! Head over [here](https://web.archive.org/web/20091214000000/http://archive.wizards.com/magic/tcg/ProductArticle.aspx?x=mtg/tcg/worldwake/planeswalkerchase) to keep up on the action.
+
+</div>
 
 And if you want to start without actually clicking over to that page, the first two places to go are right here:
 

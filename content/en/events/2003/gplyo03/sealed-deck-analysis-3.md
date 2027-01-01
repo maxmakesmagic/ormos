@@ -382,7 +382,11 @@ render_recovery:
 ---
 ### Jeroen Remie
 
+<div class="drop-cap">
+
 Ah... La France...
+
+</div>
 
 ![Jeroen Remie - Gangsta Style!](https://i.ormos.uk/66/25/6625066b8cf3a0de276220247824e4815dedd3792eaa54ef6c1c7d8b182d9869.jpg)
 

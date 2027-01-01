@@ -59,7 +59,11 @@ archive_source:
   sha256: 29543affae9c643a712491ebccfa85aee4cc594bfb9948e2e5a4af6bf5b4d571
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's easy to believe that piecing together two or more guilds is exactly what *Dragon's Maze* brings to *Return to Ravnica* Block Booster Draft. But if you watch some of the players at the Pro Tour draft, it's another story. Planning on an aggressive deck and focusing in on just one guild is a potent strategy that Martin Jůza and Zvi Mowshowitz brought with them. 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/ptdgm13/juza_draft.jpg)  
  *Martin Jůza is one of many players here this weekend who emphasizes an aggressively-built deck in this Booster Draft format.* 

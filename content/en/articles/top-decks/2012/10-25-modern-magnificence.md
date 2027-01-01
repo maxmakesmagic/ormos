@@ -225,7 +225,11 @@ render_recovery:
   - Elspeth, Knight-Errant
   occurrences: 389
 ---
+<div class="drop-cap">
+
 We certainly live in exciting times! 
+
+</div>
 
   
   

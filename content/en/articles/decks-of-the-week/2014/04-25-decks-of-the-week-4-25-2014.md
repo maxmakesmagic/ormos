@@ -67,7 +67,11 @@ archive_source:
   sha256: 738af5d48788e83493302fec1d3da0fb7970568f1a85c42dd77a6d2026d2649f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Prereleases for *Journey into Nyx* are happening right now all over the world! The set's [Card Image Gallery](https://web.archive.org/web/20140425000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/journeyintonyx/cig) is complete, but more importantly, *Journey into Nyx* is now in [Gatherer](https://web.archive.org/web/20140425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?sort=cn+&action=advanced&set=%20%5B%22Journey%20into%20Nyx%22%5D). Like the Prerelease, the Pro Tour ***Magic** 2015* Qualifier season format (running right now!) is Sealed Deck. Find a PTQ near you with [this handy a](https://web.archive.org/web/20140425000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/protour/qualifierlist#m15). Good luck; have fun!
+
+</div>
 
 *   **Pro Tour ***Magic** 2015* Qualifier Season (Sealed)**
     *   [Coopersburg, Pennsylvania](https://web.archive.org/web/20140425000000/http://archive.wizards.com//magic/magazine/events.aspx?x=mtg/daily/eventcoverage/journeyintonyx14ptq/0419coopersburg)

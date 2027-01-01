@@ -79,7 +79,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Rich Hagon and Brian David-Marshall run through the major lessons learned at [Pro Tour *Journey into Nyx*](/en/events/2014/ptjou14/chapins-journey-takes-him-to-pro-tour-title). They spotlight the top *Theros* Block cards that you can expect to see making their way into Standard, run through the key changes to the full-block draft environment with Marshall Sutcliffe, and honor long-time pro Patrick Chapin on his first Pro Tour victory.
+
+</div>
 
 
 

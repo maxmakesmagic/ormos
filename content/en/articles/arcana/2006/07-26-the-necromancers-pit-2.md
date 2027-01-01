@@ -52,7 +52,11 @@ archive_source:
   sha256: 80c0d207110f758471ec28b1b17e6e637923a7306a32babd7bb87ca114aa49a7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Necromancy and card illustration—one's a dark art, and the other is raising the dead! Ha! Today we take a look at a creepy *Ravnica* Block art connection that you may not have noticed before, one that takes advantage of the necromancer's art and the painter's imagination.
+
+</div>
 
 Below is Brandon Kitkouski's art of [Necromantic Thirst](https://web.archive.org/web/20060726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necromantic+Thirst). It was created to illustrate to this art description:
 

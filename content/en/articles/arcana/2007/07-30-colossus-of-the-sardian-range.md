@@ -80,7 +80,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Colossus of Sardia" src="https://i.ormos.uk/4f/f9/4ff90d2e8283fff370a7ea684a00be8dbdff03b182d467dde76d672ba4fc212e.jpg"></a></figure>
 
+<div class="drop-cap">
+
 Modern-day residents of the continent of Terisiare, as it recovers from the repeated apocalypses of Dominaria's recent history, may still whisper of a mountainous land known as Sardia. Even we know precious little about this ancient region. It's believed that the Karplusan Mountains were known as the Mountains of Sardia in the time of the Brothers' War, and that they bore rich ore deposits.
+
+</div>
 
 And of course, there are still tales of the Colossus that once awoke there.
 

@@ -64,6 +64,10 @@ render_recovery: []
 
 [![War's Wage by Jeff Grubb](https://i.ormos.uk/a8/2c/a82cb64294006814e8e62ff62ca5e2ee365a8c4d188e5285f7bcd48d471a1023.jpg)](https://web.archive.org/web/20080511053730/http://www.wizards.com/default.asp?x=magic/sok/kataki)
 
+<div class="drop-cap">
+
 Ready for the first legend vignette from the upcoming *Saviors of Kamigawa* set? 
+
+</div>
 
 This week's story is "[War's Wage](https://web.archive.org/web/20080511053730/http://www.wizards.com/default.asp?x=magic/sok/kataki)" by Jeff Grubb, the tale of a cycle of vengeance during the chaotic later years of the Kami War. Enjoy!

@@ -80,7 +80,11 @@ render_recovery: []
 ---
 ![Mirrodin's Core](https://i.ormos.uk/ce/1d/ce1d6f28a29d08d98aa92ac2b4ce3acd253d8335b791d356aa72e429afcc13e4.jpg)
 
+<div class="drop-cap">
+
 When *you* look at *Darksteel's* **[Mirrodin's Core](https://web.archive.org/web/20040317000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrodin%27s+Core)**, what do you see?
+
+</div>
 
 **A.** A playable rainbow land? (Hiya, Spike.)
 

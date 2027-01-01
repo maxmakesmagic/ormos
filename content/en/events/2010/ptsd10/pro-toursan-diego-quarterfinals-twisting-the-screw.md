@@ -61,7 +61,11 @@ render_recovery: []
 ---
 ### Simon Görtzen (Jund) vs. Niels Viaene (Esper Control)
 
-YYou know what's funny?" Simon Görtzen asked his opponent as they prepared to begin their first match of Top 8 play.
+<div class="drop-cap">
+
+You know what's funny?" Simon Görtzen asked his opponent as they prepared to begin their first match of Top 8 play.
+
+</div>
 
 "What's that?" Niels Viaene replied.
 

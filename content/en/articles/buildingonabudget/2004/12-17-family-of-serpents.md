@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 First, a puzzle. Once upon a time I wrote a puzzle along with each of my articles. I ran a lot of popular puzzles back then, but the best part about them was when there was an answer that I had not accounted for. For today's questions, there is at least one other way to accomplish puzzle #1, but there is only one true answer for #2. (The answers are at the bottom of the article.)
+
+</div>
 
 ### Trivia Puzzler #Retro
 

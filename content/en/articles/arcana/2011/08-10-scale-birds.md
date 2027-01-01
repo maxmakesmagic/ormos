@@ -81,7 +81,11 @@ render_recovery:
   - Hedron Rover
   occurrences: 10
 ---
+<div class="drop-cap">
+
 It's not easy to make a giant creature look giant. **Magic** artists have a variety of techniques to show scale. A huge monster can be shown from below or off in the foggy distance. And another technique, the one we're talking about today, is called "scale birds."
+
+</div>
 
 ![](https://i.ormos.uk/34/8b/348b7568c59e7a2d20918728c1cc6a191a13fb85eead3ac1620bc05fb8a03a4e.jpg) 
 

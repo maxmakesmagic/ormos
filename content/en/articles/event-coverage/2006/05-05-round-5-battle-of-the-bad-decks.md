@@ -43,7 +43,11 @@ archive_source:
   sha256: 9a34525782c14b2864db53a809a7f4ceabaf10a454187099bcfd9d5f9f18ed34
 render_recovery: []
 ---
+<div class="drop-cap">
+
 My deck is so bad."
+
+</div>
 
 "Mine is worse!"
 

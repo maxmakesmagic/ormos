@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 1e23ffb42b8b60ed0cf4ffceb51c71b26732fcec2d2d4d993a713b59df89b0b3
 ---
+<div class="drop-cap">
+
 *It was a Saturday evening but I'm not sure of the time. The throngs that had piled into the hotel ballroom had only just begun to wane. The dull, dingy lighting cast everything a hue of yellow but, by this point, I was already accustomed to it.*
+
+</div>
 
 *He was in dark clothes but wore a grin of diamonds. Tall, with shoulders set square, he set down the ninety-nine-card deck along with a copy of [Skithiryx, the Blight Dragon](https://web.archive.org/web/20110215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skithiryx%2C+the+Blight+Dragon). We had agreed to play Commander, one of my favorite ways to sling cards at a Prerelease.*
 

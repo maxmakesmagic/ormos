@@ -92,7 +92,11 @@ archive_source:
   sha256: b11c0316706c362b709ce6c5cff5ecf20cadccd7d8adcbc498270581472cc275
 render_recovery: []
 ---
-Welcometo the first *Dissension* Post-Preview Week! This is the week where we continue talking about *Dissension* but in a far less coy way, as all the cards are now public. (Really, [they're right here if you haven't seem them](https://web.archive.org/web/20060424000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/329).) Last week I hinted that I might not talk about design. It turns out that I'm still planning to do that (or not do that as the case may be), but two weeks from now. That means that this week I'm doing nothing but talking about design. In fact, if you don't like design talk (and if so, what are you doing reading the design column?), I'd leave now.
+<div class="drop-cap">
+
+Welcome to the first *Dissension* Post-Preview Week! This is the week where we continue talking about *Dissension* but in a far less coy way, as all the cards are now public. (Really, [they're right here if you haven't seem them](https://web.archive.org/web/20060424000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/329).) Last week I hinted that I might not talk about design. It turns out that I'm still planning to do that (or not do that as the case may be), but two weeks from now. That means that this week I'm doing nothing but talking about design. In fact, if you don't like design talk (and if so, what are you doing reading the design column?), I'd leave now.
+
+</div>
 
 Today I'm going to go through *Dissension* and share some design stories on cards that strike my fancy. There will be no real rhyme or reason to anything other than my whim. I'm just sharing random stories/insights/observations. To quote Fat Albert “if you stick around, you might just learn something.” (I think I just pre-referenced – my term for making a cultural reference before the time of the person you're talking/writing to – most of my audience. Hey, hey hey!)
 

@@ -172,7 +172,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Tsuyoshi Fujita and Itaru Ishida are two of the most well-respected deck designers to emerge from the Japanese Magic scene. They have both been playing Magic since before the game was even available in their language - Ishida used to play with an English/Japanese dictionary - and have recently experienced success in the Extended format prior to the rotation.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/29/57/29576528d45863668a4183d0eb78ce02bb7dccb7c6eed3b19c030c6dc1fdaea9.jpg"><br><i>Tsuyoshi Fujita has been steamrolling through other Day 2 decks.</i></td></tr></tbody></table>
 

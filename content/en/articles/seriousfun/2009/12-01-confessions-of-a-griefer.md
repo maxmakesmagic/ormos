@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 56b3391466d37263e129a6593d27c89d8fc686f3c43ad0e11ba3f2d3f0b96f70
 ---
+<div class="drop-cap">
+
 In case you haven't noticed, it's Spike Week here which means it's time to celebrate the best and brightest players and the competitive spirit of the game. While Timmy has all the fun and Johnny makes all the new decks, Spike goes and gets all the glory, right?
+
+</div>
 
 Have *you* ever lost to a deck chock full of Beasts, Dragons, and/or Elementals? I know I have.
 

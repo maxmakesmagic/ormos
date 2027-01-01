@@ -108,7 +108,11 @@ render_recovery:
   - Zealous Conscripts
   occurrences: 44
 ---
+<div class="drop-cap">
+
 While testing for [Pro Tour *Gatecrash*](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour) I tried to build a Prime Speaker Zegana deck in Standard. I put a deck together and played a game against Jund. My opponent played Olivia Voldaren on turn four and I picked up my deck, set it aside, and asked to play a different match. I never picked up the Zegana deck again. 
+
+</div>
 
  ![Prime Speaker Zegana](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Prime%20Speaker%20Zegana&options=) 
 

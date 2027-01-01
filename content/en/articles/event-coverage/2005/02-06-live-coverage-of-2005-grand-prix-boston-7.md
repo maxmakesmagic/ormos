@@ -43,7 +43,11 @@ archive_source:
   sha256: 13313518cda5faa7d9d7948451edfc485e1a5f54e41a981d2063a0c8ba384153
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With all due respect for the American players in this Top 8, this is the Quarterfinal that tells the tale of the tournament. Two major Japanese powerhouses - soon to team-up on P.S.2 for the Team Pro Tour according to Ted "Pro Tour Trivia King" Knutson - crossed the Pacific and stomped through the Swiss before going head to head in this Quarterfinals. We could NOT pick a different match (Although the Lebedowicz-Glavin was tempting). Just don't expect any funny quotes, my Japanese is sadly nonexistent. ![](https://i.ormos.uk/d1/00/d100ae1e8f8de434f9bf2d4c68dbd48706be12f6de87dbbde7038a409d969c05.jpg)*Oiso & Morita, Japan's Double Menace.*
+
+</div>
 
 Oiso won the dice roll with a single dice - which is quite easy when your opponent rolls snake eyes - and came out with turn one [Birds of Paradise](https://web.archive.org/web/20050206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise), turn two [Wall of Blossoms](https://web.archive.org/web/20050206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Blossoms), turn three [Raven Familiar](https://web.archive.org/web/20050206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raven+Familiar). They both seemed keen on ignoring each other on this first game, each in its own little world, racing to set up the respective combo as fast as humanly possible.
 

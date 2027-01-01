@@ -68,7 +68,11 @@ archive_source:
   sha256: 74222afbf50e7b711e679f58ce7af0ee25f27da834c4cebcc247d0ea8f9269ec
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When you work on a game that's been around for twenty years, there aren't many opportunities to be a part of a true historic moment. [Grand Prix Las Vegas](https://web.archive.org/web/20130626000000/https://magic.wizards.com/en/events/coverage/oliver-modern-master-las-vegas) and its record-setting attendance as the largest trading card game tournament provided just that last weekend. On behalf of all of the people at Wizards of the Coast, I want to thank the **Magic** community for their participation as players, judges, event staff, volunteers, and those at home watching it all unfold on DailyMTG.com, Twitch.tv, and Twitter. You all made this an experience we'll never forget. 
+
+</div>
 
 ![](https://i.ormos.uk/3e/4c/3e4c8f6f0edc25be4ba5b0ede82190ecc350a513631cff0f918e1f0cbae114f4.jpg)  
 

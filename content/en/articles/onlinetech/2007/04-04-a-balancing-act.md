@@ -557,7 +557,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome back to Online Tech! I'll be talking about the online Extended metagame today, with a special focus on the Balancing Tings deck.
+
+</div>
 
 ![Fluctuator](http://www.wizards.com/magic/images/cardart/UZ/Fluctuator.jpg)
 

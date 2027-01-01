@@ -210,7 +210,11 @@ render_recovery:
   - Millstone
   occurrences: 419
 ---
+<div class="drop-cap">
+
 Rancor... Thragtusk... Augur of Bolas... new and old cards from ***Magic** 2013* have already started proving themselves in the fires of tournament competition.
+
+</div>
 
 The most recent StarCityGames Open Series event in St. Louis, MO, highlighted the power, flexibility, and immediate impact of some of ***Magic** 2013*'s tools. In fact, of the eight decks in the Top, you know, 8... seven of them played new ***Magic** 2013* cards—and most, strategically.
 

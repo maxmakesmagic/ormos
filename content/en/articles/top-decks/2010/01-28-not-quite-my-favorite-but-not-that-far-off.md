@@ -75,7 +75,11 @@ archive_source:
   sha256: edfbf27a7a3d5ddbd7ce718b2fc569f1c19a3722105bbfdf4ed17ef35055c991
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today I would like to talk about playing favorites.
+
+</div>
 
 I don't know if my favorite set of all time is really *Visions*, but I always say that it is. *Visions* was printed at a pivotal time—lucky thirteen years ago—in my development as a player and deck designer. *Visions* lacked both the linear-driven power we would some years later associate with [Arcbound Ravager](https://web.archive.org/web/20100128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager), [Wild Mongrel](https://web.archive.org/web/20100128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel), or [Mistbind Clique](https://web.archive.org/web/20100128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique), and the raw power that had, at that point, not been so far off ([Ancestral Recall](https://web.archive.org/web/20100128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall) and [Black Lotus](https://web.archive.org/web/20100128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus+) were just three to four years removed, [Channel](https://web.archive.org/web/20100128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Channel+) had been legal in Standard two years earlier, and [Hymn to Tourach](https://web.archive.org/web/20100128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hymn+to+Tourach) was about fifteen seconds out the door). Heck, they still let you play with four copies of [Necropotence](https://web.archive.org/web/20100128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence)\* in "Type II."
 

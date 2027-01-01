@@ -71,7 +71,11 @@ render_recovery:
 ---
 ## Why two heads are better than one
 
+<div class="drop-cap">
+
 It has been a long time coming, but I'm finally jumping back into online multiplayer. As you may recall, one of my first “Into The Aether” topics was the weird and wacky world of [Emperor](/en/articles/intotheaether/2004/12-28-intotheaether-has-no-clothes). Since then, I've jumped from format to format, waiting for my chance to return to the Multiplayer room. Now it's time, and there was no doubt based on reader polls which multiplayer format you wanted to see. It's time for my first foray into Two-Headed Giant.
+
+</div>
 
 ### Two-Headed What?
 

@@ -86,7 +86,11 @@ archive_source:
   sha256: c02ba33024083489633600d10cba030f3423cf2503885c68963b3f22937241d0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Fate Week here at **DailyMTG.com**. What does that mean, exactly? Well, from time to time we get open-ended, purposely vague themes that we, the authors, can do with whatever we like. Well, if it was Fate Week, I decided I needed to leave my very topic to fate itself. On a related note, it dawned on me that I haven't done a Topical Blend column in a long time ([the last one being back in 2007](/en/articles/makingmagic/2007/08-27-topical-blend-3-sessions-2)).
+
+</div>
 
 ![](https://i.ormos.uk/36/d2/36d20892909738cf746e37ae0e8ec2107242ad42e3f10d15868b4b8f9e767910.jpg)  
 

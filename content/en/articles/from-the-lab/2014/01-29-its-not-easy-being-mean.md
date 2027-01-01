@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 *Born of the Gods* is almost upon us, and the time has come to start brewing up some sweet decks with all the new cards. With the full [Card Image Gallery](https://web.archive.org/web/20140129000000/https://archive.wizards.com/Magic/tcg/article.aspx?x=mtg/tcg/bornofthegods/cig) up, I began combing through for cards to combo with for this week's article.
+
+</div>
 
 I didn't even make it through white.
 

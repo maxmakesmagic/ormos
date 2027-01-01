@@ -52,7 +52,11 @@ archive_source:
   sha256: 769619d0ff5caa2948cb0daf34a2dbe16ce4835ffbbe364518a6a5a94d42c040
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Modern-day residents of the continent of Terisiare, as it recovers from the repeated apocalypses of Dominaria's recent history, may still whisper of a mountainous land known as Sardia. Even we know precious little about this ancient region. It's believed that the [Karplusan Forest](https://web.archive.org/web/20070730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Karplusan%2BForest) were known as the Mountains of Sardia in the time of the Brothers' War, and that they bore rich ore deposits.
+
+</div>
 
 And of course, there are still tales of the Colossus that once awoke there.
 

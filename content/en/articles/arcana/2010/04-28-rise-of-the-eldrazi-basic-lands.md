@@ -61,7 +61,11 @@ archive_source:
   sha256: c830dd683887c68f02e6cc527fba6ef906b038d9ad271e268218fc880aa107d7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You might have heard—especially if you're the suave, sophisticated sort who reads [**Magic** Arcana](/en/articles/arcana/2010/03-29-rise-of-the-eldrazi-swamps)—that each of the basic land types in *Rise of the Eldrazi* forms a mural when you line up all four different pictures. And if you're the sort who reads [Savor the Flavor](/en/articles/savortheflavor/2010/04-07-the-tale-of-tuktuk), you might already have seen the [Island](https://web.archive.org/web/20100428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) mural arranged into a fetching slider that looked something like this:
+
+</div>
 
 ![Island mural](/flash/df3e0e3e851309814a471f1f8dff162757355675a60759be14fb0b778ecb4f0a)
 

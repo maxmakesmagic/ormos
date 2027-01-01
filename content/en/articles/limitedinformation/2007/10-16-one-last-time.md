@@ -2005,7 +2005,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 *Lorwyn* hit the streets a few days ago, but as I write this it's still not available. A sad thing occurs when a new set comes in, and that's that we lose the old set that rotates out. Sometimes we're happy to see it go, maybe because we could never get to grips with it, or maybe it was just flawed or we had drafted it too many times. I decided that this week, I would bring you a farewell to *Time Spiral* Block. 
+
+</div>
 
 I'm aware that many people think I draft almost exclusively blue. This is true whenever it is available, and I will talk about why in a later article. So for my last article, I tried really hard to not draft blue. I wanted to bring you guys something cool. For my first draft I forced Slivers from a first-pick Gemhide Sliver—it didn't work out. Then I drafted a sick nearly mono-blue control deck featuring two Foresee, a Careful Consideration, a Fathom Seer, a Mystical Teachings, and a Cryptic Annelid. It splashed black, red and green for various bombs and removal and its mana was fantastic thanks to a Terramorphic Expanse, a Prismatic Lens, and a Dreamscape Artist (a card I still don't like as much as everyone else). Alas, when I went to write about it, I found that the draft file had corrupted and it was not to be.
 

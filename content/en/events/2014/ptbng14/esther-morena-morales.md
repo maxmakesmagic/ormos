@@ -60,7 +60,11 @@ render_recovery:
   - Brimaz, King of Oreskos
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Esther Moreno Morales is a 67-year-old **Magic: The Gathering** fan. She lives in Valencia and dropped by her hometown's Pro Tour on Saturday morning. Morales was looking for the cards that she needs for an entire set of *Born of the Gods*. While she had an impact on the players and visitors with her presence and story (she was a very energetic personality when she arrived), she still found some time to share with me her story of **Magic**. 
+
+</div>
 
 ![](https://i.ormos.uk/fd/61/fd6195c7881a6cb5d0f4ba1e8eca05994f51ef4fa23547e826ad525ebdcb41a5.jpg) 
 

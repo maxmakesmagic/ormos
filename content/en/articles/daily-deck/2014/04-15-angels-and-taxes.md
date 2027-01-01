@@ -82,7 +82,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Typically, porting decks from other formats doesn't work out well. Oftentimes, a deck is successful in a format because it fights on a particular axis that might not work in another format. Fighting on that axis might work in one format but fail in another.
+
+</div>
 
 ![Akroma, Angel of Fury](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Akroma,%20Angel%20of%20Fury&options=)We've seen Death and Taxes ports in Modern before and none have been particularly successful. There are a lot of key elements that are missing in the Modern version, such as [Wasteland](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland), [Rishadan Port](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rishadan+Port), and [Mother of Runes](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mother+of+Runes). Plus, Death and Taxes preys on a specific part of the Legacy metagame that doesn't exist in Modern. In short, the deck is not powerful enough to port over and be successful. 
 

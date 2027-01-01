@@ -71,7 +71,11 @@ archive_source:
   sha256: 1c05c9a439c9fc89a12d1f791418a9cd028de5e937041f9d63998790e090424f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 What do you say to a complete change of pace?
+
+</div>
 
 Many years ago, *Invasion* came out, and it was good. And it had a neat [minisite](https://web.archive.org/web/20081003113125/http://www.wizards.com/magic/expert/invasion/magicinvasion/welcome.asp) with information and background for the set.
 

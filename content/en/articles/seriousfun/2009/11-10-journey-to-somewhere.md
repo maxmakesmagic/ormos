@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Everyone seems to have a great "first time" story about **Magic**. Whether it's in somewhere around school, a friend who wanted you to try it out, or even [on a whim at 30,000 feet](/en/articles/feature/2009/11-02-got-there), our first memory of **Magic** is something that many of us hold dear. However, like many things in my life, I don't have an epic story about when I discovered **Magic**. I know that my buddy showed me at lunch one day and that, somehow, I ended up walking away with a [Kjeldoran Dead](https://web.archive.org/web/20091110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kjeldoran+Dead) card (I still have it).
+
+</div>
 
 ![sf64 cardsIOwned](/flash/7913ac740aa4b0377126b86e805c0df0469d9912b11f64e28219811c89a3756a)
 

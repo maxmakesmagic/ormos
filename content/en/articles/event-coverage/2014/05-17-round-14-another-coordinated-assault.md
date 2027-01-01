@@ -58,7 +58,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Players returning to the feature match area to play are almost invariably cool, calm, and composed. It wasn't the case this time.
+
+</div>
 
 "I'm on full blown tilt. I could have drawn five cards and crushed him. I just didn't have the time."
 

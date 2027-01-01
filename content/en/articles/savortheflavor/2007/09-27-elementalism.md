@@ -100,7 +100,11 @@ render_recovery:
   - Dawn
   occurrences: 22
 ---
+<div class="drop-cap">
+
 The year was 1997, and I was as casual a player as they come. My pride and joy was The Elemental Deck, a blue-red deck that featured—you guessed it—Elementals. And not just *some* Elementals, or my *favorite* Elementals. No. The Elemental Deck had The Elementals in it. All of them. In **Magic**. Good, bad, or indifferent. 
+
+</div>
 
 ### Elementally Challenged
 

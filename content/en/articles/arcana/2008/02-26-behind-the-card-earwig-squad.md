@@ -86,7 +86,11 @@ render_recovery:
   - Earwig Squad
   occurrences: 5
 ---
+<div class="drop-cap">
+
  Welcome to "Behind the Card", where we look at what's going on in one of your favorite cards [\*](#footnote1). Today, Earwig Squad. Go!
+
+</div>
 
 ### Artist Portfolio
 

@@ -85,7 +85,11 @@ render_recovery:
 ---
  
 
+<div class="drop-cap">
+
 Everyone has their pet peeves. Most of us have a **Magic** pet peeve. That little thing that opponents might do that just drives you crazy in a way that is far beyond what most people would see as an appropriate reaction to such a minor annoyance. An example of this is the reaction many people have to card flicking. More than one person has told me that the constant card flicking of an opponent has led them to want to lean across the table, snatch the cards, and launch their opponent's cards back at them with the force of throwing stars, leaving the opponent with wounds akin to Theon Grayjoy's.[\[1\]](#footnotebottom1)
+
+</div>
 
  ![Stop That](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Stop%20That&options=) 
 

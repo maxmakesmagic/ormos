@@ -76,7 +76,13 @@ archive_source:
   sha256: 9b0b57ad76129781a0335f2819a8f61a81a5c3be53360965cb5c4045be798591
 render_recovery: []
 ---
-[Aggression](https://web.archive.org/web/20050314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aggression) B[ack in December](https://web.archive.org/web/20050314000000/https://magic.wizards.com/en/articles/archive/keeping-speed-aggression-and-tempo-champions-kamigawa-2004-12-06) I wrote a fairly lengthy article demonstrating how aggression and tempo dominated the *Champions of Kamigawa* draft environment. The lack of effective removal and quality defensive creatures mixed with numerous finishers and efficient early attackers made for fast starts and even faster finishes if either player wasn't properly prepared. 
+[Aggression](https://web.archive.org/web/20050314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aggression)
+
+<div class="drop-cap">
+
+B[ack in December](https://web.archive.org/web/20050314000000/https://magic.wizards.com/en/articles/archive/keeping-speed-aggression-and-tempo-champions-kamigawa-2004-12-06) I wrote a fairly lengthy article demonstrating how aggression and tempo dominated the *Champions of Kamigawa* draft environment. The lack of effective removal and quality defensive creatures mixed with numerous finishers and efficient early attackers made for fast starts and even faster finishes if either player wasn't properly prepared.
+
+</div>
 
 Having finally found an appropriate limited arena for playing normally inferior 2/2 bears, I contentedly cleaned up in the online draft rooms for several months. But as the Betrayers of Kamigawa release approached a small voice in the back of my head started wondering, "is it going to end? Will the new set revert back to walls and regenerators and big creatures with lots of kill? Will I have to start drafting [Kami of Lunacy](https://web.archive.org/web/20050314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Lunacy) again?"
 

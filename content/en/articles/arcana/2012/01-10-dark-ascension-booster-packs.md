@@ -70,7 +70,11 @@ archive_source:
   sha256: 7bd2cccfd289bc9efbfeeb3be3eb705fee8b28ac167b765deb2fb5d5f3d07701
 render_recovery: []
 ---
+<div class="drop-cap">
+
 They say you can't judge a book by its cover. That's probably not entirely accurate, since the whole point of a book cover is to convey some information about the book itself. But that's not entirely on-topic, since we're not talking about books today. We're talking about booster packs! Here's what a display box of *Dark Ascension* booster packs will look like:
+
+</div>
 
 ![](https://i.ormos.uk/8e/9c/8e9cfd4b9db4f2d934f1b7bf5ad5f15f7c16fc9132695380520f20d9656fb6f9.jpg) 
 

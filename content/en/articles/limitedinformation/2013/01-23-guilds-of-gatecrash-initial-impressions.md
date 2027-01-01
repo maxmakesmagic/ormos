@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 9c887e6819df2e57852f8cfd004d6c48642ea7364e41edc6d7d5b6581c5d7f93
 ---
+<div class="drop-cap">
+
 G*atecrash* preview season is now behind us, and that means we can start forming a picture of what the Limited landscape looks like. This is a daunting task, especially considering that *Gatecrash* is a large set.
+
+</div>
 
 I usually start by breaking down individual colors. This gives me a starting point to work from. From there, I can start looking for the hallmarks of a format. The "magic number" (more on that in a later article), how good the removal is, which mechanics look particularly strong, build-around-me uncommons, and creature quality are all factors I look at.
 

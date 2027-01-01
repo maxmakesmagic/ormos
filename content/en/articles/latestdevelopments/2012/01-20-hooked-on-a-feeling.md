@@ -86,7 +86,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Ooh! A preview card!
+
+</div>
 
 I've never done one of these before. I feel all powerful. Should I hit you right out of the gates with the card image, bowling you over immediately with an onslaught of jaw-dropping awesomeness? Should I run the biggest slow-roll ever, flirting with detail after precious detail until the grandiose reveal at the very end? Should I embed a hidden link into the text somewhere, encouraging you to crawl through the entire thing and unearth each morsel bit by bit? The possibilities are endless!
 

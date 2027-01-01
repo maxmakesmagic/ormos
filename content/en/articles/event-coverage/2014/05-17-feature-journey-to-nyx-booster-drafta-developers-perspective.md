@@ -43,7 +43,11 @@ archive_source:
   sha256: ae4279f57eb62c1133fd759efe39fd05fb6badb97012568b19cad68a0a0bb0fc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 After a few months of settling into drafting *Theros*/*Born of the Gods* Limited, it's time for a change. Historically, the third set in the block has always thrown a curve-ball into the Limited environment. Dragon's Maze, for example, was the first set in the block to have all ten of the guilds simultaneously, which altered the draft patterns of the color combinations in the block. *Journey into Nyx* is no different, changing a lot of what we have taken as standard when drafting the previous two sets. 
+
+</div>
 
 One of the hallmark mechanics of the block, bestow, underwent a significant change in *Journey into Nyx*. Bestow granted a lot of value, power, and speed to the Draft format that has been scaled back now that *Journey into Nyx* has joined the fray. Developer Ian Duke explained that this shift in bestow was one of many things that were intentionally built into the block to change things up. 
 

@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Hello and welcome to the Lab! I hope everybody had a refreshing and spectacular *Worldwake* Prerelease. I'm super-eager to get my hands on the cards from the new set. I've already been getting some suggestions, but I might as well open up the floodgates: Send me ideas! It's been proven throughout the entire history of From the Lab that collaborative effort can bear combo-riffic fruit, and I'm hoping the Johnny-tastic cards of *Worldwake* start jogging your minds with cool ideas.
+
+</div>
 
 ![](https://i.ormos.uk/e6/8b/e68b2d51ec77017d4945ac21c53fde9ff109ff942985cbdaae18e1ad33e415fe.jpg)  
 

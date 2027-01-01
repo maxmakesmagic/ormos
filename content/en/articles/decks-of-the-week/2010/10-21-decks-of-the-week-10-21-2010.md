@@ -52,7 +52,11 @@ archive_source:
   sha256: 4727f785617271d5b0a1877eb513b76ceced67e747aad3c23ee6f2cfab75d0b9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The qualifier season for Pro Tour–Paris continues, and *Scars of Mirrodin* Limited is proving to be a format that asks some tough—and unusual—questions, from the role of non-infect creatures in an infect-heavy to deck to something as fundamental as how many lands to play. In three different North America PTQs, Top 8 drafters gave different answers to these questions.
+
+</div>
 
 Find a qualifier near you and get your invitation to Pro Tour–Paris and the first **Magic** Weekend of 2011!
 

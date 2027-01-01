@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/c8/86/c886425fdcabc99bd48256e3fd5cc0503255ad5c59044e216888ed84fdb0f00a.jpg)*Antoine Ruel clears his mind*
 
+<div class="drop-cap">
+
 Sam had to take a mulligan to start, and apparently kept a rather weak hand. He did play Faith's Feathers on Antoine's [Nullmage Shepherd](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nullmage+Shepherd), but that didn't prevent him to convoke a turn five Siege-Wurm. Sam tried to race with [Agrus Kos, Wojek Veteran](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agrus+Kos%2C+Wojek+Veteran), but eventually was forced to block the Wurm with Agrus and a [Civic Wayfinder](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Civic+Wayfinder). Antoine had a [Darkblast](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkblast), and Sam conceded.
+
+</div>
 
 1-0, Antoine.
 

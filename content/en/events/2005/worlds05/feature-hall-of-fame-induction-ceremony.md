@@ -60,7 +60,11 @@ render_recovery:
   - Shadowmage Infiltrator
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The 2005 World Championships served as a landmark event in the history of **Magic**. Wizards of the Coast opened its doors to the Pro Tour Hall of Fame, inducting the first five members. Jon Finkel, Darwin Kastle, Tommi Hovi, Alan Comer, and Olle Råde were enshrined as the inaugural Class of 2005. Included below are the opening remarks by Chris Galvin, Vice President of Wizards of the Coast's Organized Play division, and player introductions by Pro Tour Historian Brian David-Marshall. Photos by Craig Gibson.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/27/b0/27b06bf3386463cbccf68c0989c5e09098a88eb4cba099d3e013cb32ef012d54.jpg"></div><div><i>Looking good, Class of 2005.</i></div></td></tr></tbody></table>
 

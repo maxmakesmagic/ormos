@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Apparently I'm on a tokens kick this week, but I really like the look of this list. It was played to 3–1 in a Daily Event by HelloHouseplant (hello!), and plays a lot of cards I like playing with.
+
+</div>
 
 Despite playing the same base as many other blue decks ([Snapcaster Mage](https://web.archive.org/web/20130712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) and [Augur of Bolas](https://web.archive.org/web/20130712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Augur+of+Bolas)), this deck uses them to power out a variety of token-making cards, finishing the game with [Intangible Virtue](https://web.archive.org/web/20130712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intangible+Virtue) and a [Runechanter's Pike](https://web.archive.org/web/20130712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runechanter%27s+Pike). 
 

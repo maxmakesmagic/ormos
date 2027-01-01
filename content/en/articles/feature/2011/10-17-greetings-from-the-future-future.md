@@ -78,7 +78,11 @@ render_recovery:
   - Stony Silence
   occurrences: 7
 ---
+<div class="drop-cap">
+
 Today I want to talk about the Future Future League. Which is different from the Future League. Which doesn't exist.
+
+</div>
 
 Make sense yet?
 

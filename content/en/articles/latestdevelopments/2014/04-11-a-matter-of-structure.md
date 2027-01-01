@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 One of the goals of *Theros* block was to do a traditional three-set block that we had done so many times in **Magic**'s past, but had moved away from in recent years. It's been a long time since we've done a typical third set in **Magic**. Long enough that it's hard to say what typical even means. *Dragon's Maze* came after two large sets, and *Avacyn Restored* and *Rise of the Eldrazi* were large sets themselves.. *New Phyrexia* before that was a huge tonal change in the block, and *Alara Reborn* was 100% gold. Typical might just be *a*typical for most of our audience at this this point. 
+
+</div>
 
 One of the nice things about the more recent models, with second large sets, is they change how the themes and mechanics can evolve over the course of the block. The first set tends to show off the world and themes, and the second set expands those themes as far as we can take them and gives the new large set the ability to do something different. Not so here—this block's structure meant that we had to leave quite a bit back. While the number of enchantments in *Theros* and *Born of the Gods* increased a little between design and development, we knew that [constellation](/en/articles/feature/2014/04-07-mechanics-of-journey-into-nyx#anchor1) was coming in the third set, so we had to be mindful of what our enchantment cards did—and to make sure we left enough room for the Journey cards to do new and interesting things. When we work on blocks we have to think of them in their full-block structure, and by putting a lot of the enchantment-matters cards in *Journey into Nyx*, we had to take some out of the earlier sets. I think people will look back at *Theros* as an enchantment-themed block, even if its theme's roots weren't as deep as a block like *Mirrodin*. 
 

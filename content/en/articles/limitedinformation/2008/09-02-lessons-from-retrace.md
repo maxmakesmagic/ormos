@@ -76,7 +76,11 @@ archive_source:
   sha256: f825b813597c74cb99665ac659bf4ad4a5deaf3dbe5b8318785615f1e4567e24
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you have a [Call the Skybreaker](https://web.archive.org/web/20080902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+the+Skybreaker), then you probably aren't going to have to think too hard before you figure out the best way to use it. It's as easy as making a 5/5 flier every turn that you have a land to pitch and no good reason not to.
+
+</div>
 
 <table><tbody><tr><td><div><div><img alt="Call the Skybreaker" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Call+the+Skybreaker"></div></div></td><td><div><div><img alt="Oona's Grace" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Oona%27s+Grace"></div></div></td></tr></tbody></table>
 

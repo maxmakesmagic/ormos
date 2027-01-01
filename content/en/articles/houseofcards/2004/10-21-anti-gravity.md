@@ -90,7 +90,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The nice thing about a public forum like this is that it's a public forum. I control the wordspace in my virtual neck of the woods, and I can use it how I see fit. As long as it's about **Magic**, that is. So today I'm going to take the time to take advantage of my freedom of the press and make some long overdue apologies. That are very **Magic**-related.
+
+</div>
 
 **To Freddy**: My bad, dude. It's totally my fault. I was in a rush, I wasn't paying attention to punctuation, and when I'm writing a note about how much I'd appreciate “that man's laughter,” I ought to know enough to take my time. You thought you were doing me a solid, and that resonates with me. He wasn't even my favorite cousin, so no big. I'm thinking of you, and I'll see you in 8 to 12. Oh, and, um, [Foul Familiar](https://web.archive.org/web/20041021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foul+Familiar) is, um, neat.
 

@@ -70,7 +70,11 @@ render_recovery:
 ---
 ### April 11: *Seventh Edition*
 
+<div class="drop-cap">
+
 On April 7, 2001, *[Seventh Edition](https://web.archive.org/web/20100123133757/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg_tcg_seventh_productinfo)* came out, bringing with it the following changes to **Magic**:
+
+</div>
 
   
 

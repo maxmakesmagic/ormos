@@ -71,7 +71,11 @@ archive_source:
   sha256: 03f23307bd81cefceb5f16489dc599c02e27fd93e194875ca25b11772bf64e50
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Web Comic Wednesday is back, and it brings with it a new web comic. On Wednesday, if you follow our meaning. Sit back and take a minute to prepare yourself for Part 2 of... [*Fuel for the Fire*](https://web.archive.org/web/20081112000000/https://magic.wizards.com/en/node/627906)!
+
+</div>
 
 [![Click to start reading!](https://i.ormos.uk/fe/f6/fef60d37d08c7e2f8cde63d78e810be69c7aae58bcee60e8b09e78a7de0d56a3.jpg)](https://web.archive.org/web/20081112000000/https://magic.wizards.com/en/node/626671)\
 

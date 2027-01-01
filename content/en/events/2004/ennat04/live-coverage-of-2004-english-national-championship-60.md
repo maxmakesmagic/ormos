@@ -65,7 +65,11 @@ render_recovery:
   - Darksteel Colossus
   occurrences: 9
 ---
+<div class="drop-cap">
+
 In this Quarter final Sam and John both express regret that they couldn't both be on the national team together, as they are probably the best known of the remaining players.
+
+</div>
 
 This match heavily favours John, Sam's deck is not set up at all against Tooth and Nail deck as he believes it can't beat Krark Clan Iron Works. Basically if John gets a Dark Steel Colossus into play, Sam has no spells which can remove it. Sam has very few ways with which to stop these cards get into play and it is very hard for him to race.
 

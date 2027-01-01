@@ -43,7 +43,11 @@ archive_source:
   sha256: 4e0822b6aa3ca4b38d5df1dd794c23884e67b954c20d38867bb4a1a9972bdab9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This round was going to be a pivotal one for all of the players involved. At a record of 2-2, both teams had to win out in order to play on the second day. Before the match had even started, however, Top8**Magic**.com co-owner Matt Wang conjectured the coverage team had conspired to pick this match simply so they could pruriently announce his last name next to Martin's and Nick's.
+
+</div>
 
 ![](https://i.ormos.uk/ab/91/ab917fd1d496f0f3bbc42ca38f5790d44f33d5ed21b3d2ec833828b891cd945f.jpg)*Our high level of maturity and journalistic standards mean we won't giggle when we see this.*
 

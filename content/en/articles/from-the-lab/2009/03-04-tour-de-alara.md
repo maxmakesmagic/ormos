@@ -166,7 +166,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Hello, folks! Once again, it's Wednesday, meaning another delightful day of zany ideas within the infinite realms of **Magic**. These seven days of **Magic** have the interesting subtitle of "Cycling Week," so you know what that means: A bicycling marathon! Now, I really wanted to sign up for the annual Tour de Alara that was last weekend, but despite my most persuasive efforts, I couldn't convince Nicol Bolas, Planeswalker to hold a rift open for me. (However, I apparently had no trouble convincing him to blast me with some strange magic. My sinuses haven't been the same since.)
+
+</div>
 
 As it turns out, it was a good thing I couldn't attend the brutal competition. The race started off with a treacherous bang atop the winding cliffs of Mountain number 242, which led right into the Savage Lands. (According to the recap, the leader at this point, Goblin Razerunners, cycled headlong into a Voracious Dragon. Not even his bike was found.) From there it was neck and neck between the Nacatls for a long stretch. Near his home track of Seaside Citadel, Gwafa Hazid, Profiteer gained an enormous lead by bribing the race officials to "pause the race for emergency reasons." In a thrilling finish, with the finish line in sight, bicyclists had to jump the frightening gap on Island number 235 to be qualified for victory. Rakka Mar (who had long since torched Gwafa, in both senses of the word) used her Elementals to give her a boost, while on her left shoulder pedaled a determined Giltspire Avenger. At the moment of their jump, a stray Dregscape Zombie decided to unearth itself, throwing the Avenger off balance. Rakka used an Elemental to deal with the pesky Zombie, but this jumbled her concentration, and she too wiped out. In the end, Yoked Plowbeast, of all things, came up with the victory. I can't say I'm surprised; it cycles!
 

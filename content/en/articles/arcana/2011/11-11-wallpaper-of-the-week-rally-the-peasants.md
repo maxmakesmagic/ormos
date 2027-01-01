@@ -71,7 +71,11 @@ archive_source:
   sha256: 2e8c233873f6522dcbbcf996e779e49d55cbce8b08f7312fdb6a09c0feea0b7e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Jaime Jones's riotous [Rally the Peasants](https://web.archive.org/web/20111111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Peasants), from [*Innistrad*](https://web.archive.org/web/20111111000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/innistrad). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: ba54892d6bc86dc8d33fb0f66c4f55f462e21a09461f854943a754d9b1a0b016
 ---
+<div class="drop-cap">
+
 You're a hoodlum of the Gruul Clans, belching out a string of frank profanities at priggish Azorius passersby.
+
+</div>
 
 You're a Benalish paladin uttering a surprised, sacred oath after seeing a sea of undead abominations swarming at the city gates.
 

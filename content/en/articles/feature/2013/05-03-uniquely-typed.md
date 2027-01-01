@@ -60,7 +60,11 @@ archive_source:
   sha256: 29f65cf9b4186288e939c5e03b4133e7d26d2e8defa951067ea9ba4e68151ff5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Simic experiments are well known for their unique types. Of any group in **Magic** they have some of the most memorably unique type lines, but they aren't the only ones. Here's a little quiz for you to use to test your knowledge of the type line:
+
+</div>
 
 **[Creature — Crocodile Frog](#)**
 

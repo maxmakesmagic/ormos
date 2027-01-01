@@ -52,7 +52,11 @@ archive_source:
   sha256: 37ce5d0c84e17a443bc886d0bf9fd422a63401bc99b9c9810324e82bfc20b3a2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We have some news! Our new [Learn to Play](https://web.archive.org/web/20100315000000/http://archive.wizards.com/Magic/TCG/NewtoMagic.aspx?x=mtg/tcg/newtomagic/learntoplay) application is now online! So if you've got someone who wants to know how to play **Magic**, send 'em [here](https://web.archive.org/web/20100315000000/http://archive.wizards.com/Magic/TCG/NewtoMagic.aspx?x=mtg/tcg/newtomagic/learntoplay).
+
+</div>
 
 And in addition to the interactive application, we've also got the "Planeswalker Primer" videos to help the process along. And here they are!
 

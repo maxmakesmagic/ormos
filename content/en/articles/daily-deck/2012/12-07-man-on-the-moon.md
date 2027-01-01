@@ -149,7 +149,11 @@ render_recovery:
   - Karn Liberated
   occurrences: 84
 ---
+<div class="drop-cap">
+
 There was a time in my **Magic** career where playing with slow clunky combos was all I wanted to be doing. If it took time and finesse to set up, but left my opponent questioning what just happened, I was happy. One such card that saw plenty of attempts at becoming the backbone of such a deck of mine was Patron of the Moon. Moonfolk offering was such a strange ability, and putting a bunch of lands into play seemed abusable. Sadly for Patron of the Moon and me, I never figured out the right deck for the Moonfolk end boss before it rotated out of Standard. 
+
+</div>
 
  ![Patron of the Moon](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Patron%20of%20the%20Moon&options=) 
 

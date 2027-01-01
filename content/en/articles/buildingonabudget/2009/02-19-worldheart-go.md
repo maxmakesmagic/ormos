@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Hello, and welcome to another exciting edition of Building on a Budget. I have really been enjoying all the email I have been getting about pet cards from the new set. I think Wizards did a pretty amazing job with this new set. There are so many possibilities for exciting new archetypes.
+
+</div>
 
 Earlier this week I received a phone call from my friend, Tank.
 

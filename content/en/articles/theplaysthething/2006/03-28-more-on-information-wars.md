@@ -80,7 +80,11 @@ render_recovery: []
 
 ![Cranial Extraction](https://i.ormos.uk/77/b9/77b92f405184fa803f595ea1e329f9e7fa7f15e556eee2383a01543700f32775.jpg)
 
+<div class="drop-cap">
+
 This week, I'll be diving into the mailbox. It feels good to finally have generated a lot of feedback and have it be because I've raised questions and stimulated thought, rather than getting myself corrected over and over. It wasn't even all questions – there were those who wrote in to raise important points, and I won't be excluding them either. I'll start with a basic question that some people may not be clear on, and move on from there.
+
+</div>
 
 > ***Q**: Can you concede to a card in response? For example, can you concede when your opponent plays [Cranial Extraction](https://web.archive.org/web/20060328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction) and you haven't played any cards and you don't want them to look at your deck?*  
 > *--Bob Smith*

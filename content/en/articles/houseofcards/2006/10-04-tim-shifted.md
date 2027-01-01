@@ -598,7 +598,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome, Johnnies, to a very special episode of House of Cards. It's Timeshifted Week here at **magicthegathering.com**, and I'm going to take this opportunity to talk about one of my favourite old cards. It's not Squire, although I have used that card in one my columns due to its arguably monosyllabic nature. The card I'm going to look at is weird, he's wacky, he's completely off-the-wall-for a blue card. He's only been reprinted in Core Sets eighty-nine times and functionally reprinted a couple times. He has many aliases, such as Zuran Spellcaster and Gill McHalibut, the Pinging Fishperson. And, of course, there are some who call him ... *Tim*.
+
+</div>
 
 You might've heard of him. He's the Prodigal Sorcerer.
 

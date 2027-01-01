@@ -64,7 +64,11 @@ render_recovery: []
 
   
 
+<div class="drop-cap">
+
 Back in February [we announced](/en/articles/arcana/2013/02-18-announcing-from-the-vault-twenty-2) this year's *From the Vault: Twenty*. Since we're just two months away from its release on August 23, 2013, it's time you get to see what the box looks like.
+
+</div>
 
 We aren't showing you what's inside, but that's coming soon! We might possibly have something special lined up for our panels at San Diego Comic Con and PAX Australia (keep an eye out for more info about what's going at each of these conventions).
 

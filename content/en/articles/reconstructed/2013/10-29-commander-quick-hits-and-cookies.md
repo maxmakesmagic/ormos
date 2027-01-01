@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Commander is a world unlike any other. Carrying an unusual deck-building restriction, a high starting life total, and the ability to always have access to a single creature, building for Commander is as much an art as it is a play experience. 
+
+</div>
 
 That last part especially turns the game on its ear: the ability to always have access to a single card. Normally situational cards become much more palatable when you can always be ensured to have the combination piece. [Thousand-Year Elixir](https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thousand-Year+Elixir) will consistently have a [Merieke Ri Berit](https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merieke+Ri+Berit) to team up with; [Battle Mastery](https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+Mastery) will always find its way onto your [Uril, the Miststalker](https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uril%2C+the+Miststalker); and [Ivy Elemental](https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivy+Elemental) can take advantage of [Rosheen Meanderer](https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rosheen+Meanderer)'s mana. 
 

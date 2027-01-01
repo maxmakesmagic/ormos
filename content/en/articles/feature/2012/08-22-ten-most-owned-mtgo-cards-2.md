@@ -60,7 +60,11 @@ archive_source:
   sha256: 5685b1d32bf7b1db163ca17b0ddb38c32460d8a04f79f73de811a3861b5b60f6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Do you play **Magic Online**? Of course you do. It's one of the things I genuinely miss about not working for **Wizards of the Coast**, drafting on Magic Online that is.
+
+</div>
 
 Last week, Worth Wollpert, Magic's Senior Digital Producer, tweeted the ten most owned cards on Magic Online. That means, ignoring basic lands, they're the cards which people have the most copies of. He drew the guesses out over a week, but now that he's all done with his #mtgotop10 hashtag, we can share it with you all in a nice succinct list!
 

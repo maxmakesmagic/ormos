@@ -75,7 +75,11 @@ render_recovery:
   - Fertile Ground
   occurrences: 33
 ---
+<div class="drop-cap">
+
 What started four days and many miles ago at E3 in Los Angeles will finally be resolved here on the stage at Pro Tour - San Diego. The 2004 Magic Invitational has been whittled down from 16 players to 2--Bob Maher of the United States and Mattias Jorstedt of Sweden.
+
+</div>
 
 Jorstedt should have the edge in the fatigue department--he missed Day 2 of the Pro Tour and has been doing little but lounging around all day. Bob, on the other hand, has spent the better part of today drafting and playing rigorous matches against his Pro Tour peers. As the players waited for the event to start, Maher's head was in his hands, his eyes drooping as he struggled against the weight of the day. Mattias, on the other hand, looked spry and ready to battle.
 

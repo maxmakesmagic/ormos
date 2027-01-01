@@ -124,7 +124,11 @@ render_recovery:
   - Dispatch
   occurrences: 158
 ---
+<div class="drop-cap">
+
 Welcome to Undying Week here on **DailyMTG.com**. Undying is perhaps the best keyword ability to ever appear on a creature in the history of **Magic**. Most removal spells become laughable when they simply make a creature bigger.
+
+</div>
 
 It might take some time, but I confidently expect cards like Strangleroot Geist to be Constructed staples for years to come. Mikaeus, the Unhallowed just made an appearance in the finals of Grand Prix Lincoln, a Modern tournament. Modern has the largest card pool of any non-eternal format, and it's clear that undying is a pretty powerful effect when a deck packing Mikaeus, the Unhallowed is good enough for a format with that kind of power level.
 

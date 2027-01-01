@@ -43,7 +43,11 @@ archive_source:
   sha256: 018770f9bf0b51403eccd231322646a9bbd513780bb9949b2d1e73a7874b79b2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Going into the final round, there is quite a tussle for the final few spots in the Top 8. While there are some players that are locks for Sunday play, the same cannot be said for Paulo Carvalho and Christian Flaaten with just one match to go. 
+
+</div>
 
 ![](https://i.ormos.uk/3d/07/3d0752df4ed1a4a498dc7b5210297a1c6074b8bf01895b9b9f5e1020d77e37b9.jpg)*A spot in the Top 8 sat in the balance.*
 

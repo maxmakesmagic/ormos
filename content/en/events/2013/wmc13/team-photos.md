@@ -51,7 +51,11 @@ archive_source:
   sha256: 00a3a0e3ed4cf1c09864d77b01cb1784e3098a468d34aaeda2e9ae68c87b13a9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Seventy-one teams traveled to Amsterdam for the 2013 World **Magic** Cup. From all the corners of the globe they gather together here, battling across formats, to hoise the trophy as the victors on Sunday. 
+
+</div>
 
 All photo captions are left to right.
 

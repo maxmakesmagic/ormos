@@ -67,7 +67,11 @@ render_recovery:
   - email it to me
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Sitting here [in Kobe](/en/articles/event-coverage/undated/live-coverage-of-2004-pro-tour-kobe-2) makes it harder to focus on what is important in life. It's easy to go out on the town and have some sushi with the likes of [Nate Heiss](/en/articles/buildingonabudget/2004/02-27-sleight-knight). Such auspicious company does make it hard to focus on what to write about, however. I stole some computer time away from fellow Sideboard reporters and checked out the forums to see if any of you had thoughts about what I should be writing about this week. Between the forums and the e-mails, it was clear. It was time for Titan. 
+
+</div>
 
 For those of you who don't know about Titan, Titan is “the fantasy monster slugathon”. [Avalon Hill](http://www.avalonhill.com/) made this incredibly good boardgame filled with monsters from back in the 80s. Basically, the game is so good that out of print versions of the game still sell for a lot. We're talking hundreds. 
 

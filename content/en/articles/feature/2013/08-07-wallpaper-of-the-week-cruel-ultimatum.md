@@ -60,7 +60,11 @@ archive_source:
   sha256: 81255cc0415e13d70af9e87d19c552e4323e2396de840e864f6a2613d3cbeec0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Todd Lockwood's [Cruel Ultimatum](https://web.archive.org/web/20130807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Ultimatum). Enjoy. 
+
+</div>
 
 <table><tbody><tr><td>&#10;						<img alt="Cruel Ultimatum" src="https://i.ormos.uk/7a/96/7a96d904d0947f963e95c43c2ac5729d075449ee49932f39267545c4d58cb1d4.jpg"></td>&#10;					<td>&#10;						 &#10;					</td>&#10;					<td>&#10;						 &#10;					</td>&#10;				</tr></tbody></table>
 

@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 493ec75c9869529d8e0ba3ebb3430cbdcdee4185d90f6e1cfdd0efcfbc6d891a
 ---
+<div class="drop-cap">
+
 The best cards in your deck typically serve as your opponents' archenemies, the cards that ultimately swing the most games and tend to have an enormous effect on how your opponents play even when they are not physically cast. 
+
+</div>
 
 Of course everyone knows how scary it is to have an archenemy like [Drana, Kalastria Bloodchief](https://web.archive.org/web/20100615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drana%2C+Kalastria+Bloodchief), [Gideon Jura](https://web.archive.org/web/20100615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon+Jura), or even [All Is Dust](https://web.archive.org/web/20100615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=All+Is+Dust), but sometimes it is the henchmen, those last few cards that make your main deck and the first few cards in your sideboard that really make the difference. 
 

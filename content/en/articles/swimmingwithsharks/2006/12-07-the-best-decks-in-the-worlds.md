@@ -1046,7 +1046,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 After a tournament as big and important as the [2006 World Championships](/en/events/2006/worlds06/mihara-dutch-crowned-world-champions) (especially one with two out of three formats being Constructed), there is one thing that the average Swimming With Sharks reader is interested in: decklists!
+
+</div>
 
 ### The World Champion's Deck: Dragonstorm
 

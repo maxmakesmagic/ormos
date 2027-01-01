@@ -65,7 +65,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 8
 ---
+<div class="drop-cap">
+
 As you might have heard once or twice, *Shadowmoor* is like the dark reflection of *Lorwyn*. And that's played out in a few key *Shadowmoor* cards that were concepted as explicit mirrors of *Lorwyn* cards. But (like all reflections, really), they're reversed.
+
+</div>
 
 ### Balloonists and Harpoonists
 

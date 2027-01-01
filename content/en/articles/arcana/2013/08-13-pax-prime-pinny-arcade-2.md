@@ -62,7 +62,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/1e/4c/1e4c74fcaa2e3e51c51284c40ce28205b75f55a3b90a3120d2d8e8cd180f2184.jpg)
 
+<div class="drop-cap">
+
 Last week, [Penny Arcade unveiled](http://www.penny-arcade.com/2013/08/07/pinny-arcade-pax-prime-part-1) some of the pins that will be for trade at this year's upcoming PAX Prime here in Seattle, WA, happening August 30, 2013 to September 2, 2013. Yesterday they announced their [third-party pin lineup](http://www.penny-arcade.com/2013/08/12/pinny-arcade-pax-prime-part-2) and check out who's first in line! Elspeth!
+
+</div>
 
   
 

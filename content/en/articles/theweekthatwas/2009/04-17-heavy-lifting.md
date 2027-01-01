@@ -76,7 +76,11 @@ archive_source:
   sha256: bcff5d9b83aae3575590968aa9544e9a86e5ed6a9347b9e6c4067e322f8d391f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Sorry about your preview card, man," said one of my fellow columnists as we wrapped a phone conversation the other day. 
+
+</div>
 
 You see, we all receive a communal email which outlines all the cards that are being previewed and who gets which ones. I was just happy to have a preview card this time out. My previews have been few and far between since I handed over the Prerelease Primer reins. Even then, I was generally getting a common to discuss in the context of playing in the opening weekend tournament. My preview for *Alara Reborn* most definitely falls into that camp and is clearly not as "exciting" as game-enders like Nemesis of Reason, Bituminous Blast, or Jenara, Asura of War.
 

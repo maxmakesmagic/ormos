@@ -68,7 +68,11 @@ archive_source:
   sha256: 21bc7eec94ef3eade1fccce9e21a9d0dc9fa5d644d379b5e4a3910936af465a3
 render_recovery: []
 ---
-Aare you ready for [Fantasy Pro Tour *Return to Ravnica*](https://apps.facebook.com/magicfantasyprotour/)? Well, *get* ready, because it's happening right now!
+<div class="drop-cap">
+
+Are you ready for [Fantasy Pro Tour *Return to Ravnica*](https://apps.facebook.com/magicfantasyprotour/)? Well, *get* ready, because it's happening right now!
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1074_mainscreen.jpg)  
 

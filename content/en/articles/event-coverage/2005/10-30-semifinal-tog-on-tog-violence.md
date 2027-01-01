@@ -43,7 +43,11 @@ archive_source:
   sha256: 479fc1945ba0cec5713fedb32494ad39f92769de0f7c95c1cbcd46f563cb85c4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This matchup has a lot on the line beside who would advance to the finals to face the winner of Billy Moreno/Chris McDaniel. A win by Kenji Tsumura would give him a prohibitive lead in the Player of the Year race heading into Worlds. Antoine Ruel could emerge as a dark horse candidate in the race with a win as well. More than that though it was a battle to determine which Tog deck would reign supreme for the ensuing Extended season. ![](https://i.ormos.uk/27/f7/27f72a758212a70ed999a23a0f915d3fbf11ca85de7323217c833d7ded5269b2.jpg)*Plenty of Pro Tour power sat in the semifinals between Tsumura, left, and Ruel.*
+
+</div>
 
 "I hope these mints are not poisoned," laughed Antoine Ruel as he accepted mints from his opponent before the match. "That would be a nice way to win a match."
 

@@ -52,7 +52,11 @@ archive_source:
   sha256: fc8b9869621af59fef07ac2c47f82e2ee83e97918452efce2ac5c566e3c09353
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The truth is, you've never heard of Donald Scot Sinclair. As someone who is attending only his second Pro Tour, he's certainly not famous. The only reason I know him is because he used to play at a little store in California where I played a couple years ago, The Davis Endzone. While I was in the Player's Lounge talking to one of the players about an article I was working on, I ran into Scot and we sat down to catch up on old times.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/f8/58/f85852675e1c7b8f16a2e7afa3d341f9a43bb50a779cfcba2c5c9f849d158923.jpg"></div><div><i>Sinclair is making the most of his second Pro Tour appearance.</i></div></td></tr></tbody></table>
 

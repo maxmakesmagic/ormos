@@ -678,7 +678,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Let's start right up with this week's card:
+
+</div>
 
   
   

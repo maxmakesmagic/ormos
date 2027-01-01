@@ -71,7 +71,11 @@ archive_source:
   sha256: 7dd16f74dc14b0c6f11fade26d4ff7d952ca65baf7322cffe031818d44d7d44b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features a blast from the past: John Avon's [Scent of Nightshade](https://web.archive.org/web/20110415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scent+of+Nightshade) artwork from *Urza's Destiny*. And this seems like a good time to remind you that *Urza's Destiny* is available for sale on **Magic Online** right now through April 22. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

@@ -77,7 +77,11 @@ archive_source:
 ---
 *(Read [Part 1 here](https://web.archive.org/web/20130925000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/ur/265).)*
 
+<div class="drop-cap">
+
 Anax approached an estate near the edge of the Kolophon. There was a small gate and a small fence, and on either side of the gate were two great stones with the name "Sinon" carved into them.
+
+</div>
 
 ![](https://i.ormos.uk/04/f8/04f8c3171c2b843dd32f3e5f247927416f212f1dd8da586d5184c9aca5757588.jpg)  
 

@@ -65,7 +65,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Out of over 1,100 individual entries from around the world, today we are announcing the two winners of our Ignite Your Spark contest.
+
+</div>
 
 We encouraged entries to put together the best cosplay of their favorite Planeswalker. From Jace to Tamiyo, Liliana to Ajani, we saw all sorts of Planeswalkers cosplayed in our contest. The judges from among Wizards' staff chose the top ten entries allowing the community to cast their vote, and they chose from among them the grand prize winner.
 

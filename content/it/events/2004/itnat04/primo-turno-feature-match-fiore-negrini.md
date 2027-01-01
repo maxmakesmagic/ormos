@@ -67,7 +67,13 @@ render_recovery:
   - Pyroclasm
   occurrences: 11
 ---
-![](https://i.ormos.uk/b0/7b/b07b4f523248e91d1600b12d82f495c9fe0487c1c507b28a12d061b618eae23a.jpg) Il primo turno dei Nazionali 2004 ci regala un interessante Feature Match tra il campione italiano 2002 Stefano Fiore (Roma) e Claudio Negrini, il Coach, noto deckbuilder di Bologna e forte giocatore con numerose partecipazioni ai Pro-Tour.
+![](https://i.ormos.uk/b0/7b/b07b4f523248e91d1600b12d82f495c9fe0487c1c507b28a12d061b618eae23a.jpg)
+
+<div class="drop-cap">
+
+Il primo turno dei Nazionali 2004 ci regala un interessante Feature Match tra il campione italiano 2002 Stefano Fiore (Roma) e Claudio Negrini, il Coach, noto deckbuilder di Bologna e forte giocatore con numerose partecipazioni ai Pro-Tour.
+
+</div>
 
 Fiore gioca March of the Machine (MoM), un mazzo di controllo bianco blu, con una combo in grado di privare l'avversario del mana, grazie all'interazione di MoM e Mycosinth Lattice.  
  Il Coach gioca Elf and Nail, mazzo scelto da molti per la giornata di oggi.

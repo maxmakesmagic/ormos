@@ -82,7 +82,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Recently, many readers began asking me to build a Modern Turbo [Fog](https://web.archive.org/web/20120314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog) deck. I tried a few different lists but was unimpressed with every iteration. The deck had an excellent Game 1 against a lot of different decks; after sideboarding, however, the deck couldn't buy a win.
+
+</div>
 
 I wanted to build a Modern deck with the same sentiment. Prison-style decks that plan on minimizing the opponent's ability to operate are a huge piece of **Magic**'s history, even if they're not really a part of modern magic. (Outside of Vintage and Legacy [STAX archetypes](/en/articles/daily-deck/2010/07-20-stax).)
 

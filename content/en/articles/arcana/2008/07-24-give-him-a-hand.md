@@ -71,7 +71,11 @@ archive_source:
 ---
 *Warning: Today’s Arcana is not for the faint of heart. If you’re easily upset by injections or finger injuries, you may not want to read!*
 
+<div class="drop-cap">
+
 Kelly Digges, editor of **magicthegathering.com**, shares this cautionary tale for people with extensive **Magic** collections:
+
+</div>
 
 Several weeks ago, I noticed that my left thumb hurt... and not just a little. It was a dull, throbbing ache that made normal, everyday tasks—you know, like shuffling **Magic** decks—difficult and painful. I scheduled an appointment with a hand specialist and didn’t think about it too much further.
 

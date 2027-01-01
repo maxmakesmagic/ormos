@@ -92,7 +92,11 @@ archive_source:
   sha256: c88582d1a6c5fa4aa1fb4cfe993820f9d571eafb2eb778fd34a7a738ffa0b493
 render_recovery: []
 ---
-Forthose of you that have been paying attention, there have been several comments on **magicthegathering.com** in the last few weeks about how Wizards is planning in 2008 to have a big push towards acquisition. What exactly does that mean? Why is it necessary? And how does it affect you, the reader (a.k.a. a current **Magic** player)? All these questions will be answered today as I turn my column inwards to explain what exactly is going on behind the scenes (sort of a requirement for a "behind-the-scenes" column). For those of you who like getting an insight into what Wizards, as a company, has to care about, I think you will find today's column especially interesting.
+<div class="drop-cap">
+
+For those of you that have been paying attention, there have been several comments on **magicthegathering.com** in the last few weeks about how Wizards is planning in 2008 to have a big push towards acquisition. What exactly does that mean? Why is it necessary? And how does it affect you, the reader (a.k.a. a current **Magic** player)? All these questions will be answered today as I turn my column inwards to explain what exactly is going on behind the scenes (sort of a requirement for a "behind-the-scenes" column). For those of you who like getting an insight into what Wizards, as a company, has to care about, I think you will find today's column especially interesting.
+
+</div>
 
 ### Acquisition Control
 

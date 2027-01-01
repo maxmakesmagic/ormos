@@ -1718,7 +1718,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 It's been a while, but I can finally bring you guys a draft walkthrough of relevance once more. At the time of writing this, *Future Sight* has just been released online and is only playable in Premier Events. I was worried about whether or not I would be able to get a draft done to share with you guys, especially as the server was down as per usual on Thursday (the day I write my articles) and the only way I could draft was if I Top 8ed a Premier—a simple task, but one I did not have the time for with a deadline looming. 
+
+</div>
 
 ![Imperial_Mask](https://i.ormos.uk/d7/e7/d7e7b582f2f43352703445bc93bd9ed97fc4c509c82d3b86fb8838c9af4ade6c.jpg)
 

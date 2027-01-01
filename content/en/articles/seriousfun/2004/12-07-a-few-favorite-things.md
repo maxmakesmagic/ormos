@@ -103,7 +103,11 @@ render_recovery:
   - Insurrection
   occurrences: 32
 ---
+<div class="drop-cap">
+
 Next week will be a theme week, and then the two weeks after that will be "best of" articles for the year. So, this is my last opportunity to grab the reins and wish you all the best for this holiday season. Today, we're going to talk about a few holiday formats and how to bring a little spirit (no *Kamigawa* pun intended) into your gaming groups. 
+
+</div>
 
 ### Four Well-Worn Holiday Formats
 

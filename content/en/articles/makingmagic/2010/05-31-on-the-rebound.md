@@ -94,7 +94,11 @@ render_recovery: []
 
 *Happy Memorial Day everyone.*
 
+<div class="drop-cap">
+
 Welcome to Rebound Week. This week we'll be writing about the rebound mechanic from *Rise of the Eldrazi*. Then next week we'll write another article about rebound. I kid, I kid. It's not like anyone made a [level up article actually level up](/en/articles/latestdevelopments/2010/05-14-leveling-up-3). No, today I am going to tell you the glorious story about the creation of the rebound mechanic. Well, at least I'll tell you the glorious story of my search to find out the story of the rebound mechanic. Okay, I'll admit, not a lot of glory in either story, but an important lesson is learned and I'll give you a chance to take a look at part of the design process that I don't spend a lot of time talking about. And if you call now, I'll throw in a promise of no rebound article next week. Sound good? Let's move it along then.
+
+</div>
 
 ### Rebound for Glory
 

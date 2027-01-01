@@ -74,7 +74,11 @@ archive_source:
   sha256: a52b792933be092859f04bb4efa0787c44a2619b0f54c5d6f1b0ba821ac68080
 render_recovery: []
 ---
+<div class="drop-cap">
+
 What does it mean to be a "greedy" **Magic** player? Walking the Planes finds out at [Grand Prix Atlantic City](/en/events/2013/gpatl13/sterns-bant-auras-take-atlantic-city). We also meet Josh (a real card shark), catch up with retired Wizards R&D member Zac Hill, and talk to the one and only Reid Duke about his illustrious career in competitive **Magic**. Plus, there's a scene that our producer describes as "Terrence Malick meets *Jersey Shore*!"
+
+</div>
 
 Follow Walking the Planes on Twitter ([@WalkThePlanes](http://twitter.com/walktheplanes)) 
 

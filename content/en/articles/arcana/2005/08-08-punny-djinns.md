@@ -52,7 +52,11 @@ archive_source:
   sha256: 50e55ef4c0398a82a57e4b765101d74e1b1fc6ddf7a20f03215b40836d8dd254
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The [color-counting djinns](https://web.archive.org/web/20050808000000/http://gatherer.wizards.com/default.asp?first=1&last=100&term=djinn&Field_Type=on&setfilter=InvasionBlock&colorfilter=All&typefilter=All&output=summary&sort=color&x=24&y=29) from *Invasion* were based on creatures designed for the never-printed *Unglued 2*. This cycle of *Unglued 2* djinns were a bit of templating away from being ready for print -- they already had punny djinn names, art by Edward P. Beard, Jr., and in some cases flavor text! In honor of *Invasion* Week, today we present the full text and art of these proto-*Invasion* cards. (Click each djinn's card name to see the *Invasion* card it inspired.)
+
+</div>
 
 ![Art by Edward P. Beard, Jr.](https://i.ormos.uk/c9/ed/c9ed538533f010e3888d19efd5fc0546ea7a9b22fe386b75715e931dbf25f2e6.jpg)
 

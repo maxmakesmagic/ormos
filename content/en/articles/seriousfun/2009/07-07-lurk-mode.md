@@ -76,7 +76,11 @@ archive_source:
   sha256: 6045cd3a42c88adb05dc7107060f97a0e8503693dfbbc9a193eebd497f6c96c5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When I play **Magic**, I like to charge forward, spells a-blazing. People have a tendency to be cautious, especially in group games, but I say life's too short. I've got [Lightning Bolt](https://web.archive.org/web/20090707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)s to throw and Xathrid Demons to summon. Let's get a move on!
+
+</div>
 
 ... But. But, but, but .... Sometimes you want to wait and see what happens before you commit to anything. Sometimes you want to surprise people, to experience that beautiful moment when you leap out from behind a bush and yell, "GOTCHA!"
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: ef01acae16e453627f60faa9613b55eb6e17d6dc750211ef95213f4267e52e46
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Day 2 is now underway, and with so many [Fireball](https://web.archive.org/web/20040228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)s and [Ornithopter](https://web.archive.org/web/20040228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter)s being cast, the event has a strangely Old School feel. The sea of Affinity decks has been pared away, and the decks that were designed to defeat it have done their job, rising to the top of the standings.
+
+</div>
 
 Big Red was handing out the man-sized helpings of burn, and helped Japan's Mashashiro Kuroda to another undefeated Day 1. Behind him a lot of Europe's best were sending [Arc-Slogger](https://web.archive.org/web/20040228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc-Slogger) to the face. That's good news for the unique TwelvePost deck, since many of the mono-red decks are incapable of disrupting it. Gabriel Nassif and Raphael Levy could be looking at an easy road to Top 8.
 

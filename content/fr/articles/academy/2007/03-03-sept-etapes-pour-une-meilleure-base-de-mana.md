@@ -86,7 +86,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Bonjour et bienvenue à Magic Academy !
+
+</div>
 
 Cette semaine, nous allons vous présenter des étapes qui vous permettront de construire une base de mana grâce aux principes détaillés dans Introduction à la base de mana, [Première partie](/en/articles/academy/2007/02-17-introduction-to-mana-base) et [Deuxième partie](/en/articles/academy/2007/02-24-introduction-to-mana-base-part-2). 
 

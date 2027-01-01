@@ -76,7 +76,11 @@ archive_source:
   sha256: 72f8d96fc8d0c5717ed0b0bf0982c5fdb15da872976af5bd70e79f4aaf0b3c63
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You're on 4 life. Your board consists of a freshly cast [Flameblast Dragon](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flameblast+Dragon) and a bunch of tapped lands. You have nothing relevant in your hand. Your opponent, who is on 20 life and has a [Runeclaw Bear](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runeclaw+Bear), 3 [Mountain](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s, 3 [Forest](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s, and two cards in hand, attacks with [Runeclaw Bear](https://web.archive.org/web/20110726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runeclaw+Bear).
+
+</div>
 
 What do you do?
 

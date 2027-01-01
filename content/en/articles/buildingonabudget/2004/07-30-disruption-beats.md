@@ -312,7 +312,11 @@ render_recovery:
 ---
 ### Using black for Aggro-discard
 
+<div class="drop-cap">
+
 I've been writing about *Fifth Dawn* for two weeks now, and I am still psyched about it! While I enjoyed [the Bauble deck](/en/articles/buildingonabudget/2004/07-16-bauble-masters) (and almost lost to a similar deck in a PTQ the following weekend…) and love [writing about](/en/articles/buildingonabudget/2004/07-23-red-head)Arc-Slogger, there is nothing I enjoy more than writing about a good budget black deck. 
+
+</div>
 
 ![](https://i.ormos.uk/6f/58/6f58b25e85a8eb213a826ef02063a96c1bb17bef360346738834e0d7e592c7a6.jpg)*Fifth Dawn* brings many awesome black cards to the mix – Blind Creeper, probably the best black 2-drop since Wretched Anurid, helps speed up the team without the pesky life loss. Night's Whisper is an awesome card drawer that helps you not run out of gas (compare it to Inspiration!). The least *Fifth Dawn* card I am going to use is Grafted Wargear. Adrian Sullivan wrote [a SCS article](/en/articles/singlecardstrategies/2004/06-30-grafted-wargear) on the card when it came out, but no one has really talked about it since. Let me put it this way: This card is amazing…it is like a 3/2 Haste for 3 mana that never dies. Ok, it's not quite that good, but it seems that way in many games. This is especially true when it's being equipped by an especially dangerous creature like, say…Headhunter. 
 

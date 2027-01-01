@@ -60,9 +60,17 @@ archive_source:
   sha256: 2b6bc6575a4ece4f39993c073e3b476cadb80118bb9ff2809919936b53dcf87c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today's quiz is all about ***Magic** 2014—Duels of the Planeswalkers*—you don't have to have played it to be able to answer these questions about it, but... playing it will obviously help. There is also a prize at the end, but it's only useful to those who have already bought the game.
 
+</div>
+
+<div class="drop-cap">
+
 Q**1.** What was the new platform introduced with this year's release of *Duels of the Planeswalkers*?
+
+</div>
 
 *   [iPad](#) - WRONG - We introduced the iPad with last year's *Duels of the Planeswalkers*.
 *   [XBox Live Arcade](#) - WRONG - This has been one of the platforms since we originally launched the game.
@@ -70,13 +78,21 @@ Q**1.** What was the new platform introduced with this year's release of *Duels 
 *   [Android](#) - RIGHT - Here you go! This year we launched Android as the new platform for the game, for sale on both Google Play and Amazon App Market.
 *   [Steam](#) - WRONG - This has been one of the platforms since we originally launched the game.
 
+<div class="drop-cap">
+
 Q**2.** Which of the following is the new play mode introduce this year?
+
+</div>
 
 *   [Archenemy](#) - WRONG - *Archenemy* was our game mode in *Duels of the Planeswalkers* 2012.
 *   [Sealed](#) - RIGHT - That's right! This year's game allows you to crack packs and build your very own deck from a sealed pool.
 *   [Planechase](#) - WRONG - We introduced Planechase in *Duels of the Planeswalkers* 2013.
 
+<div class="drop-cap">
+
 Q**3.** Which of the following cards is in ***Magic** 2014—Duels of the Planeswalkers*?
+
+</div>
 
 *   [Archangel of Thune](#) - RIGHT - As one of the new mythic rares in ***Magic** 2014* this card makes an appearance in ***Magic** 2014—Duels of the Planeswalkers*.
 *   [Worldfire](#) - WRONG - Worldfire appeared in last year's *Duels of the Planeswalker* game.

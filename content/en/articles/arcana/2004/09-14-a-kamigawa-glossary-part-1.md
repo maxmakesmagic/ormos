@@ -78,7 +78,11 @@ render_recovery: []
 ---
 [![Champions of Kamigawa](https://i.ormos.uk/40/7c/407c8fb30fa211813e0e8c6277729d53355bc99af97b53f77717c9ccdf7583b2.jpg)](https://web.archive.org/web/20040914000000/http://archive.wizards.com/magic/displayexpansion.asp?set=chk&page=1)
 
+<div class="drop-cap">
+
 Below are the meanings and pronunciations of some words you'll encounter in the [*Champions of Kamigawa*](https://web.archive.org/web/20040914000000/http://archive.wizards.com/magic/displayexpansion.asp?set=chk&page=1) expansion.
+
+</div>
 
 Part 1 | [Part 2](/en/articles/arcana/2005/01-24-a-kamigawa-glossary-part-2) | [Part 3](/en/articles/arcana/2005/05-31-a-kamigawa-glossary-part-3)
 

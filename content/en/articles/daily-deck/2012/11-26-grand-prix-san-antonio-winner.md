@@ -87,7 +87,11 @@ render_recovery:
   - Zealous Conscripts
   occurrences: 22
 ---
+<div class="drop-cap">
+
 Congratulations to Tyler Lytle, your Grand Prix San Antonio champion. You can find complete coverage of [Grand Prix San Antonio](/en/events/2012/gpsan12/lytles-zombies-big-in-texas) on the official event coverage page. 
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Tyler Lytle Top 8</h2>

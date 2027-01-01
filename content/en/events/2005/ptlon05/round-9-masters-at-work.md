@@ -82,7 +82,11 @@ render_recovery:
   - Briarknit Kami
   occurrences: 35
 ---
+<div class="drop-cap">
+
 Less than 24 hours ago, I was saying that if all I ever did were eat, sleep, and cover Eugene Harvey in feature matches, my life would be complete. My dream has now come true.
+
+</div>
 
 At 7-1 he is now facing Japanese superstar Masashi Oiso, who has a Top 8 in Columbus from this season and recently took the Grand Prix-Boston title out from under the Americans. And Saturday, his deck is quite ridiculous. A Shuriken with a couple of ninjas, a Jitte, Undying Flames, Honden of Seeing Winds, and plenty of burn as well.
 

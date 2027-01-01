@@ -84,7 +84,11 @@ archive_source:
   sha256: a1611daf602357c68e8e2904b8833b5fbeef14e6a3368baa5eb04564f3bc07fe
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Common Week II: The Return. Back in April of 2002, **MagicTheGathering.com** had its first Common Week. If you're interested in what I wrote back then you can see it [here](/en/articles/makingmagic/2002/06-10-common-courtesy). In that column I explained why commons are so hard to design. Today, I'm going to talk about a different aspect of how design works with commons. There will be a little bit of overlap between the two columns, but being as it's been nine years, I feel I'm allowed a little repetition.
+
+</div>
 
 ### Let's Start at the Very Beginning
 

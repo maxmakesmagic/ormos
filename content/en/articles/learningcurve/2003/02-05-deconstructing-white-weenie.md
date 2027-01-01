@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Before I begin this week's column, I just want to take a moment to thank everyone who has written in over the past few weeks with support, questions, and suggestions. I was especially gratified to hear from a great many of you who, after reading my ["Prerelease Primer"](/en/articles/feature/2003/01-24-prerelease-primer), decided to go to your first **Magic** tournament during the Prerelease weekend. I received one letter from a player who not only did well, but who defeated the number one ranked player in the world. Way to go! 
+
+</div>
 
 If it seems like I'm stalling before diving into White Week, it's probably because I am. I decided that I would write about "White Weenie" decks and—as a nod to my previous column—attempt to build a modern version using only *Onslaught* and *Legions* cards. The problem? I've never played with a White Weenie deck in my life, and I don't know that I have ever even built one before. 
 

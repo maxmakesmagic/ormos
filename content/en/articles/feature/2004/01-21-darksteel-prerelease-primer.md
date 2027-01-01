@@ -90,7 +90,11 @@ archive_source:
   sha256: 9f5c76351d88cc72b7a7337eca535eeea0b74543dabcaf79b0606ce8b5a91df3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Poke…
+
+</div>
 
 Poke…
 

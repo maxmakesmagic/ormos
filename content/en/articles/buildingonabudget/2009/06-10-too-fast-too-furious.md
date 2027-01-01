@@ -119,7 +119,11 @@ render_recovery:
   - Swans of Bryn Argoll
   occurrences: 225
 ---
+<div class="drop-cap">
+
 Hello, and welcome to another edition of Building on a Budget. I'd like to start this week off by congratulating Building on a Budget reader Jason Ford on his first PTQ win. I played against Jason in Round 6, and he played very well. His win is very well deserved.
+
+</div>
 
 ![](https://i.ormos.uk/39/b7/39b7944d3421d65bcaadf05235bb0d7a1764822fed3fccea1eb47baa78e5f2d0.jpg) 
 

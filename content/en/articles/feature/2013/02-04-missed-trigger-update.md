@@ -76,7 +76,11 @@ archive_source:
   sha256: 43ca2209e34f452afc1ca91d88f2f7d32d34fe8f20468d191039bb7224d10577
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hi everyone! Every time a new set is released, the **Magic** rules manager (that's me!) writes an article called the "[Update Bulletin](/en/articles/feature/2013/01-28-gatecrash-update-bulletin-4)." It's a heads-up about all the Oracle and Comprehensive Rules changes that will be implemented with the new set. Historically, tournament rules haven't been included in this article because we tend to change them less often and in less interesting ways. Plus, if you're going to a tournament, it's likely there's a judge nearby who can explain anything if need be.
+
+</div>
 
 ![](https://i.ormos.uk/57/10/57101edf1d4bc8d5ca3e27bfe18567928e53033db86cfe8ac7e14493a935f95c.jpg)
 

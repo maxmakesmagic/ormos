@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/ca/63/ca63726608bd6692a8d76a742f86f9fc597ab7d752212b1ac531614b75a6c096.jpg)
 
+<div class="drop-cap">
+
 What insurmountably evil force could take a plane of existence, rip it apart into five separate pieces, and leave each sub-plane partially crippled by its lack of access to some of the core essences of mana?
+
+</div>
 
 Who could be so pitiless as to leave the denizens of these sub-planes to struggle in a state of half-formed subsistence, in constant search of a missing piece of their natural and historical chronicle?
 

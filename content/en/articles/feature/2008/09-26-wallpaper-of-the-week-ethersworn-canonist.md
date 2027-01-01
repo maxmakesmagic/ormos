@@ -60,7 +60,11 @@ archive_source:
   sha256: 4922cfd1238107c5188425e8d5d6e3e4a53daf626eb64a876cbeecb5e229c4ab
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Izzy's **Ethersworn Canonist** from the upcoming *Shards of Alara* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/01/6b/016b2db13699ba6953fd85d04ce5482b86e2018f2afc64c0cbba8ccd6ac10667.jpg)
 

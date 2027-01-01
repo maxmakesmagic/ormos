@@ -80,7 +80,11 @@ render_recovery:
 ---
 ### Denis Sinner vs. Matej Zatlkaj
 
+<div class="drop-cap">
+
 This Quarterfinal matched home-country hopeful Sinner, with Faeries, against Zatlkaj's Elves! deck. 
+
+</div>
 
 ### Game 1
 

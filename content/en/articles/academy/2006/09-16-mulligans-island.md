@@ -91,7 +91,11 @@ render_recovery:
 
 *This column is written for players that can at least muddle their way through a game of Magic. If you're completely new to the game and don't know how to play at all, we recommend starting with [playmagic.com](http://playmagic.com/) and then returning to Magic Academy. Once you know the basics of getting through a game we'll take it from there!*
 
+<div class="drop-cap">
+
 Hello once again, faithful readers. Today we are going to cover perhaps the most important strategic decision I can impart to you during our brief time each week
+
+</div>
 
 > *Just sit right back and you'll hear a tale,  
 >  A tale of a fateful trip.  

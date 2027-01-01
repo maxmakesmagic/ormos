@@ -260,7 +260,11 @@ render_recovery:
   - Verdant Force
   occurrences: 1
 ---
+<div class="drop-cap">
+
 First of all, here are the answers from [last week's article](/en/articles/feature/2005/07-11-countdown-to-ninth-edition-3):
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>1.</td>&#10;    <td>&#10;      <a>Grave Pact</a>&#10;    </td>&#10;    <td>2.</td>&#10;    <td>&#10;      <a>Goblin Mountaineer</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>3.</td>&#10;    <td>&#10;      <a>Inspirit</a>&#10;    </td>&#10;    <td>4.</td>&#10;    <td>&#10;      <a>Fellwar Stone</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>5.</td>&#10;    <td>&#10;      <a>Gift of Estates</a>&#10;    </td>&#10;    <td>6.</td>&#10;    <td>&#10;      <a>Fishliver Oil</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>7.</td>&#10;    <td>&#10;      <a>Force of Nature</a>&#10;    </td>&#10;    <td>8.</td>&#10;    <td>&#10;      <a>Icy Manipulator</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>9.</td>&#10;    <td>&#10;      <a>Horror of Horrors</a>&#10;    </td>&#10;    <td>10.</td>&#10;    <td>&#10;      <a>Giant Growth</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>11.</td>&#10;    <td>&#10;      <a>Jester's Cap</a>&#10;    </td>&#10;    <td>12.</td>&#10;    <td>&#10;      <a>Imaginary Pet</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>13.</td>&#10;    <td>&#10;      <a>Jade Statue</a>&#10;    </td>&#10;    <td>14.</td>&#10;    <td>&#10;      <a>Greater Good</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>15.</td>&#10;    <td>&#10;      <a>Goblin Balloon Brigade</a>&#10;    </td>&#10;    <td>16.</td>&#10;    <td>&#10;      <a>Hell's Caretaker</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>17.</td>&#10;    <td>&#10;      <a>Hypnotic Specter</a>&#10;    </td>&#10;    <td>&#10;    </td><td>&#10;  </td></tr>&#10;</tbody></table>
 

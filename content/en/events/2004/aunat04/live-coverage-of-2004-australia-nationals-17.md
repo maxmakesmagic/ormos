@@ -76,7 +76,13 @@ render_recovery:
   - Goblin Brawler
   occurrences: 32
 ---
-![](https://i.ormos.uk/4a/f9/4af9550f97a001d58c092a712a31ed265d5c7af28b9c783fea1d7b33565992a6.jpg) Tim He is a young player who many have tipped to go all the way at this years nationals. He plays a lot of modo and is recognized as one of the best drafters in the whole of the country. Patty Robertson is one of the easiest people to spot in the whole room as he is sporting a large 5 spike Mohawk. Both players are coming into this game with 5-0 records.
+![](https://i.ormos.uk/4a/f9/4af9550f97a001d58c092a712a31ed265d5c7af28b9c783fea1d7b33565992a6.jpg)
+
+<div class="drop-cap">
+
+Tim He is a young player who many have tipped to go all the way at this years nationals. He plays a lot of modo and is recognized as one of the best drafters in the whole of the country. Patty Robertson is one of the easiest people to spot in the whole room as he is sporting a large 5 spike Mohawk. Both players are coming into this game with 5-0 records.
+
+</div>
 
 ### Game 1
 

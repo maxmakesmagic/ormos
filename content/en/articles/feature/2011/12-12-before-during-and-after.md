@@ -68,7 +68,11 @@ archive_source:
   sha256: d9c34ce694d3eed27aa28131b0932fedf8c135c200e0c608570e69a19613c99b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When I asked (then) **MagicTheGathering.com** editor Kelly Digges if I could steal some word count on the website, he thought of a of a nifty place to put me: Flashback Week. His angle: flash back to when these pages served up a particular blend of flavor-related babble each week. The blend I speak of was that of [Taste the Magic](https://web.archive.org/web/20111212000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Matt%20Cavotta), a column that shifted the focus from metagame and mana costs to **Magic**'s world of art and story—all woven together with yarns spun by a gushing goob (that would be me). The old Taste the Magic message is well covered now by Doug Beyer and the rest of the creative team over at [Savor the Flavor](https://web.archive.org/web/20111212000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?tag=savortheflavor&description=Savor%20the%20Flavor). But I've found a realm of the **Magic** flavor Multiverse that is not often explored here. I'm going to give you the usual taste of Vorthosian eye candy, but with the twist of doing so *without focusing on cards or **Magic** art*.
+
+</div>
 
 ### Ways to Bring Magic to the People
 

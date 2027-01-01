@@ -252,7 +252,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Billy Moreno had only attended two Pro Tours before this weekend, finishing in 93rd in both (Pro Tour-Columbus and Pro Tour-Philadelphia), but now he sat on top of the standings with his 11-2 record. He brought a blue-green touch black Madness deck. He had added Life from the Loam and Psychatog to part it from the old build of blue-green Madness.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/5d/12/5d12538e4bdf49d594325acb2d38a3cfcd4673ba3d0ba728784d122c46cf4833.jpg"><br><i>Billy Moreno was guaranteed of finishing higher than 93rd.</i></td></tr></tbody></table>
 

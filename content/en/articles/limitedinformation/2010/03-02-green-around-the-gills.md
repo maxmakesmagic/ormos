@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 1b04154e964bbb5ec48f14180b048f7b1fe9dff5c04169fed85c6b12189f54a7
 ---
+<div class="drop-cap">
+
 Today we're going to take an in-depth look at [last week](/en/articles/limitedinformation/2010/02-23-the-true-costs-of-multikicker)'s bonus exercise. You're playing in Pro Tour–San Diego and you open up your first pack in a *Zendikar / Zendikar / Worldwake* draft and it contains:
+
+</div>
 
 ![li79 pack](/flash/632e06b38fd65884bc21a5b4e83833126b1d1ffbf5af74f4ca7ef16487172046)
 

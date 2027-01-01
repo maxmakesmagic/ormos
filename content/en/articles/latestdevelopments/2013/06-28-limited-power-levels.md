@@ -116,7 +116,11 @@ render_recovery:
   - Mindshrieker
   occurrences: 68
 ---
+<div class="drop-cap">
+
 It was an awesome feeling last weekend watching [Grand Prix Las Vegas](/en/events/2013/gpveg13/oliver-is-the-modern-master-in-las-vegas) occur—and *Modern Masters* Limited. *Modern Masters* is a Limited format unlike any we have produced in the last few years. Of course, we did it basically by taking the most powerful cards of those years and wrapping them all into one environment, all the while allowing for intricate interactions that never would've occurred in those individual Limited environments. 
+
+</div>
 
 One of my favorite plays over the course of the tournament was watching Melissa DeTora cast Otherworldly Journey on her opponent's creature, then cast Riftsweeper to shuffle the creature back into its owner's library. It's an interaction that would almost never come in any other context, and it was a joy to watch. 
 

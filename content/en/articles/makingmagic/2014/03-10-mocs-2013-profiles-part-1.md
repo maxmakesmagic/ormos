@@ -230,7 +230,11 @@ render_recovery:
   - Yoked Ox
   occurrences: 161
 ---
+<div class="drop-cap">
+
 The MOCS are fast-approaching, and we couldn't be more excited to see what will happen in San Francisco. Mark your calendars for March 28–30, because some of the top players from around the world are gathering to showcase their skill. Some of the MOCS competitors are recognizable from their **Magic Online** username or twitch channels; others are relative newcomers to competitive **Magic**. All are extremely skilled and more than worthy of the title of MOCS finalist. 
+
+</div>
 
 ![](https://i.ormos.uk/d9/a1/d9a1cf89f348949e81131a54914644433e1dfc5d175428f9f3f4ccad9579d800.jpg) 
 

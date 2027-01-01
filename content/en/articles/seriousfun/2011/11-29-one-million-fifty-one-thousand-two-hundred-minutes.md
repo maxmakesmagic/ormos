@@ -137,7 +137,11 @@ render_recovery:
   - Garruk Wildspeaker
   occurrences: 63
 ---
+<div class="drop-cap">
+
  *Labor Day weekend (a US holiday) in 2009 ages gracefully in my mind, but the Friday that led in worried me. At that time I wasn't an editor, traveler, or expectant father. I wasn't a writer. I was barely a **Magic** player, at least not how I am today. I was an applicant, and I was waiting to hear back.* 
+
+</div>
 
 *Just before I shut down my computer for the weekend, an email popped up addressed from Kelly Digges. It was much longer than the single, punctuating line I recall best.* 
 

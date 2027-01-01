@@ -67,7 +67,11 @@ render_recovery:
   - bookpromos@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Thanks to everyone who entered the *Agents of Artifice* Fan Art Contest. (See the bottom of this page for the original announcement.) We received loads of entries and each one exceeded our expectations, making judging all the more difficult. But the following entries stood out due to their adherence to the *Agents of Artifice* story, creativity, and originality. 
+
+</div>
 
 Congratulations to all of the winners and honorable mentions.
 
@@ -82,7 +86,13 @@ Stay tuned for more exciting **Magic** novels promotions!
 
 ### Agents of Artifice Fan Art Contest
 
-![](https://i.ormos.uk/47/dc/47dc2cede0cc0176345518aef63217aaf5354e271ef12ec2846260191d79e1b9.jpg) They say a picture’s worth a thousand words. Give us your story and we could end up giving you $2,000!
+![](https://i.ormos.uk/47/dc/47dc2cede0cc0176345518aef63217aaf5354e271ef12ec2846260191d79e1b9.jpg)
+
+<div class="drop-cap">
+
+They say a picture’s worth a thousand words. Give us your story and we could end up giving you $2,000!
+
+</div>
 
 Simply create a color work, either digitally or traditionally, depicting your favorite scene from the book [*Agents of Artifice*](https://web.archive.org/web/20120802044013/http://www.wizards.com/Magic/Novels/Product.aspx?x=mtg/novels/product/agentsofartifice) by Ari Marmell. It can be a comic, a drawing, a painting ... use your imagination – and have fun with it! Plus, there are prizes for second and third place, too! 
 

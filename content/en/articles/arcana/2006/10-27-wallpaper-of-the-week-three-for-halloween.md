@@ -99,7 +99,11 @@ render_recovery:
 ---
 * * *
 
-T this week we have three wallpapers from *Time Spiral*. Happy Halloween!
+<div class="drop-cap">
+
+This week we have three wallpapers from *Time Spiral*. Happy Halloween!
+
+</div>
 
   
 

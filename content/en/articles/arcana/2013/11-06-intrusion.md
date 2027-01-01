@@ -70,7 +70,11 @@ archive_source:
   sha256: 05df7b89a97e027b5cd9155488656dca73a3a54e11aef656f4688cf0dfe01aee
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Poets refer to the eyes as the window to the soul, which, while evocative isn't always true. In **Magic** there are a number of ways to access the soul (unless we are talking about someone who is [soulless](https://web.archive.org/web/20131106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=205373)). 
+
+</div>
 
 But what about the mind? There's lots of ways to get in someone's mind, whether it is the direct way, such as a [faerie extracting from a sleeping human's temple](https://web.archive.org/web/20131106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370451), or going old school and [cracking open the skull for direct access](https://web.archive.org/web/20131106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=369034) to the source. But sometimes you don't want to go over the top, you just want to come in through the front door. What if you don't have a face, such as the Returned from *Theros*?
 

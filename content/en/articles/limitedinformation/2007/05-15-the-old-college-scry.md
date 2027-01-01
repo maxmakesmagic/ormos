@@ -76,7 +76,11 @@ archive_source:
   sha256: cb526c30f7bd17975a11f9de799287b7b459cc511ddba76c389d2a3d100fe536
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Scrying is one of a Limited player's best friends. It may not be natural card advantage, but it comes close to it. It provides card selection. This improved card quality can be the difference between winning and losing a game. It can scry away unwanted land in the late game or dig you closer to that crucial land drop you almost missed. The Comprehensive Rules define scry thus:
+
+</div>
 
 > **501.9. Scry**  
 >   

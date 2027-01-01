@@ -71,7 +71,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 So between the end of last year and the beginnings of *Gatecrash* it has been some time since Top Decks has been dedicated to reporting the relevant formats' actual *top decks*. So with all respect to [Domri Rade](https://web.archive.org/web/20130124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domri+Rade), [Gyre Sage](https://web.archive.org/web/20130124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gyre+Sage), and [Duskmantle Seer](https://web.archive.org/web/20130124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskmantle+Seer)... it's time to talk *[Ethereal Armor](https://web.archive.org/web/20130124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethereal+Armor)*. 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/td/td231_etherealarmor.jpg)
 

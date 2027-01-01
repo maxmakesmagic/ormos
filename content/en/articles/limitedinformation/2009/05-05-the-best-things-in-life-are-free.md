@@ -145,7 +145,11 @@ render_recovery:
   - Wildfield Borderpost
   occurrences: 137
 ---
+<div class="drop-cap">
+
 Happy Cinco de Mayo! What better way to celebrate than with free spells? And for free spells, there's pretty much only one place to look right now: Cascade’s Free Spell Warehouse!
+
+</div>
 
 ### Cascade Bluffs
 

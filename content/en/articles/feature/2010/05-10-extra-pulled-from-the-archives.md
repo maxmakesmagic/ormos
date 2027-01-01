@@ -86,7 +86,11 @@ render_recovery:
   - Treefolk lord
   occurrences: 1
 ---
+<div class="drop-cap">
+
 B*efore there was Daily MTG, before there was **magicthegathering.com**, in the Time Before Time ... there was* The Duelist*, a monthly magazine that brought the latest **Magic** news, puzzles, previews, event coverage, and even card text to the masses.*
+
+</div>
 
 *In addition to all that "important" stuff, there were various articles and regular features showing off the lighter side of **Magic**. One enduring feature was Extra Pulled, featuring "rejected" **Magic** cards allegedly pulled from sets in development. Mark Rosewater—then* Duelist *editor, now the site's longest-running columnist—brought these humorous not-actually-cards to readers in a continuing series.*
 

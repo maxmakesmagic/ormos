@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 567de53d8c558b66ba65a0fdf537d68f67ad221a164d8f5be06bf5e893f589ab
 ---
+<div class="drop-cap">
+
 **Magic** flavor serves two warring masters: **breadth** and **depth**. Breadth is the scope of **Magic**, the magnitude of its inclusiveness, the sheer number of flavor elements that combine to form its weft. Depth is **Magic**'s intensity of focus, its ever-growing investment in its core iconic elements, the storied splendor of its traditions and institutions. Like two gods fighting over the fates of mankind, breadth and depth often pull **Magic** in opposite directions. Today we look at what each brings to the game, why we try to appease both, and how a conceptual model might combine the two.
+
+</div>
 
 Breadth
 

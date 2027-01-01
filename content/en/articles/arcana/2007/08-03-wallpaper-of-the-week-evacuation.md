@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Franz Vohwinkel's **Evacuation** from the *Tenth Edition* set. Enjoy.
+
+</div>
 
   
 

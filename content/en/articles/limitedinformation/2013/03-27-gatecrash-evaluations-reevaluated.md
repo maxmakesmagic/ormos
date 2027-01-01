@@ -68,7 +68,11 @@ archive_source:
   sha256: 75d1f8db49d26338114aeed4a8799e743b3c01ed2103acc11a17f74800489772
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I often talk about card evaluation here on Limited Information. It's one of the most important abilities a Limited player can possess. Solid card evaluation is a part of what sets one level of player apart from the next.
+
+</div>
 
 One aspect of card evaluation, though, is the contrast between evaluating in a vacuum versus evaluating in context. When we first see the set fully revealed in the Card Image Gallery here on DailyMTG.com, it's a lot to take in. We have to begin from a reasonable starting point, usually evaluating each card in a vacuum. This allows us to get a feel for the base power level of a card. Once we see it in action, we can make adjustments as needed.
 

@@ -75,7 +75,11 @@ archive_source:
   sha256: 7c9e06e2117753619690a9aafa5906f05ed42d8960678389d89429bb37080623
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This upcoming weekend is the [*Return to Ravnica* Prerelease](https://web.archive.org/web/20120927000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)!
+
+</div>
 
 The Prerelease is going to be your first chance to do battle on the plane of Ravnica in half a decade or so and, more importantly, your first shot to pick up some of the hot new cards! (So you should totally go and stuff.)
 

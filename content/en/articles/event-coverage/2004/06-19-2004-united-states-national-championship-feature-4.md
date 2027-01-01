@@ -43,7 +43,11 @@ archive_source:
   sha256: b7a3f96ff5d7bc027b8ca70cbd9ee83944b6da393a7ebc19b699983a0f63ce7c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Entering the last draft round, only Pat Sullivan, Mike Hall and Peter Swarowski had gone through the tournament without a Limited loss. Pat lost his bid to go undefeated by losing to Osyp Lebedowicz in the final round, and Mike Hall beat Peter Swarowski in a neighboring feature match to become the only player to go 7-0 in Limited this weekend. After the round was over, I talked to all three players about their strategies, and what it takes to be successful in the post-*Fifth Dawn* draft environment.
+
+</div>
 
 ### Mike Hall
 

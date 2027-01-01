@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: ecaf2ca373bd72ab0423520dc97c2394af7c0ae33e4cf159f4307f544b361c38
 ---
+<div class="drop-cap">
+
 This edition of [Milk and Cookies](https://web.archive.org/web/20110615000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?tag=Milk%20and%20Cookies) features the Spectacular Jason Chan (much like the Spectacular Spiderman, except Jason was bitten by a radioactive fantasy artist in college).
+
+</div>
 
 Jason has created some fantastic images for us over the years, and he's definitely become one of our "go-to" guys when we need really striking characters and awesome composition.
 

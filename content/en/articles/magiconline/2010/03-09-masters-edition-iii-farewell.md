@@ -59,7 +59,11 @@ render_recovery:
   - Psionic Blast
   occurrences: 2
 ---
+<div class="drop-cap">
+
 As previously announced, **Magic Online** is saying goodbye to *Masters Edition III*. *Masters Edition III* product goes off sale March 22 at 9:00 AM PST / 17:00 UTC. 
+
+</div>
 
 *Masters Edition III* farewell events begin after the downtime Wednesday, March 17 through March 23 and will consist of two parts: 
 

@@ -83,7 +83,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Finally, a themeless week! That's an odd thing for me to say. Usually I prefer constructing and writing on theme weeks. The theme provides a foundation; a starting point. Without one, I often flounder around as my brain drowns me in a flood of ideas, each one as random as the next.
+
+</div>
 
 ![blinding angel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=blinding+angel)
 

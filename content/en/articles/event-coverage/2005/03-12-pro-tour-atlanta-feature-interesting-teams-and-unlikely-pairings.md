@@ -43,7 +43,11 @@ archive_source:
   sha256: 7cebc4cabb4a6029bc15f6168545918155ef1114f4dcc4c87a7ccf0447f2df17
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Since the lead-up to the Team Pro Tour often includes a series of alliances, negotiations, and stunning events worthy of a daytime soap opera, I figured I should give you a rundown of some of the interesting and intriguing teams that you should know for Day 2. ![](https://i.ormos.uk/24/fa/24fa4cce8f3f7a91f1a059256f7e50bd3b5de3f754e6129250ca4a3a0f17a089.jpg)*Les Baltringues de Lupidia, background, and Boat were the only undefeateds after Day 1.*
+
+</div>
 
 Let's start with the lone set of undefeateds left in the tournament, Boat. This group of Portuguese players (or Tugas, for those of you in the know) features two-time Pro Tour Top 8 member Frederico Bastos, Pro Tour Nagoya 9th-place finisher Tiago Chan, and old man of Portuguese **Magic** Rui Mariani. According to coverage reporter and generally cranky fellow Tuga Rui Oliverclothesoff (Oliviera to those not in the know), Bastos and Mariani used to have a different team that hardly ever lost in sanctioned play, but that individual didn't travel, so the gave him the boot and hooked up with Tiago.
 

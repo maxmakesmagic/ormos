@@ -135,7 +135,11 @@ render_recovery:
   - Venser
   occurrences: 151
 ---
+<div class="drop-cap">
+
 It's been a good week for feedback here at the Lab, and I've received quite a few interesting deck ideas. Although I don't reply to every email, I do read them all, and I'm always eager to hear your thoughts on new cards, old decks, or the column itself. Today, I'll be highlighting two emails I received from readers, and using them to construct decks around underappreciated cards. 
+
+</div>
 
 ### Challenge Accepted
 

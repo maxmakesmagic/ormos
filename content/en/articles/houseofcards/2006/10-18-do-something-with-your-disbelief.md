@@ -758,7 +758,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Greetings, Johnnies and Johnnies-in-waiting! It's Suspend Week here at **magicthegathering.com**, and I have to say, you're in for a treat. To better serve your thematic needs, I decided that this week I would embody the theme. Instead of doing what I usually do when I write this column (doing all the work at once, right around the time it needs to be done), I figured I would try a different, more thematic and poorly-thought-out tactic. This time, I did much less work, and I did it several weeks ago. If I wait long enough, I think I can achieve the same results.
+
+</div>
 
 I just hope you guys don't have a Remand!
 

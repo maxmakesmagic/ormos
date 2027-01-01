@@ -611,7 +611,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Readers often supply me with great ideas for articles. I could credit three or four different people out there for starting this occasional series on three-player formats (see article [two weeks ago](/en/articles/seriousfun/2004/04-13-working-the-tri-angles)). I won't mention names because (a) I'm not good at names; (b) half of you write to me using odd or suggestive aliases like “The Pepper Muffin” and glissabarks@mycommand.com, and I just feel silly reprinting stuff like that; and finally (c) I know you all don't suggest ideas for the glory of seeing your name in print – it's the children that matter, isn't it, because the children are our future. (If some of you are children, then what can I say? You're the wrong children.)
+
+</div>
 
 In any case, three-player formats are the topic at hand. My introductory article went through some basic strategy considerations – both deckbuilding and play. I'm going to revisit some of that in greater depth today. Then, I'll pose a few alternate formats for three-player games. By the end, we'll see if we need another article anytime soon to round out the topic (and by that, I mean I'll be watching the boards and emails for reader feedback on what else they may find helpful).
 

@@ -163,7 +163,11 @@ render_recovery:
   - Vraska the Unseen
   occurrences: 180
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research! Today, we'll be preparing ourselves for any and all Standard action going down this weekend. We'll be looking at the current Standard metagame in an effort to design a new and powerful Standard strategy for this weekend's tournament, whether it's a premier-level event like [Grand Prix Dallas/Fort Worth](/en/events/2013/dallasfortworth13/grand-prix-dallas-fort-worth-event-information) or your local [Friday Night **Magic**](/en/articles/event-coverage/undated/friday-night-magic-6). 
+
+</div>
 
 ![](https://i.ormos.uk/6b/6f/6b6f17bce2e891566e479280a30a5cbe41354c28d8c9f615bd7ca238d28358d8.png)
 

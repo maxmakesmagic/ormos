@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: e774c31f4d116c51c189a7c98f6e6dd81ec3ff5e9442fe128a02b0cc09e8cf22
 ---
+<div class="drop-cap">
+
 It's time for Okra-Twinkie-Tofu: *Mirrodin Besieged* Edition!
+
+</div>
 
   
 

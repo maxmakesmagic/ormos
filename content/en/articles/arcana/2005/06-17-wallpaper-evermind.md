@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Matt Thompson's **Evermind** from the *Saviors of Kamigawa* set. (See also this week's [Sketches](/en/articles/arcana/2005/06-15-sketches-evermind) for more on the creation of the art of Evermind.) Enjoy.
+
+</div>
 
   
 

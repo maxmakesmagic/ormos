@@ -182,7 +182,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I ended last week's column segment about French Nationals with a link to the Worlds page. If you haven't already checked out the [information page](https://web.archive.org/web/20080506190240/http://www.wizards.com/default.asp?x=events/magic/worlds), you might be in for a big surprise. Sure, Two-Headed Giant and the move from three-person teams to four is big news but not as big as the announcement that Underground Sea will be legal for play at this year's World Championships. 
+
+</div>
 
 <figure class="card-frame"><a><img alt="Underground Sea" src="https://i.ormos.uk/be/1e/be1e626c1ab8266018b31c068202d3f579bf1c07c4fc42f51a924ac15b99339e.jpg"></a></figure>
 

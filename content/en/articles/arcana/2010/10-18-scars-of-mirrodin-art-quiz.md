@@ -108,7 +108,11 @@ render_recovery:
   - True Conviction
   occurrences: 2
 ---
+<div class="drop-cap">
+
 S*cars of Mirrodin*! How many cards can you recognize just from the background characters?
+
+</div>
 
 
 

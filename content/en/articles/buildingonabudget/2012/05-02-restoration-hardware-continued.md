@@ -108,7 +108,11 @@ render_recovery:
   - Entreat the Angels
   occurrences: 133
 ---
+<div class="drop-cap">
+
 Last week, I explored some of the possibilities in [Standard with *Avacyn Restored*](/en/articles/buildingonabudget/2012/04-25-standard-with-avacyn-restored). I made two decks: A green stompy deck and a mostly white Venser control deck. I included a poll at the end of the column asking which of the decks you would like to see me continue working on.
+
+</div>
 
 ![](https://i.ormos.uk/0c/27/0c27dadb9030471f59eb63cd95f491a3e4588d5e152e798d15cc2874c68d1d48.jpg)
 

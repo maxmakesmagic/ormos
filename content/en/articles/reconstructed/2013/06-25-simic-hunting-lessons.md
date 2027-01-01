@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 14
 ---
+<div class="drop-cap">
+
 Do you like attacking? Do you like drawing cards? Well, if so, then I have a deck for you! One of the cards from *Dragon's Maze* that initially intrigued me was [Bred for the Hunt](https://web.archive.org/web/20130625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bred+for+the+Hunt). I love playing tempo-based beatdown decks, using efficient creatures with good abilities alongside bounce, counterspells, and other tricks. While an aggressive green-blue deck doesn't necessarily have as burly creatures as other color combinations like, say, Gruul, it can make up for it by using blue's tricks. 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/rc/rc253_bredforthehunt.jpg)
 

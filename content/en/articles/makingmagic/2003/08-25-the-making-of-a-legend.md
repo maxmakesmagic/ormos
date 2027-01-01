@@ -84,7 +84,11 @@ archive_source:
   sha256: 72708d8260674ec9259f0ca0a2032b72d868cc1489b9c7b143c9dedac73db80a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Legend Week! No, not *Legends* Week (that was in May 2002), Legend Week. You know, the creature type. This week we’ll be exploring one of the most flavorful creature types in the game. One of the nice things about having a design column is that I always know my take on any week’s theme. Green Interrupt Week? Let’s talk about how to design green interrupts. (“Few people appreciate the subtlety of [Rust](https://web.archive.org/web/20030825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rust).”) But rather than simply give you the nuts and bolts to designing legends, I thought I’d cover the same material by telling design stories about the making of some famous legends.
+
+</div>
 
 ### ![Squee, Goblin Nabob](https://i.ormos.uk/bc/de/bcdea8213de7ad2e94585aa03a02cfc122b892f1213f09da8a1c5fe74da2733f.jpg)
 

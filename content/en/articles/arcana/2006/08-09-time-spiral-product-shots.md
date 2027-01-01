@@ -86,7 +86,13 @@ render_recovery:
   - enjoy your day
   occurrences: 4
 ---
-![](https://i.ormos.uk/14/5d/145d425e59dc756495e869591e98dfe5fb6589003fb359673bee789ab8cd2e03.jpg) It's important to stop and relish these moments. This will be the first time you see booster packaging for the October 2006 set, *Time Spiral.* Mark the date. Check the time. Get ready.
+![](https://i.ormos.uk/14/5d/145d425e59dc756495e869591e98dfe5fb6589003fb359673bee789ab8cd2e03.jpg)
+
+<div class="drop-cap">
+
+It's important to stop and relish these moments. This will be the first time you see booster packaging for the October 2006 set, *Time Spiral.* Mark the date. Check the time. Get ready.
+
+</div>
 
   
 

@@ -68,7 +68,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/0b/8a/0b8ac339bab6b5879ba9fb24ddd686f9732a8bbf4718c7a164c1d771b5ee318e.jpg)
 
+<div class="drop-cap">
+
 The flying ship drifted lazily over the barren landscape below, its sails lowered in the evening breeze.
+
+</div>
 
 "I'll see him now, Tahngarth," Sisay of the *Weatherlight* said to the Talruum minotaur standing impassive guard at her stateroom's door. "You should wait outside."
 
@@ -96,7 +100,11 @@ Finally, she said, "Tell me your asking price for this information."
 
 "My daughter," Starke answered.
 
+<div class="drop-cap">
+
 Doesn't mean a thing," Gerrard said, sampling the exotic fruits stacked in a bowl on the floor between him and an older man sitting across from him in the sunroom. He selected a brownish, egg-shaped fruit and leaned back into his pillows. "Talruum minotaurs probably visit this city every day."
+
+</div>
 
 "Perhaps," Pol Cordel agreed. He smiled as Gerrard sniffed the fruit and grimaced. "But it seems unlikely, given the stir surrounding this one's presence. You're in the military, and I've yet to encounter a group more composed of gossip scamps. How frequently do you hear of minotaurs roaming Benalish docks?"
 
@@ -122,7 +130,11 @@ Gerrard held up his necklace. "This is all I ever wanted from the Legacy. Sisay 
 
 Gerrard smiled as he stood up. "All right then. A convincing argument at last. Which docks?"
 
+<div class="drop-cap">
+
 With a cry of surprise, Starke sat up suddenly in his bunk, groping blindly in the tent's darkness for the dagger beneath his bed. The massive shape towering over him shoved him back with one monstrous hand before he could find the weapon.
+
+</div>
 
 "Who is that? What do you want?" he whispered, blinking.
 
@@ -160,7 +172,11 @@ He broke off as the sword disappeared from his throat. In a rush, he scooped up 
 
 His blade only found darkness. The figure was gone.
 
+<div class="drop-cap">
+
 Gerrard could hear the Talruum roar even from the far end of the docks.
+
+</div>
 
 "Horn-hater!" the voice boomed in the minotaur language. "Be on your way or be on your way to your gods!"
 
@@ -196,7 +212,11 @@ The crowd was beginning to drift away, and Gerrard watched the people go. "So ho
 
 "That is why we've come back for you," the minotaur said, his deep voice quavering, "something terrible has happened."
 
+<div class="drop-cap">
+
 Something exciting is happening," Sisay said to Tahngarth as they strolled the *Weatherlight*'s deck together. The moons were rising, and the sky both above and below the ship was clear.
+
+</div>
 
 "Starke?" Tahngarth said.
 
@@ -220,7 +240,11 @@ Sisay shook her head, leaning back to look up at the sky. "No, Tahngarth. He'll 
 
 [![Master_of_Arms](https://i.ormos.uk/21/fb/21fbeb12129b4a0ddb92b9f93aada30c0bc54d18812508746c1b4ca6b0f4abaf.jpg)](https://web.archive.org/web/20070212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Master%2Bof%2BArms)
 
+<div class="drop-cap">
+
 So they came looking for me," Gerrard concluded, having returned from the docks. He and Pol Cordel sat in the sunroom once more, but the sun was gone and the room was cold. Cordel glanced as Gerrard stood and paced back and forth.
+
+</div>
 
 "Are you asking my advice?" Cordel asked.
 
@@ -244,7 +268,11 @@ Cordel accepted the pendant solemnly. "I will hold it close to my heart until yo
 
 The following morning, the *Weatherlight*, with Gerrard aboard, set sail from Benalia.
 
+<div class="drop-cap">
+
 Sisay smiled. "That would be a long story for such a late hour. It's enough to say that it serves as a reminder of my village in Jamuraa."
+
+</div>
 
 Starke sat across from her at the table in her stateroom, turning her ring over and over in his hands. "Quite nice. Excellent craftsmanship."
 

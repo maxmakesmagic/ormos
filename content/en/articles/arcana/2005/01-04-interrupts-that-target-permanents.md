@@ -151,7 +151,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Avoid Fate and Ring of Immortals are *Legends* cards that could, according to their printed text, counter interrupts or enchantments that target permanents you control. 
+
+</div>
 
 <table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Avoid Fate" src="https://i.ormos.uk/01/67/0167351ca03e8239ef82f2659fa0a5b0f911a5fd348891c59be7865022c32a33.jpg"></a></figure>&#10;</td>&#10;<td></td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Ring of Immortals" src="https://i.ormos.uk/c7/0b/c70b4e986980cb61037f533602701f05358e6262ae31bf65ed0526b0102f8451.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

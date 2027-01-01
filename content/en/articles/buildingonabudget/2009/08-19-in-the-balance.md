@@ -132,7 +132,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Hello, and welcome to another edition of Building on a Budget. This week I have a new and exciting Extended deck to share with you. The initial idea was sent to me via email by a reader named Trevor. The deck uses one of the most powerful tools in Extended, cascade. People are a bit wary of the decks that cascade into one of the big suspend spells. I mentioned the use of Hypergenesis, the suspend Eureka, a few months ago. People have been struggling quite a bit to mold a deck list around that concept. All those lists seem very powerful, but most of them struggle to win through a single Counterspell.
+
+</div>
 
 Trevor decided that Restore Balance might be a better spell to cascade into than Hypergenesis. I tried out the deck, and while I can't quite say that it's more powerful than the Hygenesis deck, it certainly feels like you're playing a more interactive game. Here's the initial decklist that Trevor sent me:
 

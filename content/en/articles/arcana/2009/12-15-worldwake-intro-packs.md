@@ -70,7 +70,11 @@ archive_source:
   sha256: e40304a080b5680cffed14219f46884838611cda1da14e8de8bc934d1906b1d4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Are you wondering what the *Worldwake* intro packs will look like? If you're not, we caution you not to read any further. Turn back now, while you still can! Otherwise, let us press on and see if we can satisfy your burning curiosity!
+
+</div>
 
   
 

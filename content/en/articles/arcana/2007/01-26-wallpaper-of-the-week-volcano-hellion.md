@@ -79,7 +79,11 @@ archive_source:
   sha256: cd2abac97661bccf29189bbf5e670492db1065db26a17639c0480bea8dfdd663
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Wayne Reynolds' **Volcano Hellion** from the *Planar Chaos* set. Enjoy.
+
+</div>
 
 
 

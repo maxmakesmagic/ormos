@@ -84,7 +84,11 @@ archive_source:
   sha256: 9b10d22ed4bed7886aba9b00263b5e14ea88e8bd3a8eb0067abf1c38f4132f4b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 What? Hey. Huh? I thought merfolk were a creative no-no. Didn’t we say we’d never—? Wait. Yeah. No. I read this somewhere. I thought the scaly ol’ fishtails were a problem for the whole “imagine two rival mages fighting each other across a battlefield” thing, so Wizards kinda phased them out. Aquatic creatures weren’t, like, meshing right in the flavor scenario (what I like to call a “flavenario,” saving an entire syllable out of the Vorthosian day—you’re welcome) of the summoned armies fighting one another on the landscape, being flappy fish from the waist down and all. That’s why there’ve been vedalken (who have feet), and moonfolk (who also have feet), and more vedalken (yep) filling the role of the go-to blue-aligned humanoids since *Mirrodin*.
+
+</div>
 
 And now there are tons of merfolk around all of a sudden. So whuh? First there’s a revival of merfolk in *Time Spiral* Block and *Tenth Edition* (which turned out to be setting the stage for some upcoming tribal block), then there’s a whole army of merfolk in *Lorwyn* Block (which turned out to be that upcoming tribal block), and then there’s a whole bunch more merfolk in *Shadowmoor* (which turned out to be set in a sort of flip-side darkened version of the aforementioned tribal block, and needed to continue to populate creature cards with many of those tribal creature types from *Lorwyn* in order to support continued tribal deckbuilding).
 

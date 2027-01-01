@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Ascension. A fascinating concept, to ethereally rise into a vortex spun from mind fibers. Intriguing, right? Now imagine that, but with dark. All around. A black mass of nothingness... or is it everythingness? Could ascension truly be at the tip of our fingers? Yet without ignition, we brush past it, only scraping it in dreams, unable to detect it, catching the merest glimpses of it like shades in a mirror.
+
+</div>
 
 For now, humanity remains ignorant of the supreme exhilaration, a bleakness reflected by our compatriots of Innistrad. The *Dark Ascension* spoiler has been out for days now, and every time I stray near it, it yanks me inside and onward to a journey where these questions pop up like natural attractions on the side of the path.
 

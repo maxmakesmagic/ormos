@@ -1765,7 +1765,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome back to the return of Limited Information! I'm Noah Weil, moderate Pro Tour player and Limited enthusiast (which is not to say euthanist). In the coming weeks and months, I'm going to cover anything and everything Limited-based for an interesting, interactive experience. I'm as new to my column as you are, so if there's something you like or don't, please let me know. I hereby promise not to make everyone happy every time, but perhaps with enough feedback and evolution we can create a satisfying exchange as often as possible. 
+
+</div>
 
 This week is going to be an online draft walkthrough, giving me a chance to explain some of my philosophies regarding drafting *Ravnica* block. Due to deadline concerns, this will be the only week to not include *Dissension*, but since it hasn't been released online yet, RRG still has quite a bit of relevance. Just for the themeo'philes out there: Azorius Guildmage is good.
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: c0cd77cdd74c81654abac0c5ec11aa724d509b523fdc58e81dd8d6b9d9de18c5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As you've probably read, Wizards of the Coast is moving to a new building this week, so most of **magicthegathering.com** is bringing you classic *Mirage* content while we pack up our computers and move to the new place.
+
+</div>
 
 But for today's Arcana, we thought we'd share some photos from July of one particularly sensitive part of the move process: The Dragon.
 

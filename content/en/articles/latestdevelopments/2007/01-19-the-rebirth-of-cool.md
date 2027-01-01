@@ -86,7 +86,11 @@ archive_source:
   sha256: a13c563a5e7cb368df44788163471b741b3f2c703d68cfca6ed03c018c856007
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Things can get dicey when putting a small expansion together, mainly because the previous large set – the block’s namesake and layer of all groundwork from which the small sets must spring – uses up the simplest and best implementations of all the block’s new themes and mechanics.
+
+</div>
 
 ![Living_End](https://i.ormos.uk/ea/5d/ea5d83cab27e82adda0ba0dd5e72b5128c340fdbff5c4802cfca10c12a4d1b3c.jpg) Look at suspend, for example. In *Time Spiral*, not only are there run-of-the-mill suspend [Search for Tomorrow](https://web.archive.org/web/20070119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Search%2Bfor%2BTomorrow) and [Errant Ephemeron](https://web.archive.org/web/20070119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Errant%2BEphemeron), but also [Phthisis](https://web.archive.org/web/20070119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Phthisis) (which have their own unique play decisions), spells that [Lotus Bloom](https://web.archive.org/web/20070119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lotus%2BBloom) except via suspend, cards with abilities that are active [Greater Gargadon](https://web.archive.org/web/20070119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Greater%2BGargadon), and even one card that [Nantuko Shaman](https://web.archive.org/web/20070119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nantuko%2BShaman) than to play. That’s a lot of exploration for a single mechanic, especially when you consider that we plan to use it in all three sets of the block, and that each small set needs to come up with a twist of some kind that the other sets don’t have. 
 

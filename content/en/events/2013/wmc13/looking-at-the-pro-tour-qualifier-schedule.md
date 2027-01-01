@@ -67,7 +67,11 @@ archive_source:
   sha256: 5b17fabdc781a45a06befd24a51b6bd68b98db9232e8655e93573c1bcc3308bd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As I write this, I am surrounded by the best players in the world. 
+
+</div>
 
 We have the 2013 **Magic** World Championship with the best sixteen players in the world that, except our MTGO Champion, all of whom compete on the Pro Tour. The World **Magic** Cup features a captain who leads each country into battle, also competitors on the Pro Tour in almost all cases. How did they get there? 
 

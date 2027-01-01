@@ -72,7 +72,11 @@ render_recovery:
   - Shivan Reef
   occurrences: 52
 ---
+<div class="drop-cap">
+
 For an elite player coming into the World Championships, it's not unreasonable to hope for a couple early pairings that may not be as tough as might be expected once the field starts thinning out. So, for most players, it's usually a bad sign to hear your name called out as a feature match this early because it just confirms that you'll be starting right off with a top player. 
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/32/41/3241a6795be48b9788e619cd7a59f971f824a0911a222a10cbc5b1d02c6e6c51.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Johan Sadeghpour and Antonino De Rosa seem to enjoy their mirror match.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

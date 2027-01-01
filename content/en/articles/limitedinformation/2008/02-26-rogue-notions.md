@@ -93,7 +93,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome back to Limited Information! I hope everyone enjoyed Dave Guskin's work [last week](/en/articles/limitedinformation/2008/02-19-the-creature-type-web). Remember these articles exist to determine who will be heading LI in the near future. If you want to see a particular author be sure to say so on the boards or by email.
+
+</div>
 
 But for this week, you've got yours truly and the gallery of Rogues. Rogues in general, if you haven't had the pleasure, are incredibly fun to work with. There always seems to be a sneaky plan, or perhaps some [hidden scroll](https://web.archive.org/web/20080226000000/http://archive.wizards.com/default.asp?x=magic/preview/nw52ss), whenever Rogues are around. They're a breed of fun and profit no question, but that's not to say putting together a solid Rogue package is a simple task. As you may expect from decks predominantly blue and black, things become a little complicated at the drafting table and beyond. Hopefully this week's examination of the Rogue archetype in detail, as well as a discussion of some particular cards, will make the process more manageable and enticing. The rewards for pulling off a Rogue deck are extraordinary; practically no other archetype can win faster or more overwhelmingly than a well-executed rogue build. Treacherously, a bad Rogue deck comes up painfully short, with practically no other archetype falling as hard. Certainly Rogues are a gamble, but considering the source material, they wouldn't want it any other way.
 

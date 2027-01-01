@@ -80,7 +80,11 @@ archive_source:
   sha256: a03d636878512e7ad5b2a2c3d321967f2fd6889fb219d4f9e530215f8cb3ecdc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This is an introductory paragraph. This is the opening salvo where I remind you it is "Legends of *Time Spiral* Week" and conform that theme to the Constructed - specifically Standard-centric tournament Spike - themes of the Swimming With Sharks column. The paragraph concludes with our moving to the list of *Time Spiral* and "timeshifted" legends, with the promise of analyzing each for viability in Standard and other Constructed formats.
+
+</div>
 
 **[Academy Ruins](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Academy+Ruins)**  
 

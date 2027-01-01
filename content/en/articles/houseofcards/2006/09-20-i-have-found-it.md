@@ -630,7 +630,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Eureka! I have found it! With “it,” of course, being my preview card. Just don't look into its deadlights:
+
+</div>
 
   
 

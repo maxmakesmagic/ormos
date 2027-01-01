@@ -71,7 +71,11 @@ archive_source:
   sha256: 383d5c27a354beb9672ea103e800a581f349e5b11db57ab48150c134432d723d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Would you like to see some new [UltraPro](http://www.ultrapro.com/index.php?cpath=33_58_75) products with *Avacyn Restored* art? If you wouldn't, then quick! Shut your eyes! Because they're right in front of you *right now*!
+
+</div>
 
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/dc/f9/dcf9e81e056d3939b7228cb60fc793f28a4a0d7221f68d35ebbb8f040b6b5e7d.jpg"></td><td><img alt="" src="https://i.ormos.uk/2d/87/2d872a2d361df067917200248b22267cdaea5dc12a4e8b0208f2e65292ab5836.jpg"></td></tr></tbody></table>
 

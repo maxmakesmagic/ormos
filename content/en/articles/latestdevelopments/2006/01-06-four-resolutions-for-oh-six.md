@@ -166,7 +166,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I just got through watching the University of Texas pull off a startling upset of USC in the Rose Bowl to win the college football national championship. The cool part was seeing Todd Harris on the sidelines of the game reporting for ABC. I met Todd several years ago when he was working for ESPN2 covering, of all things, the **Magic** World Championships. I was playing in that event. My how far we've all come through the years.
+
+</div>
 
 Speaking of years, we've just started a new one—one that will include four fantabulous new **Magic** releases: *Guildpact* and *Dissension* round out the lovely *Ravnica* block, *Coldsnap* will take us all back to Kjeldor and Balduvia for a quick visit, and then this year's big set (“Snap”) will show up and blow everyone away. *Guildpact* previews start in earnest next week, so this week I'm going to reflect on some decisions I made while working on *last* year's four sets and try to make some resolutions on how I can get better at my own job this year.
 

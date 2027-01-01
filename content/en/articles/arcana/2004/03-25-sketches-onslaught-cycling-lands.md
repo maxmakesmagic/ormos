@@ -76,7 +76,11 @@ archive_source:
   sha256: 5cca435309360200787058963884e0b0296409ebc2426e01da8ffbe8c4b7a893
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Heather Hudson had to work overtime to sketch, revise and paint the art for *Onslaught's* five comes-into-play-tapped cycling lands ([Secluded Steppe](https://web.archive.org/web/20040325000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Secluded+Steppe), [Lonely Sandbar](https://web.archive.org/web/20040325000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lonely+Sandbar), [Barren Moor](https://web.archive.org/web/20040325000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barren+Moor), [Forgotten Cave](https://web.archive.org/web/20040325000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Cave) and [Tranquil Thicket](https://web.archive.org/web/20040325000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tranquil+Thicket)). Now that she's had her rest, let's celebrate by taking a look at the sketches of -- not one -- but **ALL FIVE of the cycling lands**. 
+
+</div>
 
 In addition, you'll get to see a peek at some of the **artist's notes** that Ms. Hudson provided with her initial sketches. This is a fascinating look into the mind of the artist as she mentally composes the piece in full color, while sketching it in black ink on white paper.
 

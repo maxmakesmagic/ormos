@@ -74,7 +74,11 @@ render_recovery:
   - Pack Rat
   occurrences: 29
 ---
+<div class="drop-cap">
+
 There has been a good deal of press so far this weekend on the impact the Gods have had on the Standard environment, and with good reason. They are the marquee cards of *Theros*, the foundation of the myths and legends upon which the set is based. They are all over the place this weekend, as well. Thassa, God of the Sea, has been leading the charge, pushing both Team StarCityGames and a strong European contingent to the tops of the leaderboard. Purphoros, God of the Forge, lent his strength to Team ChannelFireball, though he didn't fare as well as his watery counterpart. Even Erebos, God of the Dead, was getting in on the action, propelling Kentarou Yamamoto to a likely berth in the Top 8. 
+
+</div>
 
 With all of this press, it's easy to see why news of their weapons has been lost in the shuffle. While the Gods have certainly been important to the story of the weekend, the impact that their weapons have left has been even greater. All five of the weapons were seen in decks this weekend, but three stood above the rest: Bident of Thassa, Hammer of Purphoros, and the Whip of Erebos. Bow of Nylea has seen some play in Mono-Green Devotion, where it can be used in conjunction with an attacking Polukranos, World Eater, to wipe an opponent's board. Spear of Heliod has been seen in the White Weenie decks in the room, providing them another Glorious Anthem to enhance their armies. But neither of them had the impact on the format that the big three have had. 
 

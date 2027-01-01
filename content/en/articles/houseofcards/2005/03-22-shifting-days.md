@@ -520,7 +520,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/c7/86/c78652a23c487f539bd6a38ea0d826fae61a4b26bfa66cfb44f9f84cc581a8fa.jpg)
 
+<div class="drop-cap">
+
 It worked! It worked! The time machine worked! Now I'll have [more time to write my column](/en/articles/feature/2005/03-21-past-present-future) each week! Since the deadlines are now further apart… aw, nuts. Stupid temporal mechanics.
+
+</div>
 
 While moving over to Tiu's Day from Thor's Day (Where I really belong is Loki's Day, but that doesn't seem to exist… yet), I made a quick pitstop at December 2, 2004, when I promised to one day get into my rant about the theories of time travel. Now (if you give any credence to the relative and self-contradictory concept of “now”) seems like an appropriate time (if you give any credence to the relative and self-contradictory concept of “time”) for that.
 

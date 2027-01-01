@@ -107,7 +107,11 @@ reprint_of:
 
 *This article originally ran on January 8, 2009.*
 
+<div class="drop-cap">
+
 In business we sometimes do what is called a SWOT analysis. SWOT stands for:
+
+</div>
 
 > **S**trengths,  
 > **W**eaknesses,  

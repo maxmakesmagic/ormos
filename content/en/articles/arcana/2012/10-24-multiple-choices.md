@@ -77,7 +77,11 @@ render_recovery:
   - Underworld Connections
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Most artists just submit one sketch when they get the art description from our Creative team. But Yeong-Hao Han submitted *three* for Underworld Connections.
+
+</div>
 
 Here's the art description:
 

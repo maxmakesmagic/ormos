@@ -142,7 +142,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 No, not *token* art—today’s Magic Arcana is about the art of *Time Spiral’s totems*.
+
+</div>
 
 Each of the five totems is an artifact that generates colored mana, and turns into a facsimile of a past **Magic** creature when activated. The art of each totem was designed to conjure the referenced creature as well; in fact, in most cases, the same artist as the original creature card was brought back to illustrate the corresponding totem.
 

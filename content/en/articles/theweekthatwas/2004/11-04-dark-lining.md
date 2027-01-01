@@ -301,7 +301,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 If every dark cloud has a silver lining, I have to believe the converse holds true as well. When the final point of damage ticked off of Shuhei Nakamura's life total in the deciding game of the final of [Pro Tour-Columbus](/en/events/2004/ptcol05/canali-crushes-columbus), the entire feature match erupted in activity. People were cheering on the new winner, consoling the loser, taking video, jockeying for the best camera angle for photos, and the event crew immediately began breaking down the set to accommodate the trophy ceremony. Everyone seemed to be moving at once -- except for one silent, unmoving figure.
+
+</div>
 
 <table><tbody><tr><td><b>VIDEO OF PRO TOUR-COLUMBUS</b></td>&#10;</tr>&#10;<tr><td><p>Watch all of Sunday's final-day action from Pro Tour-Columbus by downloading these archived video files.</p>&#10;</td>&#10;</tr>&#10;<tr><td><li><a href="https://media.ormos.uk/a6/f4/a6f4060b12f13e79d784a570a3f00f62ec66264b846a750f27221b3dcd92a674.mp4">Top 8 Preview</a> (14 MB zip)</li>&#10;<li><a href="https://media.ormos.uk/39/db/39dbdabaa26b05125d5f79b1ed559c15f2063a88149b0254e81cea42512f3123.mp4">Quarterfinals 1</a> (44 MB zip)</li>&#10;<li><a href="https://media.ormos.uk/20/e4/20e480f4a6cd1b0f2301e543c027506b40b78b0511eb7276c3f9bb1605da2676.mp4">Quarterfinals 2</a> (76 MB zip)</li>&#10;<li><a href="https://media.ormos.uk/7a/a8/7aa8d22fdd1eefab54968eacfc0330908e4d6b00e30111d8bcfd46643852b621.mp4">Semifinals</a> (73 MB zip)</li>&#10;<li><a href="https://media.ormos.uk/ee/da/eeda56d752d6fd84a570cf89a44c1b03e5ca6b6e78da26eee702e99f9c255b07.mp4">Prelude to the Final</a> (26 MB zip)</li>&#10;<li><a href="https://media.ormos.uk/6b/12/6b122d5fb56724d7e729f3e22219c6cc40bfd72d0885bcaff9e4a3c219638471.mp4">Final</a>: Pierre Canali vs. Shuhei Nakamura (59 MB zip)</li>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

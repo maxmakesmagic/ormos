@@ -60,7 +60,11 @@ archive_source:
   sha256: af45fe5a11bc345d8930f790958ca842e6c038d5d54db56a4a925f8efd67fde8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As with every new **Magic** set, it's time for a look at the special promotional cards we've created to go along with *Dragon's Maze*.
+
+</div>
 
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/1a/a5/1aa51886299d3973474fb6510253ed0366c8dc7444175b40a4ea8bed6483c346.jpg"></td>&#10;			<td><img alt="" src="https://i.ormos.uk/0a/f9/0af9cb9dd6320d3a3c2404a1c8e55cad9e07445aee951dcbd198b0f284c274d7.jpg"></td>&#10;		</tr></tbody></table>
 

@@ -63,7 +63,11 @@ render_recovery:
 ---
 ![Yo, drop a dime on me.](https://i.ormos.uk/73/e0/73e0ed1d82b9d9cd5718523c4bd008c81575dcd8856528410b2d149a03b23e00.jpg)
 
+<div class="drop-cap">
+
 Round four is one of the most anticipated rounds every Grand Prix. It is the round where all of the name players have to wade in to the sea of players that have been going at it all morning and try and win three rounds to make Day Two.
+
+</div>
 
 This round saw the pairing of two friends and competitors from the Top 8 of Grand Prix Anaheim. In fact Ben Stark conceded to his good friend Peter "PTR" Szegeti in Anaheim to ensure he would have a berth in the Top 8. 
 

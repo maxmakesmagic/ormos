@@ -60,7 +60,11 @@ archive_source:
   sha256: ceeee0c83b8953997ba049f07e1fee842412a5268491d55519d006cafd6e55c4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M*odern Masters* previews are coming up soon (with one today and the rest next week) and with the new set our friends at Ultrapro are releasing a new box for players to keep their decks in!
+
+</div>
 
 ![](https://i.ormos.uk/ce/8c/ce8cfc9f7f17ec1c7f7119f772adb36ddc9d1cc2b699a9d34362c2223fdd5c99.jpg) 
 

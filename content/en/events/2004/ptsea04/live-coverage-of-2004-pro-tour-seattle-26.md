@@ -91,7 +91,11 @@ render_recovery:
 ---
  ![Stir the Pride](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Stir%20the%20Pride&options=) 
 
+<div class="drop-cap">
+
 As owner of Shop Fireball, Tsuyoshi Ikeda is a veteran of more than 30 Pro Tours. He is part of the a huge weekend for Japanese teams which saw the island nation place 40 percent of their participating teams in the Top 4. Though he clearly got out-opened in the final draft, he felt very confident going into the final and felt his matchup would hinge largely on the power of Stir the Pride and Murderous Spoils.
+
+</div>
 
 Jelger Wiegersma has two previous Pro Tour top 8s to his name, and is considered by many to be the strongest player on a very strong Dutch team. The final draft went well for him, and he ended up with a very solid W/G equipment deck. Along with strong tempo creatures, he felt he had been given a gift pick during the draft when Ikeda chose a Loxodon Mystic for his deck, and passed the bombtastic Pulse of the Fields along to the Dutch. As Justin Gary pointed out during the live webcast prior to the final match, if Pulse came online, it would be very hard for Ikeda to win since Ikeda's deck was not particularly fast or overwhelming.
 

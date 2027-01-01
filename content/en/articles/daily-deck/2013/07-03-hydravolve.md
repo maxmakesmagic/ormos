@@ -90,7 +90,11 @@ render_recovery:
   - Strangleroot Geist
   occurrences: 46
 ---
+<div class="drop-cap">
+
 It may not be obvious on first reading, but ***Magic** 2014* will include **Magic**'s first legitimate Hydra lord. This is a creature that rewards you for building a Hydra tribal deck. 
+
+</div>
 
 ![](https://i.ormos.uk/0e/f2/0ef28b78c1471d1da038fac5dcf4df59d3073fee288ba5a06c817b2fb93be65c.jpg)
 

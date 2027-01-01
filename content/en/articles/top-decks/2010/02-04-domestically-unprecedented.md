@@ -209,7 +209,11 @@ render_recovery:
   - Arcbound Ravager
   occurrences: 307
 ---
+<div class="drop-cap">
+
 Originally I was just going to call this one "Unprecedented" but then I realized there was probably precedent, and maybe even more impressive precedent ... even if the story *is* cool.
+
+</div>
 
 I mean I bet, once upon a time, there was some PTQ from the Netherlands that featured a Top 8 with every member of Von Dutch—Jelger Wiegersma, Kamiel Cornelissen, and Jeroen Remie—plus (say) Tom Van de Logt and Julien Nuijten, with Bram Snapvengers as the TO.
 

@@ -314,7 +314,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Ornithopter" src="https://i.ormos.uk/94/79/947943c83f521376b4e9887b94c8ba6edd88bdd667ce8e0264647f416d30911b.jpg"></a></figure>
 
+<div class="drop-cap">
+
 Did you ever think you would see a card that says, "![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Target creature gets +0/+1 until end of turn" make its way into Pro Tour constructed decks? What if it gave +1/+0 instead, would you want it then? How about a 0/2 flier with no other abilities?
+
+</div>
 
 Welcome to Crazy World, otherwise known as Affinity for Artifacts. It seems like every time Wizards R&D fiddles with discounted mana costs, it becomes one of the dominant decks in both Standard and Block Constructed. Well, maybe it was just Madness, and now Affinity, but it certainly feels like it's becoming a running theme. Both Nightscape Familiar and Sapphire Medallion have also been finding their respective ways into decks over the past few years, so it's obvious (and not at all surprising) that making things cheaper is quite desirable.
 

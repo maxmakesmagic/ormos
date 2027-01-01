@@ -85,7 +85,11 @@ render_recovery:
   - Batterskull
   occurrences: 2
 ---
+<div class="drop-cap">
+
 We are very excited to announce the 2014 Grand Prix schedule, and with it an increased prize payout structure. The growth in attendance at Grand Prix around the world demonstrates the ever-increasing appetite for players to have a competitive arena in which to test their skills. With forty-six Grand Prix across twenty-one countries and a variety of formats, this slate of events does just that.
+
+</div>
 
 As the number of players at Grand Prix has grown, so should the overall rewards. Therefore, the Grand Prix prize payout is increasing to $35,000 starting with Grand Prix Dallas/Fort Worth in December. This is the base payout used for Grand Prix with fewer than 1,200 participants and pays down to 64th place. For Grand Prix with 1,200–2,399 participants, that prize pool grows to $44,000 and pays down to 100th place. For Grand Prix with 2,400 or more players—our very biggest, and often most challenging events—that purse grows to $54,000 with the Top 150 players receiving prize money. The 1st-place prize for all Grand Prix will be $4,000, up from the previous $3,500. All told, that's a minimum of $1.6 million in cash prizes at the Grand Prix level. For a complete breakdown of the attendance-based prize structure, [click here](/en/events/2002/prizes/worldwide-grand-prix-prize-structure-2). 
 

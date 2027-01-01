@@ -83,7 +83,11 @@ render_recovery:
   - Click here for the answer.
   occurrences: 7
 ---
+<div class="drop-cap">
+
 Welcome to Arcane Week! Yes, the first week ever dedicated to a card sub-type. Well, you know, other than creature types. And equipment, of course. Hey, at least we haven't had Basic, Urza's, or Shrine Week yet. So why exactly is it Arcane Week? Because Jay Moldenhauer-Salazar said so. No, really. You see, our illustrious editor, Scott Johns, came up with a clever way to stop having to come up with themes; I mean, empower his columnists. He's taking turns letting columnists pick the theme for the week. JMS had first dibs at the honor. And he chose Arcane Week. (See [Jay's feature article this week](/en/articles/feature/2005/06-13-tales-from-beyond-the-veil) for an explanation of why he went that way.)
+
+</div>
 
 Now I have nothing against Arcane Week. It's a great idea. In fact, I kind of already had my own personal Arcane Week during *Champions of Kamigawa* previews. I even wrote an entire column about the origin of Arcane (“[Arcane and Able](https://web.archive.org/web/20050613000000/https://magic.wizards.com/en/node/614866)”). But it's kind of my thing that I always write on theme during the theme weeks. See, I was the impetus for the theme weeks happening in the first place and I feel it's my duty as a creative writer to find a way to always stay on theme. (For those **magicthegathering.com** trivia buffs out there, can you name the one week I was off-theme? Hidden Gem Week. I used [that column](/en/articles/makingmagic/2004/04-05-unhinged-or-no) to announce the existence of *Unhinged*.) So how do I write about Arcane again?
 

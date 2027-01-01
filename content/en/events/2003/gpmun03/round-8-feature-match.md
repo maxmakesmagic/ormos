@@ -79,7 +79,13 @@ render_recovery:
   - Sykhunter Patrol
   occurrences: 23
 ---
-![](https://i.ormos.uk/18/3d/183d9ba14a1ce37de001bdb0e46fa57eda2b11e6cacfcaac92952d9962e63e12.jpg) I'm not sure I would like to be in Pierre's shoes right now. Sure, being a win and a draw away from day two of the largest European Grand Prix ever must be nice. But he can't be happy about his match. Playing against the World Champion, in his own backyard. With the crowd behind the young German. Still, you don't get to 6-1 without a decent deck and some skills, especially if you don't have three byes.
+![](https://i.ormos.uk/18/3d/183d9ba14a1ce37de001bdb0e46fa57eda2b11e6cacfcaac92952d9962e63e12.jpg)
+
+<div class="drop-cap">
+
+I'm not sure I would like to be in Pierre's shoes right now. Sure, being a win and a draw away from day two of the largest European Grand Prix ever must be nice. But he can't be happy about his match. Playing against the World Champion, in his own backyard. With the crowd behind the young German. Still, you don't get to 6-1 without a decent deck and some skills, especially if you don't have three byes.
+
+</div>
 
 ### Game 1
 

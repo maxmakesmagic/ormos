@@ -59,7 +59,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When I first heard of the flip cards, in a lot of ways I thought it would be a bad idea. I was sure that the cards would look terrible. I was sure that they would make the cards too powerful or too weak, and I was sure that the way that the cards “flipped” would be uninteresting and perhaps arbitrary. After checking out the cards at the *Champions* Prerelease, I was proven wrong. When each of the flip cards proved themselves and turned over to become “heroes”, there just seemed to be something quite appropriate about it all. The cards seemed to be just right, much in the way that [Form of the Dragon](https://web.archive.org/web/20050216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Form+of+the+Dragon) seemed to live and breath.
+
+</div>
 
 With the five new flip cards, we were introduced to what have been called “the Betrayers”, the humans who moved into the world of the Spirit. There was a solid 2/2 for three mana in every color and it could easily be argued that they were even more powerful than any of the heroes from *Champions*. In arguments between my friends (or debates, if you prefer) we went back and forth between which card was the best of them, but in the end most of us couldn't convince anyone else and we each settled on our own favorites. Whichever is the best, if any of the cards deserves the handle “Betrayer”, though, that card is the [Cunning Bandit](https://web.archive.org/web/20050216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Bandit). After all, when the [Cunning Bandit](https://web.archive.org/web/20050216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Bandit) becomes Azamuki, Treachery Incarnate you do get to steal away the loyalty of creatures that belong to your opponent.
 

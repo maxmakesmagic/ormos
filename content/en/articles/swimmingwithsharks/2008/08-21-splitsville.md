@@ -1398,7 +1398,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week we are going to do a split personality of an article, half covering Standard developments from some additional National Championships, and half returning to the lands of *Lorwyn* and *Shadowmoor* for the weekly PTQ update.
+
+</div>
 
 Let's start with Standard.
 

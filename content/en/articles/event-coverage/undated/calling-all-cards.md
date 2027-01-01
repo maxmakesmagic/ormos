@@ -56,7 +56,11 @@ render_recovery:
 ---
 ![Calling All Cards](https://i.ormos.uk/4c/ba/4cbaba3d9de73d4d0d1408f3cc10b305c66cb41e5b326b8a9cb5ffe3bf00ecb5.jpg) 
 
+<div class="drop-cap">
+
 Starting with [Pro Tour Philadelphia](/en/events/2005/philadelphia05/2005-pro-tourphiladelphia), Wizards of the Coast will offer Calling All Cards events at all domestic Pro Tours and at Nationals in 2005. What is Calling All Cards you ask? Calling All Cards is an invitation to you, the **Magic** player, to bring out your prized **Magic** cards and collectibles and share them with the **Magic** community! 
+
+</div>
 
 Do you have a playset of foil, Japanese *Mercadian Masques* Brainstorms? How about 246 copies of Spitting Slug? Have a Questing Phelddagrif with a genuine Matt Cavotta signature? Want to know if there any keepers in your brother's old binder of cards? Or do you want deck building ideas from a Wizards employee? If you have any interest in one or any of these topics, then Calling All Cards is the event for you. 
 

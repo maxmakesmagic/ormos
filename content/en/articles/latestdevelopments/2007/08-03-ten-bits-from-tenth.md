@@ -266,7 +266,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 After sets come out, I like to reflect on them. Once we have initial player perceptions and tournament data to go along with the several months of internal post-analysis we do between the time we finish the set and it gets into your hands, I like to go back and read through all the Multiverse comments that I and my coworkers made as the set wound its way through development. What exactly compelled us to make Card X cost what it did? What were we afraid of? What philosophical discussions sprang forth from the development of that set? What cool ideas were cut out and should be reinstated somewhere else? Typically that's all very fascinating. It's amazing how much you don't remember about what you were doing just a year ago.
+
+</div>
 
 ![Bash_to_Bits](https://i.ormos.uk/6d/2c/6d2c41d79575e9f6df4904b16632b4ed9da7755696d96ef7432630649146b617.jpg)
 

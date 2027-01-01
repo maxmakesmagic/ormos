@@ -66,7 +66,11 @@ render_recovery: []
 
 <h3 id="deck1"><img src="https://i.ormos.uk/8d/4b/8d4b64ca22c72542936438800d7b37e61b4e4c7cc72c9a01b9dcf65e301bdb94.jpg" alt="">Nuts and Bolts</h3>
 
+<div class="drop-cap">
+
 Small, inexpensive artifacts have been staples of the **Magic** game since its earliest days, but the *Fifth Dawn* expansion boosts their usefulness to another level. Cards like [Auriok Salvagers](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Salvagers) and [Leonin Squire](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Squire) bring cheap artifacts back from your graveyard and apply early attacking pressure. With sixteen artifacts that cost ![1 generic mana](/assets/mana/colorless1.svg) or less, the "Nuts and Bolts" deck takes full advantage of your creatures' scavenging abilities.
+
+</div>
 
 The star of the deck is [Trinket Mage](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage). When it comes into play, you can search your deck for whatever little artifact you need, even an artifact land. Let the dumb kids play with the big, expensive creatures. Many of the best **Magic** decks rely on cheap spells, deck manipulation, and utility. "Nuts and Bolts" has these in spades.
 
@@ -94,7 +98,11 @@ If you need an offensive edge, consider adding a few copies of [Auriok Steelshap
 
 <h3 id="deck2"><img src="https://i.ormos.uk/a0/74/a074b17a936bfdeab54761800e101f95b37866e2d67a34342bea07772bd38dae.jpg" alt="">Special Forces</h3>
 
+<div class="drop-cap">
+
 The creatures of the "Special Forces" deck are all mission specialists - the attackers have huge power and the blockers have enormous toughness. Creatures like Dross Crocodile, [Plasma Elemental](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plasma+Elemental), and [Emissary of Despair](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emissary+of+Despair) inflict devastating damage, while [Steel Wall](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Wall) and [Arachnoid](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arachnoid) hold down a rock-solid defense.
+
+</div>
 
 But what if your foe tries to stop your fragile 5/1 [Dross Crocodile](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dross+Crocodile) with a weenie blocker? That's where your specialized Equipment comes in. [Slagwurm Armor](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slagwurm+Armor) and [Ensouled Scimitar](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensouled+Scimitar) cover your attackers' weak spots, giving them massive defensive boosts to round them out. [Whispersilk Cloak](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whispersilk+Cloak) makes an attacker unblockable and untargetable, making its low toughness practically irrelevant. A Cloak-wearing Crocodile can win the game all by itself!
 
@@ -122,7 +130,11 @@ One way to improve this deck is by adding artifact lands and various Nim creatur
 
 <h3 id="deck3"><img src="https://i.ormos.uk/07/41/0741267a9673f60abf6720b98249b82bd0fff952f6d2009e7e03c44a64a2ea19.jpg" alt="">Stampede</h3>
 
+<div class="drop-cap">
+
 In case you've been in hiding for the last year, the *Mirrodin* block focuses very heavily on artifacts. Since your opponent is likely to throw all sorts of annoying artifacts at you, any deck you play in this environment needs to be able to handle them. One very good strategy is to pound your opponents into the ground before they're able to bring their artifacts out and use them, and the "Stampede" deck can help you achieve this goal.
+
+</div>
 
 The deck plays in a fairly straightforward manner and has a nice progression of creatures and spells. In the early game, play a few of your small creatures and get in some early hits. Between the direct-damage spells and the artifact destruction, you should be able to keep the board reasonably clear early on, allowing your small, unobstructed creatures to deal plenty of damage. Once you get up to four or five mana, start laying down the big monsters and attempt to win with size.
 
@@ -148,7 +160,11 @@ The "Stampede" deck has a number of ways to destroy artifacts, but consider addi
 
 <h3 id="deck4"><img src="https://i.ormos.uk/09/4d/094d92a222620a8a69d64c60524f807dce78e70cbc55be93e65831b95e59f619.jpg" alt="">Sunburst</h3>
 
+<div class="drop-cap">
+
 One of the highlights of the *Fifth Dawn* set is the new sunburst mechanic. Artifacts with sunburst reward decks that play many colors of mana, and the "Sunburst" deck is set up to take full advantage. If you spend four or five different colors of mana on a card like [Skyreach Manta](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyreach+Manta), the results can be devastating. With a little luck and a [Sylvok Explorer](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvok+Explorer), you could have that 5/5 flier in play as early as turn four!
+
+</div>
 
 The key to winning with this deck is getting access to as many colors of mana as you can as quickly as possible to maximize the power of your sunburst cards. [Darksteel Ingot](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Ingot), [Pentad Prism](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentad+Prism), and [Dawn's Reflection](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawn%27s+Reflection) help your mana so that you don't even need to depend on drawing the right lands to power up your sunburst spells. An early [Chromatic Sphere](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere) often nets you a card and an extra counter on one of your permanents.
 

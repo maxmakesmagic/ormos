@@ -62,7 +62,11 @@ render_recovery: []
 ---
 <table><tbody><tr><td><br><i><a href="https://web.archive.org/web/20040906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Ultimus">Mistform Ultimus</a> -- still legendary, but no longer creature type Legend!</i>&#10;					</td></tr></tbody></table>
 
+<div class="drop-cap">
+
 Welcome to a supplemental edition of **[Mistform Ultimus](https://web.archive.org/web/20040906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Ultimus) Watch**. In this recurring sub-feature of Magic Arcana, we keep track of what creature types that auto-updating *Legions* creature has recently become, and in effect, what creature types are part of **Magic**.
+
+</div>
 
 In today's case, we can report that [Mistform Ultimus](https://web.archive.org/web/20040906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Ultimus) will actually *lose* one creature type in the near future -- but the card will still be functionally the same.
 

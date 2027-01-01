@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I*ndestructible*.
+
+</div>
 
 Indestructible is a powerful word in **Magic**. Its meaning, like many of the names of abilities and characteristics, is obviously clear: this *cannot* be destroyed. Introduced in *Darksteel*, and evolved into its repeated appearances since, cards featuring text reminding us that we "don't destroy it" seem like something special. Even something lowly like a [Darksteel Relic](https://web.archive.org/web/20110628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Relic) can be pretty snazzy (it was the potential gift from the home team if they had taken the [**Magic Online** 2011 Community Cup](https://web.archive.org/web/20110628000000/https://magic.wizards.com/en/events/coverage/community-team-makes-it-three-row), after all).
 

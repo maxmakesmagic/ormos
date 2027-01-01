@@ -102,7 +102,11 @@ render_recovery:
   - Rhox Faithmender
   occurrences: 40
 ---
+<div class="drop-cap">
+
 Diverse formats like Modern and the current Standard format tend to lead to a very slow development of new decks, with constant shifts in existing decks. This is because most of the best strategies are found early, and without a clear target, it's hard to build a level-two deck (that is to say, a weaker deck that's designed to prey on a known metagame). Instead, we just see gradual evolution among a changing shift in power and prevalence of the dominant decks.
+
+</div>
 
  ![Restoration Angel](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Restoration%20Angel&options=) 
 

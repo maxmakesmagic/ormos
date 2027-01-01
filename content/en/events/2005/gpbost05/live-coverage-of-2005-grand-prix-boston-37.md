@@ -77,7 +77,11 @@ render_recovery:
   - Raven Familiar
   occurrences: 34
 ---
+<div class="drop-cap">
+
 McLaughlin has a very cool deck and is no stranger to Top 8s, having made one at Grand Prix Atlanta. Still he puts his chances against Oiso's deck at "None. At all." According to him there is no way he can stop the Japanese from comboing him out. If he's correct he will - again - lose in the Top 4 of a Grand Prix.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/ab/fe/abfee36ccca2baf07ab5a07230c3a7cc50c092a139fd82d662f39f5304579d9f.jpg"></div><div><i>Keith Smiles his way through the semifinals.</i></div></td></tr></tbody></table>
 

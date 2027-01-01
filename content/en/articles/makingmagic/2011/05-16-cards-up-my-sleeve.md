@@ -83,7 +83,11 @@ archive_source:
   template: contentful
   sha256: 8b0851bd5d8571f082e7655748e0225055cd62a4067436e97c250e8cdab6e442
 ---
+<div class="drop-cap">
+
 It's the first non-theme week following the release of a new set. That means it's time for the "Mark tells stories about cards from the set" column. Ah, like the swallows returning to Capistrano, let us return to this fine tradition to hear some design stories and other miscellaneous stuff.
+
+</div>
 
 ![](https://i.ormos.uk/a8/6d/a86d27e123bd5785337fe2fab0420ba9d90451f387a5411e5f0ba28e5ee6f92b.jpg)![](https://i.ormos.uk/02/38/0238c14781095c4e46028d11f0a7f0a3ed8bb6a5eecf23e597504ad19fad5911.jpg)
 

@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab! Fresh off the heels of the *Planechase* (2012 edition) previews (which snuck up on me with rather Ninja-like stealth (an appropriate comparison, considering [my preview of Sakashima's Student](/en/articles/from-the-lab/2012/05-24-plane-escapades))) I'm presented with yet another week to ramble on about the fun format. Let me warm up my rambling sprockets by first acknowledging a slight flavorful error that I made last week. Apparently, [Sakashima the Impostor](https://web.archive.org/web/20120531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakashima+the+Impostor) is one of those male-gendered beings. As someone in the forums pointed out, this is probably a testament to his immense disguising skills.
+
+</div>
 
 ![](https://i.ormos.uk/86/48/8648f05591c11aa8fe4089edcd47c3652bd8cc8a42673a34b8819d30ceb9e698.jpg)
 

@@ -67,7 +67,11 @@ archive_source:
   sha256: 306e2d49cd9c49488f41e9abfaf19cd2c4d7a436137a1f78a881ae722049c3b0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Proteus Inc., one of the leading wireless services and applications companies, is working with Wizards of the Coast to offer **Magic: The Gathering** wallpaper for your cell phone! 
+
+</div>
 
 The wallpapers are available now for download [via their e-store](http://magic.ecms.proteus.com/) and cost $1.99. Carriers include AT&T Wireless, Cingular Wireless, Sprint PCS, and Verizon and their website has a list of supported cell phone models and manufacturers.
 

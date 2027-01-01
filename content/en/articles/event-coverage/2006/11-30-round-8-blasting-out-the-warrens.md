@@ -43,7 +43,11 @@ archive_source:
   sha256: c06c9602e9f06c4a47f320498f1198555eec9acb12b2938080f1e3ea3a56f2d7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As the players sat down in the feature match area, two of Germany's hottest young stars sat side by side on one side of the feature match table: Sebastian Thaler (formerly known as Sebastian Aljiaj) was facing down Quentin Martin, and Jan-Moritz "J-mo" Merkel, winner of [PT - Kobe](/en/articles/event-coverage/undated/merkels-time-is-now-2), was pitted against French player Guillaume Wafo-Tapa. Both players came into this round at 7-1 and still running strong.
+
+</div>
 
 ### Game 1
 

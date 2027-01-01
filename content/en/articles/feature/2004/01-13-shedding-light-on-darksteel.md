@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/8b/e2/8be279fd224e24206506a17e06dbe43b95e1370cb4c112be32280b25fd77fea8.jpg)
 
+<div class="drop-cap">
+
 It’s hard to find the truth when the entire world is set up by someone who wants to hide it. Our elvish hero, Glissa, is finding that out the hard way. Allies have died for her, and she just barely escaped from perils ranging from rampaging Nim to shaking Vedalken politics to its very core. Unlike Glissa, who’ll have to face death a few more times to find the truth, you, the player, will find out a lot about Mirrodin, Memnarch, and his plans in the latest **Magic** set. And you’ll do it for the low, low price of doing something you love anyway! *Darksteel* is full of cards and mechanics, and that’s all well and good, but if you’re reading this, you want to know about flavor. You want to know about the world. While neither the cards nor I can tell you everything, you’ll certainly get enough to whet your appetite and set your speculative minds on the right path. The *Darksteel* set is all about getting below the surface, both poetically and literally.
+
+</div>
 
 ![](https://i.ormos.uk/ef/ff/efffa4c179dbf3ca8b54f8311b00ff4b9883c50d7645ad34aad16ca8ede89927.jpg)
 

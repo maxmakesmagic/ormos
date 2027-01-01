@@ -86,7 +86,11 @@ render_recovery:
   - Plains
   occurrences: 57
 ---
+<div class="drop-cap">
+
 Coming into this round, Von Dutch (Jeroen Remie, Jelger Wiegersma, and Kamiel Cornelissen) were sitting at 8-1, meaning that a win would guarantee them a seat for Sunday while they could absorb another loss without facing elimination. Seattle locals Make Fetch Happen ( Matt Goldman, Mike Thompson, and Kevin Pettinger) finished sixth at Grand Prix: DC and are the last local team in contention. On one hand , they are at 7-2 after having reeled off seven wins in a row, but because the they dropped their first two matches, they need to keep the streak going for at least another round to make the final day.
+
+</div>
 
 ### Game 1 (Seat C)
 

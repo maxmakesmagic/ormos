@@ -71,7 +71,11 @@ archive_source:
   sha256: 4d1d3ac59327451fbb140859bcb7653e9640d4b1a3a967f8b5cbe952fc5aefb6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's look at some *Return to Ravnica* art! In fact, let's look at some sketches from before the art was finalized! For each of these pieces, just move your mouse over the sketch to see the final version.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1064_sketch1_ylu1vl7b67.jpg)
 

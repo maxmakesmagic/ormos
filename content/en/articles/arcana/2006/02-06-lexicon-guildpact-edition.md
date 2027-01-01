@@ -129,7 +129,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The goal of The Lexicon is to teach players the meanings of some of the more obscure words we use in card names. While many of the offbeat names (like "[Gigadrowse](https://web.archive.org/web/20060206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gigadrowse)") are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration. Check out these Lexicon entries drawn from *Guildpact* cards.
+
+</div>
 
 * * *
 

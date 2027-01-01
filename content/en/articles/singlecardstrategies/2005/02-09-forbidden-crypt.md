@@ -566,7 +566,11 @@ render_recovery:
 ---
  ![Forbidden Crypt](https://i.ormos.uk/9c/dd/9cddc232a554593a5e8071bb997d6deb1e86b2844efe13425ca17cbca2c60c48.jpg) 
 
+<div class="drop-cap">
+
 The first time I tried out Forbidden Crypt, I was trying out one of my first combo decks, Mike Long's ProspBloom deck from Pro-Tour Paris. I had spent the entire season trying to qualify for that Pro Tour, and by the end of the season, all I had to show for my efforts was a Type 1 rating (for some reason I can't fathom, the Paris qualifier season ended up there rather than on the Standard ratings). I worked on decks for my friends that were going, and after everything was over I revisited the format, confident that my particular build of a bizarre Sands of Time/Equipoise/White Weenie could beat Mike's deck. But I was wrong. Very, very wrong.
+
+</div>
 
 Picking up Mike's ProspBloom deck was a new experience. Nowadays, there are plenty of good combo decks out there, but back then the very idea of serious combination-based decks was merely cute. There were plenty of combo decks that had been made, but none that really ever had teeth. 
 

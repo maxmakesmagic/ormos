@@ -77,7 +77,11 @@ archive_source:
 ---
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%5Bcard%5D)](https://web.archive.org/web/20081126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%5Bcard%5D)
 
+<div class="drop-cap">
+
 Gaming has never bubbled more feverishly in the brain-cauldrons of humanity. Board and card and video games permeate holiday wish lists. Card games devour hour after hour of cable channels and web site eyeballs. Fantasy and comic-driven blockbusters win Academy Awards and trample other genres at the box office. The demand for fantasy world after fantasy world has never been higher.
+
+</div>
 
 Quite simply, the world is savoring the flavor.
 

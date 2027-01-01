@@ -43,7 +43,11 @@ archive_source:
   sha256: e8dae29a3ca64f2c1b600c06c2b8ce4b6efd48ac11576cbd5d22734afaa3968d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Both of these players were going to Worlds but here they were playing for the extra pride that a spot on the National Team will give (along with extra pro points and an extra $1000 minimum. Like practically everyone else in the top eight, they are both playing red, Peset with Goblin Bidding and Reaubourg with big red.
+
+</div>
 
 ### Game 1
 

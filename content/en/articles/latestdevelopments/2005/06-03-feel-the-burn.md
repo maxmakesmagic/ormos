@@ -76,7 +76,11 @@ archive_source:
   sha256: f0cde152b801b8b8463d1ab90e8b9c9d97d52602ed6821f6f158b44cde04f134
 render_recovery: []
 ---
+<div class="drop-cap">
+
 First, I'd say no news is good news. If you haven't read [this quarter's Banned and Restricted announcement](https://web.archive.org/web/20050603000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/announce/dci20050601a), you're not missing much.
+
+</div>
 
 We didn't ban, restrict, or unrestrict a single card this time around. Pro Tour—Philadelphia had lots of people on the edges of their seats (including a few here in R&D) regarding the power level of [Umezawa's Jitte](https://web.archive.org/web/20050603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte), but the data is in and it is very beatable (although the fact that it was as worrisome as it was has been duly noted; I don't think we'll be making Equipment quite so game-changing and cheap any time in the near future). Standard is fleshing out nicely after the last set of bannings; there are actually *multiple* top decks, there is still room to innovate, and *Saviors* should add just enough goodies to make Regionals really interesting. Extended is about to rotate, which may or may not create a new set of problems—we're taking a wait-and-see approach to that format. Legacy hasn't shown any serious problems, and Vintage has opened up briefly following the neutering of Trinisphere decks.
 

@@ -87,7 +87,11 @@ render_recovery:
 ---
  ![Slobad, Goblin Tinkerer](https://i.ormos.uk/48/c3/48c3a418eee1ffa3feb9bde49a9e559ec60ed0f3a384b0ae4187cd00071a15b0.jpg) 
 
+<div class="drop-cap">
+
 If the sleeping golem on which *Darksteel's* Slobad, Goblin Tinkerer (right) is perching looks familiar, it should...
+
+</div>
 
   
 

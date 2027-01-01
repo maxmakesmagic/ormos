@@ -88,7 +88,13 @@ render_recovery:
   - Electrostatic Bolt
   occurrences: 57
 ---
-![Cunningham vs Parker](https://i.ormos.uk/42/63/42630258473b5e7e30611c33b92bf351058734dbc5de447d29c95ac7e983a0b6.jpg "Cunningham vs Parker") Both players are up against the wall this round- a loss will knock them out of contention for day two. Jeff Cunningham was so focused that he refused to perform one of his trademark Action Poses.
+![Cunningham vs Parker](https://i.ormos.uk/42/63/42630258473b5e7e30611c33b92bf351058734dbc5de447d29c95ac7e983a0b6.jpg "Cunningham vs Parker")
+
+<div class="drop-cap">
+
+Both players are up against the wall this round- a loss will knock them out of contention for day two. Jeff Cunningham was so focused that he refused to perform one of his trademark Action Poses.
+
+</div>
 
 ### Game 1
 

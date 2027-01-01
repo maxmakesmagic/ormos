@@ -255,7 +255,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 **Hola y bienvenido y a la Academia Magic!** Esta semana mostraré varios pasos para construir una base de maná usando los principios que expliqué en Introducción a la base de maná, [Parte 1](/en/articles/academy/2007/02-17-introduction-to-mana-base) y [Parte 2](/en/articles/academy/2007/02-24-introduction-to-mana-base-part-2). 
+
+</div>
 
 ![Overgrowth](https://i.ormos.uk/31/f4/31f46d4a0e1cceee3f4e23e5d8160d4170367563b579e0bb7c705e644708bf73.jpg)
 

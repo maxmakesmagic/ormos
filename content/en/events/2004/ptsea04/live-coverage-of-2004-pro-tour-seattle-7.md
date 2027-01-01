@@ -79,7 +79,13 @@ render_recovery:
   - Rustspore Ram
   occurrences: 45
 ---
-![](https://i.ormos.uk/21/f6/21f61bb2d2e6a7e3da93c4cf2852c33d6387a159ca4a67ce5f3e37d5dc808cca.jpg) Bram Snepvangers from toernooicentrum.nl/faal has made Top 8 at Pro Tour Nice and Pro Tour Chicago. The Max Fischer Players' Igor Frayman was best known for teaming with Brian Hacker and Gab Tsang, but he would have been happy to make his first Top 4 with any two teammates.
+![](https://i.ormos.uk/21/f6/21f61bb2d2e6a7e3da93c4cf2852c33d6387a159ca4a67ce5f3e37d5dc808cca.jpg)
+
+<div class="drop-cap">
+
+Bram Snepvangers from toernooicentrum.nl/faal has made Top 8 at Pro Tour Nice and Pro Tour Chicago. The Max Fischer Players' Igor Frayman was best known for teaming with Brian Hacker and Gab Tsang, but he would have been happy to make his first Top 4 with any two teammates.
+
+</div>
 
 ### Game 1
 

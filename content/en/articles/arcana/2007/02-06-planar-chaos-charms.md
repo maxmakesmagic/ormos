@@ -71,7 +71,11 @@ archive_source:
   sha256: 755ade72af5928b1d86d3fc0beb7b747f2b85f9ece020db9534b001a3b0224d8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The cycle of [*Planar Chaos* charms](https://web.archive.org/web/20070206000000/http://ww2.wizards.com/gatherer/index.aspx?term=charm&Field_Name=on&setfilter=Planar%20Chaos) represent fragments of pure colored energy—refracted through the slightly twisted lens of *Planar Chaos*. Take a look at John Avon’s art of each charm (presented here in classic “WUBRG” order) as you contemplate each spell’s abilities. Which abilities seem in-flavor to you? Which make sense in the light of *Planar Chaos’s* expanded definitions of the “color pie”? How do the illustrations evoke the flavor of each color? 
+
+</div>
 
 ### [Dawn Charm](https://web.archive.org/web/20070206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawn+Charm)
 

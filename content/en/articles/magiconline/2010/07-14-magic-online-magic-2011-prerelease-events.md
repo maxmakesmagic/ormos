@@ -77,7 +77,11 @@ render_recovery:
   - Sun Titan
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Play in the ***Magic** 2011* Prerelease Events and experience the newest Core Set before it goes on sale! All prerelease players will also earn a Sun Titan prerelease card! 
+
+</div>
 
 NOTE: ***Magic** 2011* becomes legal in ALL constructed formats following the July 28 downtime. 
 

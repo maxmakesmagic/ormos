@@ -104,7 +104,11 @@ render_recovery:
   - Entreat the Angels
   occurrences: 28
 ---
+<div class="drop-cap">
+
 I can't imagine that you missed the article "[Completing the Premier Play Picture for 2013](/en/articles/feature/2012/12-10-completing-the-premier-play-picture-for-2013)" by Hélène Bergeot about the upcoming year of Premier Play in 2013. It included the remainder of the Grand Prix schedule, a first look that the participation prizes for the New Year, and the following little nugget:
+
+</div>
 
 *"Therefore, in 2013, the **Magic Players Championship** will be renamed the World Championship, and the winner will be the **Magic** World Champion. The title of Player of the Year will return to being an award given to the player who finishes with the most Pro Points during the twelve-month Pro season."* 
 

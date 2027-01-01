@@ -71,7 +71,11 @@ archive_source:
   sha256: ee2a9cdca638deb7fb5af950c746d1079551a8e56002c193199069e010e80fe2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Steve Prescott's holiday-themed **Yule Ooze**, the [2011 Holiday Card](/en/articles/arcana/2011/11-29-the-2011-holiday-card). Enjoy.
+
+</div>
 
 
 

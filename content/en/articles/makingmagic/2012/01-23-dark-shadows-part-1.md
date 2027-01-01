@@ -106,7 +106,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Now that we have the preview weeks out of the way, it's time to get to the card-by-card article. You see, there are stories about how the whole set comes together and there are stories about how individual cards or small subsets of cards come together. My card-by-card columns let me talk about the second type of stories. I always enjoy doing these columns, so let's waste no time and get to it.
+
+</div>
 
   
 

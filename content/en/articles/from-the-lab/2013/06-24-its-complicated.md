@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Welcome to the lab, fellow sentient beings! Today I'll be taking a look at some particularly unique combos. Although these are a bit more complicated than my usual fare, I'm certain some aspiring Johnnies among you will get a thrill from trying to pull off something ridiculous. Later on in the article, I'll be showing you the most complex combo I've ever designed. First, however, we have some realms to raze.
+
+</div>
 
 # Beast Land
 

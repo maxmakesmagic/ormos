@@ -84,7 +84,11 @@ archive_source:
   sha256: 167307faa671bb77ce75af9d4b102c03c5de9a17bcd101eadb44b338833b032c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When I think of my life, I tend to think of it as my having two roles in it. Part of the time, I'm **Magic** head designer, juggling various set designs from years in the future and trying to make sure all the designers and design teams have the direction they require to know what they need to do. The rest of the time, I'm a family man seeing to the needs of my wife Lora and my three children, Rachel, Adam, and Sarah.
+
+</div>
 
 ![](https://i.ormos.uk/1f/e2/1fe2bec006bc6818ae2f50639b640c3018d5ddce6a0ac9f20f73425e5dc7baec.jpg)
 

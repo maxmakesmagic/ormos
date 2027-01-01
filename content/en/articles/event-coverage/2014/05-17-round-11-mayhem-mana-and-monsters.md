@@ -51,7 +51,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 Climbing the standings ladder is typically something ascribed to Constructed decks. They're played for more rounds, are intriguing to discover, and enjoy a place as the source of highlight reel moments from these events. But finding success in your Day Two draft is a significant factor in setting up a Top 8 run players can't overlook.
+
+</div>
 
 Guillaume Wafo-Tapa may not carry a current rank among the Top 25 players, but don't let that fool you: with a victory at Pro Tour Yokohama and three more Pro Tour Top 8s behind it (including at Pro Tour *Theros* back in October) speaks to the caliber of player he is. Add in a World Championship finals with seven Grand Prix Top 8s and you have the recipe for a Pro Tour Hall of Fame candidate.
 

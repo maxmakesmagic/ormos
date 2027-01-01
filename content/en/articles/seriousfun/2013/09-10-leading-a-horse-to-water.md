@@ -130,7 +130,11 @@ render_recovery:
   - Boros Keyrune
   occurrences: 58
 ---
+<div class="drop-cap">
+
 We are going to try something a little unorthodox. We are going to play "Guess the Card." I know you are saying that this has been done before, but my version is going to be much more difficult. We are going to have several questions before any of the card is revealed. I know there are several people who aren't interested in fun and just want to see the card. I'd encourage you not be put the cart before the horse and join the rest of us. However, if you insist, feel free to scroll to the end of the article and click the link down there. 
+
+</div>
 
 For the rest of us, let's get started!
 

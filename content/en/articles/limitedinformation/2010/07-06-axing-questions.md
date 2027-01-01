@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: a29cc654d0a0eba791697641e1d05763348e321f18adb4ec3f30fab6684ade45
 ---
+<div class="drop-cap">
+
 The ***Magic** 2011* Prerelease is this weekend, and I'm looking forward to it. 
+
+</div>
 
   
 

@@ -141,7 +141,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 There are 22 Kithkin creatures and spells in *Lorwyn* (plus the changelings). But as the plane is full of those fiercely community-oriented humanoids, kithkin show up on many more cards than that. Look for their squat, pumpkinlike faces on these and other *Lorwyn* cards.
+
+</div>
 
 Sometimes kithkin are shown taking the brunt of spells or effects. Here’s a pair of kithkin experiencing the wrong end of a point of [Tremor](https://web.archive.org/web/20071105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tremor)-like damage.
 

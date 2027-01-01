@@ -59,7 +59,11 @@ archive_source:
   template: drupal
   sha256: 9e75043c01e60c537750dc9efae982be55f55a00bd39e7e35ce72fb3c7bfa64a
 ---
+<div class="drop-cap">
+
 Welcome to Tribute Week. This week, we'll be exploring the new tribute mechanic from *Born of the Gods*. As often happens during mechanic-based theme weeks, I already explained how it got designed during the previews. ([Here, if you haven't read it](/en/articles/makingmagic/2014/01-21-born-legacy).) So instead, I thought I would talk about a design topic that is key to the tribute mechanic: choice. And I use the word "choice" in particular—if you've never read my two-parter about decisions in **Magic** design, I urge you to give it a look as it is very relevant to today's topic. ([Part 1](/en/articles/makingmagic/2009/07-27-decisions-decisions-part-i). [Part 2](/en/articles/makingmagic/2009/08-10-decisions-decisions-part-ii).) All the spells I am going to discuss today are ones that give the caster a choice of two or more effects when they are cast. In today's article, I thought I'd walk you through a number of different ways we make choice cards and explain the ins and outs of designing them. 
+
+</div>
 
 Modal Spells
 

@@ -80,7 +80,11 @@ archive_source:
   sha256: aae5729e44923b1399ffd68ddb34908e5f898e6abf1ddd93e01095abe9e8a787
 render_recovery: []
 ---
-Since*Lorwyn* is about to be released, it's time for another round of updates to the Comprehensive Rules and the Oracle card reference. This one is kind of a doozy, since over 1200 cards got errata.
+<div class="drop-cap">
+
+Since *Lorwyn* is about to be released, it's time for another round of updates to the Comprehensive Rules and the Oracle card reference. This one is kind of a doozy, since over 1200 cards got errata.
+
+</div>
 
 That's not a typo.
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: 105eb7356a4a9851076de8e0d1a7ff79e1170f5254a3e67cb671b1698f2c4e29
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to "On the Mirrodin Site," where we show off the week's highlights from the [Mirrodin Site](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/). This week, the Phyrexians took their invasion to the site itself, allowing people to decide which faction they would stand with.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/activity/da550_thumb.jpg)  
 

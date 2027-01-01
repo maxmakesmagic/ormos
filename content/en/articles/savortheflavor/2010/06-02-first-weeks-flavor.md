@@ -83,7 +83,11 @@ render_recovery:
   - sketch
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Greetings.
+
+</div>
 
   
 

@@ -70,7 +70,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The original art description for **Doubling Season** called for the art to depict a double batch of *viashino* instead of saprolings. The artist, Wayne Reynolds, duly created this initial sketch:
+
+</div>
 
 ![](https://i.ormos.uk/56/ff/56ff595e852bff8bf553c5972a19ce76f28458f8a269b23f8483f53e1bd9e74e.jpg)  
 *Doubling Season sketch by Wayne Reynolds*

@@ -89,7 +89,13 @@ render_recovery:
   - Llanowar Elves
   occurrences: 9
 ---
-![](https://i.ormos.uk/84/d3/84d35ba2b225c5c85a594772d1ef12fde4ab9be43112e66e6fe9d429bdc809cb.jpg) Remember me?
+![](https://i.ormos.uk/84/d3/84d35ba2b225c5c85a594772d1ef12fde4ab9be43112e66e6fe9d429bdc809cb.jpg)
+
+<div class="drop-cap">
+
+Remember me?
+
+</div>
 
 I think [Aaron's been doing a really good job](https://web.archive.org/web/20130702095626/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/authorarchive) with what [used to be my column](https://web.archive.org/web/20130702095626/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/authorarchive), but I'll be pinch-hitting for him this week anyway. That means I get the honor of sharing some really cool news with you: over the course of the next three months, the readers of **magicthegathering.com** get to help us select the cards that are going into *Ninth Edition*!
 

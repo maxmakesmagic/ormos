@@ -60,7 +60,11 @@ archive_source:
   sha256: 7ecb150fca1cde961b3ca77797098d4cecedee2b110584eb0503e56f93360f32
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The [LoadingReadyRun](http://loadingreadyrun.com/) crew brings us their latest episode of Friday Nights! And special thanks to [Rob Alexander](https://web.archive.org/web/20130816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Rob+Alexander%22%5D) for his appearance in the episode. 
+
+</div>
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23FridayNightsMTG) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun) 
 

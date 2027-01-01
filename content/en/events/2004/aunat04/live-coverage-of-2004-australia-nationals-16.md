@@ -82,7 +82,13 @@ render_recovery:
   - Death Cloud
   occurrences: 36
 ---
-![](https://i.ormos.uk/2f/91/2f91fd9dc510471d304fca36cbf65ab6a329ae96d34871233ef1011db3f20342.jpg) Greg Romans sure did cut it fine last night making it into the nationals in the very last grinder of the evening. Tristan Gall has been a solid player for many a year now posting consistent results in almost every tournament he goes to. Romans admits that he's pretty happy with the draft and Gall was surprised that no one at all was really drafting green yet the one green deck he did see was really bad. "I'm playing green too," laughed Romans, "As you'll soon see".
+![](https://i.ormos.uk/2f/91/2f91fd9dc510471d304fca36cbf65ab6a329ae96d34871233ef1011db3f20342.jpg)
+
+<div class="drop-cap">
+
+Greg Romans sure did cut it fine last night making it into the nationals in the very last grinder of the evening. Tristan Gall has been a solid player for many a year now posting consistent results in almost every tournament he goes to. Romans admits that he's pretty happy with the draft and Gall was surprised that no one at all was really drafting green yet the one green deck he did see was really bad. "I'm playing green too," laughed Romans, "As you'll soon see".
+
+</div>
 
 ### Game 1
 

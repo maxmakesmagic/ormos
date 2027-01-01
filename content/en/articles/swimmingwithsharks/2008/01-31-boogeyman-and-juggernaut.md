@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Dear readers, the reason you tuned in to Swimming with Sharks this week:
+
+</div>
 
 [![](https://i.ormos.uk/6d/94/6d9454a7d12c1c62f49afa4e9ab527e2367c0fa0931c82549482816bd6c69c23.jpg)](/en/articles/event-coverage/undated/pro-tourhollywood-qualifying-season-top-8-decklists)
 

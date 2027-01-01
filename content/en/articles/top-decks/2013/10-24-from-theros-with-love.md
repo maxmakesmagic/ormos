@@ -67,7 +67,11 @@ archive_source:
   sha256: 094d3e54fd6375a9b18df4badeaf3200329300c3538b955f1d8028701b315ff5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Have you been playing with *Theros*?
+
+</div>
 
   
   

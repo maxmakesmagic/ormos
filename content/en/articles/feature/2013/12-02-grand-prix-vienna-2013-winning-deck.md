@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Congratulations to Marcin Staciwa on winning [Grand Prix Vienna](https://web.archive.org/web/20131202000000/https://magic.wizards.com/en/events/coverage/staciwa-wins-grand-prix-vienna)! 
+
+</div>
 
 <section class="archive-deck" data-deck id="marcin_staciwa">
 <h2>Marcin Staciwa</h2>

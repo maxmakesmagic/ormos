@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab. This week has thus far been dedicated to previews for the upcoming ***Magic** 2012* Core Set. Seemingly no other major release has caught me this off-guard. ***Magic: The Gathering** Commander* distracted me completely, with its many instances of absurdity in card form. As I was reeling from that pseudo-set's creative density, some spectral voice yelled "FINISH HIM!" (perhaps my imagination) and I was hit with a full blast of ***Magic** 2012*.
+
+</div>
 
 ![](https://i.ormos.uk/fd/34/fd3446169aa3bd664d83671ee627a6067838d2a990f131500b0f15bcd7a44c34.jpg)
 

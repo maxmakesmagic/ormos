@@ -104,7 +104,11 @@ render_recovery:
   - Negate
   occurrences: 56
 ---
+<div class="drop-cap">
+
 Amongst the most feared commanders I've seen over the years is Zur the Enchanter, but this is the first time I've seen him poke his head into other formats. He is actually Modern-legal, and as this list shows, possibly Modern-effective as well. 
+
+</div>
 
  ![Zur the Enchanter](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Zur%20the%20Enchanter&options=) 
 

@@ -360,7 +360,11 @@ render_recovery:
 
 *“Me: 8 life, Opponent: 20. He has 2 Ravenous Baloths on the board. I have pretty much the gauntlet running, but no Wrath of God. My solution to the Baloths wandering over to kill me? During his upkeep, I did 26 points of damage to his head by giving up 13 draws to the Words of War, forcing him to sac a Baloth.”*
 
+<div class="drop-cap">
+
 Hanging out with Alan Comer is good times, even if it's over a chat messenger. Who else is likely to come up with a deck that draws thirteen cards during his opponent's upkeep, let alone being able to give up those draws in order to do twenty-six points to the dome?
+
+</div>
 
 Before you get too excited, the deck has two problems. I'll give you the list and see if you can guess what they are. (Don't try too hard – it's a trick question and I don't want anyone getting frustrated because they think it's some sort of Magic the Puzzling question!)
 

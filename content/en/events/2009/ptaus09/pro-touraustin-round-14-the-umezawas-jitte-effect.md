@@ -61,7 +61,11 @@ render_recovery: []
 ---
 ## Raphael Levy (Bant) vs. Marcel Zafra (Dark Zoo)
 
+<div class="drop-cap">
+
 So Canada’s Marcel Zafra must be feeling good. He’s sitting three points up from the rest of the competitors, and a full five ahead of his Round 14 opponent, Hall-of-Famer Raphael Levy. But, no matter how well you’re doing, sitting across the table from Levy can’t feel too great. And well, he’s not really Canada’s, as he’s originally from the Philippines. So pretty much everything I’ve said in the first sentence, other than his name, is probably wrong.
+
+</div>
 
 ### Game 1
 

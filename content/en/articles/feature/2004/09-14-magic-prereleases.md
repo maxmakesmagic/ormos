@@ -60,7 +60,11 @@ archive_source:
   sha256: 43aa8d484952d2a4d9f7eb9fcd67bcb8ae280276a3790fe942927d741ddab71c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Of all **Magic** tournaments, no kind is more near and dear to a casual player's heart than a Prerelease. Scheduled three times a year, these Prerelease tournaments allow participants to play with the brand new cards a week or two before they hit store shelves. Whereas an average PTQ attendance is about 100 players, it is not uncommon for a Prerelease to gather over 500! Some organizers do even better – Rob Dougherty in Boston consistently gets about a thousand people at his Prereleases! These numbers are largely due to a huge number of casual players who do not attend qualifiers but love an opportunity to get their hands on the brand new cards a little early.
+
+</div>
 
 ![vexing arcanix](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=vexing+arcanix)
 

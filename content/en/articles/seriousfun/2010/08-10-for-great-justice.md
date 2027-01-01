@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Last week was Feedback Week where, in case you missed it, Mark Rosewater [detailed](/en/articles/feature/2010/08-02-feedback-to-basics) just about every way to get in touch with those who make the game awesome and explore amazing parts of the community of **Magic** at large. I seriously recommend checking it out.
+
+</div>
 
 ![](https://i.ormos.uk/23/1b/231b6953ef2560b766d9ba648a1f99c59094111df90b2ddfd334bfa8d1a4f925.jpg)
 

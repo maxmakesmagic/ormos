@@ -68,7 +68,11 @@ render_recovery:
   - Bribery
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The judge program is an important part of **Magic**. Thousands of individuals participate in events not by shuffling the cards, but by answering rules questions, cutting match slips, and making sure events run as smoothly as possible.
+
+</div>
 
 In recognition of being a cornerstone of **Magic** communities around the world, we give judges special promo cards.
 

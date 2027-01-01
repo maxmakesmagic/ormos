@@ -84,7 +84,11 @@ archive_source:
   sha256: 02530afbb06fdc5e085664142b03ec0f4df9c4b0540fc0532b3c52fea22ecd23
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today's preview card is a fun one. The road to its creation was long and arduous, and I'm thrilled that it made it to print and is waiting in warehouses for all of you to open. Feast your eyes…
+
+</div>
 
 ![](https://i.ormos.uk/d3/46/d346911413857aea99ebfcd80302e504c1124ba8e9f966b5995ab42b4a0b607a.jpg)
 

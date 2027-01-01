@@ -118,7 +118,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Little did U.S. Nationals and JSS competitors know, but the center of the Cobb Galleria floor - that they had been walking over all weekend - was actually a Magic playmat of Brobdingnagian proportions. The realization of its purpose only deepened its mystery. What gamers had the stature to stride among its airy spaces, and claim victory with coffee-table-sized lands and spells? What titans would dare challenge this epic theater of the mind?
+
+</div>
 
 How about a celebrated member of the Hall of Fame and the creator of Magic itself?
 

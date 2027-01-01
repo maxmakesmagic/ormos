@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 94baa01d31d1923e84551d9ce73d25c0ba400f37e2d4c36675130e35171c9465
 ---
+<div class="drop-cap">
+
 Listen. I know what you're going through. I know how hard it can be, all those foolish mortals meddling in your plans to shackle the world in your clutches. You've explained to them that your reign of singular tyranny is the only key to true global enlightenment, haven't you? And they didn't listen? They called you names like "monster," even? And not once did *anyone* appreciate the exacting genius of your multifaceted plot?
+
+</div>
 
 Take heart. You're not alone. You're an *archenemy*, and you deserve victory far more than any of those nearsighted chicken-brains.
 

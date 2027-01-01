@@ -70,7 +70,11 @@ archive_source:
   sha256: 7e1cd7293732f10c4d79cb9c6ef870c9e63a87c2e3f8e5f2096f82c8eff3feae
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Posting anything serious on April Fools day is a difficult task. I have to convince you all there isn't any trick involved (other than myself of course.) So, let me try to be perfectly clear here: **This is not a prank.**
+
+</div>
 
 **There is no prank here.** 
 

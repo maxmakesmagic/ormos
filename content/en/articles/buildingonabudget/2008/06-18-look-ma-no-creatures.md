@@ -750,7 +750,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello everyone, and welcome back to Building on a Budget, the column dedicated to building decks that cost 30 tickets or less using **Magic Online** prices! Last week, I held a vote to see which Giant deck you wanted me to build, but I said that this week would be an interlude into anti-*Legions* land, while we tallied the votes using Gleemax-o-matic 3000. And what is an anti-*Legions* deck? Well, since *Legions* was the set with 100% creatures, this deck will have no creatures at all!
+
+</div>
 
 Back in the day, there was a deck called [Prison](/en/articles/deconstructing-famous-decks/2002/05-06-deconstructing-green-white-prison). Prison was a white-green deck that locked people down by playing Winter Orb, Icy Manipulator, and Armageddon to deny the opponent mana, while using Gaea's Blessing to keep the Prison player from being decked. This, in fact, was the deck I brought to the first Pro Tour–Chicago in 1997. And while Winter Orb and Armageddon don't exist anymore, we do have Boom // Bust as an approximation of Armageddon. 
 

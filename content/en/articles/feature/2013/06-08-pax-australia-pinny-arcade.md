@@ -60,7 +60,11 @@ archive_source:
   sha256: 9448b87fef1e4ac7b3b9652875e3c80d33fc39419a2258bed0e1e3b4b0883066
 render_recovery: []
 ---
+<div class="drop-cap">
+
 At PAX East this year, the folks over at Penny Arcade introduced "Pinny Arcade" which is their pin trading program at their conventions. We were proud to be [among the first batch](/en/articles/arcana/2013/03-14-magic-at-pax-east) of pins created, with a Mike Krahulik drawn Chandra head.
+
+</div>
 
 ![](https://i.ormos.uk/93/58/9358fdb9e3c77795efff1b6f34901d67a3706c510d03b52514f78b1bf4b5f034.jpg)
 

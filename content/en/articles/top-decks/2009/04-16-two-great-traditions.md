@@ -74,7 +74,11 @@ archive_source:
   template: drupal
   sha256: 8838a71f65b98c254423928f5a4b14af29f2051dc15a6cb9a322e1cf5a23506d
 ---
+<div class="drop-cap">
+
 I*f this doesn't quicken your Pulse, you're already dead (and so are you).*
+
+</div>
 
 My first *Alara Reborn* preview card is a whopper. Check out Maelstrom Pulse:
 

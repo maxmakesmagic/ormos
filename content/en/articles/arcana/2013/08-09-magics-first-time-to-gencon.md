@@ -68,7 +68,11 @@ archive_source:
   sha256: c529f3bcb4f8c244effa69e38f89b5a2a557eba0760b7ccf69d323cba3991f6d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Given that this week we've been featuring **Magic**'s twentieth anniversary, it's time to dredge up another digital tidbit from the early days of the game. Today I give you a USENET post from a gentleman named Dave Howell. Dave was a very early employee with Wizards of the Coast, contributing in a number of ways including the story he tells about the first time **Magic** went on sale at GenCon (not to be confused with Origins, which is when it debuted.)
+
+</div>
 
 Dave originally posted this to USENET on September 8, 1993. That's nineteen years and eleven months ago to the day! I've left the formatting untouched, not even inserting card images when he mentions cards, nor correcting grammar or spelling mistakes. Enjoy this tidbit of **Magic**'s history!
 

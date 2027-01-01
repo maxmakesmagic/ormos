@@ -94,7 +94,11 @@ render_recovery:
   - Eerie Procession
   occurrences: 11
 ---
+<div class="drop-cap">
+
 We've seen on Magic Arcana that a card's art is developed according to an art description. Sometimes the art description contains numbered links to other pieces of completed card art, to give the artist a good frame of reference.
+
+</div>
 
 Let's look at an example art description from *Betrayers of Kamigawa* -- but we're not going to tell you what card is being described yet.
 

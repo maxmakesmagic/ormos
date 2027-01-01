@@ -87,7 +87,11 @@ render_recovery:
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/rc/rc217_lava_spike.jpg)  
 
+<div class="drop-cap">
+
 This weekend is Pro Tour *Return to Ravnica*. The location? Seattle. The format? Modern. The competition? Steep. The deck I'm reviewing today? Burn! 
+
+</div>
 
 But I'm getting ahead of myself here. Let me set the stage first.
 

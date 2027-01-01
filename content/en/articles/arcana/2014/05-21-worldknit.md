@@ -60,7 +60,11 @@ archive_source:
   sha256: e4c038e8215f054192d3c806550b044339ad811ab3a445396382f7f362132bc0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Conspiracies in *Conspiracy* open a lot of interesting doors; new areas of **Magic** to explore. One of the new characters we introduce in *Conspiracy* is Selvala, Explorer Returned.
+
+</div>
 
 ![](https://i.ormos.uk/88/c2/88c261a4c7d0c929d779cdd00cff8c1663a3bb4f2d15303eda8886a2e1a4d875.jpg) 
 

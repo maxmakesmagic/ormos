@@ -76,7 +76,11 @@ archive_source:
   sha256: 72711f5475f5ed0c6c61165fde3f9fd39a38bf8bad10839a50b03fd36b886aa6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The cold, olive-green scales whose surface eats light itself like the shell of a black hole.
+
+</div>
 
 The dull glowing eyes, behind whose forever-deep pits lurk aeons of secret knowledge.
 

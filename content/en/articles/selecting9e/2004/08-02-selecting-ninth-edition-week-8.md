@@ -160,7 +160,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The eighth week of [Selecting *Ninth Edition*](/en/articles/selecting9e/2004/06-13-selecting-ninth-edition) has arrived, bringing us just past the halfway point! This week we'll be announcing the cards for the flavor text competition, but before we get to that let's find out how [last week](/en/articles/selecting9e/2004/07-26-selecting-ninth-edition-week-7-2) turned out. First up was the battle of the bounce. 
+
+</div>
 
 ![Temporal Adept makes it into Ninth Edition!](https://i.ormos.uk/1e/55/1e55f75ade0206331e6b6aded97438ad2ed02dc9765cb0be9145621efdfe0eab.jpg)  
 **Temporal Adept makes it into *Ninth Edition!***  

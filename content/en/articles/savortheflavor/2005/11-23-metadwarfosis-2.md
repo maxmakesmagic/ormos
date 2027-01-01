@@ -76,7 +76,13 @@ archive_source:
   sha256: d91626a4e0d543288b8c87db7d82387f1223dd9ee4da636e7e6aab6630d802dc
 render_recovery: []
 ---
-![](https://i.ormos.uk/7a/16/7a1697a86fc65e96bb42fbe5f6fcd19291c67a94434157f785e1343e10603150.jpg)*Dwarven Blastminer- the last of a proud and hairy-faced race.*There has not been a new dwarf card in the last 11 **Magic** sets. What's the deal with that? What reason could there be for the conspicuous absence of everybody's favorite diminutive dirt-digger? They're a fantasy genre staple, for goodness sake. I am going to look into this mystery and uncover the nefarious plot that is under way that is keeping the Blofus Stubblebeards and Rumpor Bristlebeards from rearing their bearded heads. Let's start by reaffirming why we all love these gruff, beady-eyed, bulb-nosed, dim-witted little beard-bearers.
+![](https://i.ormos.uk/7a/16/7a1697a86fc65e96bb42fbe5f6fcd19291c67a94434157f785e1343e10603150.jpg)*Dwarven Blastminer- the last of a proud and hairy-faced race.*
+
+<div class="drop-cap">
+
+There has not been a new dwarf card in the last 11 **Magic** sets. What's the deal with that? What reason could there be for the conspicuous absence of everybody's favorite diminutive dirt-digger? They're a fantasy genre staple, for goodness sake. I am going to look into this mystery and uncover the nefarious plot that is under way that is keeping the Blofus Stubblebeards and Rumpor Bristlebeards from rearing their bearded heads. Let's start by reaffirming why we all love these gruff, beady-eyed, bulb-nosed, dim-witted little beard-bearers.
+
+</div>
 
 The dwarf of modern fantasy has been amalgamated from old myths and faerie tales as well as more recent sources like Tolkien and our very own [**Dungeons & Dragons**](https://web.archive.org/web/20051123000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dnd/welcome) (which itself appropriated the Tolkien version of the old myths and faerie tales). I guess it is safe to say the dwarf we know today is the same little bearded guy it was way way back. He's always been a bit of a foil to graceful woodland fey like elves and pixies and faeries- burly and squat, rough around the edges, and at home in the deep dark of the undertunnels they dig. ![](https://i.ormos.uk/a7/90/a7903afe0595af89ad671fcb1a83cd7b2f44eb42108b238cdffcb31d61e37aff.jpg)*Dwarven Grunt*They are a proud people, with a bit of a grudge against surface folk and people with shorn or, gods fobid, naturally hairless faces. They love their axes and their ale and all the shiny items they dig for- gold, silver, gems, and whatnot. A dwarf is like that uncle you have who comes to dinner late, but eats more than anyone and then gets a bit tipsy and starts singing old war songs before ending with a belch and a wet chuckle. You gotta love these guys.
 

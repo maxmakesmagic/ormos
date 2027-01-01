@@ -76,7 +76,11 @@ archive_source:
   sha256: beb862246754a53f9e3f8fc3e2c9ff2e8f2073bee57331c0f4feca62d82ef97d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It was long after midnight. My bedside lamp looked like a dull eye reflected in my laptop screen: the disapproving eye of deadline. *Alara Reborn* creative text glowed in Namebase before me—complete, self-satisfied, and propagatable. But it wasn't perfect. Something about it tingled, and *ached,* like a leg left in the same position for too long. It was the card record before me, Homelost Elf.
+
+</div>
 
 "This card has no *character*," I grumbled at the screen—a deadly curse in creative-team-speak. I had been many things before this job—a student majoring in anything from physics, to English, to philosophy, to cognitive science; a data entry wage-slave; a web developer; a flavor text writer—but right now I was a creative designer for **Magic**. Things needed to get Vorthos all up in here, and they needed to do so now.
 

@@ -71,7 +71,13 @@ archive_source:
   sha256: bf6a3d821c0f2037aeb9d89a11f7e2d30baf7102b6b4741417a9dcf9df9a5b74
 render_recovery: []
 ---
-![](https://i.ormos.uk/1c/ee/1cee869ed087da6d8b682ba8510f84ef51e68ac3717a13826ec4e5545243c383.jpg)**Asp's Grasp?! Can it be?!**
+![](https://i.ormos.uk/1c/ee/1cee869ed087da6d8b682ba8510f84ef51e68ac3717a13826ec4e5545243c383.jpg)
+
+<div class="drop-cap">
+
+**Asp's Grasp?! Can it be?!**
+
+</div>
 
 That's right, Bob Maher is the winner of the 2004 Magic Invitational. The event spanned five formats, five days, and two cities, and featured 16 of the game's best and most popular players from four continents. Maher and Sweden's Mattias Jorstedt rose to the top after 15 rounds of play, then Maher took down Jorstedt in the best of three formats. Maher won the Auction of the People 2-1, lost *Mirrodin* Block Constructed 0-2, then rallied to take the final game of Online Extended on the back of the Seething Song-Furnace Dragon combo!
 
@@ -85,7 +91,11 @@ Read the full coverage of the Magic Invitational **[here](/en/events/2004/mi04/l
   
 ![](https://i.ormos.uk/e3/42/e34210bb31228b601eeb8bc5c969f7bc48df9218dd98b8cea01ece95f5afed88.jpg)
 
+<div class="drop-cap">
+
 Nicolai Herzog is the 2004 Pro Tour - San Diego Champion! Coming off a victory at the start of the year at Amsterdam's Rochester Pro Tour, Herzog was favored to do well in this event. All weekend he showed the skills that got him the Amsterdam title, and it was no surprise to see him sitting down at Sunday's draft. In fact, half the Top 8 were repeat performers from that Pro Tour and all of them made Top 4 or better. There was Mike Turian (saying this would be his last event), Anton Jonsson, and instead of Olivier Ruel (who finished 14th), his brother Antoine. Rounding out the table were amateur Angel Luis Perez Del Pozo, Rookie of the Year Masashi Ooiso, Player of the Year contender Ben Stark, and up-and-comer Mark Herberholz.
+
+</div>
 
 Herzog demolished Stark in a bloody quarterfinal thanks to [Darksteel Gargoyle](https://web.archive.org/web/20040517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Gargoyle) and [Panoptic Mirror](https://web.archive.org/web/20040517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Panoptic+Mirror), then went on to eradicate Mike Turian (who 3-0'd Herberholz) with [Greater Harvester](https://web.archive.org/web/20040517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Harvester). In the other bracket, Antoine Ruel's sick white-red was having trouble against Del Pozo, but pulled out the fifth game. Jonsson took care of Ooiso, and then went the full five against Ruel. Again, Ruel and his monstrous deck prevailed.
 

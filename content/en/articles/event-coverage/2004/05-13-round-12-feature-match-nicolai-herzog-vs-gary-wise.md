@@ -43,7 +43,11 @@ archive_source:
   sha256: 164fed839b1646c94181c5b01c7b5c0c3da1bc55abc478c8fc139e444500c004
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In a sea of Big Red and the occasional Affinity deck, Herzog's mono-green beatdown deck stands out as both unique and entertaining. Sporting a phenomenal number of headaches for Affinity, Herzog so far is instead running into Big Red opponents instead (not surprising given the number of Big Red decks out there today). Herzog lost to Big Red in the first round to start the day off so he's looking for revenge at the expense of Gary Wise.
+
+</div>
 
 ### Game 1
 

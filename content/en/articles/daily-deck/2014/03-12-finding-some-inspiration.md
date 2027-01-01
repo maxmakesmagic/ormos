@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Sometimes you look at a decklist and you can't figure out exactly what's going on. If it were a flash in the pan, I might be able to move on, but lists like these have been popping up with multiple 3–1 and 4–0 finishes in **Magic Online** Daily Events. 
+
+</div>
 
 It's clear that we've got a control deck on our hands. However, the use of cards like [Mana Bloom](https://web.archive.org/web/20140312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Bloom), [Sepulchral Primordial](https://web.archive.org/web/20140312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sepulchral+Primordial), [Reap Intellect](https://web.archive.org/web/20140312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reap+Intellect), and multiple copies of [Cyclonic Rift](https://web.archive.org/web/20140312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cyclonic+Rift) leave me scratching my head. Clearly, the [Cyclonic Rift](https://web.archive.org/web/20140312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cyclonic+Rift)s and [Reap Intellect](https://web.archive.org/web/20140312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reap+Intellect)s combo well together, but is that enough to shape a brand-new archetype? 
 

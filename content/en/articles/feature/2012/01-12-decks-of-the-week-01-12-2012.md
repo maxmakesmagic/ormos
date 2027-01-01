@@ -68,7 +68,11 @@ archive_source:
   sha256: f956cbb959f5b689904afee3b49ba392760b8d91fb294e9f1781dd55b8f346de
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The first Grand Prix of 2012 started the year with a splash as **Magic** Pro Tour Hall of Famer Raphael Levy defeated Pat Cox in the finals of [Grand Prix Austin](https://web.archive.org/web/20120112000000/https://magic.wizards.com/en/events/coverage/levys-tempo-delivers-beats-austin). Check out the Top 8 *Innistrad* Booster Draft decks, the undefeated Sealed Decks from Day One, and the winning last-chance Trials decks below. 
+
+</div>
 
 *   **Grand Prix Austin (*Innistrad* Limited)**
 

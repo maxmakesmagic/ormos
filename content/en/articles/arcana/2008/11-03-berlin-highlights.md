@@ -72,7 +72,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/a5/f9/a5f97cf5d2ba26692249dc3e8da155af5fc56ae4b3c1e91bc545646e7765e822.jpg) 
 
+<div class="drop-cap">
+
 Pro Tour–Berlin has been won by Luis Scott-Vargas, one of three Americans to win a Pro Tour this season, and player of one of six Elves! Decks in the Top 8. If you missed the action, here's your chance to catch up!
+
+</div>
 
 Crack reporters Brian David-Marshall and Randy Buehler were on the scene all weekend long, and their video coverage is just the thing.
 

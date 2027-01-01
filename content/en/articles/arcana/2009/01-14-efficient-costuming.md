@@ -74,7 +74,11 @@ render_recovery:
     card text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 We're always impressed by people who [make costumes](/en/articles/feature/2008/11-10-form-of-the-vanguard) to look like **Magic** cards. And of course we're always on the lookout for things to do [with extra **Magic** cards](/en/articles/arcana/2008/04-29-more-menger).
+
+</div>
 
 Are you thinking what we're thinking? What if somehow someone could create a **Magic** costume *out of **Magic** cards*?
 

@@ -92,7 +92,11 @@ archive_source:
   sha256: ee2f5718fb1756c809b6ed46792942173466ead11c392d373c162b6e033c8477
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The persist ability is a powerful way to trump creature removal spells. If your opponents are killing all your creatures with [Terror](https://web.archive.org/web/20080711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) and [Nameless Inversion](https://web.archive.org/web/20080711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nameless+Inversion), you can start playing a persist creature like [Kitchen Finks](https://web.archive.org/web/20080711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) or [Safehold Elite](https://web.archive.org/web/20080711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Safehold+Elite) instead, forcing your opponent to spend two kill spells on each of your persist guys instead of one. Since it can be annoying to have all your guys killed by [Terror](https://web.archive.org/web/20080711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) and [Nameless Inversion](https://web.archive.org/web/20080711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nameless+Inversion) all the time, persist being a good "answer" to those kill spells can be a welcome relief.
+
+</div>
 
 But as I wrote eight weeks ago, "[Answers Need Answers](/en/articles/latestdevelopments/2008/05-16-answers-need-answers)," which for persist means that it's important to R&D to have a variety of ways to get persist guys off the board for good, without having those creatures always return to play a second time. After all, if persist is getting played a lot in your playgroup or local metagame, eventually it can be annoying to have all the creatures persisting back into play all the time and never staying dead.
 

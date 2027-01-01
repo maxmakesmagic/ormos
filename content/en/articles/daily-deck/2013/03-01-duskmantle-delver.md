@@ -104,7 +104,11 @@ render_recovery:
   - Tribute to Hunger
   occurrences: 47
 ---
+<div class="drop-cap">
+
 I found this deck looking through **Magic Online** Daily results, and it struck me because no one earned six or more wins in Standard at [Pro Tour *Gatecrash*](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour) with Duskmantle Seer, a card this deck uses a full play set of. 
+
+</div>
 
  ![Duskmantle Seer](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Duskmantle%20Seer&options=) 
 

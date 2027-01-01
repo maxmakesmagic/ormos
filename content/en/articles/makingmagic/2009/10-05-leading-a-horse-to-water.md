@@ -84,7 +84,11 @@ archive_source:
   sha256: 031ec7e0fade5242361476451bb502a5bbe3a4146bb1e416fef7dad92d01741c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Landfall Week! This week we'll be exploring the ability word at the heart of *Zendikar*'s "land matters" theme. Normally, I would use my column during a mechanic theme week to explain how we designed the mechanic. As I already did that during the first week of previews ([Achieving *Zendikar*, Part I](/en/articles/feature/2009/09-07-achieving-zendikar-part-i)) I'm forced to tackle the theme from a different vantage point. I spent a day stewing on it and finally I realized what I had to talk about—[*Odyssey*](https://web.archive.org/web/20140413022923/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg_tcg_odyssey_productinfo) (the large fall set from 2001 for those who might not have been playing for eight years). As always, stick with me; I'll get us back to landfall.
+
+</div>
 
 ### *Odyssey*'s Homer
 

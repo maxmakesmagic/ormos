@@ -124,7 +124,11 @@ render_recovery: []
 
 —Ancient Cretan lamentation
 
+<div class="drop-cap">
+
 The still, dark shrine was hung once more with cloth strips. Each was twisted about some trinket—a tiny bracelet, a carved horse—that silently cried with forsaken parents' grief. The offerings clattered gently in gusts that wound through the streets.
+
+</div>
 
 Nowhere were seen public demonstrations of death and loss, with processions of mourners following the bier. No ritually washed corpse in solemn gray robes, crowned with a diadem of gold or sacred leaf. No marble stele, offerings of wine and blood, or smoking altar. These innocent tokens marked a gaping emptiness. Even the sad certainty of death had no home here, just a plaintive hope slowly fading into the dusk.
 

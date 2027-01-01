@@ -71,7 +71,11 @@ archive_source:
   sha256: fb7603478bb6427c78011f05e1940e9f337c958a24c2c15b6b0f10d4ec023925
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Mike Bierek's [Sol Ring](https://web.archive.org/web/20101015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring) artwork from *[From the Vault: Relics](https://web.archive.org/web/20101015000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/ftvrelics/productinfo)*. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

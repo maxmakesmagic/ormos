@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 What a crazy weekend for **Magic**! Highlighted by a record-shattering attendance for Grand Prix–Madrid, the weekend saw close to 5,000 players taking part in **Magic** tournaments this weekend at the PTQ, $5K, or Grand Prix level—and that does not even begin to take into account people on **Magic Online**, at Friday Night **Magic**, or in local tournaments. 
+
+</div>
 
 ![](https://i.ormos.uk/00/0f/000f6ff1d3e107ee4caf2d62041e88465e67e3ba164d2148bfc712e2f1fdb659.jpg)*Andreas Müller* The headline event was clearly the Legacy format [Grand Prix–Madrid](https://web.archive.org/web/20100305000000/https://magic.wizards.com/en/events/coverage/m%C3%BCller-magical-madrid), which obliterated previous high-water attendance marks with 2,227 players taking part in the event. When Legacy events were first added to the Grand Prix schedule there was some doubt as to whether or not they could match the numbers of GPs that utilized more widely accessible formats. The events had some modest numbers to begin with, but they have climbed steadily and it is now up to Limited, Standard, Extended, and whatever else to play catch-up to Legacy in the attendance game. With high-profile Legacy events happening almost every month and spawning deck lists, articles, and coverage, the curtain has been pulled back on the format, and players have come to realize they can play anything from [Ad Nauseam](https://web.archive.org/web/20100305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ad+Nauseam) to Zoo—just look at the [Top 8 decklists](https://web.archive.org/web/20100305000000/https://magic.wizards.com/en/events/coverage/m%C3%BCller-magical-madrid). 
 

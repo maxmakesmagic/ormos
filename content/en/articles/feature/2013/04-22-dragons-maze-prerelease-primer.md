@@ -73,7 +73,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Coming soon to a friendly local game store [near you](https://web.archive.org/web/20130422000000/http://locator.wizards.com/)... *Return to Ravnica* Block, Episode III: *Dragon's Maze*. It is a period of guild war. The Dracogenius, Niv-Mizzet, has uncovered the Implicit Maze and has invited [the ten guilds](http://guildsofravnica.com/) to... you know what? Just watch the video:
+
+</div>
 
   
   

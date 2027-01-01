@@ -71,7 +71,11 @@ archive_source:
   sha256: 714528d024092cfc619796658f41f13da0999169cd91dd3fa69fad3fba426930
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features the last troll of all: Jason Chan's [Thrun, the Last Troll](https://web.archive.org/web/20110128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrun%2C+the+Last+Troll) artwork from [*Mirrodin Besieged*](https://web.archive.org/web/20110128000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/mirrodinbesieged). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

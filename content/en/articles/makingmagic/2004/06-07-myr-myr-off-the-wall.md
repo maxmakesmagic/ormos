@@ -84,7 +84,11 @@ archive_source:
   sha256: b3e110f1001dc3ddf0519a412826874e3bf4356462aba2bf1dfb7be86b244a59
 render_recovery: []
 ---
-Welcometo Myr Week! This week we're honoring one of the newest members to the creature type family. I thought long and hard about what I wanted to do this week. So, I decided to take a look back at some of my past columns about creatures types (goblins – “[Mons Made Me Do It](/en/articles/makingmagic/2002/10-07-mons-made-me-do-it)”, zombies – “[I cc: Dead People](/en/articles/makingmagic/2003/03-03-i-cc-dead-people)”, squirrels – “[Squirrels of My Dreams](/en/articles/makingmagic/2002/07-22-squirrel-of-my-dreams)”, etc.) and I realized that I have a long history of doing very offbeat things during creature type theme weeks. So I figured, why stop now?
+<div class="drop-cap">
+
+Welcome to Myr Week! This week we're honoring one of the newest members to the creature type family. I thought long and hard about what I wanted to do this week. So, I decided to take a look back at some of my past columns about creatures types (goblins – “[Mons Made Me Do It](/en/articles/makingmagic/2002/10-07-mons-made-me-do-it)”, zombies – “[I cc: Dead People](/en/articles/makingmagic/2003/03-03-i-cc-dead-people)”, squirrels – “[Squirrels of My Dreams](/en/articles/makingmagic/2002/07-22-squirrel-of-my-dreams)”, etc.) and I realized that I have a long history of doing very offbeat things during creature type theme weeks. So I figured, why stop now?
+
+</div>
 
 When I started thinking about what to say about myr I realized that I had so many different kinds of columns I could write. And as my regular readers know, one of the hallmarks of “Making **Magic**” is my constant change in tone and presentation. I have many different types of columns. Which kind of column should I use for my myr column? And then it hit me, why not all of them?
 

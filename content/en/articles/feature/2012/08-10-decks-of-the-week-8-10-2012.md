@@ -68,7 +68,11 @@ archive_source:
   sha256: 04a43ac540f7ee7d70245bdbc4f481a396a4cd4463ee310401f324fcb69fb20b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The qualifying season for [Pro Tour *Return to Ravnica*](/en/events/2012/seattle12-qualifiers/qualifiers-for-pro-tour-return-to-ravnica-in-seattle) concludes this weekend. This is your last chance to earn a spot in Seattle in October to compete against the world's best. Find the PTQ closest to you with [this handy list](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list)! And before you go, find out what you might be facing by looking at the Top 8 decklists from some of the recent PTQs. Good luck! 
+
+</div>
 
 *   **Pro Tour *Return to Ravnica* Qualifier Season (Standard)**
 

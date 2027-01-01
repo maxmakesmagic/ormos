@@ -88,7 +88,11 @@ render_recovery: []
 
 *"Hit it."*
 
+<div class="drop-cap">
+
 So when last I left you, I was working my way through *Scars of Mirrodin*, card-by-card, sharing stories along the way. The article started as a [one-parter](/en/articles/makingmagic/2010/11-22-thats-going-to-leave-scars-part-1), turned into a [two-parter](/en/articles/makingmagic/2010/12-06-thats-going-to-leave-scars-part-2), and seems headed for a four or five-parter at bare minimum. But *Mirrodin Besieged* previews are a comin', and I've got plenty I want to say about that set, so today's the day to wrap up this series. This means that I don't have time to waste words, so let's get a talking.
+
+</div>
 
 ### Mana Myr
 

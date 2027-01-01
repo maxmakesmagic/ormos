@@ -94,7 +94,11 @@ archive_source:
   sha256: d8a1da0512a46bb14c9ca46829b65663bf66a48f36a2edbab752aedf9bad55ee
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Most of *Ravnica* block's ten-card cycles are symmetrical from set to set. Every guildmage, for example, is a 2/2 that costs two half-half mana to play and has two activated abilities with similar costs. Every rare guild artifact can be played to some effect in a deck without access to the correct colors of mana, but gets considerably better if you can pay for the “guild abilities.”
+
+</div>
 
 *Dissension*, being the third set in the block, was at the mercy of the *Guildpact* development team when it came to deciding which ten-card cycles we could innovate on as opposed to the ones we'd be forced to maintain the status quo on. If *Guildpact* followed what *Ravnica* did with a particular cycle, *Dissension* would be obligated to do the same. If *Guildpact* deviated from *Ravnica*, *Dissension* would need to deviate as well.
 

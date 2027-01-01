@@ -749,7 +749,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 When the changes to the Extended format were announced, I wrote an [article](/en/articles/houseofcards/2002/06-20-extending-rath) brainstorming some fun deck ideas in what was then a completely uncharted format. At the time, I only had enough space to feature four cards from the entire *Tempest* block, so I ended the article with a list of other kooky potential feature cards.
+
+</div>
 
 Two of the cards from that list -- Rootwater Matriarch and Rootwater Shaman -- have continued to tickle my brain. I knew that when we decided to do a *Tempest* Week here at MagicTheGathering.com, I would jump at the chance to focus on these two quirky beauties. 
 

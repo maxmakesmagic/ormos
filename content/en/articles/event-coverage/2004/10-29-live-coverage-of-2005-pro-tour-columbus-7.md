@@ -43,7 +43,11 @@ archive_source:
   sha256: 5c106757e8d3f484979b12db5d7bdfc034601c91f4e36e837fd028fcbc044014
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In true Your Move Games fashion, Justin Gary showed up playing Reanimator. His teammates Rob Daugherty and Dave Humpherys are also playing the Reanimator deck. While the deck suffered the loss of [Entomb](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomb) from the Extended bannings, it still has been strong enough to help Gary get out to a 5-0 record -- as if $128,090 in lifetime winnings and 235 lifetime Pro Tour points weren't a testament enough to what the man has accomplished in his time on the Pro Tour. ![](https://i.ormos.uk/67/1f/671ffe963c69efd8f45530aa250367ab544f091a9a1690159fae8efc8b3da443.jpg)*Masashi Ooiso, left, and Justin Gary*
+
+</div>
 
 Masashi Oosio has quietly been accumulating Top 8 appearances. With three Top 8s in since Pro Tour-Yokohama, Oosio is the current leader among the Japanese in Top 8 appearances. For Columbus, he brought a [Mind's Desire](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire) deck which uses Tendrils of Despair as its normal win condition.
 

@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/9e/31/9e31a64b5582eb8d485f7962b265c0fef24adb691243448f33ab6c09bea2cd3f.jpg)
 
+<div class="drop-cap">
+
 Both of these teams were undefeated going into the round, the dutch team being 8-0, and the germans having only a draw to detract from their record. The german team consists of Dirk Hein, fresh off a GP Madrid Top 4, GP Genova winner Reinhard Blech and former European champion David Brucker. On the Dutch team are the two lesser-known Cornelissen brothers Stijn and Jesse, and former World champion Tom van de Logt.
+
+</div>
 
 The germans won the die roll and chose to kick off. Blech, the B player, opened a pretty poor booster with the best cards being [Pyrite Spellbomb](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrite+Spellbomb), [Slith Firewalker](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slith+Firewalker), and [Leaden Myr](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaden+Myr). After some discussion, he took the spellbomb, leaving the myr for Hein. Stijn, the A player on the Dutch team, took [Stalking Stones](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stalking+Stones), van de Logt [Goblin Dirigible](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Dirigible), leaving [Nim Shrieker](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nim+Shrieker) for Jesse. The dutch seemed to be employing the intuitive strategy of putting black in C, since the black cards are so strong in Darksteel.
 

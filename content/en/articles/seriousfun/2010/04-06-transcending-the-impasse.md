@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Welcome to the second week of *Rise of the Eldrazi* previews! Last week showed us some pretty amazing things: [Sarkhan the Mad](/en/articles/feature/2010/03-29-the-eldrazi-arisen); [Ulamog, the Infinite Gyre](/en/articles/makingmagic/2010/03-29-on-the-rise-part-i); [Khalni Hydra](/en/articles/seriousfun/2010/03-30-hymn-hymn-i-stomp); [Gideon Jura](/en/articles/savortheflavor/2010/03-31-the-battle-of-fort-keff); and [Kargan Dragonlord](/en/articles/top-decks/2010/04-01-super-ficial) are all cards that tip the scales in term of epic awesomeness. Big and bold is how I like both the flavor of my coffee *and* my fatties.
+
+</div>
 
 ![](https://i.ormos.uk/cd/3f/cd3fb9007e4a7963561f32909a1f89d430f4b641f35edc2337b688714fd102b3.jpg)  
 

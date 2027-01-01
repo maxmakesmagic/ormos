@@ -68,7 +68,11 @@ archive_source:
   sha256: 3df678d0c08ed342823d2f6e8f3e05dc9af8f77a50a2084bdeeedb45fe048c3f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M*irrodin Besieged* was my first development team. Big step up from the old Brainburst.com "Fantasy Card" forums, gotta say, though if you cruise the archives for "Wumpus Jr." I am sure you'll unearth some real gems. Big step up from spot-errata-ing [Phantasmal Fiend](https://web.archive.org/web/20110207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantasmal+Fiend)'s "effects that further alter ... " clause on my living room floor because none of my playgroup had any idea what it meant or how it worked. 
+
+</div>
 
 Of course, I had no idea what being on a Development team meant or how it worked, really, the first time that Mad Genius Erik Lauer called me into the Ivory Tower and handed me a Multiverse printout of the entire set. I knew I was excited. I knew it seemed cool. I knew I'd seen people's faces on the website, the little smiling bio-blurbs. I knew that I'd be tweaking some numbers and turning some knobs and saying "Nah, dawg" to the latest Designerly take on Ancestral Lotus Ritual of Twisted Walking Time or whatever was most broken on this particular Thursday. But beyond that, I didn't really know what development, um, *did.*
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 2b59ed25d5fdd4d5e72339e02258fd1d4b6c4640cbcfc287f73661dda6b8c125
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you're looking to take the step up to more competitive **Magic** tournaments, this summer offers two paths to take to the premier-play level. Not only is the next season of Pro Tour Qualifiers starting up in June, but World **Magic** Cup Qualifiers are coming in August. 
+
+</div>
 
 Store-run Pro Tour Qualifiers for Pro Tour "Huey" start June 7 and run until August 24. The format is Modern. The winner of each store-run qualifier will receive an invitation and travel award to Pro Tour "Huey" and a bonus of 1,000 Planeswalker Points. The Top 8 playoff participants receive an exclusive Pro Tour Qualifier Top 8 playmat.
 

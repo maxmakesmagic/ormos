@@ -86,7 +86,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The 2010 **Magic** Pro Tour season kicked off in [San Diego](/en/events/2010/ptsd10/gortzen-goes-all-the-way-in-san-diego), and now it's time to see how the dust has settled. The first Pro Tour of the season showcased *Worldwake*'s introduction to Standard. Did Jund remain the juggernaut everyone thought it would be? What new cards changed the metagame? Paul Jordan crunched the numbers for all the major deck archetypes. If you're looking for the hard numbers on what beat what, you won't want to miss it.
+
+</div>
 
 *   **[Feature: Pro Tour–San Diego Metagame Analysis](about:blank)**
 

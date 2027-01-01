@@ -84,7 +84,11 @@ archive_source:
   sha256: a473f075074dfd99508ce7f069f6485ea4f94e5c1b12150daa0eeef8a87c0b1f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We're in a time of transition. *Mirrodin* block is slipping away and *Kamigawa* block is almost upon us. Worlds is approaching, signaling the end of another season of pro **Magic**. In house, "Control" (the 2005 large set) is moving from design to development. Sounds like a good time to clean out my mailbox!
+
+</div>
 
 I must have chosen some good topics to write about recently, because my mail has been outstanding, both in number and in how well thought out they are.
 

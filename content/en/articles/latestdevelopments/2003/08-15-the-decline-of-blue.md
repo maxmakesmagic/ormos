@@ -131,7 +131,11 @@ render_recovery:
   - latestdevelopments@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 After reading the emails that came in after his Monday column was posted, Mark Rosewater let me know in no uncertain terms what I needed to talk about today. Many of you echoed the sentiment expressed by coleoptera on the message boards:
+
+</div>
 
 it's blue week! hooray! maybe he'll explain why blue sucks so much now.
 

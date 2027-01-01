@@ -122,7 +122,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 As I write this, I am traveling back to my hometown on Cape Cod to celebrate the wedding of a friend. It's a happy occasion that I don't get to attend too often – most of my other friends are either already married or have sworn off the ritual. So this may be the last one for several years. The topic's on my mind, and it makes sense to bend an off-theme week column this way.
+
+</div>
 
 While there are certainly cultural differences in the specifics of weddings around the world, there are also many striking similarities. Weddings are a sort of universal language, and there's an awful lot of common understanding of the rituals and meanings behind most wedding ceremonies. Because of that, I thought that deck formats based on weddings might be a pleasant diversion. 
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: 207eb2d6d001b1ee31f41932a965e3cdfa562b39edd684ea097782665b0f72de
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *Anton Jonsson can't seem to get a break.*
+
+</div>
 
 That's the first thing that comes to mind when you see him at this table. Losing what by all accounts was an amazing match against Shu Komuro (where Anton was paired down), his entire demeanor now sags with frustration and baggage. Formerly undefeated at 9-0, and then joking about [the curse](/en/articles/event-coverage/2005/01-31-magic-the-gathering) Osyp had laid on him earlier in the day, he's lost an amazing four times since, while only picking up one more win in the process. With just this round and one more to go, the winner of this one is likely to make Top 8, while the loser will probably need to win out **and** hope on tie-breaks.
 

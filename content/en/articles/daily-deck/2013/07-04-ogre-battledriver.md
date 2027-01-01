@@ -101,7 +101,11 @@ render_recovery:
   - Lightning Bolt
   occurrences: 35
 ---
+<div class="drop-cap">
+
 Ogre Battledriver is an extreme powerful creature to untap with. If you have it in play, and cast and flashback Lingering Souls, those tokens alone can attack for 12 that turn. 
+
+</div>
 
 The problem is, if you build your deck to untap with a four-mana 3/3, your opponent is unlikely to let you do that. Fortunately, I think we can do better.
 

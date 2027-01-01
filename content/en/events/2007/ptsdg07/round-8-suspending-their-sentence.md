@@ -350,7 +350,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This matchup pitted Canada vs. Japan, with veteran pros Jeff Cunningham and Aeo Paquette facing down living legend Kenji Tsumura and the lesser known Yuuta Hirosawa. Japan wins the flip.
+
+</div>
 
 After a free mulligan, Paquette considered, then threw back a hand of Island, Island, Foresee, Lord Ith, High Arcanist, Temporal Isolation, Mana Tithe, Knight of Sursi. It was the kind of hand that would be absolutely incredible if he could somehow know there were a Plains on top of his deck. That's why PT-level judges are so strict about immediately replacing all sleeves with visible wear and tear. But with no guarantee of Plains, the hand was too risky, and Aeo threw it back. He came up with Infiltrator *il*-Kor, Errant Ephemeron, Snapback, Primal Plasma, Plains….and Island. What a sick six-carder. Even without any more lands, he had an incredible amount of power he could deploy.
 

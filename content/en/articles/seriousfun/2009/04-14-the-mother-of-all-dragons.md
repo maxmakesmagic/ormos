@@ -154,7 +154,11 @@ render_recovery:
   - Sprout Swarm
   occurrences: 94
 ---
+<div class="drop-cap">
+
 I hope all of you enjoyed our guest lecturer last week! I don't remember whatever Nicol Bolas had me do for him in return—all I can recall is a vague purplish glow—but I'm sure it was a small price to pay for the benefit of his wisdom, experience, and remorseless, world-crushing cruelty.
+
+</div>
 
 But that was last week. This is this week—and, more to the point, the first week of *Alara Reborn* previews! *Alara Reborn* features all kinds of golden goodies—in fact, as you've probably heard by now, *every single card* in the set is gold.
 

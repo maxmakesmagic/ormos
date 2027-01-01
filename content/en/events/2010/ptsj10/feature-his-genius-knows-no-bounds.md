@@ -59,7 +59,11 @@ archive_source:
   sha256: a5c6f149c534a40c992bcb12aa652654871174fc981e13000085619854b5c7a8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 What do you do when you attend a Pro Tour in your backyard, but you aren't qualified? You and your friends take on an unstoppable force of evil: the archenemy! In this case, the champions of good were local players Ricardo Berios, Adrian Marquez, and the mysterious man they call "Monkey." Their archenemy was Pro Tour Hall of Fame member and former Wizards R&D head Randy Buehler. The setting: the Champion Challenge, where many current and former members of R&D are having a great time battling all comers and talking about **Magic**.
+
+</div>
 
 "He gets to play AND draw first?" Monkey asked as they began.
 

@@ -112,7 +112,11 @@ render_recovery:
   - Warren Instigator
   occurrences: 52
 ---
+<div class="drop-cap">
+
 Two weeks ago, I wrote [the first part](/en/articles/latestdevelopments/2009/09-25-making-landfall-part-i) of a two-part article about landfall. I also promised you that I would finish it when landfall week came around. Well, it's now officially Landfall Week, and I am a man of my word. Let's go!
+
+</div>
 
 ### Surrakar Marauder
 

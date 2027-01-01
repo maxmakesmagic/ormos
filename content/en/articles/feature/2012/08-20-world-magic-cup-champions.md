@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Congratulations to Chinese Taipei, your first World **Magic** Cup champions. Yu Min Yang, Tzu-Ching Kuo, and Tung-Yi Cheng played across three Constructed formats to defeat Puerto Rico in the finals. You can see [complete coverage of the World **Magic** Cup here](/en/events/2012/wmc12/welcome-to-the-world-magic-cup).
+
+</div>
 
 <section class="archive-deck" data-deck id="yu_min_yang__standard">
 <h2>Yu Min Yang – Standard</h2>

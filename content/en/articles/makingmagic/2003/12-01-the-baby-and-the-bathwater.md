@@ -84,7 +84,11 @@ archive_source:
   sha256: 24f681acedd3bc57f612dc752f03650a3bef810818e3466a478800240042ed13
 render_recovery: []
 ---
-Welcometo Banding Week! Yes, you heard me correctly. This week is dedicated to a keyword mechanic that R&D stopped using over five years ago. Why? Because **MagictheGathering.com** is not just about the present and future, it is also about the past. And as one of my column’s ongoing themes is about how the past shapes the future (it’s right up there with how the color wheel is the core of **Magic** and why creativity craves structure) this seemed like a great week to talk about why R&D abandons things, such as banding.
+<div class="drop-cap">
+
+Welcome to Banding Week! Yes, you heard me correctly. This week is dedicated to a keyword mechanic that R&D stopped using over five years ago. Why? Because **MagictheGathering.com** is not just about the present and future, it is also about the past. And as one of my column’s ongoing themes is about how the past shapes the future (it’s right up there with how the color wheel is the core of **Magic** and why creativity craves structure) this seemed like a great week to talk about why R&D abandons things, such as banding.
+
+</div>
 
 Back in July of 2002, I wrote a column entitled “[When Bad Things Happen To Good Cards](/en/articles/makingmagic/2002/07-29-when-bad-things-happen-to-good-cards)” where I explained why R&D takes things away such as [Llanowar Elves](https://web.archive.org/web/20031201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves). Today’s column is a little different. Today I’m going to talk about abandoning things that R&D has no intention of ever bringing back. (And yes, feel free to read that as an implied promise that someday the Elves will return to **Magic**.) And since it’s Banding Week, I thought I’d use banding for any relevant examples.
 

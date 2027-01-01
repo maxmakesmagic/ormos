@@ -76,7 +76,11 @@ archive_source:
   sha256: 8adfd1efaf22bcf7e82bd62394a5be11f41078daa54276b7c7920a7d372f0e8a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Some people mistakenly think that they have to give up power in order to remain flexible in a draft. Remaining flexible during the early stages of a draft is not merely a way to hedge your bets. Waiting to see what types of cards are flowing freely mitigates the potential downside of diving headfirst into a strategy only to see it dry up, but that's not all it does. You will also often be able to put yourself into a position where you are the one who is getting all those \[insert card name here\] that were going around "way later than they should have."
+
+</div>
 
 Further, remaining flexible early can help give you the time that you need to put together a coherent plan that will in turn allow you to put together a very synergistic and powerful deck. If you put together a deck full of cards that work well together, that will be significantly better than a deck that consists of a mish-mash of "powerful cards."
 

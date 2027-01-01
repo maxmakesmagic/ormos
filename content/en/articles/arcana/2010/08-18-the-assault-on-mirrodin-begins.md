@@ -68,7 +68,11 @@ archive_source:
   sha256: 076445708867338c7b787fc9b2cea90facb5bb7005f7f0a34ca7441f9f9684f0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Mark your calendars for the Assault on Mirrodin, coming September 4!
+
+</div>
 
 This special event will be taking place at both Pro Tour–Amsterdam and PAX Prime in Seattle as we kick off the preview season for *Scars of Mirrodin*. Each location will have an "Assault on Mirrodin" party Saturday night where you can see exclusive preview cards and new art from the upcoming set.
 

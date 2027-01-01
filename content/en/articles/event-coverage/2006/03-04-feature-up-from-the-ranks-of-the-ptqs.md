@@ -43,7 +43,11 @@ archive_source:
   sha256: 156d64e19128b0bcb211ac95eb3b0f0511ac93ea5a00a283afe6428226f25ac0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As you might expect at the largest individual Pro Tour in the game's history, a larger-than-normal portion of the field was made up of PTQ players cashing in their free airfare that came with the win. Out of the 139 players who advanced to Saturday's competition, more than one-third of them got there via a free plane ride.
+
+</div>
 
 Two of the 58 such players were Nathan Zamora and Chris Wolterek - two veterans of the Pro Tour Qualifier grind. Both players have has scant Pro Tour experience but were doing their best to avoid hitting the beach for one more day with 9-2 records after 11 rounds.
 

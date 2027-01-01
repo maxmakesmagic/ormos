@@ -76,7 +76,11 @@ archive_source:
   sha256: 71b209a51e918d4abde79111060c4cf5a68eaebcaf2e367f9661935cef51c6cd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last year one magic player got to live the dream and design cards for his favorite game. I am that player, and this is my story.
+
+</div>
 
 Sherman, set the way-back machine to the summer of 2002. I had decided to change careers and enter the world of game design. I've been playing **Magic** since Arabian Nights, and couldn't think of a better gaming job than designing it (if you're going to dream, dream big). For the first attempt to get my foot in the door at Wizards of the Coast, I sent them a sample board game of my own design with a nice cover letter and resume, but I was basically ignored. I expected some resistance, and I wasn't going to let this setback bother me. I thought up another way to get their attention: create an entire set of magic cards on my own and parade them in front of WotC's face, until they were so amazed that they would immediately hire me.
 

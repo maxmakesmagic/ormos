@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 So I look up and down the first few tables after the Constructed portion of U.S. Nationals, looking for someone who's drafting skills should be well honed so as I might get to learn something as well as the rest of you guys. 
+
+</div>
 
 ![](https://i.ormos.uk/61/ac/61ace4e9dce5cbdfb066bfe1b0f0e6f7695ea5d728e513909027522b1aa91800.jpg)*Adam Chambers went into the draft 3-0.*
 

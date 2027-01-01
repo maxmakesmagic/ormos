@@ -43,7 +43,13 @@ archive_source:
   sha256: 5b37bc90bfa4079e02361cdd3c61c48f0d57c4378e536dca6d9b8db1c37de3e9
 render_recovery: []
 ---
-![Oh, c'mere and gimmie a hug, you!](https://i.ormos.uk/53/85/538519e9a01f503a4826f12cddca64c21f8fc18a491b17f43ec555f5bbe92ca1.jpg)Mike Turian has failed.
+![Oh, c'mere and gimmie a hug, you!](https://i.ormos.uk/53/85/538519e9a01f503a4826f12cddca64c21f8fc18a491b17f43ec555f5bbe92ca1.jpg)
+
+<div class="drop-cap">
+
+Mike Turian has failed.
+
+</div>
 
 How has he failed?
 

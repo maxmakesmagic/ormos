@@ -86,7 +86,13 @@ render_recovery:
 ---
 <table><tbody><tr><td>&#10;							<li>10 Decks in 10 Weeks! Each week, I evolve a 2-Color Standard-legal deck that costs 30 tickets or less. At the beginning of the next week, I keep all of the cards of one of the two colors, and then switch to a different color combination, and begin Building from there!</li>&#10;							<li>Week 1: G/W - <a href="/en/articles/buildingonabudget/2007/03-05-10-decks-in-10-weeks-the-two-ladies-g-w">The Two Ladies</a></li>&#10;							<li>Week 2: G/R - <a href="/en/articles/buildingonabudget/2007/03-12-10-decks-in-10-weeks-a-wild-pair-g-r">A Wild Pair</a></li>&#10;							<li>Week 3: R/U - <a href="/en/articles/buildingonabudget/2007/03-19-10-decks-in-10-weeks-aeon-in-flux-u-r">Aeon in Flux</a></li>&#10;							<li><b>Week 4: U/B - Grim Outlook</b></li>&#10;							<li>Week 5: B/W - Rescue Me</li>&#10;							<li>Week 6: W/U - A Blink In Time</li>&#10;							<li>Week 7: W/R - ???</li>&#10;							<li>Week 8: R/B - ???</li>&#10;							<li>Week 9: B/G - ???</li>&#10;							<li>Week 10: G/U - <a href="https://web.archive.org/web/20070326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fungal+Behemoth">Fungal Behemoth</a></li>&#10;						</td>&#10;					</tr></tbody></table>
 
-![](https://i.ormos.uk/ce/17/ce17ed7b2d1ea108ad0cbe796ed4fb7347dd80e06614d364ebdd1a73e145830a.jpg)Welcome back to Building on a Budget! We're on week four of ten on our quest to jump from one deck to the next! For those just joining us – Ten Decks in Ten Weeks is an experiment in which I build a two-color deck, test and tune it, and then keep all the cards of one of the colors as my starting point for the following week. Last week's deck was a Red/Blue [Aeon Chronicler](https://web.archive.org/web/20070326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aeon+Chronicler) deck. Here's what we got going on to start this week:  
+![](https://i.ormos.uk/ce/17/ce17ed7b2d1ea108ad0cbe796ed4fb7347dd80e06614d364ebdd1a73e145830a.jpg)
+
+<div class="drop-cap">
+
+Welcome back to Building on a Budget! We're on week four of ten on our quest to jump from one deck to the next! For those just joining us – Ten Decks in Ten Weeks is an experiment in which I build a two-color deck, test and tune it, and then keep all the cards of one of the colors as my starting point for the following week. Last week's deck was a Red/Blue [Aeon Chronicler](https://web.archive.org/web/20070326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aeon+Chronicler) deck. Here's what we got going on to start this week:
+
+</div>
 
 <section class="archive-deck" data-deck id="aeon_in_flux_no_red">
 <h2>Aeon in Flux no Red</h2>

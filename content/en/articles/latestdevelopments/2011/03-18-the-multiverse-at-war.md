@@ -76,7 +76,11 @@ archive_source:
   sha256: 6dfdaf10113cd8b7bcf95325d11326ae04f254433eb7af2d9d2065ea21157255
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There is a grand tradition of Latest Developments articles built around comments from Multiverse, the database we use to craft **Magic** sets. I enjoyed them as a reader before I got to Wizards, I enjoy writing them now, and it seems many of you enjoy them too. You may notice that I didn't do one for *Scars of Mirrodin*; somehow, that was a Multiverse file without enough interesting or funny stuff to get an article out of. Happily, *Mirrodin Besieged* has plenty of stuff to talk about. Let's get going!
+
+</div>
 
 As always, here's the key to the comments you're about to read.
 

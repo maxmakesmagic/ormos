@@ -70,7 +70,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 As you may already know, some double-faced cards depict the same location on each side. If you *didn't* already know that, check out [this Arcana](/en/articles/arcana/2011/09-21-the-two-sides-2), which covers the topic pretty comprehensively.
+
+</div>
 
 So today, in honor of Transformation Week, we're going to look at a double-faced card with art that mirrors the other side thematically, rather than literally. Did you follow that? Look, just click on the image to see what's on the other side of the card. The vines turn into window frames!
 

@@ -378,7 +378,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Mishra's Factory" src="https://i.ormos.uk/d0/f5/d0f5b9d87ea594a192044e14a479ab69f2ac0240ca835be5c0a0300abaca4ab5.jpg"></a></figure>
 
+<div class="drop-cap">
+
 The way the **Magic** community works these days, it's hard for "hidden gems" to stay hidden for very long. That said, I want to talk about a card that we here in R&D were very excited and apprehensive about printing, yet received a lukewarm reception from you, the internet playerbase as a whole.
+
+</div>
 
 That card is Blinkmoth Nexus. Originally designed by Mark Rosewater as simply a 1/1 Mishra's Factory, the Nexus--then called "Blinkmoth Factory"--was given flying by the development team to keep it from being a strictly-worse reprint and to give it a little "juice."
 

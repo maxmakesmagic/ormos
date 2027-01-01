@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Jim Murray's **Reveillark** from the *Morningtide* set. Enjoy.
+
+</div>
 
   
 

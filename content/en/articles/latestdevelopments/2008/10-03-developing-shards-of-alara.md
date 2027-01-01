@@ -118,7 +118,11 @@ render_recovery:
 
  ![Edge_of_Autumn](https://i.ormos.uk/48/09/48091084d0aee85bc02c2e04e92eff2b7e54b7900d90437f1386f87fc412cb06.jpg)
 
+<div class="drop-cap">
+
 Autumn. There is perhaps no season that so accurately evokes a feeling of change. The weather is turning, the leaves are falling. The political world is in upheaval, and professional sports rotate from baseball to football. And of course, most importantly, there's a brand new **Magic** set!
+
+</div>
 
 Today we're going to take a look at some of the stories that came from Development during the process of testing, tweaking, and finishing the set *Shards of Alara*. Before we get to that, however, it's important to re-examine the differences between the design and development teams and the roles they play in creating a **Magic** set. How are they separate?
 

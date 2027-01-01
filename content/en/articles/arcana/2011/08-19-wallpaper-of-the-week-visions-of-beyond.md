@@ -71,7 +71,11 @@ archive_source:
   sha256: e9096d2e1d01ccad5d72aa3baa91bb8443d9f0bf818ab7421c76e54a201e64c4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Terese Nielsen's evocative [Visions of Beyond](https://web.archive.org/web/20110819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Visions+of+Beyond), from the [***Magic** 2012* Core Set](https://web.archive.org/web/20110819000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2012). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

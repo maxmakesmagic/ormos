@@ -724,7 +724,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Ahh, winter. It's “Third Week of January” Week here at **magicthegathering.com**, so I thought I'd take a moment to talk a little about my least favourite season. In Canada, where I live, winter is a time for men to get together with sticks and bare-knuckle box in a woolen leotard. Breaking necks and chipping teeth. On ice. The sport otherwise known as curling. Or is it hockey? One or the other. Which one has the harpoons again?
+
+</div>
 
 <figure class="card-frame"><a><img alt="Hail Storm" src="https://i.ormos.uk/c9/83/c983f8e056483534f95994ee99ffa81eb81764f8301d5cd8d337ae7f7e1e5cb0.jpg"></a></figure>
 

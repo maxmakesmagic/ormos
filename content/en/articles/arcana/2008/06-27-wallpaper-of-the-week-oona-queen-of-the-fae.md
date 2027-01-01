@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Adam Rex's **Oona, Queen of the Fae** from the *Shadowmoor* set. Enjoy.
+
+</div>
 
   
 

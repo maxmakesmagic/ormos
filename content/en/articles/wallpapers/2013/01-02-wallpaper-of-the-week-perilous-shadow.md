@@ -70,7 +70,11 @@ archive_source:
   sha256: acbe6c162e06c68b5f1d18d96b61d00fa66530140321ac0253f38ff36df2b9e5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Ryan Yee's Gateway Shade from *Gatecrash*. Enjoy.
+
+</div>
 
 [![Gateway Shade](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/activity/da1138_i64ac5aumj_thumb.jpg)](https://i.ormos.uk/cc/20/cc2079b925272c7d96b78cde5ede857922856248296d24b8da8ce52c445c2a8d.jpg)
 

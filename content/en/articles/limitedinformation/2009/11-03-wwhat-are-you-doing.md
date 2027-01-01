@@ -732,7 +732,11 @@ render_recovery:
   - Verdant Catacombs
   occurrences: 1
 ---
+<div class="drop-cap">
+
 You just sat down to build your *Zendikar* Sealed Deck for [Grand Prix–Tampa](/en/events/2009/gptam09/vidugiris-triumphant-in-tampa). You have three byes and you're looking to really rip through the tournament. How would you build your deck from this pool?
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Steve's Sealed Pool</h2>

@@ -60,7 +60,11 @@ archive_source:
 ---
 ![](https://i.ormos.uk/08/ac/08ac2f57d278220305bb2c04c8e5833edd97232ad97f38bd350cd28b080d8118.jpg)  
 
+<div class="drop-cap">
+
 Ever wondered what it takes to create a new **Magic: The Gathering** card set? Join **Magic** Head Designer Mark Rosewater and *Born of the Gods* Lead Developer Tom LaPille for a live streaming Qamp;A session between 3:00 and 4:00 p.m. Pacific Time today! Community Manager Sean Gibbons will ask questions he’s gathered from around the **Magic** community concerning *Born of the Gods* (on store shelves February 7)!
+
+</div>
 
 The Qamp;A will stream live on the official **Magic: The Gathering** channel on [Twitch.tv](http://twitch.tv/magic). Follow our channel now and get notified the moment the stream goes live!
 

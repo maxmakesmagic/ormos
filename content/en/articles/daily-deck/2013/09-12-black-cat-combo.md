@@ -114,7 +114,11 @@ render_recovery:
   - Putrefy
   occurrences: 39
 ---
+<div class="drop-cap">
+
 I'll admit, this deck isn't actually based around Black Cat, but it really does play one, and I assume it's a critical part of the plan. It's pretty funny that Black Cat would be a better **Magic** card if it cost one mana, but that would make it way worse for the purposes of this deck. As it turns out, a casting cost of two is exactly what this deck is looking for, and the reason for that is the powerful and underplayed Immortal Servitude. 
+
+</div>
 
  ![Black Cat](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Black%20Cat&options=) 
 

@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![The American Way.](https://i.ormos.uk/37/60/37602fab395015c12914650711e475a2b5e2dbf2bd5d3bf7c65f9e8a457c7437.jpg)
 
+<div class="drop-cap">
+
 The American Way is the most-recent incarnation of the team that started as Slay, Pillage, and Massacre. Jon Sonne is the only current member of that team on the new version, as he has now been joined by fellow TOGIT member Gerard Fabiano and U.S. National Champion Craig Krempels. The team (whatever its composition) has a long history of strong finishes at Team Limited events, and looks to extend that streak after a 3-0 start. Also at 3-0 is Must Be a Pro!, a West Coast team composed of two current Grand Prix winners (Ken Ho and Ben Rubin, who also own a Pro Tour and two Masters titles between them), and California pro Gary Talim. A win for either team would guarantee them a place in day 2, while the losing team would be left with some work to do to reach the drafting portion of the tournament.
+
+</div>
 
 ### Game 1
 

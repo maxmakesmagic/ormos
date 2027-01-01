@@ -69,7 +69,11 @@ render_recovery: []
 *   [![WU Kingdom](https://i.ormos.uk/a6/a2/a6a22155018bb41652bf41e6bd2892e4e1d99d3dbe5626ce343643184792d0d8.jpg)WU Kingdom](https://web.archive.org/web/20080814000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_portalthree_themedeck#deck2)
 *   [![WEI Kingdom](https://i.ormos.uk/9a/8d/9a8d625e1e662cc4088084a08a9881968cc29c74e6e0a3c677e6171dfe48ebab.jpg)WEI Kingdom](https://web.archive.org/web/20080814000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_portalthree_themedeck#deck3)
 
+<div class="drop-cap">
+
 A new hero has arrived in the Three Kingdoms - you.
+
+</div>
 
 From the Peach Garden Oath to the Battle of Red Cliffs and beyond, the intrigue and strife of this turbulent, epic period are yours to relive.
 

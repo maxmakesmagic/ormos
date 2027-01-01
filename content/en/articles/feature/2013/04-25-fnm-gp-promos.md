@@ -60,7 +60,11 @@ archive_source:
   sha256: b2e1e4602edb4afe921f621794d7af76737f4f81394e35df1806c639f4d9cb6d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You go to Friday Night **Magic**, right? Of course you do! And by going, you know that one of the reasons (aside from playing **Magic**) is to get the awesome FNM Promos we release each month.
+
+</div>
 
 ### May's FNM Promo
 

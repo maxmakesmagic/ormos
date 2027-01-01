@@ -82,7 +82,11 @@ render_recovery:
   - Answer
   occurrences: 24
 ---
+<div class="drop-cap">
+
 Send your rules questions to **Magic** Rules Manager John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20041218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20041218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 In August we opened this session of Saturday School. At the time, the closing statement was, “I hope you've been paying attention; there just might be a test.” Well, guess what, we weren't kidding. For the last two weeks there have been hints and innuendos, and now you get the real thing. So, have some fun, and let's see how you do.
 

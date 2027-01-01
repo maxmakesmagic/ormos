@@ -99,7 +99,11 @@ render_recovery:
   - latestdevelopments@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I’m glad so many of you enjoyed the Vapor Ops experience. This week’s column consists of interesting answers that I received along with my own take on each of the cards. (If you’re new to this conversation then click **[here](/en/articles/latestdevelopments/2003/03-14-taking-on-vapor-ops)** to lean what the Vapor Ops test is or click **[here](/en/articles/latestdevelopments/2003/04-11-the-vapor-ops-test)** to see the portion of the test that I administered two weeks ago.) My take on each card isn’t actually a complete answer to the question – instead, it’s a summary of the sorts of points that I was looking for when reading answers. In addition to covering those points, good answers were well-written, with cogent reasoning and a sound recommendation for what R&D’s next move should be.
+
+</div>
 
 * * *
 

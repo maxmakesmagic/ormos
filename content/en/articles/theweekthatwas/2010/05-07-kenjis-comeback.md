@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 In [yesterday's Top Decks](/en/articles/top-decks/2010/05-06-a-little-bit-of-this-a-little-bit-of-that) Mike Flores presented an overview of the Standard action that took place throughout North America. He touched on the results from North American PTQs, the notable decks to come out of the two $5K events, and some of the cool ways people were "cheating" [Emrakul, the Aeons Torn](https://web.archive.org/web/20100507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn) onto the battlefield. (I am pretty excited about Alex Viksnins's Brilliant Esper deck. I had been staring at my playset of [Brilliant Ultimatum](https://web.archive.org/web/20100507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brilliant+Ultimatum) and my Prerelease promo [Emrakul](https://web.archive.org/web/20100507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul)s but could not see how to make the deck come together. Alex got it all to hang together with the tutoring power of [Liliana Vess](https://web.archive.org/web/20100507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess).)
+
+</div>
 
 One event that was not included in Mike's wrap-up was a late-breaking Japanese PTQ that was won by one-time Player of the Year, future Hall of Fame contender, and one of **Magic**'s certifiable rock stars, Kenji Tsumura, who will be making a return to the Pro Tour in Amsterdam. 
 

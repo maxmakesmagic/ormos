@@ -88,7 +88,11 @@ render_recovery:
   - Cranial Plating
   occurrences: 64
 ---
+<div class="drop-cap">
+
 A team of Florida pros, Thaaat's Me won this year's Team Limited Grand Prix in Washington, D.C. Comprised of U.S. Nationals runner-up Bill Stead, two-time Team GP finalist Charlie Gindy, and rookie-of-the-year contender Chris Fennell, they were considered one of the major contenders for at least day 2 in this Pro Tour. Unfortunately, things haven't gone according to plan, and they must win this match or be eliminated from the tournament. Sitting across the table were Chris Benafel, Ryan Fuller, and Noah Boeken -- the once mighty ABU, resurrected this time as www.impulsemagic.com. Though unquestionably good three years ago, this team had largely fallen off the map and was generally considered to be taking a break from the game, either enforced or otherwise.
+
+</div>
 
 ### Game 1 (Seat C)
 

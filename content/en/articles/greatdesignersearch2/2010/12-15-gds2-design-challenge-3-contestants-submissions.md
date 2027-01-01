@@ -70,7 +70,11 @@ archive_source:
   sha256: d77973b542603b60433f7f83153fa56a0982cd20cbaa9c1cd52829d9757a434c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last week, the seven remaining Great Designer Search 2 finalists received [feedback from the judges](/en/articles/greatdesignersearch2/2010/12-08-the-great-designer-search-2-second-times-the-charm) on their Challenge #2 submissions. One of them was [cut from contention](/en/articles/greatdesignersearch2/2010/12-08-gds2-episode-3-design-challenge-elimination), and the remaining six were given [the third Design Challenge](/en/articles/greatdesignersearch2/2010/12-08-design-challenge-3-trading-places).
+
+</div>
 
 ![](https://i.ormos.uk/5e/de/5ede02836f681b499142a989409534b5e633bdfce12af1d7a533cf9ddafea3ea.jpg) 
 

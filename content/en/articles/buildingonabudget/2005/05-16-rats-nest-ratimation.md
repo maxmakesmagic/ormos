@@ -792,7 +792,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Based on the URL of this article, this is apparently my one-hundreth weekly article for **magicthegathering.com**! It's funny, I don't *feel* that old. Just goes to show you the value of a reasonable diet and exercise, folks.
+
+</div>
 
 As I warned you [last week](/en/articles/buildingonabudget/2005/05-09-interlude-kamigawas-commons-review), today is going to be a little different from the preconstructed evolutions I've done so far. Up until now, I've taken a preconstructed deck and slowly evolved it into a fun, respectable budget deck using these Guidelines:
 

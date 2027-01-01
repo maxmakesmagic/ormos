@@ -71,7 +71,11 @@ archive_source:
   sha256: f6cc35aa5f3ec9dc6afc2c87d464120b64f0eaffe4adee3691eef7512c67ce80
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Would you like to look at the booster packs that will, in just a few short weeks, be available for purchase, containing *Scars of Mirrodin* cards? Sure you would!
+
+</div>
 
 ![](https://i.ormos.uk/90/83/908352ed32ae23ccbf4c8d616e8713353be35351a0f8d1b503f0b51d487157e6.jpg)  
 ![](https://i.ormos.uk/4b/27/4b27c58061351327b0c0c8b343d9fb5cd5b3ee6b94fc9149dafe07fc2c8e332d.jpg)  

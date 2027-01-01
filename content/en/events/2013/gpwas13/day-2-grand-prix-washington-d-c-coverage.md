@@ -225,7 +225,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Welcome back to Grand Prix Washington, D.C. We've worked our way through the largest Day 1 field for a North American Legacy Grand Prix, and Sunday promises to offer a field packed with players slinging spells from the whole of **Magic**'s history. 
+
+</div>
 
 235 players met the 7-2 threshold to return for a run at the Top 8, including seven players with pristine 9-0 records: No. 20 Craig Wescoe, Andrew Cuneo, Mike Nyberg, Ted McCluskie, Chas Hinkle, Wayne Polimine, and Rudy Briksza. Dustin Droggitis and Denis Ulanov also maneuvered through the field with nary a loss, clocking in at 8-0-1.
 

@@ -195,7 +195,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to the beginning of the *Scourge* previews (which will continue for the next three weeks). And, welcome to Dragon Week! How can these two coexist? Well, let's just say the "tribal" theme continues in the *Scourge* set in a big way. A big firebreathing way to be exact. 
+
+</div>
 
 Yes, one of the major themes of the *Scourge* set is dragons.(It's not the only major theme, but, hey, we have to save something for the next two weeks.) So, today I thought it would be interesting to talk about how Dragons are designed. And, as a special bonus, I'll show off one of the new *Scourge* Dragons. Sound good? 
 

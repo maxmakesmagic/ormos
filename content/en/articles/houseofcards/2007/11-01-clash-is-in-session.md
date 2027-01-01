@@ -718,7 +718,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to yet another installment of House of Cards! Today, in a very special episode of a series I'm calling *Behind the Mechanic*, we're going to examine the Clash. This keyword-action supergroup rose like a phoenix from the ashes of the unexpectedly flammable bands War and Scry.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Lash Out" src="https://i.ormos.uk/94/c9/94c99121de4914abbac351115b857b34a3fb13d4a94de310bdf5f99363892b01.jpg"></a></figure>
 

@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Hello, and welcome to Johnny Week. Who is Johnny? Johnny is someone that likes to play with crazy combos or strange card interactions. Johnny uses his deck to express himself. I am, in a lot of ways, a Johnny. I play strange decks because I enjoy the thrill of experimenting with cards that are rarely played together.
+
+</div>
 
 This week I want to talk about a deck that was originally conceived by a complete unknown in a **Magic** forum back when the ***Magic** 2010* spoiler first went live on [Gatherer](https://web.archive.org/web/20090805000000/http://gatherer.wizards.com/Pages/Default.aspx). The deck was originally received very poorly; almost every post that followed was some comment about moving the deck discussion to the casual forums. I remember seeing the list and being immediately struck by its resilience and power.
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: 62afd7c93f913f9f1a3bf56029b3f294b7b189b4ac4ca1a1ee8a6630e9fc6b00
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Foils are something that catch your eye. Like Wonka's golden ticket you open a booster pack and sometimes you discover one of our premium foils inside the pack. But as you can see, if you look at a premium foil, the card is not uniformly reflective.
+
+</div>
 
 We've shown these underlayers a few times before, but now let's look at some of them from ***Magic** 2014 Core Set*. I've picked out a few of my favorites.
 

@@ -712,7 +712,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 From time to time I'm asked by different people to make announcements in my column. This week the person asking was me. Being that I'm pretty fond of myself (can you tell?), I decided to honor my request. Next week is the fourteenth annual **Magic: The Gathering** World Championships. We've decided to ramp things up and turn the entire weekend into a **Magic** extravaganza, basically a **Magic** convention featuring the World Championships. There will be all sorts of cool things to do. Click [here](https://web.archive.org/web/20071128152648/http://www.wizards.com/default.asp?x=events/magic/worlds) for more info. Also, if you're interested in hearing me wax nostalgic about the World Championships, I did that a couple years back. Click [here](/en/articles/makingmagic/2005/11-28-a-different-worlds). 
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/a1/44/a1441e46db398502e352b5e33d4f6d7f9a4f03715e7a04b5e143c78c9e237497.jpg"><br><i>Mark hunts for trivia at U.S. Nationals 2003.</i></td></tr></tbody></table>
 

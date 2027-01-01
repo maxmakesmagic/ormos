@@ -119,7 +119,11 @@ render_recovery:
   - Sea Gate Oracle
   occurrences: 232
 ---
+<div class="drop-cap">
+
 Hello and welcome to Archenemy Week here at **magicthegathering.com**. Next Level Bant has taken Standard by storm and I'm here to share my latest budget creation, designed to show Next Level Bant players everywhere who their archenemy really is.
+
+</div>
 
 Jund, White-Blue Control, and Mythic are still beating up the Pro Tour Qualifier circuits, so we need to have a plan against them too. I had a lot of trouble working on a new Standard deck for this week. Standard seems to be more and more streamlined every time I delve into the format. This time around, I believe the homogeneous nature of the format gives me an excellent target to aim for.
 

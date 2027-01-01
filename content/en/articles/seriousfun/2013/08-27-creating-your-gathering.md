@@ -68,7 +68,11 @@ archive_source:
   sha256: b7d23e3700fb77cf2f080772284bc92fad66fe86a025f43e21bb7f9d0cfa763e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Nothing should be more important to the casual player than his or her play group. These people are essential to your gaming life. With a lousy group or a non-existent one, you'll end up with no place to play **Magic** or any other game you might enjoy. 
+
+</div>
 
 Luckily, you have come to the right place. When I started playing **Magic** I came to a group that was thriving and excited to have more players. And it didn't hurt that they were already my friends. When I moved, I found a couple of people who also played **Magic** and was introduced into a long-time, stable group. After several years I moved again, starting my own group. Another move three years later and I once again started from scratch. It has been nine years since then and my current group is loaded with dedicated players. We regularly have eight players each week for games at my house. I am happy to say that each of them is a great guy and a good friend. 
 

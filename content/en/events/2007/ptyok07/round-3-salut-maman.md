@@ -89,7 +89,11 @@ render_recovery:
   - Plains
   occurrences: 70
 ---
+<div class="drop-cap">
+
 The brothers Ruel sat down and began with some frantic dice rolling, said hello to their mum at home (see above), and then decided with their rolling who would play first, who would sit on what side, who would buy dinner, and probably a few bits and pieces in French that wouldn't translate.
+
+</div>
 
 ### Game 1
 

@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Kev Walker's **Hand of Cruelty** from the *Saviors of Kamigawa* set. Enjoy.
+
+</div>
 
   
 

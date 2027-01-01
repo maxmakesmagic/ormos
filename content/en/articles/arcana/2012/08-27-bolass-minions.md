@@ -82,7 +82,11 @@ render_recovery:
   - Mindclaw Shaman
   occurrences: 16
 ---
-NNicol Bolas, Planeswalker is, of course, in ***Magic** 2013*.
+<div class="drop-cap">
+
+Nicol Bolas, Planeswalker is, of course, in ***Magic** 2013*.
+
+</div>
 
   
 

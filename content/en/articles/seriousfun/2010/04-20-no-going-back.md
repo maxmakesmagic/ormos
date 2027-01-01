@@ -142,7 +142,11 @@ render_recovery:
   - Kozilek, Butcher of Truth
   occurrences: 91
 ---
+<div class="drop-cap">
+
 There is nowhere safe and, thus, there is nowhere to run. Fleeing, fleeing, fleeing until your feet are ragged and torn, aching from the miles that always seem so short that you've put between yourself and the monsters. Without a doubt you've given up hope and when your desperate hope against hope for survival wears thin, you'll finally rest too long, sleep too deep, or fall victim to injury—and the swarming death that has already fallen upon so many others will be upon you.
+
+</div>
 
 ![](https://i.ormos.uk/ec/e8/ece8aacc1c3e6019d48298c04c5d3c81602f4770016a3f6cb94fae01d8afc02c.jpg) 
 

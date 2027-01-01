@@ -73,7 +73,11 @@ render_recovery: []
 ---
 ![Rise of the Eldrazi](https://i.ormos.uk/7c/b4/7cb4e3fe0bafb0efa8bbba03e2b0c690ea709d4edc0c9f6000dd8cbb808685d8.jpg)
 
+<div class="drop-cap">
+
 As is our tradition for the Monday after a new set's Prerelease events, today we post the full card list for the latest set right here on the front page of **magicthegathering.com**. Here is the sortable spoiler list for *Rise of the Eldrazi* and the complete visual spoiler for the entire set, in each of the nine languages it was printed in! Enjoy! 
+
+</div>
 
 **[Launch the *Rise of the Eldrazi* card list](/en/articles/feature/2010/04-15-rise-of-the-eldrazi-sortable-spoiler)** 
 

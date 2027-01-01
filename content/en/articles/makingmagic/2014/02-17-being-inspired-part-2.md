@@ -83,7 +83,11 @@ archive_source:
   template: drupal
   sha256: 63370848b1f295d9d8d0316679a59c85b55d4e1cffabe5503b6226039cced99b
 ---
+<div class="drop-cap">
+
 Last week was [Inspiration Week](/en/articles/makingmagic/2014/02-10-being-inspired-part-1), but instead of talking about the inspired mechanic ([which I already had](/en/articles/makingmagic/2014/01-21-born-legacy)) I chose instead to talk about the inspiration for each and every block in **Magic**'s history, starting with *Theros* block and moving backwards. I got as far as Ravnica block (the original one), so today we're going to start with *Champions of Kamigawa* block. 
+
+</div>
 
 *Champions of Kamigawa* Block 
 

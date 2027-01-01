@@ -68,7 +68,11 @@ archive_source:
   sha256: e148cf75e84ab6c427ea1a37fea9d493543c71a8d6af2b185b1195af0cebd363
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to once again to Sketches! It's Autumn (in the Northern Hemisphere, anyway), which is a time of hayrides. And it's almost Halloween, which is a time of scaaaary monsters. Combine those two themes, and today's card is *Scars of Mirrodin*'s [Corrupted Harvester](https://web.archive.org/web/20101028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corrupted+Harvester)!
+
+</div>
 
 ### Artist Portfolio
 

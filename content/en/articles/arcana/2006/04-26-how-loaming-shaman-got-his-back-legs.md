@@ -81,7 +81,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 As [we've seen before](/en/articles/arcana/2006/03-14-swaps-of-the-faultless), the act of creating a **Magic** card is a dynamic and protean process that touches design, development, and creative teams in equal parts. To take a *Dissension* example, graveyard hoser **[Loaming Shaman](https://web.archive.org/web/20060426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loaming+Shaman)** started out with this text:
+
+</div>
 
 > \[Graveyard Guy\]  
 >  Creature  

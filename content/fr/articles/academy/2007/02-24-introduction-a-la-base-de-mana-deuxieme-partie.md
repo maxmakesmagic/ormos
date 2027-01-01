@@ -297,7 +297,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Bonjour et bienvenue à Magic Academy ! 
+
+</div>
 
 Cette semaine, nous allons continuer de détailler l'aspect de construction de deck qu'on appelle la base de mana, mais cette fois, nous allons nous concentrer sur les terrains non-base, l'accélération et les filtres. Allez donc lire la [Première partie](/en/articles/academy/2007/02-17-introduction-to-mana-base) si vous l'avez manquée.
 

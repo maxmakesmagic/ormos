@@ -266,7 +266,11 @@ render_recovery:
 
 <table><tbody><tr><td><img src="http://www.wizards.com/global/images/mtgcom_daily_tf14_picMain_en.jpg"><br><i>Hot for teacher?</i></td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 During Akroma week, we at **magicthegathering.com** get to celebrate a pretty amazing card. Not only is she a fan favorite – she's a solidly built card, packed with quality, at what amounts to a decent cost when you consider what you get.
+
+</div>
 
 But Akroma is not just an angel. Not just a 6/6 with a thousand abilities. Not just a terrific reanimator deck target.
 

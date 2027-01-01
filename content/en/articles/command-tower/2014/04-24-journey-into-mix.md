@@ -266,7 +266,11 @@ render_recovery:
   - Supreme Verdict
   occurrences: 191
 ---
+<div class="drop-cap">
+
 The possibilities of *Journey into Nyx* are mindboggling. 
+
+</div>
 
   
 

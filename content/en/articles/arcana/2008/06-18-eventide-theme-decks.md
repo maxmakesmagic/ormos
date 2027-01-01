@@ -78,7 +78,11 @@ archive_source:
   sha256: 2cf6a281f5246f321f8c32a3a17ffd301a5b0c64fd99360ba757987f89f18d81
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Would you like to see some *Eventide* Theme Decks? I hope the answer is "Yes!"
+
+</div>
 
   
 

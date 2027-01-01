@@ -91,7 +91,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 In terms of pure power, [Loyal Cathar](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loyal+Cathar) is far from the best common in *Dark Ascension*. It has a restrictive mana cost and a limited impact late in the game. In fact, I've played a number of white decks where I've left [Loyal Cathar](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loyal+Cathar) sitting in my sideboard because I wasn't playing enough [Plains](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) to reliably cast it on turn two, or because I wasn't looking for any 2-power two-drops (since I instead wanted to spend my early turns ramping up my mana with cards like [Deranged Assistant](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deranged+Assistant) or [Scorned Villager](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scorned+Villager)).
+
+</div>
 
 But despite all of its flaws, there are few cards I'll take over [Loyal Cathar](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loyal+Cathar) first pick in a physical *Dark Ascension/Innistrad* Booster Draft.
 

@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/4c/80/4c80b646ccb9e0a89f3f357851aa1d5e1105d4e550717a0c6e6acb681c40d267.jpg)
 
+<div class="drop-cap">
+
 Mike Turian is a Pro Tour veteran with plenty of high finishes on his resume. He's done well in both Limited and Constructed, but he's especially not someone you want to play against when the format asks for forty card decks. This round he's against CMU/TOGIT teammate Antonio De Rosa, who has solid Pro Tour finishes in the past and has done extremely well on the Grand Prix circuit, but is still looking for his first Pro Tour Top 8.
+
+</div>
 
 Turian- "We have the best two decks at the table, and we're the two best-looking guys."  
  De Rosa- "That's true, we are the sexiest"

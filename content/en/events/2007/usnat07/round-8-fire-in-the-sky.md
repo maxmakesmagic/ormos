@@ -70,7 +70,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/f8/bd/f8bd3867edd0a8996f80e462f3d369c9d90457f3b61642cba4450ecc194aafe4.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Luis Scott-Vargas is hoping to make another trip to Worlds with the U.S. National Team.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Luis Scott-Vargas has received a bit of coverage this weekend, making a nice run at this year's Nationals and trying to make a second National Team appearance. Standing in his way is Grand Prix-Columbus champion Steve Sadin. Steve has managed to battle his way to a 6-1 record without the virtue of his first choice for the Standard portion of the event, and it appears that he hasn't lost a handle on his Draft decks either. Scott-Vargas is also 6-1, and both players are looking fine to make a dash for Top 8.
+
+</div>
 
 ### Game 1
 

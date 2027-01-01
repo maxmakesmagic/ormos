@@ -75,7 +75,11 @@ archive_source:
   sha256: 560812e0964e8929394f4b4a1bdc20622e1928c807044e728bdff52f83c9db74
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Blah, blah, blah. Here's what you came to see:
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/td/nyutstdyftuygbunsd.jpg)  
 

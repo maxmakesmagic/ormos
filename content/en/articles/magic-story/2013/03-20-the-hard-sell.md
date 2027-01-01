@@ -74,7 +74,11 @@ archive_source:
   template: drupal
   sha256: b94f4021ce7f253d168f061485714c85beaa4d926a1ed9f77bfddd8ff86c7a2a
 ---
+<div class="drop-cap">
+
 Bartek heaved the last of the heavy wooden crates into the cart with a grunt. He leaned against the wall of the warehouse, breathing heavily, sweat running down his face. The sun was up, higher than he’d hoped, and it was already getting hot.
+
+</div>
 
 After catching his breath, he threw the heavy tarpaulin over the boxes and roped it in place.
 

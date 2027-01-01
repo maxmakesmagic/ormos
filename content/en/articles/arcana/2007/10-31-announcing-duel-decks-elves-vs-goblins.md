@@ -80,7 +80,11 @@ render_recovery: []
 ---
 ![Elves vs. Goblins](https://i.ormos.uk/23/9d/239dbb133bef443b22709cd8da7158a48dd43713ddc57dd6cfc3212483ebce5c.jpg) 
 
+<div class="drop-cap">
+
 Get ready to hit the ground—fighting. Coming November 16th to a game store near you, we present: *Duel Decks: Elves vs. Goblins*. 
+
+</div>
 
 ![Elves vs. Goblins Decks](https://i.ormos.uk/21/9d/219da798e05e7fcfab3a6911c7a8010764c0e71d95c27f7fdbb0cc95fc6c9de4.jpg) 
 

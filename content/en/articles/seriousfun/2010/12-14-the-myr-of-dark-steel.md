@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Believe it or not, I didn't grow up on comic books. While I have a healthy appreciation for the fantastic adventures, and soap opera level dramatic plotting of our favorite spandex-clad heroes (and villains), the "comic book superhero" is something that I've grown to enjoy more as I've aged.
+
+</div>
 
 Perhaps it's the medium and presentation, the segmented storylines built specifically for anticipation, or even maybe the shared sense of camaraderie with everyone else that is into hero-of-the-week. The one I do know for certain is that I really love the outrageous powers and natural-law defying abilities ever-present in such stories.
 

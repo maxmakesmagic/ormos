@@ -65,7 +65,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 You might remember watching the **Magic** panel from San Diego Comic-Con when [Felicia Day](http://www.twitter.com/feliciaday) decided to drop by. During her brief visit she announced that [Geek & Sundry](http://www.geekandsundry.com/) is launching a new **Magic** show. She also announced [Sean "Day\[9\]" Plott](http://twitter.com/day9tv) as the host of the show.
+
+</div>
 
 Well, the wait is nearly over. It is launching this Wednesday, September 18, 2013, on [the Geek & Sundry YouTube channel](http://www.youtube.com/user/geekandsundry/featured)!
 

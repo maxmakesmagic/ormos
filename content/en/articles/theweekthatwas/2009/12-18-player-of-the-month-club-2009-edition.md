@@ -278,7 +278,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 As we come to the end of another year of weeks that were, it seemed like a fine time to go back and look at the year that was month by month and identify that players that stood out throughout the jam-packed 2009 events calendar.
+
+</div>
 
 ### January: Luis Scott-Vargas
 

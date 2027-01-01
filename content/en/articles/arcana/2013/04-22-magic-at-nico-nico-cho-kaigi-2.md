@@ -60,7 +60,11 @@ archive_source:
   sha256: ff583cf6cb26e3b2bd8762baea173e2c1fd4c2d30e0164a9286ac35c36a22ad7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**agic** is going to be at the Nico Nico Cho Kaigi 2 event happening this weekend on April 27 and 28! Nico Nico Douga is a popular video sharing site in Japan and they're putting on their second event, which we are very excited to be part of! It is being held in Makuhari Messe Convention Center, outside Tokyo.
+
+</div>
 
 This event will be two days of massive entertainment that will cover everything from technology to education, political debate, cooking, dancing, singing, gaming—i.e. all genre of contents that Nico Nico can offer.
 

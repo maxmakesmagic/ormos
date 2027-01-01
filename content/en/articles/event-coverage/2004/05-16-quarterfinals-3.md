@@ -54,7 +54,11 @@ render_recovery:
 
 ![Mike Turian](https://i.ormos.uk/3f/32/3f324756b7002de89fe07f5836a383ac3f5b5e774d18884c4b6a60f58c2f2ae5.jpg)
 
+<div class="drop-cap">
+
 Mike Turian and Mark Herberholz are two of the three Americans in this Top 8 draft. Turian, currently living in Pittsburgh, is one of the veterans of the tour. Herberholz, from Michigan, has earned his stripes in the PTQ ranks and has made the leap to Sunday play relatively quickly.
+
+</div>
 
 The two players are friends, and have hung out at various events in the Ohio Valley for years. Herberholz was included on the CMU-TOGIT mailing list for the last Pro Tour (Kobe), and stayed at Turian's house for a few days prior to that event.
 

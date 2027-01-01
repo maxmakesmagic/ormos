@@ -79,7 +79,11 @@ render_recovery: []
 *As you may recall, Latest Developments was in flux for the latter part of last year, with a rotating crew of authors from the development team. I'd like to take this opportunity to thank Ken Nagle, Bill Stark, Mike Turian, Matt Place, Erik Lauer, and Tom LaPille for sharing their different views and stories about **Magic** development. Now, it's my pleasure to announce that Tom has stepped up to write the column on a weekly basis. Please join me in welcoming him as a weekly author!*  
  –Kelly Digges, **magicthegathering.com** editor
 
+<div class="drop-cap">
+
 Previous Latest Developments columnists have often shown you examples of how we develop individual cards. For example, my predecessor Devin Low wrote [an entire column](/en/articles/latestdevelopments/2008/12-26-multiverse-macabre) about the journey of just one card from design to print. However, we develop in broader strokes too. We often think about entire mechanics, sets, and blocks. We also think about what's best for the game as a whole. For example, we recently spent time thinking about whether printing a card with the line "Destroy target planeswalker" on a card would make **Magic** more or less fun.
+
+</div>
 
 Allow me to elaborate. Many games of **Magic** are essentially fights between armies of creatures and spells that support them. However, variety is hugely important to how fun a game is over the long term, and one of the reasons **Magic** is awesome is that it can produce strange situations that challenge players of any experience level. In fact, we deliberately make cards that produce those situations to keep players interested. For example, we might make [Cloudstone Curio](https://web.archive.org/web/20090109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cloudstone%2BCurio), or [Swans of Bryn Argoll](https://web.archive.org/web/20090109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swans%2Bof%2BBryn%2BArgoll).
 

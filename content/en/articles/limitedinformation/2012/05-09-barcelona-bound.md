@@ -84,7 +84,11 @@ archive_source:
   sha256: 8917cbb890f38ac3414ea6634f484ea5db836151d6e76d5e3d21ce4722b3d1b5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I did my first *Avacyn Restored* Booster Drafts this past weekend, and I still can't believe some of the things that happened...
+
+</div>
 
 <table><tbody><tr><td>&#10;			<div>&#10;			<div><a> <img alt="Nightshade Peddler" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Nightshade%20Peddler&amp;options="></a></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><a> <img alt="Angelic Wall" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Angelic%20Wall&amp;options="></a></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 

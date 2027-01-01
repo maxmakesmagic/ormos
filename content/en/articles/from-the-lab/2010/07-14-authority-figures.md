@@ -57,7 +57,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab of all things Johnnyness! Now that ***Magic** 2011* has completely settled in your consciousness, let's go ahead and build some sweet decks! I've got the craving for some good old-fashioned synergy, and today it comes in two steaming dishes. If I were a restaurant, I'd be called Red Labster.
+
+</div>
 
 Recovered yet? I know, that was an especially numbing pun, but I'm ordering you to forget about it. I'm getting all authoritarian because the three ***Magic** 2011* cards I'm speaking of today are all authority figures of some sort. [Garruk's Packleader](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%27s+Packleader) is just that, the leader of the Wildspeaker's beastly pack. Two of the flagship Titans, [Inferno Titan](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan) and [Sun Titan](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Titan), make a giant appearance later on.
 

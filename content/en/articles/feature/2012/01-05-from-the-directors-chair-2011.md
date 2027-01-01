@@ -78,7 +78,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Well, 2011 is behind us, and it was quite a wild ride! All told, it was one of the most amazing years the game has ever had.
+
+</div>
 
 I'm not one to use hyperbole just to make myself feel better, and I'd like to think that should a year go by wherein we fail to meet either our own expectations of ourselves or yours, I'd face up to it. But 2011 wasn't such a year. We had record sales and tournament attendance—again! More people played **Magic** in 2011 than in any previous year. We continued our digital success with the latest installment of **Duels of the Planeswalkers** and continued growth on **Magic Online**, and *Innistrad* and Commander led the way for what I consider our best year of releases ever.
 

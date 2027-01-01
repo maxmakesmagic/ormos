@@ -179,7 +179,11 @@ render_recovery:
   - Extraction
   occurrences: 170
 ---
+<div class="drop-cap">
+
 What is the bluff? 
+
+</div>
 
 Technically speaking, and assuming we as **Magic: The Gathering** players, players of a collectable *card* game, borrow this particular term of art from granddaddy card game poker, a bluff is a raise or bet with an *inferior* hand. That is, in **Magic** terms, a commitment of resources designed to trick the opponent(s) into folding when one does not actually have the best cards. The problems with transferring this definition, even in spirit, to **Magic** are these: 1) you can't fold in **Magic**, and 2) the reverse (feigning weakness) makes up at least half of the most compelling "bluff" stories in the game.
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 32d11c349553e5db24b87a8c424f6bb9955e4217a664cbdb2eff9498f6305561
 render_recovery: []
 ---
+<div class="drop-cap">
+
 One might say that the five Titans are the biggest thing about ***Magic** 2011*.
+
+</div>
 
 They are huge in play, of course, but they are also huge in terms of the set's identity. We knew that they would be, so we also put a huge amount of work into them. I'll talk about that work today.
 

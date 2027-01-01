@@ -155,7 +155,11 @@ render_recovery:
 ---
  ![Snow-Covered Plains](https://i.ormos.uk/b3/87/b387138895486a880b6cd82ac31f0e5d2d4457a581a6ccc36bb00bb0c8b1ee7d.jpg) 
 
+<div class="drop-cap">
+
 Early on in my Internet writing career, I spent a December or two doing "holiday oriented" articles. Most of these focused on specific days or celebrations: Christmas (red-green decks), Hanukkah (blue-white decks), Kwanzaa (green-red-black), and so on. In later weeks, I would add on reader-inspired bits about how since it's not snowing in Australia, maybe you don't need snow-covered lands in your decks, etc. With skeighty-eight million different observations and weather patterns among my December readers, the whole thing became ungainly to write about, so I stopped.
+
+</div>
 
 This year, I'm re-establishing a holiday "tie" to one of my columns. This time, I'm following the number one rule in writing: *write what you know*. I don't know what it's like to wade in the sunny surf on a southern hemisphere beach in December. And I don't know how to light a menorah properly over the course of several days. And even within my own faith, there's a lot I don't understand about the wonderful mysteries of Christmas.
 

@@ -75,7 +75,11 @@ render_recovery:
   - Hunted Dragon
   occurrences: 30
 ---
+<div class="drop-cap">
+
 Ryo Ogura has been to a Worlds Top 8 before, but didn't make it past the quarterfinals back in San Francisco in 2004. This time he has a chance to heft his first Pro Tour trophy, provided his Katsuhiro Mori-designed Trisketron deck can see him through one final obstacle. The 22-year-old **Magic** player-and-Japanese-girl-band fan only went 3-2-1 in Standard to start the week, but he breezed past Paulo Carvalho in the quarters and then had to scrap tooth and nail to eke out a victory against Welshman Nick Lovett in the semis. Those victories have put him in position to take home a $50,000 grand prize and **Magic** immortality.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/0a/5b/0a5b6057be849250a9c58cf53d1df892ec2d664631000a2f84637af75356f358.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ryo Ogura hoped his luck at Worlds would be better than two years ago.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

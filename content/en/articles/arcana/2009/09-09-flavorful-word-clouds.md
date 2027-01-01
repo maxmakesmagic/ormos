@@ -67,7 +67,11 @@ render_recovery:
   - Click here
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Let's play a game! You like games, right? Good!
+
+</div>
 
 Here's how this works. We went to [Wordle](https://web.archive.org/web/20090909000000/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.wordle.net&origin=) and whipped up some word clouds using the flavor text of some **Magic** sets. Your challenge is to identify which set each of these word clouds came out of. Ready? Go!
 

@@ -120,7 +120,11 @@ render_recovery: []
 
 ![](https://i.ormos.uk/9e/8e/9e8e8ce6103dfe8bd541472999fbb4f9db4f863a0efaf307634cb53d53716c98.jpg)
 
+<div class="drop-cap">
+
 The walls of the king's private dining chamber were lit with enchanted gems, each carefully placed atop a carved marble rod—a carefully crafted simulacrum of a candle, but without any trace of warmth. The chamber was in the heart of the castle complex, and no natural light reached this far.
+
+</div>
 
 The table was large enough to seat twelve, but only two dined this night. The king, Brago, skin pale and cracked, like old parchment paper, rested in an ornate chair. His guest, Selvala, sat at the opposite end, a feast spread out between them. The king's plate was empty. The elf's plate was untouched.
 

@@ -77,7 +77,11 @@ archive_source:
 ---
 [![](https://i.ormos.uk/66/5d/665dea9d62fa0b56f866b26dae1cdd18b741e35d0882300bfe973a9c4e28e288.jpg)](https://web.archive.org/web/20091027000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/60)
 
+<div class="drop-cap">
+
 Welcome back to my Serious Fun year(ish) in review! Prompted by my impending retirement from the column (as announced [last week](https://web.archive.org/web/20091027000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/61)) and by the observation of a co-worker that my article titles are completely useless as far as, you know, actually telling you what any given article is about, I'm going through all the articles I've written during my run on the column and describing them so you stand half a chance of finding the one you're looking for when you want to read about, say, the time I won with [Mayael's Aria](https://web.archive.org/web/20091027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mayael%27s+Aria).
+
+</div>
 
 [The first installment](https://web.archive.org/web/20091027000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/60), two weeks ago, took us from my first column at the beginning of *Eventide* previews up through my adventures at the *Conflux* Prerelease. This week, we'll go from my first deck-building experiments with *Conflux* cards through to the present. That's a lot of articles, so let's get started!
 

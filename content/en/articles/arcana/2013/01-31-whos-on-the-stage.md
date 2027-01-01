@@ -86,7 +86,11 @@ render_recovery:
   - Click here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Let's talk about Thespian's Stage. As you may already know, "thespian" is a highfalutin' word for "actor," and the card shows two actors, well, acting:
+
+</div>
 
  ![Thespian's Stage](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Thespian%27s%20Stage&options=) 
 

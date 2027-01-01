@@ -90,11 +90,19 @@ render_recovery: []
 
 **Notes From The Designer**
 
+<div class="drop-cap">
+
 In its ten years of development, **Magic** has undergone a remarkable evolution. Here the game's creator, Richard Garfield, muses on the design challenges of the collectable trading card game and recounts the game's eventful playtest history.
+
+</div>
 
 ### The Ancestry of Magic
 
+<div class="drop-cap">
+
 Games evolve. New ones take the most loved features of earlier games and add original characteristics. The creation of ***Magic: The Gathering*** is a case in point.
+
+</div>
 
 Though there are about a dozen games that have directly influenced **Magic** in one way or another, the game's most influential ancestor is a game for which I have no end of respect: *Cosmic Encounter,* originally published by Eon Products and re-released by Mayfair Games. In this game, participants play alien races striving to conquer a piece of the universe. Players can attempt their conquest alone, or forge alliances with other aliens. There are nearly fifty alien races which can be played, each of which has a unique ability: the Amoeba, for example, has the power to Ooze, giving it unlimited token movement; the Sniveler has the power to Whine, allowing it to automatically catch up when behind. The best thing about *Cosmic Encounter* is precisely this limitless variety. I have played hundreds of times and still can be surprised at the interactions different combinations of aliens produce. *Cosmic Encounter* remains enjoyable because it is constantly new.
 
@@ -112,7 +120,11 @@ Within a few days, the initial concept for a trading card game was born, based o
 
 ### The First Designs
 
+<div class="drop-cap">
+
 Iwent back to graduate school at the University of Pennsylvania, and worked on the card game in whatever spare time I had. It wasn't easy; there were three months of false starts on the project, there are so many aspects of card game design that have to be reconsidered when designing trading card games. First of all, you can't have any bad cards—people wouldn't play with them. In fact, you want to prevent too much range in the utility of cards because players will only play with the best. Why make cards people won't play with? Besides, homogeneity of card power is the only way to combat the "rich kid syndrome" that threatened the game concept from the start. What was to keep someone from going out and getting ten decks and becoming unbeatable?
+
+</div>
 
 It was a major design concern. I had numerous theories on how to prevent purchasing power from unbalancing the game, none of which were entirely valid but all of which had a grain of truth. The most compelling counter to this "buy-out-the-store" strategy was the ante. If we were playing for ante, the argument ran, and your deck was the distilled fruit of ten decks, when I did win, I would win a more valuable card. Also, if the game had enough skill, then the player purchasing their power would surely be easy prey for the players dueling and trading their way to a good deck. And of course there was the sentiment that buying a lot of poker chips doesn't make you a winner. In the end, however, the "rich kid syndrome" became less of a concern. **Magic** is a fun game and it doesn't really matter how you get your deck. Playtesting showed that a deck that is too powerful defeats itself. On the one hand, people stopped playing against it for ante unless a handicap was invoked; on the other, it inspired them to assemble more effective decks in response.
 
@@ -122,7 +134,11 @@ I knew then that I had a game structure that could support the concept of indivi
 
 ### From Alpha to Gamma
 
+<div class="drop-cap">
+
 Except for the card mix, little has changed about **Magic** since Alpha. In Alpha, walls could attack, and losing all your lands of a particular color destroyed the associated spells in play, but otherwise, the rules are much the same now as they were in the early stages of playtesting.
+
+</div>
 
 Moving from Alpha to the Beta version was like releasing a wild animal. The enjoyable game that was Alpha now burst the confines of the duel to invade the lives of the participants. Players were free to trade cards between games and hunt down weaker players to challenge them to duels, while gamely facing or cravenly avoiding those who were more powerful. Reputations were forged—reputations built on anything from consistently strong play to a few lucky wins to good bluffing. The players didn't know the card mix, so they learned to stay on their toes during duels. Even the most alert players would occasionally meet with nasty surprises. This constant discovery of unknown realms in an uncharted world gave the game a feeling of infinite size and possibility.
 
@@ -132,7 +148,11 @@ For the Gamma version, new cards were added and many of the creature costs were 
 
 ### Striking the Balance
 
+<div class="drop-cap">
+
 Each playtest set saw the expulsion of certain cards. One type of card that was common in Alpha and Beta was rare in Gamma, and is now nonexistent: the type that made one of your rival's cards yours. Yes, Control Magic used to permanently steal a creature from your opponent. Similarly, Steal Artifact really took an artifact. Copper Tablet no longer even remotely resembles its original purpose, which was to swap two creatures in play. ("Yes, I'll swap my Merfolk for your Dragon. On second thought, make that my Goblins—they're uglier.") There was a spell, Planeshift, which stole a land, and Ecoshift, which collected all the lands, shuffled them and redealt them—really nice for the user of four or five colors of magic. Pixies used to be a real pain—if they hit you, you swapped a random card from your hand with your opponent. These cards added something to the game, often in the form of players trying to destroy their own creatures before their opponents took them for good, or even trying to take their own lives to preserve the last shreds of their decks. However, in the end it was pretty clear that the nastiness this added to the game environment wasn't worth the trouble, and no card should ever be at risk unless players choose to play for ante.
+
+</div>
 
 ![](https://i.ormos.uk/52/9f/529fab7084059d100a04fe496f93ff951cb89fa4a28e85c616406b684b54c858.png)
 
@@ -140,7 +160,11 @@ It was around this time that I began to realize that almost any decision made ab
 
 ### To Build a Better Deck
 
+<div class="drop-cap">
+
 Playtesting a Deckmaster game is difficult. Probably the only games harder to playtest are elaborate, multi-player computer games. After developing a basic framework for **Magic** that seemed fairly robust, we had to decide which of the huge selection of cards to include, and with what relative frequencies. Common cards had to be simple, but not necessarily less powerful, than rare cards—if only rare cards were powerful, players would either have to be rich or lucky to get a decent deck. Sometimes a card was made rare because it was too powerful or imbalancing in large quantities, but more often, rare cards were cards that were intricate or specialized spells you wouldn't want many of anyway. But these design guidelines only got us so far. The whole game's flavor could change if a handful of seemingly innocent cards were eliminated, or even made less or more common. When it came down to actually deciding what to include and what to do without, I began to feel like a chef obliged to cook a dish for 10,000 people using 300 ingredients.
+
+</div>
 
 One thing I knew I wanted to see in the game was players using multicolor decks. It was clear that a player could avoid a lot of problems by stripping down to a single color. For this reason, many spells were included that paralyzed entire colors, like Karma, Elemental Blast, and the Circles of Protection. The original plan was to include cards that thwarted every obvious simple strategy, and, in time, to add new cards which would defeat the most current ploys and keep the strategic environment dynamic. For example, it was obvious that relying on too many big creatures made a player particularly vulnerable to the Meekstone, and a deck laden with Fireballs and requiring lots of mana could be brought down with Manabarbs. Unfortunately, this strategy and counter-strategy design led to players developing narrow decks and refusing to play people who used cards that could defeat them flat out. If players weren't compelled to play a variety of players and could choose their opponent every time, a narrow deck was pretty powerful.
 
@@ -156,7 +180,11 @@ After the pursuit of sheer power died down, another type of deck developed: the 
 
 ### Words, Words, Words
 
+<div class="drop-cap">
+
 It was not just determining the right card mix that players and designers found challenging. This becomes increasingly clear to me as I participate in the never-ending process of editing the rules and the cards. As my earliest playtesters have pointed out (in their more malicious moods) the original concept for **Magic** was the simplest game in the world because you had all the rules on the cards. That notion is long gone.
+
+</div>
 
 To those who didn't have to endure it, our struggle for precision was actually rather amusing. My own rules discussions about card wordings were mostly with Jim Lin, who is the closest thing you will ever encounter to a combination rules lawyer and firehose. A typical rule-problem session would go:
 
@@ -180,7 +208,11 @@ But, then again, I could never tell what was going to confuse people. One of the
 
 ### The Magic Marketplace
 
+<div class="drop-cap">
+
 Another thing I realized in the second year of playtesting really surprised me. **Magic** turned out to be one of the best economic simulations I had ever seen. We had a free-market economy and all of the ingredients for interesting dynamics. People valued different cards in different ways—sometimes because they simply weren't evaluating accurately, but much more often because the cards really have different value to different players. For example, the value of a powerful green spell was lower for a person who specializes in black and red magic than for one who was building a deck that was primarily green. This gives a lot of opportunity for arbitrage. I would frequently find cards that one group of players weren't using but another group were treating like chunks of gold. If I was fast enough, I could altruistically benefit both parties and only have to suffer a little profit in the process.
+
+</div>
 
 Sometimes the value of a card would fluctuate based on a new use (or even a suspected new use). For example, when Charlie was collecting all the available spells that produced black mana, we began to get concerned—those cards were demanding higher and higher prices, and people began to fear what he could need all that black mana for. And, prior to Dave's "Land Destruction Deck," land destruction spells like Stone Rain and Ice Storm were not high-demand spells. This of course allowed him to assemble the deck cheaply, and after winning the first **Magic** tournament, sell off the pieces for a mint.
 
@@ -212,7 +244,11 @@ Skaff was highly amused by this story. He said, "So, when asked about a time the
 
 ### Dominia and the Role of Roleplaying
 
+<div class="drop-cap">
+
 Selecting a card mix that accommodated different evaluations of the cards wasn't enough; we also had to develop an environment in which the cards could reasonably interact. Establishing the right setting for **Magic** proved to be a central design challenge. In fact, many of our design problems stemmed from an attempt to define the physics of a magical world in which duels take place and from building the cards around that, rather than letting the game define the physics. I was worried about the cards' relationship to each other—I wanted them to seem part of a unified setting, but I didn't want to restrict the creativity of the designers or to create all the cards myself. Everyone trying to jointly build a single fantasy world seemed difficult, because it would inevitably lack cohesion. I preferred the idea of a *multiverse,* a system of worlds that was incredibly large and permitted strange interactions between the universes in it. In this way, we could capture the otherworldly aspects of fantasy that add such flavor to the game while preserving a coherent, playable game structure. Almost any card or concept would fit into a multiverse. Also, it would not be difficult to accommodate an ever-growing and diverse card pool—expansion sets with very different flavors could be used in the same game, for they could be seen as a creative mingling of elements from different universes. So I developed the idea of Dominia, an infinite system of planes through which wizards travel in search of resources to fuel their magic.
+
+</div>
 
 In its structured flexibility, this game environment is much like a roleplaying world. I don't mean to suggest that this setting makes **Magic** a roleplaying game—far from it—but **Magic** is closer to roleplaying than any other card or board game I know of. I have always been singularly unimpressed by games that presumed to call themselves a cross between the two because roleplaying has too many characteristics that can't be captured in a different format. In fact, in its restricted forms—as a tournament game or league game, for example—**Magic** has little in common with roleplaying. In those cases, it is a game in the traditional sense, with each player striving to achieve victory according to some finite set of rules. However, the more free-form game—dueling with friends using decks constructed at whim—embodies some interesting elements of roleplaying.
 

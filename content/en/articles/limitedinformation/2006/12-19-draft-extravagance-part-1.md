@@ -89,7 +89,11 @@ render_recovery:
 
 *This article originally appeared on August 22, 2006*
 
+<div class="drop-cap">
+
 Once in a while, we'll have a discussion about the best draft format of all time. There's no right answer here, it's usually just defined by your personal favorites. For some people, it's the incredible and diverse *Ravnica* block. If your favorite format of all time is *Ravnica* or *Coldsnap* draft, you're in great shape right now. Opportunities to draft your favorite format are abundant. However, there a lot of people with fond memories of the older cards. A lot of those sets are no longer in print, and hence, difficult to play with. Me, I have a soft spot for *Tempest* block, but try getting a draft of *that* going these days.
+
+</div>
 
 ![](https://i.ormos.uk/c6/d4/c6d42f7ec47561c4074c482ecf19b4b7c9669f6b14dfa9de599ce6035f21053e.jpg)
 

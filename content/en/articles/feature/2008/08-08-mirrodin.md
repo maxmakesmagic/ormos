@@ -110,7 +110,11 @@ Across the harsh landscape of *Mirrodin*, an orphaned elf must make her way, see
 *   [![Wicked Big](https://i.ormos.uk/ba/02/ba02010389759a051f3a19252d43e3295e11b37ba47c8fa552649103848928d3.jpg)Wicked Big](https://web.archive.org/web/20080808000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_mirrodin_themedeck#deck3 "Click to view 'Wicked Big'.")
 *   [![Sacrificial Bam](https://i.ormos.uk/08/c2/08c23969387b519e55ee0e645eee57f02f40270da7332f642c45ca6727442106.jpg)Sacrificial Bam](https://web.archive.org/web/20080808000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_mirrodin_themedeck#deck4 "Click to view 'Sacrificial Bam'.")
 
+<div class="drop-cap">
+
 A **New World**
+
+</div>
 
 Far from Dominaria, in a distant corner of the Multiverse, lies *Mirrodin*, a plane made entirely of metal. Blades of golden grass in the Razor Fields chime in the wind. Huge misshapen boulders are magnetically suspended above the peaks of rusted iron mountains. Elsewhere, a wide sea of silvery liquid reflects the sky like a rippled mirror. On the horizon, four suns rise and set in strange orbits: white, blue, red, and a black sphere of void. It is here that **Magic** finds a unique story.
 

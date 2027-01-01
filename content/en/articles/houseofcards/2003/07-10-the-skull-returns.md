@@ -561,7 +561,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/fc/4d/fc4d6df5b9f98456f644bc997025320cba8306a33894d230512b39c6e8320ba7.jpg)
 
+<div class="drop-cap">
+
 No one expected this. No one. ![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif), printed ages ago, powerful enough to have been restricted in Type 1, and it's back. Against all odds, the *Skull* is being reprinted in *Eighth Edition*!
+
+</div>
 
 I'm referring, of course, to the completely separate cards of Underworld Dreams and Skull of Orm. Did you think I meant something else?
 

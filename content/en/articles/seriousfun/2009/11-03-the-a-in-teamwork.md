@@ -104,7 +104,11 @@ render_recovery:
 
 *The man who has survived the dangers alone was always invigorated by his fellow adventurers. He would live today. He would find the relic they all sought. They would all become richer than ever before. It was good to be with reliable people.*
 
+<div class="drop-cap">
+
 Welcome to Serious Fun! While [(Vampire) Editor Kelly Digges](/en/articles/seriousfun/2009/10-20-the-scent-of-blood) was kind enough to tease out my name for you I'd love to fill in your curiosity. However, this week is Ally Week, and I'd much rather talk about **Magic** than feed my ego (though it's always a close call). Sound off in the forums or send me an email, and I'll cover the most requested items in a week or two.
+
+</div>
 
 When I saw the first Allies previewed I must admit that I was somewhat skeptical. I had a former love affair with Slivers, and while running out the self-improving hive was generally fun, it became more ordinary, expected, and all-too-similar every time I played them—in another word, *boring*.
 

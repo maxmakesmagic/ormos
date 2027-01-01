@@ -452,7 +452,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 R&D loves data from large tournaments, as it lets us go back and compare how we thought cards were going to perform against how they actually do perform in the real world. Regionals, with its [buckets and buckets of decklists](/en/events/2007/regionals07/2007-regionals-12), presents the perfect opportunity for us to do a little post-game analysis.
+
+</div>
 
 ![Wistful_Thinking](https://i.ormos.uk/b2/df/b2df2c3d7a467c8cad353f108516ec2cdb51d581f8009e59f56419319209c3a5.jpg)
 

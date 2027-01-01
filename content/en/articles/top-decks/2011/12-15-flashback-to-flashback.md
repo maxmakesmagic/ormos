@@ -324,7 +324,11 @@ render_recovery:
   - Copperline Gorge
   occurrences: 526
 ---
+<div class="drop-cap">
+
 Yes, yes, we have some very nice flashback today.
+
+</div>
 
 Patrick Chapin says that Desperate Ravings is so good we will someday consider it a kind of Preordain and players as successful as a Gerry Thompson or a Jon Finkel will bend their decks to accommodate it. Think Twice and Forbidden Alchemy do—if not everything a blue mage wants—enough, such that Nick Spagnolo once confessed that he just wants to play with them "forever."
 

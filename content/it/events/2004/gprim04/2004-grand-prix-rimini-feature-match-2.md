@@ -52,7 +52,13 @@ archive_source:
   sha256: ba72ef62fea2e6643681e88d6d5cf40dc2710e9529b7f44e1d2504fbb531f071
 render_recovery: []
 ---
-![](https://i.ormos.uk/14/9a/149a2233466f285d6a39b1ab7d781cfddf64617b747dc7502585d34eeace90d5.jpg) Gli standings finali favoriscono gli italiani: grazie alla composizione della griglia per i top8, siamo infatti sicuri che sarà un nostro connazionale a giocare la finalissima. In uno dei quarti di finale si fronteggiano Paselli e Gesiot, mentre nell'altro al mirror italiano, Domingo Ottati e Luca Cialini si fronteggiano sullo stesso terreno pilotando entrambi un mazzo UG.
+![](https://i.ormos.uk/14/9a/149a2233466f285d6a39b1ab7d781cfddf64617b747dc7502585d34eeace90d5.jpg)
+
+<div class="drop-cap">
+
+Gli standings finali favoriscono gli italiani: grazie alla composizione della griglia per i top8, siamo infatti sicuri che sarà un nostro connazionale a giocare la finalissima. In uno dei quarti di finale si fronteggiano Paselli e Gesiot, mentre nell'altro al mirror italiano, Domingo Ottati e Luca Cialini si fronteggiano sullo stesso terreno pilotando entrambi un mazzo UG.
+
+</div>
 
 Sulla carta Cialini sembra avere un vantaggio per il primo game grazie alla scelta di giocare Last Words di base, laddove Ottati ha optato per un ulteriore avvelenamento contro Affinity: 4 Marce delle Macchine.
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: ac9a70671fe2cc72bc7af486a7f687f089cd6698a509643b5f8aa83058d9263d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you had tried to figure the odds before this weekend that three American players would be in the Top 8 of Pro Tour-Los Angeles and the only name you might know would be Star Wars Kid, you might have guessed say… a million to one. Three dollars and fifty cents at those odds would have brought you Dave Williams-style money, as that's exactly what happened. ![](https://i.ormos.uk/04/0d/040d2ce5cfe53d7f6870b8e10c71fed51940fd9b781bdf17e9459519ce5ae91f.jpg)*Tormos, left, and Moreno carried the Constructed flag for the U.S.*
+
+</div>
 
 Three Americans in a Constructed Top 8 is a solid showing, but you'd expect at least one name like Gadiel Szleifer or Osyp Lebedowicz or Antonino De Rosa to be present and accounted for. What you would not expect to see are names like Ervin Tormos and William Moreno, but that's exactly what we have here.
 

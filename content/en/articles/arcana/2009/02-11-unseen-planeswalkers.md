@@ -76,7 +76,11 @@ render_recovery:
   - Chandra Nalaar
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Iyou've opened a few *Shards of Alara* packs (and if you haven't, why not? It's fun!), you might have noticed this card:
+
+</div>
 
 ![](https://i.ormos.uk/bf/e4/bfe4b806b78b186731be93795fd96394f417c2b741b18e72407a614a7a4d1051.jpg) 
 

@@ -181,7 +181,11 @@ render_recovery:
   - Clone
   occurrences: 336
 ---
+<div class="drop-cap">
+
 There was a Standard [Grand Prix in Auckland](/en/events/2012/gpauc12/macmurdos-opponents-get-their-pineapple-lumps), New Zealand, last week with a surprisingly even mandate for a Top 8 with five or so distinct decks:
+
+</div>
 
 ![](https://i.ormos.uk/0d/28/0d28ca3beed252e58ca84c656e5636695e9524b982d0fe1d44fa3a0ce1b922b6.jpg)
 

@@ -245,7 +245,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/76/e6/76e64875ec23deb76c562108741002f6781f1e466890c80be28ee7a04b526564.jpg)
 
+<div class="drop-cap">
+
 Hey there, gang, and welcome back to the lab! We've got a great column for you this week, simply because it contains the first half of the long-awaited results of the Birthday Contest! Yes, we're going to ignore all the neat recent developments in **Magic** for the time being (***Magic** 2010*, the rules changes, and whatnot) and focus on a crazy Johnny contest that I [kicked off](/en/articles/from-the-lab/2009/06-04-birthday-presence) about a month ago.
+
+</div>
 
 For newcomers to this contest or for those who like refreshments, the Birthday Contest was a typically restrictive but casual contest in which each contestant had to build a 60-card deck containing, at minimum, one copy of each **Magic** card that fell on their respective birthday in the [Card of the Day archive](https://web.archive.org/web/20130518234356/http://www.wizards.com/magic/magazine/archive.aspx?page=0&tag=cardoftheday&description=card%20of%20the%20day).
 

@@ -67,7 +67,11 @@ render_recovery:
   - Sewerdreg
   occurrences: 18
 ---
+<div class="drop-cap">
+
 Another former world champion had to start the tournament "early" (before round 3:) Tom van de Logt. He won back in 2001, but not enough of his rating was left to give him more than 1 bye.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/8f/84/8f843ee295d98200b7938e10397b9c17e7f95e8653436d7b3d34516883753c24.jpg"></div><div><i>Former World Champion, Tom van de Logt</i></div></td></tr></tbody></table>
 

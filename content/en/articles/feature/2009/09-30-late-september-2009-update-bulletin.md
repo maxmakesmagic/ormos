@@ -69,7 +69,11 @@ archive_source:
   sha256: b7ead5016e9dddaa8abfeef556523655882f4097539bda5b9db8eac1083e60df
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hi folks! I hope everyone had a great time at the *Zendikar* Prereleases last weekend, and will have a great time at the *Zendikar* Launch Parties this weekend. My secret volcano lair has been showered with balloons and get well cards due to my recent bout with swine flu. Of course, most of them are from my enemies and have the inconvenient tendency to explode, but attention is attention. I'm mostly recovered except for the corkscrew tail. (It's not even fair that I got swine flu. I'm a vegetarian!)
+
+</div>
 
 Now that I'm back at work, I'm completing the slightly delayed Oracle and Comprehensive Rulebook updates. The biggest additions this time out are the expansion of the Casual Variants section of the Comp Rules. This section was created to cover the Planar Magic (i.e., *Planechase*) rules. Well, as long as we've got a whole section dedicated to casual variants, we may as well put some stuff in it—the *Planar Magic* rules would get lonely otherwise. This update features rules for Vanguard and Elder Dragon Highlander.
 

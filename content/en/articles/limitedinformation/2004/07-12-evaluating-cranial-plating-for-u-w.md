@@ -76,7 +76,11 @@ archive_source:
   sha256: 24805743c3d5bad8b1f17b9e49a3e9054bea21336c2e4a6a0b6ff65dc9e90aae
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Monday has rolled around once again and that means it's time for your weekly dose of Limited Information. [Last week's article](/en/articles/limitedinformation/2004/07-05-reading-between-the-packs) finished up with a poll about a draft pick and as you have no doubt come to expect it will be that pick that is the topic for today's discussion.
+
+</div>
 
 Rather than ask you all to repeatedly switch between browser windows, here once again is the situation you found yourself in last week:
 

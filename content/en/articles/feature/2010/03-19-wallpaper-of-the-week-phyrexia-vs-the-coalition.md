@@ -60,7 +60,11 @@ archive_source:
   sha256: 2a7f19584117c216bf423eac85ab272fe25690b3be9d7a4db5b3bf842d391fe8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Jim Murray's [Phyrexian Negator](https://web.archive.org/web/20100319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Negator) and [Urza's Rage](https://web.archive.org/web/20100319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage) from *[Duel Decks: Phyrexia vs. the Coalition](https://web.archive.org/web/20100319000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/phyrexiavsthecoalition/productinfo)*, which coincidentally comes out today. Enjoy.
+
+</div>
 
 ![Phyrexia vs. the Coalition](https://i.ormos.uk/6a/19/6a19aa0a4efc112a3f98cc1837e3ba263a0ac3556a4d46888037a5f360480cd6.jpg)
 

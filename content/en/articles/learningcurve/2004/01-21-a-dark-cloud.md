@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 I am really looking forward to playing with Death Cloud. I think it is potentially one of the most powerful cards in the *Mirrodin* block. I can easily see it being played in Mono-Black Control decks in *Mirrodin* Block Constructed, Standard and possibly even Extended. (As for Vintage, *Darksteel* offers other tidbits for the aficionados of that format to chew on). But, before we go any further, you would probably like to get a load of this bad boy…
+
+</div>
 
 ![](https://i.ormos.uk/4d/5b/4d5b75becd66d87099fc8463473b8e057e67e39f06d88fe13348e315c6302045.jpg)
 

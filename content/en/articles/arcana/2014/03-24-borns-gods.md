@@ -71,7 +71,11 @@ render_recovery:
   - Xenagos, God of Revels
   occurrences: 5
 ---
+<div class="drop-cap">
+
 It's God Week here at DailyMTG, so let's look at the [Gods of *Born of the Gods*](https://web.archive.org/web/20140324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?sort=cn+&output=spoiler&method=visual&set=[%22Born%20of%20the%20Gods%22]&subtype=[%22God%22])! 
+
+</div>
 
   
 

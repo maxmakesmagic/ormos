@@ -111,7 +111,13 @@ render_recovery:
   - Manascrewed
   occurrences: 2
 ---
-![](https://i.ormos.uk/02/e2/02e21a1460ef6c6639bec485d9c63440034be25151998de9d96387fa852012d5.jpg) At the end of each of my columns is a poll. Sometimes these are there just as “talking points.” Other times I include them to help settle an argument here in R&D about what our players like or don't like. Once in a while, the poll is there as a data-gathering device to help us make decisions about what direction some part of the game should go.
+![](https://i.ormos.uk/02/e2/02e21a1460ef6c6639bec485d9c63440034be25151998de9d96387fa852012d5.jpg)
+
+<div class="drop-cap">
+
+At the end of each of my columns is a poll. Sometimes these are there just as “talking points.” Other times I include them to help settle an argument here in R&D about what our players like or don't like. Once in a while, the poll is there as a data-gathering device to help us make decisions about what direction some part of the game should go.
+
+</div>
 
 Earlier in my stint as the Latest Development columnist, I used to put a brief bit of commentary in each article following the results of the previous week's poll. I've gotten out of the habit of doing that, which may have some people thinking that I/we don't really care what people think. I got an email from a fellow named John Koziar asking me to elaborate on the polls like I used to, and there was a post on our boards by “Demonpoet” (who may or may not be the same person) basically saying the same thing.
 

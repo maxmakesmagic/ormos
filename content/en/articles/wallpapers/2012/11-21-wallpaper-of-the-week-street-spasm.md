@@ -70,7 +70,11 @@ archive_source:
   sha256: af2a00d2ae232a4ee67a3649238e689a8d1db3c60da4c4ca54cbdc56c5167ea2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Raymond Swanland's [Street Spasm](https://web.archive.org/web/20121121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Street+Spasm) from [*Return to Ravnica*](https://web.archive.org/web/20121121000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/returntoravnica) . Enjoy.
+
+</div>
 
 [![Steet Spasm](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/activity/da1108_thumb.jpg)](https://i.ormos.uk/91/74/9174f2ef0cdc18b9ab1501f6317f64548483ef8a89a82e3960f06b5fcaf6a8c3.jpg)
 

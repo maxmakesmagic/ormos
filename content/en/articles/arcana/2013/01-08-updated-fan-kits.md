@@ -60,7 +60,11 @@ archive_source:
   sha256: 4301dee8bf1395987e0cef24dfae3452ad87ac3e599006be06739fef1147dbe8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Each of the ten guilds of Ravnica (which you can learn about on the logically titled [GuildsofRavnica.com](http://guildsofravnica.com/)) has its [own fan kit](https://web.archive.org/web/20140218115654/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/guilds/fankits) containing high-res art, wallpapers, textures, logos, and everything you'd need to make a website themed to your favorite guild.
+
+</div>
 
 This, you might be thinking, is not news. Indeed, there was an Arcana [back in November](/en/articles/arcana/2012/11-15-the-izzet-fan-site-kit) that went over this and showed the coolness that was available on [the guild Fan Kit page](https://web.archive.org/web/20140218115654/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/guilds/fankits).
 

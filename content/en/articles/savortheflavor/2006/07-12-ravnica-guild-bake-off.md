@@ -76,7 +76,11 @@ archive_source:
   sha256: bf517a1dddfaf92969826338c0bcfedd7ee31cc5436117b5d129c303c92d5126
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *Coldsnap* is right around the corner, and *Time Spiral* is just around the bend. But you know what, I am not ready to pack my bags and leave *Ravnica* yet. We do still have Rakdos week coming up soon, but it's sandwiched in between *Coldsnap*'s release and *Time Spiral* previews. So today we're going to pay some much deserved respect to one of **Magic's** greatest blocks ever.
+
+</div>
 
 ![Island4](https://i.ormos.uk/09/87/0987f58d7d1ec878850562d880e8cca7bbdb9c8c3bb47235039268b1026d7238.jpg)
 

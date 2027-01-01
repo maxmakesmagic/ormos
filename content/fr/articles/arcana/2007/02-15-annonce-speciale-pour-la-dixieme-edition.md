@@ -62,7 +62,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 Voici en avant-première de nouvelles informations pour la prochaine édition de base, qui arrive en juillet.
+
+</div>
 
 ![](https://i.ormos.uk/ff/3a/ff3a917b619b2b52f885cf7574021522ee41cdd52c66b729915931143b46d6bf.jpg)
 

@@ -92,7 +92,11 @@ archive_source:
   sha256: d4ec4354681f53d3bbd3d4b209d49669b394ee7ed58cfd550c7c15430febdecf
 render_recovery: []
 ---
-Welcometo *Tribal Week #2: This Time It’s Personal!* The *Onslaught* block has a tribal theme, but *Legions,* it seems, goes to 11. (If you don’t get that joke, you must immediately go out and rent *Spinal Tap*. I’ll go on record as calling it the best mock rockumentary ever committed to celluloid. Go ahead, I’ll wait.) *Legions*, you see, is an all creature set.
+<div class="drop-cap">
+
+Welcome to *Tribal Week #2: This Time It’s Personal!* The *Onslaught* block has a tribal theme, but *Legions,* it seems, goes to 11. (If you don’t get that joke, you must immediately go out and rent *Spinal Tap*. I’ll go on record as calling it the best mock rockumentary ever committed to celluloid. Go ahead, I’ll wait.) *Legions*, you see, is an all creature set.
+
+</div>
 
 That means every card is a creature.
 

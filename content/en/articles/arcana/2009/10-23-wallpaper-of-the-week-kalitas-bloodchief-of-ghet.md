@@ -67,7 +67,11 @@ render_recovery:
   - Kalitas, Bloodchief of Ghet
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Todd Lockwood's Kalitas, Bloodchief of Ghet art from *Zendikar*. Enjoy.
+
+</div>
 
   
   

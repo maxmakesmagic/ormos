@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Today, Building on a Budget is going to take a brief look into the future. I am going to be building as I normally do except for the little change where I get to include my preview card from *Champions of Kamigawa*…and I get to add four copies to my deck at zero cost!
+
+</div>
 
 Why at zero cost? Well, let's just chalk it up to doing a search in the ***Magic** Online* trade room and coming up with zero results. 
 

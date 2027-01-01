@@ -70,7 +70,11 @@ archive_source:
   sha256: 705a8e4b5046757a4e7fea119be2306e1be99eb4a5f5bf8d50eca8ef0192024f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We're one week closer to the end of the season, and with no major events this past week, the **Magic** Top 25 Pro Rankings remain unaltered. That means Reid Duke heading a phenomenal band of spellslingers from around the globe. So what's left on the event calendar, as we count down toward the final Pro Tour of the season—Pro Tour ***Magic** 2015*—in Portland in August? 
+
+</div>
 
 First up is an electrifying trip to Moscow this weekend, with Standard the format. With travel favoring the adventurous, this could be an opportunity for someone intrepid to steal a match from rivals, put some Pro Points in the bank, and get to see one of the world's truly great cities.
 

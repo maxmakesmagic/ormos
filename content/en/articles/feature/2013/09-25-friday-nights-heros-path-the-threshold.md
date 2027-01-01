@@ -65,7 +65,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The LoadingReadyRun crew continues down the [Hero's Path](http://www.mtgherospath.com/). Alex devotes himself to solving the Launch Weekend puzzle while Kathleen struggles to find her Erebos inspired Standard deck. 
+
+</div>
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23fridaynightsmtg) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun)
 

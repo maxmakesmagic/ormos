@@ -70,7 +70,11 @@ render_recovery:
   - City of Brass
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Let's look at the cool pictures on the *Modern Masters* booster packs and booster display! 
+
+</div>
 
 ![](https://i.ormos.uk/2d/7f/2d7fee9774b1650957d50836de3f300dee8595871762dee18a6cd24dd3f9ec37.jpg) 
 

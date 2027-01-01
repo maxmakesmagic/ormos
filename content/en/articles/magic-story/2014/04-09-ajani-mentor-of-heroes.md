@@ -99,7 +99,11 @@ archive_source:
   sha256: 1b68b74c3195758d817a2c34757ce0035c43c32455d5faf75c07efad8d4f363e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A warm breeze, touched lightly with the scent of olives and the distant sea, ruffled Ajani's fur. It whispered through short yellow grass and the bright green leaves of stout, timeworn trees.
+
+</div>
 
 Of all the worlds he had visited, Theros felt the most like home. Even his own plane, Naya, was no longer the world he had known, having since merged with the other four shard-planes of Alara to form a whole but wounded world. But Theros, protected by powerful, ageless entities, had always seemed unchanging. The locals called them gods, and for once it was difficult to argue.
 

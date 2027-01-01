@@ -76,7 +76,11 @@ archive_source:
   sha256: baf899af1438a7c85add20a673bc431180ff8e78d80f8e3435902ab6358731cd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's weird to be arguing for the good guys.
+
+</div>
 
 Part of the reason is that Phyrexia is plainly awesome. It is one of **Magic**'s premier villains, a mainstay of the storyline that has been menacing planes in its uniquely ruthless, necro-techno-ideological way since the beginning. The stylistic look of Phyrexia has been developed over hundreds of cards and more than a dozen years by some of **Magic**'s most visionary artists, and its phonemes and philosophy have been honed over thousands of pages by devoted novelists and flavor text scribblers. Phyrexia has history, style, and badass appeal, and to argue against it is to argue against a lot of what gives **Magic** its identity.
 

@@ -848,7 +848,13 @@ render_recovery:
 
 ### Regionals Primer
 
-![](https://i.ormos.uk/d2/7f/d27f5368c08878c0274dd30aef983092bec46c30e5c324c47337fb83c4ca4941.gif)This was a slow week for **Magic** events. While nothing much happened around the world on the previous weekend, there will be no shortage of news next week as American players are gearing up for the [Regional championships](https://web.archive.org/web/20050207063213/http://www.wizards.com/default.asp?x=events/magic/regionals) this coming Saturday.
+![](https://i.ormos.uk/d2/7f/d27f5368c08878c0274dd30aef983092bec46c30e5c324c47337fb83c4ca4941.gif)
+
+<div class="drop-cap">
+
+This was a slow week for **Magic** events. While nothing much happened around the world on the previous weekend, there will be no shortage of news next week as American players are gearing up for the [Regional championships](https://web.archive.org/web/20050207063213/http://www.wizards.com/default.asp?x=events/magic/regionals) this coming Saturday.
+
+</div>
 
 Sixteen tournaments will be held across the continental United States, awarding eight invitations to Nationals each. Two more two-spot events will take place in Alaska and Puerto Rico. For most players, this is the largest and most competitive Standard tournament they will play in all year.
 

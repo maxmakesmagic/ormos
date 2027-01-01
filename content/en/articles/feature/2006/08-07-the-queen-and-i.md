@@ -827,7 +827,11 @@ render_recovery:
 
 > *"When I grow up, I want to be the English champion!"* -Tomi Walamies, 1982, first words
 
+<div class="drop-cap">
+
 Hello dear readers. I am Tomi, and I am here to tell you of the magical tournament that is the English National Championships of **Magic: The Gathering**. But what does all that mean? Let's break it down.
+
+</div>
 
 > *England* - The land of hope.
 > 

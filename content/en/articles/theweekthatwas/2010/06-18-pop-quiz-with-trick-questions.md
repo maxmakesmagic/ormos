@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 8642569a28bfd326ed77b409b14d77abd80e17d53ad46adc2e564de5ab786ad0
 ---
+<div class="drop-cap">
+
 Pop quiz time everyone, get out your number 2 pencils, write your name on the top of the page, and put away all other materials—and of course, no talking! 
+
+</div>
 
 ![](https://i.ormos.uk/88/40/884019312e47bdaaa526e63bb57fa76124ee14994e26b3aff6e7fe1418373047.jpg)  
 

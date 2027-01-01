@@ -805,7 +805,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Morningtide time! Although I believe this is one of the greatest limited formats of all time, I concede some bias, being intimate with so many of these cards as they were created, gestated, and inked into the lovelies you see today. Yet even without that degree of professional pride, I'd be a fan of *Lorwyn*-*Lorwyn*-*Lorwyn* and the incipient anyway. The exciting part of triple *Lorwyn* was the sheer breadth of possibility out there. In months and months of online and paper drafting, no one deck has emerged as the "best." While each archetype has its fans, history has shown any tribe can fight against the world and, in the hands of someone skilled, can take down a table. This is a wild format, and people are still integrating all the nuance that evoke and clash and dudes bring to the party. Unfortunately, time's up! There's a new crop of cards coming, replacing the third *Lorwyn* pack with some spicy class goodness. These class cards are on average more powerful than their race counterparts, but by the same token are less prevalent with a single booster to two. Which half of the type line does the modern drafter focus on? It's a thorny puzzle, worthy of future analysis. Over the coming months we'll be broaching the subject from a lot of angles, but beforehand, let's look at some of the decks from our oh-so-recent triple-L status.
+
+</div>
 
 ### Triple *Lorwyn* Deck Breakdown
 

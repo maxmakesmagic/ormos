@@ -701,7 +701,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to House of Cards! Those of you looking to see a *Time Spiral* preview are in luck. This week, I get to preview Yoda. Well, it's not actually Yoda, but there are some similarities. *The Empire Strikes Back* introduced us to the Jedi Muppet, but it took another twenty years before we got to see him in action, battling the ridiculously titled Count Dooku in a style that was a cross between Bruce Lee and Sonic the Hedgehog. Before that, we could only imagine what Yoda was like in his prime, but we all knew that it had to be cool. The gentleman that I wish to discuss today has been known for much of **Magic's** history: you've played with his cards, read about him in novels and flavour text, and seen him in the pages of all the Dominarian tabloids. We've had so many hints, but what's he really like? 
+
+</div>
 
 There were rumours, corroborated by **Magic** novelist Jeff Grubb, that this particular character had a bit of a sibling rivalry going on … with his brother! I'm not sure how it started (probably with a girlfriend-stealing), but things got so heated between the two that their rivalry quickly escalated into a full-blown war. The Brothers' War. If I remember correctly, the tale goes that the brothers, unknown to their divorced parents, meet at a summer camp. Products of single parent households, they switch places (surprise!) so as to meet the parent they never knew, and then contrive to reunite them. I might have that story confused with something else.
 

@@ -71,7 +71,11 @@ render_recovery: []
 
 Art by [David Rapoza](https://web.archive.org/web/20120912000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22david%20rapoza%22])
 
+<div class="drop-cap">
+
 Trenz adjusted his Endotaxis-Goggles onto the bridge of his crooked nose. *Good morning, Experiment Day*! Blinking through the haze of Hyperocular Dust that wafted through the air, he sucked in a huge cone of it through his nostrils. Trenz enjoyed the scent of smoldering metal that wafted from the Magnetic Nitroxider, his mana-charged contraption that filled the entire east wall.
+
+</div>
 
 The early morning sun peeped through the cracked window, which overlooked the abandoned block of buildings that Trenz affectionately called the Empty Cup Row. He waved at the devoted klatch of Selesnya missionaries who had been picking away at the rubble—by hand—for months. At this rate, in 102.7 years, they'll have cleared a nice spot to plant a new guild tree for their nascent community.
 

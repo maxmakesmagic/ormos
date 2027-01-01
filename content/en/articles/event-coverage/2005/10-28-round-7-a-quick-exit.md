@@ -43,7 +43,11 @@ archive_source:
   sha256: d69eb243f7aeaa870477ee8873e32734ca3005a65f66d9e4c17dcc0acccb9f6e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Gadiel Szleifer is one of the hottest players on the planet. Tied for second in the Player of the Year race, Szleifer already has a Top 8 in Extended this season. At the moment, however, he's 3-3 and fighting for his Pro Tour life. His opponent Akira Asahara, is one of the best players in the world when on Japanese soil. Asahara is a Constructed master who also picked up a Grand Prix win in Limited earlier this year. ![](https://i.ormos.uk/bb/99/bb99d79d20b88335a9bbe97f0fdfa4cfd8046678abe2f7a7679eec71695c6804.jpg)*Gadiel needed a strong finish to take the lead in the Player of the Year race.*
+
+</div>
 
 Unfortunately, Akira has yet to join the rest of the Japanese in breaking out at the Pro Tour. This match carries extra significance in that Asahara is close friends with Masashi Oiso, the player currently tied with Szleifer in player points this year. Gadiel's elimination would mean very good things for Masashi in the race for the title.
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 1de4977e63ed5d6dc4d0310384b80d74a841241833e6444dcb3b6098501069f4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Now that the *Champions-Betrayers-Saviors* draft format has had a few weeks to settle down, and we've also had [a Pro-Tour](/en/articles/event-coverage/undated/siron-sweeps-to-victory-2) using the format, I thought now would be a good time to go over the changes that the format has experienced and how the various colour combinations are stacking up.
+
+</div>
 
 Before we get into that though, one other quick addition. For those of you interested in improving in drafting in this format I'd definitely recommend checking out [last week's **Magic** Arcana](/en/articles/arcana/2005/07-14-draft-viewer-pro-tour-london-top-8) which showed off the new '[draft viewer](https://web.archive.org/web/20050719000000/http://gatherer.wizards.com/magic/draftools/draftviewer2.asp?draftid=7_10_2005_3_34_53_0)' which is one of the best features added to any site ever for draft coverage. Using it you can replay the whole draft from the top eight of the Pro-Tour including seeing every pick each player made.
 

@@ -524,7 +524,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Vous trouverez une avant-première alléchante un peu plus loin dans cet article, mais je pense que vous l'apprécierez encore plus si vous me laissez vous servir de guide au lieu de vous précipiter de faire défiler votre écran. J'aurai un peu plus le temps de vous présenter les adorables membres de l'équipe de développement de *Lèveciel* quand les semaines d'avant-premières seront terminées, mais pour l'instant, concentrons-nous sur ce que vous attendez tous !
+
+</div>
 
 Une des grandes innovations de *Lorwyn* comparé au bloc *Carnage*, c'est l'ajout de types de créature à des cartes qui ne sont même pas des créatures, comme 'Éphémère tribal : gobelin', 'Rituel tribal : ondin' et 'Enchantement tribal : élémental'. Après les 301 cartes de *Lorwyn*, les 150 cartes de *Lèveciel* représentent par bien des manières le troisième tiers du bloc, et nous avons gardé en réserve quelques petites surprise de *Lorwyn* pour les incorporer dans cette nouvelle extension. C'est le cas des artefacts tribaux, comme vous l'avez vu dans l'avant-première de Hache de bataille d'obsidienne (disponible sur la page [d'Archives des cartes en avant-première](https://web.archive.org/web/20080509092801/http://www.wizards.com/default.asp?x=magic/morningtide/preview) du mini-site *Lèveciel*). . Il nous restait à franchir une ultime frontière, celle des terrains avec des types de créature. Mais cela n’était pas sans poser des problèmes importants : les équipes de conception et de développement de *Lorwyn* avaient toutes deux déjà planché sur le sujet, et l'expérience s'était révélée un échec retentissant. Peut-être vous rappellerez-vous ce passage de l’[avant-première](/en/articles/feature/2007/09-21-revenge-of-the-two-color-weenies) du Palais de Feuilledor : 
 

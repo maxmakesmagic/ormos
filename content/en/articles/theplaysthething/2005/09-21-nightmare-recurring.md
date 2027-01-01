@@ -80,7 +80,11 @@ archive_source:
   sha256: a23f613c579cc020c676b9678638b4537a199461b445642010c5211a9ed2c6f7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 One of the cards most feared by the blue decks of old was [Disrupting Scepter](https://web.archive.org/web/20050921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disrupting+Scepter). It might not cripple them right away, but in the long run a Scepter that got past their defenses often went on to win the entire game as they drew useless counter after useless counter until their hand had been stripped down to nothing. Those blue decks are gone, but the principle remains. If a deck is based on using spells to control the board, or on building to late game cards that they save over many turns, then they're counting on the fact that you can't attack their hand at will, and those kinds of decks certainly still exist. That assumption that you can't attack their hand at will is a lot worse than it used to be, because this card is around now:
+
+</div>
 
 ![](https://i.ormos.uk/e2/ec/e2ec54f18a5956051e6b2e068e151e57163326b50b07c32ff82dbc60eb9db962.jpg)
 

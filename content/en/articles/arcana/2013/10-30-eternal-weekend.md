@@ -66,7 +66,11 @@ render_recovery: []
 *   [Twitter: #EternalWeekend](https://twitter.com/search?q=%23EternalWeekend)
 *   [GGsLive.com](http://www.ggslive.com/)
 
+<div class="drop-cap">
+
 This weekend, Legacy and Vintage players will descend upon the Pennsylvania Convention Center for Card Titan's event called Eternal Weekend, where both this year's Legacy and Vintage Championships will be held.
+
+</div>
 
 They will stream the event courtesy of our friends at [GGsLive.com](http://www.ggslive.com/), with Hall of Famer Randy Buehler and Matt Elias on Saturday, and Randy with Invitational winner Chris Pikula in the booth on Sunday.
 

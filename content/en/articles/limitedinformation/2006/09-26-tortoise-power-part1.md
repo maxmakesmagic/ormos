@@ -80,7 +80,11 @@ render_recovery: []
 > 
 > *Oh, I see someone coming now! It looks like… yes it is! I don't believe it, it's the tortoise and he's in the lead. He's crossing the finish line! What an upset! There's going to be a drug test of course, but for now it looks like this reptile can race!”*
 
+<div class="drop-cap">
+
 *Time Spiral* is upon us! I'm sure it's great fun. Unfortunately for the timing of this week's column, I haven't seen the full list yet. Assuming *Time Spiral* is good and popular and all that, LI will give the set plenty of attention. But for the nonce, what to talk about? *Ravnica* sealed strategy? *Coldsnap* rankings? *Mercadian Masques* block archetypes? I don't think those will fly. Instead this week (and the week after the next), will be dedicated to something a little more fundamental. Applicable to any set past or future, the topic this time is a little thing called racing.
+
+</div>
 
 My Saturday colleague Ted Knutson brought this topic up in his [how-to-attack column here](https://web.archive.org/web/20060926000000/https://magic.wizards.com/en/node/594781). Here's a quote:
 

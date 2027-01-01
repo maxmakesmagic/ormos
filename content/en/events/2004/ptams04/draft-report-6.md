@@ -318,7 +318,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Before any of the competitors could square off in the quarterfinals of Pro Tour Amsterdam they first had to compete in the Rochester Draft arena. Things got off to a rousing start when Nicolai Herzog opened-top seed Kamiel Cornilissen nominated him for the 'honor'-and he was greeted by a Molder Slug. He naturally took the card. Most everyone agrees that it is one of the most powerful cards in this artifact themed format.
+
+</div>
 
 The next pack to be opened presented Anton Jonsson with a Platinum Angel and the bombs continued to rain down on the Top 8 for the remainder of the packs. Anton was singing in the rain as he was the most obvious beneficiary with Megatog and Pentavus also finding their way into his pile of cards. 
 

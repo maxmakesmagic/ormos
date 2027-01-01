@@ -76,7 +76,11 @@ archive_source:
   sha256: 8da761a15c66b603c928d60cf362d2c97318780c2276ef6d478f02fc73422437
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you're like me, you enjoy the *monsters*.
+
+</div>
 
 I don't just mean attacking with creatures. That's excellent, of course, but it's just a subset of the gratification I'm talking about. I mean I *enjoy* them. They are welcome in my immediate vicinity. I find their company agreeable.
 

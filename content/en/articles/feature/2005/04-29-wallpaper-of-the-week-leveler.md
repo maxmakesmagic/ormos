@@ -60,7 +60,11 @@ archive_source:
   sha256: 52032ec196c088d98033a78d638435dea3d973c198c088c4e70a4573ef472848
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Carl Critchlow's 10/10 artifact creature, **[Leveler](https://web.archive.org/web/20050429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leveler)** from *Mirrodin*. Enjoy. Tune in next week for the first *Saviors of Kamigawa* wallpaper!
+
+</div>
 
 ![](https://i.ormos.uk/ea/d1/ead10061abbf3cd1870d66a611fe36054189ac92f6d779229195ffaa4faf2c91.jpg)
 

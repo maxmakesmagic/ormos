@@ -76,7 +76,11 @@ archive_source:
   sha256: d853e4ad39c3e547f531c42829bcf727443af52b6cb301c1f52ef5ae05ed15d8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last week, I wrote briefly about the death of Pro Tour Seattle finalist Itaru Ishida at the young age of thirty-three. I cannot even begin to imagine the impact his loss has had on his friends and family, but I wanted to take this opportunity on the eve of a weekend when we will all be doing something that Ishida loved dearly—playing **Magic**—to talk about his impact on the game we all love. I have enlisted the help of a handful of Hall of Fame **Magic** players, some coverage veterans, and his countrymen, to put into perspective a career that began when Ishida was still in high school and **Magic** had not even been printed in Japanese yet.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw231_1.jpg)
 

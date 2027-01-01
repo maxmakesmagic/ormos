@@ -117,7 +117,11 @@ render_recovery:
   - Sol Ring
   occurrences: 44
 ---
+<div class="drop-cap">
+
  ***Magic: The Gathering** Commander* is almost here.
+
+</div>
 
   
 

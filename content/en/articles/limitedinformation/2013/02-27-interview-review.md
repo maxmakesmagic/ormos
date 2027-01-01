@@ -76,7 +76,11 @@ archive_source:
   sha256: 4ed501fb19cf2ca8d16391d681328c8490d9ec4e512a1f211ed0717d5f262ed5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Pro Tour *Gatecrash* is behind us, and, boy, did it deliver! I was privileged enough to be in Montreal to do [coverage](https://web.archive.org/web/20130227000000/https://magic.wizards.com/en/events/coverage/martell-calls-down-reckoning-pro-tour), and I got to see all of the action up close and personal. There were six rounds of draft and the coverage team did a great job covering all the angles, I thought.
+
+</div>
 
 Included in the text coverage were [five feature articles](https://web.archive.org/web/20130227000000/https://magic.wizards.com/en/events/coverage/martell-calls-down-reckoning-pro-tour) about drafting the guilds of *Gatecrash*. My partners in coverage crime, [Nate Price](https://web.archive.org/web/20131204090520/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Nate%20Price), [Josh Bennett](https://web.archive.org/web/20130703185410/https://www.wizards.com/Magic/Magazine/Archive.aspx?author=Josh%20Bennett), and [Blake Rasmussen](https://web.archive.org/web/20120229023051/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Blake%20Rasmussen), wrote the articles. They feature a range of pro **Magic** players, each giving his input on the guild in question.
 

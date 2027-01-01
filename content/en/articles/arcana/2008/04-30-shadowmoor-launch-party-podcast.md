@@ -76,7 +76,11 @@ archive_source:
   sha256: 02ec8ae01184c7e0f4a509819493163a5898cd6f79ced4d43117960450770b95
 render_recovery: []
 ---
-T he [*Shadowmoor* Launch Parties](https://web.archive.org/web/20080430000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/releases) are coming this weekend! To get you prepared for *Shadowmoor*'s dark intrigue, take a step back in time to the set's Prerelease weekend for nearly 90 minutes of audio coverage, from first glance to lasting impressions.
+<div class="drop-cap">
+
+The [*Shadowmoor* Launch Parties](https://web.archive.org/web/20080430000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/releases) are coming this weekend! To get you prepared for *Shadowmoor*'s dark intrigue, take a step back in time to the set's Prerelease weekend for nearly 90 minutes of audio coverage, from first glance to lasting impressions.
+
+</div>
 
 Join Rich Hagon at [The Games Club](http://www.thegamesclub.org/) in central London (UK) as he brings you the sights, sounds, and smells of the *Shadowmoor* Prerelease weekend. With hundreds of players, long-time artist Greg Staples, coverage veteran Tim Willoughby, an army of judges and nearly 300 shiny new cards, there’s something here for everyone. From Timmy to Johnny, from Spike to [Silkbind Faerie](https://web.archive.org/web/20080430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silkbind+Faerie) , and across the formats, this is the story of the *Shadowmoor* prerelease 2008.
 

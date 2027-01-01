@@ -574,7 +574,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 For years, Fork was out there. It's always been a stabbing kind of spell, good at making pronged Lightning Bolts, but not really ever seeing much play. 
+
+</div>
 
 Of all of the times I've seen Fork played, the only player I ever remember doing anything useful with it is Madison export Brian Larson. He would treat that Fork like a little sliver of gold and wait for some time before casting it. This was years ago, and Brian primarily played Type 1, using a home-brewed version of Keeper. At the proper moment, he would cast Time Walk, Fork it, and generally win the game. Sure, he would occasionally Fork something else (Ancestral Recall comes to mind), but usually he held onto that Fork and used it with such style I couldn't help but remember it later.
 

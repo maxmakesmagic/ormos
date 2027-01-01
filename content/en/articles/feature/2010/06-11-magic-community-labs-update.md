@@ -60,7 +60,11 @@ archive_source:
   sha256: fe8ecf27cd586dbc09191ecee281f0e48e277d95cc0ba93cd221403e704340f4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last Monday, we [announced **Magic** Community Labs](/en/articles/arcana/2010/06-07-magic-community-labs), which is a community-led compilation of multiplayer formats, culminating in a new format to be played at a special event at Gen Con.
+
+</div>
 
 As of this writing, the [wiki](https://web.archive.org/web/20100611000000/http://community.wizards.com/magicthegathering/wiki/Magic_Community_Labs) has nine "Tested" formats, four "Not fully tested" formats, and one "Untested" format.
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: b42c325e3d3fa3bf4e3ea759dd254ef6dd3367b9a81a4197cb6fd57eebc505fb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Izzy's **Sharuum the Hegemon** from the *Shards of Alara* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/5f/91/5f9154efd19a640a81f2ff301a3ab58ab0bd0761764595fca2400bca25ba77ba.jpg)
 

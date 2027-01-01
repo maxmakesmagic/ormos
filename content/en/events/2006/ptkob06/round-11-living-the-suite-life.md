@@ -65,7 +65,11 @@ render_recovery:
   - Feebleness
   occurrences: 16
 ---
+<div class="drop-cap">
+
 During the 2005 season, reigning Player of the Year Kenji Tsumura seemingly could not win a match with 40-card decks. After winning the title on the back of his dominant Constructed performances, Kenji vowed to improve as a Limited player for this current season. He even began to make plans for Richard Hoaen to travel to Japan so Kenji could study at the feet of a true Limited master.
+
+</div>
 
 Two Limited Grand Prix wins and another Top 8 later for Kenji, Richie was out one free trip to Japan. The only problem for Kenji is that those three tournaments have contributed more than half of the Pro Points to his tally for the current season. If he was going to make a serious run at maintaining the lifestyle he has grown accustomed to as the Player of the Year, Kenji really needed to squeeze a healthy portion of points out of this event. 
 

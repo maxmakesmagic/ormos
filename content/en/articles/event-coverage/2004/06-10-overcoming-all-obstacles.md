@@ -43,7 +43,11 @@ archive_source:
   sha256: c7adf6efe34e5cb497d6bc76507c96e61b585ddd7948d2ec06558065f5be3155
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Mike Olivson's claim to Magic fame is his casual Magic column in **Mage** magazine. Although Mike is a competitive player, he never made Top 8 of a PTQ before, so when he qualified for the North American Challenge, he was ecstatic. There was only one problem. Mike is a practicing orthodox Jew, and the finals were on Saturday.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/nac04/aOlivson.jpg)*Mike Olivson*The Jewish religion places many restrictions on its followers when it keeps to keeping Shabbat (Saturday). On Saturday you are not allowed to light fire (or use electricity), write, or perform any other kind of work. There is nothing, however, that prevents you from playing games. 
 

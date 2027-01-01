@@ -138,7 +138,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This was a good week to be devoted to black, with Lars Dam winning the [**Magic Online** Championship](/en/events/2014/mocs13/dam-crowned-magic-online-champion) and a powerful magus named Yuuya Watanabe winning [Grand Prix Beijing](/en/events/2014/gpbei14/watanabe-does-wonders). Both took very different approaches to building their Underworld Connections-Gray Merchant deck, and both were rewarded with a trophy when all was said and done. 
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Underworld Connections" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Underworld%20Connections&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Gray Merchant of Asphodel" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Gray%20Merchant%20of%20Asphodel&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

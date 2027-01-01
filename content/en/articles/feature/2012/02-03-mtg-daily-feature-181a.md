@@ -60,7 +60,11 @@ archive_source:
   sha256: cb45af079e318482219283f927fd78890dbd568d7aa78b6e006f9d2e7123285b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello!
+
+</div>
 
 I am Helene Bergeot, the Director of Organized Play, and I hope that you all had a great time at the **Magic** *Dark Ascension* Prerelease and Launch Parties!
 

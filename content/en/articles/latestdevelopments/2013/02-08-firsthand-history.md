@@ -68,7 +68,11 @@ archive_source:
   sha256: 77f82820fe2a3aac7f317fce5e898953ec7da6841a6cb0b6b513e9e25241a0ef
 render_recovery: []
 ---
+<div class="drop-cap">
+
 First off, in the interest of full disclosure and humble brags, I'd like to share that I was there for the conception of battalion, or "assault" as we so fondly referred to it then. Back during those passionately thrilling days of [Great Designer Search 2](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2), when a small active neighborhood of future game designers worked directly alongside and under the direction of the Top 8 finalists, I got to spend quite a bit of time exploring fellow R&D member [Shawn Main](https://web.archive.org/web/20131126162723/http://www.wizards.com/magic/magazine/archive.aspx?author=Shawn%20Main)'s wonderful me chanic.
+
+</div>
 
 Here's one of the cards I helped design for Shawn's [Perfect Pack challenge](https://web.archive.org/web/20130208000000/http://community.wizards.com/magicthegathering/wiki/Labs:Gds/gds2/NoShoes/Challenge4/):
 

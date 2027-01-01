@@ -344,7 +344,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Congratulations to Patriawan Kurniadi, the champion of Grand Prix: Bangkok 2013! The tropical heat has faded from the day, but the final tables kept up a scorching pace as our Top 8 whittled itself down to our final champion. 
+
+</div>
 
 Piloting a savage Bant deck laden with goodies, Kurniadi defeated six-time Grand Prix Top 8 competitor Nicholas Jonathan Wong's Rakdos deck in the finals.
 

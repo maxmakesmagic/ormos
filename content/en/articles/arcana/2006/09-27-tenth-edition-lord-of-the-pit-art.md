@@ -71,7 +71,11 @@ archive_source:
   sha256: c665ea4282014d94d2e834d99a22e625ccb8bd642c9db92432684a3192923b8b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The art for *Tenth Edition’s* [Lord of the Pit](https://web.archive.org/web/20060927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+the+Pit) is done! Michael Sutfin was generous enough to share some images of the process he underwent along the way.
+
+</div>
 
 ![](https://i.ormos.uk/24/41/24414a435b9b3bd00ec07e7ac7fa24ff063664a6ebb91e42739759aaf94e59a9.jpg)  
  Initial sketch.

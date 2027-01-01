@@ -68,7 +68,11 @@ archive_source:
   sha256: 8a464abc93ccf08e62e1e8fca623f563e4c2a07187620302d055776e5e15ae75
 render_recovery: []
 ---
+<div class="drop-cap">
+
 T*he corrosion begins. The metal plane of Mirrodin shines under the light of five suns ... but it’s now tarnished by the deadly scourge known as Phyrexia. As you travel this threatened land, you know a conflict is brewing.* 
+
+</div>
 
 Dark forces have begun to assemble. Which side will you command?
 

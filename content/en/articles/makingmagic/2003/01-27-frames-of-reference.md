@@ -84,7 +84,11 @@ archive_source:
   sha256: 28759fb3ebdc19663cc138532f64fd09e87478c704cc2d2410a545efeaf7d777
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today’s column was going to be about something else. But as I sat down to write it, I realized that what all of you wanted was to hear me talk about the new card frames. So I will.
+
+</div>
 
 Let me start today’s column by saying that your voices haven’t been falling on deaf ears. Some of you are very upset by this change. Others are confused as to why the change is happening. Many of you have questions you want answered.
 

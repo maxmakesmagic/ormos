@@ -855,7 +855,11 @@ render_recovery:
 
 [![](https://i.ormos.uk/c3/0a/c30a22f69949d166a96cce84a73dab6a2b8c90abb3bf6a19ba852f7bc7090bf9.jpg)](/en/events/2006/champsmap06/2006-champs-standard-map)
 
+<div class="drop-cap">
+
 You may remember a column from a couple months back when then-Assistant Brand Manager Jake Theis (he is currently working in R&D, which will surely be a subject for an upcoming installment of Five Questions) promised a "ridiculous" prize to any of the potential winners of the [Champs Triple Crown](/en/events/2006/champsmap06/2006-champs-standard-map). 
+
+</div>
 
 When the shuffling began last Saturday, nine North American players had the crown in their sights: Aaron Breider (Michigan), Robert Kadlec (Indiana), Guillaume Daoust (Quebec), Tommy Evaristo (Delaware), Brett McCleaf (Kansas), Wilbert Yeung (Rhode Island), Semion Bezrukov (Maryland), Tom Ross (Texas/Louisiana), and Scott Markeson (Minnesota). In a stunning turn of events, FIVE of the nine players – Robert, Guillaume, Tommy, Brett, and Wilbert – completed the sweep of the three events. Tom and Scott made it to the Top 8 of their states, while Semion and Aaron fell short of the single-elim mark. 
 

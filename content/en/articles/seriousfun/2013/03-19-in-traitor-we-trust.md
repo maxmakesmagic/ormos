@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 What makes a good multiplayer format? Why not just jam everyone into one big melee and let things sorts themselves out?
+
+</div>
 
  
 

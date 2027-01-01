@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I always felt like the bad guy when playing Combo Elves in Extended. In Pauper, where there are lots of people being the bad guy, playing Elves doesn't feel so bad. Like Brian Kibler, I'm just an honest guy casting honest green creatures.
+
+</div>
 
 ![Distant Melody](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Distant%20Melody&options=)Except in this case, sometimes I draw six cards with a [Distant Melody](https://web.archive.org/web/20140410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distant+Melody), drawing another [Distant Melody](https://web.archive.org/web/20140410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distant+Melody), and then there's a [Kaervek's Torch](https://web.archive.org/web/20140410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaervek%27s+Torch) pointed at your face for 20. Sure, [Timberwatch Elf](https://web.archive.org/web/20140410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timberwatch+Elf) might make combat difficult, initially, eventually killing you with a +10/+10 activation, but let's be honest here—I'm trying to combo-kill you.
 

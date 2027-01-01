@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 For those who were not at [Grand Prix Philadelphia](https://web.archive.org/web/20121106000000/https://magic.wizards.com/en/events/coverage/nakamura-storms-back-0-2-take-gp-philadelphia) last week, you missed the largest North American **Magic** event ever. Good times were had, but at the back end of the event, [Hurricane Sandy](http://en.wikipedia.org/wiki/Hurricane_Sandy) had quite the say on **Magic** players' travels as well as the living conditions of millions. While I am technically writing this from the middle of the storm, by the time you read this, I should be home, safe and sound. Meanwhile, somewhat appropriate to the storm, Michael Bernat was putting up results with one of the more iconic decks to Legacy: [High Tide](https://web.archive.org/web/20121106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Tide)
+
+</div>
 
 ![1874](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=1874)
 

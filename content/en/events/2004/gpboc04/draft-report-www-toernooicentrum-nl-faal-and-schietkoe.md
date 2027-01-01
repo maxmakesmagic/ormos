@@ -131,8 +131,14 @@ render_recovery:
   - Echoing Truth
   occurrences: 106
 ---
-![](https://i.ormos.uk/4a/43/4a430a90b1f045921ea3e735401ecda3110d7fccac05aeffd92e974c9862e54e.jpg) This round's feature match is an all-Dutch battle. Former World Champion Tom van de Logt, and Kamiel Cornelissen's two brothers Stijn and Jesse form up Schietkoe. Schietkoe made day 2 in last year's team Pro Tour Boston, so it surely is a team to be reckoned with. Schietkoe is Dutch for "Shoot Cow" and it refers to the team's love for Minotaurs. Anaba Shaman is their favorite one, and Schietkoe is their nickname for it.  
+![](https://i.ormos.uk/4a/43/4a430a90b1f045921ea3e735401ecda3110d7fccac05aeffd92e974c9862e54e.jpg)
+
+<div class="drop-cap">
+
+This round's feature match is an all-Dutch battle. Former World Champion Tom van de Logt, and Kamiel Cornelissen's two brothers Stijn and Jesse form up Schietkoe. Schietkoe made day 2 in last year's team Pro Tour Boston, so it surely is a team to be reckoned with. Schietkoe is Dutch for "Shoot Cow" and it refers to the team's love for Minotaurs. Anaba Shaman is their favorite one, and Schietkoe is their nickname for it.\
  Bram Snepvangers, Ruud Warmenhoven and Didier Deurlo form up www.toernooicentrum.nl/faal. Their team name is the website of the huge 600 m2 new gaming centre that's going to be opened in about a month by Eelco van Ruth in Amsterdam. This team was thrown together at the last minute because Ruud and Bram's original 3rd Wessel Oomens was caught cheating on Ruud's girlfriend. That caused a huge fight between the two former buddies, and they aren't on speaking terms now. Didier is a good substitution. He's another one of the many unknown, but good Dutch players. Both teams have been storming this tournament and are now at the top of the standings with 27 points. The winner of this match is probably a lock for top 4.
+
+</div>
 
 The teams were seated in this formation:  
  (A) Ruud Warmenhoven (B) Bram Snepvangers (C) Didier Deurloo  

@@ -71,7 +71,11 @@ archive_source:
   sha256: 559b8e480a9d528dc5e85892e291d34fb0cd0eef80c3ec256b4beeac027bcf66
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Season 9 of the **Magic Online** Championship Series has just ended. And here's Rashad Miller with the wrap-up!
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)[.](http://www.youtube.com/embed/2sjAJQpSH0k)
 

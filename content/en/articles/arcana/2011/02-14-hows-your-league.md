@@ -70,7 +70,11 @@ archive_source:
   sha256: 45f8951bbcc4f5c286e653aba7d7c3c031b6a5474d7dbd435d5c3b1c6d14ff1f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Don't worry. I'm not going to tell you about the [War League](/en/articles/arcana/2011/02-02-its-war-league-time) and how you should be doing it at your local store. I'm going to tell you about how *we're* doing it here at Wizards of the Coast. Look, we get to have fun and play **Magic** too, okay?
+
+</div>
 
 Because we've got a lot of **Magic** players, we overflowed the first War chart that got posted. And the second. So here's what we have at the moment.
 

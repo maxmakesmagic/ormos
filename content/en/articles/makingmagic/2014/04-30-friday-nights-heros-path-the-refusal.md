@@ -60,7 +60,11 @@ archive_source:
   sha256: 5c11186bc4d9ea749de078ca7609d664ea811ab6797a2fe0c26cf4a52d0e7f99
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Alex attempts the eighth Hero Path challenge in isolation. Sort of. Meanwhile, the rest of the LoadingReadyRun crew strategizes how best to face Xenagos in the final step, at *Journey into Nyx* Game Day. 
+
+</div>
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23fridaynightsmtg) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun) 
 

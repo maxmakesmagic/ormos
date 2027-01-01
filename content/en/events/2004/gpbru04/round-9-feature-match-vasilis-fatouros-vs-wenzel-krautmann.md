@@ -61,7 +61,13 @@ render_recovery:
   - Sparksmith
   occurrences: 4
 ---
-![](https://i.ormos.uk/8f/5c/8f5c41b4b80ff325b816638f75d2ea4cfd8341d0814ebf9f31cf4e005346f80a.jpg) Yesterday both these players ran the tables to be two of four players to end the day with perfect 8-0 records. Vasilis Fatouros of Greece and Wenzel Krautmann of Germany both have Pro Tour experience. For this tournament they are both running Goblins so expect a quick, brutal match.
+![](https://i.ormos.uk/8f/5c/8f5c41b4b80ff325b816638f75d2ea4cfd8341d0814ebf9f31cf4e005346f80a.jpg)
+
+<div class="drop-cap">
+
+Yesterday both these players ran the tables to be two of four players to end the day with perfect 8-0 records. Vasilis Fatouros of Greece and Wenzel Krautmann of Germany both have Pro Tour experience. For this tournament they are both running Goblins so expect a quick, brutal match.
+
+</div>
 
 ### Game 1
 

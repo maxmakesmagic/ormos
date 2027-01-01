@@ -94,7 +94,11 @@ render_recovery:
 ---
 <table><tbody><tr><td>&#10;			<p><br>&#10;			• Building on a Budget is dedicated to making decks that cost 30 tickets or less on Magic Online. Weekly deck testing is done using Magic Online.<br><br>&#10;			• This week’s format? Standard. This includes <i>9th Edition, Ravnica, Guildpact, Dissension, Coldsnap</i>, and <i>Time Spiral</i>.<br><br>&#10;			• This is part one of two of the revisit to the Rakdos deck. The goal of this evolution is to make a deck that can compete at Friday Night Magic... on a budget!</p>&#10;			</td>&#10;		</tr></tbody></table>
 
+<div class="drop-cap">
+
 Back in August and September of last year, I did a three part evolution of the Rakdos Bloodsport theme deck. For reference, you can find [part one here](/en/articles/buildingonabudget/2006/08-14-wrecking-with-rakdos-part-1-of-3), [part two here](/en/articles/buildingonabudget/2006/08-28-wrecking-with-rakdos-part-2-of-3), and [part three here](/en/articles/buildingonabudget/2006/09-11-wrecking-with-rakdos-part-3-of-3-rakdos-control). Part three was an evolution of the Rakdos deck towards a more controllish build, and featured my infamous experiment with doing a backwards-evolution. (I started at the end and explained my way to the beginning of the article. It's all quite confusing in retrospect, and it's an experiment I'll never try again.)
+
+</div>
 
 Well, there were a lot of great black and red cards printed in *Time Spiral* that I thought would be perfect for the Rakdos deck. My last iteration of the deck finished 10-6, which is all right, but not terrific. There were a lot of good ideas in the deck, but there weren't necessarily the cards to support the theme. For reference, here's the deck as we last saw it:
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: 37f2726916a5641c2904259809cd16346fe56698f0759fa8355f359464b0e1ce
 render_recovery: []
 ---
-Thisweek I have two different things to talk about that really don't have anything to do with one another. When this happens, I call it an odds and ends week, make some title that loosely ties them together and use a lame segue to link them. Sound like fun?
+<div class="drop-cap">
+
+This week I have two different things to talk about that really don't have anything to do with one another. When this happens, I call it an odds and ends week, make some title that loosely ties them together and use a lame segue to link them. Sound like fun?
+
+</div>
 
 I wouldn't click away just yet. This week I'll be getting to a topic that I know there's been a lot of anticipation for. Yes I'm finally going to talk about the Rancored Elf lawsuit. And for the second half of the column I'll be filling you in on Aaron's promotion and R&D's newest hire. Turn away now and you'll be left out of the water cooler talk (you know, provided that you work someplace where you co-workers talk about **Magic** in their spare time – I do, so, you know, it happens). The first half is going to be rather serious, while the second half… not so much. Enjoy the tonal shift.
 

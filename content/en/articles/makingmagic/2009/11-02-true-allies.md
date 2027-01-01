@@ -87,7 +87,11 @@ render_recovery:
   - Muscle Sliver
   occurrences: 13
 ---
+<div class="drop-cap">
+
 Welcome to Ally Week! This week we're going to be exploring the most linear of *Zendikar*'s mechanics. I'll walk you through their creation while interweaving the explanation of design's need for linear mechanics. I might even go into a little more detail into the origin of the ally mechanic.
+
+</div>
 
 ### Allies My Mother Told Me
 

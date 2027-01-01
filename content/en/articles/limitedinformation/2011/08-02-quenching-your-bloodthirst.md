@@ -76,7 +76,11 @@ archive_source:
   sha256: d4663b399a825220675da2d04271f2982b0f93b8bdefb0c71045c18b9cb3aa49
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There are a number of different approaches that you can take when you sit down for a draft. You can just take the best card out of every pack, eventually filtering with respect to color and curve considerations. You can go into the draft looking to put together a specific deck. Or you can do something in between these two extremes.
+
+</div>
 
 You might go into a draft looking to stay open for as long as possible, then commit to an archetype within the first few picks because you opened, and got passed, a few cards that are really worth building around. Or you might go into a draft looking to force a specific archetype (if you get an opportunity to do so), but ultimately switching into a wait-and-see role when you don't get passed any good cards for the deck in the first few picks.
 

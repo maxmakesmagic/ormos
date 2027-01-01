@@ -243,7 +243,11 @@ render_recovery:
   - Vital Surge
   occurrences: 279
 ---
+<div class="drop-cap">
+
 Les baltringues de Ludipia sat down across from We Add bright and early Sunday morning. Atlanta has been good to these two teams. Les baltringues de Ludipia (Benjamin Caumes, Nicolas Bornarel, and Camille Fenet), recorded an amazing 9-0-2 record on the weekend, while We Add's record in the Pro Tour was 9-1-1. We Add went 5-1 in the Last Chance Qualifier to even make it to Friday, meaning their record for the weekend is an astounding 14-2-1. These two teams drew in the last round of the Swiss but now they must face off to see which will continue onto the finals and a chance at Pro Tour stardom.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/d0/33/d033ad89fb817c4787713a4085cec227f503aa3e98034344cc2e4dff80969908.jpg"></div><div><i>We Add (Smith, Pacifico, Chambers) had their pick of bombs.</i></div></td></tr></tbody></table>
 

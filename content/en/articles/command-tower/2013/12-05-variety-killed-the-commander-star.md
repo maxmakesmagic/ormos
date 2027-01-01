@@ -81,7 +81,11 @@ render_recovery: []
 
 [Cultural Exchange](https://web.archive.org/web/20131205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cultural+Exchange) | Art by [Daren Bader](https://web.archive.org/web/20131205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Daren+Bader%22%5D) 
 
+<div class="drop-cap">
+
 It's one of those ephemeral bits of wisdom that crystallizes as truth to each of us in our own time, and takes on a life of its own. I like kitschy phrases like that: Its broad enough that it can apply to almost any purpose.
+
+</div>
 
 A few weeks ago [I asked you to consider the *opposite* of staple cards for Commander](/en/articles/command-tower/2013/11-14-the-new-divide). Staples, as you may already know, are those ubiquitous cards of power that are all-too common in Commander decks. 
 

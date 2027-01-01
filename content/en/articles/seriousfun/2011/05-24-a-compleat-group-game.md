@@ -146,7 +146,11 @@ render_recovery:
   - Mutagenic Growth
   occurrences: 135
 ---
+<div class="drop-cap">
+
 If you came looking for a theme, I apologize. It's Mana Week here at **DailyMTG.com**, and while I truly enjoy generating oodles of mana and doing the things oodles of mana allow you to do, I wanted to strike something else while the iron was still hot. (And there is a little mana-related goodness below, just not what I'd call on theme for the week.)
+
+</div>
 
 ![](https://i.ormos.uk/2a/8f/2a8f291f05b45efa10ace18718fe23bf1412f1d2c9f67f5533f3ed0a13950477.jpg) 
 

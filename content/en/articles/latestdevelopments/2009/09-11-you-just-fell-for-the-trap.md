@@ -107,7 +107,11 @@ render_recovery:
 
 *You frown to yourself as huge chunks of rock bury you with thousands of tomes you will never read. Your father always said that your books would be the death of you, but he probably didn't have anything like this in mind.* 
 
+<div class="drop-cap">
+
 Today I have the privilege of introducing traps, one of *Zendikar*'s mechanical themes. I'll start by taking a look at some of the ones that are already in the [Visual Spoiler](https://web.archive.org/web/20130921095201/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/zendikar/spoiler).
+
+</div>
 
 ![Whiplash Trap](https://i.ormos.uk/4e/20/4e20d223179978a80b1009abb97ab88c2440edb31484dabe56ae3fa440af0d44.jpg "Whiplash Trap") 
 

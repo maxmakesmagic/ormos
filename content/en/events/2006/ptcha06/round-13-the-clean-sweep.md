@@ -66,7 +66,11 @@ render_recovery:
   - Twisted Justice
   occurrences: 19
 ---
+<div class="drop-cap">
+
 When Antonino De Rosa sat down across from Shota Yasooka, he didn't recognize him, and probably didn't lump him the same class of Japanese stardom that his teammates Tomoharu Saito and Tomohiro Kaji occupy. Saito picked up on this, and pointed to Yasooka, saying, "Leader!"
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/dd/b1/ddb199914dd7598391029731b5dca09edc90ab4bcb4a51708ed74706534ef03d.jpg"></div><div><i>The Americans didn't immediately recognize all three of their opponents.</i></div></td></tr></tbody></table>
 

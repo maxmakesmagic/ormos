@@ -63,7 +63,11 @@ render_recovery:
   - Heartseeker
   occurrences: 5
 ---
+<div class="drop-cap">
+
 It was a record attendance for a North American Grand Prix with over 850 players. With the little hand on the clock inching toward the twelve, one hundred and twenty-eight players let out a huge sigh of relief as nine rounds of play came to a conclusion.
+
+</div>
 
 There were only three players left with perfect records. Sitting atop the standings with a profitable asterisk next to his name was amateur player Josh Lampert. He had a pair of Spikeshot Goblins in his red-green deck--as nice a foil as you can ever expect to find with only one deck of *Mirrodin* to work with. 
 

@@ -80,7 +80,11 @@ render_recovery: []
 | 1 | U/G Madness |
 | 1 | White Rock |
 
+<div class="drop-cap">
+
 To the right is the list of every archetype that netted 15 points or more and made the cut to Day Two (118 players).
+
+</div>
 
 As expected, Affinity -- the most commonly played Day One deck -- had the most players in Day Two. While there was some variation of lists, the most common decision being Bob or no, all the Affinity lists shared the potential of blistering fast wins. However, the Affinity deck was not the day's most successful archetype. Due to a prevalence of severe sideboard hate, maindeck hate, and mirror matches, Affinity produced only a 40 percent Day Two rate. A respectable showing, but definitely not the most successful of the big archetypes.
 

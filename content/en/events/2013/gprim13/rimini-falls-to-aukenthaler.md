@@ -213,7 +213,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 M***agic** 2014* Limited arrived in Grand Prix Rimini, giving us a spectacularly quick Top 8. Rimini played host to players from all over the world as many used the Grand Prix as a landing point ahead of next week's World **Magic** Cup in Amsterdam, giving the tournament specially international feel. Players from as far afield as Australia, Canada, Chile, Costa Rica and Israel came for their first real taste of ***Magic** 2014* Limited, which will be played in the World **Magic** Cup and the upcoming PTQ Season. 
+
+</div>
 
 Austrian Christoph Aukenthaler claimed the coveted title from a Top 8 that saw the domestic Italian challenge blunted in the Semi Finals, with both Federico Del Basso and the 2008 Grand Prix Rimini champion Emanuele Giusti falling just one hurdle short of the final. In the end it was the superfast Rasmus Björklund whose Red/Green draft deck swept past Ben Stark and Federico Del Basso to meet Christoph Aukenthaler in the final, only to have his deck malfunction at the last minute and hand Aukenthaler the win. Aukenthaler's Blue/Green deck harnessed many of the most efficient commons in the format, with creatures like Rumbling Baloth, Nephalia Seakite and Messenger Drake happy to join the fight while cards like Time Ebb and Frost Breath gave him tempo, and Domestication and Clone turned his opponent's best creatures against them – a powerful mixture. 
 
@@ -896,7 +900,11 @@ The forthcoming World **Magic** Cup and PTQ season will surely see players unloc
     *by Tobi Henke*
   
 
+<div class="drop-cap">
+
 Emanuele Giusti, along with Ben Stark, was clearly one of the favorites going into this Top 8. With two Grand Prix wins under his belt, one incidentally right here in Rimini in 2008, all he needed was one more strong draft deck. So far today he had drafted black-red and black-red, both times with a strong sacrifice theme, both times going 3-0. One more time, eh? 
+
+</div>
 
 And indeed, when his first pack offered the choice between Rumbling Baloth, Messenger Drake, or Bogbrew Witch, the Italian took the latter. Next was Flames of the Firebrand, followed by Blood Bairn over Mindsparker, Gnawing Zombie, and Deathgaze Cockatrice. 
 
@@ -932,7 +940,11 @@ The rest of the pack provided a third copy of Pitchburn Devils as well as Mark o
     *by David Sutcliffe*
   
 
+<div class="drop-cap">
+
 Christoph Aukenthaler started strongly in his quarterfinal against the Hungarian national champion Tamas Nagy, with his Rumbling Baloth and Messenger Drake outmuscling the smaller creatures coming from Nagy's Black/Blue deck. Nagy turned to a Nephalia Seakite but the bird turned against its owner when Aukenthaler enchanted it with Domestication. Attempting to use a novel route around Domestication Tamas Nagy enchanted his opponent's creature with Illusionary Armor! That might have worked except that Aukenthaler was able to target the Seakite with a Frost Breath to destroy the Illusionary Armor. It was a bizarre sequence of plays "I'll give your creature +4/+4", "no I won't let you, and I can't untap it next turn" but it handed Aukenthaler the initiative. 
+
+</div>
 
 ![](https://i.ormos.uk/5a/dc/5adc692d054d15fb5b1e88edbb4cc69d96f70203b423bffff616466287eca3db.jpg) 
 
@@ -997,7 +1009,11 @@ That left Tamas Nagy and Christoph Aukenthaler to fight it out for the final spo
     *by Tobi Henke*
   
 
+<div class="drop-cap">
+
 Going into this round, Emanuele Giusti was still well on his way to become a repeat his Grand Prix Rimini victory from 2008. The Italian national team member had drafted a sweet red-black deck and had easily dispatched Pierre Sommen, another former GP champ, in the quarterfinals. But missing his third land-drop in the first game, then mulliganing and never drawing a fourth land put an untimely end to his remarkable run through the tournament. 
+
+</div>
 
 Though at first newcomer Christoph Aukenthaler and his blue-green deck didn't have an impressive start into the game either. Nephalia Seakite was the first of his creatures that stuck around, soon joined by Seacoast Drake. When Giusti found a third land to cast Undead Minotaur, Aukenthaler boosted his Seacoast Drake with Trollhide. 
 
@@ -1030,7 +1046,11 @@ Soon after, Aukenthaler's Hunt the Weak killed the Tenacious Dead dead for good,
     *by David Sutcliffe*
   
 
+<div class="drop-cap">
+
 Christoph Aukenthaler is the champion of Grand Prix Rimini – the Austrian swept aside the resistance of Sweden's unfortunate Rasmus Björklund 2-1 in the Final to claim the coveted trophy, winning the first major ***Magic** 2014* Limited event. 
+
+</div>
 
 After two very swift Semi Finals had ended the Italian challenge to defend their home Grand Prix we saw an equally swift final that was dominated by Mulligan decisions, with the deciding game effectively won once Aukenthaler decided to keep an unpromising seven cards that seemed to offer little, but ultimately came good. Forced to mulligan down to five cards in the first game Aukenthaler benefitted from the same fate befalling Rasmus Björklund in the next two games as the final ended in one-sided fashion.
 
@@ -1063,7 +1083,11 @@ This time the five cards that Rasmus Björklund decided to keep were less stella
     *by Tobi Henke*
   
 
+<div class="drop-cap">
+
 Chese were the cards that shaped the tournament, that were most heavily debated, that won games and matches, and turned Grand Prix Rimini into an event to remember ...
+
+</div>
 
   
 

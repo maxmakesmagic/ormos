@@ -286,7 +286,11 @@ render_recovery:
 > 
 > –Kent, to Oswald, *King Lear*
 
+<div class="drop-cap">
+
 Despite what you may have heard from Chandra Nalaar, not every problem can be solved with a ball of fire. And despite what Ajani Goldmane believes, not every problem can be solved by appealing to the pure essence of another person's soul. Sometimes, to get the job done, it takes a subtler approach. Sometimes you have to walk down the shadier side of society, to a place where right and wrong are just terms in the deal, and loyalties are measured in coin. Sometimes you need law, order, and moral rectitude to take a back seat to *getting it done*.
+
+</div>
 
 Sometimes you need to summon a rogue.
 

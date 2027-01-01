@@ -117,7 +117,11 @@ render_recovery:
   - Thrun, the Last Troll
   occurrences: 44
 ---
+<div class="drop-cap">
+
 The [Bazaar of Moxen](http://www.bazaar-of-moxen.com/en/bazaar-of-moxen-coverage-bom9,24.html) in Annecy, France, started as a Vintage tournament, but today, the Legacy main event has become just as important to the event. Recently, at the Bazaar of Moxen, 535 players came out to play Legacy for fabulous prizes, including a full set of the [Power Nine](/en/articles/arcana/2003/10-15-the-power-nine) to 1st place! When the dust had settled, Niklas Kronberger won the tournament with an innovative deck featuring Life from the Loam. 
+
+</div>
 
  ![Life from the Loam](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Life%20from%20the%20Loam&options=) 
 

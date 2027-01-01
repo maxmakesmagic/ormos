@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 [Last week](/en/articles/learningcurve/2003/04-09-building-the-good-decks-1) I began a look at Standard decks that will continue up until the weekend of [US Regionals](https://web.archive.org/web/20030416000000/http://archive.wizards.com/default.asp?x=events/regionals/us03). You may want to play one of the decks in a major event like Regionals or even in a local Friday Night **Magic** tournament. One of the goals of this series is to look at the high-end rares in each deck and give you some sort of prioritized list of which cards you should be trading for and, where possible, which cards can be replaced with more common alternatives. If you are loathe to play a deck that is not your own unique creation then I hope you use the decks as a litmus test to make sure your deck can handle the known entities of the environment.
+
+</div>
 
 ![Doomed Necromancer](https://i.ormos.uk/69/20/6920a0d8e38a98d1c4b61d304c94fd4c9ec0374cd619d49c13985425296ffb3f.jpg)
 

@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 81b285266a6c35d6c8ce116ed9e57815a9b38717297cf9f092618b8c5ddfe1b6
 ---
+<div class="drop-cap">
+
 Last week's [return to Horde **Magic**](https://web.archive.org/web/20120228000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/183) was awesome. The email inbox, Twitter mentions, and forum responses were loaded with ideas, critiques, and feedback. Everyone has a slightly different view of having fun with the Horde, and it's in mixing and matching these perspectives that you can craft your local pile of Zombies into exactly what you need.
+
+</div>
 
 ![](https://i.ormos.uk/c0/26/c026a8cb2620daa1d9c32c7b9eabc2741ac1f157855b80624be7724f27e88f1c.jpg)  
 

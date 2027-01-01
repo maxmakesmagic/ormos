@@ -311,7 +311,11 @@ render_recovery:
   - Domri Rade
   occurrences: 391
 ---
+<div class="drop-cap">
+
 Last year around this time, I previewed a door. A very specific kind of door. It looked something like this: 
+
+</div>
 
  ![Door to Nothingness](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Door%20to%20Nothingness&options=) 
 

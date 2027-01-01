@@ -52,7 +52,11 @@ archive_source:
   sha256: 7f1f4fc1c820688cf0065ee587dc7520edfb92ee881ee7eb567d78bd46464a68
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With the coming of *Shadowmoor*, races have changed, sometimes in subtle ways. Take a look at what the *Lorwyn* Style Guide has to say about Elves, and then we'll switch to the *Shadowmoor* version to highlight the differences.
+
+</div>
 
 ### Lorwyn Elves
 

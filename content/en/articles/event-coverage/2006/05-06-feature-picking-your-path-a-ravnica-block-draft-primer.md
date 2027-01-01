@@ -43,7 +43,11 @@ archive_source:
   sha256: 0cde8c494aa54c616d21821975d4f231e37da45e17cf131b995b1f7129fc25ef
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Whether it's the players or the coverage, you're going to be hearing a lot of things like this now:
+
+</div>
 
  
 

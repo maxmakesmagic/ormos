@@ -62,7 +62,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/4d/ec/4dece220f0c88a5b5d84824ef646f2eef69b7245e2dd63e4e770ae758c89e3e8.jpg)
 
+<div class="drop-cap">
+
 Did you miss out on the excitement of [Pro Tour-Valencia](/en/articles/event-coverage/undated/fortier-reigns-in-spain-2) and the [Magic Invitational](https://web.archive.org/web/20071027000000/https://magic.wizards.com/en/events/coverage/tiago-triumphant)? Let Richard Hagon be your guide through two wild weeks of top-level **Magic**. If you're not a regular reader of event coverage, this is a great starting place to learn the top players and storylines we'll be following all season. With exclusive player interviews, analysis of deckbuilding strategies, explanations of formats and the PT season, and much more, it's a cornucopia of information. 
+
+</div>
 
 You can also get the podcasts delivered directly to your computer by subscribing to the **Magic** Podcast via iTunes (information below).
 

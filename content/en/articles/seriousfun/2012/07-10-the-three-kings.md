@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Forgive me readers, for I have sinned: I did *not* attend a ***Magic** 2013* Prerelease event.
+
+</div>
 
   
 

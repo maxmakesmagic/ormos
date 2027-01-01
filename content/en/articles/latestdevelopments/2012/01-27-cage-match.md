@@ -76,7 +76,11 @@ archive_source:
   sha256: 4549a47b45c2c7e5805fc7518a364b202f70b58ad47c2acfb0f533c54e42a54a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey, y'all. Welcome to *Dark Ascension* Release Week.
+
+</div>
 
 As I'm sure you already know—and if not, congratulations on avoiding an artillery-like barrage of banner-ads—the *Dark Ascension* Prerelease is tomorrow. I hope you can find some time to attend. I mentioned this last week, but DKA was the first set for which I was a member of both the design and development teams. As such, it holds a soft spot in my heart, and in a sort of self-involved and infantile way (Look, ma! No hands!) I'm already chomping at the bit to show it off. I can be confident in saying that it's packed full of the same things that made *Innistrad* great, while simultaneously managing to move the block forward in a meaningful way. I'm proud of it, and I sincerely hope you're able to take a few hours out of your weekend and check it out.
 

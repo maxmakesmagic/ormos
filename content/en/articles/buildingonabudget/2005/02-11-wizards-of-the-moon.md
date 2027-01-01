@@ -272,7 +272,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Coastal Wizard" src="https://i.ormos.uk/9d/43/9d439acba3c7ce322b64af7e9118e6266c35c29fb8474a6c0b9bd04d19d7f4ac.jpg"></a></figure>
 
+<div class="drop-cap">
+
 As many of you know, many of the **magicthegathering.com** writers do not work at Wizards of the Coast. This has been the case for me as well, until now. That's right…Building on a Budget is now coming to you live from Wizards of the Coast in Washington. I recently accepted the general gaming R&D internship position, which means I get to run around testing all sorts of games, helping to improve on them before release. What does this mean for you? Why, better Building on a Budget, of course! Now, while Mark Rosewater is off fighting Ninjas and Aaron is fighting the good fight, I can bring you a little more of the flavor of what actually goes on here from time to time (like that time when Turian fought Place in the dojo for a cookie).
+
+</div>
 
 At any rate, to stay on theme with my arrival at Wizards, I decided to make a Wizard-based budget deck for today. Now, in the past this deck would have been composed of slim pickings…but luckily, since the printing of Patron Wizard, the tribe has been steadily getting better bit by bit. The latest incarnation of this tribe is the Soratami Moonfolk.
 

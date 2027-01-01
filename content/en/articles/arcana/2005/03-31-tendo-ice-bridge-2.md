@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 B*etrayers of Kamigawa's* **Tendo Ice Bridge** depicts a literal bridge of ice spanning two walls of Kamigawa's Tendo Peaks.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Tendo Ice Bridge" src="https://i.ormos.uk/68/2c/682c5adb8113d5d7b9ab9e45162e5ba83baeed94936ca9108ce04d7fee475fa5.jpg"></a></figure>
 

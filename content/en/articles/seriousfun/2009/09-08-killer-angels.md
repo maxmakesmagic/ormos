@@ -79,7 +79,11 @@ render_recovery: []
 > *"The riskier the road, the greater the profit"*  
 > *—The 62nd Rule of Acquisition*
 
+<div class="drop-cap">
+
 Some corners of the Multiverse are civilized and orderly. On Bant, you'll find well-tended fields and coastal cities. On Mercadia, political and economic power rest almost entirely with the denizens of Mercadia City and the merfolk metropolis of Saprazzo. And on metropolitan Ravnica, only traces of the natural world remain, squeezed in between looming towers.
+
+</div>
 
 ![](https://i.ormos.uk/02/47/024768ed74c7aa2e2de0587472d6398d464cf87ed4a84fb0483e64aee520ba19.jpg)  
 

@@ -63,7 +63,11 @@ render_recovery: []
 ---
 * * *
 
-I l est sûr qu’il y a plus à raconter sur le changement de locaux de WotC qu’une simple histoire [de Dragon géant qui bloque la circulation](/en/articles/arcana/2005/10-17-the-wotc-dragon-moves) . En aidant à emballer les affaires du R&D, j’ai vidé les armoires de rangement du vieux bureau de Richard Gardfield (devenu maintenant une salle de réunion du R&D surnommée « la salle de tout les dangers »), et je suis tombé sur un lot de vieux classeurs. Dessus on pouvait lire ce titre énigmatique, « Rock&Roll ». Curieux, je soufflais la poussière du dessus et jetais un coup d’œil à l’intérieur. Je n’avais aucune idée de ce dont j’allais trouver.
+<div class="drop-cap">
+
+Il est sûr qu’il y a plus à raconter sur le changement de locaux de WotC qu’une simple histoire [de Dragon géant qui bloque la circulation](/en/articles/arcana/2005/10-17-the-wotc-dragon-moves) . En aidant à emballer les affaires du R&D, j’ai vidé les armoires de rangement du vieux bureau de Richard Gardfield (devenu maintenant une salle de réunion du R&D surnommée « la salle de tout les dangers »), et je suis tombé sur un lot de vieux classeurs. Dessus on pouvait lire ce titre énigmatique, « Rock&Roll ». Curieux, je soufflais la poussière du dessus et jetais un coup d’œil à l’intérieur. Je n’avais aucune idée de ce dont j’allais trouver.
+
+</div>
 
 Je travaille au R&D depuis plus de 5 ans, alors autant vous dire que j’en ai entendu des rumeurs. Rosewater en avait déjà parlé il y a des années de cela, mais comme beaucoup d’autres choses si bien que personne ne l’a cru. Mais alors que je commençais ma lecture des fichiers, certains mots me sautaient à la figure, “Kjeldoran”…”Wiitigo”, j’ai réalisé alors que je venais de découvrir l’un des plus anciens mystères du R&D. Oui, dans mes main j’avais l’extension « perdue » du bloc *Ere Glaciaire* 
 

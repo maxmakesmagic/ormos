@@ -1133,7 +1133,11 @@ render_recovery:
 
 ### Boo.
 
+<div class="drop-cap">
+
 Happy Halloween, everyone! I love this holiday. It's such a refreshing change from all the other sickly sweet sapfests dotting the calendar. Valentine's Day is about *looove*. Mother's Day is about *looove*. The Christmas spirit of rampant consumerism has been diluted by *looove*. Ick. Halloween is a pure holiday celebrating the most wonderful aspects of the human soul: Taking candy from strangers. Dressing in grotesque costumes. Scaring the ooflotak out of your friends. Scavenging putrid souls for eerie rituals. Wholesome family fun!
+
+</div>
 
 I have to deal with a bit of competition on the site this week. Ben already wrote about the creepiest cards. Anthony already wrote about making Halloween theme decks *and* used made-up words. Today, I'll be... making Halloween theme decks using the creepiest cards. Luckily, I'm a lot more snorgwicious than those two jokers, so hang on-and don't get too freaked out.
 

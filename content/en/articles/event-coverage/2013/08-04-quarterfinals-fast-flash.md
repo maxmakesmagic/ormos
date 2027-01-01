@@ -49,7 +49,11 @@ render_recovery: []
 
 [Team Hungary vs. Team Austria (Unified Standard)](https://web.archive.org/web/20130804000000/http://magic.wizards.com/en/articles/archive/event-coverage/quaterfinals-thundering-past-2013-08-04)
 
+<div class="drop-cap">
+
 Estonia, a team that earned an impressive 11th place finish in last year's World **Magic** Cup, featured the return of both Hannes Kerem and Simon Robberts from last year's team. Kerem, the Pro Point leader of the team with 49, also had a notable Top 4 finish at the 2008 World Championship in Memphis.
+
+</div>
 
 Their opponents had a little less than a quarter of the Pro Points that Kerem earned in his lifetime, and yet, the team has been impressing all weekend. Iceland has a combined 12 Pro Points between their players, with Alvin Orri Gislason representing them as the country's Pro Point leader and national champion. The **Magic** scene is not large in Iceland, which has a population of only 300,000 people. Nonetheless, the country set their sights on getting onto the world stage with a Top 32 finish, the goal they set for themselves.
 

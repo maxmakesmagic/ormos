@@ -84,7 +84,11 @@ archive_source:
   sha256: 5e05c6c349092df1ae5d363a6f30fd05ace413066991bb6d5a021c51c9a9a56b
 render_recovery: []
 ---
-Welcometo Week 2 of our *Darksteel* preview. Last week I talked about indestructible artifacts. This week I’m going to introduce a card with one of *Darksteel’s* new keywords (remember indestructible is not actually a keyword, [see last week’s article](/en/articles/makingmagic/2004/01-05-enter-the-matrix) for more clarification). But unlike last week, I’m not going to show the card first. Why? Because as I was thinking about how to introduce the card, it dawned on me that it had an interesting evolution. So before I show you the card I’m going to walk you through its creation. If you’re just dying to see the new card, just [click here](#preview), but I promise you it will be a cooler article if you hold off seeing the new card until after you hear how it came about (it’s like knowing how a movie’s going to end, but hey I won’t start on that topic again – see “[The Leak That Was](/en/articles/makingmagic/2002/09-30-the-leak-that-was)” if you have no idea what I’m talking about).
+<div class="drop-cap">
+
+Welcome to Week 2 of our *Darksteel* preview. Last week I talked about indestructible artifacts. This week I’m going to introduce a card with one of *Darksteel’s* new keywords (remember indestructible is not actually a keyword, [see last week’s article](/en/articles/makingmagic/2004/01-05-enter-the-matrix) for more clarification). But unlike last week, I’m not going to show the card first. Why? Because as I was thinking about how to introduce the card, it dawned on me that it had an interesting evolution. So before I show you the card I’m going to walk you through its creation. If you’re just dying to see the new card, just [click here](#preview), but I promise you it will be a cooler article if you hold off seeing the new card until after you hear how it came about (it’s like knowing how a movie’s going to end, but hey I won’t start on that topic again – see “[The Leak That Was](/en/articles/makingmagic/2002/09-30-the-leak-that-was)” if you have no idea what I’m talking about).
+
+</div>
 
 ### What’s Themata?
 

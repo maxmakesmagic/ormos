@@ -76,7 +76,11 @@ archive_source:
   sha256: 4bff1f0e125b930da459d3a92aeed0db6755a361047a3a1fbb72ad6b43ded3e1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 They say inspiration can come from the oddest of places. The inspiration for this column came from Donald Trump. If the name is unfamiliar, he's a rich and powerful businessman with a giant ego and a surprisingly bad haircut. You'd think with millions of dollars you could find a good barber/toupee salesman. Now I'm sure most of you would have bet large sums of money a week ago that you'd never hear Trump's name in my column, but good thing you didn't as you'd be out some cash.
+
+</div>
 
 So, what does Donald Trump have to do with **Magic**? I'm glad you asked. You see, as a result of having newborn twins, I've been spending a great deal of time at home. And what do you do while you're rocking, feeding, and burping the little wonders? You watch a lot of television. Some portion of which is the subset known as reality programming. For those unfamiliar with reality programming don't be fooled by the words, it's not at all “reality” and just barely “programming”. 
 

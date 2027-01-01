@@ -103,7 +103,11 @@ render_recovery:
   - Seal of Primordium
   occurrences: 33
 ---
+<div class="drop-cap">
+
 During the [**Magic** Players Championship](/en/events/2012/2012/2012-magic-players-championship) in September, everyone thought the deck of the tournament was and would be Shouta Yasooka's Eternal Command deck, which helped him dominate the Swiss rounds of the tournament and proceed to the finals. There he met and was defeated by Yuuya Watanabe, who, incidentally, was more or less unstoppable throughout 2012. 
+
+</div>
 
  ![Liliana of the Veil](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Liliana%20of%20the%20Veil&options=) 
 

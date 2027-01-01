@@ -81,7 +81,11 @@ render_recovery:
   - Grafdigger's Cage
   occurrences: 9
 ---
+<div class="drop-cap">
+
 Although Avacyn is missing from Innistrad, her symbol is everywhere. We originally covered this in [September](/en/articles/arcana/2011/09-29-the-symbol-of-avacyn) by looking at several pieces of art from *Innistrad* that showed the symbol. Since then, *Dark Ascension* has come out, and that means it's time to take another look. Hooray!
+
+</div>
 
 The most prominent place to see the symbol of Avacyn is in the iconography of her church. For example, there's this collar:
 

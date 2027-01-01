@@ -68,7 +68,11 @@ archive_source:
   sha256: 000ffc49c90a6d6f9203737072ba968d2208cbe5ea7d412b6461e178293e477f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello everyone. The **Magic Online** Wide Beta has been up and running for more than three weeks now (if you haven't heard about the Wide Beta, [read Ryan Spain's article](/en/articles/magiconline/2012/09-04-going-wide) from September 4) and I just wanted to give you all an update on our development progress and what is in store for the next few weeks. Before we get into the update, however, I want to thank all of you who have downloaded the **Magic Online** Wide Beta and shared your thoughts with us, whether it has been on [Twitter](/en/articles/magiconline/2009/08-25-coming-soon-to-magic-online), on the [forums](https://web.archive.org/web/20120927000000/http://community.wizards.com/go/forum/view/75846/135046/Magic_Online_General), or through the [new feedback form](http://www.surveygizmo.com/s3/1028055/Magic-Online-Wide-Beta-Feedback-Form). This interaction is critical as we work to deliver the best possible **Magic Online** experience possible.
+
+</div>
 
 Even with all the input we have received, however, I cannot emphasize enough how important it is for players to continue to check out our progress and tell us how we are doing. We have received a lot of feedback, both positive and negative, and we have already used it to adjust design and development priorities, whether through validating design decisions or identifying problem areas that need immediate attention. As we make additional changes or add new features, this discussion with our players becomes even more important.
 

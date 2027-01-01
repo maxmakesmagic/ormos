@@ -92,7 +92,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Hello everyone, and welcome back to Building on a Budget! Right now, we're smack dab in the middle of the time between the physical and online release of the *Morningtide* set. Since this column is exclusively focused on online play, this leaves me (and you) in a precarious position where we *really, really* want to play with the new cards, but can't just yet. It also gives me the great opportunity to use reader feedback to focus the deckbuilding for future columns!
+
+</div>
 
 Last set release, I [did a review](/en/articles/buildingonabudget/2007/10-31-the-best-budget-cards-in-lorwyn) of the good budget cards in *Lorwyn*. I'm going to change tack a little bit for *Morningtide* and present the basic builds for some *Morningtide* decks. And by some Morningtide decks, I don't mean the five professions highlighted in *Morningtide* (Soldier, Wizard, Warrior, Rogue, and Shaman). I don't mean the tribes from *Lorwyn* (Elemental, Elf, Faerie, Giant, Goblin, Kithkin, Merfolk, Treefolk). I mean that I'm going to build decks for the five non-central tribes of *Morningtide*—specifically, Archer, Assassin, Cleric, Druid and Knight. At the end of each column, I'll have a poll, and the deck that polls the highest and get the biggest response in the forums will be one of the decks I focus on evolving once *Morningtide* goes online!
 

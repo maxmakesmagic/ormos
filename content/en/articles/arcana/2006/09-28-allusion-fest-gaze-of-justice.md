@@ -110,7 +110,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 *Time Spiral’s* Gaze of Justice represents a beam of holy light from on high, punishing an evil creature in an ultimate act of justice. Its cost and removes-from-the-game effect may allude to Swords to Plowshares, but the true inspiration is Hand of Justice from way back in the *Fallen Empires* set.
+
+</div>
 
 <table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Gaze of Justice" src="https://i.ormos.uk/00/81/0081fbbcb167de4c287cae95e659b0bc14766a5db3bdd0be05490514c861c2b5.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Hand of Justice" src="https://i.ormos.uk/bc/39/bc39ae70071ac3466b166c7ca7412c845ecc4a381853fb3e792d9f06db00298d.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

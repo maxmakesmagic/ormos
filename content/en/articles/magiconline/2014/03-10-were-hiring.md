@@ -79,7 +79,11 @@ archive_source:
 
 [Download ******Magic** Online****](https://web.archive.org/web/20140310000000/https://accounts.onlinegaming.wizards.com/) 
 
+<div class="drop-cap">
+
 Working at Wizards of the Coast is one of those rare experiences that can actually live up to the dreams of a **Magic** fan. Creating fun is our business, and it's certainly serious business—employees on **Magic Online** work hard, and there are always challenges to tackle that help you grow professionally. But when the fun you're creating involves magic spells, inspires such exceptional and dedicated fans, and makes you *want* to stay late to push your contribution just that much closer to perfect, well, you're one of the extremely fortunate. 
+
+</div>
 
 What's it like to work at Wizards of the Coast on **Magic**? Senior Creative Art Director Matt Cavotta describes it well: "It's all unicorns and rainbows, except the unicorns are undead, and the rainbows shoot liquid doom arrows." 
 

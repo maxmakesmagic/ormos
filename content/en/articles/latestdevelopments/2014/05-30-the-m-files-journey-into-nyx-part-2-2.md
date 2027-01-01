@@ -68,7 +68,11 @@ archive_source:
   sha256: 0237b523b382c06fc65d4a5bbe37cb7c39b770c93dd466c34501e539a435a1f6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Well, after a few weeks of being distracted by previews, it's time to once again [go back](/en/articles/latestdevelopments/2014/05-09-the-m-files-journey-into-nyx-part-1-wub) and look at the Multiverse file for *Journey into Nyx*, and see just what we were thinking when we were making the set. 
+
+</div>
 
 ![](https://i.ormos.uk/b5/69/b56930fc690389f4a31ddc6cc2f9f6adab6bb27f573708aea3383f83e7fa39fc.jpg)  
 

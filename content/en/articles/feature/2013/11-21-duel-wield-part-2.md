@@ -73,7 +73,11 @@ render_recovery: []
 [Download **Magic Online**](https://web.archive.org/web/20131121000000/https://accounts.onlinegaming.wizards.com/)
 
   
+<div class="drop-cap">
+
 I outlined **Magic Online**'s key-bound shortcuts earlier this week in [Part 1 of this article](/en/articles/feature/2013/11-18-duel-wield-part-1). In Part 2, I will explore other handy tricks that can make the duel scene faster and easier to use.
+
+</div>
 
 ## Duel Scene Shortcuts
 

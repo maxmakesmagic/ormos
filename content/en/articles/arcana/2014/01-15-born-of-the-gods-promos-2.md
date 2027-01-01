@@ -60,7 +60,11 @@ archive_source:
   sha256: e9ad59efdf9ecd7d47d8190ae6362a90e031871e0a1ad51f4798d15c3c2702ed
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here comes your first look at the promos for *Born of the Gods* from the Prerelease promos (February 1-2, 2014) to the Release promo (Feb. 7-9) to the Game Day promos (March 1-2, 2014).
+
+</div>
 
 ### Prerelease
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: 70500ec939b010ae157bb91527b5f9b3f8c6ec86f924e59ce3d9866528a3c1cf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Leading my first design team was something I'd been working toward ever since I started working at Wizards of the Coast, and my boss and mentor, Mark Rosewater, decided to try me out leading the small set codenamed "Countrymen." I had been on the design teams for *Gatecrash*, *Theros*, *Born of the Gods*, and *Commander* (2013 Edition), so I had a decent idea of what sorts of different approaches had been taken by various lead designers in response to various design challenges.
+
+</div>
 
 ![](https://i.ormos.uk/02/1d/021dc96fb565b2ac2bb1cb54944956bf44588c1ae91033235a4eacc97eee8de0.jpg)
 

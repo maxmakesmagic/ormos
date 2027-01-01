@@ -80,7 +80,11 @@ render_recovery:
   - Overgrown Tomb
   occurrences: 69
 ---
+<div class="drop-cap">
+
 Luis Scott-Vargas is in his second Nationals Top 8 in a row, representing his team again at Worlds this year after winning against Craig Krempels in the Quarterfinals. Bennett, on the other hand, is in his first major event with a solid performance, though he has played at the Nationals for the Junior Super Series (now called the **Magic** Scholarship Series).
+
+</div>
 
 ### Game 1
 

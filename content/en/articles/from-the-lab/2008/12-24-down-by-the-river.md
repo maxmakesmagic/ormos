@@ -201,7 +201,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Hey, gang, it's good to be back. The aches in my Johnny muscle have largely subsided and the pipes that drain into my bottomless well of puns have been unclogged. My instinct for tortured metaphor is keener than ever, and I'm ready to go. I trust nothing too dramatic happened during my absence. Either way, a hearty round of applause for Noel deCordova who quite ably filled my shoes [two weeks ago](/en/articles/houseofcards/2008/05-22-start-the-guest-tivities), and a round of boos for that curmudgeonly ne'er-do-well who took my place [last week](/en/articles/houseofcards/2008/05-29-impure-reflection). What a jerk he turned out to be (although he seemed more bored than evil). At least the deck ideas were cool.
+
+</div>
 
 For those of you still reading after my grumpy doppelganger attempted to suck all the fun out the game, I have a shocking announcement to make regarding the future of House of Cards: In the next several paragraphs, I'm going to talk about, and build decks around, River Kelpie!
 

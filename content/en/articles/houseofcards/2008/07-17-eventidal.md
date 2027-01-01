@@ -772,7 +772,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Howdy, folks! As some of you might be aware, a new expansion set for the collectable card game known as Magic**: The Gathering** has just been pre-released. Its name is *Eventide*, and it takes place in a dark and mysterious land full of cantankerous old ladies and mischievous donkey-headed people. It's basically Anytown, USA, but with talking donkeys.
+
+</div>
 
 It has some pretty cool things going on inside of it, too, just like your body! Also like your body, you won't be able to play with it for a couple weeks. At least, that's how my doctor explained it to me. So even though *Eventide* hasn't been released yet, only pre-released, I thought I would use the next seven thousand words (give or take) to speculate about a handful of the more intriguing additions to the **Magic** card pool. Let's dive right in, shall we?
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 2c6a4c18c6fc0f0cd4216d1d2f7aa06c867e493532c47714a02a5ab1bafa3140
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This is the 227th installment of “Making Magic” here on **magicthegathering.com**. Of the previous 226, all but one of them was penned by the stalwart Mark Rosewater. The one he didn't write was part of an article-swap gimmick that some say was forced upon him at gunpoint by the sinister Scott Johns. Well, the wheels have totally fallen off. Apparently anyone can write this column now!
+
+</div>
 
 The truth is, as *Dissension's* release neared, I suggested to Mark that he and I switch columns one week. After all, I was the set's lead designer; he was but one of three other team members. On the other hand, he was on the actual development team whereas I was merely an off-screen contributor.
 

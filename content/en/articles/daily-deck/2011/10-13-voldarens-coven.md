@@ -146,7 +146,11 @@ render_recovery:
   - Yawgmoth's Will
   occurrences: 81
 ---
+<div class="drop-cap">
+
 Cassidy Silver unveiled this look at Olivia Voldaren for Commander in [an article](http://magic.tcgplayer.com/db/article.asp?id=10050) on TCGPlayer.com.
+
+</div>
 
   
 

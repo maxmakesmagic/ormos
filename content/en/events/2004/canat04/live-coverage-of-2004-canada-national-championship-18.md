@@ -84,7 +84,13 @@ render_recovery:
   - Echoing Truth
   occurrences: 38
 ---
-![](https://i.ormos.uk/c7/4d/c74d65eae7df447204c656864229a1f47a7c88a1a2f939a071a84a82193e7e6c.jpg) This is the part of Canadian Nationals that internet writer Geordie Tait can't stand: The obligatory writer-as-player Feature Match. Ideally the cameras would be turned on him as he completed a 6-0 run on Day 1. He's already on his way with a first-round win. His usually impeccable fashion sense has been shelved in favor of a T-shirt lampooning fellow competitor and the Maritimes' best kept secret.
+![](https://i.ormos.uk/c7/4d/c74d65eae7df447204c656864229a1f47a7c88a1a2f939a071a84a82193e7e6c.jpg)
+
+<div class="drop-cap">
+
+This is the part of Canadian Nationals that internet writer Geordie Tait can't stand: The obligatory writer-as-player Feature Match. Ideally the cameras would be turned on him as he completed a 6-0 run on Day 1. He's already on his way with a first-round win. His usually impeccable fashion sense has been shelved in favor of a T-shirt lampooning fellow competitor and the Maritimes' best kept secret.
+
+</div>
 
 "Interesting Story: Phil Samms once played a Stalking Stones in a deck with Fangren Firstborn, Flamebreak and Spire Golem." - Geordie Tait
 

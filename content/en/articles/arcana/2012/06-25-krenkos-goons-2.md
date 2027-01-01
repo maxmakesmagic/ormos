@@ -75,7 +75,11 @@ render_recovery:
   - Click here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Here are Krenko, Mob Boss and Krenko's Command from the upcoming [***Magic** 2013*](https://web.archive.org/web/20130518120059/http://wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/magic2013) set. You can also see them in **Duels of the Planeswalkers** 2013, but that's not what we're talking about today.
+
+</div>
 
   
 

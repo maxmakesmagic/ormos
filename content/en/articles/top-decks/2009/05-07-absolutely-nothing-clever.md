@@ -137,7 +137,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/94/8d/948d506bed51e95d520d0fafa72af54eb28c884fbcb98212297c79fdf454e530.jpg)
 
+<div class="drop-cap">
+
 Because "Top *Cascade* Decks" just wasn't clever enough. Guest starring Grand Prix Champion Tim Aten and Pro Tour Champion Osyp Lebedowicz!
+
+</div>
 
 One of the things that readers probably never think about after just glancing at the titles of these things—columns that we work at week in and week out—is how punny we try to make them (well, BDM and I try to make them punny anyway). But alas, the best thing I could come up with using the words "cascade," "cascades," and "cascading" had to do with style sheets ... leaving us with *absolutely nothing clever* (nothing clever *enough* anyway) ... which is oddly in line with cascade itself.
 

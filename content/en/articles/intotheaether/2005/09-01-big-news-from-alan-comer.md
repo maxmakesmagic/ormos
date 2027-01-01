@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Rumor had it that Alan Comer had some big news to share with the **Magic** community, and Into The Aether was lucky enough to be the place to do it.
+
+</div>
 
 **IntoTheAether**: I hear you have some big news to share with the **Magic** community?
 

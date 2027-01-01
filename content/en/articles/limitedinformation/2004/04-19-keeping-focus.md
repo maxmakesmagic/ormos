@@ -76,7 +76,11 @@ archive_source:
   sha256: c3c7034bafb30c2064b0eb2bfed4f81183fd9a3b3692ea1ace083007639ea9da
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The team PTQ season is now well underway with the first round of U.S. qualifiers having been completed now. I hope to be able to touch on that format a little bit but unfortunately it's not a format that anyone has a lot of experience with right now. In England we don't get our PTQs until May (and even then the country only gets two of them) so I won't be playing the format for a while yet personally. Never-the-less I still hope to be able to give you something well before the end of the season.
+
+</div>
 
 At the time of writing this (the middle of last week) I'm actually contemplating a £300 flight to GP Washington so I can team up with fellow Englishman Sam Gomersall who'll be playing there. None of my regular team-mates are attending GP Bochum (which also takes place on the same weekend) so Washington is my only option.
 

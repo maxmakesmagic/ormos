@@ -79,7 +79,11 @@ archive_source:
   sha256: b1535c4b8c208d4457d4dadbc887241b465b5f92956ca9e9d82379da0df3a926
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Wayne Reynolds' **Stormfront Riders** from the *Planar Chaos* set. Enjoy.
+
+</div>
 
 
 

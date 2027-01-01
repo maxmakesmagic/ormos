@@ -60,7 +60,11 @@ archive_source:
   sha256: 247d15b64bcf343deabb226b858b726776dc5b094e5bf7c9f3bd80b00b57b295
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It is time for another installment of The Raven's Eye! In this installment, Liliana Vess—well, why tell you what happens when you're one click away from seeing it for yourself? Go read [The Raven's Eye](https://web.archive.org/web/20100919105428/http://www.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/96a)!
+
+</div>
 
 [](https://web.archive.org/web/20100919105428/http://www.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/96a)
 

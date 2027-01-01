@@ -68,7 +68,11 @@ archive_source:
   sha256: fde67fa67091d5ee88e059a63f573384d52f7cc45bfec58e6f4ea98c78e8e71d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This is Heroic Week, and I want to talk not about the heroic mechanic, but about being a hero with *Theros*'s branded play campaign—The Hero's Path. We talk a lot about developing the individual cards and sets that come out during the normal **Magic** cycle, but the development team also works on other projects such as intro packs, sample decks, and new projects like this one.
+
+</div>
 
 ![](https://i.ormos.uk/0c/1b/0c1ba7941c1eaee6f5d66215b84bd8611fd2a5bcaa8661ed6ca8fa8800feb134.jpg)
 

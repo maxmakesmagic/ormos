@@ -78,7 +78,11 @@ archive_source:
   sha256: 437836f46e8aa331d198cc88fbd6319a3d0395098610720e0b10c3a7b9846239
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Just this week, I put together the department's [limited pointing](/en/articles/latestdevelopments/2002/02-01-limited-pointing) for the upcoming "Jelly" set (the set coming out next summer; I'm leading the development team. You can read more about it this coming Monday in Mark Rosewater's column). Typically the first round of pointing is followed by a ton of reconfiguring of cards as the color balance is out of whack, but not this time! The dev team and I had made a big round of changes in the previous month after our initial Limited testing showed black and red to be too strong (a typical problem early in development—black and red get the best removal and the rest of the set needs to bend to accommodate that), and those changes, once quantified via pointing, showed the five colors to be of equivalent power level +/– less than 2%. It was a nice validation that I am indeed getting better at my job as the years go by.
+
+</div>
 
 [![Balance_of_Power](https://i.ormos.uk/d5/bb/d5bb2b97c9e0a4f318233212bdefb10cec1b3602d95d887cf263542b529f72c8.jpg)](https://web.archive.org/web/20070713000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Balance%2Bof%2BPower)
 

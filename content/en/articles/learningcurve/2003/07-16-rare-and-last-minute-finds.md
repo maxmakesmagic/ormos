@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Even as *Seventh Edition*'s rotation out of Standard looms on the horizon players still stumble across hidden treasures that have barely been dusted off during the set's stay in the format. [Stronghold Assassin](https://web.archive.org/web/20030716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stronghold+Assassin) recently popped his head up in Black-Green Cemetery decks - mostly as a foil to the omni-present Blue-Green Madness decks-and he will be popping it back down in just a few short weeks.
+
+</div>
 
 <section class="archive-deck" data-deck id="black-green_cemetery">
 <h2>Black-Green Cemetery</h2>

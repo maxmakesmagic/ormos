@@ -61,7 +61,11 @@ archive_source:
   sha256: 72c4e6b86f2441a6c0490ab4acb0d95396699d56fca24906674cb3f0759d36a5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hi there! I've had a busy month.
+
+</div>
 
 The Prerelease for the game-changing core set known as ***Magic** 2010* will be in a couple of days, so my handlers over here have let me out of my padded cell to drop some knowledge on y'all. And believe me, I'm lugging around a truckload of knowledge.
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: 593f05a4600f392176b50d04d933f7bbf4a8abbc68197b619a72341f2ad8da4a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Tokens are fun, aren't they? And since *Masters Edition 2* is coming to **Magic Online** ([on September 22](https://web.archive.org/web/20080902000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg_tcg_mastersed2_productinfo)), we've been able to commission a few tokens for older cards. Now, we want to preserve some sense of mystery, so we're not going to tell you what cards generate these tokens. But here's the art anyway. Have fun guessing!
+
+</div>
 
 ![](https://i.ormos.uk/04/60/04604e8bc3d8123c491c6478471dcd18bb2757d725a762adbf5b6d5b3994c77b.jpg)  
 ![](https://i.ormos.uk/01/ff/01ffc495ff7c58f4e3bc5e19c8bd932a4b558009b13f9978bde58fbd16ef7cd5.jpg)  

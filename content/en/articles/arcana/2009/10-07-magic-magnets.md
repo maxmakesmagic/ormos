@@ -71,7 +71,11 @@ archive_source:
   sha256: 4609c498685aa7b5b87c36288426ff0039091c3c4cbdfb5cd8f265e5a587da5a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Do you have something made out of metal? Do you wish you had something **Magic**-related to stick to it? Well, you should have thought of that twelve years ago, when we made this magnet:
+
+</div>
 
 ![](https://i.ormos.uk/fc/91/fc91a024200e7e58ac299e73236447654380aa9e2ef4ddf7f8348dfbe20f842d.jpg)\
 

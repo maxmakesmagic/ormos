@@ -600,7 +600,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 A little more than a year ago, I earned a special little kudo I like to call "The Dan Paskins[\*](#footnote) Seal of Approval." The format was post Pro Tour--Columbus Extended (that is, Pierre Canali's Extended), and the deck that really resonated with me was Tsuyoshi Fujita's version of Red Deck Wins; you know, the version that eventual Level VI Mage Shuhei Nakamura used to reach the finals. Our early read on the metagame, in the ignorance of decks like Masashi Oiso's Diamond-Cutter-out-of-nowhere Aluren (that came four months later), was that the beginnings of the format would be players copying Tsuyoshi's deck or trying to improve on that busted block of cards that Pierre used to win it all, with other decks being much less important in the short term. The solution was to try to make a deck that could do all the things that made Red Deck Wins a good choice at the Pro Tour even when there were more exciting options, but one that would both have an advantage in the mirror *and* post a strong matchup against Pierre's deck (especially once every amateur figured out that *this time* it was the *pros* that had gotten it wrong, and more people should have been playing artifact lands).
+
+</div>
 
 Here is the deck that we came up with:
 

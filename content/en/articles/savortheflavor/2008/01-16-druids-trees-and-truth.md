@@ -76,7 +76,11 @@ archive_source:
   sha256: 2b04d38ec99f8162e6f8a659b899cd6acd36605a4802db92dd1264efba7bde53
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Druidism is the recognition of life's proper place in the grand scheme of our world, and the identification of mana as the fundament on which all existence rests.
+
+</div>
 
 The druid is not a scholar, nor a healer, nor a judge, but all three, and more than them combined. The druid is the bridge between the mind and the natural world, one so committed to the fertile earth underfoot that she devotes her existence to understanding its mysteries. The druid enriches the minds of others with nature's teachings, and enriches nature with the learned care and attentiveness of her students.
 
@@ -102,7 +106,11 @@ Join me, brethren. Let us join hands, and chant the words that have not been hea
 
 *–From the battle-speech of Traweg, archdruid of the Gilt-Leaf Wood*
 
+<div class="drop-cap">
+
 We on the creative team like to ground **Magic**'s brand of fantasy in roots of real-world folklore. This gives it a familiar texture, makes it feel well-worn, detailed and true, and lets us play with tradition in ways that show off **Magic**'s deepest values. We don't always stick precisely to the source material—in fact, **Magic**'s points of departure from folklore are usually intentional. The differences help make a particular monster or folk legend belong to **Magic**. The Druid creature type is no exception. Today, on *this* side of the column, we'll take a brief look at the history of druids, and **Magic**'s use of the druid as a subtype and a creature role. Check out the other half of the column for a look at druidism from another perspective—that of a dweller of Lorwyn.
+
+</div>
 
 **Druids: Complex Celts**
 

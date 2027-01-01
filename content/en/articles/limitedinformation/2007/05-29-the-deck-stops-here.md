@@ -87,7 +87,11 @@ render_recovery:
 ---
 ![Millstone](https://i.ormos.uk/17/20/1720a3f7005968c890b719c795ed625ee91dc5ab7fc06652f0c5f79911d594aa.jpg)
 
+<div class="drop-cap">
+
 Welcome to Decking Week. Before I delve into the Limited ramifications of this seldom-used tactic, I wish to rant about it a little first. Decking somebody is often frowned upon as something sordid and unethical. Real men beat their opponent to death by reducing their life total from 20 to 0. In much the same way that infinite life decks are scorned, so are those that deck people. If someone were to pull off a win thanks to a [Coalition Victory](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coalition+Victory), it would be celebrated, yet when somebody fails to draw a card, their death is almost an embarrassment.
+
+</div>
 
 There seem to be two types base attitudes people have towards games. Without getting into a Timmy /Johnny / Spike definitions, there are the people who play the game because it is fun, because that's what they think games are; and then there are those who see the game as a system of rules that point towards a victory condition and analyse what the best way to maximise their chance of winning is. For some reason, this analytical aspect of the game is also frowned upon. It is cold, and goes beyond the framework of "fun." I don't think the latter viewpoint is necessarily more competitive in nature, but people often claim that this attitude is not in the spirit of the game.
 

@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I think it must have been good enough, once.
+
+</div>
 
 A few queries on Google and I found several decks—GW, RW, and WU at least—that played a copy (or three) in their sideboards... about the time the dredge mechanic started to be "a thing" in Extended.
 

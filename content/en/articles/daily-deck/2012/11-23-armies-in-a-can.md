@@ -100,7 +100,11 @@ render_recovery:
   - Tormod's Crypt
   occurrences: 38
 ---
+<div class="drop-cap">
+
 Back during the times of Five-Color Control and Faeries in Standard, White-Black Tokens was one of the top tier decks of the format. One of the reasons is that the deck has amazing topdecks. You might think of it as any other deck, with spells and lands available each draw step, which is true, but unlike other decks, Tokens has the ability to try multiple creatures with every draw step. This might not happen literally, but every Spectral Procession or Elspeth, Knight-Errant you draw is actually multiple bodies. 
+
+</div>
 
  ![Intangible Virtue](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Intangible%20Virtue&options=) 
 

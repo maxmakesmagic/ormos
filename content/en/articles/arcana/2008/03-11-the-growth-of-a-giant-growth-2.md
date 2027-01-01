@@ -116,7 +116,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Back in *Alpha*, Giant Growth was simple: See this rat? It's enormous! Look at those tiny bones next to it!
+
+</div>
 
   
 

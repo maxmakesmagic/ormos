@@ -67,7 +67,11 @@ render_recovery:
   - Divination
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Today we unveiled the complete *Born of the Gods* set over on the [Card Image Gallery](https://web.archive.org/web/20140226063349/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/bornofthegods/cig), so go check it out and see what all the set has to offer. Below, I am going to take a look at four pieces done by one artist for the set.
+
+</div>
 
 When I asked Bonnie, the graphic artist who helps with DailyMTG, what artist she thought I should do an artist focus on for the Arcana she suggested Willian Murai.
 

@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/49/56/49568137dbce2da9f6a56a5b7edf21488b394572d888b3782cf137f01c404445.jpg)*Kuroda attempts to kill Kamiel WITH HIS MIND!*
 
+<div class="drop-cap">
+
 Masashiro Kuroda and Kamiel Cornelissen are two long-standing pros who are no strangers to events of this caliber. Their Worlds experiences so far have not gone as well as they would have liked, with both of them at 4-2-1 heading into Round 8. Still, the winner of this match would be in good shape going into the final round of the first draft.
+
+</div>
 
 Cornelissen won the die roll and chose to play. He thought for a long time about his opening hand but decided to keep. Kuroda, on the other hand, had to mulligan.
 

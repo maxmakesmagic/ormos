@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/83/61/83615e67f5294792a720339d6b49a780e28e7ccba3f2870d64fc53f0cca84f6d.jpg)
 
+<div class="drop-cap">
+
 As Germany sat down to play, Sebastian Zink yelled, "Go Denmark!" Germany would lock up a final appearance with a win; otherwise they need Denmark to beat Belgium. If both Japan and Belgium win, however, then Germany would end up in 3rd place. Japan had complete control over its fate: beat Germany and the Japanese would be in.
+
+</div>
 
 The Japanese drafted in the same style that got them to this point. Tsumara once again focused on a heavy white deck. This time, instead of blue he added red to finish up the deck. His deck's two best cards were [Spikeshot Goblin](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin) and [Blinding Beam](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Beam). Fujita once again went with a control deck. This time he played black-blue. Fujita's deck had [Devour in Shadow](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devour+in+Shadow) along with two [Essence Drain](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Drain)s. He splashed white for a late pick [Auriok Salvagers](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Salvagers). The only strange twist to their draft this round was Nakamura's deck was also white. He ended up with a five-color white deck. [Purge](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purge), [Auriok Champion](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Champion), [Fangren Hunter](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fangren+Hunter) and [Fireball](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) rounded out his colorful deck.
 

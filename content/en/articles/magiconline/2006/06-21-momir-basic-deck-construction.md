@@ -50,7 +50,11 @@ archive_source:
   template: drupal
   sha256: 1fac6cbe92dd05caf6ffa4090480b9b6339baae74fa22c9a7af2fb09dd3c52a3
 ---
+<div class="drop-cap">
+
 Momir Basic is a casual Magic Online format that is based on the “Momir Vig” Vanguard avatar.
+
+</div>
 
 Momir Basic decks consist of the following: 
 

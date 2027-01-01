@@ -1275,7 +1275,11 @@ Day 2 Coverage](http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/e
     *by Jacob Van Lunen*
   
 
+<div class="drop-cap">
+
 Over the last year, players have enjoyed what may be the most diverse Standard format in over a decade. The format in its current state features well over ten unique and viable archetypes. Let's take a look at what we can expect to see this weekend. 
+
+</div>
 
 **Naya Blitz:** One of the format's most aggressive strategies. This deck uses Burning-Tree Emissary, Champion of the Parish, and a host of inexpensive humans to overwhelm its opponents before they have a chance to get on the board. 
 
@@ -1365,7 +1369,11 @@ Over the last year, players have enjoyed what may be the most diverse Standard f
     *by Nate Price*
   
 
+<div class="drop-cap">
+
 It is not often that a player is as revered by other top-flight players as Florida native Ben Stark is. In the vein of greats such as Rich Hoaen and Neil Reeves, Stark is hailed as a true Limited master, one of the best the game has seen. He's like an oracle that players from around the globe journey to, seeking after his wisdom. And I'm only partially joking, too. I have sat in for four-time Grand Prix winner Martin Jůza in a draft so that he could "sit behind Ben and watch him draft." Jůza won back-to-back Limited Grand Prix across two different formats, and he still sought out Stark to help him learn. 
+
+</div>
 
 "I think there are three separate skills in **Magic**: there's playing **Magic**, there's understanding Limited, and there's understanding Constructed. I have two of them," Stark joked, sitting down to speak with me. "I don't have all three. I can play Constructed when I happen to have a good deck, or someone gives me a good deck, or whatever, I can play the game. But I don't think I really tune and brew Constructed decks well or anything like that." 
 
@@ -1445,7 +1453,11 @@ I found this stance incredibly interesting, especially considering Stark's chose
     *by Jacob Van Lunen*
   
 
+<div class="drop-cap">
+
 Matt Costa is widely considered one of the best control/tempo players in the world. For the last two years, without fail, Costa has been playing Blue/White variants at every Standard event. This weekend, he's battling with a well-tuned Blue/White/Red list. I had the opportunity to sit down with him and pick his brain about all things Blue/White. 
+
+</div>
 
 You had a breakout performance at Pro Tour *Dark Ascension* playing a Blue/White deck. Have you been playing Blue/White variants for a long time, or was that the point that you became attached to the deck? 
 
@@ -1551,7 +1563,11 @@ Do you think players that are associated with a single archetype are at a distin
     *by Jacob Van Lunen*
   
 
+<div class="drop-cap">
+
 Standard is wide open right now. There are nearly two dozen decks that regularly top 8 events. Even still, there are decks on the fringe. I had an opportunity to sit down with Joel Larsson and talk to him about an interesting deck choice. Let's see what the Pro Tour *Gatecrash* Top 8 competitor has to say about unleashing his inner Timmy. 
+
+</div>
 
 You're playing an interesting deck this weekend. Tell us about your deck and why you chose to play it. 
 
@@ -1648,7 +1664,11 @@ Do you have any interesting tech in your sideboard?
     *by Nate Price*
   
 
+<div class="drop-cap">
+
 Round 6 has just begun, so it's time to take a quick look around the floor and see what this room of over 1200 players has in store for us this fine weekend. We've had all of the players with byes in the field for at least two rounds now, and things are beginning to heat up. 
+
+</div>
 
 ![](https://i.ormos.uk/e2/5e/e25e3426e3a022d59284eaf892b6a8ec70ffa9a1e0b5a42b0bc40124b7854589.jpg) 
 
@@ -1685,7 +1705,11 @@ Still, this format is incredibly fast. As such it is very punishing to any sort 
     *by Nate Price*
   
 
+<div class="drop-cap">
+
 The list of professional **Magic** players that I have heard referred to as "the nicest player I've ever met" is very small. I mean, microscopic. It's hard to worry about the feelings of your opponent when you're trying desperately to *utterly bash their face in*. It's not that professional **Magic** players are jerks or even slightly mean, they just don't go out of their way to be super nice to their opponents. Yet somehow, Reid Duke manages this on an hourly basis. 
+
+</div>
 
 "It is very important to me that my opponents have a good time," Duke said with a smile. "While I'm a professional player and **Magic** is a huge part of my life, that isn't true for everyone. I feel like it's almost a responsibility of the professional players to keep **Magic** a really enjoyable game, because without it, we wouldn't have a job. My first priority is the game, to serve **Magic** as well as I can, and you don't do that by being rude or intentionally trying to intimidate people or whatever it might be that some players do. I consider myself a friend of everyone who plays **Magic** across the world, and it's important to me to represent the game well and make sure that it has a good future, so I'll do anything I can." 
 
@@ -1747,7 +1771,11 @@ And he'll have his chance to do it in a month's time, Reid Duke-style. Killing t
     *by Jacob Van Lunen*
   
 
+<div class="drop-cap">
+
 Ron Rasumussen managed to string together five wins in a row with his Maze's End deck, but in the sixth round of competition he finally lost his way, losing to David Irvine's Bant Wolf Run deck. 
+
+</div>
 
 In the first game, David Irvine got aggressive early on with Centaur Healer, Thragtusk, and Kessig Wolf Run. Meanwhile, Ron played a whole slew of cards that his opponent had to pick up and read. 
 
@@ -1853,7 +1881,11 @@ Still, Chapin's Nephalia Drownyard threatened to end the game before Costa would
     *by Nate Price*
   
 
+<div class="drop-cap">
+
 M**agic** is a game that is built from the ground up, very grass roots in its growth. An incredibly large number of players in the game today started playing because of a friend. I know I did. As the community grows, it needs to be taken care of, like an intricately manicured bonsai. Every generation of **Magic** players inspires and fosters the next, each building on and growing the one that follows it. 
+
+</div>
 
 "I got started playing when I was about twelve at a summer camp," Jensen recalled with a grin. "Back then, people just played whatever. We were like, 'I got a new pack! Let's see what black cards I've got in it!' It didn't matter what the pack is, let's just crack it and see what we got. I remember that I tried to build this monoblack deck; I tried to get all of the Nightmares. I remember, six or so months into playing, that my deck was like twenty Swamps, four Mishra's Factory, four Dark Ritual, four Hypnotic Specters, four Royal Assassins, Sengir Vampires... I don't know what else, heh. Four Black Knights for sure." 
 

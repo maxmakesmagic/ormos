@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Last week's [PTQ data](/en/articles/top-decks/2009/02-12-different-kinds-of-control) included a win for a Bant Aggro-Control deck, a deck I'd like to take a closer look at today. The deck, piloted by Modesto player Kenneth Ellis, is an innovative and interesting look at aggro-control.
+
+</div>
 
 As you may have read in [Brian David-Marshall's column](/en/articles/theweekthatwas/2009/02-06-confessions-of-a-gunslinger), Ellis and fellow Modesto player Robert Cash were involved in a serious car accident on their way back from San Diego. Ellis was critically injured in the crash and Cash lost his life. For those of you who want to share your thoughts, memories, and condolences, Wizards of the Coast has set up a special forum [here](http://forums.gleemax.com/showthread.php?t=1145451).
 

@@ -70,7 +70,11 @@ archive_source:
   sha256: 11645e60cf564c246431470fda0820389e610c4d7466f16d7a6fce3da767b253
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Three countries, three National Champions, three different winning Standard decks! Last weekend showcased three major National Championships from around the world. Josh Utter-Leyton piloted Mythic Conscription to the winner's circle at U.S. Nationals, Dennis Johannsen used Red-Green Valakut Ramp to win Germany Nationals, and Joe Jackson played Naya Fauna Shaman to take home the Great Britain title. Along with the Top 8 deck lists from each event linked below, you can also find all 6-2 or better Standard lists from the United States and Germany.
+
+</div>
 
 *   **United States National Championship (Standard)**
 

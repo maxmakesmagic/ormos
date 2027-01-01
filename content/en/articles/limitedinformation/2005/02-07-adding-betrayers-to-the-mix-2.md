@@ -76,7 +76,11 @@ archive_source:
   sha256: bfb623d3d386287b3b2d87f57142b2157c34b598476f12051e27ef1e03c0832c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 After [last week's brief look](/en/articles/limitedinformation/2005/01-31-betrayers-hits-and-misses) at some of the successful and not so successful themes within *Betrayers of Kamigawa* I'm going to spend a couple of articles going through the set with a little more depth. What you won't find is strict pick orders as they aren't usually much use for what will be the third pack of a booster draft. By the time you get to the third pack many of your picks will depend upon your mana curve, what cards you already have and the overriding theme of your deck. I will be discussing the top commons for each colour though and where and when you'll want to draft them. I think it's worth reviewing each colour at this early stage but I also don't want to drag out a long series of such articles so I'll go through half the set this week, and the remainder in next week's article.
+
+</div>
 
 We might as well follow the colour wheel so let's kick things off with white.
 

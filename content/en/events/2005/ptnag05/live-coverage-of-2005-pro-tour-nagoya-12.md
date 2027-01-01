@@ -64,7 +64,11 @@ render_recovery:
   - Teller of Tales
   occurrences: 19
 ---
+<div class="drop-cap">
+
 In keeping with the style of my [Tooth or Scale feature](/en/events/2004/ptams04/ask-the-pros-2) from Pro Tour-Amsterdam, I've identified a new dilemma that has Pro Tour players split almost evenly. "Flesh or Spirit," or in other words: which would you take, Rend Flesh or Rend Spirit?
+
+</div>
 
 ![Rend Flesh](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Rend%20Flesh&options=)
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: 8efd8531a1f98403bcd9a2ef7a93064988d6f35a1fbcdcb7da25a9f566857c59
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Many players come to Nationals with the intention of "grinding in," though few walk away from the up-all-night, scratch-and-claw events with the coveted invite. Those who do consider themselves fortunate enough to exit the bloodbath that is "lose and go home," or at least "draft all weekend long," but when they do make the cut, they're often faced with round after round of tough, Pro-Tour-hardened veterans who seek to end the dreams of those with ideas above their stations.
+
+</div>
 
 A product of Orlando, Florida, David Sharfman got all the drama out of the way when he won the first grinder with Hand in Hand, taking out Zoo in the finals. His slot secured, he sought to make a name for himself in what can certainly be considered a tough room.
 

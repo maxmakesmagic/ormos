@@ -60,7 +60,11 @@ archive_source:
   sha256: 6e7731da334b15ff9fc7456b53c52f8f9640b549b520076c2103a9afbebb2ce2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you were at the **Magic** PAX Party over the weekend, you might have already seen this video. But what if you weren't? Well, then you're going to see it right now! Behold, the *Return to Ravnica* Trailer!
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)[.](http://www.youtube.com/embed/NiaDSWzY9HM)
 

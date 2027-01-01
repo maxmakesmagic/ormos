@@ -78,7 +78,13 @@ render_recovery:
   - Wrath
   occurrences: 39
 ---
-![](https://i.ormos.uk/d5/c4/d5c4fbd74cba957ccc1773876ab55836d005bfb01549d5c471eb480ca5a5031e.jpg) Sitting down at 8-0 this morning are two players coming from Germany. Johannes lives near Achen, and Tristan near Frankfort. Johannes is running blue-white control, while Tristan is playing Tooth and Nails with Pyroclasm maindeck, not very helpful in this case. In the other 8-0 bracket, both players, one from Germany and one from Greece are playing Goblins.
+![](https://i.ormos.uk/d5/c4/d5c4fbd74cba957ccc1773876ab55836d005bfb01549d5c471eb480ca5a5031e.jpg)
+
+<div class="drop-cap">
+
+Sitting down at 8-0 this morning are two players coming from Germany. Johannes lives near Achen, and Tristan near Frankfort. Johannes is running blue-white control, while Tristan is playing Tooth and Nails with Pyroclasm maindeck, not very helpful in this case. In the other 8-0 bracket, both players, one from Germany and one from Greece are playing Goblins.
+
+</div>
 
 ### Game 1
 

@@ -760,7 +760,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome back to building on a budget! As you might remember, I started [playing around with the U/W theme deck from *Dissension*](/en/articles/buildingonabudget/2006/06-26-azorius-ascendant-the-prelude) a couple of weeks back. I then let you, the reader, decide the direction in which I would take this precon. When the votes were tallied, it was the closest vote I'd ever seen – but the winner, in the end, was U/W Control.
+
+</div>
 
 Control it is! Before we start tinkering with the deck, we need a clear idea of what makes a control deck tick. Here are a few key points that I think of when I think control deck.
 

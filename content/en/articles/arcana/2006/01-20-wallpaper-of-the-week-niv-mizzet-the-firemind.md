@@ -75,7 +75,11 @@ render_recovery:
   - Niv-Mizzet, the Firemind
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Todd Lockwood's **Niv-Mizzet, the Firemind** from the *Guildpact* set. Enjoy.
+
+</div>
 
   
 

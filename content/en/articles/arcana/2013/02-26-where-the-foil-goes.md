@@ -75,7 +75,11 @@ render_recovery:
   - Click here
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Let's say you have a foil Gideon, Champion of Justice. It looks like this, right?
+
+</div>
 
   
 

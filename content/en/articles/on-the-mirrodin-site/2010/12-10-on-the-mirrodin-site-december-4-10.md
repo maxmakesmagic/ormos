@@ -50,7 +50,11 @@ archive_source:
   sha256: 034ff1bc6bb69bc310565dc502ac37cfa9c10a3ff73efb1bed3feaed650c7ef5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to "On the Mirrodin Site," where we show off some of the recent highlights from the [Mirrodin Site](https://web.archive.org/web/20101216065938/http://www.wizards.com/magic/mirrodin/).
+
+</div>
 
 Do you like wallpapers? The Mirran side has [Kemba, Kha Regent](/sets/scars-of-mirrodin/minisite#plains,hotspots;W11;0;) and the Phyrexians have [Bonehoard](/sets/scars-of-mirrodin/minisite#swamps,hotspots;B5;2;), which is from a set that's not out yet!
 

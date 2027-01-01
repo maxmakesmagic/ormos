@@ -84,7 +84,11 @@ archive_source:
   sha256: 85ba4cbd77d42eb561c721bfe736e949cb2ce765460eeeb6275edf315f753268
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In my column [Mind Over Urzatron](/en/articles/theplaysthething/2005/07-20-mind-over-urzatron), I went over the mind games involved in attempting to assemble a set of Urza's lands in the first few turns against a deck that has land destruction. This was a clear example of a situation in which tiny decisions could win or lose the game because there was a huge difference between the player with the land destruction guessing right and that player guessing wrong. Most games don't involve such radical swings early on but not paying careful attention to these early decisions is a serious mistake. Thematically it makes sense to cover those early decisions after covering mulligans, and they also have the advantage that the situations involved are relatively compact. What I mean by "compact" is that it is possible to quickly state all the important information and consider it at once. The longer a game goes the more details there are that might be important. It is no accident that most of the examples in this column involve games that are about to begin or are about to end.
+
+</div>
 
 In this case I want to talk about early decisions that are more pedestrian. For example, suppose in the first round of a *Ravnica* booster draft you have the following opening hand going first:
 

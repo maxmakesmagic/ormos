@@ -453,7 +453,11 @@ render_recovery:
 ---
 ### What has two eyes, or ten, or twelve?
 
+<div class="drop-cap">
+
 To be honest, the preview card for today isn't a blow-your-mind kind of casual card. (That comes next week.) And it's certainly not a tournament-quality slammer. (I got so… darn… lucky with Exalted Angel [last year](/en/articles/seriousfun/2002/09-10-metamorpho-whoa)!)
+
+</div>
 
 But it still caught my eye, and I asked to preview it, for two reasons: I like the new mechanic, and I love the card name.
 

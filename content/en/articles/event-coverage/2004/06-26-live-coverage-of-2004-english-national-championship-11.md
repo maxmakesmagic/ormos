@@ -43,7 +43,11 @@ archive_source:
   sha256: 908447554f1861b2875fce729f0b29fa59217298e81f470d9675796fd4e748a6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Tom has made the top8 of English Nationals before and is strong limited player
+
+</div>
 
 ![Rain of Rust](https://i.ormos.uk/31/47/3147169be7d4d22a07d4c83ae987e507bc2d3f3e3cf948946c8ee06e3134d492.jpg)
 

@@ -88,7 +88,11 @@ render_recovery:
   - Flickerform
   occurrences: 73
 ---
+<div class="drop-cap">
+
 Our round 6 feature match features reigning National Champion Rich Moore, facing off against Graham Ribchester. Rich wins the die roll with a 9 to Graham's 4.
+
+</div>
 
 ### Game 1
 

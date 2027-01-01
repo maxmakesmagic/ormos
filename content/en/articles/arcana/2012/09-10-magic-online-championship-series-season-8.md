@@ -71,7 +71,11 @@ archive_source:
   sha256: eb0c713b76d4418ef72a1cc63c38d3b93d1941a621c2944278cec137c4abe147
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Is it possible that you haven't been keeping track of the **Magic Online** Championship Series? Season 8 just ended! And now Rashad Miller is here to get you caught up on the highlights of the 353-player Legacy Constructed tournament.
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)[.](http://www.youtube.com/embed/gWLL4vd19jo)
 

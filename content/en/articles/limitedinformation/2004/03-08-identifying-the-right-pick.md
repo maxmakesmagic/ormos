@@ -337,7 +337,11 @@ render_recovery:
   - limitedinformation@yahoo.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Before we get to the meat of today's sandwich (so to speak) I've got a couple of things to cover that are left over from [last week's article](/en/articles/limitedinformation/2004/03-01-putting-your-deck-first). 
+
+</div>
 
 First of all, thanks to everyone who took the time to express their opinion regarding my question about the length of my articles. The vast majority simply said “Long articles are fine as long as you have relevant points you want to cover”. So you will get a mixture of short and long articles and you can expect me to continue to try to cover the draft picks as thoroughly as possible.
 

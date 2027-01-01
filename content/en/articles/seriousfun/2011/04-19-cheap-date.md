@@ -269,7 +269,11 @@ render_recovery:
   - Fortify
   occurrences: 224
 ---
+<div class="drop-cap">
+
 First, let me take a deep, soothing breath. I have a tendency to be pretty intense about things, and I don't want to overwhelm you. So here goes: WELCOME TO COMMON WEEK!
+
+</div>
 
 ![](https://i.ormos.uk/66/a5/66a5f895b4f03889daf7bc8c7d1976c7e221a157c834e56ed57525e62b897bb1.jpg)
 

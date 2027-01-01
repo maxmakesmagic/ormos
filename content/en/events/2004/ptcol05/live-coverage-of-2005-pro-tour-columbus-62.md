@@ -300,7 +300,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Masashi Oiso comprises a big part of one of the stories of this Pro Tour. Lead by their young superstar, the Japanese dominated the top of the standings this weekend, placing three players in the Top 8 and a fourth in ninth place. Oiso has now made four final Sundays in his relatively brief career, including back-to-back Top 8s in Extended Pro Tours.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/01/9b/019b69a9d360f411728ace98a2c5f59b35ae1ec97875d28efdc97b059cdda93f.jpg"><br><i>Olivier Ruel, left, and Masashi Oiso</i></td></tr></tbody></table>
 

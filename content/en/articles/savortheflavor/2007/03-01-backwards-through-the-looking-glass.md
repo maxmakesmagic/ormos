@@ -84,7 +84,11 @@ archive_source:
   sha256: 54ae914f0077698279c8ec91224fa5996073d61bf22c275846990fce4639af7f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You know that weird multi-tool in your trunk caddy? That thing that has four sizes of screwdriver, a set of safety flares, and an integrated road atlas, that would theoretically save you if you were stranded somewhere? 
+
+</div>
 
 Flavor is like that multi-tool. Most **Magic** cards find their way with zero problems from Design to Development to print, but some get stranded along the way - and flavor busts out its Swiss-army-knife-like versatility to provide the right tool for the job.
 

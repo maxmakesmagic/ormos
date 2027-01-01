@@ -43,7 +43,11 @@ archive_source:
   sha256: df7de635722038cbd2a907c74bca36287e9abb34d3a70aa1cbe835c288e220f3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 And so, 18 rounds of play and 408 players later, it comes down to these two. Rising star Mark Herberholz of the United States, in his third Pro Tour Top 8 of his career, and comes into the finals also representing [the beach house crew](/en/articles/event-coverage/2006/03-04-photo-essay-gamers-paradise). His opponent is Craig Jones of the United Kingdom. Known more perhaps for his extensive event coverage of the European Grand Prix scene, Craig knows what he's doing on the other side of the table too (despite a couple high-profile meltdowns after perfect starts).
+
+</div>
 
 ![](https://i.ormos.uk/8a/f8/8af8ecbf6fb56275fae441b5a7a8e9366df6dfd971f068135e891cde43701245.jpg) As we sit down for the finals, Craig was still flush from the stunning win he pulled off at the end of the semis against Olivier Ruel just minutes earlier. On the ropes and dead next turn, he played his fresh [Char](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Char) on Olivier, went to 1, and flipped his next draw face up onto the table, needing 3 points of burn immediately to make it to the finals. The card was [Lightning Helix](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix), which sent a roar through the room as the crowd (and Craig Jones) went completely berserk.
 

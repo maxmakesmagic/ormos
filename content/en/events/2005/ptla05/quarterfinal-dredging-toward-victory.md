@@ -81,7 +81,11 @@ render_recovery:
   - Circular Logic
   occurrences: 241
 ---
+<div class="drop-cap">
+
 Ryuichi Arita did not get the matchup he was looking for. Kenji Tsumura's elegant Dredgeatog deck has many strong answers for Arita's threats, along with a Life from the Loam card-advantage engine that is almost impossible for Arita to stop. His deck got him this far, but facing down not only Psychatog and counters but Pernicious Deed and Putrefy as well, with Isochron Scepter and Chrome Mox, and taking home three games was going to be even harder.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/db/dc/dbdcae61436060ef9883d5c5ef6fb4bcec3860209e2a034464e6e95c2d250116.jpg"></div><div><i>Two powerful Japanese players battled for the right to move on to the semifinals.</i></div></td></tr></tbody></table>
 

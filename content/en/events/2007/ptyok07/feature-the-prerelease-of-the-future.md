@@ -52,7 +52,11 @@ archive_source:
   sha256: 5efd49644af5469cd2a3980f59e9a0ceffcef16fa846ac1f7344d5c93ceecb32
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This weekend Magic unveiled Mark Rosewater and company’s latest insanity—Future Sight. Buzz about this set has heads asploding across the world, but even those who had been following the previews could not have predicted just how insane things would really be once the full set was unveiled. Sadly, our photographer Craig Gibson did not catch any Fist of the North Star-style noggin expansions in action, but he did get more than a few glimpses of folks peering into the future…
+
+</div>
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/a4/a8/a4a84e4ebc1a2533633c34284393dad85a9f1c2201aab5e284c7c2df670cb277.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The future of judging.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 

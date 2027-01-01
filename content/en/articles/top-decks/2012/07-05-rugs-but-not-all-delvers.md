@@ -90,7 +90,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 In Atlanta, Georgia, this past weekend, the Grand Prix circuit made one of its periodic stops in Legacy-land. Early intelligence going into [the Grand Prix](/en/events/2012/gpatl12/vidugiris-wins-third-grand-prix-title) had [Griselbrand](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand) as a potential Public Enemy Number One—a kind of [Yawgmoth's Bargain](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Bargain) that is also a huge creature *and* easier to get onto the battlefield (via [Entomb](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomb), [Careful Study](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study), and any one several [Reanimate](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reanimate) variants)—plus, of course, the recent un-banning of [Land Tax](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Land+Tax) had players talking. [Land Tax](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Land+Tax) was the backbone of any number of card-advantageous decks in years past, a sort of recurring [Ancestral Recall](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall) (for basic lands)...
+
+</div>
 
 ![](https://i.ormos.uk/2c/68/2c68453535d15803df0be11aee026257a100388b87f4346f8f07e26db80e4262.jpg)
 

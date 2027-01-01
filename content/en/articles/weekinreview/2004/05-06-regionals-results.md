@@ -842,7 +842,11 @@ render_recovery:
 ---
 ### Regionals Recap
 
+<div class="drop-cap">
+
 The results are in, and Affinity is a clear winner at this year's U.S. Regionals. As of my writing this Ravager Affinity decks earned more than 50% of all U.S. Nationals invites that were up for grabs this Saturday – an unprecedented number! 
+
+</div>
 
 Goblin decks were the only other heavily represented archetype in the top 8s across the country, most versions showing up with some Swamps for Patriarch's Bidding. Tooth and Nail and White Control decks made a notable appearance, while every other deck to earn an invitation showed up only a couple of times. All told, there were eleven archetypes that took players to the invitation slots:
 

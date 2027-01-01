@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gpmel14/closing.jpg)
 
+<div class="drop-cap">
+
 The Gods have spoken.
+
+</div>
 
 [Thassa, God of the Sea](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%2C+God+of+the+Sea)s is making waves in the new Blue Devotion archetype that splashes white for newfound friend [Ephara, God of the Polis](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ephara%2C+God+of+the+Polis) and [Detention Sphere](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere). Newly immortalized Xenagos, God of Revels is wrecking havoc, granting his monstrous minions haste and "double strike". [Erebos, God of the Dead](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erebos%2C+God+of+the+Dead) continues to be backbreaking in the Mono-Black Devotion mirror match, switching off opposing [Gray Merchant of Asphodel](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel)s and even [Heliod, God of the Sun](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heliod%2C+God+of+the+Sun)s and Purphoros, God of the Hammer have also made appearances.
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: ddc306a5fcccef183af013f58f576ffb8c9ed01c9164aab13f376c5049dfd55b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello all, and welcome back to Building on a Budget. By the time you read this column, *Lorwyn* will be available on **Magic Online**. This week's column needed finishing a day before that, which left no time for playtesting with *Lorwyn* cards. Instead of evolving a deck that would face immediate obsolescence, I decided (thanks to a great suggestion from site manager Scott Johns) to dedicate a column to going over the best commons and uncommons in *Lorwyn*. Don't worry—for those of you who are wondering about the continuation of the Kithkin Militia theme deck evolution, that is coming next week. Poll results are at the end of this column. Feel free to scroll down now and see them, as long as you promise to come back up here!
+
+</div>
 
 As most of you know, this column is dedicated to building decks that cost thirty or fewer tickets using **Magic Online**. I've built decks mainly in Standard and Extended. My decks tend to run more heavily towards uncommons and commons, though I am not gunshy about adding rares to my deck if A) they fit the budget and B) they have a place in the deck. The problem a budget player faces with buying rares is that some rares tend to be heavily specialized. What do I mean by this? Let me give you an example.
 

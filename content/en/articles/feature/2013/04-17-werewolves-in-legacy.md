@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I was skeptical when I heard that Jon Johnson had won a Legacy tournament with [Hanweir Watchkeep](https://web.archive.org/web/20130417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hanweir+Watchkeep). If I'd been told a Werewolf won a Legacy tournament, that's not the Werewolf I would have guessed. 
+
+</div>
 
 ![Hanweir Watchkeep](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hanweir+Watchkeep)
 

@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 One of the sweetest cards I've had the pleasure of playing with is [Quirion Dryad](https://web.archive.org/web/20130809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quirion+Dryad), and I've played with it in formats ranging from Vintage to Standard, hitting most of the formats in between. If a good Dryad deck untaps with a [Quirion Dryad](https://web.archive.org/web/20130809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quirion+Dryad) in play, it usually spells doom for its opponent in a few short turns, growing Dryad to an unreasonably large number. 
+
+</div>
 
 Luckily for Dryad fans, this format also offers up some other powerful incentives to play a spell-based deck. [Snapcaster Mage](https://web.archive.org/web/20130809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage), [Delver of Secrets](https://web.archive.org/web/20130809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets), and now [Young Pyromancer](https://web.archive.org/web/20130809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer) are all extremely powerful (even more than the Dryad, but that card has grown on me over the years). Besides those sixteen engine cards, the creator of this deck wisely chose to play only instants and sorceries, maximizing the value of the fantastic four. 
 

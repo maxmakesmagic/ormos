@@ -52,7 +52,11 @@ archive_source:
   sha256: 4fe80749fcb9e1aba78bf08a59a8411d81f374bb1f688bc71878e962ce2df31e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The largest Day Two field of any Grand Prix staggered in early this morning after a grueling nine-round Day One. With a starting field of 854 players a recent addition to the DCI policy triggered. Grand Prix's with an attendance of 800 or greater now cut to a whopping Top 128 instead of the heart-breaking Top 64 in Birmingham.
+
+</div>
 
 The expanded field meant their was plenty of star power drafting in the hopes of a Top 8 berth. All told there were ten different Pro Tour winners, eleven Grand Prix winners, three US National Champions, one Canadian National Champion, one World Champion, and a smattering of Masters Series winners.
 

@@ -128,7 +128,11 @@ render_recovery:
   - Rest in Peace
   occurrences: 88
 ---
+<div class="drop-cap">
+
 The title applies to both halves of this week's column. The first half is your preview card for the day; a returning old favorite from the first time we toured the city of guilds. The card is equally capable of two different tasks at instant speed while occupying only one slot in your deck. Oddly, it's multicolored casting cost might be "cheaper" than monocolored spells performing half the work this card will be able to do in Standard.
+
+</div>
 
 We all know that creatures have—in the immortal words of Jeff Goldblum's character from [*The Fly*](http://en.wikipedia.org/wiki/The_Fly_%281986_film%29)—gotten better. They are cheap, big, and have a huge impact on the board the turn they come into play. Olivia Voldaren has been a terror, picking off gathered townsfolk and taking control of angels and beasts alike. Angel of Serenity is a back-breaking card whether it is being "cheated" into play with Unburial Rites or played "fair" for seven mana. And the parade of monsters shows no signs of slowing down with *Dragon's Maze*. 
 

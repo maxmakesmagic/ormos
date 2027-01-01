@@ -72,7 +72,13 @@ render_recovery:
   - Echoing Ruin
   occurrences: 19
 ---
-![](https://i.ormos.uk/8e/94/8e94f1f5aea48cd76f9fa1ac34c00e2a8bc9425b1861d0c985e275aac8cee9df.jpg) This match between two of France's top players will not only determine who moves to 4-1 but also help decide who's the best player in their apartment - they are flatmates !
+![](https://i.ormos.uk/8e/94/8e94f1f5aea48cd76f9fa1ac34c00e2a8bc9425b1861d0c985e275aac8cee9df.jpg)
+
+<div class="drop-cap">
+
+This match between two of France's top players will not only determine who moves to 4-1 but also help decide who's the best player in their apartment - they are flatmates !
+
+</div>
 
 ### Game 1
 

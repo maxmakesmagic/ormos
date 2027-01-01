@@ -63,7 +63,11 @@ archive_source:
   sha256: 2d8575a0899505c6891f84c7794d041a34bd6b5efd44451fb4a25ebc8b48d38e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Due to Hurricane Sandy, which battered the eastern coast of the United States, Brian David-Marshall was unable to bring you his normally weekly article for [The Week That Was](https://web.archive.org/web/20121102000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?tag=The%20Week%20That%20Was&description=The%20Week%20That%20Was). In its stead we bring you the most recent episode of Walking the Planes! Nate Holt and Shawn Kornhauser bring you to the action of Pro Tour *Return to Ravnica*.
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)[.](http://www.youtube.com/embed/8iL_LIHBGTU)
 

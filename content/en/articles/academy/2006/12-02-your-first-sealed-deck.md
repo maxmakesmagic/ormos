@@ -368,7 +368,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 **Hello, and welcome back to Magic Academy!** My name is Jeff Cunningham, and I am a longtime Pro Tour competitor. First and foremost, though, I am a consummate **Magic** player. I have played the game for over 10 years. Back when I started, no one really had a strong strategic grasp of the game, and indeed, my own understanding has been developed the long and hard way. I graduated from towering multi-color decks of all my cards, spending entire afternoons shuffling, to decks composed of entirely Scryb Sprites and Craw Wurms, to theme decks (Thallids!) and then, and only ever so gradually, to more complex designs. I took my lumps first against friends, then in huge multi-player games at a local store, then in small constructed tournaments, then in pre-releases, then in PTQs, junior championships, nationals, and only finally, *finally!*, the Pro Tour.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/8b/75/8b75a7c8bcc2b1b211bdbc2ea094c0166ef92b04a5162a4312c6a9af19ff3d1b.jpg"><br><i>Pro Tour-Venice, 2003</i></td></tr></tbody></table>
 

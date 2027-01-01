@@ -79,7 +79,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to Level Four Judge John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20050702000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20050702000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 Last weekend thousands of players competed all around the world for their chance to represent their region in their country's national championships. The number of Regionals locations here in the United States was doubled to accommodate the tournament's increasing popularity. Mark Poole and I were in Memphis, Tennessee for their first Regionals, and here are a few of the questions players in the river city were asking:
 

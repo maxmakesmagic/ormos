@@ -254,7 +254,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Perhaps you heard about decks like this at last weekend's [Pro Tour Columbus](/en/events/2004/ptcol05/canali-crushes-columbus). Your confusion is understandable...
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Cephalid Breakfast</h2>

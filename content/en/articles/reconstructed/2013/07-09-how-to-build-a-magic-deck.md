@@ -105,7 +105,11 @@ render_recovery:
 ---
 *"How do I build a deck?"* 
 
+<div class="drop-cap">
+
 Out of all the many questions I'm asked, this is one of the most popular. And for good reason: deck building can be a daunting process! How are you supposed to choose what goes into your deck out of all the cards you own? It can be baffling.
+
+</div>
 
 ![](https://i.ormos.uk/b6/40/b640b87590816b6589cc42245837fae5c63ac66fa1273207984cec528c2cb2e8.jpg)
 

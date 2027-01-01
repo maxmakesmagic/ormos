@@ -76,7 +76,11 @@ archive_source:
   sha256: 782aa330f1910fad0d6fc90b8a7196852b9888853de8e097d01133204e5a1f82
 render_recovery: []
 ---
+<div class="drop-cap">
+
 ### ANTHONY, THE STUBBORN AMERICAN
+
+</div>
 
 First, the poll results on the Multi-Lab question from [a couple of weeks back](https://web.archive.org/web/20030311000000/https://magic.wizards.com/en/articles/archive/serious-fun/multi-lab-bubbles-2003-02-25):
 

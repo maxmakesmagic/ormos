@@ -96,7 +96,11 @@ render_recovery:
   - Trickbind
   occurrences: 45
 ---
+<div class="drop-cap">
+
 It looks like Modern took a walk on the wild side recently, as this awesome deck went 4–0 in a Daily Event. I haven't seen a successful Howling Mine deck in a long time, and never one with quite this many copies of Time Walk. 
+
+</div>
 
  ![Walk the Aeons](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Walk%20the%20Aeons&options=) 
 

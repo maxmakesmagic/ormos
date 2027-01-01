@@ -103,7 +103,11 @@ render_recovery:
   - Zealous Persecution
   occurrences: 47
 ---
+<div class="drop-cap">
+
 Today marks my first appearance as the author of Daily Decks, so I decided to kick things off with a deck that is near and dear to my heart: BW Tokens. Granted, the deck may no longer feature Bitterblossom, but this is more an update to the Standard list I played at [PT Kyoto](/en/events/2009/ptkyo09/nassif-the-greater-power) than a new deck. 
+
+</div>
 
  ![Lingering Souls](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Lingering%20Souls&options=) 
 

@@ -67,7 +67,11 @@ render_recovery:
   - Electrostatic Bolt
   occurrences: 24
 ---
+<div class="drop-cap">
+
 Olivier Ruel enters this weekend as the frontrunner in the Player of the Year race. With one Pro Tour and Worlds left in the season, he has a three-point lead over Gadiel Szleifer and Masashi Oiso, and this year the Top 10 is officially crowded, with only ten points separating the first six players on the list the title is anyone's to win.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/2b/90/2b9087b6479065821c72f726c8e7c9a9a48e6e6dfef0f4f6b67113455dd4e656.jpg"></div><div><i>A quick exchange of player cards was a prelude to a quick match.</i></div></td></tr></tbody></table>
 

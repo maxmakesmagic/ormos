@@ -68,7 +68,11 @@ archive_source:
   sha256: e4dc63b56eef6ee9f9b52b0e6c9391c5505c9cc95a8983a110e9ee79b995725a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With the announcement of [*New Phyrexia*](https://web.archive.org/web/20110329000000/https://magic.wizards.com/en/node/661551), now is a great time to go back and revisit the first war against the Phyrexians and see how it all began. In *Urza's Destiny*, the ancient planeswalker seeks to complete his epic struggle across Dominaria and silence the Phyrexian campaign of terror. 
+
+</div>
 
 The *Urza's Destiny* prerelease will feature three separate parts: 
 

@@ -83,6 +83,8 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Hello. Please allow me to introduce myself.  
  My name is Mark Louis Gottlieb. (driver's license)  
  My name is Mark L. Gottlieb (puzzle bylines)  
@@ -92,6 +94,8 @@ Hello. Please allow me to introduce myself.
  My name is Doctor Wombat. (***Magic** Online*)  
  My name is Agrajag. (Starcraft)  
  My name is Mago. (Message boards)
+
+</div>
 
 Mago. That name annoyed the hell out of me for months. I didn't consider it a legitimate nickname—it wasn't devised for me; it was the application of someone else's nickname structure (MArk ROsewater = Maro) to my name. It was thus derivative and had no intrinsic merit. Then, nearly a year ago, Garro Sagara knocked my socks off. He wrote to me to tell me that “mago” means “mage” in Spanish, and it shows up in a bunch of card names! What this means is that while Mark Rosewater has a few **Magic** cards with his nickname in their names ([Maro](https://web.archive.org/web/20050426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maro); [Multani, Maro-Sorcerer](https://web.archive.org/web/20050426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Multani%2C+Maro-Sorcerer); [Molimo, Maro-Sorcerer](https://web.archive.org/web/20050426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molimo%2C+Maro-Sorcerer)), I have more. My cards include Mago il-Vec ([Mage il-Vec](https://web.archive.org/web/20050426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mage+il-Vec)), Mago errante ([Wandering Mage](https://web.archive.org/web/20050426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wandering+Mage)), Mago ígneo trasgo ([Embermage Goblin](https://web.archive.org/web/20050426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embermage+Goblin)), Mago alternativo astuto ([Crafty Pathmage](https://web.archive.org/web/20050426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crafty+Pathmage)), and Mago dragón ([Dragon Mage](https://web.archive.org/web/20050426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Mage))—oh, but that's only if you stop at Spanish.
 

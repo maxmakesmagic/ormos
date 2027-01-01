@@ -82,7 +82,11 @@ render_recovery:
   - Reveal Goblin King's fate!
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Do you like fire? Do you like goggles? Do you like books? Then do we have some news for you! Check out Michael Komarck's beautiful cover of *The Purifying Fire,* by Laura Resnick! Here it is, in handy Wallpaper form!
+
+</div>
 
 And be sure to scroll down for the latest installment of Core Set Survivor!
 

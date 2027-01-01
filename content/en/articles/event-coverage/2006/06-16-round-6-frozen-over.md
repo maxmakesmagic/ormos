@@ -43,7 +43,11 @@ archive_source:
   sha256: ab64d455576b2596b8e3d8fdbb161558f531dee114226e2db6e58eb4f0e35f34
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The penultimate round for Day One of Pro Tour-Charleston saw two teams facing elimination in the Feature Match area. Antarctica was one of the most dominant teams on the face of the planet when team play was introduced. When Jon Finkel was inducted into the Hall of Fame, he decided to get the gang together - a special perk of being in the Hall of Fame - and see if they could still hit the high notes. ![](https://i.ormos.uk/cd/6a/cd6abe346b2ffd02fa1e4a638b8c72fc3f53083c16efafcac5d897282815cb76.jpg)*Steve OMS, Jon, and Dan OMS had battled back from an 0-3 start.*
+
+</div>
 
 Things had not gone well to this point. The team started out 0-3 and was fighting to reach .500 and stave off elimination. The opponents standing in the way of Jon, Steve O'Mahoney-Schwartz, and Dan O'Mahoney-Schwartz were Jerret and Tana Sitting In A Tree. Jerret and Tina was made up of Pro Tour-Philadelphia Top 8 competitor and constructed deck specialist Jeff Novekoff, JSS Champion Jeff Rabovsky - playing in his first Pro Tour - and Michael Bernat, a regular contributor to the PTQ Top 8 decklist pages.
 

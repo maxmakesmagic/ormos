@@ -704,7 +704,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/50/07/5007f011a69a5f4858f8f2c590f74cc503c25f3143418aadc768c921d98a8fcf.jpg)
 
+<div class="drop-cap">
+
 Howdy, all. It's preview time, so throw away your crystal balls and prepare to fast-forward. The future is nigh. And by "nigh," I mean four paragraphs away. Does it get any nigher than that?
+
+</div>
 
 A little while ago, in my [Masques of Kamigawa article](/en/articles/houseofcards/2006/07-12-masques-of-kamigawa) and then later in [my "What If?" Week article](/en/articles/houseofcards/2007/02-28-by-invitation-only), I had a grand old time imagining what a Standard composed of two non-adjacent sets could look like. It was quite eye-opening to discover exactly how much synergy there was between blocks as different as *Mercadian Masques* and *Champions of Kamigawa*. Kiki-Jiki, Mirror Breaker and the *Betrayers of Kamigawa* ninjas teamed up with the Rishadan pirates to form what is arguably the greatest ninja-pirate deck ever featured in my column. Cards like Gush, Ensnare, and the "Howling Wolf" cycle fit in perfectly with the "hand-size matters" theme of *Saviors of Kamigawa*. Territorial Dispute, one of the most busted cards ever printed if you only read the first half of the card, is a perfect match for Sakura-Tribe Scout and Budoka Gardener, as well as Terrain Generator and Groundskeeper from its own block.
 

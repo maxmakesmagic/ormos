@@ -59,7 +59,11 @@ render_recovery:
   - Mountain
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The player rewards program started with players getting given free token creatures based on the number of games they played. Thursday, I found myself sliding down a mountain on two small sticks, with only a couple of sticks for balance, all thanks to **Magic**. I love this game.
+
+</div>
 
 After Pro Tour-Honolulu, with the sun, the sea, the sand, and no doubt some other excellent things beginning with an 'S', Geneva is quite different as the luxury stop on tour this year, but for the fact that it also has something excellent beginning with an 'S'… snow. With Wizards of the Coast laying on a ski trip for players and staff the day before the Pro Tour, there was yet another great example of the 'play the game, see the world' idea in action, where 'seeing the world' doesn't necessarily mean looking at cards in a tournament venue. There were a lot of Snow-Covered Mountains in the Alps, but the only ones I saw don't (as far as I'm aware) tap for mana.
 

@@ -168,7 +168,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Two weeks ago I wrote a column entitled [Melvin and Vorthos](/en/articles/makingmagic/2007/05-07-melvin-and-vorthos) where I discussed a different axis to look at the players. Reading the thread and my email, I realized there was some confusion over how exactly Melvin and Votrthos are different from Timmy, Johnny and Spike. One point that came up multiple times was that people didn't understand how exactly the different groups affected how cards are designed. Meanwhile, two months ago during Fatty Week I wrote an article ([Fatty, Fatty, Two By Four](/en/articles/makingmagic/2007/03-26-fatty-fatty-two-by-four)) explaining how to design big creatures with Timmy, Johnny and Spike in mind. I got a lot of feedback from that column that my readers would like to hear more about how to design for each of the psychographics. 
+
+</div>
 
 ![](https://i.ormos.uk/da/9d/da9df27064374981c8f3015888f4544f493768f3fb6a19d48e8675c887009d88.jpg)
 

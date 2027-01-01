@@ -68,7 +68,11 @@ archive_source:
   sha256: f22e884c9d128f35cec4b913aa1dfa4f1f3f17aabc787026d635a53cee270ea5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Previews are done and the full set is public, you can go check it out in the [***Magic** 2014* Card Image Gallery](https://web.archive.org/web/20140218214856/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/magic2014coreset/cig). This weekend, July 13-14, 2013, is the Prerelease for the new set, and in case this is the first Prerelease for you - here are a few good things to know.
+
+</div>
 
 ![](https://i.ormos.uk/2b/29/2b2965225f63e22d23f1f92150aa3f7d4f31b5e523cd8c746f8a220287a0f80b.jpg) 
 

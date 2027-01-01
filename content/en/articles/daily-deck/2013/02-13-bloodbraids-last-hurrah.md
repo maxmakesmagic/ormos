@@ -104,7 +104,11 @@ render_recovery:
   - Stony Silence
   occurrences: 42
 ---
+<div class="drop-cap">
+
 Modern is a remarkably diverse format but one that sees extremely gradual change. This is the nature of non-rotating formats. For the most part, when a player plays in a Modern tournament, he or she will recognize every deck his or her opponents play.
+
+</div>
 
  ![Bloodbraid Elf](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Bloodbraid%20Elf&options=) 
 

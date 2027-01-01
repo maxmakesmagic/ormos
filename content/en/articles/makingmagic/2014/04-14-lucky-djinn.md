@@ -86,7 +86,11 @@ render_recovery: []
 ---
 > *How much would you pay for a 5/5 flying creature?*
 
+<div class="drop-cap">
+
 Nothing super fancy with a text box so full you can't fit any flavor. Just how much *mana* would you pay for a reasonable, Constructed-playable 5/5 flier?
+
+</div>
 
 That's kind of a tough question to answer, at least in straight mana costs; this is in part because there aren't a whole lot of (otherwise vanilla) 5/5 flying creatures you would want to play.
 

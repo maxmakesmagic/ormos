@@ -60,7 +60,11 @@ archive_source:
   sha256: c5b8ba806b214c17a27644204d5c1710322a64b66216a753a78829803fbea162
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's talk about kusites for a moment. The most famous kusite (some would say the *only* kusite) is the [Ridged Kusite](https://web.archive.org/web/20081120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ridged+Kusite) from *Planar Chaos*:
+
+</div>
 
 ![Ridged Kusite](https://i.ormos.uk/23/ea/23eaad278a34cf320615caee76a215cbc75559e1e75d2d1c90c983de73e35607.jpg)
 

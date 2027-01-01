@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Feature Match: Reeves vs. Lebedowicz](https://i.ormos.uk/e5/52/e552ecb9687409cd6148b4f7d04340a459ebc797acceb93b413ab74e1cf1ed37.jpg)
 
+<div class="drop-cap">
+
 Neil Reeves was at the center of controversy this weekend, playing a Your Move Games decklist that was leaked-a leak they were unaware of until they saw Neil and Bob Maher playing their Scepter-Oath deck during round one yesterday. If it was all the same to Neil he would prefer to be playing another deck-any deck really. He was moaning all weekend about playing an Oath deck in a field without creatures. 
+
+</div>
 
 "It is pretty bad when you are pulling for [Tinker](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker) to go second turn [Metalworker](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalworker)-c'mon [Metalworker](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalworker)!"
 

@@ -52,7 +52,11 @@ archive_source:
   sha256: e69ad788c3262703d2da5480f3c2d36c68d9227de048395057ab4bc3dbf3af6b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Pro Tour - Amsterdam 2004 is now underway! The field of competition is nearly three hundred and fifty strong, with the best drafters from around the world descending on the city to fight for top honors and the huge cash purse that accompanies them. The gloom of night still shrouded the RAI convention center as the players took their seats for the first draft at nine, but morning soon arrived in full force. Not that any player noticed. The air was one of intense concentration.
+
+</div>
 
 They'll have to keep it up all weekend. Five drafts and fifteen rounds of play will determine those who get to play under Sunday's lights. The first hurdle will come after round six. Only those players with records of 4-2 or better will remain in the competition. 
 

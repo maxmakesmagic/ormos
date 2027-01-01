@@ -82,7 +82,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/70/be/70beffde0d3ae20fd0fefb687fb3c97c29d378f30d5b84547c6f2e37329bdc19.jpg">&#10;      </div>&#10;      <div>&#10;        <i>A rematch from the finals of Pro Tour-Nagoya.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Anton and Shu share a moment in time. Anton had just played Mystic Restraints on Shu's Order of the Sacred Bell. The aura served to keep Anton's hopes of winning Pro Tour-Nagoya alive by tapping down the 4/3 monk. Anton knew his opponent; this was the third time they had played over the weekend. He was down two games to one in the finals, but this was his fifth top eight and he had never been so close to being a Pro Tour champion.
+
+</div>
 
 From the Pro Tour-Nagoya coverage by Scott Johns:  
 

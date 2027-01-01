@@ -68,7 +68,11 @@ archive_source:
   sha256: c763c1dbfc0a6c309f05434134c5acaf029fccf549121927857e4aa82e4de82a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you have seen the [full card list](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?sort=color+&output=spoiler&method=visual&action=advanced&set=%7C%5B%22Theros%22%5D) for *Theros*, you may have seen this card: 
+
+</div>
 
 ![Stormbreath Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stormbreath+Dragon)
 

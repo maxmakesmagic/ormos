@@ -66,7 +66,11 @@ render_recovery:
 ---
  ![Skullclamp](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Skullclamp&options=) 
 
+<div class="drop-cap">
+
 Block constructed is usually a mixed bag, mainly because of the limited card pool you have to work with. The best cards tend to overshadow the rest, which can lead to a lack of diversity and a stale environment. For example, many players complained that the *Odyssey* Block format only had two viable decks, blue-green and mono-black. With *Mirrodin* and Darksteel heavily focused on artifacts, the block would seem to have the potential to fall into the same traps due to extreme focus. Yet, there was diversity today, with the Pristine Angel and Tooth and Nail decks surprising many. Whether or not the format is healthy is still up for debate, but as I walked around the convention center it seemed that many Pros had already made up their minds.
+
+</div>
 
 **Adrian Sullivan** - I look at all of the decks that are doing well, and within a couple of cards I played against them and did well against them in testing. I've heard that from a lot of people, and I don't know what it is but it just seems as though there's a lot that has to do with luck here. I don't know how many people I've heard tell the sob stories you always hear at Pro Tours, but this time it just feels like something is a little bit different. I think there is too much artifact and anti-artifact, and that's all the format is. That's bad.
 

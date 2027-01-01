@@ -89,7 +89,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 As has become our Monday tradition, it's time to see another finished piece of *Ninth Edition* art. You chose Rebecca Guay's sketch for [Elvish Piper](https://web.archive.org/web/20041011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Piper) during the [Selecting *Ninth Edition*](/en/articles/selecting9e/2004/09-20-selecting-ninth-edition-wrap-up) promotion. Let's take a look.
+
+</div>
 
 First, that sketch again:
 

@@ -67,7 +67,11 @@ archive_source:
   sha256: 410e979f4d875a53f7cc5ad50aed1e3147054436374519b3cb4bc2664106ce75
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There’s only one more day until ***Magic** 2011* becomes legal in Constructed play! Before you head out to Friday Night **Magic** or a [Launch Party](https://web.archive.org/web/20100715000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/release-facts), check out the latest and greatest deck lists from Pro Tour Qualifiers and **Magic Online** events for your last-minute deck ideas.
+
+</div>
 
 *   **Pro Tour–Amsterdam Qualifier (Standard)**
 

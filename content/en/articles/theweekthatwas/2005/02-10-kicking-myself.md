@@ -76,7 +76,11 @@ archive_source:
   sha256: caf091c32da18ad7cb4021f6220223be458ebb6eb6de59a497c5c967f9cc2b62
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It is rare that I regret passing up a coverage assignment as much as I did this past weekend with [Grand Prix–Boston](https://web.archive.org/web/20050210000000/https://magic.wizards.com/en/events/coverage/japan-strikes-again). In addition to the countless people I missed seeing and hanging out with, the event was rife with drama, storylines, and tech. All the ingredients that make for a delicious coverage recipe. I enjoy coverage in general -- even Team Rochester, which most people hate covering -- but Constructed events are usually the plum assignments and this one was especially juicy.
+
+</div>
 
 ![](https://i.ormos.uk/de/b8/deb841043692ff9303d681f7d4351ad8596e788aa147614fe418daa76d8dfd15.jpg)*Oiso left the East Coast triumphant.*One of the storylines from this weekend was obviously the presence of a contingent of Japanese players that bore an uncanny resemblance to the upcoming **Magic** Invitational APAC region ballot. The group included some of the most successful Grand Prix and Pro Tour players in recent memory. By now you surely know that Class of Columbus alumnus Masashi Oiso won the event, but joining him on the trip were fellow alumnus Shuhei Nakamura, Pro Tour–Amsterdam finalist Osamu Fujita, and Japanese National Champion Tsuyoshi Fujita. All four of these players have reached the finals of a Pro Tour, with seven Top 8 visits between them. 
 

@@ -98,7 +98,11 @@ Before **Magic** celebrity Mark Rosewater got a full-time job at Wizards of the 
 
 ### by Mark Rosewater
 
+<div class="drop-cap">
+
 What separates an average **Magic: the Gathering** player from a very good **Magic** player? Is it the number of cards owned? No. For every good player with nothing but a starter deck and a few boosters, you'll find a collector who is lucky to win two games in a row. Is it knowledge of game mechanics? Familiarity helps, but again, it is not the key to winning. If so, the rules lawyers would consistently win, and that isn't always the case. What quality, then, makes the difference? In my opinion, it's how a player thinks. Too often players handicap themselves by creating rules that don't exist. So with a tip of the hat to Roger Von Oech's book *A Whack on the Side of the Head,* I present the ten most common "mental locks" of **Magic**, along with ways to get around them.
+
+</div>
 
 ### 1\. "Bigger Is Better"
 

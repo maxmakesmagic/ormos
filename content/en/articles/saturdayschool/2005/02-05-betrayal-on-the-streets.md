@@ -79,7 +79,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to **Magic** Rules Manager John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20050205000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20050205000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 We're back from [Japan](/en/articles/event-coverage/undated/komuro-finishes-the-rochester-2), and what a week it was. The Pros were abuzz with talk of [the modified payout](/en/articles/arcana/2005/01-25-pro-tour-philadelphia-prize-structure-changed) for Pro Tour Philadelphia and the new [Pro Player's Lounge](/en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-18) at the PT. Tournament organizers everywhere took note as the Pro Tour stepped away from Rochester draft in favor of formats the public tends to prefer (though you certainly can still Rochester locally if your area wants to).
 

@@ -242,7 +242,11 @@ render_recovery:
   - Kresh the Bloodbraided
   occurrences: 191
 ---
+<div class="drop-cap">
+
 There are many days you can play **Magic**. And while it may be challenging from a time management perspective, you can even play **Magic** every day. But there are just a few days out of the year when playing **Magic** is a little more special. There's a tangible buzz of pure excitement, an air of anticipation and eagerness to crack a few booster packs (something I can [always appreciate](/en/articles/seriousfun/2009/12-08-sealed-for-full-flavor)). There isn't a droning intensity of competitiveness or quiet, focused aggression, but instead an overwhelming sense of shared experience.
+
+</div>
 
 ![](https://i.ormos.uk/9b/0f/9b0fe739a283b5cf5e5728933ace7c038fc9014bdeca03dd469f1d85b1bdbe70.jpg) 
 

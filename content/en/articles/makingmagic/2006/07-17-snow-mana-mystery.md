@@ -84,7 +84,11 @@ archive_source:
   sha256: 7a1265d02ebe6063898d9bc260efc2b852969fba1539403f08bc8571308c8d62
 render_recovery: []
 ---
-Tocelebrate Snow Week, I'm proud to announce that I've managed to acquire part of the upcoming documentary *Snow: Mana Mystery*, an insightful peek into the world of **Magic** mana symbols. Because the documentary is still in post production, I'm going to be using a transcription today. If this little morsel whets your appetite, the full documentary should be making its premiere later this year at the Dominarian Film Festival.
+<div class="drop-cap">
+
+To celebrate Snow Week, I'm proud to announce that I've managed to acquire part of the upcoming documentary *Snow: Mana Mystery*, an insightful peek into the world of **Magic** mana symbols. Because the documentary is still in post production, I'm going to be using a transcription today. If this little morsel whets your appetite, the full documentary should be making its premiere later this year at the Dominarian Film Festival.
+
+</div>
 
 **Narrator**: Did the other mana symbols offer you a warm welcome?  
 : I wouldn't say warm. I mean, it wasn't mean or anything. It's just that they didn't know what to do with me. I don't fit neatly into any of their boxes.  

@@ -83,7 +83,11 @@ archive_source:
   sha256: 6fa326a870c86b98240c04f922ec1f71aca038ef6c6c12bfae327eab3c71b681
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It has been a couple of good weeks for twenty-four-year-old Iowan student Josh McClain. He burst onto the Top 25 Rankings [last week](https://web.archive.org/web/20140314000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/top25/20140306) courtesy of a Top 16 finish at [Pro Tour *Born of the Gods*](/en/events/2014/ptbng14/mclaren-weaves-victory-in-valencia). [This week](/en/articles/feature/2014/03-13-top-25-rankings-march-13-2014), he nudged three players down a peg with his Top 8 finish at the staggeringly large [Grand Prix Richmond](/en/events/2014/gprich14/liu-shatters-the-richmond-record) as he climbed into No. 16 in the Pro Rankings. McClain is no stranger to the Grand Prix Top 8 bracket, having been there twice before—once [losing somewhat improbably to Reid Duke](/en/events/2013/gpmia13/duke-draws-blood-in-miami) before besting Duke [the next time they met in the finals](/en/events/2013/gpdet13/mcclains-pod-plays-cop-in-detroit). McClain's Grand Prix win came in Modern, as did his Pro Tour Top 16 and his most recent Top 8. In fact, all three of those finishes came playing Melira Pod—a deck that many more established players have vocally eschewed because of how hard it is to play optimally.
+
+</div>
 
 ![](https://i.ormos.uk/a2/fe/a2fe3c109686579f304648730715f65001232a7eb4c8bc5a66bf00175801f90e.jpg)
 

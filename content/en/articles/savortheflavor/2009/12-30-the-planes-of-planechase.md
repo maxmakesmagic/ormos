@@ -94,7 +94,11 @@ reprint_of:
 
 Note that many of the planes in *Planechase* depict snapshots in time—glimpses of these worlds at the point in the storyline when we were most familiar with them. You'll see classic favorites from over a decade ago alongside worlds we've visited mere months past. In the storyline, some of these planes might be unrecognizable in their narratively current state, or might not even exist anymore—*Planechase* takes these facts seriously, but in some cases depicts the planes as they were rather than as you might find them today.
 
+<div class="drop-cap">
+
 The plane cards that come with [the four *Planechase* decks](https://web.archive.org/web/20091230000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/planechase/productinfo) describe forty hot spots of the Multiverse on over twenty-five planes of existence. Some of these will be familiar to you—locations on Alara, Lorwyn, Dominaria, and others. Some of them depict obscure planes from **Magic**'s past that you may not have heard of. And other worlds you're seeing for the first time as of *Planechase*. Today we take a tour of all forty *Planechase* cards and the worlds and locations they epitomize. Traveling alphabetically by plane will take us from some familiar shards of Alara all the way to the exotic Zendikar, but *your* planar trek (at this weekend's [Release Events](https://web.archive.org/web/20091230000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/planechase-facts)) may vary.
+
+</div>
 
 ### [Bant](https://web.archive.org/web/20091230000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/images/daily/arcana/259_bant_qgo5wjv80q.jpg), Alara
 

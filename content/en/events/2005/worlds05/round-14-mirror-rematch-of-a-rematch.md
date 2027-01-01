@@ -252,7 +252,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Katsuhiro Mori and Tomohiro Kaji are tearing up this tournament. At 13-1 and 12-2, respectively, they are perched atop the standings in first and second place. This is the third time these competitors have played in this tournament. In Round 6, Mori took down Kaji in the White/Green Glare of Subdual mirror match, and in Round 9, Mori triumphed again in the draft rounds. In fact, Kaji's only losses in this tournament have come at the hands of Mori. Both players are piloting the Scepter-Chant (or "No-Stick") deck that the Japanese are favoring here on Friday.
+
+</div>
 
 *\[Warning: This feature match report includes lengthy descriptions of a match between two decks with very few win conditions, many counterspells, Sensei's Divining Tops, and Wrath of Gods. Continue at your own risk.\]*
 

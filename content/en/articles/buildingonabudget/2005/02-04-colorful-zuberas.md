@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Since the Zuberas came out a while back, I have been itching to make a deck with them…haven't you? The problem the Zubera pose is an interesting one. Here you have a creature that is better when it is going to the graveyard than when it is in play. Not only that, they especially want to all die at the exact same time, probably via some mass removal like [Wrath of God](https://web.archive.org/web/20050204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God). 
+
+</div>
 
 The most notable thing about the Zubera tribe is that there are only 20 of them, so if you want to be tribal legal, you are forced into playing every last one. That's fine, since you will want as many as possible to send to the bin. Happily, *Champions* provides us with two great ways of sacrificing your Zuberas all at the same time: [Devouring Greed](https://web.archive.org/web/20050204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devouring+Greed) and [Devouring Rage](https://web.archive.org/web/20050204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devouring+Rage). While I don't think the deck is aggressive enough to warrant the use of [Devouring Rage](https://web.archive.org/web/20050204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devouring+Rage), the Greed certainly will make the cut. 
 

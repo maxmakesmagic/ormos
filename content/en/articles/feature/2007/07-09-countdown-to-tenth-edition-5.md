@@ -100,7 +100,11 @@ render_recovery:
   - Shivan Hellkite
   occurrences: 18
 ---
+<div class="drop-cap">
+
 Welcome back to our series of feature articles previewing the amazing new art coming in *Tenth Edition* which, in the process, also lets you discover many of the cards in the set well before its release. First off, here are the answers from [last week's article](/en/articles/feature/2007/07-02-countdown-to-tenth-edition-4-2):
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>1.</td>&#10;    <td>&#10;      <a>Spawning Pool</a>&#10;    </td>&#10;    <td>2.</td>&#10;    <td>&#10;      <a>Reya Dawnbringer</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>3.</td>&#10;    <td>&#10;      <a>Rampant Growth</a>&#10;    </td>&#10;    <td>4.</td>&#10;    <td>&#10;      <a>Soulblast</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>5.</td>&#10;    <td>&#10;      <a>Rootwater Matriarch</a>&#10;    </td>&#10;    <td>6.</td>&#10;    <td>&#10;      <a>Serra's Embrace</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>7.</td>&#10;    <td>&#10;      <a>Shatterstorm</a>&#10;    </td>&#10;    <td>8.</td>&#10;    <td>&#10;      <a>Squee, Goblin Nabob</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>9.</td>&#10;    <td>&#10;      <a>Righteousness</a>&#10;    </td>&#10;    <td>10.</td>&#10;    <td>&#10;      <a>Steadfast Guard</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>11.</td>&#10;    <td>&#10;      <a>Sea Monster</a>&#10;    </td>&#10;    <td>12.</td>&#10;    <td>&#10;      <a>Robe of Mirrors</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>13.</td>&#10;    <td>&#10;      <a>Shock</a>&#10;    </td>&#10;    <td>14.</td>&#10;    <td>&#10;      <a>Skyshroud Ranger</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>15.</td>&#10;    <td>&#10;      <a>Rod of Ruin</a>&#10;    </td>&#10;    <td>16.</td>&#10;    <td>&#10;      <a>Quirion Dryad</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>17.</td>&#10;    <td>&#10;      <a>Regeneration</a>&#10;    </td>&#10;    <td>18.</td>&#10;    <td>&#10;      <a>Shivan Hellkite</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

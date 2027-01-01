@@ -62,7 +62,11 @@ render_recovery: []
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <hr>&#10;&#10;&#10;&#10;&#10;&#10;<div id="storelocatorsearchbox865062899">&#10;    <img src="https://i.ormos.uk/af/57/af57d7a176f275259faad92b786738ae17daf76cf04b0801c0f393156b5df703.png">&#10;    <div>Find a Game Day Near You!</div>&#10;    <div>Find a Game Day Near You!</div>&#10;    <img src="https://i.ormos.uk/aa/2d/aa2d856b8b1852be77c7f1ab5a2a8d77bb1a0a6905da307d9b4e020d21db0d65.png">&#10;    <div id="storelocatorinput865062899">&#10;        &#10;        <div id="storelocatorsearchbutton865062899"></div>&#10;    </div>&#10;</div>&#10;&#10;&#10;&#10;<div>&#10;&#10;</div><h3>October 29-30, 2011</h3><hr></td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 I*nnistrad* Game Day is coming! On October 29-30, **Magic** Game Day gives you a shot at glory by becoming a local champion! Run in local game and hobby stores around the world a month after a new card set is available in stores, **Magic** Game Day is a great way to interact with your local players and see how the new cards shape the Constructed metagame. 
+
+</div>
 
 ### What Happens There?
 

@@ -157,7 +157,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Before I get into development issues, a few thoughts on mulligans:
+
+</div>
 
 1) Mulligans in R&D
 

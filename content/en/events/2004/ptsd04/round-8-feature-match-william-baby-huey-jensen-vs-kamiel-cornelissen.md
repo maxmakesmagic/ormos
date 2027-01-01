@@ -392,7 +392,11 @@ render_recovery:
 
 ![William Jensen](https://i.ormos.uk/18/ae/18ae2096ff095e479b856335784c8f2a82fb290eb3594f339caf43818890bf9d.jpg)
 
+<div class="drop-cap">
+
 Both of these accomplished players were in dire straits as Day 2 began in San Diego. Each had only four wins against three losses, and Cornelissen postulated that neither could afford a single loss today if they were to make Top 8. On top of that, both had lost the first round with these specific draft decks (last night), so neither was feeling confident--or particularly awake--as the opening bell sounded this morning.
+
+</div>
 
 As Collin Jackson was announcing that the round began, Anton Jonsson tore into the Feature Match area, mere seconds from being late for his neighboring match against Antoine Ruel. It seems that 9 AM is too early for gamers around the globe.
 

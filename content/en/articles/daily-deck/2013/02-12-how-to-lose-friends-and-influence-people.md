@@ -151,7 +151,11 @@ render_recovery:
   - Worn Powerstone
   occurrences: 79
 ---
+<div class="drop-cap">
+
 In honor of the release of *Gatecrash*, I wanted to feature a Commander list based on one of the new commanders the set offers. Unfortunately, most of them are remarkably straightforward aggressive creatures. Prime Speaker Zegana is the most compelling to build around. The problem with this is that Zegana plays perfectly into what I would call "everything that's wrong with Commander." 
+
+</div>
 
  ![Prime Speaker Zegana](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Prime%20Speaker%20Zegana&options=) 
 

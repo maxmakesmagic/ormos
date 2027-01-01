@@ -65,7 +65,11 @@ render_recovery:
   - here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Longtime readers may remember a feature called Ask Wizards, predecessor to the current Wizards Asks. It was a daily Q&A with the people behind the scenes here at Wizards, from web devs to **Magic** developers to the occasional R&D Vice President. (Er, that is to say, Bill Rose has been the R&D Vice President pretty much the whole time, but only occasionally answered questions. He doesn't have phasing or anything.)
+
+</div>
 
 Why'd we stop? Believe it or not, because there weren't enough (good) questions! Some questions came up again and again, and we could only answer them so many times. Others were rules questions, which were (mostly) out of scope for Ask Wizards, while still others were asking about things we can't talk about, like the contents of upcoming sets. Filter all those out, and you end up with a lot of effort being spent to answer an ever-decreasing number of usable questions. And of course, once we stopped running them daily, the number of questions submitted went into a tailspin.
 

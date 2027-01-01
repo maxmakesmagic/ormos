@@ -44,7 +44,11 @@ archive_source:
   sha256: 27f9ea122704a094b801ba6e63deb894a46e6b4f687dd6883fe541277219233c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Since the lead-up to the Team Pro Tour often includes a series of alliances, negotiations, and stunning events worthy of a daytime soap opera, I figured I should give you a rundown of some of the interesting and intriguing teams that you should know for Day 2.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/24/fa/24fa4cce8f3f7a91f1a059256f7e50bd3b5de3f754e6129250ca4a3a0f17a089.jpg"></div><div><i>Les Baltringues de Lupidia, background, and Boat were the only undefeateds after Day 1.</i></div></td></tr></tbody></table>
 

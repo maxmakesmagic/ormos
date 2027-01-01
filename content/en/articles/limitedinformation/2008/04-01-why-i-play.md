@@ -86,7 +86,11 @@ render_recovery: []
 ---
 > *"Because it's there."*
 
+<div class="drop-cap">
+
 This week marks the end of the road for this temp. Before we get into this final subject matter, we've got a little housekeeping to take care of first. First, the poll results from that Cube discussion [a couple weeks ago](/en/articles/limitedinformation/2008/03-11-sample-variance):
+
+</div>
 
 <table><thead><tr><th colspan="3"><b>Best Cube Draft First Pick?</b></th>&#10;		</tr></thead><tbody><tr><td>Ancestral Recall</td>&#10;			<td>952</td>&#10;			<td>20.7%</td>&#10;		</tr><tr><td>Umezawa's Jitte</td>&#10;			<td>838</td>&#10;			<td>18.2%</td>&#10;		</tr><tr><td>Black Lotus</td>&#10;			<td>722</td>&#10;			<td>15.7%</td>&#10;		</tr><tr><td>Sol Ring</td>&#10;			<td>487</td>&#10;			<td>10.6%</td>&#10;		</tr><tr><td>Skullclamp</td>&#10;			<td>431</td>&#10;			<td>9.4%</td>&#10;		</tr><tr><td>Balance</td>&#10;			<td>234</td>&#10;			<td>5.1%</td>&#10;		</tr><tr><td>Masticore</td>&#10;			<td>201</td>&#10;			<td>4.4%</td>&#10;		</tr><tr><td>Some other card</td>&#10;			<td>161</td>&#10;			<td>3.5%</td>&#10;		</tr><tr><td>Yawgmoth's Will</td>&#10;			<td>160</td>&#10;			<td>3.5%</td>&#10;		</tr><tr><td>Chaos Orb</td>&#10;			<td>91</td>&#10;			<td>2.0%</td>&#10;		</tr><tr><td>Demonfire</td>&#10;			<td>80</td>&#10;			<td>1.7%</td>&#10;		</tr><tr><td>Mind Twist</td>&#10;			<td>79</td>&#10;			<td>1.7%</td>&#10;		</tr><tr><td>Psychatog</td>&#10;			<td>71</td>&#10;			<td>1.5%</td>&#10;		</tr><tr><td>Mana Drain</td>&#10;			<td>53</td>&#10;			<td>1.1%</td>&#10;		</tr><tr><td>Sylvan Library</td>&#10;			<td>49</td>&#10;			<td>1.1%</td>&#10;		</tr><tr><td><b>Total</b></td>&#10;			<td><b>4609</b></td>&#10;			<td><b>100.0%</b></td>&#10;		</tr></tbody></table>
 

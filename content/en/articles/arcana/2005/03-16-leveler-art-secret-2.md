@@ -116,7 +116,11 @@ render_recovery:
   - Slobad, Goblin Tinkerer
   occurrences: 1
 ---
+<div class="drop-cap">
+
 In the *Mirrodin* block storyline, Memnarch created the terrifying levelers to help cull the populations of living beings. Major characters such as Glissa, [Raksha](https://web.archive.org/web/20100715213302/http://www.wizards.com/Magic/Magazine/Article.aspx?x=books/magic/cpraksha) and Slobad all came face-to-face with the levelers at least once.
+
+</div>
 
 In fact, if you hyper-zoom on Carl Critchlow's art of the *Mirrodin* card **Leveler**, you can actually see one of those three legends right in the art.
 

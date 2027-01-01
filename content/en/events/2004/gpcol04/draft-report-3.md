@@ -114,7 +114,11 @@ render_recovery:
   - Darksteel Pendant
   occurrences: 74
 ---
+<div class="drop-cap">
+
 Brock has been around on the pro circuit for some time, but lacked a signal success until last year. At Pro Tour Boston, though, the Brockefellers (himself, William Jensen and Matt Linde) won the whole tournament. Matt Linde has done quite well for himself here in Columbus, but Brock was the lone 12-3 to make it into the top 8 draft. Despite being slightly behind the other players in Swiss standing, there's nothing now to stop Brock from winning this tournament on his own.
+
+</div>
 
 Brock's first pack offered a wide variety of playable cards, with Blinding Beam, Slith Firewalker, Terror, Lodestone Myr, One Dozen Eyes and Tel-Jilad Archers all available. After thinking for a while, Brock took the Terror. The second pack was a noticable drop in quality, as Brock ended up taking Goblin Replica over Copper Myr and Myr Retriever. The third once again offered choices, and between Disciple of the Vault, Isochron Scepter, Goblin Dirigible, Slith Bloodletter, Skyhunter Cub, Leonin Scimitar and Sword of Kaldra, Brock chose the Slith, solidifying himself in black.
 

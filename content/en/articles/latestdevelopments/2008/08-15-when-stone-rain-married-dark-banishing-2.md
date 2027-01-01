@@ -84,7 +84,11 @@ archive_source:
   sha256: 8b1106abc312058cb4f84093841a3765e9f0c2ef02d29f0039000d70d072fdfe
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A theoretical card had been tossed around several design files near *Eventide*, though the card never made it to print in any of the sets:
+
+</div>
 
  
 

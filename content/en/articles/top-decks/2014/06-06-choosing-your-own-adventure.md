@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
+<div class="drop-cap">
+
 One of the things I love about Modern is how many decks there are and how customizable each deck is. Between the vast selection and the option to take most of those decks in a number of viable directions, you not only play against a different deck just about every round, but the rounds where you do repeat often feel very different. Most importantly, it allows you to pick a type of deck that suits you and fine-tune it even further, until it matches your play style perfectly. Let's take a look at some examples as we head into the Modern PTQ season.
+
+</div>
 
 ![Birthing Pod](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birthing+Pod)
 

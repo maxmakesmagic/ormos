@@ -78,7 +78,11 @@ archive_source:
   sha256: f6ee610ea53223a358027cc1aae37dc3ad4cb2c96530b7a20efc9bfdef71047e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I'm pleased to announce the launch of **Gatherer** ([http://gatherer.wizards.com](https://web.archive.org/web/20040923000000/http://gatherer.wizards.com/)), Wizards of the Coast's new searchable online database of **Magic: The Gathering** card information. The number one thing **magicthegathering.com** readers have asked for over the last few years is an easy way to search through Magic's 7000+ cards, so here it is.
+
+</div>
 
 [![Click to launch Gatherer](https://i.ormos.uk/d9/e8/d9e8e536e46caa0810e0e2f7c06671ef0f7392ffc78fb3d5fa3805c8c5af75a8.jpg)](https://web.archive.org/web/20040923000000/http://gatherer.wizards.com/)
 

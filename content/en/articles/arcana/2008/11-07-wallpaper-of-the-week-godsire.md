@@ -65,7 +65,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Jim Murray's **Godsire** from the *Shards of Alara* set. Enjoy.
+
+</div>
 
   
 

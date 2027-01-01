@@ -52,7 +52,11 @@ archive_source:
   sha256: 3b60830623983632533432d2f04fc363efc428292fc8744c8b281bb1f4fbd8f0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Eric Deschamps's Karametra, God of Harvests, from *Born of the Gods*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="Karametra, God of Harvests" src="https://i.ormos.uk/97/a5/97a54fbf610fbe16b50f66f08798f489aa649d43887db1960582a028f75d78a9.jpg"></td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Karametra, God of Harvests" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Karametra%2C+God+of+Harvests"></div>&#10;			</div>&#10;			</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

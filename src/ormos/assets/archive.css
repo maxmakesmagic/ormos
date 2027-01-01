@@ -284,6 +284,26 @@ h3 { font-size: 1.33rem; }
 .article-body :where(b, strong) { font-weight: 600; }
 .article-body :where(audio, figure, img, video) { max-width: 100%; }
 .article-body img { height: auto; }
+
+/* Keep the opening word intact when the original used a picture for its first letter. */
+.article-body :is(p.drop-cap, div.drop-cap > :first-child) {
+  display: flow-root;
+}
+.article-body :is(p.drop-cap, div.drop-cap > :first-child)::first-letter {
+  -webkit-initial-letter: 2;
+  initial-letter: 2;
+  font-weight: 700;
+  margin-inline-end: .07em;
+}
+@supports not ((initial-letter: 2) or (-webkit-initial-letter: 2)) {
+  .article-body :is(p.drop-cap, div.drop-cap > :first-child)::first-letter {
+    float: left;
+    font-size: 3.38em;
+    line-height: .9;
+    margin-top: .06em;
+  }
+}
+
 .article-body img[src^="/assets/mana/"] { width: auto; height: .9em; vertical-align: -.08em; }
 .article-body:has(.archive-float-left, .archive-float-right) { display: flow-root; }
 .article-body:has(.archive-float-left, .archive-float-right) :is(h2, h3, hr),
@@ -298,6 +318,7 @@ h3 { font-size: 1.33rem; }
   .article-body p:has(> .archive-float-right + .archive-float-left) + h3 { clear: none; }
 }
 @media (max-width: 35rem) {
+  .article-body .illustrated-row { display: grid; grid-template-columns: minmax(0, 1fr); }
   .archive-float-left + .archive-float-right + p,
   .archive-float-right + .archive-float-left + p { clear: both; }
 }

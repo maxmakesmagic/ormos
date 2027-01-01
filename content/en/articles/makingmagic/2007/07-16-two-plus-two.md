@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ![RDs_Secret_Lair](https://i.ormos.uk/b4/6b/b46b1e40a5cdbf4203dcd9f8b1f2566c908ea10347455e19660078cf414231d5.jpg)
 
-Ininterviews and in this very column I have given some clues about what *Lorwyn* has in store. My biggest and most cryptic clue is that *Lorwyn* is going to break a rule we've never broken before in the fourteen years we've been making **Magic**. A big rule. Something that will make this block unlike any other.
+<div class="drop-cap">
+
+In interviews and in this very column I have given some clues about what *Lorwyn* has in store. My biggest and most cryptic clue is that *Lorwyn* is going to break a rule we've never broken before in the fourteen years we've been making **Magic**. A big rule. Something that will make this block unlike any other.
+
+</div>
 
 How big? So big that later this month we have to tell our distributors because it's going to affect how they order the next year's worth of sets. What does us telling our distributors have to do with anything? Well, once the news goes out to our distributors, we know that the cat will be out of the proverbial bag. So we decided to tell all of you before we tell our distributors (okay, maybe one or two of them read my column). That's what I'll be doing today: spilling *Lorwyn* block's biggest secret. I'm guessing most of you didn't expect that when you turned in.
 

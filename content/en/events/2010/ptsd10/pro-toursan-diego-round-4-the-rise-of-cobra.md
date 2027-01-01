@@ -101,7 +101,11 @@ render_recovery:
 ---
 ### Katsuhiro Mori (Open the Vaults) vs. Gaudenis Vidugiris (Bant)
 
+<div class="drop-cap">
+
 Level 7 Pro Player Gaudenis Vidugiris had a great 2009, with impressive Grand Prix and Pro Tour finishes including a Finals appearance in Hannover and a win in Tampa. He settled on playing the popular Bant deck for this event. 
+
+</div>
 
 Across from him, 2005 World Champion and 2006 Japan National Champion Katsuhiro Mori did not have as stellar a 2009 due to taking a break for a year. He's back this season and has decided to play Open the Vault / Time Sieve combo this weekend.
 

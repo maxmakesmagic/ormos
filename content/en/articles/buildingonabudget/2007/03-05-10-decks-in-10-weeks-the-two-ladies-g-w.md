@@ -750,7 +750,11 @@ render_recovery:
 
 <table><tbody><tr><td><p><br> • Building on a Budget is dedicated to making decks that cost 30 tickets or less on Magic Online. Weekly deck testing is done using Magic Online. <br><br> • This is Part 1 of 10 of “10 Decks in 10 Weeks.”<br> This week’s format? Standard. This includes Ninth Edition, <i>Ravnica</i>, <i>Guildpact</i>, <i>Dissension</i>, <i>Coldsnap</i>, <i>Time Spiral</i>, and <i>Planar Chaos</i>. <br><br></p>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Hey everyone, and welcome to Building on a Budget. This week we’re going to embark on an ambitious deckbuilding experiment called 10 Decks in 10 Weeks.
+
+</div>
 
 Here’s how it’s going to work: There are a lot of cards in *Time Spiral* and *Planar Chaos* that look like a lot of fun to build around. Each week, I’m going to start with a concept and a two-color combination, and build that deck. For instance, this week’s article centers around one of the new “timeshifted” cards in *Planar Chaos*, Mesa Enchantress. By the end of this article, we’ll have a fully modified Enchantress deck. 
 

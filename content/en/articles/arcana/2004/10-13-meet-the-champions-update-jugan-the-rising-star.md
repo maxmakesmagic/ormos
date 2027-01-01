@@ -79,6 +79,10 @@ render_recovery:
   - Jugan, the Rising Star
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Ready for another story about the heroes of Kamigawa? Check out the [*Champions of Kamigawa* site](https://web.archive.org/web/20080422233625/http://www.wizards.com/magic/displayexpansion.asp?set=chk&page=1) for an update in the "Meet the Champions" area.
+
+</div>
 
 [![Click to read the next story](http://www.wizards.com/global/images/mtgcom_arcana_669_pic1_en.jpg)](https://web.archive.org/web/20080415035710/http://www.wizards.com/default.asp?x=magic/chk/jugan) This week's story is "**[The Dragon Shield](https://web.archive.org/web/20080415035710/http://www.wizards.com/default.asp?x=magic/chk/jugan)**" by Jay Moldenhauer-Salazar. It's the story of the protective influence of [Jugan, the Rising Star](https://web.archive.org/web/20041013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jugan%2C+the+Rising+Star), and more generally, the role that a legendary dragon-spirit plays during Kamigawa's war between the kami and the mortals. Enjoy!

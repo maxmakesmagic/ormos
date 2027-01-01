@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration//mtg/images/daily/events/gpbri13/closing.jpg)
 
+<div class="drop-cap">
+
 Brisbane: 466 players stepped up this morning to be considered for the title of Grand Prix Brisbane Champion, but now only 80 remain, the rest will have to console themselves with the awesome public events available here tomorrow instead. That's a record-breaking attendance for a constructed Grand Prix in Australia, too, breaking the previous constructed Grand Prix attendance record we set last time we were in Brisbane.
+
+</div>
 
 Undefeated at 8-0 are Dillon Kikkawa, Daniel Ball, and Wilfy Horig, and while I'd love to show you their decklists now – there's a [Jin-Gitaxias, Core Augur](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jin-Gitaxias%2C+Core+Augur) in there – it wouldn't be fair to give that info to the players right behind them in the standings, including Jake Hart, Garry Wong, Justin Cheung, Zen Takahashi, Jack Ding, Daniel Bretherton, Henry Moore, and Dan Unwin. Also playing on day two of note are Simon Harnden, Robert Liu, Luke Mulcahy, Thomas Rafferty, Dylan Brown, Matthew Anderson, Ross Schafer, Robert Jackway, and Andrew Vance.
 

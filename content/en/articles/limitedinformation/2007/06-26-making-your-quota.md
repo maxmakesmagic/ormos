@@ -871,7 +871,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I've often made oblique references to certain types of quotas that a deck wants to have, implying that there is some kind of ideal composition of a deck. There is nothing definitive about this; certain decks can win successfully without adhering to these guidelines, like the Dampen Thought deck in *Champions of Kamigawa*, but they are good guidelines to bear in mind whilst drafting and during deck construction. I want to reinforce that these are helpful suggestions, and far from solid rules.
+
+</div>
 
 The easiest quota to examine is how many land to play. I often hear some formats being referred to as sixteen- or eighteen-land formats. This is a good guideline, but the truth is that it is always deck-dependent, altering based on how mana-intensive a deck is. *Mirrodin* Block brought us mana-producing Myrs, Talismans, and cheap cycling Spellbombs that allowed us to cheat on land and in some extreme cases run as few as fourteen. *Ravnica* Block gave us Signets and bounce lands that again allowed us to cut land, often meaning we need only run sixteen, even in three-colour decks. *Time Spiral* Block, with the common exception of Prismatic Lens, only has acceleration in green, where almost all of its mana fixing also lies. This generates the effect that most decks are two colours and tend to run the standard seventeen or eighteen land.
 

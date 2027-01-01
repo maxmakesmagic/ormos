@@ -105,7 +105,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Generally speaking, **Magic** card art depicts a scene of what is "actually" going on in the card, like a painted snapshot of what you would see if you were actually there witnessing the spell being cast. In other words, it's naturalistic, or *representational.* For example, the art on [Treespring Lorian](https://web.archive.org/web/20031023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treespring+Lorian) represents what a Treespring Lorian actually looks like in the **Magic** world, and [Molten Rain](https://web.archive.org/web/20031023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Rain) depicts the actual scene of what happens when the Molten Rain spell gets cast on your unfortunate town.
+
+</div>
 
 But sometimes R&D decides that the card concept calls for *non-representational* art, that is, an illustration that interprets the themes of the spell through suggestive imagery and symbolism rather than strict visual literality. This week's "Sketches" looks at such a piece: **[Breakthrough](https://web.archive.org/web/20031023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breakthrough)** from *Torment*, an example of a non-representational **Magic** card art by Gary Ruddell.
 

@@ -169,7 +169,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Starting with *Vintage Masters*, an old favorite joins **Magic Online**. Originally printed in *Arabian Nights*, City in a Bottle introduces a unique and interesting effect. Notably, when it was originally printed, it specifically only recognized cards printed in the same expansion: *Arabian Nights*. Why was that? *Arabian Nights* was the only expansion at that point! 
+
+</div>
 
  ![City in a Bottle](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=City%20in%20a%20Bottle&options=) 
 

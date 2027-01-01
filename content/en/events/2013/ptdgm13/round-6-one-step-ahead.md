@@ -95,7 +95,11 @@ Uri Peleg
 
   
 
+<div class="drop-cap">
+
 Uri Peleg of Israel has defeated Italy's Samuele Estratti 2-0 in a very one-sided Round 6 affair.
+
+</div>
 
 Peleg, the 2007 **Magic**: the Gathering World Champion, opted for an unconventional variation of the control decks available in *Return to Ravnica* Block Constructed. Eschewing the powerful options offered by black and red, Peleg chose to run the simple and straightforward Azorius Control, and his decision was certainly paying off. His victory over 2011 Pro Tour Philadelphia-winner Estratti's more popular UWR Control deck was his third consecutive in the Constructed portion of the tournament, bumping him up to a perfect 6-0. 
 

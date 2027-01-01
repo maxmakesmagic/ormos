@@ -75,7 +75,11 @@ render_recovery:
   - Primeval Titan
   occurrences: 1
 ---
+<div class="drop-cap">
+
 We have come a long way over the last twelve months. Looking back at the debut of the World **Magic** Cup and **Magic** Players Championship, a revamped Pro Players Club, modifications to the Planeswalker Points invitation system, and a greatly expanded Grand Prix schedule, 2012 was definitely a year of change. 
+
+</div>
 
 This past year also saw efforts at improving our communication to the player base about Organized Play information. Those efforts continue today as we delve into what's in store for 2013.
 

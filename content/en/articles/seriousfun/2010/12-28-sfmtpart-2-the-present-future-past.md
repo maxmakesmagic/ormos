@@ -89,7 +89,11 @@ archive_source:
 
   
 
+<div class="drop-cap">
+
 You didn't really think it would be over *that* quickly, did you? That, somehow, an entire weekend of some of the best **Magic** I could get my greedy eyes onto would be summarily shared via a singular event—and a few dozen pictures?
+
+</div>
 
 Of course, I didn't think for one second any of you thought the journey through [U.S. Nationals](/en/events/2010/usnat10/utter-leyton-crowned-u-s-champ) was over.
 

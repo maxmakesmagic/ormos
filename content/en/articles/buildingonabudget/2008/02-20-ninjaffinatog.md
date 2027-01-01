@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Ninjaffinatog. The deck that strikes fear into the hearts of players everywhere. This week's evolution comes straight from an argument about a relatively unplayed *Mirrodin* common—and from that argument came the most mashed-up, confused, rareless undefeated deck ever seen on Building on a Budget!
+
+</div>
 
 But I'm getting ahead of myself.
 

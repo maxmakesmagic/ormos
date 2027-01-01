@@ -106,7 +106,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 As the calendar heads deeper into December, it's time to say goodbye to the 2007 Pro Tour season. The [World Championships](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds-3) wrapped up an exciting season of new players breaking through for Pro Tour glory, established players tasting major victory for the first time, and a Hall of Famer having the best season of his illustrious career.
+
+</div>
 
 But not everyone has the time or energy to wade through more than 100,000 words, 8 hours of video, and 10 hours of audio coverage from the event. With the help of Hall of Famer Raphaël Lévy, Richard Hagon, and Evan Erwin, here's a look back at the culmination of biggest **Magic** event of the season.
 

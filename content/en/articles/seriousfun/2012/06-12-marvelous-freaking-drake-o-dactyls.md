@@ -88,7 +88,11 @@ render_recovery:
 ---
 > "Fishes live in the sea, as men do a-land; the great ones eat up the little ones."
 
+<div class="drop-cap">
+
 I'm not the biggest fan of William Shakespeare, but the man could write—so I've always been told. What I do know is that quote from his work *Pericles* is exactly the type of power trope today's previews calls for. Let's start with an easy gimme.
+
+</div>
 
 ![](https://i.ormos.uk/ff/50/ff50a37834fc1d9fbacfa964744472fa281063da855af01e5ed1debd67fa69d5.jpg)  
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/sf/sf199_cnukl9mrxm.jpg)

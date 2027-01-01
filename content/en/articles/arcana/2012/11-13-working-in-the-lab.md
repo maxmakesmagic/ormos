@@ -71,7 +71,11 @@ archive_source:
   sha256: 16283dee1a7099b2345c3cbcd497f10bdaa3e2fa315488221cf9a2bc4b235c34
 render_recovery: []
 ---
+<div class="drop-cap">
+
 An awful lot of Izzet cards seem to take place in laboratories. For example, take [Thoughtflare](https://web.archive.org/web/20121113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtflare) and [Downsize](https://web.archive.org/web/20121113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Downsize).
+
+</div>
 
 <table><tbody><tr><td><div><div><img alt="Thoughtflare" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Thoughtflare"></div></div></td><td><div><div><img alt="Downsize" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Downsize"></div></div></td></tr></tbody></table>
 

@@ -68,7 +68,13 @@ render_recovery:
   - Goblin Sledder
   occurrences: 12
 ---
-![](https://i.ormos.uk/d9/c1/d9c1c4c3a699a3e0803c80aa2b73c62e1e5478341ec081662185f96031a15b89.jpg) The first match of the day for these experienced players. David is former European champion and usually posts good records on the GP circuit. Pierre on the other hand is no stranger to success either. He was runner up last year at Euro's and he won a GP. Let's see who woke up the best after their 6 hours waiting time.
+![](https://i.ormos.uk/d9/c1/d9c1c4c3a699a3e0803c80aa2b73c62e1e5478341ec081662185f96031a15b89.jpg)
+
+<div class="drop-cap">
+
+The first match of the day for these experienced players. David is former European champion and usually posts good records on the GP circuit. Pierre on the other hand is no stranger to success either. He was runner up last year at Euro's and he won a GP. Let's see who woke up the best after their 6 hours waiting time.
+
+</div>
 
 ### Game 1
 

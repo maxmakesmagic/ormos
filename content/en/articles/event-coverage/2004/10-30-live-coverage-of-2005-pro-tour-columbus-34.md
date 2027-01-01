@@ -43,7 +43,11 @@ archive_source:
   sha256: bce2263db0feae93fbf035461e8591cf2bea528596ffb013afef92067f76088b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Earlier in the tournament, J. Gary Wise wrote about how Magic is entering its [third generation of Pro Tour players](/en/articles/event-coverage/2004/10-29-live-coverage-of-2005-pro-tour-columbus-35). Pierre Canali (11-2) is one of the new players, this being his first Pro Tour. Olivier Ruel's (10-3) first was Pro Tour Rome 1999 and he made the Pro Tour Points train one year after that.
+
+</div>
 
 Even the deck choices that these two made reflect the difference in generations. Ruel's deck was a Goblin deck with [Living Death](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Death), while Canali decided to play an affinity deck not much different from its Standard counterpart. Ruel felt that he needed to finish off the day 2-1 at least to have a chance at playing Sunday.
 

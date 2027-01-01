@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Tsuyoshi Ikeda made Top 4 at Pro Tour Yokohama, which was a draft event. Showing that he has talent in multiple formats, he's got two matches to go and a shot at the Top 8 of an Extended Grand Prix. He's playing Dancing Ghoul, while his opponent, Asuka Doi, is the lone day two player running [Aluren](https://web.archive.org/web/20040125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren).
+
+</div>
 
 ### Game 1
 

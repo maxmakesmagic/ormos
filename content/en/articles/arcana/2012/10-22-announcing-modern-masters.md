@@ -68,7 +68,11 @@ archive_source:
   sha256: 0730a0073ca25348a5f19b015d235e387aade3b8907b9ce0b3981b3b69b7d6cc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Introducing...
+
+</div>
 
 ![Magic: The Gathering Modern Masters Logo](https://i.ormos.uk/5f/66/5f664e08b4d9836a0c29389992dd7173dccb841156a057f6132db7bd0abf080c.jpg)
 

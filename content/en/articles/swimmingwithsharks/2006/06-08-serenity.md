@@ -822,7 +822,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 As I understand it, most of you read Swimming With Sharks each week for one reason: to help you win at PTQ-level **Magic**. Usually the services rendered by this column manifest themselves in the relevant format's most recent deck lists (cough, [googols of Regionals deck lists](/en/events/2007/regionals06/2006-regionals-2), cough), but this week I decided to do something different, something that incidentally might appeal to anyone else, at the same time. Over the past ten years (wow, has it really been ten years?) I've won a reasonable amount of PTQ-level **Magic** (and, sadly, virtually no actual professional level **Magic**), and have a couple of tales to tell; all of the lessons following come from PTQs or Regional Championships where I actually walked away with the Blue Envelope. I think that, taken as a whole, they paint an interesting picture of what it takes to win at local level **Magic**. You may even be surprised at what that is...
+
+</div>
 
 ### 12 October 1996
 

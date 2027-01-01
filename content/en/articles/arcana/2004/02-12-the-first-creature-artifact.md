@@ -141,7 +141,11 @@ render_recovery:
 
 ![Darksteel artifacts that become creatures](https://i.ormos.uk/f6/6f/f66fe0c40ec59dc914c1e2a8135240b6f9877925c47e512708c6fdfc1472cfa9.jpg)
 
+<div class="drop-cap">
+
 Recent cards like Chimeric Egg and Darksteel Brute are inheritors of a long tradition of artifacts that can temporarily become creatures. Way back in *Alpha*, **Magic**'s first set, Jade Statue began that tradition.
+
+</div>
 
 Today, the rules for such artifact-to-creature changes are well-established (as are those for land-to-creature, enchantment-to-creature, land-to-artifact, creature-to-enchantment and other crazy transformations). But back in Jade Statue's days, things weren't as well ironed out. 
 

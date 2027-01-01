@@ -76,7 +76,11 @@ archive_source:
   sha256: d072cf97c56b66f8e73bd69a8434162f0b1dd165dc701f799e6a52f67cf9eb40
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to *Shards of Alara* Previews, Week 3. During the last two weeks, I've spent a lot of time talking about what the other designers were doing during *Shards* design. Today it's time to talk about what I was up to. Don't worry before I'm through I'll show off a preview card, but today's card is going to wait until I set it up correctly. That said, let's get going. I have a lot to talk about.
+
+</div>
 
 ### Feeling Blue
 

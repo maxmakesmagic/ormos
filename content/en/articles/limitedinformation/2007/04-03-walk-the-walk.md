@@ -1805,7 +1805,11 @@ render_recovery:
   - Spike Tiller
   occurrences: 1
 ---
+<div class="drop-cap">
+
 There's nothing like analyzing how you draft to really dissect your Limited game. There are often lots of little errors in people's draft methods that distinguish between a good and a perfect (if at all achievable) draft. Upon reflection, there are often other mistakes made that are completely subjective to that draft, be it veering away from a draft order or whether to go with power or synergy.
+
+</div>
 
 ![Mages_Contest](https://i.ormos.uk/2a/f2/2af264c01f5c661cf2a1a017d2621310d36757f411da8c8d6b852a85010b795c.jpg)
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: de2c130d8d3c76651f942ec613dc888fed83042a088ac5f71e4089baabbfb947
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The eccentric Canadian deckbuilder Jim Roy has garnered a bit of a following online. Rather than follow traditional "four-of" consistency, Jim opts instead for what he calls "threat diversity," which is a fancy way of saying he has tons of different cards in his decks. Friday's concoction is a black-blue midrange deck that appears to be built around [Dark Confidant](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant). Among its 23 unique nonland cards are [Azami, Lady of Scrolls](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azami%2C+Lady+of+Scrolls); [Sensei's Divining Top](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top); [Repeal](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repeal); [Izzet Guildmage](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Guildmage); [Muddle the Mixture](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muddle+the+Mixture); [Threads of Disloyalty](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Threads+of+Disloyalty); and multiple Dragons. ![](https://i.ormos.uk/ae/73/ae73e5309f3ea0887b3ca050710ae312741b8d2ef719ebbd3df929fddf90f6ea.jpg)*Jim Roy's deck features 23 unique non-land cards*
+
+</div>
 
 His opponent is Arnost Zidek, currently the Czech Republic's best player. Zidek is running a relatively straightforward Gruul deck with plenty of burn. Zidek arrived at his list playtesting with his countrymen and France's Ruel brothers.
 

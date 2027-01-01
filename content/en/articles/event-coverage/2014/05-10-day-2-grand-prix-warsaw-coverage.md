@@ -50,7 +50,11 @@ deck_sources:
 ---
 ![](https://i.ormos.uk/57/39/5739c673ec1ec12affbc4cfb7465fdea8518b59532780a0c91ffa6c5791511f0.jpg)
 
+<div class="drop-cap">
+
 Play on Day 2 of Grand Prix Warsaw has commenced! At the start of the tournament, yesterday, 1,005 players had entered into the event, the first outing of *Journey into Nyx* at the premier level. Through nine grueling rounds of Sealed Deck play the field had then been whittled down to but 130 competitors—all who managed to win at least seven of their matches.
+
+</div>
 
 Leading the pack overnight were just four with perfect records. Ivan Floch has been tipped by (25) Martin Jůza as the player to win the tournament, and alongside him on 9-0 are Bernhard Lehner, Patrick Tomelitsch and Pawel Podbielski. While these four lead the way, there is a whole host of talent chasing, including Joel Larsson, (14) Stanislav Cifka, and current number one-ranked pro player and Pro Tour *Theros* champion Jérémy Dezani.
 

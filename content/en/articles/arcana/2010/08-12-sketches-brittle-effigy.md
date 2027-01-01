@@ -78,7 +78,11 @@ render_recovery:
   - Brittle Effigy
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Welcome back once to again to Sketches! Today's card is ***Magic** 2011*'s Brittle Effigy, which is only the third [effigy](https://web.archive.org/web/20100812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[effigy]) in the whole history of **Magic**.
+
+</div>
 
 ### Artist Portfolio
 

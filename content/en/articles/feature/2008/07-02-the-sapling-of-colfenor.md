@@ -84,7 +84,11 @@ archive_source:
   sha256: 13b81c546e7d0fe94709a0908cfefba89d8daf1b454b7fc21bf4cec7195661c8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You know things that others don't. You know something really bad is going to happen. And it's something earth-shattering, horizon-altering, dark-magic bad. You're one of the smartest creatures on the plane—maybe the smartest—and if anyone can change what's about to happen, it's you. So you ponder all the potential solutions, the various equations, and the infinite possibilities. And you reach this conclusion: You can't stop it. So what's your next best option? Beat it at its own game.
+
+</div>
 
 This was the situation facing Colfenor, the Last Yew. Lorwyn's denizens believed Colfenor to be the only yew remaining in Lorwyn, and he had the reputation of being taciturn at his best, and downright surly most of the time. Everyone agreed he was very wise, but his motivations were never clear, which made him suspect to the kithkin and elves alike. The treefolk gave his pupil, an elf named Rhys, an important task: to plant Colfenor's seedcone in the sacred [Murmuring Bosk](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murmuring+Bosk) where the yew himself had been born and nurtured.
 

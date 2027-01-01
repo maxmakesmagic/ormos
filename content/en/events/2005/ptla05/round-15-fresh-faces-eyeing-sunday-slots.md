@@ -282,7 +282,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Chih-Hsiang Chang is the former Taiwanese National Champion and a Pro Tour fixture. William Moreno is a Texan - making the move to New York next week - playing in only his third Pro Tour. The winner of this match was hoping for a chance to draw into the Top 8 next round. The loser of this match was hoping for some lovely parting gifts - or at least a chance for a last-round win-and-in situation.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Flametongue Kavu" src="https://i.ormos.uk/18/5e/185e7e318427f84c96bea9f51b1f21e9072b32c5ab59b80ef3c558e66c2e38e9.jpg"></a></figure>
 

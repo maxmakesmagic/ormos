@@ -110,7 +110,11 @@ render_recovery:
   - Wear // Tear
   occurrences: 41
 ---
+<div class="drop-cap">
+
 Oros Control (named after none other than Oros, the Avenger, at least until the wedge version of *Shards of Alara* comes out) is a deck that's been floating around Standard and Block for a while now. I even talked about it in [my second article for this very column](/en/articles/daily-deck/2013/07-10-the-ghost-baron) and am revisiting it now that *Theros* is out. 
+
+</div>
 
  ![Obzedat, Ghost Council](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Obzedat,%20Ghost%20Council&options=) 
 

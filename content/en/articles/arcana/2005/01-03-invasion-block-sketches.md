@@ -65,7 +65,11 @@ render_recovery: []
 ---
 *Happy holidays! This Arcana originally ran on October 19, 2004. Magicthegathering.com will return with new content on January 4th, 2005.*
 
+<div class="drop-cap">
+
 Most of the time on Magic Arcana we don't show art [sketches](https://web.archive.org/web/20050103000000/http://archive.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:) of older cards, simply because a lot of the sketch art was not maintained in Multiverse (Wizards' internal card database) before *Odyssey*. Happily, however, some hard copies of older sketches survive around the WotC offices. Let's take a look at a couple. Can you recognize these cards from the sketch?
+
+</div>
 
  
 

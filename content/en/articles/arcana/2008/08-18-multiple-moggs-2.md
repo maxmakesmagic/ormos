@@ -91,7 +91,11 @@ render_recovery:
   - Mogg Jailer
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Here's the art description for *Planeshift*'s Mogg Sentry:
+
+</div>
 
   
 

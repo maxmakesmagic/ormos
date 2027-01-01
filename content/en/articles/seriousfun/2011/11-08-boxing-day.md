@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Tick tock. You hear the seconds fall away, a holdover habit from analogue clocks. Glancing back and forth between the traffic and the time, you are in what *must* be a Tolarian time bubble.
+
+</div>
 
 *How can everything move so slow* except *for the clock?*
 

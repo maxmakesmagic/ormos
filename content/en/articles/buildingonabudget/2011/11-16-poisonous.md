@@ -115,7 +115,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 The current Standard format is more diverse than it has been in years. I've always played offbeat and weird strategies. Yet somehow, in the most varied Standard format in some time, I'm playing Mono-Black Infect. It may seem obvious and somewhat linear, but there are a lot of reasons to hop on the poison bandwagon.
+
+</div>
 
 There's something really special about poisoning opponents for me. I can't help but feel some sense of coy happiness every time I win a game with my opponent at some absurdly high life total.
 

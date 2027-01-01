@@ -116,7 +116,11 @@ render_recovery:
   - Green-Blue
   occurrences: 10
 ---
+<div class="drop-cap">
+
 Limited in general, but especially drafting, was one of the most important additions made to **Magic** in its early days that has helped keep it strong and vibrant for over twenty years. It not only creates a way to showcase new and interesting things each set without requiring them to compete with the most powerful mechanics and cards of all time, but it's also an easy way to play without requiring many cards. 
+
+</div>
 
 ![](https://i.ormos.uk/60/e8/60e8104594e87a2575ad6751691a8b150ef48a6c699948c775d4cb68c42bc590.png) 
 

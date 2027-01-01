@@ -51,7 +51,11 @@ archive_source:
   template: drupal
   sha256: 7dd511ffa0bfe6dac2c7f0a4b45669f322b1f81d0e413233e3550d13db9ca885
 ---
+<div class="drop-cap">
+
 Hollywood's breakout star of 2008? Try Charles Gindy. The American made his Pro Tour Top 8 debut last weekend at [Pro Tour–Hollywood](https://web.archive.org/web/20080527000000/https://magic.wizards.com/en/events/coverage/gindy-puts-name-lights) and walked away a champion.
+
+</div>
 
 Gindy defeated Jan Ruess of Germany [in three games](/en/articles/event-coverage/2008/05-25-finals-gindy-puts-name-in-lights) to take home the title and the $40,000 first prize. Mixing in the tribal theme of *Lorwyn* with a few well-placed [Garruk Wildspeaker](https://web.archive.org/web/20080527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Wildspeaker)s and [Tarmogoyf](https://web.archive.org/web/20080527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)s, Gindy's Black-green Elves deck got the better of Ruess's Merfolk.
 

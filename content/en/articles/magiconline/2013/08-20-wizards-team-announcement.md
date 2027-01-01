@@ -76,7 +76,11 @@ archive_source:
   sha256: 7f1dfc03659d1050a1f5b3fccfa17c5152b12b4d7e59e26f14a323e53478e07f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The [*Magic Online*](https://web.archive.org/web/20140217125411/http://www.wizards.com/Magic/Digital/MagicOnline.aspx?x=mtg/digital/magiconline/download) Community Cup draws near! You've met [the challengers](/en/articles/makingmagic/2013/08-07-community-cup-2013-team-and-formats). You know [the arena](http://prime.paxsite.com/). Now it's time to introduce: The Wizards!
+
+</div>
 
 ### Aaron Forsythe
 

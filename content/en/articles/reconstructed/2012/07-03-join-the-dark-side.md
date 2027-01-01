@@ -268,7 +268,11 @@ render_recovery:
   - Cabal Coffers
   occurrences: 349
 ---
+<div class="drop-cap">
+
 There is one particular deck that players try to make work time and time again. Each Standard season, a contingent of players around the globe spin their deck building wheels against fresh pavement trying to find the open road and recapture the glory of the old *Odyssey* archetype.
+
+</div>
 
 Usually, they fall short. The deck usually just isn't able to come together like it once did. But with ***Magic** 2013*, this might finally be the archetype's chance to return into the spotlight.
 

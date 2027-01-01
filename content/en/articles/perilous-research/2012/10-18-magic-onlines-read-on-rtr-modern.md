@@ -93,7 +93,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Hello and welcome to Pro Tour: *Return to Ravnica* week here at DailyMTG.com. We're just one day away from the big event. Tomorrow, the best players in the world will descend on Seattle to battle it out in Modern and *Return to Ravnica* limited. The whole community is abuzz about what's happening in Modern. Last week, anyone would have been quick to say that Jund or Delver would be the deck to beat coming into the Pro Tour, but the most recent **Magic Online** events paint a much different picture.
+
+</div>
 
 **Magic Online** tends to be about one week ahead of the paper metagame, but Pro Tours can be very different. The best minds in the game have been spending the past few weeks trying to find the best available archetype coming into the event. Many teams will have focused trying to construct the best Jund or Delver deck, but the strongest teams won't be so narrow in their testing. Instead, we'll be seeing a lot of the best players battling tomorrow with brand new archetypes that we've never seen before.
 

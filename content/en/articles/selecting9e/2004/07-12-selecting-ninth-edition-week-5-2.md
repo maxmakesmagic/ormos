@@ -126,7 +126,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to the fifth week of [Selecting *Ninth Edition*](/en/articles/selecting9e/2004/06-13-selecting-ninth-edition)! This week we'll be adding in the art votes in addition to the card vs. card votes. But before we get to that, let's find out what happened with last week's [duel of the demons](/en/articles/selecting9e/2004/07-05-selecting-ninth-edition-week-4). 
+
+</div>
 
 ![Yawgmoth Demon defeats Havoc Demon](https://i.ormos.uk/8c/88/8c88a8ee3f53ca49b6c8c8d53a970c66f5402f60b4d95bd956a2157480238c7d.jpg)  
 **Yawgmoth Demon wins the vote for Demon Week!**  

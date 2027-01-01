@@ -70,7 +70,11 @@ render_recovery: []
 ---
 *We're taking a two-week holiday break and will be back with new stuff on Monday, January 3, 2011. Until then, please enjoy our favorite Arcanas of 2010. This article originally ran March 16, 2010.*
 
+<div class="drop-cap">
+
 Here's a commercial for **Magic** from twelve years ago. We're not just showing it to you because it sells **Magic**, honest. It's funny, and we have something cool to show you about it when you're done watching it.
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
 

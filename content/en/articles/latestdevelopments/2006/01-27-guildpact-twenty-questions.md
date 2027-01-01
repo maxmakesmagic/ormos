@@ -100,7 +100,11 @@ archive_source:
   sha256: 3e7c1ae3abed1b28b713717dc7ee4cc639c5bee40866034dbaf4e4158ac1d19a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I got lots of email last week and from it I chose (pretty haphazardly) twenty questions about the development of *Guildpact* cards. If this article proves satisfactory, I may go back and find twenty more two weeks from now.
+
+</div>
 
 A lot of these questions come down to “Why isn't Card X more awesome?” Valid questions, and I'll do my best to explain why. But I want to reiterate who we are and what we're trying to do. Yes, developers have the unsavory task of making cards worse from time to time, but we do so out of love. All of us are grizzled veterans of the game—most devs have a decade of **Magic** behind them—and the reason we wound up in our positions is that *we love the game*. Please understand that a room full of people that love **Magic** working together on a card set have one goal—keeping the game as fun as possible. So when you hear that a card or a mechanic got worse, rest assured that the conversations leading up to the change usually contained something akin to the following:
 

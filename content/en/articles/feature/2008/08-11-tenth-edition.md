@@ -71,7 +71,11 @@ render_recovery: []
 *   [![Kamahl's Temper](https://i.ormos.uk/0b/fe/0bfed48b22618bba68734e40e2bb770b756e45e4f576cdd23b067d3906618980.jpg)Kamahl's Temper](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/TCG/productarticle.aspx?x=mtg_tcg_tenth_themedeck#deck4 "Click to view 'Kamahl's Temper'.")
 *   [![Molimo's Might](https://i.ormos.uk/56/e1/56e16ace6daa2835ec4f49d3725efd19df6868803101eb279c3dbe5aaed86cfa.jpg)Molimo's Might](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/TCG/productarticle.aspx?x=mtg_tcg_tenth_themedeck#deck5 "Click to view 'Molimo's Might'.")
 
+<div class="drop-cap">
+
 The **Magic: The Gathering** core set presents **Magic** in its truest form. This painstakingly crafted compilation acts as a "greatest hits" collection, a foundation to start building your own collection, a reliable place to find some of the most powerful tournament-defining cards, and a practical guide to the fundamentals of the game.
+
+</div>
 
 This is the tenth version of the core set in the history of the game, and it stands out from all others for one unprecedented reason: The inclusion of legends. They're powerful, they're fun, and they've never been seen in a core set before.
 

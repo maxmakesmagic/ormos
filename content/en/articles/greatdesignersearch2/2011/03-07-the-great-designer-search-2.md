@@ -78,7 +78,11 @@ archive_source:
   sha256: 3694caf1f56a7c0ac4ca942e024d127ab6f67712888d4bcbebc444b055ff8b37
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In October of 2010, Mark Rosewater announced that there would be a follow-up to the [Great Designer Search](/en/articles/greatdesignersearch/2013/12-03-the-finish-line), the design competition / reality show that ultimately gave winner Alexis Janson—as well as runners-up Ken Nagle, Graeme Hopkins, and Mark Globus—the chance to work at Wizards of the Coast.
+
+</div>
 
 ![](https://i.ormos.uk/5e/de/5ede02836f681b499142a989409534b5e633bdfce12af1d7a533cf9ddafea3ea.jpg)
 

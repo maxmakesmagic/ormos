@@ -96,7 +96,11 @@ render_recovery:
 
 ![Niv-Mizzet, the Firemind](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Niv-Mizzet%2C+the+Firemind)
 
+<div class="drop-cap">
+
 Welcome back to Building on a Budget! This week and next, I will be playing deck doctor to one of the decks submitted in my forums. This is not the only deck I will doctor – over the coming weeks, I'll be mixing in other decks from the forums of [my Grand Spree article](https://web.archive.org/web/20060612000000/http://boards1.wizards.com/showthread.php?t=640131).
+
+</div>
 
 This week's deck comes from regular column reader (and frequent forum poster) [Yesterdays fate](https://web.archive.org/web/20060612000000/http://boards1.wizards.com/member.php?userid=457379). His deck was an interesting R/U deck based around [Curiosity](https://web.archive.org/web/20060612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curiosity), [Dwarven Patrol](https://web.archive.org/web/20060612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dwarven+Patrol), [Quicksilver Dagger](https://web.archive.org/web/20060612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksilver+Dagger), and Niv-Mizzet. Here's what he said about the deck in the forums:
 

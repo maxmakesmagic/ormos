@@ -76,7 +76,11 @@ archive_source:
   sha256: 47603078f075b40bb82059df75972ddcb42ef10336c86113342ade9940976c49
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello again, and welcome once more to Limited Information. After asking for some questions from [last week's article](/en/articles/limitedinformation/2005/07-19-the-state-of-the-format) I found myself with several interesting ones in my Inbox. While the *Champions-Betrayers-Saviors* format will still be taking up the bulk of the articles for the next few weeks I'd still like to try something different from time to time and while I have often used reader's questions as inspiration for entire articles in the past I've never really put myself in a position to answer specific questions.
+
+</div>
 
 At the moment I do feel like a lot has been written about the CSB draft format and so I want to examine other more general areas of drafting and the limited game over the coming months. Several of the reader questions I received will help me do that, while some of the other questions are more specific. Hopefully there will be something for everyone here, and when you're done with the article please take a moment in the message boards to discuss what you think of using this kind of approach occasionally. 
 

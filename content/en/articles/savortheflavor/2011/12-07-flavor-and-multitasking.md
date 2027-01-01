@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 5d90e704320723cc532f17d45c3426b6e9efa47e5bfc62c4c65a5018c569dc83
 ---
+<div class="drop-cap">
+
 How complex can a **Magic** set be? Here's a shocker: I believe the answer depends on the flavor.
+
+</div>
 
   
 

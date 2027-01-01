@@ -76,7 +76,11 @@ archive_source:
   sha256: 1903a3a3ac5edabcc0edabfcc2d4a1f09544ac3bc2e2a4185043bb4e72355124
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I've been thinking about it a lot recently, and I think that [Contagion Clasp](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagion+Clasp) might be my favorite Limited card in *Scars of Mirrodin*.
+
+</div>
 
 [Contagion Clasp](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagion+Clasp) does so much. It kills mana Myr, which can put your opponent off of key plays for turns and may even lock your foe out of one of his or her key colors for the majority of the game. It can kill all sorts of other utility creatures like [Myrsmith](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myrsmith) or infect creatures like [Plague Stinger](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Stinger). And it lets you proliferate—so you can power up your [Tumble Magnet](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tumble+Magnet) and take down even larger threats by piling on the -1/-1 counters.
 

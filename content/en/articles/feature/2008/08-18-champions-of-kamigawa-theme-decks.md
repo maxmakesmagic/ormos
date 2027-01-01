@@ -145,7 +145,11 @@ render_recovery:
 
 <h3 id="deck1"><img src="https://i.ormos.uk/a0/af/a0af88b9192521dd46a9e6888ad13f7a405ca29300fbf565bd74768ae6109e7e.jpg" alt="">Kami Reborn</h3>
 
+<div class="drop-cap">
+
 The spirits of Kamigawa practice their own form of magic, and the "Kami Reborn" deck puts it at your fingertips. Many of the creatures have "spiritcraft" abilities that do something whenever you play a Spirit or Arcane spell. For example, [Soilshaper](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soilshaper) turns a land into a 3/3 creature until end of turn and [Thief of Hope](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thief+of+Hope) steals 1 life from your opponent. Of course, all but a handful of your spells are Spirits or Arcane.
+
+</div>
 
 Many Spirits in the "Kami Reborn" deck have the soulshift ability. When one of your creatures with soulshift goes to the graveyard, you can bring back a cheaper Spirit from your graveyard to your hand. To make the best use of this ability, the Spirits in the deck have a wide variety of mana costs.
 
@@ -171,7 +175,11 @@ The other creatures to look out for are the Zubera—tiny Spirits that generate 
 
 <h3 id="deck2"><img src="https://i.ormos.uk/a0/77/a077b22ac2338d81b4f4269e4f74515ba064f8fac5bc56901c4e9e3bd090313e.jpg" alt="">Snake&#x27;s Path</h3>
 
+<div class="drop-cap">
+
 If your opponents weren't afraid of snakes before, the "Snake's Path" deck will give them a new phobia! With tons of *sss-*slithery creatures with *sss*-super abilities, you will *sss*-seize control in mere *sss*-seconds!
+
+</div>
 
 By themselves, the Snakes in the "Snake's Path" deck are pretty formidable; many of them can "stun" other creatures —that is, prevent them from untapping next turn—by dealing combat damage to them. Toss in other useful skills, such as tapping for mana, regeneration, and the ability to force creatures to block, and you've got a deck full of versatile reptiles. If you think that sounds good, just wait until you get their legendary leaders on the table.
 
@@ -195,7 +203,11 @@ If you want to take the "Snake's Path" deck to the next level, you may want to l
 
 <h3 id="deck3"><img src="https://i.ormos.uk/83/dc/83dc0273d1eff3a6d0ef154b50221ff51959811fd131a1293b3047ca45a7abed.jpg" alt="">Spiritbane</h3>
 
+<div class="drop-cap">
+
 The *yamabushi* are mountain shamans skilled in the destructive magic needed to combat the spirit world, and the "Spiritbane" deck proves it. With nearly a third of its creatures and spells capable of dealing direct damage, this deck should have no trouble dispatching your opponents and their creatures.
+
+</div>
 
 The "Spiritbane" deck is focused around [Kumano, Master Yamabushi](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kumano%2C+Master+Yamabushi). For ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg), this stocky 4/4 Shaman deals 1 damage to any creature or player. Since it doesn't tap for this ability, you can use it as many times per turn as you can afford! In addition, if Kumano or his pupils damage a creature and it would somehow end up going to a graveyard, it gets removed from the game instead—a skill that is particularly useful against those pesky Spirits that seem to keep coming back from the dead. Of course, the yamabushi's devotion to the ways of direct damage comes in handy against mortal foes as well.
 
@@ -219,7 +231,11 @@ A fun aspect of the "Spiritbane" deck is [Brothers Yamazaki](https://web.archive
 
 <h3 id="deck4"><img src="https://i.ormos.uk/b7/b1/b7b1fc3adfc19ec1d93369f65c957e2ab3c1a522a54fd3452bc309f3d2ae31ef.jpg" alt="">Way of the Warrior</h3>
 
+<div class="drop-cap">
+
 The "Way of the Warrior" deck enlists a new brigade into your army: Samurai! These fearless warriors showcase the *Champions of Kamigawa* set's new combat ability: bushido. Whenever a creature with bushido 1 blocks or becomes blocked, it gets +1/+1 until end of turn. Some creatures have bushido 2, or even more. This evocative talent comes as standard for Samurai, and that makes them a force to be reckoned with. Since the bushido bonus is given on both offense and defense, your side should always have the upper hand in battle.
+
+</div>
 
 One of the coolest cards in the "Way of the Warrior" deck is [Bushi Tenderfoot](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bushi+Tenderfoot). It starts off as a puny 1/1 Soldier, but if it can defeat an enemy in battle and live to tell about it, Bushi Tenderfoot transforms into a formidable 3/4, double-striking, legendary Samurai with bushido 2. The feat may seem impossible, but there are a number of cards in the deck that can help. Equipping [Bushi Tenderfoot](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bushi+Tenderfoot) with a [No-Dachi](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=No-Dachi), which gives +2/+0 and first strike, might work, but something trickier is clearly in order. If the creature it meets in combat also has 1 toughness, you can keep your Tenderfoot alive with [Blessed Breath](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blessed+Breath) or [Candles' Glow](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Candles%27+Glow). If you need more brute force, [Hold the Line](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hold+the+Line) gives each blocking creature +7/+7—a useful bonus in *any* fight. But perhaps the most exciting way is to wait for Bushi Tenderfoot to block or be blocked, and then play Indomitable Will. This surprising creature enchantment will not only get the job done but after your Tenderfoot flips it will be a 4/6! The little man certainly grows up right.
 

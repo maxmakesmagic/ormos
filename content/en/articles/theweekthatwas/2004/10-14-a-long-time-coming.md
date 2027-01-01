@@ -174,7 +174,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This past weekend saw Grand Prix events take place in Vienna, Austria and Austin, Texas. They were the first major events to feature *Champions of Kamigawa* in sanctioned play. Day one of each event was Sealed Deck with the Top 64 players advancing to a day Two Rochester Draft -- at least that was the plan, anyway.
+
+</div>
 
 [Vienna](/en/events/2004/gpvie04/local-boy-defends-vienna) was besieged by **Magic** players from all over Europe and they had just undesr 1,000 players show up. While by no means the largest event that Europe has seen over the past two years, it was still an impressive figure -- so high, in fact, that the Top 128 players advanced to the Rochester tables. When the event came down to a final match, it was between Pro Tour stalwart Antoine Ruel and the previously anonymous local Nikolaus Eigner. Eigner's green-black spirit deck managed to pull off the upset over Ruel and his excellent blue-red deck.
 

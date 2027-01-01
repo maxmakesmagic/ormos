@@ -81,7 +81,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Art in **Magic** is usually far more than just eye candy.
+
+</div>
 
 **Engineered Explosives**, one of the *Fifth Dawn* preview cards with the new **Sunburst** mechanic, is an example of how an artist can visually explain a card's purpose. There are two clues in this picture that relate to how the card works.
 

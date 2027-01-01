@@ -74,7 +74,11 @@ render_recovery:
   - Cancel
   occurrences: 19
 ---
+<div class="drop-cap">
+
 Gabriel Nassif and Antonino De Rosa were teammates for this Pro Tour, contributing to the same mailing list as current first-place competitor Mark Herberholz. Nassif is actually playing the same deck as Heezy, while Antonino and Ben Rubin split off and went with the mono-red deck the list had worked on. With both players sitting at three losses and four rounds left to go, a loss here would likely knock one of the competitors out of Top 8 contention.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/49/81/498109ee6784905dda8d64ef7a527efcaae7324994c91df142de8528458e2e4e.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Antonino De Rosa doesn't clown around… </i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

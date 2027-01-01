@@ -79,7 +79,11 @@ archive_source:
   sha256: 44747d7e979b43fea7f99b330fac27b4ce384abc4506392e3f757635cce449f6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *Eventide* previews start this Monday, June 30. But you can get a head start on learning about the new set now at the [*Eventide* minisite](https://web.archive.org/web/20080625000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/eventide/home).
+
+</div>
 
 We've got weekly puzzles and wallpapers, flavor descriptions and (and this might be the part you're looking for) a constantly updated Visual Spoiler with all the officially previewed cards so far. That includes cards that have been previewed in magazines, so there might be cards in there *right now* that you haven't seen. And it all exists in *nine different languages*! Exciting!
 

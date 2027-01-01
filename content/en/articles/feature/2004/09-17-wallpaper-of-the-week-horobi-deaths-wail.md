@@ -60,7 +60,11 @@ archive_source:
   sha256: f1f6ec715f60bf02eccbe04e85c6cff5a3466ad43cea82da2a1143b526b71bce
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is John Bolton's **Horobi, Death's Wail** from the [*Champions of Kamigawa*](https://web.archive.org/web/20040917000000/http://archive.wizards.com/magic/displayexpansion.asp?set=chk&page=1) set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/bb/dc/bbdc2bac6ae30d1221fc3dfd12dd72f15d313e6600f5833aed3995a8eec43300.jpg)
 

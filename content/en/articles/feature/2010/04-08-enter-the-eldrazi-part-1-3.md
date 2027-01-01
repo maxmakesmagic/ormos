@@ -68,7 +68,11 @@ render_recovery:
   - Eye of Ugin
   occurrences: 1
 ---
+<div class="drop-cap">
+
 So the Eye of Ugin has opened. What happens *next*? Part one of [Enter the Eldrazi](https://web.archive.org/web/20100814081655/http://www.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/85a) has the answer!
+
+</div>
 
 [](https://web.archive.org/web/20100814081655/http://www.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/85a)
 

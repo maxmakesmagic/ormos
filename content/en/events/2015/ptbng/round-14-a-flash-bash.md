@@ -64,7 +64,11 @@ render_recovery:
 
 [Chris Fennell vs. Dominik Prosek](/en/events/2014/ptbng14/round-15-the-final-points)
 
+<div class="drop-cap">
+
 "This is the first time you've featured us," Jingwei Zheng said as he sat down across from Tim Rivera in the feature match.
+
+</div>
 
 Indeed it was. Zheng and Rivera had been hanging around in the top quarter of the standings for some time, but were only just distancing themselves from the pack at 10-3, on the cusp of a Top 8. They were both PTQ winners who had played on the Pro Tour before, but Rivera was clearly the more experienced one, with ten Pro Tours under his belt.
 

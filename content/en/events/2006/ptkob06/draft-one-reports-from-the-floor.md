@@ -120,7 +120,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/78/59/7859f1dc7a5bc5578c2b66d390c29e75c4b198a34a30d123d49cd43cd1f53d1c.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The pros tackle Time Spiral.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 For the first draft of Pro Tour-Kobe, we sent our crack team of reporters onto the floor to determine what the pros think of this intricate new format. Did the pros have a plan for Time Spiral draft? Did they believe in a best archetype or color combination? We watched the drafts of Osyp Lebodwitcz, Billy Moreno, Johan Sadeghpour, Rich Hoaen, Masashiro Kuroda, and Anton Jonsson, all at different tables, to see what ideas these respected pros brought to the table. From the results we can see that these players definitely have opinions on Time Spiral draft, but there's certainly no consensus amongst Magic's elite. 
+
+</div>
 
 Osyp started with a booster entirely weak but for Serra Avenger and Soltari Priest. Clearly annoyed to take a double-white card and pass a double-white card, he nonetheless first-picked the 3/3 Angel. One of Osyp's most interesting picks came in the very next pack. A booster with Watcher Sliver and Icatian Crier offered adequate white, sandwiched between a touch of red and some black. Osyp strongly considered the Funeral Charm here but in the end took the 2/2 Blazing Blade Askari. Did Osyp have a preference for a white-red aggro deck? Possibly, but the red was being uncooperative at the table.
 

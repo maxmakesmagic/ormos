@@ -108,7 +108,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Let's start things off gently with a little metaphysical icebreaker in the company of one Benjamin Sisko, commander of *Star Trek: Deep Space Nine*, as he attempts to utilize the fine sport of baseball in order to explain the nature of linear existence to a puzzled alien. Let's be honest here—nothing says "GOOD MORNING!" quite like a conversation about the nature of linear existence (except possibly an extra strong cup of coffee)...
+
+</div>
 
   
  ![](https://i.ormos.uk/7a/25/7a2594df796d639ac3a920e6dc3d37fcce661eff351cb9e5874e49237f00d40a.jpg)

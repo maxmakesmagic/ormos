@@ -91,7 +91,11 @@ render_recovery:
   - Æther Vial
   occurrences: 45
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research, DailyMTG's exclusive [**Magic Online**](https://web.archive.org/web/20140217125411/http://www.wizards.com/Magic/Digital/MagicOnline.aspx?x=mtg/digital/magiconline/download) column. **Magic** is celebrating its twentieth anniversary this week. Twenty years sounds like a very long time, and it is. I've been lucky enough to have been involved in the game for eighteen of those years. Last weekend, sixteen of the best **Magic** players in the world gathered in Amsterdam for one of the greatest tournaments in the history of the game; I can't imagine a better way to celebrate **Magic**'s [China anniversary](http://en.wikipedia.org/wiki/Wedding_anniversary). Today, we'll be discussing twenty lessons to be learned from the [World Championship](/en/events/2013/wc13/youth-served-in-a-flash). We'll start by discussing the Standard format implications and move on to broader, more subjective lessons from last week's incredible competition. 
+
+</div>
 
 ![](https://i.ormos.uk/be/55/be554a82a329c69aaa608c366f64ce25a5b9b65b6aa888af154015f741728567.jpg)
 

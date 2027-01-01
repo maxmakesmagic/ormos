@@ -97,7 +97,11 @@ render_recovery:
   - Thoughtseize
   occurrences: 31
 ---
+<div class="drop-cap">
+
 Tomorrow, [Grand Prix Chicago](/en/events/2012/chicago12/grand-prix-chicago-event-information) will be on display. And the format? Modern. Modern has introduced plenty of interesting decks so far over the past few months, but very few of those decks were brand new. Most of them were some shell of an idea from a previous life, brought to life and realized once again given the Modern card pool. One of the most dominant decks of the past decade also gets to reemerge, even if it isn't with the same staff that put it on top of the world: Affinity. 
+
+</div>
 
  ![Steel Overseer](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Steel%20Overseer&options=) 
 

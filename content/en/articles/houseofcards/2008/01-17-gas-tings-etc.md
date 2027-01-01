@@ -1061,7 +1061,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to *Morningtide* Preview Week, Part II: This Time It's Later in the Year. I hope you've been enjoying the previews so far. Last week, I talked about, um, something that had nothing to do with prowling, reinforcing, kinshipping, or any other aspect of *Morningtide*. Well, no need to worry about missing out on a fancy and/or schmancy preview card this time. Instead of keeping you in suspense for, say, three thousand more words, why don't I just show you my preview card right now? Of all the cards I could've previewed, this one is the pick of the litter, the top dog, the, uh, best in show, and the...
+
+</div>
 
 ![Cream of the Crop](https://i.ormos.uk/3d/98/3d9836de4fa3d1c802a90a5cb7f07ba5ca5d0d9291997bf087fd5a51f65fc378.jpg)
 

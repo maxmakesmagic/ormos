@@ -60,7 +60,11 @@ archive_source:
   sha256: 5a39d6d606cb9e032aac60ba0c428c9154a43cd2f7a4b24cde1dc01dd273fb5d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here's a peek at the upcoming promos for Friday Night **Magic**. Here's a reminder what you can get this month, what's coming next month, and our unveiling of what you can get in February!
+
+</div>
 
 ### December 2013
 

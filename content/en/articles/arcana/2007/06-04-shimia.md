@@ -70,7 +70,11 @@ archive_source:
   sha256: 6e9084646f6444b0460cb9c1aff71329030685e3e3f5114268752a7e23620e74
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Shimia is one of the most obscure places in **Magic** continuity. Before *Future Sight*, [Shimian Night Stalker](https://web.archive.org/web/20070604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shimian+Night+Stalker) from *Legends* was the only card that referenced it. Now the Night Stalker has a hometown buddy in [Shimian Specter](https://web.archive.org/web/20070604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shimian+Specter).
+
+</div>
 
 ![Shimian Night Stalker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shimian+Night+Stalker)
 

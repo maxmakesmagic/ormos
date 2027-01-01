@@ -765,7 +765,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Recently a fellow named Sean wrote to me asking which **Magic** color is my favorite. I told him that green is very clearly my favorite (the other four colors pretty much tie for second) because of its emphasis on big creatures and stable mana. Indeed, my two most successful decks in tournament play were monogreen control decks.
+
+</div>
 
 ![Forest generators](https://i.ormos.uk/07/b1/07b1d763cb5c3e5772adf5a0fd8e8f6301c1ed92cbbcbbae22ec8e4a2ca9d18f.jpg)
 

@@ -82,7 +82,11 @@ render_recovery: []
 ---
 <table><tbody><tr><td>&#10;						<img src="https://i.ormos.uk/3c/d1/3cd10fa274fb2e2890a04ce54d6be31d947f961a0ffabb1916be43b8a22bde99.jpg"><br><i>Prahv, where much work is done to make sure nothing is accomplished.</i>&#10;					</td></tr></tbody></table>
 
+<div class="drop-cap">
+
 Many years ago, Ravnican citizens both guilded and unguilded began to have problems with some of the big, uncivilized creatures with whom they shared their cramped city streets. Enough momentum was gained through the influence of Orzhov business and Simic interests that the Azorius Senate set out to create a new law (which turned out to be, in grand overblown Azorius fashion, a long list of related laws) that would help deal with the problem. Though the Senate does not need approval of other guilds to make law, it often considers the requests of guilds in order to build political capital. Other than the Orzhov, the Azorius are the most interested in jockeying for power and influence among the 10 guilds. 
+
+</div>
 
 <table><tbody><tr><td><a href="https://web.archive.org/web/20060503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Rakdos%2BPit%2BDragon">Rakdos Pit Dragon</a></td><td><a href="https://web.archive.org/web/20060503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Indrik%2BStomphowler">Indrik Stomphowler</a></td></tr><tr><td><a href="https://web.archive.org/web/20060503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ursapine">Ursapine</a></td><td><a href="https://web.archive.org/web/20060503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Gate%2BHound">Gate Hound</a></td></tr></tbody></table>
 

@@ -901,7 +901,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Ah, Flying Week. It was only a matter of time before one of the most basic and pervasive **Magic** abilities got its very own week. And, as a special treat, I’ll be discussing in great length and detail the comparative benefits between Flight, Buoyancy, Air Bladder, Aboshan’s Desire, Soar, Launch, Crown of Ascension, Snow Devil, Gliding Licid, Shimmering Wings, Phantom Wings, Ghostly Wings, Illuminated Wings, Dragon Wings, Wings of Hope, Wings of Aesthir, and, of course, Neurok Hoversail. Oh, wait a sec—I forgot that would be Kevin Costner-movie-grade boring. Never mind.
+
+</div>
 
 Instead, let’s get right to the good stuff: Discussing the comparative differences between Jump, Leap, Updraft, Defy Gravity… or not. How about creatures with built-in flying? Since flying was one of the original Alpha creature abilities, you know it’s quite basic and easy to understand, just like banding, regeneration, trample, and protection from white. What’s that? You never heard of banding? Ah, Banding Week. It was only a matter of time before I went off on another tangent. Nah, forget about it. Banding Week—like that’ll happen in a million years.
 

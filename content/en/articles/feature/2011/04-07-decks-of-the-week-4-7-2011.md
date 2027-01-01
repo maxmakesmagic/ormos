@@ -68,7 +68,11 @@ archive_source:
   sha256: e3f3992c554b818dd9066a0d9440227ab1f6ad838f5ebea08f73b6e021e2a713
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's down to the final weekend for players aiming for a trip to Nagoya and Pro Tour glory! The final qualifiers for Pro Tour Nagoya are happening this weekend at 20 locations around the world. Cruise through last week's winning deck lists for your last-minute tech! 
+
+</div>
 
 *   **Pro Tour Nagoya Qualifier Season (Extended)**
 

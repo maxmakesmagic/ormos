@@ -60,7 +60,11 @@ archive_source:
   sha256: 868dce22a27e41602c0ff46248a1a48f9df2181258d848a571be5f3b4deea0fb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Would you like to play against the best players in the world at [Pro Tour *Return to Ravnica*](/en/events/2012/seattle12-qualifiers/qualifiers-for-pro-tour-return-to-ravnica-in-seattle) in Seattle, this October? If you would, you can consult [this handy PTQ list](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list) to locate a Pro Tour Qualifier event near you. And if you do see one you can attend, make sure to have your Standard deck tweaked, honed, and ready to fight. To help you figure out what kinds of decks are popular (and, thus, you're likely to face), check out the Top 8 decklists from some of the recent PTQs (including those on **Magic Online**)! 
+
+</div>
 
 *   **Pro Tour *Return to Ravnica* Qualifier Season (Standard)**
 

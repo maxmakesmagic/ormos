@@ -96,7 +96,11 @@ archive_source:
   sha256: 0b9ad7159316f33914b31acb8f782a4e6f03c0e514bcc132240b03d946a94f27
 render_recovery: []
 ---
-Thereare some words that I mistype no matter how many times I type them. After working on **Magic** for over a decade, you'd think that I could type "creature" without a hitch, but it comes out "creatuer" about half the time. And when I try to type "Multiverse," I end up with "Mutliverse" way too often.
+<div class="drop-cap">
+
+There are some words that I mistype no matter how many times I type them. After working on **Magic** for over a decade, you'd think that I could type "creature" without a hitch, but it comes out "creatuer" about half the time. And when I try to type "Multiverse," I end up with "Mutliverse" way too often.
+
+</div>
 
 One late night at the Wizards of the Coast office, as I tried to meet a looming deadline, I typed "Mutliverse" and my brain heard the typo as "Muttleyverse." Suddenly I imagined Muttley, the sniggering little Hanna-Barbera dog, as the creator of **Magic**'s countless fantasy worlds, handing out the planeswalker spark to lesser beings he deemed worthy. It was late, and I was punchy, and I started laughing. That's when the custodian came by to empty my trash can. Ah well, he already thinks I'm some kind of crazy office gamer hobo.
 

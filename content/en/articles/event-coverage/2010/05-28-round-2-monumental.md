@@ -52,7 +52,11 @@ render_recovery:
 ---
 ### Tom Martell (Monument Green) vs. Olivier Ruel (Blue-red-green Monument)
 
+<div class="drop-cap">
+
 The younger Ruel needs no introduction. The French player has seen the top tables many times, with five Pro Tour Top 8 finishes and an outrageous 26 Grand Prix Top 8s, including five wins. Although he did not achieve his Level 8 status again at the end of last year's pro season, reducing his ability to travel, he is still a reasonable bet for success at any event he attends.
+
+</div>
 
 ![](https://i.ormos.uk/73/6e/736e8d231f30e8ac3fd14e8d49b82d61ff4def7647c8b579cbe51fb8e80b0564.jpg)*A baby-faced Olivier Ruel is jovial as always.*
 

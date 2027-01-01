@@ -76,7 +76,11 @@ archive_source:
   sha256: fc2d752222412df1efbac82509840dac5123324d9aac22c4f2400893ef43795c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Most readers are aware of my other weekly column, [Casual Fridays](http://www.starcitygames.com/php/news/archive.php?Article=Anthony%20Alongi), which ended at [starcitygames.com](http://www.starcitygames.com/magic.php) this past month. When I concluded that long-running series, I decided that there were two traditions I didn't want to give up – first, the Multiplayer Card Hall of Fame, which I will update with every expansion at that very Ferretty site. The second tradition, which started about the same time over three years ago, was Break this Card.
+
+</div>
 
 ### BREAKOUT
 

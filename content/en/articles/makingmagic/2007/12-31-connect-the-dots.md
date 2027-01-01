@@ -104,7 +104,11 @@ render_recovery: []
 
 ![Flame_kin_Zealot](https://i.ormos.uk/f1/a9/f1a9ea31774b072ba6d6c1f9781aed9724d22c751be783a83878a3652f565b24.jpg)
 
+<div class="drop-cap">
+
 I believe that every person has a topic of passion. That is, for each person there is some subject that fascinates them to such a degree that they feel compelled to continually learn more about it. With knowledge, this topic of passion becomes a recurring theme that the person keeps being drawn to. Eventually, the person begins looking inward to see how this topic interacts with their own life. Finally, the person comes to find a way to put their own stamp on the topic to demonstrate how it has affected them. Today's column is about my topic of passion – something that I believe is fundamental for good game design. In fact, I believe it is fundamental for art of any kind. What is my topic of passion? Creativity.
+
+</div>
 
 Here's what I have in store for you today. I'm going to talk a bit about how creativity came to be my topic of passion. Then I am going to walk you through some of the basics about it. Next I will explain my theory behind what I believe creativity is. Then I will give all of you some tips on how I believe anyone can become more creative. Sound good? Then let's get this column started.
 

@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Greetings! Today I have the usual Standard and Extended roundup, a lowdown of the Vanguard (Standard) format, and some ***Magic** Online* 3.0 news in store for you. With that much topic material, I won't waste more words on a witty introduction. Let's get right down to business.
+
+</div>
 
 ### Your Short Standard Update
 

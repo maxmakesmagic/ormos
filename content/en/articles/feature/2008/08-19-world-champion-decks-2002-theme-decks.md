@@ -65,7 +65,11 @@ render_recovery: []
 
 <h3 id="deck1"><img src="https://i.ormos.uk/8f/85/8f859ef9ad5dd5115db3a78fda9edcf1711dc957d4671e0d0defe86a07fddbec.jpg" alt="">Carlos Romão</h3>
 
+<div class="drop-cap">
+
 Romão's blue-black "Psychatog" deck was the defining deck of the tournament. A control deck at heart, with lots of card drawing and countermagic, it wants to stall an opponent until it can play a devastating [Upheaval](https://web.archive.org/web/20080819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval) and [Psychatog](https://web.archive.org/web/20080819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) on the same turn. While many people at this year's World Championship played this style of deck, Carlos simply played his version better than everyone else played theirs.
+
+</div>
 
 Romão, known as "Jaba" to his friends, was a perfect 6-0 during the Swiss portion of the tournament, posting a stunning 12-0 game record. This twenty-year-old native of São Paulo, Brazil, has been widely regarded as one of the best players in South America. His deck tried to stay alive long enough to play [Upheaval](https://web.archive.org/web/20080819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval), while floating mana to replay [Psychatog](https://web.archive.org/web/20080819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) on the same turn.
 
@@ -87,7 +91,11 @@ Romão, known as "Jaba" to his friends, was a perfect 6-0 during the Swiss porti
 
 <h3 id="deck2"><img src="https://i.ormos.uk/d0/f8/d0f813fd422ccd20d1503f97c0c373f15347d8021c92882180067ae2d0637442.jpg" alt="">Brian Kibler</h3>
 
+<div class="drop-cap">
+
 Kibler's green-white-red "Red Zone 2K2" deck loves to put creatures into the "red zone"; that is, attack with them! This aggressive deck can put over thirty creatures on the board. And with [Glory](https://web.archive.org/web/20080819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory) in the graveyard, few defenses can prevail against their onslaught.
+
+</div>
 
 A Pro Tour veteran, Brian piloted this deck to an impressive finish at this year's Worlds. The "red zone" actually refers to the attacking zone on the playmats used on the Pro Tour circuit.
 
@@ -111,7 +119,11 @@ The twenty-one year old Kibler attends Emory University in Atlanta, Georgia, and
 
 <h3 id="deck3"><img src="https://i.ormos.uk/47/55/47559242bdce0eb88fa6bf6aaf76d7c8ee383088a05e3b68f7874a9d4f0ad5de.jpg" alt="">Raphael Levy</h3>
 
+<div class="drop-cap">
+
 Levy's blue-green "Le Wonder Goose" deck features a ton of small green creatures like [Nimble Mongoose](https://web.archive.org/web/20080819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimble+Mongoose) and [Werebear](https://web.archive.org/web/20080819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear). With [Careful Study](https://web.archive.org/web/20080819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study) and [Mental Note](https://web.archive.org/web/20080819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mental+Note) to get to threshold, however, those small creatures quickly turn into real monsters!
+
+</div>
 
 A native of Toulouse, France, Raphael Levy posted an impressive 5-1 record during the Standard portion of this year's Worlds playing this deck. The deck used blue not for countermagic, but for cards which helped the deck reach threshold more quickly, and for [Wonder](https://web.archive.org/web/20080819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder) in the graveyard, which allows the deck's pumped-up threshold creatures to fly.
 
@@ -133,7 +145,11 @@ A native of Toulouse, France, Raphael Levy posted an impressive 5-1 record durin
 
 <h3 id="deck4"><img src="https://i.ormos.uk/5c/98/5c988f0773663ce76e9b60ecbeaabc66787b9152d9199cef37d413af810e60eb.jpg" alt="">Sim Han How</h3>
 
+<div class="drop-cap">
+
 Han How's blue-green-red "Squirrel Opposition" deck can be aggressive with cards like [Wild Mongrel](https://web.archive.org/web/20080819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) and [Flametongue Kavu](https://web.archive.org/web/20080819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flametongue+Kavu), or it can play the stalling game with a [Squirrel Nest](https://web.archive.org/web/20080819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squirrel+Nest) - [Opposition](https://web.archive.org/web/20080819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opposition) combo. Beware the [Roar of the Wurm](https://web.archive.org/web/20080819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar+of+the+Wurm) in the sideboard!
+
+</div>
 
 Malaysian National Champion Sim Han How raised some eyebrows by posting a 6-0 record with this deck. It is designed to get out lots of Squirrel tokens with [Squirrel Nest](https://web.archive.org/web/20080819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squirrel+Nest) before using [Opposition](https://web.archive.org/web/20080819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opposition) to tie up the opponent's creatures and mana.
 

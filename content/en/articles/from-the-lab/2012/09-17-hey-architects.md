@@ -109,7 +109,11 @@ render_recovery:
   - Search the City
   occurrences: 45
 ---
+<div class="drop-cap">
+
 Welcome back to the Lab! We’re here now, in the third week of *Return to Ravnica* previews. Back in the day, I would have been agog at the notion of a sequel to the sprawling cityscape world. In fact, I’m still baffled (delightedly so) by what is happening. We’re actually going back to Ravnica!
+
+</div>
 
 Ravnica is a straight-up juggernaut of a set that dangles prominently from **Magic**‘s timeline, like a branch drooping from the weight of its fruit. It made fresh tracks in the design space for multicolored cards, and its mechanics rang with their blend of flavor and function, primordial ancestors to the entire concept of ‘Fifth Stage Design.’
 

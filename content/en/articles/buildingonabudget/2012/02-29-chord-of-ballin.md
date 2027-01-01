@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I had the best seat in the house a couple weekends ago at Grand Prix Lincoln, where I got to see the latest Modern brews hard at work in a competitive setting. Modern has a massive card pool, so newer players might have difficulty acquiring the cards necessary to build a competitive deck. Today, I'll attempt to build an easily acquired competitive Modern deck.
+
+</div>
 
 ![](https://i.ormos.uk/00/91/009131df7aed3d2718efbf6d1146b8bd200eb00e17755614f07fcc4544135ff8.jpg)  
 

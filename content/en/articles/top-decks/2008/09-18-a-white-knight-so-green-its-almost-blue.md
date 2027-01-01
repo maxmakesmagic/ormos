@@ -74,7 +74,11 @@ archive_source:
   template: drupal
   sha256: 875e54c133f7f334facc371917af20be6301a7297ef3a5215838f66f521d3918
 ---
+<div class="drop-cap">
+
 Today most of you know Matt Place as a member of the secret team of card-tapping commandos who design and develop your favorite game and mine up in Renton, WA. Rumor has it that long before the Pros had figured out never to let even an off-color "[Karoo](https://web.archive.org/web/20080918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karoo)" pass in *Ravnica* Block Booster Draft, Matt was, you know, not letting Karoos go by in booster draft... As a member of **Magic** Ramp;D, he was ahead of the curve in managing his lands. But long before this gig as a member of that shadowy cadre who produce this game we love, Matt was a standout Pro Tour player, and even a Rochester draft Pro Tour winner! But even before that, he was managing his lands in outstanding fashion.
+
+</div>
 
 I will never forget the story. It was written in a battered edition of *The Duelist* magazine in those bygone days before Top Decks, before Swimming with Sharks even, before there was such a thing as **magicthegathering.com** (let alone any other **Magic** strategy websites)! This maverick top player Matt Place was such a master of managing his lands that he was even a master of managing *other people's* lands.
 

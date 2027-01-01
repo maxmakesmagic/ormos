@@ -78,7 +78,11 @@ render_recovery: []
 ---
 the
 
+<div class="drop-cap">
+
 As it is the beginning of this week's upkeep, I am removing the last time counter from my preview and revealing the card immediately:
+
+</div>
 
 ![](https://i.ormos.uk/1c/c0/1cc06603d8c4660b5b294539df66787fe4553f2f4959355a4c62de4eb3160ed6.jpg)
 

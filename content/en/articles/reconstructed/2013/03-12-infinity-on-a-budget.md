@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 20
 ---
+<div class="drop-cap">
+
 Today, we're going to work on a deck that can really "go infinite." By the time we're finished, we'll have a deck that can go infinite in multiple different ways. Make unlimited mana? Check. Create creatures of unbounded power? Check. Draw endless numbers of cards? Check. And best of all, this deck does all of these things while *also* staying on a budget.
+
+</div>
 
 How? Well, it's all thanks to the power of one specific card...
 

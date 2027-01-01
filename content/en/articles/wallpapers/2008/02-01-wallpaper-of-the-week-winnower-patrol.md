@@ -59,7 +59,11 @@ archive_source:
   sha256: c5b9530aadc317ce56fe5f8f63fa17fd105db8d36650fe9c8f3ed127f3114582
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Eric Fortune's **[Winnower Patrol](https://web.archive.org/web/20080201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winnower+Patrol)** from the *Morningtide* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/21/98/21987fda1aa29f6bfd9dc869e761e5a9d7ba9734245b7dac5c1d6617b8f8c18d.jpg)
 

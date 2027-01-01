@@ -73,7 +73,11 @@ render_recovery: []
 ---
 ![Duels of the Planeswalkers 2012 Logo](https://i.ormos.uk/26/63/26638440aec6ee5e2d9278edda4773fb64f0aedf06c76e3906dc39552e5da775.jpg)
 
+<div class="drop-cap">
+
 If you've never played [**Duels of the Planeswalkers 2012**](https://web.archive.org/web/20120327000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/digital/duelsoftheplaneswalkers.aspx), now would be a great time to start. That's because Steam and PS3 now have the Gold Bundle. For $19.99, that includes:
+
+</div>
 
 *   **Duels of the Planeswalkers 2012**
 *   The [**Duels of the Planeswalkers 2012** Expansion](/en/articles/feature/2011/09-13-duels-of-the-planeswalkers-2012-expansion-1)

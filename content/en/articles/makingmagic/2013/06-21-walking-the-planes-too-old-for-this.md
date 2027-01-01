@@ -63,7 +63,11 @@ archive_source:
   sha256: ac3a47fa7e0960742d6493a6e7eb46f416884095d1a63cb13714133176d58e16
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In the all-for-one, one-for-all world of Team Limited **Magic** tournaments, you need friends you can trust. Friends who will put their faith in you to make the right play for the team. Friends who can carry you when you lose. Most importantly, you need friends to have fun with! Get a glimpse of the uniquely awesome team dynamics in action at Grand Prix Providence. NOTE: No Hall-of-Famers were harmed in the filming of Walking the Planes Episode #14: "Too Old for This". 
+
+</div>
 
 Follow Walking the Planes on Twitter ([@WalkThePlanes](https://twitter.com/walktheplanes)). 
 

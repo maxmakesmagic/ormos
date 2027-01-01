@@ -301,7 +301,11 @@ render_recovery:
   - Email
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The Magic Weekend is over and everyone is dissecting the [U.S. Nationals](https://web.archive.org/web/20060804000000/https://magic.wizards.com/en/events/coverage/cheon-conquers-all-us-nationals) decklists. Mostly the talk has centered around the impact of Solar Flare, and to a lesser extent Tron, on the Standard metagame in the coming weeks. For many players – myself included – who do not play a ton of Constructed ***Magic** Online*, Solar Flare came as something of a surprise. A couple of players who were not surprised were the finalists in the JSS Championships Arthur Stewart and Blaine Hatab.
+
+</div>
 
 Both players selected their decks specifically because of the buzz surrounding Solar Flare and its continuing success in premier events online. Blaine audibled from a black-white beatdown deck to his streamlined Heartbeat combo deck only a week before the tournament. Heartbeat's dominating matchup against Solar Flare was his primary reason for making the call.
 

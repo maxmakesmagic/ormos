@@ -60,7 +60,11 @@ render_recovery:
 amp;channel=magicamp;auto\_play=falseamp;start\_volume=25"/> '; orb = orb.replace('orbject','object'); $('videowrapper').replace(orb); });  
 -->![](http://wizards.com//mtg/images/daily/events/gppra14/d1_closing.jpg)  
 
+<div class="drop-cap">
+
 Day One of Grand Prix Prague 2014 is in the books. It's been a great day of exciting **Magic**, with 1,396 players fighting through nine rounds of Modern play. Only 185 of them escaped the carnage with records of 7-2 or better and will return tomorrow, for an additional six rounds before the Top 8 play-offs. 
+
+</div>
 
 Overnight, six players sit atop the standings with unblemished records of 9-0: Valentin Mackl, Bernhard Wurmitzer, Vjeran Horvat, Marcel Kachapow, Andrej Rutar, and Lukasz Szplit. But several big names are close behind: (15) Martin Jůza, Vincent Lemoin, Florian Pils, Joel Calafell, Alessandro Portaro, Lukas Blohon, Florian Koch, Pierre Dagen, Jan van der Vegt, and Emanuele Giusti are all 8-1 while, among others, (9) Jérémy Dezani and (10) Stanislav Cifka managed to squeeze into Day Two on 7-2.
 

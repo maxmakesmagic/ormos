@@ -160,7 +160,11 @@ render_recovery:
   - today's preview card
   occurrences: 1
 ---
+<div class="drop-cap">
+
 If you missed yesterday's (and this whole past weekend's) awesome treats then let me be the first to say, "Welcome to [*Scars of Mirrodin*](https://web.archive.org/web/20100907000000/http://www.wizards.com/magic/mirrodin) Preview Week One!" I don't mind having a mouthful like that to share because it's time for previews—one of my most favorite times of **Magic** seasons—and all of the new and wonderful creations these tastes provide.
+
+</div>
 
 There's nothing quite like a paradigm changing card or three to get your brain working out.
 

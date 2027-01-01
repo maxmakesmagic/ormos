@@ -68,7 +68,11 @@ archive_source:
   sha256: 716e032d9a3a5d5e014fbb9bc9a3f4db72b7bc10bc2d6674a6c93c3dd0560f1b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I have received a lot of emails since I began writing this column asking for a budget set review. *Zendikar* is looking like an extremely powerful set and I'm certain there's a lot we still have to learn. This week I'll be examining the potential of the cards that seem to be overlooked as of right now.
+
+</div>
 
 ![](https://i.ormos.uk/24/83/2483d8a64a7167993e1aa2584f47887bc1c39244f4c788ab7f664214b8613d64.jpg)
 

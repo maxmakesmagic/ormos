@@ -646,7 +646,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome back to Building on a Budget! This week, I'll be delving into my first preconstructed deck – the Gruul Wilding deck from *Guildpact*. Before we get started on tinkering around with Green and Red men, I received a lot of terrific feedback from everybody last week, both about the discard deck and about my writing style. I responded to a lot of the comments [in the feedback forums](https://web.archive.org/web/20060410000000/http://boards1.wizards.com/showthread.php?t=613840) (post number 99 is mine). I wanted to take a moment to give some explanations before we delve into today's deck building exercise.
+
+</div>
 
 There were two main concerns about my last article: The changes I was making to the deck were not explained in enough detail, giving the article a rushed feel, and the cards I choose to use were not budget cards. Let me address both of these points.
 

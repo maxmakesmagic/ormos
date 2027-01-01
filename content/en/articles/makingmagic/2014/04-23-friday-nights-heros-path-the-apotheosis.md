@@ -60,7 +60,11 @@ archive_source:
   sha256: c0bfe09eb09167e2b6f192a1acb8ce7bc00ad45c78f55246661fa0891030aa1d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Kathleen and Cam mope while Alex and Graham talk about the new cards from *Journey into Nyx*. The Oracle of Theros talks to Kathleen. And then it's time for the Prerelease, where nobody plays their usual colors.
+
+</div>
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23fridaynightsmtg) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun) 
 

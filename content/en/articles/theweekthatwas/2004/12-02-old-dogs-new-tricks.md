@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Throwback Week, eh?
+
+</div>
 
 I think I can handle being marginally on-theme this week, especially in light of some of the recent names that have popped up in the winner's circle of PTQs recently. Two columns back ([while previewing Aesthetic Consultation](/en/articles/theweekthatwas/2004/11-18-so-starstorm-is-out)) I did not take a moment to comment on a couple of the game's older players winning qualifier tournaments. That trend continued the following week while I was sleeping off my turkey dinner, but first let me take a paragraph or two to shine the spotlight on a throwback that warranted mention two weeks ago. 
 

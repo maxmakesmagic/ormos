@@ -87,7 +87,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to Level Four Judge John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20060415000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20060415000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 *Visions*, the set that brought the world [River Boa](https://web.archive.org/web/20060415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=River+Boa), [Fireblast](https://web.archive.org/web/20060415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireblast), and [Vampiric Tutor](https://web.archive.org/web/20060415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Tutor), went on sale last Monday, and is bound to shake up cyber-**Magic** as well. Check out the release events while you can - after finishing Saturday School, of course. 
 

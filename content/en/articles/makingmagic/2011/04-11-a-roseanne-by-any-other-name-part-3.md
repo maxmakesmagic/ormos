@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: c25afca18f4da66d6b24a1b56dbd1a6036a9d22ca0e2158441c5fb2aba151ce5
 ---
+<div class="drop-cap">
+
 Welcome to the third and final article exploring my short stint on the writing staff of *Roseanne*. If you haven't had a chance yet to read [Part 1](/en/articles/makingmagic/2011/03-14-a-roseanne-by-any-other-name-part-1) and [Part 2](/en/articles/makingmagic/2011/03-28-a-roseanne-by-any-other-name-part-2), I urge you to give them a read as this article assumes you've already read them. I've spent some time talking about how I got my job and some of the perks on being on the writing staff of the number one show on television. Today I'm going to focus on the work itself as well as what led to my leaving the show. Today is about the big lessons that forever shaped me as a person and as a designer.
+
+</div>
 
 ![](https://i.ormos.uk/b8/39/b8398382211cadaaf1ee416ceb71faf22c376a2b371447a8a031790e62568ef8.jpg)  
 

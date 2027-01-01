@@ -71,7 +71,11 @@ archive_source:
   sha256: 2b094cd470d7304cc18b80f937ab0a3e8b77a745b1f4ce58321728c38d97e854
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Thursday, which means that tomorrow is Friday. And *that* means that tomorrow night is [Friday Night **Magic**](/en/articles/event-coverage/undated/friday-night-magic-6)! And since it's the first Friday in December, there's a new card being given out at FNM. Check it!
+
+</div>
 
 ![Savage Lands](https://i.ormos.uk/57/57/5757af3209d747f2b2db1ada4210a5d99fa6c171f90fd9b241ffd300868579d4.jpg "Savage Lands")
 

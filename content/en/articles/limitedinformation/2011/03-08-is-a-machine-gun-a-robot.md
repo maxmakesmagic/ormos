@@ -76,7 +76,11 @@ archive_source:
   sha256: 33f8b2f6bad12ffc3f7131243cbb3c9cdcca649f71f7257a381de56d5b16465a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Living Weapon Week here at **DailyMTG.com**, so now seems like a perfect time for us to try to answer the age-old question of whether or not a machine gun is a robot.
+
+</div>
 
 What's that, Kelly?
 

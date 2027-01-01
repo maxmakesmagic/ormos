@@ -52,7 +52,11 @@ archive_source:
   sha256: cafcb5be793221e460a308c44ca27a43b68f3fc30864cd5b6774855fecc8a9a9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As someone who has been fortunate enough to play regularly at high-level **Magic** tournaments, I often have to field questions from the aspiring tournament players, as well as others interested in learning more about the scene. One of the most common yet difficult to answer questions is the vague “how does it feel to be playing on the Pro Tour?”
+
+</div>
 
 For a player participating in one of his first Pro Tours, or someone who has just qualified after missing several events in a row, the foremost feeling is that of accomplishment. To get there, one must usually win a Qualifier tournament. Qualifiers are held throughout the world and it is common – at least in United States – for one to gather over a hundred participants. Only the overall winner gets the coveted invitation and there are dozens of excellent players who keep finishing in the top 8 but for years miss that final win or two that would let them go to the Pro Tour.
 

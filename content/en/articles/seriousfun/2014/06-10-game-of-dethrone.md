@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 With *Conspiracy* having just been released, I want to talk about what is, at least to me, the most interesting new mechanic from the set: dethrone. I want to look at some of the more intriguing dethrone creatures, the strategy behind dethrone, why R&D is using it, and how you can best use dethrone in your games, all while making several bad "de-" puns in the process. Let's get started!
+
+</div>
 
 ### Dethrone Deconstructed
 

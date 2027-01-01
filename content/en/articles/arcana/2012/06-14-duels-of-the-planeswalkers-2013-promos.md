@@ -78,7 +78,11 @@ archive_source:
   sha256: 75670c7141c8989f4555bf64108830812651c175c06eaf22274d231274e495d1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Look at these boosters.
+
+</div>
 
 ![](https://i.ormos.uk/2e/1e/2e1e4df71b00458fba4c2dde90097a647fbc8af424aaff8fb206c3e039b07bad.jpg)  
 

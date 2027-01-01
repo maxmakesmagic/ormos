@@ -89,7 +89,11 @@ The talk before the match was all about Clockwork Beetle. Olivier showed the car
 
 ### Game 1
 
+<div class="drop-cap">
+
 Farid won the toss and chose to play first, dropping a Pyrite spellbomb on his first turn. Up next was a Bonesplitter for Olivier and a Leonin Scimitar for Farid, who also sacrificed his Spellbomb in order to draw into more land. An Isochron Scepter imprinted with Shrapnel Blast was his second turn play, but he didn't have an extra land. Neurok Spy was Olivier's threat, which Farid tried to match with an Alpha Myr. With three artifacts in play, he had 15 damage on the board already. Olivier played a Solumn Simulacrum, fetching his final land – a mountain – to match his three islands and a swamp.
+
+</div>
 
 Farid's Alpha Myr hit the red zone, bringing Olivier down to 18 life. Farid played his third land and Deconstructed Olivier's Bonesplitter, and used the mana to sacrifice his Leonin Scimitar and drop Olivier to 13 life. Domineer was Olivier's answer to the Alpha Myr, saving him about 7 more damage probably. An Atog joined the Alpha Myr and Olivier definitely had the creature advantage. Farid played a Copper Myr and passed the turn. Olivier continued his beatings and played out a Vermiculos and Wizard Replica. Goblin War Wagon made an appearance on Farid's side but it wasn't enough to stop the beatings.
 

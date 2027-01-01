@@ -71,7 +71,11 @@ archive_source:
   sha256: c2f3e6d6248d6b2b64e98fd8eae4f8ce7d762b292ce9e5d02a64f8aabc293fd9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The ***Magic** 2012* Core Set is coming out soon. Would you like to see some great pieces of art from it? If not, avert your eyes because here they come!
+
+</div>
 
 ![](https://i.ormos.uk/c2/b1/c2b1db2c4020e7887f6542174c94de0e16898b106aaa0c7fbec60cebb2eb2943.jpg)
 

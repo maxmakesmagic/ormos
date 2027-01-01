@@ -60,7 +60,11 @@ archive_source:
   sha256: e24ed00ac1c5ac9c6b4c4912891788a1a19b238b9580ecd2a4930d91770b9efe
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Prereleases occurred for ***Magic** 2014* all across the globe last weekend, and today it goes on sale! It's hard to know what the set will do to Standard, which is this season's PTQ format. Get ready for your local PTQ by checking out these decklists from recent events and find a PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#theros). Good luck; have fun! 
+
+</div>
 
 *   **Pro Tour *Theros* Qualifier Season (Standard)**
 

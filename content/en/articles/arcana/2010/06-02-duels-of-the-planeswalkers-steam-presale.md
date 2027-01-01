@@ -73,7 +73,11 @@ render_recovery: []
 ---
 [![](https://i.ormos.uk/c2/30/c230bd5ae0cf650d77b489ae5575c2f505c71ec2a7832cf7bb02d095197f7048.jpg)](http://www.steampowered.com/)
 
+<div class="drop-cap">
+
 Good news! *[Duels of the Planeswalkers](https://web.archive.org/web/20100602000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=Magic/Digital/DuelsOfThePlaneswalkers.aspx)* is coming to PC Users via Steam!
+
+</div>
 
 The pre-sale has begun and combines the [core game](/en/articles/feature/2010/05-18-duels-of-the-planeswalkers-core-game) and [Expansion Pack 1](/en/articles/feature/2010/05-03-duels-of-the-planeswalkers-expansion-1) for $9.99. Pre-sale purchasers will be eligible for the launch promotion as well.
 

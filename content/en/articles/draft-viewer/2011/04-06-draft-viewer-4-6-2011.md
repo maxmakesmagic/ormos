@@ -287,7 +287,11 @@ render_recovery:
   - Tine Shrike
   occurrences: 342
 ---
+<div class="drop-cap">
+
 Welcome back to the Draft Viewer! Today we've got a *Mirrodin Besieged / Scars of Mirrodin* booster draft from a Premier Event on [**Magic Online**](https://web.archive.org/web/20110414083445/http://www.wizards.com/Magic/Digital/MagicOnline.aspx?).
+
+</div>
 
 [![](https://i.ormos.uk/3f/33/3f337797345e11ab594b5f858d0f58041b9ca2f08e06bcb1271b26fe0a19af31.jpg)](https://web.archive.org/web/20110406000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=2229322)
 

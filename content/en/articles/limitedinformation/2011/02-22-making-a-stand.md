@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 19acc52502b1ee9520320d49c5aeccdb0c3edb383f8f718e5a0eb6aab629ebac
 ---
+<div class="drop-cap">
+
 You sit down for a draft and open up your *Mirrodin Besieged* pack. There's a [Phyrexian Rebirth](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Rebirth) and a [Flesh-Eater Imp](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flesh-Eater+Imp) staring back at you.
+
+</div>
 
   
 

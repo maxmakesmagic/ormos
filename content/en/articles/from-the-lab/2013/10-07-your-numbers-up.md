@@ -71,7 +71,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Greetings, laboratorians! [Several weeks ago](/en/articles/from-the-lab/2013/08-19-brought-to-you-by-the-letter-w), I challenged you all to come up with decks built around cards with the same collector number. This was by far the toughest contest I've done, but Johnnies are nothing if not creative, and I still received a plethora of entries. Cutting it down to just a few decks to highlight was difficult, but in the end, it was these six that truly piqued my interest. 
+
+</div>
 
 ### Truly Titanic
 

@@ -81,7 +81,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Entire mortal lifetimes have flitted by since the last time [Sorin Markov](https://web.archive.org/web/20120111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin+Markov) returned to the world of his birth. He has spent bemused centuries roaming the Multiverse, stopping by Innistrad only when it suited his whims, his thirst for world-spanning travel enabled by his vampiric longevity.
+
+</div>
 
 But now he returns to find his homeworld devouring itself. An angel's disappearance has not only endangered the humans of Innistrad, it has smashed a carefully-constructed balance between humanity and the creatures of the night. Sorin knew never to expect peace and harmony on this shadowed world, but he thought he had arranged a kind of effective equilibrium, a set of safety measures designed to keep one side of the scale from tipping too far.
 

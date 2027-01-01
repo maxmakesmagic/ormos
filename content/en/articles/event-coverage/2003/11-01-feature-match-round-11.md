@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Feature Match: Cuneo vs. Okamoto](https://i.ormos.uk/cd/5b/cd5bbf63952d77229375f0fa420c1e06a339f66bb54a8d513c6e23ca3169d60b.jpg)
 
+<div class="drop-cap">
+
 By now, everyone knows the story with Jin Okamoto. After years of barely missing Pro Tour Top 8's (often on tiebreakers) he finally broke through and made it to the finals at Worlds. Even before then, "The Last Emperor" was one of the most respected players in Japan, and now he's going on an incredible run with an 8-2 record. His opponent, Andrew Cuneo, seems to fade in and out of the Pro Tour spotlight. He made the Top 4 of Team Pro Tours back-to-back years with Car Acrobatic Team, and also won the Magic Online Worlds Qualifier, where the grand prize was an invitation with travel expenses paid. He placed in the money at Worlds, yet apparently isn't quite eager to devote more energy to the game.
+
+</div>
 
 Josh Bennett- "Are you going to start playing more?"
 

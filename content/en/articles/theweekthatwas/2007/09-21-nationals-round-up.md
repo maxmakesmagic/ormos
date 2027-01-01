@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 9
 ---
+<div class="drop-cap">
+
 As Tournament Organizers flicked off the lights and locked the doors of convention centers in Denmark, Macedonia, Poland, Portugal, the Russian Federation, and Turkey this past Sunday the summer season is almost officially at a close. Only Sweden, Belarus, and Iceland have yet to run their National Championships which will determine which players will represent their countries in New York City at the 2007 **Magic** World Championships. 
+
+</div>
 
 We [have](https://web.archive.org/web/20070921000000/https://magic.wizards.com/en/events/coverage/veteran-stages-triumphant-return) [seen](https://web.archive.org/web/20070921000000/https://magic.wizards.com/en/events/coverage/pharmacy-student-has-prescription-victory) a [smattering](https://web.archive.org/web/20070921000000/https://magic.wizards.com/en/events/coverage/champs-fall-rookies-rise-japan) of [countries](/en/articles/event-coverage/2007/07-24-live-coverage-of-the-2007-great-britain-national-championships) get [official](https://web.archive.org/web/20070921000000/https://magic.wizards.com/en/events/coverage/all-hail-scott-vargas-omnipotent) [Tournament](/fr/articles/event-coverage/undated/championnat-de-france-2007-2) [Center](/it/articles/event-coverage/undated/italy-national-champion-crowned-2) [coverage](https://web.archive.org/web/20070921000000/https://magic.wizards.com/en/events/coverage/australia-champion-crowned)—and at least one country get [unofficial Frank Karsten coverage](/en/articles/onlinetech/2007/09-05-dutch-nationals-2007)—but at the start of the season tournament organizers were invited to send me their results so we could feature the winning decklists in this year-end column. 
 

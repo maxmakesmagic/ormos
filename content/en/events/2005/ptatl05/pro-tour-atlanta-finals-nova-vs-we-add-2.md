@@ -70,7 +70,11 @@ render_recovery:
   - Kami of the Honored Dead
   occurrences: 29
 ---
+<div class="drop-cap">
+
 A Jacksonville player who made a U.S. Nationals Top 8 appearance in 1998, Andrew Pacifico hasn't been heard of much since. He was seen last year in Seattle trying to grind into the Pro Tour with good friend Ken Krouner, but was knocked out of the competition in the Top 4, just missing out on the main event. This year they had a bit more luck in running the gauntlet, winning an LCQ slot and then becoming the first Last Chance players ever to appear in a Pro Tour Sunday.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/79/9d/799d7cec0d0a51e1c52ee4066e8fa673d1d66a23c37400f80420c439c6938061.jpg"></div><div><i>David Rood made a worthwhile trip to Atlanta.</i></div></td></tr></tbody></table>
 

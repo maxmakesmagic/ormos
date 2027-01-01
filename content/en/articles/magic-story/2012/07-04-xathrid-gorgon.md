@@ -98,7 +98,11 @@ archive_source:
   
 ![](https://i.ormos.uk/d6/78/d6784d344267969060c527d08468e50fc3237288e483b5f7d2bc8e8839582d92.jpg)
 
+<div class="drop-cap">
+
 *East of the border, I am called Sentos the Merciful. West of the border, I am called Sentos the Righteous. In the place where east meets west, I am just a man. A man alone in a monk's cottage in a monastery deep in the borderland mountains. A man twenty-six years old and the veteran of a war that started the year I was born.*
+
+</div>
 
 *An hour to the east is An Karras, the city of my birth. It's an ancient city, so old that the dust between the flagstones is the remnants of temples built in its infancy. There, my parents, my wife, and legions of admirers would joyfully welcome my return. They venerate Sentos the Righteous, the soldier who brought glory on all who dwell in Thune.*
 

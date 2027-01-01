@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 9
 ---
+<div class="drop-cap">
+
 Last weekend, the game's most devout [Legacy](/en/events/2013/eternal13/legacy-coverage-of-eternal-championships-2013) and [Vintage](/en/events/2013/eternal13/lims-fish-the-reel-deal-in-philly) players descended on Philadelphia, Pennsylvania, to battle it out at Eternal Weekend. Eternal formats are, at times, absurdly complex. Variance exists in sheer power, but the slower games are a place where the greatest players have an opportunity to maneuver themselves perfectly, playing around an opponent's interactive cards while extracting maximum value from each [Brainstorm](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) or [Wasteland](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland). Legacy had garnished a significant following over the last few years, and the **Magic Online** Legacy community is at its strongest; Legacy Daily Events not during graveyard hours have been firing consistently for the last few weeks. Today, we'll be taking a look at Legacy's best offerings from Eternal Weekend and **Magic Online**. Be ready to read a lot of new (very old) cards, because some of this stuff can get pretty wacky! 
+
+</div>
 
 Decks that combine [Sensei's Divining Top](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) with [Counterbalance](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance) and [Entreat the Angels](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entreat+the+Angels) are enjoying success both on **Magic Online** and in high-level face-to-face competition. Blue-Red-Green [Delver of Secrets](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) strategies and their variants are another huge portion of the metagame. Many other strategies that were believed to be dominant forces in the Legacy metagame were proven or disproved in the flurry of action from last weekend. Let's jump right into some decklists! 
 

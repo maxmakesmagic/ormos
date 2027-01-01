@@ -87,7 +87,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/31/4c/314c2721028981e3851b3e914064206ad334d4f6c8465c25c51d62275b24f199.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Sadeghpour was facing an uphill battle against Siron.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Geoffrey Siron, as I've mentioned before, has a ridiculous deck in this Top 8 and already blew through his quarterfinals match in under 15 minutes. His opponent, Johan Sadeghpour, has a slightly shaky white-black deck that took down David Larsson in a tight four-game match.
+
+</div>
 
 Decklists were handed out before the match, so the players had full knowledge of the contents of each other's decks.
 

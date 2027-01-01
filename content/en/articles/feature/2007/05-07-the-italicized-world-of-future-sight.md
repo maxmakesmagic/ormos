@@ -88,7 +88,11 @@ render_recovery: []
 > 
 > [Venser's Diffusion](https://web.archive.org/web/20070507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Venser%2527s%2BDiffusion)*"Each reality is but the dream of another, and each sleeper a god unknowing." **([Venser's Diffusion](https://web.archive.org/web/20070507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venser%27s+Diffusion))***
 
+<div class="drop-cap">
+
 And that's how one particular plane presented itself to my mind. It impinged itself upon my dreams the night I had been wracking my brain over this card, and when I woke up, I scribbled something on the notepad I keep by my bed for just such an occasion. (I highly recommend this if you're a creative; some of your best stuff comes to you when you're sleeping.) Thus the flavor text for [Lumithread Field](https://web.archive.org/web/20070507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lumithread+Field) was born. Click [here](/en/articles/feature/2007/05-07-the-italicized-world-of-future-sight-2) to read the whole story.
+
+</div>
 
 ![](https://i.ormos.uk/8b/a1/8ba11885eae7f2f1258646393a909c04ac78db3cf2f7d90da61344296dbdfe59.jpg)
 

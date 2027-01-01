@@ -76,7 +76,11 @@ archive_source:
   sha256: 2347db86b0d8a41a94b09bed7be9c1b8abc1256b96cd7c37262867daf030de50
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the first week of *Saviors of Kamigawa* Previews! I knew I had a cool card to preview today, so I wracked my brain for the best way to introduce it. I finally concluded that the card did a better job of introducing itself than I ever could. I even contemplated stopping there. You know, have the entire article just be the card itself. But then I remembered that I get myself in trouble when I go too high concept, so I decided to take some time today explaining a bit about the *Saviors of Kamigawa* design team, the creation of the epic mechanic and even a little bit about the challenges of designing the third set in a block. (And for all you high school kids out there taking English, see, thesis paragraphs actually have real world applications.)
+
+</div>
 
 ### The Saviors of *Saviors*
 

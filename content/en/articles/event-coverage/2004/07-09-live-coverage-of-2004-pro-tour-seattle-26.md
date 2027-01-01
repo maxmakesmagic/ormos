@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Skyreach Manta](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skyreach+Manta)
 
+<div class="drop-cap">
+
 The exchange was short but sweet.
+
+</div>
 
 "We only have one Sunburst card," said Josh Ravitz.
 

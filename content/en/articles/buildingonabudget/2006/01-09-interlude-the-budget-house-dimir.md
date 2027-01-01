@@ -1215,7 +1215,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello, and a belated Happy New Year to you! 
+
+</div>
 
 As you may recall, way back in 2005 I wrapped up a [Followed Footsteps deck](/en/articles/buildingonabudget/2005/12-12-followed-footsteps-transmutastic) that embraced the ideals of House Dimir. What I didn't have time to do was follow that series up with a budget look at the Guild of Secrets, the same sort of [treatment I gave](/en/articles/buildingonabudget/2005/11-21-interlude-the-budget-selesnya-conclave) the Selesnya Conclave awhile back. Today I'm making up for lost time, focusing on the essential commons, uncommons, and budget rares in Standard available to a Dimir disciple. Whether you like beatdown, control, or just plain sneaky underhandedness, there should be something in here for you to enjoy.
 

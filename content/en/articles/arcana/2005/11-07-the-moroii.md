@@ -78,7 +78,11 @@ archive_source:
   sha256: 25144750f39755115aba5e198cd6d4912c98eb65a1660b8cdefcb18cf6e7b7f5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Dimir Week on **magicthegathering.com**! This week we get a chance to do what this guarded guild would never let a citizen of Ravnica do -- steal a look into their darkest secrets.
+
+</div>
 
 Today we take a look at the *moroii*, a potential [Lexicon](/en/articles/arcana/2005/10-05-lexicon-ravnica-edition-2) entry in the making and part of the Dimir repertoire of sneaky minions.
 

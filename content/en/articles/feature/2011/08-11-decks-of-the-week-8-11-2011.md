@@ -60,7 +60,11 @@ archive_source:
   sha256: 4f1a1413c6e97a567091dd847dc3f19b0ac17913d880af1d269d40ea19f3a0cd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The decks are rolling in to Decks of the Week! Not only was the United States National Champion crowned last weekend at Gen Con, but so were the Vintage and Legacy champions. Congratulations to champions Ali Aintrazi (US Nationals), Mark Hornung (Vintage), and Jared Kohler (Legacy). 
+
+</div>
 
 *   **Gen Con (various formats)**
 

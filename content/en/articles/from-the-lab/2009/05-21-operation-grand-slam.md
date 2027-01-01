@@ -128,7 +128,11 @@ render_recovery:
   - Vivid Meadow
   occurrences: 101
 ---
+<div class="drop-cap">
+
 Hey there, folks, and welcome to Solid Gold Week, an exciting new theme week that's being offered here at **magicthegathering.com**. Coming up on this gold-plated visit to my laboratory is, most shockingly, a tour of my Nerd Olympic Gold Medals (I won first for numerous events, such as Apple Bobbing and Pencil Flicking). Those are stored next to my super laser and rocket missiles, which I have festively painted gold. If you were wondering about those last two items, I'd advise you to not worry about them. You see, I'm planning to completely and totally take over the world on November 7th, so really there's nothing you can do to stop me. My lead advisor in Project Who's Laughing Now is none other than Auric Golfinger, one of the most recognizable and ingenious imaginary villains around. I knew when I learned that this week would be Solid Gold Week that I had to pick an appropriate shadowy associate to be the true brains behind the operation.
+
+</div>
 
 ![](https://i.ormos.uk/9f/56/9f5680381afc5f8e4c821bd7a585f1b9e7d21fe1f12da9882ba26e32a4307352.jpg) 
 

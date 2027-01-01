@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: f325e777f2f494998234d49dd9cb62a1ee251f30579455d9d8d02d08a4809506
 ---
+<div class="drop-cap">
+
 I don't remember how I learned to play **Magic**. It's true. I know the two friends who taught me, and I remember one of the first cards I owned. But the actual demonstration and guided tour of the rules, functions, and cards is lost in a haze.
+
+</div>
 
 When I was a camp counselor, I remember teaching some of the children to play. I remember how eager and earnest and excited they were to try the game "the adults" were playing. I also remember, quite vividly, some of [the hard lessons I learned](/en/articles/seriousfun/2010/03-09-islandwalk-or-how-i-learned-to-stop-worrying-and-forgive-the-counterspell) while sharing **Magic**.
 

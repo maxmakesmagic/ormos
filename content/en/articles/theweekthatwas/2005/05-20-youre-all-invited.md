@@ -76,7 +76,11 @@ archive_source:
   sha256: 8d965806562fad401d5e94daf002c8b29af68ec3bd8e281eac4b1a66e6cbd557
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week in Los Angeles, 16 of the game's best and brightest players gathered to determine the [2005 **Magic** Invitational](https://web.archive.org/web/20050520000000/https://magic.wizards.com/en/events/coverage/soh-rides-online-skills-victory). It is **Magic: The Gathering's** annual all-star game, set against the visually arresting backdrop of E3. But you know all this already, because you have been following the event all week online both here and on ***Magic** Online*.
+
+</div>
 
 ![](https://i.ormos.uk/c8/cb/c8cb43fef80e495aa03194403314606193589d8856dcd593ab9a97fc21467135.jpg)*Welcome to E3, please try not to drool.* In fact, you know more than I do as I am writing this because by the time this publishes, the field will have been whittled down to two players. Depending on when you are reading this, there may even already be a winner determined. 
 

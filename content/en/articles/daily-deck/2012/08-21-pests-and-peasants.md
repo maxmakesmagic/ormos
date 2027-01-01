@@ -102,7 +102,11 @@ render_recovery:
   - Whipflare
   occurrences: 39
 ---
+<div class="drop-cap">
+
 There was certainly a time in my **Magic** career when you would not have been able to convince me to play aggro in any form. The entire genre of decks were scoffed at by the up-and-coming PTQ crowd, and I was really no different. I understood they still took skill but thought they could never show off the same amount of skills as control could. Control was for better players. Well, flash forward a few years and I am playing in the Top 4 of Worlds with 4 Memnite and 4 Glint Hawk in my list. Times change and I got wiser. Aggro decks still required a ton of skill; it was just shifted into different places. No one would say a soccer player was less skilled than a basketball player; they simply are good at different things.
+
+</div>
 
  ![Tempered Steel](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Tempered%20Steel&options=) 
 

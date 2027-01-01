@@ -60,7 +60,11 @@ archive_source:
   sha256: 7437b1ceb0b1b739a0ca46d35cbdef2f1f2b1b1a8f78e1fef95d4072e5c7b3ac
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Congratulations to Reid Duke, who won his second Grand Prix last weekend in [Miami](https://web.archive.org/web/20130705000000/https://magic.wizards.com/en/events/coverage/duke-draws-blood-miami). The Top 8 decklists from that GP give us a glimpse into what Standard looks like right now, so if you're getting ready to head to a PTQ this weekend, you might want to give them a look. Check out those and other Top 8 decklists from recent events below, and find a PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#theros). Good luck; have fun! 
+
+</div>
 
 *   **Grand Prix Miami (Standard)**
 

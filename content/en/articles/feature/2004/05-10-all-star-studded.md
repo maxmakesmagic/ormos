@@ -148,7 +148,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The Magic Invitational is going on right now! You can watch the action live in [Magic Online](https://web.archive.org/web/20050403092924/http://www.wizards.com/default.asp?x=magic/magiconline/downloadlinks), or read our coverage [as it happens](/en/events/2004/mi04/live-coverage-of-the-2004-magic-invitational).
+
+</div>
 
 This week (from Tuesday, May 11th through Saturday, May 15th) we will be holding the Eighth Annual **Magic** Invitational. As this tournament is near and dear to my heart, I asked if I could write an article about the tournament explaining what is it, how it began, talk about its history and tell you what you can expect from this year's tournament. Even if you think you know everything there is to know about the Invitational, I think you'll learn something. And if you know nothing? Then I know I'm golden. Let's get to it.
 

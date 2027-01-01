@@ -70,7 +70,11 @@ render_recovery: []
 ---
 > *This is the only surviving record of the journey of four Wizards of the Coast and their travels through the multiverse, searching for the most ridiculous, fun, exciting and interesting planes while continually reworking their own tools and spell repertoires. The last time these intrepid travelers were seen was near Tazeem, in the wondrous, dangerous plane of Zendikar ....*
 
+<div class="drop-cap">
+
 Hello! In layman's terms, welcome to the story of *Planechase*. It brings to life a dynamic new card type—plane—and Planar **Magic**, a whole new way to play. The creation of plane cards and their integration into a fun-to-play format was anything but ordinary.
+
+</div>
 
 Our development team was quite a diverse combination of player types, an all-star mix of casual and competitive mentalities along with a great group atmosphere. This in turn gave us a great back-and-forth while talking about *Planechase* and how to make it more fun.
 

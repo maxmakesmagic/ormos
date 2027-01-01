@@ -79,7 +79,11 @@ archive_source:
 
 [Download ****Magic Online****](https://web.archive.org/web/20131118000000/https://accounts.onlinegaming.wizards.com/)
 
+<div class="drop-cap">
+
 It's the time of year to talk about the things we're thankful for. What am I thankful for? Ice cream. Also, the duel scene!
+
+</div>
 
 Last month, I went into detail about [context menu design](/en/articles/feature/2013/10-28-context-clues). Today I'm going to keep exploring the duel scene, with more of an eye towards tips and tricks. There's a lot going on in this scene, and there are features that even our most enfranchised players might not be aware of. Let's start at the beginning…
 

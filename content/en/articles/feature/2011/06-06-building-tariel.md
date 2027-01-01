@@ -68,7 +68,11 @@ archive_source:
   sha256: e70a8db7a54b61f7efbebd05e68dd01d0c9b65e638cab84fbda6f011ad5fec26
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Commander format is amazing. It's done some things that few other formats have ever done—not only did it spring from the fan community, but it creates fan communities as well, all over the world.
+
+</div>
 
 Over Memorial Day weekend, I whisked my family away from Seattle to *an entirely different country* on vacation, and while we were shopping in a local market, a hip little collectibles shop called "Big Pete's" caught my eye. We popped in to take a peek, and lo and behold, there was a game of Commander being played in the center of the store. I got a chance to talk to some of the players, and it sounded like there was a great community of **Magic** players there who get together once a month to hang out with friends and play Commander.
 

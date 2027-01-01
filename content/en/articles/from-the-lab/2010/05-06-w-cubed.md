@@ -157,7 +157,11 @@ render_recovery:
   - All Is Dust
   occurrences: 148
 ---
+<div class="drop-cap">
+
 Hello, and welcome back to the Lab! It's the same lab as last week, of course, as it always is. However, due to a recent mindflub on my part, this week unusually shares a lack of theme with last week. See, I confused myself on the first theme weeks of the spring, and thus wrote my Eldrazi Week column prematurely (two weeks ago). Some readers emailed me to question why I was writing about random green rares last week, during the actual Eldrazi Week. Oops! I guess I'm torturing myself the most here: I happen to love theme weeks, and two weeks without them isn't exactly a predicament I look forward to.
+
+</div>
 
 ![](https://i.ormos.uk/46/ca/46caee67633e241eabc5cdb33e07635647fcfeb0ef8240297157918049f12149.jpg) 
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: 018ed889f9e7d428138bfc85d4e14ac8dee41c07b9e4f21cb4f00da1370e14c7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Have you been enjoying the ***Magic** 2012* Core Set preview season? The reason we ask is that today is one of the biggest days on the calendar. The [***Magic** 2012* Minisite](https://web.archive.org/web/20130620141933/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/magic2012) has another exclusive Wallpaper up today, and the Card Image Gallery has every card. Not just every card that's been officially previewed, you understand. Every single card in the ***Magic** 2012* Core Set.
+
+</div>
 
 [![](https://i.ormos.uk/d6/c7/d6c7822c721838780a876a2692b1ca1d1199aa90ffb8b3f8e0b88faf97bed89a.jpg)](https://web.archive.org/web/20130620141933/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/magic2012) 
 

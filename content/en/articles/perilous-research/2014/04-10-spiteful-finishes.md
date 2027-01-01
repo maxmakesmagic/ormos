@@ -120,7 +120,11 @@ render_recovery:
   - Quicken
   occurrences: 88
 ---
+<div class="drop-cap">
+
 It's that time again! The *Journey into Nyx* Prerelease is just a few weeks away and everyone is salivating over exciting new cards. The preview season of a new set is our greatest opportunity to innovate. We're given the chance to be the first to discover exciting strategies that float in obscurity until we pluck them out of the darkness. Today, we'll be discussing Mogis and his tendency to bear... or bash... grudges. 
+
+</div>
 
 ![](https://i.ormos.uk/04/4a/044af8322f8703fe8edd611a9e859a4395437f6d8cdaaa3b11581f56973c12b3.jpg)
 

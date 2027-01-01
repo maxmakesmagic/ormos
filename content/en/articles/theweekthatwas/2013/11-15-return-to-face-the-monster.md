@@ -115,7 +115,11 @@ render_recovery:
   - Sylvok Lifestaff
   occurrences: 32
 ---
+<div class="drop-cap">
+
 The nature of my column, which focuses on what is happening in the world of competitive play, does not always let me participate in theme weeks here at DailyMTG.com. Still, there is something about the essence of the *Theros* themes that lend themselves so well to discussing tournament **Magic**. As we built our way up to [Pro Tour *Theros*](/en/events/2013/ptths13/dezani-proclaims-allez-les-bleus-at-pro-tour) I spoke with potential heroes [Eric Mann-Hielscher](/en/articles/theweekthatwas/2013/09-27-the-long-road) and [Neal Oliver](/en/articles/theweekthatwas/2013/08-30-enlightened-tutor), and after the event interviewed the last hero standing in [Raymond Perez, Jr.](/en/articles/theweekthatwas/2013/10-18-heroic-efforts-in-dublin), who made the Top 16 in his first stab at Pro Tour play. 
+
+</div>
 
 If these players are being cast as heroes, then what is the monster they must all face? It is not the more experienced and successful players. Luis Scott-Vargas, Jon Finkel, Shuhei Nakamura, Paulo Vitor Damo da Rosa are battle-tested veterans who you will need to contend with should you sit down to play at Pro Tour *Born of the Gods* in Valencia, but they are not the monster—not individually, anyway. The real monster is the Pro Tour itself, a veritable multi-headed beast that has put significant dents in the armor of even its most successful would-be challengers. 
 

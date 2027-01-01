@@ -55,7 +55,11 @@ render_recovery: []
 
  
 
+<div class="drop-cap">
+
 Neal Oliver's weekend started much like the other 4,499 players who signed up to be a part of Grand Prix Las Vegas.
+
+</div>
 
 It ended , however, with Oliver hosting the historic trophy as the last man standing in the largest **Magic** tournament ever held.
 
@@ -814,7 +818,11 @@ Kokusho, the Evening Star, Skeletal Vampire, Tromp the Domains, Rude Awakening
   
 *    
 
+<div class="drop-cap">
+
 Oliver Neal figured out just how to do what only one other person all weekend could do.
+
+</div>
 
 Beat Steve Cahill's Affinity deck.
 
@@ -868,7 +876,11 @@ It certainly wasn't. And it meant Oliver was on his way to the Top 4 of Grand Pr
   
 *    
 
+<div class="drop-cap">
+
 Coming into his first Grand Prix Top 8 appearance , Madison Jones was unsure how to feel about his deck or playing on such a big stage.
+
+</div>
 
 "I'm more nervous than excited," the first-time Grand Prix Top 8er said while taking his seat.
 
@@ -928,7 +940,11 @@ It turns out, fortunately for him, it does quite a lot.
   
 *    
 
+<div class="drop-cap">
+
 As good as it feels when that perfect card hits at the perfect time, Dusty Ochoa must be feeling really good right now.
+
+</div>
 
 Ochoa was able to overcome an incredibly well-timed Death Cloud for 5 in the final game of a very close match to defeat Jeff Psyhos 2-1. Thanks to the sheer size of this tournament, Psyhos still ends up with a qualification for Pro Tour Theros, even though this loss sends him home in the Quarterfinals.
 
@@ -976,7 +992,11 @@ The other two games had their own perfect moments, as well, though less pronounc
   
 *    
 
+<div class="drop-cap">
+
 I can't help but feel sympathy when I see a person mulligan in every game of a Grand Prix elimination match. Lance Hartbarger may change how I feel about that.
+
+</div>
 
 Hartbarger's three-color Thallid deck was forced to mulligan in each of the three games he played in his Quarterfinals match, but it didn't stop him from putting together the cards he needed to win the match. In the end, it was Justin Nguyen and his BW Rebels deck that I felt sorry for, as he ended Game 3 with a pair of Amrou Scouts in play, but only three Plains behind them.
 
@@ -1026,7 +1046,11 @@ After an exciting couple of games to begin, the last game was fairly anticlimact
   
 *    
 
+<div class="drop-cap">
+
 If you ever questioned why cards like Mothdust Changeling are in *Modern Masters*, question no more.
+
+</div>
 
 On the strength of Bonesplitter, Blinkmoth Nexus, and Mothdust Changeling, Neal Oliver managed to win an incredibly thrilling race in to close out his three-game Semifinals match against Dusty Ochoa's three-color green deck.
 
@@ -1076,7 +1100,11 @@ With Ochoa at 10, Oliver put his racing boots on overdrive. The Pyrite Spellbomb
   
 *    
 
+<div class="drop-cap">
+
 Even though the heat was much stronger here in Las Vegas while the sun was still up, the biggest sweat of the weekend came during this match.
+
+</div>
 
 Always tantalizingly close to putting together his Pestermite/Kiki-Jiki, Mirror Breaker, combo, Madison Jones managed to cobble together the cards he needed to win despite never making "infinity Pestermites."
 
@@ -1134,7 +1162,11 @@ In a flurry, he removed the Finks with Erratic Mutation, stole a Penumbra Spider
   
 *    
 
+<div class="drop-cap">
+
 After a weekend dominated by big spells, powerful creatures, and the best cards the last 10 years have to offer, it was a flurry of flying Bonesplitter-wielding Faeries that ultimately pushed Neal Oliver over the top against Madison Jonas, leaving Oliver as the champion of the largest Grand Prix ever held.
+
+</div>
 
 Oliver, who nearly dropped after starting the tournament 0-1 with zero byes, rattled off 17 rounds without losing again
 

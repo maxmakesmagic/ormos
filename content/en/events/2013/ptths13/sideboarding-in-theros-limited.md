@@ -63,7 +63,11 @@ render_recovery:
   - Hunt the Hunter
   occurrences: 9
 ---
+<div class="drop-cap">
+
 There is perhaps no set of cards in *Theros* Limited that varies as wildly in value based on context than the cycle of single-color hosers. In many match-ups, cards like Dark Betrayal and Gainsay are utterly useless. In others, they are one of the best cards in the deck, all depending on what the particular match-up is. They can actually go from worst to first over the course of a single round. 
+
+</div>
 
 The development behind these cards ultimately came from the philosophies of Head Developer Erik Lauer. As a member of the development and design teams for *Theros*, Hill has an intimate knowledge of the goals and philosophies that led to the set being the one we see before us today. *Theros* Limited is a very easy set to pick up and draft, but a very difficult set to draft optimally. Part of the reason for this is the fact that there are simply no bad cards in the set. As the saying goes, "a place for everything and everything in its place." In *Theros*, everything really does have a place, and each card performs admirably when placed properly. Hill explained that this was due to Lauer's wonderful philosophies of how to bring balance to a set. 
 

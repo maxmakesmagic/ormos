@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpdet13/closing.jpg)
 
+<div class="drop-cap">
+
 Ben Stark, Josh Utter-Leyton, Reid Duke, David Caplan, Adam Jansen, Daniel Cecchetti, and Jessie Butler and are your undefeated players of Day 1 of the largest Modern Grand Prix ever in North America! That's three of this year's **Magic** World Championship Top 4. And the only reason the fourth, Shahar Shenhar isn't there, is because he lost to Utter-Leyton in the last round to sink to 8-1 instead. Also among the top point-getters are Brian Kibler, Lucas Siow, Willy Edel, Owen Turtenwald, Alex Majlaton, Sam Pardee, Sam Black, Craig Wescoe, and Mark Herberholz. It's going to be an intense battle for supremacy all day tomorrow.
+
+</div>
 
 Today the Modern field has shown itself perfectly. The top decks have stabilized into familiar archetypes like Jund, Junk, RWU, Affinity, Tron and Kiki- and Melira-Pod. First, that's seven "best" archetypes, so there is plenty of variance to pick a deck that you enjoy. Secondly, there is stability in this free-for-all that is Modern. And anyway, there are still some roguish decks bubbling right below the surface as well. Esper Mill, Hexproof Boggles, Merfolk, Mono-White Vial, and [Living End](https://web.archive.org/web/20130915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End) are all making appearances in the top tables. We'll see tomorrow which decks can make it to the Top 8.
 

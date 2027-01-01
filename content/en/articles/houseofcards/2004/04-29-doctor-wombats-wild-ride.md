@@ -1923,7 +1923,11 @@ render_recovery:
   - ask@wizards.com
   occurrences: 2
 ---
+<div class="drop-cap">
+
 I'm going to let you folks in on a little secret. I like to play **Magic**. And I don't just mean at work. I mean that in my off hours, on my own time, sometimes, for fun, I'll play **Magic**. It's true! Oh, that feels good to get off my chest. You don't know how long I've been living with that burden.
+
+</div>
 
 ![](https://i.ormos.uk/b0/aa/b0aad1d199f32a84ed89b928bebc6accb843643ed617ae1cbef304cabb98031e.jpg)
 

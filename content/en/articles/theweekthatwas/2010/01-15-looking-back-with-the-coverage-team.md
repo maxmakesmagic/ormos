@@ -86,7 +86,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It is hard to believe that **Magic** is about to enter the a new decade of Pro Tour action. I still remember playing with my *Unlimited* Starter deck for ante like it was just yesterday. The latter half of the 90s made for an exciting Wild West era on the Pro Tour, but it really came into its own after the turn of the millennium with the emergence of Japan as a force to be reckoned with, the continued success of Jon Finkel, the juggernaut that was Kai Budde rattling off an unprecedented—and unlikely ever to be repeated—string of Top 8s and wins, and the debut of so many future Hall of Famers.
+
+</div>
 
 ![](https://i.ormos.uk/ee/92/ee92239a0796a9bfa71511657370803a4c2957f1457f62ac1400842c6366b48c.jpg)  
 

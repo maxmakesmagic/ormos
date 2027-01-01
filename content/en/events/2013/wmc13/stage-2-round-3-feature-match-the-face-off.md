@@ -65,7 +65,11 @@ render_recovery: []
 
 [Team Iceland vs. Team Estonia (Unified Standard)](https://web.archive.org/web/20130803000000/http://magic.wizards.com/en/articles/archive/event-coverage/quaterfinals-fast-flash-2013-08-04)
 
+<div class="drop-cap">
+
 It was the last round of the last pool of the day, and there was a lot on the line: the Czech team needed a win to advance to the Sunday playoffs, but team South Africa stood in their way. There were two main stories to the match. First, the story of the Czech team trying to sidestep [Burning Earth](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Earth) with their deck configuration. Second, the story of team captain Stanislav Cifka trying to play three matches at once.
+
+</div>
 
 ![](https://i.ormos.uk/0e/e3/0ee3821e7846616cf852b0fb43dd0aeafdea8b4b331119cf15401e0e8625c8ef.jpg)  
 *The Czech Republic and South Africa, facing off.* 

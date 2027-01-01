@@ -79,7 +79,11 @@ render_recovery:
   - emailing me
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Community is what makes MTGO special. Sure, it's great knowing you can get a draft or a match at any point of day or night, but it's more than that. It's the friends we make, the whacky decks we find in casual multi-player, the Adepts and experienced players who take the time to answer questions or to hook new players up with some commons or uncommons for their deck.
+
+</div>
 
 Communities are about people, but they are also about stories. Stories define a community and the connections of the people within it. Stories make a community come alive. And thus we begin this week's column with a request for your stories about people who have contributed to the MTGO community.
 

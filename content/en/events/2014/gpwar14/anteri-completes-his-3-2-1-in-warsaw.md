@@ -314,7 +314,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Having finished 3rd at Grand Prix London, and 2nd at Grand Prix Antwerp, Fabrizio Anteri has had an incredible season which has only gotten better as we have travelled further into *Theros* block. Now, with *Journey into Nyx*, the Venezuelan is able to hoist a winners trophy high above his head - the perfect preparation for Pro Tour *Journey into Nyx* next weekend. 
+
+</div>
 
 Just over 1,000 players came to Warsaw to play with the new set, and the trials of this third chapter of *Theros* block challenged established pros and newcomers alike. We've seen winning ways from many types of strategies, but those calling on the power of green decks have been particularly successful here - potentially a portent of things to come as we venture to the Pro Tour. 
 

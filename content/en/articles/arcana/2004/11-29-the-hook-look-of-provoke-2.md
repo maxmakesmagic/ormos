@@ -96,7 +96,11 @@ render_recovery:
 
 ![The provoke ability](https://i.ormos.uk/99/a5/99a51d234d74562ea98a16ea6038b7544aa6302c68ad8fc5453f8e9d6b4e2bb2.jpg)
 
+<div class="drop-cap">
+
 Throwback Week isn't all about Feral Throwback, but here's an interesting factoid about that beast and its provoking brethren anyhow.
+
+</div>
 
 The *Legions* creatures with the provoke ability, including Feral Throwback, are tied together with a common visual cue. [All the provoke creatures](https://web.archive.org/web/20041129000000/http://gatherer.wizards.com/default.asp?term=provoke&fields=%7Crules&format=Legions&color=All&output=summary&sort=name&first=1) have a hook element in their art, whether it be a hooked tail, curving hook-horns, or a hooked weapon. The flavor is that the hooks allow the creatures to grapple others and draw them into combat with them. 
 

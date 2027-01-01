@@ -60,7 +60,11 @@ archive_source:
   sha256: ca6d1499cd3b2bcf98027f1fa687eee7c762b21200e4af8a7718a22bb2d88152
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here we go with another set's stack of tokens, from Wolves to Cat soldiers to Zombies—let's take a look! 
+
+</div>
 
 <table><tbody><tr><td>&#10;						<img src="https://i.ormos.uk/1e/3e/1e3e4438be8a2d30d15ddf78de5d6590d5e7a5e06ba7c47985aa1cc8e4165d8d.jpg"></td>&#10;					<td>&#10;						<img src="https://i.ormos.uk/13/f1/13f1249272a13abd9166875603065f49fc87bb28ef50b41e0d31b40b5e18d6e8.jpg"></td>&#10;				</tr></tbody></table>
 

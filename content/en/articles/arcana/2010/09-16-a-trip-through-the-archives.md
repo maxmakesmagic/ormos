@@ -70,7 +70,11 @@ archive_source:
   sha256: 8ac9235b4cb35f8a133b145e0f784b37bc6ed44ac1d1d3624ad171a27e750f1c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 S*cars of Mirrodin*, as you may have gathered, involves a return to the setting of *Mirrodin,* a plane conveniently named "Mirrodin." It also features the return of the Phyrexians, the villainous forces from some other sets.
+
+</div>
 
 *Mirrodin* was released in October 2003. And this website had been a going concern for about two years at that point, which means that there's a wealth of information about Mirrodin just waiting for someone to dig it up. So let's begin!
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: c7c8d72d2668346540aeb4e5805f84dc8aadf7403ef9b1dc672f35f37aecf104
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's the first of two weeks of previews for *Unhinged*, a set that grew out of the ashes of the never-released proto-set, *Unglued 2*. Over the next two weeks Magic Arcana will bring you behind-the-scenes factoids of *Unhinged* and even some peeks at the *Unglued 2* that never was. 
+
+</div>
 
 Today, for example, we look at anthropomorphized vegetables. That's right.
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: fde6b5c3cb3a3fb265e09bc955d737304e0204e391e620957c198360104c695f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time for another installation of Walking the Planes! This one is about Grand Prix Atlanta, and we could waste a lot of time introducing it, but why don't you just watch it? It's right here!
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)[.](http://www.youtube.com/embed/3sMJozfDQuQ)
 

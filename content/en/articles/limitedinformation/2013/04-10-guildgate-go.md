@@ -68,7 +68,11 @@ archive_source:
   sha256: d336d71b5d267bfd6ba5f0f1daf9f480185be5c5194c56f78e52b208d381b5ea
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I'd be dishonest if I told you I wasn't eagerly awaiting the release of *Dragon's Maze* from the moment I heard how the block is structured. I drafted the heck out of both *Gatecrash* and *Return to Ravnica* (and I still am), but the sweet allure of a full block, multicolor draft environment is something I cannot resist.
+
+</div>
 
 Once I found out that the basic land in each pack would be replaced by Guildgates and shocklands, I knew R&D was delivering a true multicolored environment.
 

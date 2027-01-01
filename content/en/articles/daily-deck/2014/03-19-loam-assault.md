@@ -123,7 +123,11 @@ render_recovery:
   - Torpor Orb
   occurrences: 51
 ---
+<div class="drop-cap">
+
 One of the best things to do against combo decks is retrace Raven's Crime several times. One of the best ways to beat aggressive decks is the Life from the Loam/Seismic Assault combo. If you combine those, you'll likely end up with a deck similar to the one Bronson Magnan used to win [Grand Prix Lincoln](/en/events/2012/gplin12/bronson-magnan-grand-prix-lincoln-champion). 
+
+</div>
 
  ![Seismic Assault](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Seismic%20Assault&options=) 
 

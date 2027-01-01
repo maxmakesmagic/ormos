@@ -110,7 +110,11 @@ render_recovery:
   - Thoughtseize
   occurrences: 61
 ---
+<div class="drop-cap">
+
 Jeff Hoogland had a pretty good run in Milwaukee the weekend before last, finishing in the Top 4 in Standard and making the finals in Legacy. His Legacy deck is an interesting take on "Aggro Loam"—a Life from the Loam–powered shell that has existed across multiple formats where the card is legal. Jeff's take eschews Seismic Assault, favoring Punishing Fire as its recurring damage source, and leans heavily on making an extremely powerful two-mana play, ideally on turn one with Mox Diamond. 
+
+</div>
 
  ![Life from the Loam](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Life%20from%20the%20Loam&options=) 
 

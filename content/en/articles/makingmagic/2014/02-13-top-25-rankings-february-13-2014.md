@@ -67,7 +67,11 @@ archive_source:
   template: drupal
   sha256: afbacfdfbc3d62f0acea898791226c61b881c6bed89b93c8b7e4131989391a52
 ---
+<div class="drop-cap">
+
 Once again, it's a quiet week here at the home of the **Magic** Top 25 Pro Rankings. And that's good, because if you listen very carefully, you might just hear the feverish scratchings of pen on paper, the whisper of cards being sleeved up, and the incessant tapping of keyboards deep into the night. The biggest names in the game have mostly gone into seclusion with their nearest and dearest (also known as their teammates) to work day and night on the Modern format for Pro Tour *Born of the Gods*, now just over two weeks away. 
+
+</div>
 
 Every Pro Tour demands rigorous testing, but the banning of [Deathrite Shaman](https://web.archive.org/web/20140213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman), coupled with the *un*banning of both [Bitterblossom](https://web.archive.org/web/20140213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) and [Wild Nacatl](https://web.archive.org/web/20140213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl), have opened up the possibility of a seismic shift in the Modern metagame. Hence the scratchings, whispers, and tapping. 
 

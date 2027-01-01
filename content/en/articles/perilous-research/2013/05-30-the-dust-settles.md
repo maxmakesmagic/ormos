@@ -174,7 +174,11 @@ render_recovery:
   - Rapid Hybridization
   occurrences: 217
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research, DailyMTG.com's exclusive **Magic Online** column. This week, we're going to be taking a look at the decks that are performing well in *Return to Ravnica* Block Constructed Daily and Premier Events on [**Magic Online**](https://web.archive.org/web/20140217125411/http://www.wizards.com/Magic/Digital/MagicOnline.aspx?x=mtg/digital/magiconline/download). Last time [we visited the Block Constructed format](/en/articles/perilous-research/2013/05-16-running-the-maze) was prior to [Pro Tour *Dragon's Maze*](/en/events/2013/ptdgm13/voice-raises-wescoe-above-all-at-pro-tour). Since then, the format has shaken off the weakest links and we've been given a clear picture of the where things are headed. 
+
+</div>
 
 ![](https://i.ormos.uk/68/71/68718c6f1dbe192c93a298d2c1c3e88004373dd76570c29f0b3df1cef460979f.jpg)
 

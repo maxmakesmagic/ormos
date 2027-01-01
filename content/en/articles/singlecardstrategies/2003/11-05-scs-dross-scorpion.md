@@ -468,7 +468,11 @@ render_recovery:
 ---
 *Metals of drossiest ore to perfect gold --Milton, Paradise Lost* 
 
+<div class="drop-cap">
+
 When I first saw the *Mirrodin* spoiler, I thought Dross was a made-up word. I figured it was some flavorful creation of the *Mirrodin* creative team, taking "gross" and merging it with "droll." Or something.
+
+</div>
 
  ![Dross Scorpion](https://i.ormos.uk/fb/c2/fbc20bb40660f07fb8bb197c8b4c7fd3aabc7ac27e7ad63f5905529f245e08b6.jpg) 
 

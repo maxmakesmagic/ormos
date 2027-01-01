@@ -87,7 +87,11 @@ render_recovery: []
 
 ![Yip ye flagon, / They don't exist!](https://i.ormos.uk/81/da/81da9706d2f0c9e14f277fecb3064ca04edfbf5564cc4d25486321f9d21c7701.jpg)
 
+<div class="drop-cap">
+
 They say people fear what they do not understand. This would explain the absolute dread that Ravnicans had for the "Shadow of House Dimir." For ages, the intangible manipulative power of the Dimir pushed the pawns of Ravnican society - but was rarely seen, and almost never remembered. People felt only the fear, and the subtle yet sharp blade of manipulation. Nothing to understand, everything to fear.
+
+</div>
 
 They also say that people deal with their fears by denying them. "There is no bogeyman." "It will not happen to us." "The Dimir do not exist." This is how, in the ten thousand years since the signing of the Guildpact, the people of Ravnica have come to deal with their long-festering fear of the Dimir. ![Darth Sidious/Palpatine](https://i.ormos.uk/06/ae/06aeb572e5be7d00532110649f042e58627a8a8d2134994b5800317b8a5d10cd.jpg) It might seem crazy that the educated and the dim-witted, the aware and the flat drunk, a whole society, would be able to perform this great collective denial. Well, it would be crazy- if they did not get plenty of help from the Dimir.
 

@@ -70,7 +70,11 @@ archive_source:
   sha256: 30fd6ff68348c6045a3f9eeef751cd9ee157a9e441fe6642f16cd69d853f686d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Remember the [Event Decks](https://web.archive.org/web/20110427000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/mirrodinbesieged/eventdecks) we made for *Mirrodin Besieged*? We're making them for *New Phyrexa* too. And just like the *Mirrodin Besieged* Event Decks, each *New Phyrexia* Event Deck will consist of a sixty-card main deck with a fifteen-card sideboard.
+
+</div>
 
 *The bane of the multiverse returns. Phyrexia is victorious, but away from the ruthless machinations of the praetors, Mirran survivors gather and plan. As the resistance builds, Phyrexia fights the strongest foe it has ever faced: itself.*
 

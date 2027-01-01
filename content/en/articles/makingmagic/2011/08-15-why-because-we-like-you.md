@@ -102,7 +102,11 @@ archive_source:
   sha256: 45db32c865b144d6e3edc110a9351a0f420b7c01330ad63a82f1ca485f2164a2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Feedback Week, Part Deux. Last year I did a column where I answered questions from Twitter all starting with the word "how" ("Know How," [Part 1](/en/articles/makingmagic/2010/07-12-know-how-part-1) & [Part 2](/en/articles/feature/2010/08-09-making-memories)). This year I have done the same thing except I have changed the starting word. All the questions this year begin with "why." (For the purists out there, my Twitter column last year wasn't actually my Feedback Week column—it was [this one](/en/articles/feature/2010/08-02-feedback-to-basics)—but I've decided to tie this mega-cycle column to Feedback Week, which I believe is going to be a yearly thing.) Because I have to do my State of Design column next week, this year's Twitter answer column will not be a two-parter like last year's.
+
+</div>
 
 ### Why: The Last Man
 

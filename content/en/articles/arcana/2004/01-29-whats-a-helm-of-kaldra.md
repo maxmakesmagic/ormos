@@ -71,7 +71,11 @@ archive_source:
   sha256: 49ae35f0a7d9b32e72aabd6aee42d9dc36fafe718830f39e8a5b972681bc8bf5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The *Darksteel* card [Shield of Kaldra](https://web.archive.org/web/20040129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shield+of+Kaldra), which also served as *Darksteel's* prerelease card and expansion symbol, is one mysterious piece of equipment:
+
+</div>
 
 ![Shield of Kaldra](https://i.ormos.uk/81/d4/81d43b9b45982c67bb0a8352a22e4ad8b954eabba09a821afa5103dfd8188bc0.jpg)
 

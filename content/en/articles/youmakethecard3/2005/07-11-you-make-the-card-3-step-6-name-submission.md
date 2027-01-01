@@ -94,7 +94,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The first You Make the Card was a green creature. The second was a non-creature artifact. And the third will be a multi-color instant. Here's how the [vote](/en/articles/youmakethecard3/2005/06-21-you-make-the-card-3-step-5-mana-cost-vote) turned out:
+
+</div>
 
 <table><tbody><tr><td><b>Type / Cost</b></td>&#10;<td><b>Votes</b></td>&#10;<td><b>%</b></td>&#10;</tr>&#10;<tr><td>White/Blue instant - <img alt="2 Mana" src="https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif"><img alt="White Mana" src="https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif"><img alt="Blue Mana" src="https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif"></td>&#10;<td> 4000 </td>&#10;<td>57.9%</td>&#10;</tr>&#10;<tr><td>White/Blue sorcery - <img alt="1 Mana" src="https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif"><img alt="White Mana" src="https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif"><img alt="Blue Mana" src="https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif"></td>&#10;<td> 1695 </td>&#10;<td>24.5%</td>&#10;</tr>&#10;<tr><td>White instant - <img alt="4 Mana" src="https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif"><img alt="White Mana" src="https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif"></td>&#10;<td>645 </td>&#10;<td>9.3%</td>&#10;</tr>&#10;<tr><td>White sorcery - <img alt="3 Mana" src="https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif"><img alt="White Mana" src="https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif"></td>&#10;<td>571 </td>&#10;<td>8.3%</td>&#10;</tr>&#10;<tr><td><b>Total</b></td>&#10;<td>6911 </td>&#10;<td>100.0%</td>&#10;</tr>&#10;</tbody></table>
 

@@ -67,7 +67,11 @@ render_recovery:
   - Click to see!
   occurrences: 8
 ---
+<div class="drop-cap">
+
 It's time once again for a round of "Guess the Playtest Card!" We're using *Tempest* cards because, well, that's what Mark Rosewater found in his desk drawer when he opened it to see what was in there. Can you guess what real card each of these turned into?
+
+</div>
 
 Click on a card to see its real-life version.
 

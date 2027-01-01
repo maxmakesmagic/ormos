@@ -96,7 +96,11 @@ archive_source:
   sha256: 5aff56be2ac2a71aafba48fe9d600b0aeed7b0d36ebb38bd81029d569b22a40f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We've had an entire [minisite](https://web.archive.org/web/20071024000000/http://archive.wizards.com/Magic/TCG/Article.aspx?x=magic/planeswalkers/home) devoted to the five *Lorwyn* planeswalkers, yet we hardly know anything about them. You may have heard of them by reputation, your friends regaling you with tales of their exploits during hard-fought battles. You may have even summoned one or two of them yourself—watched them in action as they hurled magic at your common enemy, before vanishing off to whatever plane they came from. But when it comes right down to it, we've only had a passing acquaintance with these people. They never stick around for a coffee and a how d'you do, and they never return your emails. They're strangers.
+
+</div>
 
 Today we begin to change that.
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: 49feec1d4cc46915b8ca04069827e4c6d5fc8ed7ed5bc7e1ca9695b77704b82b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Katsuhiro Mori and Tomohiro Kaji are tearing up this tournament. At 13-1 and 12-2, respectively, they are perched atop the standings in first and second place. This is the third time these competitors have played in this tournament. In Round 6, Mori took down Kaji in the White/Green [Glare of Subdual](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Subdual) mirror match, and in Round 9, Mori triumphed again in the draft rounds. In fact, Kaji's only losses in this tournament have come at the hands of Mori. Both players are piloting the Scepter-Chant (or "No-Stick") deck that the Japanese are favoring here on Friday.
+
+</div>
 
 *\[Warning: This feature match report includes lengthy descriptions of a match between two decks with very few win conditions, many counterspells, [Sensei's Divining Top](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top)s, and [Wrath of God](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God)s. Continue at your own risk.\]*
 

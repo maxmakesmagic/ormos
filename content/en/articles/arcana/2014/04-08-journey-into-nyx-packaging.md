@@ -60,7 +60,11 @@ archive_source:
   sha256: 824760b9c19a17abcf325732ae8fcf3d76923b7620384e4c94a96f796cda1776
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today we are diving into all the different packaging for *Journey into Nyx*. With *Theros* we had a green style, *Born of the Gods* had an orange-red hue, and with *Journey* we get purple.
+
+</div>
 
 ### Boosters
 

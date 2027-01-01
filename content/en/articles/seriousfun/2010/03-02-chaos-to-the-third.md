@@ -224,7 +224,11 @@ render_recovery:
   - Dragon Fodder
   occurrences: 185
 ---
+<div class="drop-cap">
+
 The nigh-infinite diversity in ways to have fun with **Magic** is something that reaches beyond individual players and decks; it's the driving element behind always reaching for the newest set, trying out a latest take on something similar-but-not-quite-the-same as something we already like, and the explosion of casual formats and variants like the highly popular [EDH](/en/articles/seriousfun/2008/11-18-general-mayhem)—consistently unique game play is an amazing experience.
+
+</div>
 
 [I've talked about the Stack](/en/articles/seriousfun/2009/11-24-the-stack-and-back) which, in an oversimplified nutshell, is playing **Magic** using a shared deck and graveyard without any card repetition. Every game plays out differently, cards being used in new and surprising ways, and scales effortlessly with whatever random group of friends you have around. As you can tell, I think it's one of the most fun ways to get down and dirty with the game.
 

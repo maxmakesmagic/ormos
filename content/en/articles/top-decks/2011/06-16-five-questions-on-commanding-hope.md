@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 13
 ---
+<div class="drop-cap">
+
 Much of the rest of the site is seemingly caught in the grips of the ***Magic: The Gathering** Commander* release this Friday (some of those cards are pretty cool!), but we here at Top Decks are concerned, per usual, with tournament **Magic** results.
+
+</div>
 
 As with many of you, I am anxiously awaiting the possible news that will come out next week RE: potential Standard bannings; these seem imminent, especially considering the not-ambiguous social communications of our beloved **Magic** boss:
 

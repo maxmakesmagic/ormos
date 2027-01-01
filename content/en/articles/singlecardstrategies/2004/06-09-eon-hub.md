@@ -91,7 +91,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 At least, that's how the flavor text for [Eon Hub](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eon+Hub) begins. In a lot of ways, [Eon Hub](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eon+Hub) fits my mood for the week. [Eon Hub](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eon+Hub) really isn't about the power of time, it's about the power of being able to ignore the things good ol' Wizards of the Cost put on the cards to make them work the way they intended. 
+
+</div>
 
 ![Eon Hub](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eon+Hub)
 

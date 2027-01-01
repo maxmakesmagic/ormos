@@ -76,7 +76,11 @@ archive_source:
   sha256: 7fdf6ceec21f2cee8a3fd6b7e929d25405887772456daf988a90f5c5658d1553
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey, y'all! I hope you've had a chance to play with *Dark Ascension* by now. If you went to a Prerelease, I hope you cracked some bombs, smashed some faces, and had a blast.
+
+</div>
 
 In honor of the set's public unveiling, I figured I'd give you a peek behind the curtain into some of DKA's Multiverse R&D back-and-forth. For those of you who haven't seen an article like this before, Multiverse is the cross-departmental database we use to keep track of our cards. It ensures that design, development, creative, and editing are all on the same page, and also allows us to track a set's progress across different stages of its evolution. While most of the work on a set happens offline in meetings and playtests, Multiverse serves as a useful space for card-specific comments that people know developers will see. Occasionally, it's also a place to poke a little bit of fun at someone or something, as you'll certainly notice by the end of this article.
 

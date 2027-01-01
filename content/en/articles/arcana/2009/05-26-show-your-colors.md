@@ -70,7 +70,11 @@ archive_source:
   sha256: 563375ba8446659a0c7fb6661a95e5cef4502c4443b6a67e091fae1cdefbfcf7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 What if you could design your own **Magic** shoe? Would it look like this?
+
+</div>
 
   
 

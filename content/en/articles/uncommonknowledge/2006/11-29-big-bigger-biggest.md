@@ -2396,7 +2396,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello, and welcome back to Uncommon Knowledge! This week's article was inspired by a whirl through the “timeshifted” cards of *Time Spiral*. You see, I was looking through the subset, and noticed that there were a *lot* of large creatures. You know the ones – Krosan Cloudscraper, Akroma, Leviathan – the big ol' fatties from **Magic's** past. And it got me to thinking – which color has had the biggest, largest creatures in **Magic's** history?
+
+</div>
 
 <figure class="card-frame"><a><img alt="Colossus of Sardia" src="https://i.ormos.uk/4f/f9/4ff90d2e8283fff370a7ea684a00be8dbdff03b182d467dde76d672ba4fc212e.jpg"></a></figure>
 

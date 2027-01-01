@@ -84,7 +84,11 @@ render_recovery:
   - Royal Assassin
   occurrences: 3
 ---
+<div class="drop-cap">
+
 One of the most fundamental symbols in **Magic** (right up there with ![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)) is the tap symbol. Since its original look in the *Revised* set over years ago, the tap symbol has seen three different designs. (Magic cards in the *Alpha*, *Beta* and *Unlimited* sets had no tap symbols, and instead had the word "tap" in their rules text. See the *Beta* Royal Assassin for an example.) To see the change in design of the tap symbol over the years, let's look at how Royal Assassin has changed from *Revised* to *Fourth Edition* to *Eighth Edition*.
+
+</div>
 
 ![Royal Assassins](https://i.ormos.uk/99/7c/997c3c574ff74b5160657ebad7277467fd8895f4b4d88c957bdd384c3e3a2234.jpg) 
 

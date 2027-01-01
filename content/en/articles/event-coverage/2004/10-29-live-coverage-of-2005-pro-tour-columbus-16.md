@@ -43,7 +43,11 @@ archive_source:
   sha256: 820118e570d611fc8c9ac5e12b8b61d29de0a132540bcc38631e60da7dfa0837
 render_recovery: []
 ---
+<div class="drop-cap">
+
 These players have two things in common: They are both writers for Star City (though they have vastly different styles when they write), and they are both outstanding Constructed Magicians. Aside from that, these two players are almost as different as night and day ![](https://i.ormos.uk/51/33/51336fcd796ed825c6c84177ee0c83f3032d45f941ea48e3dc9a036f6a7ec0d5.jpg) *Osyp Lebedowicz*
+
+</div>
 
 Yann Hamon, a French schoolteacher and long-time pro player, finally pulled it all together last year, finishing in the top 4 of Pro-Tour New Orleans (along with winning two Grand Prix). His hot streak petered out a bit at the end of last season, but was still enough to place him in the top 20 for Pro Tour points at the end of the year. In person, Yann is a quiet player, whose outward appearance matches his shy personality.
 

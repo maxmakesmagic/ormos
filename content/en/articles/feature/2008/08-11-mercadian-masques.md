@@ -80,7 +80,11 @@ Also, check out our [Game Features Guide](/sets/mercadian-masques/features) for 
 *   [![Disruptor](https://i.ormos.uk/eb/9f/eb9f03c6f8ad3931580cd20eb8684f4ec344d9b9f34ff49d12f20065ddc94242.jpg)Disruptor](https://web.archive.org/web/20080811000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_mercadianmasques_themedeck#deck3 "Click to view 'Disruptor'.")
 *   [![Deepwood Menace](https://i.ormos.uk/9c/15/9c15dad732612d42a43d2b9dbbcf3fd87af650fa46bce6f4e917e2094dcd29e7.jpg)Deepwood Menace](https://web.archive.org/web/20080811000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_mercadianmasques_themedeck#deck4 "Click to view 'Deepwood Menace'.")
 
+<div class="drop-cap">
+
 The **Magic: The Gathering**—*Mercadian Masques* expansion brings on Mercenary and Rebel cards that will redefine the horde; get one on the table, then root through your deck for others every turn. 
+
+</div>
 
 Tired of that four-card limit? With the new Spellshapers you can turn any card in your hand into a timely spell like [Unsummon](https://web.archive.org/web/20080811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unsummon) or [Stone Rain](https://web.archive.org/web/20080811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Rain). It’s like topdecking the card you need, any time. 
 

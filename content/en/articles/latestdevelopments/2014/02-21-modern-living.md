@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 It's been about two and a half years since the announcement of the Modern format. Over that time, Modern has grown from an idea to the second-most-popular sanctioned Constructed format we offer, behind Standard. We have held three Pro Tours (one of which you can [tune in to watch](https://web.archive.org/web/20140221000000/https://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/bornofthegods14#viewer) this weekend), and fifteen Grand Prix. It has become an FNM format, we released a supplemental booster release to help support the format, and it's even getting an [Event Deck](/en/articles/arcana/2014/01-09-announcing-modern-event-deck) this May. The format is growing at a tremendous rate, and it would be hard to be more proud of it. 
+
+</div>
 
 A Background in Modern
 

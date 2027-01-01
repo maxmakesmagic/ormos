@@ -59,7 +59,11 @@ render_recovery:
   - Intet, the Dreamer
   occurrences: 2
 ---
+<div class="drop-cap">
+
 People generally enjoy the coverage for two reasons: to hear the stories and to see what decks are strong. We've given a lot of the former this weekend, so let's do some analysis on what decks are actually winning. Of the 43 players with a 6-2 record or better, what are the most popular decktypes? The most popular colors? The coverage team hit the floor to find out. 
+
+</div>
 
 White Weenie, the most publicly talked about deck entering the Pro Tour, did shockingly badly with this group. Of these 43 players, there were only two playing a dedicated white decks, and both have a pair of losses. Within Day 2 there's a smattering of White Weenie decks about, but this was an archetype people were clearly gunning for. Respected power level or not, the white decks could not overcome the tide of anti-white measures most of the red and blue-black decks used.
 

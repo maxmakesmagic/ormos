@@ -84,7 +84,11 @@ archive_source:
   sha256: bc10d4d7f332832564af55b8386e44506e9b65e6239515e85e0e003a8a636122
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I joined the **Magic** creative team in R&D a little over two years ago, mainly to write creative text (card names and flavor text). I had been part of the **Magic** *web* team for about six years before that, doing writing of another kind (writing code under the hood of **magicthegathering.com**). Because I'm a glutton for all things **Magic**, I was contributing name and flavor text submissions as far back as *Odyssey* (of course, there are people on this very web site who've worked on **Magic** far longer than that, but it's a long time to me), and I had been writing [Magic Arcana](https://web.archive.org/web/20080716000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=MagicArcana) for a couple of years (I’ve since handed it off to Monty Ashley). So when it looked like Matt Cavotta was going to say sayonara and ship out for the golden fields of the American Midwest, I was all over it. But it was way more roundabout than that.
+
+</div>
 
 ### Creative Crisitunity
 

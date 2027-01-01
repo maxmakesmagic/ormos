@@ -68,7 +68,11 @@ archive_source:
   sha256: 9442098002b5f038a5e1fdcc30dcea50ecbf4a959b40f13a164bece4c24384fc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 R*eturn to Ravnica* previews begin next week, and while you will certainly need to do your fair share of adjusting to the new set, there is a lot you can take with you when you begin exploring the next Limited format.
+
+</div>
 
 But in order to maximize your chances for success from the very first time you open up a *Return to Ravnica* booster pack, you are going to need to distinguish between format-sensitive information you've picked up over the last few months and timeless **Magic** knowledge.
 

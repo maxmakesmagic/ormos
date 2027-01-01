@@ -75,7 +75,13 @@ render_recovery:
   - Seat of the Synod
   occurrences: 32
 ---
-![Mike Long](https://i.ormos.uk/5f/b1/5fb1abfd74c27f855d2fd14d11f45e7fa0615d1e30c1c60b9aa0d2d335039556.jpg "Mike Long") Mike Long, one of the oldest and most famous Magic pros on the planet, had to qualify through California Regionals to make it to Nats this year. Since U.S. Nationals is always one of his best events, slogging through the necessary rounds to make it to the big event seemed an obvious choice to him. Gadiel Szleifer, on the other hand, is a fifteen-year-old pro from the Chicago area who finished in the money at New Orleans and Seattle, and is the producer of some mildly vitriolic tournament reports published on the Internet. Considering Long's charisma and Gadiel's reputation as a champion trash talker, it seemed like an obvious choice to kick off the Championship.
+![Mike Long](https://i.ormos.uk/5f/b1/5fb1abfd74c27f855d2fd14d11f45e7fa0615d1e30c1c60b9aa0d2d335039556.jpg "Mike Long")
+
+<div class="drop-cap">
+
+Mike Long, one of the oldest and most famous Magic pros on the planet, had to qualify through California Regionals to make it to Nats this year. Since U.S. Nationals is always one of his best events, slogging through the necessary rounds to make it to the big event seemed an obvious choice to him. Gadiel Szleifer, on the other hand, is a fifteen-year-old pro from the Chicago area who finished in the money at New Orleans and Seattle, and is the producer of some mildly vitriolic tournament reports published on the Internet. Considering Long's charisma and Gadiel's reputation as a champion trash talker, it seemed like an obvious choice to kick off the Championship.
+
+</div>
 
 Mike had obviously never heard of Gadiel before and was a bit confused about the choice of covering this feature match, as this exchange took place while the players were shuffling.
 

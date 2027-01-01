@@ -1232,7 +1232,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I have had the good fortune to experience **Magic** in many forms in my almost 15 years' involvement with the game. I have won a PTQ, organized some pretty big tournaments, won a smattering of money on the Pro Tour and Grand Prix level, owned a well-regarded gaming store, and forged life-long friendships while playing the game.
+
+</div>
 
 I recently realized that there was a glaring hole in my play experience. In all my years of spell slinging, I have never played at U.S. National Championships. With Regionals well behind us, that would not change unless I ground my way into Nationals on Thursday.
 

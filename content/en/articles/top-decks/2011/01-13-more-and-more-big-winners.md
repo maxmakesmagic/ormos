@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
+<div class="drop-cap">
+
 Last week I made a prediction that Faeries would take at least seven of the first twenty Pro Tour Qualifier victories this season. At the time the only PTQ I knew of was the Faeries win we talked about in [Anybody Who's Anybody](/en/articles/top-decks/2011/01-06-anybody-whos-anybody). But there was actually a PTQ at the Pro Tour before that. And now? We have lots more results from last week. 
+
+</div>
 
 ![](https://i.ormos.uk/bc/10/bc101fbe7c387c1422074cd7c3dfda8a7753e689bd507ccd704ce3f8f252d6c7.jpg)
 

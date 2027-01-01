@@ -68,7 +68,11 @@ archive_source:
   sha256: 5280abbe3f6028e685dec01bc63b92840d99b30bf0f8aa301aa04100e07d6db7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Choose Your Side! 
+
+</div>
 
 You've probably heard that mantra many times recently, especially leading up to the *Mirrodin Besieged* release. If you haven't, where have you been? You missed an awesome week on the [Daily MTG](https://web.archive.org/web/20140528122204/http://www.wizards.com/Magic/Magazine/Default.aspx) that [featured](/en/articles/feature/2011/02-21-make-your-choice) several [interesting](/en/articles/makingmagic/2011/02-21-pick-a-side-any-side) themed [articles](/en/articles/from-the-lab/2011/02-24-rootin-for-the-home-team-2) focused on the [war](/en/articles/latestdevelopments/2011/02-25-mirran-meddling) tearing the [plane of Mirrodin](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/#world) apart.
 

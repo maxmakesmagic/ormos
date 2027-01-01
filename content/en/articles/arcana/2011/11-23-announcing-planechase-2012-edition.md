@@ -68,7 +68,11 @@ archive_source:
   sha256: 3317b7db74e6788478a720ad39c029ae788f20624a4407d2c7eb3462153fe072
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When [*Planechase*](https://web.archive.org/web/20111123000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/planechase/productinfo) came out in 2009, it presented a whole new way to play **Magic**. The shifting plane cards constantly affected the game. And on June 1, 2012, *Planechase* (2012 Edition) will bring even more multiplayer fun!
+
+</div>
 
 ![](https://i.ormos.uk/2c/1a/2c1a6f3bdb5e089746693da3a063326c6b8f3c4f1ab2b69cc28a4dcf1d5e1936.jpg)  
 

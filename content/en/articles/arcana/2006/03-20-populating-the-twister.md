@@ -71,7 +71,11 @@ archive_source:
   sha256: 051beec8e275dd56f2eb1762452e71e0bed452c460f7930063eb4c4364b7fb60
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Boon to booster-cracking Limited players everywhere, the *Mirage* reprint [Savage Twister](https://web.archive.org/web/20060320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Twister) has found a new home in *Guildpact* aligned with the Gruul guild. The card got new art for its *Guildpact* printing to reflect the Ravnica setting, starting with this initial sketch by Luca Zontini: 
+
+</div>
 
 ![Savage Twister sketch by Luca Zontini](https://i.ormos.uk/b0/9e/b09ec97988761249c3536559e3337beb56b8092a401250dc8b5613799cebf60b.jpg)  
  *[Savage Twister](https://web.archive.org/web/20060320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Twister) sketch by Luca Zontini*

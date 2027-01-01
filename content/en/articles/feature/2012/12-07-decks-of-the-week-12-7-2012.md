@@ -60,7 +60,11 @@ archive_source:
   sha256: 48e83848287adfbb89fc1f4ec735b460be4eef1af2569c93db58b2f45ba36293
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Congratulations to Ivan Floch, who won last weekend's [Grand Prix Lisbon](https://web.archive.org/web/20121207000000/https://magic.wizards.com/en/events/coverage/floch-reins-supreme-lisbon) with an Azorius build that featured [Supreme Verdict](https://web.archive.org/web/20121207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict). Just like that Grand Prix, the current PTQs season also runs *Return to Ravnica* Limited, so check out the Top 8 lists from that tournament for insights into the format! Find a PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#gtc). In the meantime, see what other people are putting together in this season's PTQs with the decklists here. Enjoy! 
+
+</div>
 
 *   **Pro Tour *Gatecrash* Qualifier Season (Standard)**
 

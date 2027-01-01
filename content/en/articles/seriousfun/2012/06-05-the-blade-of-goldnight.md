@@ -207,7 +207,11 @@ render_recovery:
   - Swamp
   occurrences: 204
 ---
+<div class="drop-cap">
+
 It's sitting on my kitchen table."
+
+</div>
 
   
 

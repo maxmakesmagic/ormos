@@ -103,7 +103,11 @@ render_recovery:
   - Zealous Persecution
   occurrences: 41
 ---
+<div class="drop-cap">
+
 Congratulations to Vidianto Wijaya, your Grand Prix Denver champion. You can find complete coverage of [Grand Prix Denver](/en/events/2013/gpden13/wijaya-slices-through-the-competition) on the official event coverage page. 
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Vidianto Wijaya</h2>

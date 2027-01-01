@@ -60,7 +60,11 @@ archive_source:
   sha256: c21180ef500ad6e39a37ac9f9dd5ebbb9fcd43160e9f501de6334b51cd6f7a9e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 **Magic**'s February 2010 small set, code-named "Long", is called *Worldwake*.
+
+</div>
 
 ![](https://i.ormos.uk/fa/e5/fae5f9cd92f0a0df9f9ce5df62bc182638520e728829058e113a5e82ee2b16fe.jpg)
 

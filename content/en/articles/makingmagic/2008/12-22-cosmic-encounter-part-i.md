@@ -92,7 +92,11 @@ render_recovery: []
 
 ![Mark and Lora Rosewater](https://i.ormos.uk/7c/07/7c0790252ae01f98e7b83eb01a07b658afc8051c4a1706f7042ef5510eadfb35.jpg)  
 
+<div class="drop-cap">
+
 Last Friday was my tenth wedding anniversary. It's kind of nice that I get a day each year to commemorate the best decision I've ever made in my life. (Yes, choosing to work for Wizards of the Coast only comes in second—I can see the shocked letters now.) My anniversary got me thinking back to ten years earlier—to the wedding itself. You see, Lora's and my wedding was not what you might call typical. In fact, the wedding was such a departure from a traditional wedding that I always thought it would make an excellent topic for an article.
+
+</div>
 
 But wait, this is a **Magic** column. What does my wedding have to do with **Magic** design? A lot more than you might think. How is that? Because I used a technique in planning my wedding that I use for every set I design. That technique is a powerful tool known as the theme. Yes, I've already spent a column [explaining why sets have themes](/en/articles/makingmagic/2003/01-13-phage-against-the-machine) but I've never properly explained how to use a theme to enhance a set's design. As a companion piece to walking through how to use a theme to design a **Magic** card set I thought I'd contrast against a real world application, like say, the planning of a wedding. Perhaps a wedding near and dear to my heart. Perhaps my own wedding to Lora (whose maiden name was Lora Montrose, for you trivia buffs). For each lesson, I'll start with an example from my wedding and then apply the same lesson to a **Magic** set, *Shards of Alara* in particular, as that is the set of the moment.
 

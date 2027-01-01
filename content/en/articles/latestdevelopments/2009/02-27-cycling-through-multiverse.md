@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: c6101911983aba14fbb579ff511b4c28fbedde8b98e5edbf62a7920aeee789bb
 ---
+<div class="drop-cap">
+
 Cycling is a mechanic that we have used in many, many blocks. Mark Rosewater's column on Monday talked about how the designers have used it in different ways in each of the four blocks that have featured it. It would be difficult for me to give a similar internal picture of the rich history that cycling has had; I joined **Magic** Ramp;D in June of last year, which was after all of *Conflux*'s cycling cards had been nailed down. Instead, I decided to go crawling through Multiverse in search of interesting comments on cycling cards from the past. I interacted with these cards as a player before I got here, so I'll be switching intermittently between my player hat and my developer hat.
+
+</div>
 
 [Akroma's Blessing](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Blessing)
 

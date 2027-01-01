@@ -84,7 +84,11 @@ archive_source:
   sha256: 775ae446cfa54a58598b88e4eb1359a94e213ce6348c7f35bc9b6b9702d6657a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Alittle over a month ago, I wrote a column called “[Talk To Me](/en/articles/makingmagic/2004/02-16-talk-to-me)” where I asked all of you one hundred questions about the current state of **Magic**. As a twist, I restricted you all to one hundred words. And many, many of you took me up on the challenge. I received thousands of responses. It took me over a month, but I've finally read them all. I'm planning to use this column to explain the key messages I learned from the exercise. (In case you forgot, all one hundred questions appear at the end of this column.)
+
+</div>
 
 ### Message #1 – You're Pretty Happy with Magic
 

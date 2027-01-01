@@ -52,7 +52,11 @@ archive_source:
   sha256: b7980813ca545ccdbf4cc6323537d52c6d53fe53300cd28b5d4660ed91e72b01
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There are a lot of Vampires and Werewolves in *Innistrad*. You know what else has both of those things? The *Underworld* movies! Well, it has Lycans instead of Werewolves, but that's close enough. The important part here is that we've got a contest that involves the movie *[Underworld Awakening](http://www.entertheunderworld.com/)*, which will hit movie theatres on January 20, 2012. Here's a trailer!
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
 

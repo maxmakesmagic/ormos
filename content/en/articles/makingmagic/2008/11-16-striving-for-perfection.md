@@ -84,7 +84,11 @@ archive_source:
   sha256: a838cc41b20d6df08ddb6cd84c2fe2d62d76965594f5bc231c7936b584120725
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Esper Week! Yes, this week we'll be exploring the white-blue-black shard. Hopefully by now you're aware that I'm using the shard theme weeks to explore each color from its own vantage point. Today, for example, I'm interviewing Blue so you can hear in Blue's own words what Blue's philosophy is and how Blue sees its allies and enemies. (If you missed it, I've already interviewed [White](/en/articles/makingmagic/2008/10-06-peace-love-and-understanding), [Black](/en/articles/makingmagic/2008/10-20-looking-out-for-number-one), and [Green](/en/articles/makingmagic/2008/11-03-searching-within).) If you enjoy this series of color pie columns, feel free to check the first (objective columns about each color pie philosophy—[white](/en/articles/makingmagic/2003/02-03-the-great-white-way-2), [blue](/en/articles/makingmagic/2003/08-11-true-blue), [black](/en/articles/makingmagic/2004/02-02-in-the-black), [red](/en/articles/makingmagic/2004/07-19-seeing-red), [green](/en/articles/makingmagic/2002/10-21-its-not-easy-being-green), and [artifacts](/en/articles/makingmagic/2005/02-28-just-the-artifacts-maam)) and second series (columns about each color pair—[Selesnya](/en/articles/makingmagic/2005/10-03-group-think), [Golgari](/en/articles/makingmagic/2005/10-24-life-and-death), [Dimir](/en/articles/makingmagic/2005/11-07-pretty-sneaky-sis), [Boros](/en/articles/makingmagic/2005/12-05-disorderly-conduct), [Gruul](/en/articles/makingmagic/2006/01-30-aaaargh), [Izzet](/en/articles/makingmagic/2006/02-27-creative-differences), [Orzhov](/en/articles/makingmagic/2006/03-27-playing-by-their-own-rules), [Azorius](/en/articles/makingmagic/2006/05-01-slow-and-steady), [Rakdos](/en/articles/makingmagic/2006/08-14-hedonism-with-attitude), and [Simic](/en/articles/makingmagic/2006/05-22-improving-upon-nature)) of color pie columns. (Can you tell I like writing about the color pie? I'm averaging about four per year.) With the obligatory intro and links out of the way, let's start the interview.
+
+</div>
 
 ### Blue...
 

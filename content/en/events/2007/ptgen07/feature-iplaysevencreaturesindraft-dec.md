@@ -630,7 +630,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Having a Pro Tour this close to the release date of a new set brings out the conspirator in many pros. They meet in closed-off testing groups, trying to break the draft format or at least figure it out - not so easy with *Planar Chaos*! Through the chaotic mess of booster wrappings in testing places all over Europe and the world, a number of strategies rise to show their actual worth at the actual Pro Tour.
+
+</div>
 
 One of those strategies comes from the south of Germany, where a bunch of pros of Level 3 and higher congregated to brainstorm the format. It carried David Brucker, Andre Müller, Austrian stalwart Helmut Summersberger, and Rookie of the Year Sebastian Thaler to Day 2 here in Geneva. "Usually, Draft works like this: You open the booster and take the best card, but not this time," explains Andre "TrashT" Müller. This time, it's the removal, stupid! "We don't draft the curve, we pick the removal over everything." Müller took the strategy to the extreme in the first draft of the Pro Tour, when he 3-0'd his pod with the following assortment of cards that - on paper - can only be called a pile:
 

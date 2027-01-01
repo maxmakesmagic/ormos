@@ -75,7 +75,11 @@ render_recovery:
   - '[see answer]'
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Let's try something a little different. Instead of an "Art Quiz" where we show you snippets of art and you guess what card they're from (as with [this example from Shards of Alara](/en/articles/arcana/2008/10-09-shards-of-alara-art-quiz), we're doing a Novel Quiz. We show you the first sentence of several **Magic** novels and you guess which book they're from.
+
+</div>
 
 When you want to see the answers, just click on the sentence and the correct book cover will appear as if by magic.
 

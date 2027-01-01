@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gpsnt13/opening.jpg)
 
+<div class="drop-cap">
+
 More than 700 players, nine rounds, and more deck archetypes than you can fit in a 1,000 count box, and just one man stands alone at 9-0 after Day 1 of Grand Prix Santiago.
+
+</div>
 
 Miguel Angel Romero Caro and his blazingly fast Mono Red deck—a deck No. 7 ranked Willy Edel said was the right deck for the weekend—managed to burn his way through the field at a speed that would put [Chandra's Phoenix](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Phoenix) to shame. In fact, Mono Red aggro might just be the deck of Day 1, putting a number of players through to the second day, including the aforementioned Edel.
 

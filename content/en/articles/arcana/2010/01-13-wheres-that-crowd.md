@@ -78,7 +78,11 @@ render_recovery:
   - Roar of the Crowd
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Let's take a break from the announcements of new products. It seems like every Arcana since the beginning of 2010 has been announcing something. It's time to get back to basics, by which we mean "showing things in art that you might not have noticed." So: Roar of the Crowd!
+
+</div>
 
  ![Roar of the Crowd](https://i.ormos.uk/76/aa/76aadb4c6e138c9832753b492bdce9570938593f91fe37b570dd3c0ace7cebf5.jpg) 
 

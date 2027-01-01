@@ -63,7 +63,11 @@ archive_source:
   sha256: 9f18e52dcad42527771e269096ef8b368de0efb33b9ea3aa9e9875a5962b4467
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Aleksi Briclot's [Hellkite Tyrant](https://web.archive.org/web/20130130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hellkite+Tyrant) from *Gatecrash*. Enjoy.
+
+</div>
 
 We’ve added a new graphic for Twitter headers. It downloads as a zip file as it also includes a new icon template which can be used to go along with this wallpaper.
 

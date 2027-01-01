@@ -718,7 +718,11 @@ render_recovery:
   - Soratami Mirror-Guard
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This week's Limited Information will be going through the sealed deck pool that was listed in [last week's article](/en/articles/limitedinformation/2004/10-04-champions-sealed-deck-primer) so if you haven't read that one yet I recommend doing so as some of the ideas covered in that article will be mentioned here. I would also recommend checking out Mike Flores' [article](/en/articles/swimmingwithsharks/2004/10-06-champions-sealed-deck-my-build) from last Wednesday as that includes his build from the pool. Today I'll be giving you my build and the reasoning why I went with the cards I did.
+
+</div>
 
 For reference, the card pool we'll be working with is:
 

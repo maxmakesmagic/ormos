@@ -1430,7 +1430,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 The record-breaking Grand Prix in Seattle [this past weekend](/en/events/2009/gpsea09/massicard-masters-mulligan-madness) showed a very different Top 8 than [the previous week's](/en/events/2009/gpbar09/calafell-cascades-to-victory). Brazilian standout Paulo Vitor Damo Da Rosa ran back-to-back Grand Prix Top 8s, but this time with essentially the opposite deck from his Cascade Swans that was so successful in Barcelona. Luis Scott-Vargas also thought better of Bloodbraid Elf-into-Seismic Assault, and this time was rewarded with what has become an almost expected level of success for him.
+
+</div>
 
 ![](https://i.ormos.uk/fd/fb/fdfb52e64aa093bdf5614143d8d830421f457274a910a0cb3e94fde91c76e8b9.jpg) 
 

@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 11
 ---
+<div class="drop-cap">
+
 The following article is based on about 25 reporting 2007 States / Champs events from the United States and Canada... Significantly less than half the possible results for even just North America, but still producing at least 38 different sorts of decks. I'm an ambitious guy, but I'm not going to try to cover *every* one of those archetypes in this article... The point is, there were quite a few coming out of *Time Spiral* / *Lorwyn* Standard Champs and States.
+
+</div>
 
 You can view all the decks for your own research and curiosity [here](/en/events/2007/statesmap07/2007-states-champs-2).
 

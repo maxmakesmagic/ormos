@@ -1728,7 +1728,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 *This week takes me to Japan’s National Championship, and with that all the complexities of traveling halfway around the world. Rather than tussle with my normal deadline and the International Date Line (a fight I’m bound to lose), I am turning over the reins this week to Bill Stark for his recap of the Legacy and Vintage Championships from two weeks ago.*
+
+</div>
 
 *Before handing things off, there are a couple of Nationals results that have been shipped my way since last week’s column that I wanted to make sure got some time in the spotlight.*
 
@@ -1746,8 +1750,13 @@ Team Spirit Dominates Legacy, Vintage Championships
 
 *By Bill Stark*
 
-[![](https://i.ormos.uk/20/21/20212c15f0d889680f91a6d5b4eb7f2ca1f85f6beab75299323647eb329ca7ef.jpg)](https://web.archive.org/web/20080615150905/http://www.wizards.com/default.asp?x=welcome/conventions/gencon07)  
-[Gen Con](https://web.archive.org/web/20080615150905/http://www.wizards.com/default.asp?x=welcome/conventions/gencon07) was a smashing success this year and the wealth of attendance at **Magic** events certainly goes a long way toward demonstrating the truth of that statement. Two of the more popular events (which have perhaps the most relevancy to their respective formats) were the annual Legacy and Vintage Championships. Vintage, with its active community and resurgence in popularity over the past few years, doesn’t have many premier-level opportunities to shine throughout the year, which means the Championship serves to highlight some of the Vintage community’s biggest stars. Legacy, on the other hand, benefits from the occasional Grand Prix and has even become a Pro Tour format when it was announced it would be one of three individual formats at Worlds this year. 
+[![](https://i.ormos.uk/20/21/20212c15f0d889680f91a6d5b4eb7f2ca1f85f6beab75299323647eb329ca7ef.jpg)](https://web.archive.org/web/20080615150905/http://www.wizards.com/default.asp?x=welcome/conventions/gencon07)
+
+<div class="drop-cap">
+
+[Gen Con](https://web.archive.org/web/20080615150905/http://www.wizards.com/default.asp?x=welcome/conventions/gencon07) was a smashing success this year and the wealth of attendance at **Magic** events certainly goes a long way toward demonstrating the truth of that statement. Two of the more popular events (which have perhaps the most relevancy to their respective formats) were the annual Legacy and Vintage Championships. Vintage, with its active community and resurgence in popularity over the past few years, doesn’t have many premier-level opportunities to shine throughout the year, which means the Championship serves to highlight some of the Vintage community’s biggest stars. Legacy, on the other hand, benefits from the occasional Grand Prix and has even become a Pro Tour format when it was announced it would be one of three individual formats at Worlds this year.
+
+</div>
 
 ### Legacy Championship: Finding the Threshold
 

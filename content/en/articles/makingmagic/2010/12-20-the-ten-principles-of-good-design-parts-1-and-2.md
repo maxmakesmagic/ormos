@@ -94,7 +94,11 @@ render_recovery: []
 
   
 
+<div class="drop-cap">
+
 Ioften talk about Brian Tinsman's love of innovation. This doesn't apply to just his **Magic** design, but to pretty much everything he gets his hands on. One day Brian was thinking about all the design resources of Wizards of the Coast R&D. Remember, that **Magic** is but one thing we create here (**Dungeons & Dragons** and **Duel Masters** are the two big other products, but there are numerous smaller games created here as well). Was there a way to better synergize all this design talent?
+
+</div>
 
 The end result was the bi-weekly meeting of a group Brian called the Game Design Best Practice Team. Every designer in R&D was invited. Each time, a different designer would choose any design-related topic and use the hour meeting to talk about it. Today's column was the topic I chose when I ran my first meeting.
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: f20dde0ecd4799665e2074b40fed9fd8e51529e5437423fe885431d45409da7f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When the massive doors of the war room swung open, Gideon Jura could feel energy hit him like a wave of heat from a smelting forge. It wasn't actual heat, but more like an energetic wind that pulsated through his body like a shockwave. For a second, he was taken aback by the power. He had been around many angels in his time, but her aura was an order of magnitude higher than any he had encountered.
+
+</div>
 
 A quick smirk flashed across the face of the Boros guildmage who escorted Gideon as they walked into the chamber. The escort carried out the Boros salute and announced, "Warleader. Gideon Jura to see you." He then bowed and left.
 

@@ -80,6 +80,12 @@ archive_source:
   sha256: 6196f5f8bdb87c032cc1ee609612232c5af69a3474941bc1577a461fd404d053
 render_recovery: []
 ---
-[![Champions of Kamigawa](https://i.ormos.uk/01/d4/01d46988ed75b3a3aed61b00b6718dccff10014b6d31243840abcfab59daa4b4.jpg)](http://www.magicthegathering.com/kamigawa/) Because readers have sometimes had trouble finding the spoilers for new sets, or commented that they didn’t know when the spoiler would be going up on the site, we will now be posting the spoiler for each new set on the Monday after the prerelease event. To increase visibility we’ll be posting it in the Feature Article slot on the site’s front page. Here then is the sortable spoiler list for *Champions of Kamigawa*. Enjoy!
+[![Champions of Kamigawa](https://i.ormos.uk/01/d4/01d46988ed75b3a3aed61b00b6718dccff10014b6d31243840abcfab59daa4b4.jpg)](http://www.magicthegathering.com/kamigawa/)
+
+<div class="drop-cap">
+
+Because readers have sometimes had trouble finding the spoilers for new sets, or commented that they didn’t know when the spoiler would be going up on the site, we will now be posting the spoiler for each new set on the Monday after the prerelease event. To increase visibility we’ll be posting it in the Feature Article slot on the site’s front page. Here then is the sortable spoiler list for *Champions of Kamigawa*. Enjoy!
+
+</div>
 
 **[Launch the *Champions of Kamigawa* card list](/en/articles/card-checklists/2004/09-20-champions-of-kamigawa)**

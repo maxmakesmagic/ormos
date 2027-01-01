@@ -84,7 +84,11 @@ archive_source:
   sha256: 87e20541d09c637d0875af2a1bfb502fa9d1525f5b6051cee49fd0ba84397fc9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Okay, look, I don't want to alarm anybody. But there is something *big* over there.
+
+</div>
 
 And let me tell you, I've seen some big things in my day. A [Hamletback Goliath](https://web.archive.org/web/20080701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hamletback+Goliath) we stopped adding counters to because it was already going to be instantly lethal to any creature or player on the board.... A [War Elemental](https://web.archive.org/web/20080701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=War+Elemental) in a six-player game that got so large we had to stop using ten- and twenty-five-cent coins as single counters and start using them at face value.... An [Our Market Research Shows That Players Like Really Long Card Names So We Made this Card to Have the Absolute Longest Card Name Ever Elemental](https://web.archive.org/web/20080701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Our+Market+Research+Shows+That+Players+Like+Really+Long+Card+Names+So+We+Made+this+Card+to+Have+the+Absolute+Longest+Card+Name+Ever+Elemental) that got enchanted with [Wordmail](https://web.archive.org/web/20080701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wordmail) in one particularly memorable *Unhinged* draft....
 

@@ -667,7 +667,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Here's a little *Lorwyn* question that leads to a bigger one: Why does Kithkin Mourncaller help Elves? Why does Wellgabber Apothecary help Kithkin? In a tribal set like *Lorwyn*, there are tons of Kithkin who just help Kithkin, and Elves who just help Elves. So isn't it awfully random for Kithkin Mourncaller and Wellgabber Apothecary to affect tribes besides their own? Looking at these as individual cards, it seems incredibly arbitrary. But if you know where to look, you can see that these seemingly random cards are actually the result of a carefully connected network of tribal "bridges" connecting *Lorwyn*'s different colors and tribes. Let me take you behind the scenes to show you how it all fits together.
+
+</div>
 
 ### Diversity Training: *Ravnica*
 

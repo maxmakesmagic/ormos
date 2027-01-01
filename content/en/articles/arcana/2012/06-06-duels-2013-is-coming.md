@@ -70,7 +70,11 @@ archive_source:
   sha256: 4f5b21454de8bdee3fbce1c657627f9c49f01309978122af4d5cb987af43dfe4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The latest edition of the **Duels of the Planeswalkers** video game franchise is closer than you might expect! We are pleased to announce that the game will release globally on **June 20th** (although times will vary by platform and region) across all of our platforms: Steam, XBLA, PSN, and iTunes for iPad.
+
+</div>
 
 ![](https://i.ormos.uk/ec/ca/ecca35a343d1274c76c63fcbf95f5ecc4cfc5e767da2406dd9c6a6db7c6881ff.jpg)
 

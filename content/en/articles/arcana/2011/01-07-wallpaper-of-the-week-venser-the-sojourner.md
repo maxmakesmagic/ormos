@@ -71,7 +71,11 @@ archive_source:
   sha256: df0e9d39ec15a33a5e797a725d00374899ee5d41a571b90f4f301286ed4e0fbc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Eric Deschamps's [Venser, the Sojourner](https://web.archive.org/web/20110107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venser%2C+the+Sojourner) artwork from *[Scars of Mirrodin](https://web.archive.org/web/20110107000000/http://archive.wizards.com/magic/tcg/ProductArticle.aspx?x=mtg/tcg/scarsofmirrodin/productinfo)*. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

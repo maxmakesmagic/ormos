@@ -43,7 +43,11 @@ archive_source:
   sha256: 7b88e37777805d445736cb059d10a910ab1c779e5c7862375683a299973dc1d2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Wow, what a match! The two most recent World Champions have just sat down opposite each other: 2004 winner Julien Nuijten from the **Magic** powerhouse country of the Netherlands, and the trophy holder of 2005, Katsuhiro Mori from Japan. Both players were tied for fourth place in the current standings at 27 points and had contributed to the position of their respective National teams: Japan held a highly contested first place while the Netherlands nipped closely on their heels, tied with three other teams.
+
+</div>
 
 ![](https://i.ormos.uk/a6/24/a62414ea0626b60a2b0cdb167cf629d86be4dec3c120842603c638ff0fced9bd.jpg)*The champs settled it with a little brawn.*
 

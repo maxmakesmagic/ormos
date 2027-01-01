@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Hello folks, and welcome to the last new From the Lab of the entire year! Yes, even talented and handsome **Magic** authors such as myself can't resist dropping the cards in favor of the festive holiday season. That means that for the next two weeks in this slot, you'll be seeing two columns that I chose from all of 2009 to feature as during the "Best of 2009" Weeks.
+
+</div>
 
 However, we're not there yet. Only this article separates me from two weeks of bliss, and by gum, it's a theme-week column. The theme? Goblins!
 

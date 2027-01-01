@@ -76,7 +76,11 @@ archive_source:
   sha256: f0eaba1428b6c0513c14f360b99c71e187a4132f555f62ab85de2e13d7a2d53f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Recently, Washington has been in the grip of a terrible heat wave. The temps have been brutal, made worse by the fact nobody in this state seems to own air conditioning. What does one do when you need to beat the heat? Why, break out the *Coldsnap* packs, of course! Now, I don't mean to suggest that *Coldsnap* cards are somehow more frosty than other **Magic** cards. That would be ridiculous. It's just that playing **Magic** is *so cool*, you can't help but chill out whenever you're dueling a fellow wizard. Tip to GenCon attendees: Bring a parka.
+
+</div>
 
 These next two weeks will be dedicated to exploring and mastering Limited with this newest set. If you haven't yet, I urge you to read Mark Rosewater's “[Feeling a Draft](/en/articles/makingmagic/2006/07-10-feeling-a-draft)” article. It contains a lot of tips and insights on navigating *Coldsnap* for Limited play. A guide is pretty helpful - while *Coldsnap* is certainly not as diverse as *Ravnica* block drafting, it does provide some rather unique opportunities compared to sets in the past. In addition, getting a handle on this environment has quite a bit of merit. The drafting days of many major events are using *Coldsnap*, in addition to *Coldsnap* appearing on ***Magic** Online* on August 14th. So for the next two weeks, LI will be devoted to exploring the subtleties of *Coldsnap*'s cards and mechanics.
 

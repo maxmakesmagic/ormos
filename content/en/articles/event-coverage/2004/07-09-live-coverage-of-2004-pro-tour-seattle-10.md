@@ -43,7 +43,11 @@ archive_source:
   sha256: 17609564cafc2c048a7002e1a9ea0ae382f95d8cf1e6d463e1a606a5c01b1c80
 render_recovery: []
 ---
-Team[www.ImpulseMagic.com](http://www.impulsemagic.com/) was once known as AlphaBetaUnlimited (Ryan Fuller, Noah Boeken, and Chris Benafel), but with new sponsors comes a new team name. Their biggest success as a team came when [www.ImpulseMagic.com](http://www.impulsemagic.com/) won the Tokyo Team Masters. Team Geddes (Antonino De Rosa, Ben Stark, and Rich Hoaen) has never played together in a Pro Tour as a team but individually they have each had their own share of success. Hoaen replaced Geddes Cooper as the third on the team. Stark has two Top 8's this season in San Diego and Kobe while Hoaen has made one Top 8 in 2003.
+<div class="drop-cap">
+
+Team [www.ImpulseMagic.com](http://www.impulsemagic.com/) was once known as AlphaBetaUnlimited (Ryan Fuller, Noah Boeken, and Chris Benafel), but with new sponsors comes a new team name. Their biggest success as a team came when [www.ImpulseMagic.com](http://www.impulsemagic.com/) won the Tokyo Team Masters. Team Geddes (Antonino De Rosa, Ben Stark, and Rich Hoaen) has never played together in a Pro Tour as a team but individually they have each had their own share of success. Hoaen replaced Geddes Cooper as the third on the team. Stark has two Top 8's this season in San Diego and Kobe while Hoaen has made one Top 8 in 2003.
+
+</div>
 
 ### Game 1
 

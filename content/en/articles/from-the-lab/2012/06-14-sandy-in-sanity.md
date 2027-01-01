@@ -123,7 +123,11 @@ render_recovery:
   - Azorius Signet
   occurrences: 60
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab. After a hazy period of time during which I can barely recall anything that transpired (besides a swirl of lights and music) I'm back to a traditional card coverage column. Just in time, too, as the goodness of ***Magic** 2013* seems to be [gushing out of the website](https://web.archive.org/web/20130711204411/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/magic2013/cig). Previews of all shapes and sizes are coming out of the woodwork. [Krenko, Mob Boss](/en/articles/feature/2012/06-11-duels-paradise) is an exciting Goblin card that signals the return of legendary creatures to the core set for the first time since *Tenth Edition*. [Yeva, Nature's Herald](/en/articles/reconstructed/2012/06-12-zero-to-sixty-single-card-strategies) and [Talrand, Sky Summoner](/en/articles/seriousfun/2012/06-12-marvelous-freaking-drake-o-dactyls) are both quite exciting as well (leaving me antsy for the white and black legends). Each core set features a mechanic from **Magic**'s past, and this year exalted got the nod, as shown through the exuberant [Sublime Archangel](/en/articles/feature/2012/06-11-duels-of-the-planeswalkers-2013). Wow, that's a powerhouse.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/34/24/34241cc4009c324d9a7657c90ad553c907d6dac61e9c78ee32bce5803d43a944.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/05/8a/058ad49cb65f0ac7b3e190ceeedd28bd37fddd8a89e8d4865bc7639271e74dd8.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

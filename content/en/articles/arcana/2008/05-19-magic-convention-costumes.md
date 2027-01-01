@@ -81,7 +81,11 @@ render_recovery:
   - Benalish Hero
   occurrences: 8
 ---
+<div class="drop-cap">
+
 Long ago, when Wizards of the Coast was young, it was harder to drum up excitement at conventions. After all, there are only so many times you can release *Legends*. That's why the convention staff used to dress up in **Magic**-themed costumes. Would you care to see a couple of pictures?
+
+</div>
 
 ![](http://www.wizards.com/magic/images/mtgcom/arcana1000/1593_costumes.jpg)
 

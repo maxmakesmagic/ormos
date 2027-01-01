@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 9
 ---
+<div class="drop-cap">
+
 Looking for *Time Spiral* draft trends? Take a look at these six players who went 6-0 through the first two drafts at Pro Tour-Kobe.
+
+</div>
 
   
 

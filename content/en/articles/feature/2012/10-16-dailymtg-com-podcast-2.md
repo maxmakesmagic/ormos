@@ -60,7 +60,11 @@ archive_source:
   sha256: 79ff25d6d683e523042bed112b1c9ff4cd34193870672053cdef734944796317
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This is the biweekly audio podcast for DailyMTG.com.
+
+</div>
 
 [**Episode 2 - "Uh oh, Rhino!"**](https://media.ormos.uk/bb/ed/bbed8369373e85772435d24b629da50a17a449088053e9810a186cd43906b871.mp3): *(55:21)* In this episode Trick, Tifa, and Mike talk with R&D Designer & DailyMTG Columnist [Gavin Verhey](https://web.archive.org/web/20131214144311/http://www.wizards.com/magic/magazine/archive.aspx?author=gavin%20verhey). They talk about *Return to Ravnica*, the upcoming Pro Tour *Return to Ravnica*, and go over their [Fantasy Pro Tour](https://apps.facebook.com/magicfantasyprotour/) rosters for the event! (25 MB)
 

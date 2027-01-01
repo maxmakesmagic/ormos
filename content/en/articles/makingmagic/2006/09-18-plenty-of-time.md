@@ -84,7 +84,11 @@ archive_source:
   sha256: 6ce1bd6b4d9629c3e44515c0ccc4c686cd3d3e4e9537279772c29655aee5958a
 render_recovery: []
 ---
-Welcometo the third week of *Time Spiral* previews! This will be the last week of previews as the prerelease is this Saturday and Sunday (September 23 & 24 - [click here for info](https://web.archive.org/web/20060918000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases)). If you at all have the chance to make it to this prerelease, I strongly urge you to try. Like Scott Johns said [in his article last week](/en/articles/feature/2006/09-13-change-on-the-horizon), I think this prerelease is going to be very memorable and probably one for the record books. I know I’ll be there. (Players in Seattle – feel free to say hi.) I’ve been getting a lot of mail about *Time Spiral* and promise that next week I’ll get to the topic that’s generated the most mail. But enough of next week, let’s focus on finishing out my previews with even more juicy tidbits about *Time Spiral* design.
+<div class="drop-cap">
+
+Welcome to the third week of *Time Spiral* previews! This will be the last week of previews as the prerelease is this Saturday and Sunday (September 23 & 24 - [click here for info](https://web.archive.org/web/20060918000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases)). If you at all have the chance to make it to this prerelease, I strongly urge you to try. Like Scott Johns said [in his article last week](/en/articles/feature/2006/09-13-change-on-the-horizon), I think this prerelease is going to be very memorable and probably one for the record books. I know I’ll be there. (Players in Seattle – feel free to say hi.) I’ve been getting a lot of mail about *Time Spiral* and promise that next week I’ll get to the topic that’s generated the most mail. But enough of next week, let’s focus on finishing out my previews with even more juicy tidbits about *Time Spiral* design.
+
+</div>
 
 ### Making Time
 

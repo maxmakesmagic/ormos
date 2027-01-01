@@ -43,7 +43,11 @@ archive_source:
   sha256: afe1536125c86973c8b52bf0989791da6343d944a2489f50b7dacf70cf47b662
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Shingo Kurihara is another of the growing cabal of great Japanese **Magic** players on the Pro Tour today. He lives in Tokyo and tests with Katsuhiro Mori, Takuya Osawa, and Kenji Tsumura, each of whom acknowledges him as having potential to be the next big thing in **Magic**. Osawa himself broke out in Prague last season and is back in the Top 8 again, but he will have something of a bunfight for the top slot with both Kenji and Shingo hungry for a Pro Tour win. Ervin Tormos of Cincinnati, Ohio, is a student and one of two American players with huge amounts of support from the crowd today. The U.S.A. chases a Pro Tour win today in the face of a world that has never been better at the game.
+
+</div>
 
 ### Game 1
 

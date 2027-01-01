@@ -88,7 +88,11 @@ The Wizards Community Beta is open to everyone, and new features and functionali
   
 [![](https://i.ormos.uk/ff/93/ff9343b043476e37308e69488d4d1471ef8e7f6c0d5c38a04d8817f49741400f.jpg)](https://web.archive.org/web/20090828000000/http://archive.wizards.com/magic/tcg/ProductArticle.aspx?x=mtg/tcg/planechase/productinfo)
 
+<div class="drop-cap">
+
 The *Masters Edition* sets are **Magic Online**-exclusive releases composed of cards from **Magic**'s earliest sets. All **Magic** expansions from *Mirage* forward are slated for eventual release online. Rather than leave Alpha through Alliances in the lurch, we build *Masters Edition* sets out of those cards. Unlike **Magic**'s early sets, however, *Masters Edition* sets are designed and developed using modern methods so that they can be played in Limited. [*Masters Edition III*](https://web.archive.org/web/20090828000000/http://archive.wizards.com/magic/tcg/ProductArticle.aspx?x=mtg/tcg/planechase/productinfo) releases on September 7. It was the first **Magic** set whose development I led.
+
+</div>
 
 I'll start with the traditional introduction of the team.
 

@@ -63,6 +63,10 @@ archive_source:
   sha256: 067dca3236e4fb2bfa88077be8e4ac076ed77f8e0df9f524638f309a87a27acc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Did you ever notice that the poison counters in *Scars of Mirrodin* and *Mirrodin Besieged* are different? They are! And did you know that there's going to be a third poison counter in *New Phyrexia*? Of course you didn't! But there will be. Let's take a look! Click below to see all three poison counters.
+
+</div>
 
 ![Poison counters from the Scars of Mirrodin block](/flash/14684acb79bb95c7e3680fa5d812160a77e83d5ca1f4175a95a1eefc9f70dddf)

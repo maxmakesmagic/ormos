@@ -68,7 +68,11 @@ archive_source:
   sha256: ecdc62554d4ebf9a552b634452d3ecf1b24eb1e6b51a14ac220e8eeb9468dc92
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's a simple question: who's the most prolific **Magic** artist?
+
+</div>
 
 Or is it? When Trick Jarrett came up with this question over the holiday break, he had to define his terms. So what we're looking for is the artist with the most individual pieces of art. Robert Bliss's [Pacifism](https://web.archive.org/web/20130121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=259712) first appeared in *Mirage* and has appeared in eight core sets, but it should only count once. On the other hand, we'd like to count alternate art made for promo cards.
 

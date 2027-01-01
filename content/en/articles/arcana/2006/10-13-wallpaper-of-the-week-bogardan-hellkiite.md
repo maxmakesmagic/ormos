@@ -87,7 +87,11 @@ render_recovery:
   - Bogardan Hellkite
   occurrences: 2
 ---
-T this week's desktop wallpaper is Scott M. Fischer's **[Bogardan Hellkite](https://web.archive.org/web/20061013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite)** from the *Time Spiral* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Scott M. Fischer's **[Bogardan Hellkite](https://web.archive.org/web/20061013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite)** from the *Time Spiral* set. Enjoy.
+
+</div>
 
 
 

@@ -95,7 +95,11 @@ render_recovery:
   - Leonin Scimitar
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Originally printed in *Arabian Nights*, **[Dancing Scimitar](https://web.archive.org/web/20040526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dancing+Scimitar)** hasn't been in print since *Sixth Edition*. So you may not recognize the homage represented by *Fifth Dawn's* **[Ensouled Scimitar](https://web.archive.org/web/20040526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensouled+Scimitar)**. 
+
+</div>
 
 <table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Dancing Scimitar" src="https://i.ormos.uk/0d/66/0d662560fe051ab5fbafd7b9a266f7d877a0529a5d811d37ae683c3015e8cd00.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Ensouled Scimitar" src="https://i.ormos.uk/be/0a/be0a71985ca0f3c1b6ec5c37c0bc1a50a2971a687204de4b76f65af51d4aa8eb.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

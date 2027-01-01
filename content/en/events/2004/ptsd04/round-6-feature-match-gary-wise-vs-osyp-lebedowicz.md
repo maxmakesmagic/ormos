@@ -91,7 +91,13 @@ render_recovery:
   - Arcbound Stinger
   occurrences: 72
 ---
-![A befuddled Gary Wise](https://i.ormos.uk/40/33/4033f60d3f09a343eb972a13af95356346d8dd7dbbd1c08f97e5d8ebcdaca473.jpg "A befuddled Gary Wise") Gary Wise, known Canadian, has long been an ambassador for the game of Magic. After a long career as a writer and Pro Player, however, he's thinking about finally packing it all in. Of course, he's threatened to do this before, but like so many who've adamantly turned their backs on the game they love, he hasn't been able to make it stick. Yet.
+![A befuddled Gary Wise](https://i.ormos.uk/40/33/4033f60d3f09a343eb972a13af95356346d8dd7dbbd1c08f97e5d8ebcdaca473.jpg "A befuddled Gary Wise")
+
+<div class="drop-cap">
+
+Gary Wise, known Canadian, has long been an ambassador for the game of Magic. After a long career as a writer and Pro Player, however, he's thinking about finally packing it all in. Of course, he's threatened to do this before, but like so many who've adamantly turned their backs on the game they love, he hasn't been able to make it stick. Yet.
+
+</div>
 
 Osyp Lebedowicz, most recently the Pro Tour - Venice Champion, is best described as Magic's Clown Prince. Can you really trust a man whose pseudonyms include "Peppermint von Courderoy"? However, not even his outlandish exaggerations and phony tales can eclipse the fact that he's a heck of a player.
 

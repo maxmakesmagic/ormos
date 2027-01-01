@@ -60,7 +60,11 @@ archive_source:
   sha256: c312d12198dc0edd1fb59eeccb366918a53f977598f7d547c4a86929cd026060
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Unlike Intro Packs, Event Decks are designed for fairly competitive players. The idea is that you can buy the deck off the shelf and immediately play it at Friday Night **Magic**. And here's what the Event Decks for *Return to Ravnica* look like!
+
+</div>
 
 ![](https://i.ormos.uk/3e/72/3e72d3a7f3e003a0b290ebc72fc8127192f1e7ef5e0dc9fb51c276a2ea67eed9.jpg)  
 

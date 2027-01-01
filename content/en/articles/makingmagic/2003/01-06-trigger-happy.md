@@ -290,7 +290,11 @@ render_recovery:
 ---
 ### One Legend and 20 asides
 
+<div class="drop-cap">
+
 Hello, and welcome to this week's "Making Magic."
+
+</div>
 
 > **Aside #1** 
 > 

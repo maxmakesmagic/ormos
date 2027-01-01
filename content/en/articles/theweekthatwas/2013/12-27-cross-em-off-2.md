@@ -75,7 +75,11 @@ render_recovery: []
 
  
 
+<div class="drop-cap">
+
 It has been a crazy couple of weeks in the aftermath of [Pro Tour *Gatecrash*](https://web.archive.org/web/20131227000000/https://magic.wizards.com/en/events/coverage/ptgtc13), with record-breaking attendance numbers for [Grand Prix Charlotte](/en/articles/event-coverage/undated/skarrens-skarrg-rampage-in-charlotte) and [Grand Prix Yokohama](https://web.archive.org/web/20131227000000/https://magic.wizards.com/en/events/coverage/kitayama-makes-opponents-pay-yokohama). Looking forward, there is a final push of [GPs on the horizon](/en/events/2002/welcome/szy4ffd7#2013) for those looking to lock up their Player's Club levels for next year. The **Magic Online** Champion is going to be crowned in just two weeks, and stores everywhere are bursting at the seams for [Friday Night **Magic**](/en/articles/event-coverage/undated/friday-night-magic-6). It is difficult not to get excited about the state of **Magic** right now.
+
+</div>
 
 Before we dive into the stretch run of the season, let's pause for a breath and acknowledge three players who crossed some pretty big items of their **Magic**al to-do lists at Pro Tour *Gatecrash*. Just before the event started I wrote an article called "[Next Man Up](/en/articles/theweekthatwas/2013/02-15-next-man-up)" about the eight players in that weekend's Pro Tour with the most Pro Points without a Pro Tour Top 8. At the top of that list, with close to 200 lifetime points, was Gerry Thompson, who had grown accustomed to the idea that he was going to come up short. Even after a strong finish to the first leg of the Pro Tour he was wary about his chances of finally playing on Sunday.
 

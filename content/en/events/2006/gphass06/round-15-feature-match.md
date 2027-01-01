@@ -79,7 +79,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/61/ca/61cae1e8202f04df518445dd8e0abf35f582c4291e1caf347c8834ba7d5cbb39.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Maurice Palijama keeps his cards where he can see 'em</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Maurice hails from Groningen, a town in the north of the Netherlands. He is playing for his first GP top 8. Hans Joachim (aka HaJo) was a pro tour regular with a PT top 8 back in the days. The last couple years this German took a break for Magic and devoted himself to the Versus System game. But he got back on the Magic scene again lately. An understandable move, and not only because Magic is just a lot more fun to play. HaJo drafted a Boros deck, while Maurice brings a Golgari/Selesnya deck to the table.
+
+</div>
 
 ### Game 1
 

@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 4212736af0a5c3225eb93766c4ea01cee250e0b461f924eb7665f9e3fc95bb63
 ---
+<div class="drop-cap">
+
 As you may already know, it's Feedback Week! While I'm sure there's room for fun things with cards like [Parallectric Feedback](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Parallectric+Feedback) and the original [Feedback](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feedback) itself, Feedback Week is all about you: the readers and players who bring your mental muscle to our weekly articles.
+
+</div>
 
 ![](https://i.ormos.uk/f5/44/f544b309f0a10a208bf8cf9792fabd2dcedacf86b852fdf83bab48417142aa09.jpg)
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 658db2f0641515cb54b0c7c493056c8e940a6ef6ade586034e4bee55cca02eea
 render_recovery: []
 ---
+<div class="drop-cap">
+
 For the past few weeks, my normal Learning Curve column has been preempted by a series of articles about building some of the more well-known decks in today’s Standard (Type 2) environment. My hope was that players with an eye toward competitive tournament **Magic** might feel inclined to compete in the upcoming American and Canadian Regionals Qualifiers. Qualifiers for the American and Canadian Nationals are held throughout both countries on Saturday, May 3rd and all of the tournaments will be played using the Standard format. Each region will qualify eight players to compete in their country's National Championships that will be held early this summer. In addition to berths at Nationals, there will be abundant product prizes for the Top 8 and beyond, most likely *Onslaught* or *Legions* booster packs.
+
+</div>
 
 Regionals are perhaps the most highly anticipated Constructed tournaments of the year. With only a few historical exceptions, they are the only significant Standard tournaments that have any relation to professional **Magic**. State, Provincial, and Amateur Championships are also Standard but they do not feed up into higher levels of competition like Regionals. I don’t want to give you the idea that Regionals is shark-infested water with pros lying in wait behind every coral reef. Regionals is actually one of the most wide-open tournament events of the year. Every year there are new decks played by virtually unknown players that show up at Regionals and do well. These decks end up influencing what is played in Standard for the next couple of years. We’ll talk about decks more later in this column; right now let’s give you the information you need to know if you decide to compete in your Regionals event.
 

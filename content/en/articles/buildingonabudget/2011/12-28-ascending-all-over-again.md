@@ -82,7 +82,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 The *New Phyrexia* Prerelease is this weekend! The full [Card Image Gallery](https://web.archive.org/web/20140523205939/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/newphyrexia/spoiler) is up now, and the whole **Magic** community is abuzz. I was fortunate enough to spend about twenty-six hours in a car this last weekend with Nathan Pease, Nick Spagnolo, Gerard Fabiano, and Lew Laskin. We went through the New Phyrexia spoiler and discussed powerful interactions between the cards available.
+
+</div>
 
 The Prerelease is an excellent place to make friends and a wonderful first chance to play with cards that haven't even been released yet. Those of you who follow the demand of cards know how coveted some of the cards from the new set are. Foil [Mental Misstep](https://web.archive.org/web/20111228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mental+Misstep)s can probably be traded for any Standard-legal card other than [Jace, the Mind Sculptor](https://web.archive.org/web/20111228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor). There are a lot of new cards that are just waiting to be broken. Playing with the new cards is also a great chance to learn how powerful particular cards might be. I've been to a lot of Prereleases expecting specific cards to be mediocre only to be pleasantly surprised by how powerful they were.
 

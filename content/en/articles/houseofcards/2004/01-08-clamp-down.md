@@ -91,7 +91,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 It's hard to pinpoint the brokenest card in *Darksteel*. I mean, have you seen the set? (Don't answer that.) There are so many crazy and/or huge and/or undercosted and/or unkillable and/or otherwise cool cards that it's hard to believe the best one of all just might be an innocuous 1-mana uncommon Equipment. But it might be. Time will tell.
+
+</div>
 
 That's right, an Equipment! I've heard people wondering out loud whether Equipment was a one-shot deal. Nope, it's a part of the game now, just like other new card subtypes introduced after Alpha such as Enchant Wor--well, let's just say you can expect more Equipment. 
 

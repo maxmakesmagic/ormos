@@ -85,7 +85,11 @@ render_recovery:
   - Arena
   occurrences: 58
 ---
+<div class="drop-cap">
+
 It was a match between racers with an outside chance. Wesimo Al-Bacha from Germany figured prominently in the Rookie of the Year Race earlier this year. His 18 points are not much, but he is still sixth on the list, and the Worlds title would put him on top with a close margin. Likewise, with 35 points, Tomohiro has the slightest chance of becoming the Player of the Year if he wins the tournament (and Shouta Yasooka or Shuuhei Nakamura don't gain more than two points).
+
+</div>
 
 Both players can also reach the next level in the Players Club this week. Wesimo has Level 3 nailed down by attending the event, and Tomohiro needs just another 5 points to reach the 40 point threshold and secure his Level 5 for the season.
 

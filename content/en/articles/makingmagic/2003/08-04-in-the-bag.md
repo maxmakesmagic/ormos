@@ -76,7 +76,11 @@ archive_source:
   sha256: ce69f26b07102e13abfdde20709f8cf4611971a4bcea191c2f65f800212551e5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 One of the side effects of writing a weekly column is I get some mail. And by some mail I mean a lot of mail. And by a lot of mail I mean a *lot* of mail. The exact amount varies based on my chosen topic of the week and whatever random events are occurring in the game. Whenever I write about something controversial or some big piece of **Magic** news hits the public, my mailbox starts flooding.
+
+</div>
 
 Let me stress that I see this as a good thing. One of the most important parts of being a designer is understanding what the consumer wants. There’s no better way to do this than to hear directly from them. This is why I read every letter sent to me. As I’ve stated many times, I do not have the time to respond to every letter, but I do in fact read every letter sent to me.
 

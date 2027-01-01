@@ -92,7 +92,11 @@ archive_source:
   sha256: c454bc304a51589064cf4d5bbd73bc81e0b0802901a59f128fc222563923db11
 render_recovery: []
 ---
+<div class="drop-cap">
+
 My personal favorite bluffing story involves none other than Mike Hron, winner of [last weekend's Pro Tour in Geneva](/en/articles/event-coverage/undated/hrons-victory-years-in-the-making). On the Saturday night of Pro Tour - Tokyo 2001, I and my former Car Acrobatic teammates Andrew Cuneo and Andrew Johnson were involved in a 3-on-3 Invasion-Invasion-Planeshift side draft against Hron, Bob Maher, and a third member of their Madison posse whose name doesn't immediately spring to mind. Cuneo was playing Hron, and both had green-based decks.
+
+</div>
 
 ![](https://i.ormos.uk/5f/1a/5f1a1ed5c02d364855c9027a8d4ca04ca93bcb504d1fbcd2adc27190acb0bc43.jpg)
 

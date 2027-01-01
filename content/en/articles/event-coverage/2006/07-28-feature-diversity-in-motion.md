@@ -43,7 +43,11 @@ archive_source:
   sha256: 209f78a7a4cffb96eb31c6a755f1c8643e44dbcc9e1cdb8dfa96961e055f92e2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The question: What's good right now?
+
+</div>
 
 The answer: Um, everything. Kinda, at least during round one.
 

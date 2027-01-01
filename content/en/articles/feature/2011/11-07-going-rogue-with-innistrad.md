@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 It probably wasn't surprising that *Innistrad* got my creative juices flowing. Dripping with flavour, it is a set that has lots of very cool cards that seemed to be asking to be played around with. With my local Friday Night **Magic** being busier than ever, there's a lot of competition in Standard right now, and the rewards for roguishness are bigger than ever.
+
+</div>
 
 ![](https://i.ormos.uk/ae/a9/aea92b509e060aeaa5b2ff1ff7abbc57b2685e6e38064d3614681bd38ab8cab9.jpg)
 

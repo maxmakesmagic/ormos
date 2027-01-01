@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 I had the pleasure of spending a good deal of this past weekend with the infamous rogue deckbuilder Conley Woods. Conley was happy to show off his latest brew for Standard. I quickly noticed that the list could easily be made into a budget deck if I swapped a few cards in and out. The deck looked unique, fun, and competitive. It seemed like a perfect deck to showcase for the column.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/boab/boab144_cross1.jpg)  
 

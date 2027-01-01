@@ -59,7 +59,11 @@ archive_source:
   sha256: cf8a8ec22a9c80b419e9f8510c5b8f1a9079d94dc2a6adefdb6590bc7c6167c8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You're going to hear a lot about Pro Players Club levels this weekend. Our talented video coverage team will be breathlessly breaking down the chase for end-of-season points, and you'll surely read multiple stories about players striving for, reaching and even falling just short of Platinum, Gold, and Silver levels.
+
+</div>
 
 But what, exactly, are those?
 

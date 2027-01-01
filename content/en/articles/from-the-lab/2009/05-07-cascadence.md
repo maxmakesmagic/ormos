@@ -86,7 +86,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/3e/b8/3eb890b671bc0d086c58587e7811136dd386f61a59dce47a5008a1d6ee23a0ab.jpg)
 
+<div class="drop-cap">
+
 Once again, welcome back to this fine laboratory of wonders, gizmos, and mad science! Seeing as I'm the man responsible for providing the interesting card interactions of this column to many **Magic** players around the Internet, it probably won't surprise you that this week truly excited me. This isn't just because it's a theme week, but because the chosen topic is cascade, the latest and perhaps greatest mechanic to show up in some time.
+
+</div>
 
 Now, there have been moments in this column where I provide a pinch of my personal opinions towards cards and mechanics, but excluding red, I haven't really splurged on a certain topic yet. Well, today's the day, and it's all because of cascade. This nifty ability, straight out of the reborn plane of Alara, is in my humble opinion the finest mechanic printed since morph, way back in the fall of '02. Unlike *Onslaught*, *Alara Reborn* hasn't had a ton of time to breathe yet, but I believe it is just as innovative and kooky as the face-downers.
 

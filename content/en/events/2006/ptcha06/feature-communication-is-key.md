@@ -51,7 +51,11 @@ render_recovery:
   - Communication with spectators is not allowed.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This weekend marks the first time Team Constructed has been played at a Pro Tour and with the new format comes a new communication policy. For those of you who missed out on the Team Constructed Grand Prix earlier in the year, teammates are not only allowed to chat freely during the course of their matches, but are now also allowed to give brief play advice to their teammates. This new policy is in stark contrast to the Team Limited policy, where players are only allowed to tell each other their match scores and nothing else.
+
+</div>
 
 Intrigued about the new direction, I cornered Tournament Manager Scott Larabee and Head Judge Sheldon Menery (who authored the new guidelines) about why the policy changed and how it was working out so far.
 

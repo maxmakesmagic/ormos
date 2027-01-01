@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/e7/5f/e75f25264ae85505cdc9cbc1f0188d80c4d5ee709dbade66501eff62679c8f4c.jpg)*Siron railroaded his first two opponents to make Sunday's final.*
 
+<div class="drop-cap">
+
 And we're down to one final match. Both players have played on Sunday before, but neither has taken home the trophy and big check yet. For Fujita in particular there's a chance to rewrite history, as he makes his second attempt to become Pro Tour Champion. His first time out he was smoked by Zvi Mowshowitz and "The Solution," a deck that became legendary, and partly at his expense.
+
+</div>
 
 This time around it's Limited, and he's again up against a monster. Siron got such a lion's share of the red cards in this draft that of all the red cards in the main decks of the Top 8, *all but two of them* are in his deck! There's no question Siron's deck is a massive spiked club of pain and destruction. The real question is whether the tricky blue-green concoction Fujita has brewed up will be an innovative contender or a baby seal.
 

@@ -113,7 +113,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 A vorrac is a green-aligned beast native to the plane of Mirrodin. It's a boarlike creature with huge, curving, coppery tusks, and can often be found flattening the undergrowth of the Tangle. During *Mirrodin* set design, the beast was called a "djeeruk."
+
+</div>
 
 ![Copperhoof_Vorrac_640](https://i.ormos.uk/9c/8d/9c8d88ca153bd5c5bee4684476af69f559c82164a21c473b85dcd1a455c4a2bd.jpg)  
 *[Copperhoof Vorrac](https://web.archive.org/web/20070514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copperhoof+Vorrac) art by Matt Cavotta*

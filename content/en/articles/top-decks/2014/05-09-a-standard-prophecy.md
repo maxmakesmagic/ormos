@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Figuring out what cards add new dimensions to current decks or spawn entirely new decks altogether is important, and even though the third set in the block faces the most competition, *Journey into Nyx* is going to hold its own. Don't get me wrong; Black Devotion, Blue Devotion, and UW Control are all still very good, but they will be joined by plenty of new decks. Today, I'd like to take a look at a couple of the interesting build-arounds, plus cards that add a significant amount to some previous decks.
+
+</div>
 
 One of the more prophetable cards to abuse from *Journey into Nyx* is [Prophetic Flamespeaker](https://web.archive.org/web/20140509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Flamespeaker), which threatens a ton of damage, draws a ton of cards, and does so all while not really costing extra to begin with. Nobody is rushing out to play a three-mana 2/3, but a three-mana 2/3 that draws two cards when it hits and gives you double value out of pump spells is a different story entirely.
 

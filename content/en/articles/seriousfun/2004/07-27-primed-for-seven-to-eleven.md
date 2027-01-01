@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## Tips and strategy for larger groups
 
+<div class="drop-cap">
+
 Large multiplayer games can get pretty large.
+
+</div>
 
 We've all heard stories of the 20- or 30-player chaos game. A few of us have done them. There probably have been larger games than that. (I wouldn't expect it would be too much trouble to organize a 50 or even 100-player promotional game at a prerelease or similar-sized event.)
 

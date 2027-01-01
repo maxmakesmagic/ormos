@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 9
 ---
+<div class="drop-cap">
+
 This past week in San Diego, California, popular [TCGPlayer.com](http://tcgplayer.com/) writer Craig Wescoe proved triumphant at [Pro Tour *Dragon's Maze*](https://web.archive.org/web/20130523000000/https://magic.wizards.com/en/events/coverage/ptdrm13). Just [last week](/en/articles/top-decks/2013/05-16-detour), Top Decks was commenting on Wescoe's love of the White Weenie archetype... and at Pro Tour *Dragon's Maze* he was able to knock out dozens of fellow pro players with small white (and green!) creatures laid out in front of him.
+
+</div>
 
 And for everyone else?
 

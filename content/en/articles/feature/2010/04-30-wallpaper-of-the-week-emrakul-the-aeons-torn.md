@@ -60,7 +60,11 @@ archive_source:
   sha256: 18fa1ce9b559dfa90dc4149a29caf9e8407ab60c48977a333d0cd769d8f2f23c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper feature Mark Tedin's [Emrakul, the Aeons Torn](https://web.archive.org/web/20100430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn) artwork from *Rise of the Eldrazi*. Enjoy.
+
+</div>
 
 ![Emrakul, the Aeons Torn](https://i.ormos.uk/85/25/8525158f90de26f2e6ace7fac6fa8aa62c95e2e82040c45da0ab7eebcd65f5a6.jpg)
 

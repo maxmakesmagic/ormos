@@ -56,7 +56,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/20/f7/20f7e31ce2f69f38fd784f0cfb31a1031e497b850400b36f1c998d338963acd7.jpg)
 
+<div class="drop-cap">
+
 Congratulations to Owen Turtenwald, Winner of Grand Prix Albuquerque!
+
+</div>
 
 Owen Turtenwald has been one of the best players in the game for some time now. Until recently, trophies seemed to elude the young master. It's never too late to make up for lost time, though. Last weekend, Turtenwald proved his greatness by winning Grand Prix Washington D.C.. This weekend, Turtenwald made history by winning back-to-back Grand Prix events. Turtenwald joins an elite class of players that have achieved two Grand Prix victories in a row. Only five other players (Kenji Tsumura, Kai Budde, Raphael Levy, Tomoharu Saito, and Yuuya Watanabe) have ever accomplished this feat.
 

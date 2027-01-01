@@ -80,7 +80,13 @@ render_recovery:
   - Mana Leak
   occurrences: 105
 ---
-![Brian Kibler](https://i.ormos.uk/ea/ef/eaef4a0f8545601fddd75ea2bc68295dbe918a4a0182e79dd3c618c11b2567e5.jpg "Brian Kibler") Billy Postlethwait is a name to keep an eye on if you are interested in the future of U.S. Magic. He was the only undefeated player coming out of the Constructed portion of the tournament, and this Floridian was looking to keep his record spotless with a win in the quarterfinals. Standing in his way was none other than the Dragonmaster himself, Brian Kibler. Kibler didn't have the same incredible undefeated run this year as he did in the 2003 tournament, but the result was the same, as he has now made the final day at U.S. Nationals in back to back years.
+![Brian Kibler](https://i.ormos.uk/ea/ef/eaef4a0f8545601fddd75ea2bc68295dbe918a4a0182e79dd3c618c11b2567e5.jpg "Brian Kibler")
+
+<div class="drop-cap">
+
+Billy Postlethwait is a name to keep an eye on if you are interested in the future of U.S. Magic. He was the only undefeated player coming out of the Constructed portion of the tournament, and this Floridian was looking to keep his record spotless with a win in the quarterfinals. Standing in his way was none other than the Dragonmaster himself, Brian Kibler. Kibler didn't have the same incredible undefeated run this year as he did in the 2003 tournament, but the result was the same, as he has now made the final day at U.S. Nationals in back to back years.
+
+</div>
 
 The matchup between these two decks promised to be one of the more interesting in the quarterfinals. With Stead and Zoz practically having Byes in their matches, and Krempels and Melnikow duking out the Elf and Nail mirror, this was the only quarterfinal that featured two decks with contrasting styles that could go either way. Kibler's W/g deck was designed to have a strong matchup against the Affinity deck, but as we all know, whenever Arcbound Ravager, Disciple of the Vault, and Skullclamp are in the same deck, anything can happen.
 

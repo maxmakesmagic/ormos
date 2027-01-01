@@ -100,7 +100,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 In the world of top-level **Magic**, nothing matters more than the last event of the season. There have been many twists and turns along the way, and more plotlines and characters than even [*Game of Thrones*](http://en.wikipedia.org/wiki/Game_of_Thrones) can muster. Now the maze is coming to an end, and while each guild of Ravnica may have only one runner in the race, out in San Diego later this week more than four hundred maze runners wait to take their chance across nineteen challenging rounds against the brightest and the best from around the world. 
+
+</div>
 
 ![](https://i.ormos.uk/af/b7/afb715f2e6012036cb57154808430ddbbdee8052d29bf899a7f9776b704da394.jpg)
 

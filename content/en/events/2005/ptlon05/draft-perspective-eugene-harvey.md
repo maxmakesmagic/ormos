@@ -286,7 +286,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 With*Saviors* being relatively new to the format, there's been a lot of talk this event about all the players that tested online in countless drafts for hours on end day in and day out. Not Eugene Harvey. When I asked him about his online preparation for this Pro Tour he smiled almost embarrassedly and said that he hadn't done a single draft on **Magic Online** this time around. Instead he'd been getting his practice in person, but hadn't had the time to do as many drafts as he would have liked.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/cb/71/cb71512fed41d509a6fbb52ce88a8f354fd31553dfbb8ea5b20b8cd428ef6418.jpg"><br><i>Eugene Harvey found himself next to Masashi Oiso in Pod 3.</i></td></tr></tbody></table>
 

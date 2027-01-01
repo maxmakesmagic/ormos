@@ -88,7 +88,11 @@ archive_source:
   sha256: 1c9f97d54bad65ffa19869f680a0c438f599f2dd73e5fb73e6bcc32f08791be1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The eerie gloom of *Shadowmoor* is now upon us, and I thought it would be an excellent opportunity to resurrect "Milk and Cookies," Matt Cavotta's series of interviews with the artists of **Magic**. The single most important part of conveying the change from eternal-midsummer *Lorwyn* to eternal-dusk *Shadowmoor* was the tone of the art. An artist who started his work with **Magic** during *Lorwyn* has rapidly become one of my all-time favorites, and was critical to illustrating that tonal changeover. He's already working on pieces for the *Shards of Alara* block, and I'm sure will be a mainstay of **Magic** art for many sets to come.
+
+</div>
 
 Please help me welcome artist Jesper Ejsing!
 

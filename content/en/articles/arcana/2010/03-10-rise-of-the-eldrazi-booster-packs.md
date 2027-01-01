@@ -71,7 +71,11 @@ archive_source:
   sha256: 0f7a1e531f5b3c8de71ce559cd7714e154d76a7d6bf23f596ecf418f38eb8870
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Good morning! Or possibly evening! Whenever it is where you are! Let's look at the *Rise of the Eldrazi* booster packs.
+
+</div>
 
 ![](https://i.ormos.uk/32/d2/32d28e4577639dd0decf482470cf50b19b2dcb484c05269169d36cdacde27558.jpg)\
 

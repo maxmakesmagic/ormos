@@ -77,7 +77,11 @@ archive_source:
 ---
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%5Bcard%5D)](https://web.archive.org/web/20081007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%5Bcard%5D)
 
+<div class="drop-cap">
+
 It's Bant Week here on **magicthegathering.com**, and I'm excited. Bant is one of my favorite shards, and not just because it's the one that has blue and green in it. Each of the shards has a sort of a culture to it, and while some of them appeal to me more for other reasons, I'm fascinated by Bant's culture.
+
+</div>
 
 See, Bant is a world of knights and angels, high castles on rolling meadows, and a well-ordered society with a strong sense of right and wrong. Ordinarily I find all that white-aligned stuff a little oppressive... but on Bant, with no red or black mana to speak of, the color white, with its two allies beside it, is finally free to build the society it wants to without having to get nasty about it. There are wars on Bant, but they're not crusades. They're highly ritualized, mostly based on single combat between carefully selected champions (hence the exalted mechanic).
 

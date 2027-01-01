@@ -91,7 +91,11 @@ render_recovery:
 ---
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/3d/17/3d17cab019a49e58515d6acb91e53ad6a9cdf23469337d63ead80cd434e043b8.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jon Sonne and Kenji Tsumura think hard.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
+<div class="drop-cap">
+
 Kenji Tsumura spent last season as Player of the Year "working on his Limited game." Looking at the impressive array of Grand Prix that he dominated, it would be fair to say that the work paid off. Here in Geneva, he sat down in Round 7 at the top of the standings with an undefeated record. Kenji even won a slap battle earlier in the day against Shuhei Nakamura, who deemed the diminutive Tsumura 'too strong' even to engage in battle with.
+
+</div>
 
 Fighting to take his place was Jon Sonne, who had a fairly quiet 2006 following a strong 2005, when he was a US National Team member. He clearly seems to have this format worked out though, with his 6-0 start proving a strong testament to the prowess of the double Grand Prix winner. 
 

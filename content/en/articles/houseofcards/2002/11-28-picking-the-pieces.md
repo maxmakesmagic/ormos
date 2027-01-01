@@ -519,7 +519,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The comparisons between **Magic** and chess are inescapable, and parallels between the two games could fill an entire article. I’m not going to make those parallels today, but hopefully you see them. 
+
+</div>
 
 ![Magic and chess](https://i.ormos.uk/90/a6/90a660ae9d5ebac99479a9c9e1aecee7a550c44738f5e29a0ad621e1567aac62.jpg)
 

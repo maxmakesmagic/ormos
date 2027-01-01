@@ -61,7 +61,13 @@ render_recovery: []
 ---
 ## Martin Juza (Naya Zoo) vs. Marcel Zafra (Dark Zoo)
 
-![](https://i.ormos.uk/9f/96/9f96d3b4dd3f20e6c249fa53efa965bea271f4b7041f2198474760851f479684.jpg)*Martin Juza and Marcel Zafra line up their Kird Apes for the Zoo near-mirror.*By now everyone’s heard of the rakish Martin Juza, but you might not be familiar with Marcel Zafra. Originally from the Philippines, Zafra’s family moved to Edmonton, Alberta just two years ago. He’s played casually since *Onslaught* but didn’t really get into competitive play until *Guildpact*. Since then he’s PTQed his way onto the Tour three times, and now he’s making a charge for a seat on Sunday.
+![](https://i.ormos.uk/9f/96/9f96d3b4dd3f20e6c249fa53efa965bea271f4b7041f2198474760851f479684.jpg)*Martin Juza and Marcel Zafra line up their Kird Apes for the Zoo near-mirror.*
+
+<div class="drop-cap">
+
+By now everyone’s heard of the rakish Martin Juza, but you might not be familiar with Marcel Zafra. Originally from the Philippines, Zafra’s family moved to Edmonton, Alberta just two years ago. He’s played casually since *Onslaught* but didn’t really get into competitive play until *Guildpact*. Since then he’s PTQed his way onto the Tour three times, and now he’s making a charge for a seat on Sunday.
+
+</div>
 
 Zafra is playing Dark Zoo, a suite of beaters that dips into black for [Dark Confidant](https://web.archive.org/web/20091017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant), [Tidehollow Sculler](https://web.archive.org/web/20091017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidehollow+Sculler), and [Maelstrom Pulse](https://web.archive.org/web/20091017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Pulse). Juza’s Zoo is much more straightforward. Sixteen one-drops start things off, and it ends with burn to the face.
 

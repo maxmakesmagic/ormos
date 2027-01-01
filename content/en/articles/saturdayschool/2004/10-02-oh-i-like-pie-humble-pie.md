@@ -79,7 +79,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to **Magic** Rules Manager John Carter. Can't find the answer to your question somewhere else? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20041002000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 I have a t-shirt from the Colorado judges. Emblazoned across the front of it is “RTFC” (Read The Friendly Card). It's a reminder of Rule #1 here at Saturday School—Read the Card. I wore that this around the office earlier this week, and this time I wore it to remind myself. Yes, there were a few misstatements in [last week's column](/en/articles/saturdayschool/2004/09-25-git-yer-gather-on), so let me clear those up and be done with it. My apologies for the mishap, I shall now eat humble pie…
 

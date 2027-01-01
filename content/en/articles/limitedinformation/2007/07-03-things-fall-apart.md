@@ -78,7 +78,11 @@ archive_source:
   sha256: 357ce192d3988cb858d0537afc2b409bebd4b703549eb12d84e4941c5f4b4944
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I will, unfortunately, start this week's article with an apology. I had intended on bringing you three in-depth game walkthroughs from a draft I did recently. Unfortunately, my computer crashed whilst I was writing the article, losing all of my game history, and along with it, much of the game images I had painstakingly saved. Much like a long email that fails to send and is unrecoverable, so was the later half of this article. To make things even worse, [PT–San Diego](/en/events/2007/ptsdg07/sliver-kids-stun-san-diego) begins tomorrow morning, as I write this, and I do not have enough time to redraft for new games to work with or write a full draft walkthrough. To compensate, I will bring you a briefer than normal draft walkthrough of the draft in question (as I still have the draft history saved), showing all the picks but only commenting on a few of them, along with a look at one of the games I had already examined before the crash, combined with a summary of the other games. Again, my heartfelt apology. 
+
+</div>
 
 ### Pack 1, Pick 1
 

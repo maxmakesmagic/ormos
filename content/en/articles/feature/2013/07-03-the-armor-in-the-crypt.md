@@ -91,7 +91,11 @@ archive_source:
   template: contentful
   sha256: c9a2cc8c2817628ac9b9c8bc5cc98aff6591a1adf3d71dde742f538851d09cda
 ---
+<div class="drop-cap">
+
 The day was unusually hot. Not that the summers were mild here, but the oppressive heat had an uncharacteristically early start today. The heat visibly radiated off the black stones of the castle walls, and the sentries clung to patches of shade cast by the crenellations. On most mornings, Borico Gavish, son of the castle's lord, could be seen up on the battlements coordinating the castle's defenses against various imagined attackers. In this, he was an unquestioned master, for under his command, no such force had yet to breech the walls.
+
+</div>
 
 On a day such as this, under such conditions, no army would dare attack the castle, and so Borico sought solace from the heat in the castle's crypt, a chamber beneath the castle, hidden away from the insistent sun. Down here it was cool. Down here it was dark, and the adolescent mind of a one-day knight was able to go to work. Borico held a lantern in which a wobbly little flame cast shadows that undulated eerily, each one a vile monster to be slain with the finely crafted wooden sword he gripped in his other hand. He was a lone paladin, banishing darkness before him, and every corner of the crypt was made safe by the boy's heroic feats.
 

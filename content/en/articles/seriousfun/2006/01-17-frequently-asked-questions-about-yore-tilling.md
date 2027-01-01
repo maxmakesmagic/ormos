@@ -76,7 +76,11 @@ archive_source:
   sha256: 434335b6280900ece1cc60b2bf77df84a9f1ae33a09f5704f73ecc22c63a7c3f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 [Last week](https://web.archive.org/web/20060117000000/https://magic.wizards.com/en/node/611426), I previewed a card that served up answers to the problems many opponents might pose.
+
+</div>
 
 This week, I preview a card that serves up a lot of questions. We'll spend the article answering as many as possible.
 

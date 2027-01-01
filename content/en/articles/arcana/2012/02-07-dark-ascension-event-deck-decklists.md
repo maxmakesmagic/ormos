@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The *Dark Ascension* Event Decks will go on sale on February 24. They're designed to be competitive at a Friday Night **Magic** event. They'll be available in English, French, German, Italian, Japanese, and Spanish. And here's what's in them!
+
+</div>
 
 ### Gleeful Flames
 

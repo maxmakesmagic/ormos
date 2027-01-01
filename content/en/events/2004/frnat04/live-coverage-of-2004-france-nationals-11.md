@@ -82,7 +82,11 @@ render_recovery:
   - Horned Helm
   occurrences: 37
 ---
+<div class="drop-cap">
+
 Both of these players were 6-0 coming into the second day of competition, along with Alexandre Peset. Olivier was unhappy with his deck as he showed it to me before the match, " My neighbour was white-red too ". There is indeed a lot of filler in there, but he has a Warhammer and a Beacon of Destruction as stand-out cards. Franck's deck is a fairly solid black-white affair.
+
+</div>
 
 ### Game 1
 

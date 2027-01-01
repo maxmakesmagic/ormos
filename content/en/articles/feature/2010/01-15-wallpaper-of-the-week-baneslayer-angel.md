@@ -60,7 +60,11 @@ archive_source:
   sha256: 35aa98a5cefc11d5e50283a7a3e063a6db352db5a1c4e842826c8502253e4367
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Greg Staples's [Baneslayer Angel](https://web.archive.org/web/20100115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) art from ***Magic** 2010*. Enjoy.
+
+</div>
 
 ![Baneslayer Angel](https://i.ormos.uk/12/ea/12eac92171ccb007b184d184c3abd5a8f85d13f5573b68a1086829db6f55f194.jpg)
 

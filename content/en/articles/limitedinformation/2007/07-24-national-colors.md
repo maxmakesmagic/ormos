@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's that time of the year again. It's Nationals time. I love Nationals. It's where you get to compete against your comrades for something real, something that means something, something that means more than a PT invite. Nationals has been a tournament that's always frustrated me—I missed last years because I was travelling and have finished in the Top 16 for the previous eight years, so I'm as hungry as the rest of you to make the last eight.
+
+</div>
 
 There is always a heavy focus on the Standard portion of the event. Players often forget that, outside of the elimination rounds, half the tournament is Limited. Players who practice for Nationals might play over fifty games of Standard, but most will have done less than ten drafts. It is here that I have an edge, and it is probably easier to improve your edge with your Limited game than in Constructed. Here's a draft walkthrough to whet your teeth on.
 

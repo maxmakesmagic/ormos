@@ -71,7 +71,11 @@ archive_source:
   sha256: af6d3d97624a6921b02bacef9f68cff6e60a59646b9d795a55f444efe9d39379
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Dan Scott's wraithlike [Stormbound Geist](https://web.archive.org/web/20120323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbound+Geist), from *[Dark Ascension](https://web.archive.org/web/20120323000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/darkascension)*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/b4/51/b451ea7cbe8053772abe5a209bc8fe2900263c6f4a8f9cfa2d9182961a11f7cf.jpg">&#10;							<img alt="Stormbound Geist" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/935_thumb.jpg"></a>&#10;					</td>&#10;					<td> </td>&#10;					<td><div><div><img alt="Stormbound Geist" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Stormbound+Geist"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 

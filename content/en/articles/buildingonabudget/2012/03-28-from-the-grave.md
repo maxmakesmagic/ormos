@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's been a while since I've tried something that's completely outside of the box. I've been asked a lot recently to work on a Modern deck that abused [Faithless Looting](https://web.archive.org/web/20120328000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless+Looting). I tried a number of different builds and failed. [Unburial Rites](https://web.archive.org/web/20120328000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unburial+Rites) was too inconsistent and slow, [Dream Salvage](https://web.archive.org/web/20120328000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Salvage) made me distort my deck too much. I probably lost twenty matches in a row on **Magic Online** before I started to figure out the correct configuration for this type of deck. Sam Black had a Legacy [Faithless Looting](https://web.archive.org/web/20120328000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless+Looting) deck that abused [Lingering Souls](https://web.archive.org/web/20120328000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) and I wanted to see if I could find the best way to use this in Modern. Eventually, I found a list I was happy with and decided I needed to build a discard deck that abused my graveyard in a unique fashion that found a balance between offense, defense, and disruption. Enjoy!
+
+</div>
 
 ![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/daily/boab/boab188_faith.jpg)
 

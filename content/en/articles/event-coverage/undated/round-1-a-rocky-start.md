@@ -48,7 +48,11 @@ render_recovery: []
 ---
 *"Three years ago this would've been a feature match." -Kai Budde*
 
+<div class="drop-cap">
+
 Of course, Kai is always news, especially this weekend on the occasion of his induction into the Hall of Fame. While Budde went on hiatus for the intervening years, Austrian National Team fixture Helmut Summersberger's resume has grown, including a GP win at Lille. That bodes well for his performance in Legacy Constructed tomorrow. For now they would battle in Standard, Summersberger with a [Makeshift Mannequin](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Makeshift+Mannequin) deck, Budde with Big Green-Red.
+
+</div>
 
 ### Game 1
 

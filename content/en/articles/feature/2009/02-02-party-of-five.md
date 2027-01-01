@@ -92,7 +92,11 @@ archive_source:
   sha256: 1f7e1fab8983f3698d9dd6d3d3d1a717a5264c3d36cfda19736c51ca0dc9b6c4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In honor of *Conflux*'s release, I've decided to write a column dedicated to a little mini-theme in the set. *Conflux* only has five cards that fit into this category but that is more than any other set has ever had. What is the theme?
+
+</div>
 
 Clickhere.
 

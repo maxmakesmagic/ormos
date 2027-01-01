@@ -397,7 +397,11 @@ render_recovery:
   - Wildfield Borderpost
   occurrences: 527
 ---
+<div class="drop-cap">
+
 This week, we're going to be diving right into Modern. And not just any approach at Modern—we're taking a budget look at the format!
+
+</div>
 
 I received a lot of great submissions, and it's remarkable how, even with the budget restriction, this format is notably open for innovation. (If you're looking for a solid supply of budget Modern decklists, you should *definitely* be sure to check out the honorable mentions section at the end of this article.) This week, I'm going to be taking a look at a monster under everyone's bed and one of the most classic resource-denial strategies in the book: discard.
 

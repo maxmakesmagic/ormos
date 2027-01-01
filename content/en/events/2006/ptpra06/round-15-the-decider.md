@@ -81,7 +81,11 @@ render_recovery:
   - Revenant Patriarch
   occurrences: 70
 ---
+<div class="drop-cap">
+
 Going into this final round of the day, Olivier Ruel is playing for Top 8 … yet again. He sat down in the top pod knowing that he was behind the rest of the players in the draft, and needed to win out to make it. So he proceeded to do exactly what Olivier Ruel does. He won a bunch. Now there is one last obstacle to yet another Top 8 for Olivier; Mr Shuhei Nakamura. If you are looking for an easy matchup for the final round of a Pro Tour, then this Japanese Pro is not a great choice. With Sunday appearances in Columbus and Worlds, Nakamura has shown himself, like so many of his countrymen, to be a force to be reckoned with at **Magic: The Gathering**.
+
+</div>
 
 "If I win out from here, I'm level 6 for 2007," commented a remarkably calm Olivier. He is used to this sort of position, and is clearly loving all the benefits of Level 6 status. That he could get there on the second stop of the tour just marks what a great season he is having. 
 

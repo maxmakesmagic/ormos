@@ -70,7 +70,11 @@ archive_source:
   sha256: 249348f10b863e668f282f660fb82e8ace3683c2047885d7a778e11154cfd8b9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There aren't many new tokens in *Dark Ascension* booster packs, but the ones that exist do have a lot of "new" to show off.
+
+</div>
 
   
 

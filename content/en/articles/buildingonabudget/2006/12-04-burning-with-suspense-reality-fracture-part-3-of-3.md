@@ -762,7 +762,11 @@ render_recovery:
 
 <table><tbody><tr><td>&#10;<p>- Building on a Budget is dedicated to making decks that cost 30 tickets or less on <i><b>Magic</b> Online</i>. Weekly deck testing is done using <i><b>Magic</b> Online</i>.<br> - This week's deck concludes the evolution of the Reality Fracture theme deck from <i>Time Spiral</i>.<br> - Theme deck evolutions will always focus on Standard. The legal sets right now are <i>Ninth Edition</i>, <i>Ravnica</i>, <i>Guildpact</i>, <i>Dissension</i>, <i>Coldsnap</i>, and <i>Time Spiral</i>.<br> - Polls are your friends.</p>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Welcome back to Building on a Budget! This year is drawing to a close, and so is my first *Time Spiral* theme deck evolution. Two weeks ago, we left off with this deck:
+
+</div>
 
   
   

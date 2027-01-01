@@ -341,7 +341,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 **Bonjour et bienvenue à Magic Academy !** Cette semaine nous allons étudier les stratégies les plus courantes et les plus efficaces contre le type de deck combo.
+
+</div>
 
 Le deck combo est orienté sur la mise en place d'une puissante combinaison de cartes (qui fait gagner la partie).
 

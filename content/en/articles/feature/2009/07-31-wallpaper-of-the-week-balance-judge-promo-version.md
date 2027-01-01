@@ -60,7 +60,11 @@ archive_source:
   sha256: a88cfdfef7ae8949b3f1eb342dcb861de508593bdb338c7f097f2a11c6a4c0a2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Kev Walker's amazing [Balance](https://web.archive.org/web/20090731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balance) art, from the Judge Promo version. Enjoy.
+
+</div>
 
 ![Balance](https://i.ormos.uk/3a/08/3a082c709c534731aa29afcacaa0457b6b1416286cb5a256c602b888b7fb8315.jpg)
 

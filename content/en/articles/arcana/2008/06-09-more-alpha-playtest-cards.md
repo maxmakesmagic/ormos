@@ -78,7 +78,11 @@ render_recovery:
   - Click to see!
   occurrences: 8
 ---
+<div class="drop-cap">
+
 Some time ago (just over [five years ago](/en/articles/arcana/2003/05-22-alpha-playtest-cards), in fact!) we showed you a handful of Alpha playtest cards. We thought that was pretty cool. And the good news is that the planets have aligned and we've got more to show you.
+
+</div>
 
 Can you guess which cards these Alpha playtest cards became? Click on each card to find out.
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 1820460edba4450ef8d2189adc419b50ebc859846d9fd61e3bd0df7fa890c9c3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 After a set comes out, we typically give one of its designers a chance to tell the story of being on the design team. And typically, that one designer was present for enough of the design to give a good, all-around look at how that set came to be.
+
+</div>
 
 *Shards of Alara* design, however, was anything but typical. As Mark Rosewater said, once the three-color idea solidified, design lead Bill Rose assembled no fewer than fifteen people on five teams, one for each of the five three-color shards.
 

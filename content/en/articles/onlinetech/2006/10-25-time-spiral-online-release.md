@@ -560,7 +560,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Konnichiwa from Japan! No deck technology for today, because (a) I was in Kobe last weekend to play in the Pro Tour, and I did not have time or an internet connection to check what happened in last week's events, and (b) the *Time Spiral* rotation is imminent, so most current formats are pretty much dead. I doubt anyone is interested in last week's Standard metagame because of that, so today I have something else instead. I'll cover the *Time Spiral* release events, the new avatars, and a behind-the-scenes interview. 
+
+</div>
 
 ### *Magic Online Time Spiral* Release Events
 

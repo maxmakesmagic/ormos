@@ -478,7 +478,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Goblin Soothsayer" src="https://i.ormos.uk/25/ec/25ec2262f34c73d7ece145ffb4e314a9de484b172892f8b3b2b042c55db2e2d2.jpg"></a></figure>
 
+<div class="drop-cap">
+
 I'm going to let you in on a little behind-the-scenes secret at **magicthegathering.com**. Theme weeks are a pain in the neck. Scott Johns sits in his ivory tower all the way up on the second floor (that's the ritzy floor) of the Wizards of the Coast suburban compound and he throws darts or rolls dice or reads entrails (hey, references to my coworkers performing mystical animal sacrifice rituals two weeks in a row! Keen.) or whatever else he does to determine the theme weeks, and then we peon writers have to kowtow to his wishes. Instead of writing about what we know best, we have to twist ourselves around to make a strained attempt at adhering to the topic. I've never skipped a theme week in a year and a half (except for Mulligan Week—what was *that* about?), but no more! I'm cutting the puppet strings! You can't push me around anymore, Scott. I've been reading self-help books. It's time for me to Actualize my Life Script. My Me-Quality demands Equality! So no matter what your precious theme is this week, I'm skipping it so I can write my normal, standard, non-theme-constrained column, and there's not a damn thing you can do about it. Seriously—how the hell was I supposed to write something for Scott's so-called *“Combo Week”* anyway?
+
+</div>
 
 ### Copy Target Idea
 

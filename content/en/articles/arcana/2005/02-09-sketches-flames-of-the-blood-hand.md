@@ -129,7 +129,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20080520181337/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! This time we take a behind the scenes look at the illustration of *Betrayers of Kamigawa's* unpreventable burn spell **[Flames of the Blood Hand](https://web.archive.org/web/20050209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flames+of+the+Blood+Hand)**. But first, some background on the artist, Aleksi Briclot.
+
+</div>
 
 ![Horobi's Whisper art by Aleksi Briclot](https://i.ormos.uk/2f/92/2f92fc618279b10f277a3e8f21825a74fcb8e2598874a4da2ed4618b96078652.jpg)
 

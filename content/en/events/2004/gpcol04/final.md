@@ -76,7 +76,11 @@ render_recovery:
   - Leonin Bola
   occurrences: 30
 ---
+<div class="drop-cap">
+
 Craig Krempels and Mike Turian sat down for an all CMU/TOGIT finals. They even came from each of the Magic uber-team's halves. Mike Turian is the soon to be departed spiritual leader of CMU. Mike is engaged to Rachel Reynolds who is working for Wizards of the Coast and when they get cohabitated he will no longer be able to play in DCI events due to her employment contract.
+
+</div>
 
 He will still be able to play in San Diego and Grand Prix DC but the Magic community has been pulling for him to win another title since he made Top 8 in Amsterdam. His opponent was New Jersey's own Craig Krempels. Craig was keeping pace with Oiso in last year's Rookie of the Year Race until the end of the season when the Japanese player pulled away. Craig had been in something of a sophomore slump and was actually not qualified for San Diego before he secured his Top 8 berth. 
 

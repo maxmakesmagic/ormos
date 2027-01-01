@@ -1213,7 +1213,11 @@ render_recovery:
   - Experiment Kraj
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome back to Limited Information. This week is Simic Week, so today is dedicated to those tricky evil scientists of *Dissension*. We're going to cover some interesting Simic cards in detail, as well as a more thorough look at the Graft mechanic. First however, the scenario from last week:
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>RRG Draft</h2>

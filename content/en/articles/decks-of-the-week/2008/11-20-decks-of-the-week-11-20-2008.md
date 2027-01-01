@@ -50,7 +50,11 @@ archive_source:
   sha256: 5334fd9df004afaac092b81dde1b7b7cb705859a90a3102bebb78e8d75017ad4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you're looking for more data on the state of Standard, Decks of the Week delivers the goods. Along with the addition of 13 more States and Champs Top 8s this week, Magic Online provided 11 Standard premier events for your analysis. If you can't find a deck to take to Friday Night Magic, you're not looking hard enough!
+
+</div>
 
 PTQs got back into the swing of things for Kyoto this week as well. If your decklist eyes are glazing over looking at Constructed lists, take a gander at these *Shards of Alara* Booster Draft lists and see what strategies are bubbling up to [win that coveted invite](/en/events/2008/kyoto08-qualifiers/pro-tourkyoto-2009-qualifiers) (and plane ticket) to the first Pro Tour of 2009.
 

@@ -90,7 +90,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 It's [Control Week](/en/articles/makingmagic/2005/03-28-counter-intelligence) on magicthegathering.com, which happens to be a terrific time to talk about that five-color, 250-card ***Magic*** *Online* format known as Prismatic. I mean, just look at this chart:
+
+</div>
 
 <table><tbody><tr><td><p><b>Prismatic decks</b></p>&#10;					</td>&#10;					<td><p>Enjoy spending the early game setting up their mana</p>&#10;					</td>&#10;					<td><p>Enjoy spending the midgame neutralizing opponent's early threats while gaining card advantage</p>&#10;					</td>&#10;					<td><p>Enjoy spending the late game deploying brutal game-enders while sitting on a handful of goodies</p>&#10;					</td>&#10;					<td><p>Enjoy long walks on the beach, 19th Century poetry and raspberry iced tea</p>&#10;					</td>&#10;				</tr><tr><td><p><b>Control decks</b></p>&#10;					</td>&#10;					<td><p>Ditto</p>&#10;					</td>&#10;					<td><p>Ditto</p>&#10;					</td>&#10;					<td><p>Ditto</p>&#10;					</td>&#10;					<td><p>Ditto!</p>&#10;					</td>&#10;				</tr></tbody></table>
 

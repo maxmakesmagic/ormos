@@ -90,7 +90,11 @@ render_recovery:
   - Sacred Foundry
   occurrences: 90
 ---
+<div class="drop-cap">
+
 It's no surprise two Japanese teams found their way to the Sunday stage at Pro Tour-Charleston. Despite a brief hiccup of Pro Tour-Honolulu, the nation has proved its place at the top of the **Magic** hierarchy over the last two years.
+
+</div>
 
 This semifinal featured two-thirds of Pro Tour-Atlanta semifinalist One Spin, now dubbed Kajiharu80. Tomohiro Kaji and Tomoharu Saito were here, and in place of player of the year Kenji Tsumura was Shota Yasooka, a hot name among those in the know about the Japanese players. They faced D-25, with Ryuichi Arita, Chikara Nakajima, and Kazuya Mitamura. Arita's a Sunday veteran, but his teammates were making their first appearance on this stage.
 

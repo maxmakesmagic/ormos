@@ -60,7 +60,11 @@ archive_source:
   sha256: 01bf4f9fc4bdbc4962b3c24282954a5e4af5aa7a5ea9e7789be2309806f22d96
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We're still more than a week away from the start of ***Magic** 2015* previews, but we always get a little antsy around preview time, eager to show off some of the seriously cool cards and art that await you. 
+
+</div>
 
 We also happen to be getting really close to the release of ***Magic** 2015—Duels of the Planeswalkers*, a seriously cool game we, well, just really can't wait to start showing you. 
 

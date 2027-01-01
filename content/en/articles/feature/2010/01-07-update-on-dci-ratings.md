@@ -70,7 +70,11 @@ archive_source:
   sha256: 06ae77d7676bcdcfbb7282ddf780a236633e2011dffa9657322da3374124a5ae
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As many of you have noticed, the DCI ratings have not been published since December 14. The ratings have been run each week, but the system that publishes the results is not currently functioning. We expect to have this problem solved early next week.
+
+</div>
 
 An additional issue is that the January 6 ratings are to be used to invite players to Pro Tour–San Diego.
 

@@ -1096,7 +1096,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Something I intend to do every now and then is revisit a past deck and update it with new sets or a different format. Since starting my stint at Building On A Budget, I've been eager to circle back to where it all started... Samurai Fish.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/b7/b1/b7b1fc3adfc19ec1d93369f65c957e2ab3c1a522a54fd3452bc309f3d2ae31ef.jpg"><br><i>Remember me?</i></td></tr></tbody></table>
 

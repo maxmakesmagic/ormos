@@ -123,7 +123,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello and welcome to Lord Week here on **DailyMTG.com**. Today, I'd like to talk about my favorite lord in Standard: Grand Architect is a lord for all blue creatures. It survives Whipflare, un-metalcrafted Galvanic Blast, and most Black Sun's Zeniths. Perhaps the most exciting part about Grand Architect is his ability to turbocharge your mana.
+
+</div>
 
 I've had some pretty big ideas in the past when I've used Grand Architect. I usually have a Wurmcoil Engine or Mindslaver somewhere that's ready to come down after I've assembled some blue guys with a Grand Architect. Today, I'd like to play more on the safe side. I'm going to be using Grand Architect's activated ability to advance my board state with cards like Spined Thopter or to punish opponents for tapping out with a huge damage-output card like Runechanter's Pike.
 

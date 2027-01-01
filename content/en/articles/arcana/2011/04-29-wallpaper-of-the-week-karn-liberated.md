@@ -71,7 +71,11 @@ archive_source:
   sha256: 2e57e8c1dd330dee2ce9061431026b3f953ea87e281be46f8f704fd996e700ee
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features a silver golem that's been around the block a few times: Jason Chan's [Karn Liberated](https://web.archive.org/web/20110429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn+Liberated) artwork from *New Phyrexia*. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

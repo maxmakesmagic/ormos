@@ -68,7 +68,11 @@ archive_source:
   sha256: 869af7f94ba4659ff26c8f9d9546672812e937dd23f1c10414193fcdfb99f7da
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We're heading down the home stretch in the hunt for invitations to Pro Tour Nagoya. The [Extended qualifier season](https://web.archive.org/web/20110310000000/https://magic.wizards.com/en/node/641001) runs until April 10, so check out the top deck lists from past qualifiers and recent Extended events on **Magic Online** for those cutting-edge deck ideas to get you to the Pro Tour.
+
+</div>
 
 *   **Pro Tour Nagoya Qualifier Season (Extended)**
 

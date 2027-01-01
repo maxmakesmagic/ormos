@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
+<div class="drop-cap">
+
 The first day of Grand Prix Rimini is settled, and the field of just over a thousand players has been whittled down to just the lucky (or good) ones who will return tomorrow morning to draft ***Magic** 2014* for the first time in a major tournament. Grand Prix Rimini has been a landing point for many players heading to the World **Magic** Cup in Amsterdam next weekend and for many players it has been their first real view of how ***Magic** 2014* will shape up for next weekend, with Martin Juza describing the Grand Prix as "my prerelease".
+
+</div>
 
 What have we learnt about ***Magic** 2014* so far? Card advantage seems key, and while it's possible for quick decks to win (especially quick decks with Slivers!) it tends to be the slower decks with the bigger cards that have won the day. And also that a [Deadly Recluse](https://web.archive.org/web/20130727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadly+Recluse) can attack for 16 Trample damage if you make it mad. With the Sealed portion behind us the focus turns to the much headier world of draft as we search for the best draft archetypes... how many Slivers is enough? Is there such a thing as too many? Is [Blightcaster](https://web.archive.org/web/20130727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightcaster) worth building a deck around? How many Blue/White flyer decks can a table support?
 
@@ -159,7 +163,11 @@ Until tomorrow morning... ciao!
   
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gprim13/wmc_300.jpg)
 
+<div class="drop-cap">
+
 The Palacongressi in Rimini is performing two roles this weekend. The first is as tournament venue for Grand Prix Rimini, the first major event to use the ***Magic** 2014* Limited format. The second role, a little less obvious, is as the unofficial meeting point for many of the competitors who will be heading on to the World **Magic** Cup in Amsterdam, now less than a week away.
+
+</div>
 
 That second role means that the Grand Prix has an almost uniquely global feel, with more players than usual making the long haul trips around the world to ensure they arrive in Amsterdam jetlag-free. A cursory glance down the player list is enough to highlight some names and country tags that we're not used to seeing on the European Grand Prix circuit.
 
@@ -181,7 +189,11 @@ There are a multitude of nations represented in Rimini, and all of them dreaming
 
  
 
+<div class="drop-cap">
+
 Antonino De Rosa is no stranger to the spotlight. He was the national champion in 2005 when he was living in the United States and, currently living in Italy, he won Grand Prix Turin just last year (his 11th Top 8 and fourth win overall). "I have to warn you though. I haven't played **Magic** in almost a year," he said when asked to the feature match area to construct his sealed deck.
+
+</div>
 
 De Rosa began by flipping through his pool, stopping several times to read cards. White was the first color to be dismissed, and he took an immediate interest in the green which offered a solid curve of creatures, some combat tricks, and good mana fixing with two [Verdant Haven](https://web.archive.org/web/20130727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Haven)s. Adding red didn't allow for a two-color deck and all the red cards were quickly relegated to the sidelines, except for [Flames of the Firebrand](https://web.archive.org/web/20130727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flames+of+the+Firebrand) as a potential splash.
 
@@ -246,7 +258,11 @@ Later in the day, we'll reveal both the identity of the player and the 40 cards 
 
  
 
+<div class="drop-cap">
+
 One of the more exotic players to have arrived here in Rimini is the 2013 Rookie of the Year and Chilean national Champion Felipe Tapia Becerra ([you can read a few words with him after picking up the Rookie of the Year title here](/en/events/2013/ptdgm13/2013-rookie-of-the-year-felipe-tapia-becerra)). Drawn by the challenge of captaining his team at the World **Magic** Cup, Tapia Becerra was attempting to finalise his preparation with a strong performance at the Grand Prix. Entering the tournament with two byes, Tapia Becerra would be flying the Chilean flag against Marcin Friedrich of Poland.
+
+</div>
 
 The Rookie of the Year announced that he liked his opening seven cards with a confident "Keep", which Friedrich took a little more time before accepting the challenge. The early turns suggested that Tapia Becerra's confidence may have been misplaced, though, and Friedrich edged an early lead with an [Elvish Mystic](https://web.archive.org/web/20130727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic) and a [Deadly Recluse](https://web.archive.org/web/20130727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadly+Recluse), while Tapia Becerra could only play a series of [Island](https://web.archive.org/web/20130727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s and [Plains](https://web.archive.org/web/20130727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains).
 
@@ -294,7 +310,11 @@ That was decisive. Friedrich attempted to buy more time with [Plummet](https://w
 
  
 
+<div class="drop-cap">
+
 M[ark of the Vampire](https://web.archive.org/web/20130727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mark+of+the+Vampire) really put its mark on the first game, with three copies played in total, including a crucial Mark on Krum's [Air Servant](https://web.archive.org/web/20130727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Servant). Leading one to nil, Krumb then lined up a number of fliers to take the match. Commenting on his spectacular draw in game two, he said, "I really can't complain. My draws were amazing."
+
+</div>
 
 Both players had traveled far for this tournament, Michael Krumb (three Grand Prix Top 8s, one win) from the United States, Shuhei Nakamura (22 Top 8s, five wins) from Japan. Krumb's sealed deck was blue and black deck featuring an impressive array of fliers, whereas Nakamura had built a green and black deck with [Bogbrew Witch](https://web.archive.org/web/20130727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogbrew+Witch) and [Bubbling Cauldron](https://web.archive.org/web/20130727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bubbling+Cauldron) but sadly no [Festering Newt](https://web.archive.org/web/20130727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+Newt).
 
@@ -324,7 +344,11 @@ Nakamura answered the first flier with [Hunt the Weak](https://web.archive.org/w
 
  
 
+<div class="drop-cap">
+
 With Grand Prix Rimini attracting many World **Magic** Cup players it hasn't taken long for the tournament pairings to start throwing big names against each other in the feature match area. Dutchman Arjan Van Leeuwen had been playing in Grand Prix for over a decade and already had two Grand Prix titles to his name, both wins coming in *Shards of Alara* Limited. His opponent was the experienced Denniz Rachid of Sweden, and although Denniz cannot claim any Grand Prix titles he has bagged a pair of Pro Tour Top 8s.
+
+</div>
 
 Van Leeuwen won the dice roll but was immediately on the back foot as Rachid raced out of the blocks with a [Gladecover Scout](https://web.archive.org/web/20130727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gladecover+Scout), [Mutavault](https://web.archive.org/web/20130727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault), [Deadly Recluse](https://web.archive.org/web/20130727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadly+Recluse) and [Sliver Construct](https://web.archive.org/web/20130727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Construct) all hitting play before Van Leeuwen could even summon a single creature!
 
@@ -404,7 +428,11 @@ Denniz Rachid 2 – 1 Arjan Van Leeuwen
 
  
 
+<div class="drop-cap">
+
 Canadian veteran pro Jon Stern is probably having the best **Magic** year of his life. The end of 2012 saw Stern post a strong Top-8 finish at Grand Prix Toronto but 2013 has seen him step things up another notch or two, kicking off the year by winning Grand Prix Atlantic City in January then winning the Canadian national championship to lead the Canadian team to the World **Magic** Cup in Amsterdam. The World **Magic** Cup won't be the first time that Stern represents Canada, having been on the team all the way back in 2002, a year before he posted a Top-32 finish at Pro Tour Yokohama.
+
+</div>
 
 With 11 years separating Stern's appearances in the Canadian national team there was likely to be a lot we didn't know about John Stern, but that wasn't the first mystery on my mind as I sat down with the Canadian captain to catch up. With a Grand Prix in his home country this weekend I wanted to know why he had chosen to fly to Rimini over Calgary?
 
@@ -447,7 +475,11 @@ And how about Team Canada?
 
  
 
+<div class="drop-cap">
+
 Earlier today we showed you a complete sealed pool, currently being used in the tournament by Valentin Mackl, an up-and-coming player from Austria, who made it to the Top 8 of Grand Prix Miami last month.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gprim13/blog_SDBE2_mackl.jpg)  
 *Valentin Mackl* 
@@ -578,7 +610,11 @@ Overall, Mackl was unexcited but cautiously optimistic about the deck. "If I dra
 
  
 
+<div class="drop-cap">
+
 The first game, in part, came down to the number of [Pitchburn Devils](https://web.archive.org/web/20130727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pitchburn+Devils) either player had (two for Menten, one for Jůza), the second was partly decided by the number of copies of [Advocate of the Beast](https://web.archive.org/web/20130727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Advocate+of+the+Beast) (again two for Menten, one for Jůza). Another deciding factor in both games was Menten's [Garruk, Caller of Beasts](https://web.archive.org/web/20130727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%2C+Caller+of+Beasts). And indeed, after Menten's 2-0 victory Jůza had to admit: "Your deck is pretty strong. Definitely better than mine."
+
+</div>
 
 The two players had met before, in the Top 8 of Grand Prix Brighton in 2009. "That was actually the very first Top 8 I ever made," said Jůza while the players shuffled at the beginning of the round, to which Menten added, "And you haven't stopped since." They exchanged some more battle stories about the colors they had drafted back then, but in the Sealed Deck format of the presence Menten had built one beast of a red-green deck (with just a little splash for blue), while Jůza brought black-red for game one, switching to blue-green for game two. And no, he was not exactly happy about either of those decks.
 
@@ -608,7 +644,11 @@ The planeswalker provided Menten with another [Advocate of the Beast](https://we
 
  
 
+<div class="drop-cap">
+
 Pro Tour Champion defeated double Grand Prix champion here in Rimini as Samuele Estratti defeated Emanuele Guisti 2-1 in a good-natured match between Italian World **Magic** Cup teammates.
+
+</div>
 
 Advancing to an 7-1 record Pro Tour Philadelphia champion Samuele Estratti simply had too much firepower for Emanuele Guisti, with creatures that were simply bigger and better than anything Guisti could call on. Guisti's hopes of repeating his 2008 victory in Rimini win were not over though, and he would fight on with a chance of sealing a spot in Day Two in the final round.
 

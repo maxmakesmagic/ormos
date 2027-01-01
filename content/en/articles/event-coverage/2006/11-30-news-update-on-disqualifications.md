@@ -43,7 +43,11 @@ archive_source:
   sha256: aaf7491f49b8c6ca80295b44bd57c8eec69f04be296b6030d382ec572add0f02
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This year's World Championship has had a higher than normal number of disqualifications, with a total of six now by the close of the second day of competition. Given some of the questions and confusion this has led to, particularly for those not actually at the event, we wanted to take a moment to get the facts out there, clear up some of the common misconceptions when it comes to the penalty process, and then offer advice for doing everything you can to keep your own play from running afoul of judging problems.
+
+</div>
 
 ### Where We Are So Far
 

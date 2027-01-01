@@ -110,7 +110,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Templating, in the context of **Magic** R&D, is the process of bringing the wording of a **Magic** card's rules text into alignment with the text of similar cards, or coming up with sensible wording for new rules text. 
+
+</div>
 
 ![The indestructibility mechanic](https://i.ormos.uk/04/9c/049ce53b6611fe662c0970dd40183a865e480ab3258e5e47f78b84ec0a70d0e4.jpg)
 

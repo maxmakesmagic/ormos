@@ -76,7 +76,11 @@ archive_source:
   sha256: aa41214019abdc05348d30299b7e56a7d0445eeeb17f17e7d9d55d8af456126a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Week 2 of *Shards of Alara* Previews. This week I'm going to spend a bit more time talking about Bill Rose's unconventional design strategy for *Shards of Alara*. I'll examine how the whole thing worked through the lens of one of the new mechanics from the set. And since I need some way to explain what that new mechanic is, I guess I'll have to show you a preview card. Twist my arm.
+
+</div>
 
 The mechanic I'm about to show you has already been spoiled by the French magazine *[Black Lotus](https://web.archive.org/web/20080915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Black%2BLotus) Noir* and thus appears in the *Shards of Alara* Visual Spoiler. (WARNING—If you don't want to see cards from *Shards of Alara*, A) leave now and come back in three weeks once the set is on sale, and b) definitely don't go to the [Visual Spoiler](https://web.archive.org/web/20080915000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/tcg/shardsofalara/spoiler).) The mechanic in question is called devour. To begin, let me show you the card already spoiled.
 

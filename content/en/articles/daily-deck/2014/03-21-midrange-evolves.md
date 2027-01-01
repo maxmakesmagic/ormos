@@ -93,7 +93,11 @@ render_recovery:
   - Revoke Existence
   occurrences: 41
 ---
+<div class="drop-cap">
+
 With the *Return to Ravnica* [shocklands](https://web.archive.org/web/20140321000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&format=+[%22Return+to+Ravnica+Block%22]&type=+[%22Land%22]&text=+[pay]+[2]) in Standard, it also seems like the possible combinations of strategies is endless. First, we had some WB and BR Midrange decks, then those basically became Mono-Black Devotion. After that, Esper Humans showed the world the power of Whip of Erebos + Obzedat, Ghost Council. 
+
+</div>
 
  ![Thoughtseize](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Thoughtseize&options=) 
 

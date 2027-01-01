@@ -78,7 +78,11 @@ render_recovery:
 ---
 > *Wizards of the Coast offices are closed for the Thanksgiving holiday, but we'll return with new articles (and, perhaps, pants sizes) on Monday, December 1. In the meantime, here's the article that ran in this slot last week for those who may have missed it. Have a great weekend, and we'll see you on Monday!*
 
+<div class="drop-cap">
+
 I've really been meaning to build a deck around [Cunning Lethemancer](https://web.archive.org/web/20081127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Lethemancer). Making your opponents discard their relevant spells is pretty sexy. It's even more attractive when you can turn it into an advantage for yourself. I've been wanting to build a reanimator deck for some time now. [Beacon of Unrest](https://web.archive.org/web/20081127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+of+Unrest) is going for less than 0.5 tickets and you can get [Empyrial Archangel](https://web.archive.org/web/20081127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empyrial+Archangel) for 1.5 tickets in the classifieds section of **Magic Online**. I fiddled around with a build that was strictly focused on reanimating something very dangerous as quickly as possible, but I was disappointed with the results. I decided I could use the usual suspects ([Shriekmaw](https://web.archive.org/web/20081127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw) and [Mulldrifter](https://web.archive.org/web/20081127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter)) with [Makeshift Mannequin](https://web.archive.org/web/20081127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Makeshift+Mannequin) and probably make a much better deck.
+
+</div>
 
 <table><tbody><tr><td><div><div><img alt="Cunning Lethemancer" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Cunning+Lethemancer"></div></div></td><td><div><div><img alt="Makeshift Mannequin" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Makeshift+Mannequin"></div></div></td></tr></tbody></table>
 

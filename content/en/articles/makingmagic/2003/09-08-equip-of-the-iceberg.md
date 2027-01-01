@@ -76,7 +76,11 @@ archive_source:
   sha256: a093f997634c920fb5aa848f3e52c39429d8fdb6d5867068ae1ed58c0a4d94e9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last week, I explored the origin of the imprint mechanic. This week I'll be taking a look at how Equipment came to be. If you haven't read Paul Barclay's [article on how Equipment works](https://web.archive.org/web/20030908000000/http://archive.wizards.com/default.asp?x=mtgcom/feature/171), I heartily recommend reading it before you continue my article. (As always, I'll wait.) And then just before the article ends, I'll let you see a rare piece of Equipment that will show you how powerful Equipment can become. You could jump ahead now if you have no patience, but I recommend you enjoy it as a find dessert to my lovely entrée of a column.
+
+</div>
 
 ### Artifact of My Youth
 

@@ -79,7 +79,11 @@ archive_source:
   sha256: a6a9aff84838e8fbac5e02ff91e1aa040f850c9c173f760af4dbcd4e2b938843
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The third set in the *Time Spiral* Block will be called *Future Sight*.
+
+</div>
 
 <table><thead><tr><th></th>&#10;		<th></th>&#10;	</tr></thead><tbody><tr><td><b>Set Name</b></td>&#10;			<td><i>Future Sight</i></td>&#10;		</tr><tr><td><b>Block</b></td>&#10;			<td>Set 3 of 3 in the <i>Time Spiral</i> Block</td>&#10;		</tr><tr><td><b>Number of Cards</b></td>&#10;			<td>180</td>&#10;		</tr><tr><td><b>Release Date</b></td>&#10;			<td>May 4, 2007</td>&#10;		</tr><tr><td><b>Prerelease Events</b></td>&#10;			<td>April 21-22, 2007</td>&#10;		</tr><tr><td><b>Previews start<br>&#10;			on magicthegathering.com</b></td>&#10;			<td>April 9, 2007</td>&#10;		</tr><tr><td><b>Design Team</b></td>&#10;			<td>Mark Rosewater (lead)<br>&#10;			Matt Cavotta<br>&#10;			Devin Low<br>&#10;			Mark Gottlieb<br>&#10;			Ryan Miller<br>&#10;			Zvi Mowshowitz</td>&#10;		</tr><tr><td><b>Development Team</b></td>&#10;			<td>Mike Turian (lead)<br>&#10;			Matt Cavotta<br>&#10;			Matt Place<br>&#10;			Brian Schneider</td>&#10;		</tr></tbody></table>
 

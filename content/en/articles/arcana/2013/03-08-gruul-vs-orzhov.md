@@ -77,7 +77,11 @@ render_recovery:
   - Wrecking Ogre
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Did you know the Gruul Clans have a secret war going on with the Orhov Syndicate? It's so secret that it may not, in the strictest sense, be official. But look at the evidence!
+
+</div>
 
 ### Fighting in the Pit
 

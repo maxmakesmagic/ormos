@@ -80,7 +80,11 @@ archive_source:
   sha256: 8b4eeb2699b9f30360052496f41fa94e0e18df68df2d089b82856933fc17e634
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You know that one guy who really makes the party get wild? Everybody likes him because he's always in a good mood, and that good mood is infectious. He makes everybody laugh and feel good about themselves. He might bring a parrot to the party, or a bongo drum, or a cask of exotic wine from a distant paradise. He manages to find that one guy who is the party-pooper and make everybody laugh even more at his expense. Without him, it's still a gathering... but with him, it's a party. 
+
+</div>
 
 Today I get to preview the card that is The Life of the Party. For the Vorthoses out there who are wondering where the party is, let me explain. Yes, Dominaria is a war-torn and ragged place where parties are the distant memories of warriors, wizards, and all who are in a constant struggle to survive. When death waits around every corner, you don't have a drink and play Twister. But all it takes for a party to erupt is a bit of good news, a break in the clouds, a glimmer of hope. *Future Sight* offers this hope. Teferi and other planeswalkers bring about a break in the cloud or temporal storms. And our preview card brings a bit of good news—in the form of exotic wine from a distant paradise. 
 

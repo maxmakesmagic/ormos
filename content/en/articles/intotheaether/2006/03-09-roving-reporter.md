@@ -628,7 +628,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 There was so much going on over the week that caught my interest, between the [Standard Pro Tour in Hawaii](/en/events/2006/pthon06/living-on-heezy-street) and all the *Guildpact* release action, that for this week I decided to put on my virtual reporter's hat and see what people have to say about a variety of topics. First, let's check in with rabble-rouser Ken Krouner, who's taken a break from release events to learn a few things about *Ravnica/Ravnica/Guildpact* draft.
+
+</div>
 
 ### RAV/RAV/GPT Draft
 

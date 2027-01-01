@@ -79,7 +79,11 @@ archive_source:
   sha256: b0ab9daccf9de762741bb54643fd20f7f649df49f9ffe15143927098ba4609df
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Salutations and welcome to unofficial Sliver Week! Or, at least, my *Premium Deck Series: Slivers* article. I've been asked to share with you a behind-the-scenes account of the **Magic** R&D process that went into creating the *Premium Deck Series: Slivers* product.
+
+</div>
 
 ![](https://i.ormos.uk/d0/72/d0725e8026e8ad6559e0be207accc93f2a80d44fee36c45543d845b9735eef3d.jpg)  
 

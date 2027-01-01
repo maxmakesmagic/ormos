@@ -60,7 +60,11 @@ archive_source:
   sha256: eb630bdc8649a14969475cef3dc328708b1c6cb616615432542ba912ab243563
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Steam just launched our ***Magic** 2014—Duels of the Planeswalkers* presale! The full game releases for Steam on June 26, 2013 (release dates will vary by platform). [Head over to Steam](http://store.steampowered.com/app/213850/) to buy the Special Edition for just $19.99 or the normal version for $9.99!
+
+</div>
 
 ![](https://i.ormos.uk/ec/69/ec6995392c3b53a3f21c2f07b99095341512298ecd0d30477fb9497baab00dfb.jpg) 
 

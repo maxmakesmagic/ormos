@@ -278,7 +278,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Gabriel Nassif and Tiago Chan squared off in a match that was expected to go long: Gabriel's Martyr-Tron against Tiago Chan's Demonfire control deck. Talk of the day was the enormous amount of time the match could take, with Nassif gaining endless amounts of life with Proclamation of Rebirth and Martyr of Sands but not actually winning. Tiago would have a hard time pushing through enough damage with his Angels, Demonfires, and Sacred Mesa.
+
+</div>
 
 ### Game 1
 

@@ -1624,7 +1624,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/18/41/18419c8207fbd0c061fb56aa375a17bebba80227bc4c16daf6678708ec80cc25.jpg)
 
+<div class="drop-cap">
+
 This is it, the final draft of the tournament. Dutch team Schietkoe kept their early lead from yesterday and after overcoming French team NPC All Stars in the Semi's find themselves with a tough final against the highly experienced Scandinavian team of Nicolai Herzog, Anton Jonsson and Tuomo Nieminen.
+
+</div>
 
 Tom van de Vogt won the die roll and elected for his team to kick off. The first booster was pretty unexciting as van de Logt took a Viridian Longbow and shipped a Bonesplitter to his team-mate Jesse. Herzog got a Shatter, Jonsson an Iron Myr and Nieminen a Somber Hoverguard as Stijn Cornelissen wheeled a Trolls of Tel-Jihad.
 

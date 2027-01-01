@@ -155,7 +155,11 @@ render_recovery:
   - Pawn Of Ulamog
   occurrences: 132
 ---
+<div class="drop-cap">
+
 Welcome back to the Lab. Enter, please! Back...this way! Follow my voice! Okay, take a left at the plasma boiler, then a right by the hanging dodo skeletons...try to find a giant antechamber type place. There? 'kay. 
+
+</div>
 
 \*CHUNNK\*
 

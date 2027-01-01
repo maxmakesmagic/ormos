@@ -60,7 +60,11 @@ archive_source:
   sha256: 696c86e27de9ea3e53e62cf2522338db53d16d0e7ddc1ef7698a486ed08ad0d8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Raymond Swanland's **Nyxathid** from the upcoming *Conflux* set (as seen on the [*Conflux* Product Section](https://web.archive.org/web/20131127111300/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/conflux)). Enjoy.
+
+</div>
 
   
 

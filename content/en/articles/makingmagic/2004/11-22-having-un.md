@@ -736,7 +736,11 @@ display_title: Having <i>Un</i>
 ---
 * * *
 
+<div class="drop-cap">
+
 Now that *Unhinged* is finally public, I get to write the column I was itching to write from the beginning – a rundown of some *Unhinged* design stories. There's no real rhyme or reason to which cards I picked other than they had interesting stories I thought of easily while writing this column. I put them in alphabetical order for mere convenience. The order doesn't mean anything (well, other than I'm capable of alphabetization). Enjoy.
+
+</div>
 
 ### \_\_\_\_\_\_\_ (aka The Card With No Name)
 

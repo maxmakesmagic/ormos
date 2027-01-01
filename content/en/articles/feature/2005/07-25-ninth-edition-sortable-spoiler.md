@@ -222,7 +222,11 @@ render_recovery:
 ---
 ![Ninth Edition](https://i.ormos.uk/a5/2a/a52af2287e8c21a2cfcf8e934af8e7571ed3b96f0c23c9e19d37c5fc2290aa95.jpg)
 
+<div class="drop-cap">
+
 Because readers have sometimes had trouble finding the spoilers for new sets, or commented that they didn’t know when the spoiler would be going up on the site, we will now be posting the spoiler for each new set on the Monday after set previews. To increase visibility we’ll be posting it in the Feature Article slot on the site’s front page. Here then is the sortable spoiler list for *Ninth Edition*. Enjoy!
+
+</div>
 
  **[Launch the *Ninth Edition* card list](https://web.archive.org/web/20090602120924/http://www.wizards.com/Magic/TCG/Article.aspx?x=magic/cardlist/9e)** 
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: ad4003c0d52d92a29694def0cc7e538b7abf478abbee1103f6b7d718a1d23798
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Some things just won't die when they're supposed to. Cockroaches. Austrian robo-killers from the future. Exponential-head-regrowing hydrae. Creepy wind-up cymbal-playing toy monkeys (die, jangling simian fiend!). 
+
+</div>
 
 Today we're talking about the undying mechanic, and about how horror arises from violating expectations.
 

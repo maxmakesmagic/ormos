@@ -94,7 +94,11 @@ render_recovery:
 ---
 *The Dragon Wars had gone badly thus far. As the people had spoken, it was time for an immediate fix...*
 
+<div class="drop-cap">
+
 Welcome back to Building on a Budget! If you've followed my run on this column, you'll know one of my golden rules of deckbuilding:
+
+</div>
 
 DON'T BE A SLAVE TO YOUR THEME!
 

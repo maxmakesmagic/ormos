@@ -74,7 +74,11 @@ render_recovery: []
 
 [Download ******Magic** Online****](https://web.archive.org/web/20140602000000/https://accounts.onlinegaming.wizards.com/) 
 
+<div class="drop-cap">
+
 Welcome back for another inside look at *Vintage Masters*! Today, I'll be building on some things that I talked about in my earlier preview article. If you didn't get a chance to check that out, you can do so [here](/en/articles/makingmagic/2014/05-12-developing-vintage-masters). The last time you joined me was during preview period, so I could only talk about a narrow slice of what the set has to offer. Today, we can lift off the hood and get a much deeper look at what makes *Vintage Masters* tick and what it was like to work on.
+
+</div>
 
 Before we get ahead of ourselves, let's meet the teams!
 

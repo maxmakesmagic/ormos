@@ -78,7 +78,11 @@ render_recovery:
   - Avenging Arrow
   occurrences: 8
 ---
+<div class="drop-cap">
+
 A few weeks ago, we saw [guild symbols in *Return to Ravnica* artwork](/en/articles/arcana/2012/10-23-guild-symbols-are-everywhere). But we only scratched the surface!
+
+</div>
 
 For example, the birds get into the act! Check out the armor on the chest of Judge's Familiar.
 

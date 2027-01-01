@@ -76,7 +76,11 @@ archive_source:
   sha256: 2c7d9ecb4ad682dd27bb6d04cdcd5692c943d695977245db24081068f7ec5565
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Multiplayer does not necessarily mean casual. Not in the slightest. 
+
+</div>
 
 Yes, there are plenty of casual multiplayer games—and why wouldn't there be? If you are looking to play **Magic** and have fun with your friends in a relaxed setting, why not bring everyone into the same game?
 

@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Today's list combines Pauper, Tron lands, and five colors of spells, which neatly explains why I chose to feature it. As much as I enjoyed playing [Cloudpost](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudpost), the format is better off without it, and assembling the set of Urza lands is hard enough that it won't be quite as oppressive to the format as a whole. 
+
+</div>
 
 ![Urza's Tower](https://i.ormos.uk/99/ca/99cac9ee67609bb9e3450e1885f2c8683499a0eff8b94a47f1070a1bb363a2f5.jpg)
 

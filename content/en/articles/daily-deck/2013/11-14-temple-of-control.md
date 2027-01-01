@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 What do [Arbor Colossus](https://web.archive.org/web/20131114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Colossus); [Magma Jet](https://web.archive.org/web/20131114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet); [Elspeth, Sun's Champion](https://web.archive.org/web/20131114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion); and [Ashiok, Nightmare Weaver](https://web.archive.org/web/20131114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashiok%2C+Nightmare+Weaver) have in common? If you answered "they are all sweet," well, that's correct. More importantly, though, they are all part of a *Theros* Block Constructed deck that went 4–0 in a recent Daily Event. I haven't seen Five-Color Control rear its head since the days of [Vivid Creek](https://web.archive.org/web/20131114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vivid+Creek), and it's pretty awesome seeing it happen in one-set Block.
+
+</div>
 
 This deck worships at the Temple of Temples, using every Temple in the set to give it some semblance of decent mana. Temples, a ton of Forests, four [Sylvan Caryatid](https://web.archive.org/web/20131114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid)s, and four [Nylea's Presence](https://web.archive.org/web/20131114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%27s+Presence)s seem to work well enough, after which the creator of the deck apparently just picked out the twenty-eight best cards in the format and went to town. I can get behind that, and the idea of defending Ashiok with [Reaper of the Wilds](https://web.archive.org/web/20131114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+of+the+Wilds), Xenagos, and Elspeth just seems too awesome to pass up.
 

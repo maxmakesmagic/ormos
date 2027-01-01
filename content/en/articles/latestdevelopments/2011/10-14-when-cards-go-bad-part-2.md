@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 A long time ago, Mark Rosewater wrote a column titled [When Cards Go Bad](https://web.archive.org/web/20111014000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mr5) about why "bad cards" exist. While I agree with many of the things he said, he approached the problem from a design perspective.
+
+</div>
 
 I've been itching to write my own version of his article for a few months. Here are some reasons that developers make cards "bad."
 

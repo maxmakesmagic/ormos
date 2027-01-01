@@ -68,7 +68,11 @@ render_recovery:
   - Time Vault
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The *Shards of Alara* Prerelease is just a few days away (exciting!), which means that it's time for my semibiannual maintenance on the Oracle card database and the Comprehensive Rules.
+
+</div>
 
 These updates happen *only* when a new set is released, so corrections or improvements that have come to our attention over the past few months are being implemented now. In addition, some rules changes are necessary to make the new cards work.
 

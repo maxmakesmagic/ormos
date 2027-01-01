@@ -68,7 +68,11 @@ archive_source:
   sha256: 95a4998416ea37e22441397b8d4055fc6bad0fe1e254c0bb22aa3ae75334f0d1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Back in January of 2009, the web team was stationed in the corner of the R&D Pit. At that time, our view was this:
+
+</div>
 
 ![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/daily/arcana/664_thepit.jpg)  
 

@@ -65,7 +65,11 @@ render_recovery:
 ---
 ### April 26-28: *Sixth Edition* is Released!
 
+<div class="drop-cap">
+
 Ten years ago, when the core set reached *Classic Sixth Edition*, it marked an important point in **Magic** history. Finally, Storm Cauldron was in the core set!
+
+</div>
 
  ![](https://i.ormos.uk/5b/0f/5b0f4fc67915315daa3c845de0017877f02a4fa6d7848cd8aaf59964ca54ecf3.jpg) 
 

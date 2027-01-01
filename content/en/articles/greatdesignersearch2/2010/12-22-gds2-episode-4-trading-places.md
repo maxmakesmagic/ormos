@@ -78,7 +78,11 @@ archive_source:
   sha256: 831cd7a3b42474405b94e6239e7109aa89a73d83033a72d8c2d2912e0ee4d5d0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Episode #4 of *the* Great Designer Search 2. Last [episode](/en/articles/greatdesignersearch2/2010/12-08-the-great-designer-search-2-second-times-the-charm) the judges reviewed the submissions for the second [Design Challenge](https://web.archive.org/web/20101222000000/https://magic.wizards.com/en/articles/archive/gds2-episode-2-design-challenge-second-times-charm-2010-11-24-0) and I made the second elimination, Daniel Williams. We then gave the remaining six applicants the third [Design Challenge](https://web.archive.org/web/20101222000000/https://magic.wizards.com/en/articles/archive/design-challenge-3-trading-places-2010-12-08-0). Today we're going to be judging the submissions from that challenge.
+
+</div>
 
 As always I'll begin by introducing this week's panel of judges. Note that the color box they will be appearing in will be the one used throughout today's judging. Our first judge is myself.
 

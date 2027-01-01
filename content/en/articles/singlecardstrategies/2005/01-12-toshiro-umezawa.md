@@ -581,7 +581,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I have an incredibly cool preview card. His name is Toshiro Umezawa, a Legendary Badass with an incredible power. For those that have already read Rei Nakazawa's [feature article](/en/articles/feature/2005/01-10-the-sting-of-betrayal) this week, you already know some of the reasons this particular character is special. Once you see what his card does, you'll have even more reason to give this guy respect!
+
+</div>
 
 ![](https://i.ormos.uk/03/12/03127c5fb9df0fcbffcea005aef96395d33aad2351cc739439e8af71c921ed01.jpg)
 

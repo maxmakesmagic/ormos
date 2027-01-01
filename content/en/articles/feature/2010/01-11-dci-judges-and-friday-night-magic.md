@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/25/ba/25ba1b6972cc275a1aaf6335013352a3ae4f0a7d246dc88d89e27968dfd08d32.jpg)  
 
+<div class="drop-cap">
+
 Friday Night Magic happens every week in stores around the world, and we want you to attend FNM in your area (or get your local retail location to run one). We know that as certified judges you are trained and positioned to be community leaders for **Magic** in your areas, and we'd like you to make yourselves known to the local retailers who bring the game to many players in the area, even beyond those who play in tournaments.
+
+</div>
 
 As a judge, you know how fun it is to play in a tournament and how easy the processes are to schedule, run, and report one. We want to encourage each of you to get involved with FNM (and the Wizards Play Network) at a local **Magic** retailer between now and April 30. We have lots of new organizers and players in our community following the success of 2009, and we hope you can help make Friday the best night of the week for 2010!
 

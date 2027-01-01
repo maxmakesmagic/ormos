@@ -97,7 +97,11 @@ render_recovery:
   - Arrest
   occurrences: 42
 ---
+<div class="drop-cap">
+
 It's no secret how much I love dinosaurs. Alpha Tyrranax was actually one of my favorite cards from *Scars of Mirrodin*. And yes, in case you were wondering, I am still a small child at heart (and no, my love of gigantic green monsters like Alpha Tyrranax, Molder Beast, or the long-extinct Moss Kami isn't what makes me a child—it's the fact that I love ice cream, cartoons and won't watch scary movies that makes me a small child). 
+
+</div>
 
 As far as I'm concerned, some fast mana, some good removal, and some giant, prehistoric monsters are all the ingredients you need for a winning deck. Heck, Ari Lax was able to make it all the way to the finals of [Grand Prix–Nashville](/en/events/2010/gpnas10/xmas-comes-early-for-gerry-t) drafting nothing but Dinosaur decks all day.
 

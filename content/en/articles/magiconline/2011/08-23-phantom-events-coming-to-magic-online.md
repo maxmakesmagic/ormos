@@ -68,7 +68,11 @@ archive_source:
   sha256: a669f7a3612c2812244d219161c31849e9a7191ac83263e4ed5ca71bd4c7dfaa
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**agic Online** is constantly looking for ways to improve the game experience for players of all skill levels. While we have many offerings that appeal to more experienced players, such as the **Magic Online** Championship Series, classic product sealed deck events, and the 4-round Daily Events, we are still trying to find ways for newer players to learn the ins and outs of both the user interface and **Magic** in general. 
+
+</div>
 
 The Planeswalker format takes a step in that direction by giving new players a bunch of cards that they can use to build decks and test the waters in the New Player room. Since the cards are not tradable, we don’t have to worry about limiting the rarity of cards in the Planeswalker Deck Packs and can give players access to powerful spells and creatures, some of which they may already be familiar with from either previous experiences in paper or playing other **Magic** games. The Planeswalker format, however, only lets those players dabble in constructed; it does not introduce new players to the awesome play experiences that limited formats, both booster draft and sealed deck, have to offer. 
 

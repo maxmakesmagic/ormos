@@ -314,7 +314,11 @@ render_recovery:
   - Legion's Initiative
   occurrences: 432
 ---
+<div class="drop-cap">
+
 Every time I run a Modern challenge here on ReConstructed, I'm always surprised by the breadth of cool decks I receive. Each submission is like a neatly packaged present, sitting there with a bow just waiting for my eyes to unwrap it. Tons of original ideas and blasts from the past tickle my fancy.
+
+</div>
 
 This week's deck does a little of both, presenting an old deck archetype in a brand-new way. If you're looking to lock out your opponents and deprive them of all their permanents, then this deck is for you!
 

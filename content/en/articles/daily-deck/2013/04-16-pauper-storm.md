@@ -98,7 +98,11 @@ render_recovery:
   - Serrated Arrows
   occurrences: 45
 ---
+<div class="drop-cap">
+
 Remember when they [banned all the storm cards from Pauper](/en/articles/feature/2013/01-28-january-28-2013-dci-banned-restricted-list-announcement)? Well, they missed one, and it's currently dominating the format. 
+
+</div>
 
  ![Temporal Fissure](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Temporal%20Fissure&options=) 
 

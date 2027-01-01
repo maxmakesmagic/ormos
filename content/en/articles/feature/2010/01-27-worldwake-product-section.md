@@ -71,7 +71,11 @@ archive_source:
   sha256: 4cab52936016b0e51cc697956c4933367aa723ac78a32bd5b3f8c09061c2762c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ihe [t's time for the final update to the *Worldwake* Product Section](https://web.archive.org/web/20100404020242/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/worldwake)! There's the final new puzzle! The final new setting preview! And there's the Visual Spoiler, an archive of all preview cards that have been officially released. Have you missed any cards? Here's one we showed on the @[dailymtg](http://www.twitter.com/dailymtg) Twitter feed yesterday:
+
+</div>
 
 ![Enclave Elite](http://www.wizards.com/mtg/images/tcg/products/worldwake/ons76z5s5o_EN.jpg "Enclave Elite")
 

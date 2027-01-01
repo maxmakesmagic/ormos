@@ -62,7 +62,11 @@ archive_source:
   sha256: 081e4017622bec1d87261e1dcfcbc6d19701239c089ac5ba3290c0c6569254ee
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time for the finale of Core Set Survivor! But first, let's recap how we got here and explain the concept for people who just got here.
+
+</div>
 
 The original **Magic** core set was *Limited Edition Alpha*, which contained [285 cards](https://web.archive.org/web/20110525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&set=%5B%22Limited+Edition+Alpha%22%5D&type=+!%5B%22Basic%22%5D), not counting basic lands. Then all of those cards were reprinted in *Limited Edition Beta*, which also added [Circle of Protection: Black](https://web.archive.org/web/20110525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circle+of+Protection%3A+Black) and [Volcanic Island](https://web.archive.org/web/20110525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Island), which had been mysteriously left out of Alpha.
 

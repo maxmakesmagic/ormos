@@ -71,7 +71,11 @@ archive_source:
   sha256: 1929b19cc971cb3aa43cd176bab9dd6d64c51c126f5eb93c66519c394ea92a02
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Well, when we posted the initial vote, we said we weren't going to have a run-off. You see, we were a bit behind on the vote due to the delay of reading all the mechanics and all the votes last year had a clear winner.
+
+</div>
 
 And then this vote happened. Out of 9202 votes, the #1 pick was ahead of the #2 pick by nine votes. Nine votes! In addition, the #3 and #4 picks were within 1% of the #1 pick. In short, we had ourselves a giant four way tie.
 

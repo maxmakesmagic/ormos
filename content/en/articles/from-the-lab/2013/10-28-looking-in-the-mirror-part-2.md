@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome back, minions! Today is Part 2 of my column on Commander. If you missed Part 1, [you can take a look here](/en/articles/from-the-lab/2013/10-14-looking-in-the-mirror-part-1). This week, I'll be looking at a more casual kind of Commander deck. This deck seeks out interaction with your opponents and operates under the assumption that no one is going to combo out on turn five and kill everyone. Casual Commander games are long and filled with both big plays and relentless incremental gains. My deck for today has a little bit of both.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/ftl/ftl271_kikikikijikijiki.jpg)
 

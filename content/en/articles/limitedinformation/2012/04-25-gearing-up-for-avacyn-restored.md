@@ -76,7 +76,11 @@ archive_source:
   sha256: 537b581752ffeea6a1eeadda353dd60be300f86cf5f38ee7e638166c0f7408f4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The *Avacyn Restored* Prerelease is this weekend, and I'm hoping to Outwit, Aggravate, and Demolish my opponents (actually, I'd far prefer to have fun and pull off some cool tricks with Ghostly Flicker, but that doesn't roll off the tongue anywhere near as well). And while the Prerelease will be the first opportunity for you to play with the new cards, you can already see every card in the set at the [*Avacyn Restored* Card Image Gallery](https://web.archive.org/web/20120425000000/https://magic.wizards.com/en/node/642891).
+
+</div>
 
 ![](https://i.ormos.uk/d2/b7/d2b77cb780335943a0f06b973e37bf6fee0fbf52349c66c2a4a4034571f3f4aa.jpg)
 

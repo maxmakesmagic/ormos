@@ -77,7 +77,11 @@ archive_source:
   sha256: 3f2e0c81ee24ea7928825f34abad75a63703805b01c2d353604bf13a58989d6f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 By the time this article goes live we will already be eight rounds into the 2008 **Magic: The Gathering** World Championships—with six rounds of individual Standard play and two rounds of the team competition. As I mentioned in last week's column, all three formats from this weekend's individual competition were in play last week. You can check out the top Standard decklists from the [Star City Standard Open](http://sales.starcitygames.com/deckdatabase/deckshow.php?&t%5bC1%5d=std&start_date=2008-12-07&end_date=2008-12-07&event_type=STA5) in Philadelphia, the Extended lists from the [Winter King](http://magic.tcgplayer.com/db/deck_search_result.asp?Location=2008%20%243000%20Winter%20King), and of course the results from [Grand Prix–Auckland](https://web.archive.org/web/20081212000000/https://magic.wizards.com/en/events/coverage/lo-reaches-new-heights-auckland) on this very site. 
+
+</div>
 
 With Worlds underway I thought I would give you a peek at what has happened in the days leading up to the event, what players attending Worlds can expect, and some of the game's best and brightest in action in Memphis, Tennessee. 
 

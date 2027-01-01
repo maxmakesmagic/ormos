@@ -681,7 +681,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Welcome to my underground lair! 
+
+</div>
 
 ![swamp1a](https://i.ormos.uk/35/19/35190fc8b78cdef0632e07ab9f5c71a0ad47fa2a3fc6eb56b48a6611abf52485.jpg)
 

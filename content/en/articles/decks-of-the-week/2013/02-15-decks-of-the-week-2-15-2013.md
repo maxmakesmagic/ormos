@@ -50,7 +50,11 @@ archive_source:
   sha256: eb29c14b2293761cba7174722bc41c05bbf00a79dbba88961b145b75c2c1bbd8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Congratulations to Timothee Simonot, who drafted his way to victory at Grand Prix London! And speaking of *Gatecrash* draft, today marks the beginning of [Pro Tour *Gatecrash*](/en/events/2013/gatecrash13/pro-tour-gatecrash-event-information)! Do you dream of making it to the Pro Tour and playing against the best in the game? Find a PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#dgm) and check out recent PTQ results to see what you might face! Good luck; have fun! 
+
+</div>
 
 *   **Pro Tour *Dragon's Maze* Qualifier Season (Modern)**
 

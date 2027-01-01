@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 For Enchantment Week, it makes perfect sense to give you a list of the Top 10 Casual Play Enchantments. Unfortunately, my [Top 20 Serious Fun cards of all time](/en/articles/seriousfun/2013/08-06-a-little-help-from-my-friends) is already littered with many enchantments. Where is the suspense in doing a list that I just did only recently? Instead, I bring you something a little different. This list looks at the cards that love enchantments. These are the cards that aren't enchantments, but use enchantments to make themselves stars in kitchen-table **Magic** games around the world. 
+
+</div>
 
 ### Honorable Mentions
 

@@ -81,7 +81,13 @@ render_recovery:
   - Detonate
   occurrences: 30
 ---
-![](https://i.ormos.uk/4f/f9/4ff9138c6e9d54201ce804e0757edec7f0741750bb2224b2a6dc80020aa1b9f7.jpg) The judge putting up the names on the feature match board asked me who is who, which got a pretty funny response out of Krempels:
+![](https://i.ormos.uk/4f/f9/4ff9138c6e9d54201ce804e0757edec7f0741750bb2224b2a6dc80020aa1b9f7.jpg)
+
+<div class="drop-cap">
+
+The judge putting up the names on the feature match board asked me who is who, which got a pretty funny response out of Krempels:
+
+</div>
 
 "How embarrassing! Isn't it obvious who the obnoxious American is?"
 

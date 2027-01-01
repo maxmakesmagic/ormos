@@ -76,7 +76,11 @@ archive_source:
   sha256: 15b9ad675a7a953b82337aabffc7ae6a40d68dfbdcbe4f9d001d24bb6ed11a45
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Over the course of a format's lifespan, cards will change in value dramatically. This happens for every Limited format, and it's one of the things that makes drafting so much fun (for me, at least).
+
+</div>
 
 Why does this happen? Aren't there millions of **Magic** players around the world thinking about the game constantly who can (collectively) solve a format's intricacies in the time between when they play in the Prerelease and the Release weekend the following week?
 

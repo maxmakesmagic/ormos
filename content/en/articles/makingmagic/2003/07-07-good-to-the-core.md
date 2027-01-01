@@ -84,7 +84,11 @@ archive_source:
   sha256: 98c9998cded5cd3a5c2a10e73381667f6634ce1f035f119283992f2b04d7b9a2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Old Favorites Week! This week is dedicated to talking about some of our favorite cards of years gone by that have resurfaced in the Core Set (aka *Eighth Edition*). You see, Aaron asked each of the columnist to pick one of the older cards being reprinted in *Eighth* and talk about it. And I will but, as my faithful readers are aware, I plan on taking a long detour.
+
+</div>
 
 ### Hooked
 

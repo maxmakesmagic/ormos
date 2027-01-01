@@ -84,7 +84,11 @@ archive_source:
   sha256: 399f836342c25eccc21aeb2bb31c9379248eaa3c930f0b010d45aaf6766394df
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today I'm here to tell you a story. A story of death and rebirth. A story of failure and redemption. The story of us all. This, my friends, is the story of *Commander's Arsenal* .
+
+</div>
 
   
 

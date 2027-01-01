@@ -91,7 +91,11 @@ archive_source:
   template: contentful
   sha256: 859c0f052009ea5ac9552b5f473dd2a8298eec6e59ce99ad88f2a03f318a0371
 ---
+<div class="drop-cap">
+
 Last week, [I started sharing some card-by-card design stories](/en/articles/makingmagic/2014/01-27-born-to-be-compiled-part-1) from *Born of the Gods*. As I only made it to M (and well, called it "Part 1"), today will be the second part. But enough exposition, let's continue with the stories.
+
+</div>
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nyxborn+Shieldmate)](https://web.archive.org/web/20140203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyxborn+Shieldmate)
 

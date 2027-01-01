@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ## Antonino De Rosa vs. Billy Moreno
 
+<div class="drop-cap">
+
 Antonino De Rosa, the defending National Champion, is in the unenviable position of facing elimination. Anxious to make the single-elimination rounds and prove he's still the man, he'll have to go through Billy Moreno, considered by many to be one of the great Constructed minds, and himself wanting the title, trophy, hot chyx and random accoutrements that come along with being the Elvis Presley of Magic, at least for one year.
+
+</div>
 
 ![](https://i.ormos.uk/f0/ed/f0ed968212531323abb6138efa6c9677de2b66a3a3879360afde5395adbf6bae.jpg)*The defending National Champion.*
 

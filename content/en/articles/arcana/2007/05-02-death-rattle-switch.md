@@ -71,7 +71,11 @@ archive_source:
   sha256: 4d66329557a71cde95418e4451d8f4cde96725192907aa32f089c6f3596808a6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The art description of [Death Rattle](https://web.archive.org/web/20070502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Rattle) originally asked artist Vance Kovacs to depict skeletal snakes about to devour an *elf*.
+
+</div>
 
 > *Color: Black Spell*  
 > *Location: unimportant*  

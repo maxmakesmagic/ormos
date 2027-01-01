@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 12
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research. We're just two days away from Grand Prix Minneapolis, where some of the best players in the world are ready to play Modern. Modern has quickly grown up from obscurity to be one of the most popular **Magic** formats. Today, we'll be discussing the current state of the Modern format in an effort to ready ourselves for the upcoming Grand Prix!
+
+</div>
 
 Immediately following the banning of [Deathrite Shaman](https://web.archive.org/web/20140508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman), the successful side of Modern format had a lot of Affinity, Melira Pod, and Combo, but little of much else. As we've had more time for the format to settle, more interactive decks have begun to enjoy a lot of success. In today's conversation, we'll be taking a look at the most successful strategies from recent **Magic Online** events. Let's jump right into some decklists!
 

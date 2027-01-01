@@ -156,7 +156,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Now we really get started. Yesterday's run through nine rounds of sealed and nearly 1,900 players feels like an appetizer for the main meal we and 220 talented **Magic**ians will be consuming today. Two drafts. Six rounds. Eight players left standing. And you get to see and read about all of it. 
+
+</div>
 
 Six players pace the field at 9-0, led by world No. 2 ranked Reid Duke. Christian Calcano, Mark Evaldi, Michael Baraniecki, Andy Tan, and Carl Mitchell round out the perfect records, but make no mistake, all eyes are going to be on Duke as he charges toward another potential Top 8.
 

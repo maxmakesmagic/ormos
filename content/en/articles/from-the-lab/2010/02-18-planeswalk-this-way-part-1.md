@@ -274,7 +274,11 @@ render_recovery:
   - Sarkhan Vol
   occurrences: 366
 ---
+<div class="drop-cap">
+
 Greetings, fellow Johnnies, and welcome to a results column that hopefully has been anticipated by many! I'll spare you all the folksy introductions today, and instead cut right to the juicy parts, since this article will be long enough as it is.
+
+</div>
 
 ![](https://i.ormos.uk/25/cf/25cf786be26ab169b11e20523324b96fafe9d6771bcdc00c008be712c30b2d9b.jpg) 
 

@@ -56,7 +56,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 Greetings and welcome back to the little column we like to call Magic Academy. Once again, I am your host Ted Knutson. In the past two articles, we have covered [the anatomy of a **Magic** card](https://web.archive.org/web/20131203000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/academy/2) and discussed [building your first deck](https://web.archive.org/web/20131203000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/academy/3). Now that you've got a feel for your cards and have enough of a deck to get up and running, it's time to talk about actually playing. Today we are going to build on your knowledge by explaining the phases and steps of a turn, and then walking you through a turn or two against an imaginary opponent to show how a game typically progresses. Remember that, like the previous installments in this series, this one article isn't intended to do everything on it's own. You won't be a contender for the World Championships after this one article. But, what you *will* have is enough of a feel for how the turn works to start working your own way through games and getting the experience you need to learn more.
+
+</div>
 
 ### Just the FAQs, ma'am
 

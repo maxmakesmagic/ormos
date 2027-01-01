@@ -76,7 +76,11 @@ archive_source:
   sha256: 11fbad73fa63f5ab61aa9e70bfec5a2e37084c20f2503c937691a7b3e6960d61
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The countdown to *Tenth Edition* and [**Magic** Game Day](https://web.archive.org/web/20070625000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magicgameday) is on! *Tenth Edition* is packed with [cards you chose](https://web.archive.org/web/20070625000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/selecting10e/wrapup) last summer, and is in many cases illustrated with new art that you selected at the sketch stage.
+
+</div>
 
 Although you may have seen the final art of *Tenth Edition's* [Vampire Bats](https://web.archive.org/web/20070625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Bats), today we take a look at the entire process of illustrating the card, from sketch to finish. You selected the [Vampire Bats](https://web.archive.org/web/20070625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Bats) sketch of artist Chippy, and now Chippy himself takes you through the process of creating the new art, in his own words.
 

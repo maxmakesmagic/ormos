@@ -67,7 +67,11 @@ archive_source:
   sha256: c1ed02f8ba2f28540bad7ddace638774015eca8d9adff9fe4767ce416264701c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 While the rest of **magicthegathering.com** is taking Thanksgiving weekend off, Decks of the Week continues unabated with another helping of **Magic Online** decks from the last seven days. Enjoy!
+
+</div>
 
 *   **Standard on Magic Online**
     *   [11/16/2010 (Event #1758321)](https://web.archive.org/web/20101125000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/1758321)

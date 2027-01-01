@@ -75,7 +75,11 @@ render_recovery:
   - twitter_badge
   occurrences: 1
 ---
+<div class="drop-cap">
+
 We rejoin our game, already in progress .... Sam has chosen to join Garruk's team and is facing off against Chuck (on Chandra's team) and Steve (on Jace's team).
+
+</div>
 
 ![](https://i.ormos.uk/42/e1/42e1f0acbc2b88cd6ee365628fd1f55ddbf148ccac4249685efe36399b6f2f49.jpg)
 

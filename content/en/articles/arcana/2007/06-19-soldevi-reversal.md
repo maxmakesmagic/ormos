@@ -96,7 +96,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 When [Soldevi Sage](https://web.archive.org/web/20070619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldevi+Sage) from *Alliances* was reprinted in *Sixth Edition*, one of the two alternate pieces of *Alliances* art had to be chosen for the reprint. The seated woman was chosen for the *Sixth Edition* printing.
+
+</div>
 
 <table><tbody><tr><td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/c8/e3/c8e3ad3d454c1ec7049b31e8bc7395521e761a83772f02b64701d9e131654c0b.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/5b/56/5b5645aaafdacad362ee30978edc7b219f5fdd07c2bf356b3ab470729616db61.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

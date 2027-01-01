@@ -114,7 +114,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 I often get versions of the following letter: 
+
+</div>
 
   
 

@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ## Come explore the nods to nostalgia in our museum's new *Planar Chaos* wing.
 
+<div class="drop-cap">
+
 Welcome back to the *Time Spiral* Museum. Since your [last visit](/en/articles/savortheflavor/2006/10-26-the-time-spiral-magic-museum), we have installed a whole new exhibit. This will not look exactly like the *Time Spiral* wing, but it will be just as fun and informative. If you have ever been to a science or natural history museum, you have probably been in an exhibit like the *Planar Chaos* Exhibit. It's not a series of focused installations with in-depth information and an audio track. It's more like the big free-for all room in which there are tons of fun and informative displays meant to pique your curiosity and inform you quickly. This is how the *Planar Chaos* Exhibit is going to work.
+
+</div>
 
 Just to refresh everyone, I want to reiterate the reason why we're visiting the museum… again. The *Time Spiral* block is an extension of the history of **Magic**. To really appreciate it in all its facets, you've got to know a thing or two about **Magic's** days past. That's where the museum comes in. The museum is not here to show you every little crumb of history on every single card. Our mission is to show you *how* history is deployed in *Time Spiral* block cards so that you can hunt down the rest on your own. Without knowing anything about **Magic**'s past, you can still play the historian and follow all the crumbs back to the tasty cookies of history. All you need are your *Time Spiral* block cards and this link to [Gatherer](https://web.archive.org/web/20070222000000/http://gatherer.wizards.com/). It's all in there, so let's begin.
 

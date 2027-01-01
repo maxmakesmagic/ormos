@@ -71,7 +71,11 @@ archive_source:
   sha256: a31901798705b2564c30ee02e64a3e54a3c3a51b0d0cec4887c2dcec33f39672
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20070517000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/fullarchive&tablefilter=sketches)! Today we look at the process behind illustrating [Riddle of Lightning](https://web.archive.org/web/20070517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riddle+of+Lightning), the scry-licious burn spell from *Future Sight*. But first, some background on the artist, Daren Bader.
+
+</div>
 
 ### Artist Portfolio
 

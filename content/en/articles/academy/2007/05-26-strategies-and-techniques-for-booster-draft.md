@@ -78,7 +78,11 @@ archive_source:
   sha256: a65c3af5116cbd5b283af3ca7149882aaca0889a2a992c34b1ee4d65aed07b14
 render_recovery: []
 ---
+<div class="drop-cap">
+
 **Hello and welcome to Magic Academy!** This week we'll be taking a closer look at Booster Draft.
+
+</div>
 
 ![Three packs of Ninth Edition](https://i.ormos.uk/8e/3c/8e3c25ebc224a85f3b64bb0f604d696f99a74e5115410e859ef8a9296d398a13.jpg)
 

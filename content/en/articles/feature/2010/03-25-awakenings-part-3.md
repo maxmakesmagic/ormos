@@ -71,6 +71,10 @@ archive_source:
   sha256: e92402d8a36450066ddca20ec4a18ad7fc29059d9a6314e097ff14a6909a8336
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The final installment of *Awakenings* has come, and that means the plot's really starting to heat up. Or that could just be the natural result of Chandra facing off against a [Form of the Dragon](https://web.archive.org/web/20100325000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Form+of+the+Dragon)-ed Sarkhan Vol. [Don't miss it](https://web.archive.org/web/20100325000000/https://magic.wizards.com/en/node/629441)!
+
+</div>
 
 [![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/features/83b_thumb.jpg)](https://web.archive.org/web/20100325000000/https://magic.wizards.com/en/node/629441)

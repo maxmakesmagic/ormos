@@ -122,7 +122,11 @@ Click to see the front!
 
 ### A Roseanne By Any Other Name, Part 1
 
+<div class="drop-cap">
+
 Making Magic has sub-categories that I write about. One of them is when I share personal stories about my life and explain how I feel they've impacted me as a designer. As I've said numerous times, I have a holistic view of life and I feel that it all interweaves. Anything learned in one aspect can be applied in another. Today is another chapter in what I've dubbed the Mark Rosewater Files. Here is a quick rundown of the highlights:
+
+</div>
 
 [**Topical Blend #1: To Err Is Human**](/en/articles/makingmagic/2005/03-07-topical-blend-1-to-err-is-human) – This is the article that started this sub-category. In it I explain some classic mistakes designers (and humans in general) make through the foibles of my love life.
 
@@ -277,7 +281,11 @@ Until then may you take the time to stop and smell the, let's just say, roses.
 
 ### A Roseanne By Any Other Name, Part 2
 
+<div class="drop-cap">
+
 This is the second part of three articles recapping my time on the writing staff of the TV show *Roseanne*. If you haven't read [Part 1](/en/articles/makingmagic/2011/03-14-a-roseanne-by-any-other-name-part-1), I suggest that you do, as this article assumes you have. The point behind this three-part column is to share with you an important moment in my life, one that had a huge influence on who I was as a person and—because I believe in viewing life holistically—who I am as a designer. The lessons I am sharing are ones that have all had a big impact on how I design **Magic** cards.
+
+</div>
 
 ![](https://i.ormos.uk/cf/11/cf111e0168b851e9480f3476590927302cc91e943e9579fd086df8ab98937a2c.jpg) 
 
@@ -493,7 +501,11 @@ Until then, may you enjoy the shiny, just not too much.
 
 ### A Roseanne By Any Other Name, Part 3
 
+<div class="drop-cap">
+
 Welcome to the third and final article exploring my short stint on the writing staff of *Roseanne*. If you haven't had a chance yet to read [Part 1](/en/articles/makingmagic/2011/03-14-a-roseanne-by-any-other-name-part-1) and [Part 2](/en/articles/makingmagic/2011/03-28-a-roseanne-by-any-other-name-part-2), I urge you to give them a read as this article assumes you've already read them. I've spent some time talking about how I got my job and some of the perks on being on the writing staff of the number one show on television. Today I'm going to focus on the work itself as well as what led to my leaving the show. Today is about the big lessons that forever shaped me as a person and as a designer.
+
+</div>
 
 ![](https://i.ormos.uk/b8/39/b8398382211cadaaf1ee416ceb71faf22c376a2b371447a8a031790e62568ef8.jpg) 
 

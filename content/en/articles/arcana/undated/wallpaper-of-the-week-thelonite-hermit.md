@@ -61,7 +61,11 @@ render_recovery:
   - Thelonite Hermit
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Chippy's **Thelonite Hermit** from the *Time Spiral* set. Enjoy.
+
+</div>
 
   
 

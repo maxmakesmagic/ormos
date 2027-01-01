@@ -67,7 +67,11 @@ render_recovery:
   - here
   occurrences: 6
 ---
+<div class="drop-cap">
+
 On August 7, 2006, Making Magic featured [one of my most popular columns of all time](https://web.archive.org/web/20081120000000/http://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr240). In it, I took the readers on an eighty-picture tour of Wizards of the Coast. The only words in the column were scribbled on two small white boards that I carried around with me. This, of course, means that one of my most popular columns of all time also had my smallest word count ever. 
+
+</div>
 
 On a completely separate track, I had the idea of taking one of my old columns and reprinting it with a director's commentary like you would find on a DVD. The key was finding the right column. After I'd written "80,000 Words," I realized that I had found the perfect choice. It was both beloved and full of lots of details that I was unable to talk about first time through.
 

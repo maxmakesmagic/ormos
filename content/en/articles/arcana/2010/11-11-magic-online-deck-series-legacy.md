@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Here's something cool that went on sale on **Magic Online** yesterday.
+
+</div>
 
 ![](https://i.ormos.uk/72/2c/722c66c4735b342ea70e8dcd2cdfc11674827273126ffd7e57e1291bc83f1f32.jpg)  
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: d27d160198fdf3818a142334cca79ae7291d26ee9af5e5a0508a0141c1905753
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last week, Friday Nights went "[Time Walking](/en/articles/feature/2014/06-09-friday-nights-time-walking)," thanks to Jer's Take Another Turn deck. During that trip through space and time (but mostly time), Jer noted that there were 29 "take an extra turn" cards. But, thanks to the release of *Conspiracy* (which Jer didn't yet have access to), there are now officially 30 such cards.
+
+</div>
 
 Are you a master of time? A [Sage of Hours](https://web.archive.org/web/20140617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage+of+Hours)? Is this your [Last Chance](https://web.archive.org/web/20140617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Chance) to test your time knowledge? Do you think you know what it takes to do the [Time Warp](https://web.archive.org/web/20140617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Warp)...again?
 

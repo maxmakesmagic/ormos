@@ -247,7 +247,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Early on Saturday morning, 984 players descended upon Warsaw to test their mettle in Standard. A week after the World Championship and the World **Magic** Cup had set the stage, most of them entered the fray with Jund midrange or Gruul aggro, and as a result these decks were well-represented in the Top 8. Many of the top players, including World Champion Shahar Shenhar, signed up with UWR Flash, but none of them got quite as far. Besides Jund, Gruul, and UWR, there was a large variety of other archetypes running around the top tables as well. We've seen Tyrant of Discord and Conjurer's Closet in the same deck. We've seen Demonic Rising plus Mutavault. We've seen the resurgence of Bant Hexproof and Zombies. And we've seen all kinds of different flavors of red-green being represented, from Craterhoof Behemoth to Predator Ooze variants. 
+
+</div>
 
 In the end, though, it turned out that Arbor Elf, Domri Rade, and Thundermaw Hellkite were the cards that nobody had an answer to—at least when it was Wenzel Krautmann asking the questions. Krautmann's Top 8 matches went blisteringly fast. Flinthoof Boar, Hellrider, and Thundermaw Hellkite entered the battlefield tapped and attacking, and defeated opponent after opponent. In the finals, he faced off against Rookie of the Year Felipe Tapia Becerra, but the Chilean's puny Zombies were no match for Krautmann's red and green haste creatures. 
 
@@ -1618,7 +1622,11 @@ Congratulations to Wenzel Krautmann, champion of Grand Prix Warsaw 2013!
     *by Frank Karsten*
   
 
+<div class="drop-cap">
+
 M**ichal Kolacinski (Jund midrange) vs. Denniz Rachid (Bant Hexproof)**
+
+</div>
 
 In Game 1, Rachid assembled an Invisible Stalker with Ethereal Armor and Unflinching Courage. That's a 5/5 untargetable, unblockable creature with lifelink. Kolacinski tried to make it into a damage race with multiple Huntmaster of the Fells, but it's difficult to keep up with an 8-point life swing every turn, and Game 1 went to Rachid. 
 
@@ -1633,7 +1641,11 @@ In game 3, Rachid lost his early offense to Bonfire of the Damned and Golgari Ch
 
  ****Michal Kolacinski defeats Denniz Rachid 2-1**** 
 
+<div class="drop-cap">
+
 J**érémy Dezani (Jund midrange) vs. Przemek Oberbek (Golgari midrange)**
+
+</div>
 
 In game 1, creatures were destroyed by removal spells left and right. Eventually, we got into a Liliana of the Veil standoff, where both players had the planeswalker in play. They took out each other's hand, and the game turned into a topdeck race. Though it wasn't a fair topdeck race, as Oberbek had Underworld Connections in play. Over time, it generated enough card advantage to hand the first game to Oberbek. 
 
@@ -1648,7 +1660,11 @@ Game 3 was a long and hard-fought affair. Early on, Oberbek seemed to have the u
 
 **Jérémy Dezani defeats Przemek Oberbek 2-1** 
 
+<div class="drop-cap">
+
 F**elipe Tapia Becerra (Jund Zombies) vs. Yann Robin (Naya Midrange)**
+
+</div>
 
 In Game 1, Tapia Becerra played Falkenrath Aristocrat while Robin was stuck on 3 lands. A Blood Artist and a Geralf's Messenger later, the" zombie" deck (note: actually only 1 Zombie in play) had taken the first game. While sideboarding for the next one, a nervous Tapia Becerra started whistling. 
 
@@ -1661,7 +1677,11 @@ In Game 2, Robin's second-turn Loxodon Smiter faced off against Tapia Becerra's 
 
 **Felipe Tapia Becerra defeats Yann Robin 2-0** 
 
+<div class="drop-cap">
+
 N**iklas Ramquist (Bant Hexproof) vs. Wenzel Krautmann (Kibler Gruul)**
+
+</div>
 
 In Game 1, Ramquist started by enchanting his Geist of Saint Traft with Unflinching Courage and Rancor. Krautmann traded it for two Flinthoof Boars, but all the attacking Angels had already put him down to 4 life, and Ramquist got back his Rancor. Ramquist then had Gladecover Scout as a follow-up creature and Spell Rupture for Krautmann's follow-up. It was good enough to take the first game. 
 
@@ -1689,7 +1709,11 @@ Game 3 again featured a damage race. Ramquist's board featured Fiendslayer Palad
     *by Tobi Henke*
   
 
+<div class="drop-cap">
+
 J érémy Dezani playing Jund in a Grand Prix Top 8 is nothing new, he's done it before and before, but facing him now was Felipe Tapia Becerra, the 2012–2013 Rookie of the Year from Chile. And Tapia was playing Jund as well, even if his particular version had little in common with the midrange deck piloted by Dezani. Tapia led an army of Zombies and a few select Vampires into battle.
+
+</div>
 
 Dezani opening with two Farseeks might have given him an advantage in some other matchup—here it was way to slow. Deathrite Shaman, Lotleth Troll, Geralf's Messenger, and Lifebane Zombie had taken game one in no time, despite Dezani's Thragtusk. 
 
@@ -1715,7 +1739,11 @@ The final game was pretty one-sided again. When Tapia pulled ahead with the dead
     *by Tobi Henke*
   
 
+<div class="drop-cap">
+
 Germany's Wenzel Krautmann had come close to winning a Grand Prix several times before, closest last year at Grand Prix Moscow where he made it all the way to the finals. Would he make it to yet another Grand Prix final here? Standing in his way was Polish newcomer Michal Kolacinski. The latter was playing Jund, the former brought an almost exact copy of Brian Kibler's Gruul deck.
+
+</div>
 
 A mulligan to five left Kolacinski at a severe disadvantage in the first game. Nevertheless, with the help of Lifebane Zombie, Putrefy for Krautmann's Thundermaw Hellkite, and a Huntmaster of the Fells which soon turned Ravager of the Fells, he stabilized at 11 life. Krautmann's Hellrider and a bloodrushed Ghor-Clan Rampager stole the game anyway. 
 
@@ -1741,7 +1769,11 @@ Strangleroot Geist, Flinthoof Boar, Hellrider were Krautmann's plays on the firs
     *by Frank Karsten*
   
 
+<div class="drop-cap">
+
 Earlier this year, Felipe Tapia Becerra triumphed over Wenzel Krautmann in the quarterfinals of Grand Prix Quebec City. In this final match of the weekend, could Krautmann turn the tables?
+
+</div>
 
 ### The Players and the Decks
 
@@ -1786,7 +1818,11 @@ Tapia Becerra, still smiling because he was happy to have made it to the finals,
     *by Tobi Henke*
   
 
+<div class="drop-cap">
+
 These were the cards that shaped the tournament, that sparked discussions and were most debated, that won games and matches, and turned Grand Prix Warsaw into an event to remember... 
+
+</div>
 
   
 

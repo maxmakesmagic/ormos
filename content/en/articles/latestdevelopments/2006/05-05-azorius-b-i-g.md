@@ -76,7 +76,11 @@ archive_source:
   sha256: 8da766e0ca41d96cccbbc72dc97fc86f6c32814ad9667adf7601d3b594d9a836
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When talking about the development of the Azorius guild, I feel that I must acknowledge public perception.
+
+</div>
 
 The *Ravnica* block was a weird animal. After the first set came out, the structure of the block—and each of the six as-yet unrevealed guilds—was known to the masses. And the speculation began in earnest.
 

@@ -122,7 +122,11 @@ render_recovery:
   - Llanowar Mentor
   occurrences: 42
 ---
+<div class="drop-cap">
+
 What makes one game of **Magic** "greater" than any other game? Like any subjective, opinion-rooted question, there will be a vast disparity in answers, all of which are correct. Some of you may value a grueling give-and-take, edging closer and closer to the ultimate victory—win or lose. Others may value incredulously implausible plays happening repeatedly, especially when it's something wacky but ultimately harmless for everyone involved—even if it makes the game last far longer than normal.
+
+</div>
 
 ![](https://i.ormos.uk/6b/12/6b12e86061629c03d489f1151127661c9a8e9bbce17ca700803393f621c5525f.jpg) 
 

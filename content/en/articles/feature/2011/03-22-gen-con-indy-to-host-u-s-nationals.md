@@ -78,7 +78,11 @@ archive_source:
   sha256: 48e5db5a96d22540f5d44e1c71452b2b6f67ff72db62aee65890b05e9f4e36d5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The 2011 United States National Championship is coming to Gen Con Indy on August 5-7!
+
+</div>
 
 Wizards of the Coast will provide a 4-day pass to Gen Con Indy for all players qualified to play in U.S. Nationals (except for players who earn on-site qualifications at the Last-Chance Qualifiers). An expanded National Qualifier system in the United States will offer more opportunities than ever before to punch your ticket to Indianapolis.
 

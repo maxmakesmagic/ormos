@@ -84,7 +84,11 @@ archive_source:
   sha256: c2da668d41d986def3b4ea8a029e1db0894d9058c331c4bd7a07b86551d57317
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**agic** fans, fantasy readers, and Internet happeners-by: Hi. I'm a writer and worldbuilder for **Magic: The Gathering** and, as some of you may know, a former [columnist](https://web.archive.org/web/20140518165222/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Doug%20Beyer) on this very site. I've written an eBook, a novella about the famous Planeswalker named Jace and the famous plane called Ravnica, which has come together as the official story of the *Return to Ravnica* block. I'm excited to tell you about it and give you a sample of the story at no cost.
+
+</div>
 
 ![](https://i.ormos.uk/48/5e/485e442090276b861bfd319f469f6109df84d426fe5d299a6b7dd93405cc7298.jpg)
 

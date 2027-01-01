@@ -966,7 +966,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Some commentators talk about "the metagame" in the same breath that they use for words like the *environment* or a *format*. Sadly, *metagame* is not a string of syllables so lightly used. The metagame is more than just an understanding of what archetypes to expect at the next Standard tournament or the ability to predict what sideboard cards your most hated opponent will bring in after dropping the first duel of a match. Certain players forget that like any other, the metagame *is itself a game*; they need to be reminded that it is there to be played, rather than simply observed or analyzed. After this article, hopefully you won't be counting yourself part of that ignorant herd.
+
+</div>
 
 ### US Nationals 1995
 

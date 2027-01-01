@@ -48,7 +48,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/ca/c4/cac46c797a3f009b1de94e2455979dc3422c3e3a68cfbd859f44260b89173a26.jpg)
 
+<div class="drop-cap">
+
 It didn't take long for William Jensen to show the world they were right to elect him to the Hall of Fame.
+
+</div>
 
 Capping off his comeback tour that started in Grand Prix Boston-Worchester exactly a year ago, Jensen added a punctuation mark to his resume by defeating Neal Oliver in three tense games to finish off an impressive performance at Grand Prix Oakland. Drafting and playing at a level he's been building to all year, Jensen not only celebrated his entrance into the Hall, it put the rest of the world on notice that "Huey" is a force to be reckoned with once more.
 

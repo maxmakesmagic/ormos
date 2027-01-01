@@ -74,7 +74,11 @@ archive_source:
   template: drupal
   sha256: aa2dcf6d06b7a8316411e0ea450eeb4bb6b18b717840e60097ff6b7e0e0a7f75
 ---
+<div class="drop-cap">
+
 Information for the next Pro Tour Qualifier season has been released. Store-run PTQs for Pro Tour ***Magic** 2015* start March 15 and run until June 1. The Swiss format is Sealed Deck, with a Booster Draft Top 8. The *Journey into Nyx* set will be released midway through the season, so all PTQs run after May 2, 2014, will incorporate the new set. 
+
+</div>
 
 The winner of each store-run qualifier will receive an invitation and travel award to Pro Tour ***Magic** 2015* and a bonus of 1,000 Planeswalker Points. The Top 8 playoff participants receive an exclusive Pro Tour Qualifier Top 8 playmat. 
 

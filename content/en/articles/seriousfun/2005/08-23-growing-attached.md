@@ -166,7 +166,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 While our group was playtesting *Champions of Kamigawa*, we had a lot to say about the arcane spells and splice ability (which were then called "mystic" and "piggyback"). About four-fifths of us wrote back to Wizards with feedback along these lines:
+
+</div>
 
 > *I sure hope you find a way to let people piggyback off of other mystic spells! This would be especially cool in team games.*
 

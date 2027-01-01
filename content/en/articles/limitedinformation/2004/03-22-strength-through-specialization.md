@@ -76,7 +76,11 @@ archive_source:
   sha256: 913d104fa05362e439b92cc1c6ff79f76942a732f8bc486fd3bd9830c3ceead7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Cycling week! Cycling is one of the best limited abilities. It's a source of card advantage and it can help smooth out draws that have too many spells or lands. Unfortunately, there isn't any Cycling in the current block! As a result I'm afraid you'll have to wait until it comes back for a third time for an article from me on it. There are plenty of interesting topics to cover on the current block though, so I'll be leaving the history lessons to the other columns this week.
+
+</div>
 
 Apologies to all of you who were disappointed that there was no poll in [last week's column](/en/articles/limitedinformation/2004/03-15-beyond-quality). A combination of things was responsible but mostly it was me being stupid (I sent a previous, unfinished version of the column to Scott Johns) and my ISP being annoying (They took my e-mail server down for 36 hours so I didn't read Scott's ‘No poll this week?' e-mail until it was too late). I'm still a bit new to this though so I hope you'll forgive me.
 

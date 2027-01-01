@@ -845,7 +845,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 [Regionals](https://web.archive.org/web/20050405112550/http://www.wizards.com/default.asp?x=events/magic/regionals) action is just starting to percolate.
+
+</div>
 
 While I was providing coverage of Grand Prix Hong Kong I managed to sneak off with all the deck lists from a 30+ person Regionals Qualifier. The format was Standard--one week after the results from the Last Chance Qualifier in Kobe were posted in my column. I had to have a number of the decks translated by the judging staff so I am only able to bring you the decklists from the Top 8 players who all qualified for their Nationals. 
 

@@ -72,7 +72,11 @@ render_recovery:
   - Erhnam Djinn
   occurrences: 1
 ---
+<div class="drop-cap">
+
 A little over a month ago we launched the [Ignite Your Spark Contest](/en/articles/feature/2013/06-28-chandra-contest), which challenges fans to submit a photo of themselves auditioning to become the Planeswalker of their choice. The grand-prize winner will receive a trip to the PAX of his or her choice in 2014 and select a WPN store of his or her choice to win a pizza party. The contest isn't over yet (entries close September 5), but we have some pretty awesome submissions so far. We'd like to take a moment to share some of the great entries to help inspire you when you enter your own image. 
+
+</div>
 
 ![](https://i.ormos.uk/06/a3/06a3666875d1f39c783e1ff119facc90460052d84d236d266eb62942d0e4ffd9.png) 
 

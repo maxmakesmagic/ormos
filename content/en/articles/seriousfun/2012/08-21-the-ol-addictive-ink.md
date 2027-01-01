@@ -70,7 +70,11 @@ archive_source:
   sha256: 25f81a961b04c70c77ee5e1ee9c2d25473750feb5d14512b8475e8152b964e8b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**agic** isn't a new game. Unless you're using a [Rosewaterian definition](/en/articles/makingmagic/2010/07-12-know-how-part-1-2) for it, **Magic** has been kickin' it since 1993. I'm 28 years old, making me just 9 when it first released. While "my generation" can mean a wide range of ages, those who play **Magic** and are aged similar to me often have stories like mine: learned it in school from friends, bounced in an out throughout, and settled into it fully when plenty of time and income became available.
+
+</div>
 
 Working for The Man has benefits, you know?
 

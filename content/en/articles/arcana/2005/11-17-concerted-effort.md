@@ -70,7 +70,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The *Ravnica* card **Concerted Effort** is all about sharing -- for the purpose of butt-kicking.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Concerted Effort" src="https://i.ormos.uk/0e/e5/0ee5f3050844b000e6499d4b731d6068d8b16b4e3d6821dab3db5659030705c3.jpg"></a></figure>
 

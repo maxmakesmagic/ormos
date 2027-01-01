@@ -68,7 +68,11 @@ archive_source:
   sha256: da4402aaeb4675a2ccae6cafa615df9535a3d320f55e9f086a08875300cbb16d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 All eyes are on Honolulu this weekend for Pro Tour *Dark Ascension*. The top players in the world will be battling in the Standard and *Innistrad*/*Dark Ascension* Booster Draft formats, culminating in Sunday’s Standard Top 8. All three days can be seen via the [live video stream here](https://web.archive.org/web/20120209000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/webcast/home), part of 2012’s expanded Pro Tour coverage. The webcast begins Friday at 2 p.m. EST.
+
+</div>
 
 *   **Standard on Magic Online**
 

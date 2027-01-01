@@ -71,7 +71,11 @@ archive_source:
   sha256: d766b8f6dbfcebc03f86c8c128275dd1be75d448f692640b80aa7d13bee152b6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Jesper Ejsing's [The Iron Guardian Stirs](https://web.archive.org/web/20100618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Iron+Guardian+Stirs) artwork from *[Archenemy](https://web.archive.org/web/20100618000000/https://magic.wizards.com/en/node/642781)*. Enjoy.
+
+</div>
 
 ![The Iron Guardian Stirs](https://i.ormos.uk/3f/88/3f8884d997ab07a0a5e6e258d18869b1b1e2e9434b54b84f35b8d42a01dc5d87.jpg)
 

@@ -79,7 +79,11 @@ render_recovery: []
 *   [![Elves decklist](https://i.ormos.uk/23/89/23894567b720316e2a6ba83f72fdff8d7ad66ec98c705aef9a80b16b2be8f931.jpg)Elves decklist](https://web.archive.org/web/20080812000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_elvesvsgoblins_themedeck#deck1 "Click to view 'Elves decklist'.")
 *   [![Goblins decklist](https://i.ormos.uk/5e/72/5e729624156ef36fdeac89e8ab5b0b8c4f08e10a4841c00ce95a14566c8b9439.jpg)Goblins decklist](https://web.archive.org/web/20080812000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_elvesvsgoblins_themedeck#deck2 "Click to view 'Goblins decklist'.")
 
+<div class="drop-cap">
+
 **Choose your side!** 
+
+</div>
 
 This holiday season, give yourself—or a buddy—a tasty little collection of cards with *Duel Decks: Elves vs. Goblins*. Inside you'll find two ready-to-play decks developed specifically for bashing againast each other. The decks feature Elves and Goblins—the most popular tribes in the game. They're ready to go right out of the box, so choose your favorite and start playing!
 

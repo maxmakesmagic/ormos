@@ -104,7 +104,11 @@ render_recovery:
 ---
 [![](https://i.ormos.uk/71/5d/715d6aeaf2100f25708e57122234f2cb76b132f901283f65ba2902725904e050.jpg)](/en/events/2012/qualifiers/2012-world-magic-cup-qualifiers)
 
+<div class="drop-cap">
+
 Davi Cisne became the first member of the Brazilian National team by winning his country's [World **Magic** Cup Qualifier](/en/events/2012/qualifiers/2012-world-magic-cup-qualifiers) with an exciting new green-blue-black aggro deck that uses evolve, undying, and even scavenge to assemble a +1/+1 counter theme, which it exploits with Zameck Guildmage. 
+
+</div>
 
 At its core, Davi's deck is an aggressive deck with Rancor and eight creatures with haste supporting seven one-mana creatures (plus two Rapid Hybridizations, which should generally target his undying creatures). After Davi gets his initial pressure down, he has a smattering of counterspells to stop the opponent from taking control, as well as Duskmantle Seer to literally go over the top of opponents' blockers, beating the most common flying blocker, Restoration Angel, in a fight, and punishing opponents for the high casting costs we regularly see in Standard. 
 

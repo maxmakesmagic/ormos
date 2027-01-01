@@ -161,7 +161,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I remember the moment very clearly. It was December and I was in Yokohama, Japan for the 2005 **Magic** World Championships. I had just finished gunslinging when fellow R&D member Henry Stern came up to me. “They have playtest cards,” he said. By “they” I knew he meant the major rumor site. 
+
+</div>
 
 “For *Guildpact?*”
 

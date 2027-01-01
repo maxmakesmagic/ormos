@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Mike Hall](https://i.ormos.uk/56/00/56004e19ff4ba775af91e479b73a03a7440eb827ef50ff7269c42301f916a0b0.jpg)
 
+<div class="drop-cap">
+
 Mike Hall made it into this tournament at the last possible chance: the midnight Constructed Grinder. Since then he's only posted a disappointing 2-3 in Constructed, but his perfect record in the draft rounds means that he has a good chance at Top 8. Alex Melnikow is an excellent player from Syracuse who's been on the Pro Tour for a while but hasn't yet had a high profile finish. He qualified for this tournament based on his rating.
+
+</div>
 
 "Today I knocked two of the people in my room out of contention," mused Alex as he shuffled. "I'll have to apologize to them." He didn't actually know his roommates before this weekend, as him and a friend showed up without any sort of arrangements for a hotel room. Luckily they found some fellow gamers who were willing to share.
 

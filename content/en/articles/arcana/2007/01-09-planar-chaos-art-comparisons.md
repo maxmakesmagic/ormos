@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 As you’ll see at the [*Planar Chaos* prerelease](https://web.archive.org/web/20071020005522/http://wizards.com/default.asp?x=mtgcom/prerelease/planarchaos), the set plays with the theme of “time” in twisted new ways. Kev Walker’s art of [Damnation](https://i.ormos.uk/54/2a/542a6472a4ff0d0160dedaa4c7123c96cd437a68259296d6231dd049b4eec324.jpg), a virtual mirror of his *Seventh Edition* Wrath of God piece, gives us a visual statement of the idea that not all memories are happy ones.
+
+</div>
 
 Mouse over this high-resolution shot of Wrath of God to see the transition to *Planar Chaos’s* interpretation of the spell:
 

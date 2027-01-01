@@ -73,7 +73,11 @@ archive_source:
   sha256: 7a38951e4fed8ca395f3016e378b31bae5385bdcae4b7cbf0876b82623f31c7a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When Dominik Prosek and Chris Fennell met at the feature match table, they were sitting down for the most important match of their lifes. Sitting at twelve wins and three losses each, a win would put them at 36 points, one intentional draw away from a coveted Top 8 slot.
+
+</div>
 
 **The Decks**
 

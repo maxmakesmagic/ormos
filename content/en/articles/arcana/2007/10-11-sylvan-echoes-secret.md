@@ -70,7 +70,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Take a look at Sylvan Echoes. It's a card that enables green to get extra benefit from the clash mechanic. Green might see clashing in terms of the hunt: a duel between predator and prey.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Sylvan Echoes" src="https://i.ormos.uk/f3/5a/f35ab0c7fb81f11e1e7e00872c0a4f17bc2ceed51452412625b7e2e0214aed38.jpg"></a></figure>
 

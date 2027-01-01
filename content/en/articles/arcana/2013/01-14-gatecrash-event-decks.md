@@ -62,7 +62,11 @@ archive_source:
   sha256: 6904376328ecf3b6735b157215e36e2a27acec95b9d55952e55ccb0bd436c75c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You look like someone who'd be interested in the *Gatecrash* Event Decks.
+
+</div>
 
 ![](https://i.ormos.uk/43/23/4323cd02b437df583ed3b2ade2349ec3076b458883d3e0b4c266002893fba739.jpg)
 

@@ -83,7 +83,11 @@ render_recovery:
   - Mudbutton Clanger
   occurrences: 2
 ---
+<div class="drop-cap">
+
 You may notice, at some point today, that card links in articles and decklists are now taking you to a new version of Gatherer. This Gatherer, in continuous development since late last year, is the culmination of our efforts to improve the searchability of our Magic Card Database for all of our users. Although we will continue to work on improvements and integration of features requested by the community, today is the day "Beta" Gatherer becomes Gatherer and we retire the old version.
+
+</div>
 
 We're always looking for input from the community about how to improve the features we provide inside Gatherer. If you have suggestions, feel free to [post about them in the forums](http://forums.gleemax.com/showthread.php?t=1177094), send us an email, or for technical issues, you can use the built-in [Feedback](https://web.archive.org/web/20090416000000/http://beta.gatherer.wizards.com/pages/feedback.aspx) tool as well.
 

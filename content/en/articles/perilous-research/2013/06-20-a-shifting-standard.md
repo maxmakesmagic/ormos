@@ -221,7 +221,11 @@ render_recovery:
   - Skullcrack
   occurrences: 349
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research, DailyMTG.com's exclusive **Magic Online** column. This week, I'd like to take a look at the major players in Standard and discuss their positioning in the current format. Standard has gone through some big changes over the last week. It's important to understand the implications of the new breed of control decks and the rise of Domri Rade if we want to perform optimally at upcoming Standard events. 
+
+</div>
 
 ![](https://i.ormos.uk/7d/d9/7dd93e32b51faec814c86e430fc4e1bd5e28b78ed3178868f3ed3be244b190eb.jpg)
 

@@ -88,7 +88,11 @@ render_recovery:
 
 ![Skyknight Legionnaire](https://i.ormos.uk/17/c6/17c6546e93123d9bdd712b34e98bae97173394bcb24a3ea335d97dc5f2b7234a.jpg)
 
+<div class="drop-cap">
+
 Greetings and welcome to my last preconstructed deck evolution! I enjoyed the debate on last week's Message Boards about which one should be the focus of this last experiment. Some said it should be Night Terrors, [the deck we created](/en/articles/buildingonabudget/2005/10-10-interlude-my-mirage-precon-part-2). Others said the last deck should be Domain or Sunburst, to embrace the five colors of **Magic**. Still others said I should let my hair down to embrace big spells a la Pulverize or Wicked Big. Most people picked out the preconstructed deck that they associate with their introduction to **Magic**. Very little consistency existed among the decks people discussed.
+
+</div>
 
 Imagine my surprise, then, when the silent majority showed up in force to ensure that I completed my set of Ravnica guilds:
 

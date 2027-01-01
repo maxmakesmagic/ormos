@@ -281,7 +281,11 @@ render_recovery:
   - Splinter Twin
   occurrences: 375
 ---
+<div class="drop-cap">
+
 The last time we had one of these Guild Theme Week things I focused on the Selesnya Guild's trademark deck, [Ghazi-Glare](/en/articles/top-decks/2012/10-04-a-history-lesson-the-best-selesnya). Many readers appreciated the one-deck walk down memory lane so I would love to do the same thing for Azorius... but that is hard, seeing as Azorius never had any kind of Ghazi-Glare. 
+
+</div>
 
 Which is not to say there haven't been good, impressive, important, all-important, and flat-out *groundbreakingly great* white-blue decks. In fact, the dawn of **Magic** strategy came thanks to Brian Weissman's essentially white-blue "The Deck" (which taught us most everything we know about card advantage and even creature-poor and creatureless strategies)... 
 

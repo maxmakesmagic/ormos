@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpcin14/closing.jpg)
 
+<div class="drop-cap">
+
 This morning things seemed so new. Spring. *Born of the Gods*. The first Grand Prix in Cincinnati. A wide world of variations on multiple archetypes. Newness seemed to be in the air.
+
+</div>
 
 But then No. 11 Alexander Hayne came along and reminded us that he's actually an alien sent to Earth to dominate Grand Prix tournaments, and no matter how much we think we've moved on, he's going to be there 9-0ing Grand Prix Day 1s.
 

@@ -115,7 +115,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/90/f2/90f200df52df04b8838cf2b2b61a829f6c000be82fd8e7e130963da3bdf36df5.jpg)
 
+<div class="drop-cap">
+
 Ten years ago, I first read about the people who make **Magic** and dreamed about how much fun being one of them must be. Two years ago, I decided that I would try to make that dream a reality. One year ago, I started working for Wizards. 
+
+</div>
 
 Of course, nothing is that simple. There have been many significant events during my journey as a **Magic** player. I could talk about the day my seventh-grade friend Andrew introduced me to the game in 1997. I could talk about the *Odyssey* Prerelease that hooked me on the rush of big tournaments. I could talk about the 2002 Amateur Championships at Gen Con, where I placed fourth out of 364 players in the first constructed tournament I traveled more than twenty minutes for. I could talk about the second half of 2005, in which I won my first Pro Tour Qualifier, played in a Pro Tour, and made the Top 8 of [Grand Prix–Charlotte](/en/events/2006/gpchar06/decks-krumbled-by-ichorid). These were all formative events. However, they don't explain why I decided to be a **Magic** developer or how I had a few skill ranks of **Magic** development before I started working here. To explain that, we must travel back in time about four years to my fateful first meeting with the Cube, a geometric shape that changed the course of my life.
 

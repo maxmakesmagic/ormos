@@ -88,7 +88,11 @@ archive_source:
   sha256: 5217d9c3c1d43544fada474ddeb56e427f036fc7ba41eb27e50b55a6d3f2d569
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to “End of Turn Week!” I have been waiting for a theme week like this to really dig into some truly flavorful stuff. The impact that the end of turn has on art, flavor text, and **Magic** world-building in general is as far-reaching as any other facet of the game. Only slightly more powerful than that is the stench of the viscous sarcasm that drips off of the first three sentences of this article!
+
+</div>
 
 When I found out about “End of Turn” week, I felt a little Gruul. I felt like you all, my peeps, were being completely ignored. “End of Turn Week” has even less significance to Vorthos than ”[Tempo Week](/en/articles/savortheflavor/2006/05-17-vorthos-breaks-free-2)” did. At least tempo provided a springboard to a fun little story about a young and defiant Vorthos, capped off by his immortal quote “Vorthos doesn’t care about Tempo!” Well, Vorthos doesn’t care about the end of anybody’s turn either. Yet here we are, in “End of Turn Week.”
 

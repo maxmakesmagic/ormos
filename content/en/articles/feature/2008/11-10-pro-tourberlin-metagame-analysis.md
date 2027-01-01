@@ -76,7 +76,11 @@ archive_source:
   sha256: 0e1921c335fedd659b2bb3d4d520c61ca929f98b72e93d8f18d37303f131bfaf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 What was expected to be a popular deck, but not the most popular, ended up giving perhaps the most impressive display of any archetype at a Pro Tour. Ever. Elves! placed six players in the Top 8, including a clean sweep of the Top 4. This is some rarefied territory here. With 33 different decks represented in the field, for one deck to show that level of dominance is pretty unique. Without getting too math-y here, the chances that a single deck in a 33-deck field would place six in the Top 8 are significantly less than 1%. Significantly less than .001%, even. Really, just very small. Elves! didn't stop with the Top 8 either; there were seven more decks in the Top 32 featuring those pointy-eared mana machines.
+
+</div>
 
 Before examining further the success of the Elves! deck, first let me recap what the field looked like as a whole, as first reported by Bill Stark.
 

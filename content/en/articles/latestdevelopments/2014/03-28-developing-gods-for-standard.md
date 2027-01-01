@@ -92,7 +92,11 @@ render_recovery:
   - Wall of Frost
   occurrences: 20
 ---
+<div class="drop-cap">
+
 Mark Rosewater pointed out in [his article on Monday](/en/articles/makingmagic/2014/03-24-modern-gods) that the Gods went through a ton of iterations in design because we knew we needed to get them right. The last time we did something approaching an enchantment block was Urza's block, and while the block contained a ton of enchantments, all of the power was in the artifacts. That is a clear lesson that people generally view a block based on the powerful and iconic cards that come out of the block, and less by what the intentions of that block are by us. Mark often says that if your theme doesn't show up at common, it isn't your theme. Well, for development, we take a similar view of Standard—if the set's theme doesn't show up in Standard, then we did something wrong. 
+
+</div>
 
 We wanted bestow, devotion, monstrosity, and heroic to show up to some extent in Standard, although the exact number of each cards that would show up was less important than getting the overall feel of the block to impact the format. We look at some mechanics and say, "This mechanic will have a Standard deck based around it," and others and say, "This mechanic will have sweet individual cards that we can get to work in Standard." Devotion is an example of a mechanic that ends up creating decks around it, while monstrosity is pretty hard to make a deck around, so we instead tried to create individual designs that would show up in existing decks, like Polukranos, Stormbreath Dragon, and Fleecemane Lion. 
 

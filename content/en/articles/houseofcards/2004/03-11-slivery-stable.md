@@ -724,7 +724,11 @@ render_recovery:
   - ask@wizards.com
   occurrences: 2
 ---
+<div class="drop-cap">
+
 When Scott Johns told me that this week would be Sliver Week, I immediately had a bone to pick. Oops, I meant “nose,” not “bone.” But once I was done with that, I needed to have a little chat with Scott. Since my tape recorder's batteries had run down, I'm going to take some dramatic license in reconstructing the conversation. (That's literary-speak for “completely make the whole thing up.”)
+
+</div>
 
 **Mark**: Uh, Scott…  
 **Scott**: Oh, hey, Mark. Call me Sir.  

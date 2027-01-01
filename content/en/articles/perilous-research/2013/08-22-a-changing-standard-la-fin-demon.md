@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 12
 ---
+<div class="drop-cap">
+
 The last PTQs for Pro Tour *Theros* are in the books. This Standard PTQ season has been one of the most dynamic in Constructed history. A new archetype or new version of a previous archetype seemed to spring up every week. As it turns out, the end of the PTQ season is not the end of Standard's hyperdrive evolution. Standard has undergone some big changes over the last two weeks. Today, we'll be taking a look at the new face of Standard. We will discuss the major archetypes appearing on **Magic Online**, specifically focusing on why each deck is strong in the current format. 
+
+</div>
 
 Standard has become increasingly midrangey over the last two weeks. Aggressive [Burning-Tree Emissary](https://web.archive.org/web/20130822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning-Tree+Emissary) decks have become mono-red in most cases to harness the power of [Burning Earth](https://web.archive.org/web/20130822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Earth) to its maximum potential. Red-White-Blue Control, a tier-one deck just two weeks ago, has drastically faded in popularity and success in the face of [Cavern of Souls](https://web.archive.org/web/20130822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+of+Souls), [Thundermaw Hellkite](https://web.archive.org/web/20130822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundermaw+Hellkite)s, Planeswalkers, and the newest versions of Junk Rites, which present an incredibly difficult matchup. 
 

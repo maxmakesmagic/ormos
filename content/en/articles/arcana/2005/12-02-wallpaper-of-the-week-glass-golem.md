@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Glen Angus's **Glass Golem** from *Ravnica: City of Guilds*. Enjoy.
+
+</div>
 
   
 

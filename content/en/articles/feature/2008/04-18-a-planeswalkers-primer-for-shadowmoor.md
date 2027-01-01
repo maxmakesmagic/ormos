@@ -105,7 +105,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
  *Shadowmoor*'s prerelease is imminent. But before you go into battle, you need to know what new tricks you'll have up your sleeve. We're sure you've been checking out the [Card Preview Archive](https://web.archive.org/web/20111021035504/http://www.wizards.com/Magic/TCG/Article.aspx?x=magic/shadowmoor/spoiler) every day and devouring every word in our preview articles. To aid in your preparation, we've recorded videos for all the new *Shadowmoor* mechanics so you can see **hybrid**, **wither**, **persist**, **conspire**, and **untap** in action.
+
+</div>
 
 ### Hybrid
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: d2e404f68ab26f218c0e1c71527eace737abeb920160395041b67fdb34d00925
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I guess you could say I've been around the block once or twice -- or five times. My friends know me to often wheel and deal at a tournament site when I need some cards or am just looking to build my collection. I tend to have a pretty good bead on the values of most things **Magic**, and that's one reason why I write this column – because it just comes naturally.
+
+</div>
 
 Oh, heh, I guess you were expecting me to talk about *Champions of Kamigawa* this week, with the awesome release tournaments coming up and all…
 

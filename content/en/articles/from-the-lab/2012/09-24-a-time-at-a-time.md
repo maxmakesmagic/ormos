@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab. By now, *Return to Ravnica* has been fully cemented in **Magic**'s timeline, thanks to last weekend's Prerelease. As I type, the event hasn't yet occurred, but I'm sure I had fun this weekend. I think I'm sure. Wait... *when* am I???
+
+</div>
 
 Ack, sorry. Nothing can discombobulate like a good time loop. Since moving to Mondays, I've been experiencing strange foggy patches that occasionally smear my thoughts. Sometimes I wonder if I've left a part of myself behind, stranded in the past. And if so, what's presently replaced it? And what's my relationship with my own future?
 

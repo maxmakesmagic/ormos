@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 4dd532db6e385a5ab48269de9bcfde00e2297b2b82b971d960b2c69c9a9997ed
 ---
+<div class="drop-cap">
+
 Pro Tour–San Diego is this weekend, and while I unfortunately won't be attending, I'm looking forward to reading and watching the live coverage. This should be a pretty exciting event. It's the first Pro Tour of the year, and there are plenty of players who are going to be out for blood. That means that you are going to get to see tons of cool new Standard decks. Will [Jace, the Mind Sculptor](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) turn out to be all that and a bag of chips, as it's been made out to be? Will the new rare duals that turn into creatures have a huge impact? Will [Abyssal Persecutor](https://web.archive.org/web/20100216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abyssal+Persecutor) leave its mark? Will Jund continue to cascade its way to the top?
+
+</div>
 
 Just as importantly, this is going to be the first major Limited event to showcase *Worldwake*. That means that this weekend is going to do a lot to both preview and set the tone for how the set is going to be drafted over the next couple of months. Is the format going to be defined by Allies? Will monocolored decks waltz through the opposition? Will black be overdrafted? Will white beatdown decks beat everyone down?
 

@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When you're the No. 2 Ranked Player in the world and the wider-than-you-think-margin of 8 or so Pro Points behind the No. 1 Ranked player, Jeremy Dezani, how do you overtake the leader to claim the top spot? It's a question Reid Duke is trying to answer, and had begun with an undefeated draft that turned into a 7-1 Day One record at Pro Tour *Journey into Nyx*. 
+
+</div>
 
 While the draft viewer covers each of his Day One Draft picks, there's more to the story than simply seeing the end results. How does one of the preeminent players in the world handle *Theros* block Draft? 
 

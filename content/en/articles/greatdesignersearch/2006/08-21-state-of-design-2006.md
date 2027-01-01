@@ -100,7 +100,11 @@ archive_source:
   sha256: a34ec7c67fdda885cfde6b45b6447d19025c71abddfebc4d613835118623c423
 render_recovery: []
 ---
-[Lastyear](/en/articles/makingmagic/2005/08-29-state-of-design-2005) I began a tradition that I plan to continue as long as I'm Head Designer. I am referring to the annual State of Design column. Modeled after the American President's State of the Union address, this column is meant to give you an idea of where I, the guy in charge of **Magic** design, feel the game is headed. In addition, at the end of this article I have an announcement so awesome that it will literally rock some of your worlds. It hits upon an issue that has generated more letters to me than any other topic. But that's for a little later. Let's focus on the topic at hand. **Magic** design, how are things going?
+<div class="drop-cap">
+
+[Last year](/en/articles/makingmagic/2005/08-29-state-of-design-2005) I began a tradition that I plan to continue as long as I'm Head Designer. I am referring to the annual State of Design column. Modeled after the American President's State of the Union address, this column is meant to give you an idea of where I, the guy in charge of **Magic** design, feel the game is headed. In addition, at the end of this article I have an announcement so awesome that it will literally rock some of your worlds. It hits upon an issue that has generated more letters to me than any other topic. But that's for a little later. Let's focus on the topic at hand. **Magic** design, how are things going?
+
+</div>
 
 The short and simple answer is really well, but when was my column ever about the short and simple answer? Let's begin by looking at the three goals I set out for **Magic** last year (in 2005's State of the Design column):
 

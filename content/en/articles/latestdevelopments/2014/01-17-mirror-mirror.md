@@ -116,7 +116,11 @@ render_recovery:
   - Jace, Architect of Thought
   occurrences: 33
 ---
+<div class="drop-cap">
+
 It's preview week on DailyMTG.com, and that means it's time for a new card from *Born of the Gods*! The card shouldn't need too much context to understand, so without further ado, I give you Fated Infatuation. 
+
+</div>
 
 ![](https://i.ormos.uk/95/cd/95cd89904526688330a05a24c42ed0743069f5493ea182090cb889a9c0e2cf16.jpg) 
 

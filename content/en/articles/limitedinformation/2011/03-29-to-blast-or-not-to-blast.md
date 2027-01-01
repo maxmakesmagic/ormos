@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 05a59868ac59624dbf2ad70651d1fc3a4f620bcbe24815a2a46a7cb0b43d80ea
 ---
+<div class="drop-cap">
+
 When you are playing against an infect deck, you need to use your resources in a very different way than you would normally.
+
+</div>
 
 To better appreciate the nuances of playing against infect as opposed to playing against a traditional deck, let's look at what you need to consider when deciding whether or not you need to use a [Galvanic Blast](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast) on a turn-two [Leonin Skyhunter](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Skyhunter) out of a traditional deck, and what you should consider when you are deciding if you are going to use your [Galvanic Blast](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast) on a turn-two [Plague Stinger](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Stinger).
 

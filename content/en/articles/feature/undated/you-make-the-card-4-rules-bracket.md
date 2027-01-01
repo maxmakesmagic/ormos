@@ -60,7 +60,11 @@ render_recovery:
   - Necropotence
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Welcome back to You Make the Card, the series where you, the members of the **Magic**-playing community, can work together to design a **Magic** card to appear in a future **Magic** set. In previous votes, we decided that our card would be a black non-Aura enchantment. Most recently, we called for submissions of rules text. We received 7,709 submissions! Thanks to everyone who took the time to design rules for the card! 
+
+</div>
 
 ![](https://i.ormos.uk/8b/62/8b621bd01e3ecbc850d03fa21baf9cb0cb9dbcbf7888d9284ed542e563de1d5d.jpg) 
 

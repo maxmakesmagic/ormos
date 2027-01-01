@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 So, let's review from [last week](/en/articles/buildingonabudget/2005/09-26-dead-aflame-death-sorceries-and-a-mirage): I have the opportunity to create one of the four preconstructed decks for the online release of *Mirage*. My articles today and next week will walk you through my card choices for the deck, and I fully expect you to give me feedback via the Message Boards as if this were one of my regular preconstructed deck evolutions. Speak up early and often on today's Boards, because after next week the deck pretty much gets finalized and shipped off to R&D.
+
+</div>
 
 I know that some folks are going to be put off by these two articles, especially if they don't have access to ***Magic** Online*. Although I get asked almost weekly to focus--not all the time, just once in awhile--on older cards, an all-*Mirage* precon is not something everyone will find captivating. To these people, I say... Come on, man! *I get to make my own preconstructed deck!* Don't begrudge me my cool once-in-forever experience!
 

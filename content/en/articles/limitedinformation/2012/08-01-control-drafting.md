@@ -68,7 +68,11 @@ archive_source:
   sha256: 4a1463469aeeafbfc427252a22f1077b9dbc662cfda45fcb63f47b2a31f71fa0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M[ogg Flunkies](https://web.archive.org/web/20120801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=ogg+Flunkies), [Welkin Tern](https://web.archive.org/web/20120801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Welkin+Tern), [Tormented Soul](https://web.archive.org/web/20120801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormented+Soul), [Fog Bank](https://web.archive.org/web/20120801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog+Bank), and [Guardians of Akrasa](https://web.archive.org/web/20120801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guardians+of+Akrasa) are all strong cards in the right deck. But they aren't good fits in every deck. If you're playing an aggressive deck with a lot of cheap creatures, then you can make very good use of the oversized (for its cost) [Mogg Flunkies](https://web.archive.org/web/20120801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Flunkies). Similarly, evasion creatures like [Welkin Tern](https://web.archive.org/web/20120801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Welkin+Tern) and [Tormented Soul](https://web.archive.org/web/20120801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormented+Soul) are great in fast decks, particularly if you have exalted creatures or other ways to enhance them, like [Rancor](https://web.archive.org/web/20120801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor).
+
+</div>
 
 ![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/daily/li/li206_5cards.jpg)  
 

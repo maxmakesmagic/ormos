@@ -84,7 +84,11 @@ archive_source:
   sha256: 25b51d48e9e4dbb2b5d6a180168d341edffbdd52a29fee58a7cba44b8c6da3ce
 render_recovery: []
 ---
+<div class="drop-cap">
+
 For those planning to hear me talk about flashback, you're going to have to wait a week. My teaser last week accidentally talked about the next theme week that doesn't happen until seven days from now. That means I have this week free to talk about anything I want. Luckily, Ethan provided me with a topic in [his feature article](/en/articles/feature/2011/11-28-the-secrets-of-magic-r-d) last week when he broached an issue that I've been meaning to talk about for quite some time. So as long as I have a free week, let's talk about something R&D has been up to for over three years (and the work leading up to it for three more), a little something we call New World Order.
+
+</div>
 
 Today's column will introduce you to a big problem we had to solve, the solution that problem led to, and the realization that our solution not only solved our problem but made the game better overall. There's a lot to cover, so let's get started.
 

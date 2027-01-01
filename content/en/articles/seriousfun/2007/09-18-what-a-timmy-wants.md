@@ -76,7 +76,11 @@ archive_source:
   sha256: 8c575bb0a70f98e1e2b027528d1d27e45f8dc84beb68a460ffcdac3569bdd568
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let us discuss, for a moment, the desires of a Timmy. 
+
+</div>
 
 [Timmy, Power Gamer](https://web.archive.org/web/20070918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Timmy%252C%2BPower%2BGamer)Timmy, in case you're not familiar with Wizards' psycho-demographics, is the type of player who wants to swing with big men. *Huge* men. He gets off on gigantic power plays, adores his 13/13 islandhome guy, and likes it whenever he can use his [Elvish Piper](https://web.archive.org/web/20070918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Piper) to plop a [Scourge of Kher Ridges](https://web.archive.org/web/20070918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scourge+of+Kher+Ridges) straight into play. 
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: d74af4d18907f5b5af89f3dde1585da5999d214c5db6f7e83c2d5f8681919e7e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Chippy's **[Thelonite Hermit](https://web.archive.org/web/20061110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thelonite+Hermit)** from the *Time Spiral* set. Enjoy.
+
+</div>
 
 ![](http://archive.wizards.com/global/images/mtgcom_arcana_2004_pic1_en.jpg)
 

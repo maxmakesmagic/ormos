@@ -67,7 +67,11 @@ render_recovery:
   - Terashi's Verdict
   occurrences: 22
 ---
+<div class="drop-cap">
+
 The various iterations of Shop Fireball have probably achieved the most fame and prestige of any Japanese team. Their only competition for the "Greatest Team" moniker comes from P.S. 2, but Fireball's leader Itaru Ishida is the undisputed Japanese master of Team Limited, and is considered by many to be one of the top Team Rochester players ever. Their opponents for this round are Ligers, otherwise known as Brian Kibler, Eric Froehlich, and Ben Stark. Contrary to popular belief, Dragons remain Brian Kibler's favorite animal, but Ligers are a close second.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/40/ab/40ab39351342bf1ffd0ef6ee7de82a609e1ebe819b68ae88ee4fdbac64cd1ea6.jpg"></div><div><i>Brian Kibler played Dragon Master vs. Okamoto's Last Emperor.</i></div></td></tr></tbody></table>
 

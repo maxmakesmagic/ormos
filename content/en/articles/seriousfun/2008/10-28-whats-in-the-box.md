@@ -184,7 +184,11 @@ render_recovery:
   - Glaze Fiend
   occurrences: 231
 ---
+<div class="drop-cap">
+
 A few weeks ago, I talked about leagues, and specifically mentioned a "box league" that myself and the rest of the **Magic** web team have been participating in. Each of us opened a box of *Shards of Alara* boosters — which is a ton of cards, let me tell you — and started trading, building decks, and playing matches.
+
+</div>
 
 After I had opened half of my Sealed pool, I was thinking about some kind of Naya concoction, hoping to capitalize on Ajani Vengeant, Realm Razer and two Bull Cerodons. I did have a few cards to tempt me to other shards — Violent Ultimatum, Sharuum the Hegemon, Kederekt Leviathan, and Battlegrace Angel, among others, but I really didn't think any of that was going to stick.
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 1fd06d049be2e7419a53477f7560e1f6ff89f8206e28685985a948ebd5c12220
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I can't be certain, but as Grand Prix Lincoln wound down to its exciting conclusion last weekend I think I saw Brian Kibler checking travel websites for deals on flights to Baltimore. With his win at Pro Tour *Dark Ascension* just two weekends ago, Kibler had surged into a commanding lead for the title of US National Champion and the captaincy of the American team at this summer's World **Magic** Cup. He was more than 10 Pro Points ahead of his nearest challengers—all ChannelFireball teammates—Josh Utter-Leyton, Luis Scott-Vargas, and David Ochoa, but with LSV's semifinal showing in Lincoln that lead was cut to a mere 8 points.
+
+</div>
 
 With Pro Tour *Dark Ascension* now in the books, you can understand why players around the world—from top pros to FNMers dreaming about playing on the international stage—have the World **Magic** Cup on their minds.
 

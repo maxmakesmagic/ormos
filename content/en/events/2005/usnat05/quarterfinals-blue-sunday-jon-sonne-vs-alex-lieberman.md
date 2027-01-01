@@ -240,7 +240,11 @@ render_recovery:
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/1a/60/1a6047bcad6996d9254dbbd21fe7ae7112f69bd3ebe3c6b99e8bb87d75adf1b0.jpg"><br><i>Lieberman, left, and Sonne were playing nearly identical decks.</i></td></tr></tbody></table>
 
+<div class="drop-cap">
+
 While Jon Sonne has been on the gravy train for about six years longer than Alex Lieberman, neither are strangers to Sunday play, with each able to claim a Grand Prix victory in this season (Sonne at Austin '05, Lieberman at Minneapolis '05). Semi-teammates on the revamped Seven Kings, they are playing similar Blue Urzatron decks, with the primary difference being Jon's access to Jushi Apprentice out of the board as opposed to Alex's Cranial Extractions. Those were made possible through a single swamp and some Talismans of Dominance, intended to improve the post-board Tooth and Nail matchup - a deck which is conspicuously absent from the Top 8.
+
+</div>
 
 ### Game 1
 

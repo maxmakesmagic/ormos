@@ -85,7 +85,11 @@ archive_source:
 render_recovery: []
 display_title: <i>Lorwyn</i> One for the Team
 ---
+<div class="drop-cap">
+
 Welcome to the third (and final) *Lorwyn* Preview Week! Today I'm going to show you another preview card, talk a bit more about what you can expect in *Lorwyn* and then make a few not-so-subtle hints that perhaps you want to go to the [prerelease](https://web.archive.org/web/20070924000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases) this weekend. You want to know why I'm personally extra pumped on *Lorwyn*? Because I drafted it today and I had a blast.
+
+</div>
 
 ![Three Lorwyn Boosters](https://i.ormos.uk/44/e8/44e8ab09f98c6148c591e25510b12884f05603cb314b803a747be5c98417c1ac.jpg)
 

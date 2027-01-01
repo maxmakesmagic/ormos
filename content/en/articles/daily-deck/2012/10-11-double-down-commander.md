@@ -159,7 +159,11 @@ render_recovery:
   - Vraska the Unseen
   occurrences: 95
 ---
+<div class="drop-cap">
+
 Commander has continued to grown in popularity over the past few months, and more and more local game stores have begun running Commander circuits of all varieties. The spirit of the format remains on the more casual side of **Magic**, but just about anything and everything can be done with it. In fact, a new variant of the format seems to be one in which a player can utilize two Commanders so long as they remain the same color(s). Recently, Devon Rule wrote about a Commander list taking advantage of this variant for Gathering**Magic**.com. 
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Savra, Queen of the Golgari" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Savra,%20Queen%20of%20the%20Golgari&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Jarad, Golgari Lich Lord" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Jarad,%20Golgari%20Lich%20Lord&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="2">&#10;      <i>Both are interchangeable commanders in Devon's deck!</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

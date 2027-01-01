@@ -511,7 +511,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Challenges are always interesting affairs. When it comes down to certain cards, there are really very narrow things that a card is capable of. For example, during [the Sundering Titan Challenge](/en/articles/singlecardstrategies/2004/03-10-the-sundering-titan-challenge), one of the big limitations of the challenge was that the Titan itself is basically just a Big Guy TM that comes with a Cool Effect ®. The effect isn't something that will ever really change, and the big guy will basically always be big. In essence, most of the decks just tried to be good at getting the Titan to do what it does by getting it out quickly or abusing its effect again and again.
+
+</div>
 
 The Clock of Omens challenge is different, because the effect of the card is far subtler. With the Clock, you can control which of your artifacts are tapped, and which are not. For an effect, it isn't that splashy but it has something that a lot of cards don't: potential for abuse.
 

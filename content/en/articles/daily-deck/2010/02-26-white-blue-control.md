@@ -401,4 +401,8 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Rumors of blue's death have been greatly exaggerated. While other players bemoaned the state of the color, Patrick Chapin, Gabriel Nassif, and their testing partners took advantage of some new *Worldwake* goodies to breathe new life into a classic control archetype. Treasure Hunt, Celestial Colonnade, and Everflowing Chalice team up with existing control options like Cancel, Day of Judgment, Negate, and Oblivion Ring, in a weird—no doubt carefully calculated—mix of numbers. You can read more in the [official event coverage](/en/events/2010/ptsd10/gortzen-goes-all-the-way-in-san-diego).
+
+</div>

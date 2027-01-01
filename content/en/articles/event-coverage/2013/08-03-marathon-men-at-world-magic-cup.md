@@ -43,7 +43,11 @@ archive_source:
   sha256: 8ee0189f299e5ef03f50bbd5a37aabb29e72b3c0df9aa7090654fe5b9addb5c1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Fortune favors the prepared, and at the top level of play that means countless hours of playtesting to master the formats at hand. The World **Magic** Cup brings its own challenges to this. Teammates usually have to deal with being spread out across their country, as well as the constraints of their personal schedules and responsibilities. Once the logistics are out of the way, they need to learn how to work as a team. What are their various strengths and weaknesses? What are their roles in the collaborative art of team sealed? All this before you even talk about sitting down to playtest specific formats. 
+
+</div>
 
 For six players this weekend, the race for the World **Magic** Cup is just part of a larger marathon. Josh Utter-Leyton, Shahar Shenhar, Willy Edel, Shi-Tian Lee, Stanislav Cifka and Yuuya Watanabe aren't just the captains of their national teams. They're competitors in the year's most prestigious tournament: The 2013 **Magic** World Championship. 
 

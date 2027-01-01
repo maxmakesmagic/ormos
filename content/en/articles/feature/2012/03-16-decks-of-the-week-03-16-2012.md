@@ -68,7 +68,11 @@ archive_source:
   sha256: be791e66419b69dfead02949f6777dbe7f023369af28969708b1dc9a9879095f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Legacy got a moment in the spotlight last weekend at [Grand Prix Indianapolis](https://web.archive.org/web/20120316000000/https://magic.wizards.com/en/events/coverage/martell%E2%80%99s-victory-lingers-indianapolis), where Tom Martell defeated Kenny Castor for the title. Check out the lists below to see what the top players in the world do when they have more than 10,000 cards at their disposal! For a slightly narrower field of cards, the Modern PTQ season is hurtling toward its conclusion. There are only three weekends left to [earn your invitation to Pro Tour *Avacyn Restored*](https://web.archive.org/web/20120316000000/https://magic.wizards.com/en/node/640181) in Barcelona. The metagame remains varied, with six different archetypes emerging victorious among the eight events listed below.
+
+</div>
 
 *   **Grand Prix Indianapolis (Legacy)**
 

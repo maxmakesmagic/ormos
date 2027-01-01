@@ -68,7 +68,11 @@ archive_source:
   sha256: 5efdee23e03f71b81ecfd12946087df02f0dda638e0a789244568af793431ddd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Usually, when an expansion set involves tokens that already exist in the block, we don't make new token cards for them. But *New Phyrexia* is different! Sure, there was a [Myr token in *Scars of Mirrodin*](/en/articles/arcana/2010/09-15-scars-of-mirrodin-tokens). But that was a Mirran Myr. *New Phyrexia* brings something new to the party!
+
+</div>
 
 ![](https://i.ormos.uk/b6/2c/b62c07dd13f331d13cc4d6b5081668813134da8ce7a319d5b6b20c5c0ed7cb8c.jpg) 
 

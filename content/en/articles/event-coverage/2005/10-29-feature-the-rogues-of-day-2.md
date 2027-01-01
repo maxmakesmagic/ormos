@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Much has been said about how wide open the format is. Completely true, yet despite how many viable options there are, the Day Two decks seemed to fall into a number of camps. [Dredge](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dredge)atog, Burn/Jank, No Stick, and so on. They're all viable, all rather common.
+
+</div>
 
 Some players, however, decided to walk the road less traveled and come up with concoctions of their own. A *very* retooled Affinity deck, [Stormscape Apprentice](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormscape+Apprentice)s, and the wildest Bidding deck ever marks the most unusual decks that played Day Two.
 

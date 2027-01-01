@@ -72,7 +72,11 @@ render_recovery: []
 ---
 ![Darksteel Citadel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darksteel+Citadel)
 
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20040301000000/http://archive.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:). This week we take a look behind the scenes at the art of *Darksteel's* **[Panoptic Mirror](https://web.archive.org/web/20040301000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Panoptic+Mirror)**, created by Glen Angus. During the design of the *Mirrodin* block, the Mirror was one of the main inspirations for the Imprint mechanic (read more about the history of [Panoptic Mirror](https://web.archive.org/web/20040301000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Panoptic+Mirror) in [Aaron Forsythe's article](/en/articles/latestdevelopments/2004/02-13-the-life-and-times-of-autospell).) As it is, the Mirror is a powerful way to hit your opponent with the same instant or sorcery each turn.
+
+</div>
 
 The Mirror also has important flavor implications in this set. The Panopticon, represented as the card [Darksteel Citadel](https://web.archive.org/web/20040301000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Citadel), is the abode of the creator of the plane of Mirrodin, [Memnarch](https://web.archive.org/web/20040301000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnarch) (as seen in [last week's Sketches](/en/articles/arcana/2004/02-23-sketches-memnarch-2)). In the top of his tower, [Memnarch](https://web.archive.org/web/20040301000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnarch) can peer over all of Mirrodin using that Mirror. So Mr. Angus has his work cut out for him.
 

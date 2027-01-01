@@ -242,7 +242,11 @@ render_recovery:
   - 'Circle of Protection: Red'
   occurrences: 381
 ---
+<div class="drop-cap">
+
 Perusing the Top 8 decks from the post-ban Philadelphia Standard PTQs, it seems pretty clear that Dismember may be a card you want to play in Standard.
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Joshua Herr's Vampires</h2>

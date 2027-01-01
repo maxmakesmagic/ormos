@@ -73,7 +73,11 @@ render_recovery:
   - Urborg Syphon-Mage
   occurrences: 39
 ---
+<div class="drop-cap">
+
 These guys have faced each other once before, at Pro Tour - Hawaii, where Osyp took down the win. As they shuffled up for this one, I asked about their record from the first round. Osyp was quick with his response: "Yeah, we both lost first round. But I don't know who he lost to. I lost to Tiago Chan, and the rest of our table is awful!"
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/3b/8f/3b8f5c7b8c66e503b3a386813d9bdf3e3ca5e64aa42e916b38e6ab186f43984b.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Osyp Lebedowicz and Shuu Komuro square off, while Scott chews on his laptop.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

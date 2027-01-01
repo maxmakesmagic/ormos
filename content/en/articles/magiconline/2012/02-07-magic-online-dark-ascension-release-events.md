@@ -73,7 +73,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 **D******a**rkness Ascends**
+
+</div>
 
 In Innistrad, no one ponders the existence of evil. It has always been there, and no one expects it to change. Vampires, werewolves, zombies, spirits, demons: these are part of the natural order of the world. Humans have always battled the forces of darkness and had their backs to the wall in the fight of good versus evil.
 

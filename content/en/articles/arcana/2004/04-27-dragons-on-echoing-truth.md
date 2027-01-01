@@ -89,7 +89,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 A simple image can tell a devastating story.
+
+</div>
 
 **[Echoing Truth](https://web.archive.org/web/20040427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Truth)**, the blue instant in the cycle of Echoing cards, returns a permanent, and all the other permanents in play with the same name, to their owners' hands. What is the most powerful use of [Echoing Truth](https://web.archive.org/web/20040427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Truth) you could imagine?
 

@@ -197,7 +197,11 @@ render_recovery:
   - Unburial Rites
   occurrences: 367
 ---
+<div class="drop-cap">
+
 The end of the world. We've been coming up on it for months now. Everyone has wondered how the world will actually end.
+
+</div>
 
   
 

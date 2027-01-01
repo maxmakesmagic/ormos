@@ -63,7 +63,11 @@ render_recovery:
   - Thrill of the Hunt
   occurrences: 24
 ---
+<div class="drop-cap">
+
 With over 15,000 cards registered for the Constructed part of Day One, and over 9,000 for the draft part, Nationals judges fielded questions aplenty. During rounds four and five, I wandered the event floor, talking to my fellow judges about interesting rulings and card interactions they had seen.
+
+</div>
 
 Tarmogoyf is a popular fellow today, and when a card is that popular, there are bound to be questions about it. Many of the issues with Tarmogoyf involved players having to constantly evaluate just how big it is, especially as the graveyards get bigger. The most common question about the Lhurgoyf was whether Incinerate kills a 2/3 when there are no instants in any graveyard. And the answer is that it does not-state-based effects aren't checked until after Incinerate has finished resolving and gone to the graveyard, at which time Tarmogoyf will be a 3/4.
 

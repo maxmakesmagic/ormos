@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/40/f1/40f13183191895b67fa7c53260305e34518d732423fe883d300f0e989392e46f.jpg)
 
+<div class="drop-cap">
+
 Never give up, never surrender. Veteran French player Xavier Petit finished the first day in the magical 128th place. Today he swept his first five rounds to reach this final round still in contention. It's not easy, but he kept believing and working for the Top 8.
+
+</div>
 
 Jaime may not have made a Rocky-like recovery today but he still had to work hard to reach this final round within reach of the Top 8. The round started with a rather long deck check, earning them an extra twenty minutes to play.
 

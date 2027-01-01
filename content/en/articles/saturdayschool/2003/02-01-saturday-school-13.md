@@ -72,7 +72,11 @@ archive_source:
   sha256: ce008e1b4b194e88a14029727815d99735b6d82af20961b54a14aad09f07b506
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The *Legions* questions are rolling in… clarifications of provoke, double strike, and more follow! Send your rules questions to Rune at ask@wizards.com.
+
+</div>
 
 Don't see the answer to your question? Check out the [Saturday School Searchable Rules Database](https://web.archive.org/web/20030201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
 

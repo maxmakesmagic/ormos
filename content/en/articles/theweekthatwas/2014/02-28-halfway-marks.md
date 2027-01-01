@@ -75,7 +75,11 @@ archive_source:
   sha256: 272022e6932ba90f096ba80d804d74d631f3e3ddd0487facb0b2bc05a668343c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 What was your favorite moment from last weekend's [Pro Tour *Born of the Gods*](/en/events/2014/ptbng14/mclaren-weaves-victory-in-valencia)? For me there is little question that it was eventual Pro Tour Champion Shaun McLaren's Game 3 of the quarterfinals against Tim Rivera. The game had been a little grindy and Rivera needed to find the blue combo pieces for his [Splinter Twin](https://web.archive.org/web/20140228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) deck—he had an abundance of the red ones. He decided to cast the eponymous [Splinter Twin](https://web.archive.org/web/20140228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) on his [Wall of Omens](https://web.archive.org/web/20140228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Omens) for a source of ongoing card advantage. McLaren had the perfect trump for that situation, though, and stole the Wall with [Threads of Disloyalty](https://web.archive.org/web/20140228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Threads+of+Disloyalty). He was able to bury Rivera with the card advantage by making a copy of the wall every turn and drawing up a fistful of control cards.
+
+</div>
 
 While burn spells may have ultimately reduced Rivera's life total to 0 his comment after the match told a different story: "That stupid Wall killed me."
 

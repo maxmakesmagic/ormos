@@ -84,7 +84,11 @@ archive_source:
   sha256: 5bb2ffa2a0503147853202143b33a71a18bd53df673d8bf655dfea76bfbfb343
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Iknow many of you are expecting one of my trademark offbeat columns today. And expectantly so, since I told you I was going to do so. Unfortunately, you're going to have to wait two more weeks. (Two weeks as next week is a theme week.) Instead you get a nostalgic, sappy column. Why? Well, you see, that's the kind of column you write sitting in a hospital room just after your baby is born. Or, in my case, babies.
+
+</div>
 
 Yes, I was all prepared to write a very odd column (and once again, it is coming in two weeks) inspired by a very strange idea that popped into my head last week. As I started working on the column I realized that it was going to be much more time intensive than I had planned. And then my wife had a couple of babies (a boy and a girl – and no, they're not identical). We had a few complications that extended our visit (don't worry – mom and babies are all just fine), so I decided to write a column inspired by the birth of my first son and second daughter.
 

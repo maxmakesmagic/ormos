@@ -92,7 +92,11 @@ render_recovery: []
 
 ![](https://i.ormos.uk/23/24/23246d6eb156d17cd2bf0530c733c70b71152db696ffe69689b645c90498a9b2.jpg)
 
+<div class="drop-cap">
+
 Exploring the world of games has greatly enhanced my experience as a player. I think it's essential that those interested in game design educate themselves as to what has been done already and what people who have studied games have discovered. You won't be bound by these findings, but at least then you'll have something tangible to disagree with! My ideal modern "gamist" should be what the classical scientist was—an expert at everything. While this is nowhere close to possible in science, I believe it is still *very* manageable in games.
+
+</div>
 
 Have you tried Bridge? Chess? Go? Poker? *Scrabble*? Roleplaying? I love to explore classic games. Exploring a game involves not just trying it and deciding that you don't like it, but truly attempting to understand what appeal the game has for others. A nice side effect of this approach is that you often develop something of a taste for the game yourself.
 
@@ -122,7 +126,11 @@ My understanding and appreciation of games has increased immensely because of th
 
 ![](https://i.ormos.uk/e9/3b/e93b5e7fe40b6c157eb8fc1b17a715b3a332b3e7c13df409d0679048723b11e0.jpg)
 
+<div class="drop-cap">
+
 One of the easiest ways to improve your game-playing experience is by using "handicaps." To take a handicap in a game means to play with some advantage or disadvantage. Handicaps are often used in games played between people of disparate skills. They help to make the game more fun for all players, not just the best players.
+
+</div>
 
 I've been thinking about handicapping lately because I have been playing *Warcraft II* a lot, and the disparity in skills between players I play with is profound. We play the game with teams, so the most obvious way of handicapping is by evenly distributing less experienced players and more experienced players on the teams. Teams are often difficult to balance, so we sometimes compel one or more players to play Humans instead of Orcs (which is regarded as a handicap around here). Or we'll give one team fewer people. Or give a person or a team a head start.
 

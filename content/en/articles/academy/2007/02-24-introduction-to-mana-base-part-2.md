@@ -428,7 +428,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 **Hello, and welcome to Magic Academy!** This week we'll continue to look at the aspect of deck construction known as the mana base, this time focusing on nonbasic land, acceleration, and fixing. Check out [Part 1](/en/articles/academy/2007/02-17-introduction-to-mana-base) if you missed it.
+
+</div>
 
 ### Nonbasic Land
 

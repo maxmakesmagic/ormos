@@ -84,7 +84,11 @@ archive_source:
   sha256: fe856112932b63761aa19a48c8499b7dc5ec680e6b5ee9430e65bceb691a5f26
 render_recovery: []
 ---
+<div class="drop-cap">
+
 For those few of you that didn't read Mark Rosewater's “[Discard Tricks](/en/articles/makingmagic/2005/04-11-discard-tricks)” on Monday, please do so now. I'll be referring to points he made frequently. Also, take a look at this [Gatherer search on the word “discards” in Standard](https://web.archive.org/web/20050415000000/http://gatherer.wizards.com/default.asp?first=1&last=100&term=discards&Field_Name=on&Field_Rules=on&Field_Type=on&setfilter=Standard&colorfilter=All&output=summary&sort=name&x=51&y=21). I'll be talking about cards on that list quite a bit.
+
+</div>
 
 ### It's For Spike
 

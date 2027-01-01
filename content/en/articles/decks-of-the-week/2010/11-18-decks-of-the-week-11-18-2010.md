@@ -67,7 +67,11 @@ archive_source:
   sha256: 50bb0fff2238b9fa3fae25e1b8f28baf7fe3ecd5cd83f2c78a687d099c88611c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We're heading down the home stretch of the 2010 season, with just two Grand Prix and the 2010 World Championships left on the schedule. The final North America Grand Prix of the season hits [Nashville this weekend](https://web.archive.org/web/20101118000000/http://archive.wizards.com/Magic/tcg/events.aspx?x=mtg/event/grandprix/nashville10), and there's no better way to get a head start on your draft preparation than looking at the Top 8 *Scars of Mirrodin* Booster Draft deck lists from the current Pro Tour Qualifier season. For those looking farther down the road to Worlds, don't forget about the slew of **Magic Online** Standard decks to get a handle on that format!
+
+</div>
 
 *   **Pro Tour-Paris Qualifier Season (*Scars of Mirrodin* Booster Draft)**
     *   [All](https://web.archive.org/web/20101118000000/https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93paris-qualifier-season-top-8-booster-draft-deck-lists)

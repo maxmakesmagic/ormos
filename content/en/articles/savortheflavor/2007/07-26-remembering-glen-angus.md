@@ -76,7 +76,11 @@ archive_source:
   sha256: 1624d5671f1e7d9d9d0b76b447afd9d7ed5d3374f054285937f72cedb00a2974
 render_recovery: []
 ---
+<div class="drop-cap">
+
 On Tuesday, July 19, **Magic** lost a beloved member of its community. Artist Glen Angus suffered an unexpected health problem and passed away suddenly and far, far too early. He was only in his mid-thirties and is survived by his wife and two children. He also leaves behind a trail as far as the eye can see of heartbroken friends. I am both lucky and unlucky to have known Glen—lucky to have spent time with him and enjoyed the subtle circus of his presence, and unlucky to now know what the world is now missing.
+
+</div>
 
 I was not a close friend, but rather a comrade in arts, spending time with him when art work or art play happened to bring us together. There are many others who could tell you more about Glen than I, but I feel the need to use this column to tell you what I know of him.
 

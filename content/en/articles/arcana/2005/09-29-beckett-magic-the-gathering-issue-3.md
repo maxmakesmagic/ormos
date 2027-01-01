@@ -62,7 +62,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 Are you a **Magic** information junkie? Want some deck construction tips from the likes of Osyp Lebedowicz, Darwin Kastle, and Jonathan Becker? Enjoy getting that shiny, glossy, magaziney feel that you just don't get from your web browser?
+
+</div>
 
 <table><tbody><tr><td><a href="https://web.archive.org/web/20050929000000/http://www.wizards.com/leaving.asp?url=http://www.beckettmagic.com&amp;origin=mtgcom_arcana_916"><img alt="Beckett Magic: The Gathering" src="https://i.ormos.uk/93/bd/93bdc11600519db2048459e94e0522ee63e5df41508de691c87133a3c2731186.jpg"></a></td>&#10;<td><i>Beckett Magic: The Gathering</i><br> Issue #3</td>&#10;</tr>&#10;</tbody></table>
 

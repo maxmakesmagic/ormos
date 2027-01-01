@@ -60,7 +60,11 @@ archive_source:
   sha256: 2b063da198f908f548e02dcd0827fe52d6c0861be5d396952f047a2cba021878
 render_recovery: []
 ---
+<div class="drop-cap">
+
 What are you doing at 4:00 p.m. on Wednesday, March 13, 2013? *Wrong*. You're going to be watching a live Twitch.tv stream.
+
+</div>
 
 Why? Well, it's going to feature Worth Wollpert, Ryan Spain, Chris Kiritz, and Sean Gibbons doing a live Q&A about the new **Magic Online** client. They're also going to go through the new client live on your computer screen and show the latest updates.
 

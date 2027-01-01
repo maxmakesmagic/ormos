@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/4c/30/4c302c9138be809f20b78d7f9e211c94282cbb6b46550fd7b901f345b632a98b.jpg)
 
+<div class="drop-cap">
+
 Thomas made top eight in the final European Championships in London last year. Bastien came very close to top eight in the Nationals of 2003, only losing in the last round to fall short. Thomas is playing Green-White with [Astral Slide](https://web.archive.org/web/20040717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Astral+Slide)s and [Eternal Witness](https://web.archive.org/web/20040717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness), and Bastien has a very strange red-green deck with a nice collection of morphs.
+
+</div>
 
 ### Game 1
 

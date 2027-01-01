@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 12
 ---
+<div class="drop-cap">
+
 Iet's begin today's article with a brief story about sickestever.dec.
+
+</div>
 
 If you have never heard of sickestever.dec, it was an Extended deck (originally a .dec file, actually) that originated on Ben Rubin's computer and found its way as a pile of 75 cards in front of Dragonmaster Brian Kibler. The deck was an upgrade to an existing popular—and very good—2001 era Extended deck, but with a few twists. In lieu of a [Curiosity](https://web.archive.org/web/20091022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curiosity)-based card drawing scheme, Rubin added [Meddling Mage](https://web.archive.org/web/20091022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) out of nowhere, and the white splash grafted onto a formerly nonwhite creature deck allowed Kibler the opportunity to play [Mystic Enforcer](https://web.archive.org/web/20091022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Enforcer), a 6/6. Though it was not a Dragon proper, Kibler embraced the [Mystic Enforcer](https://web.archive.org/web/20091022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Enforcer) as a large flying creature, and happily played sickestever.dec to a profound Grand Prix finish, where he and Rubin both made Top 8.
 

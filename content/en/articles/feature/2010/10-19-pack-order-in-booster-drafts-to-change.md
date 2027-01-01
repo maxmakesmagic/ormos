@@ -68,7 +68,11 @@ archive_source:
   sha256: bc6b86e9bbfa99fb6d6221750b1d37c0857ef5315f935921e16eef8ed145a9ed
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Beginning with *Mirrodin Besieged*, booster drafts will begin with the most recent set. This is a change from the current drafting order, which adds new sets to the end of the drafting order as they're released.
+
+</div>
 
 For example, if you run an event with 2 boosters of *Scars of Mirrodin* and 1 booster of *Mirrodin Besieged*, players will open the packs in the order *Mirrodin Besieged* / *Scars of Mirrodin* / *Scars of Mirrodin*. When the set codenamed "Action" is released, the draft order will be "Action" */ Mirrodin Besieged / Scars of Mirrodin*.
 

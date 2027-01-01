@@ -51,7 +51,11 @@ archive_source:
   sha256: 858945c00e3ae032bedcf63420bf794138db76d1d74f48daecaf7f4b8f973cc8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There was an odd sequence of events following the unbanning of [Bitterblossom](https://web.archive.org/web/20140222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom). The immediate reaction was that "Faeries was Back!" which was followed with much excitement. People rushed out to get their [Spellshutter Sprite](https://web.archive.org/web/20140222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellshutter+Sprite)s and company together, positive that the tiny flying monsters of both Standard and Extended would surely translate to Modern.
+
+</div>
 
 Then, the backlash came forward.
 

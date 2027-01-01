@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: a5124b93ec02b33066bda7a4c6aed644d422116bdabda148810702bcf01b1053
 ---
+<div class="drop-cap">
+
 Four weeks ago, I showed you some behind-the-scenes discussions from the making of ***Magic** 2010* that happened in Multiverse, the database that we use to make **Magic** cards. I also promised that there would be more, and this week I will deliver on that promise. Let's jump right in!
+
+</div>
 
 Alluring Siren
 

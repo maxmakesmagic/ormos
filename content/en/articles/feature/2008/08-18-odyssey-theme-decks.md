@@ -72,7 +72,11 @@ render_recovery: []
 
 <h3 id="deck1"><img src="https://i.ormos.uk/df/16/df16b54b690d27393d6259b673e0d02a676c991ac0f06368f15adec9cb09ff37.jpg" alt="">Liftoff</h3>
 
+<div class="drop-cap">
+
 The Liftoff deck is for players who like to be in control. If you think you can outplay and outthink anyone who sits down across from you, this is the right deck for you. However, if you like ultra-aggressive games where you attack every turn until someone wins, you should probably trade Liftoff for another deck.
+
+</div>
 
 When the game begins, try to establish a strong defense while quickly reaching threshold. This deck excels at creature-based defense: the combination of [Beloved Chaplain](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beloved+Chaplain), [Angelic Wall](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Wall), [Blessed Orator](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blessed+Orator), and [Hallowed Healer](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Healer) are very difficult for your opponent's forces to get through. As if that wasn't enough, [Puppeteer](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puppeteer), [Nomad Decoy](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nomad+Decoy), and [Kirtar's Desire](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kirtar%27s+Desire) keep opposing creatures from even entering combat. While you're busy frustrating your opponent, you can use [Think Tank](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Tank), [Cephalid Looter](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Looter), and [Cephalid Broker](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Broker) to help you get seven cards into your graveyard. The two Cephalids are great because they allow you to put the card you really need into your hand while everything else goes to the graveyard. [Millikin](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Millikin)'s ability lets you play your spells faster while its "drawback" only helps you reach threshold.
 
@@ -98,7 +102,11 @@ If you want to tune this deck, first decide whether you want to turn it into a p
 
 <h3 id="deck2"><img src="https://i.ormos.uk/ed/6a/ed6a0fa28aa78b325d9ad5a5be681b1f660270d0a5f4c74693d2a02903e7804f.jpg" alt="">Pressure Cooker</h3>
 
+<div class="drop-cap">
+
 If burning your opponent to a fine crisp makes you squirm, this isn't the deck for you. But if you love fiery destruction and mayhem, read on. The Pressure Cooker deck is designed to keep the playing field clear and finish your opponent off with both creature assaults and direct damage. The deck plays a little like a red burn deck, and though it's a bit slower, it compensates by including some larger mid-game creatures.
+
+</div>
 
 Your plan is to hit your opponent with early creature damage. Then, later in the game, you can aim your direct damage cards like [Morbid Hunger](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morbid+Hunger) and [Flame Burst](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Burst) at opposing creatures so yours can keep attacking - or you can aim them directly at your opponent's head.
 
@@ -126,7 +134,11 @@ If you change the deck, you'll probably want to add in a couple more [Firebolt](
 
 <h3 id="deck3"><img src="https://i.ormos.uk/d4/30/d4306d56601d27e7d527044ac3ec1c8b5090535dd687f99d0e79b039d0746ba6.jpg" alt="">One-Two Punch</h3>
 
+<div class="drop-cap">
+
 The One-Two Punch deck, like a heavyweight boxing match, is brutal and direct. Punch one: Put out more creatures than your opponent. Punch two: Blow up your opponent's smaller creatures, then attack. Flashback lets you play most of your spells twice, including some that put creatures into play, so you'll be able to amass a huge animal army.
+
+</div>
 
 Early on, you should fetch extra land with [Deep Reconnaissance](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Reconnaissance). After that, One-Two Punch is all about the combat step. This deck can put up to twenty-eight creatures on the table, and its support cards only make them more fearsome. Burn spells like [Firebolt](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt) and [Engulfing Flames](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engulfing+Flames) clear out chump blockers. [Sylvan Might](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Might) pumps up a creature and gives it trample. You can make crushing surprise attacks by playing a creature, then using [Reckless Charge](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Charge) to make it more powerful *and* give it haste so it can attack immediately. And [Seize the Day](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seize+the+Day) lets you untap your biggest creature and attack with it again.
 
@@ -154,7 +166,11 @@ The weak point of One-Two Punch is that it doesn't have many ways to destroy cre
 
 <h3 id="deck4"><img src="https://i.ormos.uk/66/e3/66e359d82e2033385397319852782443140074f3ec1c50ef814bc9c86d2c9478.jpg" alt="">Trounce-O-Matic</h3>
 
+<div class="drop-cap">
+
 Introducing the Trounce-O-Matic deck! It slices, it dices, it minces... your opponents. If you love win-win situations, this is your kind of deck. Its cheap creatures start out strong and only get stronger when you reach threshold.
+
+</div>
 
 Trounce-O-Matic has lots of ways to fill up your graveyard. [Predict](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predict), [Peek](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peek), [Careful Study](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study), and [Diligent Farmhand](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diligent+Farmhand) area all early game spells that help you get cards in your graveyard without sacrificing card advantage. For example, [Predict](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predict) will immediately replace itself in your hand. Most of the time, you should target yourself with [Predict](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predict) and guess forest. That way, you'll put two cards into you graveyard *and* give yourself the best chance of drawing an extra card. And if you manage to drop [Roar of the Wurm](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar+of+the+Wurm) into your graveyard early, you can pay its ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg) flashback cost to get a 6/6 fatty.
 

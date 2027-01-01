@@ -79,7 +79,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 As you may have read in the [Kamigawa Glossary Part 3](/en/articles/arcana/2005/05-31-a-kamigawa-glossary-part-3), the term *bunrei* (BOON-ray) refers to a spirit created by dividing another spirit (or the ceremony of this act of division).
+
+</div>
 
 The *Saviors of Kamigawa* card **Promise of Bunrei** is an enchantment that grants four 1/1 colorless Spirit tokens when one of your creatures dies. The concept behind the card is that the soul of your fallen warrior becomes split into four individual kami -- *bunrei* -- hence the enchantment represents the promise of those *bunrei*.
 

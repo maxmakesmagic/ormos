@@ -92,7 +92,11 @@ render_recovery:
   - Decklist
   occurrences: 9
 ---
+<div class="drop-cap">
+
 Let's begin with a Regionals wrap-up. [Last week](/en/articles/top-decks/2009/05-21-the-deck-the-anti-deck) (as some of you guessed in the forums) I wrote my article without the benefit of the Top 8 deck lists from Regionals, and so focused on a couple of decks played by my own friends to Top 8 at my own Regionals. Now we have, if not a full reporting, a fine number of Top 8s, and plenty to talk about.
+
+</div>
 
 ![](https://i.ormos.uk/15/9b/159b99394f37c050029a698cc5a05c24ee57e8668b0946750ce5be1d2f20c97a.jpg)  
 

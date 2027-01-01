@@ -70,7 +70,11 @@ archive_source:
   sha256: 9258968d2bf7b292d7077f76a05d649d637aec55c7bfc9dec15e8fa08b6d7fe3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ordeals are no joke. Perhaps you've faced this card in a *Theros* draft before?
+
+</div>
 
 ![Ordeal of Nylea](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ordeal+of+Nylea)
 

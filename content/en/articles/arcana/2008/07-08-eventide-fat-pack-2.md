@@ -76,7 +76,11 @@ archive_source:
   sha256: 20f8b8666a12d53aab65d0bed4a757d423bb036600cc6ae516d545c6df125085
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As the *Eventide* previews continue, it occurs to us that perhaps you would like to get an early look at the *Eventide* Fat Pack. So here it is!
+
+</div>
 
 ![Eventide Fat Pack](https://i.ormos.uk/26/a3/26a39e5c2aaf6fbb63fb8a0588a53ece63fd16fe0bb10f7c89e1661b5b458c33.jpg)
 

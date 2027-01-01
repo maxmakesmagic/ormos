@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 If you want an interesting Dragon-related Standard deck, there's no better source than Brian Kibler. [He recently built an aggressive Jund deck](http://www.starcitygames.com/article/26461_Taking-My-Dragons-To-South-Beach.html), which he not only played at [GP Miami](/en/events/2013/gpmia13/duke-draws-blood-in-miami), but also [has been streaming](http://www.twitch.tv/bmkibler). 
+
+</div>
 
 The deck eschews playing all the removal that normal Jund plays, instead rocking the full set of [Thundermaw Hellkite](https://web.archive.org/web/20130719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundermaw+Hellkite)s, [Falkenrath Aristocrat](https://web.archive.org/web/20130719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Falkenrath+Aristocrat)s, [Flinthoof Boar](https://web.archive.org/web/20130719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flinthoof+Boar)s, and [Strangleroot Geist](https://web.archive.org/web/20130719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangleroot+Geist)s, along with a couple [Varolz, the Scar-Striped](https://web.archive.org/web/20130719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Varolz%2C+the+Scar-Striped) for the late game. It still runs some removal, with the full complement of [Bonfire of the Damned](https://web.archive.org/web/20130719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonfire+of+the+Damned) packing the most punch. 
 

@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 17
 ---
+<div class="drop-cap">
+
 The Boros Legion tends to comes crashing out of the gates strong and proud—which makes it appropriate that it's the first guild featured in the *Gatecrash* guild-theme weeks! 
+
+</div>
 
 Pick up a sword and get ready for battle—it's Boros time!
 

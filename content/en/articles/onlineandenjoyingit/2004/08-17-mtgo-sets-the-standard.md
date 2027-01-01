@@ -886,7 +886,11 @@ render_recovery:
   - Sword of Fire and Ice
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's easy to be skeptical. MTGO doesn't have as strong a player base as offline **Magic**, and it's only one tournament after all. Add to that the fact that the finalists have exactly zero lifetime Pro points between them and it might be tempting to write off the recent finals from the World Championships Qualifier as the equivalent of Friday Night **Magic** rather than something that could and should define the Type II metagame. That would be a mistake.
+
+</div>
 
 First of all, this wasn't just a qualifier – it was a qualifier with a series of qualifiers. Everyone playing in the World Championship Qualifier had already won a previous tournament in order to gain entry, making the field of 458 players more serious than a regular PTQ as well as larger. Add to that the fact that this tournament drew players from all over the world and you have a clear indication of both quality and quantity from which to draw conclusions about Standard.
 

@@ -1810,7 +1810,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Hello everyone, and welcome back to Building on a Budget! In this week's article, we've got a lot going on—the results of the "What is Budget?" poll and forum discussion, the evolution of one of my personal favorite decks, and the first round of playtesting for the Extended budget-competitive Intruder Alert deck! Let's dive right in, shall we?
+
+</div>
 
 A couple of weeks ago, I asked you, the reader, two questions in the form of a poll. The first question:
 

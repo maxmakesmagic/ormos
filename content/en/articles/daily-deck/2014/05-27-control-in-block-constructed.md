@@ -110,7 +110,11 @@ render_recovery:
   - Psychic Intrusion
   occurrences: 34
 ---
+<div class="drop-cap">
+
 In a Block Constructed Pro Tour, many strategies that are powerful at the Pro Tour shape the future of Standard. With access to a smaller card pool, deck builders for Block Constructed are forced to find new ways to do solve problems. Much of the time, these restrictions can breed innovation.
+
+</div>
 
  ![Prognostic Sphinx](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Prognostic%20Sphinx&options=) 
 

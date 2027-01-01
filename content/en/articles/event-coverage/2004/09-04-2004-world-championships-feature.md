@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/b6/f2/b6f28731066c1ee545f8c31609f1c52a26129af13d554c2caa4c9f12c7303611.jpg)
 
+<div class="drop-cap">
+
 Gabriel Nassif is hoping to make history Saturday. He is in a position to be the first player since the Pro Tour began to win the **Magic** Trifecta: World Team Championship, Individual World Championship, and Player of the Year. For those of you who remember the season that Kai won Worlds and was the Player of the Year, although Germany won the team event, Kai wasn't on the German National team that year.
+
+</div>
 
 That is not the closest we have ever had to the trifecta, though. In 2000, Jon Finkel won the World Championship, was a member of the winning U.S. National team, and finished second in the Player-of-the-Year race. Can Nassif take that performance one step farther?
 

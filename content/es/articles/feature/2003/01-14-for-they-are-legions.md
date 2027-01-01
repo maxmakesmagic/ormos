@@ -172,7 +172,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Phage y Akroma se preparan para librar una guerra abierta, y eso significa algo positivo para los jugadores de **Magic** a los que les gustan sus criaturas. La expansión de *Legions* es un ejército propiamente dicho, repleto de Soldados (y Elfos, y Trasgos y Magos) dispuestos a luchar por su causa. Pero además de eso hay mucho más, cosas que la novela te puede desvelar o no, pues los acontecimientos que tienen lugar en Otaria son complejos y misteriosos. Para eso estoy aquí: para guiarte a través de los acontecimientos de *Legions* y dar nueva luz a lo que está sucediendo por detrás de esas cartas con las que podrás jugar en unas pocas semanas.
+
+</div>
 
 <table><tbody><tr><td><img alt="Akroma's Devoted by Dave Dorman" src="https://i.ormos.uk/87/c2/87c245266289be7702a85a6a652b3f7f4dd2e0602d717d1abd1832face82c09c.jpg"><br><i>En legions, todas las tribus llevan a cabo inquietantes cambios, incluyendos los clerigos vistos en la carta Devotos de Akroma. </i></td>&#10;</tr>&#10;</tbody></table>
 

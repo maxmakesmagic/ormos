@@ -76,7 +76,11 @@ archive_source:
   sha256: 0f1544a01deb23b026ab3972ab1c460d15a7f81e9db437bb28146e477a476895
 render_recovery: []
 ---
+<div class="drop-cap">
+
 F**ace a Greater Challenge**
+
+</div>
 
 The **Magic: The Gathering** game expands every year, introducing new worlds filled with deadly perils, ancient adversaries, and fantastic new adventures. ***Magic** 2013* is no different, where Planeswalkers aren’t the only powerful mages in the Multiverse; there are also powerful creatures whose deeds have made their names known throughout their own worlds. In addition, the exalted ability returns, both as an expression of communal support and as an expression the worship of greed and power. 
 

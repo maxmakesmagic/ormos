@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
-T this week's desktop wallpaper is Philip Straub's **Llanowar Reborn** from the *Future Sight* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Philip Straub's **Llanowar Reborn** from the *Future Sight* set. Enjoy.
+
+</div>
 
   
 

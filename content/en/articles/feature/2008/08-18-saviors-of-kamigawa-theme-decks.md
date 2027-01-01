@@ -72,7 +72,11 @@ render_recovery: []
 
 <h3 id="deck1"><img src="https://i.ormos.uk/4d/c7/4dc7453f0ee083b49c7eae8c6769f795e437fc46ddebac7bc09077c59832126d.jpg" alt="">Critical Mass</h3>
 
+<div class="drop-cap">
+
 When playing with the *Saviors of Kamigawa* set, having more cards in hand than your opponent is more important than ever. Some decks try to get ahead with little tricks to draw a card here or there. The "Critical Mass" deck takes a more direct approach: Just smash your opponent's hand to pieces. [Ghost-Lit Stalker](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost-Lit+Stalker) and [Honden of Night's Reach](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honden+of+Night%27s+Reach) pack powerful discard effects that will batter your opponent down to zero cards in no time. Meanwhile, "sweeps" make sure that you're holding as many cards as you want. The combination of a full hand for you and an empty hand for your opponent makes for a quick and brutal victory.
+
+</div>
 
 Start by playing small, aggressive creatures like [Goblin Cohort](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Cohort) and [Akki Underling](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akki+Underling). Once your initial assault team is deployed, hammer your opponent with discard spells to prevent him or her from setting up a defense. If you can set up a creature advantage on the board, a [Thoughts of Ruin](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughts+of+Ruin) at the perfect moment can strip away all hope—it's hard for anyone to stop your onslaught if they don't have any lands.
 
@@ -98,7 +102,11 @@ To improve this deck, try adding quick, powerful attackers like [Wicked Akuba](h
 
 <h3 id="deck2"><img src="https://i.ormos.uk/cf/6c/cf6c09fb360c7d9f5120709874fd22099fe3365b9c1e2fce769a2ba752d214e9.jpg" alt="">Soratami&#x27;s Wisdom</h3>
 
+<div class="drop-cap">
+
 Do you think you're smarter than your opponent? If you're playing the "Soratami's Wisdom" deck, you probably are! This deck focuses on two things: creatures and spells that get better the more cards you have in your hand, and spells and abilities that fill your hand with cards. Fueled by the massive brainpower of a giant grip of cards, your fleet of fliers and arsenal of combat tricks will let you outsmart anyone who challenges you.
+
+</div>
 
 The "Soratami's Wisdom" deck excels at defense. [Oboro Envoy](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oboro+Envoy), [Kitsune Loreweaver](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+Loreweaver), and [Cowed by Wisdom](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cowed+by+Wisdom) are just a few of the cards in the deck that make it very difficult for your opponent to mount an attack. Even better, all of them share the same trait: The more cards you're holding, the more difficult your opponent will find it to break through. Once you're safe, let loose with your flying creatures, from the graceful Moonfolk to the potentially gigantic [Soramaro, First to Dream](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soramaro%2C+First+to+Dream). Your opponent will find that the same cards that made attacking impossible make blocking just as hard.
 
@@ -124,7 +132,11 @@ The Kamigawa block is filled with interesting Moonfolk that might have a home in
 
 <h3 id="deck3"><img src="https://i.ormos.uk/eb/f4/ebf4f6ffc983875c9edbda4471e5e5ad2e933305c07aa27d5e66ca747016980f.jpg" alt="">Spirit Flames</h3>
 
+<div class="drop-cap">
+
 The creatures in the "Spirit Flames" deck are combat specialists. They *want* to beat your opponent to a pulp. They *like* it. And this deck gives you the tools to make their job easier.
+
+</div>
 
 Since the "Spirit Flames" deck wins by relentlessly smashing your opponent in the face with big Spirits, you'll want to get some creatures into play quickly. If your opponent starts hampering your plans by playing pesky blockers, that's when the real fun begins. Most of the non-creature spells in the deck, like [Kodama's Might](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Might), [Unchecked Growth](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unchecked+Growth), [Strength of Cedars](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strength+of+Cedars), and [Inner Calm, Outer Strength](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inner+Calm%2C+Outer+Strength), give your creatures significant power and toughness boosts. Hold back on these spells until your opponent blocks, then give your blocked creatures some extra muscle to punish your opponent for even *thinking* about getting in your way. If you lose a few creatures in combat, don't worry too much. This deck features twelve creatures with soulshift, so it's not too hard to return Spirits from your graveyard to your hand.
 
@@ -150,7 +162,11 @@ Once you've played with the deck, you may want to add more [Ghost-Lit Raider](ht
 
 <h3 id="deck4"><img src="https://i.ormos.uk/09/1a/091a02278c63f602eba043905ea72ec340806a11cb4c551cca7c3d305042bf67.jpg" alt="">Truth Seekers</h3>
 
+<div class="drop-cap">
+
 With the "Truth Seekers" deck you'll be loving life—it's packed with spells and abilities that'll raise your life total to the skies. The rest of the deck is filled with Spirits, and they have some nifty tricks up their sleeves. Many have "spiritcraft" abilities, which means they give you a benefit whenever you play another Spirit or Arcane spell. With this deck, that won't be hard. The real cleverness begins when you start returning your own Spirits to your hand so you can play them again for more "spiritcraft" goodies!
+
+</div>
 
 [Eiganjo Free-Riders](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eiganjo+Free-Riders) makes you return one of your white creatures to your hand each turn—in this deck, that's a *good* thing. Pick up one of your Spirits and play it again to have [Briarknit Kami](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Briarknit+Kami) put a +1/+1 counter on a creature and let [Elder Pine of Jukai](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Pine+of+Jukai) fetch extra lands. Even craftier is [Haru-Onna](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haru-Onna). Its "spiritcraft" ability bounces *itself* back to your hand, where it's ready to be popped back out—each time you play it, you draw a card! It's best to take advantage of [Haru-Onna](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haru-Onna)'s jumpy nature when your opponent tries to destroy it or just before it would die to combat damage.
 

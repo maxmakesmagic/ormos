@@ -76,7 +76,11 @@ archive_source:
   sha256: 9ba67dbe036f060052be437e7cd743daad7e97e39faaadf8b5026ad19f0399a8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 About two and a half years ago I first stepped foot into the "Library," a large book and game storeroom that Wizards converted into the secluded enclave of the **Magic** Creative team. I was led to my cubicle, given my wand and cone hat, and left to begin my work as **Magic** creative writer. That, my friends, was a very exciting time.
+
+</div>
 
 Exciting times tend to stick in the mind, and I have a lot of memories of zany goings-on in the Library and in the "Pit" (where the rest of R&D lurks) across the hall. But there is one memory from the Library days that would stick with me through the next year and a half, to the day when I was asked to join the *Future Sight* Design team, and all the way through 'til now.
 

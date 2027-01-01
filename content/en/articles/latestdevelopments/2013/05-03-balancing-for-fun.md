@@ -68,7 +68,11 @@ archive_source:
   sha256: 4b398a3ad55b42076f5fdd6134ae2f8448df369741004e69308b8477c0926dfd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's the week after the Prerelease and I hope everyone made time to get out to a local game store and experience what the set has to offer. Now that we are hitting the release weekend, though, I want to talk a bit about developing cards for Constructed, and more specifically, Standard. This week I want to talk about a card that existed in our *Dragon's Maze* file for a little over a month. You may recognize it:
+
+</div>
 
 > Lightning Helix  
 >  WR  

@@ -175,7 +175,11 @@ render_recovery:
   - Godo, Bandit Warlord
   occurrences: 315
 ---
+<div class="drop-cap">
+
 We join this Standard Pro Tour Qualifier season, already in progress ...
+
+</div>
 
   
 

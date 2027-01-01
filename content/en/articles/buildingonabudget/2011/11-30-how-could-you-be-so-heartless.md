@@ -117,7 +117,11 @@ render_recovery:
   - Master Transmuter
   occurrences: 179
 ---
+<div class="drop-cap">
+
 Hello and welcome to the long-awaited Heartless Summoning article. Heartless Summoning is a very powerful spell from *Innistrad* that begs deck builders to design decks around it. Like most people, my initial inclination when building with Heartless Summoning was to fill the decklist with creatures. I wanted to maximize the value of Heartless Summoning to make it worthwhile to play. Most of these decks had a lot of trouble with token strategies, and that just isn't a profitable way to approach the current Standard format.
+
+</div>
 
 ![](https://i.ormos.uk/92/48/9248acde33b09912dca9735a277837104851a9df9759485b4700ac44c783b47e.jpg) 
 

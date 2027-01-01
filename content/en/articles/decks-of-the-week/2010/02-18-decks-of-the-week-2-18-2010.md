@@ -67,7 +67,11 @@ archive_source:
   sha256: 0d786d426a7eca2ec0674497698afeaaae6993b103d04101af1069c5570cb8b6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 W*orldwake* is here! The first major events featuring the new set are in the books, and we're already seeing the impact. The 2010 Grand Prix season kicked off last weekend in Oakland and the Extended format Top 8 saw [Jace, the Mind Sculptor](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor), [Loam Lion](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loam+Lion), [Searing Blaze](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blaze), [Terastodon](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terastodon), and [Stoneforge Mystic](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) see play from the new set. *Worldwake* gets its Standard debut this weekend at Pro Tour–San Diego, with coverage starting on this site Friday!
+
+</div>
 
 *   **Grand Prix–Oakland (Extended)**
 

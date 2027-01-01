@@ -70,7 +70,11 @@ archive_source:
   sha256: d11168d63d456363a8b9f57fbbad790464bb0f4c0cb03e98f684bbc2a11e0709
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Players new and old, around the world, will join together this weekend in an event that provides you with products and has no charge. **Magic** Celebration has become an annual event; this is the third year in a row to allow players to gather together and share in the joy of **Magic**.
+
+</div>
 
 The **Magic** Celebration is all about a no-charge event that puts players in a Mini-Master tournament. If you've never played in a Mini-Master event, don't worry, I'll explain it all in just a moment. But consider this: you're able to get at least one ***Magic** 2013* booster pack and possibly as many as four booster packs.
 

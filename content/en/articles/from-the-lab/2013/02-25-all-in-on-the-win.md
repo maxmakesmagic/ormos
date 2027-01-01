@@ -135,7 +135,11 @@ render_recovery:
   - Sulfur Falls
   occurrences: 145
 ---
+<div class="drop-cap">
+
 Sometimes you can hedge your bets, play it safe, and wait for the right moment. 
+
+</div>
 
 Sometimes you just have to lay your cards on the table and go for it.
 

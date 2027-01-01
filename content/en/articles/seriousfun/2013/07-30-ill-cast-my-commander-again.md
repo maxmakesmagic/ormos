@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 San Diego Comic-Con and PAX Australia both wrapped up earlier this month. Wizards of the Coast revealed a card from the ***Magic: The Gathering** Commander 2013* edition at each location within hours of each other. The cards introduced a mechanic that is designed to take advantage of commanders being recast for ever-increasing mana costs. For those of you who missed it, here are Jeleva, Nephalia's Scourge and Prossh, Skyraider of Kher.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/sf/sf258_jeleva_prossh.jpg)
 

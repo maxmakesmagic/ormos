@@ -76,6 +76,8 @@ archive_source:
   sha256: 27abcb45118b8568051a0122663e91dbc8fb3ed06267b7db2c4606febab9a47f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Mr. A: We need a name for this burn spell.  
  Mr. B: How about [Lightning Blast](https://web.archive.org/web/20050425000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Blast).  
  Mr. A: That sounds good. How about this green creature that gets bigger?  
@@ -85,6 +87,8 @@ Mr. A: We need a name for this burn spell.
  Mr. A: Dude! [Respite](https://web.archive.org/web/20050425000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Respite), that's a great name. Chalk that one up!  
  Mr. B: We should have the rest of these done by the time we get to that [natural spring](https://web.archive.org/web/20050425000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=natural+spring).  
  Mr. A: Dude, you're on a roll!
+
+</div>
 
 ### Naming Cards Is No Walk In The Park
 

@@ -79,7 +79,11 @@ render_recovery:
   - Bloodhusk Ritualist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Behold! The fearsome [Bloodhusk Ritualist](https://web.archive.org/web/20100209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodhusk+Ritualist)!
+
+</div>
 
   
 

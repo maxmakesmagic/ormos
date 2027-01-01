@@ -80,7 +80,11 @@ archive_source:
   sha256: a92c806010375121e401e5ab92f49e3acbc61a4be917a006ed68dab8d29ea7e4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome again to Swap Week! This week I get to put on my Vorthos hat, rattle my saber, twirl my thin mustache, and rally the spirits of all you **Magic**-flavour Musketeers. How will I do this, you ask? I have to confess that I was completely stumped. What do I know about **Magic** flavour? If some of my email is to be believed, I can barely tell the different between flavour text and rules text. Unlike regular Taste the Magic columnist Matt Cavotta, I'm not a first-name basis with any gods, or cult members, or dragons. 
+
+</div>
 
 Luckily for me, with little time to spare, I found the following email in my inbox: 
 

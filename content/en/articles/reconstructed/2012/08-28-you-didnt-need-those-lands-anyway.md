@@ -89,7 +89,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 What I learned from this week's deck submissions is that many of you really enjoy destroying your opponents' lands.
+
+</div>
 
 I guess it's fair: nothing is more fun than making sure your opponents can't do anything and are forced to sit there under your heel while they die to a squadron of 2/2s. Mmmm, tasty. A plate of delicious, delicious sorrow drizzled in tears and seasoned with curse words.
 

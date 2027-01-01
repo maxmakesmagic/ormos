@@ -44,7 +44,11 @@ archive_source:
   sha256: 2d449a69d5e0fea4416c009312a81569214f02cf64d5b9f7c9d54a16580b866e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ervin Tormos burst onto the Pro Tour scene in 2005 with a Top 8 at Pro Tour-Los Angeles. Luis Scott-Vargas was a member of last year's U.S. Nationals team and is chasing repeat success at the end of this year's Day 1. He also managed to win the coin flip electing to play first, but Ervin enforced the "loser chooses table side" rule and made Luis get up to change seats with him.
+
+</div>
 
 "I wonder who the most famous MODO player is?" mused Tormos, annoyedly waiting for the round to get underway.
 

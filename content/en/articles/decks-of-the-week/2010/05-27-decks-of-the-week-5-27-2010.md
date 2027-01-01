@@ -67,7 +67,11 @@ archive_source:
   sha256: b90fbfcbfbf471eeb8e4662e0dcc0a7f60c4de827924dd6dead086073811dba7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Another week, another dose of top Standard decks from around the world. First and foremost, congratulations to Brad Nelson and his Blue-white Control deck, which defeated Owen Turtenwald and Jund in the finals of [Grand Prix–Washington D.C.](https://web.archive.org/web/20100527000000/https://magic.wizards.com/en/events/coverage/nelson-king-capital), the largest U.S. Grand Prix ever. Last weekend also had thousands of players around the world participating in *Rise of the Eldrazi* Game Day, and you can check out a selection of deck lists below. Throw in a few more National Qualifier and Pro Tour Qualifier deck lists and you're swimming in Standard!
+
+</div>
 
 *   **Grand Prix–Washington D.C. (Standard)**
 

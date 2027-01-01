@@ -573,7 +573,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 In [my Feature Article](/en/articles/feature/2006/10-02-piecing-together-the-timeshifted-mosaic) this week, I went over the design and development of the 121 "timeshifted" cards. Yes, for as random of a subset as they were meant to appear, much thought and testing went into selecting exactly which cards could and should be reprinted.
+
+</div>
 
 Below are the sorry tales of fifteen beloved (or at the very least “famous”) **Magic** cards that ended up ultimately not invited to the great Magical reunion that is *Time Spiral*. I shed many tears for each of them.
 

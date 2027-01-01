@@ -84,7 +84,11 @@ archive_source:
   sha256: ab03e4abf44d1d6d6a38f87be10186dcf723b713631cd9997d1d525d78e06ccb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Gideon wiped the dirt and dust from his face and smiled.
+
+</div>
 
 "They took the bait," Anza said excitedly, as pieces of the building rained down on their heads. Broken bricks lay strewn about them; they were barely visible to each other in the dust-filled air.
 

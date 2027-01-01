@@ -116,7 +116,11 @@ render_recovery:
   - Mind Control
   occurrences: 2
 ---
+<div class="drop-cap">
+
 M***agic** 2011* has been on the streets for a while now, with over a hundred new cards (as well as some reprints) featuring brand-new art. How well do you know the new art of ***Magic** 2011*?
+
+</div>
 
   
 

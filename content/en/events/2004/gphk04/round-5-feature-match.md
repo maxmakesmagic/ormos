@@ -424,7 +424,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/42/49/4249b2ff6208f9d85d4f2cc65c382d9ec7ffb9ec4c3a1429041632ca5ef179a8.jpg)
 
+<div class="drop-cap">
+
 Grand Prix Juggernaut Ben Stark was fresh off of his first Pro Tour Top 8 in Kobe where he lost to Ruel's countryman Gabriel Nassif. Antoine Ruel also has a Top 8 to his credit, although it was his brother Olivier who accomplished the feat most recently. They may be the only brother combination with individual Top 8s to each of their names.
+
+</div>
 
 This was not the first time these two players had faced each other. Antoine recalled a match they played at Pro Tour Houston that was not to his liking, "Do you remember the last time we played each other? You discarded on turn two, three, and four. You still won." 
 

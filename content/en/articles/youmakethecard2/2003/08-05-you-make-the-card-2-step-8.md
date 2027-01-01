@@ -92,7 +92,11 @@ render_recovery:
 ---
 ![You Make The Card 2](https://i.ormos.uk/36/00/3600e106ef0c689865d5e9d2207ee205a7d1768ad48443d4187b83b444fc6a08.jpg)
 
+<div class="drop-cap">
+
 With Mark, Randy, and head creative honcho Brady Dommermuth lounging around brewpubs in Berlin this week leading up to Worlds, the responsibility for tackling the pile of You Make The Card concepts fell squarely on my shoulders. With a little help from my partner in crime Doug Beyer, and with Brandon Bozzi giving everything the official R&D "thumbs-up," I managed to whittle the immense stack down to the ten concepts below. Which one best illustrates the idea behind Gazarsgo's Plow?
+
+</div>
 
 Ah, right. The "Plow" issue. Perhaps Mark didn't make himself perfectly clear in the [last YMTC installment](/en/articles/youmakethecard2/2003/07-17-you-make-the-card-2-step-7), but the name "Gazarsgo's Plow" was meant to be nothing more than a placeholder. Under no circumstances does the card have to actually be a plow. The playtest name really proved unfortunate in this case, as almost a third of the submissions were "a magic plow," or "an old rusty plow," or even "a more different plow." Okay, maybe not the last one. It seems we'd have been better off not letting the fellow whose mechanic was chosen create the playtest placeholder name, and instead called it "Gazarszszadgo's Artifact Thingy" or something.
 

@@ -94,7 +94,11 @@ render_recovery:
   - March of the Returned
   occurrences: 40
 ---
+<div class="drop-cap">
+
 Over the last two weeks or so I have flown almost 30,000 miles. It's a staggering number. Normally, I would take that time to do some skydrafting—the act of drafting on **Magic Online** while on a flight—but these were international flights with no Internet connection available. So instead of playing, I had a lot of time to think about **Magic**. I also was flying to cover professional **Magic** events, for which I needed to prepare anyway. I came up with a lot of cool ideas for the column and I'm excited to share them with you over the coming weeks. 
+
+</div>
 
 That said, when I got home, I looked up the schedule and saw that it is Fated Week here on DailyMTG.com. I'll admit it isn't the most exciting topic for us Limited players. There is [a cycle of rare cards](https://web.archive.org/web/20140312000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?sort=cn+&output=spoiler&method=visual&name=%20[fated]) that share the Fated name. Going super in depth on rares is usually not a great idea for the column, as you will not see them too often in Draft or Sealed. 
 

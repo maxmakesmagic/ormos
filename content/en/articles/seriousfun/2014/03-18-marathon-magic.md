@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When we have a **Magic** evening with just four of us, there is a little part of me that cheers. As far as I'm concerned, four players is ideal for **Magic**. You can play two duels or a Two-Headed Giant game, and *Planechase* games work best with four players. My personal preference is multiplayer and I like it best with four players. I find the games move faster. As soon as one person is knocked out, the equilibrium of most games falls apart and things tend to move to a rapid conclusion from there. 
+
+</div>
 
 But not every game follows that plan.
 

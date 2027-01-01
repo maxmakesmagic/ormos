@@ -79,7 +79,11 @@ archive_source:
   sha256: 1a2f6f840d1d424963e34be0268afb17aee72ea27a47eb93f23b71109db0119b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The second set in the Kamigawa block, *Betrayers of Kamigawa*, doesn't release until February 4, 2005. 
+
+</div>
 
 Want to see the logo now?
 

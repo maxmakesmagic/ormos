@@ -958,7 +958,11 @@ I traditionally write metagame preview articles for all the big Standard events 
 
 ### I. Introduction
 
+<div class="drop-cap">
+
 If you listened to the [PT Philadelphia Top 8 coverage](/en/events/2005/ptphi05/szleifer-seizes-sunday), you may have picked up on a distinction that Randy Buehler made about constructed formats. Great deck designers tend to flourish in one of two *types* of formats, uncharted waters or the established format. Great designers for the Pro Tour itself can figure out decks for formats where there is no set metagame. They crash into the big show with decks designed *for one tournament*, to win that single big money event. They beat up on G/R decks with The Solution or take advantage of the fact that Affinity is under-prepared for, taking first place in Extended tournaments with good Standard decks.
+
+</div>
 
 <table><tbody><tr><td>&#10;<h3><i>Great deck designers tend to flourish in one of two types of formats…</i></h3>&#10;</td></tr>&#10;</tbody></table>
 

@@ -1323,7 +1323,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome back to Online Tech! [Last week](/en/articles/onlinetech/2007/08-15-of-avatars-and-overlap) I reviewed the Standard metagame, and since then I have started to playtest some games in preparation for my National Championships. A good rounded-out gauntlet of decks to test against would be one Rakdos deck, one Gruul deck, one Blue-Red-White Blink deck, and one Solar Flare deck (you can check my [Standard deck-o-pedia](http://forums.gleemax.com/showthread.php?t=897746) for decklists). This diverse combination of decks covers most of the popular Standard strategies, so if you can beat these decks, then you should be fine. I have no idea what the best deck could be yet, and I doubt there even is one. 
+
+</div>
 
 ![Forget](https://i.ormos.uk/af/a9/afa92739e46be846b279f327a1683614cacbd38677ab68c8554e0194fac02441.jpg)
 

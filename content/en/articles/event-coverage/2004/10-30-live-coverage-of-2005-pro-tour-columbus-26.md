@@ -43,7 +43,11 @@ archive_source:
   sha256: 180cfc75dac2d33a02ba2830444e0841be2bfd7a40f41102764d62827e26d0ed
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The title of World Champion can bring with it an intimidating swagger. Julien Nuijten, all 15 years of him, is a kid who brought attitude to the table before any of us knew his name -- so now his diminutive shadow looms even larger. Unfortunately, such lights and tricks don't work on the beast that is the "cagey veteran," a label that defines Tsuyoshi Ikeda to a tee. With two Sunday finishes to his name, it's going take more than a little talk and a title to take him out before the cards come to play. ![](https://i.ormos.uk/fc/6b/fc6bba6648f9d54e385c7ae20466c831f98abba56949630e4348440bbe1612a1.jpg)*Julien Nuijten, left, and Tsuyoshi Ikeda*
+
+</div>
 
 The match pitted newer variants of classic archetypes, with Ikeda sporting a version of the Rock that utilizes [Yavimaya Elder](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Elder), [Eternal Witness](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness) and [Sakura-Tribe Elder](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) for mana and card advantage. Nuijten was running Tog, complete with [Accumulated Knowledge](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accumulated+Knowledge), [Brainstorm](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm), [Fact or Fiction](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) and of course, [Upheaval](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval).
 

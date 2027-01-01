@@ -238,7 +238,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Invitational winner Terry Soh sat down to watch the feature match from the sidelines alongside some of the game's biggest names. Like Osyp Lebedowicz and Anton Jonsson, Terry had taken a third loss and was effectively eliminated from making Day Two.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/c0/b4/c0b42027f3f1f1fb657a376323ea450294f24439a9143e4f0c826789a79f652e.jpg"><br><i>Disgruntled railbirds perch above Postlethwait, left, and DeRosa.</i></td></tr></tbody></table>
 

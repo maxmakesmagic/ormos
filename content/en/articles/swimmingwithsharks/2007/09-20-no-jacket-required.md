@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## Today's Lorwyn preview can serve up a feast... but only if you meet the dress code.
 
+<div class="drop-cap">
+
 There used to be more **Magic** articles about eating dinner at Churrascaria Plataforma. Churrascaria Plataforma is a Brazilian steakhouse in Manhattan's Theater District with a well above average salad bar featuring everything from sushi to risotto. No one cares; that's like going to the movies because you heard there was a new trailer for the next summer blockbuster. This is the real show: You sit down, you get a little disc, green on one side, red on the other; the disc starts off red. When you flip it to green—with green meaning, not surprisingly, *go*—tuxedo-clad men carrying swords start approaching your table. No, don't run away! The swords are covered in everything from prime rib to top sirloin; tables get carted up to you with beef ribs or sea bass. It never ends... until you flip back to red... and then they ask you if you want an espresso or a chocolate mousse.
+
+</div>
 
 ![](https://i.ormos.uk/03/1b/031b6ade80bafe8a3ce69aeef2366752f8258e7a66c26daa74ddc69d3936809d.jpg)
 

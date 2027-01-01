@@ -72,7 +72,13 @@ render_recovery:
   - Great Furnace
   occurrences: 23
 ---
-![](https://i.ormos.uk/43/b9/43b96c09aee48c3b285fcb8d0ebd7a1d43da223fce4cdc9b3b8ab57ee42a61ab.jpg) A relatively quiet pro from Norway, Rickard Österberg has made noise with his play in 2003-2004 -- although rumor has it he and his teammates enjoy having a good time on their travels.
+![](https://i.ormos.uk/43/b9/43b96c09aee48c3b285fcb8d0ebd7a1d43da223fce4cdc9b3b8ab57ee42a61ab.jpg)
+
+<div class="drop-cap">
+
+A relatively quiet pro from Norway, Rickard Österberg has made noise with his play in 2003-2004 -- although rumor has it he and his teammates enjoy having a good time on their travels.
+
+</div>
 
 Though he didn't become a household name until October when his team finished second at Pro Tour-Boston, Rickard has been on the Pro Tour for years. He followed up the Boston finish with a win at Pro Tour-New Orleans, officially putting his name on the map and giving him a big leg up in the early Player-of-the-Year standings. Another solid finish in Kobe and attendance at the rest of the Pro Tours put him in spitting distance of the leader in the Player-of-the-Year race.
 

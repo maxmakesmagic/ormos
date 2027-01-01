@@ -43,7 +43,11 @@ archive_source:
   sha256: 36eb7ffe2edeaa2ebc13490c0f4dd3f572e972babe0371451dae1f247d28830f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 One of the best parts about competing on Sunday is that the day's rounds didn't begin until 11, which means the players here had the best shot yet at sleep coming into this morning, if they wanted it. ![](https://i.ormos.uk/6c/19/6c19e48e4f83054a15e08dbece5ac0f77a72d81fc03eb4d79f437b7c8e596a8b.jpg)*Max Bracht's first Pro Tour Top 8 started against a Level 6 mage*
+
+</div>
 
 Well, okay, that's actually not a big deal for the players. I *suppose* competing for loads of cash and the chance at a champion's title *may* be on their mind more than how much bonus sleep they got.
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: e72f8cd2d0278b66abe0d2a76ad9523c5ec95e122c2e06578ef47f82bc72768b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As the players reassemble for the second round of *Coldsnap* draft play, Ian Pirouet is the last undefeated player, sitting on six wins and a Round 1 unintentional draw. Jon Hopkins is on six wins, looking to break that streak. ![](https://i.ormos.uk/5a/d9/5ad9735f92cec6f0f046caa923ba440b6849374543f792ae9093cbe07d3a98cf.jpg)*Jon Hopkins adds it up.*
+
+</div>
 
 Ian won the die roll, and chose to play. He laid an [Island](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island), Jon replying with a [Swamp](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) and [Rimebound Dead](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rimebound+Dead). Another [Island](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) saw an attack for 1 from the Dead, Jon curving up nicely with a [Stromgald Crusader](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stromgald+Crusader). Unfortunately, it turned out that Ians's lack of creatures was entirely deliberate, as he dropped [Martyr of Ashes](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyr+of+Ashes), sacrificing it and revealing a [Thermopod](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thermopod) to take out the Dead and Crusader while he still could.
 

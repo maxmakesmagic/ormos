@@ -77,7 +77,11 @@ render_recovery:
 ---
 [![](https://i.ormos.uk/14/8c/148caefe9117ecb8fed9bc2af9260c1205e7512ee4873fda9c310d5e88f69d27.jpg)](http://www.comic-con.org/)
 
+<div class="drop-cap">
+
 It's time for San Diego Comic Con! Wizards of the Coast will be in attendance, and we'll be bringing all manner of **Magic: The Gathering** events. We even have a site in the Gaslamp Quarter this year! SDCC runs from July 12-15, with a preview night July 11. Remember, panels at SDCC fill up quickly and space is VERY limited this year, so plan appropriately!
+
+</div>
 
 **Magic: The Gathering** Highlights 
 

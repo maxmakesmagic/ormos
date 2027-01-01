@@ -67,7 +67,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 This year's World Championship final day began with an incredible exercise in how one of the most difficult matchups in **Magic** plays out by two of the best players in the world. On one side, Shahar Shenhar, the youngest player in the World Championship, sat looking to redeem himself after his Israeli national team just narrowly missed out on the Top 8 of the World **Magic** Cup, losing to eventual champions France in the final round of pool play. On the other side of the table sat Ben Stark, inducted to the **Magic** Pro Tour Hall of Fame just days ago.
+
+</div>
 
 Control matchups, like this UWR Flash mirror, are some of the most misunderstood matches in **Magic**. Much of the match is spent jockeying for position, but it isn't along the same axis that most other decks use. It isn't creatures in play that matter; it's cards in hand and mana untapped that decide the eventual winner. Deciding when and how to cast a spell or activate a land can spell the difference between a win and a loss, and both of these players know that very well.
 

@@ -3174,7 +3174,11 @@ render_recovery:
   - Whispersilk Cloak
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Prismatic has just entered the Atomic Age.
+
+</div>
 
 ![Prismatomic!](https://i.ormos.uk/54/14/54140d4e4b74f231c647ca78f1f2b0ba55831023b349ddde5d137bfa66feafd2.jpg)
 

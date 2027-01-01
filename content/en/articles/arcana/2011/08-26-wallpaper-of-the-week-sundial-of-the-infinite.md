@@ -71,7 +71,11 @@ archive_source:
   sha256: fea8853ed4122dc1a043747d427ed57988e3b736a1d85aab2292e6a8ae0acbae
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Vincent Proce's [Sundial of the Infinite](https://web.archive.org/web/20110826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sundial+of+the+Infinite), from the [***Magic** 2012* Core Set](https://web.archive.org/web/20110826000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2012). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

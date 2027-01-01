@@ -85,7 +85,11 @@ render_recovery:
 ---
 ![Torrent](https://i.ormos.uk/e2/ee/e2eea73bc92909e40f0e4223cf08eaf2bb8d1d61ed143a87c6276cba693b8cf2.jpg)
 
+<div class="drop-cap">
+
 I know nothing about a letter," Starke said confidently, knowing he had sent it himself. "But, yes, I've seen your angel— Selenia? I saw her once in Rath."
+
+</div>
 
 The dark-skinned man, Crovax, stared up at the night sky and the rising moons above the foothills. His fists clenched and unclenched as he paced in front of Starke's small, tattered tent. "Why? Why is she there?"
 
@@ -105,7 +109,11 @@ This seemed to draw Crovax from his stupor. 'I wasn't thinking. I left them alon
 
 *All right then; until we meet again,* Starke thought, satisfied with the results of his plotting. He stared out of the tent toward the ridge where the *Weatherlight* waited. Crovax had confirmed for Starke that the one he sought, Gerrard, was no longer aboard. Captain Sisay, however—who would serve Starke's purposes just as well—was still around. Dismissing his distaste for Volrath, Starke made his decision. *It's time I sought allies.*
 
+<div class="drop-cap">
+
 In two days, everything had gone wrong. Sisay had not been the savior he had hoped for; Starke understood that now that Volrath had forced his hand by sending one of Volrath's mercenaries after him. Sisay might have helped Starke with his plan for Volrath's fall, had the fates not been stacked against her. Starke had actually liked her. He believed she might have been able to contest Volrath, and that was why he had told her Volrath's secrets. In turn, she might have helped Starke rescue his daughter from Volrath's hands. He had believed she could do it.
+
+</div>
 
 [](https://web.archive.org/web/20071203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abduction)
 
@@ -133,7 +141,11 @@ Crovax slowly sat down in front of Starke. "I cannot hide you in my home."
 
 "Run a little longer," Crovax suggested.
 
+<div class="drop-cap">
+
 A great gray ogre jerked Starke from his hiding place in Alaric's wine cellar, and Starke was hard-pressed not to fight. He knew it would be useless; it would only get him killed. The ogre's massive sawteeth ground together in the beast's excitement.
+
+</div>
 
 All around Starke, Maraxus's forces tore down Alaric's elegant mansion in the canyons, looting the chambers of exotic art and precious metals, There was no reason to do so, *really.* Starke knew it was Maraxus's rage, not avarice, that drove the destruction—rage at being evaded, rage at having to find Starke again.
 
@@ -153,7 +165,11 @@ Starke said nothing, and Maraxus clearly took his silence as mourning, for the w
 
 As he preceded his captor out into the ruined courtyard of Alaric's gutted home, Starke wondered who or what might save him from Evincar Volrath, Maraxus of Keld, or the sawtooth ogres who all waited for his blood.
 
+<div class="drop-cap">
+
 Gerrard turned in time to catch Starke just before he collapsed face-first into the sands of the canyon floor. Starke moaned as Gerrard handed him over to the towering minotaur behind them and exchanged a weary glance with Crovax, who was serving as rear guard. The canyon where the small group walked seemed vast and nearly without end.
+
+</div>
 
 "You should carry him, Tahngarth," Gerrard said.
 
@@ -169,7 +185,11 @@ The minotaur Tahngarth slowly lowered Starke to the ground, then sat down beside
 
 "Maraxus has a secret," he whispered through cracked lips. He watched Gerrard lean in closer, gratified that he could still play the game, despite his weariness, despite his fear. "A secret that might kill him."
 
+<div class="drop-cap">
+
 Just after dawn, Maraxus and his platoon found them. They came along the canyon's east wall, the sawtooth ogres out in front, their teeth clicking as they moved. The warlord Marxus towered behind them, his face hidden by his torturer's mask, his massive curved blade held ready in his right hand.
+
+</div>
 
 "Their bones will belong to whoever brings them down!" he bellowed, pointing his blade at the four men who, seconds before, had been sleeping in a boulder's shadow. The ogres howled at the promise.
 
@@ -229,7 +249,11 @@ And Maraxus fell.
 
 [![Debt_of_Loyalty](https://i.ormos.uk/8b/f8/8bf8a9ed51a69bc6ebc6f32c1a70b49efd01c1ad239c83c93297f389dbaba82c.jpg)](https://web.archive.org/web/20071203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Debt%2Bof%2BLoyalty)
 
+<div class="drop-cap">
+
 You didn't have to do that," Gerrard said, scowling at Starke as they waited for the *Weatherlight* to return for them. Nearby, large desert flies were already swarming with interest across Maraxus's corpse.
+
+</div>
 
 "Yes, I did," Starke said. He felt lightheaded with the thrill of the kill—the risk that Maraxus would expose Starke's betrayal of Sisay had been too great to risk letting the warlord live. So Starke had stayed behind when Tahngarth and Crovax had gone, hiding behind a boulder, waiting for the moment to free himself from Maraxus by murdering him. The act had simply felt *good.* "He had to die. My loyalty is to you."
 

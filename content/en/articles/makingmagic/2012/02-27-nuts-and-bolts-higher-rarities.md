@@ -101,7 +101,11 @@ archive_source:
   template: drupal
   sha256: 29395616d420b83f6012e84be17a8010fb3e8ee67d39f85433bc74c35d37b4e7
 ---
+<div class="drop-cap">
+
 Three years ago, I wrote a little column called "[Nuts & Bolts](/en/articles/makingmagic/2009/01-12-nuts-bolts-card-codes)," where I intended to show off smaller technical issues the designers have to deal with every day. I started with card codes to explain how designers label and keep track of a file. Certain readers were very fascinated by the idea of a card file, so the following year I wrote an article explaining [the concept of the design skeleton](/en/articles/makingmagic/2010/02-15-nuts-bolts-design-skeleton), a tool used by designers to create the initial file.
+
+</div>
 
 ![](https://i.ormos.uk/51/98/5198e2bd4236893e81bee88007aae99ab02254520d2d182efdff63f70dd36785.jpg)
 

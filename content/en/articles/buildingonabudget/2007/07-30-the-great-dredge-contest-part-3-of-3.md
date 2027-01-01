@@ -688,7 +688,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello everyone, and welcome back to Building on a Budget! This is the final part of the Great Dredge contest. For those just joining us, I threw out a list of 80 cards with point (ticket) values, and [challenged people](/en/articles/buildingonabudget/2007/06-25-completely-from-scratch) to build a deck worth 30 tickets or less. There were over a hundred responses, and I [picked twelve decks](/en/articles/buildingonabudget/2007/07-16-the-great-dredge-contest-part-1-of-3) to highlight from among those and ended up going with DELangley's Gruntcursion deck as [the winner that I would playtest and modify](/en/articles/buildingonabudget/2007/07-23-the-great-dredge-contest-part-2-of-3). In today's article, I take the deck for a spin, and work out some of the kinks.
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Gruntcursion 1</h2>

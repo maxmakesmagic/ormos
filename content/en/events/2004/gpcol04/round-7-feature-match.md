@@ -188,7 +188,13 @@ render_recovery:
   - Wretch Mind
   occurrences: 199
 ---
-![](https://i.ormos.uk/8b/ae/8bae2fe784a68d96473ba4e4895cf84d551365c3c0ccb7cf74e52dd57cf3271e.jpg) Patrick Sullivan is a member of TOGIT, one of the most prominent of today's teams, and has competed on several Pro Tours. Ken Krouner made top 8 at Worlds in 2001, and is known for his writings on StarCity Games as well as other sites. He is no longer on the PT gravy train, though, and made reference to this as he came over to the table.
+![](https://i.ormos.uk/8b/ae/8bae2fe784a68d96473ba4e4895cf84d551365c3c0ccb7cf74e52dd57cf3271e.jpg)
+
+<div class="drop-cap">
+
+Patrick Sullivan is a member of TOGIT, one of the most prominent of today's teams, and has competed on several Pro Tours. Ken Krouner made top 8 at Worlds in 2001, and is known for his writings on StarCity Games as well as other sites. He is no longer on the PT gravy train, though, and made reference to this as he came over to the table.
+
+</div>
 
 "This could well be my last feature match of all time," he declared. Patrick replied with, "Me, too," and came around the table to give Ken a hug.
 

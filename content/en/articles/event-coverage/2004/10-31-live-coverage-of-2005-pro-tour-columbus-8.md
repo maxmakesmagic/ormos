@@ -43,7 +43,11 @@ archive_source:
   sha256: 941cdd2eb6877595c3a68f76269c8cf1a011620c48bfa263794bfe101b44575a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 While some players such as Nicholas West and Pierre Canali strike gold their first time in the Pro Tour ring, its not always that easy. For some, things start much slower, with progressively better showings leading to long awaited success.
+
+</div>
 
 Shuhei Nakamura and Gadiel Szleifer are two such players, guys who have built a strong web of talent around them by showing the world repeatedly that they are more than capable of providing an intelligent approach to the game. Part of the new generation of Internet-bred pros, both of these guys have made their trips to the Pro Tour and done their homework. This weekend, it all started to pay off.
 

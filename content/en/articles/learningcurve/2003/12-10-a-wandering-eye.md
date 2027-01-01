@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 How ironic that I find myself longing for a theme week. After all my evasion tactics to get around past theme weeks I am chomping at the bit for next week’s theme. I have been putting in some extra time for that column and when this week’s deadline rolled around it caught me by surprise. And with no predetermined topic to write about.
+
+</div>
 
 My drive to play Constructed **Magic** is tied to major events. It doesn’t matter if they are State Championships, PTQs, or Grand Prix. With States receding in our collective rearview mirrors there is a clear stretch of highway ahead with no Standard reststops for miles. To carry the metaphor perhaps a little too far I have no outlet to relieve the pressure I am experiencing. There are some constructed PTQs going on right now but I am not overly concerned with qualifying for Kobe. I will play Extended both before and after the bannings go into effect but it is not a format that lends itself to the type of innovation that normally attracts me to Constructed **Magic**. But when you gotta go you gotta go!
 

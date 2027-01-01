@@ -59,7 +59,11 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
+<div class="drop-cap">
+
 Welcome back to the Draft Viewer! Today we've got a *New Phyrexia / Mirrodin Besieged / Scars of Mirrodin* draft from the Top 8 of the [**Magic Online**](https://web.archive.org/web/20140527070414/http://www.wizards.com/Magic/Digital/MagicOnline.aspx) Championship Series Season 6 Draft on **Magic Online**. You can check out the full **Magic Online** PTQ schedule here.
+
+</div>
 
 [![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/activity/da728_ss.jpg)](https://web.archive.org/web/20110608000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=mtgo2442998)
 

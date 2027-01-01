@@ -84,7 +84,11 @@ archive_source:
   sha256: 42cd14ea648b087f9bf62868237ba2e89899512c549ccbb116e69f630103234c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Muggtoth huffed and winced with each stride. Hs body was not often made to run—even before it was stricken with necrosis. But necrosis was not the cause of his pain, or his flight. Necrosis was his normal, yet unnatural, state of being. The cause of his quickened pace and shortened breaths was altogether not normal.
+
+</div>
 
 ![](https://i.ormos.uk/ae/b1/aeb1fd11aba94712d9be8ee4339b1a4174864b08475324fab8f7bee1a133729e.jpg)
 

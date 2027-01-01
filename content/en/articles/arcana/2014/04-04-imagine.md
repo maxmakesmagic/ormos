@@ -67,7 +67,11 @@ render_recovery:
   - Archetype of Imagination
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Imagination is one of those nebulous things that is hard to pin down in art. Often, artists represent imagination in ways that are unusual or, well, awesome ways. In today's arcana we look at the blue Archetype: Archetype of Imagination. Where, in the art description, the creative team gives Robbie Trevino license to "add some awesomeness."
+
+</div>
 
  ![Archetype of Imagination](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Archetype%20of%20Imagination&options=) 
 

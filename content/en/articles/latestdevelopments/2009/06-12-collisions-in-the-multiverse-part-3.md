@@ -76,7 +76,11 @@ archive_source:
   sha256: ba615be55c7199473e8a6098e84f6ac10e027e95271f526f5991040f806daee3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Twice in the past two months, I've used this space to show you Multiverse comments from *Alara Reborn* development. The previous two parts of this article covered the [commons](/en/articles/latestdevelopments/2009/05-01-collisions-in-multiverse-part-1) and the [uncommons](/en/articles/latestdevelopments/2009/05-29-collisions-in-multiverse-part-2). Today, I'll finish off the set with the rares and mythic rares. Let's go!
+
+</div>
 
 ### [Filigree Angel](https://web.archive.org/web/20090612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Filigree+Angel)
 

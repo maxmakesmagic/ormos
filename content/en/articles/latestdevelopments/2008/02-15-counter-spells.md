@@ -101,7 +101,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I'm Mike Turian, lead developer for *Morningtide*. I'm filling in for Devin Low, who headed to Kuala Lumpur to follow all of the [Pro Tour action](https://web.archive.org/web/20080215000000/https://magic.wizards.com/en/events/coverage/magic-back) going on there. This week I want to talk to you about my favorite **Magic** cards in *Morningtide* that use +1/+1 counters. My team spent a lot of time drafting *Lorwyn*-*Lorwyn*-*Morningtide*. I am excited to see what the pros draft and what they think of the format.
+
+</div>
 
 I was watching "60 Minutes" last night following their interview with Hillary Clinton. When she was done, the promo for the next story caught my eye. The United States Mint wanted to get rid of the penny. A penny costs more to make than it was worth in real money. They argued: why bother?
 

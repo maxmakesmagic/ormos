@@ -59,7 +59,11 @@ archive_source:
   sha256: 5b4c1a6c81c054558f7204403f41e2319caec3d366190b5c6cb83a1974f682b2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is a mere coin-flip away. Try your luck and get one of these two *Mirage* coin-flipping cards -- either **[Frenetic Efreet](https://web.archive.org/web/20051021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frenetic+Efreet)** by Thomas Gianni or **[Aleatory](https://web.archive.org/web/20051021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aleatory)** by Kev Walker. Which one will you get?
+
+</div>
 
 **Note:** the neat coin-flipping thing doesn't work anymore, so you'll have to just pick the wallpaper you like. Sorry!
 

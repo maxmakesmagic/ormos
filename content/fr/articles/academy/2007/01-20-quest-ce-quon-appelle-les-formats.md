@@ -80,7 +80,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Bonjour et bienvenue à Magic Academy ! Aujourd'hui, nous allons étudier les différents formats Construits utilisés en compétition.
+
+</div>
 
 ![Reshape](https://i.ormos.uk/a9/f0/a9f06011389bc9b57beca230cba49d10fd8caa166850aa5a12064cfc4e21528e.jpg)
 

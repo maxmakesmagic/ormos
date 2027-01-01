@@ -71,7 +71,11 @@ archive_source:
   sha256: d631e998f9837a12b83602be888c9bee1ef0de03cd0467aa1648d9dca010f71f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Jana Schirmer and Johannes Voss's unforgettable [Curse of Oblivion](https://web.archive.org/web/20111021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+Oblivion), from [*Innistrad*](https://web.archive.org/web/20111021000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/innistrad). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

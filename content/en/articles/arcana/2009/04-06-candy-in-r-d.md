@@ -68,7 +68,11 @@ archive_source:
   sha256: 60ad65058835f1e1db494a45a6424dcfda463a25ae85d23ee95d85970de61c52
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This is not a Wii controller:
+
+</div>
 
   
 

@@ -123,7 +123,11 @@ render_recovery:
   - Temple of Deceit
   occurrences: 74
 ---
+<div class="drop-cap">
+
 Welcome to the first preview week for *Born of the Gods*. Today's preview card is sure to make a big impact in Standard, and it may have implications in Modern as well. It can be hard to weigh the value of this type of card against all the others like it, but cards as powerful as today's preview don't show up very often. 
+
+</div>
 
 In the old days of **Magic** we played Terror, and it was quite the deal. We could spend a measly two mana and dispatch huge threats like Force of Nature, Serra Angel, or Shivan Dragon. Many years went by and Terror remained one of the most archetypal, solid, and versatile spells available for black players who needed a good removal spell. 
 

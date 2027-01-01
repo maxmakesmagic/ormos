@@ -348,7 +348,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The Sunday stage was new territory for both of these players. Chih-Hsiang Chang brought a Red Deck Wins deck and took it to a 12-4 finish in the Swiss. That was good enough to make him the first player from Taiwan to make it to the Top 8.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/f5/16/f51690f80b482fbbb0280ed831b59cb84db3c3fa75a6ab8b1e71af5d20954763.jpg"><br><i>McDaniel, left, and Chang were making their Pro Tour Top 8 debuts in Los Angeles.</i></td></tr></tbody></table>
 

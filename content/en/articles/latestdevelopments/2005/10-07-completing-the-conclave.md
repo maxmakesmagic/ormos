@@ -84,7 +84,11 @@ archive_source:
   sha256: 9c065ee08ec415956b6d05e7e74aba5256b674b55508315e41ce9511d9e6f141
 render_recovery: []
 ---
+<div class="drop-cap">
+
 During each of the four guild theme weeks we'll be doing this year, I want to talk about how development handled the specific guild.
+
+</div>
 
 It is fitting, then, that we start with the green-white Selesnya Conclave, as they required perhaps the least development work of the four *Ravnica* guilds.
 

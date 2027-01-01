@@ -75,7 +75,11 @@ render_recovery:
   - B.F.M.
   occurrences: 2
 ---
+<div class="drop-cap">
+
 How's your **Magic** trivia kung fu? How many firsts, greatests, and mosts of the color black do you know?
+
+</div>
 
 All these questions are about straight black cards as of the release of *Darksteel* -- no multicolor cards. *Portal* and *Starter* sets are considered, but *Unglued* is not (otherwise B.F.M. would be the answer to a lot of the questions!). Some questions may have more than one answer.
 

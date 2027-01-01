@@ -314,7 +314,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 The second-largest Japanese Grand Prix is in the books, and from a field of 1786 players Ryousuke Kasuga is the last man standing. One of six players to put up perfect 9-0 records on Day 1, Kasuga never took his foot off the gas on his way to a spot in the Top 8. The story of the weekend was the rising tide of amateur power as the big names fell by the wayside. Of the Top 8, only Chapman Sim could boast of previous experience in the elimination rounds. Finalist Takashi Boku sent him packing in the quarterfinals. 
+
+</div>
 
 The Black Gambit has been an open question in *Born of the Gods* / *Theros* draft, and those who favor Asphyxiate over Akroan Skyguard can add this event to their evidence pile. Both finalists had invested heavily in swampland. Fittingly, their clash went to three games. It was an all-attrition match, and Game 3 was a showdown of the God-Weapons, Boku's Whip of Erebos against Kasuga's Hammer of Purphoros. Boku came close, but ran out of gas, and that's one thing the Hammer doesn't do. Congratulations to Ryousuke Kasuga, Grand Prix Nagoya 2014 Champion! 
 

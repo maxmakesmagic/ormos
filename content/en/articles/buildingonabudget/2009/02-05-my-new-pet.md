@@ -117,7 +117,11 @@ render_recovery:
   - Remove Soul
   occurrences: 212
 ---
+<div class="drop-cap">
+
 Hello, and welcome back to Building on a Budget. I had the pleasure of participating in the *Conflux* Prerelease in Philadelphia. I opened a powerful Sealed deck with Nicol Bolas, Planeswalker and Hellkite Overlord. I'd like to thank everyone who made their way out to the PA Convention Center this weekend for an awesome Prerelease. I'd especially like to thank everyone who came over to play some games in between their rounds. This set seems like it's going to be a lot of fun, and I'm glad I got to share my first journey into the world of *Conflux* with such an enthusiastic crowd.
+
+</div>
 
 I hope everyone did their homework. If you recall [my article two weeks ago](/en/articles/buildingonabudget/2009/01-22-taken-by-the-hand), I suggested that all of us pick out an undervalued card from *Conflux* and attempt to build a deck around it. Before I left Philly, I made sure I had four Scarland Thrinax to build my new Torrent of Souls deck.
 

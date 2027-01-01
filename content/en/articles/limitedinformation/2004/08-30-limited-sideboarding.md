@@ -76,7 +76,11 @@ archive_source:
   sha256: cde123937f5a00265279ede951806ad673bcd47196425d3760a79f5302298661
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Scott Wills is taking a bit more time off, so Scott Johns asked if I could pinch-hit with a Limited strategy article. It was a great opportunity, because I knew exactly what I wanted to write about. Most Limited articles focus on the main deck. We write about draft picks, color selection in your sealed deck, when and what to splash, etc. But most players, in my observation, don't know how to get the most out of their sideboard in Limited matches. In PTQ swiss rounds (or prerelease rounds for that matter), this means they miss chances to win games two and three of tough matches. In Top 8s and other drafts, it means they make incorrect card valuations and waste later picks because they aren't drafting with sideboarding in mind. We'll try to amend this here with a brief look at sideboarding strategies for Sealed Deck and then a focus on Booster and, for the Nagoya PTQs, Rochester draft.
+
+</div>
 
 ![](https://i.ormos.uk/6a/29/6a29e843681f7c1b397ada68f01754988327fd56b2e9d3e1496b6468c1fdbd3d.jpg)*Shawn 'Hammer' Regnier*But first, a flashback. Many years ago, long before I was any good, I found myself playing Hammer, aka Sean Regnier, in a sealed deck match. I'd been fortunate with my card pool, which yielded a very strong creature base, good removal, and some power artifacts including [Jayemdae Tome](https://web.archive.org/web/20040830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jayemdae+Tome) and an [Ivory Tower](https://web.archive.org/web/20040830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivory+Tower) (did I mention this was many years ago?). I was pretty excited about my chances.
 

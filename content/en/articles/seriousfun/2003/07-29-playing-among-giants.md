@@ -153,7 +153,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The theme this week is our "favorite **Magic** moment." Since I've spent the last five years writing about all my favorite moments playing **Magic** – at tournaments, around the kitchen table, at local shops, and so on – I gotta say my clip's empty on this one. But I hope readers won't mind if I reminisce about an event that I also wrote up at the Sideboard site about two years ago.
+
+</div>
 
 Now, bear in mind I've never qualified for the Pro Tour. I'm one of those annoying, mediocre players who will insist he *could* qualify if he only had a bit more time in his life. And maybe I'm right, and maybe I'm horribly wrong. But one thing I know: back in the year of *Invasion* block, I was pretty darn good in limited formats. I spent that year batting better than .500 in matches against the top 5 players in the state, reached Top 4 in a qualifier, and beat the Ukrainian champion in a side draft at the World Championships in Toronto. Not spectacular – but not shabby, either.
 

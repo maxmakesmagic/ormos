@@ -78,7 +78,11 @@ archive_source:
   sha256: d777442d9e72bb65739ae4e5528db53d236d1a8da8eee5dbebda125d5d740c2f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's been a lot of work, but we've finally come to the end of the road with You Make the Card 4! The votes for the final card name have been tallied, and the finished painting has been sent to Wizards of the Coast by Matt Stewart. But here I am, nattering on, when you want to see your card! 
+
+</div>
 
 ![](https://i.ormos.uk/a0/aa/a0aade8616b408f4e0b525268bdb9c1c3d3ecbe5cb636fff6a1f99c0a73c8e5a.jpg) 
 

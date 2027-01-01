@@ -99,7 +99,11 @@ render_recovery:
 
 [Download ******Magic** Online****](https://web.archive.org/web/20140317000000/https://accounts.onlinegaming.wizards.com/) 
 
+<div class="drop-cap">
+
 Hey all you **Magic Online** players. It's time for another update on the Wide Beta and our other ongoing feature work. It's been a couple months since [my holiday article](/en/articles/makingmagic/2013/12-18-seeing-the-future), so I want to share where we are. 
+
+</div>
 
 Feature Presentation 
 

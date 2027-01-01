@@ -342,7 +342,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Craig Jones sat down speaking of the English curse. That is, how the English have the tendency to go undefeated on Day One but then fall apart on Day Two. He cited himself at Pro Tour-Tokyo and John Ormerod at Worlds as his prime examples. Still, by winning here Jones would leave himself alone at the top of the standings, a perfect 8-0. Then again, Raphael Levy wouldn't mind being undefeated either. The man has played in "some" Pro Tour events. The "French Darwin Kastle" would perhaps be a fair comparison.
+
+</div>
 
 ### Game 1
 

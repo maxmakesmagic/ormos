@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Antonino's flamboyant personality, combined with his Magic skills, have made him a high-profile member of the Pro Tour, and he has many successes at Grand Prixs. Ken and him are friends, and they had talked about drawing into day 2, but they had decided to play, knowing that the loser would be knocked out of contention. Matt Rubin walked by while they were shuffling and asked why they weren't drawing, and Antonino replied, "Top 8, Matt! Think high!" Ken won the die roll, and they were off.
+
+</div>
 
 ### Game 1
 

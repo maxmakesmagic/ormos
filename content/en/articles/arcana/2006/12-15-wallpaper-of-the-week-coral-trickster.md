@@ -89,7 +89,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is D. Alexander Gregory's **[Coral Trickster](https://web.archive.org/web/20061215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coral+Trickster)** from the *Time Spiral* set. Enjoy.
+
+</div>
 
   
 

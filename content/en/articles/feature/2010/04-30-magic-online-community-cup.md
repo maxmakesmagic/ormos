@@ -52,7 +52,11 @@ archive_source:
   sha256: 5076d38b626a9b262a752c27619b38e8b45c895d1572acac3dd576ea6d25d87e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last week, Wizards of the Coast announced the nine community participants in the 2010 **Magic Online** Community Cup. The event, which will take place June 7-11, pits these nine players against a horde of **Magic** players from Wizards of the Coast.
+
+</div>
 
 Selected for their contrbutions to the **Magic** community, here's a closer look at the nine players carrying the hopes and dreams of players around the world. Head to the forums to [support the team](https://web.archive.org/web/20100430000000/http://community.wizards.com/magiconline/go/thread/view/76117/23093201/2010_Community_Cup_General_Discussion) and offer suggestions for [Commander](https://web.archive.org/web/20100430000000/http://community.wizards.com/magiconline/go/thread/view/76117/23093045/) and [Standard](https://web.archive.org/web/20100430000000/http://community.wizards.com/magiconline/go/thread/view/76117/23093057/) deck strategies.
 

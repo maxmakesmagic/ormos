@@ -60,7 +60,11 @@ archive_source:
   sha256: 7d3e68553e5015320ba727794e5e334e383233eeb593e038d56173899300dc1c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let Pro Tour Statisician Richard Hagon be your guide through [**Magic** Weekend Paris](/en/events/2011/ptpar11/stark-flies-high-with-planeswalkers-in-paris), home of the first Pro Tour of the 2011 season and quite likely the largest Grand Prix in **Magic** history. If you're not a regular reader of event coverage, this is a great starting place to learn the top players and storylines that have shaped this season. With exclusive player interviews, analysis of deckbuilding strategies, explanations of formats and the PT season, and much more, it's a cornucopia of information. 
+
+</div>
 
 **MAGIC WEEKEND PARIS** 
 

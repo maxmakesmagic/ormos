@@ -76,7 +76,11 @@ archive_source:
   sha256: d57c98b43959528a0bb2362fca3104800ffa9d8c870ebf809d71cccdb761af7e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's the start of a new week and that means it's time for some more Limited Information. This week I'll be carrying on from [last week's article](/en/articles/limitedinformation/2004/06-21-fifth-dawn-conclusions) and discussing the draft pick presented there. For reference the situation we'll be going through is this:
+
+</div>
 
 It's a *Mirrodin-Darksteel-Fifth Dawn* draft and you've started off with a base green deck and moved into red after three nice *Darksteel* picks. You have the following playables going into *Fifth Dawn*:
 

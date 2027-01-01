@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
+<div class="drop-cap">
+
 Every time a new expansion set becomes legal in constructed, it shifts the metagame and re-shuffles the power level among archetypes. This constant flux is what makes **Magic** so much fun. Usually big sets like *Odyssey* or *Mirrodin* affect the metagame in a profound way, while smaller sets like *Judgment* or *Darksteel* have relatively minor impact upon the metagame. *Fifth Dawn* is acting as though it was a stand-alone!
+
+</div>
 
 While many of the archetypes you've come to know well over the last couple of months are still viable, the banning of [Skullclamp](https://web.archive.org/web/20040719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) in addition to the introduction of *Fifth Dawn* are forcing them to change. In addition, there are a few new archetypes and some old ones making a comeback. Here is a rundown on the decks you need to know in order to compete in today's Standard tournaments.
 

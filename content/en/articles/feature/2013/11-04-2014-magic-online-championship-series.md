@@ -76,7 +76,11 @@ February Season (Season 3) Finals that experienced issues on March 8 will be res
 
 Preliminaries and Finals for Seasons 1, 2, and 4-12 will be rescheduled. We will announce the new schedule on MTGO.com, so stay tuned.
 
+<div class="drop-cap">
+
 Do you have what it takes to beat some of the best gamers in **Magic Online** and be crowned the 2014 **Magic Online** Champion?
+
+</div>
 
 What Is the Magic Online Championship Series?
 

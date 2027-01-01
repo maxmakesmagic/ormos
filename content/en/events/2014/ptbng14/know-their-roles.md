@@ -58,7 +58,11 @@ render_recovery:
   - Juggernaut
   occurrences: 1
 ---
+<div class="drop-cap">
+
 To most people, Hall of Famer Kai Budde is the German Juggernaut, a Sunday killer, and one of the best players of all time. To his fans, he's a legend, a **Magic** player whose legacy is secure, and one of the greatest minds the game has ever seen. 
+
+</div>
 
 To team CFB: The Pantheon, he's the cook.
 

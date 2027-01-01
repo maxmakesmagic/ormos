@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/fd/10/fd102233d53e6bbb499c5e63426dd60f19b525129aaafba84e5a5e5ebcefbe07.jpg)*Joseph Crosby was still shaking off a mistake from Round 12*
 
+<div class="drop-cap">
+
 As we finish up the last round of this second-to-last draft, Rasmus Sibast is back on top at 11-1. Joseph Crosby, at 10-1-1, is coming off a disappointing draw with Olivier Ruel where he feels he simply through the win away on a blunder. Had he played it right, he felt he would have won the match rather than drawing, something that's clearly still bothering him as he comes into the round. Sibast, on the other hand, just put another win away after registering his first loss in Round 10. With just three more rounds after this one, a win here would put him in a dominating position for Top 8.
+
+</div>
 
 Sibast was on the play for this one. Both players just played land the first couple turns, with Crosby discarding a Rise&Fall after playing [Rakdos Carnarium](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Carnarium) on his second turn.  
  Sibast answered with [Silhana Starfletcher](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silhana+Starfletcher), a card that's gone up quite a bit in value this weekend thanks the havoc Dissension can play on mana bases, not to mention the bevy of 2-power fliers now flitting about the format. For Crosby it was [Goblin Spelunkers](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Spelunkers), with his opponent having two mountains in play. Sibast answered with a Streetbreaker, and the race was on!

@@ -1150,7 +1150,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Before the Pro Tour, many of us joked that no team was going to post fewer than four copies of Loxodon Hierarch unless they somehow couldn't get their hands on a set for some reason (no friends, no barns, they blew all their money on pachinko, whatever). I had no idea that Pro Tour--Atlanta Top 4 competitors Tomohiro Kaji and Tomoharu Saito, along with their Player of the Year replacement Shota Yasooka were so hard up for cards...
+
+</div>
 
 <section class="archive-deck" data-deck>
 <a id="tomohiro_kaji__seat_a_kajiharu"></a><h2>Tomohiro Kaji – Seat A, Kajiharu80</h2>

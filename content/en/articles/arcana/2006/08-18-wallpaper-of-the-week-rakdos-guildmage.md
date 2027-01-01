@@ -89,7 +89,11 @@ render_recovery:
 ---
 * * *
 
-T this week's desktop wallpaper is Jeremy Jarvis's **[Rakdos Guildmage](https://web.archive.org/web/20060818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Guildmage)** from the *Dissension* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Jeremy Jarvis's **[Rakdos Guildmage](https://web.archive.org/web/20060818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Guildmage)** from the *Dissension* set. Enjoy.
+
+</div>
 
   
 

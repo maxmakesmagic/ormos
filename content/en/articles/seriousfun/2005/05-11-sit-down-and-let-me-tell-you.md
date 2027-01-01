@@ -220,7 +220,13 @@ render_recovery:
   - Forked-Branch Garami
   occurrences: 1
 ---
-![](https://i.ormos.uk/d6/bf/d6bf9632d5991be50367dc1784b94b371ee9364d03cd55e7044330a62a7e2b2f.jpg) Of all the reader emails I get, the largest quantity ask me for stories about our multiplayer **Magic** group.
+![](https://i.ormos.uk/d6/bf/d6bf9632d5991be50367dc1784b94b371ee9364d03cd55e7044330a62a7e2b2f.jpg)
+
+<div class="drop-cap">
+
+Of all the reader emails I get, the largest quantity ask me for stories about our multiplayer **Magic** group.
+
+</div>
 
 Of all the topics I write about, my least favorite to write (and read) is…you guessed it. Stories about our multiplayer **Magic** group.
 

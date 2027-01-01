@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Carl Critchlow's **Rith, the Awakener** from the *Invasion* set. Enjoy.
+
+</div>
 
   
 

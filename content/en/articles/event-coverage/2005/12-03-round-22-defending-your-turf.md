@@ -43,7 +43,11 @@ archive_source:
   sha256: 3c85661fc4767377aae6fdd16d3efabdf9b6699f919ccf70fc827a7fed89d0d3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It takes a very specific set of circumstances, but the Slovak Republic is within shouting distance of the team finals. First, America has to beat Norway, because if they draw, the best Slovak Republic can get is third. So if America beats Norway, then all the Slovak Republic has to do is win its match against Japan. Sounds easy, right?
+
+</div>
 
 ![](https://i.ormos.uk/02/8c/028ce0bfed5ad226f6b4ad3076948438b463ffacd8cf6a955f233765800b93b3.jpg)*The Slovak Republic had a chance to make it to the finals.*
 

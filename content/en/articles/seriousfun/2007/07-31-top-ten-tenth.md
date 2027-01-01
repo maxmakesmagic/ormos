@@ -84,7 +84,11 @@ archive_source:
   sha256: 09f286a35e99abb39f578a690a747d253a2191f4d6481079092d9919d084c52e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Okay... *Tenth Edition* is out. And sure, I could have discussed it last week when it was X Week, but how predictable would *that* have been? "An X List For X." You all would have seen it coming, so I didn't do it.
+
+</div>
 
 The Ferrett: Your Sign for Arbitrary Quality. 
 

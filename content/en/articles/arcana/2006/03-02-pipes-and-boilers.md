@@ -70,7 +70,11 @@ archive_source:
   sha256: 6143eb6ceb12fbd9bc50702ea4bad60454f13c6a45ffa5e2a119a419009f61ef
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Architecture tells an important story in a city-based plane, especially in the lands occupied by the guilds. Whether it's the organized, utilitarian [Boros Garrison](https://web.archive.org/web/20060302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boros%2BGarrison) of the Boros or the demolished [Gruul Turf](https://web.archive.org/web/20060302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gruul%2BTurf) the Gruul call home, the way a territory looks ties strongly to the theme of the guild that occupies it.
+
+</div>
 
 The Izzet guild is no exception. Here are a couple of D. Alexander Gregory's concept sketches from the *Guildpact* style guide that show some of the characteristic Izzet environment -- the clay, glass, brass and iron landscape of ducts, pipes and boilers deep under Ravnica where they ply their inventive magic. In the bottom image, note the elemental under glass in the background -- an early look at the design of the [Steamcore Weird](https://web.archive.org/web/20060302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Steamcore%2BWeird).
 

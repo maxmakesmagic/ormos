@@ -43,7 +43,11 @@ archive_source:
   sha256: 27222ecc55e0ac410e40c7cfc4ab9a6ae64984572c68351445dd841fc0f43ac2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Antoine Ruel has something to prove. He had been listening to the pregame commentary of Mike Flores and Randy Buehler running him down for missing the [Life](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life) From the Loam engine. Antoine took umbrage at the suggestion that he somehow missed the powerful card-drawing engine.
+
+</div>
 
 ![Mental Note](https://i.ormos.uk/16/fb/16fbbee0edb4c7f5c678c1f14e5e58f5b9fc13bec7bb8f7cc6f979a7fd420bba.jpg)
 

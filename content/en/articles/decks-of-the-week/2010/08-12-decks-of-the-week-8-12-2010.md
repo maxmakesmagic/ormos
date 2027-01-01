@@ -67,7 +67,11 @@ archive_source:
   sha256: 66f1ee22759a97a5b96f6ace67b0d8d782dbaa8d8bf67a3ed865dc570d97bc0e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Consider this the calm before the Nationals storm coming next weekend. With National Championships looming in the United States, Germany, and Great Britain on August 20-22, players around the world are starting to make their Standard deck decisions for those huge tournaments. If you're one of those players—or just want to find a deck idea for Friday Night Magic—check out the Top 8 lists for Spain Nationals as well as a slew of **Magic Online** events. ***Magic** 2011*'s impact continues to be felt as the new set is now fully integrated into the online metagame. Enjoy!
+
+</div>
 
 *   **Spain National Championship (Standard)**
     *   [Top 8](https://web.archive.org/web/20100812000000/https://magic.wizards.com/en/events/coverage/carbonero-conquers-spain)

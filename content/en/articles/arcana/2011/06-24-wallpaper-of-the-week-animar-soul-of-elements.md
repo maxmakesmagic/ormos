@@ -71,7 +71,11 @@ archive_source:
   sha256: 5a4b0958a947452ef86f9bb168e5a4ac859ddc127980b2de1ed29b0b9437e8a1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Peter Mohrbacher's [Animar, Soul of Elements](https://web.archive.org/web/20110624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animar%2C+Soul+of+Elements) from [***Magic: The Gathering** Commander*](https://web.archive.org/web/20110624000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/commander/productinfo). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

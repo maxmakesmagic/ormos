@@ -472,7 +472,11 @@ render_recovery:
 
 ### Game 1
 
+<div class="drop-cap">
+
 Bransfield's opening draw was extremely unimpressive, but he was stuck with it after a mulligan. So unlike the normal Affinity game, he did nothing but play lands for the first two turns of the game.
+
+</div>
 
 <table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/nac04/aBransfield.jpg"><br><i>Justin Bransfield</i></td></tr></tbody></table>
 

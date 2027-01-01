@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Welcome back to the Lab, my friends! It's time for God Week, and I've cooked up a couple decks to take advantage of—I mean... pay respect to the powerful Gods of *Theros*. Of the ten Gods we've seen so far, I've seen all but Karametra used in Constructed in some capacity. 
+
+</div>
 
 ### Solving for X
 

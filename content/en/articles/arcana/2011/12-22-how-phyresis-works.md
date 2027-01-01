@@ -93,7 +93,11 @@ render_recovery:
 ---
 *We're taking a two-week holiday break and will be back with new stuff on Monday, January 2, 2012. Until then, please enjoy our favorite Arcanas of 2011. This article originally ran March 7, 2011.* 
 
+<div class="drop-cap">
+
 Consider, if you will, Phyresis. The *Mirrodin Besieged* Style Guide has this to say:
+
+</div>
 
   
 

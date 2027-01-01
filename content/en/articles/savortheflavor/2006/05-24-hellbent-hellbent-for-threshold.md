@@ -84,7 +84,11 @@ archive_source:
   sha256: 3ea11e01a6aee8ed2cebdcb5bf8c4a38f6b7943c32eb02a575c3cc94a3a3ce96
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Greetings friends. I trust you all learned quite a bit about tempo in last week’s article (\*wink\*). I have a feeling that most of you caught the not-so-thinly veiled jab that “[Vorthos Breaks Free](/en/articles/savortheflavor/2006/05-17-vorthos-breaks-free-2)” took at Tempo Week (and non-flavor **Magic** topics in general). But it was all in good fun. Sure, our beloved Vorthos ascended into the Firemind by casting off the restraints of methodical, mechanical thinking. But, as I have stated before in this column, flavor and mechanics are bound together, dancing to the - dare I say it… - beat of **Magic’s** drum.
+
+</div>
 
 And that leads me to this week’s topic— a facet of **Magic** in which flavor and mechanics are inextricably tied in a horribly beautiful, blood-soaked tango.
 

@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The Extended deck that a number of French pros are playing today has generated a lot of talk. It is hellishly difficult to play, seems to wobble like yolk, and still had spectators in a tizzy. The coverage team has dubbed it "Sunny Side Up," the French themselves call it "Omelette aux [Lotus](https://web.archive.org/web/20061201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus)," and here is the degglist:
+
+</div>
 
 <section class="archive-deck" data-deck id="sunny_side_up___magic_world_championships__extended">
 <h2>Sunny Side Up – 2006 Magic World Championships – Extended</h2>

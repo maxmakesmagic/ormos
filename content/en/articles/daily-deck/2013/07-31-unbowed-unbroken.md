@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 For this week's Commander deck, I went back to the drawing board. I thought of commanders that sounded fun and somehow came back with [Ruric Thar](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruric+Thar). Just the idea of [Ruric Thar](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruric+Thar) running around (vigilantly) and punching anyone who casts a spell amused me, so I decided to take a whack at it. I do understand that playing Ruric runs the risk of drawing the ire of the table, but ask yourself: would [Ruric Thar](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruric+Thar) care?
+
+</div>
 
 I started by adding in a ton of good creature-based acceleration. I purposely stayed away from spells, because Ruric, but there still was an ogreabundance of options. Elves, Cobras, and the odd Bird all contribute to making sure you get to cast your awesome commander and the rest of the large creatures that come with him.
 

@@ -702,7 +702,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 It is Thursday, the day before the Pro Tour, and 411 players have signed up for the Last Chance Qualifier for the remaining four opportunities to qualify for this weekend's tournament – which very likely is under way by the time you read this. 
+
+</div>
 
 ![](https://i.ormos.uk/de/eb/deeb4edf8b1df5e4f31d9353eb7cb71a7f49e34d0810ea8962c19f88734a5fd4.jpg)
 

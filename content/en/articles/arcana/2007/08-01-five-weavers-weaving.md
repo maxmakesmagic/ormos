@@ -113,7 +113,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The cycle of Weavers in Tenth Edition ([Spirit Weaver](https://web.archive.org/web/20070801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+Weaver), [Sky Weaver](https://web.archive.org/web/20070801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky+Weaver), [Hate Weaver](https://web.archive.org/web/20070801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hate+Weaver), [Rage Weaver](https://web.archive.org/web/20070801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rage+Weaver), [Might Weaver](https://web.archive.org/web/20070801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Might+Weaver)), brought to the Core Set from Invasion, help teach the concept of of allied color relationships to the new player. In their art, each of the Weavers is shown enhancing another creature that represents one or more of the colors friendly to it.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Spirit Weaver" src="https://i.ormos.uk/03/3c/033c5b0a611ebca3bca6741ed2754b01cd1504532e85769f8799f059ca04d435.jpg"></a></figure>
 

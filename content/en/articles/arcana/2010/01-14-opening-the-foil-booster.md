@@ -70,7 +70,11 @@ archive_source:
   sha256: 5aa862b084501a9b34e5398efe619d5b13d2f5186194d8d9a6a83d6f0f39b2a7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The all-foil *Shards of Alara* block booster packs went on sale last Friday (for only $11.99), and we thought it would be a good use of our time to show you exactly what's inside one.
+
+</div>
 
 ![](https://i.ormos.uk/2c/49/2c49950f452a6edf66d3cdaf02eebbe70d65d1d2083b41ebbda83e014543873b.jpg)  
 

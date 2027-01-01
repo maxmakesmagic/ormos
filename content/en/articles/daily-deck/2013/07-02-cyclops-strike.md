@@ -100,7 +100,11 @@ render_recovery:
   - Snapcaster Mage
   occurrences: 50
 ---
+<div class="drop-cap">
+
 A few weeks ago, I wrote about a Pauper deck I called [Izzet Smash](/en/articles/daily-deck/2013/06-04-izzet-smash). At the time, I didn't take it seriously as a deck that could be ported to Standard, but as we've seen many times in this column, the deck managed to make the transition from one format to another thanks in part to contributions from AJ Sacher; Greg Hatch; and, most publicly, Travis Woo. Bryan Holthouser took his version of the deck to the second day of [Grand Prix Miami](/en/events/2013/gpmia13/duke-draws-blood-in-miami). 
+
+</div>
 
  ![Nivix Cyclops](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Nivix%20Cyclops&options=) 
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: 38903aafc7c7115d80f9f7be961f9773d9490d6ab160951e018ee95f4aba75c2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello, everyone. I've spent my preview weeks talking about *Zendikar* and the big picture. I walked you through the design of most of the mechanics. Now it's time to focus on some of the smaller pictures. I'm going to spend my column today exploring some of the stories about individual cards.
+
+</div>
 
 ### Archive Trap
 

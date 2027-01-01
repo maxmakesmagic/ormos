@@ -352,7 +352,11 @@ render_recovery:
 
 ### Game 1
 
+<div class="drop-cap">
+
 Arnost Zidek won the roll for the opening game and chose to go with the play. His starting hand had only two lands, and both of them swamps, but it also had Nezumi Cutthroat and Kuro's Taken. He spent some time to weigh the options and decided to it was a keeper. As soon as this news was delivered, Tsuyoshi Fujita sent his hand back for another try. His six-card hand was declared a keeper almost as soon as he'd checked its contents, and it was time to get down to business.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/9a/b6/9ab651adf01db8e9563bb09e5bd4adea214964453ed31b551c5760ed443e1e1a.jpg"><br><i>Arnost Zidek started the tournament 10-0.</i></td></tr></tbody></table>
 

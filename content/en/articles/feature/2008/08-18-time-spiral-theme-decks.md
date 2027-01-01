@@ -72,7 +72,11 @@ render_recovery: []
 
 <h3 id="deck1"><img src="https://i.ormos.uk/36/04/36049e12f8e056b1854d674659862c8c18704b4c8379a1cac08f34a5c8a39013.jpg" alt="">Fun With Fungus</h3>
 
+<div class="drop-cap">
+
 Fungus doesn’t think or sleep—it just spreads and devours. The “Fun with Fungus” deck lets you take the reins of a post-apocalyptic rampage of Thallids, and these freaky fungus fiends won’t take “Eeeeewww!” for an answer.
+
+</div>
 
 In the early going, play as many Thallids as possible so they can start building up spore counters. Waiting three turns for enough spore counters to make a single Saproling might seem slow, but when you have three or four Thallids budding at once, you’ll soon have more creatures than you know what to do with.
 
@@ -103,7 +107,11 @@ After playing with the deck, customize it. More copies of Thelon of Havenwood or
 
 <h3 id="deck2"><img src="https://i.ormos.uk/e7/b3/e7b3d1c63d322c43923ca56bd6d898d137033a0d9fe37a62b1adb478fe861ea5.jpg" alt="">Hope&#x27;s Crusaders</h3>
 
+<div class="drop-cap">
+
 Nothing—not even an apocalypse—can keep a noble fighter down, and the “Hope’s Crusaders” deck is proof of that. Lead your troops onto the battlefield and give them the one command they want to hear: “Charge!” This deck gives your opponent no good blocking options: Either your creatures will get through, or your opponent’s blockers will be overmatched in combat.
+
+</div>
 
 As soon as the game begins, your plan is to play creatures and start attacking! Many of the creatures in the “Hope’s Crusaders” deck have flanking. Whenever a creature with flanking is blocked by a creature without flanking, the blocker will become smaller. This can swing combat in your favor, but the ability is useful only when attacking, so don’t let it go to waste. Press your advantage and take the battle to your opponent.
 
@@ -132,7 +140,11 @@ After you’ve gotten the hang of the deck, try changing it around. You can spee
 
 <h3 id="deck3"><img src="https://i.ormos.uk/10/06/10063f90fb877c24fbac011ef13ee09a0306866882158f2baeabf3b068290f9c.jpg" alt="">Reality Fracture</h3>
 
+<div class="drop-cap">
+
 The “Reality Fracture” deck highlights the interaction between suspend and storm. Manipulate the time stream just right, and you’ll set up a single, explosive, game-winning turn!
+
+</div>
 
 In the first few turns of the game, use the suspend ability of cards in your hand, preferably so they have the same number of time counters on them. Meanwhile, you’re vulnerable to attack, so you may need to use [Rift Bolt](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Bolt) or [Grapeshot](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grapeshot) to take the pressure off.
 
@@ -163,7 +175,11 @@ After getting the hang of the deck, experiment with its contents. More [Rift Bol
 
 <h3 id="deck4"><img src="https://i.ormos.uk/e1/69/e1699f7b4477339dee43243e8ee6696ba5bde67c10266796747332f62496e661.jpg" alt="">Sliver Evolution</h3>
 
+<div class="drop-cap">
+
 Slivers share a hive mind. Whatever one thinks, they all think. Whatever one can do, they can all do. Slivers have mutated over the years, and the “Sliver Evolution” deck shows off their new, deadlier skills. But they still think the same thing they always did: “Smash anything that’s not a Sliver.”
+
+</div>
 
 As soon as the game begins, start building your Sliver collective. [Gemhide Sliver](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gemhide+Sliver) is especially good early since its mana ability helps you play other Slivers. Don’t take any risks in combat with your first few Slivers. If they’re still in play a few turns later when their friends show up, even the most mild-mannered Sliver will turn into a ferocious attacker.
 

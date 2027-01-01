@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 2d3130157ca4a09059667a9a2ed9689c44891e4ac8250961d56cc93f8a7e7b01
 ---
+<div class="drop-cap">
+
 Welcome to the first *New Phyrexia* Preview Week! I have some fun stories to share and cool cards to show you, so let's not waste time on my thesis paragraph. Phyrexia, ho!
+
+</div>
 
 ![](https://i.ormos.uk/bd/e4/bde45a7bbbf8efba5c6511272a3b2c5df5d874860a2befbe288d79005c560bbb.jpg)  
 

@@ -105,7 +105,11 @@ render_recovery:
   - Simic Cluestone
   occurrences: 68
 ---
+<div class="drop-cap">
+
 From the moment I first saw him, I knew.
+
+</div>
 
   
   

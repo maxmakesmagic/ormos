@@ -60,7 +60,11 @@ archive_source:
   sha256: 4811eb5e714507d5c44054a3ace16c27b084f2b389ba85d9af68e12dafe21a29
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's talk about [Nirkana Cutthroat](https://web.archive.org/web/20100415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nirkana+Cutthroat) for a moment, if you don't mind. It's a creature from *Rise of the Eldrazi* with Level Up.
+
+</div>
 
 ![Nirkana Cutthroat](https://i.ormos.uk/10/c4/10c402eb5331d41e3c0a16c15e0584274927a22a78b82b80cc128c4395fff023.jpg)
 

@@ -70,7 +70,11 @@ archive_source:
   sha256: 047496312aabd7e48beb2fa9856f559443744c5dbc85058a4e3d557fe1c2a38f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's talk for a moment about the *Mirrodin Besieged* Prerelease, which will be on January 29-30. First, we'd like to remind you that you'll choose a side and, based on your faction, will receive either Mirran or Phyrexian boosters. There's [more information here](/en/articles/arcana/2010/10-12-faction-packs), but here's the picture of the boosters again.
+
+</div>
 
 ![](https://i.ormos.uk/94/e0/94e02335e35976c6e1f78e4e40737031b88095577c0ad313c46f5488b283b4ff.jpg) 
 

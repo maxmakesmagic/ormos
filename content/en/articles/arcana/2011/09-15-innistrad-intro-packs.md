@@ -70,7 +70,11 @@ archive_source:
   sha256: 8484a1d7d54e35e7fc13a75b6d7657075af6c9a29d6e078d83a5a429bd2666bd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The *Innistrad* Intro Packs look cool. Don't believe us? See for yourself! And then come back some time next week when we tell you what's in them!
+
+</div>
 
   
 

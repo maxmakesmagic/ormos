@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 There are many large-scale development questions that we ask ourselves from time to time. For example, we might ask how many creatures we want in average Limited decks, what range of strategies we want a color to have in Constructed, or what the right amount of niche draft strategies within a set is. One such question that we often ask is how important opening hands should be.
+
+</div>
 
 ![](https://i.ormos.uk/c1/9d/c19d0409a9fb75090c5ae66f36b72cba04f2d4db32adb7b131239f6173766888.jpg)  
 
@@ -172,7 +176,11 @@ Unhappy with this article? If you are, then you can...
 
 Making Leylines
 
+<div class="drop-cap">
+
 I was part of both the design and development teams for ***Magic** 2011*. If the [Titans](https://web.archive.org/web/20100820000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;name=+%5Btitan%5Damp;set=%5B%22Magic+2011%22%5D) received the most time and effort during the process, then [Leylines](https://web.archive.org/web/20100820000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;name=+%5Bleyline%5Damp;set=%5B%22Magic+2011%22%5D) probably received the most worry. Why do you think that might be?
+
+</div>
 
 Before you clicked the mulligan button, you had an article that discussed how we want the game play of **Magic** to feel like it matters to the outcome. Imagine this card:
 
@@ -211,7 +219,11 @@ Still want to try again? You'll get less content, but you can still ...
 
 How We Mulligan
 
+<div class="drop-cap">
+
 I am often asked practical questions about life inside **Magic** Ramp;D. How do we proxy cards? How do we build packs for drafting? How quickly can cards change? Every once in a while, I also get asked how we handle mulligans. Because it's Opening Hand Week, I get to answer that one today! Best of all, I get to correct Mark Rosewater's [statements](/en/articles/makingmagic/2010/08-16-gimme-a-hand) earlier in the week! Well, I get to go into more detail, at least.
+
+</div>
 
 ![](https://i.ormos.uk/51/bf/51bf8bf8bcc3c624de5a894cf2e294cdc4ff4141a3d76c3783698d78714e7cb2.jpg)
 

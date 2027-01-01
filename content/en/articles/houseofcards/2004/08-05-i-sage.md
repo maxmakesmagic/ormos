@@ -862,7 +862,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Greetings from the Arctic hinterlands! To really get into the spirit of *Ice Age* Week, Scott Johns sent me trekking through the merciless icescape at the top of the world. Thanks, Scott! This really is a refreshing change from all that pesky August warmth and not-freezing-off-my-toes that was, frankly, getting a bit monotonous. I've been not freezing off my toes all my life, so I guess it was time for a change. While I'm up here, I've been inventing games like Polar Ball (bop the polar bear in the nose with a snowball = +5 points, get your arm mauled off = -15 points) and What Does the Stuff in the Thermometer Taste Like? But my real purpose in being here was to find the three *Ice Age* Sages, and I'm happy to report that my mission has been accomplished. Stay tuned as we rap about three prisony, lockish decks based around combos that hinge on *Ice Age* cards.
+
+</div>
 
 ### Do You Feel a Draft?
 

@@ -96,7 +96,11 @@ render_recovery: []
 > 
 > *Matt Cavotta is put on the* Future Sight *design team, where he finds a way to connect a desire of the creative team (making planeswalkers more relevant to the game) with one of the design team (hint at new places for **Magic** to go in its future) by suggesting the creation of a planeswalker card type. The idea isn't embraced at first, but Matt holds strong, finally convincing me to take the idea seriously. I create a planeswalker design team (consisting of Matt, myself, Mark Gottlieb, and Brandon Bozzi) who comes up with a version of planeswalkers that get very mixed reactions from the R&D. The planeswalker cards are pulled from* Future Sight *and I am instructed to fix them. We'll find a home for them, I am told, when we make something that everyone likes. (For more detail, feel free to read [Part I](/en/articles/makingmagic/2007/11-05-planeswalk-on-the-wild-side-part-i).)*
 
+<div class="drop-cap">
+
 So, our story begins here:
+
+</div>
 
 ![](https://i.ormos.uk/18/d7/18d761e23eb21eef8c844279fbbd409105a7ab67807956ab6da5fad733965c96.jpg)
 

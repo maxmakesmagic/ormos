@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## Anthony and the light of his life start up a 12-step hosting group.
 
+<div class="drop-cap">
+
 Over the several years I have been writing about **Magic** – spanning three different web sites, two print magazines, and hundreds of articles – I have only shared my column with a guest once.
+
+</div>
 
 *And it was such a thrill for me, too. Why, I've barely recovered!*
 

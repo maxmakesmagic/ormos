@@ -71,7 +71,11 @@ archive_source:
   sha256: 1b316ff20cde70a87c5a6543f5e430f99857298605ea62f223300638be0debf5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In a desiccated post-apocalyptic world, representing "islands" can be a challenge. We've seen how vegetation is almost nil on contemporary Dominaria-today we take a look at how many bodies of water have seeped away as well.
+
+</div>
 
 Check out these concept illustrations from the *Time Spiral* style guide.
 

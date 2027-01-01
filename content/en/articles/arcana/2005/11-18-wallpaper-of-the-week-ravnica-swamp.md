@@ -83,7 +83,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is a *Ravnica* basic **Swamp** by Anthony S. Waters. Enjoy.
+
+</div>
 
   
 

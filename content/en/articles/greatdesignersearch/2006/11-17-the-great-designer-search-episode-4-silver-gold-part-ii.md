@@ -68,7 +68,11 @@ archive_source:
   sha256: c7e1278523649293cee1e2c5f1c897eb825142e582a34b14d98f1494738222c4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you haven't read [Part I](https://web.archive.org/web/20061117000000/https://magic.wizards.com/en/articles/archive/great-designer-search-episode-4-silver-gold-part-i-2006-11-16-0) of this week's episode, I strongly urge you to as it reveals who was eliminated from last week and tells you this week's Design Challenge.
+
+</div>
 
 This means we can hop right in to the judge's comments. We will be listing each player's submission again for reference but everything listed was in Part I. If you read Part I, you can just skip ahead to the colored text and read the judge's comments. Then at the end we are changing how we are doing things and eliminating candidates the same day as the judges' comments. So, two applicants will be eliminated today.
 

@@ -78,7 +78,11 @@ render_recovery:
   - Transcendent Master
   occurrences: 2
 ---
+<div class="drop-cap">
+
 You're probably familiar with the *Rise of the Eldrazi* card Transcendent Master. But just to jog your memory, here it is again:
+
+</div>
 
 ![](https://i.ormos.uk/3d/f6/3df6f7ca77f67e23d6c9bcf0a8fa9cbe4be012fd8927a59e0a2842972d764009.jpg) 
 

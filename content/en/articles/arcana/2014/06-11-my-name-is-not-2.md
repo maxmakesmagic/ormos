@@ -75,7 +75,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Whoa! Calm down little buddy! I'll explain it to them....
+
+</div>
 
   
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: e8965d8b7a4a65b6cc31ddaf714dbc416ca4bf69841347e7f0f49d4451b9f745
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This was originally going to be a Feature Match of **:B** vs. **Truly Lazy Men**, but as they were sitting down at the table, Gab Tsang offered Tim Aten's team a draw in order to lock in money and ratings points for both teams. When I talked to David Rood, his rationale was that they were only playing for fifth place anyway, and a win would have meant a maximum of a hundred dollars extra per person on the winning team, so it seemed to make sense to both sides to minimize any losses they might incur, should the match go badly.
+
+</div>
 
 Providing additional incentive for the draw on Aten's side was his seething hatred of being covered in Feature Matches, so anything he could do to throw a monkey wrench in our coverage plans had to at least be considered. His team also felt their decks weren't as good as their opponent's decks, so a draw obviously looked much better to them than a loss at that point.
 

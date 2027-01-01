@@ -115,7 +115,11 @@ render_recovery:
   - Curse of Death's Hold
   occurrences: 251
 ---
+<div class="drop-cap">
+
 Welcome to 2012's first edition of Building on a Budget. Today, I'd like to dive head first into one of the least-explored available constructed formats on **Magic Online**. *Innistrad* Block Constructed is still in its infancy. Normally, single-set block constructed formats become stale quickly. *Innistrad,* however, is very different: the set offers a depth that makes the Constructed format diverse with room for innovation, despite having such a small card pool to work with. Block Constructed is one of the best ways to start playing Constructed on **Magic Online**, as acquiring the cards for a tier-one deck is usually very simple, and *Innistrad* Block Constructed will only become more interesting as more sets are added to the mix. *Dark Ascension* previews are right around the corner, but today I'd like to revisit my preview card from *Innistrad*.
+
+</div>
 
 ![](https://i.ormos.uk/51/42/51421d76b33e7d4cd4b165c2ae56ce129b3bf1b7abcb1d265252b0e238ee1009.jpg)
 

@@ -70,7 +70,11 @@ archive_source:
   sha256: 8b304181272038f1420de9ffb72085ba759b7e0ca636e67aa0ef017782335b01
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to once again to Sketches! Today, we're going to look at the effect color has when it's applied to a black-and-white sketch. Here's a spoiler: it makes things look neat!
+
+</div>
 
 ### Artist Portfolio
 

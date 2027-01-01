@@ -438,7 +438,11 @@ render_recovery:
 ---
 ### Gerard Fabiano vs. Ben Rubin
 
+<div class="drop-cap">
+
 Ben Rubin and Gerard Fabiano are about as different as two Magic players can come. Ben is very serious but increasingly casual and laid back about the game of Magic. He was playing a meta-game deck he designed called the Dump Truck. Gerard, on the other hand is one of the most happy-go-lucky players on the Pro Tour. His approach to the game has been increasingly serious and is always looking for advice from what he considers to be the best players in the game. Gerard was with Scepter-Tog.
+
+</div>
 
 Gerard put two trading cards featuring scantily clad women from GenCon. He placed them facedown and nudged them toward Ben, "Pick the Asian girl for choice." Ben picked a buxom blonde and Gerard elected to play. "Ben did you quit Magic? Why weren't you in New Orleans?"  
  "I don't like New Orleans."

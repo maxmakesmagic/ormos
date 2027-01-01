@@ -100,7 +100,11 @@ render_recovery:
   - Tribute to Hunger
   occurrences: 37
 ---
+<div class="drop-cap">
+
 Jund is a Standard deck that saw a big boon from *Gatecrash*, and not just because it received its third shockland in Stomping Ground. Tyler Lindsey also found room for both the Ghor-Clan Rampager and Experiment One. The experiment may look somewhat unassuming, but when followed up by a Strangleroot Geist, then a Flinthoof Boar or Dreg Mangler, he is suddenly a 3/3 with the ability to regenerate. This deck has its foot on the gas from turn one. 
+
+</div>
 
  ![Experiment One](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Experiment%20One&options=) 
 

@@ -971,7 +971,11 @@ render_recovery:
   - Urza's Rage
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hopefully you're enjoying Discard Week to the fullest. I don't know what wonderful bit of genius my column-neighbor Anthony Alongi has brewed up for you this week, but I know it will be full of wise and wacky insights, as always. Depending on how you look at it, I've drawn either the short or the long straw – I get to sit this theme week out thanks to royal decree of our esteemed editor. As I was pouting, I decided it might be nice thinking about foils to discard (Spiritual Focus \*cough\* ). While there are plenty of great cards out there that might be effective foils to discard, a bit of playtesting and Five-color reminded me of an incredibly effective discard recovery tool that just happens to be a solid card all on its own: All Suns' Dawn. Yes, you can use All Suns' Dawn is a potentially huge recovery from discard, but that's just scratching the surface.
+
+</div>
 
  ![All Suns' Dawn](https://i.ormos.uk/74/96/7496eea1a917f77661e23babad21f767d7c235116ec2501c51387af3c42f5d6f.jpg) 
 

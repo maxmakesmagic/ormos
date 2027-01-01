@@ -43,7 +43,11 @@ archive_source:
   sha256: 16ddc10d8ca9073881ada19de88f039334acae8f35aaa15c56fdd6ca51d1fc77
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Despite full block draft being available for about six weeks now, there is still some disagreement about the pick orders for certain cards. In fact, many players, especially those who took part in the recent **Magic Online** beta test, felt that their opponents in Thursday's practice drafts still had much to learn about the format. I've tracked down the pros and asked them their opinions on some of the more hotly debated dilemmas.
+
+</div>
 
 **[Horobi's Whisper](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horobi%27s+Whisper) vs. [Okiba-Gang Shinobi](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Okiba-Gang+Shinobi)**
 

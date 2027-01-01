@@ -60,7 +60,11 @@ archive_source:
   sha256: 92e596b5ce84e9f5c550cc3ae0d0aaf751c43826e0535e81af154adbbc1bb356
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Howard Lyon's [Crusade](https://web.archive.org/web/20100827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crusade) artwork from *[Elspeth vs. Tezzeret](https://web.archive.org/web/20100827000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/elspethvstezzeret)*, which goes on sale on September 3. Enjoy.
+
+</div>
 
 ![Crusade](https://i.ormos.uk/cb/d5/cbd5ddd4b4f12a082b340c9b3a74b228eaf5b14d49327799352de481d5d0c4ed.jpg)
 

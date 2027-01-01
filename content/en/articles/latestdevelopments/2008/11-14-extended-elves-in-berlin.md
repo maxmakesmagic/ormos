@@ -79,7 +79,11 @@ render_recovery: []
 *As part of a special series, Latest Developments will be hosting a whole run of guest slots from some of the many people who work on **Magic** development. Enjoy!*  
  –Kelly Digges, **magicthegathering.com** editor
 
+<div class="drop-cap">
+
 The overarching goal of **Magic** development is to make sure that playing **Magic** is as fun as possible. We do this in many ways. When we work on future sets, we try to make the cards as fun as possible for all of our players no matter how they are played. However, one of the amazing things about **Magic** is that its depth allows it to stand up as a great game, and we are also responsible for how fun our Constructed tournament environments are. We think the most about Standard, both because it is the most popular tournament format as measured by tournament attendance and because we have the most control over it, but we constantly have our eyes on other formats too.
+
+</div>
 
 **Magic** R&D talks a great deal internally about what it takes for a format to be fun. Individual members may not always agree on minute details, but we mostly agree about the big picture. We strive to have the viable decks in an environment be diverse, both in terms of the number of archetypes and the number of different strategies. We know that it is repetitive to play against the same deck over and over again every time you play a format. We also know that for every deck archetype out there, there is someone who enjoys playing it. There are players who prefer very fast aggressive decks. There are players who prefer grinding control decks. There are players who prefer crazy combo decks. Tournament environments are the most fun when players are able to play decks they enjoy while still feeling like they are competitive.
 

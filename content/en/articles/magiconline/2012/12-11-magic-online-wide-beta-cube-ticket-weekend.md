@@ -68,7 +68,11 @@ archive_source:
   sha256: 2fa9460f4ec15845caf4c0082d088d8a6598ad7de469f25ac304aeb56388eda2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Happy Holidays **Magic** Players! 
+
+</div>
 
 If you haven't heard, the [**Magic Online** Wide Beta](/en/articles/magiconline/2012/09-04-wide-beta-for-new-magic-online-client-has-started) has been up and running for just over three months and we have made a lot of progress so far, much of it based on your feedback. If you have already logged in to the Wide Beta and given us your thoughts, we thank you and hope that you will continue to do so as we continue development into the new year. 
 

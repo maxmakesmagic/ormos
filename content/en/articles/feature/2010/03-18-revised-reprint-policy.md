@@ -91,7 +91,11 @@ render_recovery:
   - Wheel of Fortune
   occurrences: 11
 ---
+<div class="drop-cap">
+
 Wizards of the Coast recently previewed Phyrexian Negator and Masticore as premium cards that will appear in 2010 **Magic**® products. Although our reprint policy allows for these premium versions, concern from the community about future reprints has prompted us to alter the policy.
+
+</div>
 
 Below are all premium versions of reserved-list cards that will be released in 2010: 
 

@@ -53,7 +53,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/fd/23/fd23f3764d948b424593cfc293a5a0bd2b34bb605c0bce1e841f1bdd520a7e8e.jpg)
 
+<div class="drop-cap">
+
 Frankie K, the man from the Netherlands. Praised and respected by his peers, amongst whom none other then Kai Budde himself, has mostly gone unnoticed by the fans. Renee has made two GP top 8's, one team, on individual, but is otherwise mostly unknown to this reporter.
+
+</div>
 
 ### Game 1
 

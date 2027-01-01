@@ -60,7 +60,11 @@ archive_source:
   sha256: 6e8161a024de6787b723ab2f8d953f8a8843241555a8fe5f16a7edcbeacaac32
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today, PAX East begins in Boston, and with that comes your first look at **Magic 2014—Duels of the Planeswalkers**, our follow up from last year's [Duels of the Planeswalkers 2013](https://web.archive.org/web/20130620085249/http://www.wizards.com/Magic/Digital/DuelsOfThePlaneswalkers.aspx). This year join the Planeswalker Chandra Nalaar in a quest to track down a manipulative and dangerous Planeswalker foe.
+
+</div>
 
 ![Magic 2014—Duels of the Planeswalkers](https://i.ormos.uk/cd/10/cd10ac6f1a0de3ae97b7c7d56f72bf47983779389276280d77fb2966a7e029df.jpg "Magic 2014—Duels of the Planeswalkers") 
 

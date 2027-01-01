@@ -69,7 +69,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 For the writers of **magicthegathering.com**, last week began by several of us calling dibs on an angel for Angel Week. As you already from yesterday, Anthony quickly shotgunned the [Copper-Leaf Angel](https://web.archive.org/web/20040623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copper-Leaf+Angel) for [his article](/en/articles/seriousfun/2004/06-22-what-you-havent-heard-on-high), and I hopped onto [Pristine Angel](https://web.archive.org/web/20040623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pristine+Angel) just as quickly. For my purposes, [Pristine Angel](https://web.archive.org/web/20040623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pristine+Angel) was the only one to choose, other than maybe [Reya Dawnbringer](https://web.archive.org/web/20040623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reya+Dawnbringer). There may be angels that are far more powerful ([Exalted Angel](https://web.archive.org/web/20040623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel) springs to mind), but [Pristine Angel](https://web.archive.org/web/20040623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pristine+Angel) is the one that seems to offer the most to play around with.
+
+</div>
 
 ![Pristine Angel](https://i.ormos.uk/25/cf/25cf0a6e9285793fcfa925bd139bcdac5a77f317df286e733390eef9cb8c0cf4.jpg)
 

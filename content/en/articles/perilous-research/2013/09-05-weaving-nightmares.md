@@ -124,7 +124,11 @@ render_recovery:
   - Without further ado, I present Ashiok, Nightmare Weaver!
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research. Today, I'll be taking a look at one of the most exciting cards in *Theros*. I'm normally really good at card evaluation, but every once in a while I find myself confounded by a new card. Today's preview card is a complex puzzle: a card that has the potential to be absurdly powerful in a huge portion of Constructed metagames and *merely* reasonably strong in others. 
+
+</div>
 
 Nephalia Drownyard is one of the best tools for control mirrors in recent memory. Tapping out is always a dangerous proposition when both players are packing a good number of counterspells and some hard-to-deal-with finishers; a big spell can just be countered and followed up by another big spell. A card like Nephalia Drownyard lets a control player sit back and relax while hitting land drops and playing cheaper instant-speed card draw. The constant milling pressure of Nephalia Drownyard will eventually win the control mirror on its own. This control-mirror conundrum was recently solved by the combination of Ætherling and Cavern of Souls. Nephalia Drownyard remained a powerful tool for control matchups, but it wasn't the auto-win that it used to be thanks to an uncounterable and nearly unraceable combination. The introduction of *Theros* will herald the end of Cavern of Souls and Nephalia Drownyard's legality in Standard, but a new tool to passively mill opponents in control matchups will be introduced and will likely be one of the—if not *the*—best cards for control mirrors. 
 

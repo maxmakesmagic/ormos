@@ -653,7 +653,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 When Aaron (the editor of this esteemed site) asked me to write about my favorite **Magic** card my reaction was a long, drooling, vacant look.
+
+</div>
 
 "Favorite card? You have *got* to be kidding me," I said grandly, once I had recovered from my initial shock. "I'm Jay M-S! I embrace all **Magic** cards! I've got the deck attention span of a turnip! How can I possibly decide upon *a single* card? One card . . . Ha!" 
 

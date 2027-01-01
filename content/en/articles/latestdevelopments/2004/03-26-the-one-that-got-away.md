@@ -86,7 +86,11 @@ archive_source:
   sha256: 386e932265d987bb12adaf258c53f90d0c03bec03f6fbc8a83781d65606c6832
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I wanted to write a frivolous column for Cycling Week. One where I sang the praises of [Choking Tethers](https://web.archive.org/web/20040326000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Choking+Tethers) in Cowardice decks, for example. Seriously, with [Cowardice](https://web.archive.org/web/20040326000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cowardice) out Tethers is either
+
+</div>
 
 3U : bounce four guys, or it's [Repulse](https://web.archive.org/web/20040326000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repulse) for one mana cheaper. Add [Neurok Transmuter](https://web.archive.org/web/20040326000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Transmuter) and a bunch of [Triskelion](https://web.archive.org/web/20040326000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelion)s, and you're halfway to a deck. (A bunch of [Triskelion](https://web.archive.org/web/20040326000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelion)s will make any deck better in my opinion.)
 

@@ -70,7 +70,11 @@ archive_source:
   sha256: 48f7e22a1efb12be602cb67903a725141bfaf6102081fb2d5a5e3821983242df
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We've got Top 8s from Belgium Nationals, Argentina Nationals, and Grand Prix¬–Rimini for you here on this week's Decks of the Week. Even better, the **Magic Online** Premier Event floodgates have opened, with a plethora of Top 8 decks from Standard, Block, and Classic events on delve into.
+
+</div>
 
 Don't just sit there—get clicking!
 

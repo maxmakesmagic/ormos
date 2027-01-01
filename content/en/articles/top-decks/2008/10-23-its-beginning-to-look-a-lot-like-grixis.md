@@ -224,7 +224,11 @@ render_recovery:
   - Elvish Lyrist
   occurrences: 274
 ---
+<div class="drop-cap">
+
 The Grixis shard represents what most players would consider the three strongest colors for tournament **Magic** play, at least historically. Blue is the color of Counterspell, Treachery, Morphling, and Tinker. Black is the color of Hymn to Tourach, Necropotence, Yawgmoth's Will, and, more recently, Damnation. Red is the color that evens the playing field between grizzled veteran and fresh-faced newcomer. It bundles the barbaric speed of Jackal Pup with the devastating game-ender Fireblast; red is the spoiler, the underdog, the hated Other, and sometimes the best. It is the color, in recent years, of Greater Gargadon and Demigod of Revenge, a savage mix of controversies and unlike elements... chaos.
+
+</div>
 
 Together these colors represent true control, disruption, card advantage, board control, threats, and answers all. It is interesting therefore not just to look at some of the great examples of "Grixis" of the past... but to contextualize what some of these ancient lessons have to tell us about the explicit Grixis of the present. Then and now, it's beginning to look a lot like Grixis.
 

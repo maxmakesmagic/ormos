@@ -94,7 +94,11 @@ archive_source:
   sha256: f495c034ee56dff5909e6bd162e0870410a9e5a4d4727c823389f6fe38886c4f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When *Scourge* lead designer Brian Tinsman first showed me the size-matters mechanic, I wasn’t a big fan. I did like the motivation behind the mechanic – the design team had decided they wanted to have a set that rewarded people for playing with big creatures – however, I wasn’t sure about the way they were accomplishing this goal. In particular, I think the words “converted mana cost” are pretty clunky and I was worried that new players wouldn’t even know what they mean. Thus I was pretty hesitant to have a set where a bunch of the commons refer to “converted mana cost 6 or more” or “the converted mana cost of a permanent you control.”
+
+</div>
 
 Then I played with the set, and that changed everything.
 

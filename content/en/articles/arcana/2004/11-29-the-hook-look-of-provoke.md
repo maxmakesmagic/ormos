@@ -60,7 +60,11 @@ archive_source:
   sha256: 9db3444f4ba67d2ba43e92e1bf2f52e4e5d40cc602555c1ae85ac23d1b97b04c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Throwback Week isn't all about [Feral Throwback](https://web.archive.org/web/20041129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Throwback), but here's an interesting factoid about that beast and its provoking brethren anyhow.
+
+</div>
 
 The *Legions* creatures with the provoke ability, including [Feral Throwback](https://web.archive.org/web/20041129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Throwback), are tied together with a common visual cue. [All the provoke creatures](https://web.archive.org/web/20041129000000/http://gatherer.wizards.com/default.asp?term=provoke&fields=%7Crules&format=Legions&color=All&output=summary&sort=name&first=1) have a hook element in their art, whether it be a [Krosan Vorine](https://web.archive.org/web/20041129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Krosan%2BVorine), [Crested Craghorn](https://web.archive.org/web/20041129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Crested%2BCraghorn), or a [Lowland Tracker](https://web.archive.org/web/20041129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lowland%2BTracker). The flavor is that the hooks allow the creatures to grapple others and draw them into combat with them. 
 

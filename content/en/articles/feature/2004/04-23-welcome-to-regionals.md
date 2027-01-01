@@ -60,7 +60,11 @@ archive_source:
   sha256: b17f4883be1d35855c4821cc44bc2d849fe3dcd7b7bef039fb60c443382b6054
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There has been a lot of discussion on the various **Magic** websites—including **magicthegathering.com**—about the decks you should be playing with or preparing against for North American Regional Championships. The decks have been dissected and the format distilled down to its essential elements but little has been written about the tournaments themselves. I am sure that many of you already know what Regionals are and have made your decision to attend. All of you can just hit your back button right now and read [Alex's article](/en/articles/magicplayerrewards/undated/welcome-to-regionals) about what decks you might want to be playing. If you are unsure as to what Regionals is or are on the fence about attending you should keep on reading.
+
+</div>
 
 Regionals are perhaps the most highly anticipated constructed tournaments of the year. With only a few historical exceptions it is the only significant Standard format tournament that has any relation to professional magic. State and Provincial Championships are also Standard but they do not feed up into higher levels of competition like Regionals. That is not to say that you will face Jon Finkel, Brian Kibler, and Osyp Lebedowicz every round. These events are to qualify players for National Championships and most of the name Pros are already qualified for those events. Every year there are new decks played by virtually unknown players that show up at Regionals and do well. These decks end up influencing what is played in Standard for the next couple of years. Let's look at the things you need to know so you can play in the Regional Championship near you.
 

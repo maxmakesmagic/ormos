@@ -71,7 +71,11 @@ archive_source:
   sha256: cac203a00c7604fceee0e9ab860a1c6b6044e0ead33d8cf7ca60f78f1f12df4c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Jason Chan's [Sunblast Angel](https://web.archive.org/web/20101029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunblast+Angel) artwork from *[Scars of Mirrodin](https://web.archive.org/web/20101029000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/scarsofmirrodin)*. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

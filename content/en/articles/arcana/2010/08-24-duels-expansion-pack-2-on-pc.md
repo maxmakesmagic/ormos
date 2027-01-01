@@ -100,7 +100,11 @@ render_recovery:
   - Chandra Nalaar
   occurrences: 1
 ---
+<div class="drop-cap">
+
 On September 1st, **Magic: The Gathering** and computer gamers worldwide can play with new decks, experience new challenges, and battle new adversaries on their PC with the second expansion for **Magic: The Gathering – *Duels of the Planeswalkers***
+
+</div>
 
 ![](https://i.ormos.uk/37/60/37602982a8a9f0e3e9177e8a2356c780550d08e0d97536f6ec4166ffba4dac68.jpg) 
 

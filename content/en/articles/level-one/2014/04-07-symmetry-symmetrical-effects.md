@@ -138,7 +138,11 @@ render_recovery:
 ---
 > *Why would I possibly want to blow up all my own creatures?*
 
+<div class="drop-cap">
+
 That's what I was thinking, something like twenty years ago, the first time I saw this card: 
+
+</div>
 
  ![276](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&MultiverseId=276&options=) 
 

@@ -96,7 +96,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 2
 ---
+<div class="drop-cap">
+
 I walk into the office, taking a left to get to the stairs rather than going straight to the elevator. I've timed how long it takes me to get to the third floor using both methods, and the average times are almost exactly the same. Exercise makes me feel better, so my habit is to take the stairs. 
+
+</div>
 
 Two staircases later, I buzz myself past the security door to get into the third floor. Then, I buzz myself through the new set of security doors that separates the elevator hallway from the work area. That hallway now feels a bit like an airlock, and I'm not used to it. 
 

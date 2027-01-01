@@ -71,7 +71,11 @@ archive_source:
   sha256: 7ad93a9a79ecc79a37730998bd33a7d634b837a6fcae6f0dfb910407a87e7fe3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 So you say you want to read Ari Marmell's *Agents of Artifice*, but you don't want to buy a hardback book? Even one as shiny and nice looking as this?
+
+</div>
 
 ![](https://i.ormos.uk/09/eb/09eba27e45a45c1444837a0e8d04c4b371bdb59dd9fb142784e27d8281f64f28.jpg)\
 

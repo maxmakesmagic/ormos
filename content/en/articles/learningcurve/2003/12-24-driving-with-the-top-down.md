@@ -79,7 +79,11 @@ render_recovery:
 ---
 In a theme week devoted to Top-Down Design (of cards), I tried my hand at designing a deck from the top down. And to make it exciting, it centered around Day of the Dragons.
 
+<div class="drop-cap">
+
 I was doing so well, too.
+
+</div>
 
 At Grand Prix - Pittsburgh I even managed to shock Aaron Forsythe. He mentioned that he would be back in the office the following Tuesday and would need my article for the next day’s update in his box that morning. The two points of damage came when I explained that I had sent in the article before leaving for Pittsburgh. 
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 18fb420e597aa3b14cd7029bd5f9838dab733e9256091bcbadc47e598a2d0ff6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 On June 20, 2002, Wizards of the Coast released **Magic: The Gathering Online**, creating a place where players could gather any time, day or night, and find a game of **Magic**. Ten years, 60 sets, and nearly 14,000 cards later **Magic Online** is more popular than ever. Kick off your summer and celebrate 10 years of killer drafts, awesome sealed deck pools, and epic topdecks by joining us for the **Magic Online** 10th Anniversary Celebration!
+
+</div>
 
 The MTGO 10th Anniversary Celebration starts after the downtime on June 20 and runs until 10:00 AM on July 5. The 10th Anniversary Celebration features the following:
 

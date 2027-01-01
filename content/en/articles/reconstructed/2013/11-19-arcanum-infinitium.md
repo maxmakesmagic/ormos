@@ -68,7 +68,11 @@ archive_source:
   template: drupal
   sha256: 6842348933c17e111893929d5e77e69740de6873211777248e6f08901ee70909
 ---
+<div class="drop-cap">
+
 I asked for combo decks, and you all certainly delivered. 
+
+</div>
 
   
   

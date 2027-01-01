@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 The weekend before the collective **Magic** community's attention turns to building its first *Dragon's Maze*pool of cards, players all around the world were focused on the World **Magic** Cup. The captains of each team won't be set in stone until the last round of [Pro Tour *Dragon's Maze*](/en/events/2013/dragonsmaze13/pro-tour-dragons-maze-event-information) comes to a conclusion. Only the Pro Tour, [Grand Prix Portland](/en/events/2013/portland13/grand-prix-portland-event-information), and [Grand Prix Beijing](/en/events/2013/beijing13/grand-prix-beijing-event-information) remain on the schedule to determine that final position, and while talking about it on Twitter during the week we began using the hashtag [#WMCRace](https://twitter.com/search?q=%23WMCRace) to get a better idea of who will need to do what over the last two weekends.
+
+</div>
 
 [![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw244_wmcrace.jpg)](https://twitter.com/search?q=%23WMCRace&src=typd)
 

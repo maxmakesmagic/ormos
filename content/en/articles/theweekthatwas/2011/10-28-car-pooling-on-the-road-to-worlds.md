@@ -84,7 +84,11 @@ render_recovery:
   - Fog
   occurrences: 2
 ---
+<div class="drop-cap">
+
 I spent this past weekend covering [Grand Prix Santiago](/en/events/2011/gpsan11/ghoulcallers-chants-of-victory-in-chile-for-pinto) and it was my first opportunity to visit South America and meet scads of players I have not had a chance to get to know at events in North America, Asia, and Europe. In researching the players I might not know yet I pulled the lists of this year's South American National Champions and their team members. Early on in the coverage we featured Chilean National Champion David Kaliski—fresh off of a Top 64 finish at Pro Tour Philadelphia—as he made his way to a Top 8 finish.
+
+</div>
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/43/6c/436ce08e4237681bd77732ee271991a8aab9f588f774c4914f353c4fd8934389.jpg">&#10;        </div>&#10;        <div>&#10;          <i>David Kaliski</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 

@@ -141,7 +141,11 @@ render_recovery:
   - latestdevelopments@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I love Worlds. It's always an interesting tournament to watch and it's always held in a cool city to visit. This week I'm going to walk you through the highlights (so far) of my week in Berlin – consider it my way of trying to share some of the experience with you, and also my shameless attempt to get you hyped up to watch the live broadcast of the Top 8 on Sunday. The Top 8 begins Sunday morning at 9 AM Berlin time (which is 3 AM on the East Coast of the US and midnight on the West Coast) and the finals will probably end about eight hours later. Brian Kibler and I will be doing the commentary and all the streaming video will also be archived so you can watch it whenever it's convenient for you (though I don't know exactly when the archive will become available or for how long).
+
+</div>
 
 ![The Brandenburg Gate](https://i.ormos.uk/10/f5/10f5ea1df9487cb4396954df505c47f2e31e1c497d7d055027350fe390f6f5d7.jpg)
 

@@ -87,7 +87,11 @@ render_recovery:
   - Dovescape
   occurrences: 2
 ---
-T this week's desktop wallpaper is Shishizaru's **[Dovescape](https://web.archive.org/web/20060804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dovescape)** from the *Dissension* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Shishizaru's **[Dovescape](https://web.archive.org/web/20060804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dovescape)** from the *Dissension* set. Enjoy.
+
+</div>
 
 
 

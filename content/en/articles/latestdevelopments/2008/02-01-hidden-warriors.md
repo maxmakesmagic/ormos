@@ -88,7 +88,11 @@ archive_source:
   sha256: a30266463ed48ce321d8fba316f53f2d496b4ba8503995d7d1f9deb647954cf6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Warriors are anything but subtle. They have four main ways of announcing their presence: roaring, smashing, hurling axes, and killing people. *Morningtide*'s Warrior enablers show exactly that in-your-face aggression, from [Bramblewood Paragon](https://web.archive.org/web/20080201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bramblewood+Paragon) to [Obsidian Battle-Axe](https://web.archive.org/web/20080201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obsidian+Battle-Axe) to [Vengeful Firebrand](https://web.archive.org/web/20080201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengeful+Firebrand) and more. But remembering which creatures are Warriors and which are not actually is a little subtle. After all, *Lorwyn* was designed to focus attention exclusively on "race" creature types like Kithkin and Merfolk while glossing over "class" creature types like Warrior. *Time Spiral* and *Ravnica* blocks also have very little "class matters," making it even easier to forget who is a Warrior and who isn't. You might not even realize [Stingscourger](https://web.archive.org/web/20080201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stingscourger) is a warrior until he jumps out and whales on you with that awesome man'o'war'o'nine'tails. So in honor of Warrior Week, I'd like to shine some light on the Hidden Warriors of *Magic*, whose creature types have been hiding in plain sight.
+
+</div>
 
 ### The Hidden Warrior Lord
 

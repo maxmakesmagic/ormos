@@ -67,7 +67,11 @@ render_recovery:
   - Suicidal Charge
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is *Conflux*'s tribute to goblins everywhere, Daarken's **Suicidal Charge**. Enjoy.
+
+</div>
 
   
 

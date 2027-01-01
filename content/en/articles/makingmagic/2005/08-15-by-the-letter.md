@@ -84,7 +84,13 @@ archive_source:
   sha256: 668a94970723d0803006db8e063ce5b92266e26f9c97c802575e70a93bf51fe3
 render_recovery: []
 ---
-[Tidings](https://web.archive.org/web/20050815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tidings)There's a pun in the title revolving around the word “mail” or “letter”. Why it must be the latest letter bag column. And indeed it is. As my regular readers know, I get a lot of mail. A *lot* of mail. A *lot*! And I do, in fact, read every single letter. (I will stress once again that I don't finish every letter – brevity is not only the soul of wit, it also makes for much better letters.) As such, I like to take one or two columns each year to respond to some of my mail.
+[Tidings](https://web.archive.org/web/20050815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tidings)
+
+<div class="drop-cap">
+
+There's a pun in the title revolving around the word “mail” or “letter”. Why it must be the latest letter bag column. And indeed it is. As my regular readers know, I get a lot of mail. A *lot* of mail. A *lot*! And I do, in fact, read every single letter. (I will stress once again that I don't finish every letter – brevity is not only the soul of wit, it also makes for much better letters.) As such, I like to take one or two columns each year to respond to some of my mail.
+
+</div>
 
 Let's start with a very short but to the point letter.
 

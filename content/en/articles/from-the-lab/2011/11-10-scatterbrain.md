@@ -147,7 +147,11 @@ render_recovery:
   - Sign in Blood
   occurrences: 137
 ---
+<div class="drop-cap">
+
 My mind's hopping all over the place lately. I can't seem to aim its frenetic beam into one place of focus. By "I," I mean it, of course. And by it, I mean the mind. See what I mean? Argh. NeverI.
+
+</div>
 
 This is what you get for tuning in every week, you know. I reserve the right to slobber forth my internal froth at times. The occasional moments where this whole façade slips, and the random takes over, fueled by stress and deadlines. As for those who might have stumbled into "my diabolical laboratory" from the blistering cold, well, apparently you have no idea what's going on. The skinny is that I usually build three-ish decks of potent combinations and gibber all the while. Usually I'm bound to the most recent release for material, and am occasionally shackled to a theme week.
 

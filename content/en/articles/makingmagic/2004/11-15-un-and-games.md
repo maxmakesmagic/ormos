@@ -102,7 +102,11 @@ display_title: <i>Un</i> and Games
 
 [![](https://i.ormos.uk/56/f1/56f174a2b54a9d35f86279adb2ebeec88a8b2540faebfee4f8bc4f7c132a8a89.jpg)](https://web.archive.org/web/20050205051444/http://www.wizards.com/default.asp?x=events/magic/prereleases)
 
+<div class="drop-cap">
+
 Welcome to Week Two of the *Unhinged* Previews. Before this week is out, - on Friday - *Unhinged* will finally go from being a wacky rumor to being actual cards. And then the next day – Saturday, I hope you knew that – will be the [worldwide release tournaments](https://web.archive.org/web/20050205051444/http://www.wizards.com/default.asp?x=events/magic/prereleases). There are many reasons for me to be excited to have the set release. One of them is that I'll finally be able to tell all sorts of fun stories about the designs of individual cards. But that is next week. By the way, before my column is over I'm also going to tell you about another opening in R&D for those of you out there that might call such an opportunity a “dream job”.
+
+</div>
 
 This week, I thought I'd continue my look at the “big picture” design of *Unhinged*. How exactly does a designer sit down and design a “break all the rules” set? Since I love irony, I'll let you in on the secret. You follow the rules. I'm not talking about normal **Magic** design rules (although most of those still matter), but rather rules for designing an *Un* set.
 

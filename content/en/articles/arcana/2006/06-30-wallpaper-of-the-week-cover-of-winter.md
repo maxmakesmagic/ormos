@@ -79,7 +79,11 @@ archive_source:
   sha256: ee5609b3c61c7b3a0ecc953f1e31d62d9f0b226bcdb5f826b72dd0f7f375289c
 render_recovery: []
 ---
-T this week's desktop wallpaper is Wayne Reynolds' **Cover of Winter** from the *Coldsnap* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Wayne Reynolds' **Cover of Winter** from the *Coldsnap* set. Enjoy.
+
+</div>
 
 
 

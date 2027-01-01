@@ -284,7 +284,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 It has been an amazing week for me since I posted my last article on this site - I was appointed the new Director of **Magic** R&D. I suddenly find myself tasked with trying to fill the unfillable shoes of Randy Buehler, who has moved away from **Magic** to become the Vice President of Digital Games. And yes, that means I am now Mark Rosewater's boss. Crazy.
+
+</div>
 
 It has been a quick trip up for me; I wasn't even the Head Developer for the entire cycle of development for the forthcoming *Lorwyn* set - a set I led the design of two jobs ago as an Advanced Designer!
 

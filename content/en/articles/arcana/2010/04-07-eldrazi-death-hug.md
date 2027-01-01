@@ -71,7 +71,11 @@ archive_source:
   sha256: 5fd9ed9b55a3ff74584f98572fe19ea825d375bc42a96e232a5c5bf7ba5e9f0c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you know someone who went to PAX East, you may have been dazzled with their souvenir of a personalized Eldrazi Death Hug.
+
+</div>
 
 ![](https://i.ormos.uk/67/e7/67e76b5bc4b1dcdc83ce8557ad5a1dd909bb77c61cde8e6e2fafb7e2f44922c4.jpg)\
 

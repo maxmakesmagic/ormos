@@ -90,7 +90,11 @@ render_recovery:
 
  
 
+<div class="drop-cap">
+
 ***Magic** 2011* is on the shelves! Everyone is brewing up new Standard decks to see how they match up against the existing metagame. I wrote about a [Pyromancer Ascension](https://web.archive.org/web/20101222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension) deck a [few months ago](/en/articles/buildingonabudget/2010/05-26-surreal-ascension). The response to this deck was overwhelming; I received emails from hundreds of players looking to improve on the archetype and help it reach tier one status. 2011's core set gives the deck a number of huge improvements that I would like to talk about today. Don't worry, guys, you will be taking infinite turns in no time at all.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/boab/boab100_callToMind.jpg)
 

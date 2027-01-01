@@ -68,7 +68,11 @@ archive_source:
   sha256: 45ec8698f870a7769f4c577e33c366d9d6ae4113a12929532fe7683e7d6d6afb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This year's coming block was kind of a new challenge for **Magic** Creative. It's the first time that we've really revisited an expansion's worth of an established plane in the **Magic** Multiverse. The idea had been flirted with for *Time Spiral*. However, that was more of an exercise in finding ways of "dressing" recognizable places and concepts in appropriate levels of visual distress as a result of the massive wars and calamities that were inherited from past story lines (as well as how we see them start to recover in *Future Sight*). Returning to Mirrodin was different. We now had the luxury of keeping the things that worked and that we liked from the first views of the plane, and the challenge of reinventing, broadening, or redefining the things that were less appealing to the team.
+
+</div>
 
 ![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/daily/features/feature108_revisit.jpg)  
 

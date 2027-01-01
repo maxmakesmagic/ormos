@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 13
 ---
+<div class="drop-cap">
+
 Ah, summer. The time when the clouds seem to evaporate into themselves, when the beaches are packed as the cool waves kiss the blistering sand, when the flower buds blossom into colors as vivid as rainbows.
+
+</div>
 
 For **Magic** players, summer heralds something else as well: the core set.
 

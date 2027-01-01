@@ -78,7 +78,11 @@ archive_source:
   sha256: cc4813f5d397e280f18bc33572e9d53a798ef72443a3faa2ef21979a1e8c2524
 render_recovery: []
 ---
+<div class="drop-cap">
+
 **Magic** is full of [Darksteel Colossus](https://web.archive.org/web/20060605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Darksteel%2BColossus), [Phyrexian Dreadnought](https://web.archive.org/web/20060605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Phyrexian%2BDreadnought), and [Krosan Cloudscraper](https://web.archive.org/web/20060605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Krosan%2BCloudscraper). And yet these towering giants can look like insects when you're riffling them through your opening seven. Enormous creatures need cues in their art to convey their epic scale. 
+
+</div>
 
 Take the Simic for example. They cook up modified monsters that easily outgrow their Petri dishes. [Simic Ragworm](https://web.archive.org/web/20060605000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Ragworm) is based on a real ragworm, a creepy-crawly, predatory coastal worm. But the Simic's bioengineered version, infused with autochthon blood, is *big*. So for scale, a tiny fleeing human is shown in the art.
 

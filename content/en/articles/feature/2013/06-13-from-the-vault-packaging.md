@@ -62,7 +62,11 @@ render_recovery: []
 ---
 ![From the Vault: Twenty](https://i.ormos.uk/52/88/5288a006cd9d448129f965f39577aab228b2b5de1d1d1eb2a6053a1e552d2daf.jpg)
 
+<div class="drop-cap">
+
 Back in February [we announced](https://web.archive.org/web/20130613000000/https://magic.wizards.com/en/node/648356) this year's *From the Vault: Twenty*. Since we're just two months away from its release on August 23, 2013, it's time you get to see what the box looks like.
+
+</div>
 
 We aren't showing you what's inside, but that's coming soon! We might possibly have something special lined up for our panels at San Diego Comic Con and PAX Australia (keep an eye out for more info about what's going at each of these conventions).
 

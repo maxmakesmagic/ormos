@@ -84,7 +84,11 @@ archive_source:
   sha256: fb62adedbc77fd44ae99ddd51ea99df49de6e93366c6cec728f9c59e71553c6a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The release of *Ice Age* was a special time for me. I had only starting playing **Magic** during the time the previous set--*Fallen Empires*--was on shelves, so *Ice Age* marked the first new expert-level expansion that I got to experience. I distinctly remember going to the Comics Crypt with my friend Jim to buy some "starter decks," and playing them against one another (yes, the five-color shuffle-‘em-up) in the lobby of a Mailboxes Etc. during a rainstorm that prevented us from making it home. I distinctly remember being shocked that [Kjeldoran Frostbeast](https://web.archive.org/web/20040806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kjeldoran+Frostbeast)'s ability took down my [Wall of Lava](https://web.archive.org/web/20040806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Lava); after all, walls were immune to the Frostbeast's predecessor, [Thicket Basilisk](https://web.archive.org/web/20040806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thicket+Basilisk). *Ice Age* was proving to be a weird world indeed!
+
+</div>
 
 Although I wasn't able to purchase packs of older sets, I had done my homework and was relatively familiar with the contents of **Magic's** early expansions, including *Arabian Nights* and *Legends*. Because those sets contained all new cards, I was stunned to find out that *Ice Age* was made up of a significant number of reprints! And not just straight word-for-word reissues of old cards with new art, but some cards with the same stats and abilities as old cards but new names, and some watered-down versions of cards I'd heard about from guys at the store.
 

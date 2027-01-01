@@ -68,7 +68,11 @@ archive_source:
   sha256: 5fb4fcaeb20d8676759d470a3723cb3ea3c234c405f9c6e4b48c1a4018e63132
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We have a bit of a challenge for you... Can you figure out what's missing from these card images?
+
+</div>
 
 It's the heat of battle, you're about to attack for lethal and.... wait—something's wrong! What's missing from this battlefield?
 

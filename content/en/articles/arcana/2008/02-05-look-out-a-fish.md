@@ -70,7 +70,11 @@ archive_source:
   sha256: a7f0721addef0beb359ba882f091eaf0c1d76d29833686b6546deb929a4d6000
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here at Magic Arcana, we have a lot of different missions. Sometimes we want to show you a preview of an upcoming product. Other times, we're giving you a deeper look at the world of **Magic**. There are even times when we announce a contest.
+
+</div>
 
 Today, though, things are simpler. There are times when you just want to look at a kithkin getting hit by a brick tied to a fish.
 

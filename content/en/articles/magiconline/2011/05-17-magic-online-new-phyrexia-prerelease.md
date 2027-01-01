@@ -75,7 +75,11 @@ render_recovery:
   - Sheoldred, Whispering One
   occurrences: 2
 ---
+<div class="drop-cap">
+
 It came not in the form of a noble struggle, a fair contest of warriors clashing will against will, but as a wave of unstoppable slaughter. Mirran partisans resisted bravely, using their wits and magic to fend off the onslaught that originated from inside their own world. 
+
+</div>
 
 But their efforts were for naught. Phyrexia is victorious. Mirrodin now goes by a different name: *New Phyrexia*. 
 

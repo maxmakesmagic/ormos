@@ -152,7 +152,11 @@ render_recovery:
   - Jace, Memory Adept
   occurrences: 83
 ---
+<div class="drop-cap">
+
 I've often been asked if I play Commander, and the answer is actually yes! I've had the same deck built for years now, although I modify it every couple sets.
+
+</div>
 
  ![Dralnu, Lich Lord](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Dralnu,%20Lich%20Lord&options=) 
 

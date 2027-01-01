@@ -83,7 +83,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Finally, it's Blue Week! You have no idea how long I've been waiting for this. Believe me, you can't whip out your Brainy Smurf costume any old time you want and wear it to work—people'll think you're a freak! But during Blue Week, no one will give a second thought to a man wearing nothing but white pants, a white hat, glasses, and a gallon of blue body paint. If anything, I'll be lauded as a Blue Week hero! At least, that's what I'm counting on. We'll see how it goes.
+
+</div>
 
 In **Magic**, I have a love/hate relationship with blue. I love blue when I'm playing it: I get to trick, frustrate, and annoy my fellow players. Some of my past blue exploits include a [Dreamborn Muse](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamborn+Muse) deck that bounces my opponents' creatures and mills their deck away, and a [Hoodwink](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hoodwink) deck that goes one step further and bounces my opponents' land so they can't play anything at all. The wellspring of impotent anguish that decks like that cause is priceless. I hate blue when my opponent is playing it: Those decks are really annoying! What kind of twisted, joyless person would ruin a game of **Magic** by playing a denial deck . . . against me? Honestly, the nerve of some people!
 

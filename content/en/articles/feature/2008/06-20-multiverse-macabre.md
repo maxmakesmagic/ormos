@@ -92,7 +92,11 @@ archive_source:
   sha256: c43206575a2f90df65cad2de4f5b5f8fb017dbbcd59d7613c5a76783d3407b08
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Magic developers are responsible for improving and refining a set's identity, structure, and mechanics on a global, set-wide scale. But if you zoom in closer, *Magic* Developers also spend a lot of time fixing and improving individual abilities on individual cards. I've written about a lot of large-scale, macrocosmic topics in *Shadowmoor* development, so today I'm zooming in to a microcosmic topic: guiding you through the changes and challenges of an individual *Shadowmoor* card.
+
+</div>
 
 Since we update our sets in a top-secret database called "Multiverse," we have a record of all the changes a card traversed, and all the comments designers and developers made on the card along the way. Ironically, a set's development team members are the least likely to type in comments for their own set. After all, they can just convey their suggestions and complaints in the development meetings in person. The Multiverse comments are primarily used for people not on the team to communicate their feedback to the development team, and for the set's lead developer to convey the development team's response to that feedback.
 

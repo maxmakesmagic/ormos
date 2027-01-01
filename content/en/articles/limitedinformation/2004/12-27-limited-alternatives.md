@@ -80,7 +80,11 @@ render_recovery: []
 
 *This article originally appeared on September 13th, 2004.*
 
+<div class="drop-cap">
+
 This week I thought I'd move off the beaten track a little bit and explore some alternative limited formats that you might not have heard of but that are fun and very strategic all the same. 
+
+</div>
 
 In the months I've been writing this column I've had several readers write to me to say that they often couldn't get eight players together for a draft and was it okay to draft with 2-4 players? The simple answer is yes, you can do booster drafts with any number of players. I personally have spent many an hour in an airport departure lounge doing three or four player drafts whilst waiting for a plane to or from the latest Grand Prix event. However, when you are short of players there are some alternatives to a standard booster draft that you might want to consider.
 

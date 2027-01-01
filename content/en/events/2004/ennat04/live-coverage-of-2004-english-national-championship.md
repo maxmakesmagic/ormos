@@ -72,7 +72,11 @@ render_recovery:
   - Disciple of the Vault
   occurrences: 25
 ---
+<div class="drop-cap">
+
 Both players can breathe a sigh of relief. An invitation to World's is in the bag. Now there's a little matter of a title and earning a place on the National team. Paul Willis is running the newer incarnation of the Affinity deck with Cranial Plating. Neil Rigby is running a blue-red control deck that features the awesome power of ...urm ...Darksteel Gargoyle.
+
+</div>
 
 'We used to have a reputation for deck constructing,' - Sam Gomersall, from the audience.
 

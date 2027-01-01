@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Starting with *Dragon's Maze* we are producing one Event Deck for each new set. This one is called "Strength of Selensya" and it is awesome.
+
+</div>
 
 ![](https://i.ormos.uk/01/c0/01c0158fbf0bb3c9781e4505c950f539925bd7661e7937b60214e143385390d3.jpg)
 

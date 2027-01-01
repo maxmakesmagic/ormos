@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Both the StarCityGames Standard Open in Buffalo, NY, and the TCGPlayer Open $5K in Providence were won by [Delver of Secrets](https://web.archive.org/web/20120802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) decks.
+
+</div>
 
 *Oh well!*
 

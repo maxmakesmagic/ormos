@@ -208,7 +208,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Before I jump into today's *Ravnica* preview card, a quick note. Though this column has so far been based on investigating interesting play situations in something of a Q&A format, that's not *all* this column will be doing. "The Play's the Thing" is a broad umbrella to work under, and while those articles you've come to expect will be the meat and potatoes of this column, I'll occasionally be taking other approaches to tackling the issue of playing better, much in the same spirit as JMS's "interlude" articles in his Building on a Budget column. In addition to that, Scott's going to have me covering other topics as well from time-to-time, such as running preview articles for *Ravnica*. 
+
+</div>
 
 ### The Role of Non-basic Lands
 

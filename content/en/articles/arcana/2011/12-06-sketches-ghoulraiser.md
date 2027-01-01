@@ -70,7 +70,11 @@ archive_source:
   sha256: 3d64ee8fbab0cd8fc3df38d1be8ff651d8cfaaecbb5ce0992825d96b8b82561d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to another edition of Sketches! Today we're looking at a card from *Innistrad*: Steve Prescott's [Ghoulraiser](https://web.archive.org/web/20111206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghoulraiser).
+
+</div>
 
 ### Artist Portfolio
 

@@ -260,7 +260,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Magic R&D often sends a couple of its members to each Pro Tour for various reasons. Randy Buehler, the Director of Magic R&D, comes to every event to do live webcasts and podcasts. One or more of us may join up with the online coverage team (as I've done for this event). Mark Rosewater shows up to Worlds to run his trivia show.
+
+</div>
 
 But we've turned out in higher numbers this weekend - (1) because the event is in Hawaii, and (2) because we anticipated this Standard environment being a diverse and interesting one and we wanted to see if we were right. As developer Matt Place put it, "It's nice going to a tournament and knowing there's not some huge mistake \[of ours\]… they're not about to unleash something like Jitte on the world."
 

@@ -95,7 +95,11 @@ render_recovery:
   - Spellskite
   occurrences: 68
 ---
+<div class="drop-cap">
+
 Vincent Lemoine is having a good year.
+
+</div>
 
 We are used to seeing Vincent around the European Grand Prix circuit, where the Belgian pro has been a regular for many years, but 2011 has been different. It all kicked off with a Semi Final appearance at Pro Tour Paris, and then Vincent claimed the Belgium National Championship in the summer, repeating his 2004 achievement. Those two results have put Vincent on the fringes of the Player of the Year race, and his growing reputation was being added to further in Philadelphia, where he fell just short of making Top 8.
 

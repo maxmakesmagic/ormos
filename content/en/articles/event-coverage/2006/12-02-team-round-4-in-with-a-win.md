@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/e4/4c/e44cde7ee6c481bf325d2a9b2a5124c9b18c796cdd8572783b6b21b3729ab8bd.jpg)*Only one of these teams would get to advance to the finals.*
 
+<div class="drop-cap">
+
 In with a win!" Julien Nuijten told me after their draft with a nervous smile. Things didn't seem to have gone as well for the Dutch during the draft as they would have liked. Once they got wind of where Portugal were going with their colors they were forced to shuffle theirs about to ensure they would still have a chance to, as the previous World Champ so succinctly put it, be "in with a win." Despite their successful maneuverings within the color tree, many of the picks still landed in favor of the Portuguese. Joao Martins ending up with a pair of [Sulfurous Blast](https://web.archive.org/web/20061202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfurous+Blast)s perfectly capable of tearing Robert Van Medevoort's table apart. Kuniyoshi Ishii had no less than four (okay, exactly four) [Cloudchaser Kestrel](https://web.archive.org/web/20061202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudchaser+Kestrel)s as the basis of a formidable airforce and Paulo Carvalho had, well… Okay, Carvalho's deck didn't seem nearly as powerful as those piloted by his teammates, but Nuijten felt his deck needed more [Penumbra Spider](https://web.archive.org/web/20061202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Penumbra+Spider)s than the zero he ended up with if he was to shut out Carvalho's Green/Black army.
+
+</div>
 
 On the other hand, the Portuguese were confident in their draft and decks, which Carvalho summed up simply by saying "Yeah, we can do it."
 

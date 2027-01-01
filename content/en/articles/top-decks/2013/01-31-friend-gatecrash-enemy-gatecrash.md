@@ -75,7 +75,11 @@ archive_source:
   sha256: 3fbd301e98153850d577f0eebcec8db44173008eca60657b672ec7151ca9b8fb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Now that we have a full [Card Image Gallery](https://web.archive.org/web/20140502110146/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/gatecrash/cig) and a Prerelease weekend under our belts it is time to start figuring out how new set *Gatecrash* will contribute to the greater canon of fantastic creatures and magical spells. It turns out that for many existing decks in Standard, *Gatecrash* might just provide just what the doctor ordered to help (or hinder) a deck's position in the wider world.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/td/td232_reid.jpg)
 

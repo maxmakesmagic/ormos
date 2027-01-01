@@ -118,7 +118,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20080520181337/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! In honor of Azorius Week, today we look at the process behind illustrating that hybrid Azorius tapper extraordinaire, **Minister of Impediments**. But first, some background on the artist, Brian Hagan.
+
+</div>
 
 ![Flaring Flame-Kin art by Brian Hagan](https://i.ormos.uk/5c/73/5c73bc54e2e9aeefab13289366bc7235b32515a09e152966bc48135076fbdf13.jpg)
 

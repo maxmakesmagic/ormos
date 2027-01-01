@@ -1310,7 +1310,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome back, coterie of Johnnies. While we're still (as of this writing) in the darkest days before the dawn of *Morningtide* on **Magic Online**, I thought I would take a gander at the coolest new development in the realm of electronic **Magic**. For those who missed it, along with the latest update to the various Banned and Restricted lists seen [here](https://web.archive.org/web/20080310155005/http://www.wizards.com/default.asp?x=dci/announce/dci20080229a), there was the addition of a new rules set for the 100 Card Singleton format called Commander FFA. Basically, what we have here is an online version of Elder Dragon Highlander, which some have dared to call the "Best. Format. Evar." I can't say I disagree with that assessment.
+
+</div>
 
 For convenience, or in case your mouse is broken, here's the rules rundown:
 

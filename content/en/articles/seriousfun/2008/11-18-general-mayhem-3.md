@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Quite some time ago I told you about a [Sealed Deck League I had been organizing](/en/articles/seriousfun/2009/12-08-sealed-for-full-flavor). It was a multi-week, over-the-holidays adventure of pack cracking and deck building that would lead up to the ultimate showdown of ultimate 40-card deck building in teams: [Emperor **Magic**](https://web.archive.org/web/20130520053022/http://www.wizards.com/magic/tcg/resources.aspx?x=mtg/tcg/resources/formats-casual#emperor) using Sealed pools. Here's the breakdown of what, exactly, Emperor **Magic** is:
+
+</div>
 
 **Emperor**
 

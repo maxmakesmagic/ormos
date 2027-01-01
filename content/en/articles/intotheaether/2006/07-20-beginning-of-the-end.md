@@ -2030,7 +2030,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 In his recent column, [Taking You To The Beginning](/en/articles/feature/2006/07-08-taking-you-to-the-beginning-at-last), **magicthegathering.com** editor Scott Johns gave notice on some upcoming changes to this site, with the main thrust introducing the switch in the Saturday content lineup. He also tossed out this little tidbit: “I will announce here that there will be two more changes in the columnist lineup between now and the release of *Time Spiral*. The first I expect to happen in August, where we'll be taking one of the existing columns and giving it a new writer, then changing the angle of what that column deals with. So, though the overall topic will be the same under the new writer, how it's approached (and which audience it's aimed at) will be changing significantly.”
+
+</div>
 
 Today we get to reveal that Into The Aether is one of the two columns getting the overhaul, and I will be passing the baton to a new writer in the coming weeks. When and to whom, you may ask? You'll just need to stay tuned. I've got a couple more columns to go before the new guy steps in; I'll also need to have fun with the Into The Aether “god account” while I can. It's going to be quite the shock going from being able to build whatever wacky deck idea I dream up, and instead switching to a collection where I can count the number of rares on one hand. I pulled up my personal account over the weekend to take stock, and it wasn't pretty. 
 

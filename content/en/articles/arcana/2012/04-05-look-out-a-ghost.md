@@ -76,7 +76,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 9
 ---
+<div class="drop-cap">
+
 Both *Innistrad* and *Dark Ascension* are spooky and full of terrors. The *geists* are incorporeal spirits of the dead, which is pretty close to being a ghost. How many of the following geists (and ghosts) from the history of **Magic** can you identify from their art?
+
+</div>
 
 Click each piece of art to see what card it's from!
 

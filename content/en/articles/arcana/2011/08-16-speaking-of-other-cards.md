@@ -80,7 +80,11 @@ render_recovery:
   - Click here
   occurrences: 2
 ---
+<div class="drop-cap">
+
 There are cards in **Magic** that refer to other cards. Cards like, for example, Arachnus Spinner:
+
+</div>
 
   
 

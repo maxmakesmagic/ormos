@@ -68,7 +68,11 @@ archive_source:
   sha256: 473b0396a00c4907dbd53660e7d123ce914f233e6a29849e3e724c279e6cdb51
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There are a lot of rumors swirling around the Internet about *Rise of the Eldrazi*, and today's **Magic** Arcana is devoted to debunking some of them.
+
+</div>
 
 All of the following is completely true, as far as you know.
 

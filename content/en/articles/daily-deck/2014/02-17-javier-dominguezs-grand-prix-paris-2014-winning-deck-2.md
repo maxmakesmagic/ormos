@@ -95,7 +95,11 @@ render_recovery:
   - Vendilion Clique
   occurrences: 32
 ---
+<div class="drop-cap">
+
 Congratulations to Javier Dominguez, champion of Grand Prix Paris 2014!
+
+</div>
 
   
   

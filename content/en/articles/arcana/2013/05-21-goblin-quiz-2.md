@@ -60,7 +60,11 @@ archive_source:
   sha256: 3b49017b174017fe617bc1638a61e3fead661f04ec1fecc54f280c0501c61941
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Some of you may not know this, but I'm a big fan of Goblins in **Magic**. For example, I have one primary Commander deck I've kept together for several years, while all others come and go, and that is my [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20130521000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker). Given how much I enjoy Goblins as my tribe in **Magic**, I thought it was time I tested you all to see just how you do on a little Goblin quiz.
+
+</div>
 
 **1.** How many cards in **Magic** have the Goblin subtype?
 

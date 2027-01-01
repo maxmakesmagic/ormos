@@ -59,7 +59,11 @@ archive_source:
   sha256: f3ccad9df972b704e3e81774eb057d6ad1f3a05161deb33c74ea3b3c2dcf0f80
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I suppose it's only fitting that the most prestigious tournament of the year kicks off with the Cadillac of draft formats: *Modern Masters*. It's been called the most interesting draft format of recent memory, and the competitors in Pod 1 agreed. Hall of Famer Shuhei Nakamura calls it a Cube made up of classic draft formats. Even Dimitri Butakov, who focuses almost exclusively on Constructed, said that he loves the format's depth and variety of archetypes. 
+
+</div>
 
 Here's how the pod shook out.
 

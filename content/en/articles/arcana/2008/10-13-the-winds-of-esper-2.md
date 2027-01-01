@@ -60,7 +60,11 @@ archive_source:
   sha256: 14d2b6f34a905615a04150b892823e5452726bef9e4ee70848d8a1bc595ddca0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As a quick glance through the *Shards of Alara* card list will show, the people of Esper love their devices. Well, technically they *are* devices, but that's not what we mean. We're talking about the [capsules](https://web.archive.org/web/20081013000000/http://ww2.wizards.com/gatherer/index.aspx?term=capsule&Field_Name=on&Field_Rules=on&Field_Type=on&setfilter=All%20sets), [Etherium Astrolabe](https://web.archive.org/web/20081013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Etherium%2BAstrolabe), and [Mindlock Orb](https://web.archive.org/web/20081013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mindlock%2BOrb) that have been built to measure... something.
+
+</div>
 
 Many of the devices, like the [Etherium Astrolabe](https://web.archive.org/web/20081013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etherium+Astrolabe), exist to measure the twenty-three winds of Esper. This wind is considered by the Vedalken to have mystical significance, and who's to say they're wrong? They *are* superintelligent magicians, after all. They might be onto something.
 

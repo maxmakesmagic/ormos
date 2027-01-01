@@ -104,7 +104,11 @@ render_recovery:
   - Spellskite
   occurrences: 39
 ---
+<div class="drop-cap">
+
 With the banning of Bloodbraid Elf, a pressing question for Modern becomes figuring out exactly how Jund should look now. Some players on **Magic Online** have had success using a card I haven't seen outside of Block Constructed in their Jund decks: Bloodhall Ooze. 
+
+</div>
 
  ![Bloodhall Ooze](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Bloodhall%20Ooze&options=) 
 

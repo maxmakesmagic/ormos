@@ -70,7 +70,11 @@ archive_source:
   sha256: 63989a88fc9d71b4b137ffa803bb39cfb4d896d11a57ed2a1ed3b3c9bf6b8e12
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Z*endikar* has arrived into the world of Constructed **Magic**! It's already zipping off the shelves, and this weekend marks the first time it'll be seen live in major tournaments! To tide you over, we have a host of **Magic Online** deck lists to serve as jumping-off points for building in the new world. And check out [this week's installments of Daily Decks](https://web.archive.org/web/20091008000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?tag=dailydeck&description=Daily%20Deck) to see what members of R&D used to face off against fans all over the country during the *Zendikar* Prereleases.
+
+</div>
 
 Enjoy!
 

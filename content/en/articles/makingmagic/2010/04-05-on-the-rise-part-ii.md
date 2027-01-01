@@ -79,7 +79,11 @@ Previously on [Making **Magic**](/en/articles/makingmagic/2010/03-29-on-the-rise
 
 > **A desire to keep the "lands matters" theme to two sets and a substantial third act shift pushed Ramp;D to make the final expansion of the *Zendikar* block a large set with a mechanical reboot. The task was given to Brian Tinsman and his design team (Aaron Forsythe, Graeme Hopkins, Devin Low, Greg Marques, and Bill McQuillan). Their task was simple: make a set that imagines a world in which the monstrous Eldrazi have broken free of their prison inside Zendikar. To do this, the team figured out how to make the Eldrazi, imagining them into giant colorless creatures. With that task accomplished, all that remained was to craft an environment where they could be played.**
 
+<div class="drop-cap">
+
 Welcome to the second week (of three) of *Rise of the Eldrazi* previews. This week I'm going to explain how Brian and team created a design to make the Eldrazi relevant. Along the way I'll tell you more about the set and even show you a preview card showing off what I consider to be the coolest new mechanical thing in *Rise*. 
+
+</div>
 
 ![](https://i.ormos.uk/d3/23/d32331f86308492eb219472848d86b88fa71d6da95396d381c38e149e2836b3d.jpg)  
 

@@ -54,7 +54,11 @@ render_recovery: []
 ---
 ![Blaze](https://i.ormos.uk/c5/3d/c53d8cea587a60ab87f1aa959aa35c24d5bdc769a2c06dc2540f3fc07414fa54.jpg)
 
+<div class="drop-cap">
+
 With recent cards like [Cloudpost](https://web.archive.org/web/20031204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudpost), [Urza's Mine](https://web.archive.org/web/20031204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Mine) / [Urza's Tower](https://web.archive.org/web/20031204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower) / [Urza's Power Plant](https://web.archive.org/web/20031204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Power+Plant), [Journey of Discovery](https://web.archive.org/web/20031204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Journey+of+Discovery), and [Gilded Lotus](https://web.archive.org/web/20031204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilded+Lotus), there are opportunities for producing mana by the gobs. What better use for your mana-gobs than an ![X generic mana](/assets/mana/x.svg) spell?
+
+</div>
 
 Spells with variables in their mana costs have been creature removal spells, card-drawers, counterspells, creatures, artifacts -- everything under the Dominarian sun. Their flexible natures -- their ability to be early-game tricks, solid mid-game spells, or late-game world-shatterers, depending on what you need -- have served mages since the game's inception. Take a gander at this catalog of 100 ![X generic mana](/assets/mana/x.svg) spells (and yes, there have been exactly 100 as of *Mirrodin*) throughout **Magic**'s history.
 

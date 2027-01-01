@@ -181,7 +181,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Although I didn’t get to venture to Japan to see Pro Tour – Kobe live, I had the pleasure of following along online. The streaming video of the Top 8 was very entertaining, and if you haven’t taken time to watch any of it, I recommend doing so [here](/en/events/2004/ptkob04/live-coverage-of-2004-pro-tour-kobe).
+
+</div>
 
 As I was watching the games, I was keeping an eye out for interesting *Darksteel* cards to discuss in this week’s column, since the decks and the block format would still be on everyone’s minds. What cards showed up that weren’t really expected (sorry, Arcbound Ravager and Skullclamp), yet had interesting development stories behind them? I needed look no farther than the champ’s deck itself, for Masashiro Kuroda’s burn-heavy “Anan Go” deck relied heavily on the reusable power of Pulse of the Forge.
 

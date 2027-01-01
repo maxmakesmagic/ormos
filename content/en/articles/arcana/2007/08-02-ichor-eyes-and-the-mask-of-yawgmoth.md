@@ -78,7 +78,11 @@ archive_source:
   sha256: 7b2a41cd7e08c6bb9049556e93174d58668b50b5e18d9046f168f2ba6804d9a2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Take a close look at the *Apocalypse* expansion symbol. As the main brunt of the Phyrexian invasion took place during the *Apocalypse* storyline, it’s representative of the mask of Yawgmoth, symbol of the dark lord’s reign over Phyrexia.
+
+</div>
 
 ![Apocalypse Expansion Symbol](https://i.ormos.uk/b3/20/b3204b83fe815e2f0f88740efca4367db390f128ce34174f28abdf4a2c7d54dd.jpg)
 

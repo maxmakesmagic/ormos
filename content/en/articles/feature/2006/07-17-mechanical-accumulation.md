@@ -751,7 +751,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello again! It's me, your friendly neighborhood **Magic** designer! You might remember me from my [recent *Guildpact* feature article](/en/articles/feature/2006/02-06-designing-guildpact) on how we used the flavor of the Gruul, Izzet, and Orzhov to design their mechanics. Since then, they've kept me working on **Magic** round the clock, co-designing *Coldsnap* and *Time Spiral*, while co-developing...*Coldsnap* and *Time Spiral*. My most recent nefarious scheme has been leading the development team for *Planar Chaos*. But now I'm here to give you the inside scoop on the design of **Magic's** snowiest, rippliest, recoveryest, most cumulative expansion: *Coldsnap*. 
+
+</div>
 
 As a player, I love building decks that tutor for a “toolbox” of carefully selected single cards, giving me the power to deal with any situation. That's part of why my favorite *Coldsnap* cards I have designed are Zur the Enchanter and Herald of Leshrac. And that's part of why my favorite *Coldsnap* cards I *didn't* design are Hibernation's End and Braid of Fire. You'll notice that two of those four cards are tutor engines. But *three* of my favorite *Coldsnap* cards share something entirely different. Yup, it's one of the hardest to evaluate, most mysterious, and worst-named keywords in all **Magic** history: Cumulative Upkeep.
 

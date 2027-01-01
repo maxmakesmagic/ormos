@@ -68,7 +68,11 @@ archive_source:
   sha256: e0642f56ebfca3f437caf5524db135b31fca5af0472841bbce75cd25e78ab792
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Look at your shirt for a moment. Are you happy with it? Do you think it represents you properly as a **Magic** player?
+
+</div>
 
 If the answer is "No," then you might be interested in the new line of [**Magic: The Gathering** shirts](http://www.swagdog.com/c-84-magic-the-gathering.aspx) from swagdog.com. Observe!
 

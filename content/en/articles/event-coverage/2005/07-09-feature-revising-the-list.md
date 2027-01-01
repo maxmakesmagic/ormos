@@ -43,7 +43,11 @@ archive_source:
   sha256: b8a8098e07d0e71daf390f0069ddfa4b5148a3db36c971abdf6732d9748ea76b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Frank Karsten is an interesting character. On the outside, he appears to be a quiet Dutchie, thoughtful but somewhat shy. Once you get him talking about something that interests him, he turns downright chatty. After his success in Nagoya and another Day Two appearance here in London, we decided to check in with Frank on the evolution of his vaunted Limited list. ![](https://i.ormos.uk/4f/be/4fbe756983df0a8b540bf7bc1783f3919d7a1cf85c429a59a2d0abdaf5377a2d.jpg)*Karsten revamped The List for London.*
+
+</div>
 
 The latest edition of The List actually involves moveable card images in a Word file created by Roel of "Roel de Spoel" fame that players can rearrange as they choose. The Word file only contains commons and uncommons for *Champions* and *Betrayers*, so unlike Frank's list in Nagoya, rares are not included here.
 

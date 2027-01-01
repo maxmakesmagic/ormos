@@ -52,7 +52,11 @@ archive_source:
   sha256: b0e9acc7944364dd10b024aed4d4622a16451fe86eaf3d38588dffd6d45bc29e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The office was closed last Friday so we didn't get to share in the excitement here at Decks of the Week of Owen Turtenwald winning [his second GP in a row](/en/articles/event-coverage/undated/owen-runs-it-back)! Congratulations, Owen! Although Owen tried for a three-peat last weekend in Toronto, Ari Lax had other plans, and drafted his way to victory in Canada's [largest-ever Grand Prix](https://web.archive.org/web/20131206000000/https://magic.wizards.com/en/events/coverage/lax-wins-canadas-largest-gp). At the same time, across the Atlantic, Polish player Marcin Staciwa piloted Mono-Blue Devotion to victory at [Grand Prix Vienna](https://web.archive.org/web/20131206000000/https://magic.wizards.com/en/events/coverage/staciwa-wins-grand-prix-vienna). Congratulations Ari and Marcin for your victories! The Grand Prix in Toronto and Vienna mark the end of the Pro Tour *Born of the Gods* qualifier season, but worry not! PTQs start up for Pro Tour *Journey into Nyx* this weekend, so find one near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#jou)! Good luck; have fun!
+
+</div>
 
 *   **Grand Prix Albuquerque (Standard)**
     *   [Top 8 Decklists](/en/articles/event-coverage/undated/owen-runs-it-back)

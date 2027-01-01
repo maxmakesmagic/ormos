@@ -76,7 +76,11 @@ archive_source:
   sha256: 1c521be3bfe0564157d0e0295845fb61b085a631085298174e0697a0ed19d293
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Flashback Week!
+
+</div>
 
 I'm sort of overcome with options right now. I could flash back to the *original* Flashback Week, and write an article in the style of *that* Latest Developments... until I realized that somehow there was no previous Flashback Week. I could discuss the (many) reasons behind why we don't intend to bring the card [Flash](https://web.archive.org/web/20111216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash) back. I could pontificate about the card [Sentinels of Glen Elendra](https://web.archive.org/web/20111216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sentinels+of+Glen+Elendra), which has "flash" and whose playtest name was originally Faerie Defensive Back. Man, this Development column thing is so open-ended!
 

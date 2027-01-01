@@ -71,7 +71,11 @@ archive_source:
   sha256: 74b92a4a5b4d76a94450c056a5be936186209023875f411bcc588182ca7b0b11
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Remember magazines? They were sort of like websites, except they only updated once a month. And they had much bigger ads in them. In fact, they used to be the standard way to advertise new products. Here, for example, are an assortment of full-page ads that were used to promote upcoming **Magic** sets from years gone by!
+
+</div>
 
 ### *Ice Age*
 

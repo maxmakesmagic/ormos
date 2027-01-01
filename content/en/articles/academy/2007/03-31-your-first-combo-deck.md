@@ -93,7 +93,11 @@ render_recovery:
 
 ![Savannah Lions](https://i.ormos.uk/6c/c2/6cc2068b4ee5375e881d453762298001e49f3087508adcd0e0c7b634ba43457b.jpg)
 
+<div class="drop-cap">
+
 Imagine that your opponent plays an aggro deck – a white-red beatdown build, for instance. He drops [Savannah Lions](https://web.archive.org/web/20070331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions) on the first turn, and drops two more Lions on the next. He has a full grip of burn spells in hand, while you don't do anything on the first turn, even on the second turn. You don't move on the third turn, either. Your life is decreasing quickly – and your opponent never doubts his easy victory.
+
+</div>
 
 However, it is the end of his show.
 

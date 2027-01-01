@@ -139,7 +139,11 @@ render_recovery:
   - Splinter Twin
   occurrences: 101
 ---
+<div class="drop-cap">
+
 Once upon a time, there was a Wall that saw play in every format. It has been a kitchen table favorite, a nice piece of PTQ tech, an excellent Cube addition, and even the unsung hero of Pro Tour–Los Angeles in 1998. It's still one of my favorite cards ever printed. That Wall is Wall of Blossoms.
+
+</div>
 
 ![](https://i.ormos.uk/ad/39/ad39ba979f6ad3089b2024777763ac6d7c4781040f06414cbcb8b021c0fc7e4c.jpg) 
 

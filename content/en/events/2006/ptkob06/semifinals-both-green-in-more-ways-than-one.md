@@ -77,7 +77,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/ef/7b/ef7b2ad54cc9c343a778fbe2062581d9b482dfde953d2a7ebdc7676956d47b2b.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Bastien Perez and Jan-Moritz Merkel fight for the Finals.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Welcome to Semifinal number two, which will feature two European teenagers playing decks with green in them (a much-derided color coming into the weekend) for a spot in the finals. Bastien Perez is sitting here after demolishing Kenji Tsumura and his white weenies in the quarters, mostly on the back of Tromp the Domains and Empty the Warrens. Jan-Moritz Merkel had to beat a Japanese superstar of his own to get here, taking down one-time Tsumura teammate Tomoharu Saito - an especially impressive feat for a player attending his very first Pro Tour. In fact, all of the stars in this Top 8 fell in the quarters, leaving the door wide open for one of these two to become **Magic**'s newest poster boy.
+
+</div>
 
 Perez led off the match with a suspended Search for Tomorrow and then Goblin Skycutter. Merkel was doing just fine, suspending his own Errant Ephemeron on turn 2. Over the weekend, it was interesting to note that most players, during deckbuilding, were placing their suspend cards at the suspend point in their curves, so cards like Durkwood Baloth and Ephemeron are being counted as one- and two-drops, a refreshing display of optimism from the often-cynical professional scene. Of course, many games it does replace the creature you'd normally cast on turn 2, so there's certainly a method to the madness.
 

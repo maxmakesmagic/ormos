@@ -43,7 +43,11 @@ archive_source:
   sha256: cc0b3ed737a1d9fe0c973d2c7659ace5c015a79983962efea31fee575de30830
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Grand Prix Hong Kong is underway. Exactly 250 players arrived at the Hong Kong Exhibition Center on Saturday hoping for a Sealed Deck that would grant them passage to the Top 64 draft tomorrow. More than half the field came from outside of Hong Kong to attend this event!
+
+</div>
 
 Last weekend was Pro Tour Kobe and many of the Pros made the trip from Japan to Hong Kong. They came from all over the world from America to Sweden to Japan. A quick glance around the room turned up Ben Stark, Gabe Walls, Antonino DeRosa, Anton Jonsson, Jens Thoren, Tsuyoshi Fujita, Osamu Fujita, Jin Okamoto, and the Ruel brothers. Expect the feature matches to get pretty interesting around the fourth round!
 

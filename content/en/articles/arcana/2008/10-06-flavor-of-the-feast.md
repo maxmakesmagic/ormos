@@ -98,7 +98,11 @@ render_recovery:
   reason: The archived link runs JavaScript. The preview kept its text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When the *Starter 1999* set was created, it was purposely given a different setting from regular **Magic**. We'll tell you about that setting some time, because it's kind of interesting and we have a lot of interesting documents sitting around. For now, though, the important part is that while many **Magic** cards were used, they were given slightly different spins because they were now set on "a remote continent of Dominaria".
+
+</div>
 
 Even the flavor text underwent this process. Here's the original Soul Feast from *Urza's Destiny*:
 

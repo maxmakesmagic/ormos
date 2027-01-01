@@ -180,7 +180,11 @@ render_recovery:
   - Druid's Deliverance
   occurrences: 177
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research, DailyMTG's exclusive [**Magic Online**](https://web.archive.org/web/20131017000000/https://accounts.onlinegaming.wizards.com/) column. Last week, I had the opportunity to travel across the Atlantic to compete in [Pro Tour *Theros*](/en/events/2013/ptths13/dezani-proclaims-allez-les-bleus-at-pro-tour). I practiced hard and played my best. Going into the second to last round of Swiss, I found myself playing for Top 8. Unfortunately, I lost in Game 3 and got paired against Patrick Chapin in the last round and found myself unable to draw into the Top 16 as I had expected to. It's tough to go from playing for Top 8 to coming in 29th, but I'm proud that I was able to make it as far as I did and if a few draw steps had gone slightly differently I might be writing a victory column right now. 
+
+</div>
 
 Since Pro Tour *Theros*, **Magic Online**'s Standard metagame has quickly evolved. The Blue Devotion deck has quickly gained a lot of traction and the Supreme Verdict strategies that punish the Blue deck are on the upswing. Today, we'll be taking a look at the major archetypes we can expect to see in **Magic Online** Standard events going forward. 
 

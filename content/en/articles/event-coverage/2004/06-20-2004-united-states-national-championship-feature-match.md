@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Dave Humphreys](https://i.ormos.uk/86/6c/866c7d82c5c72f9104c9741b51f2f3d41607da90a4ab5e8e0bc3bb6e76c69851.jpg)
 
+<div class="drop-cap">
+
 Dave Humpherys has added yet another accomplishment to his Magic career, but unfortunately it's likely to end here and now. His Goblin deck is a massive underdog to put up a fight against Ben Zoz's blue-white control, particularly in a five game series with sideboarding. Between Silver Knights, [Pristine Angel](https://web.archive.org/web/20040620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pristine+Angel)s, Exalted Angels, [Worship](https://web.archive.org/web/20040620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worship) and board clearing effects, the matchup is a nightmare for a red deck.
+
+</div>
 
 ### Game 1
 

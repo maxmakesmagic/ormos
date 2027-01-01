@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
+<div class="drop-cap">
+
 Another week, another Star City Open event ... Another Dan Jordan win?
+
+</div>
 
   
 

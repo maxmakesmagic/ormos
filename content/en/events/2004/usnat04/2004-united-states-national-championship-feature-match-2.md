@@ -83,7 +83,13 @@ render_recovery:
   - Ferocious Charge
   occurrences: 49
 ---
-![Peter Swarowski](https://i.ormos.uk/86/51/8651d8d4a6427af4177838c951052dad526980ce85752beb98f75e8950edcfd4.jpg "Peter Swarowski") Peter Swarowski was paired versus Mike Hall in a match that featured two of the three undefeated Limited players left in US Nationals. Patrick Sullivan, the only other undefeated Limited player, was paired versus Osyp Lebedowicz. Mike Hall flew in from Portland, Oregon without even being qualified for US Nationals. He took his Affinity deck all the way through the Grinder to qualify for the big event. Swaroski's most recent success came when he made Top 8 of Grand Prix Los Angeles. Both players went 1-2 in Constructed before their amazing 6-0 Limited performances placing them both at 7-2 overall.
+![Peter Swarowski](https://i.ormos.uk/86/51/8651d8d4a6427af4177838c951052dad526980ce85752beb98f75e8950edcfd4.jpg "Peter Swarowski")
+
+<div class="drop-cap">
+
+Peter Swarowski was paired versus Mike Hall in a match that featured two of the three undefeated Limited players left in US Nationals. Patrick Sullivan, the only other undefeated Limited player, was paired versus Osyp Lebedowicz. Mike Hall flew in from Portland, Oregon without even being qualified for US Nationals. He took his Affinity deck all the way through the Grinder to qualify for the big event. Swaroski's most recent success came when he made Top 8 of Grand Prix Los Angeles. Both players went 1-2 in Constructed before their amazing 6-0 Limited performances placing them both at 7-2 overall.
+
+</div>
 
 ### Game 1
 

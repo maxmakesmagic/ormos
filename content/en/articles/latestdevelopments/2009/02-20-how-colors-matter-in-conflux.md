@@ -76,7 +76,11 @@ archive_source:
   sha256: 6a73096f03f00d1e7d4c63d84a114671bcea519b7a8391e224cc8da75bafb9f7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Many Latest Developments columns talk about the journeys of individual cards in painstaking detail, which paints a picture of a world where developers take fully formed design files and quietly tweak numbers and text boxes until the set is ready to print. This is not an entirely accurate picture. Often we identify something that we want a card somewhere in a set to do, discover that there is no such card at the moment, and create one that does what we need done. Other times, we identify cards that aren't working, realize that we don't have anything in mind for the slot, and ask designers for submissions. We are also not afraid to make sweeping changes to entire mechanics to improve game play. This happened during *Conflux* development with the suite of monocolored cards that mechanically encourage multicolor play. Today I'll talk about what happened to those cards and why we decided to change them.
+
+</div>
 
 ![](https://i.ormos.uk/61/c8/61c84561eeac0c5511c780ae073d2c36259c994259894c248d6722ba264a63d7.jpg)
 

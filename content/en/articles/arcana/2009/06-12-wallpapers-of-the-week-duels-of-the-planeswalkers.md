@@ -71,7 +71,11 @@ archive_source:
   sha256: 30e79bec91a13db7e0341570501b4c9d8699a1a497bbddcc5412c38145a147e0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 D*uels of the Planeswalkers* is closer than ever, so we're ramping up the wallpapers. This week: *two* wallpapers! Enjoy.
+
+</div>
 
 [![](https://i.ormos.uk/8e/e7/8ee73f8ee1e7b0c639c98905b1bf01e27c51bf4d7c12395166d4f2f26245e4d8.jpg)](https://i.ormos.uk/7f/91/7f910638630f98ffdcf4098fce3bd16cdf85ee6ecf9dad7e75bb029cbe1f0fc8.jpg) [Regular (1280x960 pixels)](https://i.ormos.uk/7f/91/7f910638630f98ffdcf4098fce3bd16cdf85ee6ecf9dad7e75bb029cbe1f0fc8.jpg)  
 [Widescreen (2560x1600 pixels)](https://i.ormos.uk/5d/f9/5df99a54e8462df1836516ba001d2fab6e6c79999a6a62dcf38a8458d7c0395a.jpg)  

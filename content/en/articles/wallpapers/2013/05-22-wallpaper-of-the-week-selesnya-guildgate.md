@@ -70,7 +70,11 @@ archive_source:
   sha256: aa1a7c7731911e8ff40b7686fe5c1041327f37bc325a88decd2872c94591fc50
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Howard Lyon's [Selesnya Guildgate](https://web.archive.org/web/20130522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Guildgate) from *Dragon's Maze*. Enjoy.
+
+</div>
 
 [![Selesnya Guildgate](https://i.ormos.uk/70/9d/709d57b13beebf1383a3643219ff515d7ea5a917d1b55a9f26cda94caf65d222.jpg)](https://i.ormos.uk/0c/d9/0cd9e730f5036cf485fb9a467af4630daa5620d61fe7de64f53552c8e9ea8655.jpg)
 

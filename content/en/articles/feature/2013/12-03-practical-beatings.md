@@ -57,7 +57,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 Greetings. This week's article is really just a continuation of last week's article "[We Got Da Beats](https://web.archive.org/web/20131203000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/academy/7)", so those of you who haven't read it will want to check it out now, while those of you who have should have a homework assignment to cover. We've got a lot to cover today and not a lot of time to do it, so let's jump right in!
+
+</div>
 
 ### Homework Review
 

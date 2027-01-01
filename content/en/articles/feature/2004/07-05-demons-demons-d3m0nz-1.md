@@ -76,7 +76,11 @@ archive_source:
   sha256: 1d626f54c53442676c1659eb97682f3ab736254c27bc5687469c6d5c3821cbc1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Almost two years ago (boy, time flies when you're having fun), I answered this Ask Wizards question:
+
+</div>
 
 **August 2, 2002**
 

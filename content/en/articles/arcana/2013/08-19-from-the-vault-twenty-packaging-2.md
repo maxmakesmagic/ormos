@@ -69,7 +69,11 @@ render_recovery:
   - Jace, the Mind Sculptor
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Releasing this Friday is this year's new *From the Vault: Twenty*. In case you missed it, we revealed the full contents of this box set in Gavin Verhey's ReConstructed [two weeks ago](/en/articles/reconstructed/2013/08-06-from-the-vault-twenty), where he talked about each of the twenty cards inside. 
+
+</div>
 
 ![](https://i.ormos.uk/19/d8/19d8a974fb97703b9ea80b2128282c1cac47f9ace9770176212d42f5afd0ca15.jpg) 
 

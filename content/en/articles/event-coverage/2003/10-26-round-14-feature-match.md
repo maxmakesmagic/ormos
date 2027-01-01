@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ### Game 1
 
+<div class="drop-cap">
+
 Jelger won the toss and choose to start the game with a mulligan. Wolfgang kept his hand.
+
+</div>
 
 A Steel wall was made by Wolfgang, followed by [Leaden Myr](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaden+Myr).  
  Jelger made a [Gold Myr](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gold+Myr) and the judge informed both players that the round had not started yet, so welcome to a little break in an already spectacular round...

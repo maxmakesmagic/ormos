@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 8ec62aae7d9ce3a97511e40890c8057fb4a846484a812427141d25d362526543
 ---
+<div class="drop-cap">
+
 If there was a knock at your private study door, you failed to hear it. You had been on Zendikar for months, studying the runes of a strange stone hedron, and the artifact's ancient gouges had just begun playing at the borders of legible. The minotaur's kick, regardless of its prior announcement status, tears the hinges and splinters the iron-reinforced oak as if the door had been nothing but a decrepit kitesail.
+
+</div>
 
 ![](https://i.ormos.uk/8f/28/8f2871aeef24bc823756709f2c897cc6bc9439d26cd7b0bc4b70b27d003d4768.jpg)  
 

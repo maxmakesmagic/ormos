@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: fa2db5c41d84ba1c03550e00a9af7c817e75aab60307d41c327d6e1b76e563c7
 ---
+<div class="drop-cap">
+
 A couple of weeks back I interviewed DCI program manager Scott Larabee about the [2010 Pro Tour schedule](https://web.archive.org/web/20090918000000/https://magic.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/other/081109a)—a schedule which indicated that there would be PTQs taking place on **Magic Online** for the first time in the history of the Pro Tour. Scott was unable to provide more detail about the PTQs at that time but the final detail were just released and can be found in the form of a fact sheet [here](https://web.archive.org/web/20090918000000/https://magic.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/events/ptqmtgo/sandiego10). I caught up with Michael Gills—who you have undoubtedly met if you have been to a premier event this year and tried to get into one of the **Magic Online** Live Series Championships—to discuss the details of the MTGO PTQ season for San Diego.
+
+</div>
 
 ![](https://i.ormos.uk/66/b2/66b2f34d929e490524116a6065589e9555f351c9877805e0e435ecc37530ab28.jpg)
 

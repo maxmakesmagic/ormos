@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Red week…long have we awaited its arrival. Finally we get to talk about the color that gets to say “Shock you for 2” on the very first turn of the game.
+
+</div>
 
 Back in the day, casting [Lightning Bolt](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) on your opponent on the first turn was a sign that you were a bad player. In fact, “Mountain, Bolt you, go” was often used to describe less experienced tournament players in **Magic's** earliest days. These days it just makes sense (well, okay, you should at least be waiting until the end of their turn). Ah, how the times have changed, Red.
 

@@ -92,7 +92,11 @@ render_recovery:
   - Balance
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Today's column originally started as a blog item for the [Grand Prix-Richmond](/en/events/2007/gprich06/draft-master-destroys-richmond-2) coverage. There were a number of player disqualifications at the tournament, and I wanted to talk to Head Judge Sheldon Menery about the situation. 
+
+</div>
 
 As we tackled the topic of cheating, I realized that this was not going to be a couple of simple paragraphs and decided to make it the focus for this week's installment of TWTW. Along with detailing the infractions his staff caught at the Grand Prix, Sheldon touched on several key points in our conversation applicable for players ranging from the Friday Night **Magic** scene all the way up to the Pro Tour.
 

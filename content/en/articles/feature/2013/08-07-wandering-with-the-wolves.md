@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Green-blue aggro is not the most popular archetype, at least not since the days of Green-Blue Madness (which was more on the side of aggro-control, anyways). This list from a **Magic Online** Daily Event is light on the finesse and heavy on the aggro, leaving no doubt as to what the game plan is: cast resilient threats and [Giant Growth](https://web.archive.org/web/20130807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth) them. 
+
+</div>
 
 ![Wandering Wolf](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wandering+Wolf)
 

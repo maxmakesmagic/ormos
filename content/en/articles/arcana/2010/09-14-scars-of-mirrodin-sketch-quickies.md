@@ -68,7 +68,11 @@ archive_source:
   sha256: 957db4042ead0b463f34eca705c3a99c29c3014509a10e6e7ca78a8699423065
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time for another round of sketches! And this time, it's Sketch Quickies, which basically means that a handful of *Scars of Mirrodin* cards (from the [Visual Spoiler](https://web.archive.org/web/20100914000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/scarsofmirrodin/spoiler)) get shown at once. Right now, in fact!
+
+</div>
 
 Just mouse over each sketch to see the final version.
 

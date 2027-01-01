@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Hello, and welcome back to [Building on a Budget](/en/articles/buildingonabudget)! This is the column dedicated to building decks that cost 30 tickets or less using **Magic Online**. I'm Ben Bleiweiss, and this is part two of my series in which I pick a color (in this case, blue), consult my handy-dandy list of rares that cost half-a-ticket or less using **Magic Online** prices, randomly put 35 of them in a deck, and playtest it to see what fits, and what does not. Before we get to this week's deck, I have an announcement to make.
+
+</div>
 
 Many have speculated about why I've titled this series "The Final X" (last installment was five - this installment is four). And I'm here with the truth - I'm pregnant. That's right, just like [Arnold Schwarzenegger in Junior](http://www.imdb.com/title/tt0110216/), I've inseminated myself with an experimental process that will make me the first man to give birth! How else would you explain my gut?
 

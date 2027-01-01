@@ -78,7 +78,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/f9/9b/f99babc820a58b6950beb789e12f1aa0554afb619007623e8c5100ed57994b29.jpg)
 
+<div class="drop-cap">
+
 It was only a few months ago that if you found yourself facing Jeff Garza you might have used the term “some kid” to describe your opponent. After this weekend I don't know if there is anyone who can use that term without a subtle shift of emphasis and not a just a little awe considering what he has accomplished this summer. 
+
+</div>
 
 After looking like a lock for the Top 8 of the JSS Championships in 2003, Garza had a couple of disastrous final rounds and ended up placing in 31st, which was good for $1,000 but far shy of what he had expected after he was in seventh place after round seven of the Swiss. 
 

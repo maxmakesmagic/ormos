@@ -79,7 +79,11 @@ render_recovery:
   - Shrapnel Blast
   occurrences: 36
 ---
+<div class="drop-cap">
+
 Gab Tsang was at one point the best player in Canada but, like many players of his vintage, does not play much anymore. His rating remained high enough to qualify him for Nationals and he is even qualified for the upcoming World Championships. Despite his recent inactivity Gab is someone you don't want to see sitting across from you at a draft table-or constructed based on Mark Zajdner's reaction, "Sour BDM, sour. I know what he is playing and I can't win." Gab was with Affinity.
+
+</div>
 
 Mark--otherwise known as ScrubbyZ--is one of Canada's most popular animated characters. Despite perpetual qualification for the Pro Tour and more than a handful of money finishes, Mark is still looking for his breakout tournament. In fact, he is in danger of not being qualified for Worlds--the first time he would miss a Pro Tour in years. He needs to win an invite this weekend or he will have to rely on a strong finish at PT Seattle. 
 

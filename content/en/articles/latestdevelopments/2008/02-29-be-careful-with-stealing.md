@@ -632,7 +632,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Before I get to this week's topic, allow me to wish you *selamat datang*! (Or as I say outside of Malaysia: "Welcome!") In an eerie harbinger of Rogue Week, I've been prowling across international borders to observe and analyze Pro Tour–Kuala Lumpur in Malaysia. It was fascinating to watch the pros draft and play *Lorwyn* / *Lorwyn* / *Morningtide*, much as R&D did for so many months in development. We work hard to seed subtle combos, mini-archetypes, and amusing interactions through a block for Limited and Constructed, and it's truly gratifying to see it all come together. I saw a couple of people laughing and telling a friend about an awesome combo they discovered in their draft, and I remember the development team planting the seeds for that combo in the set and wondering aloud if anyone would ever find it. Those moments remind me that all the little tweaks we spent time on really mattered. It's an awesome feeling.
+
+</div>
 
 It was also great to be on hand see four Pro Tour winners make the Top 8, and awesome to see to **Magic** hero Jon Finkel win the whole thing. If I had to predict a *Morningtide* card ahead of time to be in the winning Pro Tour deck, I would not have guessed the humble Mosquito Guard. But in Finkel's employ, Mosquito Guard did indeed win the Pro Tour.
 

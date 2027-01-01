@@ -71,7 +71,11 @@ archive_source:
   sha256: 87ac10b49cdcaa1069a4d1f38e4e69e35871647d95dc8bf1ec467617a0403b9e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The guild symbols are all over Ravnica. And that means that they're all over *Return to Ravnica*, too! You might see the Azorius symbol being used as handcuffs on an unruly Ogre....
+
+</div>
 
 ![](https://i.ormos.uk/24/1b/241bd908354fc2c51b960ecb8c7ca652f79bf17ba030e5f8257d4d10d96b5ec2.jpg)
 

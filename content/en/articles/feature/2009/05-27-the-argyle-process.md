@@ -60,7 +60,11 @@ archive_source:
   sha256: 32e9fb01f93d293e87222496d9f02e45aeafbe054db47c82873386af22cdfcb2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ever wonder how Steve Argyle creates his cards? Us too! So it's lucky for all of us that Steve has recorded the process for a couple of cards and put them on YouTube. Let's watch together, shall we?
+
+</div>
 
 ### Yoked Plowbeast
 

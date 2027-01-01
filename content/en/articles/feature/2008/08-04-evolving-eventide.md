@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 It was a swelteringly hot day in the Summer when I was 9 years old. My older brother Matt was going to his friend Jeremy's house for the afternoon when my mom got a call and had to go to the hospital with my grandma. I didn't really understand what was going on, but I got dropped off with my brother at Jeremy's place. My brother told me that Jeremy played **Magic**, so I had brought my deck over. I didn't know much about the game back then, but I had been honing and adding to my red deck til' it was packed with [Chain Lightning](https://web.archive.org/web/20080804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chain+Lightning)s, [Lightning Bolt](https://web.archive.org/web/20080804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)s, [Fireball](https://web.archive.org/web/20080804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)s, and [Ball Lightning](https://web.archive.org/web/20080804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ball+Lightning)s. I had just learned how to play the game a few months earlier.
+
+</div>
 
 Jeremy was 13, so, naturally, I thought he was the coolest guy in the world. My brother and I brought our decks over and played **Magic** for hours. Looking back on it, this is probably some of the most fun I've ever had.
 

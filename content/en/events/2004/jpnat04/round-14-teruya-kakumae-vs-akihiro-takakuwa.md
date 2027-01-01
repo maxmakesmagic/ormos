@@ -69,7 +69,13 @@ render_recovery:
   - Shrapnel Blast
   occurrences: 19
 ---
-![](https://i.ormos.uk/3c/81/3c819b0cf4c469c99d013a249394fb70a972ab3a5efae663f706345990144029.jpg) Akihiro Takakuwa is a Limited specialist out of Tokyo, whose draft skills are highly acclaimed. In fact, he will be teaming with Koichiro Maki and Akira Asahara at the next team Pro Tour, which should speak volumes about how well respected his talents are. A win here would guarantee him a spot in the Top 8, while a win will only put Kakumae in contention via tiebreakers.
+![](https://i.ormos.uk/3c/81/3c819b0cf4c469c99d013a249394fb70a972ab3a5efae663f706345990144029.jpg)
+
+<div class="drop-cap">
+
+Akihiro Takakuwa is a Limited specialist out of Tokyo, whose draft skills are highly acclaimed. In fact, he will be teaming with Koichiro Maki and Akira Asahara at the next team Pro Tour, which should speak volumes about how well respected his talents are. A win here would guarantee him a spot in the Top 8, while a win will only put Kakumae in contention via tiebreakers.
+
+</div>
 
 ### Game 1
 

@@ -89,7 +89,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Most of you realize by now that the vast majority of Top Decks articles consist of overviews and descriptions of the world's—the (relevant) metagame's—you know, top decks. Now, working on a column like this is actually more challenging than it might sound.
+
+</div>
 
 *How is it challenging?* (The cynics among you might ask.) *Haven't you been at this (or writing like this) for something like fifteen years?*
 

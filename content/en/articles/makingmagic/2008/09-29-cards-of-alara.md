@@ -75,7 +75,11 @@ archive_source:
   template: contentful
   sha256: d9c30a69d38663487369fd64f752fe295d67cf6da35c81b079a0fb5a4552a394
 ---
+<div class="drop-cap">
+
 It's time for what's become a bit of a tradition the week after the set's out. I have a lot of cool stories about individual cards so I write a column where I tell them. This is that column. If you have an irrational fear of columns combined out of lots of small stories, run screaming now.
+
+</div>
 
 **[Ad Nauseam](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ad+Nauseam)**
 

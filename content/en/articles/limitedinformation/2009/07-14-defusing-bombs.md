@@ -80,7 +80,11 @@ render_recovery: []
 > 
 > *–Steve Sadin, 2001, right after losing in the Finals of triple* Odyssey *8-person booster draft*
 
+<div class="drop-cap">
+
 Not all cards are created equal. 
+
+</div>
 
 ![](https://i.ormos.uk/5a/aa/5aaae8a935482ea5d7994730afded79ecb4eb5ee75f2c2501a678f86d5c27494.jpg)  
 

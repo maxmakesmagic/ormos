@@ -91,7 +91,11 @@ archive_source:
   template: contentful
   sha256: dee27b5f041a9175b828c5807821e1c12729ceaef655349e6cfae11add734c59
 ---
+<div class="drop-cap">
+
 One of the tricks to writing a column week in and week out is having a lot of tricks. There are a number of different techniques I use both to generate content and to keep you all coming back. One such trick is known as the "throw forward." When I know I have plans to write about something in the future, I'll work in, months (and sometimes years) ahead of time, a spot to say, "One day, I'll tell you about Topic X." Then months (or years) later, I get to write the "follow through" column where I touch upon the thing I promised many columns ago. Today is one such column.
+
+</div>
 
 ![](https://i.ormos.uk/78/a8/78a8e12fc0bb37d3bd73c5d820206e72dffd75df6a224168413c873a5cdad2dc.jpg)  
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: 8593999b73999a9ce3af38bd7b48089d10e4e96092d06df611eef1196391ebb8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 These two competitors came into this round off perfect 2-0 records. Interestingly, they were both using the same color scheme from their drafting table: blue-white. Antoine's deck was extremely aggressive, with [Amrou Scout](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amrou+Scout), Outrider *en*-Kor, and double [Knight of the Holy Nimbus](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Holy+Nimbus). Sam's deck was slightly more controlling, with a Sliver component, multiple [Castle Raptors](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castle+Raptors), and *two* [Sacred Mesa](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Mesa). 
+
+</div>
 
 The banter was light as the players discussed draft strategies and previous matchups. As soon as the round began though, it was all business. After a sincere but curt "good luck," the two pros began the battle.
 

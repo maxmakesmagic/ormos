@@ -60,7 +60,11 @@ archive_source:
   sha256: 31e1ebd787d343ed84bd76e2ee18c696162d67a87fbad60ff972c5444918165d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 At the Prerelease this past weekend, or looking over the Card Image Gallery, perhaps you found yourself staring at a particularly disturbing piece of art and wondering what's going on in it, or reading some bit of flavor text that suggests there's more to the story. Maybe you're wondering how Melira, Sylvok Outcast fits into the story, or why Urabrask is called "the Hidden."
+
+</div>
 
 Over the last five weeks, the Planeswalker's Guide to New Phyrexia has run in Savor the Flavor, showcasing the world of New Phyrexia with card art, concept illustrations, and text from the *New Phyrexia* style guide. It's both a field guide to the set and an inside glimpse at the resources the creative team used as they built the setting of New Phyrexia in all its horrifying, biomechanical, panchromatic glory. We present it here in its entirety, with improved navigation between the various sections.
 

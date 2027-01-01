@@ -43,7 +43,11 @@ archive_source:
   sha256: f0b18bcaaf745105ad2a7cdcee16e98ef3df949ee5094d522841d08736f875d2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Two hundred ninety-nine players aged 16 and younger came to Baltimore, Maryland to compete for $100,000 in college scholarship and the title of Junior Super Series Champion. The format was Standard and they played 13 rounds over two day before cutting to the Top 8 players.
+
+</div>
 
 In addition to the scholarship awards for the top finishers, there were trophies handed out for the top finishing players in four age categories. The 15-and-older category would not be settled until the Top 8 bracket was filled in, but the others were clear after the Swiss rounds. 
 

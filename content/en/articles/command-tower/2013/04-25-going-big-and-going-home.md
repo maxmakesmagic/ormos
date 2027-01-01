@@ -180,7 +180,11 @@ render_recovery:
   - Skullclamp
   occurrences: 215
 ---
+<div class="drop-cap">
+
 Everybody loves [Varolz, the Scar-Striped](https://web.archive.org/web/20130424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Varolz%2C+the+Scar-Striped), or at least that's [what I gathered from you](/en/articles/command-tower/2013/04-11-do-you-know-the-mushroom-man). His flourishing body fungus (and likely halitosis) didn't deter a landslide of feedback about cards that work with him, and the palpable excitement about *Dragon's Maze* in general was clear as well.
+
+</div>
 
 ![](https://i.ormos.uk/c4/83/c4830d30e2978de18a61f06c6f15e0fa4ae1e1f03af02774128c1c01401ac3b2.jpg)
 

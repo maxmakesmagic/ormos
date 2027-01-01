@@ -58,7 +58,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Pro Tour Hall of Fame member Brian Kibler is a media sensation. Between his popular articles and blog posts and larger-than-life presence on social media, the two-time Pro Tour champion is a one of the most renown faces of the Pro Tour. With legions of fans that even buy his likeness to play **Magic** on, you'd have to search through history to find someone that might qualify as his nemesis.
+
+</div>
 
 Fellow Pro Tour Hall of Fame member Darwin Kastle is that nemesis. Take, for example, this pregame conversation.
 

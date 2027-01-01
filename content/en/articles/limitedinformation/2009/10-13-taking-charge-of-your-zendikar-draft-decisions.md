@@ -76,7 +76,11 @@ archive_source:
   sha256: a99dd3798df12ffa950104d06221818d18a79a4553c84cb5ce7b4c2c1dbb0f58
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Pro Tour–Austin is [this weekend](/en/articles/feature/2009/08-28-pro-touraustin-artists), and by the time you're reading this I'll already be in Texas to get in a few extra days of marathon **Magic** and barbecue.
+
+</div>
 
 [![](https://i.ormos.uk/ad/49/ad4971a91fe3bc1ea86d716ad5557149db89b6c4c14bcabc031a9b06f787e9a3.jpg)](/en/articles/feature/2009/08-28-pro-touraustin-artists)
 

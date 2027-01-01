@@ -89,7 +89,11 @@ render_recovery:
 ---
 ![The symbol of Phyrexia](https://i.ormos.uk/52/02/5202c099ba339c4b8c355e83bf63e36506a9e2dc7c6b6f8f0987a631b22c4941.jpg)
 
+<div class="drop-cap">
+
 Today's **Magic** Arcana takes a peek at the *Urza's Saga* Style Guide. A style guide is a document that aids **Magic** artists and authors by providing visual impressions of a particular block and setting. It also provides details of the history of a **Magic** world.
+
+</div>
 
 As we saw in an [earlier Arcana](/en/articles/arcana/2004/01-20-the-thran-symbol), the Thran have a symbol that appears on a few cards. The same is true for the Phyrexians. Here are a few Yawgmoth-themed places you'll see the circle-and-vertical-bar symbol.
 

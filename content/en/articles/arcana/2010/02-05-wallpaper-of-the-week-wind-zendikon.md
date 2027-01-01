@@ -67,7 +67,11 @@ render_recovery:
   - Wind Zendikon
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Vincent Proce's Wind Zendikon art from *Worldwake*. Enjoy.
+
+</div>
 
   
 

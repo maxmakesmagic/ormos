@@ -83,7 +83,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Kev Walker's **Glorious Anthem** from the *Urza's Saga* (and *Eighth Edition*) set. Enjoy.
+
+</div>
 
   
 

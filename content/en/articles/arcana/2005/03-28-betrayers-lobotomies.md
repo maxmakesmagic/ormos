@@ -160,7 +160,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Splinter" src="https://i.ormos.uk/65/23/652347255aae1a83711c5549f7fde8da834fbf0dc852eb8a5b77c1f7e83ae986.jpg"></a></figure>
 
+<div class="drop-cap">
+
 The cycle of "Lobotomy" cards -- Scour, Quash, Eradicate, Sowing Salt, and Splinter -- originally printed in *Urza's Destiny* were, as you know, reprinted in *Betrayers of Kamigawa*. They are old cards made new in today's metagame. Since they remove their targets from the game rather than just destroying them, they are effective against modern forms of recursion like soulshift, Eternal Witness and Auriok Salvagers. And since they remove all copies of their target, they can shut down entire deck strategies, such as winning with Kokusho, Goblin Charbelcher or the mana from Cloudpost. 
+
+</div>
 
 They are also made fresh with amazing, abstract, Kamigawa-appropriate art. Check out some high-res art from these cool reprints along with their art descriptions. Note how the art descriptions are similar, yet each artist took the piece in a creative, new direction.
 

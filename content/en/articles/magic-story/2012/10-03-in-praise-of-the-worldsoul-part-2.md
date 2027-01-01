@@ -85,7 +85,11 @@ archive_source:
 ---
 *See Part 1 of this story [here](/en/articles/magic-story/2012/09-25-in-praise-of-the-worldsoul-part-1).*
 
+<div class="drop-cap">
+
 Cecilee came to build gardens. Instead, she built walls.
+
+</div>
 
   
 

@@ -70,7 +70,11 @@ archive_source:
   sha256: 9afd79b9d2badb85f88dccf69634c69172c11de7ecf80290a8e78419e049774d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 R*ise of the Eldrazi* Game Day is on May 22 and 23. Worldwide! And why should you go? Because playing **Magic** is fun, that's why!
+
+</div>
 
 Game Days are Standard Constructed format. The use of deck lists is recommended. The tournament will be Swiss-style, with the number of rounds determined by attendance. And they're the first opportunity to play Standard format on a global scale with the cards from *Rise of the Eldrazi*!
 

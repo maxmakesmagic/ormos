@@ -70,7 +70,11 @@ archive_source:
   sha256: be9fdb30704718294ae31bd6bd1e4c567843cd8badf0f9be2f96dbcea13dd582
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Chase Stone's [Mirko Vosk, Mind Drinker](https://web.archive.org/web/20130515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirko+Vosk%2C+Mind+Drinker) from *Dragon's Maze*. Enjoy.
+
+</div>
 
 [![Mirko Vosk, Mind Drinker](https://i.ormos.uk/15/0c/150cb75c61af5174bd797bab9a6cb0d57ef386ca5dc5f7c6437ae46cb358bbac.jpg)](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/MirkoVosk_DGM_1280x960_Wallpaper.jpg)
 

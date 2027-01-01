@@ -78,7 +78,11 @@ archive_source:
 
 "You should not have come." 
 
+<div class="drop-cap">
+
 The words hung for a moment in the stale air of the damp sewer chamber.
+
+</div>
 
 ![](https://i.ormos.uk/54/ea/54ea5944f09d1e9301d841a3a8edd1184d3d30e3b405d7f0f92419071191b4b9.jpg)
 

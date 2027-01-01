@@ -68,7 +68,11 @@ archive_source:
   sha256: 88c7c7817d9721c9ceac15a68f4568d61a81a505b9f9658323579422a7531ac2
 render_recovery: []
 ---
+<div class="drop-cap">
+
  **Magic**'s October 2010 large set, code-named "Lights," is called *Scars of Mirrodin*. 
+
+</div>
 
   
 

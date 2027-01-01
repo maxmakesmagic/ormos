@@ -68,7 +68,11 @@ archive_source:
   sha256: 26310a6aacbb42926ad146cd9c2a32c7fbb5ef2741d5bf1d1b44d2e5bb4f2609
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the new **Community Spotlight**! This space has been filled by **This Week in Magic History** for just under a year, and that means that if we don't change it up, we'll have to start repeating ourselves. So from now on, we'll be taking a look at interesting conversations, discussions, and debates in various parts of the **Magic** community. Here we go!
+
+</div>
 
 ### December 26: Star City Games Forum
 

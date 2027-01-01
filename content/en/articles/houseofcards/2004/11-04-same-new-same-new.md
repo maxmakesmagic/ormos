@@ -600,7 +600,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/cf/07/cf07480c1ceca64c72857920a97059ba2b34f86a8047a369a0d7053c5b8b07c6.jpg)
 
+<div class="drop-cap">
+
 Welcome, once again, to House of Cards. This week I thought I'd do something different and mercilessly mock a number of players who a) Aren't rocket scientists, and have therefore not memorized all 86 pages of [the Comprehensive Rules](https://web.archive.org/web/20050207151445/http://www.wizards.com/default.asp?x=magic/rules/tourneyplayer), and b) Were foolishly thoughtful enough to send me email with their personal combo creations. What? I did that last week? Oh. I'll have to think of something else then.
+
+</div>
 
 Thinking…
 

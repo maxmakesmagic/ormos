@@ -79,7 +79,11 @@ archive_source:
 
 ![](https://i.ormos.uk/8a/60/8a60d405d2951c3a83837f6be9cc48380e318313f90567a6ae44d8c7c761aad7.jpg)
 
+<div class="drop-cap">
+
 So this installment of Milk and Cookies was really a secret plot of my own – to get inside the head of Jim Murray, the artist that I think is kicking the most ass in **Magic** right now. Once it came time to actually set up the meeting, I took my sinister plan one step further. I decided to take the form of a [Skullsnatcher](https://web.archive.org/web/20070104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Skullsnatcher) and infiltrate his studio, so that I could see him at work and steal his secrets. I had to contend with a [Tibor and Lumia](https://web.archive.org/web/20070104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tibor%2Band%2BLumia) outside the cave entrance, but it was not difficult. The two seemed to be embroiled in a heated family argument. Anyway, I crept by the bickering duo and into the door.
+
+</div>
 
   ![](https://i.ormos.uk/46/31/46319263f80060869b97911d6cf737a06e86d17386cf6b8c3901ff49a84733f0.jpg)
 

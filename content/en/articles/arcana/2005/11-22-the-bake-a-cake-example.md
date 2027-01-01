@@ -80,7 +80,11 @@ archive_source:
   sha256: f28a42d5de72bc3473b332fcd2041ec45b283a6fb3f6f1ee60febf06eb46bcb6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In yesterday's [Ask Wizards question](https://web.archive.org/web/20051122000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/askwizards/1105#nov21), **Magic** Creative Director Brady Dommermuth explained the flavor relationship between a player, his hand, and his library of spells. It's not the first time that someone has undertaken the challenge of explaining the flavor of such abstract game concepts and mechanics, however.
+
+</div>
 
 Below is a document written by Daneen McDermott, formerly of the **Magic** Continuity Team, on July 27, 2000 (during the design of the "graveyard matters" *Odyssey* block). It attempts to explain, in analogical terms, what it means for a card to be in your library, for you to play a spell, for a card to end up in your graveyard, and other, more exotic variations possible in **Magic**.
 

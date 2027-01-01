@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Today's preview card has layers.
+
+</div>
 
 How deep do you want to go? Do you want to stick on the surface and do the obvious? Perhaps go a little further off the beaten path? Maybe even plunge straight into the comboriffic bizarre?
 

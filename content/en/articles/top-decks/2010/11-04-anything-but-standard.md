@@ -89,7 +89,11 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
+<div class="drop-cap">
+
 Last week we talked about a variety of [Survival of the Fittest](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Survival+of+the+Fittest) decks.
+
+</div>
 
   
 

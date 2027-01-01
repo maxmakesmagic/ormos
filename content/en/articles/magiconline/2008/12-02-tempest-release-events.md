@@ -68,7 +68,11 @@ archive_source:
   sha256: c14a2c8ced39e7bed95ca0b2a7e68fd0758769d7bb99dd89291d6a0abaeeeb9b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 On Monday, December 8 at 12:00 pm PDT, *Tempest* goes on sale in the Magic Online store.
+
+</div>
 
 NOTE: *Tempest* becomes legal in ALL Classic-based Constructed formats the day it goes on sale (December 8). The Classic-based formats are Classic, Tribal Wars (Classic), Classic with Vanguard, Prismatic, 100-Card Singleton, Pauper, and Freeform.
 

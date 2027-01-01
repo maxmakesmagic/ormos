@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Hello, and welcome back to the Lab. This week, I find myself torn between two sides of a giant plane-wide war. At least, until I finally picked a side (as this week's theme should testify.) You see, the concept of the Mirran / Phyrexian war has been so well executed throughout this block that I can't help but inherently root for both teams. However, if I'm forced to pick one, I'll take the Mirran side.
+
+</div>
 
 There are a couple reasons why I'm backing the home team. I just mentioned the primary one: they're the home team. No one likes to lose on their home turf. In my competitive sporting experience (...you'd be surprised) I always hated losing at home the most. Losing away from your home field still stung, but at least I could always booby trap my opponent's locker room and escape. Losing at home, though, was extra demoralizing. I'm not sure if that metaphor directly applies, although I bet [Ezuri](https://web.archive.org/web/20110224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ezuri) is one hell of a center midfielder. ([Koth](https://web.archive.org/web/20110224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Koth)'s the stopper back, and [Thrun](https://web.archive.org/web/20110224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrun)'s the rock solid keeper.) The point is, this game's for all the marbles.
 

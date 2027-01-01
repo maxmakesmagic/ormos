@@ -94,7 +94,11 @@ render_recovery: []
 
 <table><tbody><tr><td colspan="3"><b>Were you happy with “no changes” to the B&amp;R lists this time? </b></td>&#10;		</tr><tr><td>Yes.</td>&#10;			<td>4156</td>&#10;			<td>69.5%</td>&#10;		</tr><tr><td>No, something needed to be done in Legacy.</td>&#10;			<td>461</td>&#10;			<td>7.7%</td>&#10;		</tr><tr><td>No, something needed to be done in two or more of the formats above.</td>&#10;			<td>390</td>&#10;			<td>6.5%</td>&#10;		</tr><tr><td>No, something needed to be done in Extended.</td>&#10;			<td>355</td>&#10;			<td>5.9%</td>&#10;		</tr><tr><td>No, something needed to be done in Standard.</td>&#10;			<td>316</td>&#10;			<td>5.3%</td>&#10;		</tr><tr><td>No, something needed to be done in Vintage.</td>&#10;			<td>192</td>&#10;			<td>3.2%</td>&#10;		</tr><tr><td>No, something needed to be done in Online formats.</td>&#10;			<td>107</td>&#10;			<td>1.8%</td>&#10;		</tr><tr><td><b>Total</b></td>&#10;			<td><b>5977</b></td>&#10;			<td><b>100.0%</b></td>&#10;		</tr></tbody></table>
 
+<div class="drop-cap">
+
 First off, I got some great mail in response to [last week’s B&R article](/en/articles/latestdevelopments/2006/12-08-extendeds-d-day-in-france). The two most commonly repeated concerns were that [Gifts Ungiven](https://web.archive.org/web/20061216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) should be restricted in Vintage and that either [Goblin Lackey](https://web.archive.org/web/20061216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Lackey) or [Aether Vial](https://web.archive.org/web/20061216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Vial) should be banned from Legacy. Both items will be discussed for the next round of changes, although there is no guarantee that either will actually occur. Just want to be clear that we are, in fact, listening.
+
+</div>
 
 ### Eggs-Cellent
 

@@ -108,7 +108,11 @@ render_recovery:
   - Swan Song
   occurrences: 59
 ---
+<div class="drop-cap">
+
 I can't say that I've ever seen a Bonfire of the Damned cast in Legacy, much less in a deck with [all three elder Eldrazi](https://web.archive.org/web/20131205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&type=+[%22Creature%22]&subtype=+[%22Eldrazi%22]&rarity=+[M]), Trinket Mage, and Primeval Titan, but here we are. 12post is a deck that takes on the unique challenge of assembling Cloudposts in a format of Wastelands, but thanks to many strong enablers, it actually works. Once it starts generating absurd amounts of mana, it hard-casts Eldrazi, and apparently Bonfires. 
+
+</div>
 
  ![Cloudpost](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Cloudpost&options=) 
 

@@ -105,7 +105,11 @@ render_recovery:
   - Unflinching Courage
   occurrences: 20
 ---
+<div class="drop-cap">
+
 I have been thinking about how to best exploit this week's preview card and I have come up with a three-step plan. Once the card is revealed, I don't think anyone will be surprised that it has been at the forefront of my thoughts this week.
+
+</div>
 
 > Step 1: Play a Simic deck.  
 >  Step 2: ????  

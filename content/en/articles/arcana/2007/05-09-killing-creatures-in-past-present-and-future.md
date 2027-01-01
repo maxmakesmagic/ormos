@@ -91,7 +91,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The temporal themes of the *Time Spiral* Block are played out across a series of common black kill spells. 
+
+</div>
 
 *Time Spiral* is full of themes of the past. Premature Burial kills a creature that has come into play a turn ago—a spell that destroys creatures “in the past.” 
 

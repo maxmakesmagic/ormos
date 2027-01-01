@@ -74,7 +74,11 @@ archive_source:
   template: drupal
   sha256: e6d4cbdb53c4a8e3aa126de02693b65f19b8592602e7cf084c0337d67ae61ddc
 ---
+<div class="drop-cap">
+
 What do we love about big guys?
+
+</div>
 
  
 

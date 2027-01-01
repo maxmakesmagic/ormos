@@ -67,7 +67,11 @@ render_recovery:
   - thoctar
   occurrences: 11
 ---
+<div class="drop-cap">
+
 Welcome to the *Shards of Alara* edition of the Lexicon, in which we explore the meanings of some of the more obscure words we use in the names of those cards. While many offbeat names in **Magic** (like "thoctar") are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration.
+
+</div>
 
 * * *
 

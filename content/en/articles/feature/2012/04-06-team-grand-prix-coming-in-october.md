@@ -76,7 +76,11 @@ archive_source:
   sha256: 89aca4b8b04ab8239489db3e951602e4f918069c09e56da4e06a12fbb9832fcf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Wizards of the Coast is excited to announce the Grand Prix held in the San Francisco Bay Area in October will be Team Limited format.
+
+</div>
 
 This new three-person team format will feature both Sealed Deck and Booster Draft. Day One will be Team Sealed Deck, with each team receiving twelve *Return to Ravnica* booster packs to build three sealed decks. All cards must be assigned to a player's deck or sideboard during deck construction and cannot be transferred to another player during that tournament. (Players do not share main deck or sideboard cards.) Day Two and playoff will be Team Booster Draft. The rules for three-person Booster Draft are still in development.
 

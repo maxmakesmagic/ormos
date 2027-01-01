@@ -67,7 +67,11 @@ archive_source:
   sha256: bc89f6a7a6c612b4dc271754851d75048a5df11e24a90795cfd77c5a99fe5d59
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research, DailyMTG.com's exclusive **Magic Online** column. Most of you are coming fresh off of *Gatecrash* release events at your local gaming locations. We've all experienced the Monday after release events; there's nothing in the world you'd rather do than continue gaming, but you know you'll just get a weeknight draft or two in before the set gets released on **Magic Online**. Good News! *Gatecrash* Prereleases start this weekend on **Magic Online**. We're less than forty-eight hours from access to nonstop *Gatecrash* Limited events.
+
+</div>
 
 *Gatecrash* Prerelease events are going to work a little differently than the Sealed events we're used to on **Magic Online**. Today, I'm going to explain how these events will be run, and then we'll get right into the thick of things with an in-depth discussion of the *Gatecrash* Limited format.
 

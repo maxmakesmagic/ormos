@@ -60,7 +60,11 @@ archive_source:
   sha256: c79166806dc0cca7629b4bda86769b3ee36458599af6d2958054a8d2253a6b6e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Loading Ready Run crew prepare for the coming rotation of Standard, as well as with the ongoing need to organize their collections.
+
+</div>
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23FridayNightsMTG) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun) 
 

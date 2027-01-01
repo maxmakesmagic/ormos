@@ -118,7 +118,11 @@ render_recovery:
   - Selesnya Guildgate
   occurrences: 114
 ---
+<div class="drop-cap">
+
 Welcome back to the second week of *Journey into Nyx* previews here on DailyMTG.com. Today's preview card will, undoubtedly, see a lot of play in competitive Block-Constructed and Standard decks. Until now, it has been very difficult to push the enchantment envelope too far without leaving ourselves dead in the water against Planeswalkers or specific problem cards. *Journey into Nyx* offers up a new tool for the dedicated enchantress, a tool that may bring the strategy out of obscurity and into the spotlight. 
+
+</div>
 
 Today's preview card isn't just a tool for enchantment decks, though. The card effectively deals with any problem permanent.
 

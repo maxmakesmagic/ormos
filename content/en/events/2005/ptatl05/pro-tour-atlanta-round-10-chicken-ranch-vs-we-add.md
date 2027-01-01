@@ -75,7 +75,11 @@ render_recovery:
   - Hisoka's Defiance
   occurrences: 36
 ---
+<div class="drop-cap">
+
 So the set-up for this match is that the winning team MAY be able to draw into the Sunday action in the final round. Chicken Ranch can certainly draw in with a win since they came in with a draw in place of one of the losses on We Add's ledger. There looked to be a 24-point pile-up after this round, so a win for We Add did not necessarily mean they would be able to get a draw -- and they were not sure if they could even ask for one. Of course that was getting ahead of themselves because they still needed to get past the reigning World Champion and Rookie of the Year's team.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/b2/8b/b28b1a91e110e353b1b990557c25aac295a7998cd392f922dc2de4963a259393.jpg"></div><div><i>The World Champ stood on the precipice of another Top 8.</i></div></td></tr></tbody></table>
 

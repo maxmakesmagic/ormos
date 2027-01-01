@@ -1782,7 +1782,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 So after all the talk about *Apocalypse*, *Torment*, and *Planeshift*, which three players managed to go 3-0 against many of the best the world has to offer and what did they draft? Let's take a look:
+
+</div>
 
 **Mathias Jorstedt:** SCG SCG SCG DST 7ED  
 **Bob Maher:** IN IN IN 7ED 7ED  

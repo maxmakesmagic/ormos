@@ -84,7 +84,11 @@ archive_source:
   sha256: eeb2d8dd2e1098a0bf20ac437b75bf68b8f791092f951fc8cc7487ded6d68095
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Two weeks ago, [I talked about a new biweekly meeting](/en/articles/makingmagic/2010/05-03-the-ten-principles-for-good-design-part-1) that Brian Tinsman put together to allow all the designers of R&D to gather together and share ideas with one another. The idea is that at each meeting a different designer gives a presentation on any design-related topic he chooses. The presentations are a jumping off point for discussions most often leading back to the design we do on our games. For my first presentation I examined a document called "10 Principles for Good Design" by a German industrial designer named Dieter Rams. My contention was that design is design no matter if you're making instants and creatures or lamps and clocks.
+
+</div>
 
 ![](https://i.ormos.uk/7e/24/7e244060af5c267c69c0855d08a073525427f2527e62500244d2d440e65abae2.jpg)  
 

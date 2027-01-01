@@ -76,7 +76,11 @@ archive_source:
   sha256: c17996bd2f58281355ba9a849ec276b1584f55c7b420917cc627eeb895d68ddb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ever since we first previewed Phyrexian mana in *New Phyrexia*, I've been getting a lot of mail about why R&D chooses to bleed abilities into colors that don't have them. For a while now I've been promising that I was going to write a column to address this issue. Today is that day. By the time I send you off with my weekly "Until then" you will have a much better sense of how and why R&D bleeds the colors in **Magic**. If that sounds interesting, then read on. If not, you can check out the Pro Tour coverage [here](https://web.archive.org/web/20110613000000/https://magic.wizards.com/en/events/coverage/sharfman-masters-magic-weekend-nagoya)**.** I'll see you next week.
+
+</div>
 
 ### "Mmm... Color Pie"
 

@@ -70,7 +70,11 @@ archive_source:
   sha256: 8578d8177a74419ef5bd57333c4427d4361c2766b2506d43aa2dfa0869a79a1c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Eric Deschamps's Ral Zarek from *Dragon's Maze*. Enjoy.
+
+</div>
 
 [![Ral Zarek](https://i.ormos.uk/a8/2e/a82e7dcc5de3d70de5b1e99c1385800b9c6be5866cf3d3903dd3bfc7b9367ddc.jpg)](https://i.ormos.uk/70/cd/70cd0d22a5fb1f41b1ecb30a96f48c3081c1110406ca2353c2238dbfa1612496.jpg)
 

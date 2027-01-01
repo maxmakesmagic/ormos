@@ -548,7 +548,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Single Card Strategy" is honored to introduce one of the flagship new mechanics of *Legions,* the aptly-named amplify! While the ability obviously fits right into Limited's tribal strategies, it also offers creative players lots of interesting new deckbuilding considerations for Constructed decks.
+
+</div>
 
 ![Single Card Strategy by Bennie Smith](https://i.ormos.uk/9a/78/9a7875c9d743a13dbd53eff3ad1e905227d4629d15c32bf43f0126299f76483e.jpg)
 

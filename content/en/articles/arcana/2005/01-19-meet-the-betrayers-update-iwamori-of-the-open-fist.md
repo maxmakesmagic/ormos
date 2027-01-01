@@ -64,6 +64,10 @@ render_recovery: []
 
 [![Personal Battles by Rei Nakazawa](https://i.ormos.uk/5a/47/5a472161277b1fb705e7ca6460c48cb1f8dbab5f87de76ce80600af89541569f.jpg)](https://web.archive.org/web/20080415035645/http://www.wizards.com/default.asp?x=magic/bok/iwamori)
 
+<div class="drop-cap">
+
 *With three leaps, Iwamori jumped into the heights of an ancient tree, and his head peeked over the vast green canopy of Jukai. To the west, slouching forward as if it were walking on the treetops, was a metallic figure whose armor shone a dazzling glow in the midday sun. It might have been mistaken for a passing samurai, if most samurai were thirty feet tall.*
+
+</div>
 
 Ready for the next legend vignette from the *Betrayers* set? This week's story is "**[Personal Battles](https://web.archive.org/web/20080415035645/http://www.wizards.com/default.asp?x=magic/bok/iwamori)**" by Rei Nakazawa. Enjoy!

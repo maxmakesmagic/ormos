@@ -76,7 +76,11 @@ render_recovery: []
 *[Guitar Hero](http://en.wikipedia.org/wiki/Guitar_Hero)*.  
 [Ferris Bueller](http://www.youtube.com/watch?v=0WssvDwtWNo).
 
+<div class="drop-cap">
+
 Heroes seem to be everywhere. There are times when the media would have you believe that everyone is a hero. Roughly defined, heroics are brave deeds and noble qualities. In **Magic**, [Setessa](https://web.archive.org/web/20131022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Setessa), [Benalia](https://web.archive.org/web/20131022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Benalia), and [Kinsbaile](https://web.archive.org/web/20131022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kinsbaile) are just three places it the Multiverse that have heroes. Heroes are [devoted](https://web.archive.org/web/20131022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=devoted), [reunited](https://web.archive.org/web/20131022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=reunited), [remembered](https://web.archive.org/web/20131022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=remembered), and [reborn](https://web.archive.org/web/20131022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=reborn). In short, there is no shortage of heroes or heroic acts in **Magic**.
+
+</div>
 
 Heroic as a keyword, however, is a tough sell in multiplayer games. When a creature has heroic, it gets some kind of benefit when you cast a spell that targets that creature. There are three reasons why this makes heroic a tough sell in multiplayer games:
 

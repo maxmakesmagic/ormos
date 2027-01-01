@@ -83,7 +83,11 @@ render_recovery:
 ---
  ![Etherium_Astrolabe](https://i.ormos.uk/54/f8/54f8e319e576b285c7e23e79c547d206bc7f7d267d6e41effda2234296a00272.jpg)
 
+<div class="drop-cap">
+
 We **Magic** creative writers love a challenge. We savor developing cultures, we stare down cosmologies, we laugh at ambiguity. Ha ha ha! But the *Shards of Alara* block threatened to make us eat our hearty laughter. Good writers love challenges, and this set would give it to us in spades.
+
+</div>
 
 Each block has its unique qualities and puzzles, of course: the *Lorwyn* block had its lighter atmosphere, the *Shadowmoor* block its deliberate mirroring of the previous world, the *Mirrodin* block its questions about life in an all-metal plane, and so on. However, *Shards of Alara* brought a quality and quantity of challenge that no writing team before it has faced. This time, we weren't writing for just one world with a scattering of different peoples and cultures—we were writing for *five* worlds with their own different scatterings of peoples and cultures! Fortunately, a strong foundation had already been established by the time we writers got our hands on it, and that made all the difference.
 

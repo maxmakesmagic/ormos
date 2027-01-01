@@ -609,7 +609,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Hey all!
+
+</div>
 
 [Grand Prix–Indianapolis](/en/events/2008/gpind08/no-stopping-jelger) has come and gone, and Jelger Wiegersma, one of the legends of the game, walked away with the crown.
 

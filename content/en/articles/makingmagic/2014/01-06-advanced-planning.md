@@ -84,7 +84,11 @@ archive_source:
   sha256: 09a7345e24b4f8f6da9fa66150686186e909fb80bf0de814c1e50d57c25120b2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 For the first article of 2014, I thought I'd finally talk about something that I've been referencing for a while in my column, something I call "advanced planning." Also known as pre-design, advanced planning is the latest innovation in how we design **Magic** sets. For those interested in impact of advanced design, the last design innovation of this scope and influence was [New World Order](https://web.archive.org/web/20140106000000/https://magic.wizards.com/en/node/654416). In today's column, I am going to explain what advanced planning is, talk about how it came to be, and explain why it has revolutionized how we design. I have a lot to cover so let's get started.
+
+</div>
 
 ### What Is Advanced Design?
 

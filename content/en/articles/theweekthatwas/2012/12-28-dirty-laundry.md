@@ -75,7 +75,11 @@ Happy Holidays!&gt;
  —Mike McArtor  
  Copyeditor, DailyMTG.com 
 
+<div class="drop-cap">
+
 The headline refers to what I am focused on this week—and not revealing any dark secrets from Gen Con. I am not the only one, as there are a couple of dozen players who will be making the trek from [Indianapolis](/en/events/2012/wmc12/welcome-to-the-world-magic-cup) to [Boston](https://web.archive.org/web/20121228000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/boston12) and on to [Seattle](https://web.archive.org/web/20121228000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/playerschamp/2012/main). Boston is not on my docket, as three-week road trips were specifically excluded in my wedding vows from the litany of things we promised our marriage would persevere through. Sickness and health is one thing and some nineteen days on the road is another. 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw209_map_3.jpg)  
 

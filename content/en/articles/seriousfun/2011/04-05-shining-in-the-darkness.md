@@ -107,7 +107,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 It's with great trepidation that I welcome you to Phyrexia Week! When I first began to ponder the wonder that is Phyrexia and began to write down what crossed my mind it quickly became clear that I had something more akin to an edition of [Savor the Flavor](https://web.archive.org/web/20110405000000/http://archive.wizards.com/magic/Magazine/Archive.aspx?tag=SavortheFlavoramp;description=Taste%20the%20Magic) than Serious Fun.
+
+</div>
 
 Rather than fight it, I decided to give in—just a little—to the flow of fantastic flavor. And some of you had already come along for the ride.
 

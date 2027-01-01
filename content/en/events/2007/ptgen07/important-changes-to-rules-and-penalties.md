@@ -102,7 +102,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Part of being a successful tournament player is staying on top of important rules changes, and this event features not just an important rules change but also a completely new system for [official penalty guidelines](https://web.archive.org/web/20071017154705/http://www.wizards.com/default.asp?x=dci/doccenter/home). I sat down with level 4 judge Toby Elliott and DCI Judge and Investigations Manager Andy Heckt to get all the information. 
+
+</div>
 
 **Rules Changes**
 

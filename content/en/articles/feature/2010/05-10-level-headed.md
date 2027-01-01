@@ -76,7 +76,11 @@ archive_source:
   sha256: 125356c5858cf76c8a493a11d00e3acd998a979675574d1fdc8f4ff9d74b29c7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Level Up Week here at **magicthegathering.com**. This week will be dedicated to exploring and discussing the level up mechanic from *Rise of the Eldrazi*. [During previews](/en/articles/makingmagic/2010/04-05-on-the-rise-part-ii), I spent a little bit of time talking about how Brian Tinsman and his design team decided to use the level up mechanic, so today I was hoping to use levelers to explore a part of design and development that I haven't spent as much time talking about. Along the way, you will get a chance to see all the different arguments level up created in the process of getting printed.
+
+</div>
 
 ### The Other Game of Magic
 

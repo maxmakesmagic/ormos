@@ -60,7 +60,11 @@ archive_source:
   sha256: cc6fcfa44c2f7c5ec3c1df2f8276408bbef28b567b8b6f456b45f35d8eea251a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I*nnistrad* Game Day is coming! On October 29-30, **Magic** Game Day gives you a shot at glory by becoming a local champion! Run in local game and hobby stores around the world a month after a new card set is available in stores, **Magic** Game Day is a great way to interact with your local players and see how the new cards shape the Constructed metagame. 
+
+</div>
 
 ### What Happens There?
 

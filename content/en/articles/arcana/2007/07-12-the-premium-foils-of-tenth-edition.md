@@ -70,7 +70,11 @@ archive_source:
   sha256: 37a28df60d885980ce53f43fd1118602a60820685095aefb1f351083abdd070c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Packs of *Tenth Edition* contain premium "foil" cards just like any other modern **Magic** set. Foils in *Tenth* have a new twist for the dedicated **Magic** player, however.
+
+</div>
 
 ![No reminder text.](https://i.ormos.uk/a7/0b/a70bb153d6afb5eea906152b05915f5012c9978af49daf92e273342ab45fcf78.jpg)
 

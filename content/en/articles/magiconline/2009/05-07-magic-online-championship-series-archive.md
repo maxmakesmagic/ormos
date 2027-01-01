@@ -60,7 +60,11 @@ archive_source:
   sha256: 72b6e719bdb773fb340bfff2c755d3ab7e086ef0ef7b520e7aca2f2901fcdf6c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As seasons in the [Magic Online Championship Series](/en/articles/magiconline/2009/03-10-magic-online-2009-championship-series) draw to a close, this page will serve as a posting to links of the final number of points each player had during a season, as well as the final standings from the championship.
+
+</div>
 
 *   2009
     *   Season I - Final QP Totals - Championship Results

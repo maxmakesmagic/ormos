@@ -167,7 +167,11 @@ render_recovery:
   - Sin Collector
   occurrences: 221
 ---
+<div class="drop-cap">
+
 Pro Tour *Dragon's Maze* is [less than three weeks away](/en/events/2013/dragonsmaze13/pro-tour-dragons-maze-event-information)! The best teams in the world are hard at work trying to find the best *Return to Ravnica* Block Constructed deck and the most innovative Draft strategies. Today, I'm going to take a look at the **Magic Online** *Return to Ravnica* Block Constructed format. A strong understanding of Block Constructed will lay the groundwork for the upcoming Pro Tour and allow you to be a more knowledgeable spectator as you watch the live action unfold on DailyMTG.com and [Twitch.tv](http://www.twitch.tv/magicprotour). 
+
+</div>
 
 ![](https://i.ormos.uk/cd/64/cd642e905c7f011854a9f6ae3fa7a21c7e930706ea7ef091e5c041ebe7770cdd.jpg)
 

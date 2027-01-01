@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 With the release of each new set, I like to take a look at the cards that do a little extra in games that involve more than two players. [Brimaz, King of Oreskos](https://web.archive.org/web/20140204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brimaz%2C+King+of+Oreskos) looks like an amazing card, but he won't be showing up in this list because he doesn't get better when you add players. Instead, you'll see cards like... 
+
+</div>
 
 ### Servant of Tymaret
 

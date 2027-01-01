@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: d28be842dc3d43144af12cd531aee94fedc137a4517239a16f19954e1596bc1f
 ---
+<div class="drop-cap">
+
 The time: 10:49 PM
+
+</div>
 
   
 

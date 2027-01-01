@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's good to be back.
+
+</div>
 
 You may have noticed my absences the previous three weeks. I was in Japan. Nominally this was for the Pro Tour, but I used the ticket Wizards bought me to go a week and a half early. I'm a big fan of medieval Japanese history, so I did things like go to five extant castles, see both nights of the yearly Kyoto Noh theater festival, and have tiny Japanese women dress me up in formal court clothing from a thousand years ago. The real reason I went to Japan was for **Magic**, though, so let's talk about that today instead.
 

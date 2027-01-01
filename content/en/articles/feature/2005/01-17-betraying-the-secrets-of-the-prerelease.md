@@ -76,7 +76,11 @@ archive_source:
   sha256: bb66d302fd7874d0cb65a817a6c6a19cccf62ac14e13086fc7fe70f3c0022f56
 render_recovery: []
 ---
+<div class="drop-cap">
+
 [](https://web.archive.org/web/20050117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/prereleases) I was looking back through my [author archives](/en/authors/briandavidmarshall) last week and I realized that I rarely get to play in as many PTQs as I used to during my [Swimming with Sharks](/en/articles/swimmingwithsharks) days. I used to play in upwards of four or five a season along with various Grand Prix Trials and cash tournaments. I still manage to squeak one or two out a season but with the coverage gig and other forces in my life I've increasingly found myself involved with the game in other ways. 
+
+</div>
 
 Don't get me wrong. My passion for **Magic** has not diminished -- not even one iota -- it is just that it has become very challenging for me to clear a block of weekend time to hit the PTQ scene. But there is one tournament that I simply refuse to skip. In fact, I have had a big red circle around next weekend's **Magic** tournaments for as long as I have had my 2005 calendar (which is, admittedly, not very long since I wait for them to go on sale) and have avoided scheduling any conflicts for that weekend. The [*Betrayers of Kamigawa* Prerelease](https://web.archive.org/web/20050117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/prereleases) is one tournament I am simply not going to miss.
 

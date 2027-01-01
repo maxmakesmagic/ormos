@@ -87,7 +87,11 @@ render_recovery:
 ---
 ## What you should ask yourself in team formats
 
+<div class="drop-cap">
+
 Inevitably, a column that lasts more than three years (six, if you count Casual Fridays from my past) is going to repeat a topic or two. For reasons that will become clear in a week or so, I have decided to repeat the topic of team play strategy.
+
+</div>
 
 My first writing on this site on team strategy was [here](/en/articles/seriousfun/2002/02-26-team-trials-and-triumphs). You should read it before moving forward, since it contains many remarks that are still valid but not worth repeating. It also contains a few different ideas for team play formats. You'll also want to look at my team follow-up [here](/en/articles/seriousfun/2003/12-09-the-mvp-award).
 

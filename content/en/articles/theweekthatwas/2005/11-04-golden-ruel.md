@@ -398,7 +398,11 @@ render_recovery:
   - Two-Headed Dragon
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It was no small task to pry [Pro Tour-Los Angeles](/en/events/2005/ptla05/a-starring-role-for-antoine-ruel) Champion Antoine Ruel from his well-wishers on Sunday. You don't play as long as Antoine has on the Pro Tour without making a lot of friends. The inevitable winner's celebration (paid for by the winner, natch) was getting larger by the minute and threatening to take a hefty bite out of the French Pro's earnings. 
+
+</div>
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/e6/e9/e6e9c232bd5ff572173ed686f9029761909448d5effea182c138a7634210c7eb.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>A horde of fellow players descended on Antoine after he won.</td>&#10;    </tr>&#10;  </tbody></table>
 

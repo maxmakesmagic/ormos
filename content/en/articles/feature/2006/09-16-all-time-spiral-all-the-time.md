@@ -54,7 +54,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/14/5d/145d425e59dc756495e869591e98dfe5fb6589003fb359673bee789ab8cd2e03.jpg)
 
+<div class="drop-cap">
+
 *Let Randy Buehler be your guide to a new audioscape as he brings you news and interviews from the world of **Magic** with monthly installments of the **Magic: The Gathering** podcast from the halls of Wizards of the Coast.* 
+
+</div>
 
 *Not only does your iTunes subscription get you these monthly reports plus Randy's multiple daily updates during Pro Tours, but you'll also get our video segments from Pro Tours as video podcast downloads. Subscribe now and you can download the entire podcast catalog!* 
 

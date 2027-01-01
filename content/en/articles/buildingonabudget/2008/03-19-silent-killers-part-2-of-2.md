@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Hello everyone, and welcome back to Building on a Budget! [Last week](/en/articles/buildingonabudget/2008/03-12-silent-killers-part-1-of-2), we started the evolution of a Standard-based Assassins deck. When we left off last week, we had evolved into this deck:
+
+</div>
 
   
 

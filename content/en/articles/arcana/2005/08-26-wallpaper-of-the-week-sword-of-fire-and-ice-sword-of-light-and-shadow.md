@@ -86,7 +86,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week we're doubly equipped with desktop wallpaper. Here are Mark Zug's **Sword of Fire and Ice** and **Sword of Light and Shadow** from the *Darksteel* set. Enjoy.
+
+</div>
 
   
 

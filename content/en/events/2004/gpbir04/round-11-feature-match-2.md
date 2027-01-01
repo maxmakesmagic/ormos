@@ -79,7 +79,13 @@ render_recovery:
   - Vedalken Engineer
   occurrences: 36
 ---
-![](https://i.ormos.uk/05/40/0540971f69c2c7c9b87f765c0a3ae7e0e4ae92bde85fe40ec1851bf4edfd1a6b.jpg) Rene Kraft from Germany has a couple of Grand Prix top 8's to his credit and is currently the only player left in the tournament with a perfect record. His opponent is Jose Barbero, formally from Argentina, but a resident of Paris and frequent GP visitor for the past year or so. Barbero's credits include winning GP Amsterdam with team Rankko-Bongo-unpronounceable-something-or-other and a quarter-final appearance at Pro Tour Yokohama.
+![](https://i.ormos.uk/05/40/0540971f69c2c7c9b87f765c0a3ae7e0e4ae92bde85fe40ec1851bf4edfd1a6b.jpg)
+
+<div class="drop-cap">
+
+Rene Kraft from Germany has a couple of Grand Prix top 8's to his credit and is currently the only player left in the tournament with a perfect record. His opponent is Jose Barbero, formally from Argentina, but a resident of Paris and frequent GP visitor for the past year or so. Barbero's credits include winning GP Amsterdam with team Rankko-Bongo-unpronounceable-something-or-other and a quarter-final appearance at Pro Tour Yokohama.
+
+</div>
 
 ### Game 1
 

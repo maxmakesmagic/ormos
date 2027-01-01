@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Congratulations to Lars Dam on winning the [**Magic Online** Championship](https://web.archive.org/web/20140331000000/https://magic.wizards.com/en/events/coverage/dam-crowned-magic-online-champion)!
+
+</div>
 
   
 

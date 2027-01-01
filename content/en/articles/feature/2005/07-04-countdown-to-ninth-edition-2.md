@@ -228,7 +228,11 @@ render_recovery:
   - Ninth Edition
   occurrences: 1
 ---
+<div class="drop-cap">
+
 First off, here are the answers from [last week's article](/en/articles/feature/2005/06-27-countdown-to-ninth-edition):
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>1.</td>&#10;    <td>&#10;      <a>Llanowar Elves</a>&#10;    </td>&#10;    <td>2.</td>&#10;    <td>&#10;      <a>Naturalize</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>3.</td>&#10;    <td>&#10;      <a>Karplusan Yeti</a>&#10;    </td>&#10;    <td>4.</td>&#10;    <td>&#10;      <a>Reminisce</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>5.</td>&#10;    <td>&#10;      <a>Karplusan Forest</a>&#10;    </td>&#10;    <td>6.</td>&#10;    <td>&#10;      <a>Plagiarize</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>7.</td>&#10;    <td>&#10;      <a>Paladin en-Vec</a>&#10;    </td>&#10;    <td>8.</td>&#10;    <td>&#10;      <a>Ley Druid</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>9.</td>&#10;    <td>&#10;      <a>Rod of Ruin</a>&#10;    </td>&#10;    <td>10.</td>&#10;    <td>&#10;      <a>Mahamoti Djinn</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>11.</td>&#10;    <td>&#10;      <a>Orcish Artillery</a>&#10;    </td>&#10;    <td>12.</td>&#10;    <td>&#10;      <a>Overgrowth</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>13.</td>&#10;    <td>&#10;      <a>Megrim</a>&#10;    </td>&#10;    <td>14.</td>&#10;    <td>&#10;      <a>Kird Ape</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>15.</td>&#10;    <td>&#10;      <a>Lumengrid Warden</a>&#10;    </td>&#10;    <td>16.</td>&#10;    <td>&#10;      <a>Llanowar Behemoth</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

@@ -100,7 +100,11 @@ render_recovery:
 
 [![Unhinged Release Events November 20](https://i.ormos.uk/56/f1/56f174a2b54a9d35f86279adb2ebeec88a8b2540faebfee4f8bc4f7c132a8a89.jpg "Unhinged Release Events November 20")](https://web.archive.org/web/20080416125625/http://www.wizards.com/default.asp?x=events/magic/prereleases)
 
+<div class="drop-cap">
+
 This is either a preview for you, or it isn't! 
+
+</div>
 
 *Unhinged* hasn't released yet, but if you're a CCoAL (Compulsive Clicker of Autocard Links) you may already have seen the cool look of the basic lands in the set. You see, we hid *Unhinged* basic lands in last week's non-*Unhinged*-preview **magicthegathering.com** articles. 
 

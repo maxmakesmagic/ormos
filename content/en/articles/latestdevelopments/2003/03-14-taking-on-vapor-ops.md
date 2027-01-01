@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ## How Randy got his foot in the door
 
+<div class="drop-cap">
+
 One of the most frequently asked questions I hear is, “How do I get a job in R&D?” First of all, there aren’t actually any openings right now, but I thought it might be interesting to look at how little pieces of the process works when we do need to hire somebody new. I’ll focus on what I think is the most interesting part – the “Vapor Ops” test that is given out to prospective developers.
+
+</div>
 
 Whenever any job anywhere at Wizards is opened up for public applications, it gets posted on our website at [http://www.wizards.com/default.asp?x=company/jobs](https://web.archive.org/web/20030314000000/http://archive.wizards.com/default.asp?x=company/jobs). (This includes everything from R&D hiring a new developer to the mail room hiring a new clerk.) Then, of course, we collect résumés and pick out the promising candidates.
 

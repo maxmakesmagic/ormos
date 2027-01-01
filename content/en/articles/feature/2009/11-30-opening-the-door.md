@@ -84,7 +84,11 @@ archive_source:
   sha256: c09b76b4fec9f3cacc81ac07e8409f3cdf588eaa2a321e7de64227fe4fda098a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Imagine you're standing in a room.
+
+</div>
 
 There are some paintings on the walls, books on the shelves, a place to sit. It's a cozy little room, and you'd be quite content to stay there a while. The room also has several exits, each of which leads into another room, much like—but not exactly like—this one, with different books, different wallpaper, perhaps other people to chat with or something to eat. If you're going to see those rooms too, then you won't want to dawdle too long in this one.
 

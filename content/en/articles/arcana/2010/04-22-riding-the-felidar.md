@@ -60,7 +60,11 @@ archive_source:
   sha256: 7ec4a05c786597fb14afbe37c9b12c2a4a8f628706b8d9ffc711e41e4add04b3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Quick! Look at [Kabira Vindicator](https://web.archive.org/web/20100422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabira+Vindicator)!
+
+</div>
 
 ![Kabira Vindicator](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kabira+Vindicator)
 

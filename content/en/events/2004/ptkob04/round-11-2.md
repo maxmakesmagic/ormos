@@ -79,7 +79,13 @@ render_recovery:
   - Leonin Abunas
   occurrences: 32
 ---
-![](https://i.ormos.uk/b8/8e/b88e2d920efcf28933fbf60f930078748b2d8004ee95077dd9408304c3ae9bad.jpg) This match features the French Tooth and Nail deck against Fujita's Big Red. For those who say this format is entirely lopsided towards Affinity, the success of these two decks shows that there are other options available. The Tooth and Nail deck has been the big surprise of the tournament thus far, smashing victims to pieces with Platinum Angel and Darksteel Colossus. Big Red is packed with tons of burn, and the efficient Arc-Slogger. If Ruel gets a Colossus into play, it's going to be very hard for Fujita to deal with.
+![](https://i.ormos.uk/b8/8e/b88e2d920efcf28933fbf60f930078748b2d8004ee95077dd9408304c3ae9bad.jpg)
+
+<div class="drop-cap">
+
+This match features the French Tooth and Nail deck against Fujita's Big Red. For those who say this format is entirely lopsided towards Affinity, the success of these two decks shows that there are other options available. The Tooth and Nail deck has been the big surprise of the tournament thus far, smashing victims to pieces with Platinum Angel and Darksteel Colossus. Big Red is packed with tons of burn, and the efficient Arc-Slogger. If Ruel gets a Colossus into play, it's going to be very hard for Fujita to deal with.
+
+</div>
 
 ### Game 1
 

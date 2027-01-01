@@ -60,7 +60,11 @@ archive_source:
   sha256: 11e197f98a745b6dad99e017cc08370d3a5bda86ff4658941c46e47b0bb546e2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We took a look at the characteristic look of Teferi [back in 2004](/en/articles/arcana/2004/12-15-teferis-appearance-2), but since he’s now a [Teferi, Mage of Zhalfir](https://web.archive.org/web/20061101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Teferi%252C%2BMage%2Bof%2BZhalfir), it’s worth taking another look.
+
+</div>
 
 Can you name these cards by their Teferi-involving art?
 

@@ -122,7 +122,11 @@ render_recovery:
   - Vendilion Clique
   occurrences: 152
 ---
+<div class="drop-cap">
+
 I would like to start this week by addressing the "30 ticket" issue. Oftentimes, readers speculate that some of my decks cost more than 30 tickets on **Magic Online**. By my own admission, this is true. My decks may sometimes cost 50 tickets or so; other times they may cost 15 tickets. I don't think it's fair to give a strict definition to a broad word like "budget." I want to assure you, though, that if I can build a competitive and fun deck that cost more than 30 tickets but is still reasonably priced in relation to its metagame, I won't hesitate to write about it if I feel it stands up to the dominant decks of a metagame. So, without further ado, my definition of budget:
+
+</div>
 
 > **Budget**  
 >  *adj.*  

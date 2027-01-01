@@ -153,7 +153,11 @@ render_recovery:
   - Zameck Guildmage
   occurrences: 82
 ---
+<div class="drop-cap">
+
 Ever since seeing evolve, I've wished I could play with it and graft together, just for more fun with counters. Unfortunately, most of the creatures with graft aren't very good by today's standard, so I can't really build around that in Modern. Fortunately, this is why casual formats exist.
+
+</div>
 
  ![Doubling Season](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Doubling%20Season&options=) 
 

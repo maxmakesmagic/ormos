@@ -68,7 +68,11 @@ archive_source:
   sha256: 7bbd2922c1f876edc3aaec8e356529de35e4bda1db1de79d9f080dcdbbedfc1b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Before I begin, an apology is in order. While I feel that this column has been extremely valuable and has done a great job at doing most of the things that Scott Johns and I set out to do it is indisputable that the error rate has been unacceptable. When I write one of these columns, I open up all of my thinking about the situation in question to close examination, and that means I need to catch all of my mistakes at every stage of the process. (Scott helps with the actual writing, but when it comes to strategic or card-based mistakes it's a lot tougher for him to catch them given how much time he has to work on any given article.) Normally the mistakes stem from my focusing on making sure I don't make a mistake in what I consider the heart of the puzzle, causing me to lose focus elsewhere. No matter what the reason, I along with the rest of us at **magicthegathering.com** recognize that we need to do a professional job and give you a mistake-free column week in and week out. I pledge to you that we will do whatever it takes to make that happen and will continue to experiment with the format to find out what it is and is not capable of.
+
+</div>
 
 However, I hope that the challenges I've run into with this column have highlighted just how much goes into playing **Magic** well. Mike Turian is famous for having once said that he didn't think he'd ever played even one game of **Magic** perfectly. I'm sure anyone who tried to write this kind of column for even a couple weeks would quickly feel the same! There is sometimes this crazy misconception that once you get to a certain level of skill **Magic** is mostly luck. I hope what we've done so far in this column combined with the excellent dialogue in the forums has opened some people's eyes to the depth of strategy actually involved. I've played with and against the very best players in the world, and I can tell you with absolute certainty that nobody, *nobody*, plays perfectly. There's always more to learn, more that could be done better, and though it makes a column like this difficult, it's also why it's so important, and one of the big reasons why **Magic** is such a great game.
 

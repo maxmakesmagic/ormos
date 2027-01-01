@@ -161,7 +161,11 @@ render_recovery:
 
 ![Unhinged Behind the Scenes by Brian Dumas](https://i.ormos.uk/03/7f/037f8d0645d4eb1ed11f89e933bdc08e55a6e1923abf3400c1a4cec2a503a82c.jpg)
 
+<div class="drop-cap">
+
 At most businesses, there are times when working as a production designer can become rather mundane. Fortunately, I have yet to encounter such a quandary here at Wizards of the Coast, and the announcement of the *Unhinged* expansion would prove to enliven my job even further. I was offered *carte blanche* in terms of manipulating the appearance of our flagship product (that would be the **Magic** game), and most of the time the art direction was extremely ambiguous, when it wasn't actually nonexistent. Armed with a total disregard for all things serious, and free rein over the appearance of the cards, I set to work making things look, well, *Unhinged*.
+
+</div>
 
 Of course, there was more to *Unhinged* than just reworking some card frames: extraneous bits such as the flux capacitor added to the frame of the Time Machine card and other details were added with the full knowledge that they would go totally unnoticed since they would be either on the back side of a mocked-up product or be eliminated altogether due to space constraints. Seen or unseen, these were details that were planned and executed to (we hope) provide a high level of detail, quality and amusement.
 

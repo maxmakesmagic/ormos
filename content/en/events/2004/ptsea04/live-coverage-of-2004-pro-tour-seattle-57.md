@@ -71,7 +71,13 @@ render_recovery:
   - Vedalken Engineer
   occurrences: 18
 ---
-![](https://i.ormos.uk/35/07/3507532e0339270528143d916b5379d2cb14ef40deb18e294daffffac7a3779d.jpg) When talking to The American Way before the draft, the first thing they explained was that Jon Sonne was in charge. It seems that during the twenty-plus practice drafts they did at TOGIT in preparation for this event, they figured out that each player had a very different idea as to what the decks should look like, and it was causing problems with both their communication and the quality of their decks. After winning their first four practice drafts, they then went on a twenty-match losing streak (and they said this number was exact), losing to practically everybody and their dog along the way. So coming into the tournament, they had decided to stop fighting about picks and leave it to John to make the tough decisions.
+![](https://i.ormos.uk/35/07/3507532e0339270528143d916b5379d2cb14ef40deb18e294daffffac7a3779d.jpg)
+
+<div class="drop-cap">
+
+When talking to The American Way before the draft, the first thing they explained was that Jon Sonne was in charge. It seems that during the twenty-plus practice drafts they did at TOGIT in preparation for this event, they figured out that each player had a very different idea as to what the decks should look like, and it was causing problems with both their communication and the quality of their decks. After winning their first four practice drafts, they then went on a twenty-match losing streak (and they said this number was exact), losing to practically everybody and their dog along the way. So coming into the tournament, they had decided to stop fighting about picks and leave it to John to make the tough decisions.
+
+</div>
 
 When asked about their strategy, they explained they wanted to put Green in seat A, heavy White with Red in seat B, and Blue/Black in seat C. This strategy was subject to change though, depending not on what their opponents were playing, but more on what strong cards were being opened. This left them with a general strategy to pursue, but enough flexibility to still draft strong decks, even if the packs weren't going their way.
 

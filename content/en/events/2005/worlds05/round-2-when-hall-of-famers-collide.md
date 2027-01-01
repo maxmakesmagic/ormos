@@ -526,7 +526,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I'm going to spare you the lengthy introductions and simply direct you to the [Hall of Fame pages](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2) of these two competitors, who indeed have both been inducted as part of the inaugural class this very weekend. Suffice it to say they have a stunning thirteen Pro Tour Top 8s between the two of them. However, they've both been out of the game for a time, so this is a chance to see who can prove they've still got what it takes.  
+
+</div>
   
 
 *   [Alan Comer Hall of Fame page](/en/articles/event-coverage/undated/alan-comer-magic-pro-tour-hall-of-fame)

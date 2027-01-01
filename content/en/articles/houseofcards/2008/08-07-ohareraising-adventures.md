@@ -917,7 +917,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to Enemy Color Week, and what a week it is and/or has been! It started off, if you consider Sunday the start of the week, well enough. It was the last day of U.S. Nationals in Chicago. The national team was determined, the Vintage champion crowned, and I managed to deck a mono-red aggro player with Scalpelexis. I'm not sure which the greater feat is.
+
+</div>
 
 I finished my final two rounds of gunslinging with some very memorable games of **Magic** (more on that in a bit). Starting at 10 a.m., I took my place at one of the tables and was soon joined by none other than Richard Garfield, the creator of our favorite game. Earlier in the weekend, I lamely chickened out while Richard was chatting with players and signing cards (apologies to my signature-free Llanowar Elves). "He seems kind of busy right now," I rationalized to myself, "but I'll catch up with him later." Part of the problem was that I had no idea what I was going to say to him. I can't think of anything else that has had more impact on my life than **Magic**. I've since started playing a variety of other games and reading Richard's [recently reprinted Duelist articles](/en/articles/feature/2008/02-18-lost-in-the-shuffle-archive) gave me a lot of insight into why I like what I like about games the I play.
 

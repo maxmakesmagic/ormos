@@ -230,7 +230,11 @@ render_recovery:
   - Splinter Twin
   occurrences: 284
 ---
+<div class="drop-cap">
+
 Welcome to another edition of Perilous Research, DailyMTG.com's exclusive **Magic Online** column. We've spent the last few weeks focusing on Standard. This week, I'd like to explore **Magic Online**'s Modern event results. The [Modern Pro Tour Qualifier season](/en/articles/event-coverage/undated/qualifiers-for-pro-tour-dragons-maze) is just a month away. A lot of you are probably trying to decide what deck you plan on PTQing with and you're not very familiar with the current makeup of the format. I'm going to give you a rundown of **Magic Online**'s current Modern metagame with analysis and expectations on the next evolution of the metagame. 
+
+</div>
 
 My recent in-depth [look at Standard](/en/articles/perilous-research/2012/11-15-introducing-the-standard-compendium) was very well received. A lot of you asked for a Modern version of the same column. Today, we're going to take a look at the most prominent decks in the current **Magic Online** Modern metagame and talk about their strengths and weaknesses. 
 

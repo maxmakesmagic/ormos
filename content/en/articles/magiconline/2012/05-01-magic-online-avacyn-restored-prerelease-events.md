@@ -68,7 +68,11 @@ archive_source:
   sha256: f6860e7f294431cb2f06d609f0967d6a12c914b2057b4cdad4cebb51f063d369
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I**gnite the Dawn**
+
+</div>
 
 The archangel Avacyn has returned! A bright, fiery dawn banishes Innistrad's shadows. Humanity takes up arms and drives back the creatures of the night. With flights of angels overhead, the righteous band together and wield holy light and miraculous magic to restore the balance of their world. 
 

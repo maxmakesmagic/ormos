@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 10
 ---
+<div class="drop-cap">
+
 It would be very surprising if [Delver of Secrets](https://web.archive.org/web/20120814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) wasn't a focal card of the [World **Magic** Cup](https://web.archive.org/web/20120814000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/worldmagiccup) this weekend.
+
+</div>
 
 The innocuous double-faced card has been making an impact in Standard since *Innistrad*, and it shows no signs of slowing down. Despite an uprising in [Birthing Pod](https://web.archive.org/web/20120814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) decks—a difficult matchup for Delver—[Snapcaster Mage](https://web.archive.org/web/20120814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage), [Vapor Snag](https://web.archive.org/web/20120814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vapor+Snag), and [Delver of Secrets](https://web.archive.org/web/20120814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) continue to adapt and dominate tournaments. Regardless of if the World **Magic** Cup turns the Delver tide or not, one thing is for certain: this deck is practically ensured to be all over the [Gen Con](http://www.gencon.com/) tables.
 

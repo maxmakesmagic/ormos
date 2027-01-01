@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## The guest author contest winner, plus Higure comes to Vanguard
 
+<div class="drop-cap">
+
 Hello from In-N-Out Burger! While I wait for my food, I wanted to tell you two things. First, I want to congratulate Jordan Kronick (aka ChainMaster) for winning my first "[guest columnist](/en/articles/intotheaether/2005/01-11-intotheaether-is-flipping-crazy)" contest. I had five very solid submissions from the finalists, but Jordan provided the most comprehensive look at online clans while also writing in a nice, accessible style. Sit back and enjoy as he tells you everything you need to know about ***Magic** Online* clans. After that, I'll share a ton of inside news about the *Betrayers of Kamigawa* online release next week, plus a quick first peek at Vanguard at the end of this article.
+
+</div>
 
 Actually, since my food is taking awhile, I guess I'll tell you now. See, here's what--
 

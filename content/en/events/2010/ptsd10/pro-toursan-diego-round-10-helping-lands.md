@@ -61,7 +61,11 @@ render_recovery: []
 ---
 ### Daniel Gardner vs. Masaya Kitayama
 
+<div class="drop-cap">
+
 Daniel Gardner is the reigning UK National Champion. He began the weekend with a sweep of Standard, playing Bant. His opponent was 2007's Japanese National Champion, Masaya Kitayama, who likewise breezed through Standard, with Jund. At 7-2, both players were eager to escape the draft portion and get back to busting heads in Standard.
+
+</div>
 
 ### Game 1
 

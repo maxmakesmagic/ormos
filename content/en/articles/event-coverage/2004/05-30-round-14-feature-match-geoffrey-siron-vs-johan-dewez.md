@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/b7/9c/b79c09a7f648f570e2e0854cb0fdc39b8b699939ab2385a1a53c29a904b185a3.jpg)
 
+<div class="drop-cap">
+
 Both players have 31 points. The winner of this match will probably finish in the top 8, but has to cross his fingers and hope his tiebreakers will be good enough to make it while waiting for the final standings. Geoffrey Siron and Johan Dewez are both from the home country Belgium. Geoffrey has already had some good finishes, while Johan is the lesser-known player in his first day 2 appearance. They know each other, resulting in a relaxed atmosphere for this crucial match.
+
+</div>
 
 Both players brought an Elf-and-Nail deck to this tournament. While Geoffrey had a fairly standard build (mono-green with a red splash), Johan played white for cards like [Wrath of God](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God), [Eternal Dragon](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Dragon), [Akroma's Vengeance](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Vengeance) and [Exalted Angel](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel).
 

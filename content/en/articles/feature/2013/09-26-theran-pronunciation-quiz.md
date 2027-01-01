@@ -73,7 +73,11 @@ render_recovery:
   - Polukranos
   occurrences: 7
 ---
+<div class="drop-cap">
+
 It's time for your test! *Theros* releases tomorrow and we want to make sure you all are able to visit the plane and not sound like foreigners. For that reason, we have constructed the following quiz on the proper pronunciation of a few Theran words. 
+
+</div>
 
 ![](https://i.ormos.uk/83/ec/83ecb393259611bba501e7b3a8a63d454905a3e647318f480268b9bb331ee107.jpg) 
 
@@ -81,7 +85,7 @@ It's time for your test! *Theros* releases tomorrow and we want to make sure you
 
 First off, let's start with the three poleis: Akros, Meletis, and Setessa. 
 
-> Q
+> <p class="drop-cap">Q</p>
 > 
 > 1.  How do you pronounce Akros?
 > 
@@ -92,7 +96,7 @@ First off, let's start with the three poleis: Akros, Meletis, and Setessa.
 > 
 > 50/50 Hint - Click this to eliminate two wrong answers.  
 > 
-> Q
+> <p class="drop-cap">Q</p>
 > 
 > 2.  How do you pronounce Meletis?
 > 
@@ -103,7 +107,7 @@ First off, let's start with the three poleis: Akros, Meletis, and Setessa.
 > 
 > 50/50 Hint - Click this to eliminate two wrong answers.  
 > 
-> Q
+> <p class="drop-cap">Q</p>
 > 
 > 3.  How do you pronounce Setessa?
 > 
@@ -116,7 +120,7 @@ First off, let's start with the three poleis: Akros, Meletis, and Setessa.
 
 Let's see how you did. Not bad, not bad. Now, obviously the gods of *Theros* are quite important. Let's dive into how to pronounce the five major deities so as to avoid being smited, drowned, trapped in the Underworld, smashed, and/or hunted. 
 
-> Q
+> <p class="drop-cap">Q</p>
 > 
 > 4.  Heliod is the bringer of day; he represents law, justice, and the bonds of kinship. How do you pronounce Heliod's name?
 > 
@@ -127,7 +131,7 @@ Let's see how you did. Not bad, not bad. Now, obviously the gods of *Theros* are
 > 
 > 50/50 Hint - Click this to eliminate two wrong answers.  
 > 
-> Q
+> <p class="drop-cap">Q</p>
 > 
 > 5.  Thassa commands the oceans and presides over the creatures of the deep. How do you pronounce Thassa's name?
 > 
@@ -138,7 +142,7 @@ Let's see how you did. Not bad, not bad. Now, obviously the gods of *Theros* are
 > 
 > 50/50 Hint - Click this to eliminate two wrong answers.  
 > 
-> Q
+> <p class="drop-cap">Q</p>
 > 
 > 6.  Erebos rules over the Underworld, wielding the golden-handled whip with a lash of seemingly infinite reach. How should you pronounce Erebos's name?
 > 
@@ -149,7 +153,7 @@ Let's see how you did. Not bad, not bad. Now, obviously the gods of *Theros* are
 > 
 > 50/50 Hint - Click this to eliminate two wrong answers.  
 > 
-> Q
+> <p class="drop-cap">Q</p>
 > 
 > 7.  Purphoros is the great smith among the gods, with dominion over the restless earth and fire. How do you pronounce Purphoros's name?
 > 
@@ -160,7 +164,7 @@ Let's see how you did. Not bad, not bad. Now, obviously the gods of *Theros* are
 > 
 > 50/50 Hint - Click this to eliminate two wrong answers.  
 > 
-> Q
+> <p class="drop-cap">Q</p>
 > 
 > 8.  Nylea presides over the natural order of the untamed wilderness, how do you pronounce her name?
 > 
@@ -175,7 +179,7 @@ Still doing okay? I know, this quiz is rather long. But it's important! You can'
 
 You, of course, know Mogis is pronounced MOH-gihs, we can skip that one. Same with ih-ROH-ahs, FEE-nahks, and KROO-fihks. Oh, here's a good one:
 
-> Q
+> <p class="drop-cap">Q</p>
 > 
 > 9.  How do you pronounce Keranos?
 > 
@@ -186,7 +190,7 @@ You, of course, know Mogis is pronounced MOH-gihs, we can skip that one. Same wi
 > 
 > 50/50 Hint - Click this to eliminate two wrong answers.  
 > 
-> Q
+> <p class="drop-cap">Q</p>
 > 
 > 10.  Perhaps you've heard of Medomai, the Sphinx. Should you cross his path how do you pronounce his name?
 > 
@@ -197,7 +201,7 @@ You, of course, know Mogis is pronounced MOH-gihs, we can skip that one. Same wi
 > 
 > 50/50 Hint - Click this to eliminate two wrong answers.  
 > 
-> Q
+> <p class="drop-cap">Q</p>
 > 
 > 11.  And then the most difficult word for many visitors is undoubtedly going to be "Catoblepas." How do you pronounce it?
 > 
@@ -208,7 +212,7 @@ You, of course, know Mogis is pronounced MOH-gihs, we can skip that one. Same wi
 > 
 > 50/50 Hint - Click this to eliminate two wrong answers.  
 > 
-> Q
+> <p class="drop-cap">Q</p>
 > 
 > 12.  Lastly is the terrible hydra, Polukranos Although he is one of the words most have heard from *Theros* the longest, his pronunciation can still trip some people up.
 > 

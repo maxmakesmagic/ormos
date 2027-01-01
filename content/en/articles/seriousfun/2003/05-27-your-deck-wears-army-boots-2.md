@@ -604,7 +604,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 All right, Soldiers, here's our mission: We're going to engage a certain creature type and do it justice for all concerned Americans (and Canadians and Japanese and Turks and the good people of Cameroon and anyone else listening in). And here's the fifty-pound backpack: We're going to do it *without* using either white cards or any kind of Bird.
+
+</div>
 
 ![U and G Soldiers, move out!](https://i.ormos.uk/2e/c7/2ec7c132f3cbb15b2243c2be4378033f11e33a21695d21b89352f6599a80e312.jpg)
 

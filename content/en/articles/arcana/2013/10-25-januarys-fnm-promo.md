@@ -73,7 +73,11 @@ Find an FNM Near You!
 
 ![](https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png) 
 
+<div class="drop-cap">
+
 There is one night that is clearly the best night of the week. That night is Friday. Head down to your local card shop and get together with friends to battle in **Magic**! Just for playing you could get a very cool premium promo!
+
+</div>
 
 Here's a peek at the upcoming promos for Friday Night **Magic**:
 

@@ -97,7 +97,11 @@ There have been few columns in my **magicthegathering.com** tenure that have bee
 
 The best part though was righting wrongs. I had the opportunity to fill in a hole in the event coverage page by digging up the PT Rome decklists that have not been online in years and most importantly I got to slay a demon that had been chasing after Matt Place for close to a decade. 
 
+<div class="drop-cap">
+
 It has been a pretty cool week. I have been at the Wizards office in Renton for the past five days working on Hall of Fame matters, as well as fleshing out my role as the Pro Tour Historian. I have shared meals, stories, meetings, and drafts with the hard-working and passionate people who have the good fortune to make the game we all love. 
+
+</div>
 
 <table><tbody><tr><td>&#10;						<br><i>This is the tip of the video iceberg…</i></td></tr></tbody></table>
 

@@ -87,7 +87,11 @@ render_recovery: []
 ---
 ## Exploring the two sides of legends
 
+<div class="drop-cap">
+
 For this week's column, the part of Randy Buehler will be played by me, Brandon Bozzi. For those of you that don't know me, and that's probably most of you, I'm the Creative Coordinator for **Magic**. In my job, I work on several different aspects of **Magic**. The majority of my time is spent managing the process for names and flavor text, but I also spend a good amount of time working on design and development teams. I act as a liaison between the creative and mechanical sides of R&D. Part of that entails helping to bring the flavor of a card together with its rules text to create a cohesive whole. Most times, the mechanics come first and the flavor grows out of them. But, in the case of legends, it is usually the other way around. Most often, legends are designed from a top-down perspective. That is, we think about what a legend is like in the story, and try to reflect those characteristics in terms of mechanics. To explore this process, let's take a look at a few legends from the *Onslaught* block, first in terms of story, and then in terms of how that story is represented mechanically on the card.
+
+</div>
 
 ### Kamahl, Fist of Krosa (*Onslaught*)
 

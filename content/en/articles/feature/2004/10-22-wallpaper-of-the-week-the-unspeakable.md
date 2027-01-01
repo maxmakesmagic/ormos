@@ -60,7 +60,11 @@ archive_source:
   sha256: bedcbcd51fc66f600cd4bb2b5324daa2c6c0db4d47f61f091c5c15b3043c049a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Khang Le's **[The Unspeakable](https://web.archive.org/web/20041022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Unspeakable)** from the [*Champions of Kamigawa*](https://web.archive.org/web/20041022000000/http://archive.wizards.com/magic/displayexpansion.asp?set=chk&page=1) set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/9c/22/9c225414505782f77233887be4990fa923df05044c985be4e6df6aae6090d6a0.jpg)
 

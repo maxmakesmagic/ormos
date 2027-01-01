@@ -59,7 +59,13 @@ render_recovery:
   - Decklist
   occurrences: 16
 ---
-![](https://i.ormos.uk/d1/f1/d1f1beb15d063e24e298ef1273b58a2f2df28cd0f383167a32695d8a02d4762b.jpg)*Preston Poulter at PT Atlanta way back in 1996, with fellow Pacific Coast Legends teammates Mark Justice and Scott Johns*Back in 1996, Preston Poulter, one of **Magic's** first stars, ended his semi-frequent newsgroup posts with a chilling signature[\*](#footnote):
+![](https://i.ormos.uk/d1/f1/d1f1beb15d063e24e298ef1273b58a2f2df28cd0f383167a32695d8a02d4762b.jpg)*Preston Poulter at PT Atlanta way back in 1996, with fellow Pacific Coast Legends teammates Mark Justice and Scott Johns*
+
+<div class="drop-cap">
+
+Back in 1996, Preston Poulter, one of **Magic's** first stars, ended his semi-frequent newsgroup posts with a chilling signature[\*](#footnote):
+
+</div>
 
 "Abandon all hope all ye who play without [Land Tax](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Land+Tax) or [Necropotence](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence)."
 

@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is the *Ravnica: City of Guilds* card **Shadow of Doubt** by Greg Staples. Enjoy.
+
+</div>
 
   
 

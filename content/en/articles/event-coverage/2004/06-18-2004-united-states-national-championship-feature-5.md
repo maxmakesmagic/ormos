@@ -43,7 +43,11 @@ archive_source:
   sha256: 3ae31ceba9a919a5e1f8e5e593431fb0a38d8e77af5559a283c0df74883c80e4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Randy Buehler is attending U.S. Nationals this year to "get out amongst the people," as he says. "I think it's important to get out and see the people who are actually buying and playing our products, and watch them in action." We decided to sit and chat with Randy and find out his thoughts on the banning of [Skullclamp](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp), why *Fifth Dawn* was not legal for U.S. Nats, and what he thought players would find interesting about the new set.
+
+</div>
 
 *Why wouldn't you emergency ban [Skullclamp](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp)?*  
  It's important for DCI to set up rules that people can understand and can remember. There was no emergency ban, because the formats always change on the 20th of the month. We were simply keeping with the standard policy of the DCI with regard to the banning, and it's a little unfortunate that that particular date doesn't affect U.S. Nationals, but it's not an issue we are willing to make an exception for.

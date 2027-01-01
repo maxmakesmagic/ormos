@@ -110,7 +110,11 @@ render_recovery:
 ---
 ### Quarterfinals Roundup: The Other Bracket
 
+<div class="drop-cap">
+
 With the Anton Jonsson-Masashiro Kuroda and Frank Karsten-Terry Sho matchups casting long shadows across the quarterfinals, the other two showdowns didn't disappoint.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/0e/5c/0e5c9452ea2aa7f08d98a1e58f7ac91f127515c0a7ec6b7d98e0d87873a58c7d.jpg"><br><i>Evans, left, and Harkonen faced off in the quarterfinals.</i></td></tr></tbody></table>
 

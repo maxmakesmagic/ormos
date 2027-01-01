@@ -68,7 +68,11 @@ archive_source:
   sha256: c2d3ce3c80fa62f93c1b25cf7b688dd127995dd7b4881baaaedbe524d680e281
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I *can see in your eyes that you thought you had me, with your silly sneaking around and your pathetic "teamwork." But* now *who's dangling from ropes over shark-infested magma? Certainly not me! Tragic, really, that you failed so completely. At least I can give you a few moments to bask in my genius before you drop to your death, to see the beautiful elegance of my master plan as it began in my mind and now ends—with your doom.*
+
+</div>
 
 ![](https://i.ormos.uk/81/a7/81a77aa4cb4e129a76c549b9ae91bd7d2d4e2724047990ef53dab60497ed3d95.jpg)  
 

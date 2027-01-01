@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 1c1bda7efa7fb7931d4d51525f748a40535d9db629b57b1ad43526c1db3aa8cb
 ---
+<div class="drop-cap">
+
 There are a few questions that have been buzzing around my head lately. Questions about planeswalkers and the cards that embody them. Questions that have come up not so much from your letters (click the email link at the bottom of the page!), but from discussions around **Magic** Ramp;D. Questions that inspire me to write in sentence fragments, apparently. Ready? The first question has to do with a planeswalker's mana cost—what delicious bits of flavor-*fond* can we deglaze from it?
+
+</div>
 
 What's the flavor of a Planeswalker's mana cost?
 

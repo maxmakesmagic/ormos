@@ -162,7 +162,11 @@ render_recovery:
   - Vapor Snare
   occurrences: 114
 ---
+<div class="drop-cap">
+
 It's Multikicker Week this week, which means there will be multiple kicker discussions. And before I continue to punt my puns, I'll let you in on something not-so-secret: kicker is better than you think.
+
+</div>
 
 No, better than that.
 

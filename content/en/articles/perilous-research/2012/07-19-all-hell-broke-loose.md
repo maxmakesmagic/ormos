@@ -222,7 +222,11 @@ render_recovery:
   - Splinter Twin
   occurrences: 240
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research, the newest **Magic Online** column here on **DailyMTG.com**. This column analyzes the Constructed formats of **Magic Online**. I've received a lot of great feedback on the last two columns. Many readers felt the Standard portion of the column seemed rushed because I was trying to fit too much information into too small of a space. This week, I'm going to focus on one format (in this case, Standard) and do a brief glimpse of another. I'll rotate the smaller format analyses from week to week.
+
+</div>
 
 ![](https://i.ormos.uk/59/0c/590c4aed72cb445aa0684100ce0fa0366baad18cf0fd2d87a8adbacfd56d7fce.jpg)
 

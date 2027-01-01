@@ -125,7 +125,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/ba/c0/bac0f644faaa14a6ded46d8d346ba3f36d2aef8db8122d8ca8a6939680b98539.jpg)
 
+<div class="drop-cap">
+
 Welcome to Exiled Week. This is one of those loose themes where the columnists are allowed to hit the theme in whatever way they wish. I could talk about the exile zone (the zone formerly known as "the removed-from-the-game zone") and my quest to get it renamed; I could talk about designing cards that exile things; I could talk about the creation of *From the Vault: Exiled*, which Tom LaPille, Mark Purvis, and I put together. When I sat down to write this, I had no idea which way I'd go. I decided to be inspired in the moment.
+
+</div>
 
 I've talked about my dislike of the term "removed from the game," as it never meant what it says, but I've covered this topic in my column multiple times. The story is basically: "I disliked it. I complained. Others disliked it. They complained. When M10 rolled around we saw a chance to change it and we did." It's just not a topic that is going to fill several thousand words.
 

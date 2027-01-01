@@ -78,7 +78,11 @@ archive_source:
   sha256: 01892b02d1be61cb930895d65c61d878860200b5da8a144a3438f815cc0a4ee2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As we've mentioned a few times, there's a **Magic: The Gathering** comic book coming out in January. And [IDW's site](http://idwpublishing.com/news/article/2064/) has an interview with the writer, Matt Forbeck. Here's an excerpt!
+
+</div>
 
 >  ***What's the Magic: The Gathering comic about?*** 
 > 

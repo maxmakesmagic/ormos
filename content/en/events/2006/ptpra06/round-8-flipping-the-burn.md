@@ -69,7 +69,11 @@ render_recovery:
   - Stone-Seeder Hierophant
   occurrences: 28
 ---
+<div class="drop-cap">
+
 Osyp Lebedowicz and Ruud Warmenhoven nearly stole the spotlight for this feature match, but Osyp's retelling of Ruud's tales of debauchery convinced me that this French feature match was far more civilized and printable, in spite of most of the dialogue between the players coming in French.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/a7/e0/a7e059e016eef5e05100eab838f67b2ac738ca30457d2014117c08d9c3874270.jpg"></div><div><i>Pierre Canali had another Day Two on his resume.</i></div></td></tr></tbody></table>
 

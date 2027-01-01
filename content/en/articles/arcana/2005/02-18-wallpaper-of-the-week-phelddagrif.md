@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is that legendary hippo-generator from *Alliances*, Amy Weber's **Phelddagrif**. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

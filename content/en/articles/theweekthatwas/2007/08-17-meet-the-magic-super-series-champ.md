@@ -84,7 +84,11 @@ archive_source:
   sha256: ffa01a73c9f5d81819be757bc374494b395e7e0c01e9b52902830583e8d9eeb9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I could only imagine William Forsythe and John Goodman screaming in Raising Arizona when Steve Sadin described him and Matt Boccio driving back to their hotel during [**Magic** Weekend](https://web.archive.org/web/20070817000000/https://magic.wizards.com/en/events/coverage/all-hail-scott-vargas-omnipotent). It was the night before Nationals, and after vacillating between a variety of decks Steve had finally decided to dance with that one that brought him to the party and just play with Gruul. 
+
+</div>
 
 ![](https://i.ormos.uk/07/d2/07d27445151159b58a6c03ffcf3830afc9fb6d20ecb0cf5f755d7d7e73b5645f.jpg)
 

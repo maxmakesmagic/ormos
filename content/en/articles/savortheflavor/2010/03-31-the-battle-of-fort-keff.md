@@ -83,7 +83,11 @@ archive_source:
   template: drupal
   sha256: 313ce517fb24ec61573cb48add27f950fb298ed7a6f3776a96a69e008aaddc58
 ---
+<div class="drop-cap">
+
 Before all else, Gideon Jura is warrior. His magecraft serves his blade, and his blade serves those in need.
+
+</div>
 
 Gideon is far from perfect. A troubled and angry young man, Gideon committed crimes and spent time in prison—a part of his life he rarely speaks about. Then a powerful mage took young Gideon under his wing and helped him hone his skills. Although he's has a dark side, Gideon has come down firmly on the side of honor and justice. He won't forget the trials of his past, and he now devotes himself to helping those who can't help themselves.
 

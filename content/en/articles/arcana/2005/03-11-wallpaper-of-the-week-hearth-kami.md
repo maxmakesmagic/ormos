@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Luca Zontini's **Hearth Kami** from *Champions of Kamigawa*. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

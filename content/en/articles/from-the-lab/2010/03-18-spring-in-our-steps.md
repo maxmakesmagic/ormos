@@ -152,7 +152,11 @@ render_recovery:
   - Voyager Staff
   occurrences: 142
 ---
+<div class="drop-cap">
+
 Hello all! Before stepping into the dark but friendly shadows of my Lab today, head outside and take a deep breath. If your neighborhood's weather is anything like mine at the moment, spring seems to be on the horizon! Spring is quite possibly my favorite season, and I'm hoping the new sunshine can energize my **Magic**al creativity. Not that it needs a complete jumpstart, but with an exciting new set on the horizon and *Worldwake* already becoming canon in **Magic**'s timeline, I'm just beginning to reach for straws.
+
+</div>
 
 ![](https://i.ormos.uk/14/7c/147c8041f094e1add9b49cf7053f976a785b29ab8c83ef747f795d70e4f4f0a0.jpg) 
 

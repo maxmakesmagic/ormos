@@ -806,7 +806,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week’s Swimming with Sharks has only one PTQ Top 8 proper to discuss, but it is a doozy.
+
+</div>
 
 As always, the blue box is the PTQ win; the white boxes are Top 8 near misses. Congratulations to Bryan Eleyet, who took down the Portland, Oregon PTQ.
 

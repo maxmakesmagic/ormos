@@ -87,7 +87,11 @@ render_recovery:
   - Kaervek the Merciless
   occurrences: 2
 ---
-T this week's desktop wallpaper is rk post's **[Kaervek the Merciless](https://web.archive.org/web/20060929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaervek+the+Merciless)** from the *Time Spiral* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is rk post's **[Kaervek the Merciless](https://web.archive.org/web/20060929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaervek+the+Merciless)** from the *Time Spiral* set. Enjoy.
+
+</div>
 
 
 

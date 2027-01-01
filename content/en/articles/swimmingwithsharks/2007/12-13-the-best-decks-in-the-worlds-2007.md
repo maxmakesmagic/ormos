@@ -1139,7 +1139,11 @@ render_recovery:
 
 <table><tbody><tr><td>Doran Aggro</td>&#10;<td><table>&#10;<tbody><tr>&#10;<td></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;<tr><td>Dragonstorm</td>&#10;<td><table>&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;<tr><td>Black-Green Elves</td>&#10;<td><table>&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;<tr><td>Black-Green Midrange</td>&#10;<td><table>&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;<tr><td>Mannequin</td>&#10;<td><table>&#10;<tbody><tr>&#10;<td></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 There is a beauty and a danger to the current status quo, to holding the World Championships at the end of the year, after States and Champs, after Standard has been allowed to germinate for a few weeks on M**agic Online**. For many spectators, enthusiasts, fans of the game and tournament players both, the coming of the Pro Tour—a Constructed Pro Tour in particular—is a special event. We sit at home, login to **magicthegathering.com**, and wonder, wide-eyed, what these geniuses will do next.
+
+</div>
 
 There is a danger to it. In the old days, Team CMU could spring their mono-blue decks on the metagame, or Tinker-Waters would make the red-green "anti-" decks look silly. But these days, that wonder of the Pro Tour dances precariously on the tip of a raised needle. Remember [last year](/en/events/2006/worlds06/mihara-dutch-crowned-world-champions)? Most of the undefeated Standard decks were Boros variants, some a little different than others, but nothing awe-inspiring. I suppose that onetime Player of the Year and onetime best deck designer on the planet Gabriel Nassif and his tag team partner Mark Herberholz did us spectators a solid with that Martyr-Tron deck... but the accomplishment was ultimately overshadowed by eventual 2006 winner Dragonstorm.
 

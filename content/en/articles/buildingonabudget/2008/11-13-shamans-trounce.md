@@ -125,7 +125,11 @@ render_recovery:
   - Pyroclasm
   occurrences: 174
 ---
+<div class="drop-cap">
+
 Hello, and welcome to another edition of Building on a Budget. This week I'm going to wrap up my five-part shard series with Naya.
+
+</div>
 
 Naya is pretty straightforward. You play big monsters and attack your opponent. I tried to make a good Where Ancients Tread deck, but after playing a lot of games, I realized that it couldn't quite compete, even with the decks in the casual room.
 

@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: c4bfbda2e9f47dd83bde1c270939e532bd0f50527fd1aaa106da2ca1a31cf016
 ---
+<div class="drop-cap">
+
 Playing a Limited format is a constantly evolving, ongoing experience. The lessons that you learn from your first draft in a format will not all apply when you're starting your tenth.
+
+</div>
 
 The reason for this is that **Magic** doesn't take place in a vacuum. While you're learning, so is every other player. In one of your early drafts in a format you notice that Allies have a lot of potential, while no one else at your table wants to touch them. After you 3-0 your draft with your Ally deck, you are going to find that players are going to start paying more attention to [Oran-Rief Survivalist](https://web.archive.org/web/20091201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oran-Rief+Survivalist) and friends.
 

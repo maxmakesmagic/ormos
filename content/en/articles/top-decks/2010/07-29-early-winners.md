@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 12
 ---
+<div class="drop-cap">
+
 This week's update is going to take two different looks at one shiny new format. On the one hand about 1,800 players battled with M11 cards in North American Pro Tour Qualifiers this past weekend. Regarding those, we have some decidedly diverse results.
+
+</div>
 
 Plus, a look at the decks deck that is tearing up M11 Standard at the National Championships level. Get ready to dust off those Titans! (Maybe even [Frost Titan](https://web.archive.org/web/20100729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Titan)s!)
 

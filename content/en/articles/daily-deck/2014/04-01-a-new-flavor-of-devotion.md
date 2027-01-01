@@ -106,7 +106,11 @@ render_recovery:
   - Pharika's Cure
   occurrences: 33
 ---
+<div class="drop-cap">
+
 At the most recent Grand Prix, in [Cincinnati](/en/events/2014/gpcin14/boggemes-breaks-through-in-bearcat-country), some of the [Team ChannelFireball](http://store.channelfireball.com/landing) guys decided to play Black Devotion with a couple twists. First, they chose to splash red for some game breakers like Rakdos's Return, Slaughter Games, and Sire of Insanity. The second twist was by far the most interesting, as they chose to eschew Pack Rat completely. 
+
+</div>
 
  ![Rakdos's Return](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Rakdos%27s%20Return&options=) 
 

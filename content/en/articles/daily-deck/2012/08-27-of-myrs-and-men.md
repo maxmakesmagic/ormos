@@ -97,7 +97,11 @@ render_recovery:
   - Mental Misstep
   occurrences: 36
 ---
+<div class="drop-cap">
+
 Last week, we took a look at a [mono-blue Grand Architect deck](/en/articles/daily-deck/2012/08-22-building-block-blue) that put the three-drop to good use, pumping up the team and speeding up Equipment. But as we mentioned then, Grand Architect has quite a few uses. While that list had a few artifacts in it, they were certainly not the focus of the list. So what would something like that look like? Artifact-based Architect lists seem pretty straightforward, but there have to be a few twists, right?
+
+</div>
 
  ![Grand Architect](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Grand%20Architect&options=) 
 

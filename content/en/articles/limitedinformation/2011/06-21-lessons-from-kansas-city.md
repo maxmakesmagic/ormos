@@ -102,7 +102,11 @@ render_recovery:
   - Priests of Norn
   occurrences: 39
 ---
+<div class="drop-cap">
+
 I spent the last two weekends doing coverage at [Pro Tour Nagoya](/en/events/2011/ptnag11/sharfman-masters-magic-weekend-nagoya) and [Grand Prix Kansas City](/en/events/2011/gpkan11/lsv-vapor-snags-a-trophy-in-kansas-city). In addition to racking up a lot of frequent flier miles, and putting on a couple of pounds from all the sushi, tonkatsu (breaded, deep fried pork), and BBQ that I ate, I got to learn a lot about *New Phyrexia* Limited by watching the best players in the world duke it out in two of the most important Limited tournaments of the year.
+
+</div>
 
 Want to know the most interesting things that I learned in Kansas City? Then read on!
 

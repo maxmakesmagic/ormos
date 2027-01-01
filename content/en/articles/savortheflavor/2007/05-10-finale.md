@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ![Future Sight](https://i.ormos.uk/d6/7d/d67d84c180ae2d912d8c3afd49fd11219f52f792b62499d0959cd7068b12e42b.jpg)
 
+<div class="drop-cap">
+
 By now you've seen *Future Sight*, the third act of our 'nostalgia' block. Since Matt Cavotta was generous enough to offer me a guest slot here on Taste The Magic, I'm going to use this chance to talk about the whys, whos and hows of this set's readily apparent and striking visual differences.
+
+</div>
 
 ### It's a Bookend
 

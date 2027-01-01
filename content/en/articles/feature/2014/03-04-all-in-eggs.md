@@ -83,7 +83,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 A Tron deck with sideboard [Blood Moon](https://web.archive.org/web/20140304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)? Now I've seen everything. 
+
+</div>
 
 ![Emrakul, the Aeons Torn](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Emrakul%2C+the+Aeons+Torn)
 

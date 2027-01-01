@@ -88,7 +88,11 @@ archive_source:
   sha256: 306091c31eeb73672473fae008c2b89c2193f7930d1dd06eb20e054957498a1f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 [](#)The Orb of Insight has returned!
+
+</div>
 
 Almost surely the most anticipated Orb in **magicthegathering.com** history, this one holds the keys to unlock many of *Time Spiral's* mysteries. As you read this, *Time Spira*l is probably the most secret set in a *very* long time at this stage, so we're hoping you'll find the Orb of Insight that much more fun to play with. 
 

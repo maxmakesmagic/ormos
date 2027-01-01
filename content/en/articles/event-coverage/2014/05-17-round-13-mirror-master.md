@@ -58,7 +58,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Call it the stretch run. Call it the elimination rounds. Call it do or die. Call it some pretty tense **Magic**.
+
+</div>
 
 No matter what you call these last few rounds before the Top 8, there's no doubt that every match seems to count that much more for every player in contention. And when those players just happen to be teammates playing a 75-card mirror, and those teammates happen to both be ranked in the Top 10, and those ranked players are vying for spots in the World **Magic** Cup...well, suffice to say there's a lot on the line here.
 

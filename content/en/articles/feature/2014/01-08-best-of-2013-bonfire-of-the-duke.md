@@ -75,7 +75,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Jund has been the scourge of Constructed formats for years. You either love it or hate it, and Reid Duke is definitely the former. With a win at the [**Magic Online** Championship](/en/articles/event-coverage/2011/11-19-2011-magic-online-championship-final) with the same deck, albeit in a different format, Reid is no stranger to the archetype. 
+
+</div>
 
 ![Bonfire of the Damned](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bonfire+of+the+Damned)
 

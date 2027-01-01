@@ -197,7 +197,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Last week's card vs. card vote pitted two of the most powerful 1-casting cost creatures in the game's history. Which deserves the slot? The people have spoken! 
+
+</div>
 
 ![](http://www.wizards.com/magic/images/mtgcom/fcpics/features/10e_week5_winner_1ej0emh3gk.jpg)  
 **Mogg Fanatic returns in *Tenth Edition*!**  

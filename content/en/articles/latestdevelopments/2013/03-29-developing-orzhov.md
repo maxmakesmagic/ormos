@@ -104,7 +104,11 @@ render_recovery:
   - Vizkopa Guildmage
   occurrences: 39
 ---
+<div class="drop-cap">
+
 Today's article marks the end of Latest Development's exploration of the *Gatecrash* guilds, and we're wrapping up this exercise in the only way that really makes sense, by paying all due respects to the Orzhov guild and its patriarch, Obzedat, Ghost Council. If there is a real pecking order among the guilds, then the Azorius Senate and Boros Legion, as the architects of the law and its martial enforcers, respectively, have meaningful and legitimate claims to the top spot. The Orzhov Syndicate scoffs at legitimacy—power belongs to those who possess it. While every merchant enjoys the protection of the syndicate enforcers, while every citizen pays blind obedience (and tithes actual money) to the syndics at the church of deals, and while its army of lawyers profitably mediate nearly every contract dispute, you'd be hard-pressed convincing the citizens of Ravnica that any other guild held nearly the same sway over their daily lives. 
+
+</div>
 
 ![](https://i.ormos.uk/69/d2/69d24fcf9409395506d9454776c1b3ceeb74acd675211972a517f8dfbc152b96.jpg) 
 

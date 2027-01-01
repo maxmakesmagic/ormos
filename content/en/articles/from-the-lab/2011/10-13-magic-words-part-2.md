@@ -249,7 +249,11 @@ render_recovery:
   - Wrath
   occurrences: 333
 ---
+<div class="drop-cap">
+
 Welcome back to the Lab! This week, as promised, I shall deliver the rest of the results for the Pick-a-Word Build-Around Contest! Confused parties should [consult Part 1](/en/articles/from-the-lab/2011/09-29-magic-words-part-1), or any recent Lab article with a plug about this contest. Excited parties (you're out there, right?) should finish reading this sentence.
+
+</div>
 
 ![](https://i.ormos.uk/6b/8d/6b8d1c3e0ba5ce384bd42e945ec1c4ab1ee1d324cfafac0ef697e4db1b849aa1.jpg)
 

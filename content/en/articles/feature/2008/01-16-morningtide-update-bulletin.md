@@ -76,7 +76,11 @@ archive_source:
   sha256: e5278941a6f496c9c82a0545bd667395662e8bf1d5702ac98c76d115c4800b4b
 render_recovery: []
 ---
-The*Morningtide* Prerelease is days away, which means that it's time for another round of Oracle fixes and Comp Rules updates. These updates happen *only* when a new set is released, so corrections or improvements that have come to our attention over the past few months are being implemented now. In addition, some rules changes are necessary to make the new cards work.
+<div class="drop-cap">
+
+The *Morningtide* Prerelease is days away, which means that it's time for another round of Oracle fixes and Comp Rules updates. These updates happen *only* when a new set is released, so corrections or improvements that have come to our attention over the past few months are being implemented now. In addition, some rules changes are necessary to make the new cards work.
+
+</div>
 
 The biggest part of the last update was the Grand Creature Type Update. The biggest part of this update is fine-tuning the last update! That project was so immense that some cards were overlooked and some mistakes were made (sorry, Raveka!), but thanks to all y'all out there in Internetland, we're getting everything in shipshape shape.
 

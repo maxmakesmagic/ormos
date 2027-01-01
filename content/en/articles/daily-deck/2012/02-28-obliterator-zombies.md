@@ -99,7 +99,11 @@ render_recovery:
   - Phyrexian Metamorph
   occurrences: 39
 ---
+<div class="drop-cap">
+
 Right after *Dark Ascension*'s release, we took a look at Craig Wescoe's [Blue-Black Zombie deck](/en/articles/daily-deck/2012/02-07-zombies), which put the persistent undying *Innistrad* tribe to good use. At Grand Prix Baltimore this past weekend, Matt Scott followed up on the archetype by putting up a Top 8 finish with the shambling monsters!
+
+</div>
 
 Scott's deck still has the same powerful *Dark Ascension* Zombie core as Wescoe's—Geralf's Messenger, Gravecrawler, and Diregraf Captain—but the similarities quickly taper off. Whereas Wescoe is set up to play more of a control game with Distress and Liliana of the Veil, Scott is prepared to smash opponents with Sword of War and Peace and even Phyrexian Obliterator!
 

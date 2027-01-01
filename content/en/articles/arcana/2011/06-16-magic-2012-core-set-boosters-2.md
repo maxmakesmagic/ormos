@@ -68,7 +68,11 @@ archive_source:
   sha256: 81b4674f93881af54122547fa80b3f1720676461a1e21d46a151da7587b071cb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time to look at some booster packs for the ***Magic** 2012* Core Set. Are you ready? You probably are. Even if you don't think you are, let's do it anyway. Who knows, you might surprise yourself with how ready you are. The readiness was inside you all along!
+
+</div>
 
 ![](https://i.ormos.uk/07/c3/07c306e4f12ab3de827357aa477f324c6f9c455fbf5d17661dfaf5f0e9abaad1.jpg) 
 

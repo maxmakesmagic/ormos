@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab. [The preview cards](https://web.archive.org/web/20120910000000/https://magic.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/returntoravnica/cig) from *Return to Ravnica* have been floating into focus lately, after dwelling just beyond our knowledge for months. There's a lot to like from what I've seen so far—particularly from the Izzet League, the guild that I most identify with out of the five in the set. Hypersonic Dragon is all sorts of wowsers, and Niv-Mizzet, Dracogenius presents a slightly different take on the [Firemind](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=96952).
+
+</div>
 
 The blue and the red. Cold, careful planning steeped in seething emotion. The coexistence of action and inaction. That moment when you're all but committed to an action, the idea teetering on the brink of time. It's a precarious window, that decision zone, otherwise known in **Magic**al terms as the stack. It's a cylindrical void that all spells pass through, hovering over the board like a clear shadow, a place made up of intersecting mind channels, which can respond to each other instantaneously. It's a subsonic field of the just-before-now.
 

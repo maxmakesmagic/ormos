@@ -68,7 +68,11 @@ archive_source:
   sha256: 1676bc135bee8c19df7f36c37cb5eec3fa434a773aee7683b89b0e0071187e6c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello everyone. As this is the first time we've ever done anything like *The Great Designer Search* we are learning as we go. The lesson of last week was "too much text, for all that is holy, too much text!". Last week was even longer than it would have been since we included my comments for both weeks, but we've decided to try something a little different this week. This week the episode is broken into two parts. The first part that you're about to read will eliminate three candidates from last week's Design Challenge and then show all the submissions for the third Design Challenge.
+
+</div>
 
 Then Friday we'll have the second part with the judges' comments and the eliminations (yes another change - we will now be eliminating candidates the same day we judge the submissions). We will be repeating the applicant's submissions on Friday so that you can refer to them but our hope is that because you read them today you can just skip/skim those sections (unless you need to refer to them). Also, this will give all of you a chance to respond on the boards what you think before the judges give their two cents. Hopefully, this will make *The Great Designer Search* a little easier to read and a little more interactive. Finally, a couple of candidates submitted photoshopped card mockups that are pretty fun. We don't want to bias the audience's opinion of the card designs with these mockups, so we're going to present the mockups in the Friday article.
 

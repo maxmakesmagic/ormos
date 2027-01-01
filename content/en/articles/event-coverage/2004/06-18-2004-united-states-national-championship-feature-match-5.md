@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Osyp Lebedowicz](https://i.ormos.uk/7d/0f/7d0f8791b63aed68c04764895db1ab4019fb2bdaf8f4ac818c2c52b40e77376e.jpg)
 
+<div class="drop-cap">
+
 There were some rumblings that Seth was particularly scared of the CMU Elf and Nail deck, and he expressed this as soon as he got to the feature match table.
+
+</div>
 
 Seth- "My deck is terrible against you."  
  Osyp- "I love how Goblin decks now have seven or eight casting cost stuff like Insurrection and when you ask, 'How are you going to cast all that?' the answer is always Skirk Prospector."  

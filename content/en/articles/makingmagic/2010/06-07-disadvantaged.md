@@ -84,7 +84,11 @@ archive_source:
   sha256: 6dd5c18bf5a08d0c19d4baa3eee2f06ecd98e284f0578ccfcf0434547ec062a2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Aura Week. For those with excellent memories, you might remember that we sort of had an Aura week back in April of 2002. (You can read my article for it [here](/en/articles/makingmagic/2002/04-15-some-enchanted-card-type).) Technically it was just Enchant Creature Week so the two theme weeks aren't strictly identical. (Power to the noncreature Auras.) After eight years, we thought it was time for an encore. Some of you might think that we've chosen to do Aura Week here on **magicthegathering.com** because there's a strong Aura theme in *Rise of the Eldrazi*. The truth though is that this theme week is being done in conjunction with our publishing department. Aura, the **Magic** subtype, has written a tell-all book called *Disadvantaged* and I thought I'd use my column today to give you a few excerpts on some of the sections that are more relevant to **Magic** players.
+
+</div>
 
 One last thing before we dive in. I have been asked to remind you that this book was written by Aura and his opinions do not reflect those of Wizards of the Coast, Hasbro or **magicthegathering.com**.
 

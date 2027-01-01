@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Last week we explored [Martyr of Sands](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyr+of+Sands) as a potentially killer card for a new Extended format. [The deck](/en/articles/buildingonabudget/2009/11-11-the-meek-and-the-martyred) aimed to control the game with massive life swings and the end-game combo of [Thopter Foundry](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thopter+Foundry) and [Sword of the Meek](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+the+Meek). Unfortunately, I still have not gotten a chance to play my Martyr Foundry deck in real life yet. My girlfriend's birthday party interfered with the Extended tournament!
+
+</div>
 
 ![](https://i.ormos.uk/6c/12/6c122d9b55f7b471dd96f46fa818ae095b5bbe3b64cdc113aa4b907799454032.jpg)  
 

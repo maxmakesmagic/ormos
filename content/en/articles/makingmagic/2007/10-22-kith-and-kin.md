@@ -94,7 +94,11 @@ render_recovery: []
 ---
 *Mark Rosewater is in Germany this week for the [**Magic** Invitational](https://web.archive.org/web/20071022000000/https://magic.wizards.com/en/events/coverage/tiago-triumphant). The good news is that he still sent in his article as normal... the bad news is that he didn't have access to the theme week schedule, and accidentally wrote his article on an upcoming theme! Rather than try to scramble for a replacement column at the last minute, we decided to just give you a preview of the upcoming Kithkin Week, when Mark will no doubt deliver an in-depth column on planeswalkers. Enjoy!*
 
-Welcometo Kithkin Week! This is our first *Lorwyn* tribe theme week (and yes, there will be more of them -- although beware that we've already had Goblin and Merfolk weeks). We thought we'd start small. Okay, that's it for the short jokes. I tapped myself out for [Dwarf Week](/en/articles/makingmagic/2005/11-21-thirty-two-short-columns-about-dwarves), and really enough with the small talk (no really, that was the last one). So what am I going to talk about? Well, the Kithkin represent a very common problem we face in design so I thought for today's column I would examine this issue and explain how we deal with it. In addition, I'll touch upon a few of the other design challenges presented by Kithkin.
+<div class="drop-cap">
+
+Welcome to Kithkin Week! This is our first *Lorwyn* tribe theme week (and yes, there will be more of them -- although beware that we've already had Goblin and Merfolk weeks). We thought we'd start small. Okay, that's it for the short jokes. I tapped myself out for [Dwarf Week](/en/articles/makingmagic/2005/11-21-thirty-two-short-columns-about-dwarves), and really enough with the small talk (no really, that was the last one). So what am I going to talk about? Well, the Kithkin represent a very common problem we face in design so I thought for today's column I would examine this issue and explain how we deal with it. In addition, I'll touch upon a few of the other design challenges presented by Kithkin.
+
+</div>
 
 ### Race Relations
 

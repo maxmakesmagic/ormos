@@ -184,7 +184,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 The stars of Nyx shone brightly for Fabrizio Anteri here at Grand Prix in Manchester as the Venezuelan claimed his second Grand Prix trophy in three weeks. With previous Top 8s at Grand Prix in Warsaw, Antwerp, and London, where he is currently living, Anteri had already established himself as one of the household names on the European circuit; now he's firmly enshrined in the pantheon of back-to-back Grand Prix winners.
+
+</div>
 
 The format this weekend has been *Theros* Block Constructed, and while Pro Tour *Journey into Nyx* had certainly set the stage for this Grand Prix, players yet managed to come up with new and exciting ideas. Some combined Dictate of Kruphix and Scourge of Fleets to create a wholly new deck, others added more Ajani, Mentor of Heroes to existing archetypes to gain an edge in midrange mirrors largely decided by planeswalkers. Purphoros, God of the Forge was brought to the fore, as was Revel of the Fallen God. Top 8 competitors Nikolas Labahn and Sebastian Knörr even unearthed mono-black, in two distinct versions at that, one aggressive, one very much control-oriented. With just over half the players in the Top 8 running Courser of Kruphix, there was more variety on display than many had imagined possible. 
 

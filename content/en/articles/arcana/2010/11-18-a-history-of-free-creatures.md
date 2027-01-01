@@ -68,7 +68,11 @@ archive_source:
   sha256: 530e24f30de36e65829e3d24b69ef9726a40535e1893432d672b1069edfd4559
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With *Scars of Mirrodin*, there is finally a zero-cost 1/1 in **Magic**. And it's been a long time coming. Come with us now as we take a look at the rich history of ![0 generic mana](/assets/mana/colorless0.svg)!
+
+</div>
 
 There are also cards [Shifting Wall](https://web.archive.org/web/20101118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shifting+Wall) and [Phyrexian Marauder](https://web.archive.org/web/20101118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Marauder), which could technically cost zero mana but go straight to the graveyard. They don't count. And neither do creatures with alternate ways of getting onto the battlefield, like [Allosaurus Rider](https://web.archive.org/web/20101118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Allosaurus+Rider) or [Spirit of the Night](https://web.archive.org/web/20101118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+of+the+Night). Or [Cheatyface](https://web.archive.org/web/20101118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cheatyface). Looks, let's just do this, okay? Any creatures that aren't here were skipped on purpose.
 

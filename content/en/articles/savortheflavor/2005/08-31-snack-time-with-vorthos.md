@@ -76,7 +76,11 @@ archive_source:
   sha256: 3604f8fe8729027f7adb95a2e0da2195edc1d71e0462fa0666914e35696ad675
 render_recovery: []
 ---
+<div class="drop-cap">
+
 For those of you who have not been frightened away, welcome back to Taste the Magic. Before we dive back into all things magically tasty, I want to address the surprisingly voluminous response to our [kick-off article](/en/articles/savortheflavor/2005/08-24-the-flavor-of-magic). First of all, I'd like to thank those of you who sent in ideas and topics for future articles. There's enough meat from just one day's emails to feed an entire year of articles. There are clearly some very hungry flavor fans out there. Secondly, I'd like to thank those of you who so graciously and enthusiastically welcomed me and our flavor-packed format to **magicthegathering.com**. And then there was Mr. Drearypants.
+
+</div>
 
 I did receive a few emails from him as well. He was annoyed by a perceived bias of flavor over mechanics. He was insulted by the phrases; “dead inside” and…. “Mr. Drearypants.” ![](https://i.ormos.uk/bd/22/bd22f1c9b6cff186e88ffbe138eba55b190c6237fe8da151d731550cec48cff4.jpg)To tell you the truth, I am surprised to hear that he felt anything at all- because he was *not supposed to exist!* I thought we were poking fun at a phantom gamer, a fictitious grump, **Magic's** Kaiser Soze, a nemesis against whom all the flavorphiles could rally. (And rally they did!) The fact that there are people out there who identified with Game A and Mr. Drearypants is fascinating to me. Why would anyone prefer a game without flavor over *the very same game* with all the goodies?
 

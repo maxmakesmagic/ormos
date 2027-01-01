@@ -76,7 +76,11 @@ archive_source:
   sha256: 79807c80425baa58201c6c8e2bac0e8695d81b79d81e0b247e32e916ef118e56
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ah, *Conspiracy*. It's a secret to everybody. Well, not anymore—I'm incredibly excited for you all to see the set. After months of teasing, hidden messages, and sly references, you will soon be able to see the the entire set at the [Card Image Gallery](https://web.archive.org/web/20140521201825/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/conspiracy/cig). 
+
+</div>
 
 When creating the *Conspiracy* set, the goal was to take some big swings on making a unique draft environment. We wanted to create an opportunity for large and exciting things to happen in a *Conspiracy* draft that wouldn't necessarily happen in a regular draft—and letting us put draft actions of various types in the packs let us do just that. 
 

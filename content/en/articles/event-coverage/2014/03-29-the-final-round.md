@@ -43,7 +43,11 @@ archive_source:
   sha256: 410e75ffcc1ebd0ece897b486fd82d42f0dfad6a75d86134691e9444f635ddb3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 For Lars Dam and Tamas Glied, both of whom locked their seat in the Top 4 tomorrow, their match was nothing more than a warm-up. With the pressure off, the two players had a fairly relaxed match, with Glied taking down Dam 2-0. When the two came up, Glied greeted Dam with a smile. "See you in the finals tomorrow?" he asked, as Dam nodded in agreement.
+
+</div>
 
 It's hard not to be confident when you are locked into the playoffs, but for a few players battling in the final round for a seat in Sunday's Semifinals, it was far from relaxed. While the atmosphere for the event was generally light, with all players drafting and enjoying the trip when leading up to this event, the final round is often going to change the mood. For a few players, things got serious. 
 

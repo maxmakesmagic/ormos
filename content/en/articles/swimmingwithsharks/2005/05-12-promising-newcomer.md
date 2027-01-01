@@ -800,7 +800,11 @@ render_recovery:
 ---
 ### The Predecessors
 
+<div class="drop-cap">
+
 A White card that produces four 1/1 token creatures is nothing new. As far back as *the very first* Pro Tour, then-Canadian National Champion Eric Tam made the Top 8 of that inaugural event with a four-color Green deck utilizing, among countless other strange and mismatched cards, Icatian Town as a finisher.
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Eric Tam, Top 8 - Pro Tour New York 1996</h2>

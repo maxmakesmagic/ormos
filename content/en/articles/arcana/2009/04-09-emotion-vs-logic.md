@@ -70,7 +70,11 @@ archive_source:
   sha256: 5f6d405809df0ab7ee173ebe065643ecdccfcb33023f265b911e3b8dbe50c826
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Sometimes, we look up from our hard work and see that people are clustered around the whiteboard arguing about something:
+
+</div>
 
 ![](https://i.ormos.uk/21/6b/216be8d70d89e2f2391586f22b3711af1f1f3ebfa3594621b8965cfc33d94949.jpg) 
 

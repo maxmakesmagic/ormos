@@ -93,7 +93,11 @@ render_recovery:
   - Lightning Strike
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Ah, yes, the promise of a new year. I certainly hope everyone had a great holiday season and that we all took some time to reflect on the past year. Even though the Western calendar has a relatively arbitrary end date, I still find it useful as a reminder to take stock of the previous year and plan for the next one. This usually comes in the form of promises to exercise more often or reach a work- or school-related goal.
+
+</div>
 
 Too often, these resolutions aren't met. Sometimes the goals are just too big, and that makes them daunting. Daunting tasks can paralyze action, and in the end we just give up. This is the reason I prefer to set simple, reachable goals that add up to a bigger goal. Improving our health and working toward career goals are totally worth pursuing, but this is Limited Information, so we are going to focus on **Magic**-related goals. 
 

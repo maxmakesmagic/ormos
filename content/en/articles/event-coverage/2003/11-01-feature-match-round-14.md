@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Feature Match: Berkowitz vs. Walamies](https://i.ormos.uk/11/7a/117a7a0e657d4d215a6e2c98ec8ce610f545a62417452db09926896ce2eec6d1.jpg)
 
+<div class="drop-cap">
+
 About a year ago, Walamies was about to fall off the Pro Tour, and Berkowitz was playing in PTQs. Since then, Walamies came back with a vengeance on the Pro Tour, Masters and in the World Teams competition, with some great finishes that have put him on the Tour for a while, and padded his bank account nicely. Berkowitz has a Pro Tour Top 8 and a Nationals Top 4 along with a great finish at Worlds. Just goes to show you that in competitive Magic, a year can make a world of a difference.
+
+</div>
 
 ### Game 1
 

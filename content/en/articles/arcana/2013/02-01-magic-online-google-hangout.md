@@ -71,7 +71,11 @@ archive_source:
   sha256: 0ef936c54333fb7e14be09f4fedb05db0a47c5ef5cb907b512f522c0cc160827
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Oh, hello! Would you like to know more about the **Magic Online** wide beta client? And would you like to learn these things by watching the recorded video of a Google+ Hangout that walks through the new features of the client and answers some common questions asked by the **Magic Online** community? Well, good news! Sean Gibbons is your host, and he's talking to Chris Kiritz and Ryan Spain. There's even a very brief cameo appearance by Worth Wollpert! That's what's happening!
+
+</div>
 
 ![](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)[.](http://www.youtube.com/embed/d6Yjo8DMRdg)
 

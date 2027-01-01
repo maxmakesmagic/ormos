@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 16
 ---
+<div class="drop-cap">
+
 Grab your sabres and put on your white gloves—today we're going fencing! 
+
+</div>
 
   
   

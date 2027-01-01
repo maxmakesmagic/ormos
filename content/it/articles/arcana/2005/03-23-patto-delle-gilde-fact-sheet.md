@@ -62,7 +62,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 Il secondo set del [Blocco Ravnica](/en/articles/arcana/2004/12-16-ravnica-revealed) si chiamerà *Patto delle Gilde*.
+
+</div>
 
 <table><tbody><tr><td><b>Nome del Set </b></td>&#10;<td><i>Patto delle Gilde</i></td>&#10;</tr>&#10;<tr><td><b>Blocco</b></td>&#10;<td>Set 2 di 3 del Blocco Ravnica </td>&#10;</tr>&#10;<tr><td><b>Numero di Carte</b></td>&#10;<td>165</td>&#10;</tr>&#10;<tr><td><b>Data di Release </b></td>&#10;<td>3 Febbraio 2006</td>&#10;</tr>&#10;<tr><td><b>Tornei di Anteprima Mondiale</b></td>&#10;<td> 21 Gennaio 2006</td>&#10;</tr>&#10;<tr><td><b>Anticipazioni <br>su magicthegathering.com</b></td>&#10;<td>3 Gennaio 2006</td>&#10;</tr>&#10;<tr><td><b>Design Team</b></td>&#10;<td>Mike Elliott (lead)<br> Aaron Forsythe<br> Devin Low <br>Brian Schneider</td>&#10;</tr>&#10;</tbody></table>
 

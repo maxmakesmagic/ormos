@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ### Back in the Day
 
+<div class="drop-cap">
+
 The preparation for *Tenth Edition* began even before R&D had finished with the previous core set, *Ninth Edition*. We had been stockpiling ideas for cards to include, and they couldn't all go in *Ninth*. So once the book was closed on *Ninth Edition*, I immediately logged into our Multiverse database and created the "10E" set, then started populating it with cards that we had talked about.
+
+</div>
 
 The very first cards I added to that set were the following:
 

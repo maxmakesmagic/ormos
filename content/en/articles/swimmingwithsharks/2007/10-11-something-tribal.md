@@ -816,7 +816,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 It's Tribal Week here on **magicthegathering.com**, and just to celebrate, the Extended metagame decided to sync up with the site. Check out that new first place archetype! With less than 24 hours until the [Pro Tour](/en/events/2007/valencia07/pro-tourvalencia-2007), Goblins jumps three percentage points from second to first; meanwhile last week's darling, CounterTopTog (CounterTopGoyf), falls 17%, a long way from its previous seat in first position.
+
+</div>
 
 <section class="archive-deck" data-deck>
 <a id="lucindos_sample_goblins_update"></a><h2>Lucindo's Sample Goblins Update</h2>

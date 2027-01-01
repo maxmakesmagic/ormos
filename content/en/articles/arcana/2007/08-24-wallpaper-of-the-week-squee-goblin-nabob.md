@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Greg Staples's **Squee, Goblin Nabob** from the *Tenth Edition* set. Enjoy.
+
+</div>
 
   
 

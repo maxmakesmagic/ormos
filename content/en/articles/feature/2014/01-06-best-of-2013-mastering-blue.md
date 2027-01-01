@@ -75,7 +75,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello everyone!
+
+</div>
 
 It's a pleasure to be bringing you the latest brews and technology from the various formats throughout **Magic**, but first I'd like to highlight the best decks from 2013. 
 

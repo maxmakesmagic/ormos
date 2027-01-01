@@ -64,7 +64,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When the LoadingReadyRun crew sits down to draft, tragedy strikes! …and then the power goes out. What does LRR do to get through such a difficult time? A different kind of draft. 
+
+</div>
 
 And make sure to watch for a very special guest!
 

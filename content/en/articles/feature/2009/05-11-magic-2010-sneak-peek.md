@@ -71,7 +71,11 @@ archive_source:
   sha256: 9ab9ef2d222d7a479a8456e15375ac1322fec199103395c7a0e786ec593bd98f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In February, as you might recall, Aaron Forsythe [announced](/en/articles/feature/2009/02-23-recapturing-the-magic-with-magic-2010) ***Magic** 2010*, short for **Magic: The Gathering** 2010 core set, due out this summer. Unlike previous core sets, almost half of the cards in ***Magic** 2010* will be all-new cards—cards like this one, which Aaron showed you in his article:
+
+</div>
 
 ![](https://i.ormos.uk/c3/6a/c36af9f4ace0843def0fe2b16028f8f9dc1a63f1da97c87e262207b0c4e98cd0.jpg)  
 

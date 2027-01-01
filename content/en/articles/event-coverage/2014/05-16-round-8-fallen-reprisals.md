@@ -58,7 +58,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Anthony Lee, an Australian, was the lone wonder from down under who had already locked up his return ticket for tomorrow. "I ignored everything my teammates were saying, and it worked out. I'm 5-2 and they're all 3-4," said Anthony Lee as he sat down for his first feature match.
+
+</div>
 
 Doing so was particularly impressive considering this was just his second Pro Tour, one he qualified for by winning an Australian PTQ. Lee was pretty happy to already be well outpacing his 202nd place finish at Pro Tour Nagoya in 2011.
 

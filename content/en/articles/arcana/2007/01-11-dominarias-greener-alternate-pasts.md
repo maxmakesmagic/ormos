@@ -110,7 +110,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Dominaria’s present is an apocalyptic wasteland battered by storms of time. In the *Time Spiral* set, however, some timeshifted cards represented glimpses of more innocent times. Dominaria’s past lived again in cards like Ith, High Arcanist or Saffi Eriksdotter.
+
+</div>
 
 <table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Ith, High Arcanist" src="https://i.ormos.uk/69/cd/69cd71f1ec9aceebd2e3ac78ad688c4acabc95b7b95bc253e113d56243fd6923.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Saffi Eriksdotter" src="https://i.ormos.uk/54/be/54be7f3601f6893e4ef5d8d1294f535a7a61d1a43dbb177d33477596fa7d943d.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

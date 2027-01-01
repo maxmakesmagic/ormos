@@ -68,7 +68,11 @@ archive_source:
   sha256: ada28eebc1453c3a351ddb72302975082e67b207abd0b3cad48c00e7504d1a2a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The *Deck Builder's Toolkit* is back, and it's being refreshed!
+
+</div>
 
   
 

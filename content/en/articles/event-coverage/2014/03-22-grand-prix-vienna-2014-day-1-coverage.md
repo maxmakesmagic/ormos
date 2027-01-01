@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gpvie14/saturday_closing.jpg)
 
+<div class="drop-cap">
+
 Day 1 of Grand Prix Vienna is in the books. It was an amazing day full of exciting matches, crazy blowouts, surprising turnarounds, and, not least of all, a number of interesting deck-building decision. In other words it was a great day full of **Magic**. 1,208 players entered the tournament this morning, only 149 of them escaped the carnage of today's nine rounds of Sealed Deck play with seven or more wins.
+
+</div>
 
 Those 149 will return tomorrow for the Booster Draft portion of the tournament. Overnight, (1) Jérémy Dezani, (22) Raphaël Lévy, Christian Seibold, and Johan Verhulst lead the standings with perfect records of 9-0, but not far behind are famous players like Denniz Rachid, Patrick Dickmann, Lukas Jaklovsky, and Lukas Blohon who all went 8-1, while David Reitbauer, Arjan van Leeuwen, Samuele Estratti, Florian Koch, Thomas Holzinger, (13) Stanislav Cifka and a host of others all went 7-2.
 

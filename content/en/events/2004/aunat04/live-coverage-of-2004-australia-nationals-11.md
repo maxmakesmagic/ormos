@@ -88,7 +88,13 @@ render_recovery:
   - Hoverguard Sweepers
   occurrences: 68
 ---
-![](https://i.ormos.uk/ec/04/ec045d0d9ad807c47b893abc84ef6a60f3f369ac89974d61fbeb1232016273d5.jpg) After winning the die roll Tim He elects to play first. Sunbeam Spellbomb is the first card down for Bryce Trevilyan and it is met by a second turn Bonesplitter from He. An optimal turn two Lightning Greaves comes into play for Trevilyan and he attempts to summon a Grimclaw Bats but it is met with a Condescend from He.
+![](https://i.ormos.uk/ec/04/ec045d0d9ad807c47b893abc84ef6a60f3f369ac89974d61fbeb1232016273d5.jpg)
+
+<div class="drop-cap">
+
+After winning the die roll Tim He elects to play first. Sunbeam Spellbomb is the first card down for Bryce Trevilyan and it is met by a second turn Bonesplitter from He. An optimal turn two Lightning Greaves comes into play for Trevilyan and he attempts to summon a Grimclaw Bats but it is met with a Condescend from He.
+
+</div>
 
 Vulshok Berserker is the first creature to make it into play and it deals 3 points of damage to Trevilyan. Trevilyan finds a third swamp and uses it to play out a Fleshgrafter, he pushes the Greaves onto it but elects not to attack. He puts the splitter onto the Berserker and comes slamming into the red zone again. Fleshgrafter blocks, trading the two off and He follows up with a Quicksilver Behemoth thanks to two Vault of Whispers. Trevilyan plays Neurok Familiar however it flips over a Terror instead of an artifact, a card that would have obviously been useful in dealing with the 4/5 monster.
 

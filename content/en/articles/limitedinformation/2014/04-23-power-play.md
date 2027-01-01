@@ -90,7 +90,11 @@ render_recovery:
   - Blinding Mage
   occurrences: 16
 ---
+<div class="drop-cap">
+
 J*ourney into Nyx* has fully arrived, and with it all of the speculation, predictions, and excitement that comes with every new set. I've been browsing the [Card Image Gallery](https://web.archive.org/web/20140424063343/http://www.wizards.com/Magic/tcg/article.aspx?x=mtg/tcg/journeyintonyx/cig), getting acquainted with the new cards individually as well as the set as a whole. I'm sure you have as well. There is much to talk about with this set, as it seems to have upped the power level quite a bit across the board. 
+
+</div>
 
 *Born of the Gods* felt in many ways like *Theros, Jr*. The new mechanics—mainly inspired—never really found a place to shine, even if plenty of inspired cards saw regular play. But the biggest difference between *Theros* and *Born of the Gods* was the raw power level. *Born of the Gods* was significantly weaker than *Theros*. When we [talked about analogs](https://web.archive.org/web/20140423000000/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/287) and how to adapt to a new set, it was clear that the *Born of the Gods* analogs were generally weaker than their *Theros* counterparts. 
 

@@ -87,7 +87,11 @@ render_recovery:
   - here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Today's preview article is a little short, but I believe that in this case less is more. The card speaks (and howls) for itself. There's a saying that good men are hard to find. That's been true in the past, but it is not true now. We've come a long way from when pros like Bob Maher and Steve OMS complained that all creatures did was die. Creatures are stronger and more central to the game while the removal has been scaled back to allow them to shine. Two drops that are 2/2 with highly useful abilities have been elevated from an ability reserved for white mages to par for the course in the world of *Ravnica*. Good men are remarkably easy to find. That raises the bar on what it takes to be a good man. To keep its edge, white and its partner green needed to go the extra mile. If it had become standard to get a 2/2, then there was only one thing to do. What is it? Click here to see.
+
+</div>
 
 ![](https://i.ormos.uk/30/8a/308a8cf0304773e46f40f1aae9e8f2f058f7e38a08578d884b1032a0cee181e2.jpg)
 

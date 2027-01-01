@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
+<div class="drop-cap">
+
 At some point in every successful PTQ career there is a breakthrough moment when you realize that in order for your dream of holding a blue envelope to come true, you are going to need to do it with a finely tuned deck that has already demonstrated its ability to win. For as long as **Magic** has been discussed on the internet there have been players on either side who advocate or revile what used to be called "net-decking." Players may dream of innovating a format-defining deck, but sometimes you have to put aside those youthful notions and just play Faeries or Elves ... right?
+
+</div>
 
 This week I talked with a pair of players who resisted the call of the Fae, ignored the peer pressure of those pesky Elves, and stayed out of the Storm to win recent qualifiers with exciting new decks that were not on anyone's playtest gauntlets leading into their tournaments.
 

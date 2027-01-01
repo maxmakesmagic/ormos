@@ -85,7 +85,11 @@ render_recovery:
   - Rubbleback Rhino
   occurrences: 4
 ---
+<div class="drop-cap">
+
 When you look at the list of players with three of more Grand Prix titles to their name you see a lot of Hall of Fame rings. On that list are some of the today's heartiest road warriors as well as a couple of names from the early days of the Grand Prix. What you don't see a lot of are teenagers. With his win this past weekend at Grand Prix Houston, Shahar Shenhar just added his name to that list, all before his twentieth birthday.
+
+</div>
 
 ![](https://i.ormos.uk/54/c2/54c28d548af1c453d819011f256c3359eb9a8d224882a86c7db7a60b3f91e9ab.jpg)
 

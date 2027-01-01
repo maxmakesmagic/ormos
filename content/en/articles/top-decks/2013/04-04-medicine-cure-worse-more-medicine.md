@@ -157,7 +157,11 @@ render_recovery:
   - Flame Javelin
   occurrences: 187
 ---
+<div class="drop-cap">
+
 Once upon a time, there was Delver of Secrets; sometimes it would blind-flip on the second turn with a Mana Leak, and other times you had to put in a little elbow grease (or tap ![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif) for a Ponder) to produce an Insectile Aberration. In any case, it was a 3/2 flier for just one mana and won a laboratory full of tournaments... and was perhaps a little too good, at least for what it cost. 
+
+</div>
 
 "This Delver of Secrets seems to be winning a lot," commented one overlord of Research and Development. 
 

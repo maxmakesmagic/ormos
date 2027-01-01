@@ -71,7 +71,11 @@ archive_source:
   sha256: 2b4da2362c497480ee8d2cb2f3954a8b574aa710c933b856e35bf8aad43afaf9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 D**uels of the Planeswalkers** 2012 has some great loading screens. If you haven't played the game, you've missed some great shots of Planeswalkers. And if you *have* played it, you might not have allowed yourself to take the time to really soak in the awesomeness. So here's your chance to look at a few of the pieces commissioned specifically for [**Duels of the Planeswalkers** 2012](https://web.archive.org/web/20110815000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=Magic/Digital/DuelsOfThePlaneswalkers.aspx)!
+
+</div>
 
 ![](https://i.ormos.uk/84/69/8469e7b3bf90a88b37e10f63d02dfa88d0e852b01c6c2aea3b93af8bf4aa07fb.jpg)\
 ![](https://i.ormos.uk/66/67/6667f2f6925688a1603f3dc8fbc009067938bc303c064ff1054f19c13fffc912.jpg)\

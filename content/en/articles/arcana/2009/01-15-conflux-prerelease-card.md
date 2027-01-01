@@ -71,7 +71,11 @@ archive_source:
   sha256: dbb854fbe7cfd1584775e09cbbda3bbfa7caf2b6ecf7eb420b9b98c89fefa6bf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 What's that you say? You say you can't decide if you want to go to the [*Conflux* Prerelease](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3)? Even though there are not only [events all over the world](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) but also [thirty large Prereleases](/en/events/2009/prerelease-regional/alara-reborn-worldwide-regional-prerelease-schedule) for people who want to experience a big event?
+
+</div>
 
 Well, it's your decision, of course. We wouldn't want to *influence* you in any way. We just thought we’d mention (in a casual, offhand manner) that everyone who plays in a Prerelease will get one of these: 
 

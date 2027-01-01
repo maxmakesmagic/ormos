@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ![dawn_charm](https://i.ormos.uk/d3/ec/d3ec9d559f77b14dfa60312227bf740d6b7ef42de68a0ae338ee324ba15e50bd.jpg)
 
+<div class="drop-cap">
+
 Other than selecting how to play out your opening hand and which play to make each turn, the most difficult aspect in Limited, which is its strongest contrast to Constructed, is the combat phase. In Constructed you have near to perfect information about what tricks they might have because you know what cards each archetype plays. In white-green alone in this Limited format, there are 27 different cards that affect combat. But to allay your fears, it's far easier to figure it out than you might think.
+
+</div>
 
 When watching inexperienced players playing Limited, I often see the board clogged up with far too many creatures in a huge stand off. My games almost never look like this. So what are they doing wrong? They have no true understanding of the combat phase. They are afraid of what the opponent might be holding, they are unable to ascertain what he is holding from his plays and, even worse, they cannot even work out what creatures should attack and how the opponent's men should block even if no tricks are factored in at all.
 

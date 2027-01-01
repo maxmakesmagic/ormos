@@ -57,6 +57,10 @@ archive_source:
   sha256: 2761f346b9e4f7ed2f97958b7e2a396bc13a9a5daa88353baa43c11b8533b5ca
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to the Draft Viewer! Today, we have the Top 8 Draft from [Grand Prix–Boston](/en/events/2009/gpbos09/egolf-wins-big-in-boston)! The full coverage is available (including [decklists](/en/events/2009/gpbos09/egolf-wins-big-in-boston#2)), or you can go straight to the draft. Enjoy.
+
+</div>
 
 [![](http://www.wizards.com/mtg/images/daily/activity/act248_ss.jpg)](https://web.archive.org/web/20090805000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=8_2_2009_1)

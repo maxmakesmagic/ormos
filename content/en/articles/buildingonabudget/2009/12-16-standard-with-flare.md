@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Last week I had [a lot of fun](/en/articles/buildingonabudget/2009/12-09-i-lost-my-alara) suiting guys up with [Gigantiform](https://web.archive.org/web/20091216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gigantiform) thanks to [Sovereigns of Lost Alara](https://web.archive.org/web/20091216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sovereigns+of+Lost+Alara). I received a ton of positive feedback and strong suggestions for the deck. If you're looking to build the deck on a higher budget, I would update the mana base and find room for [Uril, the Miststalker](https://web.archive.org/web/20091216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uril%2C+the+Miststalker), [Birds of Paradise](https://web.archive.org/web/20091216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise), and [Noble Hierarch](https://web.archive.org/web/20091216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch).
+
+</div>
 
 ![](https://i.ormos.uk/c4/1c/c41c232876fb1329c5cd0b908c18c9aef5ba07a39ee7c7402b59348bb131835a.jpg)  
 

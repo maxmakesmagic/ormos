@@ -43,7 +43,11 @@ archive_source:
   sha256: 92985c46d6e9fe5b51330dd8c1f3876d566907f56eed6d8b4a55fa3ba32acd8e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Night and day. North and South. The dispositions of these two players could not be more different. American champion Antonino De Rosa came into the draft knowing the road Takuma Morofuji would walk down. Without exception, every Japanese draft put Morofuji into the omnipresent Boros aggro archetype. ![](https://i.ormos.uk/c3/1d/c31d3326719cff8553a8660649e3399320aff7329dca0f792ff8ecca1e676f29.jpg)*The two national champions sat with the team championship in the balance.*
+
+</div>
 
 With that in mind, De Rosa came to the table anticipating taking higher-toughness creatures. But the red cards just didn't come, and the Japanese monopolized pack after pack of solid picks. The consensus among the observers strongly favored Morofuji. Antonino was up against the wall. He didn't like his chances, but he knew his skill and Morofuji's inexperience could add up to bring home the bacon.
 

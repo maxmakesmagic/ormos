@@ -67,7 +67,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 With eight out of sixteen players opting for Blue-White-Red Flash in Standard, a mirror match was bound to happen sooner or later. As it turns out, when two Blue-White-Red Flash decks face off, the games tend to be long, taking place almost exclusively in the end-of-turn step, and the big questions are this: Who has the most lands, who can stick a big [Sphinx's Revelation](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation), and who manages to resolve their threats?
+
+</div>
 
 The burden of answering those questions was on Yuuya Watanabe and Shahar Shenhar. Shenhar, the youngest competitor at this World Championship, is one of the hottest talents in the game. At the age of 19, he has already racked up over 100 pro points. Today, sitting comfortably at a 4-1 record, he showed that he can compete with the best. Standing in his way is reigning World Champion Yuuya Watanabe, who is currently sitting at a 3-2 record.
 

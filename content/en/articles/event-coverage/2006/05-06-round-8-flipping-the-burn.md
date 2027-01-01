@@ -43,7 +43,11 @@ archive_source:
   sha256: fc55520d6fe704f54ccf4c4f4c98ae64c05a17b7650eefac43f6d743dd7ceaab
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Osyp Lebedowicz and Ruud Warmenhoven nearly stole the spotlight for this feature match, but Osyp's retelling of Ruud's tales of debauchery convinced me that this French feature match was far more civilized and printable, in spite of most of the dialogue between the players coming in French. ![](https://i.ormos.uk/a7/e0/a7e059e016eef5e05100eab838f67b2ac738ca30457d2014117c08d9c3874270.jpg)*Pierre Canali had another Day Two on his resume.*
+
+</div>
 
 Since his Pro Tour victory, Pierre Canali has spent nearly 18 months proving to the **Magic** world that he is far more than a fluke. To anyone who has been paying attention, Canali's efforts have been rewarded - Pierre can play. If you don't have respect for his skill and how hard he works at being good at **Magic**, then you simply don't have respect for the game. The dashing French dance instructor is an inventive deck designer and has surprised with the quality of his Limited play here this weekend, proving his skill set is even well-rounded.
 

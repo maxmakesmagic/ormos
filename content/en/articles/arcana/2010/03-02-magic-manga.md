@@ -70,7 +70,11 @@ archive_source:
   sha256: eef56e1c2eb44e80c397b4d737a5c9ab3e20b0f97c3c41c613b2bdff69d3cef0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last week, we announced a contest that's only open to residents of the United States. Today, we announce something that's coming to Japan. Everybody's happy! Except people who don't live in the US *or* Japan. Sorry about that, rest of the world.
+
+</div>
 
 Anyway! People of Japan! Take a look at the magazine *Dengeki-Maoh*.
 

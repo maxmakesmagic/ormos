@@ -207,7 +207,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to the first week of Selecting *Tenth Edition*! Each week, we'll walk you through the various votes on a page like this one. When you're done reading just follow the link at the bottom to send in your vote.
+
+</div>
 
 All set? Click here to reveal your first choice!
 

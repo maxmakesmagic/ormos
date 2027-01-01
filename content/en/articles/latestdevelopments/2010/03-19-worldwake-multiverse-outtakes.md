@@ -76,7 +76,11 @@ archive_source:
   sha256: a7ca9088c472c618e8e9d8d5b46a07a8a11fd88e87b35ad10b0bdb2646152725
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There is a storied tradition of Latest Developments authors using comments from Multiverse, the internal working database that we use to piece together **Magic** sets, as a window into **Magic** design and development. Somehow, I haven't managed to do much of that since *Worldwake* preview season. Today, I will make up for lost time and show you as many *Worldwake* Multiverse comments as I can squeeze into one article. I've done my best to choose bits that are as amusing as possible, but I'm sure we'll learn something practical along the way too.
+
+</div>
 
 The following is a key to the people you're about to read comments from.
 

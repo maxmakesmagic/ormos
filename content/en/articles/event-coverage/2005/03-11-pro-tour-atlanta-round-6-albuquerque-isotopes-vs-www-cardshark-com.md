@@ -43,7 +43,11 @@ archive_source:
   sha256: b4b8cf5169e6c6816be7552cec2778ff83e8fbcf1beff197a98afe3cfe5300ca
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Albuquerque Isotopes, or the team formerly known as "Make Fetch Happen" (they changed their name this year because it was no longer hip), finished 10th at Pro Tour-Seattle, but find themselves sitting on the bubble in this final round of Day 1, needing one more victory to secure a spot in Day 2. ![](https://i.ormos.uk/e5/b5/e5b58326cbb5961ae5b0b1d9969cae9c4dfb0dcbaefdce630ce5eff4de165ca7.jpg)*Mike Thompson, left, and Kai Budde each faced elimination.*
+
+</div>
 
 Sitting before them is a very familiar set of faces that combined together for the first time here in Atlanta. Marco Blume had prior commitments in Germany, leaving The Phoenix Foundation incomplete for this Pro Tour. When Dirk Baberowski stated he wasn't sure he wanted to attend either, it left Kai looking for teammates -- which he found in the form of Mattias Jorstedt and Bernardo da Costa Cabral. Things haven't gone as well as this uber-team had hoped Friday, and they too are sitting at 3-2, needing a win to secure a spot at the draft tables.
 

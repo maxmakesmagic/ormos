@@ -72,7 +72,11 @@ render_recovery:
   - Cryptic Command
   occurrences: 36
 ---
+<div class="drop-cap">
+
 Two cards unbanned, one card unbanned, and the entire format changes. Welcome to the new face of Modern. At first glance, it may not look too different from the Modern you played a few months ago. Many of the top decks are the same, and the field is comprised of a fairly predictable mixture of the available decks. Yet there were some places that these changes to the Modern banned list hit (and helped) pretty hard.
+
+</div>
 
 "There's less Jund," Team CFB Pantheon's William Jensen began. "It's all anyone really played, so..."
 

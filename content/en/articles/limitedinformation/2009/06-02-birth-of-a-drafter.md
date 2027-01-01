@@ -76,7 +76,11 @@ archive_source:
   sha256: a1286e32d2ca6ec29a42dd6315e192304c2da4b34b4fd6e9e6a2f951d3e0d1b4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When I was a baby-faced 11-year-old I went to the *Prophecy* Prerelease with some friends, but I didn't feel I was ready to play in the main event. I signed up anyway because I really wanted to get some of the new cards, but I dropped before the first round and just played with my friends all day, tinkering our decks with our newfound cards (one of my friends opened an [Avatar of Woe](https://web.archive.org/web/20090602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avatar+of+Woe), which gave him a distinct advantage—until I cleverly spent a dollar to buy a playset of [Spitting Earth](https://web.archive.org/web/20090602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spitting+Earth)s that could destroy his newfound bomb like it was nobody's business).
+
+</div>
 
 ![](https://i.ormos.uk/ba/4a/ba4a0d328346678bfb961c38daf7644934342f738ea6de16e98fbea25e591094.jpg)
 

@@ -583,7 +583,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 So it's Spirit Week, huh? So many cheesy jokes come to mind. Well, I'd best jump right into them…
+
+</div>
 
 I object to the whole notion of Spirit Week. I don't think that alcohol has any place on our website… whaaaaaa? Have I misinterpreted the relevant definition of “spirit”? Oh, how silly of me.
 

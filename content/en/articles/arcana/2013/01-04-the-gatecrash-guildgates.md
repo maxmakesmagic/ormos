@@ -71,7 +71,11 @@ archive_source:
   sha256: 79a0d0cd8a08e87d05dbf8122404bad11d0cccc0d13b6ed37ca8d7d4abbdcffe
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Remember the [Guildgates in *Return to Ravnica*](https://web.archive.org/web/20130104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&name=+%5BGuildgate%5D&set=%7C%5B%22Return%20to%20Ravnica%22%5D)? Well, it will come as no surprise to learn that there are five more in *Gatecrash*. Wanna see them? If not, look away now!
+
+</div>
 
 ### Orzhov Guildgate
 

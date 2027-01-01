@@ -76,7 +76,11 @@ archive_source:
   sha256: 335ac0f59d7c11b80c72c0470aead40f02480bce5a37f2989ba4225279cbbcb2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to (the end of) Fate Week!
+
+</div>
 
 Whenever I think of the word "fate," I cannot dissolve from my mind (for whatever reason) the sound of Watto's voice saying, "Eh? We'll let fate decide..."
 

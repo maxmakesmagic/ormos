@@ -49,7 +49,11 @@ render_recovery: []
 
 [Team Czech Republic vs. Team New Zealand (Unified Standard)](https://web.archive.org/web/20130804000000/http://magic.wizards.com/en/articles/archive/event-coverage/quaterfinals-all-or-nothing-2013-08-04)
 
+<div class="drop-cap">
+
 This quarterfinals matchup features two of the more experienced teams in the field. Hungary, led by Silver Pro Tamas Nagy, made it to the semifinals in last year's World **Magic** Cup and is looking to at least match that performance. Austria, led by Silver Pro Thomas Holzinger, had multiple Pro Tour Top 8 finishes on its roster, and was one of the favorites going into the event. The two teams now had to duke it out in the quarterfinals, and the format was Team Unified Standard.
+
+</div>
 
 There are two important aspects of Team Unified Standard: the coach and the decks. The teams had different views on both of them.
 

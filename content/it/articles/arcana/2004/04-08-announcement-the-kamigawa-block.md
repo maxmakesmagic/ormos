@@ -63,7 +63,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 L***ontano dal livello metallico di Mirrodin, in un angolo distante del "multiverso", giace Kamigawa, un mondo dove si fa la guerra contro i propri dei.***
+
+</div>
 
   
 

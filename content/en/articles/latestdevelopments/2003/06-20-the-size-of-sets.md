@@ -110,7 +110,11 @@ render_recovery:
   - latestdevelopments@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 One of the most common complaints I hear, especially from casual players, is that people have trouble keeping up with Magic because Wizards of the Coast produces too many cards too quickly. Of course, we are ultimately a business and it makes sense for us to print cards however quickly you guys will buy them. However, it would be a waste of our resources if we were printing so many cards that our audience never got around to trying out all the new cards from one set before the next set came out. With this in mind, we in R&D recently took a long look at the number of cards we put into each set and decided we want to mix things up a bit.
+
+</div>
 
 ### *Mirage* to *Scourge*
 

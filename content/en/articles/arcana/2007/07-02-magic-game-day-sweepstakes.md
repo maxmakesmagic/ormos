@@ -70,7 +70,11 @@ archive_source:
   sha256: 23e17192d519a8c1d722750631e781c941f3a38812208a2e3f514d9860e41295
 render_recovery: []
 ---
+<div class="drop-cap">
+
 By now, you've heard a million reasons to go to the inaugural [**Magic** Game Day](https://web.archive.org/web/20070702000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/07gameday): You get to crack open black-bordered *Tenth Edition* cards, play with the first Legends in Core Set history, and win awesome prizes in the North American Game Day [Scavenger Hunt](/en/events/2007/07gameday-hunt/magic-game-day-scavenger-hunt-official-rules)...oh yeah, and the free [Reya Dawnbringer](https://web.archive.org/web/20070702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reya+Dawnbringer) promo foil, too...
+
+</div>
 
 ![](https://i.ormos.uk/83/a0/83a096a3fc4b3c6af91a196ee20fc05c7058d3d4f95da3a495530f1de566bc4c.jpg)
 

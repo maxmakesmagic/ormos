@@ -52,7 +52,11 @@ archive_source:
   sha256: d68edb1c82e6f44abb6ce0dd8fcb61d172876f18d55eb4c177f7e024f3c8b675
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to the Draft Viewer! This time out, we've got another *Shards of Alara-Shards of Alara-Conflux* draft.
+
+</div>
 
 [![](https://i.ormos.uk/fb/6e/fb6e1ff197bdf85acc206c0d6b1241c95f85200c6680c61b97b60eb45c2a662f.jpg)](https://web.archive.org/web/20090408000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=aac274571)
 

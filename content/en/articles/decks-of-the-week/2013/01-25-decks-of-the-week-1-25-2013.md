@@ -50,7 +50,11 @@ archive_source:
   sha256: 4a21f837f3bfa4c3dfd196ba78f28f95031c6cd93b9d81be36254262472fdf26
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Congratulations to Grand Prix Bilbao winner Mitchell Manders and Grand Prix Sydney winner Allen Zhang for their victories! They will be heading to San Diego in May for Pro Tour *Dragon's Maze*, and you could join them! To do that, you must win a PTQ, which for the current season is using the Modern format. See the kinds of decks players are playing with these Top 8 lists, and find a PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#dgm)! Good luck; have fun! 
+
+</div>
 
 *   **Pro Tour *Dragon's Maze* Qualifier Season (Modern)**
 

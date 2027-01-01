@@ -62,7 +62,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 The card has a type and mana cost, so this week it's the *name submission* step for You Make the Card 3! Behold the card, and then [give us your name submission](/en/articles/youmakethecard3/2005/07-11-you-make-the-card-3-step-6-name-submission)! After all the submissions are in, you'll be able to vote your favorite candidate onto the card. 
+
+</div>
 
 ![You Make the Card 3 needs a name!](https://i.ormos.uk/0a/dd/0add71d2a28746cf901a16116a4c0aef70132125dba9f2883d7f46e30059d693.jpg "You Make the Card 3 needs a name!")
 

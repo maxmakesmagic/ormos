@@ -87,7 +87,11 @@ render_recovery:
   - Coiling Oracle
   occurrences: 2
 ---
-T this week's desktop wallpaper is Mark Zug's **[Coiling Oracle](https://web.archive.org/web/20060512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coiling+Oracle)** from the *Dissension* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Mark Zug's **[Coiling Oracle](https://web.archive.org/web/20060512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coiling+Oracle)** from the *Dissension* set. Enjoy.
+
+</div>
 
 
 

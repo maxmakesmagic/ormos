@@ -105,7 +105,11 @@ render_recovery:
   - Slaughter Games
   occurrences: 54
 ---
+<div class="drop-cap">
+
 This deck fit this user name too perfectly for me to gloss over it. mrgreed on **Magic Online** has taken a shell that looks a little like RWU Flash at first, but added a substantial helping of black to the deck for awesome trump creatures like Obzedat, Ghost Council and Olivia Voldaren, as well as, more importantly, Forbidden Alchemy and "most powerful card in the format" Unburial Rites. 
+
+</div>
 
  ![Nicol Bolas, Planeswalker](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Nicol%20Bolas,%20Planeswalker&options=) 
 

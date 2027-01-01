@@ -70,7 +70,11 @@ render_recovery: []
 ---
 [![](https://i.ormos.uk/b7/c5/b7c56b29f6615166f8bf866c99bac2bc7a91d999ecc7108dcb7868b1b4f367c4.jpg)](https://web.archive.org/web/20120227160439/http://www.wizards.com/magic/tcg/resources.aspx?x=mtg/tcg/products/sorcerersapprentice)
 
+<div class="drop-cap">
+
 As we [told you before](/en/articles/arcana/2010/07-07-share-magic-with-your-friends-contest), **Magic: The Gathering** makes an appearance in the upcoming Disney blockbuster *[The Sorcerer's Apprentice](https://web.archive.org/web/20120227160439/http://www.wizards.com/magic/tcg/resources.aspx?x=mtg/tcg/products/sorcerersapprentice)*. The character Drake Stone has [his own **Magic** cards](/en/articles/arcana/2010/07-12-the-sorcerers-apprentice), by which we mean that he appears on the cards in the game in the universe of the movie. You're following this, right?
+
+</div>
 
 Well, prepare yourself for the next piece of news. In the Sorcererverse, Drake Stone (played by Toby Kebbell) is a huge celebrity. Massive. He does store openings and the like. And a celebrity like that deserves promotional items. Cardboard standees. Posters. That sort of thing.
 

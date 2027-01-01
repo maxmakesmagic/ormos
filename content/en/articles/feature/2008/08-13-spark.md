@@ -76,7 +76,11 @@ archive_source:
   sha256: 7b83f982939b15be7f0171d9cbada0799f4569f38269adc4df2caa95c1393787
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Your clock radio's on the fritz again.
+
+</div>
 
 The digital numbers, like tribal symbols marked out in luminescent diodes, dim to unreadability. The radio's on, but the audio is garbled. The DJ isn't making any sense—words tumble out of the machine, but the meaning is as empty as crackling static. You look out the window. Dawn has come and gone, and the sun hangs in the air with the dull weight of an inconsequential weekday. You see faceless drone-creatures chained to the sidewalk, moaning in agony at their servitude—but realize it's only suits waiting for the bus. Their routine makes them seem almost inhuman: alien beings shackled to their own boredom.
 

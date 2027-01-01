@@ -60,7 +60,11 @@ archive_source:
   sha256: 5641fa95e9d0f012612a002ce7846e747ee7e1528e1a371c2d3460ac274b6eee
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Jesper Ejsing's [Hedron Crab](https://web.archive.org/web/20091204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Crab) art from *Zendikar*. Enjoy.
+
+</div>
 
 ![Hedron Crab](https://i.ormos.uk/43/70/4370cb3b2cfa22e39ed52062c1109abbc1cda2ec6c0338dfecf095c079a93f81.jpg)
 

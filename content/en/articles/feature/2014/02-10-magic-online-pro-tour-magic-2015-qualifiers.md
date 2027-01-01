@@ -60,7 +60,11 @@ archive_source:
   sha256: 26e16d2a511a1d5c2997421a5712ac8ee301888607aad7d14bca97d41582bedf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Pro Tour Qualifiers return to **Magic Online** with ***Magic** 2015* Pro Tour Season, beginning March 15! Compete for an invitation to Pro Tour ***Magic** 2015* and an invitation to Pro Tour ***Magic** 2015* Challenge.
+
+</div>
 
 **Magic Online** Pro Tour Qualifiers begin with PTQ Preliminaries in which player can win an invitation to the PTQ Finals. There are two formats for PTQ events: Limited and Standard. Limited Preliminaries lead to Limited Finals, while Standard Preliminaries lead to Standard Finals.
 

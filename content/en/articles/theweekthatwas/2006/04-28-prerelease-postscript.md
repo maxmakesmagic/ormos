@@ -662,7 +662,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I may have found my breaking point. I played **Magic** all weekend at the Prerelease. I took part in a Team Sealed, one individual Sealed Deck flight, and did many full-block drafts with friends preparing to attend Pro Tour-Prague. The early part of this week has followed suit with night after night of drafts (and sometimes into morning after morning) at either Neutral Ground or Jon Finkel's apartment. 
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/cc/0a/cc0a15fc8f124b1058d6ff0b2c975996fee1f0c6552861aea4fdeee0193f7300.jpg"><br><i>All that drafting wiped out our intrepid reporter.</i></td></tr></tbody></table>
 

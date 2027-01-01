@@ -139,7 +139,11 @@ render_recovery:
 
 [![Visions logo](https://i.ormos.uk/f8/90/f890346169235d5aa88344019c1d611943e7244d94955491d0e581d8f02ab2ba.jpg "Visions logo")](https://web.archive.org/web/20080502055751/http://www.wizards.com/default.asp?x=magic/expansion/visions)
 
+<div class="drop-cap">
+
 We step away from *[Ravnica](https://web.archive.org/web/20080428162930/http://www.wizards.com/default.asp?x=magic/expansion/rav)* for a moment for a factoid from long ago.
+
+</div>
 
 The land of Jamuraa, the setting of the *Mirage* block, was ruled by three powerful nations: the militaristic Zhalfirins, the faithful Femeref, and the traders of the Suq'Ata empire -- each a splinter group of the Zhalfir kingdom that once dominated the entire continent.
 

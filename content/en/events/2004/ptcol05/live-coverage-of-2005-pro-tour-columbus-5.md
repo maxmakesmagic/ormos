@@ -84,7 +84,11 @@ render_recovery:
 ---
 ### Feature: Columbus Through the Magic Years
 
+<div class="drop-cap">
+
 New York. Los Angeles. Tokyo. London. Columbus. Paris. Sydney. Berlin.
+
+</div>
 
 One of these things is not like the other.
 

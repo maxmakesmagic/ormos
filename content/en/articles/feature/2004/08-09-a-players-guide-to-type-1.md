@@ -292,7 +292,11 @@ render_recovery:
   - this Top 8
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Take a moment to congratulate yourself. You have taken the first step toward playing in the Type 1 Championship at Gen Con Indy. Whether you are a Pro player, a Friday Night Magic regular, a money drafter, or a casual player, you play **Magic** because you like it. Playing **Magic** without taking a dip in Vintage waters is like going to Disney World without riding Space Mountain. Sure, it's old - but it's worth it. You aren't getting the full experience unless you've tried it.
+
+</div>
 
 Whether you're looking to prepare yourself for this wild and strange format or you're just curious, I'm here to cover the basics of Type 1 in a way that is simple and understandable. Before you finish this article, you'll feel comfortable playing in a format you may have always wondered about and chances are you'll be ready to compete for a unique, incredible prize, revealed here (later) for the first time!
 

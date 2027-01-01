@@ -197,7 +197,11 @@ render_recovery:
   - Kor Firewalker
   occurrences: 432
 ---
+<div class="drop-cap">
+
 The world is strange.
+
+</div>
 
   
 

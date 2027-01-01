@@ -105,7 +105,11 @@ render_recovery:
 
 ![Normal metal and 'Impervium'](https://i.ormos.uk/b9/d6/b9d6c3cc922bef6934187fc274a233c44f2dd7393ee52a6715d7f2be7552a9cf.jpg)
 
+<div class="drop-cap">
+
 The style guide for *Darksteel*, the **Magic** set, naturally has information on darksteel, the *metal*. This extremely hard magical substance lends its flavor -- not to mention the property of indestructibility -- to cards with names starting with "Darksteel" (from [Darksteel Brute](https://web.archive.org/web/20041223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Brute) to [Darksteel Reactor](https://web.archive.org/web/20041223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Reactor)). As *Darksteel* (codenamed "Lettuce") was being concepted, the indestructible metal was called "impervium," and was described thusly:
+
+</div>
 
 > *"Impervium" is a magical indestructible metal. It always appears as a dark black metal surrounded by yellow/gold orbiting streaks of magical energy.*
 

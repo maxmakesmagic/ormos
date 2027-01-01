@@ -101,7 +101,11 @@ render_recovery:
   - Sea God's Revenge
   occurrences: 40
 ---
+<div class="drop-cap">
+
 Control decks in Limited are an often misunderstood beast. Since control has been a viable strategy in Constructed for so long, the natural course is to compare the two. This comparison doesn't hold up well under a careful gaze, however. While some similarities exist, the tools and options available to the Limited player are far less focused than they are for our sixty-card brethren. 
+
+</div>
 
 When you think of Constructed control decks, you usually think of cards like Supreme Verdict or Wrath of God, some counter spells, some card draw, and some big finishers. These are the classic ingredients in a Constructed control deck. Since we don't have these pieces readily available to us during a draft, we must change how we approach control decks in Limited. 
 

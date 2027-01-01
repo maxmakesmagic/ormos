@@ -236,7 +236,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/d7/68/d7680620f84b7cc40876c0deb6ed8edb45dc4e95071c201929ff157af64bbc4f.jpg)
 
+<div class="drop-cap">
+
 It really was a great week. It was a long five-day tournament that tested players in three different disciplines, and for members of National teams it was four different formats! The world's greatest **Magic** players gathered together in northern California to determine the World Champion, Team Champion, Player of the Year, and Rookie of the Year. With the Player-of-the-Year race would also come the final standings for the end-of-year payout that was put into place this season to replace the Master Series. 
+
+</div>
 
 When the whole weekend was said and done, more than $1 million was given away. It also brought the prize total for the just-concluded season to $3 million. Even more impressive than that was the fact -- which Wizards emphasized with a towering physical representation -- that since the inception of the Pro Tour, just shy of $22 million dollars has been given way in cash and scholarships! 
 

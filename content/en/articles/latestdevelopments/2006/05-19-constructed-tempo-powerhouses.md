@@ -88,7 +88,11 @@ render_recovery:
 ---
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Time%20Ebb)](https://web.archive.org/web/20060519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time%20Ebb)
 
+<div class="drop-cap">
+
 First off, pleasepleaseplease go read [Scott Johns's article on tempo](/en/articles/feature/2006/05-15-my-system-a-guide-to-tempo). It's fantastic, and it's coming from someone that absolutely knows what he's talking about. I have had my creature [Time Ebb](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Ebb)ed by Scott more than once so that his pair of [Zodiac Monkey](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zodiac+Monkey)s can hit me for four more damage. Scott's article is required reading because I borrow many of his terms.
+
+</div>
 
 Scott talks mainly about Limited, and while that stuff is all very interesting, I'm not going to continue focusing on it. Limited tempo happens naturally in whatever the card set is—R&D doesn't have to devote too much time to making sure the pieces are there. All you need are two-power two-mana guys, cheap tricks, and expensive powerful cards to tempt you to the dark side.
 

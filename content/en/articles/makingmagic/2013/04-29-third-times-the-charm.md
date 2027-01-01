@@ -84,7 +84,11 @@ archive_source:
   sha256: ae149741af8b0f1641a24cbf9115a1edc0eb618fcedf16f7f1a15b0ade1d6899
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today, I thought I'd examine *Dragon's Maze*, but in a different light. [Last week](/en/articles/makingmagic/2013/04-22-dragon-along), I zoomed in close to look at the stories of individual cards. Today, I'm going to pull back and look at the set in a historical context to understand the role it plays as the third set in the block.
+
+</div>
 
 To do this, I am going to begin by going back and looking at all the third sets through history to examine what each added to its respective block and how it advanced how design looked at third sets. Note that I am only going to be looking at sets that were part of blocks, which means I am going to skip ahead to *Alliances*,the "third" set in the *Ice Age* block.
 

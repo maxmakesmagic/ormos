@@ -566,7 +566,13 @@ render_recovery:
 ---
 * * *
 
-![](https://i.ormos.uk/e2/ad/e2adeb6e1ba6a4a16de76888360688ea4f91433dd4692bdcb7e6c50690ad2c4c.gif)I had a feeling that the [Really Really Big News](/en/articles/intotheaether/2005/06-30-really-really-big-news-no-bigger-than-that) from last week would meet with overwhelmingly positive response, and based on the feedback from the forums and the emails you sent in, I think that feeling was justified. You all seem to be just as eager and excited as I am to dive into *Mirage*, either again (for you old-schoolers) or for the very first time. One thing I did want to address real quick before moving on, though. Justin answered a lot of questions for us, but as many of you pointed out in your emails to me, there are of course still other questions we'd all like to know. Many details are still forthcoming, and the release isn't going to hit until sometimes around December. I'm sure Into The Aether will be previewing more details of the rollout as it gets closer to release date. Stay tuned!
+![](https://i.ormos.uk/e2/ad/e2adeb6e1ba6a4a16de76888360688ea4f91433dd4692bdcb7e6c50690ad2c4c.gif)
+
+<div class="drop-cap">
+
+I had a feeling that the [Really Really Big News](/en/articles/intotheaether/2005/06-30-really-really-big-news-no-bigger-than-that) from last week would meet with overwhelmingly positive response, and based on the feedback from the forums and the emails you sent in, I think that feeling was justified. You all seem to be just as eager and excited as I am to dive into *Mirage*, either again (for you old-schoolers) or for the very first time. One thing I did want to address real quick before moving on, though. Justin answered a lot of questions for us, but as many of you pointed out in your emails to me, there are of course still other questions we'd all like to know. Many details are still forthcoming, and the release isn't going to hit until sometimes around December. I'm sure Into The Aether will be previewing more details of the rollout as it gets closer to release date. Stay tuned!
+
+</div>
 
 ### *Saviors* Release Events
 

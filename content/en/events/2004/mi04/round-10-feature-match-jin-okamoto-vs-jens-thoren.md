@@ -72,7 +72,11 @@ render_recovery:
   - Solemn Simulacrum
   occurrences: 22
 ---
+<div class="drop-cap">
+
 As we enter the first round of *Mirrodin* Block Constructed our first feature article pits two of the format's biggest heavyweights against each other. Last year's Invitational Champion Jens Thoren is piloting everyone's favorite bad boy, Ravager Affinity. On the other side of the table Jin Okamoto is running what may well be that deck's nemesis, the Big Red archetype that took the honors at PT Kobe, sporting heavy hitters like Arc Slogger and Furnace Dragon. (As a quick note, we won't be posting decklists for constructed formats until the competitors have finished those formats.)
+
+</div>
 
 ### Game 1
 

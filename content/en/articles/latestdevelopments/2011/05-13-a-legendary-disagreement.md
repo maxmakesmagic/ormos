@@ -103,7 +103,11 @@ render_recovery:
   - Vorinclex, Voice of Hunger
   occurrences: 24
 ---
+<div class="drop-cap">
+
 Earlier this week, Mark Rosewater [wrote about](/en/articles/makingmagic/2011/05-09-the-issue-is-legenwait-for-itdary) the rules for legendary permanents, explaining that **Magic** R&D was unhappy with them. Although we often present ourselves on this website as a monolithic entity, that perception is far from accurate. **Magic** R&D is a group of intelligent humans with strong opinions. As you might expect, we don't often agree on anything. Any time you read that "**Magic** R&D thinks \[whatever\]," there's probably at least one person who disagrees with it.
+
+</div>
 
 In this case, I am one such person.
 

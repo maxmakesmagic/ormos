@@ -86,7 +86,11 @@ render_recovery:
   - Saffi Eriksdotter
   occurrences: 62
 ---
+<div class="drop-cap">
+
 Tim Landale hails from Boston, Massachusetts. Greg is from Queens, New York and got 15th at last year's JSS National Championships. When asked about his performance last year, Tim groaned and said he'd rather not mention how he did.
+
+</div>
 
 As the players sat down for their Semifinals match at the 2007 **Magic** Scholarship Series, all four of them were abuzz with the game loss awarded to DJ Kastner in the Quarterfinals. The discussion quickly turned to Professional play.
 

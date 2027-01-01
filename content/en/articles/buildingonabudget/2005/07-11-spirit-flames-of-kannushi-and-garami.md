@@ -728,7 +728,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 What do I do with a week off from writing? Type an article of twice normal length, of course! (Sorry Scott)
+
+</div>
 
 Based on the Message Boards commentary from [my last article](/en/articles/buildingonabudget/2005/06-27-interlude-boab-smackdown), I was sure either Truth Seekers or Soratami's Wisdom would win the precon evolution poll. However, much to my surprise:
 

@@ -143,7 +143,11 @@ render_recovery:
   - hiding behind here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's a purely nostalgic affection, but I *love* "old" cards. Old cards are cards from when I started playing: cards from *Ice Age*, *Mirage*, and *Tempest* era sets. I vividly recall Giant Mantis, snow-covered lands, and Rolling Thunder. I recall Kjeldoran Dead, Abyssal Gatekeeper, and Muscle Sliver. I could go on enumerating dozens of cards off the top of my head but it wouldn't serve my purpose here (or be extraordinarily interesting). There was one card I recall that did something awesome: it killed dudes when my dudes died. It didn't matter how big or small my creature was, this card made sure every other creature was just as frail and weak. It was, oddly enough, a very black card: Grave Pact.
+
+</div>
 
  ![Grave Pact](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Grave%20Pact&options=) 
 

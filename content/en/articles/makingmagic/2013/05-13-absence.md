@@ -91,7 +91,11 @@ archive_source:
   template: contentful
   sha256: f456df6e805a263309b0788f9d9ea5d9626e753bb1e20b6b09d1b31719be2630
 ---
+<div class="drop-cap">
+
 Most weeks, I write about how things in sets came to be. Today, I'm going to flip it over and talk about something I seldom talk about: How do some things not come to be? Why do certain things not make it to print? In particular, I am going to talk about some of the things players expected to be in *Dragon's Maze* that weren't there.
+
+</div>
 
 The reason *Dragon's Maze* makes a good case study is that it is a set all about designing to completion. We had two large expansions set up each of the ten guilds and *Dragon's Maze* was made as a capper that added a little more to each guild. The problem, as I explained in my preview week articles ([Part 1](/en/articles/makingmagic/2013/04-08-a-maze-ing-grace-part-1) amp; [Part 2](/en/articles/makingmagic/2013/04-15-a-maze-ing-grace-part-2)), is there was a lot to get in. A lot! A lot, a lot!
 

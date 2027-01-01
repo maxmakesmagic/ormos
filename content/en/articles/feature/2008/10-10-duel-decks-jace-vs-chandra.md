@@ -71,7 +71,11 @@ render_recovery: []
 *   [![Jace's decklist](https://i.ormos.uk/a9/00/a900b67d0aac746a9333fb04d0aeef4b6f390e0aa500cad97fb264d6950126fa.jpg)Jace's decklist](https://web.archive.org/web/20081010000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_jacevschandra_themedeck#deck1 "Click to view 'Jace's decklist'.")
 *   [![Chandra's decklist](https://i.ormos.uk/36/9a/369a9831677b02455576199d9433d4b92afe78fc4bab67271eed8e8af6317ad6.jpg)Chandra's decklist](https://web.archive.org/web/20081010000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_jacevschandra_themedeck#deck2 "Click to view 'Chandra's decklist'.")
 
+<div class="drop-cap">
+
 **Which Planeswalker Will Prevail?**
+
+</div>
 
 *Jace Beleren, prodigy of mental magic torn between good and evil.*
 

@@ -59,7 +59,11 @@ archive_source:
   sha256: 8b788678e2e487cd08eceb343c9b3111510fce091dbfca6a7f214a8cf139f2c9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The dust had settled after five rounds of *Zendikar* Block Constructed and three rounds of *Rise of the Eldrazi* Booster Draft; 141 players emerged with at least five wins. When we looked at the decklists of the continuing players, we found that the top five archetypes had held their positions.
+
+</div>
 
 **Blue-White Control - 38**
 

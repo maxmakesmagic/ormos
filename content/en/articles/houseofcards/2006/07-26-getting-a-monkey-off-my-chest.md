@@ -726,7 +726,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to House of Cards! Before I get going, as the title suggests I have a monkey to get off my chest. I'm not sure how it got there, and I'm even less sure how I'm going remove it. These burdensome little simians are usually on my back. Maybe it's because I've been eating an inordinate amount of bananas lately, or perhaps it's because of my newly embarreled chest and my aversion to razor blades. It might even be because of a longstanding feud I have with a local plumber and his mustachioed brother.
+
+</div>
 
 In any case, this monkey is making it very difficult for me to write this article. [Some guys have all the luck](/en/articles/houseofcards/2005/01-27-monkey-business). For the time being, I have all the (monkey-induced) pain. The only cure, so I'm told, is more deckbuilding. So here we go!
 

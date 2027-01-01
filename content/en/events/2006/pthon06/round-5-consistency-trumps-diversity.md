@@ -81,7 +81,11 @@ render_recovery:
   - Gifts Ungiven
   occurrences: 33
 ---
+<div class="drop-cap">
+
 The eccentric Canadian deckbuilder Jim Roy has garnered a bit of a following online. Rather than follow traditional "four-of" consistency, Jim opts instead for what he calls "threat diversity," which is a fancy way of saying he has tons of different cards in his decks. Friday's concoction is a black-blue midrange deck that appears to be built around Dark Confidant. Among its 23 unique nonland cards are Azami, Lady of Scrolls; Sensei's Divining Top; Repeal; Izzet Guildmage; Muddle the Mixture; Threads of Disloyalty; and multiple Dragons.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/ae/73/ae73e5309f3ea0887b3ca050710ae312741b8d2ef719ebbd3df929fddf90f6ea.jpg"></div><div><i>Jim Roy's deck features 23 unique non-land cards</i></div></td></tr></tbody></table>
 

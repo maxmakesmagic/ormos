@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Hello, and welcome to Gate Week! I'm going all-out for this celebration of the Gate subtype, with fifty-two Gates between two decks. In fact, there is only one land present that is not a Gate: [Maze's End](https://web.archive.org/web/20130520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maze%27s+End).
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/ftl/ftl248_mazesend.jpg)
 

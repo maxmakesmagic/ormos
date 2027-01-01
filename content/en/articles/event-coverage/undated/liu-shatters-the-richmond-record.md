@@ -48,7 +48,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/ac/de/acdef1465489c3a5a6ee85c88378c39cb8a19562daead96ca2f2864fd17283ad.jpg)
 
+<div class="drop-cap">
+
 It was a daunting task on Saturday morning—to look at a field of 4,300 players and know that within 36 hours it would have to be whittled down to one Modern stalwart. This was the largest Constructed Grand Prix ever; we even spilled across into different event halls. How could it be done? But by using all the **Magic** in Richmond, and over 15 rounds of fierce competition, we've found our last player standing—Brian Liu, armed with his Kiki Pod.
+
+</div>
 
 The field seemed open, with over twenty archetypes floating around the top tables. But as the weekend coalesced, some decks stood head-and-shoulders above the rest. Pod variants put five players in the Top 8 and Affinity put up two. Though Affinity seemed well-positioned to take the finals, it was right and proper for the deck that dominated the Top 8 placards to dominate the finals. Surprisingly, Twin put one lonely player in Top 8, and Storm was nowhere to be found.
 

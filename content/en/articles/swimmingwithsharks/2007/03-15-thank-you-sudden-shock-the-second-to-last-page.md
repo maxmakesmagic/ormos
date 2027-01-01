@@ -1281,7 +1281,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The book is almost closed on the 2007 [Extended PTQ season](/en/events/2007/yokohama07ptq/pro-touryokohama-qualifying-season-top-8-decklists-22), but not quite. As the format approaches its final weekend, we can begin to see a mature metagame with clear best decks rising out of the vast sea of Tier 2 cards. There is still diversity to be sure – and even this late in the game new innovations, color combinations, and decks are finishing Top 8 – but I do think that the cream is rising and that a couple of decks are pulling away from an otherwise flat array of available options.
+
+</div>
 
 Here is the breakdown for four North American PTQs from the weekend of 10 March 2007:
 

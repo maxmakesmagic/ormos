@@ -103,7 +103,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 At the 1995 U.S. National and World Magic Championships. competitors vied with the best of the best. Now these players *know* the rules, inside and out...or do they? Judges received quite a few questions, especially in the sealed-deck events in which players were often using unfamiliar cards. These are some of the questions from Sealed Deck and Type II play—how many can you answer correctly? 
+
+</div>
 
   
   

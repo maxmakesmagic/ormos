@@ -215,7 +215,11 @@ render_recovery:
   - Counterspell
   occurrences: 367
 ---
+<div class="drop-cap">
+
 Are you ready for your first big tournament featuring the all-new (or all-returned, new) cards from ***Magic** 2011*?
+
+</div>
 
   
 

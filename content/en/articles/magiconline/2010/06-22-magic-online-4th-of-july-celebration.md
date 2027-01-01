@@ -68,7 +68,11 @@ archive_source:
   sha256: d79f04160f7392664413dfc6cb3f7ec0f6d772e071835a32dd31916e24c59e87
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Celebrate the 4th of July with **Magic Online** this year! Starting July 2, we will run a selection of 64-player premier drafts throughout the holiday weekend. Due to the popularity of these events, we will schedule 3 of each event to begin concurrently. To ensure that everyone who wants to participate can, please limit your participation to one event per flight. Have fun! 
+
+</div>
 
 **Independence Day Premier Draft Schedule:**
 

@@ -88,7 +88,11 @@ See *[Part 1](/en/articles/magic-story/2012/09-25-in-praise-of-the-worldsoul-par
 
 ![Guild Feud](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Guild+Feud)
 
+<div class="drop-cap">
+
 Kuma smelled the blood before Ruzi saw the smoke. The wolf sprinted through the clutter of ruined buildings, rapidly closing the distance between them and the Selesnyan settlement. The wooden gate had been ripped from its hinges, and Ruzi urged Kuma through the shattered entrance, heedless of whatever threat might be inside.
+
+</div>
 
 The two surprised Massacre Girl and her men as they searched the bodies for anything valuable. At the sight of a Rakdos bloodmark dripping down the wall, Ruzi yanked the knife from the sheath on his leg and gutted the first degenerate that leapt toward him.
 

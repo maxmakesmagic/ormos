@@ -43,7 +43,11 @@ archive_source:
   sha256: d87e9a1e556196af0253bed24d230d1be7d7ef9445ef697fe575e477c42bf51f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This was a potential Hall of Fame showdown. Of course, Katsuhiro Mori doesn't become Hall of Fame eligible until 2010. Mori was a teenager when he started playing and is barely a year younger than his opponent this round, Raphael Levy. Since players need to have been on the Pro Tour ten years to be Hall of Fame eligible, it should give you an idea of how young Levy was when he started his Pro Tour career a decade ago in this very city. 
+
+</div>
 
 ![](https://i.ormos.uk/18/37/1837044d300085c9ae19918e1153f73090867f9ff337cfb136bcf6edf1d77181.jpg)*Raphael Levy is a Hall of Famer as of yesterday, and Katsuhiro Mori is a contender for the class of 2010.*
 

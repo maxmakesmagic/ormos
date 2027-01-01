@@ -84,7 +84,11 @@ render_recovery: []
 
  
 
+<div class="drop-cap">
+
 All week long here on DailyMTG we have been celebrating the 20th anniversary of **Magic: The Gathering** with Top 20 lists of everything from [format-defining draft picks](/en/articles/limitedinformation/2013/08-07-top-20-limited-cards) to [the best flavor texts in the history of the game](/en/articles/feature/2013/08-07-top-20-flavor-text). Today, I am going to look back at the history of the game through the lens of video coverage at some of the most memorable moments. I am presenting these highlights in chronological order (you should feel encouraged to tweet your order at me at [@Top8Games](https://twitter.com/Top8Games)) nor am I constraining myself to a hard twenty. If you have ever heard me rattle off a Top 5 list you likely already know that I am not able to keep these things reined in.
+
+</div>
 
 ### Which Red Deck Wins?—Worlds Seattle, August 1998
 

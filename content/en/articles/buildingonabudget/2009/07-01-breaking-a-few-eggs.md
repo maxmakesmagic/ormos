@@ -104,7 +104,11 @@ render_recovery:
   - Time Sieve
   occurrences: 170
 ---
+<div class="drop-cap">
+
 Hello, and welcome back to Building on a Budget. Last fall I started to work on [a deck](/en/articles/buildingonabudget/2008/11-06-second-second-sunrise) that was lovingly referred to as EDNAE (Eggs – Disclaimer: No Actual Eggs). I received a lot of feedback regarding that deck. There are a few people that have continued to work on this deck and routinely sent me their updated lists to ask for my opinion. Today I'd like to talk about a card from *Alara Reborn* that has not been getting as much love as I think it deserves.
+
+</div>
 
 ![](https://i.ormos.uk/99/93/9993f34f4ceeca71159ca65d7131006de88daf5fec84c421298a401b8e7edf78.jpg) 
 

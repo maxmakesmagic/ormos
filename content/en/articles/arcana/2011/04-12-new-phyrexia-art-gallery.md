@@ -71,7 +71,11 @@ archive_source:
   sha256: 38e86c5771689bd864b1a3ad34d9dd5068fef96a1d7f15c36746db5983916295
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We're getting very close to the release of *New Phyrexia*. Would you like to see a gallery of art from the set? If not, you may have come to the wrong place. If so, though, good news!
+
+</div>
 
 ![](https://i.ormos.uk/59/2e/592e0df1bbafa2bedd94f681e25891f40ba053608d486141c91f0f73db839042.jpg)
 

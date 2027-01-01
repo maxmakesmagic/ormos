@@ -83,7 +83,11 @@ render_recovery: []
 
 [Download **Magic Online**](https://web.archive.org/web/20140203000000/https://accounts.onlinegaming.wizards.com/)
 
+<div class="drop-cap">
+
 We're only two weeks away from the **Magic Online** release of *Born of the Gods* ([Prerelease Events](/en/articles/magiconline/2014/02-10-magic-online-born-of-the-gods-prerelease-and-release-events) begin on Friday, February 14), and that means it's time to look ahead to the *Born of the Gods* Championship.
+
+</div>
 
 There will be two *Born of the Gods* champions, one for Limited and one for Standard. Events kick off on Wednesday, April 9, with Standard Championship Qualifiers that run through Tuesday, April 15. The *Born of the Gods* Standard Champion will be crowned after the *Born of the Gods* Standard Championship on Sunday, April 20.
 

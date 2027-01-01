@@ -67,7 +67,11 @@ archive_source:
   sha256: f599d364b7b89e0f5b77ef8343e4dafb0f87164a9bda1043be359b79ac2d2974
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Well, since we showed you the [community team](/en/articles/feature/2010/04-30-magic-online-community-cup) for the **Magic Online** Community Cup awhile ago, it seems only fair that we show you the people that will be battling on behalf of Wizards of the Coast. The tournament will be June 7-11, which is also known as "next week". We hope you don't take it amiss if we tell you that we're hoping the following Wizards employees beat the tar out of the upstart community representatives.
+
+</div>
 
 ***Mirrodin* Block Draft**
 

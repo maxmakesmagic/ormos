@@ -43,7 +43,11 @@ archive_source:
   sha256: 05a5273c659b27f130ca06a59782d5d57d51ae8cec5932b3446467d8f6ec8be7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Osyp Lebedowicz took time away from doing live webcast coverage to sit down and chat about the final matchup between Pierre Canali and Shuhei Nakamura. Lebedowicz recently won Grand Prix-Orlando with Affinity, which. Canali played to the top of the standings. Canali was now one match away from starting off the 2005 season with a victory in Pro Tour-Columbus.
+
+</div>
 
 ![Rishadan Port](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rishadan+Port)
 

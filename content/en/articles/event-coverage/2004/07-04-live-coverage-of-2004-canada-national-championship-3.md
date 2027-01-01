@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/49/7f/497fa85bb674acad4ef9b76b0cb1c6fba94a7054e6e6971c407c24907eaff7ff.jpg)
 
+<div class="drop-cap">
+
 This match would determine the player who would join Jingpeng Zhang and Murray Evans to represent Canada at Worlds this year. Before Rood finished his semifinal against Zhang, Thicke acknowledged that his matchup against Rood was better, but that he still hoped for Rood to win, since Rood deserves a spot on the National Team. That goes a long way to showing the kind of man that Thicke is.
+
+</div>
 
 ### Game 1
 

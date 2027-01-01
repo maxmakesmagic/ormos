@@ -87,7 +87,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to Level Four Judge John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20060318000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20060318000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 This week we have a wide array of topics. Though I try to avoid being too repetitive, some questions recur often enough that I've given them added attention this week. If you have a question about a card interaction, I'd suggest looking in the Saturday School Searchable Archive. Try similar cards if the exact one you're after doesn't come up (especially if it's part of a cycle with a shared mechanic).
 

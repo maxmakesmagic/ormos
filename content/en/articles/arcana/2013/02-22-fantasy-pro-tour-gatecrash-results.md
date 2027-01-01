@@ -87,7 +87,11 @@ render_recovery:
   - Augur of Bolas
   occurrences: 20
 ---
+<div class="drop-cap">
+
 We have results from [Fantasy Pro Tour *Gatecrash*](http://apps.facebook.com/magicfantasyprotour/)! As you may remember, the rules are that players selected one card from each of several categories, and then earned points based on how many times that card showed up in the Standard decks at [Pro Tour *Gatecrash*](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour). First, congratulations to the winner: **Corey Burkhart**, who scored 2,643 points.
+
+</div>
 
 ![](https://i.ormos.uk/2d/02/2d0278b2081d686c1b442705c5361e1fe513e240270b6d1ae43a904fc5b4dc57.jpg) 
 

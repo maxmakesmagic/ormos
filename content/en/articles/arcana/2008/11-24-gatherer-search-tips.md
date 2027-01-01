@@ -68,7 +68,11 @@ archive_source:
   sha256: 4fdb0bbf92ce688ff12848b3c1d0afdf11cafc33b04041408184140dd4f01e3d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Thanks to **Magic** web developer Eric Berglund, we have some ways that you can build searches on the new Beta Gathere directly from your browser. Take it away, Eric!
+
+</div>
 
 Modern web browsers these days have built-in ways for you to search different search engines. For example, Firefox and Internet Explorer 7 both have separate search boxes in the upper right hand corner of their window that allow you to search different sites. These can be used for searching the new version of Gatherer as well. Here are instructions for searching Gatherer with different browsers:
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: 24182f15d2c12c3b22e008878063323c5082a6d962a8f0ba3c3e6437783777d7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Timmy Week, so what could be more appropriate? This week's desktop wallpaper is Edward P. Beard Jr.'s **[Timmy, Power Gamer](https://web.archive.org/web/20090313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timmy%2C+Power+Gamer)** from the *Unglued* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/a4/b7/a4b7e696d7cabf795620152957da0a66d789e5fc4ea529e780670564c8e360be.jpg)
 

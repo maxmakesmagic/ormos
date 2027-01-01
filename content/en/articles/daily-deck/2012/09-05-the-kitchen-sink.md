@@ -99,7 +99,11 @@ render_recovery:
   - Spellskite
   occurrences: 32
 ---
+<div class="drop-cap">
+
 When you think about black as a color, it really does have a deep bag of tricks. Outside of interacting with enchantments and artifacts that have already hit play, what else can't it do? Need a creature killed? Black. A card plucked from someone's hand? Black. Need to remove that Golgari Grave-Troll that has been causing you problems from the graveyard? Black. This kind of explains why there is a huge love of Mono-black Control. Theoretically, the deck can cover just about every one of its bases. But what if we took the control out of mono-black?
+
+</div>
 
  ![Geth's Verdict](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Geth%27s%20Verdict&options=) 
 

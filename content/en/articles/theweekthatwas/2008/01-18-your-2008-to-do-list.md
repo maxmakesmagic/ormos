@@ -84,7 +84,11 @@ archive_source:
   sha256: 9ddfc2d11e63527f5d8640be2f3dd06ebc9f63fee2c04f5ba9e4148e98e94f23
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The dust of 2007 has finally settled and we have a clear view of the coming season. Players can look down the 2008 corridor to see exactly what thresholds they will need to cross if they are to have a chance at dethroning the reigning Player of the Year Tomoharu Saito. Peering down the hallway, we can see that [the 2008 schedule](/en/articles/event-coverage/2008/01-18-2008-magic-premier-events-season) has been finalized, there are some significant changes to the Pro Players Club, extra incentives have been put on the summer stretch of Grand Prix and National Championships, and how even more players will have a chance to compete at the highest levels of the game all over the world.
+
+</div>
 
 Pro Tour–Kuala Lumpur is looming on the horizon and will be the first high-level event featuring the new Limited format with the addition of *Morningtide*. Players who are currently grinding it out on the PTQ level are well aware that the Pro Tour next on the schedule is Pro Tour–Hollywood, and will be the first Pro Tour since Honolulu to put Standard on display. 
 

@@ -78,8 +78,12 @@ render_recovery: []
 ---
 <table><tbody><tr><td><br><i>The new card face design was unveiled at Pro Tour - Chicago this weekend.</i></td></tr></tbody></table>
 
+<div class="drop-cap">
+
 **Why is Wizards [changing the design](https://web.archive.org/web/20030120000000/http://archive.wizards.com/default.asp?x=sideboard/ptchi03/unveiling) of the *Magic* cards?**  
  With **Magic**’s 10th anniversary, we felt there was an opportunity to refresh the look of **Magic** cards and enhance, if we could, the design from the standpoint of both aesthetics and the functionality of the cards.
+
+</div>
 
 **What is the extent of the changes?**  
  We’re giving **Magic** cards a fresh look and feel. The art and frame will look better. The art and text boxes are being enlarged a little, making it easier to read the power and toughness and card names from across the table. We’ve also enhanced and expanded the color palette. For example, we’ve given the artifact cards a color of their own – a metallic silver. And foil cards have a much richer texture. We’ve paid extreme attention to detail in developing the new card face design.

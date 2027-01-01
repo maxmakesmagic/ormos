@@ -84,7 +84,11 @@ archive_source:
   sha256: fb428fd32a720b0d436adef88be66361a0d4e0160164a7d8db842dec73b8f81d
 render_recovery: []
 ---
-Welcometo Top-Down Week! This week we’ll be discussing… well, you know. Okay, I guess this is the point where I explain both what “top-down” means. The term “top-down” is a phrase we use in R&D to describe a certain type of design. In order to make it easier to understand, I'll start by explaining what top-down *isn't.*
+<div class="drop-cap">
+
+Welcome to Top-Down Week! This week we’ll be discussing… well, you know. Okay, I guess this is the point where I explain both what “top-down” means. The term “top-down” is a phrase we use in R&D to describe a certain type of design. In order to make it easier to understand, I'll start by explaining what top-down *isn't.*
+
+</div>
 
 ### By Any Other Name
 

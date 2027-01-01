@@ -88,7 +88,11 @@ render_recovery: []
 
 ![sengir vampire](https://i.ormos.uk/51/c6/51c633703668d3fefa43cf732dc131f4c1aec231bac552a3db989e0f20bc3196.jpg)
 
+<div class="drop-cap">
+
 How neat! My article falls on Valentine's Day. I know most of my readers are juvenile males, which means you're likely to have the romantic sensibilities of armadillos. (Now don't get mad at me and fire off a diatribe about how you're really sweet and kind and got your girlfriend a big box of cheap chocolates today – because that's just the sort of thing an unromantic armadillo would do!) You love Valentine's Day and you know it.
+
+</div>
 
 The holiday is particularly important for all of us to talk about during Vampire Week here at **magicthegathering.com** – because Hallmark tells us so, and they want to sell lots of Valentine's Day cards and "cute" teddy bears and suck our money away like the evil undead. No, wait, that's not it. It's important for all of us to talk about because I told you so, and my wife writes modern romance books featuring vampires. No, wait, that's not it either! Here it is. It's important for all of us to talk about because Wizards sells cards with vampires on them, and vampires are romantic figures in most modern mythology.
 

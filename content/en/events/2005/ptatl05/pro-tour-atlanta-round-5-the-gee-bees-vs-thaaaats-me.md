@@ -71,7 +71,11 @@ render_recovery:
   - Gale Force
   occurrences: 33
 ---
+<div class="drop-cap">
+
 Interesting tidbit about Anton Jonsson. Despite being one of the game's top Limited players -- I know that the term "top Limited player" is an overused Feature Match staple but we are talking about the very tippy-top here folks -- Jonsson has never once made Day Two of a Team Pro Tour. Last season he took the all-star route with Nicolai Herzog and Tuomo Nieminen to no avail. He decided to play with friends from Sweden this time out, hoping for a better result.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/45/0c/450c5ff15d64e86237a047f1d1341b2281ffbecdbce1ae39d8d159fe6ceb28cf.jpg"></div><div><i>Fennell, right, wasn't happy when he saw his opponent.</i></div></td></tr></tbody></table>
 

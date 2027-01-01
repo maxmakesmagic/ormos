@@ -71,7 +71,11 @@ archive_source:
   sha256: 9ba6b6ac7ccbb55a539b1da6cf7b997a9cd60fc0797ef1a1c2914b0e0027a645
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features a much-requested card: Jaime Jones's [Seething Song](https://web.archive.org/web/20110408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seething+Song) artwork from [*Duel Decks: Knights vs. Dragons*](https://web.archive.org/web/20110408000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/knightsvsdragons/productinfo). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

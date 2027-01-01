@@ -109,7 +109,11 @@ render_recovery:
   - Timely Reinforcements
   occurrences: 45
 ---
+<div class="drop-cap">
+
 Last week, [we mentioned something](/en/articles/daily-deck/2012/09-26-burnt) about a StarCityGames Invitational going on. The tournament is a large, independent series with a lot of cool prizes on the line, including a lot of cash for those lucky enough to enjoy it. The tournament was large enough that plenty of people went into the tank and came out with some crazy concoctions, despite the format being so close to rotation. Former national champion Ali Aintrazi was one of these people, as he showed up with a pretty neat four-color control deck .
+
+</div>
 
  ![Dead Weight](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Dead%20Weight&options=) 
 

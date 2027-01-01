@@ -43,7 +43,11 @@ archive_source:
   sha256: 858a0ae06c56655f02818f836133cf1816a06551866c1ee2af881bb2628c8825
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Have you ever looked at a Pro Tour deck list and tried to figure how in the heck it wins? Anytime a combo deck gets posted on the Internet, it is invariably followed by a deluge of emails and forum posts from players trying to wrap their minds around how it works. When we were entering decklists in the coverage room and got our first look at the Cephalid Breakfast deck, strictly on paper it caused us to scratch our heads.
+
+</div>
 
 <table><tbody><tr><td><b>VIDEO AT PRO TOUR-COLUMBUS</b></td>&#10;		</tr><tr><td>&#10;			<p>Want to see Cephalid Breakfast, <a href="https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life">Life</a>, and Reanimator in action? Check out Jonathan Becker's video coverage of the top players walking through their decks, reviewing opening-hand strategies and going through potential mulligan hands.</p>&#10;			</td>&#10;		</tr><tr><td>&#10;<div>&#10;	<div>&#10;		&#10;	&#10;			<ul><li><a href="https://media.ormos.uk/e4/47/e447974a917a8d28ccdb59c144cafc48c1f0e517677cb577cb6cdf7804fe0c0f.mp4">Tutorial</a>: Ryuichi Arita Lives Life (5.7 MB zip)</li>&#10;				<li><a href="https://media.ormos.uk/29/85/2985af1fa9e26b1b96071fcc3cf578b85aca54d9a4a0642249cf80bdf1838732.mp4">Tutorial</a>: David Carvajal wakes up with Cephalid Breakfast (6.0 MB zip)</li>&#10;				<li><a href="https://media.ormos.uk/cc/da/ccdabb2fd255995ae7272fec11e150c4f83fac91aae59892c745e0b0ca1bdca1.mp4">Tutorial</a>: Gadiel Szleifer and the Reanimator Combo (4.5 MB zip)</li>&#10;			</ul></div>&#10;</div>&#10;			</td>&#10;		</tr></tbody></table>
 

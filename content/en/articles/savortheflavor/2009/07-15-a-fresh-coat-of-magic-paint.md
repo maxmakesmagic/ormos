@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: f0f9876de5901f36476cd3805598b590fbfeb7bd9ecea94add371c2310937b43
 ---
+<div class="drop-cap">
+
 M***agic** 2010* is a new kind of Core Set, with a charter of powerful fantasy resonance equally as important as game-play simplicity. It should play smoothly, generate fun, and feel like comfort food, all while it teaches the basics of **Magic** to fledgling planeswalkers.
+
+</div>
 
 ![](https://i.ormos.uk/8e/f8/8ef893edd6dd851c10acb2288f53343ae7892cc4b338b5ddac675d545aa95d19.jpg)  
 

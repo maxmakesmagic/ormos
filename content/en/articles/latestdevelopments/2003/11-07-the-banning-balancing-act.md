@@ -118,7 +118,11 @@ render_recovery:
   - latestdevelopments@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I spent last weekend at [Pro Tour New Orleans](/en/articles/event-coverage/2003/11-02-live-coverage-of-2003-pro-tour-new-orleans) and a lot of people asked me what I thought of the format and what was going to get banned. This week I want to use this column to publicly answer some of these questions.
+
+</div>
 
 First of all, those of you who aren't interested in tournaments and don't use the official DCI sanctioned tournament formats for your casual play are excused. Much of what I talk about here may not be interesting to you. Actually, you might learn some things about how the best **Magic** players abuse the game's most powerful cards, but that's not going to be my main focus.
 

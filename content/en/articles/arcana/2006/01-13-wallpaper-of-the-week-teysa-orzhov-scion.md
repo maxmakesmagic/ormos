@@ -75,7 +75,11 @@ render_recovery:
   - Teysa, Orzhov Scion
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Todd Lockwood's **Teysa, Orzhov Scion** from the *Guildpact* set. Enjoy.
+
+</div>
 
   
 

@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 I just got back in from [Pro Tour New Orleans](/en/articles/event-coverage/2003/11-02-live-coverage-of-2003-pro-tour-new-orleans) where I was providing coverage of the event for the Sideboard. The weekend was chock full of surprising twists and turns and I am not just talking about staggering throughout the French Quarter at night. The format for this tournament was Extended and it was the first such tournament to feature *Mirrodin*. It was also the first major tournament since the last round of Extended bannings - [Frantic Search](https://web.archive.org/web/20031105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frantic+Search), [Entomb](https://web.archive.org/web/20031105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomb) and [Goblin Lackey](https://web.archive.org/web/20031105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Lackey).
+
+</div>
 
 When the bannings were first announced the **Magic** community raised its collective eyebrows and wondered where [Tinker](https://web.archive.org/web/20031105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker) was on that list. The [Tinker](https://web.archive.org/web/20031105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker) deck was clearly one of the best decks prior to the new format changes I previously mentioned. With three of the other top decks at a disadvantage - Enchantress, Angry Hermit/Reanimator and Gob-Vantage-what would keep [Tinker](https://web.archive.org/web/20031105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker) from dominating the format?
 

@@ -209,7 +209,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20080510150332/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches)! Today we look at the process behind illustrating a deceptively simple green land-fetch spell, [Search for Tomorrow](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Tomorrow). But first, some background on the artist, Randy Gallegos.
+
+</div>
 
 ### Artist Portfolio
 

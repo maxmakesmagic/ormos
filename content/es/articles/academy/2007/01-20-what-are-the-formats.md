@@ -95,7 +95,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hola y bienvenidos a la Academia Magic! Hoy vamos a echar un vistazo a los diversos formatos Construidos usados en el juego de competición. 
+
+</div>
 
 ![Reshape](https://i.ormos.uk/a9/f0/a9f06011389bc9b57beca230cba49d10fd8caa166850aa5a12064cfc4e21528e.jpg) Como ya hemos dicho anteriormente, los torneos de formato Construido requieren que construyas tu mazo de antemano. (En los torneos Limitados se te proporcionan las cartas.) Dependiendo del formato usado en un torneo en concreto, podrás poner cartas de diferentes ampliaciones. Algunos formatos permiten únicamente las colecciones más recientes mientras que otros permiten ir mucho más hacia atrás. 
 

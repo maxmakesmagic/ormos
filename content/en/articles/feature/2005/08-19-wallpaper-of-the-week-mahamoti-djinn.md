@@ -60,7 +60,11 @@ archive_source:
   sha256: 0f5c0cd4e608c0ce9bbcf0dabe3aad0e00686fe33be8abe120a797a29604f669
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Greg Staples's **[Mahamoti Djinn](https://web.archive.org/web/20050819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mahamoti+Djinn)** from the *Ninth Edition* of the Core Set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/4e/ce/4ece730f6fc6408e6bcf67edbcaf81d5e0d0685026642432b9da472b791c050d.jpg)
 

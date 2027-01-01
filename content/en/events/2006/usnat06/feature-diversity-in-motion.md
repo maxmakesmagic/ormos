@@ -71,7 +71,11 @@ render_recovery:
   - Faith's Fetters
   occurrences: 19
 ---
+<div class="drop-cap">
+
 The question: What's good right now?
+
+</div>
 
 The answer: Um, everything. Kinda, at least during round one. 
 

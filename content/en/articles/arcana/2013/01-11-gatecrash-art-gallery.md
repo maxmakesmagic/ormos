@@ -60,7 +60,11 @@ archive_source:
   sha256: 0190ef134489e0f62c73a462ebb54f67ff191d507aa7c59b3757e2c2b9bf2502
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There's a lot of great art in *Gatecrash*. So much, in fact, that it's worth looking at even if you don't know what cards they're attached to. So enjoy this art gallery of *mystery cards*!
+
+</div>
 
   
   

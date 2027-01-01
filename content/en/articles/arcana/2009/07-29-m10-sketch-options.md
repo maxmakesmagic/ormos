@@ -99,7 +99,11 @@ render_recovery:
   - Blinding Mage
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Here at **Magic** Arcana, we often show you sketches of card art before they're finalized—a fascinating glimpse into the **Magic** art process.
+
+</div>
 
 But much like card text, it's deceptive to think of a card's art going through an unbroken, inevitable progression from sketch to paint to card. At any number of steps, art concept writers, art directors, and the artists themselves made choices that could easily have gone some other way.
 

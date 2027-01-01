@@ -96,7 +96,11 @@ render_recovery:
   - Divination
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Elspeth Tirel, knight errant, did not come to Theros to become the Sun's champion. She came to [escape the horrors of her past and mourn the apparent loss of her friend](/en/articles/feature/2013/09-11-the-lost-confession). 
+
+</div>
 
   
 

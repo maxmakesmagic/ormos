@@ -544,7 +544,11 @@ Last, but certainly not least, is Everflowing Chalice. There are a lot of cups o
 
     *by Nate Price*
 
+<div class="drop-cap">
+
 Forty-five minutes isn't a lot of time. It's about half of a feature length movie, just longer than most syndicated TV shows, and just shy of a full round of **Magic**. It's also about the amount of time Tristan Shawn Gregson, Avy Jonay, Damon Johnston, and Shady Badran slept last night. You won't hear any of them complaining, though. After all, lack of sleep is a small price to pay considering that 24 hours ago, none of these players were qualified for the Pro Tour.
+
+</div>
 
 For every Pro Tour, Thursday night marks the last chance for unqualified players to score a seat in the big dance. The aptly named Last Chance Qualifier started around 5 p.m. with the goal of reducing the 312 players who started to a sleek, form-fitting 4 qualified players. After ten rounds and twelve hours, four very tired yet very excited players crawled back to their rooms to get congratulations, a deck for the weekend, and a well-deserved nap.
 

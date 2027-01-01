@@ -68,7 +68,11 @@ archive_source:
   sha256: bb5d49fea5e703ea3c61092d0bb53daf95431a34efe569c08be080509825d894
 render_recovery: []
 ---
-T *he Battle for the Mirari, a mysterious and powerful artifact, has ended. The mighty barbarian Kamahl has been embraced by the Krosan Forest and claims the Mirari in its name - but his trials aren't over yet. The Cabal still holds the continent of Otaria firmly in its merciless grip, and fearsome new threats have appeared along with a new enemy - Ixidor the master illusionist.*
+<div class="drop-cap">
+
+T*he Battle for the Mirari, a mysterious and powerful artifact, has ended. The mighty barbarian Kamahl has been embraced by the Krosan Forest and claims the Mirari in its name - but his trials aren't over yet. The Cabal still holds the continent of Otaria firmly in its merciless grip, and fearsome new threats have appeared along with a new enemy - Ixidor the master illusionist.*
+
+</div>
 
 Play with a classic block and compete for great prizes.
 

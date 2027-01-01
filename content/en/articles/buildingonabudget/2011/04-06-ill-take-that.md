@@ -123,7 +123,11 @@ render_recovery:
   - Burst Lightning
   occurrences: 222
 ---
+<div class="drop-cap">
+
 I've been doing a good deal of coverage for the StarCityGames.com Standard Open Series events. In doing so, I have had the opportunity to speak with a lot of players about their decks, their innovations, and their sideboard choices. Two cards seem to come up in conversation a lot more than one might expect: Mind Control and Volition Reins.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Mind Control" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Mind%20Control&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Volition Reins" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Volition%20Reins&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

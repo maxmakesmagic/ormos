@@ -80,7 +80,11 @@ archive_source:
   sha256: 2f8ee1cbc223a4815e0def8353c7cf3814e29d8a82a02b96352039841e92176b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 **Magic** is a game of words. The art is gravy and the numbers always mean the same thing. It's in the words that we find the sweet, sweet juice that makes the game fun and, time and time again, fresh and new. This puts a lot of weight and responsibility in the hands of the gangs of random letters we call words. Until I started working at Wizards as a creative writer I never had a real appreciation for the intricate web of words that holds this game together. It was a rude awakening for me, since part of my job was overseeing the selection of card names ([Lightning Bolt](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), [Lightning Rift](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift), [Rift Bolt](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Bolt)), and keywords (Flash, Flashback, Buyback). Just these few examples can give you an idea how difficult it can be to run with words without stepping on anyone's toes. 
+
+</div>
 
 They say a picture is worth a thousand words. I agree-just about every time. These days, it seems, a word can be worth a thousand headaches. *Time Spiral* has changed the role of words in both card names and keywords, often resulting in maximum cranium pain-ium.
 

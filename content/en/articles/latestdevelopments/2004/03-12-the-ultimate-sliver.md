@@ -387,7 +387,11 @@ render_recovery:
   - Infested Roothold
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Most of the good development stories surrounding the various Sliver cards we've printed over the years have already been talked about on this site. Have a look:
+
+</div>
 
 *   ![](https://i.ormos.uk/93/42/9342bfe28dbd86524c9f11477800b6527311d5acaa180c13fa1caa2124b03c7a.jpg)“[Before the Storm](/en/articles/feature/2002/12-17-before-the-storm)” a Mark Rosewater article that originally appeared in the **Duelist**, discussed the design of *Tempest*.
 *   “[Sliver Me Timbers](/en/articles/makingmagic/2004/03-08-sliver-me-timbers)” was Mark's article this past Monday, and it went into the *Tempest*-era Slivers in more depth.

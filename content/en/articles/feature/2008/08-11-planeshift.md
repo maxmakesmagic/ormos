@@ -107,7 +107,11 @@ Read the [Story Summary](/sets/planeshift/story)
 *   [![Comeback](https://i.ormos.uk/4e/84/4e840f35afb58a1fe11ef1c808f0eed642072c1479a85d000e3b582572355e6c.jpg)Comeback](https://web.archive.org/web/20080811000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_planeshift_themedeck#deck3 "Click to view 'Comeback'.")
 *   [![Scout](https://i.ormos.uk/d7/89/d789da38da91d46b038b42311382fb328cc2c1a028e2e7270482d4c1e0880ec0.jpg)Scout](https://web.archive.org/web/20080811000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_planeshift_themedeck#deck4 "Click to view 'Scout'.")
 
+<div class="drop-cap">
+
 T**he Darkest Chapter**
+
+</div>
 
 Once you experience the *Planeshift*, there's no turning back. And the Phyrexians are taking no prisoners. Will you survive?
 

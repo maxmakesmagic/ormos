@@ -52,7 +52,11 @@ archive_source:
   sha256: a15d442a0973b3b0cb5f5cfd63d59d4ca0a3527db244071b64703087d68c3a29
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When we say "the face of **Magic**, what do you think of? [Serra Angel](https://web.archive.org/web/20080407000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel)? [Shivan Dragon](https://web.archive.org/web/20080407000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon)? [Maro](https://web.archive.org/web/20080407000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Maro)?
+
+</div>
 
 Well, what if we were to tell you (or, in the case of the old-time players, *remind* you) that for years and years, the face of the game was . . . [Hurloon Minotaur](https://web.archive.org/web/20080407000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hurloon+Minotaur):
 

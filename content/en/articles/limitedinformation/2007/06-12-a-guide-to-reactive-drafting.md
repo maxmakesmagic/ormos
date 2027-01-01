@@ -76,7 +76,11 @@ archive_source:
   sha256: ccd685f2bd70a568c1afb3cb27023dc1715fdaa6331c5591c9b5956927c5bdbc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I was reading through Jeff Cunningham's [excellent article](https://web.archive.org/web/20070612000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/academy/39) a while back about basic strategies for drafting. At the end, he referenced a [classic article](https://web.archive.org/web/20070612000000/http://archive.wizards.com/sideboard/article.asp?x=sb20010223c) by Randy Buehler, which still holds true today. Ruud Warmenhoven commented that he used to read it through a couple of times before any Draft Pro Tour because he believed it to be an excellent refresher of all the necessary drafting basics. Today, I want to focus on what I feel to be the most important draft skill—reading signals and reacting to them accordingly.
+
+</div>
 
 ![Sculpting_Steel](https://i.ormos.uk/19/e8/19e8d5a209f1c22ab5b71c4c4c29305f38a8a8c66d0c5d8ecb9be9e1a351424b.jpg)
 

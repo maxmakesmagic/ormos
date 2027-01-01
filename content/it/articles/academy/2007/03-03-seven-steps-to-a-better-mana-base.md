@@ -359,7 +359,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 **Ciao a tutti e bentornati alla Magic Academy!** Questa settimana metteremo in pratica alcuni passi per costruire la base del mana, partendo dai principi che abbiamo scoperto negli articoli Introduzione alla Base del Mana, [Parte 1](/en/articles/academy/2007/02-17-introduction-to-mana-base) and [Parte 2](/en/articles/academy/2007/02-24-introduction-to-mana-base-part-2). 
+
+</div>
 
 ![Overgrowth](https://i.ormos.uk/31/f4/31f46d4a0e1cceee3f4e23e5d8160d4170367563b579e0bb7c705e644708bf73.jpg)
 

@@ -1864,7 +1864,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 [U.S. Nationals](/en/events/2005/usnat05/de-rosa-crowned-u-s-champion) provided several big storylines this past weekend in Baltimore. There was the emergence of Monoblue Tron as a dominant deck, the dissolution of the traditional team TOGIT and the roster changes that have led to the crowning of the Seven Kings and the excitement over the high quality of this year's U.S. National team. 
+
+</div>
 
 All three storylines were at least partially written by the same author – U.S. National Champion Antonino De Rosa. De Rosa reeled off an 8-0-2 record in Constructed with Monoblue Tron. He was one of three "Kings" in the Top 8 and is captaining a team that includes himself, TOGIT's Jon Sonne, and Neil Reeves. 
 

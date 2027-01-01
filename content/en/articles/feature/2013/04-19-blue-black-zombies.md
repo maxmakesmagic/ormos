@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This deck has the dubious honor of containing the worst card this week.
+
+</div>
 
 ![Corpse Blockade](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Corpse+Blockade)
 

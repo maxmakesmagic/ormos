@@ -68,7 +68,11 @@ archive_source:
   sha256: 80e9d4c2d18fdf12f0f8c7e12f5c79d7799a75734d66e8f3d4bb78d05812c369
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The event coverage spotlight shines on two locations this weekend: Great Britain and the Netherlands. Who will be crowned as National Champions? Follow along all weekend for feature matches, podcasts, deck techs, draft analysis, and much more!
+
+</div>
 
 ### [Great Britain National Championship](/en/events/2008/gbnat08/2008-great-britain-national-championship)
 

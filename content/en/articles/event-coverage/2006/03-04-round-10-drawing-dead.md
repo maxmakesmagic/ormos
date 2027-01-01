@@ -43,7 +43,11 @@ archive_source:
   sha256: c2df613c585fe00f31fa4ede451bf27285b9977850b6e67eb7c59688106d7a14
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Nine rounds of action had churned two of the game's very best players to the top of the standings. Both players were Pro Tour champions. Osyp Lebedowicz won Pro Tour-Venice a couple years back while Antoine Ruel won Pro Tour-Los Angeles a couple of months back.
+
+</div>
 
 Antoine has been near the top or on top of the Player of the Year standings for something like four consecutive years. As the two players sat down and the judges placed their names on the table, Antoine was taken aback by the "Mr." in front of Osyp's name.
 

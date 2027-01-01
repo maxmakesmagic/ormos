@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 10
 ---
+<div class="drop-cap">
+
 Modern is a format that consistently crosses the streams of past and present. With nine years' worth of cards at deck builders' disposal, synergies that designers never even dreamed of appear more often than ever. Some Modern-legal **Magic** themes overlap in weird places—like today's deck.
+
+</div>
 
 The overlap? *Kamigawa* and *Innistrad* blocks.
 

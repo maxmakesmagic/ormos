@@ -653,7 +653,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Do you often hold creatures back during eight-player chaos games because you're worried you won't have enough defenders?
+
+</div>
 
 Are you often mana-starved by the time your fifth opponent has played something you'd like to respond to? 
 

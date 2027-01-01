@@ -83,6 +83,10 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Kithkin children remember stories from *The Book of Kith and Kin* as some of their earliest memories, and kithkin elders quote it to their dying day. *The Book of Kith and Kin* is a sort of kithkin almanac that collects together bits of wisdom, short tales, legends, practical advice, aphorisms, and superstitions written for kithkin, about kithkin, and by kithkin. Luckily for you, Planeswalker, a copy of this book has surfaced at a bazaar on Kephalai, giving you the chance to flip to a random page and read what's written there.
+
+</div>
 
 <table><tbody><tr><td><a><img src="https://i.ormos.uk/e3/62/e362902b05a9cd27cd18d401f5350ac035d31b1d9a929bedcd4dc6cac9c1dfab.jpg"></a></td>&#10;</tr>&#10;<tr><td><i>Sketch by Richard Whitters</i></td>&#10;</tr>&#10;</tbody></table>

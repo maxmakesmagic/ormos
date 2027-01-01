@@ -90,7 +90,11 @@ render_recovery:
   - Errant Ephemeron
   occurrences: 54
 ---
+<div class="drop-cap">
+
 For this draft we tried something different. We watched four players sitting right next to each other to see how their color choices affect their neighbors. Would these 7-2 Pro Tour players help each other out, or would they fall into each others' colors like so much morass? The results were interesting, as the most established pros followed their own paths well. The only snag was Marijin Libaert, whose choices ended up sinking Geoffrey Siron. Before the draft started, when Geoffrey Siron found out their picks would be reported, Siron begged his neighbor "Please do not @%#^ me." Ah, foresight.
+
+</div>
 
 André Coimbra would be passing to Nick Eisel who was passing to Marijin, who was passing to Geoffrey Siron. Before the draft started, Nick mentioned to Scott Johns how much he loved to draft blue-red. His first three drafts had been U/R, U/R, and R/G/W Slivers. It was only the Sliver deck that didn't 3-0. While Nick was open to playing black or white, he definitely had a preference going into the draft. The person passing to Nick, André, helped beautifully with this plan by opening and drafting the underrated Sudden Spoiling.
 

@@ -205,7 +205,11 @@ render_recovery:
   - Extinguish All Hope
   occurrences: 213
 ---
+<div class="drop-cap">
+
 I always appreciate when beatdown decks have multiple angles of attack. 
+
+</div>
 
 Sure, I like the satisfaction of crushing my opponent under a horde of creatures as much as the next player. Bam, take 20, you're dead! But the aggressive decks that always shine above and beyond to me are the ones that have additional routes to victory. What do you do when a bunch of blockers get in the way? Is there a combo you can pull off? Some sideways way of finishing the opponent?
 

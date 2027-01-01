@@ -90,7 +90,11 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
+<div class="drop-cap">
+
 In the history of **Magic**, there have been few cards so defining, that have taught us so much, as [Necropotence](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence).
+
+</div>
 
 Over the last couple of weeks, we have talked about the relationship between [cards and life total](https://web.archive.org/web/20140512000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/lo/297) or [life into card advantage](/en/articles/level-one/2014/05-05-card-advantagelife-and-card-advantage). [Necropotence](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence) makes such relationships explicit.
 

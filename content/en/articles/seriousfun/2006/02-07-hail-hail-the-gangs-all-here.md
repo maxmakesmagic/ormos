@@ -84,7 +84,11 @@ archive_source:
   sha256: a93de54dd6cf3fe7c3d5333f072c4ca0bdf2ae4f3648c45fb32c22f0d7f9a97d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You know what's good about duels? Your opponent. There's only one of them, and she can't team up with someone else to pound your face in.
+
+</div>
 
 You know what's good about team play? Your teammate(s). Even though you have more than one opponent, you've got a buddy (or two) to keep up with it all!
 

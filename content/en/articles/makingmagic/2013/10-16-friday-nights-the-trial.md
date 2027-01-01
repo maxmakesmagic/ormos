@@ -60,7 +60,11 @@ archive_source:
   sha256: f3dafe27e175a89707841d69de3c6a015494511b7d9fafcda1ba077d119f8902
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The LoadingReadyRun crew discuss the finer points of creature taxonomy before (and while) they take on the Face the Hydra Challenge Deck! 
+
+</div>
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23FridayNightsMTG) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun) 
 

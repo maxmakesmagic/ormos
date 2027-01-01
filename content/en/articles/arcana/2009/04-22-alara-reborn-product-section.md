@@ -71,7 +71,11 @@ archive_source:
   sha256: c56ddc18caee3ab34241a054544d2c1d375e55b83e89fcec6d2d6502c242368a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Wednesday, and that means it's time for the latest update on the [*Alara Reborn* Product Section](https://web.archive.org/web/20090422000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/alarareborn). We've got a new puzzle, a new wallpaper, a new story, and the latest Visual Spoiler all waiting for you.
+
+</div>
 
 So what are you waiting for? The [*Alara Reborn* Product Section](https://web.archive.org/web/20090422000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/alarareborn) is where you want to be!
 

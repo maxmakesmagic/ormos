@@ -80,7 +80,11 @@ archive_source:
   sha256: 183bb8ec616b0f01c82b3323ab44fe3b7d5aa2a9c5a34fcecedb25209703546a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 After three weeks focusing on *Lorwyn* previews, I wanted to try something different for Swimming with Sharks. We're going to jump around a couple of different topics... a little *Lorwyn* review, a little **Magic** **Online**, a little Nazi-fighting super soldier frozen in a block of ice for a couple of decades (then blown up by The Week That Was), a little strat, a little more. I hope you enjoy it!
+
+</div>
 
 ### First Up: 1518 Words on Elemental Incarnations
 

@@ -81,7 +81,11 @@ render_recovery:
   - Guided Strike
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Let's talk about kusites for a moment. The most famous kusite (some would say the *only* kusite) is the Ridged Kusite from *Planar Chaos*:
+
+</div>
 
  ![Ridged Kusite](https://i.ormos.uk/23/ea/23eaad278a34cf320615caee76a215cbc75559e1e75d2d1c90c983de73e35607.jpg) 
 

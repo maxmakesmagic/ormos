@@ -70,7 +70,11 @@ archive_source:
   sha256: 84518d37735ae0222ddb1151d08d9e5f534935e40e1b846c440fb64a54b39fc4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 What's the Digital Face-Off, you ask?
+
+</div>
 
   
  ![](https://i.ormos.uk/c9/70/c97060f037c53e0392c55df342be846c318a447a5b4b1efe067959992a804888.jpg)

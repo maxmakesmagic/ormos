@@ -84,7 +84,11 @@ archive_source:
   sha256: c7406e1f090d13c48dabb69767322ca6ceed6a2c852edf66d7bb5e907a085462
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Happy New Year, everyone! A new year that will get even happier next week when we delve into previews for *Born of the Gods* and start to mark the days until the first Pro Tour of the calendar year. Before we look ahead, I'm going to take this week to look back and finish up one last bit of bookkeeping from 2013. 
+
+</div>
 
 Starting with the month of August, we began naming a **Magic** Player of the Month in this column and have yet to determine the results from December's tournaments. I will get to the nominees in just a bit, after which I will need you to chime in on Twitter, using the hashtag [#MTGPoM](https://twitter.com/search?q=%23mtgpom), with who you think should be the last Player of the Month from 2013. First, for the sake of argument, I'm going to look back at the first seven months of 2013 and highlight the players I feel should have won the award. 
 

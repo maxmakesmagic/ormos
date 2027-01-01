@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Hello and welcome to another edition of Building on a Budget. For [the last](/en/articles/buildingonabudget/2009/07-08-warp-world-revolution) [two weeks](/en/articles/buildingonabudget/2009/07-15-warp-world-2010) I've tried to help you find the best way to warp the world. This week is Favorite Flavor Week here on **magicthegathering.com**. I've always been a huge fan of the tribal mechanic. Long before *Lorwyn* was a whisper I had been playing Elves, Goblins, Slivers, and Merfolk on kitchen tables with my friends. I always loved the concept of tribal mechanics and thought they had excellent flavor. Elves work well with other Elves and Goblins work well with other Goblins. It makes sense on a very intuitive level. *Lorwyn* brought tribal mechanics to a whole new level, but recently there has been a lot of talk about what tribes might survive after that block rotates out in September. A quick look at the ***Magic** 2010* spoiler will point you in the direction of Soldiers.
+
+</div>
 
 ![](https://i.ormos.uk/a6/55/a65534d0f513b6639a1c75d9ba5345ef608a5322bb43dcc87886764df5a054c3.jpg)  
 

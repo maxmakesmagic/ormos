@@ -71,7 +71,11 @@ archive_source:
   sha256: 5a9947cf22ddaf675811b0afe71643f96cd76becd4c10f24272b3bdf54a3d537
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Chris Rahn's terrific [Volcanic Dragon](https://web.archive.org/web/20110805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Dragon), from the [***Magic** 2012* Core Set](https://web.archive.org/web/20110805000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2012). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

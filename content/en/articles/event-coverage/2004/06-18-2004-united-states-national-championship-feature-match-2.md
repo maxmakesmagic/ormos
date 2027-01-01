@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Gerard Fabiano](https://i.ormos.uk/d3/d9/d3d931cd7b50aabbfe1fdfb711241f76336f9057681df5e1d42656133ff05007.jpg)
 
+<div class="drop-cap">
+
 If there's something left of last year's Your Move Games/CMU rivalry, this is a good match to represent it. Although Fabiano doesn't have Gary's impressive resume, he's been a constant force on the Pro Tour and Grand Prix circuits during the last few years, collecting solid finishes along the way. He even has a Sunday Team Pro Tour appearance to his credit.
+
+</div>
 
 Fabiano -"Is your deck any good? Mine has six rares. You'd better win quick, they all say 'I win.'"
 

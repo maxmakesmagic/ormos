@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 44a4a963fe7f522d9ab663528d2e2ec8923cd51f3b23e111da857a4e55f52891
 ---
+<div class="drop-cap">
+
 A*lara Reborn* tells the story of Alara's five shards colliding and the disastrous things that happened to their inhabitants. This was a momentous occurrence in the **Magic** multiverse. However, behind the scenes, the many minds that make up **Magic** Ramp;D were crashing against each other in a different Multiverse. When we talk about Multiverse among ourselves, we're usually talking about the internal database that we use to help us both build Magic sets and communicate among ourselves while we do so. Today, we'll take a walk together through the *Alara Reborn* Multiverse file and I'll share with you some of the comments that we made while we were developing **Magic**'s first all-multicolor set.
+
+</div>
 
 [Stormcaller's Boon](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormcaller%27s+Boon)
 

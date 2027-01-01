@@ -70,7 +70,11 @@ archive_source:
   sha256: 33658e180a40742494cef01bbfc8a16e86104d0c65f06709039fc56b702cd667
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The kithkin, elves, and giants of Lorwyn have all domesticated creatures for use as mounts. The elves use [Nath of the Gilt-Leaf](https://web.archive.org/web/20071108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nath%2Bof%2Bthe%2BGilt-Leaf); giants use [Cloudgoat Ranger](https://web.archive.org/web/20071108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cloudgoat%2BRanger).
+
+</div>
 
 The kithkin rely on the springjack, a creature that has characteristics of goats, sheep, and rabbits. The springjack's wool is useful, its milk and meat is nourishing, and its gait is speedy. It's the perfect all-around beast of burden for Lorwyn's kithkin.
 

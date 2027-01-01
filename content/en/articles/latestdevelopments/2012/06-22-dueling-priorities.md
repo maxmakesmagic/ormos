@@ -81,7 +81,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I write my articles on Thursday and Friday a week before they’re posted, which means I can do nifty tricks like load up **DailyMTG.com** on my web browser and copy-paste stuff. Last week, apparently I promised to talk about "How we develop both **Duels** and the sets (like ***Magic** 2013—*my first lead!) that tie in with it."
+
+</div>
 
 Man! I’ve been writing for like fifteen seconds and already have an article idea. How lucky!
 

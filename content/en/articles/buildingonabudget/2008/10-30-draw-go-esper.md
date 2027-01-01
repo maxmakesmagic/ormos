@@ -126,7 +126,11 @@ render_recovery:
   - Vivid Creek
   occurrences: 210
 ---
+<div class="drop-cap">
+
 Hello from Berlin, Germany, and welcome to another edition of Building on a Budget. This week I am going to give you my take on Esper. I've always been a big fan of "Draw Go" strategies, and I was having trouble making an Esper deck that wasn't just another Makeshift Mannequin deck. I decided to see if a traditional draw-go type of strategy could work in today's standard. I started working on the deck and remembered how much I enjoyed playing the archetype.
+
+</div>
 
 For those of you that aren't familiar with "Draw Go," it was initially a *Tempest*-era control deck that played a lot of counterspells, instant-speed card draw, and some type of inevitable win condition. The original draw go lists ran Steel Golem, but Steel Golem isn't what it used to be. Nowadays Steel Golem would be getting Flame Javelined and Wrath of Goded off the board before it could ever go the distance. Draw Go upgraded to Masticore a year or so later, a creature we don't have access to these days. For reference, here's Randy Buehler's Draw Go list from Worlds 1999 (6-0 in Standard).
 

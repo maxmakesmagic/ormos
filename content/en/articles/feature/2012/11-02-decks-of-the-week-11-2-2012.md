@@ -60,7 +60,11 @@ archive_source:
   sha256: bc319e5a0f98c12a748dca735c593b938f92384d8661c3af376fef6b4a7668c2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Did you see that Shuhei Nakamura came from a 0–2 start to win [Grand Prix Philadelphia](https://web.archive.org/web/20121102000000/https://magic.wizards.com/en/events/coverage/nakamura-storms-back-0-2-take-gp-philadelphia)? If you dream of a similar come-from-behind victory at a Grand Prix or Pro Tour, start practicing with your strategies for *Return to Ravnica* Sealed and Draft! Find a Pro Tour *Gatecrash* PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#gtc). In the meantime, see what other people are putting together in this season's Limited environments with the decklists here. Enjoy! 
+
+</div>
 
 *   **Pro Tour *Gatecrash* Qualifier Season (Standard)**
 

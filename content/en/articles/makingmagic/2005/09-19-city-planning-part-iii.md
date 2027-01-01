@@ -84,7 +84,11 @@ archive_source:
   sha256: 05c6e398b1a0dc60f596f18187e48e7e2d88d67bb5257612145b7aa52d6b95fd
 render_recovery: []
 ---
-Previouslyon “Making **Magic**”
+<div class="drop-cap">
+
+Previously on “Making **Magic**”
+
+</div>
 
 **Tasked with the design of the second multi-colored themed block, the *Ravnica* design team sets out to create something other than *Invasion II*. Instead of focusing on an environment that pushes players toward playing as many colors as they can, the *Ravnica* design team chooses to focus on the ten two-color combinations. As part of this plan, they decide to put aside ally and enemy considerations for the block. This leads to the idea of a guild model where each of the two-color combinations is given a strong identity, both in flavor and mechanics.**
 

@@ -61,7 +61,11 @@ render_recovery:
   - Congregation at Dawn
   occurrences: 27
 ---
+<div class="drop-cap">
+
 This feature match pits The People's Champion in Sol Malka, former PTQ stalwart and architect of The Rock and His Millions, vs. well, Osyp, who is simply The People. Osyp rode the Pro Club Train to get here, while Sol was content to slip in on rating.
+
+</div>
 
 Osyp ran with a green-white beat machine, while Sol brought an aggressive black-white steamroller. 
 

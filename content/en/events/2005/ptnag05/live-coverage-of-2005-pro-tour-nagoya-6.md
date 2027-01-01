@@ -190,7 +190,11 @@ render_recovery:
 ---
 ### Round 10: Masashiro Kuroda v. Anton Jonsson
 
+<div class="drop-cap">
+
 Sweden's hottest player, Anton Jonsson, has been tearing up the tables, preserving his undefeated streak into round 10. He wasn't happy with his red/blue draft deck. Unfortunately for him, across the table sat proud father Masashiro Kuroda. Though he claims to have invested less time into his game than in the past due to his growing family, Kuroda has manifested an uncanny ability to win in his home country, winning last year's Pro Tour Kobe and recently won Grand Prix-Osaka as a key member of P.S.2.
+
+</div>
 
 Jonsson boasted a wall of blue spirit defenders, Soratami flyers, and red removal highlighted by a pair of Earthshakers. In order to win the match, he would have to fend off Kuroda's savage beats. Kuroda boasted a tight curve of cheap, efficient black and green beaters backed by Kodama of the South Tree and prime removal. 
 

@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I'm still waiting for Hexproof to put up a premier, high-level finish.
+
+</div>
 
 ![Madcap Skills](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Madcap+Skills)
 

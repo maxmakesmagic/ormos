@@ -91,7 +91,11 @@ render_recovery:
   - theferrett@theferrett.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 No big intro. Just strategy!  
+
+</div>
   
   
   

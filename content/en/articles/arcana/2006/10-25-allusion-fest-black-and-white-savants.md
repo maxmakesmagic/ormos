@@ -96,7 +96,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 *Time Spiral’s* Chronosavant alludes to *Visions’* Necrosavant in more than name. First off, their return-from-the-grave ability is an obvious strong tie. 
+
+</div>
 
 But check out the art of the cards. The composition of Pete Venters’s Chronosavant has both broad and detailed similarities to the earlier 5/5.
 

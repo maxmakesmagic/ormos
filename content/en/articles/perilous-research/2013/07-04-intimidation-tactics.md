@@ -227,7 +227,11 @@ render_recovery:
   - Undying Evil
   occurrences: 279
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research, DailyMTG.com's exclusive [**Magic Online**](https://web.archive.org/web/20140217125411/http://www.wizards.com/Magic/Digital/MagicOnline.aspx?x=mtg/digital/magiconline/download) column. [Last week](/en/articles/perilous-research/2013/06-27-hit-the-ground-running), we discussed Standard's shift toward a board presence–based metagame. Today, I've got an exciting preview from ***Magic** 2014* that's sure to get players amped for the new core set. 
+
+</div>
 
 ![](https://i.ormos.uk/26/39/2639b6fd2a71b933353c38956237407002d89ddd4583918edcf20d7e58cefd69.jpg)
 

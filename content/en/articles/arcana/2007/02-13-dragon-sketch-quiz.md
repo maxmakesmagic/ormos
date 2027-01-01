@@ -71,7 +71,11 @@ archive_source:
   sha256: efc5a8d8b662c770d5483fd9791f8928ff3b744ea1310fcdd965c19b8d8c85dc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Winging their way out of alternate *Invasion* Block are the *Planar Chaos* elder dragons—enormous 6/6s perched precariously on enemy-color wedges. Today we take a look at some sketch art of these dragons. See if you can identify each *Planar Chaos* elder dragon from a tiny scrap of its sketch art. *(Click the sketch scrap for the answer.)* 
+
+</div>
 
 ### Dragon 1
 

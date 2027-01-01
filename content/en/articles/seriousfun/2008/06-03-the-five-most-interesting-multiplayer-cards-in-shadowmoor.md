@@ -615,7 +615,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Shadowmoor is, as I've mentioned before, totally off the hook when it comes to multiplayer. You'll be seeing *Shadowmoor* cards hanging about the casual room for a *long* time thanks to great mechanics like persist and hybrid... and it's time to take a look at the most interesting multiplayer cards in *Shadowmoor*.
+
+</div>
 
 Unfortunately, unlike the [previous article](/en/articles/seriousfun/2008/02-05-morningtide-in-multiplayer), this list is not a video. Between various bouts of flu, gratuitous injuries, scheduling conflicts, and lost weekends, I wasn't able to find the time to scrape together a video (which takes about ten to twelve hours to prepare). So instead, it's just gonna be plain ol' text—a bit disappointing, but there you have it.
 

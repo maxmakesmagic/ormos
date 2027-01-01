@@ -174,7 +174,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 It's Friday the 13th, kids, but luck is on your side. After all, you get to see this spicy little nugget:
+
+</div>
 
 ![](https://i.ormos.uk/17/d1/17d1c61f7ad69f57fa6a47e36a905f2791ba24caeaed414a54eaadbc3efce40b.jpg)
 

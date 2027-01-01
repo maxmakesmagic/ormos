@@ -60,7 +60,11 @@ archive_source:
   sha256: f0876c5442891903648d68c65318192b04af8d573980da52179831d78fc06543
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper feature Steve Argyle's [Dawnglare Invoker](https://web.archive.org/web/20100507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawnglare+Invoker) artwork from *Rise of the Eldrazi*. Enjoy.
+
+</div>
 
 ![Dawnglare Invoker](https://i.ormos.uk/84/c6/84c6fc0c0c9f678fdce419239cc6f9d058c010cd3b2023481cb9492dc31a924c.jpg)
 

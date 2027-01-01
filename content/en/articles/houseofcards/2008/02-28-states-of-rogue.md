@@ -775,7 +775,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to Rogue Week! It's time to take a look at the crook, the thief, his lowlife, and their robbers. And some proper Rogues as well. First, a fascinating piece of trivia: Did you know that the word "rogue" [does not appear in the flavour text](/en/articles/arcana/2008/02-27-a-fascinating-piece-of-trivia-2) of a single **Magic** card? It also appears in the name of a lone Elephant card as well as every article title this week. Sadly, the word is also missing from each of the English-to-Pun dictionaries that I use to write my column, so all of you pun enthusiasts will have to go without. Pun haters rejoice.
+
+</div>
 
 Enough of my long-winded preamble. If there's a place for Rogue decks, it's this place. Yep, the Internet. From what I [Gatherer](https://web.archive.org/web/20080228000000/http://ww2.wizards.com/gatherer/index.aspx?), Rogues are a big part of *Morningtide*. I'm always up for some tribal shenanigans, so let's see what do with the latest batch of knaves, rapscallions, scamps, scoundrels, ne'er-do-wells, and other nouns stolen from thesaurus.com.
 

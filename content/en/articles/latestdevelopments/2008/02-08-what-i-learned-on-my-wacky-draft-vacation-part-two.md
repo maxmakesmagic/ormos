@@ -817,7 +817,11 @@ render_recovery:
     card text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome back to Part Two. If you haven't read Part One yet, check it out [here](/en/articles/latestdevelopments/2008/01-25-what-i-learned-on-my-wacky-draft-vacation-part-1).
+
+</div>
 
 Two weeks ago, I started showing some offbeat Wacky Drafts I've played. Hidden in all the wackiness, I found some examples of what **Magic** does right and wrong when **Magic** cards interact from two different blocks years apart. In particular, the Reject Rare Draft demonstrated the pitfalls of parasitism. The *Onslaught*-*Legions*-*Coldsnap* draft showed how potentially parasitic mechanics like "creature type matters" can avoid those pitfalls. 
 

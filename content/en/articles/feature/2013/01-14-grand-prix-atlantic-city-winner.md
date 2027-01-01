@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Congratulations to Jon Stern, your Grand Prix Atlantic City champion. You can find complete coverage of [Grand Prix Atlantic City](https://web.archive.org/web/20130114000000/https://magic.wizards.com/en/events/coverage/stern%E2%80%99s-bant-auras-take-atlantic-city) on the official event coverage page. 
+
+</div>
 
 <section class="archive-deck" data-deck id="jon_stern_-_bant_auras">
 <h2>Jon Stern - Bant Auras</h2>

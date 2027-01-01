@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Yesterday, I featured a Modern deck [ported over to Legacy](/en/articles/daily-deck/2013/10-16-brainstorming-birthing-pod), and it seems only fitting to do the reverse today. Legacy Elves is one of my favorite decks, and what I played at the last Legacy Grand Prix (as well as at some other tournaments over the last few years), so I'll use any excuse to start casting [Nettle Sentinel](https://web.archive.org/web/20131017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettle+Sentinel)s.
+
+</div>
 
 This list still has the same group of mana producers, with only the engine cards needing a swap. [Nettle Sentinel](https://web.archive.org/web/20131017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettle+Sentinel) plus [Heritage Druid](https://web.archive.org/web/20131017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heritage+Druid) plus any crew of Elves ends up producing a massive amount of mana and is generally only constrained by the amount of cards you are able to draw. [Elvish Visionary](https://web.archive.org/web/20131017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Visionary) is a key part of the deck for that reason, but [Elvish Visionary](https://web.archive.org/web/20131017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Visionary) on its own isn't enough.
 

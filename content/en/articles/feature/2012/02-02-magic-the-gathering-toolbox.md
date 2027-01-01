@@ -60,7 +60,11 @@ archive_source:
   sha256: 7a278df9ece350c119a98a235abd804609f3fabb6d7d203b875969d1c90204c8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Wizards of the Coast is entering the mobile space with **Magic: The Gathering** Toolbox, available now in the App Store on iPhone, and soon for iPad and Android. In my role on the **Magic** Digital R&D team, I led the design for this app and I'm here today to give you a much more comprehensive rundown of how awesome it can make your **Magic** experiences, both in-game and out.
+
+</div>
 
 [![](https://i.ormos.uk/ab/96/ab9626e681a07411cdf7d9c59a191da3cd77740008c47d549115c061e9ef8dd8.jpg)](http://itunes.apple.com/us/app/magic-the-gathering-toolbox/id491192015?mt=8&date=2/2/2012) 
 

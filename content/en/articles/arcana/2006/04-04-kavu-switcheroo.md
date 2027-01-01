@@ -111,7 +111,11 @@ render_recovery:
   - Kavu Glider
   occurrences: 3
 ---
+<div class="drop-cap">
+
 When the Phyrexians invaded Dominaria in the *Invasion* Block timeline, Multani, Maro-Sorceror awakened the ancient race of the kavu to help defend Yavimaya.
+
+</div>
 
 The kavu came in all shapes, sizes and habitats. Although most of the kavu kept territories in Dominarian forests and mountains, the art of *Planeshift's* Mire Kavu shows an unusual swamp-dwelling kavu about to overpower a Phyrexian.
 

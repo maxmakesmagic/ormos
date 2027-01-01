@@ -70,7 +70,11 @@ archive_source:
   sha256: 6c9bf914dc73d08a80b71c460acc73caf9f92814d117567d280cc6e2966b4878
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Isn't it great that there are new cards in core sets now? Why, just check out [Warstorm Surge](https://web.archive.org/web/20110720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warstorm+Surge) here:
+
+</div>
 
 ![Warstorm Surge](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Warstorm+Surge)
 

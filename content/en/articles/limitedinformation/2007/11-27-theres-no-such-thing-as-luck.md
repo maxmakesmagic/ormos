@@ -90,7 +90,11 @@ render_recovery:
   - Mise
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Luck has always been a word that has annoyed me. By its very nature it seems counterintuitive and self-conflicting. Before I delve into what it is, if it is anything, and what implications it has for **Magic**, and what we can do about it, I want to really try and define it. Now, volumes have been written on this subject, so I will try and limit it to my opinions and the implications they hold relevant to the game. A good a place as any is to start with the dictionary definition:
+
+</div>
 
 > **Luck**
 > 

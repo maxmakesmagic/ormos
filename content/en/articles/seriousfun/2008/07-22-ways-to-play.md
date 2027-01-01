@@ -325,7 +325,11 @@ render_recovery:
 
 (All names have been changed to protect identities.)
 
+<div class="drop-cap">
+
 I was hanging out at my friend Justin’s apartment a couple of weeks ago, when we decided to cook lunch and invite Gary, another friend of ours, over to eat with us. 
+
+</div>
 
 We cooked up a salmon, some asparagus, and a big bowl of cheddar-mashed potatoes. I let our (vegetarian) friend Gary into the apartment and I started boasting about how awesome a vegetarian meal we were cooking. Gary’s portion of the meal might only have consisted of two different, very easy to prepare items, but that wasn’t about to dissuade me from talking it up.
 

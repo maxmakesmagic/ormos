@@ -83,7 +83,11 @@ archive_source:
   template: drupal
   sha256: 304b103bffb8786c594404e964b525fff584981acb1d538101fa34815c403767
 ---
+<div class="drop-cap">
+
 If you are anything like me, you are already giddy about this weekend's Prerelease. The *Born of the Gods* cards [have been revealed](https://web.archive.org/web/20140128000000/https://archive.wizards.com/Magic/tcg/article.aspx?x=mtg/tcg/bornofthegods/cig) and in only a few days you'll be giving your allegiance to one of *Theros*'s minor gods, cracking open your event pack, and battling for prizes with others who are excited to get their hands on the cards for the first time. 
+
+</div>
 
 The Tournament Organizers (TOs) are just as excited as you are. As someone who is running a Prerelease this weekend (you can expect to see pictures of my Prerelease in the coming weeks!) I can't wait to get started. The difference between the TO and the player is that the TO has been working quietly behind the scenes for weeks to bring it all together. And while you are playing out your rounds, beating down with your Flame-Wreathed Phoenix, your TO is still working to make sure your Prerelease experience is the best yet.
 

@@ -473,7 +473,11 @@ render_recovery:
 
 ![The eight major tribes, represented in Mirrodin cards](https://i.ormos.uk/e0/5e/e05e535e73b1c5d63882c4a650473dfb0dae290be29dca31897781ea2ac5b281.jpg)
 
+<div class="drop-cap">
+
 The artifact-heavy impact of *Mirrodin* has begun tearing up metagames, but the tribal mechanics of the *Onslaught* block still hold sway in Standard and casual play alike. *Mirrodin* is the artifact block, but it still meshes with today's tribal-icious environment nicely (even if you don't count the [Replica cycle](/en/articles/arcana/2003/11-03-mirrodin-playtest-cards-ii)). 
+
+</div>
 
 Here's a master list of all the *Mirrodin* creatures belonging to the eight major *Onslaught* block tribes, ranked by number of creatures in each tribe. Enjoy integrating *Mirrodin* into your tribal decks.
 

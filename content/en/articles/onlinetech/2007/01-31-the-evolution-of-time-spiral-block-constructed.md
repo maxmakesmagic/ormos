@@ -1150,7 +1150,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome! Today I’m just going to quickly skim over the online Standard and Extended results and focus on Time Spiral Block Constructed (TSBC). Traditionally, Block Constructed with just one set is often not viewed as an interesting format, as the card pool was too small to make interesting decks yet, so you may wonder why I choose to feature it now. Well, TSBC is a special animal, because there are 121 extra “timeshifted” cards in the first set that act like almost a full extra expansion. Probably because of that, the format is reasonable popular online, and the bi-weekly Time Spiral Block Constructed Premier Event regularly attracts around 40 players. So it seems about time to dive into TSBC. 
+
+</div>
 
 But first, the weekly Standard update! We have a bunch of high-attendance Premier Events to add up, once again including a bunch of IPA Qualifiers.
 

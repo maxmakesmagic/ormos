@@ -60,7 +60,11 @@ archive_source:
   sha256: 72ca339abc19281e2c3778fe4b939e68515adc7c3d98a870d92679d913c5ac67
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to "On the Mirrodin Site," where we show off some of the recent highlights from the [Mirrodin Site](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/).
+
+</div>
 
 This week, the most important addition is the **Orb of Insight** for *Mirrodin Besieged*. Here's how the Orb works: You enter any word, and the Orb will tell you how many times that word appears in the set. It counts all text on the cards with the exception of flavor text.
 

@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Eric Fortune's **Winnower Patrol** from the *Morningtide* set. Enjoy.
+
+</div>
 
   
 

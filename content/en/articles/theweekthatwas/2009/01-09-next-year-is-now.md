@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Welcome back! I hope everyone's had a healthy and happy holiday season and is looking for forward to a great 2009 of **Magic**. Since we last spoke the PTQ season for Kyoto wrapped up, the Honolulu season got underway, and we are rapidly approaching our first premiere event of the 2009 season. We have a little bit of everything to kick off the new year touching on each of those subjects.
+
+</div>
 
 ### Five Questions with the PTQ Warriors
 

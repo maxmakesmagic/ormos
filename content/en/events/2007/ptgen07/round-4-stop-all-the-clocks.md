@@ -90,7 +90,11 @@ render_recovery:
   - Dream Stalker
   occurrences: 53
 ---
+<div class="drop-cap">
+
 Quentin Martin loves *Planar Chaos* more than most. He has a natural penchant for having a hand full of cards and attacking for lots. The alternate reality with green as the colour of card drawing has caused the whole colour's value to skyrocket in draft, and Quentin has been taking advantage of it, with a blue-green deck that will happily refill its hand when it runs out of monsters, while actually killing things thanks to the two hallmark blue commons, Shaper Parasite and Erratic Mutation.
+
+</div>
 
 Quentin won the roll and led with an Island. It was Scott-Vargas who had the first play of the game, though, with a Gemhide Sliver on turn two. Quentin replied with Spiketail Drakeling, while Luis was building up with a suspended Nantuko Shaman.
 

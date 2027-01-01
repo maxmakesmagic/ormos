@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Hello Labbies! With only a few days left until *Conspiracy* is released, I thought I'd take another look through all the awesome new cards in the set. *Conspiracy* has a lot of cards we would never see in a normal set, and some of them present great opportunities for new combo decks. 
+
+</div>
 
 ### Bigger and Better
 

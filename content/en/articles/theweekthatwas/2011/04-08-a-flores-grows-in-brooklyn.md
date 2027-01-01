@@ -164,7 +164,11 @@ render_recovery:
   - Smother
   occurrences: 291
 ---
+<div class="drop-cap">
+
 If you have been following the StarCityGames.com Open series this year, you are probably familiar with the name Edgar Flores (no relation to our own Top Decks author). He has been on a tear this season with five Top 8 appearances—four in Standard and one in Legacy—including his not-so-long-awaited win (he has not been playing the game very long after all!) this past weekend in Atlanta. Throughout his run on the Standard side of the Opens, Edgar has been playing the popular Caw-Blade deck which is at the core an approach to **Magic** he picked up almost from the outset: always play the best deck.
+
+</div>
 
 The 21-year-old Brooklynite is a self-described **Magic** grinder, but several years ago Edgar was a successful Yu-Gi-Oh! player. You may recall [some hub-bub](/en/events/2009/usnat09/day-1-2009-us-national-championship#10) when **Magic** extended U.S. National invites to Yu-Gi-Oh! players who were qualified for that game's uncertain National Championship in 2009. Edgar was one of those players.
 

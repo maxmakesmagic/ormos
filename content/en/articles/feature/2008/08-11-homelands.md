@@ -66,7 +66,11 @@ render_recovery: []
 *   [*Homelands* Spoiler List](https://media.ormos.uk/59/fa/59fa6fafdd67fafb40fa3ba7dd7348afbae8d1165fe11c9176b18572f641a86c.txt)
 *   [*Homelands* Checklist](https://media.ormos.uk/20/72/2072d19d922de9b580fdf27d5dfa55d31f475b6e2a9655aea5a891c62a778da0.txt)
 
+<div class="drop-cap">
+
 Thousands of years ago, a planeswalker named Feroz stumbled across a plane known as the Homelands. Long before his arrival, the world had been a beautiful and sustainable plane, similar to Dominaria. When he arrived, however, the Homelands had been ravaged by a series of cataclysms known as the Wizards' Wars. Only a small island oasis, overlooked in the conflagrations, still survived. Here Feroz met another planeswalker-Serra. The two got married and set out to repair the damaged plane. Feroz set up a magical shield, called Feroz's Ban, that would protect the Homelands from other planeswalkers and hopefully prevent a repeat of the Wizards' Wars. However, while creating the magical ban, Feroz died, and Serra, overcome with grief, left the plane. Years after Feroz's death, the magical shield he created is fading, and the civilizations of the Homelands are at war with one another. To make matters worse, a powerful vampire named Baron Sengir is using the tumultuous political climate to his advantage and building himself a small empire. All those he preys upon, he makes part of his family, and slowly his entourage grows as he vies for total control of the plane.
+
+</div>
 
 ### Famous Cards
 

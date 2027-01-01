@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 I need to start this preview out with a disclaimer. I love [Snapcaster Mage](https://web.archive.org/web/20120907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage). It is one of my favorite cards. I enjoy nothing more than flashing back a [Mulch](https://web.archive.org/web/20120907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulch) and can't wait to do the same to Grisly Salvage. (And yes, my mileage on [Snapcaster Mage](https://web.archive.org/web/20120907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) may vary greatly from the typical mileage the card has been getting for the past several months.) I can already tell you that I am very much looking forward to playing [Snapcaster Mage](https://web.archive.org/web/20120907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage), [Cackling Counterpart](https://web.archive.org/web/20120907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cackling+Counterpart), and whatever the best option is for the populate mechanic in that same deck with [Grisly Salvage](https://web.archive.org/web/20120907000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/returntoravnica/cig).
+
+</div>
 
 <table><tbody><tr><td><div><div><img alt="Snapcaster Mage" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Snapcaster+Mage"></div></div></td><td><img alt="Grisly Salvage" src="https://i.ormos.uk/d6/60/d6608767e46e8854749bbc70594ff93fb202f6fc060e67b0b4ab624782f5333c.jpg"></td></tr></tbody></table>
 

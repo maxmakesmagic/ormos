@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello and welcome to another edition of Building on a Budget. [Last week](/en/articles/buildingonabudget/2009/05-06-love-me-tender)'s deck was very well received. I'm always excited to see what my readers have to say, and I'm starting to feel like I have a better understanding of what you guys are looking for. 
+
+</div>
 
 This week I'd like to look at one of my favorite cards from the new set.
 

@@ -94,7 +94,11 @@ render_recovery:
   - Sword of the Ages
   occurrences: 30
 ---
+<div class="drop-cap">
+
 In 2001, the Auction of the People format was added to the **Magic**: The Gathering Invitational. The Invitational was an annual tournament that ran 1997–2007, in which sixteen players were invited and the winner got to make a card. The tournaments featured a variety of unique formats rather than the standard competitive formats players are used to. 
+
+</div>
 
  ![Sword of the Ages](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Sword%20of%20the%20Ages&options=) 
 

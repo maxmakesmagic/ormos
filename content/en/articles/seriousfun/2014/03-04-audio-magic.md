@@ -68,7 +68,11 @@ archive_source:
   sha256: efac3955748a4e71aa65c8e272150acc08160dffecb6f9a08b1146d1aa0a8b1f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I recently had the chance to be [a guest on a podcast](http://www.gatheringmagic.com/erin-campbell-03032014-the-deck-tease-78-group-therapy/) called *The Deck Tease*. I had a great time talking with the host, Erin Campbell. I'd recommend you check it out. 
+
+</div>
 
 I am something of a podcast junkie. I am lucky enough to have a job where I can listen to podcasts and a commute into Boston that is made shorter listening to these great folks talk **Magic**. Since I listen to an inordinate number of **Magic** podcasts, I thought I would use this article to share a few of my favorites in the hopes of guiding you to the various websites hosting the podcasts and convincing a few of you to take a listen. Some podcasts can be difficult to find, but they are worth the effort. These folks are doing great work. 
 

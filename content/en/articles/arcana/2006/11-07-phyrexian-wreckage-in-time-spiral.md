@@ -108,7 +108,11 @@ render_recovery:
   - Swamp
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Part of the look of *Time Spiral's* black-aligned environments is the dripping carcasses of Phyrexian horrors. When Karn became the manifestation of the assembled Legacy and blasted Yawgmoth to smithereens, Phyrexian invaders of all shapes and sizes perished throughout Dominaria. What you see in the background of many *Time Spiral* black cards represents the viscera and vehicular wreckage of those Phyrexians.
+
+</div>
 
 ![](https://i.ormos.uk/8e/15/8e15ac9b0b7804184f225edcf44a3d0a2557a76731fb5e21b28f59346f18e180.jpg)  
  *From the Time Spiral style guide: Phyrexian remains* 

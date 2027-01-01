@@ -151,7 +151,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 After sixteen rounds of play in Standard and Booster Draft (all of which were covered in text and live streaming video), Pro Tour *Dark Ascension* culminated with a star-studded Top 8 including nine-time Pro Tour Top 8 competitor Paulo Vitor Damo da Rosa and Hall of Famers Jon Finkel (who recently made a commitment to go to every Pro Tour for the foreseeable future), eventual champion Brian Kibler, and Jelger Wiegersma.
+
+</div>
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/cb/cf/cbcf6b49dc74ec3aef142c82fb918ed732d360873ff6aac61f2dab8b5f685038.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Paulo Vitor Damo da Rosa, Jon Finkel, Brian Kibler, and Jelger Wiegersma</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 

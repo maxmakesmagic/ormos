@@ -327,7 +327,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Finally.
+
+</div>
 
 I have waited for this day for a long time – just like the rest of you. We can finally play *Darksteel* Online. Because of this, I can finally bring you the newest budget decks including *Darksteel* cards. Initially, I was going to do some sort of *Darksteel* theme for the deck, but I have a strange hankering to write about something dear to my heart – Elves.
 

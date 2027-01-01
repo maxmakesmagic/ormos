@@ -87,7 +87,11 @@ render_recovery:
   - Phyrexian Snowcrusher
   occurrences: 2
 ---
-T this week's desktop wallpaper is Dave Allsop's **[Phyrexian Snowcrusher](https://web.archive.org/web/20060714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Snowcrusher)** from the *Coldsnap* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Dave Allsop's **[Phyrexian Snowcrusher](https://web.archive.org/web/20060714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Snowcrusher)** from the *Coldsnap* set. Enjoy.
+
+</div>
 
 
 

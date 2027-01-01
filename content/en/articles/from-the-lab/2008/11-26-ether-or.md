@@ -86,7 +86,11 @@ render_recovery:
 ---
 ## From the Lab
 
+<div class="drop-cap">
+
 Hello, and thanks for stepping into the lab today! Ready for some Johnny decks, off-the-beaten-path ideas, and frankly hilarious commentary? Well, you've either stepped into the right place, or at least two-thirds of the right place and one-third behind the scenes of *Mystery Science Theater 3000*. Of course, I'm a bit tuckered out from [last week](/en/articles/from-the-lab/2008/11-19-metalloids)'s talent-thieving tribulations. Either I used up a lot of energy on the Esper-oriented decks, or I'm steering away from them for the most part. Hold on, I've got to think of more either/or jokes. Um, [Vedalken Orrery](https://web.archive.org/web/20081126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Orrery)? [Aether Storm](https://web.archive.org/web/20081126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aether%2BStorm)?
+
+</div>
 
 ![](https://i.ormos.uk/04/69/04690cbec2115ba7af43e04615fcf1b718920c6e88347638dde5e523f41bbfdd.jpg)
 

@@ -85,7 +85,11 @@ render_recovery:
   - Kami of the Honored Dead
   occurrences: 107
 ---
+<div class="drop-cap">
+
 In David Larsson's very first Pro Tour he has been a phenomenon, tearing his way into the Top 8 in his first attempt. A graduate of **Magic Online** and its endless draft queues, he has successfully made the transition into real-life **Magic**. His opponent in the quarterfinals is fellow Swede Johan Sadeghpour, ensuring that one way or another Sweden will have a player in the top four. The two know each other from the Pro Tour Qualifier circuit level, but any sense of national solidarity will have to be put to one side for this match.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/f9/63/f963df1985c2467a3d5f2d665f3778693f61cfe6ea66ba9bc7a4e6e3467c414c.jpg"></div><div><i>Sweden was well represented in the Top 8.</i></div></td></tr></tbody></table>
 

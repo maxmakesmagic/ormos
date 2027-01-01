@@ -76,7 +76,11 @@ render_recovery:
   - Aleatory
   occurrences: 4
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is a mere coin-flip away. Try your luck and get one of these two *Mirage* coin-flipping cards -- either **Frenetic Efreet** by Thomas Gianni or **Aleatory** by Kev Walker. Which one will you get?
+
+</div>
 
 **Note:** the neat coin-flipping thing doesn't work anymore, so you'll have to just pick the wallpaper you like. Sorry!
 

@@ -86,7 +86,11 @@ archive_source:
   sha256: 54309d99f4ffda5a3cc5633854d85b85ac844a385781c4bfa377b9cfd60cbc06
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Affinity… it just won't go away!
+
+</div>
 
 We here in R&D have been paying close attention to the "metagame dances" that have been going on in the Block Constructed and Standard tournaments around the world lately, and we've been nicely surprised with what we've seen. In Standard, various National Championships have been won by everything from mono-red land destruction to blue-white control to Obliterate/March of the Machines to Tooth and Nail. In the Block PTQ's and Grand Prix, we've seen the rise of Crystal Witness, blue-white Shackles, and black-green Death Cloud decks. So there is certainly plenty of room for innovation.
 

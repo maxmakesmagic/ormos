@@ -104,7 +104,11 @@ render_recovery:
   - Lord of Atlantis
   occurrences: 16
 ---
+<div class="drop-cap">
+
 Over the years, we've seen all manner of dual lands come and go. Alpha had the original—and most powerful—versions. Tundra, Taiga, and their ilk had basic land types and no drawbacks whatsoever. (When I played, we called the original duals "multi-lands." Did anyone else do that?) A couple years later, *Ice Age* introduced two more cycles—the perfectly balanced "pain lands" (Adarkar Wastes, Sulfurous Springs, etc.) that have become ubiquitous thanks to their many core set appearances, and the just-as-rare-but-about-one-tenth-as-good "depletion lands." (Click on the words "Land Cap" and recoil in horror.)
+
+</div>
 
 ![Plateau, Elfhame Palace, Flooded Strand, Overgrown Tomb](https://i.ormos.uk/b1/90/b190597a508335574e36feedb0c7f53631b254cfc0cb56fbcca45212d449d704.jpg)
 

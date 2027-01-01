@@ -76,7 +76,11 @@ render_recovery:
 ---
  ![Moulder Slug](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Moulder%20Slug&options=) 
 
+<div class="drop-cap">
+
 Typically, non-Japanese players at Japanese Grand Prix tournaments are the exception, not the rule. Ruel has been on a whirlwind schedule of travel and Magic over the past month. Along with his brother and Sam Gomersall, he went to Grand Prix Madrid, Pro Tour Kobe, Grand Prix Hong Kong, and is ending his Asian *Odyssey* here before going back to Europe for Grand Prix Birmingham next week. This Grand Prix season has given Ruel a tremendous amount of experience with this format, as this is his third Grand Prix in the *Mirrodin*/Darksteel booster draft format. Thus far he's had trouble breaking through to the Top 8. In Madrid he needed to win one of his last two matches to make Top 8 but couldn't pull it off, and failed to win a final match in Hong Kong that would have advanced him to the Top 8 as well. On the third try, he's finally made it. Alex Shvartsman is the only foreigner to ever win a Japanese Grand Prix, and Ruel is looking to become the second.
+
+</div>
 
 Ruel looked through his first pack and immediately took Betrayal of Flesh, only glancing over the rest of the cards just to see what he was passing. None of the other playable cards were black, and he got to work cutting off the color, taking Pewter Golem and Irradiate second and third. Myr Enforcer came fourth, and Ruel went into a second color when he took Creeping Mold. This plan was changed rather quickly, however, as a Thirst of Knowledge was still sitting in the fifth pick pack. Ruel shook his head in annoyed disbelief, and drafted it. It seemed that he had the beginnings of a strong affinity deck, ending the second pack with Frogmite and Moriok Scavenger.
 

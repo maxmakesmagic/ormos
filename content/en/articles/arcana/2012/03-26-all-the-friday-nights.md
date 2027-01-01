@@ -60,4 +60,8 @@ archive_source:
   sha256: 0e42efaeda7a8a10294aeec46b7cc387185114864d8e31e80a88b888e7f339d4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Four weeks ago, we [presented](/en/articles/arcana/2012/02-28-presenting-loadingreadyrun) the debut of [LoadingReadyRun's](http://www.loadingreadyrun.com/) Friday Nights series. All four videos now exist. And since there's a chance you haven't seen them, here they are!
+
+</div>

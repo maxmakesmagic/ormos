@@ -90,7 +90,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is a combination of Zoltan Boros & Gabor Szikszai's **Kinsbaile Balloonist** from the *Lorwyn* set and **Kinscaer Harpoonist** from the *Shadowmoor* set. Enjoy.
+
+</div>
 
   
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 9a3e629fbe834918633a1f6be76cd91696d39903314bfe0f99252652ac4aa49b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**agic** judges everywhere received notification this week from Level 5 Judge Toby Elliott that heralded major revisions to the [**Magic** tournament documents](https://web.archive.org/web/20090626000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=dci/doccenter/home). He included a brief overview of the seven major changes which has since been linked to and covered on various sites throughout the **Magic** community. I caught up with Toby, who was last seen head judging Pro Tour–Honolulu, to get some more information about his role in taking all the diverse opinions and feedback from the judge and player communities and synthesizing that feedback into tournament policy.
+
+</div>
 
 ![](https://i.ormos.uk/80/ce/80ce7c6de8195d72f7425c7e001229bf949ee3f4faa79aa4f2a3501f50a1505c.jpg)  
 

@@ -100,7 +100,11 @@ render_recovery:
   - Tormod's Crypt
   occurrences: 42
 ---
+<div class="drop-cap">
+
 I haven't seen a Homicidal Seclusion in play since *Avacyn Restored* Draft, so imagine my surprise when I found a deck with multiple copies of it in Standard. The sweetness doesn't end there, as this deck also sports a couple other cards that have recently seen their popularity rise: Haunted Plate Mail and Demonic Rising. 
+
+</div>
 
  ![Demonic Rising](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Demonic%20Rising&options=) 
 

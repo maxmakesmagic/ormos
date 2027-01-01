@@ -93,7 +93,11 @@ render_recovery:
   - Ultimate Price
   occurrences: 29
 ---
+<div class="drop-cap">
+
 Congratulations to Philippe Monlevade, winner of [Grand Prix Buenos Aires 2014](/en/events/2014/gpba14/monlevade-monstrous-in-buenos-aires)! 
+
+</div>
 
   
   

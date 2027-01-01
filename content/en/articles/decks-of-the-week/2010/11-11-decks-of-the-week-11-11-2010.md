@@ -67,7 +67,11 @@ archive_source:
   sha256: 214dcd8202e2fb09abff4f83d4413d8eb0d49f5c990381a3eca7477cdfb48039
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A big week of events on the Pro Tour–Paris Qualifier circuit saw the continued fight between the Mirran and Phyrexian factions, with artifact-archetype draft decks winning six of the eight events reported. If poison is more your thing, be sure to check out the winning draft decks from Hattiesburg and Des Moines. On the Constructed side of the ledger, five more *Scars of Mirrodin* Game Day locations reported their Top 8 lists—with a different deck type winning each event!
+
+</div>
 
 *   **Pro Tour-Paris Qualifier Season (*Scars of Mirrodin* Booster Draft)**
     *   [All](https://web.archive.org/web/20101111000000/https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93paris-qualifier-season-top-8-booster-draft-deck-lists)

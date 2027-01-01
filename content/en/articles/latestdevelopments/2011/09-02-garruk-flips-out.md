@@ -93,7 +93,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Two weeks ago, Mark Rosewater gave his traditional pre-preview set tease by giving you a few out-of-context tidbits about the set. While there were many interesting tidbits among them, there was one in particular that sparked all kinds of discussion: "a planeswalker with five loyalty abilities."
+
+</div>
 
 We enjoyed watching all of you speculate about what this could possibly mean. Jace, the Mind Sculptor required a whole new frame to fit on a card and had a smaller art box than normal, and that only had four abilities! Did we print a card that had barely any room for art? Had we simply used tiny text? What was happening?
 

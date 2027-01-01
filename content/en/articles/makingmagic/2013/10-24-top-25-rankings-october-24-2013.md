@@ -68,7 +68,11 @@ archive_source:
   sha256: 34ea7adea96c0f23e382669d70f75f3eec9e6174e7518f2b5f1b31e1e094c7d7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It has been another busy week for the **Magic** Top 25 Pro Rankings, with thirteen players on the leaderboard in action this past weekend, spread across two continents. At [Grand Prix Hong Kong](https://web.archive.org/web/20131024000000/https://magic.wizards.com/en/events/coverage/nakamura-masters-hong-kong), the format was *Theros* Limited, where three players added to their tally. 
+
+</div>
 
 Since his [Pro Tour victory in Seattle](https://web.archive.org/web/20131024000000/https://magic.wizards.com/en/events/coverage/ptrtr12) last year, Stanislav Cifka has regularly travelled to far-flung destinations, and his trip to Hong Kong resulted in a 26th-place finish. His compatriot Martin Juza fared even better, reaching the finals, which lifted him past both Brian Kibler and David Ochoa into No. 14 in the rankings. Winning the final was Shuhei Nakamura of Japan, claiming his sixth Grand Prix title. He's now within range of the top spot. 
 

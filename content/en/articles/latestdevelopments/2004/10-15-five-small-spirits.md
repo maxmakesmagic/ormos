@@ -126,7 +126,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 When a card file comes to development from the design team, the developers start in on the long process of weeding out the good ideas from the bad. Not every card that is designed is a gem, and some are just in the wrong place at the wrong time, and are set aside for potential later use.
+
+</div>
 
 After developers nix the cards they don't like, the set is left with a bunch of holes. Often a list of what new cards need to be designed is sent out to the whole department, but sometimes the development team buckles down themselves and comes up with cards they want to use during meetings.
 

@@ -107,7 +107,11 @@ render_recovery:
   - Leyline of the Void
   occurrences: 56
 ---
+<div class="drop-cap">
+
 There's a lot going on in this deck, so let's just plunge right in. This deck has a number of combos, all of which revolve on your life total (or lack thereof). Life total is normally thought of as a resource, but rarely to this degree. Here, the combination of spells that let you pay life and creatures that reward you for being at a low life total lets you cheat on casting costs and even set up a few instant wins.
+
+</div>
 
  ![Death's Shadow](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Death%27s%20Shadow&options=) 
 

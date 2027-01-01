@@ -86,7 +86,11 @@ archive_source:
   sha256: da40dfcd08c91a150d73325f94a918c73a9a453779b02d41a3c09e836147678b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Following up on [last week's player biographies](/en/articles/theweekthatwas/2006/08-11-hall-of-fame-voters-guide), this week I am providing brief overviews of the players who have become Hall of Fame eligible this year. In order for a player to be make it onto the ballot this year, he needed to have shed his amateur status during the 1996-97 Pro Tour season. Currently that means they had to have played in their first Pro Tour during the 1996-97 season, which included Pro Tours in Atlanta, Paris, Dallas, Los Angeles, New York, and Worlds in Seattle. The second season of the Pro Tour also featured the introduction of Grand Prix tournaments, which took place in Tokyo, Washington D.C., and Amsterdam.
+
+</div>
 
 [![](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)](https://web.archive.org/web/20060818000000/https://magic.wizards.com/en/node/574031)
 

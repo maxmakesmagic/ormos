@@ -590,7 +590,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Myr Week—it's no mere week! Instead, it's a week devoted to our plucky little metallic buddies. But before we get into decks, let's get lexicographal!
+
+</div>
 
 ![](https://i.ormos.uk/e5/c3/e5c306c654d04a01819f4f6df0746069cc02517de593a3f4188340b6dea0c9ac.jpg)
 

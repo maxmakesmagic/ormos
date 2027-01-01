@@ -157,7 +157,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Hi, I’m Not Anthony
+
+</div>
 
 I imagine some of you are feeling a little stunned right now, perhaps even woozy; for the past four years, you’ve been greeted by the cheerful smile of Anthony Alongi beaming down at you every time you’ve clicked on the Serious Fun column. Now there’s this angry guy with sunglasses, a new and unknown author. 
 

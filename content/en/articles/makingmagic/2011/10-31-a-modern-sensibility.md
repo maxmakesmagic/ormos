@@ -81,7 +81,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to Modern Week! This is one of those theme weeks where the columnists are given a theme with enough leeway that we could go several different directions. Unsure of what I should write, I asked aloud in the Pit, "What am I supposed to do for Modern Week?"
+
+</div>
 
 The first response I got was: "Talk about modern **Magic** design."
 

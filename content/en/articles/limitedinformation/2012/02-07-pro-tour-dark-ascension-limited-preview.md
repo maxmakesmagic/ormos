@@ -94,7 +94,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Beginning with Pro Tour *Dark Ascension* in Honolulu, Pro Tours are going to be tied to the release of expansions (but not Core Sets). Every expansion gets its corresponding Pro Tour two weeks after its Prerelease.
+
+</div>
 
 Given how little time there is between the release of *Dark Ascension* and Pro Tour *Dark Ascension* in Honolulu, the world's top players will, by necessity, be playing with less practice than they would like to have—particularly in Limited.
 

@@ -219,7 +219,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/dd/79/dd790b21416a008dd8a396537eee5049bad91261425c08555c1298cda7faec4a.jpg)
 
+<div class="drop-cap">
+
 There was a time, in the distant past, when people built decks entirely without the aid of the Internet. In fact, there was a time when people did *everything* without the aid of the Internet. I find this basically impossible to imagine—which is a little weird, considering that I can in fact remember it pretty clearly. (Still, though ... did I really read new cards for the first time in a printed magazine? It boggles the mind a bit.)
+
+</div>
 
 As the Internet took shape and **Magic** took root on sites like The Dojo, a controversy developed over the concept of "netdecking"—copying deck lists off the Internet. It all seems a little quaint in retrospect; these days, the vast majority of tournament players would never consider *not* using an existing deck list, at least as a starting point. But at that time, netdecking was viewed by some as a threat to the creativity that defined the game. Anybody can win with a winning deck copied off web; it takes a *real* **Magic** player to brew a winner from scratch.
 

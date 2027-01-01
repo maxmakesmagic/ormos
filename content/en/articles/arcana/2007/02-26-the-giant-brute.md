@@ -158,7 +158,11 @@ render_recovery:
   - Radha, Heir to Keld
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Planar Chaos's timeshifted card Brute Force poses the question, "What if red had temporary creature enhancement?" Like all the set's timeshifted cards, it takes some squinting to see Giant Growth as a red effect, but it's not so far off given cards like Enrage, Fists of the Anvil, Barreling Attack, Chaotic Strike -- or just plain Firebreathing. The fact that Brute Force grants a significant amount of *toughness* is odd for red, but that's where the squinting comes in.
+
+</div>
 
 You may have thought the art of Brute Force was of a giant expressing his rage, spiked-club style, on the towers of a castle. He is a giant-sized brute, but that's actually just the effect of the spell.
 

@@ -83,7 +83,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 A few weeks ago, in the Before Time when I wasn't alternately ruining and saving **Magic**, I asked the ever-diligent, always creative Johnnies of the world (who also read this column) to choose one of five interesting, but perhaps underused, *Shadowmoor* cards. I would then build some decks around the chosen card and take these decks with me to U.S. Nationals in Chicago to use at the gunslingling tables. You guys voted. The card is [Spawnwrithe](https://web.archive.org/web/20080731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawnwrithe). The decks are here (kind of). U.S. Nationals is this weekend. Chicago is down there somewhere. (Near the lake. You can't miss it.)
+
+</div>
 
 ### A Brief Guide to Spawnwrithing
 

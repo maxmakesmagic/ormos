@@ -76,7 +76,13 @@ archive_source:
   sha256: 31e6a62c779478f30c873feb34593249702c1872722e7b6db8474ac6a9e6ffeb
 render_recovery: []
 ---
-![Art by Wayne Reynolds](https://i.ormos.uk/b6/d0/b6d0a17d5a058dde2514b502706e885e6153b29e38a105c3a5595927a672a26f.jpg)*Art by Wayne Reynolds*Nothing is so bad that it can't get worse. The people of Kamigawa know this better than anyone else. Already they've had to deal with the anger of their gods, but when other parties get into the act, the world will have a rough time indeed. But tof course, that's not going to stop anyone from enjoying the great cards that will arise from the conflict, not to mention the [Meet the Betrayers](https://web.archive.org/web/20050110000000/http://archive.wizards.com/magic/displayexpansion.asp?set=bok&page=1&lang=en&cmp=ILC-MTGCOMURL) short stories that continue the saga begun in *Champions* and the novels. We had some great stories, and great feedback, the last time around, so be sure to check them out! But first, you'll need to know a little about the environment in which these stories take place, because there have been some serious changes.
+![Art by Wayne Reynolds](https://i.ormos.uk/b6/d0/b6d0a17d5a058dde2514b502706e885e6153b29e38a105c3a5595927a672a26f.jpg)*Art by Wayne Reynolds*
+
+<div class="drop-cap">
+
+Nothing is so bad that it can't get worse. The people of Kamigawa know this better than anyone else. Already they've had to deal with the anger of their gods, but when other parties get into the act, the world will have a rough time indeed. But tof course, that's not going to stop anyone from enjoying the great cards that will arise from the conflict, not to mention the [Meet the Betrayers](https://web.archive.org/web/20050110000000/http://archive.wizards.com/magic/displayexpansion.asp?set=bok&page=1&lang=en&cmp=ILC-MTGCOMURL) short stories that continue the saga begun in *Champions* and the novels. We had some great stories, and great feedback, the last time around, so be sure to check them out! But first, you'll need to know a little about the environment in which these stories take place, because there have been some serious changes.
+
+</div>
 
 *Betrayers of Kamigawa* continues the saga of the Kami War, and of Toshiro Umezawa ("Toshi" for short), an antihero who seems to have struck a chord with players. And why not: it's been a while since **Magic** has had a protagonist so selfish, yet slick, with a certain charm that seems to appeal to more than just Michiko Konda. Not surprising, since he's the first storyline “hero” to be represented by a black card. But more on the card later.
 

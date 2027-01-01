@@ -86,7 +86,11 @@ render_recovery: []
 ---
 [![](https://i.ormos.uk/08/aa/08aa043f8535594a6588b28c12357f5feebe1e6f278641c00b3bade19e655847.jpg)](https://web.archive.org/web/20120720000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/worldmagiccup)
 
+<div class="drop-cap">
+
 We are less than one month away from inaugural [World *Magic* Cup](https://web.archive.org/web/20120720000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/worldmagiccup) at Gen Con. Four players each from more than seventy countries are qualified to compete in this event that will crown the top *Magic* nation in the world. There has never been a *Magic* tournament like this and I wanted to take this opportunity to dig into the details of how it's going to unfold, get some insight into what the people behind the scenes were thinking about as they created a new team tournament format, and look at the teams expected to do well.
+
+</div>
 
 You can find the list of [national teams here](https://web.archive.org/web/20120720000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/worldmagiccup/invitations2012). Each team is led by the Pro Point leader, who was crowned the National Champion at the end of the season in May. The last three spots were filled out by the winners of three World *Magic* Cup Qualifiers held in each country. The last spots were finalized earlier this month to give teams a few weeks to prepare, because what happens when those teams arrive in Indianapolis will be unlike any team event in the history of *Magic*.
 

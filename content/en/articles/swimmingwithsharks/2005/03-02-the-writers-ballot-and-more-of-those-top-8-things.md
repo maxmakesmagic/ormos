@@ -772,7 +772,11 @@ render_recovery:
   - Nevinyrral's Disk
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This week's unofficial Top 8 count:
+
+</div>
 
   
 

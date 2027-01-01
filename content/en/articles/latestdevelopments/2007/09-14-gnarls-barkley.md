@@ -116,7 +116,11 @@ render_recovery:
   - here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello! Today I'd like to introduce the *Lorwyn* development team, then introduce my first *Lorwyn* preview card. It's the powerful three-color gold legend we nicknamed Gnarls Barkley. I'll talk about the card design that had to die so that Gnarls could live. I'll show you Gnarls himself. Then I'll talk about some of his ups and downs in development before he reached his final form.
+
+</div>
 
 ### A Tribe of Developers
 

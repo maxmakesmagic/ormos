@@ -76,7 +76,11 @@ archive_source:
   sha256: 262b01b35ad77c365fd2f1fc341a4badffd00dcdc4cf2a9bb954fa948ca214e5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey, I'm Doug. What's going on?
+
+</div>
 
 Meh, that's enough with the biographical info, at least for the time being. We're here to plumb **Magic**'s limitless realms, explore the knotted skein of character and setting in that mirror-world beyond the cardboard, and get behind-the-scenes glimpses at the art and flavor aspects of making **Magic** cards, right? Right. For those who are dying to hear the Doug backstory—uh, hi Mom—well, Taste the Magic today is not for you. I'm anxious. *Lorwyn's* been brewing over the creative cauldron for over a year now, and I'm fit to bust. So let's get on with the Tasting of the Magic already.
 

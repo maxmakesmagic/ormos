@@ -70,7 +70,11 @@ archive_source:
   sha256: e54f0662ce82a56f57a435693edfd424d7d782f5c7a27bed0852702ff6166a38
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With roughly 4,000 players already preregistered for Grand Prix Las Vegas, this event is going to be the largest **Magic: The Gathering** event ever, blowing all expectations out of the water. While Cascade Games is excited to be running the largest **Magic** tournament ever, they are also aware that they must still provide an excellent experience for all who attend the event. With that in mind, Cascade Games has announced that it will cap the event size at 4,500 players to ensure the best possible experience.
+
+</div>
 
 Online preregistration was available through the [Cascade Games website](http://www.cascadegames.com/events/933). Players were highly encouraged to take advantage of online preregistration. Online preregistration remained open until 9 p.m. PT June 20, 2013, or until 4,400 players are preregistered, whichever came first.
 

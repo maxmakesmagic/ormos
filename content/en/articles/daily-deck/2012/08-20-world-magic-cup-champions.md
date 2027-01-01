@@ -138,7 +138,11 @@ render_recovery:
   - Zealous Conscripts
   occurrences: 84
 ---
+<div class="drop-cap">
+
 Congratulations to Chinese Taipei, your first World **Magic** Cup champions. Yu Min Yang, Tzu-Ching Kuo, and Tung-Yi Cheng played across three Constructed formats to defeat Puerto Rico in the finals. You can see [complete coverage of the World **Magic** Cup here](/en/events/2012/wmc12/chinese-taipei-claims-first-world-magic-cup).
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Yu Min Yang – Standard</h2>

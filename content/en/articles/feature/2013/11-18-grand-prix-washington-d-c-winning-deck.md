@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Congratulations to (22) Owen Turtenwald on winning [Grand Prix Washington D.C.](https://web.archive.org/web/20131118000000/https://magic.wizards.com/en/events/coverage/turtenwald-finally-triumphant-dc)! 
+
+</div>
 
 <section class="archive-deck" data-deck id="owen_turtenwald_-_uwr_delver">
 <h2>Owen Turtenwald - UWR Delver</h2>

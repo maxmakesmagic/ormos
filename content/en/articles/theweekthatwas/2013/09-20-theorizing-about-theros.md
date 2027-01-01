@@ -72,7 +72,11 @@ render_recovery: []
 
   
 
+<div class="drop-cap">
+
 The week before a Prerelease has me channeling my inpatient, whining, and petulant inner child. I just want to get my hands on the new cards and build my sealed deck already. I feel trapped in a **Magic** version of [Zeno's dichotomy paradox](http://en.wikipedia.org/wiki/Zeno%27s_paradoxes#Dichotomy_paradox) that will see me stuck halfway to Saturday for an eternity. I have tried to distract myself from the crawl of time by thinking about the cards I expect to see in Dublin, be it in the context of forty-card, sixty-card, or ninety-nine-card decks. 
+
+</div>
 
 I have broken down each color by cards I am fully expecting to see in a Standard Deck, Deck Tech. These are the cards I consider to be **locks** for Standard. I am not saying it is the best card in that color but a card I fully expect to see being played in the Standard portion of Pro Tour *Theros* as they attempt to fill the void left by the departure of *Innistrad* block from the format. 
 

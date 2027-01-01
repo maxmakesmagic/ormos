@@ -70,7 +70,11 @@ archive_source:
   sha256: 20f7187da869ade0118f765248d1768261a390f961bd4112326a807e3f5eef0f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This is what the *Return to Ravnica* Fat Pack looks like.
+
+</div>
 
 ![](https://i.ormos.uk/e6/b4/e6b441c1b4f67ff166c94f77d420f4330dd79f214af4eb52abf766de1afc649e.jpg)  
 

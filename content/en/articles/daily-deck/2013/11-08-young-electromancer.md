@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I always like seeing [Goblin Electromancer](https://web.archive.org/web/20131108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Electromancer) in decklists, especially "fair" ones that don't involve casting a giant [Grapeshot](https://web.archive.org/web/20131108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grapeshot). Playing with [Sapphire Medallion](https://web.archive.org/web/20131108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sapphire+Medallion) was just a ton of fun, and Electromancer is basically a [Sapphire Medallion](https://web.archive.org/web/20131108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sapphire+Medallion) with legs. Today's deck combines the cost reduction of Electromancer with the payoff of [Young Pyromancer](https://web.archive.org/web/20131108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer), all wrapped up in a RWU midrange shell. As you can imagine, I'm a fan of all of those things.
+
+</div>
 
 The main engine here is the creature package, with Electromancer and Pyromancer enabling each other and rewarding you for keeping up a steady flow of spells. [Azorius Charm](https://web.archive.org/web/20131108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Charm), [Syncopate](https://web.archive.org/web/20131108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate), [Thoughtflare](https://web.archive.org/web/20131108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtflare), [Lightning Strike](https://web.archive.org/web/20131108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike), and [Mizzium Mortars](https://web.archive.org/web/20131108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mizzium+Mortars) all impact the board, which is another hallmark of midrange decks. Side note: I love that Standard has viable midrange decks. It contributes to the overall variety, and makes it a much more fun format than when it's all one-drop aggro and super-controlling decks.
 

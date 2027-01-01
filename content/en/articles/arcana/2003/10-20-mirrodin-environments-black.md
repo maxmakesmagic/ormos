@@ -76,7 +76,11 @@ archive_source:
   sha256: f8cf3c854b799819972fe981a3763c3c2b6c1490d6ff2e04242b139a1ee27fa2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today we take another look behind the scenes of the development of *Mirrodin's* creative development: the black-aligned environments. Don't miss our other looks at *Mirrodin's* [blue](/en/articles/arcana/2003/10-06-mirrodin-environments-blue) and [white](/en/articles/arcana/2003/10-01-mirrodin-environments-white) environments.
+
+</div>
 
 The swampland of Mirrodin, called the Mephidross or "The Dross," is a knee-deep sea of foul water covered over by a scum of black ichor. (The term *Mephidross* comes from combining the word "mephitic," meaning foul-smelling or noxious, with "dross," which is the scum that forms on the surface of molten metal.) Here are some early concept sketches illustrating these metal-world swamps.
 

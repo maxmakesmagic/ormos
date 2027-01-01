@@ -60,7 +60,11 @@ archive_source:
   sha256: c92015a2679b46a59da9c79484420aada64914c984cd5735df899a577f699ad9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With the *Fifth Dawn* Prerelease behind us there has been a lot of chatter online about the impact of *Fifth Dawn* on the various Constructed scenes. Topics ranging from the brokenness of [Krark-Clan Ironworks](https://web.archive.org/web/20040601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Ironworks) to the impact of [Eternal Witness](https://web.archive.org/web/20040601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness) on Astral Slide decks will be invite you deeper into the various magic websites and forums. But Constructed is still weeks away and Limited is now—or any day now depending on when this newsletter hits your in-box.
+
+</div>
 
 *Fifth Dawn* is legal for DCI sanctioned limited play the minute it hits the shelves of game stores on Friday, June 4th. Many stores will be holding Friday Night **Magic** with the new cards in their Sealed Deck or Booster Draft tournaments. *Fifth Dawn* will cast the limited format in an all new light with new mechanics like Sunburst, Scrying and the recently renamed Cog cards. 
 

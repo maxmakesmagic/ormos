@@ -400,7 +400,11 @@ render_recovery:
 ---
 *Editor's note: Additions have been made to this column since it was originally posted.* 
 
+<div class="drop-cap">
+
 During last year's baseball season both Albert Pujols and Derek Lee threatened to capture the elusive Triple Crown title for batting. To win the Crown a player needs to lead his league in batting average, runs batted in, and home runs. It is one of the most difficult achievements in the baseball. No one has won it since Carl Yastrzemski in 1967, and the nature of modern baseball makes it extremely unlikely that it will happen anytime soon. 
+
+</div>
 
 ![](https://i.ormos.uk/dd/ee/ddeeff59872b037e9c6101ecce97e1e6242347340363c800d75d11b43cac5923.jpg)  
  *Not this triple crown.* 

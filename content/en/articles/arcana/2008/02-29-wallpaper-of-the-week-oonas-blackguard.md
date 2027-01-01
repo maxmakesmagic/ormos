@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Kev Walker's **Oona's Blackguard** from the *Morningtide* set. Enjoy.
+
+</div>
 
   
 

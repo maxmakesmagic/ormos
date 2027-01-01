@@ -183,7 +183,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Errant Ephemeron" src="https://i.ormos.uk/2c/d8/2cd80c001c3b311f67f296664f8c13ff249dd1b752d43ef5767e2430fc7deabf.jpg"></a></figure>
 
+<div class="drop-cap">
+
 Suspend. Such a simple idea, such a beating to implement. I can remember few mechanics that sounded so simple at first glance yet took many people many, many hours to actually make work.
+
+</div>
 
 Before each new set comes out, we make one common from that set available at some **Magic** retail locations to be given away or won as prizes as a nice preview of things to come. For *Time Spiral*, we chose Errant Ephemeron, as he was what we considered the "poster child" for Suspend. Even when the mechanic was first put into the design file, Errant Ephemeron was there as the simplest possible application.
 

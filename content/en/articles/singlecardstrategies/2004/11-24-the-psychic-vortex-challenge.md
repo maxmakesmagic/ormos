@@ -554,7 +554,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Psychic Vortex" src="https://i.ormos.uk/cc/cc/cccc5ef87e91a6ccb561ed3c60f456b24d3ae811caa31621238e6e30d9e0002f.jpg"></a></figure>
 
+<div class="drop-cap">
+
 It's been nearly two months since the [results](/en/articles/singlecardstrategies/2004/10-06-the-uyo-challenge) of the Uyo Challenge, and once again I see the readers are fired up about trying to meet my challenge. I profiled Psychic Vortex [two weeks ago](/en/articles/singlecardstrategies/2004/11-10-psychic-vortex), and I have to say that people were very enthusiastic about my look at the card. Psychic Vortex just stands out as one of those cards that really does inspire the imagination. I remember the first time that I looked at the card and tried to figure out what *I* could do to abuse the “cost” of the card. Judging from all of the creative deck submissions for the Challenge, it seems like it has done its job in inspiring you as well.
+
+</div>
 
 Unlike previous challenges, there was a *great* deal more diversity in the submissions. I did have quite a few people send in Donate decks, intending to give a Vortex to an unsuspecting opponent, often combined with Underworld Dreams or some other such trick. Unfortunately, an opponent isn't required to pay upkeep, so except in the case of those decks that instead centered on Eon Hub, none of those decks worked. Seismic Assault was another popular card, and one of the Seismic Assault submissions did get the nod this week. The criteria I've used to judge the decks remains the same since the beginning of Card Challenges way back with the Sundering Titan Challenge [37 weeks ago](/en/articles/singlecardstrategies/2004/03-03-sundering-titan). They are:
 

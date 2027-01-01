@@ -2503,7 +2503,11 @@ render_recovery:
   - Spreading Seas
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This past weekend crowned a number of new 2010 [National Champions](/en/articles/feature/2010/08-22-utter-leyton-johannsen-and-jackson-crowned-national-champs). Even better—especially for you at home, who were not lucky enough to view the action in real life—we have some awesome new looks at some of our favorite archetypes ... plus a couple of brand new ones! One of the most diverse—inspired even—Standard formats in years continues with names you might already know, like Mythic Conscription and Pyromancer Ascension, plus soon-to-be favorites like Dredge-uh-Vine and Soul Sisters. Let's go!
+
+</div>
 
 ![](https://i.ormos.uk/a6/09/a6097b2924a1a29e3f9601f32e3dcc593bd9b3c34269cf20146547204777c1ea.jpg)
 

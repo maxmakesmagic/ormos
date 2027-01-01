@@ -71,7 +71,11 @@ archive_source:
   sha256: d9a9162b8db014bea9037d5ec399ff8c8031cc28cf084f1962cb4b1df7a4325e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time for the third and final update to the *Dissension* minisite - the Black-Red guild gripped by the claws of a demonlord. 
+
+</div>
 
 [![The Rakdos](https://i.ormos.uk/4d/49/4d49e677fd2bd759ccc8c23bf66ec2a2277afec52930aac693170dae0c7f1937.jpg)](https://web.archive.org/web/20060419000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/dissension/rakdos) Today the abominable [**Cult of Rakdos**](https://web.archive.org/web/20060419000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/dissension/rakdos) gets its own series of pages. Check them out! You'll find:
 

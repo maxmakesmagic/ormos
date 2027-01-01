@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/14/8c/148caefe9117ecb8fed9bc2af9260c1205e7512ee4873fda9c310d5e88f69d27.jpg)
 
+<div class="drop-cap">
+
 San Diego ComicCon is fast approaching, taking place this year on July 18-21, 2013! **Magic** will be there doing a few things and we want to tell you about them!
+
+</div>
 
 ### The Panel
 

@@ -78,7 +78,13 @@ render_recovery:
   - Barbed Lightning
   occurrences: 22
 ---
-![](https://i.ormos.uk/a1/fd/a1fd00f059d2ffcab1ff4ea04729c92d8c0ffe771801760b62592d06998f8cd4.jpg) The two Pro Tour veterans had the dubious honor of kicking out the two Spanish players in the Top 8. Now they get to play for a slot in the finals. They checked each other's deck and discussed their Quarterfinals.
+![](https://i.ormos.uk/a1/fd/a1fd00f059d2ffcab1ff4ea04729c92d8c0ffe771801760b62592d06998f8cd4.jpg)
+
+<div class="drop-cap">
+
+The two Pro Tour veterans had the dubious honor of kicking out the two Spanish players in the Top 8. Now they get to play for a slot in the finals. They checked each other's deck and discussed their Quarterfinals.
+
+</div>
 
 Raphael: "My heart is finally beating normally."
 

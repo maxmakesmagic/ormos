@@ -460,7 +460,11 @@ render_recovery:
   - Undead Leotau
   occurrences: 514
 ---
+<div class="drop-cap">
+
 What would look like if you put one copy of every card in *Shards of Alara* block on a table? Ridiculous? Intimidating? Surprisingly shiny?
+
+</div>
 
 I recently had an opportunity to do exactly that when some folks around the office organized a Rotisserie Draft of the entire block, and it looked like this:
 

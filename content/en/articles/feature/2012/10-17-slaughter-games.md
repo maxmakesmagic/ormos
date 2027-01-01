@@ -83,7 +83,11 @@ archive_source:
   template: contentful
   sha256: 9f354c0c9f1f89453ac648e7efdb11243bacca38db95f64614c7e10bbdf44a77
 ---
+<div class="drop-cap">
+
 Maritta slammed the door and slammed down the crossbar. It landed with a solid thud, barring her family's door and protecting them from The Rakdos outside. The guild was on parade, filling the streets with a dreadful cacophony of dragging chains, mad cackling, and the screams of agony by those who were swept up in their gruesome marching carnival.
+
+</div>
 
 Maritta crumpled and fell with her back to the wall, reaching out to pull her two children close. She whispered soothing words to her terrified children, trying to reassure them that they were safe now from the monsters stomping past their home.
 

@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I'm taking a look at a new format this week: *Return to Ravnica* Block Constructed. It may seem odd to feature a format this late into its evolution, but it's precisely the timing that made me interested. When Standard does its big rotation, looking at the previous Block format is a perfect way to get a sneak peek at some of the potential contenders. In this case, we have a BGW Junk deck (not a judgment, just the common term for decks featuring this combination of colors), and it looks very much like a deck that could be adapted for the upcoming Standard. 
+
+</div>
 
 ![Obzedat, Ghost Council](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Obzedat%2C+Ghost+Council)
 

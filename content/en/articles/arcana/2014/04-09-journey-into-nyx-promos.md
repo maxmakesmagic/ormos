@@ -60,7 +60,11 @@ archive_source:
   sha256: 4dcbc68342b63bb9f4d697165a22fd9a88a87f02ea385ef0238182b7a320422d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here's a look into the different promos you can get by taking part in events at your local game store.
+
+</div>
 
 ![](https://i.ormos.uk/b0/91/b0915da681b3ff72d83bb17a50ec68b64943be756a3dc91df97683c57c8fafbf.png)
 

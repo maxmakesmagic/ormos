@@ -68,7 +68,11 @@ archive_source:
   sha256: 46d63840ca19559fe8ed9ba442026796a06426e18a8a607cb19352647235d9bc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I like to watch.
+
+</div>
 
 That is to say, I like watching people play **Magic**. I think it helps my game and it also provides fodder for my column. In fact, I was watching my friends Don and Mike play a match a few weeks ago that provided me with the inspiration for today’s installment about waiting.
 

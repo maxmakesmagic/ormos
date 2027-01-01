@@ -76,7 +76,11 @@ archive_source:
   sha256: bcaa5801cac8598cf7c696906fdf4b4a581ffa207f169f2adf6877c5b47a0b49
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Why are you making that attack? You probably have a trick, or maybe you're bluffing... It's not like you just wants your creature to die, do you?"
+
+</div>
 
 When you start playing *Innistrad* Limited in a few weeks, there will be times when you will just want one of your creatures to die.
 

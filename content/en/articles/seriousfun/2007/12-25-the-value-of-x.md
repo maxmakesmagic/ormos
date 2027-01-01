@@ -189,7 +189,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 It's X Week at **magicthegathering.com**, and X has a lot of meanings attached to it. X is a shifting variable that mutates from equation to equation. X marks the spot. X is the unknown. 
+
+</div>
 
 What I'm going to talk about today involves all three. 
 

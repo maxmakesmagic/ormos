@@ -71,7 +71,11 @@ archive_source:
   sha256: 676229b4e1df60243161243b61eb1f00f42f0ef0da82537257158322673c132d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Consider, for a moment, the *Legions* card [Enormous Baloth](https://web.archive.org/web/20090908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enormous+Baloth).
+
+</div>
 
 ![Enormous Baloth](https://i.ormos.uk/7d/66/7d667ef11eb8748bb8c627e71544ad21d2974c46a5fe11c10de70796522f3ef2.jpg)
 

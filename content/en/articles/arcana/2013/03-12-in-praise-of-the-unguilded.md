@@ -80,7 +80,11 @@ render_recovery:
   - Guardian of the Gateless
   occurrences: 10
 ---
+<div class="drop-cap">
+
 Last week was "Gruul Week." During *Return to Ravnica*, we had weeks for all five of the guilds in that set. It will come as no surprise that there are more guild theme weeks scheduled in the near future. But what about the characters in Ravnica that don't belong to a guild?
+
+</div>
 
 ![](https://i.ormos.uk/6c/73/6c73969ec48de0c7d0ca9f8b3a396496fa5d432780ba1e8bf59150a8bf000bbd.jpg) 
 

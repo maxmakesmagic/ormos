@@ -84,7 +84,11 @@ render_recovery: []
 >  "You know who this child is, father. It's the Second Child—not a child at all. You know what the Codex—"  
 >  "I know what the damned Codex says. It can go to hell. As will we all, if we don't do everything in our power to save this newborn's life."
 
+<div class="drop-cap">
+
 Everyone's got their own favorite type of flavor text. Do I enjoy fun mage-driven trash-talk? Absolutely.
+
+</div>
 
 ![](https://i.ormos.uk/4e/69/4e6925f999df1ba48ee8110b3c835aa0939277cf37a2cd7213d979d99c46bc06.jpg)
 

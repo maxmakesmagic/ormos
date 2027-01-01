@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 With [Cloudpost](https://web.archive.org/web/20111109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudpost) out of the Modern picture, some players are turning to another way to achieve fast mana: the Urzatron! Francis Toussaint of Manadeprived.com [wrote about](http://manadeprived.com/2011/10/fran-tic-search-ub-urzatron-in-modern.html) his take on the archetype. Could this be a major player in Modern going forward? With the Modern segment of the [World Championships](https://web.archive.org/web/20111109000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=events/magic/worlds) only two weeks away, stay tuned to **DailyMTG.com** to find out!
+
+</div>
 
 <section class="archive-deck" data-deck id="francis_toussaints_blue-black_urzatron">
 <h2>Francis Toussaint's Blue-Black Urzatron</h2>

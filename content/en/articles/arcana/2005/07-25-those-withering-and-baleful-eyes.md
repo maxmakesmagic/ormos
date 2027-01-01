@@ -99,7 +99,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 When the blue color-hosing sorceries [Baleful Stare](https://web.archive.org/web/20050725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baleful+Stare) and [Withering Gaze](https://web.archive.org/web/20050725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Withering+Gaze) needed new art for their *Ninth Edition* appearance, Randy Gallegos got the call. Since the two spells' effects were so symmetrical, so were their art descriptions -- a matched pair of card-art bookends.
+
+</div>
 
 As you can see, Randy created similar compositions for the cards. He maintained the same (but reversed) the sweep of color in each: the leafy vines in [Withering Gaze](https://web.archive.org/web/20050725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Withering+Gaze), rocky mountains in [Baleful Stare](https://web.archive.org/web/20050725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baleful+Stare). And in the center he put the same blue wizard with her piercing eyes -- those eyes that peer right into a green or red mage's soul.
 

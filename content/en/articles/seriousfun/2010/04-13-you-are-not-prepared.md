@@ -214,7 +214,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Welcome to the third and final week of *Rise of the Eldrazi* previews! I'm super-excited for the [Prerelease Events](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) happening this weekend. If you're foolhardy or quick-witted enough to survive, like all planeswalkers should be, then you're already geared up and ready to go.
+
+</div>
 
 The past few weeks have shown up many of the strange Eldrazi. The set's namesake creatures come with massive offensive potential in the form of annihilator, as well as many more unusual abilities. While the greatest among them give you four cards or an extra turn just for *casting* them, others have more refined or narrow abilities. Yet each one has its unique perks.
 

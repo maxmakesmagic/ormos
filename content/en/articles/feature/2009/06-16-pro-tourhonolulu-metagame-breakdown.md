@@ -68,7 +68,11 @@ archive_source:
   sha256: 627e1b5349cd80e0712529df3bbc04755b032836c5cad0a923c5e7135d743208
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Pro Tour made its second visit to one of the better received venues in its history, hosting a *Shards of Alara* Block Constructed / Booster Draft tournament that saw Kazuya Mitamura take home the trophy on the back of his 9-0 Limited performance. Despite a Booster Draft Top 8, more rounds were played with 60 card decks on the weekend, featuring some mana bases that were either ambitious, ambiguous, or, for twenty people, just boring.
+
+</div>
 
 Bill Stark already showed the breakdown of what everyone chose to play [here](/en/events/2009/pthon09/pro-tourhonolulu-feature-metagame-breakdown), but for the click-weary I'll repost (and put all of the one-ofs into the infamous "other" categorization).
 

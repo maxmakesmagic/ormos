@@ -86,7 +86,11 @@ render_recovery:
   - Want a hint?
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Take [Dragonsoul Knight](https://web.archive.org/web/20090217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonsoul+Knight).
+
+</div>
 
  ![Dragonsoul Knight](https://i.ormos.uk/7b/c8/7bc858f1d05dbde2e5db284ce5e687871ab2c0a47bedd3803a700e8b59a05f96.jpg)
 

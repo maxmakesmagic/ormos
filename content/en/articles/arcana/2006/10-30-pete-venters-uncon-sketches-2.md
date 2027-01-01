@@ -76,7 +76,13 @@ archive_source:
   sha256: 0fe4d6d33b55db627baf9fbcb3c8bd4d187223fb0d4a6180d80ce758217e55a3
 render_recovery: []
 ---
-[![](https://i.ormos.uk/9f/5b/9f5b315e3aa0c2666969ddf6ffa8e066cac70523671c84d88d0f8525b468b50d.jpg)](https://web.archive.org/web/20061030000000/http://www.wizards.com/uncon) [UnCon](https://web.archive.org/web/20061030000000/http://www.wizards.com/uncon) is the online convention run by and for Wizards community. Every year it cranks out virtual tonnage of games, contests, tournaments, roleplaying, and up-close-and-personal interaction with your favorite gaming deities. 
+[![](https://i.ormos.uk/9f/5b/9f5b315e3aa0c2666969ddf6ffa8e066cac70523671c84d88d0f8525b468b50d.jpg)](https://web.archive.org/web/20061030000000/http://www.wizards.com/uncon)
+
+<div class="drop-cap">
+
+[UnCon](https://web.archive.org/web/20061030000000/http://www.wizards.com/uncon) is the online convention run by and for Wizards community. Every year it cranks out virtual tonnage of games, contests, tournaments, roleplaying, and up-close-and-personal interaction with your favorite gaming deities.
+
+</div>
 
 This year’s UnCon was no different. In one Wizards message boards thread, [Pete Venters took requests](https://web.archive.org/web/20061030000000/http://boards1.wizards.com/showthread.php?t=723365) for quick **Magic**-themed sketches, and then took it upon his mighty Sharpie to blast out an even [ten of them](https://web.archive.org/web/20061030000000/http://boards1.wizards.com/showthread.php?t=727066) for UnCon participants to enjoy.
 

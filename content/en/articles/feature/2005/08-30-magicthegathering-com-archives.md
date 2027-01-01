@@ -52,4 +52,4 @@ archive_source:
   sha256: 303670cc4feb28242e688ee649a9ce7b4bfe8978fc64e492f8e7bcede661e8fe
 render_recovery: []
 ---
-<table><tbody><tr><td>&#10;			<p>This section of <b>magicthegathering.com</b> provides you with the backlog of all the content you may have missed from the front page. Full-length columns, feature articles, and our other daily content like Ask Wizards, Magic Arcana, Card of the Day are all archived here. Use the search utility to search for a particular article, author or topic, or glance over the archives below.</p>&#10;			</td>&#10;			<td>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<p class="drop-cap">This section of <b>magicthegathering.com</b> provides you with the backlog of all the content you may have missed from the front page. Full-length columns, feature articles, and our other daily content like Ask Wizards, Magic Arcana, Card of the Day are all archived here. Use the search utility to search for a particular article, author or topic, or glance over the archives below.</p>&#10;			</td>&#10;			<td>&#10;			</td>&#10;		</tr></tbody></table>

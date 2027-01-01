@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Last weekend during [Pro Tour-London](/en/articles/event-coverage/undated/siron-sweeps-to-victory-2), I had the opportunity to join Randy Buehler in the webcast booth and cover Masashi Oiso's Top 8 draft. Oiso was one of the front-runners all weekend and only lost a single match during the Swiss rounds.
+
+</div>
 
 Oiso came into the draft seemingly not wanting to draft any permutation of black-X. He took a first pick [Rend Flesh](https://web.archive.org/web/20050715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rend+Flesh), despite his misgivings, and never seemed comfortable the rest of the way. Despite sending strong signals to his left that it was safe to be either green or black, Oiso ended up in those colors and could not be budged out of them. 
 

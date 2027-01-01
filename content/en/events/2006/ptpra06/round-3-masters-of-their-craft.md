@@ -65,7 +65,11 @@ render_recovery:
   - Riot Spikes
   occurrences: 20
 ---
+<div class="drop-cap">
+
 If you had to pick out the top five Limited players in the world, you would have many good options, but few would be better than either Anton Jonsson or Masashi Oiso. Each has multiple Top 8s in Limited Pro Tours, and is a consistent performer in any format with 40-card decks.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/a1/f2/a1f2bc5649c7a401e271b610a8c93d1c05b72d55c2267412ca12ebf892f4ca22.jpg"></div><div><i>Anton flashed a familiar face during round 3.</i></div></td></tr></tbody></table>
 

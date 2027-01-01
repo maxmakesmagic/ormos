@@ -488,7 +488,11 @@ render_recovery:
 
 *“Ask not what your country can do for you, ask what you can do for your country.”*
 
+<div class="drop-cap">
+
 Well, not every **Magic** player is going to have the charisma of a JFK, but that doesn't mean you can't get every one of your creatures a chance to really sacrifice themselves to the Greater Good. This week we're going to take a chance to look at one of those quality enchantments that I've come to love, even though I never managed to get it into a big tournament win.
+
+</div>
 
 **Magic** is a game of give and take. The costing system in **Magic** is designed so that hugely powerful effects generally cost some huge amount - except cards like Time Spiral, which are free, but everyone kind of acknowledges that was kind of a mistake. The cost “sacrifice” is a little bit sneaky. Take Diabolic Intent, for example. It might initially seem like a very cheap “fixed” Demonic Tutor; after all, it costs the same mana. The cost we sometimes forget about is the mana we spent to actually cast the card we're going to sacrifice. When it comes to sacrificing something, we'd better get a decent effect out of it.
 

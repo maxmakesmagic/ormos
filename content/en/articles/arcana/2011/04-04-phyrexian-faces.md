@@ -72,7 +72,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 9
 ---
+<div class="drop-cap">
+
 Phyrexians have been around since *Antiquities*, which is another way of saying that there's a lot of them. How many of the following Phyrexian cards can you identify from their art?
+
+</div>
 
   
 

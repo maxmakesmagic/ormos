@@ -62,7 +62,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/93/96/9396ddece5e762d9684ba98a2cdb2cf84e2138d083db4f0e11b361d367e7d020.jpg)
 
+<div class="drop-cap">
+
 Long ago Alara was one plane, but it was drained of its mana and shattered into five shards. Over centuries, each shard recovered its own mana, but only three of the five colors flourished on each shard, creating five distinct worlds, each with its own unique identity.
+
+</div>
 
 The creatures native to each shard have forgotten Alara, their mother world. But Alara's shards have drifted back toward one another through the chaotic void of the Blind Eternities. For years now, the shards have been on a collision course with one another. For years now, the five shards' destinies have been on the verge of a great fusion.
 

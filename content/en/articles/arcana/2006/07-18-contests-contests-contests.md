@@ -89,7 +89,11 @@ render_recovery:
   - Adarkar Valkyrie
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Today's Magic Arcana welcomes back Jake Theis with a special announcement. 
+
+</div>
 
   
 

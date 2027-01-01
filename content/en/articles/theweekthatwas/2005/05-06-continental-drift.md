@@ -76,7 +76,11 @@ archive_source:
   sha256: 51e684164af310a287a8b6341a19309fa207829714f6d082f4f175ab2367a4ab
 render_recovery: []
 ---
+<div class="drop-cap">
+
 By the time most of you are reading this, the [first day of the Pro Tour](/en/articles/event-coverage/undated/szleifer-seizes-sunday-2) will be under way. The months of playtesting that each player has put in – or lack thereof – will finally be in the rearview mirror and the Philadelphia triple-elimination gauntlet will determine the merits of that precious commodity known as “tech."
+
+</div>
 
 ![](https://i.ormos.uk/eb/9f/eb9fb80b664540a733cc9c5562f0f69e042a0b040e068ef3c0330243d03a30d6.jpg)*Expect new tech from Tsuyoshi Fujita at Pro Tour-Philadelphia.*In the end, one player will win with a deck that he or she will become identified with throughout the upcoming block season and beyond. That will happen regardless of whether or not that person was the driving force behind the deck. Tsuyoshi Fujita designed the Big Red deck that Masashiro Kuroda used to scorch his way through the Top 8 of Pro Tour-Kobe, but the deck will forever be associated with Kuroda. 
 

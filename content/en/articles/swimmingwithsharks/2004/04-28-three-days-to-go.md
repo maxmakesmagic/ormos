@@ -307,7 +307,13 @@ render_recovery:
 ---
 * * *
 
-![](https://i.ormos.uk/d2/7f/d27f5368c08878c0274dd30aef983092bec46c30e5c324c47337fb83c4ca4941.gif)Wow. When I started [the third incarnation](/en/articles/swimmingwithsharks) of my column for this site [Regionals](https://web.archive.org/web/20050207063213/http://www.wizards.com/default.asp?x=events/magic/regionals) seemed incredibly far-off. Now US Regionals, the biggest Standard tournament weekend of the year, is only three days away. If you are planning on attending a Regional tournament in your area you probably have decided on what deck you will be playing. It is very likely that if you are playing you will be running around with one of the decks that have proven themselves in other events around the world in the weeks leading up to the tournament. 
+![](https://i.ormos.uk/d2/7f/d27f5368c08878c0274dd30aef983092bec46c30e5c324c47337fb83c4ca4941.gif)
+
+<div class="drop-cap">
+
+Wow. When I started [the third incarnation](/en/articles/swimmingwithsharks) of my column for this site [Regionals](https://web.archive.org/web/20050207063213/http://www.wizards.com/default.asp?x=events/magic/regionals) seemed incredibly far-off. Now US Regionals, the biggest Standard tournament weekend of the year, is only three days away. If you are planning on attending a Regional tournament in your area you probably have decided on what deck you will be playing. It is very likely that if you are playing you will be running around with one of the decks that have proven themselves in other events around the world in the weeks leading up to the tournament.
+
+</div>
 
 Whether you are planning on playing Ravager Affinity, Goblin Bidding, Tooth and Nail, Mono-White Control, Green-Black Cemetery, Astral Slide, or any of the other decks that have proven themselves you are probably agonizing over your sideboard. Even if you refuse to select your deck from the arsenal of information you have been given on this and other sites and will be playing a deck of your own fiendish design you have to acknowledge that most of your opponents will not be so independent-minded. Net-decker and rogue alike will play two-thirds of their games after an opportunity to sideboard and that seemingly innocent pile of fifteen cards is usually the difference between qualifying for Nationals and playing in a side draft by round five.
 

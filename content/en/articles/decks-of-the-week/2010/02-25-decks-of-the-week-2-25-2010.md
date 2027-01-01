@@ -67,7 +67,11 @@ archive_source:
   sha256: c070e8874fe929d90abc73d7d17f04c006987ca8eacd96b119927e49766ae094
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Congratulations to Simon Görtzen, your [Pro Tour–San Diego](https://web.archive.org/web/20100225000000/https://magic.wizards.com/en/events/coverage/g%C3%B6rtzen-goes-all-way-san-diego) champion. Görtzen's Jund build conquered the event, but there was plenty of innovation in the Standard environment throughout the top decks played at the Pro Tour. The Boss Naya deck created by Tom Ross propelled him and Luis Scott-Vargas to a combined 19-1 record in Standard, Gaudenis Vidugiris played a Zvi Mowshowitz-designed deck dubbed "Mythic" also to a 9-1 record, and Patrick Chapin's new Blue-white Control got him to 8-1-1. But Standard wasn't the only format on display at the Pro Tour. Check out the Legacy public event Top 8 plus two Extended PTQs below, along with the regular assortment of Pro Tour Qualifiers and **Magic Online** events brought to you each week by Decks of the Week.
+
+</div>
 
 *   **Pro Tour–San Diego (Standard)**
 

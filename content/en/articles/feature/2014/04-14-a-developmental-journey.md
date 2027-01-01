@@ -85,7 +85,11 @@ render_recovery:
   - Ghor-Clan Rampager
   occurrences: 4
 ---
+<div class="drop-cap">
+
 I'd like to share some of the most notable changes of course that *Journey into Nyx* took through development, but first, let's meet the *Journey into Nyx* development team. 
+
+</div>
 
   
 

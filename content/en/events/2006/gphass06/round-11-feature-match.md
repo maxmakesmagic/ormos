@@ -77,7 +77,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/1a/23/1a2320564e20c5c2aaf81deebd9f1c6e9dff011f4eeefe76cef1b431879d80cf.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ruud Warmenhoven doesn't let lack of sleep stop him from having a great time!</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Both players probably needed to win the rest of their matches to have a shot at the top 8.
+
+</div>
 
 Julien was playing an interesting aura deck. Among his auras were two Moldervine Cloak, and he had multiple ways of finding them. 
 

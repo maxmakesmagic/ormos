@@ -70,7 +70,11 @@ archive_source:
   sha256: 4e0150de4bb22a6eec35c5db87106705db617748b4c1355400a057d79bdf955b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Marlon Egolf is the Grand Prix-Boston champion! The event marks the largest **Magic** event ever held on North American soil. The format? ***Magic** 2010* Limited. You'll find all the coverage linked below, including the Top 8 decklists!
+
+</div>
 
 Of course, what kind of Decks of the Week would it be without more data than a **Magic** player has time to peruse? We've got Premier Events, PTQs, and more all ready to be devoured. Hop to it, and we'll see you next week!
 

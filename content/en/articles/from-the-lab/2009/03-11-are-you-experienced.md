@@ -87,7 +87,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/0d/8c/0d8c869cd9695e1879a428552e170720635a2b77d6b8415b086a323971082e1b.jpg)
 
+<div class="drop-cap">
+
 Hello all, and welcome back to my diabolical laboratory after a bit more of a break between columns than the usual one week. I'm sad to say that my usually reliable Apple computer had one of its rotten moments, which are few and far between. My article for last Wednesday, which was set to go a couple of days before, was one of the many casualties in the "Grand Document Deathdate," as I am calling it. Thus, I couldn't be ready in time and had to take a blank week.
+
+</div>
 
 But enough of this melancholy topic, I say! It's Timmy Week, baby! A week celebrating the joy of the big spell, which may or may not be a giant [Fireball](https://web.archive.org/web/20090311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball); the glorious rush of a [Craw Wurm](https://web.archive.org/web/20090311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Craw+Wurm) rumbling across the battlefield for 8 (because it's got a [Rancor](https://web.archive.org/web/20090311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor) on it, of course!); and most of all, the pure and untainted fun of **Magic**.
 

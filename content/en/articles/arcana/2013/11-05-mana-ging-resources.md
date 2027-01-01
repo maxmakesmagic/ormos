@@ -70,7 +70,11 @@ archive_source:
   sha256: 322f70097f3b7f4c168784efe5ce6af97b1adf6c39d5e43616815fa265d05605
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Sometimes even the best Planeswalkers among us run out of gas. Sometimes they struggle to call up the magic to cast even the simplest of spells. What should that Planeswalker do?
+
+</div>
 
 Well, let's look through the history of gadgets, gizmos, and tools, aka artifacts, that Planeswalkers have called upon to help them when they need more mana.
 

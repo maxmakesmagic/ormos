@@ -114,7 +114,11 @@ render_recovery:
   - Thoughtseize
   occurrences: 255
 ---
+<div class="drop-cap">
+
 Sprouting Souls was one of my [favorite decks](/en/articles/buildingonabudget/2008/10-16-sprouting-souls) I've ever designed. My friend, Jon Keefer, used to regale me with stories from his casual group:
+
+</div>
 
 "My opponent Wrathed my board when I had a Sprouting Thrinax in play. I untapped, cast a Torrent of Souls, and bashed for 14. It wasn't even close."
 

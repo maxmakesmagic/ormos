@@ -68,7 +68,11 @@ archive_source:
   sha256: 9e233647e6a8878fe94d87cb0ffc81c259776218bdd7f3a2f25444273d06161a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Please forgive my absence from the boards over the past month. WotC has made an increased resource commitment to Magic Online, and our management team has been working hard to bring in more people into technical positions in the newly formed Magic Online Studio. I certainly owe the community an update on the feature development that we are pursuing outside of the scheduled card set releases.
+
+</div>
 
 **Redemption** – We are actively working on a redemption solution that is targeted to be available when we would turn on Shards of Alara redemption. We have all the development resources in place that we need to complete this work in time to turn redemption on for Shards and for all the other redeemable sets in mid November. The redemption process will differ from the old 2.5 process, but the user experience should be improved if anything. The user will simply order 1 to n redemption requests through the store, pay for shipping, and if the system can remove the cards from the user's collection, the request will be fulfilled to the shipping address in the order. Users won't be directly removing the cards from their collection as part of the order, as this could potentially affect system performance at peak times. The requests will be processed in bulk during our maintenance periods. We are still working out how the shipping fees will be applied. We will cover the whole process in detail well before Redemption is reactivated.
 

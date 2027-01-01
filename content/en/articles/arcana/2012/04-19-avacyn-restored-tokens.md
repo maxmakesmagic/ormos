@@ -70,7 +70,11 @@ archive_source:
   sha256: d04e20fff880e24e868bd7613cabcd9d0105e460d9a2971cdb991fdaede18f01
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It is time to look at the tokens that come in *Avacyn Restored* booster packs. In fact, since we're pretty far into the preview schedule, we can show some of the cards that *make* these tokens.
+
+</div>
 
   
 

@@ -79,7 +79,11 @@ archive_source:
   sha256: 0faf31a51de8de9db49108569c90227bd5cf8f507b50d817750b63a6f4f62164
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The upcoming *Ravnica: City of Guilds* set features four pre-constructed theme decks, each themed around one of Ravnica's guilds.
+
+</div>
 
 The third one is called **Charge of the Boros**, and it looks a little something like this:
 

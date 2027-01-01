@@ -71,7 +71,11 @@ render_recovery:
   - Syphon Soul
   occurrences: 18
 ---
+<div class="drop-cap">
+
 Welcome to *New Phyrexia*!
+
+</div>
 
   
 

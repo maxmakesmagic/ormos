@@ -43,7 +43,11 @@ archive_source:
   sha256: 0bda5945ea2d88a29ae499f34be37755dc8169aad0c4d25197f8871fb269780d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 All of the members of this semi-final are experienced, but YMG/Illuminati is the team with the longest track record of success in team formats. Though they haven't done particularly well in solo events lately, they have again proven to be masters of team events.
+
+</div>
 
 Their opponents are nearly as well-known, though their lineage doesn't extend quite as far back. Composed of Pro Tour Winner Osyp Lebedowicz, Togit co-owner Patrick Sullivan, and consistent Pro Adam Horvath, Shenanigans managed to improve on Team Togit's performance of a year ago (5th), and won their last match to slide into the last Top 4 slot.
 

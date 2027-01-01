@@ -47,7 +47,11 @@ render_recovery: []
 
 ![](https://i.ormos.uk/d6/a4/d6a4fb7ac0143dcdd92a8ae1ae1fcc38465b69f8115749af2e1b03ab0a0d42c5.jpg)
 
+<div class="drop-cap">
+
 Before the match started, Jelger paid respect to the deck Bruno is playing; he stated that it's the best deck in the top-8. Bruno won the toss and decided to play.
+
+</div>
 
 Jelger started with a [Silver Myr](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Myr). Bruno reacted with a [Lumengrid Sentinel](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lumengrid+Sentinel). The Sentinel tapped the Myr, but Jelger played a [Needlebug](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Needlebug) as an instant. Both the mentioned creatures attacked and score was 19 Jelger, 18 Bruno.
 

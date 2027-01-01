@@ -79,7 +79,11 @@ render_recovery:
   - Chandra Nalaar
   occurrences: 2
 ---
+<div class="drop-cap">
+
 As you are presumably aware, the planeswalker Chandra, who first appeared in *Lorwyn* as [Chandra Nalaar](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Nalaar), has reappeared in *Zendikar* as the angrier, more in-your-face [Chandra Ablaze](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Ablaze).
+
+</div>
 
 So what we're going to do today is give you a chance to compare the two portraits of Chandra. Ready? Go!
 

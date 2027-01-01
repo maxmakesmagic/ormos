@@ -316,7 +316,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Les Baltringues de Lupidia entered the round of four in the top spot, but they may find themselves with egg on their faces. You see, they drew with We Add in Saturday's final round to make sure they'd be the fourth seed -- and therefore face them in the semifinals. Apparently they're tougher than they look. After the draft, Adam Chambers' match against Camille Fenet looked like a foregone conclusion. Les Baltringes really needed Nicolas Bornarel to take down Andrew Pacifico, and hopefully Ben Caumes would find a way out of his mire with Don Smith.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/6d/20/6d20a55ffd78ef7998b922b19eb28388930cb7a8d8d938602f605429830499ae.jpg"><br><i>Pacifico and We Add had been playing masterfully since the LCQ.</i></td></tr></tbody></table>
 

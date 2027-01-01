@@ -67,7 +67,11 @@ archive_source:
   sha256: 72a30e34bd5d89d90ea97e7ae0cd9958f4473a595aa43cc68dfc2809b466b9db
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There was a moment during the weekend of live coverage of [Pro Tour *Journey into Nyx*](https://web.archive.org/web/20140523000000/https://magic.wizards.com/en/events/coverage/ptjour14) where Dan Jordan was on camera, and I thought about what could have been for the twenty-two-year-old Gold pro. 
+
+</div>
 
 He has played in just a dozen Pro Tours and already has made the Top 16 in three of those events. A couple of tiebreaker points to the left, a top deck to the right, and we could be talking about Dan Jordan with bated breath, as one of the best young players in the game as he jets around the world with his Platinum membership card to the Pro Players Club tucked into his pocket. Instead, we're left to wonder what could have been and what could still be.
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: f2bc4c497527a8debd4b0af573ac9b4337cbdab0bb353e5f0d0e645de8a55026
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The original plan for this week was to go over every single card in *Ravnica* block that could kill multiple creatures. If childhood taught me anything, it was that knowing was half the battle. Also that the Sword of Omens is really cool, but that's neither here nor there. 
+
+</div>
 
 Unfortunately for the original plan, there are a lot of cards in *Ravnica* block that can destroy multiple creatures in one turn. How many you ask? 10? 20? Try over *60*. Certain cards are kind of in the middle, like [Djinn Illuminatus](https://web.archive.org/web/20060627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Djinn+Illuminatus), but the point is, lots and lots o' mass destruction in this block. To narrow the field a bit, this week will not be an exhaustive list, but rather some standouts from *categories* of multi-kill spells. 
 

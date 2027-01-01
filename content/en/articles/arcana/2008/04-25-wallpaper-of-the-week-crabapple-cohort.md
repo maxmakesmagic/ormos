@@ -76,7 +76,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Richard Whitters's **Crabapple Cohort** from the *Shadowmoor* set. Enjoy.
+
+</div>
 
   
 

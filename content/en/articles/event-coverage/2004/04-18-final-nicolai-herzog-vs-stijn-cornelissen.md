@@ -61,7 +61,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/92/3d/923d3104f9b7d4554082506deed0cf04c600b9e9522c522fd30e9830ea40fd05.jpg)
 
+<div class="drop-cap">
+
 Nicolai is certainly the most experienced player in this matchup, having just won GP Amsterdam a few months ago. Cornelissen is a veteran team player, though, having played in various Dutch teams in the last few Team Pro Tours. Both have green decks, but got slim pickings in the draft. Nicolai's creatures are slightly better, but Stijn has the powerful [Grab the Reins](https://web.archive.org/web/20040418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grab+the+Reins) to swing games.
+
+</div>
 
 ### Game 1
 

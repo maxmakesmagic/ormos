@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab! This week, as terribly non-theme as it is, I've decided to dedicate my thoughts and words to the soon to be rotated Alara block (made up of *Shards of Alara*, *Conflux*, and *Alara Reborn*.) It seems crazy that it's already time to say goodbye to the most triple colored of all the blocks in **Magic** history, but I guess every block eventually goes. I've made it an unofficial goal of mine to bid farewell to each block as it passes out of Standard, having paid tribute to *Lorwyn*, *Shadowmoor*, and *Coldsnap* similarly in the past. I even summed up *Time Spiral* block early on with a neat riff on [Riftmarked Knight](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftmarked+Knight).
+
+</div>
 
 ![](https://i.ormos.uk/31/40/3140fa8b8c2b47c9009ccf6035e76031d5a5f7bf5450ea51e0a69dc4545c68d6.jpg)
 

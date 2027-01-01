@@ -846,7 +846,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Despite coming late in the season, [Grand Prix–Denver](/en/events/2008/gpden08/gerry-t-rocks-denver) this past weekend has revealed some very exciting new and different strategies, including at least one genuinely amazing cluster of innovations that can be utilized in the last weeks of this summer's Block Constructed PTQ season. Yes, yes; Faeries and Kithkin, too. But before we get into specifics, the Top 8:
+
+</div>
 
 <table><tbody><tr><td>Quick 'n Toast</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;<tr><td>Faeries</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;<tr><td>Black-Blue-Green Control</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;<tr><td>Doran</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;<tr><td>Kithkin</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;<tr><td>Merfolk</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

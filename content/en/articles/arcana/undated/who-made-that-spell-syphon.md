@@ -67,7 +67,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Sometimes there are subtle things happening in the background of a **Magic** card. These can be [irrelevant](/en/articles/arcana/2002/06-12-surfs-up), or they can be the secret focus of the spell. Take, for example, Spell Syphon.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Spell Syphon" src="https://i.ormos.uk/a4/5d/a45d543dea41ea3e385c15034c1df82ed15719e8dd21e8b15cb94e9c62ec3b8b.jpg"></a></figure>
 

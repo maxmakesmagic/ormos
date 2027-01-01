@@ -203,7 +203,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 The **Magic** development process is the bridge between the design vision for a set and its implementation in actual game play contexts. It’s not enough for a set’s development team to tweak all the cards in that set and make sure they’re all balanced; their job is broader than that. They have to mold the raw clay provided to them by the design team into a practical instrument that can fit snugly into the needs of the players who will play with it. In other words, they have to consider a range of game play possibilities when making any change to the card file handed over from design. It’s a holistic process, one that involves action at the level of individual cards, but thinking at the level of formats and play styles.
+
+</div>
 
 Cards get tweaked. Sets get *developed*.
 

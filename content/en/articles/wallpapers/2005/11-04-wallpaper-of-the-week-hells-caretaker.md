@@ -59,7 +59,11 @@ archive_source:
   sha256: 4c0e7606dbc0251ea9af75913d27258d129d2181cab72211f898e59596978e9a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is *Ninth Edition's* **[Hell's Caretaker](https://web.archive.org/web/20051104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hell%27s+Caretaker)** by Greg Staples. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/75/99/7599c1571468642cc10c0e8d0a147805c747d540fdea4875c6e7028e9ae8a19e.jpg)
 

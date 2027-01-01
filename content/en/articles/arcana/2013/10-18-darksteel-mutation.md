@@ -70,7 +70,11 @@ archive_source:
   sha256: c34cafec842264553506e8cdd1a6c50b2fbfba1dab9a743f7dc4efc2841f2477
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's talk about a new card in *Commander* (2013 Edition) called Darksteel Mutation.
+
+</div>
 
 ![](https://i.ormos.uk/13/32/133259cb172c7d1a4b5e795bf44aeba846f24deb762a5ed1bda00be6b9c28c7a.jpg)  
 

@@ -50,7 +50,11 @@ archive_source:
   sha256: 98a77a0bb19d49fa751a50bdfc0447b19a63fae4416d096cb85b3b9ff34c83b1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Congratulations are in order to Ken Yukuhiro and Jon Stern, winners of Grands Prix in Singapore and Atlantic City, respectively. Ken and Jon are now qualified for Pro Tour *Dragon's Maze*, and you can join them by winning a PTQ! The format for the Pro Tour *Dragon's Maze* PTQ season is Modern. See the kinds of decks players are playing with these Top 8 lists, and find a PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#dgm)! Good luck; have fun! 
+
+</div>
 
 *   **Pro Tour *Dragon's Maze* Qualifier Season (Modern)**
 

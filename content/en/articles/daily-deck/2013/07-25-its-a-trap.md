@@ -101,7 +101,11 @@ render_recovery:
   - Surgical Extraction
   occurrences: 44
 ---
+<div class="drop-cap">
+
 There is a large library of Modern decklists available, and I happened to come across one built around making libraries a little smaller. This deck uses the combination of Glimpse the Unthinkable, Archive Trap, and Hedron Crab to mill as many cards as possible, then uses Jace's Phantasm, Deathrite Shaman, and Visions of Beyond to take advantage of the work the mill cards did. 
+
+</div>
 
  ![Archive Trap](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Archive%20Trap&options=) 
 

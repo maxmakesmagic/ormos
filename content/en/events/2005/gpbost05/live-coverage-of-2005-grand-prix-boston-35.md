@@ -71,7 +71,11 @@ render_recovery:
   - Roar of the Wurm
   occurrences: 20
 ---
+<div class="drop-cap">
+
 Now here are two names you might recognize from Pro Tour results. Morita is one of the giants of the Pacific with an incredible long string of good results in the Asian circuit. Daniel OMS was once part of Antarticta, the first big name team in the circuit, along with his brother Steve and Jon Finkel, and is certainly no slouch on his own. While he has been drifting away from the Pro Tour circuit lately, there's nothing like a Grand Prix in your area to get you back in the game.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/39/4e/394e6b6821c135bb2fe2a0399783177cbcb7777cf8687b87cc730063c742e56a.jpg"></div><div><i>Daniel OMS trying to set up a clock.</i></div></td></tr></tbody></table>
 

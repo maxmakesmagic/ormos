@@ -60,7 +60,11 @@ archive_source:
   sha256: b1e4cf49091c1ccddd9dc9393e2a7e65c08f9dc80b42544bf6d2d4dc57b58a2d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last weekend saw two Constructed formats represented in exciting Grand Prix: Standard at [Grand Prix Nagoya](https://web.archive.org/web/20121214000000/https://magic.wizards.com/en/events/coverage/okitas-glorious-rise-nagoya) and Modern at [Grand Prix Toronto](https://web.archive.org/web/20121214000000/https://magic.wizards.com/en/events/coverage/edel-tops-toronto). Congratulations to Yuuji Okita for his win in Nagoya and Willy Edel for taking down Toronto! The next Grand Prix, in Indianapolis, will be *Return to Ravnica* Limited, just like the current PTQ season, so to get an idea of what people are doing check out the Top 8 lists from recent tournaments! And find a PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#gtc). Enjoy! 
+
+</div>
 
 *   **Pro Tour *Gatecrash* Qualifier Season (Standard)**
 

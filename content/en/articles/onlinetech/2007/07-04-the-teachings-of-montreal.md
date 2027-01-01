@@ -958,7 +958,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/96/05/960593e0fc120fa1bcb869f4f9ac40d0781b8ea1adc8eebd079a45e3a1bccaf2.jpg)
 
+<div class="drop-cap">
+
 The Block Constructed Pro Tour Qualifier season is underway ([check here](/en/events/2007/valencia07-qualifiers/pro-tourvalencia-07-qualifiers) for a qualifier near you) and last weekend we have already seen some high level action in [Grand Prix-Montreal](/en/events/2007/gpmon07/live-coverage-of-2007-grand-prix-montreal). I was there as well, and in this article I will outline my thoughts on the format, the best decks, my playtesting, and the influence of **Magic Online**. Block Constructed is by far my favorite format, so it will be the main topic in my column in the upcoming weeks. I like Block Constructed so much for multiple reasons. First off, I like to play control decks, and the best deck in Block Constructed is often a control deck. This is because the card pool is small and therefore aggro decks usually can't muster a fast enough mana curve. So the control decks can actually keep up with the aggro decks. Furthermore, due to the smaller card pool there are often no degenerate combos. In Extended, you can make ridiculous combo decks or beatdown decks that win on the turn three or four. In Block Constructed, an average game lasts for at least ten turns.
+
+</div>
 
 In my experience, the Block Constructed format is usually populated with slow mid-range decks or control decks. Just look at the past Block Constructed seasons. Astral Slide control was arguably the best deck in *Onslaught* Block, Gifts Ungiven control was the clear best deck in Kamigawa Block, and Blue-Black-White Control was probably the best deck in *Ravnica* Block. This time around we have Careful Considerations and Damnations that shape up what is-in my opinion, at least-the best deck. I can think of only one exception where a non-control deck ruled Block Constructed: Affinity in *Mirrodin* Block. But that's a rare case where a Block Constructed deck is actually good enough to work in Extended. 
 

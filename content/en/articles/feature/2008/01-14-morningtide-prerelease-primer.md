@@ -184,7 +184,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Have you heard the news? *Morningtide* is coming, the second and final set of the popular *Lorwyn* block. Like many players, you're probably interested in the opportunity to play with these brand new cards as soon as possible. The [Prerelease](/en/events/2007/prereleases-mor/morningtide-worldwide-prerelease-fact-sheet) this weekend gives you a chance for exactly that, in addition to being able to talk and play with other like-minded players. The Prerelease is a special series of tournaments and events running throughout this weekend. These tournaments are designed to give the players a chance to pick up the new set before the cards are officially on sale in February. Who wouldn't want to be a part of that? If you're thinking of making the trip, but are unsure how Prereleases and Sealed Deck events work, look no farther. And if you want to get some advance notice of what's going to be a very influential *Morningtide* card before the weekend, we've got that covered too. 
+
+</div>
 
 The most common event over a Prerelease weekend is a Sealed Deck event, known as a "flight" or "pod"; four-round tournaments that run throughout the day. It's very common for players to arrive early in the day, play a flight, than do a second event in the afternoon; either another flight, a draft, or a Two-Headed Giant event. Although drafts and two-headed tournaments are plenty of fun, mechanics and tricks for them are beyond the scope of this article. Because Sealed Deck flights are the most popular and common events at Prerelease, and are excellent at getting a player immersed in all the new cardy goodness, the focus of this article will be on Sealed play. However, if you are interested in either Draft or Two-Headed Giant events, there will be plenty of judges and tournament officials walking through the play area that will answer questions you may have about an event. In fact, if you have questions about *anything*, judges (they wear the special shirts) are a great resource. 
 

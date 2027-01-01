@@ -76,7 +76,11 @@ archive_source:
   sha256: 9226af8bdf673d81975e3406fbc6c8695fcc1f615bd788385e986ba42ead3431
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The **Magic** community has been buzzing about the Pro Tour Hall of Fame since Randy Buehler dropped in a not-so-subtle hint about it in his Players Club announcement. This week Chris Galvin pulled back the curtain and [unveiled the first ballot for the Hall of Fame](/en/articles/feature/2005/06-06-the-magic-pro-tour-hall-of-fame) and explained the ground rules. Maybe it's the beleaguered Mets fan in me, but I can't help but think of baseball whenever the topic of the Hall of Fame comes up. 
+
+</div>
 
 [![](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)](https://web.archive.org/web/20050610000000/https://magic.wizards.com/en/node/574031)
 

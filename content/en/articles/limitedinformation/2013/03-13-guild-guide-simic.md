@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 0871883e7aa3cd1852e293a9d4fcb710449bd1ee10dd5d3ae4b9801568a285d1
 ---
+<div class="drop-cap">
+
 I keep changing my mind. I wanted to write about some reevaluations I had for *Gatecrash*. Then I had some idea for a general strategy article I wanted to explore. While these are all topics worthy of their own article, I remain distracted. 
+
+</div>
 
 What is distracting me?
 

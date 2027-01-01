@@ -76,7 +76,11 @@ archive_source:
   sha256: 1cfbf213c1924ed87fa892899e417d9285d52c7c3473e782f07679478d8b2eb7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The [Power Nine](/en/articles/arcana/2003/10-15-the-power-nine-2) is coming to **Magic Online** on December 19, and you can play with them in the new **Magic Online** Cube: Holiday 2012! Completely redesigned, this 540-card Cube includes the nine most powerful **Magic** cards ever printed, along with other over-powered accomplices. If you've never had a chance to cast a [Black Lotus](https://web.archive.org/web/20121127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) or the Moxen for some over-the-top first turn play, here is your chance.
+
+</div>
 
 ![Magic Online Cube Booster](https://i.ormos.uk/29/c3/29c38b7be754b3faa6dcde58be68453697bb32474f1ddcf162cb18c4e84a6cdd.png)
 

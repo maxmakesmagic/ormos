@@ -108,7 +108,11 @@ render_recovery:
   - Jiwari, the Earth Aflame
   occurrences: 75
 ---
+<div class="drop-cap">
+
 I've been a Tomohiro Kaji fan since I saw him finish second to Tomoharu Saito last November at Grand Prix-Yokohama. At that time, he was a relatively unknown Japanese youngster who was respected in Japan, but who nobody knew elsewhere.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/9f/b7/9fb7531570a8ae2fe80a6ccbcde78b9dd10a318c9afe0cbc2f40d697636016b6.jpg"></div><div><i>Kaji was in line with Geoffrey Siron and Masashi Oiso.</i></div></td></tr></tbody></table>
 

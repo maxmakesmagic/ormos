@@ -1237,7 +1237,11 @@ render_recovery:
 ---
 ### Jay rides off into the sunset
 
+<div class="drop-cap">
+
 Today marks my last weekly House of Cards article.
+
+</div>
 
 ![House of Cards](https://i.ormos.uk/a5/e4/a5e415c1e42be76a221aca168e1ca459fe50babdb66a779073ff1a9de4e307c3.jpg)
 

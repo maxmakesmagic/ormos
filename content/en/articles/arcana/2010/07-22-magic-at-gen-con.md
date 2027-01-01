@@ -68,7 +68,11 @@ archive_source:
   sha256: 74641e621a097f716d7f67bcf476b6f9db63c375b92cd965cc617a3a3052d883
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Gen Con is fast approaching and **Magic: The Gathering** will have a giant presence this year, and we aren’t just talking about the oversized **Magic** game that will be featured each day! 
+
+</div>
 
 ![](https://i.ormos.uk/9b/66/9b66b7fe9dd616273a2b47d480dadb409fb41d3c3e445daa2c5d3447687eb1ad.jpg)
 

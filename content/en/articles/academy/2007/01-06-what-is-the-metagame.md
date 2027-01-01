@@ -80,7 +80,11 @@ render_recovery: []
 ---
 *Writing articles in sequence is an important part of this column, but from time to time we like to throw something in somewhat out of order to keep the column interesting, show newer readers the kind of depth coming down the road, and, most importantly, open up whole new paths for exploration for those of you who are ready for something more advanced. Given that, this article will reference more topics that we haven't covered yet than 'normal' articles, but hang in there, as when all the dust has cleared we'll certainly cover all of it, and you'll know a hell of a lot more about the game in the process.*
 
+<div class="drop-cap">
+
 Hello everyone, and welcome back to Magic Academy! I hope you enjoyed your holiday. Today we're going to look at what is termed *the metagame.*
+
+</div>
 
 *The metagame*, essentially, refers to *what everyone else is playing*.
 

@@ -133,7 +133,11 @@ render_recovery:
   - Plains
   occurrences: 135
 ---
+<div class="drop-cap">
+
 Normally, the bare minimum for deck size here on ReConstructed in sixty cards—but today we're doing something a little different. 
+
+</div>
 
   
 

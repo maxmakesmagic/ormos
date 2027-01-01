@@ -210,7 +210,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 It was a quick and brutal affair, as it always seems to be when Bant Hexproof is firing on all cylinders. Malaysia's Raymond Tan, armed with Unflinching Courage both cardboard and emotional, carved his way through the Top 8. He put his signature on the event with a shocking game two victory over finalist Koichi Kudou after mulliganing down to just four cards! 
+
+</div>
 
 From the early goings, the tournament was under the shadow of Kibler Gruul. The trials on Friday night awarded plenty of byes to those putting their faith in Domri Rade and his gaggle of monsters. It was everywhere on Day 1, and was a fixture at the top tables. Beyond that, however, variety was the order of things. Decks of all description were in the hunt for Day 2. 
 
@@ -1075,7 +1079,11 @@ Going 6-0 on Day 2.
     *by Ben Swartz*
   
 
+<div class="drop-cap">
+
 Yuuta Takahashi was in his element with his deck choice in this tournament. He won two Grand Prix in 2008 with the *Lorwyn*-block based Faeries deck—an aggro-control deck. Though not as active in the Pro Scene today, Yuuta was very excited that he had an opportunity to play his favorite type of deck, aggro-control, at GP Kitakyushu. 
+
+</div>
 
 Standing in his way was Kouichi Kudou. When I asked pros what deck they were most expecting at this Grand Prix, their answer was uniform: Gruul Aggro. Kouichi Kudou was one of many players to come equipped with the deck this weekend.
 
@@ -1136,7 +1144,11 @@ With no board and only a Snapcaster Mage in hand, there was nothing Yuuta could 
     *by Josh Bennett*
   
 
+<div class="drop-cap">
+
 The first round of Top 8 is never an easy time for a player. You barely get a chance to enjoy your accomplishment before being thrust back in to battle. The stakes were just a little higher this time around. Only the Top 4 would receive Pro Tour invitations. Here's a quick look at how three of the four quarterfinals shook out. 
+
+</div>
 
 ![](https://i.ormos.uk/dc/53/dc535d039e3ee189698a14f8483c8ce2d5ef4a6ce877988f52f1ac23d6b94ae8.jpg) 
 
@@ -1199,7 +1211,11 @@ Well, Increasing Savagery on Geist of Saint Traft for starters. Combined with th
     *by Ben Swartz*
   
 
+<div class="drop-cap">
+
 Coming into Grand Prix Kitakyushu, Tzu-Ching Kuo was probably the most feared non-Japanese player. Having won the inaugural World **Magic** Cup with the Chinese Taipei team, he was not the player you were hoping to face off against this weekend. It was no surprise when Kuo waltzed his way into the top eight here in Kitakyushu disposing of players left and right. 
+
+</div>
 
 His opponent, Raymond Tan, was no stranger to high-level play. Three months ago, he made the top eight of Grand Prix Bangkok. He escaped day one with a single loss and quietly racked up wins today to make it to the semifinals.
 
@@ -1276,7 +1292,11 @@ Unable to deal the final five points of damage, Kuo was helpless to Tan's attack
 
 ### The Players
 
+<div class="drop-cap">
+
 On one side, Koichi Kudou, a journeyman player who has battled plenty of Day 2's and is finally enjoying his first Top 8. This weekend he chose Kibler Gruul and it served him well. 
+
+</div>
 
 On the other, amateur Ryosuke Nomura, caught up in the swell of his first great tournament performance. He's been battling with Naya Midrange with plenty of maindeck lifegain. 
 
@@ -1331,7 +1351,11 @@ Sacred Foundry! He gladly paid two life to summon Boros Reckoner, but whatever j
     *by Ben Swartz*
   
 
+<div class="drop-cap">
+
 After fifteen grueling rounds of swiss and two single elimination rounds, both Raymond Tan and Kouichi Kudou have earned their way to the finals of Grand Prix Kitakyushu. Both players made their way past pros in the top eight to get to this point: Tan defeated Tzu-Ching Kuo in the semifinals and Kudou defeated Yuuta Takahashi in the quarterfinals. 
+
+</div>
 
 During those seventeen rounds, Kouichi Kudou has lost exactly twice, once against Raymond Tan and once against Tzu-Ching Kuo. Both Kuo and Tan were playing Bant Hexproof, a deck that attempts to create a single powerful hexproof creature by attaching as many auras to it as possible.
 

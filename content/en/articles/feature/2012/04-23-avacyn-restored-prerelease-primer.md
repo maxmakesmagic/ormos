@@ -76,7 +76,11 @@ archive_source:
   sha256: deac8c0b104c22dbcff6360ea712f5a26e53f4371f09ef292a8be2f8456b6f17
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We are now just scant days away from the *Avacyn Restored* Prerelease weekend. While I can't tell you what's in the Helvault, I can tell you that if you want to find out, your best bet is to be among the throngs of players zipping off to their local games stores for the tournament that will reveal all.
+
+</div>
 
 Now that we have [the entire card list available to us](https://web.archive.org/web/20120423000000/https://magic.wizards.com/en/node/642891), it is clearer than ever that this is going to be a release not to be missed. We can read and speculate all we want about how cards will work, but the proof of the pudding comes to [a store near you](https://web.archive.org/web/20120423000000/http://ww2.wizards.com/StoreAndEventLocator/) this weekend. For those of you who have already preregistered with your local store, good on you. For thems who are still working out plans, don't worry—there's still time to get involved. Clear out your calendar, click on the link at the bottom of the article, and find the best place for you to go to get a chance to play with the new cards first.
 

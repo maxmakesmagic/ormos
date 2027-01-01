@@ -60,7 +60,11 @@ archive_source:
   sha256: 50a90d46da1661a24a9812588e353e028180c5586c76301f46ba2ac5e824fda9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 People enjoyed [their look at Steve Argyle's process](/en/articles/feature/2009/05-27-the-argyle-process) so much that there was a positive outcry to have [Naya Battlemage](https://web.archive.org/web/20090529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naya+Battlemage) as this week's desktop wallpaper. And who are we to argue?
+
+</div>
 
 Incidentally, Mr. Argyle himself dropped into the forums and provided [an enormous version of this art](http://forums.gleemax.com/showpost.php?p=18670866&postcount=236). Thanks, Steve! This also gives us an opportunity to mention [SteveArgyle.com](http://www.steveargyle.com/), where there are more time-lapses, as well as various sketches and cool stuff. Check out the sketches for [Slave of Bolas](https://web.archive.org/web/20090529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slave+of+Bolas) while you're there!
 

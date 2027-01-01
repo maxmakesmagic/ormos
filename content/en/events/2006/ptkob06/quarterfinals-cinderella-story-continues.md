@@ -92,7 +92,11 @@ render_recovery:
   - Temporal Eddy
   occurrences: 124
 ---
+<div class="drop-cap">
+
 Jan-Moritz Merkel, having made the Top 8 of his very first Pro Tour, squares off against Japan's own Tomoharu Saito. Merkel's draft had wandered around a bit after his first-pick Call of the Herd, but he settled into a strong green-blue deck on the back of some great late picks - Mystic Snake, Fathom Seer, and his second Errant Ephemeron.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/e3/1c/e31cf5b8b6d3e629db42ee35ca4ee0cf2e1a7ad3642b68ce0fb76fac517e7e56.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Speak no evil, hear no evil.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

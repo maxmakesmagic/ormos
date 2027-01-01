@@ -76,7 +76,11 @@ archive_source:
   sha256: 2b12ce0f3d76a39a2d27958e8e68420abde2d87e9434649cb95955dbb481cade
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I don't have a preview card for today. Instead, there is a full preview of the full set at the [Card Image Gallery](https://web.archive.org/web/20140429094044/https://www.wizards.com/Magic/tcg/article.aspx?x=mtg/tcg/journeyintonyx/cig). Take some time to soak that in; this article will still be right here. Seriously, check it out, the set is pretty sweet. 
+
+</div>
 
 Back? Got it? Good, now let's talk about Block Constructed. **Magic** R&D playtests Block Constructed both because it is a Pro Tour format (as well as having a Grand Prix and numerous **Magic Online** events) and because it gives us a good window into the world of what we should be expecting the next year. 
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: 18406ec41f38082d344f354b7a1c56af7354d72287707aa2f2f27aa00dd30c41
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ideally, on each turn of each game you will consider all of your options, gather all the available data, figure out the probability that each play will win you the game and, after a careful analysis, choose the one that gives you the best chance. The trick is learning to do that analysis accurately and to do it in a finite amount of time. The challenge of today's example is to analyze what might happen well enough to figure out which play gives you the best chance.
+
+</div>
 
 > Hi Zvi,  
 >  Just wanted to get your thoughts on this situation where I felt I made the wrong play recently. Playing Constructed Standard online, my opponent (11 Life, 2 cards in hand) is playing Red/Blue with lots of sorceries (like [Eye of Nowhere](https://web.archive.org/web/20060124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Nowhere), [Pyroclasm](https://web.archive.org/web/20060124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm), [Wildfire](https://web.archive.org/web/20060124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildfire), [Sleight of Hand](https://web.archive.org/web/20060124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleight+of+Hand)) and [Magnivore](https://web.archive.org/web/20060124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magnivore)s. He has in play:

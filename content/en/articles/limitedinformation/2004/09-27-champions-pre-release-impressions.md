@@ -76,7 +76,11 @@ archive_source:
   sha256: acbb095e6471a66c7f6aabfa0a5ea0871b26ffa95e8f958ebdd21cb8d401e71d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Although these Limited Information articles hit the streets on a Monday they're always submitted the week before so as I type this I've just returned from my first experience of seeing *Champions of Kamigawa* in action. Obviously I'll be covering the new set extensively over the coming months as it makes up a completely new format for limited events and there are many new cards and mechanics that warrant discussion. It's still too early at this stage to give detailed impressions but I'm going to start off this week by just giving you some feedback on the set from my experiences at the pre-release. 
+
+</div>
 
 I find my first impressions from playing with a set often stand true throughout that sets life. I have to confess to disliking the Morph mechanic a lot when I first experienced it and *Onslaught's* bomb-laden block wasn't one of my favourites from recent years. *Mirrodin's* initial impact was very favourable with me as there were always a lot of playable cards to chose from in sealed and draft and it made getting deck-building correct really tough a lot of the time. Having plenty of artifacts did mean you could get away with a shaky mana base though and it's nice to return to a world of coloured cards with *Champions*.
 

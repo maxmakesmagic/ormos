@@ -85,7 +85,11 @@ render_recovery:
     card text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Come with us now to the bygone days of *Mirrodin* block and the nearly forgotten [Healer's Headdress](https://web.archive.org/web/20080909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Healer%27s+Headdress) from *Fifth Dawn*.
+
+</div>
 
  ![Healer's Headdress](https://i.ormos.uk/2c/7d/2c7d53922ccba4058c0c3f8ecb9c30108bcc1b09ae709c8bf8afa05f86c511ff.jpg) 
 

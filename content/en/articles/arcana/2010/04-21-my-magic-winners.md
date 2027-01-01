@@ -68,7 +68,11 @@ archive_source:
   sha256: 8d11b22a51790f799949852d410c3f20d9d2b03a6eaaf8cd000a0382e7fcc519
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Congratulations to Dan Alpers, the Grand Prize winner of the My Magic contest! And slightly smaller (but still impressive) congratulations to Travis Hall, the runner-up! Let's take a minute to meet the winners before showing the press release.
+
+</div>
 
 ### Dan Alpers
 

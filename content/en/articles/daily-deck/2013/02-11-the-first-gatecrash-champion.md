@@ -102,7 +102,11 @@ render_recovery:
   - Zealous Conscripts
   occurrences: 39
 ---
+<div class="drop-cap">
+
 Unfortunately, complications kept me from writing this feature for a week, but they've been resolved and I should be back for the next few months. This meant that I couldn't feature this deck until now, but I still feel like I would be remiss in my duties if I didn't honor the first big tournament winner using *Gatecrash* with recognition in this feature. 
+
+</div>
 
  ![Mayor of Avabruck](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Mayor%20of%20Avabruck&options=) 
 

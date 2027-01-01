@@ -83,7 +83,11 @@ render_recovery:
 ---
 ***Attention:** Starting next week Limited Information moves to Wednesdays! Read [Trick's announcement](/en/articles/feature/2012/03-26-editors-noteschanging-the-lineup) about the column shuffle taking place.*
 
+<div class="drop-cap">
+
 Over the past few weeks, White-Black Humans has become one of the most desirable draft archetypes in *Dark Ascension-Innistrad* Limited.
+
+</div>
 
 While the color combination was nearly unplayable in triple-*Innistrad* Booster Drafts, the introduction of [Skirsdag Flayer](https://web.archive.org/web/20120327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirsdag+Flayer) (which goes from being just another good card to an absolute powerhouse in a white-black deck full of Humans), the certifiable bomb [Lingering Souls](https://web.archive.org/web/20120327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls), and a general increase in the quality of black cards has made white-black a force to be reckoned with.
 

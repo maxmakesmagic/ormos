@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 1386b55ce45e08f92776198f051579b97a51ff790a354781319a8d9085dd4fc0
 ---
+<div class="drop-cap">
+
 When you have a card that can get significantly better if you wait to cast it, then you should probably wait to cast it, right? Well, not always. 
+
+</div>
 
 ![](https://i.ormos.uk/88/04/8804bff92f7e1639d4db88edfca10007c9b065a1015738ab2dca916d16c64dec.jpg)  
 

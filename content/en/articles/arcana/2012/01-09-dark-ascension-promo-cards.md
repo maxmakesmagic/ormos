@@ -80,7 +80,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Oh, hello! Is it time for *Dark Ascension* previews already? My, my, how time flies. Well, you've probably already seen the big introduction to [*Dark Ascension* Mechanics](/en/articles/feature/2012/01-09-dark-ascension-mechanics). And you've certainly read [Mark Rosewater's preview article](https://web.archive.org/web/20120109000000/http://staging.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/177). So there's hardly anything left to do.
+
+</div>
 
 Except, perhaps, to show you all the delicious alternate-art foil cards that will be available (while supplies last) at various *Dark Ascension* events. Let's do that!
 

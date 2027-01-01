@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
+<div class="drop-cap">
+
 I am sitting in an airport terminal in Hong Kong waiting for my delayed flight to Taipei, from where I'll bring you the latest APAC tech from this weekend's Grand Prix. I was supposed to have done this column on the flight from JFK to Hong Kong but it would have involved contorting my body in ways that I have long since determined to be impossible in the small space I was afforded.
+
+</div>
 
 That delay in writing was frustrating, because I am very excited to bring you the news of a new sanctioned format for **Magic: The Gathering** that might just appeal to some of the forum dwellers out there who otherwise turn up their collective noses at tournament news.
 

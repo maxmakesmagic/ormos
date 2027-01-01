@@ -246,7 +246,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's deck was inspired by a reader that only goes by the name 'Tophi'. The deck he sent me was a deck concept that popped up early in the particular card's release, but then quickly died off and was forgotten. This card is one of the most interesting and daring cards in **Magic**: Shared Fate.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Shared Fate" src="https://i.ormos.uk/44/df/44df967358de7b65e57a99c9e5587dd5cd5c56e8b1b84a0919cc8c46ed2949eb.jpg"></a></figure>
 

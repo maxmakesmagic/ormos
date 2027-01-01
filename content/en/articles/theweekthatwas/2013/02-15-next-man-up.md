@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw234_protour.jpg)
 
+<div class="drop-cap">
+
 I am clacking away at the keys of my laptop writing this even as the spectacle of [Pro Tour *Gatecrash*](/en/events/2013/gatecrash13/pro-tour-gatecrash-event-information) is being assembled around us. My fellow coverage reporters on both the print and video side are giving me sidelong looks as my hands bang loudly on the keys during our preshow meeting to discuss all the points we will be hitting on this weekend, as well as some of the new bells and whistles that get added into the mix with each successive show. If you read [Rich Hagon](https://web.archive.org/web/20130518212842/http://www.wizards.com/magic/magazine/archive.aspx?author=rich%20hagon)'s [preview article this Monday](/en/articles/feature/2013/02-11-looking-forward-to-pro-tour-gatecrash) you may have seen some hint about some improvements you will be enjoying come Friday's action.
+
+</div>
 
 Part of the meeting is to discuss a particular feature we want to pursue individually this weekend. I have two of them, which works out nicely since I get to talk about one here and reserve the other for a Day Two video segment. The idea I am talking about today was inspired by David Ochoa's breakout finish at [Pro Tour *Return to Ravnica*](https://web.archive.org/web/20130215000000/https://magic.wizards.com/en/events/coverage/ptrtr12) , which saw him finish in the Top 8 for the first time in his long and successful career. With well in excess of 150 career Pro Points coming into the event, he was one the top five or six players by that metric who had never played on a Sunday at a PT.
 

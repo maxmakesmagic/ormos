@@ -71,7 +71,11 @@ archive_source:
   sha256: 80ce354acb8dd65b14fc6bdf7c72b8b898662f437cafd72eee789a876bd0489f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Part of the beauty of **Magic**'s five color system is that it naturally creates a network of allies and enemies—factions to create both cooperation and conflict—for each color. *Tenth Edition*, as part of its mission as a teaching tool for new **Magic** players, contains cards that help demonstrate these allied and enemy relationships as clearly as possible.
+
+</div>
 
 Each card in the [cycle of five Weavers](/en/articles/arcana/2007/08-01-five-weavers-weaving), reprinted from *Invasion,* gives benefits to its color's allies. The demonstration of the colors' enemy relationships is a bit more subtle, but is present in the form of *Coldsnap's* "color hosers": [Luminesce](https://web.archive.org/web/20070815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Luminesce), [Flashfreeze](https://web.archive.org/web/20070815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flashfreeze), [Deathmark](https://web.archive.org/web/20070815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmark), [Cryoclasm](https://web.archive.org/web/20070815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryoclasm), and [Karplusan Strider](https://web.archive.org/web/20070815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karplusan+Strider).
 

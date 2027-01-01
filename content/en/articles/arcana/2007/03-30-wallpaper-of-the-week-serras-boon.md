@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
-T this week's desktop wallpaper is Steven Belledin's **Serra's Boon** from the *Planar Chaos* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Steven Belledin's **Serra's Boon** from the *Planar Chaos* set. Enjoy.
+
+</div>
 
   
 

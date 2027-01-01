@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Prolific streamer Jan van der Vegt has typically done pretty well in European Grand Prix scene. While he typically plays something safe like Jund, he showed up with a masterpiece to [Grand Prix Prague](https://web.archive.org/web/20140121000000/https://magic.wizards.com/content/grand-prix-prague-2014-welcome). On the first turn I saw him play, he exiled a [Simian Spirit Guide](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simian+Spirit+Guide) to cast a turn-one [Sylvan Caryatid](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid). What on earth was he playing?
+
+</div>
 
 ![Fist of Suns](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Fist%20of%20Suns&options=)Thankfully, the coverage team figured that people might want to know that, so they did a quick write-up on his deck [here](https://web.archive.org/web/20140121000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppra14/day1#4). As it turns out, he was attempting to put [Griselbrand](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand) or [Emrakul, the Aeons Torn](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn) into play as quickly as possible with [Goryo's Vengeance](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goryo%27s+Vengeance), [Fist of Suns](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fist+of+Suns)(!), and [Through the Breach](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Through+the+Breach). They called it "Tin Fists," after the Legacy deck Tin Fins, which also tries to accomplish the same goals, albeit in a slightly different way.
 

@@ -59,7 +59,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Today is my birthday. As an early gift to myself I actually had the opportunity to play in a PTQ this past Saturday at Neutral Ground. Not only did I get to play but it made it easy to round up my friends for an evening of bowling and beverages to celebrate my aging process. In a recent article on Star City Games, Mike Flores referenced something he learned from Dave Price. Dave's observation was that there is a point that you realize your ‘**Magic** friends' are simply your friends. I have been extraordinarily lucky in my life to stop using '**Magic**' as an adjective to describe countless people and had the further good fortune to spend Saturday evening with a great many of them.
+
+</div>
 
 I am a huge Mets fan—it is not the darkest secret I will reveal this week—and before the tournament started Matt Urban gave me a Lenny Dykstra rookie card from 1986. Matt is a Phillies fan and then proceeded to torment me by offering to trade with me for a Juan Samuel card. Memories of terrible deals aside I hoped that “Nails” would bring me some luck in my only PTQ of this season.
 

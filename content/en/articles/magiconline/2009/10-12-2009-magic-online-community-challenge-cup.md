@@ -68,7 +68,11 @@ archive_source:
   sha256: c6ff772f3bc33f88d73c56bb50559eb95a04bf2bf1a3e4f82f7fe90413340ee7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 **Magic Online’s** vibrant and vocal community has always been willing to challenge the **MTGO** team. Now, it is the **MTGO** team’s turn to challenge the community. We are putting together a special fun-filled competition to celebrate this spirited relationship.
+
+</div>
 
 For this inaugural event, we have invited a team of 8 players consisting of 4 members of the press and 4 **Magic Online** Community Leaders to be your representatives. These **Magic Online** fans will be flown out to **Wizards of the Coast’s** headquarters to compete against a team of **Wizards of the Coast** employees to see who will lay claim to the Community Challenge Cup.
 

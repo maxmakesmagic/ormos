@@ -182,7 +182,11 @@ render_recovery:
   - Yavimaya Coast
   occurrences: 1
 ---
+<div class="drop-cap">
+
 If you look at constructed decklists from any big events lately, you'll see a startling similarity among most of them—they're all one color.
+
+</div>
 
 I'll be honest—the dual lands we've been printing lately haven't been knocking anyone's socks off. The “taplands” in *Eighth Edition* (originally from *Invasion*) are too slow, the depletion lands from *Champions of Kamigawa* (remakes of the original *Tempest* cycle, which was an improvement on a bad *Ice Age* cycle) are too costly to actually use, and the Talismans from *Mirrodin* aren't what most decks want to be doing on turn two.
 

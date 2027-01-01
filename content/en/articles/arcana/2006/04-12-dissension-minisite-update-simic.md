@@ -62,7 +62,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 You've already seen some [secrets of the Azorius](https://web.archive.org/web/20080409183513/http://www.wizards.com/default.asp?x=magic/dissension/azorius) in the *Dissension* minisite. Now it's time to breach the bio-wombs of Novijen — and if you don't know what we're talking about, you will soon.
+
+</div>
 
 [![The Simic](https://i.ormos.uk/19/f2/19f227052971e90319d6048b479d156161ed044bbfe8462d4bb10f3489b4515b.jpg "The Simic")](https://web.archive.org/web/20080409183523/http://www.wizards.com/default.asp?x=magic/dissension/simic) The Blue-Green guild, the [**Simic Combine**](https://web.archive.org/web/20080409183523/http://www.wizards.com/default.asp?x=magic/dissension/simic), hits the *Dissension* minisite today. There you'll find:
 

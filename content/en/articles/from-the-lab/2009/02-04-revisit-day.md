@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Hey there! Lost? As long as you're a giant **Magic** fan, particularly in the game aspects of crazy combos, synergy, aloofness, and general wackiness, you're in good hands. As always, I'm hosting some goofy creations for you all today, based around a theme of my own creation. From the Lab regulars might already know this, but non-theme weeks really bug me. Sure, they mean I can write about anything in the **Magic**verse, but I savor the challenge of a restriction like any other Johnny would.
+
+</div>
 
 ![](https://i.ormos.uk/78/2f/782f325ab2a809d455d17b1de8f1acf2b48dbab44cc5a6f1814857ad4497229c.jpg)
 

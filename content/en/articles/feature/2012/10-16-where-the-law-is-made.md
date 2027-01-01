@@ -60,7 +60,11 @@ archive_source:
   sha256: 4ac5d594aa06d64a4972013e3a870c03e69c819aa1277cfafd36971a3a66091f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's take a look at [Martial Law](https://web.archive.org/web/20121016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martial+Law).
+
+</div>
 
 ![Martial Law](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Martial+Law)
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 5254f38bcc0237a2312234ce175a58d5824e5ce7441ded9d6856acb1dba62ce7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Who cools all the cool cards? *Return to Ravnica* is shaping up to be one of the most exciting sets in recent memory—and I am typing this within full view of a box of *Innistrad* packs searching for a draft. Everybody is scratching out decklists for Standard, updating their Cubes, and keeping track of Commander-relevant legendaries, but what are the cards that get tasked with fending off this horde of shiny new toys?
+
+</div>
 
 This week's preview card returns to shut down some of the most powerful Planeswalkers in the game—cards that did not even exist when this card was originally printed way back in *Saviors of Kamigawa*—but it can also slam the door on a new mechanic as well as providing a respite from some of the peskier cards this new set has to offer. Historically, it has not been a card you see main-decked, but it has been a sideboard staple whenever it has been available in Standard, which includes the aforementioned *Kamigawa* era and as recently as ***Magic** 2010*.
 

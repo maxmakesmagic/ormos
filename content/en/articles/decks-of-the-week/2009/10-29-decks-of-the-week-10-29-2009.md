@@ -70,7 +70,11 @@ archive_source:
   sha256: 489fc40b9b8172749cf40cfedfa928276029dff9722d82159ba0a3fa0419da46
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We've got more deck lists than you can shake a stick at this week! There's the latest and greatest from **Magic Online** including Standard with *Zendikar*, a Grand Prix, and the latest from the PTQ front. With so much to read, what are you waiting for?
+
+</div>
 
 Enjoy!
 

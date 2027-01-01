@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 If you were wondering why Martin Juza and Stanislav Cifka bought a box of *Innistrad* boosters the morning of [GP Antwerp](https://web.archive.org/web/20131101000000/https://magic.wizards.com/en/events/coverage/dickmann-unleashes-twins-antwerp), this deck is the answer. They needed [Village Bell-Ringer](https://web.archive.org/web/20131101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Village+Bell-Ringer)s, and it turned out that dealers had neglected to bring such a *powerful* Modern staple. Their deck is an interesting take on [Splinter Twin](https://web.archive.org/web/20131101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin), completely eschewing blue for white, using [Village Bell-Ringer](https://web.archive.org/web/20131101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Village+Bell-Ringer) and [Restoration Angel](https://web.archive.org/web/20131101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) as combo pieces instead. 
+
+</div>
 
 ![Village Bell-Ringer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Village+Bell-Ringer)
 

@@ -112,7 +112,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Tallowisp (a *Betrayers* card **[previewed today](/en/articles/houseofcards/2005/01-13-shopping-for-pants)** by Mark Gottlieb) is the spirit of a candle's flame. According to the art description provided to Ron Spears, it once lit the scrolls and tomes of the legendary kitsune wizard, Autumn-Tail, Kitsune Sage, as indicated by the scrolls in Tallowisp's art. In addition, the shape of Tallowisp's flames are intended reflect the shape of a kitsune's ears.
+
+</div>
 
 ![Tallowisp and Autumn-Tail](https://i.ormos.uk/32/4c/324c646d8fdcd0c14796c2f4b38f39d75acd7954250aec9db2918934a89e6663.jpg) 
 

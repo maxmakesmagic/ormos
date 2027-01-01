@@ -67,7 +67,11 @@ archive_source:
   sha256: 7f68eb7d7007d70487ed8273838c2e790b1da5e8130df234547872dda6f3b18e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 New sets are always an exciting time for us. Between the weeks of previews to get a taste of what's to come and the Prerelease, where our expectations meet reality, our ideas for the latest cards remain malleable. When the dust settles and the set goes on sale (Tomorrow!), our best intentions get put to the test.
+
+</div>
 
 And those intentions aren't necessarily uncommon ones either.
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 19716ba78ace5e55a104ab9ac46aeb054edd9a070bb653fdca05b9d84567f1c0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Okay, enough fooling around. It's Wednesday already, and we haven't had any *Gatecrash* preview cards in Arcana. This will not stand! Today, we have the best kind of preview cards: alternate-art event promos!
+
+</div>
 
 ![](https://i.ormos.uk/3c/d5/3cd5da3a541a5154e5073b45f4f8460281b64a7f95fdd4182169161b78f50ae5.png)
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: a1494b02d5e9eff0ccfcf477f45eaf72cb1f37dcc381df7dc0fe05d1f98cf8e4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let me tell you, it just doesn't get any better than [Hero's Demise](https://web.archive.org/web/20050214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Demise). It's not the only gem in *Betrayers of Kamigawa* though. [Reduce to Dreams](https://web.archive.org/web/20050214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reduce+to+Dreams) is as elegant as [Tallowisp](https://web.archive.org/web/20050214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tallowisp) is clever. [Yomiji, Who Bars the Way](https://web.archive.org/web/20050214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yomiji%2C+Who+Bars+the+Way) is brilliant. To me, these cards are some of the finest of their kind and represent one heck of a set. 
+
+</div>
 
 Oh. What? You thought I was talking about what the cards *do*? Do-shmoo, bucko... I'm talking about flavor text! 
 

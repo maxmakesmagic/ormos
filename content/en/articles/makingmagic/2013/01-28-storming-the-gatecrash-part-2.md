@@ -77,7 +77,11 @@ archive_source:
 render_recovery: []
 display_title: Storming the <i>Gatecrash</i>, Part 2
 ---
+<div class="drop-cap">
+
 Last week, [I talked about](/en/articles/makingmagic/2013/01-21-storming-the-gatecrash-part-1) some *Gatecrash* design stories of individual cards. I only got as far as the letter G, so I'm back today to finish my tales.
+
+</div>
 
 ![Gruul Ragebeast](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gruul+Ragebeast)
 

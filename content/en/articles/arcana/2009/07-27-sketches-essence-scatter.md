@@ -70,7 +70,11 @@ archive_source:
   sha256: 6fac4601e1ab49259cd45a6be227ace728b6e435fec5136c5395f4ef90894751
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to another edition of Sketches! Today we go all ***Magic** 2010* on you and take a look at the process behind illustrating [Essence Scatter](https://web.archive.org/web/20090727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter).
+
+</div>
 
 ### Artist Portfolio
 

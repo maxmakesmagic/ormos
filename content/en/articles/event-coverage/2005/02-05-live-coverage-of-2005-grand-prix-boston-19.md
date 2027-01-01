@@ -43,7 +43,11 @@ archive_source:
   sha256: a820f42c0ed19c9b4a9fc768e2a58614220a37cca86f21186c32a6fcd80d4ce0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In the classic battle between speed - Joshua Ravitz Garza's Red Deck Wins - and control - Jeff Garza's Rock - Joshua got of to a fast start: [Grim Lavamancer](https://web.archive.org/web/20050205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer), [Mogg Fanatic](https://web.archive.org/web/20050205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic) and a [Wasteland](https://web.archive.org/web/20050205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland) for Garza's [Treetop Village](https://web.archive.org/web/20050205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village). When he followed that with [Rishadan Port](https://web.archive.org/web/20050205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rishadan+Port) Jeff Garza visibly slumped in his chair.
+
+</div>
 
 The best he could do was try [Cabal Therapy](https://web.archive.org/web/20050205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy), calling [Blistering Firecat](https://web.archive.org/web/20050205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blistering+Firecat) and missing. Slowly he tried to climb out of his mana problems, with Ravitz unable to find any extra pressure. Eventually Garza reached four open mana and used [Pernicious Deed](https://web.archive.org/web/20050205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed) to cleaned the table at thirteen life.
 

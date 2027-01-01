@@ -50,7 +50,11 @@ archive_source:
   sha256: 6337cecfbf104f2e39cc38b894882f1801cdc46d7c5e8fc495d0db9b78a9f75b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features artwork by Peter Mohrbacher and illustrates a moment from [the novel *Godsend*](/en/articles/arcana/2014/01-20-theros-ebook-godsend-by-jenna-helland) by Jenna Helland. Enjoy. 
+
+</div>
 
   
 

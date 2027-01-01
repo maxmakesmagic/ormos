@@ -270,7 +270,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello.
+
+</div>
 
 Remember me?
 

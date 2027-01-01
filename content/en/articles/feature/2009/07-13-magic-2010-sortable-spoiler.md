@@ -73,7 +73,11 @@ render_recovery: []
 ---
 ![Magic 2010](https://i.ormos.uk/a9/00/a900c7afc853dc186281979bf486292011f60f9e5447658ccbbc1787b1159210.jpg)
 
+<div class="drop-cap">
+
 As is our tradition for the Monday after a new set's prerelease events, today we post the full card list for the latest set right here on the front page of **magicthegathering.com**. Here is the sortable spoiler list for ***Magic** 2010* and the complete visual spoiler for the entire set, in each of the nine languages it was printed in! Enjoy! 
+
+</div>
 
 **[Launch the ***Magic** 2010* card list](/en/articles/feature/2009/07-08-magic-2010-sortable-spoiler)**
 

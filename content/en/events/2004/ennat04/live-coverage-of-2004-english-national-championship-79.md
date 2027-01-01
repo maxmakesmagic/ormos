@@ -65,7 +65,11 @@ render_recovery:
   - Thirst for Knowledge
   occurrences: 13
 ---
+<div class="drop-cap">
+
 This matchup heavily favors the U/R Obliterate deck as the U/W deck struggles to kill fast enough to prevent Obliterate creating an insurmountable board position.
+
+</div>
 
 ### Game 1
 

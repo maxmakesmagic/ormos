@@ -100,8 +100,12 @@ render_recovery: []
   
   
 
+<div class="drop-cap">
+
 Being a Report on an Urgent Threat to All Civilized Nations  
 *by Hastric, scout in the employ of Ardestan*
+
+</div>
 
 A seeming eternity of struggling through the savagery of a benighted land at last brought me to the borders of the territory I had sought for so long. Ragged, starving, and harried by bloodsucking vermin of every description, I no longer resembled the bold adventurer who had set out to find glory and fortune in the wide wilderness. Shelter and sustenance were my primary needs now. 
 

@@ -165,7 +165,11 @@ render_recovery:
   - Crooked Scales
   occurrences: 82
 ---
+<div class="drop-cap">
+
 If you are like me, you played a lot of Sealed over the last few weekends. *Gatecrash* has fully arrived, and we are all scrambling for cards, packs, and glory. 
+
+</div>
 
 Sealed is an important format to master. Sealed Deck victories often dictate who attends the next [Pro Tour](/en/articles/event-coverage/undated/pro-tour). The format for Limited Grands Prix Day One is Sealed Deck. As much as I love to draft, I get a lot of enjoyment out of Sealed as well. 
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: 5d65093d0c378470571f5d6ab93b57227e0e89756dd72e705ee85f2529524b2d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Karl Kopinski's Fat Pack artwork from [*Mirrodin Besieged*](https://web.archive.org/web/20110225000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/mirrodinbesieged). Enjoy.
+
+</div>
 
 <table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/e5/24/e52442494c259be790184d349500ac2985eba629d80d3250d3d5410178e3b1f3.jpg">&#10;							<img alt="Mirrodin Besieged Fat Pack" src="https://i.ormos.uk/66/6c/666c722f19e3fb307db54d86bfd3e78d1837a3cf581814b938fd3178c80cce44.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/1b/a7/1ba7f149c6cfd6836b7a9c88d1a2844b525e71dde7d2bd432b2301940b8607a5.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/e5/24/e52442494c259be790184d349500ac2985eba629d80d3250d3d5410178e3b1f3.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/b3/20/b320133a751c947795206da47b52eb31f70c57f6f8701576511589bc86a2b87c.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/fb/16/fb163860408581187d47e1646409a8a873df22bf4528f456795496cb1ae5684f.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/85/78/8578ffb19610bbbd67d36ee94e6f62dc82a3bc74285755b08739a0eae5d000c8.jpg">320x480 pixels (iPhone)</a>&#10;					</td>&#10;				</tr></tbody></table>
 

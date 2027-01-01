@@ -150,7 +150,11 @@ render_recovery:
   - Wayward Angel
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's Demon Week, during which we spotlight those ultimate personifications of darkness. But as [Mark Rosewater](/en/articles/makingmagic/2004/07-05-where-have-all-the-demons-gone) mentions in his article today, the **Horror** creature type filled in for the time when no Demons were printed, between *Fifth Edition's* [Lord of the Pit](https://web.archive.org/web/20040705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lord%2Bof%2Bthe%2BPit) and their renaissance with *Onslaught's* [Grinning Demon](https://web.archive.org/web/20040705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grinning+Demon). 
+
+</div>
 
 There will certainly still be Horrors in **Magic**'s future, however. Horrors generally have a different character from Demons, and serve a different role. Where Demons are winged, horned humanoids, Horrors are usually out-and-out monsters with little or no physical similarity to humankind. They are nightmares come alive. There are plenty of examples of Horrors; here are just a few.
 

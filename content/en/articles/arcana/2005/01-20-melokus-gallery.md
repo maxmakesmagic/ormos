@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 M**irror Gallery** (a *Betrayers of Kamigawa* card [previewed today](/en/articles/houseofcards/2005/01-20-mirror-gallery-yrellag-rorrim) by Mark Gottlieb) depicts the interior of a grand, Soratami cloud palace. It's filled with mirrors reflecting a regal-looking moonfolk in the foreground.
+
+</div>
 
 ![Mirror Gallery art by Scott M. Fischer](https://i.ormos.uk/65/5a/655a852861d3994c2c4257cef36d66a6d3abff514492957cf6e64f8f0c4ca62b.jpg)  
 *Mirror Gallery art by Scott M. Fischer*

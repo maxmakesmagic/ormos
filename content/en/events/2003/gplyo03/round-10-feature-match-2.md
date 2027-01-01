@@ -58,8 +58,12 @@ Wolfgang is a player with a very good resume. Why haven't we heard too much abou
 
 ### Game 1
 
+<div class="drop-cap">
+
 Daniel decided to start and had to take a mulligan. Wolfgang kept.  
  Atog for Daniel, Leonin Den-Guard for Wolfgang were the first creatures that entered the battlezone. When Atog attacked, no blocks were assigned, so Daniel followed with an Iron Myr.
+
+</div>
 
 Wolfgang built an Oblivion Stone on turn 3, while Daniel's Atog ate the Myr to do some extra damage. Auriok Scavanger returned the Myr, while Wolfgang protected his Den-Guard with a Fate counter from the Oblivion Stone. Myr got himself replayed and Wolfgang built a Hoversail that got attached to the Den-Guard.
 

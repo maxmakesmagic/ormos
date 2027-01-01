@@ -95,7 +95,11 @@ render_recovery:
 *Clowns to the left of me, jokers to the right*  
  *–Stealers Wheel, "Stuck in the Middle with You"* 
 
+<div class="drop-cap">
+
 I love sinking my teeth into the color wheel. Far from being only a mechanical concern, it's the heart and soul of the flavor of **Magic**. Richard Garfield? The original Vorthos, baby.
+
+</div>
 
 But the genius of Richard's creation goes far deeper than assigning elements of a fantasy world to a bunch of colors. As I'll discuss today, part of the key to **Magic**'s success has to do with its system of enemy and allied colors, a system that intrinsically creates conflict, even between supposed allies.
 

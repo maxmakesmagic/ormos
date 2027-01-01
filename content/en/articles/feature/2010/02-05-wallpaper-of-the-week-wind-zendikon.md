@@ -60,7 +60,11 @@ archive_source:
   sha256: bf0d61541149178af6c6b5ac0b2a92f1fe9a052d13b3ddd66d4a7cdc2cb379d3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Vincent Proce's [Wind Zendikon](https://web.archive.org/web/20100205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Zendikon) art from *Worldwake*. Enjoy.
+
+</div>
 
 ![Wind Zendikon](https://i.ormos.uk/d1/dd/d1dd4df948594427dcad9fa75a92350b79a1e445451dfb6b540b9c4b66c73451.jpg)
 

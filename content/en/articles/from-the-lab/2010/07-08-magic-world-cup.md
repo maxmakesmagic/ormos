@@ -74,7 +74,11 @@ archive_source:
   template: drupal
   sha256: 718ed8cabe957037947998da5cb791bd6c9d00c91b07eda5dcd96188bcbc6acd
 ---
+<div class="drop-cap">
+
 Hey all, and welcome back to [From the Lab](https://web.archive.org/web/20100708000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?tag=FromtheLabamp;description=House%20of%20Cards). Here on **magicthegathering.com**, we've been examining the latest and perhaps greatest core set, ***Magic** 2011*. Usually, I'd have a second preview card for you all (following up on my reveal of Leyline of Anticipation last week) but just yesterday, the whole set was loaded into the [Visual Spoiler](https://web.archive.org/web/20100708000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/magic2011/spoiler), so you can preview the rest of the set for yourself. There are certainly some great Johnny cards in the set that I'm anxious to use, such as the slow-burning but insane Wild Evocation. I'm also excited to have my favorite piece of silverware back in Reverberate. Fauna Shaman instantly jumps to the top of the list in terms of casual creature tutors, in my opinion.
+
+</div>
 
 <table><tbody><tr><td><img src="http://media.wizards.com/images/magic/M11/uxtfy6jhuj_EN.jpg"></td><td><img src="http://media.wizards.com/images/magic/M11/qp79mvomuc_EN.jpg"></td></tr></tbody></table>
 

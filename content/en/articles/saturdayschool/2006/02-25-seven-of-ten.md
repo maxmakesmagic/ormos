@@ -95,7 +95,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to Level Four Judge John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20060225000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20060225000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 *Guildpact* is now tournament legal in Constructed. We're two-thirds of the way through the *Ravnica* block, and the Standard format is up in the air right now. Of course there are *Guildpact* goodies, but we also have bits and pieces from all over **Magic's** history this week, including a card that just showed up on ***Magic** Online* at the end of last year.
 

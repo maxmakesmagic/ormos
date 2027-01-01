@@ -180,7 +180,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 *Tenth Edition* showcases some pretty fancy creative footwork, from within **Magic** Creative and our intimidatingly talented stable of freelance **Magic** illustrators. I thought it would be fun to show you all a peek behind the curtains at how we got from concept to sketch, to final art. Its always a blast to see how a talented artist solves a visual problem, especially tough or abstract one. I absolutely love sending out an exciting art description and seeing how an artist tackles it and takes it to final. Reading through these should give you a glimpse of how that feels... written word to finished art.
+
+</div>
 
 First, lets talk about how cards are concepted and assigned. Once the card file is stable (not likely to change or be yanked out from under us), **Magic** Creative starts combing through the file, looking at the raw card mechanics and deciding what the image will be that prints with that mechanic. 3/1 red creature with first stike... Viashino Pikeman? Dry, cracked-mud elemental (it's fragile, get it?) with long tentacle arms? Goblin with a slingshot? Green spell that doubles your mana... A forest where we can see streams of glowing sap dripping up? A stylized sun made of leaf motifs? And so on.
 

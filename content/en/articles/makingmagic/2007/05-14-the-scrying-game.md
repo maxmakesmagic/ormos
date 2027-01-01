@@ -242,7 +242,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week we'll be exploring the mechanic that's making a comeback in *Future Sight*. Okay, one of the mechanics making a comeback in *Future Sight*. A mechanic that's showing up in numbers larger than one to three. But one that wasn't in *Time Spiral* or *Planar Chaos*. The one that isn't cycling. Yes, welcome to Scry Week!
+
+</div>
 
 <figure class="card-frame"><a><img alt="Magma Jet" src="https://i.ormos.uk/b9/7d/b97dee9eb703fbb7aaab030a3fdc256da28ba1a898eadb510e5f40086532003a.jpg"></a></figure>
 

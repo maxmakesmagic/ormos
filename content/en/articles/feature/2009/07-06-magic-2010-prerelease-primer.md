@@ -76,7 +76,11 @@ archive_source:
   sha256: 1fe8972cc7102528d34308dc5c9d2519e54e4e151b55b6168afe5176ff199823
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Why do you play **Magic**?
+
+</div>
 
 The question is simple enough, but I'm sure that there isn't one answer that would be correct for everybody. Even just for me, there are a lot of individual elements that come together to make **Magic** such a big part of who I am and what I do. For me, the number-one reason that I play is because it's fun. If I'm not having fun playing **Magic**, then I really don't feel like I have a reason to play.
 

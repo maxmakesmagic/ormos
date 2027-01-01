@@ -72,7 +72,11 @@ archive_source:
   sha256: f589ebd89d14cae84a2f13081aec51aac4aed6b0f4d0a7e2e9bd165c2b79aeed
 render_recovery: []
 ---
+<div class="drop-cap">
+
 ***Magic's** rules (and those regarding* Mirage *in particular) have changed quite a bit since* Mirage *first came out way back in late 1996. With that in mind, we thought it would be fun as part of our informal week of “repurposed”* Mirage *content to let retired Rules Manager and itinerant Level 4 judge John Carter have a go at the original FAQ posted for the set, with the benefit of current day rules and terminology. Note that any content in black comes from the original FAQ, and any cross-outs or red bracketed text comes from Mr. Carter. I hope you have as much fun with this as I'm sure he did, and for now I'd mostly consider this a fun refresher more than 100% official.*
+
+</div>
 
 *Hope you had a great week, we'll be back with new content starting Monday.  
  - Scott Johns, magicthegathering.com Content Manager*

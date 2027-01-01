@@ -157,7 +157,11 @@ render_recovery:
   - Trailblazer's Boots
   occurrences: 84
 ---
+<div class="drop-cap">
+
 It may come as no surprise that I like value, and how better to get value than to turn every creature into a natural two-for-one (without even accounting for the fact that most of them are also two-for-ones in their own right)? The appropriately-named Lord\_Rakdos on TCGPlayer [put up a nice-looking list](http://magic.tcgplayer.com/db/deck.asp?deck_id=1154607), although it is strangely light on Demons. 
+
+</div>
 
  ![Varolz, the Scar-Striped](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Varolz,%20the%20Scar-Striped&options=) 
 

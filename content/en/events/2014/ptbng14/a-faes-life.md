@@ -80,7 +80,11 @@ render_recovery:
   - Blood Moon
   occurrences: 45
 ---
+<div class="drop-cap">
+
 There was an odd sequence of events following the unbanning of Bitterblossom. The immediate reaction was that "Faeries was Back!" which was followed with much excitement. People rushed out to get their Spellshutter Sprites and company together, positive that the tiny flying monsters of both Standard and Extended would surely translate to Modern. 
+
+</div>
 
 Then, the backlash came forward.
 

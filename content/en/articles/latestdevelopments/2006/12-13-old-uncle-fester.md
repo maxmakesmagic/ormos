@@ -124,7 +124,11 @@ render_recovery:
   - latestdevelopments@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Festering Goblin may not look like much, but he’s actually a lot more than just a fun guy to sacrifice to Nantuko Husk. Festering Goblin is the first Goblin is the history of **Magic** that doesn’t cost red mana. You can’t imagine how much we argued about that… but I can try to paint the picture anyway.
+
+</div>
 
 Once it became obvious that *Onslaught* was going to be the tribal block, some people in R&D made an impassioned plea for us to “bleed” creature types outside of their normal colors. This was back when the theme was just being designed and everyone knew that there was a limit to the number of races that we could make “matter.” If each color had a race of small things and a race of big things and some colors had a race of fliers and then white had both attack-oriented guys and defense-oriented guys (etc.) then that was more races than we could possibly support.
 

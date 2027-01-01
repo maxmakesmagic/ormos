@@ -126,7 +126,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 M**agic** players have contributed to the creation of more than just Forgotten Ancient and Crucible of Worlds. And we don't just mean the card submissions of **Magic** Invitational winners, either.
+
+</div>
 
 Other elegant mechanics, submitted via You Make the Card and the **Magic** Invitational, have made their way onto cards without even being chosen as the winner. 
 

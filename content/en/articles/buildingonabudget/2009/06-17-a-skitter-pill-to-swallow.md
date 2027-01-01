@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Hello, and welcome to another edition of Building on a Budget. I was battling at a local PTQ this weekend and saw a few of you bring[Dating Baiting](/en/articles/buildingonabudget/2009/06-10-too-fast-too-furious), [Transmuter](/en/articles/buildingonabudget/2009/03-05-transmute-this-artifact), or [Tender Bender](/en/articles/buildingonabudget/2009/05-06-love-me-tender) to play with. At least one of you was in the Top 8. I'm not sure how it worked out, but I want to give a shout out to everyone who went out this past weekend. 
+
+</div>
 
 This week I would like to explore the possibility of building a deck around [Necroskitter](https://web.archive.org/web/20090617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necroskitter). Remember when you first read this card? I do. I remember thinking to myself, "This is either going to be a chase rare or a bulk rare; it could go either way very easily." Time has told its story, and [Necroskitter](https://web.archive.org/web/20090617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necroskitter) is officially a bulk rare these days. 
 

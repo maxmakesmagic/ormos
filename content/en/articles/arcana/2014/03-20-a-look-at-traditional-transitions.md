@@ -60,7 +60,11 @@ archive_source:
   sha256: 459c43946b15dd5d412d1b4c3b3295c3aaff61c3a0f2715ebcc6dcfb79cefee1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I*love* digital art. I also happen to *love* traditional art. I realize there is a distinction between the two, but not the distinction most who I've talked to see. I don't think of one as better than the other. 
+
+</div>
 
 I think of digital art and traditional art as I think of pie and cobbler: Essentially, the same ingredients (in visual art, that would be use of tone, color, light, space, and composition—I don't mean the tools) but significantly different results. Ultimately, both are delicious, and made of the same things, yet people seem to get pretty ferocious over whether or not they are equal. That's okay with me because I get to eat more while they argue. My point is—there are some differences between digital and traditional art that are absolutely worth pointing out (believe me, I sincerely wish my watercolor brushes had an "undo button") but both are, truly, in my opinion, *art*. 
 

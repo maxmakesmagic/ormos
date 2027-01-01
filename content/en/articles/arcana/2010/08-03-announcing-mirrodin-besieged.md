@@ -60,7 +60,11 @@ archive_source:
   sha256: 416b30a8cc57c3ecb6fbf4649295b5397d4e4e47b148153f38d5925c25938913
 render_recovery: []
 ---
+<div class="drop-cap">
+
 **Magic**'s February 2011 small set, code-named "Camera," is called *Mirrodin Besieged*. 
+
+</div>
 
 ![](https://i.ormos.uk/c2/ad/c2ad56e54c62d0d7ee9f4476de8c4942d7cc145ccb0f3e98ec99751defc6a63b.jpg)  
 

@@ -216,7 +216,11 @@ render_recovery:
   - Stillmoon Cavalier
   occurrences: 172
 ---
+<div class="drop-cap">
+
 The current Pro Tour season is made up of five stages centered around the four big events and the Nationals season over the summer. The conclusion of [Grand Prix–Singapore](/en/events/2009/gpsin09/saito-slaughters-singapore) also marked the conclusion of Stage One. Players who have been on the road since [Grand Prix–Los Angeles](/en/events/2009/gpla09/luis-scott-vargas-conquers-in-la) get to spend a few weeks at home before embarking on the next continuous run around the world starting in May at Grand Prix–Barcelona, followed by Grand Prix–Seattle, Pro Tour–Honolulu, and Grand Prix–San Paulo. 
+
+</div>
 
 ![](https://i.ormos.uk/cc/f0/ccf0cef92a42a9fe23b288fb1a810c6318eec65a7c06c691d205e7d568015d3e.jpg) 
 

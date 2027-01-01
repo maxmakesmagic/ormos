@@ -639,7 +639,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to the first post-*Lorwyn* edition of House of Cards! As someone who likes to build decks and write about the game, I'm always happy when a new set comes out. It's like starting over with a clean slate. At least in Standard, you can throw away many of your old tools and pick up some shiny new ones. Some old cards that didn't have a home get to move into a slick new bachelor pad or low-rent bungalow. Best of all, there's almost always some new Elves to play with. 
+
+</div>
 
 As you can imagine, I was as happy as a Clambassador when I found out that *Lorwyn* would be packed with more Elves than the Keebler family reunion. I could hardly wait. Not only would I get to play with stuff like Wren's Run Packmaster, but in the past year I'd exhausted all 289 combos that R&D slipped into *Ravnica* block. There wasn't a single one left, so I appreciate the infusion of some new (and Elvish) blood.
 

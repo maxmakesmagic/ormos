@@ -67,7 +67,11 @@ render_recovery:
 ---
 * * *
 
-Ccatch up on all the top stories and developing metagame from [Pro Tour–Hollywood](/en/events/2008/pthol08/gindy-puts-name-in-lights). Let Richard Hagon be your guide through the second Pro Tour of the 2008 season. If you're not a regular reader of event coverage, this is a great starting place to learn the top players and storylines that have shaped this season. With exclusive player interviews, analysis of deckbuilding strategies, explanations of formats and the PT season, and much more, it's a cornucopia of information. 
+<div class="drop-cap">
+
+Catch up on all the top stories and developing metagame from [Pro Tour–Hollywood](/en/events/2008/pthol08/gindy-puts-name-in-lights). Let Richard Hagon be your guide through the second Pro Tour of the 2008 season. If you're not a regular reader of event coverage, this is a great starting place to learn the top players and storylines that have shaped this season. With exclusive player interviews, analysis of deckbuilding strategies, explanations of formats and the PT season, and much more, it's a cornucopia of information.
+
+</div>
 
 **PRO TOUR–HOLLYWOOD IN REVIEW**
 

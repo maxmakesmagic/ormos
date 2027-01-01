@@ -87,7 +87,11 @@ Wizards of the Coast Staff
 
   
 
+<div class="drop-cap">
+
 Gerry Thompson's really been helping me with my homework this week, and this is another sweet deck he directed my attention to (something he's always good for, really).
+
+</div>
 
 ![Experiment One](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Experiment+One)
 

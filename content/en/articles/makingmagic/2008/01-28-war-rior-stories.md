@@ -111,7 +111,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to Warrior Week! (For those who guessed Soldier Week, we've [already done that](/en/articles/makingmagic/2003/05-26-soldiers-of-fortune).) This week we'll be exploring one of the five key classes from *Morningtide*. To do this, I've decided to go card by card and share some behind the scenes stories (mostly design stuff, I promise) about various Warriors through **Magic**'s history (yes, including some from *Morningtide*). Note that I'm using the Oracle wordings meaning that some cards I'm discussing might not have started off as a Warrior but are one now. Finally, as I was researching this column I realized that some of the Warriors I wanted to talk about I had already talked about. For these cards, I'm going to reprint (and credit) the appropriate sections from column's past.
+
+</div>
 
 **[Ambassador Oak](https://web.archive.org/web/20080128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ambassador+Oak) (*Morningtide*)**
 

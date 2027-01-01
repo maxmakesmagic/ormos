@@ -50,7 +50,11 @@ archive_source:
   sha256: be10e43ce339fc22bf6d70ba1bff4c67509abb8342ad86a7d187dcc3b0360feb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Attendance records for Grand Prix continue to fall like dominoes. Last weekend saw the largest Grand Prix in South America; 884 attended [Grand Prix Buenos Aires](/en/events/2014/gpba14/monlevade-monstrous-in-buenos-aires), which Philippe Monlevade won. Canada’s new record-holder was the 1,622-player [Grand Prix Montréal](/en/events/2014/gpmon14/fabiano-flies-to-victory-in-montreal) won by Gerard Fabiano. Congratulations, Gerard and Philippe, for your victories! Those two record-breaking Grand Prix start off the Pro Tour ***Magic** 2015* season, and you can try to join Gerard and Philippe by winning a Pro Tour Qualifier! The M15 PTQ season is Sealed Deck. Find a PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#m15). Good luck; have fun! 
+
+</div>
 
 *   **Grand Prix Buenos Aires (Standard)**
 

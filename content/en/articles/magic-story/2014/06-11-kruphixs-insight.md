@@ -107,7 +107,11 @@ archive_source:
   sha256: eb5ac5355932441b3c7dd70d42889fbb3a18df219acf88cfcd62414f229fe29a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Diantha took a deep breath, centered herself, and knocked.
+
+</div>
 
 There was a pause.
 

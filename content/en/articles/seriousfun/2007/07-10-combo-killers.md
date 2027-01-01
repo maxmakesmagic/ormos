@@ -1456,7 +1456,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Combos are the most powerful kind of deck in multiplayer. Combos are the weakest kind of deck in multiplayer. 
+
+</div>
 
 Both of these statements are true. How can this be? 
 

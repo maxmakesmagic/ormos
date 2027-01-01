@@ -84,7 +84,11 @@ archive_source:
   sha256: c66d69d29f84b931dca8a064d65a6adb79bee0f52aae0770fb8105e87a12cafe
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello everyone, and welcome back to Building on a Budget! This week's article is going to deal with [Hostility](https://web.archive.org/web/20071128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostility). No, not me being angry at everyone (Bleiweiss Smash!)—the red Elemental Incarnation from *Lorwyn*. [Hostility](https://web.archive.org/web/20071128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostility) is a 6/6 hasty Elemental with the ability to turn the pain into even more pain. This week's column is also special in that it's my second Building on a Budget deckbuilding challenge!
+
+</div>
 
 [![Oaken_Brawler](https://i.ormos.uk/ca/85/ca854809b33b36765d41f3abeefd898d34d8e26753c849714966a39567adce0e.jpg)](https://web.archive.org/web/20071128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oaken%2BBrawler)
 

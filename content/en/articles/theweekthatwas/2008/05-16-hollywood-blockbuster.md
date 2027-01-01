@@ -92,7 +92,11 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
+<div class="drop-cap">
+
 In Thursday's sojourn with relentless killing machines of the deep, Mike Flores examined the current state of the Standard metagame with a look at the results from the mega **Magic** weekend hosted by Star City Games. Hollywood-bound Pros the world over were anticipating the results from this weekend, but somehow I don't feel we have seen the full range of decks that will be on display in the next week. I mean...you can't have think tanks of top players peppered around the world only to have them all play Faeries...can you?
+
+</div>
 
 As one of my more entrepreneurial friends recently said to me, "I wish I bought 1500 [Bitterblossom](https://web.archive.org/web/20080516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom)s."
 

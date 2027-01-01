@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/82/6c/826c134c21fd3d151c8232c58283dc829094c7a9bfaa10f7a7343b8ef335011f.jpg)
 
+<div class="drop-cap">
+
 Julien is the new big thing in the Netherlands looking for his breaktrough on the international stage. Ruel needs no introduction.
+
+</div>
 
 ### Game 1
 

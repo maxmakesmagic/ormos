@@ -76,7 +76,11 @@ archive_source:
   sha256: 0028f5d394994519fc1b13aaba44e5c1afb6bdada16c09048084717f62f6cf74
 render_recovery: []
 ---
+<div class="drop-cap">
+
 All it took was Kozilek.
+
+</div>
 
 ![](https://i.ormos.uk/67/96/6796c5e4ad47e517ba4c2926180e29910b3d9c335f9689da97f5c2fa055c8d7a.jpg)
 

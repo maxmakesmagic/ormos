@@ -398,7 +398,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/8f/60/8f6066f9b29b394ee24a8daa5fe34f275ddb8c10d4153fc94b0b5dd5237337e0.jpg)
 
+<div class="drop-cap">
+
 Tomohiro Yokosuka put together his Standard deck on Friday morning, simply throwing together a strategy that he thought would best handle Affinity. Apparently it worked well for Yokosuka, who has a Pro Tour Top 8 to his credit. Odds are he's happy with his first round pairing, since he's up against Kenji Tsumura's Affinity deck.
+
+</div>
 
 ### Game 1
 

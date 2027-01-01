@@ -120,7 +120,11 @@ render_recovery:
   - Avian Changeling
   occurrences: 100
 ---
+<div class="drop-cap">
+
 It's high time that the flavor of **Magic**, that hidden lore and fantasy feel glimpsed through the cards' flavor and function, had its own awards ceremony. The Vorthos Awards have no twenty-four-hour entertainment channel's red- (and green-, white-, blue-, and black-) carpet coverage, so we'll get right to the categories and the nominees.
+
+</div>
 
 The winners, however, will be determined by you. Throughout the article you'll have opportunities to vote on each category, and then next week I'll announce the winners. Be sure to click your Back button to return to the article after each vote submission. Stand and be counted!
 

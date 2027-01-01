@@ -1590,7 +1590,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Lorwyn is fast approaching, and with it will come not just [planeswalkers](https://web.archive.org/web/20080429041229/http://www.wizards.com/default.asp?x=magic/planeswalkers/home) busting out of their card frames but, doubtless, new archetypes for Standard... But before then, we still have the summer 2007 international Championships to complete!
+
+</div>
 
 This past weekend showcased two high-profile international tournaments, [Germany](/en/events/2007/gernat07/veteran-stages-triumphant-return) and [Japan](/en/events/2007/jpnat07/champs-fall-rookies-rise-in-japan), homes to former winners—and *World* Champions—like Kai Budde and Katsuhiro Mori, as well as numerous other decorated winners, from two-time PT Champion Marco Blume to the genius's genius, Tsuyoshi Fujita (no pressure, new guys!). Just as National Championships around the world rage on, the Tier Two metagame shows no sign of letting up its martinet-like enforcement of deck diversity. Formats like Standard, where there are a lot of different playable cards at very similar power levels, allow for greater flexibility of deck choice than we have seen in most previous Constructed environments; even when you pick the "wrong" deck in Standard (or even Extended) the difference between the best deck in the format and the worst of the real contenders is pretty narrow. The metagame is therefore hard to predict, and awesome deck designers can push through uniquely effective weapons, even if they are effective only for one week or one tournament.
 

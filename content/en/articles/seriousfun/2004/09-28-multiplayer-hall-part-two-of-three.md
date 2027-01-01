@@ -84,7 +84,11 @@ archive_source:
   sha256: b40d98b4ce10c3a90785920c0743564db0a562bf2ad8751ac3eded6fc252b44e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the second week of this year's annual Multiplayer Card Hall of Fame! This week we're looking at black, blue, and green. Next week, we'll finish the hall with red and white.
+
+</div>
 
 If you haven't read [last week's intro](/en/articles/seriousfun/2004/09-21-alongis-fabulous-500) you should do so, especially before you provide feedback or ask questions.
 

@@ -87,7 +87,11 @@ display_title: Body Snatchers of the <i>Invasion</i>
 ---
 ![](https://i.ormos.uk/c3/1a/c31a2c60d2b76e12dd4c261b32283f701455c34b3362c2a4a232153b7dec4b80.jpg)
 
+<div class="drop-cap">
+
 Welcome to *Invasion* Week! This week we'll be exploring what some have called “the greatest **Magic** expansion of all time”. (Although to be fair, others have referred to it as “that \*&%^! set”.) As one of the members of the design team, I have some insights that you can't hear anywhere else. Well, that's not exactly true. Bill Rose, current VP of R&D and Lead Designer of *Invasion* is writing this week's feature article and he was definitely there. So, I guess I'll tell you things you can't hear anywhere else, except for possibly the feature article. 
+
+</div>
 
 As I wrote this article, Bill hadn't yet finished his article, so I don't know exactly what he's going to say. To lessen the chances that we overlap (or even worse, contradict one another), I've decided to stick to stories about the individual cards. Bill, I'm hoping, will talk about the design of the mechanics of the set. (I did chat with him, so I guess “hoping” is a little misleading.) But before I jump into card discussion, let me set the scene.
 

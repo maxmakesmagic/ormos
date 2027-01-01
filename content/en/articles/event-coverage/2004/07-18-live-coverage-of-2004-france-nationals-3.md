@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/77/99/7799ca20671f0830a95fc20e9ea8fd7a4f3e1f56592438e6cb5e4df30c60895a.jpg)
 
+<div class="drop-cap">
+
 Coming into this round at 7-2, it was likely that the loser would be virtually eliminated from top eight contention. Gabriel is playing a mono-red land destruction deck, which should find a very favorable matchup against Antoine's [Tooth and Nail](https://web.archive.org/web/20040718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) deck. (And by favourable, read, he'd have to try very very hard to ever lose).
+
+</div>
 
 ### Game 1
 

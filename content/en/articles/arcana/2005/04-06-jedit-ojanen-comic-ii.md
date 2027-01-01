@@ -60,7 +60,11 @@ archive_source:
   sha256: 70f772e18344c96ad06557a5f29a8fdb18f94ac5599e7aee75f9ba27a17af9c8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 [Last week](/en/articles/arcana/2005/03-29-jedit-ojanen-comic) we saw some scans from the 1996 comic, "Legend of [Jedit Ojanen](https://web.archive.org/web/20050406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jedit+Ojanen)," issue 1 of 2. The *Legends*-era villain [Johan](https://web.archive.org/web/20050406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Johan) had summoned a pack of nasty [Beasts of Bogardan](https://web.archive.org/web/20050406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beasts+of+Bogardan) to shred [Jedit Ojanen](https://web.archive.org/web/20050406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jedit%2BOjanen) to ribbons.
+
+</div>
 
 <table><tbody><tr><td><div><div><img alt="Johan" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Johan"></div></div></td>&#10;					<td> </td>&#10;					<td><div><div><img alt="Beasts of Bogardan" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Beasts+of+Bogardan"></div></div></td>&#10;				</tr></tbody></table>
 

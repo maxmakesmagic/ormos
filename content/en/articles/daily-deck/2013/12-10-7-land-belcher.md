@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I've seen one-land [Goblin Charbelcher](https://web.archive.org/web/20131210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Charbelcher) decks, and I've seen two-land [Goblin Charbelcher](https://web.archive.org/web/20131210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Charbelcher) decks, but I've never seen a seven-land version. Today's list has exactly that, and was pointed out to me by a reader, Josh. The win condition is the same as it's been in every Belcher list since the dawn of *Mirrodin*: cast [Goblin Charbelcher](https://web.archive.org/web/20131210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Charbelcher) and activate it with no lands left in your deck. It then does 1 damage for every card in your deck, which presumably is more than enough. Where this deck differs is exactly how it gets to that ideal state, which is a bit harder in a format without broken mana acceleration or [Land Grant](https://web.archive.org/web/20131210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Land+Grant).
+
+</div>
 
 The plan here is to play all Forests and use various land-searching spells to fetch them up, soon leaving the deck bereft of all lands. Never has there been a deck with this many more search spells than targets, as twenty-eight cards search for lands—four times as many search effects as lands! Of course, playing only seven actual lands also means that opening hands can be dicey, but there are an additional cards that make that a little safer. Four copies of [Chancellor of the Tangle](https://web.archive.org/web/20131210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chancellor+of+the+Tangle) and three copies of [Simian Spirit Guide](https://web.archive.org/web/20131210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simian+Spirit+Guide) make keeping no-land hands potentially safe, and at one mana, the deck has a ton of cards that let it get the land-searching engine going.
 

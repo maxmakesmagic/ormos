@@ -72,7 +72,11 @@ render_recovery: []
 
 [Download ****Magic Online****](https://web.archive.org/web/20131030000000/https://accounts.onlinegaming.wizards.com/) 
 
+<div class="drop-cap">
+
 Two Ticket Tuesdays is coming to **Magic Online** this November!
+
+</div>
 
 Whether you're a new player in **Magic Online** or you know your way around, Two Ticket Tuesdays makes it easy to get in and enjoy a casual event. Every Tuesday during the month of November, log in and play Phantom Sealed with ***Magic** 2014*.
 

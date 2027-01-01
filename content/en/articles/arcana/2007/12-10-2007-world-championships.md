@@ -71,7 +71,11 @@ archive_source:
   sha256: 1d5ca9fcf4c0566d7b16001ff0bd3b25aa8e44ee9f811865c943d61839955de6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Uri Peleg and Team Switzerland are the [2007 **Magic** World Champions](/en/articles/event-coverage/undated/historic-wins-for-peleg-swiss-at-worlds-2)!
+
+</div>
 
 Four unforgettable days in New York came to a close Sunday night, along with the 2007 Pro Tour season. Peleg's historic win over Patrick Chapin put Israel on the **Magic** map, while Switzerland steamrolled Austria in the first Two-Headed Giant National Team competition.
 

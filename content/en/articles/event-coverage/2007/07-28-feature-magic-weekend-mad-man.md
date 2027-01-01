@@ -43,7 +43,11 @@ archive_source:
   sha256: 1b9969763b4e5d315d9efc19c4a998867201462568755ef8c6f8d36e46eb9e58
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Many of you may not recognize Kellen Abel's name (yet). If you were watching the Nationals coverage *very* closely, you may have noticed his name in the standings from Day 1 (that's it there, in 189th place with 3 match points). Three match points? You might wonder what this guy is doing with his own feature story?
+
+</div>
 
 BUT! His record at Nationals is a bit misleading. Kellen, a 19-year-old college student from Washington, came into the weekend unqualified for Nationals, something that would worry *most* **Magic** players. Not Kellen. You see, Kellen had managed to narrowly skirt the new age requirements for the **Magic** Scholarship Series, turning 19 after qualifying. That meant he was eligible to compete for the Championship in Baltimore whether or not he managed to qualify for Nationals. This is a scenario that has happened before … a Scholarship Series competitor, knowing they're Q'ed for one tournament on the weekend, takes the chance to grind in for "free" at Nationals then plays the first day to see how they're doing at that tournament with the MSS as a backup. However, Kellen's story is a bit *more* unique, as he explained.
 

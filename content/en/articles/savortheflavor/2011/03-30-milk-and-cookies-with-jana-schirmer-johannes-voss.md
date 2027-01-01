@@ -78,7 +78,11 @@ archive_source:
   sha256: d639b25e7486277ea7ecded58e7d81fd145b9e93e93aef942508e208a1bb226e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This time on Milk & Cookies we have a special treat: not one **Magic** artist, but TWO. Today we're joined by the fabulous Deutschland Duo, Jana Schirmer & Johannes Voss.
+
+</div>
 
 Jana and Johannes are fairly new to **Magic**, with just five cards in released sets, but they've done another seventeen in upcoming ones (including the just-announced [*New Phyrexia*](https://web.archive.org/web/20110330000000/https://magic.wizards.com/en/node/661551)). They work as a team, much like Batman and Robin... except they both get to be Batman, because both have great talents (I don't want to start a fight between them about who gets to be Batman, either).
 

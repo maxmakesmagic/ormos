@@ -389,7 +389,11 @@ render_recovery:
   - Volcanic Fallout
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Last week I [introduced Wall of Omens](/en/articles/buildingonabudget/2010/04-07-good-omens) to the world. Everyone seems to be pretty excited about playing their new white-blue control decks. Jund has been the dominant force in Standard for a while now, but *Rise of the Eldrazi* has a pretty good shot of changing everything. Me, I've got an Eldrazi Conscription deck that I'm going to play at the first Standard PTQ of the season. I'll save that tech for another time, though. This week I'd like to introduce a new Standard archetype made possible by *Rise of the Eldrazi*. This week's deck also gives you an excellent incentive to make the trip to your local Prerelease.
+
+</div>
 
 ![](https://i.ormos.uk/ca/13/ca13aa390ec798ce5522790083fe1b8bfdb0b1fa8e7a661df0f3db9ababd43dc.jpg) 
 

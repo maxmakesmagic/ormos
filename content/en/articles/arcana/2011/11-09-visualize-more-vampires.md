@@ -88,7 +88,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Almost two years ago, **Magic** Arcana contained a quiz on [identifying Vampires](/en/articles/arcana/2010/02-18-visualizing-vampires). But since February 2010, we've had ***Magic** 2012* and *Innistrad*. And even the original Arcana only scratched the surface. So why not do another one? Why not *indeed*.
+
+</div>
 
   
 

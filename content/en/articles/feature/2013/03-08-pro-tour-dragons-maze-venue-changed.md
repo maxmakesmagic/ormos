@@ -71,7 +71,11 @@ archive_source:
   sha256: fab98829324e7fea289f5f006b03a5f557ecdf10f0be769105e10d5f266621a8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Pro Tour *Dragon's Maze* in San Diego is being moved to the San Diego Concourse Golden Hall. The San Diego Concourse is located in downtown San Diego at 202 C Street, approximately one mile from the San Diego Convention Center.
+
+</div>
 
 Pro Tour *Dragon's Maze* will be held May 17–19, featuring *Return to Ravnica* Block Constructed and *Dragon's Maze*-*Gatecrash*-*Return to Ravnica* Booster Draft. The live webcast begins at noon ET (9 a.m. local time) on May 17.
 

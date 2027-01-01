@@ -84,7 +84,11 @@ archive_source:
   sha256: fbcbcecfaf095e7c6d16b8be0045a8ca736913177b395e0006932f381cf1f6cf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's article consists primarily of a whole bunch of follow-ups to a whole bunch of articles that I've written previously.
+
+</div>
 
 ### Magic R&D Intern
 

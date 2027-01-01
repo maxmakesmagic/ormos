@@ -578,7 +578,11 @@ render_recovery:
 
 ### Hear ye! Hear ye!
 
+<div class="drop-cap">
+
 Before we get going, I thought you might like to hear some announcements from Scott M. Larabee, MTG:O Tournament Coordinator:
+
+</div>
 
 *   Starting June 6, Vanguard events will be added to the Premier Events schedule (2 days per week)!
 *   The OTJ (*Onslaught-Torment-Judgment*) Qualifying Tournament events have been moved up a week. They will now run June 9 through June 15 with the OTJ Sealed Deck Tournament on June 17. Yep, the QTs start *today*!

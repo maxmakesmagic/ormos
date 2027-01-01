@@ -101,7 +101,11 @@ render_recovery:
   - Thoughtseize
   occurrences: 45
 ---
+<div class="drop-cap">
+
 If you are looking for a master, you need look no further than Shouta Yasooka. Time and time again, he's built awesome decks, from his Cryptic Command plus Doran deck at [Pro Tour Amsterdam](/en/events/2010/ptams10/rietzl-sweeps-to-victory-in-amsterdam) to his UB Tezzeret deck from every tournament in 2011. This time, he's decided to master some waves, all while still playing the blue-black shell he seems to prefer. 
+
+</div>
 
  ![Master of Waves](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Master%20of%20Waves&options=) 
 

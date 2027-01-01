@@ -87,7 +87,11 @@ render_recovery:
 ---
 ### My New Desk
 
+<div class="drop-cap">
+
 When I moved from the web team to R&D last fall, I was assigned Mike Donais’ old desk and expected to supply everyone with Altoids.
+
+</div>
 
 I’m Aaron Forsythe, former modest **Magic** professional, former editor and Content Manager of this very website, and current **Magic** developer. I was recently assigned the somewhat daunting task of filling Randy Buehler’s capable shoes as the “other voice of R&D” here on **magicthegathering.com**. (We all know Mark Rosewater is the lead vocalist; I can only hope to be Mike Mills to his Michael Stipe.) But I was talking about my new desk…
 

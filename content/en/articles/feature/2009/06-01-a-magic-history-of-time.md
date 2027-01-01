@@ -68,7 +68,11 @@ archive_source:
   sha256: ec0d2d5069e01ac12217dd0c40ab93b1762e991197e446d5b244817377909635
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**agic: The Gathering** hasn't yet spawned an animated television series, a line of action figures (although these are in the works for 1999), or a big-screen live-action film starring Harrison Ford as Urza, but in its five years Magic has produced quite a few choice collectibles. Some of these items are rarer than others (like the famed Proposal card that Richard Garfield gave to his bride-to-be Lily back when Magic was still a novelty). Others still sit on a store shelf near you. And some you'll only read about on these pages. 
+
+</div>
 
 ### Genesis
 

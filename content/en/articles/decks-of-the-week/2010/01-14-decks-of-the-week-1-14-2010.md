@@ -67,7 +67,11 @@ archive_source:
   sha256: 061b87f7821a03d4f16b2d554a5f286e435142ebb4bccb4c172a2b8cfa689cb9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Pro Tour–San Juan Qualifier season is in full force with Extended tech as far as the eye can see. OK, maybe not that far, but we do have four more in-person PTQ Top 8s plus one from **Magic Online**, along with several other **Magic Online** events to show off the format. 
+
+</div>
 
 **Magic Online** also provides its usual bounty of Standard, Classic, and *Zendikar* Block Constructed lists, plus Pauper, Standard Singleton, 100-Card Singleton, and the Top 8 from the *Tempest* Block Constructed Challenge!
 

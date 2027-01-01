@@ -76,7 +76,11 @@ archive_source:
   sha256: 875f593d4594533065f7dff2549c3df061aafd88a76feedbc91290121e6dbe67
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A good story is like a bad chess game, or like some sort of [Twincast](https://web.archive.org/web/20090429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twincast) / [Isochron Scepter](https://web.archive.org/web/20090429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter) combo: you get forked over and over again.
+
+</div>
 
 ![](https://i.ormos.uk/a0/84/a084dcad6a3a1dce202ba14c53de8d9470b738910cefd5f5c584888c71752940.jpg)  
 

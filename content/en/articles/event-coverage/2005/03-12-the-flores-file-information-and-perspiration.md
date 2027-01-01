@@ -43,7 +43,11 @@ archive_source:
   sha256: c8a784628a3842ceffca1f957ac551c844809b1d7cf9fbfdcb464f3daf1398d5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 While Day One of Pro Tour Atlanta 2005 was a battle of Sealed Decks, Saturday's competition was Team Rochester Draft, considered by many to be the most skill-testing format in all of tournament **Magic**. In Team Rochester, each of the three players on both squads drafts a deck for a single battle - a fight against the man (or in this year's tournament, one of two women) sitting directly across the table. ![](https://i.ormos.uk/60/67/60676c661e83aaef03676394615e8944973af450690251cd2cc11350dadf42c3.jpg)*Oiso, Mori and Morita knew how to help each other out.*
+
+</div>
 
 Team Rochester is a challenging format because it doesn't just ask a player to put together a great stack of 40 cards for himself, but to anticipate the strength of his deck against the one being simultaneously prepared by his opponent. It is not just about taking the best cards for one's own deck, but about watching what the opponent is taking. More than just worrying about one matchup, Team Rochester is very much a *team* effort. Not only are players asked to win to contribute to the team's success with a win, but to make sometimes self-sacrificing picks that help out a teammate instead of their own decks. Here are two great examples:
 

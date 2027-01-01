@@ -67,7 +67,11 @@ render_recovery:
   - Butcher of Malakir
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Jason Chan's Butcher of Malakir art from *Worldwake*. Enjoy.
+
+</div>
 
   
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 65e1b96f1a50852b0467bd718b1746782e84ac61f31fc37ce6b1a4972c8421b6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Way back in 1995, the fourth issue of *The Duelist* published an article by Mark Rosewater showing how to play a solitaire version of **Magic**. It looked like this!
+
+</div>
 
 ![](https://i.ormos.uk/5b/2f/5b2f65f1585e49ec659f02d964df8c9346f108d7a16bc99369024dbbed7742ff.jpg)  
 
@@ -78,7 +82,11 @@ That's probably a little small to read, so here's a more Internetty version of t
 
 *by Mark Rosewater (with help from Gene Rosewater)*
 
+<div class="drop-cap">
+
 Two people can play a traditional **Magic** duel, and three or more can play any number of multi-player variants, but what do you do if your only company is your **Magic** cards? People unable to find competitors have refused to let this stop them from playing. Creative inspiration has led to the evolution of solitaire **Magic**.
+
+</div>
 
 Most solitaire variants mimic a two-player duel, with one player playing both sides. Other versions pit the player against a pre-set, standing "phantom" opponent. These types are interesting, but the solitaire version offered here is a bit different. To mix the essence of traditional solitaire with a flavor of **Magic**, the "Mana Maze" solitaire variant requires a slightly different set of rules.
 

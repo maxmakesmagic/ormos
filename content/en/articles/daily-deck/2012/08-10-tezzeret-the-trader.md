@@ -104,7 +104,11 @@ render_recovery:
   - Sun Titan
   occurrences: 41
 ---
+<div class="drop-cap">
+
 All week here on **DailyMTG.com** we have been looking at Standard lists, as it has been Standard Week. And as many readers of Daily Decks know, with the release of *Return to Ravnica*, *Scars of Mirrodin* will rotate out of Standard. So, in honor of that, I would like to dedicate the final deck of the week to Mirrodin, and in this case, one of the cool new Planeswalkers to come out of that world.
+
+</div>
 
  ![Trading Post](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Trading%20Post&options=) 
 

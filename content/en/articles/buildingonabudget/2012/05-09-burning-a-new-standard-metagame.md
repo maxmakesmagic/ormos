@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 *Avacyn Restored* is on the shelves and Standard is already being shaken up. Last week, I explored the possibilities available for [a deck that abused the interaction between Stonehorn Dignitary and Venser, the Sojourner](/en/articles/buildingonabudget/2012/05-02-restoration-hardware-continued). I received a lot of positive feedback. A few of you decided to sleeve up Restoration Hardware and bring it to a Standard tournament this past weekend. The deck seemed to perform well and its strength will only improve as fewer players bring counterspells to the table.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/boab/boab194_zea.jpg)
 

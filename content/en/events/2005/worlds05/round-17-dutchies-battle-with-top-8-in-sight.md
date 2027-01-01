@@ -75,7 +75,11 @@ render_recovery:
   - Solitary Confinement
   occurrences: 25
 ---
+<div class="drop-cap">
+
 The two players chattered on in Dutch for a good while before the match started. Being an ignorant American, I couldn't understand a word they said. However, I do have something in Dutch to say to all of you.
+
+</div>
 
 Ik bedoel.
 

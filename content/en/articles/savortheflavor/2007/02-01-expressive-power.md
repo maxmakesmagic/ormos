@@ -80,7 +80,11 @@ render_recovery: []
 
 ![Aether_Membrane](https://i.ormos.uk/bd/a4/bda45b4c49344462d538e1b93c3c35ab952992226abde5c31a02ec6342f990f2.jpg)
 
+<div class="drop-cap">
+
 Matt got sucked into a time vortex for today, and that same vortex deposited me here on the site instead. I waved to him as we crossed paths in the Blind Eternities, with him rocketing out toward some unknowable realm and me hurtling toward Taste the Magic, and he yelled something. Most of his message was torn away by the time-stream, but I was able to make out one phrase: “expressive power.”
+
+</div>
 
 I meditated on that phrase, trying to crack its meaning. Googling it just got me web sites about programming languages and other formal systems, which didn’t seem to have anything to do with Taste the Magic. It didn’t anagram to anything interesting (unless “perverse ox wipes” is interesting) and it didn’t activate any genetic circuits deep in my ancestral lizard brain.
 

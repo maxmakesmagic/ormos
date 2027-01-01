@@ -80,7 +80,11 @@ archive_source:
   sha256: c0a4af63ad4025b9212de79c63217a91ba5cc76c5b6b7c1947b5be321b189b9b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We have been spending a lot of our time and energy lately on the guilds and their bichromatic coolness. They're new, they're interesting, and they're chock-full of things to talk about. But, I received an email recently that made me think about them a different way. It was from [Blazing Archon](https://web.archive.org/web/20051102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blazing%2BArchon), and here's what he had to say:
+
+</div>
 
 > Guilds guilds guilds. All you guys see is the guilds. Take it from me, they're not “all that.” They bicker and backstab, they fight like dogs for scraps of power. Death litters the floors of the guildhalls. Sure, I know, there are some guilds that are happy about that. 'The Golgari don't bury their dead. [Golgari Germination](https://web.archive.org/web/20051102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Golgari%2BGermination).' Look, I wised up and got out of that seedy racket- and I'm proud of it. I've come to know that there's plenty of noteworthy stuff in this city that has nothing to do with the ten bully-clubs. How about taking a look at that instead of inflating the egos of the already head-bloated guilds?
 > 

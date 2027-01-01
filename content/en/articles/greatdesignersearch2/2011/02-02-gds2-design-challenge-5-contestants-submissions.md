@@ -70,7 +70,11 @@ archive_source:
   sha256: df5bcd6f7da05a8fea2917c1c2338a3350c85728faa8adf795d673e81abb188c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Back before *Mirrodin Besieged* previews, the five remaining Great Designer Search 2 finalists received [feedback from the judges](/en/articles/greatdesignersearch2/2011/01-12-gds2-episode-5-booster-shot) on their Challenge #3 submissions. One of them was [cut from contention](/en/articles/greatdesignersearch2/2011/01-12-gds2-episode-5-design-challenge-elimination), and the remaining four were given [the fifth Design Challenge](/en/articles/greatdesignersearch2/2011/01-12-design-challenge-5-introductions-please)—the final Challenge before the cut to Top 3.
+
+</div>
 
 ![](https://i.ormos.uk/5e/de/5ede02836f681b499142a989409534b5e633bdfce12af1d7a533cf9ddafea3ea.jpg) 
 

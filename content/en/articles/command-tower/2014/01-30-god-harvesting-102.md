@@ -347,7 +347,11 @@ render_recovery:
   - Unflinching Courage
   occurrences: 356
 ---
+<div class="drop-cap">
+
 We're just over a week away from the *Born of the Gods* release (with [Prereleases happening worldwide this weekend](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments)!) and I couldn't be more tickled. Sweet new Gods, inspired new cards, new tributes to one of my favorite multiplayer mechanics, and even some new ways to bestow action for my [pauper cube](http://thepaupercube.wordpress.com/) are all there. 
+
+</div>
 
 ![](https://i.ormos.uk/92/b0/92b0564cc5a8f9d48f84f838f802b2d2f20ab223b9d1f8f9dc52168e1a40b2ba.jpg)
 

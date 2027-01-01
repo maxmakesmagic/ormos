@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ![Tempest](https://i.ormos.uk/8b/1c/8b1cb057447b6db015cfa1c2156a862d88aac114091768c064a1868af9e81352.jpg)
 
+<div class="drop-cap">
+
 As you may know, *Tempest* will be released on **Magic Online** on December 8. If you're a grizzled veteran (like many of us) with fond memories of the set's original release, then you understand why we're excited at the chance to play with it again. If you've never played what R&D member and soon-to-be-inducted Hall of Famer Mike Turian called "the best draft format of all time," (as of 2002, anyway), then you're in for a treat. *Tempest* Limited is fast and furious.
+
+</div>
 
 The set had a big impact, ushering in tournament staples like [Cursed Scroll](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll), [Jackal Pup](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup), and [Tradewind Rider](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tradewind+Rider); simple, solid cards like Gravedigger, Overrun, and Rootwalla that have since been reprinted, many of which are currently in Standard; and casual staples like [Goblin Bombardment](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Bombardment), [Dirtcowl Wurm](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dirtcowl+Wurm), and the ever-present Slivers. And, of course, it caused more than its fair share of headaches for rules gurus, with cards like [Humility](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Humility), [Escaped Shapeshifter](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Escaped+Shapeshifter), and the Licids routinely topping the list of cards that caused rules meltdowns in the past (but don't worry—they work fine these days).
 

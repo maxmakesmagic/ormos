@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 9a0e4c54751c48c3a89135f4fe72c57526757a1f15bdf9221ec398582bd418ca
 ---
+<div class="drop-cap">
+
 Welcome to ReConstructed!
+
+</div>
 
   
 

@@ -94,7 +94,11 @@ render_recovery:
   - Leonin Den-Guard
   occurrences: 49
 ---
+<div class="drop-cap">
+
 Team www.ImpulseMagic.com was once known as AlphaBetaUnlimited (Ryan Fuller, Noah Boeken, and Chris Benafel), but with new sponsors comes a new team name. Their biggest success as a team came when www.ImpulseMagic.com won the Tokyo Team Masters. Team Geddes (Antonino De Rosa, Ben Stark, and Rich Hoaen) has never played together in a Pro Tour as a team but individually they have each had their own share of success. Hoaen replaced Geddes Cooper as the third on the team. Stark has two Top 8's this season in San Diego and Kobe while Hoaen has made one Top 8 in 2003.
+
+</div>
 
 ### Game 1
 

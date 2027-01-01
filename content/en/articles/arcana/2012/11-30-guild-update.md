@@ -78,7 +78,11 @@ archive_source:
   sha256: 2cdee8fb5ed039cbfdee53c2196f4d25e0ca1ab54cec8ae2cff6461d58187a57
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Two weeks ago, we asked [who was the best guild](/en/articles/arcana/2012/11-14-whos-the-best-guild). And that's from the standpoint of "people who have registered with their guild on [Planeswalker Points](https://web.archive.org/web/20121205140645/http://www.wizards.com/magic/planeswalkerpoints/guild), not "which guild has the best aesthetics" or something fuzzy like that. We're measuring success here.
+
+</div>
 
 Here's how things stood at the time:
 

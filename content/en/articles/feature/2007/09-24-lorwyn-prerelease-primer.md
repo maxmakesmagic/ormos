@@ -90,7 +90,11 @@ archive_source:
   sha256: d4029e5ede7c29cabff98bcf729a7c326aa2fb7e5694abbd3e46e2c855f608ff
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I started playing **Magic** in 1994, and it has been a daily part of my life ever since. I have been a player, writer, commentator, store owner, judge, and tournament organizer over the years expecting at ever step along the way to become jaded to the game.
+
+</div>
 
 ![](https://i.ormos.uk/f2/79/f279892d5b52006c63e69ef1d2f12de85c86b061714ee523152c5b61be66eeda.jpg)
 

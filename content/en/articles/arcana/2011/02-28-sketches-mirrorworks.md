@@ -70,7 +70,11 @@ archive_source:
   sha256: a51c9f0a86191333751552081a9c02e1fcfde1fa9079966059465526498bd1e2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to another edition of Sketches! Today we reflect on [Mirrorworks](https://web.archive.org/web/20110228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrorworks), from *Mirrodin Besieged*.
+
+</div>
 
 ### Artist Portfolio
 

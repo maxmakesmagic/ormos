@@ -76,7 +76,11 @@ archive_source:
   sha256: 66476808634f0b4f617a298f01c682a8ca4431d73196b3fc11382dbee742341e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Some cards, like [Silence](https://web.archive.org/web/20100727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silence), [Pyretic Ritual](https://web.archive.org/web/20100727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyretic+Ritual), and [Haunting Echoes](https://web.archive.org/web/20100727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunting+Echoes) just don't have practical applications for Limited. Sure, they might be put to good use in Constructed, but in Limited it is pretty much never worth it to spend a card for the effects that any of these cards offer. 
+
+</div>
 
 But then there are plenty of cards that might appear unplayable at first glance, but can actually be put to very good use in the right situations. While other cards just need a little bit of help to achieve their full potential.
 

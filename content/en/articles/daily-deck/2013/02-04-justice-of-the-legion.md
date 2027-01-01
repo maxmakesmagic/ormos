@@ -106,7 +106,11 @@ render_recovery:
   - Volcanic Fallout
   occurrences: 42
 ---
+<div class="drop-cap">
+
 It's Boros Week, and the Boros Legion wants you!... to play it in Modern. While traditionally a deck that has existed just on the fringes of competitiveness in the format, the recent updates to the [banned and restricted list](/en/articles/feature/2013/01-28-january-28-2013-dci-banned-restricted-list-announcement) for Modern of Bloodbraid Elf and Seething Song, combined with the added goodies in *Gatecrash*, may just give the deck the extra oomph needed to start seeing the top tables. 
+
+</div>
 
  ![Boros Charm](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Boros%20Charm&options=) 
 

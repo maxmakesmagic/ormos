@@ -82,7 +82,11 @@ render_recovery: []
 
 ![](https://i.ormos.uk/0c/33/0c331a63ec58654b469a98569485eb1183818d6c1f6b439d6f4a06dd3741cb12.jpg)
 
+<div class="drop-cap">
+
 Let me ask you a few questions. Who designed **Monopoly**? Who designed **Trivial Pursuit**? Now, ask yourself who wrote *The Shining*? Who directed *Star Wars*? Who wrote *Moby Dick*? Some readers of this magazine (and in particular readers of this column) might be able to answer the first two questions. I bet there might even be one or two of you who found the two game questions easier than the last three. However, to the vast majority of the general public, game designers don't rank anywhere near the level of authors or movie directors.
+
+</div>
 
 The companies that publish games get far more recognition than the actual designers of those games. To put this in perspective, see if you can recall the names of the publishers or producers of the above games, movies, and books, and compare how easy this question is to the one about designers, authors, and directors. You will probably remember Monopoly is published by Parker Brothers more easily than you remember who published *The Shining* (which naturally I can't remember).
 
@@ -108,7 +112,11 @@ What can you do? Consider asking companies that produce games you like (or don't
 
 ![](https://i.ormos.uk/ff/dc/ffdc569f0a443861b277d1d795bb4c2bf7b708ddd7e343d059a02fd2854a79cf.jpg)
 
+<div class="drop-cap">
+
 While at Grand Prix Hong Kong, I walked down an alley where the density of business signs was a visual continuum of overlapping electric messages. As I walked, I passed some signs and saw newly revealed signs that had been previously hidden. I began to wonder about the strategy and politics involved in choosing a location for a shop and where to hang its sign, for surely your sign would obscure someone else's sign, and in turn be obscured by other signs.
+
+</div>
 
 This was the origin of *Filthy Rich.* Mechanically the game was a challenge to design, using a piece of equipment I thought would keep it from actually being published: a card binder and plastic sleeves. But the card binder was needed because it provided the perfect way to overlap signs. Business signs are placed on one of four plastic sheets, and can cover signs below or be covered by signs above.
 

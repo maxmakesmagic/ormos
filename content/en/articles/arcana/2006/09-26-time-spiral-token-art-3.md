@@ -78,7 +78,11 @@ archive_source:
   sha256: 94708889f961e3bb4337d8b9373a423687e7616db808213ae30aa18e2c7c2a6f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You’ve probably [seen the set](/en/articles/feature/2006/09-25-time-spiral-sortable-spoiler) by now, so you’ve seen how many *Time Spiral* cards produce creature tokens. We’ve already shown you [two](/en/articles/arcana/2006/09-11-time-spiral-token-art-1)[sprinklings](/en/articles/arcana/2006/09-14-time-spiral-token-art-2) of the token art that you can expect to see on ***Magic** Online*, and today we dole a scoop more onto that virtual-creature sundae.
+
+</div>
 
 *[Sarpadian Empires, Vol. VII](https://web.archive.org/web/20060926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarpadian+Empires%2C+Vol.+VII)* generates five differently-typed tokens—Citizens, Camarids, Thrulls, Goblins and Saprolings—all of which you’ve seen before. ([The first](/en/articles/arcana/2006/09-11-time-spiral-token-art-1) Arcana of *Time Spiral* token art depicted a Camarid token.) That card takes type variety to an extreme, but there are definitely more token-creators. 
 

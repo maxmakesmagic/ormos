@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 15
 ---
+<div class="drop-cap">
+
 I am looking to the left, looking to the right, and seeing as how *Shards of Alara* previews start next week (go ahead, start salivating), I am pretty sure we are done with *Lorwyn* / *Shadowmoor* Block Constructed PTQs as of this past weekend.
+
+</div>
 
 The format leaves us much as it began... Some would say it came a bit full-circle, with the earliest best deck finishing off the format with a bonzer weekend, the only double-qualifier of all decks (at least in tournaments we had the data to study). Faeries remained quite viable until the end, finishing the PTQ season once again as the Top 8 leader, albeit with no actual blue envelopes (really the only things that matter when the dust settles) to its name or little wings... at least not this week.
 

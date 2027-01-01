@@ -68,7 +68,11 @@ archive_source:
   sha256: 18baa10958d781c928cae4feed19c9b70897d210e9d4e43a5b4210263e520fdf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The *Gatecrash* card [Rapid Hybridization](https://web.archive.org/web/20130220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rapid+Hybridization) shows a human in the process of turning into a Frog Lizard.
+
+</div>
 
 ![Rapid Hybridization](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rapid+Hybridization)
 

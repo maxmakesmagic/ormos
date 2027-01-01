@@ -133,7 +133,11 @@ render_recovery:
   - Which of You Burns Brightest?
   occurrences: 80
 ---
+<div class="drop-cap">
+
  *They exited the battlefield from the front path; they had no idea what they were in for.* 
+
+</div>
 
   
 

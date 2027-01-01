@@ -368,7 +368,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 **Hello, and welcome to Magic Academy!** This week we'll be looking at the most common and effective strategies used against the combo decktype.
+
+</div>
 
 A combo deck is one that is focused on enacting a powerful (game-winning) combination of cards.
 

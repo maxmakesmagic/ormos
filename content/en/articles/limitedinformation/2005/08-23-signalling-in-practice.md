@@ -92,7 +92,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 With last week's article focusing on the topic of signalling I thought I'd try and find a draft where you could see a real-life example of this. The draft walk-throughs in this column can prove useful for a variety of reasons but in today's I'm going to try and pay a little more attention to the signals I was trying to send and those I was interpreting from the player who was passing to me.
+
+</div>
 
 This draft also deals with a colour combination I haven't tackled in a walk-through so hopefully it'll be useful for multiple reasons.
 

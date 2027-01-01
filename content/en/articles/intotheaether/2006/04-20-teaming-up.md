@@ -69,7 +69,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Not long ago, Wizards rolled out a new-fangled take on the Two-Headed Giant format, recently culminating in Limited [2HG Champs](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-map) tournaments around the North America for paper **Magic**. We are also currently neck-deep in 3-man Team Constructed Pro Tour Charleston Qualifiers. This weekend's [*Dissension* prereleases](https://web.archive.org/web/20060420000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/prerelease/dissension) give paper **Magic** fans their first hands-on experience with the final *Ravnica* set. In addition to the prerelease flights of sealed deck, there will also be Team Limited and Two-Headed Giant Limited events run as well. As always, I'll be helping the Star City gang in [Richmond, Virginia's prerelease](http://www.vacu.org/), so make sure to come by the administration table and say “hi!”
+
+</div>
 
 I would appear ‘tis the season for teaming up with your buddies and slinging Magical cards, so I thought it would be a nice opportunity to turn the spotlight on the opportunities for Team play we have available on ***Magic** Online* in the Casual, Multiplayer room. Here are the team events available for play:
 

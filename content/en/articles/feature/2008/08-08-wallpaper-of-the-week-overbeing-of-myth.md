@@ -60,7 +60,11 @@ archive_source:
   sha256: 84ee615d81b27a6183462ebb5b252513a54ce70d1d470fbd32db6aeb985829c6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Zoltan Boros & Gabor Szikszai's version of **[Overbeing of Myth](https://web.archive.org/web/20080808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overbeing+of+Myth)** from the *Eventide* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/03/69/03690c7efa5f23a044cf1ebc8a422ceb7dc8953ff7dae97043b08879d30a1635.jpg)
 

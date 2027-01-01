@@ -60,7 +60,11 @@ archive_source:
   sha256: d4a4bbb6384ea92dc8ee3e2a8cd926bb01f426fdf438a55ef4aa0122c685edd1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Todd Lockwood's [Kalitas, Bloodchief of Ghet](https://web.archive.org/web/20091023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalitas%2C+Bloodchief+of+Ghet) art from *Zendikar*. Enjoy.
+
+</div>
 
 ![Kalitas, Bloodchief of Ghet](https://i.ormos.uk/86/d0/86d077a6910782cd0bb024581959d6c5d7e8a7516c471055eb374578894fc9d5.jpg)
 

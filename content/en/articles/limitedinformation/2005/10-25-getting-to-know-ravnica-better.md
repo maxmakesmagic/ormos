@@ -76,7 +76,11 @@ archive_source:
   sha256: a607e4081545db2d3b5457aa0f346623c5b02503f6997f064394c309b1b4da03
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There are a couple of topics I want to talk about in today's column so I'll apologise in advance that there isn't one true theme. I'm still coming to grips with *Ravnica* and there's much to learn and various useful snippets of information have come up that I want to address before the set arrives online.
+
+</div>
 
 The online pre-release for *Ravnica* is coming soon, so if you don't get a chance to play with the set much in real life than you'll no doubt want to get up to speed. One subject I want to touch on today is signalling. I've had several players ask me about signalling in the triple-*Ravnica* draft format, as it's obviously very different from what you get in a normal draft. 
 

@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Ivory Mask](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ivory+Mask)
 
+<div class="drop-cap">
+
 Shu Komura and Antoine Ruel are no strangers to the final stage. Komura took the cake in Nagoya last January and Ruel in Los Angeles in October. Both players seemed fairly somber going into this match. Playing for the Top 8? Great! Having to knock out your buddy? Not so much! Made even worse by the fact that the match-up favored Ruel, but his breakers were worse than Komura's. According to Ruel's brother Olivier, Komura was *definitely* in if he took three points away from this match, and Antoine was *probably* the favorite of the remaining bubble players.
+
+</div>
 
 All that remained was a battle.
 

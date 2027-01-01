@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gpvie14/d2_opening.jpg)
 
+<div class="drop-cap">
+
 Play on Day 2 of Grand Prix Vienna has commenced. Yesterday already was an amazing day full of **Magic**, and today is promising to be even better, what with the excitement of two *Born of the Gods*/*Theros* booster drafts with three rounds each, followed by one final draft and the Top 8 playoffs!
+
+</div>
 
 1,208 players entered the tournament on Saturday, but only 149 of them escaped the carnage of the first nine rounds with seven or more wins. Going into the second day, (1) Jérémy Dezani, (22) Raphaël Lévy, Christian Seibold, and Johan Verhulst lead the standings with perfect records of 9-0, but not far behind are famous players like Denniz Rachid, Lukas Jaklovsky, and Lukas Blohon who all went 8-1, while David Reitbauer, Arjan van Leeuwen, Samuele Estratti, Florian Koch, Thomas Holzinger, (13) Stanislav Cifka and a host of others all went 7-2.
 

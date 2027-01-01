@@ -43,7 +43,11 @@ archive_source:
   sha256: dd80c9f16d557d2066726ea77358dee75eecccd2c457e4c16fc7148189bd5697
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Despite the large stakes, just two wins away from Pro Tour victory, the friends were having a great time talking about past games and cracking jokes. Having recently dispatched Raphaël Lévy in a very tight match, Tomoharu was feeling loose and ready to go. Kazuya oozed confidence himself, leaning back in his chair with a smirk, eager to begin the fun. The players got mic'd up, received some nominal instruction from the judges and media staff, and got their Semifinals match underway.
+
+</div>
 
 ### Game 1
 

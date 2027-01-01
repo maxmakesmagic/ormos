@@ -249,7 +249,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 [Last week](/en/articles/latestdevelopments/2004/03-26-the-one-that-got-away) I talked about cards we undervalued in constructed that subsequently ended up a little better than we'd have liked. This week I'll do the opposite, and show you *Darksteel* cards we “caught” in development. Granted, some of these cards were obviously busted and I'm not patting us on the back for tweaking them, but this will be a nice comparison between what design puts into a set and what development spits out.
+
+</div>
 
 ### Turn the Tables
 

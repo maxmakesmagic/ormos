@@ -569,7 +569,11 @@ render_recovery:
   - JENNIFER SCALES AND THE MESSENGER OF LIGHT
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I first found my "multiplayer stride" in a Black and White deck.
+
+</div>
 
  ![Hatred](https://i.ormos.uk/1d/a6/1da69d47944e5fe15561a1a24af033257fee6e65cc2bfa859c135406f3f07442.jpg) 
 

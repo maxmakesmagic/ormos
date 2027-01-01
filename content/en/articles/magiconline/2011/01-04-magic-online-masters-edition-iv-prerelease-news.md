@@ -68,7 +68,11 @@ archive_source:
   sha256: b8cd17bd52fd5ac893a8d8cbf1a1c8aebcc4f6b9354163980eaac026d53e5e07
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Some of the best and most beloved cards from **Magic**'s history come to **Magic Online** with *Masters Edition IV*, many for the first time, and you can play with them before they go on sale during the *Masters Edition IV* Prerelease. All *Masters Edition IV* prerelease players will also earn an exclusive [Nalathni Dragon](https://web.archive.org/web/20110104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nalathni+Dragon) prerelease card… the only place this card will be available! 
+
+</div>
 
 The *Masters Edition IV* prerelease will feature three separate parts: Sealed Swiss Flights, 64-Player "Top 8" Booster Drafts , and Casual Drafts. See below for details on these great events. 
 

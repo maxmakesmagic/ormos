@@ -77,7 +77,11 @@ archive_source:
 ---
 ![](https://i.ormos.uk/6e/65/6e658cdc5340e988f86cf1058aa7021d4709a9694ee87d934115e6f9b2c087af.jpg)  
 
+<div class="drop-cap">
+
 Welcome to Worlds Week! That's Worlds as in the **Magic: The Gathering** World Championships. We are celebrating the World Championships because later this week the sixteenth one will be held in Rome, Italy. This Worlds is a bittersweet one for me as it breaks my streak. Up until this week, I was the only person on Earth to have attended every single **Magic: The Gathering** World Championships. Unfortunately, due to a family vacation planned from before Rome was booked as a site, I am unable to attend. (As Richard Garfield is planning to attend Rome, I believe he catches up with me for the most Worlds attended at fifteen—yes, Richard missed Worlds one year.)
+
+</div>
 
 I decided for today's column that I would look back to the first fifteen Worlds and share memories from each of them. Note that some of my Worlds memories have nothing to do with the competition itself but with other things that happened at the event.
 

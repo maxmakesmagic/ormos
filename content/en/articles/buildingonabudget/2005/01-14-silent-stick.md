@@ -289,7 +289,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's deck is so secret that I can’t talk about it! Ok, well maybe I can. No, it isn’t about Ninjas or *Betrayers* (sorry) to disappoint. However, I must say that Ninjutsu is the coolest keyword mechanic I have seen in a long time, and *Betrayers* is looking very exciting!
+
+</div>
 
 No, the reason I can’t say much about this week’s deck is because it is all about The Unspeakable, and thusly, the spoken must be unspoken.
 

@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 In [my first Interlude](/en/articles/buildingonabudget/2005/04-11-interlude-hidden-gems-in-betrayers), I looked at “junk rares” in *Betrayers of Kamigawa*. These are fun, inexpensive cards that most players scrap as useless but which are fun to build decks around. [Chisei, Heart of Oceans](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chisei%2C+Heart+of+Oceans), [Twist Allegiance](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twist+Allegiance), and [Patron of the Moon](https://web.archive.org/web/20050509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patron+of+the+Moon) are the examples I used. As I said during my article, budget deckbuilders often make a living off of “bad rare” decks like the ones I proposed.
+
+</div>
 
 Today I'm looking at the other side of the budget deckbuilding equation: Solid commons. Let's face it, most budget decks--indeed, most decks in general--use commons as their backbone. Today I want to highlight the best commons that *Champions of Kamigawa* and *Betrayers of Kamigawa* have to offer for Constructed decks. These are cards you want to have in your collection no matter how tight your budget or how recently you have begun playing. Time and again, in a wide variety of decks, you will find yourself dipping into these cards to complement whatever strategy you're pursuing.
 

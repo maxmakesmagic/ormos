@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The two most powerful, easy to put together, draft archetypes in *Scars of Mirrodin* Limited don't actually have much overlap. So if you want to go infect, you are going to have to go for it starting pretty early in the draft. 
+
+</div>
 
 ![](https://i.ormos.uk/32/3b/323b70b16d855e453982bc2fad4fb8a8833ee85c222e6dda8643f4c9172d796e.jpg)
 

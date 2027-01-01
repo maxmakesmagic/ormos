@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Welcome to Top-Down Week! This week is all about starting with a broad concept—the "top"—and working your way "down" to the details. (When you start with the details, it's called "bottom up." Is Bottom-Up Week on the way? Time will tell.)
+
+</div>
 
 [Mark](/en/articles/makingmagic/2009/06-15-a-view-from-the-top) and[Ken](/en/articles/feature/2009/06-15-convertible-design-2) have already written about how the concept of "top down" applies to card design, but it can also be applied to other things—like, say, deck building.
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: aef5f9b6720cec0de12256487c9001e798ef5dd5784907cf6af8ffcba1960500
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As you may already be aware, the Organized Play program for paper **Magic** is phasing out Tournament Packs beginning with *Conflux*. For **Magic Online** this change starts two weeks prior to the *Conflux* release events starting on February 27. On February 18 all *Shards of Alara* and core set Sealed Deck events will switch over to the new booster-only Sealed format, with the *Conflux* release events later using this change.
+
+</div>
 
 This new booster-only sealed format consists of players opening six boosters of product mixed amongst the sets used for the event. For the current core set sealed events players would open six *Tenth Edition* boosters, while events incorporating two sets would open three boosters of each set or two boosters of each set for events incorporating three sets.
 

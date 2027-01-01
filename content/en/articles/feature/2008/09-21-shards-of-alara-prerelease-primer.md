@@ -76,7 +76,11 @@ archive_source:
   sha256: bb8b8ad0014ef45ee38d629ede8357569c2cfe2d3ac8a2253735e0010d382011
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The time is nearly upon us. The fractured plane of Alara is beginning to coalesce on our collective consciousness, and this Saturday we'll get the first chance to see how *Shards of Alara* plays at the Prerelease. I hope that you've been paying attention to the previews right here on **magicthegathering.com**, as those little peeks should put you in great stead for the upcoming weekend. Check out the *Shards of Alara* [Visual Spoiler](https://web.archive.org/web/20080921000000/http://archive.wizards.com/Magic/TCG/Article.aspx?x=mtg/tcg/shardsofalara/spoiler), which has all the previews you might have missed.
+
+</div>
 
 Prerelease tournaments are a mainstay of the **Magic** calendar, and with good reason. Everyone likes to be in on the scoop, and with the opportunity to play with cards that haven't even been released yet, playing in a Prerelease puts you in a pretty unique position compared to much of the rest of the **Magic** playing that you might get up to. Nobody has much of a leg up when it comes to knowing the cards, and everyone will be out to see how quickly they can adapt to the new plane.
 

@@ -49,7 +49,11 @@ archive_source:
   template: drupal
   sha256: 702c457442fb189085af71597d7248b101b97cbc8a8d4a53ccfc132c249f5a3c
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features art from *Born of the Gods* by Peter Mohrbacher. Enjoy. 
+
+</div>
 
   
 

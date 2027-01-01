@@ -94,7 +94,11 @@ Dissension *marks R&D member Aaron Forsythe's debut as lead designer for a set. 
 
 * * *
 
+<div class="drop-cap">
+
 *The following is a diary of my first design lead—the third set of the* Ravnica *block, codenamed "Delete" (as in Control-Alt-Delete). You'll know it as* Dissension*, but for now, have a look at the process that brought this fine set into being.* 
+
+</div>
 
 ![](https://i.ormos.uk/28/0a/280a808ed50e3bd34cb4ac946702f2073fe3fda59603fdf668da479354b01514.jpg)
 

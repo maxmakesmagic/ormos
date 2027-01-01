@@ -76,7 +76,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 2
 ---
+<div class="drop-cap">
+
 What would you pack if you were going on a **Magic** cruise for a week?
+
+</div>
 
 Here's Ken Nagle's suitcase. Click on it to see inside.
 

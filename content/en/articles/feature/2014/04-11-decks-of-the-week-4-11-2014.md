@@ -68,7 +68,11 @@ archive_source:
   sha256: 6afb52954c9fb2dd66a6c0547168d9c9a19358cfcf5d81ee783bc53a0dbb4195
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The finals of [Grand Prix Phoenix](/en/events/2014/gpphx14/bernis-devotion-pays-off-in-phoenix) featured two of the defining decks of this Standard format: Black Devotion and Blue Devotion. In the end, it was Robert Berni piloting Black who won the day. Congratulations, Robert! *Journey into Nyx* is in previews (the [Card Image Gallery](https://web.archive.org/web/20140411000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/journeyintonyx/cig) updates daily), and will undoubtedly have an impact on Standard when it releases on May 2. But for the Pro Tour ***Magic** 2015* Qualifier season, the format is Sealed Deck. Find a PTQ near you with [this handy link](https://web.archive.org/web/20140411000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/protour/qualifierlist#m15). Good luck; have fun!
+
+</div>
 
 *   **Grand Prix Phoenix (Standard)**
     *   [Top 8 Decklists](https://web.archive.org/web/20140411000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpphx14/welcome#1)

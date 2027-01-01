@@ -76,7 +76,11 @@ archive_source:
   sha256: 093f6333cade237920f3b46f0f2bcb733dec5781fc66c6824a8065c48cdc4974
 render_recovery: []
 ---
+<div class="drop-cap">
+
  **Magic**'s October 2008 large set, code-named "Rock", is called *Shards of Alara*. 
+
+</div>
 
   
 

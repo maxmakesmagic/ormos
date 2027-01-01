@@ -76,7 +76,11 @@ archive_source:
   sha256: f185cf6acb5448315d659321e3de28df79cfc8ebce859a13bcd8e23f075cb854
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's the first pack of the draft. You open up a [Cruel Ultimatum](https://web.archive.org/web/20090106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Ultimatum) and nothing else that compares to the seven-mana game breaker, so you take it. Now it's going to take some serious convincing for you to switch out of Grixis.
+
+</div>
 
 New draft. You first-picked a [Branching Bolt](https://web.archive.org/web/20090106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Branching+Bolt), and followed it up with a [Rhox Charger](https://web.archive.org/web/20090106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhox+Charger), a [Magma Spray](https://web.archive.org/web/20090106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Spray), a [Carrion Thrash](https://web.archive.org/web/20090106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Thrash), a [Rockslide Elemental](https://web.archive.org/web/20090106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rockslide+Elemental), a [Blister Beetle](https://web.archive.org/web/20090106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blister+Beetle), a [Blightning](https://web.archive.org/web/20090106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning), a [Jund Panorama](https://web.archive.org/web/20090106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jund+Panorama), another [Blightning](https://web.archive.org/web/20090106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning), a [Naya Obelisk](https://web.archive.org/web/20090106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naya+Obelisk), and some other less notable cards.
 

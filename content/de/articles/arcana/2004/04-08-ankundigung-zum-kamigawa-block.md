@@ -62,7 +62,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 W***eit entfernt von den metallischen Ebenen Mirrodins, in einem abgelegenen Winkel des Multiversums, liegt Kamigawa. Eine Welt die einen brutalen Krieg gegen die eigenen Götter führt.*** 
+
+</div>
 
   
 

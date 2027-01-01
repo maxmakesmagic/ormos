@@ -83,7 +83,11 @@ render_recovery:
   - clicking here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This Saturday and Sunday marks the final regular weekend of Two-Headed Giant [qualifiers for Pro Tour–San Diego](/en/events/2007/sandiego07-qualifiers/pro-toursan-diego-07-qualifiers). There may be a straggling event hanging out here or there and there is always the Last Chance Qualifier on the Thursday before the event, but by and large this coming weekend is realistically your last chance to qualify.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/magic/images/tournamentcenter/2007/ptsd_surfer.jpg)*Don't you want a free trip to San Diego?*In New York City, Neutral Ground played host to a 74-team event that represented the final shot for my area. After some last-minute team roster changes, I ended up playing with Paul Jordan. Paul has done well with a great variety of teams in seasons past and even won some money with me at Grand Prix–New Jersey in 2002 when we finished in eighth place.
 

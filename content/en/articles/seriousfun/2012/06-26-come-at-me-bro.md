@@ -118,7 +118,11 @@ render_recovery:
   - Blessings of Nature
   occurrences: 91
 ---
+<div class="drop-cap">
+
 I like to attack. It's seductively simple to make a dude, wait a turn, then tap it sideways to get in there for some damage. I'm fond of attacking for 2, as it's said, but I'll splurge for damage of all shapes and sizes.
+
+</div>
 
 Attacking, for those likewise interested, is something that I've been enjoying considerably on **Duels of the Planeswalkers** 2013 on my iPad. If it's possible to wear out an App I'm sure I'll find out soon.
 

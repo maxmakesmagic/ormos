@@ -62,7 +62,11 @@ render_recovery: []
 ---
 ![Power Conduit](https://i.ormos.uk/43/49/434960b82be68e3bec0e7c7bc41184bf275f1206d3e0349160d8ba1a124bbf0f.jpg)
 
+<div class="drop-cap">
+
 No, not [Counterspell](https://web.archive.org/web/20031104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Counterspell) -- *counters*.
+
+</div>
 
 As [Mark Gottlieb wrote](/en/articles/houseofcards/2003/09-25-you-con-du-it) here on MagicTheGathering.com a few weeks ago, counters got a lot more versatile since the printing of *Mirrodin's* **[Power Conduit](https://web.archive.org/web/20031104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+Conduit)** (see also *Unglued's* [Giant Fan](https://web.archive.org/web/20031104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Fan)). 
 

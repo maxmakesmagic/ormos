@@ -891,7 +891,11 @@ render_recovery:
   - limitedinformation@yahoo.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to this week's Limited Information column. Regular readers may remember that a couple of weeks back I ran [an article](/en/articles/limitedinformation/2004/03-22-strength-through-specialization) on drafting black-red within *Mirrodin-Mirrodin-Darksteel* draft. The article proved fairly popular and I've had a lot of requests for more articles dealing with other colour combinations too. As a result this week's article is going to be covering one of the more uncommon colour combinations: green-white.
+
+</div>
 
 The green-white decklist from [last week's article](/en/articles/limitedinformation/2004/04-05-power-vs-reliability) was maligned by a number of players, not least of all by Mike Flores in his comments on the draft pick. Now I know green-white isn't the best colour combination out there, but it's also definitely not unplayable. Indeed there are times when it's correct to draft green-white, and so I'm going to spend this week's article discussing how to recognise those times and how I think these two colours work together.
 

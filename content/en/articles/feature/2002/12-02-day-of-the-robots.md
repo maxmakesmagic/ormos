@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 When *Fourth Edition* (and later, *Chronicles*) was released, I was one of the players that did a little dance. You see, I started playing right when *Fallen Empires* was released, which was about when the folks here at Wizards figured out how many cards they needed to print to satisfy the demand for expansion sets. Prior sets were all under-produced, meaning the value of good cards from those sets was quickly going through the roof.
+
+</div>
 
 At the local card shop, the veteran players would taunt me with pages and pages of [Carrion Ants](https://web.archive.org/web/20021202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Ants) and [Mishra's Factory](https://web.archive.org/web/20021202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mishra%2527s%2BFactory), asking for pints of blood and first-born children for the right to own them. I had to stick with my Thallids and Thrulls.
 

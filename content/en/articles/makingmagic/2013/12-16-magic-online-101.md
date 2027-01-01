@@ -111,7 +111,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 There are many ways to get help in **Magic Online**, and we'll be talking about some these during **Magic Online** Week, including an article on our Customer Support team you'll find here tomorrow. Today, we want to highlight a new set of tutorial videos on [mtgo.com](http://www.mtgo.com/) and [YouTube](http://www.youtube.com/user/wizardsmtg) that are great resources for new players. 
+
+</div>
 
 ![](https://i.ormos.uk/e8/99/e899ea4c487badd1fd9829f44149ec405117aae9bcdbd6444545d9eac6dcdb88.jpg)
 

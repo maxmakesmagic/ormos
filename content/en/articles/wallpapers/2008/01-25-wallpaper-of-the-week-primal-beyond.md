@@ -59,7 +59,11 @@ archive_source:
   sha256: 517c0487960b0ba1b8f5db015fd5671d97f22a02153db25e3edf02888739a35a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Mark Tedin's **[Primal Beyond](https://web.archive.org/web/20080125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Beyond)** from the *Morningtide* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/49/6e/496e5b759bbb3da740442e75d5386d3346bd7f0cedb8982415038595d1d8197e.jpg)
 

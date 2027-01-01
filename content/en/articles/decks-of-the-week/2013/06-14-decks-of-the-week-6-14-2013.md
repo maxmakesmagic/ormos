@@ -50,7 +50,11 @@ archive_source:
   sha256: 0a5274ec6f7c9e793be7e9a76e3af3a20f9b9367c9be3bb7fccefb39fa9fb2ca
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last weekend saw two Limited Grand Prix events! So, congratulations to New York trio Andrew Longo, Eric Phillipps, and Eric Berger, who beat out 585 other teams to win the Team Limited GP in [Providence](/en/events/2013/gppro13/old-friends-new-champions-in-providence). Meanwhile, across the Atlantic, Danish newcomer Oscar Christensen beat out a field of 1,006 players in [GP Gothenburg](/en/events/2013/gpgot13/christensen-breaks-through-in-gothenburg). Those four players will be heading to Dublin in October to compete at Pro Tour *Theros*, and you can join them by winning a PTQ! The current PTQ season is Standard, so check out these Top 8 Standard decks from recent events and find a PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#theros). Good luck; have fun! 
+
+</div>
 
 *   **Pro Tour *Theros* Qualifier Season (Standard)**
 

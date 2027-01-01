@@ -84,7 +84,11 @@ archive_source:
   sha256: bad6dd129e4cc62339eabecf2bb5534aca0f2b09fbef4f3169160226c1f2923d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you're one of those people who check this web site as soon as the new articles go live, and happen to live in the Eastern Standard Time Zone, then there are 24 hours to go before you will have a chance to crack open some shiny new *Eventide* packs at midnight [Prereleases](https://web.archive.org/web/20080711000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases) like the one taking place here in New York City. I cannot help but linger over images of cards that could potentially be in my Sealed Deck pool this weekend in the [*Eventide* Visual Spoiler](https://web.archive.org/web/20080711000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/eventide/spoiler). 
+
+</div>
 
 The nature of this column is such that it does not get assigned a preview but there are so many cards posted to the visual spoiler at this point that I can't imagine there were many more to go around. Here are some (hopefully) helpful hints if you are going to be taking part in a [Prerelease](https://web.archive.org/web/20080711000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases) tournament this weekend or a [Launch Party](https://web.archive.org/web/20080711000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/releases) event later on this month.
 

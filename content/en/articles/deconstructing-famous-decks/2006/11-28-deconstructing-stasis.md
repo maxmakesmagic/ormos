@@ -717,7 +717,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Wow. It's been a long time. This was the column I first wrote for this site – or any site for that matter other than the occasional promo piece for a Neutral Ground/Your Move Games Grudge Match. The column appeared every three or four weeks back in the very early days of **magicthegathering.com**. I would feature a classic deck list and then update it with modern cards. For this updated version of the column – and with the induction ceremony at Worlds looming later this week -- I chose a deck with a Hall of Fame pedigree. 
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Tommi Hovi - Turbo Stasis</h2>

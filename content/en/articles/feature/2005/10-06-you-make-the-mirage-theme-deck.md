@@ -93,7 +93,13 @@ render_recovery:
   - Spirit of the Night
   occurrences: 1
 ---
-![You Make the Mirage Theme Deck](https://i.ormos.uk/d1/72/d1727ae3697fa06f35f02874c5057ac6c2acf8b4a87697047451d18195855d92.jpg) On August 4th, we [announced](/en/articles/intotheaether/2005/08-04-randyb-reveals-more-on-mirage) that we would hold a "Design a *Mirage* Theme Deck" Tournament [in ***Magic** Online*](https://web.archive.org/web/20100131100008/http://www.wizards.com/Magic/TCG/Article.aspx?x=magic/magiconline/article080405). Markus Pettersson was the winner and has submitted his deck choice to Wizards R&D. So ***Magic** Online* needs three other *Mirage* theme decks. Jay Moldenhauer-Salazar [is building one](/en/articles/buildingonabudget/2005/10-03-interlude-my-mirage-precon-part-1) in his column right now. Wizards R&D is entirely responsible for one.
+![You Make the Mirage Theme Deck](https://i.ormos.uk/d1/72/d1727ae3697fa06f35f02874c5057ac6c2acf8b4a87697047451d18195855d92.jpg)
+
+<div class="drop-cap">
+
+On August 4th, we [announced](/en/articles/intotheaether/2005/08-04-randyb-reveals-more-on-mirage) that we would hold a "Design a *Mirage* Theme Deck" Tournament [in ***Magic** Online*](https://web.archive.org/web/20100131100008/http://www.wizards.com/Magic/TCG/Article.aspx?x=magic/magiconline/article080405). Markus Pettersson was the winner and has submitted his deck choice to Wizards R&D. So ***Magic** Online* needs three other *Mirage* theme decks. Jay Moldenhauer-Salazar [is building one](/en/articles/buildingonabudget/2005/10-03-interlude-my-mirage-precon-part-1) in his column right now. Wizards R&D is entirely responsible for one.
+
+</div>
 
 Guess who gets to make the remaining one? That's right: you do!
 

@@ -86,7 +86,11 @@ render_recovery: []
 ---
 <table><tbody><tr><td><br><i>My friends call me Chip.</i></td></tr></tbody></table>
 
+<div class="drop-cap">
+
 Hi. Uh, Mark is taking off this week as, um, well, he didn't actually tell me. He just said, “Hey G.B., fill in for me.”
+
+</div>
 
 So, I did. I mean, filling in is kind of what I do. I'm sort of a Jack-of-all-trades by nature. I see a need and I fill it. Anyway, I'm G.B. That's short for Glass Bead. And I'm your guest author today.
 

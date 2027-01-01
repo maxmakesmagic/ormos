@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Hello and welcome to the lab! I'm Mike Cannon, the new mad scientist in town. I've been made custodian of this incredible place, with its tables of test tubes, boxes of beakers, and menagerie of magical machinery included. From here I aim to construct creative concoctions of cards that take advantage of some of the innumerable interesting interactions in **Magic**. I'll be scouring a vast library containing every card past and present, and a few from the future as well, to bring you an endless supply of crazy combos and wild win conditions. But first... 
+
+</div>
 
 ### Introductions Are in Order
 

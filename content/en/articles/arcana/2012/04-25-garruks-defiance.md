@@ -76,7 +76,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Here's Wild Defiance from *Avacyn Restored*.
+
+</div>
 
 ![](https://i.ormos.uk/29/99/2999d3b202df65168f178128f520d9fe1f94e8893333ed06c4b6cf3d06c2fd23.jpg)  
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/958_wilddefiance.jpg)

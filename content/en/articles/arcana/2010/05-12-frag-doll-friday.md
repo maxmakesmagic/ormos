@@ -68,7 +68,11 @@ archive_source:
   sha256: 9b9c669718cc596e3a2c3b96eac20694583616c1c52febd7e82e23dfacc066ce
 render_recovery: []
 ---
+<div class="drop-cap">
+
 First things first: the second expansion for **Duels of the Planeswalkers** comes out May 12. That's today! There's [more information available](/en/articles/feature/2010/05-10-duels-of-the-planeswalkers-expansion-2-may-12-2010), but that's not exactly what we're talking about today.
+
+</div>
 
 Because the real news (as far as Arcana is concerned, anyway) is that on Friday, May 14, you can play **Duels of the Planeswalkers** against a Frag Doll. It's called "[Frag Doll Friday](http://www.xbox.com/en-US/community/calendar/fragdollfriday/), and here's how it works:
 

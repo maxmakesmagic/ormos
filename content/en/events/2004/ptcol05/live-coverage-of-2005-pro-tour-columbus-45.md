@@ -222,7 +222,11 @@ render_recovery:
 ---
 ### Deck Tech: Day 1 Deck Breakdown
 
+<div class="drop-cap">
+
 If there were any questions as to the diversity of the current Extended metagame, you need only look at the chart below for your answers. There were more than 30 different types of decks played on Day One of the Pro Tour-Columbus. When you narrow your focus on the most-played archetypes, you can break the field down into even smaller pieces. ![](https://i.ormos.uk/20/00/2000a3100107fb969a035d76df29a9032dd61de819235fcf25db2bfa5ee59b00.jpg)
+
+</div>
 
 There were almost as many different Rock decks played this weekend as there were players playing it. The decks seemed to come in three flavors: green-black, green-black-blue, and green-black-red. Two things that almost all of them shared were Pernicious Deed and Sakura-Tribe Elder. Most versions were also sporting Cranial Extraction. Jeroen Remie's build was especially tasty with main-deck Phyrexian Negators. 
 

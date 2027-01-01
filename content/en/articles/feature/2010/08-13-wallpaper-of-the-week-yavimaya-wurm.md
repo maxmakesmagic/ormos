@@ -60,7 +60,11 @@ archive_source:
   sha256: 2a64d7500b65902620a405554b5c73a3f8709bc8e7efc081600aef6908e92d5a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Steven Belledin's [Yavimaya Wurm](https://web.archive.org/web/20100813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Wurm) artwork from *[**Magic** 2011](https://web.archive.org/web/20100813000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2011)*. Enjoy.
+
+</div>
 
 ![Yavimaya Wurm](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/515_thumb.jpg)
 

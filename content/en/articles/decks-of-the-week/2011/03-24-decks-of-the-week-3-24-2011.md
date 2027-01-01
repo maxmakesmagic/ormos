@@ -52,7 +52,11 @@ render_recovery: []
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;&#10;&#10;&#10;&#10;&#10;<div id="storelocatorsearchbox1710940178">&#10;    <img src="https://i.ormos.uk/f3/2b/f32b83a9f84dc906be507b257b385ad65261dda5dec2a82f887c3d7f30c9494c.png">&#10;    <div>Find a Qualifier Near You!</div>&#10;    <div>Find a Qualifier Near You!</div>&#10;    <img src="https://i.ormos.uk/aa/2d/aa2d856b8b1852be77c7f1ab5a2a8d77bb1a0a6905da307d9b4e020d21db0d65.png">&#10;    <div id="storelocatorinput1710940178">&#10;        &#10;        <div id="storelocatorsearchbutton1710940178"></div>&#10;    </div>&#10;</div>&#10;&#10;&#10;&#10;<div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 The clock is ticking to earn your invitation to Pro Tour Nagoya. The qualifier season ends April 10, so sleeve up those decks and get to a qualifier near you. The latest wave of PTQ-winning decks once again showed a wide range of Extended archetypes battling for the elusive slot at the next Pro Tour. 
+
+</div>
 
 *   **Pro Tour Nagoya Qualifier Season (Extended)**
 

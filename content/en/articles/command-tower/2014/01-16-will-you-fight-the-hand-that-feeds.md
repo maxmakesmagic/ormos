@@ -91,7 +91,11 @@ archive_source:
   sha256: cd690fe4f13e8460908ed68c57acb28804c884974bb8a7c3d2aae437e5bf0f01
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I have to hand it to the folks in **Magic** R&D. Every time, and I mean *every time*, I think they won't be able to top what they've done, they somehow go and do it. 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/ct/2014/ldfmqiunbh_ctwk02_cardart_kgoh.jpg)
 

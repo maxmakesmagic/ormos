@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 What wonderful and interesting situations happened at Pro Tour-Columbus as the new sets met the old in a fresh extended environment? Surprisingly few. Overwhelmingly, the problems encountered by the judging staff involved language barriers or asking for the Oracle text of non-English cards (especially Cephalid [Illusion](https://web.archive.org/web/20041030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusion)ist).
+
+</div>
 
 ![Kami of Ancient Law](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kami+of+Ancient+Law)
 

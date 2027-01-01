@@ -76,7 +76,11 @@ archive_source:
   sha256: cee65e4a33ea4e8887dbcc4005b77703d043f4c91e50630493eb46af878f77da
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The skills you need to be a top limited player are many and varied but the skill of card evaluation is one that is often over-looked by a lot of players. You only need to wait a week or two after a set is released to find people like me writing articles about which cards are better than others and what cards you should be looking to draft from the new set. You might even think you don't really need good card evaluation skills really, as long as there are other people around to tell you what cards are good.
+
+</div>
 
 The problem there is that other people aren't always correct, particularly when a set is new. And other people don't necessarily have the same play style as you. There are usually cards that are universally good but if you're most comfortable as an aggressive rather than controlling sort of player then your card valuations might differ from those of other people. 
 

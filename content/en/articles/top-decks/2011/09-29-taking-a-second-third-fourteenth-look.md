@@ -80,7 +80,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I haven't played with any *Innistrad* cards yet (except in my imagination) but it seems like this is shaping up to be a set that deck designers and tournament Spikes alike are really going to love. The set has powerful chase cards like [Liliana of the Veil](https://web.archive.org/web/20110929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil) and [Snapcaster Mage](https://web.archive.org/web/20110929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage)... but is *also* full of cool cards and interactions that will give Constructed structure and nuance (without being overbearing in terms of linear incentives).
+
+</div>
 
 The article you are reading is dedicated to circa fourteen cards that are probably going to be pretty good (if not situationally great) in Constructed, at least some of the time... that I didn't necessarily realize were great the first time around. Some are obviously powerful, others aren't. Some are extra answers for problems you didn't know existed (yet), and others are building blocks for the next stage in Standard. Some are quiet daggers slipped between ribs at a dinner party or under cover of night; others are elbow drops in the middle of Madison Square Garden. Sound interesting? All of them are.
 

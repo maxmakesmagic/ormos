@@ -67,7 +67,11 @@ archive_source:
   template: contentful
   sha256: be978525b4154fd553f59b283db757722b957515c300538147cf85812769461b
 ---
+<div class="drop-cap">
+
 Welcome to Transformation Week. This week we'll be exploring this major theme of *Innistrad*. I've already written on the topic of the [double-faced cards](/en/articles/makingmagic/2011/08-29-every-two-sides-has-a-story), the highest profile take on transformation in the set. I thought about talking about the many other transformation mechanics we've done—flip cards, level-up, threshold, etc.—but the more I thought about them the more I got drawn in a completely different direction.
+
+</div>
 
 You see, today I'm going to talk about a transformation of something very key to **Magic**, but it isn't something you'll find on the cards. No, today's topic is about the transformation of something fundamental to the game yet something most players know very little about. My topic: the transformation of **Magic** Ramp;D.
 

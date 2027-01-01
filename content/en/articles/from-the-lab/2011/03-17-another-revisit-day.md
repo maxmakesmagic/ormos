@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Or should that be Re-Revisit Day? Since hyphens are scary, I'll stick with the above title. Of course, both titles imply that there once was an original Revisit Day (heck, and a "Visit Day" too). I could keep going on this (where are the Revisit Nights?) but its time to stop this bleeding joke in its tracks.
+
+</div>
 
 Two years ago I wrote a column called [Revisit Day](/en/articles/from-the-lab/2009/02-04-revisit-day). I still remember it fondly, for it contains one of my favorite decks out of the hundreds I've built. [Progenitus](https://web.archive.org/web/20110317000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Progenitus) and [Charmed Pendant](https://web.archive.org/web/20110317000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Charmed+Pendant) is just too silly a combo to be considered otherwise. The real reason I'm reminiscing on this is because that column's miniature theme was the "revisiting" of cards.
 

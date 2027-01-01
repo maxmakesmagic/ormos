@@ -664,7 +664,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Every single **Magic** player fell in love with the game the exact same way, including you. Don't bother shaking your head. Don't think to yourself "Every single one? That's not possible," because it is. Every single player -- even Limited specialists who love to draft almost to the exclusion of all other formats -- fell in love with the game the same way as every Timmy who loves giant monsters, even if they express their love in different ways today.
+
+</div>
 
 ![](https://i.ormos.uk/cc/3c/cc3c1201d5436437b5dd17cc391a94bfed3974b7d6009da062ddef37dcc0b6d6.jpg)
 

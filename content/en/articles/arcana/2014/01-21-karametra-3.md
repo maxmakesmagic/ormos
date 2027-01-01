@@ -76,7 +76,11 @@ archive_source:
   sha256: fb7723a8c1f0e4bcd1675396abca3454dbf2e5d75f71ccca7f81a93b8b8af87a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Sometimes I just like to page through our internal tool called Multiverse. It's our database that R&D relies on to help with the development of **Magic**. From art to cards it contains lots and lots of data. So being able to flip through cards and then look through the iterations of the art in the system is a wonderful thing to be able to do.
+
+</div>
 
 Normally, we will see a few iterations per card, maybe around five, for the pieces of art. The last three tend to be color corrections and adjustments, which aren't that exciting and aren't Arcana worthy. But then sometimes we discover a rich look through the evolution of an art piece.
 

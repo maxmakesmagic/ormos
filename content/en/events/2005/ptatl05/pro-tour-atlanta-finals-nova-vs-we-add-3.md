@@ -70,7 +70,11 @@ render_recovery:
   - Soulless Revival
   occurrences: 50
 ---
+<div class="drop-cap">
+
 Shuffle shuffle shuffle. Exchange decks. Shuffle shuffle. It is a ritual that has happened many times this weekend but these riffle shuffles have a little more snap. A lot of pride is on the line. Don Smith would join a very short list of players who won at their very first Pro Tour. Gab Tsang would show why he was the original Juggernaut on the **Magic** Pro Tour.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/d6/fd/d6fd652d9544737fef5cefafc3c42e15a3d00b49093853ef03873861eecaf347.jpg"></div><div><i>Smith's return to the game proved fruitful.</i></div></td></tr></tbody></table>
 

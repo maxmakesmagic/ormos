@@ -74,7 +74,11 @@ render_recovery: []
 
 ![](https://i.ormos.uk/93/d5/93d52697f9d5b428f5c60fb2be6f745df86a6b04e546a908e42a0612f9174b86.jpg)
 
+<div class="drop-cap">
+
 Players anticipate new rules in the stand-alone sets," says Mark Rosewater, who designed the expansion along with Mike Elliott, Richard Garfield, and Charlie Catino. Like *Ice Age* and *Mirage* before it, *Tempest* promises to both expand and alter the way players build decks and play cards by introducing a new mechanic called "buyback," imaginative creature types, and fresh creature abilities.
+
+</div>
 
 •**Buyback** Buyback offers players an opportunity to use certain spells more than once. When paying the casting cost of a buyback spell, its caster can choose to pay the buyback cost in addition to the spell's normal casting cost. Once the spell resolves, it goes to its caster's hand instead of the graveyard—thus allowing that player to use the spell again (and again and again).
 

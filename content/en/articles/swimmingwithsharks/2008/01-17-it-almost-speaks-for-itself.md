@@ -82,7 +82,11 @@ render_recovery: []
 ---
 ![Countryside Crusher](https://i.ormos.uk/35/ca/35ca69db57ee4aba7970a50756495ab404d246a199ab4ef09bc276e64e542378.jpg)
 
+<div class="drop-cap">
+
 What can you say?
+
+</div>
 
 This card looks awesome.
 

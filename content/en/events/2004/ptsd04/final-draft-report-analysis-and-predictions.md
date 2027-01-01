@@ -115,7 +115,11 @@ render_recovery:
   - Grab the Reins
   occurrences: 82
 ---
+<div class="drop-cap">
+
 When Herzog, Oiso, Turian, Herberholz, Jonsson, Olivier Ruel's brother, Perez Del Pozo and Stark set down for the final 8 Booster Draft, one thing was special about this draft table: Nicolai Herzog, Mike Turian and Anton Jonsson made it to the final table at PT Amsterdam, which was a *Mirrodin* draft format as well (*Mirrodin* only Rochester Draft). Back to back top 8s in any format are impressive, but achieving this in essentially the same format means that those three know something few others do. Turian took this even one step farther - he won a GP and top 8'ed another one in *Mirrodin* Block in addition to these two PT top 8s. I don't remember that any format was dominated by a single player in the past like that. It's a fact that Mike owns this format and when he sat down for the final draft, the people around him were certainly aware of that.
+
+</div>
 
 The players sat down for the draft in the following order:
 

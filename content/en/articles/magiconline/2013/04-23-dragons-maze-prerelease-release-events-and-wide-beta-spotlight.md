@@ -126,9 +126,11 @@ With the postponement of the Wide Beta Spotlight, the *Dragon's Maze* Prerelease
 
 *ADDITIONAL PRIZES:* All players who participate in an *Dragon's Maze* Swiss Booster Draft queue will receive 1 copy of the Prerelease Maze's End promo card. Players with at least 9 Match Points at the end of the tournament will also receive a premium foil Maze's End.
 
-D
+<div class="drop-cap">
 
-### *ragon's Maze* Release Events
+### *Dragon's Maze* Release Events
+
+</div>
 
 ***RETURN TO RAVNICA* BLOCK AND *DRAGON'S MAZE* BOOSTER DRAFT QUEUES**  
 *START TIME:* On demand starting Monday, May 13, at 10:00 AM until the beginning of the scheduled downtime on Wednesday, May 29.  

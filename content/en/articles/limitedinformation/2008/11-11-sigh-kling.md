@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Last week I asked you to look at a deck that had the following cards and decide what basic lands you would add:
+
+</div>
 
 <section class="archive-deck" data-deck id="mana_base_exercise">
 <h2>Mana Base Exercise</h2>

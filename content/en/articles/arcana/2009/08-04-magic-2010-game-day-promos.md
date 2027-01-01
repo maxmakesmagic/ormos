@@ -71,7 +71,11 @@ archive_source:
   sha256: c9737113c4ed62128c9788a5169b142e8be31a9c6609e3634b366a9bef02dc6c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 [Game Day](/en/events/2009/gameday-facts/world-wide-game-day) is August 15! Just imagine all the ***Magic** 2010*-enhanced Standard you'll get to play!
+
+</div>
 
 For merely participating, you'll take home this handsome promo card
 

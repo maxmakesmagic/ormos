@@ -83,7 +83,11 @@ archive_source:
   template: contentful
   sha256: 4b3b34dc83f69bb9fd9e154f79150888df3b23c4e3440789c97c2c488e2b6533
 ---
+<div class="drop-cap">
+
 Welcome to *Rise of the Eldrazi* Previews, Week One (of three, large sets get three preview weeks). The plane of Zendikar is going through some major upheaval, and so too is the block. *Rise of the Eldrazi* is the first time we've rebooted the mechanics without rebooting the creative. Why did we do this? How did we do this? Who did this? All will be explained today. (Well, technically over the next three weeks.) Hang on to your hats because some serious stuff is going on. And yes, before the article is done, I have a spiffy new preview card to show you.
+
+</div>
 
 *   If They Build It
 

@@ -126,7 +126,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Je n'ai qu'une carte à vous présenter en avant-première cette fois-ci, alors je me suis assuré d'avoir quelque chose de croustillant. A première vue, les Orzhov ne semblent pas vraiment être la guilde la plus puissante. Chris Pikula a pris un deck Orzhov et a prouvé que ce pouvait être un sérieux adversaire en format Legacy, bien que blanc/noir n'est pas aussi évident que rouge/vert beatdown ou un deck rouge/bleu rempli de sorts. Le regroupement des cartes en stratégie n'est peut-être pas encore très clair, mais une fois que tout le bloc sera en place, il deviendra évident que cette guilde a sa place dans la cour des grands. Aujourd'hui, je viens vous présenter la pièce la plus importante de ce puzzle. 
+
+</div>
 
 J'ai écrit beaucoup de critiques d'extensions et d'avant-premières de cartes, mais souvent, elles étaient basées sur de la spéculation. Le seul moyen de savoir si une carte est bonne et quel rôle elle joue est de l'ajouter à vos decks et de voir ce qui se passe. Revenez me voir quand vous aurez fini. Heureusement pour moi, c'est exactement ce que j'ai pu faire avec la carte d'aujourd'hui et le reste de la guilde d'Orzhov. La plupart des cartes dorées peuvent s'adapter à une variété de stratégies, mais elles ont une valeur spéciale pour les stratégies construites autour d’elles. Ensuite, il y a les piliers qui forment les fondations des stratégies d'entières combinaisons de couleurs tandis que leurs coûts d'invocation récompensent cette même concentration. Je peux vous dire sans hésiter que cette carte est la raison la meilleure et la plus importante - mais pas la seule - de jouer avec la guilde d'Orzhov.
 

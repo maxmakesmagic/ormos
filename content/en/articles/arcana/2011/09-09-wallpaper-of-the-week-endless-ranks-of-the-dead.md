@@ -71,7 +71,11 @@ archive_source:
   sha256: 35cb125b7561baa25e0df04629412ec159bc6387c111f6f509e19ecd6dd717c0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Ryan Yee's amazing Endless Ranks of the Dead, from [*Innistrad*](https://web.archive.org/web/20110909000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/innistrad). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

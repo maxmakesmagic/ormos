@@ -71,7 +71,11 @@ archive_source:
   sha256: bb40c4bd409d75e08ebc1c1c3ffbdbd9346fa50a0a647f7fd4f053883ebf5290
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features a mighty Phyrexian Praetor: Eric Deschamps's [Jin-Gitaxias, Core Augur](https://web.archive.org/web/20110506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jin-Gitaxias%2C+Core+Augur) artwork from *New Phyrexia*. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

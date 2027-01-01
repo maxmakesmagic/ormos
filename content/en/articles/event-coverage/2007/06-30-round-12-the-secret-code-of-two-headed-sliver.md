@@ -43,7 +43,11 @@ archive_source:
   sha256: 078d84a7e9910054c9a64093527ca2b6c180fb7ac845b0afb13942f5f78bd671
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The 2005 Invitational Players' pick and British national Sam Gomersall teamed up with 2004 U.S. National Champion Craig Krempels to make it to the verge of Day 3. On the other side of the table sat 2006 Pro Tour Rookie of the Year Sebastian Thaler, a car salesman near Rosenheim Germany, partnering with fellow German Florian Pils. Both teams are on the Day 3 bubble at 8-3.
+
+</div>
 
 ![](https://i.ormos.uk/ce/c4/cec44ab295e6edea3ce4f458774d949a15ba4ab784bf3ea631a92e80d5aaab02.jpg)*Sam Gomersall and Craig Krempels face off against Sebastian Thaler Florian Pils at a table not lacking in prior glory.*
 

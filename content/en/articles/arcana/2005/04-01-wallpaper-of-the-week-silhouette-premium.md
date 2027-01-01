@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's *premium* desktop wallpaper is Kaja Foglio's classic **Silhouette** from the coveted *Legends* set. Enjoy!
+
+</div>
 
   
 

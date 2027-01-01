@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research, DailyMTG.com's exclusive **Magic Online** column. The **Magic Online** Standard format has changed quite a bit over the past week. We came into last week with a format dominated by board-presence-focused creature decks. Naturally, things can't stay that way forever. Players on the cutting edge decided to evolve and Planeswalker-laden multicolor monstrosities with many copies of [Supreme Verdict](https://web.archive.org/web/20121108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) began to flourish. Today, I'm going to take a look at some of these format-defining innovations and attempt to identify their weaknesses and identify the next evolution of *Return to Ravnica* Standard. 
+
+</div>
 
 We should take a look at some daily event results to get an accurate snapshot of the zeitgeist of Standard.
 

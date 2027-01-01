@@ -99,7 +99,11 @@ render_recovery:
   - Traitorous Blood
   occurrences: 36
 ---
+<div class="drop-cap">
+
 If there is one deck archetype more iconic than any other over the entire span of **Magic**, I think there is a strong argument in favor of that deck being Mono-Red. Over the years, it has taken on many forms and has enjoyed varying degrees of success, but its game plan has always been simple and has always been the same: Burn the opponent out as quickly as possible. Whether it was Jackal Pup, Figure of Destiny, or Goblin Guide doing the heavy lifting, Mono-Red has always been viable to some degree. At times, like recently, it falls out of favor due to unfavorable conditions in the metagame, but for any given tournament, it can do extremely well. 
+
+</div>
 
  ![Stromkirk Noble](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Stromkirk%20Noble&options=) 
 

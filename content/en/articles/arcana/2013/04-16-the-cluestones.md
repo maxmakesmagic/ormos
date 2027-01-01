@@ -65,7 +65,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 2
 ---
+<div class="drop-cap">
+
 With *Dragon's Maze* we introduce a new cycle of guild mana fixing: the Cluestones. A Ravnican might think of the Cluestones as an "in case of emergency break glass," providing useful magic to the members of their guild.
+
+</div>
 
 In the first *Ravnica* block, we had [the Signets](https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&name=+%5bsignet%5d&block=%7c%5b%22Ravnica+Block%22%5d):
 

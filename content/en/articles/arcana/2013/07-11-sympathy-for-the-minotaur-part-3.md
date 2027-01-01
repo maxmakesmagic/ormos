@@ -104,7 +104,11 @@ render_recovery:
   - Minotaur Abomination
   occurrences: 31
 ---
+<div class="drop-cap">
+
 I've started a nonprofit organization called FETHBERTGTCDVMAD.
+
+</div>
 
   
 

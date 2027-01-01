@@ -101,7 +101,11 @@ render_recovery:
   - Raging River
   occurrences: 11
 ---
+<div class="drop-cap">
+
 It's that time again! Each time a Prerelease rolls around, we implement updates to the Comprehensive Rules and the Oracle card database.
+
+</div>
 
 These updates happen *only* when a new set is released, so corrections or improvements that have come to our attention over the past few months are being implemented now. In addition, some rules changes are necessary to make the new cards work.
 

@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 There's a lot more to **Magic** Weekend than just U.S. Nationals (if the Nationals Top 8, currently riding high on victory, will forgive me for saying so). Not only is Baltimore playing host to the National Championships, the **Magic** Scholarship Series Championships, and the usual host of side events, artist signings, and play demos, but there's also the Game of the Year, an annual exhibition game pitting Wizards R&D member and Hall of Famer Alan Comer against none other than **Magic** creator Richard Garfield, PhD.
+
+</div>
 
 But this isn't exactly an intense contest of wills; it's a chaotic spectacle with lots of audience participation.
 

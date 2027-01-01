@@ -68,7 +68,11 @@ archive_source:
   sha256: 1356f9d0f28b10c84264974fcef32cb8d606300cf77770108c10b409af52c3ac
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Did you miss PAX this weekend? Then it seems likely that you also missed the PAX Party. Luckily for you, we took pictures!
+
+</div>
 
 (To be specific, [Mike Chard](http://www.mikechard.com/) took pictures, but he was working for us when he did it.)
 

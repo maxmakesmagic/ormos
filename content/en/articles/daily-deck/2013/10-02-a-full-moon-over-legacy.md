@@ -89,7 +89,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I've seen some crazy things happen in Legacy, but a deck with eight Werewolves might just take the cake (and devour it messily). Optimis344 played this deck in a **Magic Online** event and, I assume, flipped some Werewolves on the way to a 3–1 finish. 
+
+</div>
 
 The deck has many elements of the classic Dragon Stompy deck, which uses a combination of [Blood Moon](https://web.archive.org/web/20131002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon), [Magus of the Moon](https://web.archive.org/web/20131002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Moon), [Trinisphere](https://web.archive.org/web/20131002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinisphere), [Phyrexian Revoker](https://web.archive.org/web/20131002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Revoker), and [Chalice of the Void](https://web.archive.org/web/20131002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) to disrupt opponents. [Ancient Tomb](https://web.archive.org/web/20131002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Tomb), [City of Traitors](https://web.archive.org/web/20131002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Traitors), [Simian Spirit Guide](https://web.archive.org/web/20131002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simian+Spirit+Guide), and [Chrome Mox](https://web.archive.org/web/20131002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox) all lead to casting a Chalice for one or a three-drop on turn one or two, and ideally both. 
 

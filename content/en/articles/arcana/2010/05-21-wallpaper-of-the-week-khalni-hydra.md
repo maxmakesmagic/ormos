@@ -71,7 +71,11 @@ archive_source:
   sha256: f816412d26327fec65eafaa6510e2fbdf84b29e8ebf51346c0c00e281b032d36
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper feature Todd Lockwood's [Khalni Hydra](https://web.archive.org/web/20100521000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Khalni+Hydra) artwork from *Rise of the Eldrazi*. Enjoy.
+
+</div>
 
 ![Khalni Hydra](https://i.ormos.uk/be/16/be161fc2725114c86067dc425955550fc7572eeb2a3179c176d8b5e2e4c99a81.jpg)
 

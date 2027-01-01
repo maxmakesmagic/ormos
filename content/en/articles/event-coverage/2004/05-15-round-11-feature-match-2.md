@@ -47,7 +47,11 @@ render_recovery: []
 
 ![Ben Rubin](https://i.ormos.uk/f3/e0/f3e050983722aa046e3f0b2ddb8b6c104f38380e81174397538539735788aa6d.jpg)
 
+<div class="drop-cap">
+
 Believe it or not, an American has not made the finals of an individual Limited Pro Tour since Alan Comer did it in Barcelona during the 2000-2001 season. American Magic seems to be losing ground to Europe and Japan with every passing event, but Ben Rubin and Antonino De Rosa are two players still holding up the banner. They're both in position to play tomorrow, but a win here is going to be very important.
+
+</div>
 
 ### Game 1
 

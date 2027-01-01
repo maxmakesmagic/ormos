@@ -254,7 +254,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 **Hello and welcome to Magic Academy!** Today we'll be looking at the skill of analyzing a card's quality, as applied during a draft or deck construction (Limited or Constructed). 
+
+</div>
 
 ![Deep_Analysis](https://i.ormos.uk/5e/a0/5ea0ebefd444f3f8a1fc59cc0c7b86963744ef6a008d1f5d11ece100bf8dba67.jpg)
 

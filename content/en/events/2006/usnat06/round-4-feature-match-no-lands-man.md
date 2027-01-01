@@ -60,7 +60,11 @@ render_recovery:
   - Stinkweed Imp
   occurrences: 11
 ---
+<div class="drop-cap">
+
 It's a strange tournament when Gerry Thompson and John Pelcak are sitting in the 3-0 pod after the *Constructed* portion of the event, but that's U.S. Nationals for you. These two former Minnesotans are considered Limited specialists, but they started the Standard portion of the tournament well and are looking to continue that trend in *Ravnica* Block Draft.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/de/07/de0707f4314e7663af776a49c995447622b9b828040fdae43c192f0a23b438e8.jpg"></div><div><i>Land makes John Pelcak smile.</i></div></td></tr></tbody></table>
 

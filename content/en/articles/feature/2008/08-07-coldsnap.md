@@ -85,7 +85,11 @@ The first book of the Ice Age cycle and one of the most popular Magic novels eve
 *   [![Kjeldoran Cunning](https://i.ormos.uk/e7/80/e780a1702d918a281ca84091e8bfae7ea74e406834f61e545e99d39a4f1022c2.jpg)Kjeldoran Cunning](https://web.archive.org/web/20080807000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_coldsnap_themedeck#deck3 "Click to view 'Kjeldoran Cunning'.")
 *   [![Snowscape](https://i.ormos.uk/90/e2/90e2bbf9339aca7dbc537f9ed360489fade88d93d94ad065adfbcbea562b31d0.jpg)Snowscape](https://web.archive.org/web/20080807000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_coldsnap_themedeck#deck4 "Click to view 'Snowscape'.")
 
+<div class="drop-cap">
+
 *Terisiare, the island continent that was home to the Brothers’ War and the Ice Age, is in a state of rebirth known as the Thaw. The icy shell that encased the continent is melting away. Most of the inhabitants of Terisiare rejoice as the ice gives way to warmth and the rebirth of the land. But, in this time of great change, there are some who see it as a time to angle for power: a secretive society of mages poised to shroud the continent with their icy brand of magic.* 
+
+</div>
 
 * * *
 

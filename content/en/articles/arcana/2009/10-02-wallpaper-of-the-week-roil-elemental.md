@@ -67,7 +67,11 @@ render_recovery:
   - Roil Elemental
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Raymond Swanland's Roil Elemental art from *Zendikar*. Enjoy.
+
+</div>
 
   
   

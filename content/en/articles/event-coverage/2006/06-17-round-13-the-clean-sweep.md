@@ -43,7 +43,11 @@ archive_source:
   sha256: 1d0a918c8943ea80f36604c673dda06d9cfbd3685ee0e114fcf3e54602992ae4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When Antonino De Rosa sat down across from Shota Yasooka, he didn't recognize him, and probably didn't lump him the same class of Japanese stardom that his teammates Tomoharu Saito and Tomohiro Kaji occupy. Saito picked up on this, and pointed to Yasooka, saying, "Leader!" ![](https://i.ormos.uk/dd/b1/ddb199914dd7598391029731b5dca09edc90ab4bcb4a51708ed74706534ef03d.jpg)*The Americans didn't immediately recognize all three of their opponents.*
+
+</div>
 
 "You're the brains of the operation?" asked De Rosa, trying, perhaps, to rattle his foe slightly. But for all his skills at **Magic**, Yasooka knows scant English, and just shrugged off the question. But De Rosa continued, "Are you nervous?" he boomed, and when Yasooka looked at him quizzically, he simply repeated the question even louder. "NERVOUS?"
 

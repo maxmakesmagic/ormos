@@ -87,7 +87,11 @@ render_recovery:
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/sf/sf207_pretty_quote.jpg)
 
+<div class="drop-cap">
+
 Mark Rosewater's oft-repeated mantra—[Restrictions breed creativity](/en/articles/makingmagic/2010/05-24-on-the-rebound).—has long since taken a life of its own. The idea is pretty straightforward: The more you confine and limit obvious possibilities, the more moving forward *requires* discovering the clever and efficient hidden within the boundaries. While designers and developers of games certainly appreciate this type of solution finding, it's players who benefit most.
+
+</div>
 
 Have you heard of a competitive format called Standard?
 

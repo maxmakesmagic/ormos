@@ -138,7 +138,11 @@ render_recovery:
 
 ![Mirrodin](https://i.ormos.uk/71/e1/71e176fe87cd26a64f855485730cfd256a510f99093f189104cd22d496a7c422.jpg)
 
+<div class="drop-cap">
+
 L’espansione *Mirrodin*TM introduce nuove carte **Magic**® dotate di caratteristiche di assoluta novità: le carte Equipaggiamento. Si tratta di artefatti che rappresentano armi, armature e altri oggetti che le tue creature possono usare. Quando le giochi, le carte Equipaggiamento entrano in gioco come tutti gli altri artefatti: pagandone il costo, puoi assegnarle a una creatura bersaglio che è sotto il tuo controllo. A quel punto l’Equipaggiamento sortisce il suo effetto sulla creatura, ad esempio la rende più potente in combattimento. Se la creatura “equipaggiata” esce dal gioco, la carta Equipaggiamento “cade a terra” e rimane ancora in gioco in attesa che tu la assegni a un’altra creatura.
+
+</div>
 
 ### Ma qual è la particolarità delle carte Equipaggiamento?
 

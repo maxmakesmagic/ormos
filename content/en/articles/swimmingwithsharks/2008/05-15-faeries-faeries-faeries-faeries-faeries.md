@@ -1006,7 +1006,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Just in case you didn't know what the best deck in Standard is, the answer is Faeries.
+
+</div>
 
 This past weekend, Star City Games held a couple of high payout cash Standard tournaments, for $5,000 and for $2,000 respectively. The Top 8s looked like this:
 

@@ -105,7 +105,11 @@ render_recovery: []
 
 [![](https://i.ormos.uk/f2/93/f293f31b0bb769bcdbbc1014c6b0b54b1c17d750847a942e4551edba1e49f23b.jpg)](https://web.archive.org/web/20140609000000/https://accounts.onlinegaming.wizards.com/)
 
+<div class="drop-cap">
+
 Ever since the [*Vintage Masters* Prerelease/Release announcement](/en/articles/feature/2014/05-19-vintage-masters-prerelease-and-release-events), I'm sure that you've all been waiting to hear how you'll be able to put your growing *Vintage Masters* collections to work outside of the [Limited Prerelease and Release Events](/en/articles/feature/2014/05-19-vintage-masters-prerelease-and-release-events). Worry no more! I'm here to announce an array of Constructed events that will let you flex your *Vintage Masters* deck-building muscles while utilizing your entire collection. We’ve planned plenty of events that will allow players to experience the Vintage format in **Magic Online** now that it’s here.
+
+</div>
 
 To start off, there will be Constructed events for Legacy and Vintage formats that run every day! Beginning after downtime on Wednesday, June 11; Vintage Constructed Dailies will run at 5:30 AM, 3:30 PM, and 6:30 PM (PDT). Legacy Constructed Dailies will run at 7:00 AM, 11:00 AM, 4:30 PM, and 8:00 PM (PDT). The full details for those events can be found in the [event tables below](#scheduledevents).
 

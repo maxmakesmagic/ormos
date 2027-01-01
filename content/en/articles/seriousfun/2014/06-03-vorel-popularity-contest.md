@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Building a Commander deck can be a daunting task, particularly for those of us who, well, to put it bluntly, suck at deck building.
+
+</div>
 
 ![](https://i.ormos.uk/f8/c9/f8c9104392143e5458f64d253e267244ebc46c695595578f4ed0243138fd191d.jpg)
 

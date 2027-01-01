@@ -70,7 +70,11 @@ render_recovery: []
 ---
 [![](https://i.ormos.uk/b7/c5/b7c56b29f6615166f8bf866c99bac2bc7a91d999ecc7108dcb7868b1b4f367c4.jpg)](https://web.archive.org/web/20100707000000/http://archive.wizards.com/Magic/TCG/Resources.aspx?x=mtg/tcg/products/sorcerersapprentice)
 
+<div class="drop-cap">
+
 What if we told you that **Magic** was making a surprise appearance in a movie this summer? Well, you'd probably point out that it's not much of a surprise anymore. And you'd be right. But that doesn't change the fact that keen-eyed viewers of *[The Sorcerer's Apprentice](https://web.archive.org/web/20100707000000/http://archive.wizards.com/Magic/TCG/Resources.aspx?x=mtg/tcg/products/sorcerersapprentice)* will see **Magic: The Gathering** on the big screen. And that brings us around to the reason we're here today: a contest!
+
+</div>
 
 Five winners will each receive a draft set of product for 8 friends consisting of a display of ***Magic** 2011* product (36 boosters), 8 alternate art [Jace Beleren](https://web.archive.org/web/20100707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren) promo cards, and 16 movie tickets for them and their friends to go see *The Sorcerer's Apprentice*. And forty second-place winners each get an alternate-art [Jace Beleren](https://web.archive.org/web/20100707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren) and four tickets. Not bad! So what do you have to do to win? Read on! (And then follow the instructions. You don't win just for reading)
 

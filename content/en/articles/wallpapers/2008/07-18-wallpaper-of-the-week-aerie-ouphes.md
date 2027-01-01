@@ -59,7 +59,11 @@ archive_source:
   sha256: 42afb3108287a724a026503ce63ecb38c31802152ac51ad6f1511e237192a807
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Jesper Ejsing's **[Aerie Ouphes](https://web.archive.org/web/20080718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aerie+Ouphes)** from the *Eventide* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/02/f1/02f161dbfa0e4217640e4058ac18f1778cb9dac0b629814217dedb1ef4f8a0e2.jpg)
 

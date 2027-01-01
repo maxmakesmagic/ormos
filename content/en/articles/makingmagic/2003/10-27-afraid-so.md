@@ -86,7 +86,11 @@ render_recovery: []
 ---
 *I'm glad you all could join me for tale tonight. For it is a story filled with dread and terror. A story I shall call -*
 
-*Thereonce was a young card designer named Mark. One day, he was tasked with the job of leading the design on a large expansion of a popular trading card game. This game was very important to his company so Mark felt great pressure to make the expansion as good as he could. Mark was a fan of the creative process. Although he was under some strain to do good work, he enjoyed the task.*
+<div class="drop-cap">
+
+*There once was a young card designer named Mark. One day, he was tasked with the job of leading the design on a large expansion of a popular trading card game. This game was very important to his company so Mark felt great pressure to make the expansion as good as he could. Mark was a fan of the creative process. Although he was under some strain to do good work, he enjoyed the task.*
+
+</div>
 
 *But the clock was constantly ticking. Mark and his team worked feverishly to create the cards needed for the set. Time was almost up, yet there were still a few holes. Mostly at rare. Mark realized that in order to finish, the team was going to have to step up its production of new cards. This meant venturing out into virgin design territory. The team would have to create cards in areas never touched by previous designers.*
 

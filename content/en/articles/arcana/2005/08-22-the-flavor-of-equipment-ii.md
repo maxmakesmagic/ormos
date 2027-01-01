@@ -60,7 +60,11 @@ archive_source:
   sha256: 79987a90933d479601a11584aaa6aecf5a57b0ab5db8811aa3e844c6ef8187c2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A game of **Magic** is a collection of stories waiting to happen -- and not just stories about game zones, card advantage and damage going on the stack. It's also about the flavor of the game: the imagery of dueling wizards duking it out on a mystic battlefield, which is evoked by the cards' names, art, flavor text, mechanics and rules.
+
+</div>
 
 In honor of Equipment Week we again investigate the [flavor of equipment](/en/articles/arcana/2004/02-18-the-flavor-of-equipment), this time focusing on the rich tradition of weaponry of the Kamigawa Block and all the top-down flavor it brings to your **Magic** games. 
 

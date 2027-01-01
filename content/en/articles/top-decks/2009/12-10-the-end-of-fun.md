@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 The 2009s, a.k.a. state championships (the most fun tournaments of the year, in large part) were this past weekend, but I want to wait a week before trying to digest the many deck lists and snapshot of Standard that will come out of it; not all states have reported yet, and I want to make sure we can take a longer, fuller, view of the results as a whole when we move to wrap-up mode.
+
+</div>
 
 So for this week we have a respite of full-on fun before going over the number of just how many Jund decks littered Top 8s across the continent.
 

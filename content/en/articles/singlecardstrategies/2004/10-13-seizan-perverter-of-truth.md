@@ -538,7 +538,11 @@ render_recovery:
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/d4/61/d461b09c8b0abee73a9b43eafc7ab861619680e50aee1e9feb51c7ce97819480.jpg"><br><i>The infamous Eric “Danger” Taylor (PT Tokyo '01)</i></td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 My last PTQ could easily be described as a time warp. In that PTQ was a huge number of players I haven't seen for many, many years. People such as Chicago's “Turbo Bob” Wagner, Michigan's Eric Taylor, and Wisconsin's Matt Bublitz. Not only are these players old (at least compared to the typical **Magic** player), but also they simply haven't been seen at a Madison **Magic** tournament in some time.
+
+</div>
 
 One of the many dinosaurs to show up is Madison's Don Schamun. While vaguely notorious in Madison for a long-ago pre-**Magic** boxing match, he's slightly better well known as the owner of a game store several years back. Years ago, his store The Realm was one of the stopping places on a cross-country road trip for my coworkers at The Dojo, and for quite some time it was the home to Madison's **Magic** scene.
 

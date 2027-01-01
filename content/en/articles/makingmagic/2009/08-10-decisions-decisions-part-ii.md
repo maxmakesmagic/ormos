@@ -100,7 +100,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/49/ea/49ea5137401f16b7f935fe7bd53591bc047779b3116b7cb10187852f04fe9e4f.jpg)
 
+<div class="drop-cap">
+
 Two weeks ago, I wrote a column examining the use of decisions in game design. As this week's column is the second part of the two-part article, before beginning today's column I'd heartily recommend you take a look at [the first part](/en/articles/makingmagic/2009/07-27-decisions-decisions-part-i) if you haven't already. Last time I stated that I would examine decision creation in five parts of the game: the card level, the mechanics level, the set level, the block level, and the meta-rules level. I did the first two last time, so odds are I'll discuss the other three today.
+
+</div>
 
 But before I get to that, I am going to take advantage of my medium. Due the nature of Internet column writing, I had the opportunity to see feedback on Part I before I wrote Part II. As such, there are a number of issues that came up concerning part one that I'd like to quickly address before moving on to part two. I feel this interactiveness is a key of what makes the Internet such a cool and unique medium for writing. 
 

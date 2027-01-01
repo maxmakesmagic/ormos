@@ -87,7 +87,11 @@ render_recovery: []
 
   
 
+<div class="drop-cap">
+
 Man! A themeless week! 
+
+</div>
 
   
   

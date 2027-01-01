@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Hello! Come on in, take a seat. The show is about to begin.
+
+</div>
 
 I asked all of you to send me some cool decks built around your favorite *Dragon's Maze* cards. I received quite a number of responses, and paring all the great submissions down to just a few decks was tough, but in the end, there could only be so many winners. So, here they are, the best of the bunch, my favorite decks of the favorite decks.
 

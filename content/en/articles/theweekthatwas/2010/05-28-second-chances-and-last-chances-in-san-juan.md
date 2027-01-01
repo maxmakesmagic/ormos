@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 By the time most of you are reading this on Friday morning, the second leg of the 2010 **Magic** Pro Tour season will be underway in San Juan, Puerto Rico. Hot on the heels of the nearly 2000 player Grand Prix–Washington DC, many players have made the short trip to the island and have been preparing for the event in between bites of mofongo—a local comfort food—and weaving in and out of the picturesque streets of Old San Juan. Following a tradition that goes back to the first Pro Tour in Hawaii, several different groups of players have been here the entire week and eschewed hotel accommodations to rent a beach house for the week. Or in the case of Patrick Chapin, Brian Kibler, Ben Rubin, Paul Rietzl, Matt Sperling, and Ben "TBS" Seck, a townhouse in Old San Juan which they converted into a **Magic** brewery in order to distill the *Zendikar* Block Constructed format down to a 75-card elixir that will possess the same lower-case-M-magical properties as Patrick's blue-white deck that has been so dominating in the wake of San Diego or—better yet—Ben Rubin's Zoo brew that earned Brian Kibler the Pro Tour Austin trophy last season. 
+
+</div>
 
 [![](https://i.ormos.uk/b9/90/b990eecfa931e2093772c6f7d897774cd0064a30530bb74505110a5fb8eac509.jpg)](https://web.archive.org/web/20100528000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/sanjuan10)  
 

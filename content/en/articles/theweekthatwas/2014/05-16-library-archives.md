@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 I have had a long **Magic** history that goes all the way back to *Unlimited*, but there are a couple of early blind spots where I just flat-out missed playing with some cards. I was so busy with running tournaments and opening a gaming store that I barely had a chance to play with *Legends*. As my local gaming community began preparing for the very first Pro Tour, which was held in New York, I suddenly found myself playing again. I was building decks, playtesting for events, and reexamining cards through a lens other than the glass top of my store's display case.
+
+</div>
 
 I know that one of the biggest surprises to come out of Pro Tour New York was [Necropotence](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence), but [that](/en/articles/makingmagic/2014/05-12-necropotence) was not the card that I would become enamored of after that first professional event. It was not even the card I would end up paying the most life to in order to draw cards over the course of my **Magic**-playing career. I am very excited to present to you the latest all-star to be revealed in the *Vintage Masters* starting lineup.
 

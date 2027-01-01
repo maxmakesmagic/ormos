@@ -68,7 +68,11 @@ archive_source:
   sha256: 893eb9d6b110c8eff613d9a31772a13101628048fc23c7da482433fdb266cc63
 render_recovery: []
 ---
+<div class="drop-cap">
+
 So you say you have a lot of **Magic** cards? And you wish you had a nice way to store them? Listen to this story by Daniel Rezendes! He originally sent it to Mark Rosewater for use in a mailbag column, but Mark kindly sent it over to the Arcana department, where we are happy to give this story some exposure. Because seriously, this is the coolest cabinet we've ever seen.
+
+</div>
 
 Take it away, Daniel!
 

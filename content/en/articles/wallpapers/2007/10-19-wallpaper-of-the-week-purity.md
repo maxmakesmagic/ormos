@@ -59,7 +59,11 @@ archive_source:
   sha256: ce603301082df1ed1511a18bab20037577d818e1ce3b6c8192cdc145526f3744
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Warren Mahy's **[Purity](https://web.archive.org/web/20071019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purity)** from the *Lorwyn* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/a1/32/a132f0df018664a7a49807d02859759f914f59ba57a9db1722e4b440941de9f8.jpg)
 

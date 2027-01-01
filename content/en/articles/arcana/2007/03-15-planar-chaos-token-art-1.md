@@ -79,7 +79,11 @@ archive_source:
   sha256: a0d011187981fb4d760db94fc3132fa43c2bf4d9558c42a5ec54bfe44c4c660b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When new cards create creature tokens, unique art is commissioned for the tokens’ representations in ***Magic** Online*. *Planar Chaos* adds five new pieces of art for those digital tokens. Today we look at three of them.
+
+</div>
 
   
 

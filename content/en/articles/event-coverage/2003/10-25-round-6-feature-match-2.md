@@ -49,7 +49,11 @@ Round 7.
 
 ![Wilfried Ranque vs Frank Karsten](https://i.ormos.uk/ad/1a/ad1a92413728d66000b14e276b873bfe1a40cbf91e133c2fd8e17fc247e4adf0.jpg)
 
+<div class="drop-cap">
+
 This has been a long day for all the competitors still playing in this record-breaking Grand Prix. With three more rounds to go and at 5-1 these two pro's are looking for those last two wins to get them through to day 2. Frank is a fairly unknown player that doesn't get even half the credit he deserves. He's been on the train for years now and has been quietly putting up great finishes at Pro Tours and Grand Prixes. He's still looking for that first PT top 8 but even without that he's a force to be reckoned with. Wilfried is one of the talented French players to pop up in the last couple of years and he's been doing quite well for himself and also has a team Grand Prix win with the international ensemble, Ranko Weshi Something or Other at GP Amsterdam. 
+
+</div>
 
 ### Game 1
 

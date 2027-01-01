@@ -616,7 +616,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Now for the real fun stuff—I am going to build a deck before your eyes while documenting my CCC logic. I hope this will provide a good example to you if you want to try to use CCC the next time you build a deck.
+
+</div>
 
 I am going to build a deck around a pretty cool card that I saw do well in PT–Hollywood. Like most of you, I will see someone else's deck or a particular card combination, and think about how cool of a deck that might make! The particular card in question here is Furystoke Giant, and the particular deck is the one that Stuart Wright created and Matt Hansen played to a 21st place finish in Hollywood. Here is his deck for reference:
 

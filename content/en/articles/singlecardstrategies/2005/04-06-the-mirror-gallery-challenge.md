@@ -646,7 +646,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Two weeks ago I asked everyone whether they would want a Reader Challenge on Mirror Gallery, and the results of that poll surprised me. No, it didn't surprise me that most people were in favor of the Challenge. It did surprise me how close the vote was.
+
+</div>
 
 There were a ton of completely different ideas that people went with for the Challenge. Wowsa. That was one of the things that I knew was going to happen. “Blue Enigma” Nate sent in a cool Captain Sisay/Counterspell deck, complete with Umezawa's Jitte, Skyship Weatherlight, Kaldra pieces, and even Lu Xun, Scholar General. Weedmonkey sent in a mono-Green Saproling deck with Verdeloth the Ancient and Nemata, Grove Guardian. “Afikguy” Charley sent in 5 decks, most of which ran Volrath's Shapeshifter – I liked his Karona/Akroma build best. Seth Gun sent a cool Mind's Desire/Rorix deck, and everybody sent in Honden decks (but I especially liked Diego Toba's Honden of Life's Web/Braids deck). 
 

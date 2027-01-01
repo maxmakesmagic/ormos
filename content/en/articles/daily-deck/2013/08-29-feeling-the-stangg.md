@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 While reading the prose of one [Eric Levine last week](http://www.channelfireball.com/articles/raging-levine-stangg-in-the-place-where-you-work/), I was intrigued by his [Stangg](https://web.archive.org/web/20130829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stangg) Commander deck. As he describes it, the deck is heavily themed, and based around the wild combination of Apes and Centaurs. I know [Marshall Sutcliffe](https://web.archive.org/web/20130829000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Marshall%20Sutcliffe) is building the deck already, and I thought it was an awesome enough idea to monkey with it for the column today. 
+
+</div>
 
 This deck is both more and less focused than some of the other Commander decks I've written about. It's more focused because the theme informs every card choice, from the creatures to the spells. They all are either Apes, Centaurs, or thematic to what Apes and Centaurs do (Guerilla Tactics being a great example).
 

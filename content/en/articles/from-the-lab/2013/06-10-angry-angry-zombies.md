@@ -120,7 +120,11 @@ render_recovery:
   - Altar Of Dementia
   occurrences: 155
 ---
+<div class="drop-cap">
+
 Greetings, laboratorians! *Modern Masters* has hit the shelves, and cards we haven't seen in years have become much more available. Today, I'll be looking at a pair of decks that take advantage of some of these cards. 
+
+</div>
 
 The first card I'll be looking at is Bridge from Below. Not only has the card been reprinted, it has some awesome new art as well. The card has a history of abuse in dredge decks, and as luck would have it, *Modern Masters* contains quite a few cards with dredge as well. Although Bridge from Below is traditionally used with cards like Narcomoeba and Dread Return, I have something a little different in mind. 
 

@@ -76,7 +76,11 @@ render_recovery:
   - Cleaver Riot
   occurrences: 10
 ---
+<div class="drop-cap">
+
 So you think you know ***Magic** 2013*? Can you recognize cards from the background characters? Let's find out!
+
+</div>
 
   
 

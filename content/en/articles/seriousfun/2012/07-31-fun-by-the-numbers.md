@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Mathematics is awesome.
+
+</div>
 
 Seriously. While you might not prefer the field of digits, theory, and logic, it's thanks to millennia of development through countless cultures and individuals that our entire modern world exists as it does today.
 

@@ -630,7 +630,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 There was only one North American PTQ this past weekend; it came to Swimming With Sharks from Springfield, Missouri. While Faeries was, again, the most populous deck in the Top 8, Springfield showed us a different claimant to the Blue Envelope, oldie-but-goodie Kithkin White Weenie.
+
+</div>
 
 The Top 8 breakdown:
 

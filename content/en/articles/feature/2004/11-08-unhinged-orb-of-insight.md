@@ -85,7 +85,11 @@ render_recovery:
   - Orb of Insight
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Last April 1st, I let you all in on the news that *Unhinged* was coming out. Many players bemoaned the fact that the set’s release was so far away. Well, that day is over. Maybe “over” is a bit strong. That day is close to being over. A week from this Friday (November 19, 2004 for those that like numbers) *Unhinged* will finally be released. 
+
+</div>
 
 The good news is that we’re finally close enough to the release that **magicthegathering.com** can start talking about it. And not just super-oblique hints - actual information (okay, and some more teasing too). For example, we are previewing a card every day from now until the set’s release (well, except Sunday). And today in [my column](/en/articles/makingmagic/2004/11-08-the-un-starts-now) I even outline the basics of what the set will contain. 
 

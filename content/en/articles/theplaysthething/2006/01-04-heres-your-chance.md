@@ -60,7 +60,11 @@ archive_source:
   sha256: d38d31f4c53d770d469a654dc102030f25373a56a2041df0abd2e24dd516785e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I got a lot of feedback from the rerun columns, much of it from readers who seemed not to realize that I had been writing a column for several weeks and suggesting that I write one. That sounds like a fine plan to me. I also noticed that there's a subject that seems to be on the minds of a lot of the readers who wrote in recently with situations, so that's what I'll be addressing today: The basics of playing against a deck with a lot of counters.
+
+</div>
 
 I don't know who sent this in as they didn't include anywhere to reply to, but I got this situation sent in minus any data on how many cards the opponent has in his hand (so I've added in a guess to give us something to work with):
 

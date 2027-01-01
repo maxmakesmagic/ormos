@@ -71,7 +71,11 @@ archive_source:
   sha256: 1f400bea268d6b38d767997a0c154a769b6362d407575680c2ce95ea35a4bf67
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Consider [Zombie Goliath](https://web.archive.org/web/20120711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Goliath).
+
+</div>
 
 ![Zombie Goliath](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zombie+Goliath)
 

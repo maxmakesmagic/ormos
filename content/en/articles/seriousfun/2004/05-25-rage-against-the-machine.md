@@ -904,7 +904,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 So this week is all about the “machine”, eh?
+
+</div>
 
 Like any term in **Magic** (see: “casual”, “aggro-control”, and/or “broken”), “machine” decks are going to get a wide interpretation by the universe of players out there. If you want the official definition from Wizards see Mark Rosewater's article from the first week of *Fifth Dawn* previews, [Dawn of a New Day](https://web.archive.org/web/20040525000000/http://www.wizards.com/default.asp?x=).
 

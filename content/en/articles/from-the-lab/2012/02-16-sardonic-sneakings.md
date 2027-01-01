@@ -150,7 +150,11 @@ render_recovery:
   - Æther Spellbomb
   occurrences: 144
 ---
+<div class="drop-cap">
+
 Welcome back to the Lab, from wherever you came from today, be it a former cyber setting or the crisp outside world. If the latter, I have some slight inquiries: What's it like there, and how often do you hallucinate? It's all in my head of course, but lately, when I walk around places I can see a faint blue mist, slithering around obscure corners or just hanging midair, blurring in and out. Could just be the climate lately, I suppose. Cloudy with a chance of lunacy.
+
+</div>
 
 ![](https://i.ormos.uk/67/e8/67e83aa33c727518e580105271ee28904bb5173ccbe7284fa24ae5dec68e868d.jpg)
 

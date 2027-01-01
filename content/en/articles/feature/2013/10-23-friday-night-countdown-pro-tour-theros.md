@@ -68,7 +68,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Rich Hagon and Brian David-Marshall take a look back at the big stories from [Pro Tour *Theros*](/en/events/2013/ptths13/dezani-proclaims-allez-les-bleus-at-pro-tour) in Dublin, examining the break-out Standard and Booster Draft strategies and paying tribute to the newest class to be inducted into the Pro Tour Hall of Fame. You'll definitely want to check it out before going to your next Friday Night **Magic**!
+
+</div>
 
   
 

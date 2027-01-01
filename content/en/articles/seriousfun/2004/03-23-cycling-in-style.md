@@ -76,7 +76,11 @@ archive_source:
   sha256: 80dd7acaa14435ccfbc4f43528970a24185f2245d26a4a01437e5ad661c49df2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Serious Fun covers a lot of territory – alternate play formats, multiplayer strategy, celebration of certain cards, occasional deck ideas, the rare issue piece thrown in, and even a little advice for the casual player. This week, I'm focusing mainly on that last bit – advice for the casual player. Some of you may already know what I'm about to say. Congratulations.
+
+</div>
 
 To the casual player, cycling may not be any more or less remarkable than any other mechanic Wizards has introduced (or re-introduced). We may wonder why (or not even notice that) tournament players are so excited about it, and always seem to have a few cycling cards in their decks. Cycling cards can't *always* be that good, can they? And should we really *care* if we're taking advantage of cycling in casual play?
 

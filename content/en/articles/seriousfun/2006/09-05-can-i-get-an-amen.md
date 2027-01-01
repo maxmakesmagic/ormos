@@ -76,7 +76,11 @@ archive_source:
   sha256: 815dff1102489ee68ff7b586a2205e7b91407f4c44b32e9fb48b22d6c87990d4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 First, many thanks to all the readers who took the time to write message board posts and/or emails this past week, in regards to my imminent departure. It was rewarding to read about the impact these columns have had.
+
+</div>
 
 I've learned who my replacement is, and I believe it's an excellent choice. I can't (and won't) say any more about it. You'll just have to check in after the *Time Spiral* previews are done to find out!
 

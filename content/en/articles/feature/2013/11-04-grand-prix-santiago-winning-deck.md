@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Congratulations to Luis Navas on winning Grand Prix Santiago!
+
+</div>
 
   
   

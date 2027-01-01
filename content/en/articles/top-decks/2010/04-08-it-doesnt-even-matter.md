@@ -76,7 +76,11 @@ archive_source:
 ---
 > *"There are no wrong threats. Only wrong answers." —Dave Price, King of Beatdown*
 
+<div class="drop-cap">
+
 If there is one person / character / personification of a **Magic** card that is worth following on Twitter, it is @[Doom\_Blade\_Guy](http://twitter.com/doom_blade_guy). Doom Blade Guy takes a humorous look at the destruction of creatures—specifically, the ease with which the card [Doom Blade](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) can knock a [Baneslayer Angel](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel), say, from the skies into the graveyard. To Doom Blade Guy, creatures are a silly waste of mana that never hurt—or, given the presence of [Doom Blade](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade), *could* hurt—anyone (the only creature that Doom Blade Guy ever expressed a potential fear or healthy respect for being [Oracle of Mul Daya](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oracle+of+Mul+Daya)).
+
+</div>
 
 ![](https://i.ormos.uk/9f/7c/9f7c1f76f5491b7c1ed6208618d9150fbb7768c4345b3624f69f4096232fb9b6.jpg)  
 

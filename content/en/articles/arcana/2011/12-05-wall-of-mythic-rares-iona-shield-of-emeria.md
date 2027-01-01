@@ -78,7 +78,11 @@ render_recovery:
   - Lorthos, the Tidemaker
   occurrences: 3
 ---
+<div class="drop-cap">
+
 It's time to take another look at the [Wall of Mythic Rares](/en/articles/arcana/2011/03-10-wall-of-mythic-rares)! But first, a quick recap! When *Zendikar* was being developed, Aaron Forsythe had all the mythic rares displayed on the wall outside his office. From across the room (where the web team was stationed at the time) it looked like this: 
+
+</div>
 
 ![The Wall of Mythic Rares](https://i.ormos.uk/0f/5f/0f5fa328472039d5d76f2cc694fa16b6893c4b081aed10a52802949fe9d40f25.jpg "The Wall of Mythic Rares")
 

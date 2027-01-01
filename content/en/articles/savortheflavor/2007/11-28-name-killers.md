@@ -88,7 +88,11 @@ archive_source:
   sha256: 9bd98aedcd6971af4265d2133f46c248df3b8d60478a22f77ce269b69fc11a0d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Long before *Magic* is a finished product—before it's ready to leap from your booster pack, fully formed and armored out of the forehead of Zeus, as it were—there is serious work to be done. I warn you: today's column is not about *Magic*'s beautiful and sleek exterior, its precisely conceived, multiverse-spanning end result of flavor. It's about ripping off the exoskeleton and looking at *Magic*'s guts, the whys and why nots of making the game itself. If you come to Taste the Magic today looking for in-character monologues and the skinny on the mysteries of Lorwyn, you might want to click away. But if you're interested in rolling up your sleeves and getting your hands dirty, in getting a look under the hood of *Magic*'s creative engine, then you might just stick around.
+
+</div>
 
 Today we're talking about card names. Gruesome detail alert.
 

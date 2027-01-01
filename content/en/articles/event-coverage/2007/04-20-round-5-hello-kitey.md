@@ -43,7 +43,11 @@ archive_source:
   sha256: 4317812f839e69385c992c4325ada854ea6b4d282906de123c0233945d924e30
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In this Round 5 battle of past Pro Tour winner Shuu Komuro and past World Champion Julien Nuijten, it was Nuijten who won the die roll and was able to start. He is one of many pros running mono-red today, in reaction to the white weenie decks that were much hailed as being the big deck in the format. His opponent, Shuu Komuro, had a deck all about gaining card advantage through big spells like [Damnation](https://web.archive.org/web/20070420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation), then winning with big beaters like [Bogardan Hellkite](https://web.archive.org/web/20070420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite).
+
+</div>
 
 ![](https://i.ormos.uk/da/a8/daa863c4db491ac281c522878434177b99688e6c58469537d10407ca830b5794.jpg)*Julien Nuijten and Shuu Komuro are no strangers to the Feature Match area.*
 

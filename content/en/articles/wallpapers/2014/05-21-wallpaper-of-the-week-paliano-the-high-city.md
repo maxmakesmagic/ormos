@@ -63,7 +63,11 @@ archive_source:
   sha256: 676520746b795d0b89f4a743ee716af7dfb7e096564e76cd9432b16d5b1eca4f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Adam Paquette's Paliano, the High City from *Conspiracy*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/a4/90/a4902e23b37797d4f576c7a5eb3028641b87e378b8fc6084218c154049d7f512.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/83/89/838910b50e81b0b487ad3a31bc58d33eaf76d0569ead5a94a7c82e30f5c5a628.jpg"></td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

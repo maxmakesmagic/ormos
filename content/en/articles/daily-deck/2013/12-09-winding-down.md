@@ -58,7 +58,11 @@ archive_source:
   template: drupal
   sha256: 6e420df858467d9ab28f5319a54712453d5f69c9f142af65dd2c6a5f85c15a91
 ---
+<div class="drop-cap">
+
 With our arrival in December, it's time that we here at DailyMTG begin winding down and preparing to roll into the holiday break.
+
+</div>
 
 For those of you new around here, Wizards of the Coast (and all of Hasbro) closes down between Christmas and New Years. To enable this, DailyMTG runs two weeks of reruns over this period. Last year, we changed it up to support **Magic Online** Week and the early arrival of *Gatecrash*.
 

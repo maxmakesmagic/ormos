@@ -114,7 +114,11 @@ render_recovery:
   - Sarkhan the Mad
   occurrences: 56
 ---
+<div class="drop-cap">
+
 Is the coast clear? Is he gone?
+
+</div>
 
   
 

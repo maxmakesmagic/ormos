@@ -71,7 +71,11 @@ archive_source:
   sha256: 367b8f65fe6d65ea12d6e418dab0ad4df4babe9533f3964ff7ca6f0c34aa7aee
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20040630000000/http://archive.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! This week we take an interactive look behind the scenes of the art of *Fifth Dawn*'s **[Grafted Wargear](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grafted+Wargear)** by Alex Horley-Orlandelli.
+
+</div>
 
 ### 1\. Art Description
 

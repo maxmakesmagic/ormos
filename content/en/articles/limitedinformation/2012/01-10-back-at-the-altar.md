@@ -76,7 +76,11 @@ archive_source:
   sha256: 102b065a5deca5d2045bd52436716172ebd9983b0b138a75849e76080f16955d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The ability to get multiple uses out of a single spell is like catnip for me, so it should come as no surprise that flashback is one of my all-time favorite mechanics. I'll go out of my way to play with cards like [Geistflame](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geistflame) and [Forbidden Alchemy](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forbidden+Alchemy) in constructed. And if there's ever an opportunity to build a powerful flashback-based deck in Limited, like the Green-Blue Mill Yourself deck I've been gushing about for [the last few weeks](/en/articles/limitedinformation/2012/01-03-the-changing-face-of-innistrad-limited), it will be difficult for me to draft anything but that deck.
+
+</div>
 
 It might be fair to say that my love for Green-Blue Mill Yourself decks has started to border on obsession. In the past couple of weeks I've started off drafts by taking [Deranged Assistant](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deranged+Assistant) over [Falkenrath Noble](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Falkenrath+Noble), [Dream Twist](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Twist) over [Bloodgift Demon](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodgift+Demon), and [Mulch](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulch) over [Instigator Gang](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Instigator+Gang), and I'm yet to feel even a twinge of regret.
 

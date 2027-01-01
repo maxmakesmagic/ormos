@@ -76,7 +76,11 @@ archive_source:
   sha256: 10ff87d8b041825d01a9fd7655a839cf52957d37309ae8afef2e94cc0ca3c8f3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Like every new set, *Born of the Gods* brings with it plenty of new cards and abilities to spice up your Magic games. For us here at Rules Central, it's also a fine time make some improvements to the Comprehensive Rules and revisit some Oracle wordings that may not be all they can be. Most of these changes are fairly deep down the rules minutiae rabbit hole. I don't expect them to affect most of the games you play. But, it's nice when the rules and Oracle databases are operating at peak efficiency. An acronym we use a lot in R&D is CQI: Continuous Quality Improvement. It's not an original concept, but it pretty accurately describes how we feel about Magic.
+
+</div>
 
 By the time you read this, the [Release Notes](https://web.archive.org/web/20140128000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/faq/bng) have been published. *Born of the Gods* will be available in [Gatherer](https://web.archive.org/web/20140128000000/http://gatherer.wizards.com/Pages/Default.aspx) by Wednesday, along with all the Oracle updates mentioned in this bulletin. The update to the Comprehensive Rules will be published soon after a final review. I hope you all have a great time at the *Born of the Gods* Prerelease. The extra activities at Prereleases and other events are a relatively new innovation, and I love how they give us another way to experience each new set.
 

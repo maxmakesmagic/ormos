@@ -602,7 +602,11 @@ render_recovery:
 
 <table><tbody><tr><td>&#10;<ul>&#10;<li>Building on a Budget is dedicated to making decks that cost 30 tickets or less on <b>Magic Online</b>. Weekly deck testing is done using <b>Magic Online</b>.</li>&#10;<li>This week's format? <i><i>Time Spiral</i></i> Block Constructed. This means only <i><i>Time Spiral</i></i>, <i><i>Planar Chaos</i></i> and <i>Future Sight</i> are allowed!</li>&#10;<li>The Jhoira Vanguard avatar—no seriously—the Jhoira Avatar!</li>&#10;</ul>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Hello everyone, and welcome back to Building on a Budget! Today's column is part 2 of 2 of my Jhoira Time Spiral Block Constructed deck evolution (Part 1 can be found [here](/en/articles/buildingonabudget/2007/07-02-jhoira-goes-up-part-1-of-2)). When we left off last week, I had a 7-3 record and a deck that looked like this:
+
+</div>
 
   
   

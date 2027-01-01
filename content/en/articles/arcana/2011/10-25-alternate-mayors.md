@@ -88,7 +88,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Alternate art provides a chance to see how different artists tackle the same subject. And in the case of Mayor of Avabruck and Howlpack Alpha, the double-faced alternate art *Innistrad* prerelease card provides that choice *twice*.
+
+</div>
 
 ### Mayor of Avabruck
 

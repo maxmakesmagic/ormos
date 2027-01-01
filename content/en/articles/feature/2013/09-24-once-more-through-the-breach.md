@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I love a good Tron deck, and this deck reminds me of a similar list I tried a while ago. It still keeps the blue part from blue-white Tron, which means all sorts of sweet cards like [Thirst for Knowledge](https://web.archive.org/web/20130924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst+for+Knowledge), [Gifts Ungiven](https://web.archive.org/web/20130924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven), [Compulsive Research](https://web.archive.org/web/20130924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsive+Research), [Remand](https://web.archive.org/web/20130924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand), and [Repeal](https://web.archive.org/web/20130924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repeal), but the second color this time around is red. Red brings a few removal spells to the table, but the big addition is [Through the Breach](https://web.archive.org/web/20130924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Through+the+Breach). 
+
+</div>
 
 ![Through the Breach](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Through+the+Breach)
 

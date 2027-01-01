@@ -67,7 +67,11 @@ render_recovery:
   - Emeria, the Sky Ruin
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Jaime Jones's Emeria, the Sky Ruin art from *Zendikar*. Enjoy.
+
+</div>
 
   
   

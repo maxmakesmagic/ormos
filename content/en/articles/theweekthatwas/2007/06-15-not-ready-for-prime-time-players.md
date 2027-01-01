@@ -546,7 +546,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 North American Regionals weekend is in the books and a fair amount of decklists and results are already available in the always amazing Tournament Center. I actually got play this weekend at the Regionals tournament in New Jersey but sadly—although predictably—you will not find my name or decklist anywhere in the Top 8 results. You can find [Top 8 decklists here](/en/events/2007/regionals07/2007-regionals-12) and there will be more added as results trickle in. In the meanwhile I want to share two decklists that didn't quite get there, but had interesting cores that I feel will be worthwhile to keep in mind for upcoming Standard events both online and off. 
+
+</div>
 
 <figure class="card-frame"><a><img alt="Edge of Autumn" src="https://i.ormos.uk/dd/21/dd21ae0179de0491412aefe767426f08f0006cc163ee6d5dfc3d788e73bfc7fe.jpg"></a></figure>
 

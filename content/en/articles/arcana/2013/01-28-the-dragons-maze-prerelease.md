@@ -68,7 +68,11 @@ archive_source:
   sha256: 7e0bc41f2fd810802ca2dd97ced6749315ab97e54a4e46fabadbec27e6d31ca5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Did you enjoy the *Gatecrash* Prerelease? Great! Now let's jump forward a few months and talk about what's going to happen at the *Dragon's Maze* Prerelease, because it's not going to be exactly like *Gatecrash* and *Return to Ravnica*.
+
+</div>
 
 Here's what's different:
 

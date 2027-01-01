@@ -71,7 +71,11 @@ archive_source:
   sha256: c7b2bc30a13a2fdad31364eabdd7ccebee00fdfd0b131245202336f8d736ddf3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Clint Cearley's revered [Geist-Honored Monk](https://web.archive.org/web/20111104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist-Honored+Monk), from [*Innistrad*](https://web.archive.org/web/20111104000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/innistrad). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

@@ -85,7 +85,11 @@ archive_source:
 render_recovery: []
 display_title: <i>Coldsnap</i> Q&A
 ---
+<div class="drop-cap">
+
 Hello everyone. I'm here to tell you some exciting news. Very exciting. You might want to sit down. Oh, you're reading the Internet and thus probably already sitting down. Okay. Well, if you wouldn't mind, this is so exciting, perhaps you all could stand up so that you can then sit down to hear this news. Don't worry, it's worth it. Everyone stood and sat? Good. Here's the news. On July 21st, we are going to be releasing *Coldsnap*, the legendary “lost” *Ice Age* expansion. 
+
+</div>
 
 What? How is it legendary if you've never heard of it? There's a good answer to that. Because we used all the resources at our disposal to squelch any and all knowledge of the product. We actually have a combination of tools at our disposal. For example, there are different solutions that can be mixed into the addictive ink that can cause limited amnesia. We have day-to-day access to a time machine. Oh yeah, and our network of shadowy conspirators is at an all-time high. 
 

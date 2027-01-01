@@ -2856,7 +2856,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 All right, the Reader Challenge for "Most Powerful Multiplayer Card in *Lorwyn*" is finally over. (And hey! No laptop crash! Am I charmed or what?) 
+
+</div>
 
 As usual, I'm sure you're abuzz with the usual question: how did y'all vote? So here we go: 
 

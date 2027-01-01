@@ -64,7 +64,11 @@ render_recovery:
   - Akroma, Angel of Wrath
   occurrences: 6
 ---
+<div class="drop-cap">
+
 The Dutch chose to kick off, continuing their strategy of forcing their opponents to settle into their colors first so the Dutch could react to those and get favorable matchups. (I know, it sounds counterintuitive, but that's how it works.) In this draft, the Dutch strategy seemed to work to perfection, since it ended up forcing the Japanese to shift their own proactive strategy to the exact opposite of what it had been.
+
+</div>
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/c9/46/c946f66bf187272b2cb128853cac2157cbf145b3a603328c3d60d4a783f9e895.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The Dutch and Japanese National Teams gather around the draft table for a rematch.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 

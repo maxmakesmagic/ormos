@@ -43,7 +43,11 @@ archive_source:
   sha256: 8fda6efb5fb959b615977ed643221671f7a50c05bea43960f2f187c53a52aa3e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You can only go so long here in Hawaii without running into a [Kird Ape](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape).
+
+</div>
 
 Tiago Chan and his Owling Mine deck has managed avoiding the furry 2/3 for seventeen straight matches, but his luck has finally run out. Sitting across the table from him here in the Pro Tour semifinals is Mark Herberholz and his Gruul beatdown machine. Most people that have followed this emerging metagame know that the Owl deck cannot beat [Kird Ape](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape) decks, but Chan is willing to try; he has several sideboard slots dedicated against small creatures.
 

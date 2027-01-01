@@ -97,7 +97,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Hello, and welcome to another installment of Online Tech. Today I will do the usual *Time Spiral* Block Constructed metagame roundup, and then I will analyze Block deck matchups. 
+
+</div>
 
 I found eight Block Premier Events on **Magic Online** last week, and I compiled the Top 8 results in the following table. The method I use to rank archetypes is the following. For a normal tournament, I give three points to a deck that finishes in place 5-8; decks that finish in place 3-4 get four points; and decks that make the finals get six points. Then I add up all those numbers for every deck, and I divide by the total amount of points to arrive at the popularity percentage. You can click on a deck name to find a representative decklist in my deck-o-pedia forum thread. Decks in red are on a downswing; decks in blue are on an upswing.
 

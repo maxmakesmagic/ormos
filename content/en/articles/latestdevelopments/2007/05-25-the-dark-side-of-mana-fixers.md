@@ -831,7 +831,11 @@ render_recovery:
   - Shah of Naar Isle
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello! This is **Magic** Head Developer Devin Low, guest writing Aaron's column this week to cover a topic I encountered at the recent [Pro Tour–Yokohama](/en/events/2007/ptyok07/wafo-tapa-tops-them-all). With Aaron moving up to become Director of **Magic** R&D, I have advanced to become **Magic** Head Developer, following in the legacy of Randy Buehler, Brian Schneider, and Aaron himself. But enough of that. Today I'm here to talk about a very specific issue: The Dark Side of five-color mana fixers (Oooo...). We added *Time Spiral*'s five-color mana fixers with specific objectives that would make Limited more fun. Looking at the way Time Spiral Limited plays, I'm happy to say we accomplished the mission. But when I went to PT–Yokohama last month to analyze *Time Spiral / Planar Chaos* Block Constructed, I noticed that these cheerful little widgets had a dark side... a subtle, hurtful effect on Block Constructed that we never predicted. I'll lead you through the light and the dark, then describe how we fix this in *Future Sight*... and in the actual future.
+
+</div>
 
 ### The Light Side
 

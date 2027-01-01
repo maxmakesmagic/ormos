@@ -414,7 +414,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Wizard Week is an awkward theme for me. With the exception of Voidmage Prodigy, there are no cards in Standard that care one way or the other about whether a creature is a Wizard or not.
+
+</div>
 
 They aren't the theme of a current set, so there aren't any rules about how to develop Wizards. In fact, whether a card is a Wizard or not is a decision made by creative, not development. (The Wizard creature type is usually reserved for white, blue, and black creatures that are small and have “utility” abilities. Red and green creatures with similar abilities are often labeled Shamans.)
 

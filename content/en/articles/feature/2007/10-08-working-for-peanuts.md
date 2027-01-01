@@ -372,7 +372,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Set out, cards firmly in hand, message boards a-twitter. Check. It is finally—*finally—*reality. You see, I was the lead designer of the set called *Lorwyn*—a job that darned near killed me. It was, without a doubt, the most difficult and humbling thing I have ever had to do as an employee of Wizards of the Coast.
+
+</div>
 
 The process was a long one and my notes are spotty; I'll do the best I can to reconstruct the important bits but in the end my reality may not jibe with stuff you read later from [Mark](/en/authors/markrosewater) or [Doug](/en/authors/dougbeyer) or [Devin](/en/authors/devinlow). If there's ever a discrepancy, it's probably my error as, like I said, the process left my head swimming and my memory a tad jumbled. All I know is that I started the process almost two years ago with just a team and a list of nonnegotiables...
 

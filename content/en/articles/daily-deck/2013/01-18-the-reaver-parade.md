@@ -102,7 +102,11 @@ render_recovery:
   - Terminus
   occurrences: 39
 ---
+<div class="drop-cap">
+
 Last week, [I wrote about populating](/en/articles/daily-deck/2013/01-10-trostanis-angels) Geist of Saint Traft's Angels with Trostani, Selesnya's Voice. Well, since then, PillPallPoll on **Magic Online** has turned populate up to eleven by throwing Cackling Counterpart into the mix. 
+
+</div>
 
  ![Drogskol Reaver](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Drogskol%20Reaver&options=) 
 

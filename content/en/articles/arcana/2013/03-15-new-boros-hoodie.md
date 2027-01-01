@@ -60,7 +60,11 @@ archive_source:
   sha256: 6d9a4705dfd8a4332955cdffa1778ef788d8020c2b8be118d5b92d4c88d3d27b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Boros Legion captured my heart right away when we first came to Ravnica, and ever since then I have been a loyal soldier for the red and white.
+
+</div>
 
 There is a new item up for sale on [MTGMerch.com](http://www.mtgmerch.com/), and it is of course one I am very excited about! A new hoodie for what is clearly the best guild out there: Boros!
 

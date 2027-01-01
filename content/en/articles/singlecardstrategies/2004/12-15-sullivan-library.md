@@ -466,7 +466,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/6d/a0/6da087fa184e6b1353e184e9bce3af771ff6e9d9aeb52c6c1fdea276867fa9b5.jpg)
 
+<div class="drop-cap">
+
 It is just about the end of the year, and I'm sure many of you are out there preparing for the holiday season. As the calendar gets close to the end, it can often be a time to reflect not only this past year, but also the past in general. After nearly a year of writing this column and given the upcoming holiday, I thought I'd give myself a little gift and talk about my favorite card of all time, Sylvan Library.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Sylvan Library" src="https://i.ormos.uk/01/05/0105c95b70bf7ebfdd6f2e8c8fb57c0cbab09aa30ddf0925c8ed5205e9d63e34.jpg"></a></figure>
 

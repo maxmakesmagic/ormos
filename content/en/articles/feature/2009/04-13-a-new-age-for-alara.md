@@ -76,7 +76,11 @@ archive_source:
   sha256: 90a8ca53bff2b2048d7dbe9df8c48f1261788ca707c1dec44ba8e3bb7db50894
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's just about time for *Alara Reborn* to pour molten gold all over the world. Now we can tell the complete story of Alara, including the wartime role of a powerful angel you'll definitely want to meet, and the story of a demon whose memory of defeat stings him to this day. To understand the epic crescendo that's gathering force at the end of the story, however, we must first revisit the beginning.
+
+</div>
 
 ### Ancient Alara
 

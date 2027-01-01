@@ -76,7 +76,11 @@ render_recovery:
   - Mighty Leap
   occurrences: 7
 ---
+<div class="drop-cap">
+
 For sequel week, we're going to take another look at a ***Magic** 2010* card that makes a cameo in a different ***Magic** 2011* card. We start with the story of Siege Mastodon.
+
+</div>
 
 ![](https://i.ormos.uk/9f/cd/9fcd16141bd88277b8484ab74c8ae539ea84ff30f76a2a6e5c9725da2b371526.jpg) 
 

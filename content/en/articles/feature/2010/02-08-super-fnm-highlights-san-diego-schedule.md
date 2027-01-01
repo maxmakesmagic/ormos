@@ -68,7 +68,11 @@ archive_source:
   sha256: 188210ad6d386e390cc0ef45a986091800d894844ac62c191483b29245d94c6b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Got the winter blues? Are you looking for the next time you can sling spells all weekend with reckless abandon? Then get yourself to sunny San Diego on February 18-21 to experience all the Pro Tour has to offer!
+
+</div>
 
 Invitations to future Pro Tours, cash prizes, iPods, *Revised* dual lands, foil sets of all Standard-legal cards, Amazon Kindles, selected pieces of Power 9 .... These are just some of the big prizes up for grabs in the four-day slate of public events.
 

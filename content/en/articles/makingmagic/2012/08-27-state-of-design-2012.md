@@ -110,7 +110,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When I first became head designer many years ago, I decided to take a page from the president of the United States and spend a column each year talking about the state of **Magic** design. I use this column to look back at the previous year's design and talk about what went right and what went wrong. I also talk about what our goals are for the year's design to come. This is my eighth State of Design column. Here are my previous seven: [2005](https://web.archive.org/web/20120827000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr191), [2006](https://web.archive.org/web/20120827000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr242), [2007](https://web.archive.org/web/20120827000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr292), [2008](https://web.archive.org/web/20120827000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/2), [2009](https://web.archive.org/web/20120827000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/53), [2010](https://web.archive.org/web/20120827000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/110), and [2011](https://web.archive.org/web/20120827000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/157).
+
+</div>
 
 ![](https://i.ormos.uk/eb/14/eb1423be6d4a344f2253bcd29c0df6c3d629b4bc66253ce77e9452ca962eb1ef.jpg)  
 

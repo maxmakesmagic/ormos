@@ -90,7 +90,11 @@ Since I have two weeks of "best-of"'s to pick, I thought I'd choose one that was
 
 But enough of my original content, on with the reprint.
 
+<div class="drop-cap">
+
 Everyone has their dangerous hobbies. Some people hang glide, others bungee jump. Me? I write columns where I talk about the rules of design. Why is this so dangerous? Because there is a fervent group of players out there who believe “the rules” are destroying the game. So every time I put pen to paper and reveal yet another rule, I get a torrent of mail acting like I’m on the brink of bringing about Armageddon.
+
+</div>
 
 Now, I’m a big fan of irony. One of my favorite books is *Catch-22*, an intriguing novel with a chewy ironic center. So, I find this reaction a bit entertaining as I believe the rules are the most important thing keeping **Magic** *from* dying.
 

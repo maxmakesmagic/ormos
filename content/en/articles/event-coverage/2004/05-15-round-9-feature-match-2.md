@@ -54,7 +54,11 @@ render_recovery:
 
 ![Sam Gomersall](https://i.ormos.uk/0d/1e/0d1ee919f41ea76471bfbc2bf8a13a93a7e7ebd0ec6ac3a448d364bee2a408ed.jpg)
 
+<div class="drop-cap">
+
 Sam Gomersall has been anticipated to be the next big thing to come out of Europe. Whereas England was once considered a major force in Magic, the glory days of Hampton Court Palace and the best tech in the world seem to be a distant memory. Gomersall could be the man to bring back that tradition in some way, and thus far he's proving that the hype is justified. He's very familiar with his opponent this round- back when Gary Wise was living in Hampton Court Palace, Gomersall used to drop by and draft with the rest of England's top players.
+
+</div>
 
 ### Game 1
 

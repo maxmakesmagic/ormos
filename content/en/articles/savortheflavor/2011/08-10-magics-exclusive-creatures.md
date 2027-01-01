@@ -139,7 +139,11 @@ render_recovery:
   - darker quantities
   occurrences: 59
 ---
+<div class="drop-cap">
+
 Taxonomically—oh yeah, you can tell we are getting *dangerous* today, because we're kicking things off *adverbially—*taxonomically, **Magic** divides things up largely by creature type rather than by, say, genus and species. We're not concerned with modern scientific formulations of what it means to be a particular species rather than another one, like whether there are reproductively isolated, naturally interbreeding populations of baloths (but then, we get into some bizarre conversations in R&D). This is fantasy. We don't want DNA testing or population—we just want to know, does it fly like a Drake and get hit by lightning spells like a Drake? Then it's a Drake.
+
+</div>
 
 ![](https://i.ormos.uk/64/b3/64b365551e443f90d91449a7593b2ce5fb2483e9aa3e5ef9c7f265b55b97d27a.jpg) 
 

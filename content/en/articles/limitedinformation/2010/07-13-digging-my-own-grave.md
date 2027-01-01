@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Last weekend I took on all challengers at the [Gray Matter Conventions](http://www.graymatterconventions.com/) ***Magic** 2011* Prerelease in Pennsylvania.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/li99_Vengeful_Archon.jpg)
 

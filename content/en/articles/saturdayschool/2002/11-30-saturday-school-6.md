@@ -72,7 +72,11 @@ archive_source:
   sha256: 8263df220aeadc4389149f2b9db665e3bd93da4a4095b877dcc6eef8375211b5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's questions cover a range of confusing cards--from [Nurturing Licid](https://web.archive.org/web/20021130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nurturing%2BLicid) to [Serra Avatar](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Avatar) to [Spelljack](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spelljack) to [Glarecaster](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glarecaster). 
+
+</div>
 
 Send your rules questions in to ask@wizards.com, and Rune will answer as many as he can!
 

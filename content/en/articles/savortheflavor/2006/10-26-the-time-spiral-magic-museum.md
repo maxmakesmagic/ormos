@@ -435,7 +435,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 If you read my Jaya Ballard, Task Mage [preview article](/en/articles/savortheflavor/2006/09-07-jaya-ballard-task-mage), then you know that *Time Spiral* cards can hold a big dusty chest of nostalgic nods to **Magic** history. We (the entire **Magic** team from Creative to Design to Development to Editing – the whole shebang – put in a huge amount of extra elbow grease trying to maximize the coolness of each new card by packing it full of subtle to sledge-hammering references to **Magic** card history, whether they be references to mechanics, characters, words, storylines, mythology, terminology, keywords, imagery, or anything else that has that warm fuzzy feeling of **Magic’s** Golden Age.
+
+</div>
 
 Of course, **Magic’s** Golden Age is different for everybody—depending on when you first caught the cardboard bug. I discussed this concept at length in an article called [Honeymoon in Dominaria](/en/articles/savortheflavor/2005/09-28-honeymoon-in-dominaria). Take a poke over there if you want to get the full meal deal. For the “on the go” generation, here’s a DriveThru snack:
 

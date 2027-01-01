@@ -73,7 +73,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 Today **magicthegathering.com**'s [*Guildpact* minisite](https://web.archive.org/web/20080222102519/http://www.wizards.com/default.asp?x=magic/guildpact/home) finishes out its updates with information on the Orzhov Sindicate. 
+
+</div>
 
 [![The Orzhov](https://i.ormos.uk/50/4f/504f8cadd0cd5328921df45cf5c5a56d6b913a095db7350922ac0aa87218f33f.jpg)](https://web.archive.org/web/20080222102519/http://www.wizards.com/default.asp?x=magic/guildpact/home)
 

@@ -80,7 +80,11 @@ archive_source:
   sha256: 3b7c501d59fcb53efc10fa96cc7686622cd3cb08f7cad5ed0839c0310a745059
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A [few weeks ago](/en/articles/uncommonknowledge/2002/08-28-the-readers-respond), I held a contest in which I invited the readers to send in ideas for a create-your-own-column. After many weeks of deliberation (and a whole lot of great ideas!), I narrowed it down to a single winner. I wish I could have picked multiple winners for the contest, but in the end it was a column idea near and dear to my offbeat heart which won out.
+
+</div>
 
 ![Final Fortune](https://i.ormos.uk/29/44/2944f8707639a8ee8849db3c5ff920ee60f4d4d7a5013b3ca2b70b304b37817a.jpg)
 

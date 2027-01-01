@@ -68,7 +68,11 @@ archive_source:
   sha256: f20540c7900f14912a429fc60dbe2bddc9a2093d889ce7cecde9b55682fdef6e
 render_recovery: []
 ---
-T this week's desktop wallpaper is Daren Bader's **Scourge of Kher Ridges** from the *Future Sight* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Daren Bader's **Scourge of Kher Ridges** from the *Future Sight* set. Enjoy.
+
+</div>
 
   
 

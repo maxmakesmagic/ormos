@@ -204,7 +204,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Ninja of the Deep Hours—or “Ophidian Ninja”—was the gimme. Once the design team nailed down the very first design parameter for ninjas—that they would have saboteur abilities (abilities that triggered when the creature damaged an opponent in combat)—Ophidian Ninja was bandied about as the poster-child for the new class.
+
+</div>
 
 “They'll all have saboteur abilities,” R&D members repeated to one another, a hundred times over. “Like… like… draw a card!” Okay, that one's easy. What else could they do?
 

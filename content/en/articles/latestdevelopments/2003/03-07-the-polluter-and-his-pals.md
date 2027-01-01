@@ -103,7 +103,11 @@ render_recovery:
 ---
 ## Zombie decks from Invitational playtesting
 
+<div class="drop-cap">
+
 Ah, Zombies. For years they were an also-ran race. The Merfolk and the Goblins got real lords in Alpha while the zombies had the much-ridiculed [Zombie Master](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Master). Being a Zombie mattered a little bit when [Sarcomancy](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarcomancy) was popular in Standard, and there were a couple of reasonable “Zombie bears” in the *Invasion* block (along with a better Zombie Lord), but it’s only with the *Onslaught* block and its tribal theme that Zombies have finally started to come into their own.
+
+</div>
 
 *Legions* may have given Zombie decks their most abusive card to date: [Gempalm Polluter](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gempalm+Polluter). When I was building decks for last weekend’s Wizards Invitational, [Gempalm Polluter](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gempalm+Polluter) decks were among my top choices for both constructed formats. In honor of Zombie Week, I think it will be interesting to look at the two Zombie decks that I almost played.
 

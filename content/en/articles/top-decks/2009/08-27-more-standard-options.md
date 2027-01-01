@@ -165,7 +165,11 @@ render_recovery:
   - Necropotence
   occurrences: 198
 ---
+<div class="drop-cap">
+
 The Standard PTQ season is winding down (in my area this weekend is the last qualifier tournament opportunity for Pro Tour–Austin), but in almost unprecedented fashion, more great and interesting decks have continued to appear as a result of combining the powerful components in the format in new or slightly different ways. This article is going to feature one great deck, one quite interesting deck, and one deck that leans towards great without being even remotely interesting. First up, the great:
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Dan Gardner's White-Blue Reveillark</h2>

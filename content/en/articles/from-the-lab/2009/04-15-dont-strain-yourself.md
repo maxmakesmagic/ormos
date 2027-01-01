@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 I want you all to take some deep breaths, okay? Concentrate on your lungs as they expand and retract. You should probably be sitting down as well, unless your breathing method of choice requires you to be standing. Whatever makes you comfortable.
+
+</div>
 
 ![](https://i.ormos.uk/60/9a/609aacfca3bfcbbd70d48d3b7b113ed75a583a8b5f64aee16092f4bcbab7713e.jpg)
 

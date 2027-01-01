@@ -43,7 +43,11 @@ archive_source:
   sha256: a5aaac275a3c3b531b5a1f65190250ac67b918371a81d1295d19dbb497cbb2ed
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Nicholas West was 11-3 coming into the round and needed one win to likely make Top 8. He was paired down against Adrian Olivera who was 10-4 and was out of losses to give to have any chance of securing a Sunday appearance.
+
+</div>
 
 Nicholas West is an English player participating in his first Pro Tour after winning a local PTQ with his Mono-Black Beatdown creation. The deck featured [Blind Creeper](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blind+Creeper)s, [Nim Shrieker](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nim+Shrieker)s, and [Disciple of the Vault](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault). It was an unusual home brew… and so is the deck he is playing this weekend--a Blue-White Scepter Control deck that he had built last December during the PTQ season. It kept losing to [Tinker](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker) and he shelved it. Nicholas decided to dust it off and see how it would fare in the post [Tinker](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker) environment. The early returns were promising, and he has been testing the deck non-stop for the past three months.
 

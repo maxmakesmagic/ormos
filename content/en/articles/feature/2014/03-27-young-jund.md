@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Jund is noticeably lacking the [Thragtusk](https://web.archive.org/web/20140327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thragtusk)s and [Huntmaster of the Fells](https://web.archive.org/web/20140327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells) it used to have. One option is to go the "Boss Jund" route with cards like [Sylvan Caryatid](https://web.archive.org/web/20140327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) and either [Stormbreath Dragon](https://web.archive.org/web/20140327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) or [Desecration Demon](https://web.archive.org/web/20140327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon). However, another option is to play more of a beatdown-oriented game centered on incremental damage.
+
+</div>
 
  ![Young Pyromancer](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Young%20Pyromancer&options=)
 

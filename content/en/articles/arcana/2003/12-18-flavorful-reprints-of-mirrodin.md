@@ -76,7 +76,11 @@ archive_source:
   sha256: 43bf903afd060365ad3f3a462c0a3c83efa48f2362f2d79f615b75922d91b8f9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The plane of Mirrodin is a brand-new, metallic world, unrelated in storyline to former **Magic** settings. Yet since the *Mirrodin* set contains reprinted cards from other sets, the flavor of the setting must allow for familiar elements to crop up. 
+
+</div>
 
 How was this accomplished? With some clever flavor text, of course. 
 

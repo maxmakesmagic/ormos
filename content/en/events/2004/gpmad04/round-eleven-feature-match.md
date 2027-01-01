@@ -75,7 +75,13 @@ render_recovery:
   - Leonin Elder
   occurrences: 24
 ---
-![](https://i.ormos.uk/97/fb/97fbf3c480918abf4d0c473b5b0d3d1c5e470a441b1fd10b3fd5cf667114c7bf.jpg) Jose Barbero is half a world away from home. Now living in Europe, but from Argentina, he is one of the top players from South America on the Pro Tour circuit. Helio is much closer to home - a mere 600 km away - but with the same score in this tournament: 9-1.
+![](https://i.ormos.uk/97/fb/97fbf3c480918abf4d0c473b5b0d3d1c5e470a441b1fd10b3fd5cf667114c7bf.jpg)
+
+<div class="drop-cap">
+
+Jose Barbero is half a world away from home. Now living in Europe, but from Argentina, he is one of the top players from South America on the Pro Tour circuit. Helio is much closer to home - a mere 600 km away - but with the same score in this tournament: 9-1.
+
+</div>
 
 There is still along way to go, but so far they are in the fast lane to the Top Eight. A win here will make it a lot easier for one of them.
 

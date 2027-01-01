@@ -541,7 +541,11 @@ render_recovery:
  *"Come to the Dark Side—we have cookies!"*  
  –One of my favorite T-shirts
 
+<div class="drop-cap">
+
 One of the most potent multiplayer deck archetypes in existence is Mono-Black Control. Mono-black is one of those juggernaut multiplayer decks that borders on "unfair"—it's not quite "broken combo" territory, but it shuts down whole strategies and can take down multiple opponents with ease. 
+
+</div>
 
 But strangely, some people haven't stumbled upon the sheer power inherent in mono-black—and it's usually a reasonably cheap deck to build these days, made mostly of old commons and uncommons. So I thought today we'd go over what makes MBC so danged delicious in multiplayer. 
 

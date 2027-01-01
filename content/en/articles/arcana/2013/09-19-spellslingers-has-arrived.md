@@ -131,7 +131,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/a5/5a/a55a0474961de32ff2c06bd6210db84bc8a64d27cde7b9719e3b18ae725ea231.png)
 
+<div class="drop-cap">
+
 Teased on Monday, the new [Geek & Sundry](http://www.geekandsundry.com/) show "[Spellslingers](http://spellslingers.geekandsundry.com/)" launched on [their YouTube channel](http://www.youtube.com/geekandsundry) yesterday and it is awesome!
+
+</div>
 
 In this week's episode it is [Sean "Day\[9\]" Plott](http://twitter.com/day9tv) vs. E-Sports caster and personlity [Rob Simpson](https://twitter.com/robpsimpson). They battle with a green-blue Simic deck and a white-black Orzhov deck. There's nothing I enjoy more than watching two people have fun playing **Magic**.
 

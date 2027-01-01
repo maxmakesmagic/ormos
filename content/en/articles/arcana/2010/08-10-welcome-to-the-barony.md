@@ -71,7 +71,11 @@ archive_source:
   sha256: 9ba43c4612d8e5e8398e665cb5f6ffbbaf2ab9b33f21393fc730955f8ddead6b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Say, have you been wondering about [Barony Vampire](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barony+Vampire)? Wondering where she could be, who she is with, and all that sort of thing? Wondering, specifically, what this Barony is?
+
+</div>
 
 ![Barony Vampire](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Barony+Vampire)
 

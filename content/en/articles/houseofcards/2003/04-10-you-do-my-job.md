@@ -594,7 +594,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hiya! I've been reading my mail, and I've gotta say that you folks are great — you're as bonkers as I am. I respect that. I've learned a lot from my correspondence. For example, I learned that Katie, a 12-year-old British girl, has a friend Samantha who thinks I'm "pretty cute." Right on! (Hey, it's better than I did when I was 12 myself.) Sam, in oh, let's say, 9 years, I'm all yours.
+
+</div>
 
 But aside from using this column as my personal dating service (Ladies, I'm a cat person and I enjoy romantic walks from my computer room to my TV room), I've found it's also a pretty good place to dish out steaming helpings of **Magic** wackiness. This week, I thought I'd share with you some of the great deck ideas that some of you have shared with me.
 

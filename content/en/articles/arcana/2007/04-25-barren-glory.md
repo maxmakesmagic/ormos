@@ -79,7 +79,11 @@ render_recovery:
   - The Cheese Stands Alone
   occurrences: 1
 ---
+<div class="drop-cap">
+
 You may recognize *Future Sight's* [Barren Glory](https://web.archive.org/web/20070425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barren+Glory) as a tournament-legal version of the *Unglued* enchantment [The Cheese Stands Alone](https://web.archive.org/web/20070425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Cheese+Stands+Alone).
+
+</div>
 
 <figure class="card-frame"><a><img alt="Barren Glory" src="https://i.ormos.uk/8a/e6/8ae662c18e7887988b902fdcbbf0c1db6f5a5dcabbdc4e4373f0af056540aa8c.jpg"></a></figure>
 

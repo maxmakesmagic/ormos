@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 10
 ---
+<div class="drop-cap">
+
 When it comes to building decks, I love taking on a challenge. 
+
+</div>
 
   
 

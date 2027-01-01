@@ -84,7 +84,11 @@ archive_source:
   sha256: 60684f82edfc02abf5556850467ca7cfc788fba8af81ecdafef8b60c5d289f91
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to Limited Information. No Giant info this week, but under the auspices of Quentin Martin, this column has covered the subject before [here](/en/articles/limitedinformation/2007/12-04-taking-long-strides) and [here](/en/articles/limitedinformation/2007/12-18-giants-faeries-and-farewells). The discussion is out there if you're interested. But that's not the plan today.
+
+</div>
 
 Instead we're going to talk about one my favoritest gamer subjects: variants. In my view, the capacity of a game to be tweaked is paramount to its quality. Having so many knobs to turn, to play up different skills or even the playing field, is a fun exercise in its own right, much less playing the new game itself.
 

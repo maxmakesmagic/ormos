@@ -84,7 +84,11 @@ archive_source:
   sha256: c05c61bcce528901c0b891c0ae38ab421fc5b99ce0b7b7e937d34f979e4f1f6d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Every once in a while, I like to give you all an insight in what it’s like here in R&D. (Past articles include “R&D R&R,” “Take This Job and Love It” and “A Day in the Life.”) In previous articles, I’ve talked a great deal about stories from “back in the day.” To demonstrate that R&D is as fun as it’s ever been, I thought I’d share some stories from the past year. I swear on my three year old daughter that these stories are all 100% true (well, let’s say 99% as I want the freedom of 1% embellishment). This stuff really did happen. Honest.
+
+</div>
 
 Also, I’d like to point out that this column is light on **Magic** info. It’s more of an insight into the people that make the game. If that doesn’t sound interesting, I’d skip this column and come back next week when the column will be stuffed to the gills with **Magic-**related info.
 

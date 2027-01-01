@@ -60,7 +60,11 @@ archive_source:
   sha256: 10cc02a68cbdd364d3f984f4f8d8ebf83df7484caeb56c5dc6822fc86076b3ec
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey! Check this out!
+
+</div>
 
   
 

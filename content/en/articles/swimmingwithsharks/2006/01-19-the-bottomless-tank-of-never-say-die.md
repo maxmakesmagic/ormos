@@ -390,7 +390,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Put down whatever **Magic** cards you are leafing through right this second. Look away from your computer. Cross the hallway, walk down the stairs, slip on a pair of flippity floppities, and snap on the light to your daddy's garage (for those of you not living at home, or perhaps browsing the Internet at work, this may be a fairly long walk… through the snow). Push aside the dusty bottles of 409, anti-freeze, ammonia, and Clorox (but don't accidentally mix the last two or feed Gremlins after midnight). There it is, behind the bucket you used to use to soap up the family station wagon: daddy's toolbox.
+
+</div>
 
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/d2/a8/d2a8edcd37e08f26e9bfe4a0bd0e9dbd1e50e030448b5c595dfde98394339074.jpg"></td><td><img alt="" src="https://i.ormos.uk/81/b2/81b25d31d57a840febf1bb928dad7785877d538d27c202b2fb513d5c36250610.jpg"></td><td><img alt="" src="https://i.ormos.uk/82/8e/828e1b258c45956b4dfcf7c845615fe5438d3a5abfe41924eac2dd17ac3f17d5.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/4e/02/4e02de799db0661d48c6bebe0236ce19450e235fa0ffd78cdb1020e005094477.jpg"></td><td><a><img alt="Shard Phoenix" src="https://i.ormos.uk/47/0c/470ce38f402b1a9c00be1dd57098e765c841afcdf747df36ac93fdb7f43c5bc8.jpg"></a></td><td><img alt="" src="https://i.ormos.uk/1f/2e/1f2e15ffa4ff562b309115825209450a9a30f64b72b9f0981a43a3dbd04b7cb7.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/33/54/3354a42c7b89603c538b1b981942e781012db4791e3e0f368b48f79a18d13c9e.jpg"></td><td><img alt="" src="https://i.ormos.uk/86/12/861268c55a3cfea18fe45f2a7dac904d3c36f5df336597d7ce7ebcceae513637.jpg"></td><td><img alt="" src="https://i.ormos.uk/55/d0/55d0c7b06f91c98f072bf91c089463e4a2aace798bb3ac296634446b51616c7e.jpg"></td></tr>&#10;</tbody></table>
 

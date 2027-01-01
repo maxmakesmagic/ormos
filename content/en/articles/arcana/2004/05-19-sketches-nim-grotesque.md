@@ -95,7 +95,11 @@ render_recovery:
   - Nim Shrieker
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20080520181337/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:). This week we take a look behind the scenes at the art of *Fifth Dawn*'s **Nim Grotesque** by Anthony S. Waters.
+
+</div>
 
 ### 1\. Art Description
 

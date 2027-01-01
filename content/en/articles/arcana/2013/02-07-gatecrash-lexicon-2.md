@@ -75,7 +75,11 @@ render_recovery:
   - rubblehulk
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Welcome to the *Gatecrash* edition of the Lexicon, in which we explore the meanings of some of the more unusual words we use in the names of those cards. While many offbeat names in **Magic** (like "rubblehulk") are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration.
+
+</div>
 
 * * *
 

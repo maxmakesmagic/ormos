@@ -145,7 +145,11 @@ render_recovery:
   - Vampiric Embrace
   occurrences: 61
 ---
+<div class="drop-cap">
+
 Coming soon to a game store near you, we present: *Duet Decks: Liliana with Gideon*.
+
+</div>
 
   
 

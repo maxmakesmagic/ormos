@@ -67,7 +67,11 @@ archive_source:
   sha256: 98c4e0347c7a7b620805b43726d539bf01581f550387eaaa6b5f89db11d786e0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Standard deck lists continue to flow into Decks of the Week like water. Twelve Pro Tour Qualifiers for Amsterdam are posted below along with four more National Qualifier tournaments from Japan. Take a look through the lists and then head over to the [***Magic** 2011* Visual Spoiler](https://web.archive.org/web/20100624000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/magic2011/spoiler) to get new deck ideas for when the new Core Set hits play July 16. 
+
+</div>
 
 *   **Pro Tour–Amsterdam Qualifier (Standard)**
 

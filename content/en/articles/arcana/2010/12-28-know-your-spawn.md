@@ -103,7 +103,11 @@ reprint_of:
 ---
 *We're taking a two-week holiday break and will be back with new stuff on Monday, January 3, 2011. Until then, please enjoy our favorite Arcanas of 2010. This article originally ran June 15, 2010.* 
 
+<div class="drop-cap">
+
 As you might have read in Savor the Flavor, each of the three Eldrazi titans has its own "brood lineage" of foul spawn, and the [three lineages](/en/articles/savortheflavor/2010/04-28-the-three-brood-lineages) have different physical characteristics. And as you might have noticed, there are three different Eldrazi Spawn tokens in *Rise of the Eldrazi*—one for each lineage—and many of the cards that create Eldrazi Spawn reference one of the titans or its lineage, either explicitly or obliquely.
+
+</div>
 
 ![](https://i.ormos.uk/02/d3/02d3607136ed9c6e052760a3b8ff8213026e63f2ea86e6d4146f3b13724b52ef.jpg) 
 

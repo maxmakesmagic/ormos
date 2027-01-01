@@ -105,7 +105,11 @@ render_recovery:
   - Snapcaster Mage
   occurrences: 43
 ---
+<div class="drop-cap">
+
 A month or so back, we mentioned [a deck here at Daily Decks](/en/articles/daily-deck/2012/11-13-soul-searching) that took advantage of Nightshade Peddler. The seemingly harmless 1/1 from *Avacyn Restored* looked like it would make for some fun interactions and combos, but was not really poised to put up any real tournament finishes. Well, here it is just a few weeks later and Nightshade Peddler has become a real thing all of a sudden! 
+
+</div>
 
  ![Nightshade Peddler](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Nightshade%20Peddler&options=) 
 

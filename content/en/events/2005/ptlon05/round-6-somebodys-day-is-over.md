@@ -80,7 +80,11 @@ render_recovery:
   - Island
   occurrences: 58
 ---
+<div class="drop-cap">
+
 Going into Round 6, Steve Wolfman and Level 6 mage Olivier Ruel find themselves on the brink of elimination. The winner will advance to Day Two, while the loser will have to watch from the bleachers.
+
+</div>
 
 ### Game 1
 

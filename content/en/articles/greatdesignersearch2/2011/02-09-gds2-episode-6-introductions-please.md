@@ -78,7 +78,11 @@ archive_source:
   sha256: 628dc391f22ef923b0f86be0e7209d6a795f9e0acf030a34f6bc9121c8f0c6be
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Episode #6 of The Great Designer Search 2. In our [last episode](/en/articles/greatdesignersearch2/2011/01-12-gds2-episode-5-booster-shot), the judges reviewed the submissions for the fourth Design Challenge and I eliminated Jonathon Loucks. The remaining four applicants were then given the fifth [Design Challenge](https://web.archive.org/web/20110209000000/https://magic.wizards.com/en/articles/archive/design-challenge-5-introductions-please-2011-01-12-0). Today we'll be judging the submissions for that Challenge.
+
+</div>
 
 ![](https://i.ormos.uk/5e/de/5ede02836f681b499142a989409534b5e633bdfce12af1d7a533cf9ddafea3ea.jpg)
 

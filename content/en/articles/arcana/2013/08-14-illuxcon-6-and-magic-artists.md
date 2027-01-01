@@ -60,7 +60,11 @@ archive_source:
   sha256: 0bfc781f3cd35a3125fd37d61cdba55574f4693b838c4ace9fed6513b35ede1a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Art has always been a major part of **Magic**. By commissioning hundreds of new pieces of art every year, we work with many talented artists to fill cards with depictions of new heroes, beasts, monsters, and spells. As such, we have deep ties to the fantasy art community. One such tie is to a fantasy art show called [IlluXCon](http://www.illuxcon.com/), which is about to have its sixth annual gathering.
+
+</div>
 
 [![](https://i.ormos.uk/04/e6/04e627a8d5b87aea32714542c94e428d6fea38244553793fd40f7b43a71c6370.jpg)](http://www.illuxcon.com/)
 

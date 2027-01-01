@@ -43,7 +43,11 @@ archive_source:
   sha256: 348edf822c5d4f28e82de84e677d6400db8ee39e760144e13760ab8e43159949
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The last time Antoine Ruel played Standard at a premiere event, he went 6-0 with Critical Mass at Worlds, a deck he said he was underwhelmed by in spite of his exceptional performance in Yokohama. His new deck, however, is anything but underwhelming. Dubbed Owling Mine by most of the players running it (who seem to be either French or Japanese), it relies on keeping its opponent's hand full and then using both [Ebony Owl Netsuke](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ebony+Owl+Netsuke) and [Sudden Impact](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Impact) to erase their life total. ![](https://i.ormos.uk/72/60/7260fb6ec986524efba3f16ab37a1cf971745780101f5e4c59a85bca639a5fe4.jpg)*Rich didn't like his chances against Antoine*
+
+</div>
 
 "I don't know why you are covering *this* one," lamented Rich Hoaen, "I can't possibly win."
 

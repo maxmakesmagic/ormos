@@ -895,7 +895,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 *I wrote this commentary on the first World Championships in 1996, when it was still fresh in my mind. It's fun to look back on the tournament and see all that has changed from the early days. I've since retired from playing Magic: The Gathering professionally, and now only rarely play -- Sometimes with my one remaining deck, an oversized 6" x 9" deck of promo cards, or sometimes by borrowing a deck from Wizards R&D member Matt Place. I look back fondly on Magic's earliest days, and I hope you'll enjoy this trip back in time as well.*
+
+</div>
 
 ### The 1994 World Championships
 

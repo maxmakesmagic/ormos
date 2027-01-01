@@ -448,7 +448,11 @@ render_recovery:
 
 ### Game 1
 
+<div class="drop-cap">
+
 Morgan did not have an ultra-fast start, but he did manage to get two Frogmites and a Skullclamp into play by his third turn. Considering the matchup, Tautic's third turn was far more impressive. With help from a Talisman, he played out March of the Machines, effectively Armageddoning his opponent. On the following turn he cast Wrath of God, leaving no permanents on his opponent's side of the table at all.
+
+</div>
 
 <table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/nac04/aMorgan.jpg"><br><i>Sean Morgan</i></td></tr></tbody></table>
 

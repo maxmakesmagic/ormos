@@ -84,7 +84,11 @@ render_recovery:
   - Forest
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Welcome to the end of the second week of *Rise of the Eldrazi* previews. Next weekend is the set's Prerelease, your first chance to experience the strange and unfamiliar place that *Zendikar* has become. The plane's denizens must contend with enormous Eldrazi that have begun to ravage their world. Your job will be different: use those same Eldrazi to crush the thousands of other players who came to play **Magic**'s newest set with you.
+
+</div>
 
 I wrote [last week](/en/articles/latestdevelopments/2010/04-02-creatures-on-another-level) that *Rise of the Eldrazi* Limited was a slow format, and discussed why such a world was the perfect place for creatures with the level up mechanic to shine. The levelers are one piece to the puzzle of this format, but they were hardly the inspiration. Lead designer Brian Tinsman's vision was a world in which huge creatures mattered. Not little creatures who turn into huge creatures when you spend mana. Actual honest enormous creatures. Creatures like Ulamog's Crusher.
 

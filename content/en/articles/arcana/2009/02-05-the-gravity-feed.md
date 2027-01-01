@@ -70,7 +70,11 @@ archive_source:
   sha256: 04bef252cc0380402c22258b7159dd99f35cf5ac09bd2544b2fd310a219db103
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you find yourself in a large mass-market store like Target or WalMart in the near future, you might see one of these:
+
+</div>
 
 ![](https://i.ormos.uk/cd/2c/cd2c8ac74cc6807ec96cbc938d2fc8e175bad8364768adf2b62949d11482c374.jpg)  
 

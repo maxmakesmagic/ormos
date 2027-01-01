@@ -50,7 +50,11 @@ archive_source:
   sha256: e1e441b9d4a7c3daee2902695282db32febf878673bed2d7f17938e1d324ccfa
 render_recovery: []
 ---
+<div class="drop-cap">
+
 What do you do when you're playing a multiplayer game and someone concedes?
+
+</div>
 
 No, seriously, we're asking. Or rather, **capitan\_estaban** is asking in the Multiplayer forum of the Wizards Community. He provides a few examples of situations where problems can occur, such as "Lifelink? You didn't do any damage."
 

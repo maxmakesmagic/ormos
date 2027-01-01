@@ -43,7 +43,11 @@ archive_source:
   sha256: 1cb03d117256a90742319aa04a7e9bef3f03294fa1bc6e319ce14f3708504bdf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 After facing off in Round 21 of the Team Rochester on Saturday, the United States and Japan had a little knowledge about how the other team might go in the Final Draft. However, since Japan won their previous encounter, the U.S. was left with something to prove.
+
+</div>
 
 ![](https://i.ormos.uk/8e/7b/8e7b8f75afd132c5463beb61f6d3835ae9f25758b10961f747d5eafccd70dcaa.jpg)*The opening of the packs seemed to favor the Japanese.*
 

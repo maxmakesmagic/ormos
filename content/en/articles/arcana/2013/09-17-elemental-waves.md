@@ -72,7 +72,11 @@ render_recovery: []
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;        </td></tr>&#10;      </tbody></table>&#10;      <h3>September 21–22, 2013</h3>&#10;      &#10;      &#10;      &#10;      <div>&#10;        <div>&#10;          <img src="https://i.ormos.uk/bc/2d/bc2ded367cc1926e4485ad14f7e45bd656d801dcbf6ba82a39aacc78459f9b7c.png">&#10;          <p>Find a Prerelease Near You!</p>&#10;        </div>&#10;        &#10;        <img src="https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png">&#10;      </div>&#10;      &#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 For many of you, your adventure in *Theros* is going to begin this weekend at [the Prerelease](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments). You'll take your first step on the Hero's Path by deciding which path to choose at the Prerelease.
+
+</div>
 
 If you choose the blue path, the "Path of Wisdom," your Seeded Booster Pack will focus on blue and you might be able to get a nice Triton theme going. Tritons being *Theros*'s Merfolk.
 

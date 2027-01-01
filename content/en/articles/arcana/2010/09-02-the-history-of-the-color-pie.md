@@ -70,7 +70,11 @@ archive_source:
   sha256: 1a1e01e9b7cfd936e2236957ce285303f8c17c8fdc0730787ee0b04d8a058f56
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You're familiar with the color pie, right? That's the thing that assigns what each color of **Magic** is good at, as well as where the mana comes from.
+
+</div>
 
 The current definition of each color's strengths is found in the ***Magic** 2011* Player's Guide, where it looks like this:
 

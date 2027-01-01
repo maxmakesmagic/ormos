@@ -76,7 +76,11 @@ archive_source:
   sha256: 883f7baf8a3a789d79ede196a223e89477b431f1013523fb54995a8a6250d25e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The 2011 Pro Tour season is winding down, with just four Grand Prix weekends—containing five opportunities to play in GPs—remaining before the **Magic: The Gathering** [World Championships](https://web.archive.org/web/20111017100920/http://www.wizards.com/magic/magazine/article.aspx?x=events/magic/worlds) in San Francisco. The race for the title of Player of the Year—the player who amasses the most Pro Points over the course of a single season—will be decided in the sprint from this weekend's [Grand Prix in Brisbane](/en/events/2011/brisbane11/grand-prix-brisbane-event-information) to the final rounds of Worlds—and if it is anything like last year, possibly even beyond, with the potential for a tiebreaker played out in Honolulu at the start of the 2012 season.
+
+</div>
 
 [<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="https://i.ormos.uk/b2/1f/b21ffc55509dc9f15621ff347642ffce1cea8c1cf8727d9af73a737c203eeba0.jpg">&#10;          </div>&#10;          <div>&#10;            <i>Click above to see the full schedule.</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>](/en/articles/event-coverage/undated/tournaments-and-events-schedule)
 

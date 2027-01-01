@@ -60,7 +60,11 @@ archive_source:
   sha256: bcaba357f62cc0b8342fc294279779370db34d38d7e5411df2768eb404b464d5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Volkan Baga's Chandra's Fury from the [***Magic** 2013*](https://web.archive.org/web/20130904180035/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/magic2013) set. Enjoy.
+
+</div>
 
   
 

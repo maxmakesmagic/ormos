@@ -2315,7 +2315,11 @@ render_recovery:
   - Temporary Insanity
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello and welcome back to From the Lab! Today, as I revealed two weeks ago during the first half of this column, is the second part of the results for the Planeswalker Contest. Confused on what I'm talking about? Don't fret; check out [Part 1](/en/articles/from-the-lab/2010/02-18-planeswalk-this-way-part-1) to get an idea.
+
+</div>
 
 ![](https://i.ormos.uk/6e/35/6e352dc87631812b67d2087ac93d52ba094605f006a5acf35eac0f41ed2152cd.jpg) 
 

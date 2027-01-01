@@ -98,7 +98,11 @@ reprint_of:
 
 *This article originally appeared on October 16, 2002.*
 
+<div class="drop-cap">
+
 We often take reader surveys here on MagicTheGathering.com regarding the look, feel, and quality of the site. And there are two things people always want: more updates and more strategy.
+
+</div>
 
 Well, we're listening, and here are the two things we've come up with: 
 

@@ -59,7 +59,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      &#10;      &#10;      <div id="magic1">Multi&#10;            </div>&#10;      &#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 This is the biweekly audio podcast for DailyMTG.com.
+
+</div>
 
 > *   [**Episode 3 - "Mystical Web Producer"**](https://media.ormos.uk/e0/9e/e09e8b1c90a1ae286c87c11aa816da93857f18625f3cf992459a9377c9a44454.mp3) : *(55:21)* In this episode Trick, Tifa, and Mike talk with Web Producer (and Arcana author) [Monty Ashley](https://web.archive.org/web/20121030000000/http://www.wizards.com/magic/magazine/archive.aspx?author=monty%20ashley). They talk about *Return to Ravnica* Game Day, the **Magic Online** Community Cup, and Halloween! (13 MB)
 > 

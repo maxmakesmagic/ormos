@@ -82,7 +82,11 @@ render_recovery: []
 
 [Download ******Magic** Online****](https://web.archive.org/web/20140430000000/https://accounts.onlinegaming.wizards.com/) 
 
+<div class="drop-cap">
+
 Starting this Saturday (May 3, 2014) there will be a number of events available to enter on **Magic Online** where the entry fee will be zero event tickets!
+
+</div>
 
 You read that right! ZERO! That means you don't have to pay anything to enter, including product!
 

@@ -81,6 +81,10 @@ render_recovery: []
 ---
 [](https://web.archive.org/web/20050601000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/sok/ayumi)
 
+<div class="drop-cap">
+
 Ready for the final *Saviors of Kamigawa* legend vignette? 
+
+</div>
 
 This week's story is "[The Last Visitor](https://web.archive.org/web/20050601000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/sok/ayumi)" by Jay Moldenhauer-Salazar, a follow-up tale about desperate monks on the edge of the Jukai Forest, and the kami who answers their call. Enjoy!

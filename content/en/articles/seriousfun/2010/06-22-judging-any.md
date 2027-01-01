@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: a0471677e97414e3466ce89a661b09dd243d6a927655911bf5e4102f244209a5
 ---
+<div class="drop-cap">
+
 Even the most simplistic of games have specific rules that must be followed to participate. The unstated goal of playing a game is to find a path or process to achieve a desired outcome: generally speaking, *to win*. Games like "Tag" are as simplistic as the brevity of their rules would suggest, while **Magic** is as complicated as dealing with more than 11,000 unique pieces and dense, multi-page rules structure would imply. Rules are important for reasons beyond simply outlining how to play; they provide a consistent experience across anyone engaged in the same game.
+
+</div>
 
 To say that **Magic** is complicated may be an understatement. I recall reading the instruction booklet my friend had from a *Mirage* Starter Deck. It took some time and trial, and a lot of error, but we felt we were playing the game correctly. Of course, some friends at school took offense to the way we were playing as they interpreted things slightly differently. It ultimately turned out we were all wrong—let me tell you from firsthand experience that *Sixth Edition* was amazingly easy to understand when the rules change occurred (and made the ***Magic** 2010* changes look minor).
 

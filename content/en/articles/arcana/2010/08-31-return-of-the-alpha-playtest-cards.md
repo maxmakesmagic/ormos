@@ -117,7 +117,11 @@ render_recovery:
   - Click here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 You know, it's been awhile since we took a look at **Magic**'s earliest collectibles: the Alpha playtest cards. And there are still some fascinating tidbits in there. So let's get moving!
+
+</div>
 
 ![](https://i.ormos.uk/f6/3f/f63f76218a8e0284f2739f328a5b6af84d8fa27737f29e3af041f506bf31c922.jpg)
 

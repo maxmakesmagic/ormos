@@ -201,7 +201,11 @@ render_recovery:
   - Titanic Growth
   occurrences: 144
 ---
+<div class="drop-cap">
+
 Remember last week when you saw [the *Innistrad* Intro Packs](/en/articles/arcana/2011/09-14-world-records)? And you vowed to come back next week to see the decklists? Good news! That next week is now *this* week! So here they are!
+
+</div>
 
   
 

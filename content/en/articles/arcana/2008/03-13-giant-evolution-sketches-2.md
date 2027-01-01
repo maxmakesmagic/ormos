@@ -52,7 +52,11 @@ archive_source:
   sha256: d6d9c8907579ea4231fc19ff4e44062c1dfdc8513aeb58ca9e2385bf7d965238
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As you know, **Magic** artists sometimes take more than one crack at a piece before they hit the nail on the head. Although that makes it sound like they're painting with hammers (not true, as far as we know), it's really because the art director frequently has specific goals. Take, for example, [Giant's Ire](https://web.archive.org/web/20080313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant%27s+Ire):
+
+</div>
 
 ![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/magic/images/mtgcom/arcana1000/1546_Giants_Ire_Sketch1.jpg)
 

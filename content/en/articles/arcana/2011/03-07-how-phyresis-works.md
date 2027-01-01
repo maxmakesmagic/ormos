@@ -91,7 +91,11 @@ render_recovery:
   - Phyresis
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Consider, if you will, Phyresis. The *Mirrodin Besieged* Style Guide has this to say:
+
+</div>
 
   
 

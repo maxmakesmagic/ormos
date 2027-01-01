@@ -732,7 +732,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Finally, Artifact Creature Week! I had anticipated this a while back. I like to keep a column or two in my pocket (just in case, right?), and it was a given that Artifact Creature Week would pop up on the calendar. I had an awesome *Onslaught* block deck exploiting the obvious synergies between Tribal Golem and Proteus Machine, along with, um, hm. No matter. *Eighth Edition* delivers the goods: it's got six artifact creatures, and two of them even cost less than ![6 Mana](https://i.ormos.uk/2d/12/2d12c8318f11a9188ce9fdd831b87ed97536df32e65841004ce583d399c4b454.gif) mana! One of those can even attack! All right, I admit it wasn't a scintillating article. Truth be told, it doesn't even exist and I was lying to you, my dear, trusting readers, for shameful comedic effect. It's a good thing that Artifact Creature Week rolled around just after the release of *Mirrodin*. What a coincidence, huh?
+
+</div>
 
 *Mirrodin* has a whopping 49 artifact creatures in it. Compare this to the 1 in *Scourge*, 1 in *Onslaught*, 5 in *Odyssey*, and 0 in *Torment*, *Judgment*, and *Legions*. This is normally where I'd make some snide comment poking fun at the *Mirrodin* artifact creatures, but I ran into a bit of a problem with that: They're all good. Some are meant for Limited, some are Constructed tournament-worthy, and some are goofy but fun in casual. But, unfortunately, there's nothing truly deserving of any kind of scorn or derision. Except Omega Myr.
 

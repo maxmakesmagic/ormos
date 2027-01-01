@@ -72,7 +72,11 @@ render_recovery: []
 ---
 ### Show your colors. The ultimate design battle has begun.
 
+<div class="drop-cap">
+
 Ever wanted to see your **Magic** themed artwork on shirts, hats, even SHOES? **Magic: The Gathering** has partnered with RYZ to make that happen. We bring you the "Show Your Colors" competition.
+
+</div>
 
 **Its go time!** All you artists and designers with a passion for **Magic** can now submit your best **Magic**-themed work and maybe YOU will [RYZ to the top](/en/articles/event-coverage/2008/05-24-feature-designing-coverage)! The winner receives design immortality ... as well as $1000 and an uncut foil sheet of **Magic** cards.
 

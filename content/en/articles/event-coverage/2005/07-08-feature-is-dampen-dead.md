@@ -43,7 +43,11 @@ archive_source:
   sha256: 4f22e5b23c37868e411208420ecafeb4e500280cb0f9269a36bf168b3d21d82b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Way back when, Brian Weissman created a deck that dominated **Magic** to such a great extent that it was simply referred to as "The Deck." A blue-white control deck, it was as defensive as any **Magic** has ever seen, with merely a pair of [Serra](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra) Angels with which to deliver the killing blows. Ever since, Constructed players have revelled in the Weissman ideal, taking their opponents to the brink of madness with seemingly impenetrable defences and a win condition that only really kicks in once they have already "won" by establishing control.
+
+</div>
 
 ![Dampen Thought](https://i.ormos.uk/51/dc/51dc27ee8b09a7b84cf5f5d644220cb1b29e82caad14f9a9469bd8c4cd1c1c2e.jpg)
 

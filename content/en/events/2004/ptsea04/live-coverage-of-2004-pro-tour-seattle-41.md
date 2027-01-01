@@ -1048,7 +1048,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Viridian Longbow" src="https://i.ormos.uk/c6/9c/c69cd7776119f8c6c4d8b527990b02a2fff8c311dfda51e8a5e94fd76711cf25.jpg"></a></figure>
 
+<div class="drop-cap">
+
 The Magic Pro Tour history is filled with stories of David versus Goliath. This PT Seattle match set up with that very theme.
+
+</div>
 
 Pocket Rockets (Russell, Derro, Wood) have made it to the Top 4 in their first Pro Tour ever, qualifying on their first try at a local Toronto PTQ. Across the table is Von Dutch (Remie, Wiegersma, Cornelissen), a threesome who might not remember what PTQ stands for. The PT-points qualified team hasn't needed to play in a PTQ in a long time. They have seven Top Eights between them not including today. A discussion of which one of the three is the best player is pointless because they are all so good and so close in skill.
 

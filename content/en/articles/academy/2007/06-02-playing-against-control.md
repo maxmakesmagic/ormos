@@ -384,7 +384,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 **Hello, and welcome to Magic Academy!** This week we'll be looking at the most common and effective strategies used against the control deck type.
+
+</div>
 
 A control deck is one that avoids *racing* and attempts to slow the game down by executing an attrition plan. Once it does, it capitalizes off its slower, but more powerful, cards.
 

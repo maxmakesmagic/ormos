@@ -68,7 +68,11 @@ archive_source:
   sha256: d1eb496bd83832b86d151fa3b3b40b032f4042de7f854fc6298653147f895982
 render_recovery: []
 ---
+<div class="drop-cap">
+
  **Magic**'s October 2012 set, code-named "Hook," is called *Return to Ravnica*.
+
+</div>
 
   
 

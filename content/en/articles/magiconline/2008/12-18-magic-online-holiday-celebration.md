@@ -68,7 +68,11 @@ archive_source:
   sha256: 92d9f11687d41b85fbdac0c78d891f9fae5a4e7281a591f53fddc8d8daf2f1b1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As a thank you to our players, Wizards of the Coast will be running a series of special events and promotions during its 2008 **Magic Online** Holiday Celebration. 
+
+</div>
 
 The 2008 Magic Online Holiday Celebration will run between 10 AM PST/1800 UTC Friday December 19 and 10 AM PST/1800 UTC Monday January 5.
 

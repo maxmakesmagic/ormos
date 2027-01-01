@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ## Paul Cheon vs. Luis Scott-Vargas
 
+<div class="drop-cap">
+
 Luis Scott-Vargas was called the best player in the Top 8 by (now) former U.S. National Champ Antonino De Rosa before he beat De Rosa in the quarterfinals. Now the man nicknamed "Fob" has to face his toughest challenge of the weekend, teammate Paul Cheon. Like Scott-Vargas, Cheon is also a California native, though unlike Scott, Paul lives in SoCal. The 21-year-old student is a member of Luis's **Magic** *Online* clan, and they even lived at each other's houses while preparing for Pro Tour-Charleston. Now they have to face a 59-card mirror match, with Cheon's deck missing a Kokusho because he couldn't find another one in real life, though his online account apparently would not have that problem.
+
+</div>
 
 ![](https://i.ormos.uk/72/74/7274bb0f4e284b64e9859eb21f8f084e3f9dd5063ea5599cbeb89b1e7ff87fd2.jpg)*Paul Cheon jokes around.*
 

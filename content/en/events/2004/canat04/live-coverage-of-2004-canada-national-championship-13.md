@@ -88,7 +88,13 @@ render_recovery:
   - Slobad, Goblin Tinkerer
   occurrences: 72
 ---
-![](https://i.ormos.uk/25/66/256656003b83b8b41dec14a31ffee0a4322d0c35c533c6a60566a3480abe5580.jpg) Toronto's Jingpeng Zhang is definitely playing the deck of the tournament. His Obliterate deck worked wonders against the control-heavy field, and with March and a solid board, he has plenty of game against Affinity. The same can't be said about Rood's Affinity. His appearance in the Top 8 was won in the Limited portion, where Rood swept all six rounds. Before the match, Rood's 2020 teammate Elijah Pollock confided that it was a tough match for Rood.
+![](https://i.ormos.uk/25/66/256656003b83b8b41dec14a31ffee0a4322d0c35c533c6a60566a3480abe5580.jpg)
+
+<div class="drop-cap">
+
+Toronto's Jingpeng Zhang is definitely playing the deck of the tournament. His Obliterate deck worked wonders against the control-heavy field, and with March and a solid board, he has plenty of game against Affinity. The same can't be said about Rood's Affinity. His appearance in the Top 8 was won in the Limited portion, where Rood swept all six rounds. Before the match, Rood's 2020 teammate Elijah Pollock confided that it was a tough match for Rood.
+
+</div>
 
 Rood won the critical coinflip and opened with Arcbound Worker. Zhang played *Mirrodin*'s Core and passed it back. Rood hit for one and then showed that he had the draw to beat: Double Frogmite, Disciple of the Vault. Zhang charged up his Core, then played a Talisman of Progress and took a point to set up with Serum Visions. He was short on lands, and facing a heck of a clock. He kept Wrath of God on the top.
 

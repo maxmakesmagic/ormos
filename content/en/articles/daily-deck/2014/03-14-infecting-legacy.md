@@ -118,7 +118,11 @@ render_recovery:
   - Viridian Corrupter
   occurrences: 44
 ---
+<div class="drop-cap">
+
 Tom Ross is known for making unconventional choices during deck building and winning anyway. Last weekend was no exception, as he finished in the Top 4 of the [StarCityGames Legacy Open in Atlanta](http://www.starcitygames.com/events/010314_atlanta.html) with GU Infect. While Infect is a relatively known quantity in Legacy, it doesn't see a lot of play. There are just too many sweet decks to choose from, and Infect is often left sitting on the sidelines. However, Tom is attempting to change that. 
+
+</div>
 
  ![Glistener Elf](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Glistener%20Elf&options=) 
 

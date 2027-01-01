@@ -60,7 +60,11 @@ archive_source:
   sha256: b74ffdd8693ffdbf34cdf5169f1b50d8a7ee60a183ddf454d4d4ff135961fd47
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week we have a special **double batch** of *Saviors of Kamigawa* desktop wallpaper (thanks to Jen Page, magicthegathering.com's graphic designer whiz)!
+
+</div>
 
 First, in honor of our final [legend vignette](/en/articles/arcana/2005/06-01-meet-the-saviors-ayumi-the-last-visitor), there's **[Ayumi, the Last Visitor](https://web.archive.org/web/20050603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ayumi%2C+the+Last+Visitor)** by rk post.
 

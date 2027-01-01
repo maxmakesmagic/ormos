@@ -71,7 +71,11 @@ archive_source:
   sha256: 9f0424eb4ae72ee0c57c04495a9fd2b379dc8e58cc5aa2fe19bc08fb945bc876
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features a frequently requested piece of equipment: Terese Nielsen's [Silverskin Armor](https://web.archive.org/web/20110218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silverskin+Armor) artwork from [*Mirrodin Besieged*](https://web.archive.org/web/20110218000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/mirrodinbesieged). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

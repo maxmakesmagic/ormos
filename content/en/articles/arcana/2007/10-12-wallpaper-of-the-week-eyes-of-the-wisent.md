@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Aleksi Briclot's **Eyes of the Wisent** from the *Lorwyn* set. Enjoy.
+
+</div>
 
   
 

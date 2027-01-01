@@ -92,7 +92,11 @@ archive_source:
   sha256: cccb53c772c9a6af5a692e704b65ae7853ca2397c0de882631854d6d3916ed9f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Cantrips. So simple, yet so beautiful. First, a definition. How did this word that my spellchecker doesn't recognize, this word that has never appeared on a **Magic** card, become part of the game's vernacular?
+
+</div>
 
 Dictionary.com tells me that *cantrip* is a Scots word meaning a magical spell or a witch's trick. Okay, but a word like that shouldn't catch on so easily. No, the roots of this word come from **Magic: The Gathering**'s grandpappy, **Dungeons & Dragons**.
 

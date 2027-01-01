@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ## Eugene Harvey vs. Osyp Lebedowicz
 
+<div class="drop-cap">
+
 Former roomies - and TOGIT/CMU brain factory members until Osyp kicked Eugene out due to his frightening diet of hamburgers, Coke and Andy Capp fries - these guys remain the best of friends, kinda, sorta, no, not really; the animosity was in the air. 
+
+</div>
 
 ![](https://i.ormos.uk/48/7d/487dd493ac173bd87b92768a74ac26eae5ed0e68da9eb256c790aa5f73f232f8.jpg)*Osyp Lebedowicz puts the 'grrr' in 'grudge match.*
 

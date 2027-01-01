@@ -132,7 +132,11 @@ render_recovery:
   - a glowing neon hint
   occurrences: 1
 ---
+<div class="drop-cap">
+
 My preview card this week is one with a Pro Tour pedigree—and one that has been moonlighting in Commander decks and Cube Draft collections while it has been out of Standard rotation. With this artifact's first appearance in a core set, since its first appearance in *Mirrodin*, only time—and week after week of Standard open tournaments—will tell if it can make a new life for itself in the upcoming Standard.
+
+</div>
 
 Let's take a look at a deck that won a Pro Tour with the card in question. You have to go back almost a decade to [Pro Tour New Orleans](/en/articles/event-coverage/2003/11-02-live-coverage-of-2003-pro-tour-new-orleans) and the topically named George W. Bosh...
 

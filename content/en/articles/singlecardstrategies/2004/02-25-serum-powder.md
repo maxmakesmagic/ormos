@@ -72,7 +72,11 @@ archive_source:
   sha256: b12e8b72c1625a6b749b573bb68cddc38e7ab1a4690d82776a2f9b8b5f005114
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Every time a set comes out, we see spoilers on them. "You get to do *what*?" was one of the first things I thought when I saw Serum Powder (in that version of the spoiler, it was a colorless land I think). 
+
+</div>
 
 ![Serum Powder](https://i.ormos.uk/b6/4f/b64fcd19a7d88e996bc604b0857bf7d8748004b34f9a2d083a4d0fd3c72ce196.jpg)
 

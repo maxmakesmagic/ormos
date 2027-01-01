@@ -254,7 +254,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 So I was playtesting…" said Olivier Ruel as he arrived at the table for his semifinal match. "Neither one of our decks won a game when we went second. I *really* hope I win this die roll."
+
+</div>
 
 ### Game 1
 

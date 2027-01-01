@@ -52,7 +52,11 @@ archive_source:
   sha256: eba221ab0868a721402a1aee8257ac593f889f38dc3a4bcad88bd7b53f78f3d9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today I’m not going to do an overview of last week’s metagame and the latest deck tech, as I was too busy slinging spells and sight-seeing in Florence last weekend to find enough time or an internet connection to report on the Premier Events. Instead, I wrote a discussion of the game of **Magic** from several theoretic frameworks.
+
+</div>
 
 ![Gifts Ungiven](https://i.ormos.uk/70/80/7080bee3b203975a75a14095b091e6a565262d949d818c8c44e2c6396d0c4f01.jpg)
 

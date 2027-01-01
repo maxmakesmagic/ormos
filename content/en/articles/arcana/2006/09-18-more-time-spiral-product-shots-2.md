@@ -76,7 +76,11 @@ archive_source:
   sha256: dadfd4fc41fe840b39e234b7398093b808fb643b741ac287790d929567d4b617
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Oh, *Time Spiral*, won’t you ever get here?
+
+</div>
 
 Won’t your display boxes ever proudly display those amazing spell-packed boosters to all?
 

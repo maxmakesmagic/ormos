@@ -97,7 +97,11 @@ render_recovery:
   - Shatterstorm
   occurrences: 29
 ---
+<div class="drop-cap">
+
 Today I'm going to look at a possible Modern deck that could be built after the release of the upcoming core set, ***Magic** 2014*. M14 will have a new card called [Young Pyromancer](http://multiplayerblog.mtv.com/2013/05/22/magic-2014-duels-of-the-planeswalkers-exclusive/), who gives you a 1/1 Elemental token whenever you cast an instant or sorcery spell, which is something Storm decks are generally in the business of doing many times. However, many Storm decks have little use for some 1/1 Elemental tokens. This deck, on the other hand, seeks to take full advantage. 
+
+</div>
 
  ![370480](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&MultiverseId=370480&options=) 
 

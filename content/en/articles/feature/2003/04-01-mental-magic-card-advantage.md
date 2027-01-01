@@ -78,7 +78,11 @@ render_recovery: []
 ---
 *This is Part 3 of the Mental **Magic** series. – **[PART 1](/en/articles/feature/2003/02-11-mental-magic-the-beginning)** – **[PART 2](/en/articles/feature/2003/02-19-mental-magic-basic-strategy)***
 
+<div class="drop-cap">
+
 Last time, I promised you that before I went into our next exploration of the intricacies of Mental **Magic**, I would address some questions and concerns from both email and the message boards. Many of the questions are similar, so I thought that this forum would be a good place to answer them.
+
+</div>
 
 > *"My friends and I were playing Mental **Magic**, and we got into a fight about the landwalk ability. Do all lands count as every land or can you just tap them for any color mana? It would be great if you could clarify this for us.*
 

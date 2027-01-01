@@ -87,7 +87,11 @@ archive_source:
   sha256: 39b5203e13244e9ba5143dcb7409bfe1b8a767857cb49e55cd4f4857f14b5bf9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time for another installment of **Walking the Planes**! But first, here are convenient links to the previous episodes.
+
+</div>
 
 *   [**Episode 1**: Civilized](http://www.youtube.com/watch?v=T96mUv1NcgM)
 *   [**Episode 2**: Exalted](http://www.youtube.com/watch?v=r1i1G6FuI8U)

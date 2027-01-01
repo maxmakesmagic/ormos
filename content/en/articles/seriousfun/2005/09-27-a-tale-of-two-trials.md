@@ -76,7 +76,11 @@ archive_source:
   sha256: 3991f5bb198e9628a904a2ce2984084f0cb31178b8e54a800ef559e79e748d2b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Since we didn't touch on our [reader-driven alternate format](https://web.archive.org/web/20050927000000/https://magic.wizards.com/en/articles/archive/serious-fun/mental-merge-2005-08-16) last week, here's an update on how the cost vote ended up:
+
+</div>
 
 <table><thead><tr><th colspan="3">POLL #1: What should this ability cost?</th>&#10;	</tr></thead><tbody><tr><td>One mana, remove a card in your hand of the correct type from the game. (The new spell is a copy of the removed card.)</td>&#10;			<td>1959</td>&#10;			<td>53.9%</td>&#10;		</tr><tr><td>Two mana, remove a card in your hand from the game, reveal a second card in your hand of the correct type. (The removed card is gone, the revealed card is copied to create the new spell.)</td>&#10;			<td>931</td>&#10;			<td>25.6%</td>&#10;		</tr><tr><td>Sacrifice three non-token permanents, reveal a card in your hand of the correct type. (The revealed card is copied to create the new spell.)</td>&#10;			<td>249</td>&#10;			<td>6.9%</td>&#10;		</tr><tr><td>Pay 5 life, remove a card at random from the game, and then reveal your hand. Choose a card of the correct type and put it on the stack. After resolution of the new spell, shuffle both spells into their owners' libraries.</td>&#10;			<td>249</td>&#10;			<td>6.9%</td>&#10;		</tr><tr><td>Remove your hand from the game. (Choose one card of the correct type from it to be the new spell.)</td>&#10;			<td>245</td>&#10;			<td>6.7%</td>&#10;		</tr><tr><td><b>Total</b></td>&#10;			<td><b>3633</b></td>&#10;			<td><b>100.0%</b></td>&#10;		</tr></tbody></table>
 

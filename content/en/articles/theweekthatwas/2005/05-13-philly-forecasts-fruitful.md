@@ -76,7 +76,11 @@ archive_source:
   sha256: 47925e8eaa1f7192f2e36e73d20f3889ca5256696f0d89f7cfe07e9f1d9aa89a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A number of predictions were made regarding the Top 8 of this past weekend's [Pro Tour-Philadelphia](/en/events/2005/ptphi05/szleifer-seizes-sunday). Two in particular necessitate review. Osyp Lebedowicz made the heady claim that there would be four North Americans in the Top 8, while Tim Aten and company announced the formation of a new North American squadron that would be Taking Back Sunday (in name and action). 
+
+</div>
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/8d/4f/8d4f524f53b788a1e28092809c474672f94f16f1513d0c31f6729a1767e2c39a.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Gadiel Szleifer captured the first individual title for a U.S. player in two years.</td>&#10;    </tr>&#10;  </tbody></table>
 

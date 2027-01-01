@@ -76,7 +76,11 @@ archive_source:
   sha256: 59ff0992c1ae0dc6e522a2f168c25bdce2343f26e452df38c5a36d97bd729061
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the first week of the *Mirrodin* previews! You have no idea how excited I am to say that. You see, designers don't get a chance to lead the design of a set all that often. And a large set? I've been here eight years and *Mirrodin* is only my third (*Tempest* and *Odyssey* being the other two). And this is not just any set. This is a set I feel extra proud about. It's got a cool theme (more on that in a second), fun mechanics, an amazing new environment, and just scores of really interesting cards. I'm bursting like a proud papa. And I have been… for a year.
+
+</div>
 
 That's right. My work on *Mirrodin* ended a year ago. At the start of every September, design hands over the large expansion to development. And remember, we started working on the design a year before that. *Mirrodin* has been part of my life for a long time and you guys are just now starting to get the first glimpses. So as you can see, I'm quite excited to finally get a chance to share *Mirrodin* with all of you. Well, at least a small piece of it. And you guys are in for a treat because I'm starting with one of my favorite cards in the set using my favorite mechanic. 
 

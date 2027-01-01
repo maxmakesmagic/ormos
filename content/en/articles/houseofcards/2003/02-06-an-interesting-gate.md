@@ -567,7 +567,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 When Bennie Smith, of "[Single Card Strategy](https://web.archive.org/web/20031004081328/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=singlecardstrategy)" fame, and I started discussing the *Legions* set, we inevitably compared our lists of favorite cards. One of the cards on my list was Celestial Gatekeeper. My list, not Bennie's. This isn't a humongous shock, as two deckbuilders are bound to be attracted to a different sample of cards when a new set comes out. In fact, I think the whole of our conversation about Celestial Gatekeeperwent something along these lines . . .
+
+</div>
 
 <figure class="card-frame"><a><img alt="Celestial Gatekeeper" src="https://i.ormos.uk/fb/56/fb56a0ee6b2af37fb040ffa8c6ffbf79ec211f5cf4ecbe5c2e9c3c888d28c386.jpg"></a></figure>
 

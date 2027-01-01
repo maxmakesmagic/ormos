@@ -196,7 +196,13 @@ render_recovery:
   - Darksteel Colossus
   occurrences: 1
 ---
-![](https://i.ormos.uk/c2/6d/c26dcff7dc5b94c678e5c6ecb188f45bd516af7c928d2d35af6393211cf9e40b.jpg) Response to [the first Cosmic Larva Quiz](/en/articles/seriousfun/2005/11-15-take-our-cosmic-larva-quiz), this column's **Magic**-related response to the better known "Cosmo Quiz" of women's magazines, was tremendous. I have therefore resolved to beat this successful device into the ground, until you are all sick of it. Here's Quiz #2.
+![](https://i.ormos.uk/c2/6d/c26dcff7dc5b94c678e5c6ecb188f45bd516af7c928d2d35af6393211cf9e40b.jpg)
+
+<div class="drop-cap">
+
+Response to [the first Cosmic Larva Quiz](/en/articles/seriousfun/2005/11-15-take-our-cosmic-larva-quiz), this column's **Magic**-related response to the better known "Cosmo Quiz" of women's magazines, was tremendous. I have therefore resolved to beat this successful device into the ground, until you are all sick of it. Here's Quiz #2.
+
+</div>
 
 Quizzes in fashion magazines are always asking the irrelevant stuff: how much does your boyfriend like you? Are you a procrastinator or a doer? What does your belief in horoscopes say about your likelihood to die miserable and alone?
 

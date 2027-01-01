@@ -84,7 +84,11 @@ archive_source:
   sha256: 6a578d217bbfc495a45724a1889badb9b0ae2651676d1acc8ff207b9263e58ad
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey!
+
+</div>
 
 This is Steve Sadin and I'm your new full-time host for Limited Information.
 

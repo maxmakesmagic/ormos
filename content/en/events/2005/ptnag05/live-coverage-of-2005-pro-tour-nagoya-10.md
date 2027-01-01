@@ -246,7 +246,11 @@ render_recovery:
 ---
 ### Round 2: Julien Nuijten vs. Kenichi Fujita
 
+<div class="drop-cap">
+
 Julien Nuijten, at a mere 15 years of age, is the reigning World Champion of **Magic**. He attended Worlds in San Francisco as a member of the Dutch national team and ended up winning the whole thing -- quite an accomplishment for his first Pro Tour. Kenichi Fujita, on the other hand, is a grizzled veteran who won the first Grand Prix held in Japan, then followed it up with another win in Taipei. He also finished 14th in Amsterdam, the most recent Rochester event. This match is a classic example of youth versus experience. Both players were 0-1 and looking to salvage a respectable record from the draft.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/9c/b4/9cb4596ffa59eeefd358484a9aa2bb6618daa01dd1dfa4575d2efaa21f99fde2.jpg"><br><i>Julien Nuijten, more than just a pretty face.</i></td></tr></tbody></table>
 

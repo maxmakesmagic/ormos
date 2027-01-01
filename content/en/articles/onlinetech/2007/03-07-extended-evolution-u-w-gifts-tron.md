@@ -790,7 +790,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello everyone! I hope you are enjoying the **Magic** *Online* *Planar Chaos* release events. Today I do not have any Constructed Premier Events to report on, as they are not running during release events. And even if they were, well, I appear to be stranded in the only hotel in Singapore that does not provide an Internet connection, so logging on to **Magic** *Online* would be kind of hard. The area around the hotel does offer many ladies, as I accidentally booked a hotel in the city's red light district. Of course, this meant I had to endure unnecessary jokes from my roommates and travel companions Raphael "OMG" Levy and the Ruel brothers all stay long about my presumed intentions. But hey, how was I supposed to know anything about the hotel area when I booked? The awkwardness was complete every time we took a taxi back from the convention center and showed an address in the red light district. Taxi drivers never believed we just wanted to go back to our hotel, they often figured it was just an excuse. We usually got (well-intended) warnings, advice, recommendations and winks from the taxi drivers, but at least that makes for some good travel stories.
+
+</div>
 
 ![Wanderlust](http://www.wizards.com/magic/images/cardart/4E/Wanderlust.jpg)
 

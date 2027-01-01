@@ -68,7 +68,11 @@ archive_source:
   sha256: 516f3ffb3cb6f48a389b6516fdbc16e294f0522a31d1b12bfe11828d212fb9b5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 What do you think of when I say "May 7" to you? If you said "the *New Phyrexia* Prerelease," then you're correct! Except that's not the May 7 event we're talking about today. So an even more correct answer would be "Free Comic Book Day!"
+
+</div>
 
 [Free Comic Book Day](http://www.freecomicbookday.com/) is a single day—the first Saturday in May each year—when participating comic book shops across North America and around the world give away comic books absolutely **FREE**\* to anyone who comes into their stores.
 

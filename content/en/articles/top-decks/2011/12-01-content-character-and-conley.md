@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Do me a favor and chunk out the next thirty seconds.
+
+</div>
 
   
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: 17455b063b92a21d9e97579d6773fcd5ad8fbef9053af619c9d63d41b4fe95ae
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Thursday, which means that tomorrow is Friday. And *that* means that tomorrow night is [Friday Night **Magic**](/en/articles/event-coverage/undated/friday-night-magic-6)! Since we're now in June, there's a new card being given out at FNM. Check it!
+
+</div>
 
 ![Rhox War Monk](https://i.ormos.uk/68/9b/689b14f30ff0ed21dc8949b23756676ac01ea62ec5d2d267d8ad7f64ee3bd025.jpg "Rhox War Monk") 
 

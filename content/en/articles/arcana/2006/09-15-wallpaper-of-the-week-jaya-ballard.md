@@ -79,7 +79,11 @@ archive_source:
   sha256: 759e42270850bdff33c811192bc799e6810c358ab14c5b0c0df5934a4ec94179
 render_recovery: []
 ---
-T this week's desktop wallpaper is Matt Cavotta's **Jaya Ballard, Task Mage** from the *Time Spiral* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Matt Cavotta's **Jaya Ballard, Task Mage** from the *Time Spiral* set. Enjoy.
+
+</div>
 
   
 

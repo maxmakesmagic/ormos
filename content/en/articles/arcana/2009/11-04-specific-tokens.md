@@ -95,7 +95,11 @@ render_recovery:
   - Turntimber Ranger
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Sometimes, tokens are generic. The *Zendikar* Bird Token is, frankly, just a bird:
+
+</div>
 
 ![](https://i.ormos.uk/4c/67/4c67cf702c035dc13464a1913899d194a5219489cc39508e590d4865d6afcf81.jpg)
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: 43749adbe5c7e7589e32f464be1c24976cba969be3b714e231e09d01d4da7060
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Have you recovered from the *Theros* Game Day? You know, where you faced down the Hydra? We got a lot of awesome feedback from people who took part in it, and we're excited to tell you all that we've got a new, though similar, challenge lined up for the *Born of the Gods* Game Day! 
+
+</div>
 
 The sixth challenge on the [Hero's Path](http://www.mtgherospath.com/) is to "Battle the Horde" on March 1-2, 2014, at the *Born of the Gods* Game Day! 
 

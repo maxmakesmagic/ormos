@@ -67,7 +67,11 @@ archive_source:
   sha256: 86bc9c1d8276086d0f19d933eb32290d64c0dbad5d05e72a63b133b5f823f2e2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research, DailyMTG.com's exclusive [Magic Online](https://web.archive.org/web/20130926000000/https://accounts.onlinegaming.wizards.com/) column. Last weekend, we had the opportunity to play in the *Theros* Prerelease. **Magic Online***Theros* Prerelease events start October 4; the release of the first set in a new block is the perfect time to get back into serious **Magic** mode. Getting involved in **Magic Online** gives us the convenience of drafting whenever we please. Convenient drafting leads to frequent drafting, and frequent drafting leads to masterful drafting. Today, I'd like us to talk about the Limited lessons I've learned from my Prerelease events and the drafts my friends and I did with the prize packs.
+
+</div>
 
 At my midnight Prerelease event, I went to Gamer's Edge in Kearny, New Jersey, and chose the Path of Ambition. My [Abhorrent Overlord](https://web.archive.org/web/20130926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abhorrent+Overlord) did a serious amount of work. I opened up a healthy dose of reasonably strong white creatures and [Heliod, God of the Sun](https://web.archive.org/web/20130926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heliod%2C+God+of+the+Sun). I played a number of great games, including one game where I was planning to deck my opponent who had one card left in his library, only to discover that it was a [Bow of Nylea](https://web.archive.org/web/20130926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bow+of+Nylea); my opponent used the [Bow of Nylea](https://web.archive.org/web/20130926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bow+of+Nylea) to put his four best cards back on the bottom of his library and eventually grinded me out of the game. Despite that game, I was able to win all my matches to finish the finals at 7:15 a.m.
 

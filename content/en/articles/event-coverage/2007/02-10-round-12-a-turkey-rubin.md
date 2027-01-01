@@ -43,7 +43,13 @@ archive_source:
   sha256: 7da7b9460dc7cd2047f7f4541b7e66a52343d731c7758cd4ed49472bf806bd59
 render_recovery: []
 ---
-![](https://i.ormos.uk/d3/70/d370cc546db512398abd1fbec3ee4a7f517f4b8de6f8535cbd39fca20f9914ba.jpg)*Olivier Ruel and Ben Rubin in a PT New Orleans grudge match… of sorts.*With just one more draft to go after this match, Olivier Ruel is currently at 9-3, while his opponent Ben Rubin is just a draw behind at 8-3-1. These players haven't faced each other yet this weekend, and in fact it turns out they haven't played each other since all the way back to Pro Tour - New Orleans, where they were matched up in the first round and ended up with a draw. Olivier quipped that it was the only point he got that weekend, his deck was so bad, drawing a laugh from Ben and the crowd.
+![](https://i.ormos.uk/d3/70/d370cc546db512398abd1fbec3ee4a7f517f4b8de6f8535cbd39fca20f9914ba.jpg)*Olivier Ruel and Ben Rubin in a PT New Orleans grudge match… of sorts.*
+
+<div class="drop-cap">
+
+With just one more draft to go after this match, Olivier Ruel is currently at 9-3, while his opponent Ben Rubin is just a draw behind at 8-3-1. These players haven't faced each other yet this weekend, and in fact it turns out they haven't played each other since all the way back to Pro Tour - New Orleans, where they were matched up in the first round and ended up with a draw. Olivier quipped that it was the only point he got that weekend, his deck was so bad, drawing a laugh from Ben and the crowd.
+
+</div>
 
 ### Game 1
 

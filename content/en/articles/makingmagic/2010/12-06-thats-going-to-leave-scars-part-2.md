@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: b6362869c97dc8ec0cea7f77a49799f56e813929a8f3497bb864412116747058
 ---
+<div class="drop-cap">
+
 Two weeks ago, I started going through *Scars of Mirrodin* to tell some stories about individual cards (Part 1 is [here](/en/articles/makingmagic/2010/11-22-thats-going-to-leave-scars-part-1)). I only got through "D," so it was clear that I needed a second part (and possibly more, but we'll see how it goes today). I'll cut my thesis paragraph short today to make room for more card-by-card stories.
+
+</div>
 
 ![](https://i.ormos.uk/27/59/2759af43b4a805f7d0bc5ab4fba0ac97a564cd6ccc7973482ff87548cf9f9b4c.jpg)![](https://i.ormos.uk/d8/77/d877d346e5b567dd5b5505d0e7bcbdd787161c3feccdc429c1503c770ab7bfaa.jpg)
 

@@ -1961,7 +1961,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to Fatty Week! I was hoping we'd have two weeks to explore this humongous topic, but it likes we'll have to shoehorn all of our big-butted-beastie goodness into the one-piece spandex-suit that is the five-day work week. We don't have much time (or space), so we'd best start the shoehorning pronto.
+
+</div>
 
 ![](https://i.ormos.uk/dc/88/dc88946dc283a50aa723d1c719e167ab4e4ee26f4e927c1318961d551801078e.jpg)
 

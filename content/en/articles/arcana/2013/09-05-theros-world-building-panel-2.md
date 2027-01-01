@@ -65,7 +65,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Last weekend PAX Prime happened here in Seattle, and it was awesome. Aside from thousands and thousands of gamers laying siege to Seattle, our epic **Magic** Party happened on Saturday, where we showed off a handful of *Theros* cards.
+
+</div>
 
 On Sunday, we brought a few hundred **Magic** fans into the Kraken Theatre and sat them down with some of R&D's creative team:
 

@@ -74,7 +74,11 @@ render_recovery: []
 ---
 ### About Last Week
 
+<div class="drop-cap">
+
 I hope you enjoyed [last week's April Fool's installment](/en/articles/weekinreview/2004/04-01-weekend-doubleheader) of Week In Review, because I sure enjoyed writing it. About two weeks prior to its publication, my editor Scott Johns called to let me know that magicthegathering.com would be doing an April Fool's special on April 1st – which is Thursday, so it was perfect for my column. 
+
+</div>
 
 “I do not want a shred of truth in your column this week,” said Scott. I was very happy to oblige. As you can imagine, there are plenty of fun pranks one can pursue with a column like Week In Review. The final version you saw was contributed to by Scott Johns, Monty Ashley and Mark Rosewater, in addition to my own writing.
 

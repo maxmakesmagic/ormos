@@ -43,7 +43,11 @@ archive_source:
   sha256: 1e19265da4fd894529cf50e1ae44b3960de8b433955d55d3b908889db65d8b35
 render_recovery: []
 ---
+<div class="drop-cap">
+
 These two former members of Team TOGIT were less than thrilled to be playing each other this early in the tournament. By early, I mean in the first round. And by former, I mean, well, there's a new team on the block.
+
+</div>
 
 Osyp and his comrades have (at least for this tournament) sworn off the TOGIT name and are going by the name of Seven Kings. Why? I have no idea. But I do know they're showing team spirit this weekend by wearing matching blue London Underground t-shirts.
 

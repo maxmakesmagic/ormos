@@ -107,7 +107,11 @@ render_recovery:
   - Slaughter Games
   occurrences: 46
 ---
+<div class="drop-cap">
+
 In honor of Gate Week, today we're looking at the best-performing Gate deck from [Pro Tour *Dragon's Maze*](/en/events/2013/ptdgm13/voice-raises-wescoe-above-all-at-pro-tour). Kenny Oberg, Dennis Rachid, and Daniel Ahlberg each won at least six matches with their Block Constructed deck, and the only ways it could win the first game were by activating Maze's End, or, much less likely, by attacking with Saruli Gatekeepers and burning the opponent out with Warleader's Helix (I would guess that never happened). (Dennis Rachid also played a single copy of Ætherling to have a reliable fallback plan if something went wrong for his Gates.) 
+
+</div>
 
  ![Maze's End](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Maze%27s%20End&options=) 
 

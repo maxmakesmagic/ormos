@@ -71,7 +71,11 @@ archive_source:
   sha256: 6d68a5b9975fe1d6fc3ca4da814047285460fff653b96f28fc94b4339468fa46
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**agic 2010** is coming. And does it have handsome boosters? Oh my yes!
+
+</div>
 
 Consider this valiant warrior:
 

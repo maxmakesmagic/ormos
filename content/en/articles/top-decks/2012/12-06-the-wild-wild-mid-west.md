@@ -208,7 +208,11 @@ render_recovery:
   - Royal Assassin
   occurrences: 386
 ---
+<div class="drop-cap">
+
 The TCGPlayer.com MaxPoint Championship was held in Indianapolis, Indiana, last week. The invitational event was the culmination of TCGPlayer's series for the year and attracted strong players packing many different Standard strategies. This is how the MaxPoint Championship Top 8 shook out:
+
+</div>
 
 ![](https://i.ormos.uk/0f/03/0f036e9f64e07a74c116d2ba2bed05e42e01c1674bcc4f42f6221ccf1ce1b34f.jpg)
 

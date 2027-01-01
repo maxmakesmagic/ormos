@@ -72,7 +72,11 @@ render_recovery:
   - Tooth and Nail
   occurrences: 17
 ---
+<div class="drop-cap">
+
 At this point, 16-year-old Gadiel Szleifer requires little introduction to most fans of the game. The Pro Tour-Philadelphia winner burst onto the scene as a precocious 14-year-old in New Orleans and has become one of the most successful Americans on the Tour. He somehow managed to post a 5-1 record on draft day despite the fact that he had played almost zero drafts since *Ravnica* came out, and as of 20 minutes before play started Friday, he still hadn't chosen an Extended deck. His default was still Affinity, and another strong performance could see Szleifer once again in Top 8 contention.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/07/2b/072b8bd430e0b8274a297ef4205025c945a28d438b7d8b117e4f8e58a4d1fb34.jpg"></div><div><i>Akira Asahara is looking for a big performance on the biggest stage.</i></div></td></tr></tbody></table>
 

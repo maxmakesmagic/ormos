@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's been a little while since the prerelease, and [everyone](/en/articles/limitedinformation/2004/09-27-champions-pre-release-impressions) [and](/en/articles/saturdayschool/2004/09-25-git-yer-gather-on) [their](/en/articles/latestdevelopments/2004/09-24-deck-of-many-things) [brother](/en/articles/theweekthatwas/2004/09-23-champions-and-near-champions) has written an [article](/en/articles/swimmingwithsharks/2004/09-22-champions-first-impressions) about it for good ol' **magicthegathering.com**. So, I won't write another prerelease article. I'll just write about the card that has gotten into my craw since the prerelease. Last week, I asked you which cards you wanted me to look at.
+
+</div>
 
 <table><thead><tr><th colspan="3"><b>What set should the next card in Single-card Strategies be from? </b></th>&#10;		</tr></thead><tbody><tr><td>A set not currently legal (yet)? (<i>Champions of Kamigawa</i>)</td>&#10;			<td>4808</td>&#10;			<td>59.9%</td>&#10;		</tr><tr><td>A Classic legal set? (Everything older than <i>Tempest</i>)</td>&#10;			<td>1338</td>&#10;			<td>16.7%</td>&#10;		</tr><tr><td>An Extended legal set? (<i>Tempest</i> thru <i>Odyssey</i> Block)</td>&#10;			<td>1036</td>&#10;			<td>12.9%</td>&#10;		</tr><tr><td>A Standard legal set? (<i>Mirrodin</i> and <i>Onslaught</i> Block)</td>&#10;			<td>840</td>&#10;			<td>10.5%</td>&#10;		</tr><tr><td><b>Total</b></td>&#10;			<td><b>8022</b></td>&#10;			<td><b>100.0%</b></td>&#10;		</tr></tbody></table>
 

@@ -70,7 +70,11 @@ archive_source:
   sha256: ebaaa663ca0053e3c52db88be47505b193953c358aff563b0d64080c771b04ea
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As we told you [last year](https://web.archive.org/web/20080908000000/https://magic.wizards.com/en/articles/archive/lorwyn-burn-swaps-2007-12-11), [Needle Drop](https://web.archive.org/web/20080908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Needle+Drop) and [Lash Out](https://web.archive.org/web/20080908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lash+Out) originally had each others' name and art (or, if you like, they traded rules text) because the needle, big as it was, just didn't look like it was worth three damage.
+
+</div>
 
 But that was only the end of [Needle Drop](https://web.archive.org/web/20080908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Needle+Drop)'s adventures. Let's go all the way back to its art description:
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: 7be5dfa78971f6ee93992cbf03252fe5b2936187274ddb6b3b1ecee84ea697be
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**agic** is by nature, a social game. That is why it isn't particularly surprising in this age of the professional gamer that we are seeing more and more **Magic** colonies spring up prior to Pro Tours. All you need is a house, a group of willing gamers, and a supply of cards, and you have a shot at breaking whatever the latest format happens to be.
+
+</div>
 
 With *Dissension* literally debuting for wide release on the day the Pro Tour began, more than a few of **Magic**'s brightest minds clustered together to sort the wheat from the chaff in this new block environment. Here's a look at some of the biggest colonies, what they discovered during their time together, and a glimpse at the success they had here in Prague.
 

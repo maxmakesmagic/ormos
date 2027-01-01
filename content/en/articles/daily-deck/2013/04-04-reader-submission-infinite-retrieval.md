@@ -121,7 +121,11 @@ render_recovery:
   - Rolling Temblor
   occurrences: 110
 ---
+<div class="drop-cap">
+
 Yiffy Savanah sent this deck in and I had to put it together on **Magic Online** and play it just to figure out how it would play out, despite the fact that Yiffy included a few paragraphs to explain it. I might as well show you those as a start: 
+
+</div>
 
  ![Mystic Retrieval](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Mystic%20Retrieval&options=) 
 

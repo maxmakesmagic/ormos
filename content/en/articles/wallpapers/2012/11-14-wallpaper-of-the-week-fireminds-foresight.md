@@ -70,7 +70,11 @@ archive_source:
   sha256: 1dd422f7de59473ddbbbc223bd6a8e27e5f0cb9f8032b624617c099924c130bb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Dan Scott's [Firemind's Foresight](https://web.archive.org/web/20121114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firemind%27s+Foresight) from [*Return to Ravnica*](https://web.archive.org/web/20121114000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/returntoravnica) . Enjoy.
+
+</div>
 
 There are other Izzet wallpapers you might not have seen! Check out the [Izzet Fan Kit](https://web.archive.org/web/20121114000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/guilds/izzet) for wallpapers of [Niv-Mizzet, Dracogenius](https://web.archive.org/web/20121114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Niv-Mizzet%2C+Dracogenius); [Nivix Guildmage](https://web.archive.org/web/20121114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nivix+Guildmage); and [Blustersquall](https://web.archive.org/web/20121114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blustersquall)!
 

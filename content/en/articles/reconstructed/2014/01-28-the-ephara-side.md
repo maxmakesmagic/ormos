@@ -94,7 +94,11 @@ render_recovery:
   - Decklist
   occurrences: 16
 ---
+<div class="drop-cap">
+
 B*orn of the Gods* is finally here! Or at least, it will be this weekend at Prerelease events across the globe. But for those Constructed deck builders out there, [the entire card list is up](https://web.archive.org/web/20140128000000/https://magic.wizards.com/en/node/644956) and it's time to usher in a new season of Standard decks. What does the new set have in store for us this time? 
+
+</div>
 
 I had a blast looking through a lot of the new decks you sent in—there are quite a few in there that looked strong, quite a few that looked interesting, and even a few that really made me smile at the uniqueness of what they were doing. If you're looking for a ton of new angles to look at Standard from, be sure to check out the honorable mentions section at the end of this article.
 

@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 333b07b1092ce3cc2cbbcf0884c00581669e9fc4322af2826bc8f49da9669d35
 ---
+<div class="drop-cap">
+
 Once ten years have gone by since a player first played in a Pro Tour, *and* assuming they can amass 100 career pro points during that span of time, they become eligible for the Pro Tour Hall of Fame. The list of players who can count themselves as Hall of Fame eligible is a small group who should be proud of their accomplishments. Smaller still is the list of elite players from that group who have been enshrined in that Hall. 
+
+</div>
 
 ![](https://i.ormos.uk/98/1f/981f3c60a2589ed1b4b18357893ab0336a1263e54d3fc175fbf5a08ee5def8ce.jpg)  
 

@@ -102,7 +102,11 @@ render_recovery: []
 
 *This column is written for players that can at least muddle their way through a game of Magic. If you're completely new to the game and don't know how to play at all, we recommend starting with [playmagic.com](http://playmagic.com/) and then returning to Magic Academy. Once you know the basics of getting through a game we'll take it from there!*
 
-Helloagain, friends. Today is going to be a heart-wrenching after-school special flipped on its head. One of us will confess something shocking. One of us will help the other one get better. Both of us will live until the end of the episode. Aside from that, I ain’t making any promises, and you shouldn’t either.
+<div class="drop-cap">
+
+Hello again, friends. Today is going to be a heart-wrenching after-school special flipped on its head. One of us will confess something shocking. One of us will help the other one get better. Both of us will live until the end of the episode. Aside from that, I ain’t making any promises, and you shouldn’t either.
+
+</div>
 
 ### Today, On A Very Special Blossom...
 

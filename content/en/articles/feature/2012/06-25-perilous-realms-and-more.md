@@ -79,7 +79,11 @@ render_recovery:
   - Sunpetal Grove
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Changes are coming up very quickly for **DailyMTG.com**. Among these changes are:
+
+</div>
 
   
 

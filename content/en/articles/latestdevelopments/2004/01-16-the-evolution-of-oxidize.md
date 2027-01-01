@@ -88,7 +88,11 @@ archive_source:
   sha256: 74a424ad7a0e6c4f165fc16352237442ab3da8d82d24624401e186686da6ad27
 render_recovery: []
 ---
+<div class="drop-cap">
+
 For your previewing pleasure this week, I offer you the artifact removal spell that you've all been waiting for:
+
+</div>
 
 ![](https://i.ormos.uk/cc/e7/cce7c4d48bb4f6795f36524fcf2b92a45e346de8f0d03aaa843f30a63a148fb2.jpg)
 

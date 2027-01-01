@@ -73,7 +73,11 @@ render_recovery: []
 ---
 *We're taking a two-week holiday break and will be back with new stuff on Monday, January 2, 2012. Until then, please enjoy our favorite Arcanas of 2011. This article originally ran October 20, 2011.*
 
+<div class="drop-cap">
+
 For today's Arcana, we have an exclusive behind-the-scenes look at the sort of thing members of R&D do to entertain themselves while stickering playtest cards.
+
+</div>
 
 This comes courtesy of Mr. Tom LaPille. You either get it or you don't.
 

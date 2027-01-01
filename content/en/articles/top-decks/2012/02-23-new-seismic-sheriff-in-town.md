@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
+<div class="drop-cap">
+
 This past weekend's Grand Prix in Lincoln, Nebraska, brings Top Decks to the current PTQ format: Modern.
+
+</div>
 
 And in the process, Lincoln does so with the resurrection of a new old deck in first position—an update to Aggro Loam!
 

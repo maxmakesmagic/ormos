@@ -71,7 +71,11 @@ archive_source:
   sha256: 2cdd9faff827491642f3cfdc16cf41f21ced19b786282583c23abf4a30711812
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Have you wondered what the deal is with [Moon Heron](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moon+Heron)?
+
+</div>
 
 ![Moon Heron](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Moon+Heron)
 

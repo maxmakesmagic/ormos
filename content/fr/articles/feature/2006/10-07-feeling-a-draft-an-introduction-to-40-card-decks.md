@@ -75,7 +75,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 C'est encore moi, les amis. Aujourd'hui, vous allez vivre un véritable épisode de soap-opéra comme vous les aimez tant. L'un d'entre nous va révéler quelque chose de choquant. Vous allez l’aider à se sentir mieux. Et nous survivrons tous à la fin de l'épisode. En dehors de ça, je ne promets rien, et j'espère que vous non plus.
+
+</div>
 
 ### Et maintenant, l'épisode d'aujourd'hui...
 

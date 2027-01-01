@@ -43,7 +43,11 @@ archive_source:
   sha256: 5207bb185cad25df8cd7c16c21f83b6cd7cd94ff1229458471e6eb750c455166
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This is possibly the most pressure-filled match of Antonino De Rosa's **Magic** career. Sure, he's won multiple Grand Prix titles and even became the U.S. National Champ earlier this summer, but I don't think he's ever had a single match with so much money riding on the line - and he's never had the opportunity to play on a Pro Tour Sunday.
+
+</div>
 
 A win here would vault him up to Level 5 status, giving him $500 more money per Pro Tour appearance plus paid travel to sites like Honolulu, Prague, Kobe and Paris next year. It would also mean that he'd earn $250 per Grand Prix appearance, a not inconsiderable sum for an individual who tends to really enjoy Grand Prix travel. And this is all above and beyond the extra prize money he would earn simply from finishing first or second in the Team competition.
 

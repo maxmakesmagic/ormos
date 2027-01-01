@@ -68,7 +68,11 @@ archive_source:
   sha256: f24e731859f77f72409789a6cf7ef3d0db79d2c0f1a5cb3ccfa14c57a51870ce
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Garruk was first introduced to us in *Lorwyn*, along with the other four original Planeswalker cards. Since that time, we've followed him across several planes and adventures, including a double-faced iteration from *Innistrad*.
+
+</div>
 
 As revealed last week, he's in ***Magic** 2014—Core Set* in his latest iteration: Garruk, Caller of Beasts. For this version, we reached out to Karl Kopinski with the following art description.
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: 5839a9d8ae27f2d8f4780f41343615e2fba42f18611d4e77a90135429b61f053
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last weekend, Seth Manfield won [Grand Prix Kansas City](https://web.archive.org/web/20130712000000/https://magic.wizards.com/en/events/coverage/manfield-rite-man-kansas-city) playing the powerful Melira-Pod deck in Modern. Congratulations on your second GP victory, Seth! This weekend, [***Magic** 2014* Prereleases](/en/articles/arcana/2013/07-08-magic-2014-prerelease) are going to be running all around the world. It's hard to say what effect ***Magic** 2014* will have on Standard, so to get ready for a PTQ make sure to check out these decklists from recent events and find a PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#theros). Good luck; have fun! 
+
+</div>
 
 *   **Grand Prix Kansas City (Modern)**
 

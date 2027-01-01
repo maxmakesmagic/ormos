@@ -1008,7 +1008,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Greetings and salutations! [Last week](/en/articles/buildingonabudget/2005/09-12-dead-aflame-a-home-for-zombify) I mashed two *9th Edition* preconstructed decks together into a single Black/Red monster, whittled it down to a sixty-card Standard deck, then started playing the deck and making changes. What I decided to focus on was a dual theme of creature reanimation (Gravedigger and Zombify plus cool comes-into-play creatures) and Sorceries (Anarchist, Magnivore, and, well, lots of Sorceries).
+
+</div>
 
 Here is where the deck left off:
 

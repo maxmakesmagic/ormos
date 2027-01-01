@@ -658,7 +658,11 @@ render_recovery:
 
 <table><tbody><tr><td><a href="/en/events/2005/la05ptq/pro-tourlos-angeles-qualifying-season-top-8-decklists-30"><img alt="Click to see all the decks so far!" src="https://i.ormos.uk/a8/7c/a87c31e44b1f2a55ca25ec03b85491e4b94c67b405e95b5d1e32ae34d3c4df10.jpg"></a><br><i>Click to see all the decks so far!</i></td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 *Invasion's* Block Constructed Pro Tour represented a lot of firsts for Professional **Magic**. Not counting Worlds 1999, Pro Tour Tokyo in 2001 was the first actual Pro Tour to take place in Japan; appropriately, that Pro Tour featured the first Japanese player to make the break to Top 8: today's Resident Genius (and still arguably the world's best deck designer four years later), Tsuyoshi Fujita went all the way to the finals. The *Invasion* Block Pro Tour gave us a look at pure dominance that has not been matched in a constructed format since. One team of eleven players ran essentially the same deck; four of them -- Ryan Fuller, Philip Freneau, Lucas Hager, and Chris Benafel -- made Top 8, with many others finishing in the money. More than that great team or deck accomplishment, front-man Ryan Fuller actually posted a breathtaking *14-0* record in the Swiss, the first player ever to go truly undefeated approaching the elimination rounds; Ryan's juggernaut-like set of wins finally ended in the quarterfinals, where his streak went down in a hotly contested 3-2 mirror match against teammate Chris Benafel... Fuller missed a ton of land drops and declared a lot of mulligans in losing to his cohort.
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Ryan Fuller</h2>

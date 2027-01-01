@@ -952,7 +952,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/c2/ea/c2ea6d646657dda212cf881ad4bc801e0e3e6a3ce6f9dd3ce0b178d6ed44364a.jpg)
 
+<div class="drop-cap">
+
 As most of you know, I had to stop writing my **magicthegathering.com** column a couple of years ago because I couldn't keep churning out that column *and* the weekly "Making Mayhem" column I write for a certain supervillain website that shall remain unnamed. Since I'd been writing "Making Mayhem" for so much longer, I decided to stick with that one. As a special treat to you, I'm cross-posting my 1001st "Making Mayhem" column here—and, to make it more accessible, I'm lacing it with a number of *Lorwyn* combos whenever the subject matter is applicable.
+
+</div>
 
 * * *
 

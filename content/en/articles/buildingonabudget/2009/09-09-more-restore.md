@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 A few weeks ago I worked on a deck that used the cheaper cascade spells in conjunction with [Restore Balance](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restore+Balance). You can read about it [here](/en/articles/buildingonabudget/2009/08-19-in-the-balance). The deck became wildly popular within a very short window of time. I've let the idea stew in my head for a few weeks, and I'm extremely excited about sharing the new additions I've made to the deck. Here's the list I settled on at the end of my last column:
+
+</div>
 
 ![](https://i.ormos.uk/b0/0f/b00fce308e6cab56586d8d4138a207b5a91544148c0c186d7f321b926dba3678.jpg)  
 

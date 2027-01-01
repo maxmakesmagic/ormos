@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 D*uel Decks: Ajani vs. Nicol Bolas* is being released on September 2, 2011. Its MSRP is $19.99. And here's what's in the two decks!
+
+</div>
 
 ### Ajani
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: dfc6c7f20790c48a84fe3c1d5613bd31a8311d25d632854d902ac34162dcd0e5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The eleventh season of the **Magic Online** Championship Series ended with a *Return to Ravnica* Block Constructed tournament featuring 745 competitors. The final standings and Top 32 decklists are [right here](https://web.archive.org/web/20121211000000/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/4557243).
+
+</div>
 
 And with the whole story, here's Rashad Miller. Take it away, Rashad!
 

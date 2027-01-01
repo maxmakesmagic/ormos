@@ -149,7 +149,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 We at Wizards of the Coast are committed to providing a fun online gaming experience for our **Magic Online** players. Specifically for me, that means overseeing the future design, health, and maintenance of Vanguard avatars and the Standard with Vanguard format.
+
+</div>
 
 In a strange way, we issue "cleanup" and "errata" to Vanguard avatars exactly opposite to physical **Magic** cards:
 

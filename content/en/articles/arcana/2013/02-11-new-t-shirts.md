@@ -71,7 +71,11 @@ archive_source:
   sha256: 7615d92bdb8b6197f08ae009aa0d855acc3020b611fb5a37e050e33ee03cbec7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There are two new T-shirts at [mtgmerch.com](http://www.mtgmerch.com/)! Each one is $20 (in US dollars) and combines an iconic Planeswalker with a mana symbol. If that description isn't clear enough, perhaps these pictures will make things clearer!
+
+</div>
 
 ![](https://i.ormos.uk/41/0a/410a8aa568ea4f1af531667b45e69932e43bff3177e4d1c8e5db22ee11138e7f.jpg)\
 ![](https://i.ormos.uk/03/1d/031ddc78d355a60525d1571a0c546ab75c2b1c56b878e00a9d6ce17a805e1669.jpg)\

@@ -67,7 +67,11 @@ archive_source:
   sha256: 081d32559bf3212755b7ec4d7107d64706f14d050916571e952c940745af668e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Tons of material to cover this week, so let's get started. The 2009 Grand Prix season wound to a close at Grand Prix–Minneapolis, where Zohar Bhagat took down a very tough Top 8 to claim the title. In the digital realm, there were tons of **Magic Online** events as players began preparing for the World Championships in Rome (check back here over the next few weeks for all the deck lists!), and a half dozen PTQs got their deck lists in to share with you.
+
+</div>
 
 Enjoy!
 

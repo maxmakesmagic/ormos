@@ -109,7 +109,11 @@ For more information, visit [the *Lorwyn* book page](https://web.archive.org/web
 *   [![Merrow Riverways](https://i.ormos.uk/78/79/7879f9a7571a487677a9f166547a02968ee92b2b3a58a8e9536caef9b9f45a65.jpg)Merrow Riverways](https://web.archive.org/web/20080807000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_lorwyn_themedeck#deck4)
 *   [![Elementals' Path](https://i.ormos.uk/f6/05/f6050925874eaf0f484a23951fe6a6dcc6f5799c3f6df0b3a679f4f825dbcc11.jpg)Elementals' Path](https://web.archive.org/web/20080807000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_lorwyn_themedeck#deck5)
 
+<div class="drop-cap">
+
 *Far from the strife of Dominaria lies Lorwyn, an idyllic world where races of fable thrive in perpetual midsummer. Lorwyn is covered with dense forests, meandering rivers, and gently rolling meadows. The sun never quite dips below the horizon, and winter is entirely unknown.* 
+
+</div>
 
 * * *
 

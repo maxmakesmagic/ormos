@@ -75,7 +75,11 @@ render_recovery:
   - Planeswalker's Favor
   occurrences: 1
 ---
+<div class="drop-cap">
+
 PlaneswalkerPoints.com is updated and it looks awesome! Featuring the fire-topped Chandra, it is clear we are leaving the city-plane of Ravnica behind as we turn toward the upcoming **Magic** 2014 Core Set. I enjoyed our stay on Ravnica, but I've got the wanderlust to go explore somewhere new, and a new core set is just what I need. 
+
+</div>
 
 ### What is Planeswalker Points?
 

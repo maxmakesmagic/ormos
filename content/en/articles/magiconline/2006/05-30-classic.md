@@ -50,7 +50,11 @@ archive_source:
   template: drupal
   sha256: f735c988f4407372e713eed97a9e05a4526903207a117fee61a6109e8050f2a7
 ---
+<div class="drop-cap">
+
 Classic is an official **Magic Online** format that allows all sets and promotional cards. Normal deckbuilding rules do apply: decks must be a minimum of 60 cards and contain no more than 4 copies of any card, excluding basic land. The following cards are **restricted** in Classic (meaning you can play no more than one copy each of these cards):
+
+</div>
 
 *   [Balance](https://web.archive.org/web/20060530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balance)
 *   [Channel](https://web.archive.org/web/20060530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Channel)

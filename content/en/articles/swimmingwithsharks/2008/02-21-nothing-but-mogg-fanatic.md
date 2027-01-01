@@ -1360,7 +1360,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 While the appearance of *Morningtide* hasn't completely transformed the Extended landscape (yet), there have nevertheless been many interesting changes in the metagame, capped by the performance of a new look at an old favorite.
+
+</div>
 
 The week at a glance...
 

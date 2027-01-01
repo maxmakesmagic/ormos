@@ -140,7 +140,11 @@ render_recovery:
 > 
 > *The goblin says, "He's writing next week's Feature Article, so we get Forsythe again."*
 
+<div class="drop-cap">
+
 Hello, again! I have been enjoying three things since I last occupied this post: reading Devin's articles, not writing articles myself, and *Lorwyn*. Sadly, numbers one and two aren't options this week, but I'll try to make the best of it. To make this experience as enjoyable as possible for myself, I'm going to talk about my favorite cycle in *Lorwyn*, the Commands.
+
+</div>
 
 As a designer, I really enjoy it when sets contain rare cycles of spells that aren't really in-theme with the rest of what's going on, for two reasons. One, they give the set another "hook" for players to talk about without adding additional complex layers to the set's gameplay, and two, they allow us to make things that might excite players that would otherwise not enjoy that set's particular theme. (Yes, believe it or not, there are players out there that don't like tribal! No, I don't want email explaining why you are one of them! I bet you hate circuses and ice cream, too!)
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: 61645d3adbd7c9126e199e6d278a31ff37c3c0cfef56ee5adf034a1c40463021
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is perfectly suited for Mana Fixing Week: From *Conflux*, it's Mark Zug's **[Noble Hierarch](https://web.archive.org/web/20090327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch),**. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/32/23/32238b219ce94f2a77848ab37efbd72785fdecd65eaf93764d42e4030b996a30.jpg)
 

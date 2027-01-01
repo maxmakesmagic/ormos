@@ -52,7 +52,11 @@ archive_source:
   sha256: 63b6e8f5d87e68e55af7fb28a2f86b1626c562936d8db8a33b33529289b58fd1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Top 8 of Grand Prix Columbus is underway.
+
+</div>
 
 Topping the standings is Kate Stavola. The former Wizards of the Coast employee--and curent CMU/TOGITer--ripped through the competition all weekend with only one loss on her ledger. This is an even more impressive achievement than usual when you consider that she had zero byes coming into the tournament and had begun playing with the very first round. She was also an amateur but did not have a lock on the first prize as Brandon Rickard also bore amateur status in the final draft.
 

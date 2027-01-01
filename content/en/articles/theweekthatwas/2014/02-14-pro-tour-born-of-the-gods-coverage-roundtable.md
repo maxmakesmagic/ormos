@@ -84,7 +84,11 @@ archive_source:
   sha256: 8a905831063c2f5121e0b6bd711752ab8f9067ba5035122d7a54985e043c5b6b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As this article goes live it will be just a few hours before the undoubtedly massive Grand Prix Paris begins and just one week away from cracking that first pack of *Born of the Gods* for the opening draft of the eponymous Pro Tour in Valencia, Spain. Most of the teams—many of which we looked in on [last week](/en/articles/theweekthatwas/2014/02-07-marvelous-team-ups)—will already be in Spain, trying to understand the new draft format and break the radically changed Modern metagame.
+
+</div>
 
 ![](https://i.ormos.uk/01/83/01830a0b206fc02ff81c9446dd72e932f06b1ae3a58b0cf023309aaed47d7bde.jpg)
 

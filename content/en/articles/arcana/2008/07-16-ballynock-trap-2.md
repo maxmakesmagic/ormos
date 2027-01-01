@@ -91,7 +91,11 @@ render_recovery:
   - Trip Noose
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Consider the case of the humble Ballynock Trapper:
+
+</div>
 
  ![Ballynock Trapper](https://i.ormos.uk/5a/a0/5aa0bda03d667a4429ad1a6a27e3bcff3b8e4c6922c17a227a16e6f44da7067a.jpg) 
 

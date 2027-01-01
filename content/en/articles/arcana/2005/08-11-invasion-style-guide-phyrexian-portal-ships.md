@@ -94,7 +94,11 @@ render_recovery:
   - Distorting Wake
   occurrences: 3
 ---
+<div class="drop-cap">
+
 According to the events of the [*Invasion* novel](/sets/invasion/book), the dark lord Yawgmoth prepared for millenia to invade Dominaria, the world of his birth. 
+
+</div>
 
 If *you* were going to flood your home plane with a seemingly unending army of metallic horrors and sophisticated war machines, destroy every living thing you could find, and rip the plane down to its component elements only to rebuild it in your own image, how would you do it? 
 

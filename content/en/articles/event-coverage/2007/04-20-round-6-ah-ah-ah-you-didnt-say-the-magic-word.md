@@ -43,7 +43,11 @@ archive_source:
   sha256: 62ca8867d6ff14388fbd87c6591a7b8b36ac044da66830e9ce15d72f45b655ae
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Does your deck have a name?" asked Mori as he sat down at the table. Johan shook his head sadly. "My deck is named BabyStar." And you people think American deck names are seemingly random and unintelligible.
+
+</div>
 
 ![](https://i.ormos.uk/53/43/534373d6c6309b5bf45e8b574cce8c916ba30cc157980728dbc46e293747c42e.jpg)*Katsuhiro Mori, piloting 'BabyStar.'*
 

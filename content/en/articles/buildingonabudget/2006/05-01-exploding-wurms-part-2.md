@@ -566,7 +566,11 @@ render_recovery:
   - Black Lotus
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome back to my second go-around with my Exploding Wurms! deck from [last week's column](/en/articles/buildingonabudget/2006/04-24-exploding-wurms-part-1). This column probably won't make a whit of sense unless [you click on this link](/en/articles/buildingonabudget/2006/04-24-exploding-wurms-part-1) and read last week's column first. Seriously! [Clickity click click!](/en/articles/buildingonabudget/2006/04-24-exploding-wurms-part-1). 
+
+</div>
 
 Thank you to those who clicked on one of those links – but I have a feeling that some newcomers might be a little lost. That's all right! Let me summarize last week's article. I built a Red/Black/Blue deck that uses the combination of Undying Flames and Autochthon Wurm to deal a quick 15 damage to my opponent's dome. The deck had a lot of synergy, such as Compulsive Research plus discarding fatties plus Zombify, and Stinkweed Imp plus dredge plus Zombify, and Undying Flames plus Sensei's Divining Top.
 

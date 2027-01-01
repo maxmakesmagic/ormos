@@ -75,7 +75,11 @@ archive_source:
   sha256: 4dd2594d858ecbb209ff5e033f1478a9b5709d413e76189fcddb4c44e7a39ac7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Sometimes we have a great card. I mean a really great card. The kind of card that is so good it is Staple from every format from Block to Extended. The kind of card that five-color Zoo decks will build their mana bases around, *and* is the beatdown for an otherwise mono-board-control brew, *and* is a one-drop ... *and* an Akroma (!) ... and a Baloth-of-sorts, in-between.
+
+</div>
 
  
 

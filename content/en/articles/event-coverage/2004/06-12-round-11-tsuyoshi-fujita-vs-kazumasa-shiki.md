@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Before Masashi Oiso, Jin Okamoto, Osamu Fujita and Masashiro Kuroda were tearing up the Sunday stage of the Pro Tour, Tsuyoshi Fujita was the first Japanese player to earn that accomplishment. In fact, it would take a few more years after his Pro Tour Tokyo finalist appearance for Japan to truly shine in competitive Magic. Fujita was the pioneer, showing the world what was to come. Kazumasa Shiki is a prime example of Japan's bright present and future, as his accomplishments have been well documented. The leader of the Rookie of the Year race entered today without a loss, but his Trinket Mage draft strategy didn't pan out quite as he had hoped. He finished his pod with a 1-2 record, bringing him to 8-2 on the weekend.
+
+</div>
 
 ### Game 1
 

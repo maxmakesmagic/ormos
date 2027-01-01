@@ -43,7 +43,11 @@ archive_source:
   sha256: 3be08df6d95ffaf46cff20a5c570966a7393bbc1cfeb47bf0ea744b6c4e7ebd4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Watching the pros in Draft 1 really emphasized cards that become far more powerful in Two-Headed Giant. Here are some specific interesting cards that are way more powerful in 2HG that I saw drafted in the pod of Hoaen/Wiegersma, Thompson/Sonne, Soh/Soh, and Braga/Cardoso. 
+
+</div>
 
 ![Essence Warden](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Essence+Warden)
 

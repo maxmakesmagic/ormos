@@ -500,7 +500,11 @@ render_recovery:
 
 [![](https://i.ormos.uk/a5/2a/a52af2287e8c21a2cfcf8e934af8e7571ed3b96f0c23c9e19d37c5fc2290aa95.jpg)](/en/articles/feature/2005/07-25-ninth-edition-sortable-spoiler-2)
 
+<div class="drop-cap">
+
 Hey, hey! *Ninth Edition* is on the shelves and that makes me *happy*! The set was designed by Brian Schneider and myself, and developed by the two of us plus Matt Place, Elaine Chase, and Henry Stern. Whenever I look through the set I smile; I can remember the discussions around just about every card we included, and the set really reflects a lot of my own personal attitudes towards **Magic**—a great respect and love for the past, a dash of unpredictability, and an understanding of the difficulties that new players face when they first try our great game.
+
+</div>
 
 I have a lot of things I want to touch on regarding this set, and the best way I could come up with was to ask myself a series of questions. This week's article—the first half—will cover what we did to make *Ninth Edition* better for new players, and two weeks from now I'll finish up by discussing what we did to improve the set for enfranchised players.
 

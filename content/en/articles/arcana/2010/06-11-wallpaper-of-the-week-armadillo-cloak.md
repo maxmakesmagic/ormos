@@ -71,7 +71,11 @@ archive_source:
   sha256: c09f79e36059c10ec24ebb29d8017ff794a1bfc140c0af0c8562c7e0cec509ed
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Wayne Reynolds's [Armadillo Cloak](https://web.archive.org/web/20100611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armadillo+Cloak) artwork from *[Phyrexia vs. the Coalition](https://web.archive.org/web/20100611000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/phyrexiavsthecoalition/productinfo)*. Enjoy.
+
+</div>
 
 ![Armadillo Cloak](https://i.ormos.uk/aa/02/aa02f550a490f805e6c03280149d0c0750881c402e979dcceaef36e1f4670e4f.jpg)
 

@@ -220,7 +220,11 @@ render_recovery:
 
 \* \* \*
 
+<div class="drop-cap">
+
 As you've probably guessed, the tale of an enormous eight-tentacled monster lurking beneath the seas of Zendikar isn't just myth or superstition. It—or rather he—is quite real, and your unwary opponents may soon feel the crushing grasp of his tentacles.
+
+</div>
 
 ![Lorthos, the Tidemaker](https://i.ormos.uk/ab/1d/ab1dbac0c4ed1270308bd29bd0acb915f3b203f7378d2242524f78b10ca75455.jpg "Lorthos, the Tidemaker") 
 

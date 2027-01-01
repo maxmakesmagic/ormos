@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/41/ec/41eca202de4e516b06754ce34fd4d4dcf551260fd3dedaf603f6585fafc3bbf2.jpg)
 
+<div class="drop-cap">
+
 Wizards of the Coast is proud to announce the complete 2009 Grand Prix schedule. With Grand Prix held in major cities in the United States, Europe, Japan, Australia, Brazil, Thailand, and Singapore, your shot at a piece of the $30,000 prize pool and a Pro Tour invitation is as close as ever.
+
+</div>
 
 Starting January 17-18 in Los Angeles and running through November 14-15 in Minneapolis, the 2009 season features 19 Grand Prix on 19 separate weekends. That's right, no more overlapping weekends…that means it's possible to attend every Grand Prix next season! Formats include Extended, Standard, Legacy, and Sealed Deck with Booster Draft.
 

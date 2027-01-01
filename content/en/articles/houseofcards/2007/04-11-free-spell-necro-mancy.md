@@ -565,7 +565,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Greetings, Johnnies, Spikes, and other huddled mass-types yearning to see previews. For those of you who just want to see the neat new card (and I promise it is all three of those things), you'll have to go hunting for it, Easter Egg-style. For everyone else, please allow me to natter on for a few more paragraphs in order to ratchet up the suspense. 
+
+</div>
 
 ![Uthden Troll and Hedge Troll](https://i.ormos.uk/23/42/2342c358190659588302b88723b659dd018e2814f7d020d8cc9ebae75a446a8d.jpg)
 

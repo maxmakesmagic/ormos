@@ -80,7 +80,11 @@ render_recovery: []
 
 ![Spectral_Searchlight](https://i.ormos.uk/3d/16/3d166337fce7616bdffcdf7d92ae730aadca370fd1b9fd0f29f141e4dca52c8c.jpg)
 
+<div class="drop-cap">
+
 Week in and week out I write this column to talk about making **Magic**. This week I thought I’d turn the spotlight inward and instead talk about “Making Magic.” Yes, today is a column about my column and what exactly it takes to produce. Don’t worry, I’ll even mention **Magic** design a few times because making “Making Magic” very much involves **Magic** design. Sound good?
+
+</div>
 
 ### The Write Stuff
 

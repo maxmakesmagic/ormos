@@ -70,7 +70,11 @@ archive_source:
   sha256: 89642a19f297185a5152fef3f19f332db307ff61963bb134881a48fe4388ce8f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Would you survive an ordeal for one of the Theran gods? There are five in *Theros*. Let's take a look at each one and see what's going on.
+
+</div>
 
 ![](https://i.ormos.uk/cf/c5/cfc523acb6268db0d821658ff2ac2b6c1c945176b0371cd94b031ce6c8e76f83.jpg)
 

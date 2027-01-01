@@ -76,9 +76,13 @@ archive_source:
   sha256: e4112d9d8f7756eeaa845ccb109d4f321698b252c27c69c78256b77a8d2c64c9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 S***hards of Alara* Prerelease Events**  
  September 27–28  
  Your first opportunity to play with the new set!
+
+</div>
 
 *Event Formats*  
  

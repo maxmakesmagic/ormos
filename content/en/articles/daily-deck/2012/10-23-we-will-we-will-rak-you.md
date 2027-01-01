@@ -96,7 +96,11 @@ render_recovery:
   - Zealous Conscripts
   occurrences: 34
 ---
+<div class="drop-cap">
+
 Today we continue our trip around North America as we have been looking into various deck lists from the 2012's. Rakdos might be a guild in Ravnica, but Red/Black aggro decks have always existed in one form or another. Prior to *Return to Ravnica*, the deck took the form of a Zombie tribal deck that could finish with Brimstone Volley or Falkenrath Aristocrat. Because of that, as *Return to Ravnica* was released, people immediately looked for improvements to the existing strategy. RJ Perry decided that there were other ways to take advantage of the reckless guild though, as he showed up with his own take on the archetype in Maine. 
+
+</div>
 
  ![Rakdos Shred-Freak](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Rakdos%20Shred-Freak&options=) 
 

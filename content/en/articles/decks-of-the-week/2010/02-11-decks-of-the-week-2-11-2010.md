@@ -67,7 +67,11 @@ archive_source:
   sha256: 64b11c858b6227edc91a3f61a688dc0be63147d356f64fe610140df6baccbc9f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Now that *Worldwake* is out, it's time for new deck technology to flood the Internet! Unfortunately for you, humble reader, that flood is not coming today because all we have for you are decks from **Magic Online**, which won't be seeing *Worldwake* until February 22. To see how *Worldwake* impacts Extended, be sure to check out live coverage of Grand Prix–Oakland this weekend, and then come back next week for Pro Tour–San Diego, featuring both Standard deck lists and *Zendikar/Zendikar/Worldwake* Booster Drafts!
+
+</div>
 
 *   **Standard on Magic Online**
 

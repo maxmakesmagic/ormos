@@ -76,7 +76,11 @@ archive_source:
   sha256: c50def6150e66bfb8d9900ce931925337aa0892206b031bca72e558295170ffd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Three times in the past, we've allowed the **Magic** community to come together to collectively design a **Magic** card in a process called "You Make the Card." These were tremendously popular, a lot of fun, and resulted in some seriously cool **Magic** cards. People keep asking us, "Whatever happened to those days? When are we going to have another You Make the Card?" Finally, the clamoring voices became too much to resist. For **Magic**'s 20th anniversary, You Make the Card returns today!
+
+</div>
 
 Our first You Make the Card resulted in the multiplayer powerhouse [Forgotten Ancient](https://web.archive.org/web/20130311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=44219), printed in *Scourge*. Then came the game-bending enigma known as [Crucible of Worlds](https://web.archive.org/web/20130311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=51133), first appearing in *Fifth Dawn*. Most recently, *Coldsnap* saw the appearance of the subtly powerful [Vanish into Memory](https://web.archive.org/web/20130311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=121187).
 

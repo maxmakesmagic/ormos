@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Feature Match: Berkowitz vs. Humpherys](https://i.ormos.uk/fb/19/fb19c19d3cb5d1a7446a2d722a39ae29b4f04c0f363917179e0471a51056b7d6.jpg)
 
+<div class="drop-cap">
+
 After his parting of the ways with CMU-TOGIT earlier this year, there were some rumors that put Jordan Berkowitz on wearing the red and black dragon for YMG. Love him or hate him, there is no denying that Jordan is one of the hottest young players on the tour. After his Top 8 performance at Pro Tour Venice he made the Top 8 a US Nationals and just missed the final cut at this past World Championships with a heartbreaking 10th place finish.
+
+</div>
 
 Jordan was expecting to hook up with YMG and was disappointed to find himself without a major team for this Pro Tour. He hooked up with a handful of other young players and retreated to Canada for playtesting. When Jordan made the Top 8 of Venice he did it with a deck designed by relatively unknown Pennsylvania based player Gregg Weiss. When Jordan was greeted in Canada by Rich Hoaen, Mark Zajdner, and Joshua Wagener he came bearing another Gregg Weiss creation-Mono-Brown. 
 

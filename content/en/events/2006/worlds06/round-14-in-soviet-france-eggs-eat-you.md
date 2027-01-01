@@ -352,7 +352,11 @@ render_recovery:
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/2c/b9/2cb96e21649322811aa40365780872d5c8eec690115fcbc44b1135c514b5469a.jpg"><br><i>Tiago Chan and Jonathan Rispal growl at each other across the red zone.</i></td></tr></tbody></table>
 
+<div class="drop-cap">
+
 Both players were coming into this round on X-2. The talk was Jonathan's apparently insane deck, a Second Sunrise combination deck created by his fellow team member Sylvain Lauriol. Randy Buehler has been watching the deck in action and called it "probably the best deck in the format," and it was up to Jonathan to prove that claim this round.
+
+</div>
 
 ### Game 1
 

@@ -125,7 +125,11 @@ render_recovery:
   - Druid of the Anima
   occurrences: 83
 ---
+<div class="drop-cap">
+
 Hello and welcome back to my maniacal lab! Actually, scratch that. I'm the maniacal one, not my lab. Well, not yet. By the time I'm finished with my Personification Phaser-Gun, the lab itself could be the one laughing amidst thunder and lightning. Although, I suppose it could have different personality traits. Anyway, I can't wait to test the gun on other inanimate objects, like my socks, or Sylvester Stallone.
+
+</div>
 
 ![](https://i.ormos.uk/67/91/67912d90159dcea81e7868672015ba437bdb96be025d3ad3d5f34a1b212fbad3.jpg) 
 

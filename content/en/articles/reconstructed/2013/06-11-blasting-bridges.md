@@ -78,7 +78,11 @@ render_recovery:
 ---
 *Dredge.* 
 
+<div class="drop-cap">
+
 The utterance of that single word may conjure up some memories—either good or bad, depending on if you were the Dredge player or its opponent. One of the strangest decks of all time, Dredge plays more out of its graveyard than anywhere else, using its graveyard almost like a primary hand. 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/rc/rc251_lifefromtheloam.jpg)
 

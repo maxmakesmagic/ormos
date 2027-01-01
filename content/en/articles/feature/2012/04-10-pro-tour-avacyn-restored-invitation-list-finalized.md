@@ -68,7 +68,11 @@ archive_source:
   sha256: 125d1ef5287a1cff63d11bb36623caa5b3c77536def18221c2d2c34dfd951e77
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As the calendar turns to April, the invitation list for Pro Tour *Avacyn Restored* has been finalized. A total of 434 players are invited to Barcelona to battle in the *Innistrad-Avacyn Restored* Block Constructed and *Avacyn Restored* Booster Draft formats on May 11–13.
+
+</div>
 
 The title of Pro Tour *Avacyn Restored* champion isn't the only major achievement on the line that weekend. May 13 marks the end of the qualifying period for slots in the World **Magic** Cup given to the top pro in each country, as well as the five geo-region slots and five at-large slots for the Players Championship to be held later this summer. It's also the last chance for players to earn Pro Points to set their 2012–13 Pro Players Club levels.
 

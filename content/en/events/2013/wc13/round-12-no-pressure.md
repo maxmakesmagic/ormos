@@ -67,7 +67,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 With the results of Round 11 locking the Top 4, the pressure was off for the competitors. "This is nice," said Ben Stark, "We get to play a nice relaxed match with nothing on the line but a Pro Point." After a hard-fought two days, they've earned it. Though the final standings are still to be determined (Stark will either be 2nd or 3rd) this match could be a preview of the Finals. In a stacked tournament like this, you're bound to wind up with a blockbuster conclusion, but I don't think you could ask for better than "The Newly Inducted Hall of Famer" vs "The Comeback Kid."
+
+</div>
 
 On the left, Ben Stark, arguably America's best Limited player, who was voted into the Hall of Fame just this week. And now he's closing in on another accolade. For Modern he and his teammates chose Blue-White-Red Flash, a deck full of options and equipped with a robust sideboard.
 

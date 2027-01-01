@@ -109,7 +109,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Ciao e benvenuti alla Magic Academy! Oggi scopriremo i vari formati Constructed che vengono giocati ai tornei.
+
+</div>
 
 ![Reshape](https://i.ormos.uk/a9/f0/a9f06011389bc9b57beca230cba49d10fd8caa166850aa5a12064cfc4e21528e.jpg)
 

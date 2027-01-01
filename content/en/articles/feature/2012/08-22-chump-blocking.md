@@ -83,7 +83,11 @@ archive_source:
   template: drupal
   sha256: 70138e82fc8f7010a8c440054147514a58ed86e5fcfe008f6dce9f80d44f2ba5
 ---
+<div class="drop-cap">
+
 The act of blocking a relatively large attacking creature with a smaller creature (that will die without killing your opponent's creature) is often referred to as "chump blocking." There are times when you simply have to chump block, since that's the only play that will allow you to survive an incoming attack.
+
+</div>
 
 Then there are times when chump blocking is a foolish choice that will see you sacrifice a potentially crucial resource (a creature) to protect a resource that you have no shortage of (your life total).
 

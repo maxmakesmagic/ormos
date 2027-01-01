@@ -846,7 +846,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 It's interesting since next week we begin our look at *Guildpact* here at **magicthegathering.com** that I should decide to look back at an influential *Ravnica: City of Guilds* card with the equal and opposite lens of a preview article. However Loxodon Hierarch is such a pervasive and variously adopted card that has found its way into so many different decks that this “panacea” pachyderm bears a closer look for all the manifold reasons it is played.
+
+</div>
 
 ### The Better Baloth:
 

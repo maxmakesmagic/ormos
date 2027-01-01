@@ -155,7 +155,13 @@ render_recovery:
   - Promise of Power
   occurrences: 144
 ---
- ![arcane_laboratory](https://i.ormos.uk/d7/68/d768524f9c9edfe6fea68d920d0d5afed78a42e3b0c249d283a09ee27b014bc5.jpg) The chemical-spattered door opens, revealing a world of synergy and chaos... Failed combos and other experiments dangle from the rusty rafters...The mad scientist within laughs manically, bathed in the frothy glow of his latest creation...
+ ![arcane_laboratory](https://i.ormos.uk/d7/68/d768524f9c9edfe6fea68d920d0d5afed78a42e3b0c249d283a09ee27b014bc5.jpg)
+
+<div class="drop-cap">
+
+The chemical-spattered door opens, revealing a world of synergy and chaos... Failed combos and other experiments dangle from the rusty rafters...The mad scientist within laughs manically, bathed in the frothy glow of his latest creation...
+
+</div>
 
 Well, how's that for some clichéd openings? For the record, I am not a true mad scientist. An official degree for insane chemistry requires way, way more years of college to get through. Still, having a fake Mad Scientist I.D. is an absolute blast: I received three years of Mad Magazine, *It's a Mad, Mad, Mad, Mad World* on DVD, 32 Mad Libs books (all mad scientist themed), and mad cow disease. The latter two didn't turn out well in combination, as I forgot the difference between punctuation and predicate phrases too quickly to realize that neither is even in Mad Libs.
 

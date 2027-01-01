@@ -60,7 +60,11 @@ archive_source:
   sha256: b718b06e06d74c5ca7192b83794b0340ba0645840ae7a86b257b9663214208f6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Our partners over at Araca, the folks behind [MTGMerch.com](http://www.mtgmerch.com/) have a new promotion going on where, if you go to the website and fill out a feedback form, you will be entered into a drawing for a $50 gift certificate to use on MTGMerch.com!
+
+</div>
 
 [Click here to fill out their feedback form.](http://www.mtgmerch.com/feedback/) 
 

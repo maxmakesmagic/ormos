@@ -60,7 +60,11 @@ archive_source:
   sha256: 9c1466cd16981ecaed5178d20aa2fa70e3bd6b6bccec44a07b0279fd42057ba9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Quiz time has come once again and this time we're looking at artifacts in the game of **Magic**. Everyone knows artifacts, everyone loves artifacts, and everyone plays artifacts. But how much do you actually know about artifacts? It's time to find out.
+
+</div>
 
 **1.** What is the cheapest artifact printed in last year's ***Magic** 2013*?
 

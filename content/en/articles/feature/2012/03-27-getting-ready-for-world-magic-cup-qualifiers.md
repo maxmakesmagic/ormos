@@ -70,7 +70,11 @@ archive_source:
   sha256: 3b1193318541e59b735752966e9162db695faed2918bb9ce688f68bcef628291
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As [announced last December](/en/articles/feature/2011/12-23-revamped-premier-play-coming-in-2012), Gen Con 2012 will host the first World **Magic** Cup, a competition that will offer the opportunity to teams from more than seventy countries to battle for the title of top **Magic** nation for 2012.
+
+</div>
 
 Starting April 14, three selected stores in participating countries will each run a World **Magic** Cup Qualifier. These three qualifiers will take place on different weekends to offer more opportunities for players to qualify. Due to scheduling conflicts, two of the three qualifiers in Japan will happen the same weekend.
 

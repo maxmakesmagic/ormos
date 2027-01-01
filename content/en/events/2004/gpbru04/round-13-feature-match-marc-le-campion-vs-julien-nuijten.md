@@ -66,7 +66,13 @@ render_recovery:
   - Sparksmith
   occurrences: 15
 ---
-![](https://i.ormos.uk/5a/4c/5a4c1944cae0417bf88d6434ddf52bbfb5be5279bad6b6fe5b0a17a0ff663522.jpg) Marc is twenty-nine years old and lives in Paris while Julien is only fifteen and comes from the Netherlands. Marc has been to a couple of limited Pro Tours and was already 8-0 in GP London with Goblins before having a bad day two. Julien has got a single PT point lifetime that he earned recently in the Team GP in Bochum. They are both playting this round to clinch top 8 and are both at the head of an army of little green men.
+![](https://i.ormos.uk/5a/4c/5a4c1944cae0417bf88d6434ddf52bbfb5be5279bad6b6fe5b0a17a0ff663522.jpg)
+
+<div class="drop-cap">
+
+Marc is twenty-nine years old and lives in Paris while Julien is only fifteen and comes from the Netherlands. Marc has been to a couple of limited Pro Tours and was already 8-0 in GP London with Goblins before having a bad day two. Julien has got a single PT point lifetime that he earned recently in the Team GP in Bochum. They are both playting this round to clinch top 8 and are both at the head of an army of little green men.
+
+</div>
 
 Julien wins the die roll and elects to play first keeping his hand but Marc chooses to paris after thinking for a while. He keeps his six card hand and Julien has no first turn play while Marc drops a Sledder. Julien imprints a Clickslither on his Mox and casts a Warchief on his second turn but Marc topdecks a Gempalm Incinerator which he quickly cycles to kill the Warchief. Julien then casts a Sharpshooter which Marc has no answer for as he can only drop a third land, a Piledriver and say go. Julien has three cards in hand but no fourth land to go with his Mox and just says go with a Sledder and his Shooter on board against Marc's Piledriver. Julien's deck doesn't deliver a land yet but a Clickslither instead which gets in for three damage along with the Sledder as Marc's lives go down to thirteen while Julien is at twelve thanks to a Goblin Burrow pumping up the Driver every turn. Marc can't cast his Siege-Gang cause of the Shooter and just swings again but Julien finally draws a land and Marc scoops when Julien casts his own Siege-Gang.
 

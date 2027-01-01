@@ -68,7 +68,11 @@ archive_source:
   sha256: c0bf331a1f7a97e839da41d4337fa4a77aa580d3c0a54f705867a3f8f4278d52
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Did you know that the expansion symbol matters? It does! As it says in the Comprehensive Rules,
+
+</div>
 
 > 109.3. An object’s *characteristics* are name, mana cost, color, card type, subtype, supertype, **expansion symbol**, rules text, abilities, power, toughness, loyalty, hand modifier, and life modifier. Objects can have some or all of these characteristics. Any other information about an object isn’t a characteristic. For example, characteristics don’t include whether a permanent is tapped, a spell’s target, an object’s owner or controller, what an Aura enchants, and so on.
 

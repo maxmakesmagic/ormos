@@ -106,7 +106,11 @@ render_recovery:
   - Standstill
   occurrences: 40
 ---
+<div class="drop-cap">
+
 While the original name for the Counter-Sliver deck in Legacy was Meathooks (due to what the old Slivers tended to look like), I figured that might be a bit obtuse to the average reader. Regardless, the idea behind the deck is the same, albeit with some powerful new additions. I found a cool list in [an article by Caleb Durward](http://www.channelfireball.com/articles/legacy-weapon-hate-and-hooks/), which updates the classic Counter-Sliver strategies with the printing of ***Magic** 2014* . 
+
+</div>
 
  ![Crystalline Sliver](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Crystalline%20Sliver&options=) 
 

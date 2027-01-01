@@ -76,7 +76,11 @@ archive_source:
   sha256: fc72c73b973c49625be3c8d48b8f6e21cc5a84076dc67ec3e671cde89662e128
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The most common way that new **Magic** players are created is by existing **Magic** players introducing new people to the game. This is a very natural thing for a **Magic** player to do, as **Magic** players tend to think that **Magic** is awesome. Whether they think the prospective player would like **Magic** a lot and want to show that they have good taste in games, or they just want someone else to play with, there are strong incentives for a **Magic** player to introduce a new player to **Magic**.
+
+</div>
 
 ![](https://i.ormos.uk/a8/f9/a8f92b7f6d3eee7766fc8cb570179da74b7ccdffd54a2ed49a61cacb5392ea40.jpg)  
 

@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 You approach an unmarked door.
+
+</div>
 
   
 ![](https://i.ormos.uk/91/fe/91fe422f47b5ec3f48e3695ee1faed830d6558d3d3e1502b67711d98a2e339ee.jpg)

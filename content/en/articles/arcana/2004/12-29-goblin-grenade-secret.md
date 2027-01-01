@@ -81,7 +81,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Riddle time: 
+
+</div>
 
 This goblin (pictured on Goblin Grenade from *Fallen Empires*) has named his spear. Can you tell from the art what his spear's name is? 
 

@@ -83,7 +83,11 @@ render_recovery:
   - Godsire
   occurrences: 7
 ---
+<div class="drop-cap">
+
 If you open a *Shards of Alara* pack, you might see a token card in there. And perhaps you would like to know now what kind of token you might see, if you were to be so lucky. If so, then you are indeed fortunate, for today is the day that we show them to you. Well, five of them. We're saving the other five for tomorrow. And there will be a special bonus tomorrow too.
+
+</div>
 
 Okay, hit it!
 

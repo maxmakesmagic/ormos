@@ -60,7 +60,11 @@ archive_source:
   sha256: ee676dd8be13a09cd24ac9eaef2b7ea46803b9d6ef1f54ca3d03ef4429af2990
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Everybody reading this knows who Jace is. At least I hope they do. He's kind of a big deal in **Magic**. In ***Magic** 2014* he looks like this:
+
+</div>
 
 ![Jace, Memory Adept](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%2C+Memory+Adept)
 

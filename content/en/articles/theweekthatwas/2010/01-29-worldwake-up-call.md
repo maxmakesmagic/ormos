@@ -77,7 +77,11 @@ archive_source:
 ---
 ![](https://i.ormos.uk/8c/2e/8c2e3739f70fabc38f4092e51f7a8e659b85f165c9c77a7c809b1c4c5f0970bc.jpg)
 
+<div class="drop-cap">
+
 W*orldwake* Prereleases will be taking place this weekend—at least in every place not besieged by icebergs and snowstorms—and it will be the first opportunity to see the cards that have been previewed here and on other web sites for the past two weeks in an actual game of **Magic**. Building a Sealed Deck at the Prerelease can be a daunting task for anyone, do before I headed off to the Wizards of the Coast Employee—or in my case Independent Contractor—Prerelease, I decided to get some advice from one of the very best players to every wield a 40-card deck.
+
+</div>
 
 Pro Tour Hall of Famer Mike Turian and current **Magic** developer at Wizards of the Coast sat down with me to talk about some of the ins and outs of Limited play post-*Worldwake*. While many of the Wizards employees who participate in the event have seen the cards, that exposure has not diminished Turian's joy at the day the cards are finally being cracked out of packs to play with for the first time.
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 5d338450d02d2e0db7b1cc42e2e5adef1d27889944fdb79b3ece1c157b15bc2a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Our original plan went like this. When Wizards of the Coast released *Magic: The Gathering* in the summer of 1993, we intended to sell the ten million cards we'd printed, and then design and sell *Magic: The Gathering—Ice Age*, the next release. *Ice Age* would add perhaps a hundred new cards and remove an equal number of old cards from *The Gathering* mix; the new set would probably have a different card back. We thought that one or two times a year we would print a new limited edition game environment so that players could explore an entirely new game and relearn the subtle balances of the environment. The game would slowly evolve into something quite different from the original set, constantly improving with time.
+
+</div>
 
 \*  \*  \*
 

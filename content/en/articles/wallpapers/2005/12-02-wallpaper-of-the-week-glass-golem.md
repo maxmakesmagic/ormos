@@ -59,7 +59,11 @@ archive_source:
   sha256: 3b4e6468ab64f2d77b50fabaf9859f6340dd43eaa45ed1ae9efa28b09ab597c7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Glen Angus's **[Glass Golem](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glass+Golem)** from *Ravnica: City of Guilds*. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/f0/1e/f01ec2c87b8d7bebcb0050264c0e310c59b4aa7961def585618faad6f0ac9d78.jpg)
 

@@ -82,7 +82,11 @@ render_recovery:
   - Reveal Giant Growth's fate!
   occurrences: 2
 ---
+<div class="drop-cap">
+
 From time to time, we like to show you Alpha playtest cards and let you guess what card they turned into. This time, we're doing something a little different. We've got playtest cards that *didn't become cards at all*! That's right, we're showing you shocking images from a future that never was. Behold!
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/mtg/images/daily/arcana/218_pixies.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/mtg/images/daily/arcana/218_chaos.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/mtg/images/daily/arcana/218_dwarves.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/mtg/images/daily/arcana/218_superhero.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

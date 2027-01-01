@@ -60,7 +60,11 @@ archive_source:
   sha256: 18752b4ce0f2d3a73be8cbfaab975ac16cb759addb3f999117009a2133fbba2f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The *Future* is on the horizon.
+
+</div>
 
 ![](https://i.ormos.uk/e9/02/e9023a24f6f4a881df6c02525dcf3ad738b630baa5f6768ed1548f036df266a2.jpg)  
 

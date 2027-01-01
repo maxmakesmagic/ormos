@@ -43,7 +43,11 @@ archive_source:
   sha256: 1226338f919b96b3149300ba3443291f11a19b20035bceef43fe0fb8c1a3f789
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Round 5 and we get to see Belgium's top player of the moment, Geoffrey Siron, playing against Austrian rising star Nikolaus Eigner. Eigner won the die roll and elected to make Siron lead off.
+
+</div>
 
 ![](https://i.ormos.uk/c3/66/c366bbf356f78506eb64de402d576723d12d93a1b3e032d23d6a3cf3f5e9d66c.jpg)*Belgium superstar Geoffrey Siron*
 

@@ -82,7 +82,11 @@ archive_source:
 
   
 
+<div class="drop-cap">
+
 The last gasp of a dying man whispered to Nadia as she slept. *You're asleep*, she told herself grumpily. But there were other half-remembered noises too—creaking wooden planks, the thud of heavy boots, and then a metallic clink. Like a hammer striking an anvil in the distance. Over and over. Clink... clink... clink.
+
+</div>
 
 Nadia sat up, brushing strands of her long hair away from her face. It was dark except for a few stubborn embers glowing in the fireplace across the room. A chill breeze seeped between the shutters and rustled the ivy leaves growing on the trellis outside her third-story window. Clink... clink... *It's not the blacksmith's anvil*, she chided herself. Not in the middle of the night. Besides, the noise was moving down the corridor toward her door.
 

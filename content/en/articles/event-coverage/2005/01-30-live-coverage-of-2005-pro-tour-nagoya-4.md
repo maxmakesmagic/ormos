@@ -43,7 +43,11 @@ archive_source:
   sha256: 89a9a495812e8ee4d9ef0d906c912a018ac1c9d9160891417baf86cdd4eb74ff
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's difficult to imagine two nicer guys playing for a Top 8 match. Terry Soh is the 18-year-old Malaysian sensation who followed up his Worlds Top 8 with another Top 8 appearance this weekend, giving him back-to-back Top 8s for Pro Tours he's attended. He says that he learned to play **Magic** from his younger brother, who just happens to be a former Malaysian national champion. Terry was able to draft a removal-heavy red-black deck in the final Rochester draft ever, and looks to be the beatdown in this matchup. ![](https://i.ormos.uk/cc/ae/ccae1068acb6eefd07eb15ce10a2780ea49b87da7a4786b68be92bc41bbe4667.jpg)*Karsten ventured into his first PT Top 8.*
+
+</div>
 
 His opponent is the baby-faced Dutchman Frank Karsten. Karsten has five Grand Prix Top 8's to his name and has been a long-time pick for many players to notch his first Pro Tour Top 8, coming brutally close to a Sunday appearance five previous times before falling out of contention. Not this weekend though, as he knocked fellow countryman Jeroen Remie out of contention in order to secure his own spot at the final draft table. Frank's deck is a solid green-white creation, not a color combination that Frank was looking to draft, but something he got pushed into when the two players in front of him started out squabbling over red, black, and blue.
 

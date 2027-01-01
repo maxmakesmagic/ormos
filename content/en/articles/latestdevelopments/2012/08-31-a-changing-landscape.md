@@ -76,7 +76,11 @@ archive_source:
   sha256: 8dac85f1dc222539be51fa07b58e821f8918fdc591a7d4e98c204aebf3128fd4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As Zac [mentioned last week](https://web.archive.org/web/20120831000000/https://magic.wizards.com/en/node/645386), he is leaving us for other pursuits in life. We wish him luck and we'll miss him here! For those of you loving ***Magic** 2013*, you haven't seen the last of his work as a development lead. And for those who have enjoyed his articles, I'm confident you haven't seen the last of his writings on **Magic** just yet, be it on our site or elsewhere.
+
+</div>
 
 But what does this mean for you, the reader of Latest Developments? We'll be trying a new rotation of authors. These writers will come from among our cast of developers in R&D. This should enable you to gain a better appreciation for how we work as a team and see how each person's view interacts with the team, as he or she matures into his or her role here. If you've become accustomed to clicking Thursday night to see a very familiar face and know approximately what you'll get in writing style and tone, this process might take some getting used to. Running the column in this fashion will be an experiment of sorts, but one that has many likely advantages. Please continue to give it a try and let us know what you think.
 

@@ -76,7 +76,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Alex attempts the eighth Hero Path challenge in isolation. Sort of. Meanwhile, the rest of the LoadingReadyRun crew strategizes how best to face Xenagos in the final step, at *Journey into Nyx* Game Day. 
+
+</div>
 
   
 

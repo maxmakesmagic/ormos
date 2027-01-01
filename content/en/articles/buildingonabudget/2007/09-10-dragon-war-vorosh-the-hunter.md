@@ -730,7 +730,11 @@ render_recovery:
 
 <table><tbody><tr><td> Dragon Wars! In this five part series, Ben builds a Standard-legal deck around each of the five <i>Planar Chaos </i> Legendary Dragons. <ul>&#10;<li>Week 1: <a href="/en/articles/buildingonabudget/2007/08-06-dragon-war-intet-the-dreamer">Intet, the Dreamer</a></li>&#10;<li>Week 2: <a href="/en/articles/buildingonabudget/2007/08-13-dragon-war-numot-the-devastator">Numot, the Devastator</a></li>&#10;<li>Week 3: <a href="/en/articles/buildingonabudget/2007/08-20-dragon-war-teneb-the-harvester">Teneb, the Harvester</a></li>&#10;<li>Week 4: <a href="/en/articles/buildingonabudget/2007/08-27-dragon-war-oros-the-avenger">Oros, the Avenger</a></li>&#10;<li><b>Week 5: Vorosh, the Hunter</b></li>&#10;</ul>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 If you're ever in the Roanoke area, I highly suggest stopping by Arzu's Mediterranean restaurant. They have some great Paella (even though they are not strictly a Spanish restaurant), a fabulous Beef Wellington, and the best Clams Casino I've ever had. When Vorosh called me on the phone and said he was going to meet me for dinner to discuss his part of my Dragon Wars series, it was the first restaurant that sprung to mind.
+
+</div>
 
 Now, I don't know about you, but when a Legendary Dragon takes the time to pick up his cell phone and asks to arrange a little 411 session about his truly, the best thing to do is take that Dragon out to a nice meal—especially when Vorosh is flying all the way in from Renton, Washington. The folks at the home offices were nice enough to let him out for the week to come play all the way across country.
 

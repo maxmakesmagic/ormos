@@ -688,7 +688,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Welcome, everybody! I hope you took my advice last week and gave your Johnny muscles a good workout. You're going to be using them very soon and we don't want you pulling up lame with a Johnny Horse. The reason you will need to be at your Johnniest is because of a special deckbuilding challenge that I'm going to announce in an upcoming paragraph!
+
+</div>
 
 <table><tbody><tr><td><figure class="card-frame"><a><img alt="Shadowmage Infiltrator" src="https://i.ormos.uk/8c/79/8c790dcd10c74051fa2f0acabe8ab5ec8f131ad0fb459c58df3042fa8a656f1a.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;<tr><td><i>Jon Finkel's Invitational card.</i></td>&#10;</tr>&#10;</tbody></table>
 

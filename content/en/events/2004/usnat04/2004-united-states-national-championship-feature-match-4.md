@@ -81,7 +81,13 @@ render_recovery:
   - Birds of Paradise
   occurrences: 72
 ---
-![Craig Krempels](https://i.ormos.uk/ea/12/ea12e7b62b84ae8dacbae44bcff0430bcab3a493a3ca3c9b587e3f895fd5c867.jpg "Craig Krempels") A win here not only guarantees a spot on the U.S. National team at Worlds, but a shot at the National Championship in the finals. Even though it's possible to still make the team in the third/fourth playoff match, there's plenty on the line here. Postlethwait is playing Affinity, while Krempels has the Togit/CMU Elf and Nail deck.
+![Craig Krempels](https://i.ormos.uk/ea/12/ea12e7b62b84ae8dacbae44bcff0430bcab3a493a3ca3c9b587e3f895fd5c867.jpg "Craig Krempels")
+
+<div class="drop-cap">
+
+A win here not only guarantees a spot on the U.S. National team at Worlds, but a shot at the National Championship in the finals. Even though it's possible to still make the team in the third/fourth playoff match, there's plenty on the line here. Postlethwait is playing Affinity, while Krempels has the Togit/CMU Elf and Nail deck.
+
+</div>
 
 ### Game 1
 

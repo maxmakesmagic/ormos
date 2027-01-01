@@ -75,7 +75,11 @@ render_recovery:
   - Click here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Because *New Phyrexia* combines the plane of Mirrodin (from 2003) and the ancient menace of the Phyrexians (from some time back in the dawn of time), it's got some images that reference cards from **Magic**'s past. Today's example is Mortis Dogs!
+
+</div>
 
  ![Mortis Dogs](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Mortis%20Dogs&options=) 
 

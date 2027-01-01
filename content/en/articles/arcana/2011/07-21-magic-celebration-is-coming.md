@@ -72,7 +72,11 @@ render_recovery: []
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <hr>&#10;      <img src="https://i.ormos.uk/d6/1d/d61d4ff012d895595d8da147e658b261d365554df0d1c8d800037ee277ff71a8.jpg">&#10;      <h3> September 10, 2011</h3>&#10;      <p>&#10;        <b>INFORMATION AND LOCATIONS</b>&#10;        <br>&#10;        <a href="/en/articles/event-coverage/undated/celebrate-magic-the-gathering-with-us">Worldwide Fact Sheet</a>&#10;      </p>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;&#10;&#10;&#10;&#10;&#10;<div id="storelocatorsearchbox552098081">&#10;    <img src="https://i.ormos.uk/51/28/5128fc697139bcb4674c2d08247c87bc82eb24325ebba004e9a04b3e4de12fc2.png">&#10;    <div>Find an Event Near You!</div>&#10;    <div>Find an Event Near You!</div>&#10;    <img src="https://i.ormos.uk/aa/2d/aa2d856b8b1852be77c7f1ab5a2a8d77bb1a0a6905da307d9b4e020d21db0d65.png">&#10;    <div id="storelocatorinput552098081">&#10;        &#10;        <div id="storelocatorsearchbutton552098081"></div>&#10;    </div>&#10;</div>&#10;&#10;&#10;&#10;<div>&#10;&#10;</div></td>&#10;        </tr>&#10;      </tbody></table>&#10;      <br>&#10;      <hr>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 What are you doing on September 10, 2011? Do you have plans? Cancel them. Go to **Magic Celebration** instead!
+
+</div>
 
 **Magic Celebration** is a one-day **Magic** event that's going to happen simultaneously across the world. Here are the general details:
 

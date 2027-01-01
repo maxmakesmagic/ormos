@@ -67,7 +67,11 @@ archive_source:
   template: drupal
   sha256: 7684b134f207c751ea55ab65fd0638b6347ac7f32b908f1877becca4fe5841ae
 ---
+<div class="drop-cap">
+
 There were a lot of record-breaking numbers in the world of **Magic** this past week, but most of them happened away from the Top 25 Pro Rankings. [Richmond](/en/events/2014/gprich14/liu-shatters-the-richmond-record) was the venue for the crazy-huge Grand Prix that saw over 4,300 competitors sleeve up their Modern deck of choice across an epic two days of competition. That *any* well-known names managed to claw their way to the Top 8 was impressive; that Oscar Jones, Jamie Parke, Josh McClain, Ben Friedman, and Luis Scott-Vargas all made it to the knockout rounds was frankly astonishing. 
+
+</div>
 
 It wasn't to be a weekend for the big names, however. By the semifinals, only Jones was left, having defeated Josh McClain in the quarters. Even so, that performance was enough to make McClain our one major mover in the rankings this week. He has certainly taken advantage of his much-noted excellence in the Modern format, first barnstorming his way into the Top 25 during [Pro Tour *Born of the Gods*](/en/events/2014/ptbng14/mclaren-weaves-victory-in-valencia), and then leapfrogging Lee Shi Tian, Paul Rietzl, and Martin Juza up to No. 16 from his Richmond Modern performance. 
 

@@ -154,7 +154,11 @@ render_recovery:
   - Timbermaw Larva
   occurrences: 161
 ---
+<div class="drop-cap">
+
 Have you ever baked cookies, brewed coffee, or grilled a burger? Some smells are both uniquely aromatic and unmistakably telling. One smell that virtually every **Magic** player knows is the smell of a freshly cracked pack—that unique blend of paper, ink, and coating carrying a distinguished scent that seems to have stayed consistent through the years. It's a sweet and spicy scent that evokes feelings of both comforting familiarity and excitement of the unknown. Each pack is a unique bundle all its own.
+
+</div>
 
 ![](https://i.ormos.uk/70/dc/70dc7818bc2e590ea689c050187a2190c170477b20537b255084a44cf0a3bd7f.jpg) 
 

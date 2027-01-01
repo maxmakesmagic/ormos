@@ -92,7 +92,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Hello everyone, and welcome back to Building on a Budget! We're on part three of the first BoaB Round Robin, wherein I started with a deck suggested by a reader, evolved it for a bit, and then jumped into playing with a deck used by one of my playtest opponents! When we left off last week, I had just posted a 4-1 record with LordofDucks U/R [Rites of Initiation](https://web.archive.org/web/20080409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rites+of+Initiation) deck (you can read about it [here](/en/articles/buildingonabudget/2008/04-02-round-robin-part-2).) 
+
+</div>
 
 <section class="archive-deck" data-deck id="lordofducks_ur_pdc_initiation_">
 <h2>LordofDucks UR PDC Initiation 2</h2>

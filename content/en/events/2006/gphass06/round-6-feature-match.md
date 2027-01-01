@@ -66,7 +66,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/c8/86/c886425fdcabc99bd48256e3fd5cc0503255ad5c59044e216888ed84fdb0f00a.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Antoine Ruel clears his mind</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Sam had to take a mulligan to start, and apparently kept a rather weak hand. He did play Faith's Feathers on Antoine's Nullmage Shepherd, but that didn't prevent him to convoke a turn five Siege-Wurm. Sam tried to race with Agrus Kos, Wojek Veteran, but eventually was forced to block the Wurm with Agrus and a Civic Wayfinder. Antoine had a Darkblast, and Sam conceded.
+
+</div>
 
 1-0, Antoine. 
 

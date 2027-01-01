@@ -80,7 +80,11 @@ archive_source:
   sha256: 79a6b96b25a22e1adec68714c259f329715f33ae8a122e5c81c6d70476e689cb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As analysts, it is not enough for us to see a thing and name that thing, to merely notice that it is there, a feature of the landscape of our physical—or even imaginary—universe. We look at a thing and seek to reconcile it with its context. We force meaning on our observations, whether or not it is there. *So now what?* is one of our favorite catchphrases. Scott McCloud says that it is not enough that we see a face in a cloud, a puddle, a grilled cheese sandwich; after noticing it, we can never look that way again *without* seeing the face. 
+
+</div>
 
 In the same way, the brief glimpses into some possible tomorrows in *Future Sight* compels us to string together general statements. Are they true? In some wise, they are patterns built without third points for reference. 
 

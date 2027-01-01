@@ -783,7 +783,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome yet again to another round of Limited Information. We ended last week with [some mulligan scenarios](/en/articles/limitedinformation/2007/01-23-mulligan-stew), which generated quite a bit of discussion! Here are these hands again, as well as how the readers voted, and my own take.
+
+</div>
 
   
   

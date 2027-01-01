@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 They go by many names. Bad rares. Junk rares. Jank rares. Cheap rares. Dollar rares. One-ticket rares. Trade bait. Scrub rares. Most hardcore competitive players see them, roll their eyes, and groan. They are often the cards people complain loudly about in Draft or Sealed Deck, and are the serious constructed players' bane. In fact, most constructed deckbuilders don't want anything to do with them at all. They are considered overpriced for what they do. Or underpowered. Or too narrow. Or just plain dumb.
+
+</div>
 
 Budget players, on the other hand, often see these cards in a different light. These folks see a “bad rare” sitting in the back of trade binders or in the Dollar Bin at their local store and use the word “challenge.” Or “underappreciated.” Or “potential.” They scoop up these cards with the gold logos and can't believe they got them at such a steal. They see possibilities, a chance at creativity and glory. In this way, budget players explore their [inner Johnnies](https://web.archive.org/web/20050411000000/https://magic.wizards.com/en/node/614566), experimenting with hard-to-use cards in hopes of finding new, undiscovered value.
 

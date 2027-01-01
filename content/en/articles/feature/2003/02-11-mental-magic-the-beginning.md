@@ -76,7 +76,11 @@ archive_source:
   sha256: 667b1a5ebcf7795273672677efa4cd6104e9f4436dc8fa8e2393388880e26a74
 render_recovery: []
 ---
+<div class="drop-cap">
+
 On your way from the table in the back corner of your local store, where you and your friends are blithely playing the format of your choice, to the front counter, where you are planning to pick up a frozen Snickers bar or perhaps a refreshingly chilled bottle of Orangina, I am sure you have happened right by the Stack. The Stack is sitting there, bereft of rares—the only evidence that an eight-person draft had finished just a few minutes ago. It might even be over there, in the careless remnants of a broken prize box, that all but the most obviously playable cards have been left behind by careless customers. The Stack may even be right in front of you, as you sort away the "keepers" from your failed sealed-deck outing the day of the Prerelease. Let's be honest. It's also probably spread messily across your floor like some bizarro cardboard tile, or perhaps stuffed into your closet so that your mommy won't see it and immediately scold you upon entrance to your bedroom. 
+
+</div>
 
 As **Magic** players, we come across discarded chaff cards all the time. We all own them. Lord knows that no booster pack is full entirely of keepers. Anyone who plays Limited on a regular basis probably ends up planning to retain for his or her collection only a fraction of the booty: the rares, the known, or the projected staples for some Constructed deck in the future. But what do we do with the rest of the cards?
 

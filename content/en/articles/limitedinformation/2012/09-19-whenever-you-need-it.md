@@ -76,7 +76,11 @@ archive_source:
   sha256: 75a1c1a358cfa188682bd68facad5795cfdefe4e3fcec438177cd320ace6d2fa
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I’m wary of including too many expensive spells in my draft decks. When you load up your deck with powerful but mana-intensive spells, it becomes very easy for you to lose before really getting a chance to play. Sure, your hand and your deck might be full of “great cards,” but if you die before you get the chance to cast them, then that doesn’t really mean anything...
+
+</div>
 
 I like building decks (in Limited and Constructed alike) that are full of cheap, easy-to-cast spells that put my opponent under serious pressure early.
 

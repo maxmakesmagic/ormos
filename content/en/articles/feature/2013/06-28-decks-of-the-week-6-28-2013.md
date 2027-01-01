@@ -60,7 +60,11 @@ archive_source:
   sha256: d94b47ecb154043bb08d71745dad506e6f5de4d261bac02a8066e2ce3c399126
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last weekend was a historic one for **Magic** pro play. By now, you almost certainly have heard about the record-setting ***event*** that was [Grand Prix Las Vegas](https://web.archive.org/web/20130628000000/https://magic.wizards.com/en/events/coverage/oliver-modern-master-las-vegas). Meanwhile, across the Pacific, [Grand Prix Bangkok](https://web.archive.org/web/20130628000000/https://magic.wizards.com/en/events/coverage/kurniadi-captures-bangkok) gave us **Magic**'s first Indonesian Grand Prix champion. Congratulations to Neal Oliver for his Vegas victory and to Patriawan Kurniadi for his win in Thailand! Neal and Patriawan will be in Dublin this October to compete at Pro Tour *Theros*. Would you like to join them there? One way to do it is to win a Pro Tour Qualifier! Find a PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#theros). Good luck; have fun! 
+
+</div>
 
 *   **Grand Prix Bangkok (RTR Block Limited)**
 

@@ -67,7 +67,11 @@ archive_source:
   sha256: 146f2a026ee5d76341b410ee20ae46d28a14ec5a005b80820ebad15abde674f1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 How about that new Extended format? The new four-year Extended made its premier-event debut at Pro Tour–Amsterdam last weekend with an extremely varied metagame. Paul Rietzl used a White Weenie deck created by Gabriel Nassif to [take home the trophy with a perfect 9-0 Top 8 performance](https://web.archive.org/web/20100909000000/https://magic.wizards.com/en/events/coverage/rietzl-sweeps-victory-amsterdam). Check out the Top 8 decks below, as well as all Extended decks that earned 18 points or more across the 10 rounds of Swiss play plus Top 4 and Top 8 lists from various Public Events held in Amsterdam.
+
+</div>
 
 *   **Pro Tour–Amsterdam**
     *   [Top 8 (Extended)](/en/articles/event-coverage/2010/09-03-pro-touramsterdam-top-8-extended-decks)

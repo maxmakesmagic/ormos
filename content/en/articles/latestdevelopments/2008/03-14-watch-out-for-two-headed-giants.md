@@ -361,7 +361,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 In a **Magic** world like Lorwyn or Dominaria, "Watch out for two-headed giants!" is just plain good advice. But in **Magic** development, the advice is just as sound. It's easy to find yourself focusing on two-player **Magic** during development, and that is how we test most often. But it's also important for us to make fun cards for Two-Headed Giant (2 vs. 2), [Emperor](/en/articles/seriousfun/2003/11-25-emperor-imperatives) (3 vs. 3), Free-for-All, and other multiplayer **Magic** formats, and we make that a high priority. For more about Two-Headed Giant, see the sidebar below.
+
+</div>
 
 One of many times these topics come up is late in a set's development, when developers are working with the set's editor to finalize the last little details of cards' rules text. Up until this point, it's easy to gloss over "Target opponent lose 2 life" and "Each opponent loses 2 life" as if they say the same thing, because in two-player **Magic**, they do mean the same thing. But once you're sitting at a six-person free-for-all table, the words "each opponent" and "target opponent" suddenly mean extremely different things.
 

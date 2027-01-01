@@ -99,7 +99,11 @@ render_recovery:
   - Spreading Seas
   occurrences: 34
 ---
+<div class="drop-cap">
+
 Well, not really, but the Slippery Bogle deck has made the transition to Pauper. 
+
+</div>
 
  ![Gladecover Scout](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Gladecover%20Scout&options=) 
 

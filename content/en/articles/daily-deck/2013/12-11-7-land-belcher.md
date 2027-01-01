@@ -98,7 +98,11 @@ render_recovery:
   - Torpor Orb
   occurrences: 41
 ---
+<div class="drop-cap">
+
 I've seen one-land Goblin Charbelcher decks, and I've seen two-land Goblin Charbelcher decks, but I've never seen a seven-land version. Today's list has exactly that, and was pointed out to me by a reader, Josh. The win condition is the same as it's been in every Belcher list since the dawn of *Mirrodin*: cast Goblin Charbelcher and activate it with no lands left in your deck. It then does 1 damage for every card in your deck, which presumably is more than enough. Where this deck differs is exactly how it gets to that ideal state, which is a bit harder in a format without broken mana acceleration or Land Grant. 
+
+</div>
 
  ![Goblin Charbelcher](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Goblin%20Charbelcher&options=) 
 

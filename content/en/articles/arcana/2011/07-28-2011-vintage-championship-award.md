@@ -81,7 +81,11 @@ render_recovery:
   - Force of Will
   occurrences: 7
 ---
+<div class="drop-cap">
+
 Every year, the [Vintage Championship](/en/articles/event-coverage/2011/06-02-2012-vintage-championship-event-information) is held at Gen Con. And since 2003, the winner has gotten an oversized alternate-art version of a well-known card. We've gone through Black Lotus, Timetwister, Ancestral Recall, and all five Moxen (which you can [see here](/en/articles/arcana/2010/05-10-alternate-moxen-2).
+
+</div>
 
 Careful readers will note that we've done eight cards, and they're all in the Power Nine. So can you guess what this year's card is? Correct! So here's the special alternate art for Time Walk, which will be on an oversized card that goes to whoever wins the [2011 Vintage Championship](/en/articles/event-coverage/2011/06-02-2012-vintage-championship-event-information)!
 

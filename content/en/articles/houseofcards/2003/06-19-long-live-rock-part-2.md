@@ -1068,7 +1068,11 @@ render_recovery:
 ---
 ### The rest of the rock & roll theme decks
 
+<div class="drop-cap">
+
 Two weeks ago, I started to post the submissions to the Rock & Roll Deck Challenge that impressed, amused, and intrigued me. The first batch of decks contained one representative from each of the four most popular bands, as well as an example of a deck built around the lyrics to a song. This week I’m posting my favorite six decks from among all the rest of the submissions. I wanted to do a nice round top 10, but I couldn’t bear to cut any of the following decks. Each one is clever and creative, and each was built with passion. Enough with the warm-up act . . . on with the show!
+
+</div>
 
 ### AC/DC
 

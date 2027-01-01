@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 9342a317c8ad831a2dee87a0df51e159e32dacc5d573ca77d459e565548c7e89
 ---
+<div class="drop-cap">
+
 If you are playing in the Top 8 of an event, or in a **Magic Online** queue, then there are always going to be eight players in your draft. But not all drafts have exactly eight players.
+
+</div>
 
 ![](https://i.ormos.uk/c5/6b/c56b5ddc0a0d610fb3b9b622885582327bd5f01d1eba3ec5cbec31fc2e956533.jpg)  
 

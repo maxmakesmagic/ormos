@@ -350,7 +350,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Rock Paper Scissors is a hometown squad with the man who first popularized the Rock, Sol Malka, at the helm. Malka, who as always been something of an internet darling for his musings on Constructed formats, has had his greatest success with 40-card decks when he defeated Jeff Cunningham in the finals of Grand Prix-Tampa '01. His wingmen -- presumably Paper and Scissors -- are PTQ regulars on the southern circuit. The three players have spent a lot of time playing together, and as result they qualified for this event on rating.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/17/3a/173a4f0590149c1ea8f4cbaaa63fa48b2338a7b9a6c0d4e21c24ad056167b1e3.jpg"><br><i>Sol Malka led his team at Pro Tour-Atlanta.</i></td></tr></tbody></table>
 

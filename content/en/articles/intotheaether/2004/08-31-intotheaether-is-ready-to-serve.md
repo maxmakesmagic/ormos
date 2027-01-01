@@ -1848,7 +1848,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Somehow I suspected you all would be itching for a multiplayer format. You didn't disappoint...
+
+</div>
 
 <table><tbody><tr><td colspan="3"><b> What's the next format you want Jay to play?</b></td>&#10;</tr>&#10;<tr><td>Emperor</td>&#10;<td>805</td>&#10;<td>17.5%</td>&#10;</tr>&#10;<tr><td>Prismatic</td>&#10;<td>486</td>&#10;<td>10.6%</td>&#10;</tr>&#10;<tr><td>&quot;Casual&quot; <i>Mirrodin</i> Block</td>&#10;<td>468</td>&#10;<td>10.2%</td>&#10;</tr>&#10;<tr><td>&quot;Casual&quot; Standard</td>&#10;<td>462</td>&#10;<td>10.0%</td>&#10;</tr>&#10;<tr><td>tribal</td>&#10;<td>439</td>&#10;<td>9.5%</td>&#10;</tr>&#10;<tr><td>Two-headed Giant</td>&#10;<td>356</td>&#10;<td>7.7%</td>&#10;</tr>&#10;<tr><td>&quot;Casual&quot; Online Extended</td>&#10;<td>355</td>&#10;<td>7.7%</td>&#10;</tr>&#10;<tr><td>Multiplayer 3-6</td>&#10;<td>341</td>&#10;<td>7.4%</td>&#10;</tr>&#10;<tr><td>Singleton</td>&#10;<td>254</td>&#10;<td>5.5%</td>&#10;</tr>&#10;<tr><td>Teams 2 vs 2</td>&#10;<td>223</td>&#10;<td>4.8%</td>&#10;</tr>&#10;<tr><td>Three-headed Giant</td>&#10;<td>189</td>&#10;<td>4.1%</td>&#10;</tr>&#10;<tr><td>Teams 3 vs 3</td>&#10;<td>123</td>&#10;<td>2.7%</td>&#10;</tr>&#10;<tr><td>Open format</td>&#10;<td>101</td>&#10;<td>2.2%</td>&#10;</tr>&#10;<tr><td><b>Total</b></td>&#10;<td><b>4602</b></td>&#10;<td><b>100.0%</b></td>&#10;</tr>&#10;</tbody></table>
 

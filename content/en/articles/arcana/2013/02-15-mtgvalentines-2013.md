@@ -63,7 +63,11 @@ archive_source:
   sha256: 0da760762b623f5fb39e61bb4f46afbed93ad66e6041913197ac58efb8eb1df1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Valentine's Day! Well, it's probably not February 14 when you're reading this, but it was when it was written. If that makes sense. The point is that it's time for another crop of **#mtgvalentine** Tweets!
+
+</div>
 
 > [](https://twitter.com/wizards_magic/status/302110901132218369)
 

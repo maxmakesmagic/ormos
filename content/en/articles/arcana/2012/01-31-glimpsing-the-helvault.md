@@ -76,7 +76,11 @@ render_recovery:
   - Tree of Redemption
   occurrences: 5
 ---
+<div class="drop-cap">
+
 This is the Helvault, as seen in *Dark Ascension*:
+
+</div>
 
   
 

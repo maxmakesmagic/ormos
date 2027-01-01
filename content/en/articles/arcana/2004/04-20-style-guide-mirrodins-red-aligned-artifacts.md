@@ -100,7 +100,11 @@ render_recovery:
   - Goblin Replica
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Step 1. **Magic**'s creative team writes descriptions of creatures, locations and items in a new world in the **Magic** multiverse.
+
+</div>
 
 Step 2. Artists create concept sketches from those descriptions to go into that world's style guide.
 

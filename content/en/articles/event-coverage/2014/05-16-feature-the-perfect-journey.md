@@ -43,7 +43,11 @@ archive_source:
   sha256: dedf45655668a8b2d695751c65fcc4a6994ef4642d14f71e5ccc50ad9ba5d3b1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 No words can sum it up better than this simple sentence from No. 13 Ranked Player Josh Utter-Leyton. 
+
+</div>
 
 "This feels awesome."
 

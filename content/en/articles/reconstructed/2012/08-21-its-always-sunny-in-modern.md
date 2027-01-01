@@ -88,7 +88,11 @@ render_recovery:
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/rc/rc209_second_sunrise.jpg)
 
+<div class="drop-cap">
+
 Goodbye! No. Not goodbye. What's the other one?
+
+</div>
 
 Oh! Right. Hello. Ah, [Second Sunrise](https://web.archive.org/web/20120821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Sunrise) combo. You'll have to excuse me—being yanked back from the graveyard is awfully disorienting. But casting [Second Sunrise](https://web.archive.org/web/20120821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Sunrise) over and over and figuring out where to go from there is just something you're going to have to get used to with a deck like this.
 

@@ -63,7 +63,11 @@ archive_source:
   sha256: 7c02d075db63c1e59d9c86e43c68a413930c73652435d4f9d362ec875cf0febb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *Lorwyn*'s cycle of uncommon "Vivid" lands help multicolor decks fix their mana, and also show off some of the more colorful places on the plane of Lorwyn.
+
+</div>
 
 ![Vivid Grove](https://i.ormos.uk/69/20/6920625267585bc8acabf6156caf6d41f77e4cef9b1d310a9b8c18066b399545.jpg)
 

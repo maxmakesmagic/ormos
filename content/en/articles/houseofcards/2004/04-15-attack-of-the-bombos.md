@@ -916,7 +916,11 @@ render_recovery:
   - ask@wizards.com
   occurrences: 2
 ---
+<div class="drop-cap">
+
 So Mark Rosewater did a mailbag column this week? Well, two can play at that game. Was his mailbag column mean? Vicious? Did it bite the hand that feeds him or alienate his fans? No? Then I'll soon be one up on him.
+
+</div>
 
 Here's the deal, folks: When you send me an email, it's mine. Mine! I can use it however I see fit. How I see fit usually means displaying cool, funky decks that people send to me. And I'll do that today as well. But I get other kinds of emails too. Emails from people whose ambition outstrips their talent. People whose rules knowledge and reading-the-words-on-the-card skills are decidedly subpar. Yes, while I have a delightful stack of gleaming combos, I also have a frightful stock of steaming bombos—and it's the bombos I'm going to share with you today. Since I don't really want to embarrass anyone (the people who sent me this stuff were just trying to help me), I'll change all the names to silly monikers of my own invention. But make no mistake: All the bombos are 100% real. This is not April Fool's Day. I am *not* (however much I wish I were) making this stuff up.
 

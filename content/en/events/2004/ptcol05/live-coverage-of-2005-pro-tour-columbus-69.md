@@ -80,7 +80,11 @@ render_recovery:
   - Gaea's Cradle
   occurrences: 39
 ---
+<div class="drop-cap">
+
 In a thin environment, one can build a sideboard that's ready to take on anything. In an Extended environment like the one we've seen here at Pro Tour-Columbus, fifteen slots just isn't enough to ensure a particular match up won't blow up in your face. In a pairing pitting two old masters playing their respective favorite blue-green decks, Jeff Cunningham and Deep Dog came out firing against Satoshi Nakamura and Squirrel-Opposition.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/57/e5/57e5393f941a36c983f072ac13fe1ba8a2900572c8cd89aa49a754cc12b86584.jpg"></div><div><i>Satoshi Nakamura</i></div></td></tr></tbody></table>
 

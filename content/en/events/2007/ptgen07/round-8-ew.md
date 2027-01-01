@@ -93,7 +93,11 @@ render_recovery:
 ---
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/e7/2c/e72ca95527931431dfed67d64cced05ae4747e2febf36094d6b7f8ac0fb0a259.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Rich Hoaen and Johan Sadeghpour are both recognized as formidable drafters.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
+<div class="drop-cap">
+
 For the first round of Day 2, the feature match area was replete with great matches to choose from, with the likes of Ben Rubin, Katsuhiro Mori, Kenji Tsumura, and Takuya Osawa all battling in the spotlight. Finding a good match to watch would not be tough. Two players who are particularly noted for their drafting skills were in the feature match area too, though, with 6-1 records this weekend. Johan Sadeghpour finished in the Top 8 of Pro Tour - London, and has continued to shine in draft formats ever since. Rich Hoaen, meanwhile, has made a name for himself as being the player on the Tour who drafts more than any other, with formidable results. While he has yet to win a draft Pro Tour, he hasn't missed high money at one for a very long time.
+
+</div>
 
 Rich won the die roll and chose to play first. There was a quick break for a deck check, in which both Kenji Tsumura and Katsuhiro Mori won their respective Game 1s with super-fast starts. Rich and Johan watched the games, remarking on the raw power of Kenji's deck and thinking about how they might have played it. 
 

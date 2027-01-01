@@ -146,7 +146,11 @@ render_recovery:
 > 
 > —China Mieville, from *Perdido Street Station*
 
+<div class="drop-cap">
+
 This column is for *you*. 
+
+</div>
 
   
 

@@ -72,7 +72,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Even the Odds" src="https://i.ormos.uk/d0/a6/d0a67ef53801a6688dba42fdc4274d7f15a2751f21f965e3ad390444fdfac9ca.jpg"></a></figure>
 
+<div class="drop-cap">
+
 *Future Sight's* Even the Odds is a token-generating instant that only works when you are behind on the creature count. The art description for Even the Odds asked artist Shishizaru for imagery that would represent "calling for reinforcements when you're up against the ropes."
+
+</div>
 
 Shishizaru created art that shows a fallen soldier whose sword, helm and shield have fallen to the ground around him. 
 

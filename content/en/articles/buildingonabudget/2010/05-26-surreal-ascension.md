@@ -117,7 +117,11 @@ render_recovery:
   - Flashfreeze
   occurrences: 217
 ---
+<div class="drop-cap">
+
 Hello and welcome to Rebound Week here on **magicthegathering.com**. Last week I examined the possibility of Enchantress in Standard. A lot of readers were very excited about the return of Enchantress.
+
+</div>
 
 This week I'd like to see what I can do with Surreal Memoir. I received an overwhelming email response last week. People have a lot of plans for their Surreal Memoirs. Most people suggested that I try to build a Pyromancer Ascension deck that abuses the rebound mechanic.
 

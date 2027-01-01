@@ -82,7 +82,11 @@ render_recovery:
   - Overrule
   occurrences: 45
 ---
+<div class="drop-cap">
+
 The secret is well and truly out. Neil Reeves turns into some kind of legend when he has cards in his hands. If you summon a second Neil Reeves, they both die. Luckily for everyone else at this Pro Tour, there can be only one. A few years back, Neil's laid-back style and southern drawl caused a few opponents to underestimate him, walking into a deadly trap. Today though, having represented the American national team at Worlds, Neil is as much of a threat as ever, but one unlikely to slip under the radar.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/48/7b/487b1d55eaa82f7e573b454aa5a3a05df8bb3c19420e97bd0525478a17d3e500.jpg"></div><div><i>Neil's controllish nature came through in the first draft.</i></div></td></tr></tbody></table>
 

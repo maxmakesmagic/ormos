@@ -56,7 +56,11 @@ render_recovery:
   - Selesnya Evangel
   occurrences: 10
 ---
+<div class="drop-cap">
+
 Whether it's the players or the coverage, you're going to be hearing a lot of things like this now:
+
+</div>
 
 *The Boiler, which was previously perfectly respectable, has taken something of a dive along with much of the green in Ravnica that is allied with another colour.*
 

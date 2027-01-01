@@ -85,7 +85,11 @@ render_recovery:
 ---
 ## Four questions Matt hears most from Magic players.
 
+<div class="drop-cap">
+
 Every time I have been to a **Magic** tournament or to a gaming convention, I hear the same few questions. Sure, hearing "Which of your cards is your favorite?" for the gazillionth time can be a bit tiresome, but it's that person's first time asking, so I give 'em the answer with a smile each time, "I don't really have a favorite," I say "It's like asking parents which child is their favorite." Then, if they really seem to want a specific reply, I'll give them my flavor of the month. If you're curious right now, I'd have to say my favorite is . Oh yeah, I can't talk about *Lorwyn* cards yet. You'll have to wait 'til September to ask me again (I'll be at the *Lorwyn* pre-release in Louisville, Kentucky.) But you never know, by that time my favorite might be the sweet little *Morningtide* number I just finished off.
+
+</div>
 
 [](https://web.archive.org/web/20070705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Erratic%2BMutation)[![Erratic_Mutation](https://i.ormos.uk/bb/4d/bb4d3edb92886c40dd88f9c272074ea5a4744cc43eb594b432cdb0dc610986b4.jpg)](https://web.archive.org/web/20070705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Erratic%2BMutation)
 

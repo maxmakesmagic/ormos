@@ -779,7 +779,11 @@ render_recovery:
 
 ![Talon Show](https://i.ormos.uk/7b/cd/7bcdf032ac9512dd7fb7ee93d46ca01deca845d5b405e6b4b9aeb8e2574b69b3.jpg)
 
+<div class="drop-cap">
+
 One of the more satisfying aspects of *Darksteel* is the lack of a clear “best in set”. When a set produces multiple cards that intrigue tournament and casual deckbuilders alike, it's usually a pretty good sign. Sets like *Apocalypse* and *Mirrodin* (neither of which has a clear stand-out “#1 best card”) please many players because they encourage the use of multiple cards and deck types. For a game built on creativity, that's essential.
+
+</div>
 
 As the set actually rolls out into players' decks, I have to say I'm still as uncertain about the “best multiplayer card” in *Darksteel* today as I was several weeks ago. While I did a quick Top Ten list with Bennie Smith in *Scrye* magazine, I wanted to use the benefits of more time and space here at **magicthegathering.com** to explore a few of my initial picks and suggest some more detailed uses of the cards.
 

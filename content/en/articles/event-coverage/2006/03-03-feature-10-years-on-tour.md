@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/6d/21/6d21ae9b2cc263f6e80e9205a3169cd4fcaf0571cd4b9649dbe85917ba655671.jpg)
 
+<div class="drop-cap">
+
 One of the big stories here at PT-Honolulu is the Pro Tour celebrating its 10th anniversary. An incredible feat by any measure, it was all the way back in 1996 that the Magic: The Gathering Pro Tour completely revolutionized the gaming industry.
+
+</div>
 
 It all began at the Black Lotus Pro Tour in a snowed-in New York, but fortunately this winter we find ourselves dueling in the tropics. Just one of many things we've learned over the years: New York in winter, bad. Winter in the tropics, good.
 

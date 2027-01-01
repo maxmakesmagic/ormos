@@ -76,7 +76,11 @@ archive_source:
   sha256: d52b05b20f4ad3588a719f38ee13736773ff4cd9d79c63c9f3c0f3f7ac2baa96
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *Over the next few weeks I'm going to take a look at the top archetypes in* Avacyn Restored *Limited and go over some of the most important cards that lend to their success.*
+
+</div>
 
 *I plan to get through a lot of decks in a fairly short period of time, so I won't be highlighting every card you might want to play, nor will I be spending much time going into minute details about things like, "What you should consider while selecting the twenty-third spell for your deck."*
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: c861b7c94932ffe48bab853683d5d87275d8ad8104f2ffd0c9a9abd052a2e84c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This is the feature match with all the titles. Pick one. No matter which one you choose, the ending will be the same. This is the sort of inevitability that Ruud had to face. Enjoy it.
+
+</div>
 
 The Pro Tour's Stupidest Criminals  
  Stolen Wins  

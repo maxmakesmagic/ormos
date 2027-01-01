@@ -43,7 +43,11 @@ archive_source:
   sha256: 79223eee3fc89063f1fff9b40153ff300dfa76b0805547fb7003eb759c6bebf7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Both players came into the match at 8-1 with six rounds left to play. Masashi Oiso brought a [Mind's Desire](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire) deck that splashes black for [Vampiric Tutor](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Tutor) and [Night](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night)scape Familiar. After sideboarding, he has the ability to bring in [Psychatog](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) although that seems unlikely in this matchup. ![](https://i.ormos.uk/56/b4/56b42908e8c66bcfd7c3daac3c695046524cae66eb712fd0ccb507ef3af7cbd2.jpg)*Masahi Oiso, left, and Geoffrey Siron*
+
+</div>
 
 On the other side of the table sat Geoffrey Siron. At this year's World Championships his 23rd-place finish led the Belgian National team into the Team Finals. Another strong finish at this event and Siron will have solidified himself as a rising European star. Siron brought a traditional blue-green Madness deck to Pro Tour-Columbus.
 

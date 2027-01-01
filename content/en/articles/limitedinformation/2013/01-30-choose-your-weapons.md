@@ -76,7 +76,11 @@ archive_source:
   sha256: 5aa787c949feabda121404a8991eb8c41859b81689e872f16d7bb8787aa14695
 render_recovery: []
 ---
+<div class="drop-cap">
+
 First, we get *Gatecrash* handed to us in what felt like overnight. Then, we finally get our hands on it. This is the part of the season we all revel in. To say it feels like the Christmas/Holiday Season doesn't even hold up; I, for one, have never received 249 gifts all at once.
+
+</div>
 
 As exciting as this is, it can be daunting. Where do we even start? How are we supposed to figure out all of the nuances of this complex new format?
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: 743a599825bd1c95f9c6d905488c47bae8f8cc41b0fb6035c031299e777f747b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Coloradoans Shaun and Brett Piazza form one of four brother/brother family teams that entered the event, and they're the most successful so far at 7-2. Brett first tried his PTQ luck with a different partner, but found a lack of collaboration aggravating. Sometimes it's best to keep it all in the family. For this game, Brett brought white-green while Shaun wields black-red.
+
+</div>
 
 ![](https://i.ormos.uk/eb/50/eb5078bd5e4dc47f466422079ad162b76348fe31e805b12348f8fe29fa523b27.jpg)*Eugene Harvey and John Fiorillo tag-team against fellow Americans Shaun and Brett Piazza.*
 

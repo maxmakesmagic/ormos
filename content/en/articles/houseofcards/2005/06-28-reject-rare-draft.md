@@ -93,7 +93,11 @@ Which brings us to this week. Written just a bit over a year into his tenure her
 
 \- Scott Johns, **magicthegathering.com** Content Manager
 
+<div class="drop-cap">
+
 For a change, I'm going to step away from Constructed decks for a week and tell the tale of a casual draft format. It is, in fact, my absolute favorite **Magic** format, filled with unlikely events, bizarre plays, gasps of shock, and peals of laughter. Welcome to the Reject Rare Draft. 
+
+</div>
 
 ### The Beginning
 

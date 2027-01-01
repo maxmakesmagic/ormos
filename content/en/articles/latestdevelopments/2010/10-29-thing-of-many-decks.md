@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
+<div class="drop-cap">
+
 Making **Magic** is one of the most fun jobs I've had, but it can sometimes be lonely. We spend hours and hours working on cards, trying to sculpt environments and make **Magic** as fun as we can. We often have a good idea what will happen with cards before we make them, but in many ways we work inside an echo chamber. For us, there is a long delay between finishing work on a card set and seeing what the printed cards do in the real world. We love the feedback that we get from the audience, and waiting several months to get it can be frustrating.
+
+</div>
 
 As you might expect, some of the most fun we have from watching the real world happens soon after a set releases. When you do things that we expected to happen, we get to feel smart, which is fun. When you do things that we didn't expect to happen, we are surprised, and most of the time it's fun to see what happened. Occasionally you discover something that we didn't expect, and most of the time we're excited to see what you found. Sometimes there's something that we all thought was both strong and cool, and you don't collectively latch onto it, which can be sad. No matter what happens, though, it's fun and instructive for us to watch it.
 

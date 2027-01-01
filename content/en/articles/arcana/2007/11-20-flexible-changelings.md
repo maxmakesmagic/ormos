@@ -71,7 +71,11 @@ archive_source:
   sha256: 17daeef5e80d4e2417688dc29515f423d1ad17b923789152c03ae50bcbf426cd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Changelings' translucent, blue-green "skin" can stretch and contract to mimic just about any other form. As you can see in the art of some changeling cards, some of the more challenging creature-shapes put that magical skin to the test.
+
+</div>
 
 [](https://web.archive.org/web/20071120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Turtleshell%2BChangeling)[![Turtleshell_Changeling](https://i.ormos.uk/81/43/814321655f72b2dface39523a813217323c72746018b71a5241b53e560ed03d1.jpg)](https://web.archive.org/web/20071120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Turtleshell%2BChangeling)
 

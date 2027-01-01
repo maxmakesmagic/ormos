@@ -68,7 +68,11 @@ archive_source:
   template: drupal
   sha256: cbd3ea9b5638e47aab81b4277f2634adbf2ded60c28d54b7ffae1967ae741240
 ---
+<div class="drop-cap">
+
 The hive's grasp is strong... and even I can't avoid it. I've been wanting to talk about a Sliver deck ever since ***Magic** 2014* was announced—and this week, I finally have that opportunity. 
+
+</div>
 
 Today, we're going to take a look at a Slivers deck sent in by Antonio. Let's have at it:
 

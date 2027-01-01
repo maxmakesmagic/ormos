@@ -71,7 +71,11 @@ archive_source:
   sha256: 900e12841a8e9d9da1e8e0fb2d200202741e12688d3bf0eba7117f5d43683bb2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Matt Stewart's creepy Creepy Doll, from [*Innistrad*](https://web.archive.org/web/20110916000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/innistrad). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

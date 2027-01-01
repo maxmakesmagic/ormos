@@ -93,7 +93,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 For the past two weeks, we've been looking at the first six tribes of *Lorwyn*, grading according to several criteria:
+
+</div>
 
  
 

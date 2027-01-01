@@ -46,7 +46,11 @@ render_recovery: []
 ---
 <table><tbody><tr><td><img src="https://i.ormos.uk/a4/67/a467c1eaf36172c042c08d07da8e35786ae52972744bb88aad979e3c2bffa64e.jpg"><br><i>Tom Shea presents the trophy to the 2004 North American Challenge winner, Paul Rietzl</i></td></tr></tbody></table>
 
+<div class="drop-cap">
+
 Three years ago while visiting a local distributor I, Tom Shea, met with area store owners: Michelle Cove/Andrew Stokinger (Academy Games). The three of us were brainstorming about running a big money tournament that summer. I went back to my store, brainstormed for a week and came up with the New England Challenge.
+
+</div>
 
 The idea was how we help the local scene while helping create a larger regional tournament base. The first year the NEC had 8 stores from 4 different states and gave away $2550.00 in checks to the top 16. The first year of the North American Challenge was special. The event back then was known as the NEC (New England Challenge). The first years top 8 was very memorable as Tom Guevin wanted to split the prizes amongst the top 8. One of the players didn't want to so they all played. The player who didn't want to split lost while Tom won. Then Tom wanted to split again and 3 out of the 4 left wanted to split but once again everybody had to play. Once again Tom won and the guy who didn't want to split lost. Then in the finals Tom wanted to split and once again his opponent didn't want to. You know what happened. I have never seen somebody work so hard at trying to split only to have to just win the tourney himself. It was amazing1
 

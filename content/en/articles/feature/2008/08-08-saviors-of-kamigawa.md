@@ -72,7 +72,11 @@ The Kami War comes to a head with a bang: Wisdom, Channel, and Epic spells take 
 
  
 
+<div class="drop-cap">
+
 Konda's crime against the kami had been revealed: He had stolen a living spirit. The abductee wasn't just any kami, though, but a scion of the O-Kagachi, guardian of the boundary between the material and spirit worlds. Konda's act utterly destabilized Kamigawa, and disorder spread on both sides of the great war. Seeing an opportunity, the *akki* horde marched on Eiganjo even as the O-Kagachi itself attacked the castle. All the while, Toshiro Umezawa played all the sparring factions against each other, deftly exploiting his allegiances to wrest That Which Was Taken from Konda's hands.
+
+</div>
 
 Amidst this pandemonium emerged the one who had set everything in motion: the Kami of the Crescent Moon, an ambitious trickster who hoped to remake the world on his own terms. But the Crescent Moon had made a very powerful enemy in the ogre-mage Hidetsugu, who held the power to unleash the all-consuming Oni of Chaos on the world.
 

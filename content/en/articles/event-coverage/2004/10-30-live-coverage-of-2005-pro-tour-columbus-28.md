@@ -43,7 +43,11 @@ archive_source:
   sha256: 24385bd2709d477c18c7eef967af5a1ca48d67072efff4f62d2fbae8daa38e38
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With one of the most wide-open environments in Pro Tour history, the Columbus metagame was a mystery when we started Friday morning. Some said Reaminator was the best deck, some insisted Rock, RDW2K4, Tog…the list goes on, and the correct answer was anybody's guess. But now, the data is in -- the reanimated are better than the animated. This matchup was an example of that. ![](https://i.ormos.uk/69/b0/69b0ec875a705d8550adc5f059be76e881cfbd51bdf0cb8a5ad24d143a87ded1.jpg)*Gadiel Szleifer, left, and Javier Dominguez*
+
+</div>
 
 Gadiel Szleifer, at 8-2, is playing Reanimator in its purest form. Only 31 players brought the deck to Columbus, with 16 making the cut -- an astounding Day 2 conversion rate. His opponent, Javier Dominguez, is one of just six players who brought Cephalid Breakfast, an offshoot of Angry Hermit to the tournament. Four of the six made Day 2, leading one to wonder if it's the player or the deck.
 

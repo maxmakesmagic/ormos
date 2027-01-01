@@ -80,7 +80,11 @@ archive_source:
   sha256: f599ba47e59f2dec535232896807593db785f5394d44b900ca50513c10d64c74
 render_recovery: []
 ---
+<div class="drop-cap">
+
 [Last week](/en/articles/savortheflavor/2005/09-07-the-magic-style-guide-part-1) I wrote that I might bump back part two of the Style Guide article if something else came up. Well, it did, sort of. It seems as though Style Guide Part 1 could use some clarification before we move on to Part 2. So, this week we'll be extending into Style Guide Part 1.5.
+
+</div>
 
 ### When Style does not Mean Style
 

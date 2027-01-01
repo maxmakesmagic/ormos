@@ -60,7 +60,11 @@ archive_source:
   sha256: 9efe2f732360f98c27f1a4f20bfae751d30104fbdbe1e6b51fd27729dbfafe3d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to You Make the Card, where you, the **Magic**-playing public, get to be part of a giant design team, led by yours truly. Our mission: to design a really cool **Magic** card. Last week, we decided that our enchantment should be a black card. This week, we need to make an important decision about how our card will work. 
+
+</div>
 
 The results of the last vote are in. Black is the winner!
 

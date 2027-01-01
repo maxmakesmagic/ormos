@@ -91,7 +91,11 @@ archive_source:
   template: contentful
   sha256: 0764dbd80afc8898e461fcf1c3cc54b904dd1d833ce19e0d3c0e4cf6f469fe83
 ---
+<div class="drop-cap">
+
 Hello and welcome to the second week of *Return to Ravnica* previews. [Last week](https://web.archive.org/web/20120910000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/211), I talked all about things we did prior to *Return to Ravnica*'s design, but today it's finally time to actually get to the work we did in the design itself. Today, I'm going to walk you through the five guild keywords and how we came up with them. Also, I have a fun preview card to show off, so let's stop wasting time and get to it.
+
+</div>
 
 ![](https://i.ormos.uk/9f/e3/9fe3ad8da7cd3a29106e6a8f1f0ccb05178806e06df421e034a749a0aaaff923.jpg)
 

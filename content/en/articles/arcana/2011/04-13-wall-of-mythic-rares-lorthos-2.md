@@ -75,7 +75,11 @@ render_recovery:
   - Lorthos, the Tidemaker
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Return with us now to the [Wall of Mythic Rares](/en/articles/arcana/2011/03-10-wall-of-mythic-rares), where we watch what happens when the mythic rares of *Zendikar* got thrown up on the wall for all of R&D to see. To see, and to improve!
+
+</div>
 
 Today's entrant is Lorthos, the Tidemaker, or, as it was known at the time, "Loruthos, the Deeplord."
 

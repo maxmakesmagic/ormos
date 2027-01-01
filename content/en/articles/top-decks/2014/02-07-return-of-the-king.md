@@ -94,7 +94,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 The next few weeks are exciting times for Magic players. A new set is out, formats are undefined, and there's no better time to bring all sorts of brews to the battlefield. [Last week](/en/articles/top-decks/2014/01-31-devotion-reborn), I took a look at the previous rulers of the format, and this week I'll take a look at the once and future king (okay, maybe just the future king).
+
+</div>
 
 That king, of course, is [Brimaz, King of Oreskos](https://web.archive.org/web/20140207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brimaz%2C+King+of+Oreskos).
 

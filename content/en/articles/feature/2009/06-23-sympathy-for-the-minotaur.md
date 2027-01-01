@@ -67,7 +67,11 @@ render_recovery:
   - Reveal Drudge Skeletons's fate!
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Once worthy of [guarding Wizards of the Coast](/en/articles/arcana/2008/04-07-the-face-of-the-game) itself, the Minotaur seems to be having a bad decade.
+
+</div>
 
 Here we see our Greek friend absorbing four:
 

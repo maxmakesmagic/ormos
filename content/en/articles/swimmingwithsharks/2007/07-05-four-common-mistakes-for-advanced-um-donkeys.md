@@ -82,7 +82,11 @@ render_recovery: []
 ---
 [![Dismal_Failure](https://i.ormos.uk/08/4a/084a179ca0a13a54926165f2a00537e546ea83b8de94f83ae7f4cc5d8d43782c.jpg)](https://web.archive.org/web/20070705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dismal%2BFailure)
 
+<div class="drop-cap">
+
 I often justify the mistakes that I make in **Magic** (if not life) by saying that I learn from them and try not to make the same mistakes over and over again. The fact of the matter, though, is that there are definitely some common threads among mistakes that I make on a recurring basis. I guess I get to hide behind the fact that -- believe it or not -- I make these mistakes due to a *superior* understanding of **Magic** strategy, shortcuts, and operations, and that the behaviors that cause them actually often save me in different games. This of course does not keep me from kicking myself in the shins when I make one. ("I really should know better by now...") 
+
+</div>
 
 ### 1) Misuse Removal on My Own Turn
 

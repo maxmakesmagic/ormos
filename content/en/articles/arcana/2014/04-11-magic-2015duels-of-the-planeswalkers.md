@@ -85,7 +85,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Hunt Bigger Game this year with ***Magic** 2015—Duels of the Planeswalkers* and discover a number of cool new things:
+
+</div>
 
 1.  **Be at the heart of the story:** Players will find themselves dropped into the wilderness at the heart of the story: You’re not just on Garruk’s list—you’re next. The Curse of the Chain Veil has corrupted Garruk’s body and soul. His skin has paled, his flesh struck through with blackened veins. His hunter’s instinct has turned away from beasts of the wild toward the ultimate quarry—Planeswalkers! You will have to confront the deadliest hunter in the Multiverse. But, how will you defeat Garruk before he finds you?
 2.  **Full, Open-Ended Deck Building:** Players can build their own collection of cards to create any style of deck they want.

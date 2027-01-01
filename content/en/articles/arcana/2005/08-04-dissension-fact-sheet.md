@@ -71,7 +71,11 @@ archive_source:
   sha256: 53bb74c275f648617d4eba1b23a1d76a17cd35f4c277ac6515ef83996b16f329
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The third set in the [Ravnica Block](/en/articles/arcana/2004/12-16-ravnica-revealed) will be called *Dissension*.
+
+</div>
 
 <table><tbody><tr><td><b>Set Name</b></td>&#10;			<td><i>Dissension</i></td>&#10;		</tr><tr><td><b>Block</b></td>&#10;			<td>Set 3 of 3 in the Ravnica Block</td>&#10;		</tr><tr><td><b>Number of Cards</b></td>&#10;			<td>165</td>&#10;		</tr><tr><td><b>Release Date</b></td>&#10;			<td>TBD</td>&#10;		</tr><tr><td><b>Prerelease Tournaments</b></td>&#10;			<td>TBD</td>&#10;		</tr><tr><td><b>Previews start<br>&#10;			on magicthegathering.com</b></td>&#10;			<td>TBD</td>&#10;		</tr><tr><td><b>Design Team</b></td>&#10;			<td>Aaron Forsythe (lead)<br>&#10;			Brandon Bozzi<br>&#10;			Mark Rosewater<br>&#10;			Mark Gottlieb</td>&#10;		</tr><tr><td><b>Development Team</b></td>&#10;			<td>Matt Place (lead)<br>&#10;			Mark Rosewater<br>&#10;			Brian Schneider<br>&#10;			Steve Warner</td>&#10;		</tr></tbody></table>
 

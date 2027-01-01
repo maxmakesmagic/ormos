@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Christopher Moeller's **Higure, the Still Wind** from *Betrayers of Kamigawa*. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

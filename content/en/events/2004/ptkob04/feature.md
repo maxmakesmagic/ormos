@@ -52,7 +52,11 @@ archive_source:
   sha256: 9f8da21ba1f3439a75188a636c106418af3bead49658c06da44b26e372a61217
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Japanese contingent was out in full force for this Pro Tour. And why not? One of the subplots of every major event this year has been about the inevitable victory of a Japanese player at the Pro Tour. Despite some tantalizingly close finishes--starting with Jin Okomoto and Worlds and up through Osamu Fujita Top 8 in Amsterdam--it has yet to happen. There were fifty-five Japanese players qualified for this event and every single one of them was here for the start of play on Friday. They represent over twenty percent of the field.
+
+</div>
 
 While all of the Japanese players were present and accounted for there were some notable absences from other parts of the world. For a variety of reasons a number of familiar faces failed to show up.
 

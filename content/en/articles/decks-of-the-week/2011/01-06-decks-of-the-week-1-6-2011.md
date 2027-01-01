@@ -67,7 +67,11 @@ archive_source:
   sha256: 69a96dcab76d96738df88934bb3a06da39703835a26acb99092bcb83fce31d02
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The new year brings a new Pro Tour Qualifier season, but before we get to that we need to wrap up the last season. Check out the *Scars of Mirrodin* Booster Draft Top 8 decks from late December, which saw four players snag an early Christmas present—a trip to Paris! And what's the holiday season without a few leftovers? We've included the top Extended deck lists from 2010 Worlds again as a primer for the [Extended PTQ season](https://web.archive.org/web/20110106000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/nagoya11-qualifiers) under way now! Be sure to tune in next week for the latest Extended decks feeding Pro Tour Nagoya.
+
+</div>
 
 *   **Pro Tour-Paris Qualifier Season (*Scars of Mirrodin* Booster Draft)**
     *   [All](https://web.archive.org/web/20110106000000/https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93paris-qualifier-season-top-8-booster-draft-deck-lists)

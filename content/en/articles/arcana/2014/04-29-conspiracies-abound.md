@@ -60,7 +60,11 @@ archive_source:
   sha256: de9f16926b73447193cffb4ec7f8e2cda207447177ec11fd49d864f73778460d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This past weekend, Tokyo played host to the Niconico Chokaigi convention. **Magic** was there, and among the things we showed was a sneak peek at a new legendary creature in *Conspiracy*.
+
+</div>
 
 And since we showed him in Japanese at Niconico Chokaigi, here's your first look at Brago, King Eternal *in English*!
 

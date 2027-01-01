@@ -164,7 +164,11 @@ render_recovery:
   - Spellstutter Sprite
   occurrences: 113
 ---
+<div class="drop-cap">
+
 Last week's column addressed the impact of *Conflux* on a handful of formats that fall outside of the Pro Tour tournament structure. This week we get to see the first wave of Standard and Extended decks that incorporate the new cards from the second set in *Shards of Alara* block. 
+
+</div>
 
 Post-*Conflux* PTQs results have started to roll in, and I talked with two of the winners this week who will be heading to Hawaii this spring to tackle the *Shards of Alara* Block Constructed format and full block draft. One is a Pro Tour veteran and the other a fixture on the PTQ scene. 
 

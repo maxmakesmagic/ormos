@@ -73,7 +73,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 It's time for another [*Morningtide* Minisite](https://web.archive.org/web/20080503094145/http://www.wizards.com/default.asp?x=magic/morningtide/home) update!
+
+</div>
 
 Continue to explore *Morningtide* with the "Aurora Oncoming", which portends strange changes in the annual lights in Lorwyn's sky. Got a hankering for some puzzles? We've got a new jigsaw-style puzzle (with a wallpaper reward) and an all-new crossword by Mark Gottlieb (with a special prize for finishing it)! And of course, the card previews are updated every day!
 

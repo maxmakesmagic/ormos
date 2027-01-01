@@ -73,7 +73,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Next week, February 21-23, 2014, the best **Magic** players in the world will gather in Valencia, Spain, for [Pro Tour *Born of the Gods*](/en/events/2014/bornofthegods14/pro-tour-born-of-the-gods-event-information) to battle for their share of the $250,000 prize pool. Coverage will start on our [Twitch.tv](https://web.archive.org/web/20140212000000/https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93amsterdam-standard-qualifier-season-top-8-decklists) at 9 a.m. in Valencia, or midnight Pacific, 3 a.m. Eastern (see the table below for a breakdown).
+
+</div>
 
 <table><tbody><tr><td>City</td>&#10;			<td>Friday</td>&#10;			<td>Saturday</td>&#10;			<td>Sunday</td>&#10;		</tr><tr><td>Valencia</td>&#10;			<td>9 a.m.</td>&#10;			<td>9 a.m.</td>&#10;			<td>10 a.m.</td>&#10;		</tr><tr><td>Los Angeles</td>&#10;			<td>Midnight</td>&#10;			<td>Midnight</td>&#10;			<td>1 a.m.</td>&#10;		</tr><tr><td>Chicago</td>&#10;			<td>2 a.m.</td>&#10;			<td>2 a.m.</td>&#10;			<td>3 a.m.</td>&#10;		</tr><tr><td>New York</td>&#10;			<td>3 a.m.</td>&#10;			<td>3 a.m.</td>&#10;			<td>4 a.m.</td>&#10;		</tr><tr><td>Rio de Janeiro</td>&#10;			<td>5 a.m.</td>&#10;			<td>5 a.m.</td>&#10;			<td>6 a.m.</td>&#10;		</tr><tr><td>London</td>&#10;			<td>8 a.m.</td>&#10;			<td>8 a.m.</td>&#10;			<td>9 a.m.</td>&#10;		</tr><tr><td>Paris</td>&#10;			<td>9 a.m.</td>&#10;			<td>9 a.m.</td>&#10;			<td>10 a.m.</td>&#10;		</tr><tr><td>Berlin</td>&#10;			<td>9 a.m.</td>&#10;			<td>9 a.m.</td>&#10;			<td>10 a.m.</td>&#10;		</tr><tr><td>Moscow</td>&#10;			<td>Noon</td>&#10;			<td>Noon</td>&#10;			<td>1 p.m.</td>&#10;		</tr><tr><td>Tokyo</td>&#10;			<td>5 p.m.</td>&#10;			<td>5 p.m.</td>&#10;			<td>6 p.m.</td>&#10;		</tr><tr><td>Sydney</td>&#10;			<td>7 p.m.</td>&#10;			<td>7 p.m.</td>&#10;			<td>8 p.m.</td>&#10;		</tr><tr><td colspan="4">Find other corresponding start times around the world <a href="http://www.timeanddate.com/worldclock/fixedtime.html?iso=20140221T0800">here</a>.</td>&#10;		</tr></tbody></table>
 

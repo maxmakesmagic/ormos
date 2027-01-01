@@ -64,7 +64,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
-TThe LoadingReadyRun crew settle in to draft, but James must bow out in order to prepare for the holidays. As told as a poem. Narrated by, well, check the credits at the end. 
+<div class="drop-cap">
+
+The LoadingReadyRun crew settle in to draft, but James must bow out in order to prepare for the holidays. As told as a poem. Narrated by, well, check the credits at the end.
+
+</div>
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23fridaynightsmtg) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun)
 

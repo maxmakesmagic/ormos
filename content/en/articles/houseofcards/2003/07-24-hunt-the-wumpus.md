@@ -542,7 +542,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello from Indianapolis! If you're reading this column on the day it comes out, I am, like 25,000 other people, at Gen Con. If you're not reading this column on the day it comes out, I am very, very disappointed in you. Slacker! But, of course, you'd have a good excuse for not reading it if you were at Gen Con too. Of course, many of you are reading it while at Gen Con and are no doubt overcome with the vapors at the thought of being in the same building as me. Don't swoon! OK, swoon. I can wait.
+
+</div>
 
 Done swooning? I won't be at the Wizards of the Coast area at Gen Con. Rather, I'll be manning the Gen Con Time Warp booth. The Time Warp is a convention-wide, 36-puzzle megapuzzle that I helped construct. Feel free to stop by and say hi, but don't expect a chat or a game. I'll be busy with the giant puzzle event. However, as interesting as that is, it has nothing to do with Hunted Wumpus.
 

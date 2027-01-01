@@ -75,7 +75,11 @@ render_recovery:
   - here
   occurrences: 2
 ---
+<div class="drop-cap">
+
 For the Friday weekly activity we're trying something completely new. Each week we'll post a "comic" made from three random pieces of **Magic** art (using a random card selector). Your challenge is to take that comic and finish it off with whatever funny text, thought bubbles, or other dialogue makes it work. 
+
+</div>
 
 See below for complete rules, but the basic idea is that we'll take submissions by email and then post the top contenders for a vote on the message boards Tuesday afternoon, at which point everybody will have 24 hours to vote for their favorite. Next Friday when we come back we'll show the winning comic along with a shout out to the creator, and then post the new comic for the following week.
 

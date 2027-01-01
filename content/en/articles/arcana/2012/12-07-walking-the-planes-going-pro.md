@@ -71,7 +71,11 @@ archive_source:
   sha256: 133f18a0c0717eccc4635282abe43dfb9916db1002f05c2ca0302f5bc7a09530
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time for another Walking the Planes! In "Going Pro," Nate Holt and Shawn Kornhauser continue their journey through the **Magic** tournament Multiverse at San Antonio for that city's [first Grand Prix](/en/events/2012/gpsan12/lytles-zombies-big-in-texas). Get the Grand Prix perspective from Pro Tour legend Luis Scott-Vargas plus newcomers Grayson Maloch and Will Schendel.
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)[.](http://www.youtube.com/embed/Or5GQKFwSoc)
 

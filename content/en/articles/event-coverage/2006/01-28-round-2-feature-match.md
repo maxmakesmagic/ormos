@@ -43,7 +43,11 @@ archive_source:
   sha256: 96ce4fd1b2dcfb133579a3b320acc0a286fe1af051195830399a4fe1693b6131
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Another former world champion had to start the tournament "early" (before round 3:) Tom van de Logt. He won back in 2001, but not enough of his rating was left to give him more than 1 bye.
+
+</div>
 
 ![](https://i.ormos.uk/8f/84/8f843ee295d98200b7938e10397b9c17e7f95e8653436d7b3d34516883753c24.jpg)*Former World Champion, Tom van de Logt*
 

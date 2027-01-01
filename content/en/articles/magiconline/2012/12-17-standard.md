@@ -138,7 +138,11 @@ render_recovery:
   - Sigarda, Host of Herons
   occurrences: 100
 ---
+<div class="drop-cap">
+
 Standard is the most popular Constructed format on **Magic Online**. Because the format only includes recent sets, the cards for it are relatively easy to acquire, giving it a low barrier to entry for newer players. Its popularity, though, makes the "metagame" (that is, which deck archetypes are played most often and with the greatest success) pretty fluid. 
+
+</div>
 
 ### Deck Construction Rules
 

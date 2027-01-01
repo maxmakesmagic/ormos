@@ -52,7 +52,11 @@ archive_source:
   sha256: 62244bb2925145b767c0d4d0611731b4deac60f7379a6f7a80187c916543e0e5
 render_recovery: []
 ---
-W izards of the Coast is having a video contest for people going to Pro Tour–Austin! You can read the rules [here](/en/events/2009/austin09-videocontest/magic-the-gathering-pro-touraustin-video-contest-official-rules), but wouldn't you rather watch Kelly Digges tell you about the contest personally? Of course you would. Take it away, Kelly!
+<div class="drop-cap">
+
+Wizards of the Coast is having a video contest for people going to Pro Tour–Austin! You can read the rules [here](/en/events/2009/austin09-videocontest/magic-the-gathering-pro-touraustin-video-contest-official-rules), but wouldn't you rather watch Kelly Digges tell you about the contest personally? Of course you would. Take it away, Kelly!
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
 

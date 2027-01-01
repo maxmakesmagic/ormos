@@ -88,7 +88,11 @@ render_recovery:
 
 *Scott Johns, **magicthegathering.com** Content Manager*
 
+<div class="drop-cap">
+
 Beatdown Week! All right! It just so happens I have some beatdown for y'all, making this my first opportunity to attune to a theme week. Today is also sort of my own personal Regionals. Before I explain that statement, let's first start out with last week's poll results:
+
+</div>
 
 <table><thead><tr><td colspan="3"><b>What is your favorite final precon list so far?</b></td>&#10;		</tr></thead><tbody><tr><td>Ratimation (v.1.6)</td>&#10;			<td>1577</td>&#10;			<td>35.2%</td>&#10;		</tr><tr><td>Samurai Fish (v.2.0)</td>&#10;			<td>1083</td>&#10;			<td>24.2%</td>&#10;		</tr><tr><td>Club Ninja (v.1.6)</td>&#10;			<td>1049</td>&#10;			<td>23.4%</td>&#10;		</tr><tr><td>Bad Religion (v.2.0)</td>&#10;			<td>774</td>&#10;			<td>17.3%</td>&#10;		</tr><tr><td><b>Total</b></td>&#10;			<td><b>4483</b></td>&#10;			<td><b>100.0%</b></td>&#10;		</tr></tbody></table>
 

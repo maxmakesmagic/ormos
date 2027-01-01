@@ -236,7 +236,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's preview card might make you scratch your head a little. It's not that it's a wacky card—unlike the future-shifted craziness of Seht's Tiger or Spellweaver Volute, today's card has no new mechanics. In fact, it could have been printed in almost any set since Alpha. 
+
+</div>
 
 But it does have a drawback. 
 

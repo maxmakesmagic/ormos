@@ -76,7 +76,11 @@ archive_source:
   sha256: 3d85283bd74cfd8840e40667b1bb002fcd62fac68faea781706caa4ca34c1a8a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When you are drafting a deck, you want to do everything you can to ensure that each card you take *could* have a noticeable impact on your deck. Sometimes, this means drafting cards you know you probably won't end up playing.
+
+</div>
 
 Keep in mind that being forced to give up on picks that you had previously made (either because you wound up drafting a very different deck than you originally thought and/or because you got passed a bunch of high-powered cards that made some of your earlier picks irrelevant), and actively wasting picks (or using picks for cards that are replaceable), are very different things.
 

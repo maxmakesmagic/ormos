@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 There comes a moment in every young mage's life when he or she puts forth a built-up request of emotion to another, gets shot down in flames, becomes embittered, turns to the dark side, and forevermore sees all of his or her spells of flesh and blood become twisted with cursed passion. At least, so I've been told. I hear that progression can diverge, though, splitting off into a much happier, flower-laden path if said mage's feelings are reciprocated. Again, for all I've ever experienced, these are just rumors.
+
+</div>
 
 Lucky me, though. I've been given a preview card that's basically a snapshot of that first sentence in **Magic** form. Therefore, I get to dwell on what looks more and more like my dark, sad future all column! Okay, not really. There are times, though, where my mental state is such that all I want to do is build decks around Heartless Summoning. Hopefully, when you click here and check out this card, you'll see why.
 

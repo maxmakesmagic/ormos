@@ -76,7 +76,11 @@ archive_source:
   sha256: f88d4395c7c1116cf96c6432e1ad29c5ea8ae73d930b51db56b89d4d7018b590
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Since [the last Limited Information](/en/articles/limitedinformation/2013/01-09-donations-are-required), more of *Gatecrash* and its guilds [have been revealed](https://web.archive.org/web/20140502110146/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/gatecrash/cig). If you are anything like me, this is an exciting time. My mind is constantly abuzz with new cards, interactions, mechanics, strategies, artwork, and evaluations. I can't wait for the [Prerelease](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments), and to finally start drafting the new set.
+
+</div>
 
 So how do [Nuts & Bolts Spikes](/en/articles/makingmagic/2006/12-18-timmy-johnny-and-spike-revisited) spend their time during the agonizing wait until the crisp new booster packs are in our hands? We refresh the [Card Image Gallery](https://web.archive.org/web/20140502110146/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/gatecrash/cig) constantly and we begin our evaluations on what has already been revealed, of course.
 

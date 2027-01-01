@@ -111,7 +111,11 @@ render_recovery:
   - Lifesmith
   occurrences: 2
 ---
+<div class="drop-cap">
+
 S*cars of Mirrodin* includes a cycle of artificers, each of which is a Mirran human interested in studying the artifacts that are so common on the plane of Mirrodin. Here's a closer look at them!
+
+</div>
 
   
 

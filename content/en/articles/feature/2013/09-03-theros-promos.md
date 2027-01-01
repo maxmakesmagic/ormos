@@ -60,7 +60,11 @@ archive_source:
   sha256: f3b17fd42b833ad5a93484f22866fc480a935fa9df9f4f4fb825bef55e43318a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With each new set comes a new bundle of awesome promo cards available for you to collect and play with! Let's dive into what *Theros* brings to the table!
+
+</div>
 
 ### Prerelease Promos
 

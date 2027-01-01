@@ -171,7 +171,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/b8/48/b848373e0f26905547da473c1059cf897d52553633c44eef81da9508c3405e5a.jpg">&#10;      <br>&#10;      <i>‘04 JSS Champion, and now GP NJ Champion, Jeff Garza</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 If there was any doubt about the dominant deck in *Mirrodin* Block, this past week's Grand Prix New Jersey may have just eradicated it. As faithful sharks trying to sharpen your dorsal fins, I'm sure you all followed the New Jersey coverage here on magicthegathering.com. But if you missed it, you can go read up on the [event coverage](/en/events/2004/gpnj04/jss-champion-dominates-new-jersey) blow by blow in the Tournament Center. 
+
+</div>
 
 For the convenience of our discussion, I will list the Top 8 deck lists here:
 

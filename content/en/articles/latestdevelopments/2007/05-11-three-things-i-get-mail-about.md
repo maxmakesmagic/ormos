@@ -186,7 +186,11 @@ render_recovery:
   - Horizon Canopy
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I don't typically tend to ask for reader mail the way my pal Mark Rosewater does. Additionally, I don't have the reputation that he has somehow cultivated for himself as being The Guy That Creates Things, The Guy That Decides Things, and The Guy That Ruins Things all at the same time, so I don't get the volume of mail that he does. And I'm okay with that. But in the last few weeks my inbox has been bursting at the seams, mainly on three topics, all of which deserve a bit more discussion.
+
+</div>
 
 ### Flash in Legacy
 

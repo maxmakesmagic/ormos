@@ -172,7 +172,11 @@ render_recovery:
 ---
 [![](https://i.ormos.uk/a2/01/a20163e4532fc893dc4e420faa854676fe50e2e0c0b5fa480dcd73b739268153.jpg)](http://twentysidedstore.com/)
 
+<div class="drop-cap">
+
 This past weekend I played in a *Dark Ascension* Prerelease at [Twenty Sided Store](http://twentysidedstore.com/) in Brooklyn and I had a blast. I got a yummy breakfast burrito while I was walking over to the tournament, opened up an interesting (and difficult-to-build) sealed deck, and played a bunch of really close (and interesting) games with the new cards.
+
+</div>
 
 I had a really good, low-key time this past weekend, but I was (and currently am) still starving for more **Magic** at the end of it. While this is in large part because *Dark Ascension*-*Innistrad* Limited seems like a particularly fun and interesting format, I can't help but realize that a single Sealed event isn't nearly enough to sate my **Magic** hunger during a Prerelease weekend. That's why I'm pledging to take things up a notch for the *Avacyn Restored* Prerelease this May.
 

@@ -75,7 +75,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 H**orror Lurks Within**
+
+</div>
 
 *Innistrad* is a plane of menace and dread where every creature hides a darker aspect. Here, hedonistic vampires stalk the shadows to quench their thirst, and the full moon can transform a simple villager into a savage werewolf. Best to huddle inside, Planeswalker, lest the horrors of this world rend you limb from limb.
 

@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/05/fd/05fda8922c9d2927687c6345b562452314ca1b400af875d8ee9f7b76dcf8b0df.jpg)
 
+<div class="drop-cap">
+
 On this, the 10th anniversary of the **Magic: the Gathering** World Championships, the past isn't letting go too quickly. The game's been changing fast, moving toward the future in a series of artistic and strategic changes. We've seen the old guard peel off the Tour as the fresh blood, invigorated by 50-hour online play weeks and the need for cash and glory, has started taking over. Kai's 2-4. Jens, Walamies and Darwin are gone. It seems that now, as we celebrate the past, the future would be now -- were it not for one man.
+
+</div>
 
 Jon Finkel has won a Pro Tour, a World Championship and an Invitational. Eleven times he's made Pro Tour Top 8s, a record that stands even through the era of "ze Kai." He's second all time in money winnings and Pro Tour points, and after a 4-2 performance on day 1, he's running Limited, as he's done so many times. He won his first draft and now stands poised to make a run at a third World Championships Top 8.
 

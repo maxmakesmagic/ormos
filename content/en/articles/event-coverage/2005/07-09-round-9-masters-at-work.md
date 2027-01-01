@@ -43,7 +43,11 @@ archive_source:
   sha256: c3a13337e6c59f70f217893c194f21b5ee6639f5c126b408679adb089d4c1e7a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Less than 24 hours ago, I was saying that if all I ever did were eat, sleep, and cover Eugene Harvey in feature matches, my life would be complete. My dream has now come true.
+
+</div>
 
 At 7-1 he is now facing Japanese superstar Masashi Oiso, who has a Top 8 in Columbus from this season and recently took the Grand Prix-Boston title out from under the Americans. And Saturday, his deck is quite ridiculous. A [Shuriken](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shuriken) with a couple of ninjas, a Jitte, [Undying Flames](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undying+Flames), [Honden of Seeing Winds](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honden+of+Seeing+Winds), and plenty of burn as well.
 

@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Standard has become an interesting animal. It might seem like every major deck is playing a stack of mythic rares, but there are some budget-friendly decks worth getting excited about. For example, I was sifting through the top performing Standard lists of [Pro Tour Paris](https://web.archive.org/web/20110223000000/https://magic.wizards.com/en/events/coverage/stark-flies-high-planeswalkers-paris), and I found this gem:
+
+</div>
 
 <section class="archive-deck" data-deck id="sam_blacks_tempered_steel">
 <h2>Sam Black's Tempered Steel</h2>

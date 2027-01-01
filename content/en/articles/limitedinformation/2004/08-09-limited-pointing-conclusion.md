@@ -76,7 +76,11 @@ archive_source:
   sha256: f666867b7a3b419debbfec736689ba42c94a654ec6fec8ddaf60bc0fc1eb5374
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to this week's Limited Information. A quick thanks to all those readers who took the time to send me a 'get well soon' message. I was surprised to receive so many but it was very nice so thank-you to everyone who sent one. 
+
+</div>
 
 I'll be concluding the pointing exercise that was started a few weeks back during Red Week. If you haven't been following then you'll want to check out the [first article](/en/articles/limitedinformation/2004/07-19-whats-the-point) which listed the cards and the [second article](/en/articles/limitedinformation/2004/07-26-limited-pointing-the-results) which dealt with the first half of the results. A description as to what the pointing numbers on each of those cards can be found on those columns but here's a quick recap for you:
 

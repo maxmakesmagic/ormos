@@ -157,7 +157,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Right before the web site's winter break, during [Rerun Week](/en/articles/seriousfun/2008/12-16-second-helpings), I mentioned a nameless format that I played once many years ago. The idea was that you could play a long, looping group game by allowing players to shuffle up and come back in when they died instead of waiting for the next game to start—"cycling" back into the game, if you will.. I didn't really flesh it out, and I didn't really expect anybody to go out and play it.
+
+</div>
 
 Flash forward to the Monday after the winter break, when our graphic designer, Tom Jenkot, turned to me and said, "So, my friends and I tried that format you wrote about ....". Tom reported that they'd had a great time with it. Tom and his group had slightly modified the rules for returning to the game; more on that in a bit.
 

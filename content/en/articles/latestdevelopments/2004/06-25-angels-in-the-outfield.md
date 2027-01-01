@@ -84,7 +84,11 @@ archive_source:
   sha256: 8870aecc73f78abe1491da4d2affa7705ace6fc3bb7fb867c6313c58407c83d9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's been a while, but I'm back at it. No, I wasn't hiding under a rock after my [Skullclamp article](/en/articles/latestdevelopments/2004/06-04-skullclamp-we-hardly-knew-ye). My plate had simply gotten a little too full lately here at work and it was easier for me to recruit Randy to write my column than to find anyone else willing to clean the bathrooms and sort the mail. I'm sure you're all glad I'm back now, though, since I know you all like me much better than Randy. (Humor me here -- today's my birthday.)
+
+</div>
 
 Before I start talking about Angels, I would like to put a capper on the [Skullclamp](https://web.archive.org/web/20040625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) discussion. If anyone looked at the Top 8 of US Nationals and concluded from those decklists that the metagame was diverse and healthy, I warn you that draft played as much part in determining Day 3 as Standard did, and that [those eight decks](/en/articles/event-coverage/2004/06-20-2004-u-s-national-championship-top-8-decklists) are by no means the ones that put up the best records.
 

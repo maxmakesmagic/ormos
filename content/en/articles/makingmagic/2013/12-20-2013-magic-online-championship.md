@@ -60,7 +60,11 @@ archive_source:
   sha256: 1421649dfa19b1993e6d395cb074dd9a4b6cd62e1fcb65191d5a6c8062a7a0e0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The **Magic Online** Championship is an in-person event where some of the best players **Magic Online** has to offer battle in person over **Magic Online**. The 2013 Magic Online Championship is being held March 28–30, 2014, in San Francisco!
+
+</div>
 
 This year's competitors will compete in Standard, Cube Draft, Modern, and *Theros*/*Born of the Gods* Draft events, with a Standard Top 4, for their share of a $116,000 prize pool. The player list consists of sixteen players, including last year's champion, ten 2013 MOCS season finalists, and two Players of the Year.
 

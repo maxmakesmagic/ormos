@@ -43,7 +43,11 @@ archive_source:
   sha256: 457cad6ead5d78c48bc63cce834de79fe3f9e8801e4ffcc95562285ceee79f19
 render_recovery: []
 ---
+<div class="drop-cap">
+
 On Thursday before Pro Tour-Geneva, **Magic** players hit the slopes in La Clusaz, a small village nestled in the French Alps. There was more than a little skepticism from certain parties that a fun activity like this might fail because **Magic** players aren't the most athletic of groups, but two buses full of players and staff proved that the idea was a smashing success.
+
+</div>
 
 This was despite the fact that players had to be up before the crack of dawn to register and catch the buses. Among the staff that made the trip were ski mom/Director of Events Renee Roub, **Magic** Brand Manager Sarah Haines, former director of **Magic** R&D and new Vice President of Digital Gaming Randy Buehler, and sundry scruffy coverage reporters (like myself, Tim Willoughby, and Rich Hagon). Randy, Tim and Rich were all first-time skiers, as were numerous players who made the jaunt, but lessons were available to all who needed or wanted them.
 

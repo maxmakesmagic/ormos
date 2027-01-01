@@ -70,7 +70,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 We are planning some special events for the Christmas Holidays. These events will run from Monday, December 20 through Monday January 3. We will be continuing to give away the Fallen Angel Avatar as prizes for most of these events. Events include:
+
+</div>
 
 *   2 week CHK League with 2x Prizes
 *   "Nix Tix" Draft queues

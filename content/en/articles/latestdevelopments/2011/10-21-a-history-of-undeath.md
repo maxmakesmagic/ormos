@@ -114,7 +114,11 @@ render_recovery:
   - Whipcorder
   occurrences: 54
 ---
+<div class="drop-cap">
+
 The undead have been around for a long time, and will likely be around for a long time to come.
+
+</div>
 
   
 

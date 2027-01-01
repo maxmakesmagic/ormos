@@ -68,7 +68,11 @@ archive_source:
   sha256: 11f0420e9003ac7b62437737e02b629109195d6fdd1fc0c1e5345f3e43f5f0be
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Apparently [Akki Blizzard-Herder](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akki+Blizzard-Herder) took his name too literally in his introduction to the **Magic** community.
+
+</div>
 
 The *Betrayers of Kamigawa* common "herded" some particularly nasty weather across the eastern half of the United States last weekend, keeping many people away from their first opportunity to play with the new cards in a tournament setting at the *Betrayers* Prerelease (and get a foil promo [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ink-Eyes%2C+Servant+of+Oni) to boot). If you were one of those poor souls unable to brave the cold, you will have a second chance to do so this weekend -- call it a ReRelease -- in many parts of the country. Click [here](https://web.archive.org/web/20050127000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/announce/dci20050124a) for a list of *Betrayers* make-up dates and locations.
 

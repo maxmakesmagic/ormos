@@ -70,7 +70,11 @@ archive_source:
   sha256: abfdbc1c23095f87e6ec5ed8be09c58e89731295c2ca943f0b0275a9ce788f0a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 L*ong before Mirrodin existed, on the other side of the Multiverse, there was Kamigawa—a plane in the midst of a terrible war. Spirits are launching attacks against humans as, in the shadows, a terror lurks just beyond sight.*.
+
+</div>
 
 Play with a favorite classic block, compete for great prizes, and rejoin the Kami War!
 

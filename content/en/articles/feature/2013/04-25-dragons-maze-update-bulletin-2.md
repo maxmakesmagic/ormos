@@ -52,7 +52,11 @@ archive_source:
   sha256: 7342308a92da8a347a8f7ad969b980d07c79b800fba584f199fb950135aeb4fd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The *Dragon's Maze* Prerelease is almost here! In fact, it's a lot closer than it's supposed to be as I'm writing this, but I got sick and this ended up a little late. I didn't think writing it while on cold medicine was a great idea, but then all of a sudden the weekend had gone by and I still hadn't written anything, and I knew the Prerelease was in a few days, and I.... Where was I?
+
+</div>
 
 Oh right! The Prerelease. "The Opening Day of **Magic**," someone once said. And the release of a new set means a new round of Oracle updates and a new version of the Comprehensive Rules. Those shiny new cards need shiny new rules to make them work, and we collect suggestions from players, judges, and the rest of R&D to tweak existing cards and rules. The results are summarized in this article.
 

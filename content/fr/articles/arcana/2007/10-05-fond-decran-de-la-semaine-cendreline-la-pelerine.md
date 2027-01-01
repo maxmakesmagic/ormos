@@ -68,7 +68,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Rendez-vous avec Cendreline la pèlerine, illustrée par Wayne Reynolds.
+
+</div>
 
   
 

@@ -59,7 +59,11 @@ archive_source:
   sha256: 89b38051bf13dac56ba9b74fdc5388673feee54e6ec7072560aed65700dddc77
 render_recovery: []
 ---
+<div class="drop-cap">
+
 For nearly every block format, Limited archetypes often beget constructed ones. *Odyssey* block Limited made sure we don't miss madness, and it took hold in Block Constructed and Standard. Ravnica block Limited pointed out the power of populate, and Craig Wescoe won a Pro Tour propagating tokens. And so on and so on. 
+
+</div>
 
 And it makes sense. R&D builds a Limited format as a stable environment full of cross-set synergies and ways to amplify block mechanics, all of which are ratcheted up when it comes to Block Constructed, the one Constructed format that perfectly matches the pool of cards available for Limited.
 

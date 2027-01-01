@@ -68,7 +68,11 @@ archive_source:
   sha256: b5faf8626a8182af93988a47f73d23f0a201677d202c84d8db6715ed20f5c291
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here in R&D, we design many **Magic** cards—far more than we print. A small 145 **Magic** expansion typically goes through more than 10 times that many card designs before the final 145 cards end up in your hands. One way we think up **Magic** cards is called "top-down design," which is the theme week this week. To better describe just what top-down design is, it's imperative to know exactly what composes a **Magic** card. After all, you can't bake a loaf of bread without first knowing all the necessary ingredients.
+
+</div>
 
 **Mechanical Parts**
 

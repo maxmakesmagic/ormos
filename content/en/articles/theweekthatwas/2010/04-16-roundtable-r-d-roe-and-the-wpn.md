@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 If you follow any of the **Magic** R&D types on Twitter such as @[mtgaaron](https://web.archive.org/web/20100416000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=www.twitter.com/mtgaaron) (Aaron Forsythe), @[maro254](https://web.archive.org/web/20100416000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=www.twitter.com/maro254) (Mark Rosewater), or @[zdch](https://web.archive.org/web/20100416000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=www.twitter.com/zdch) (Zac Hill) among others you may have noticed that something odd was brewing. Many of them were traveling and posting the various tweets one does on the way to airport. That there were multiple people doing this would not be unusual on the weekend of a major convention, Pro Tour, or Prerelease weekend, but there was no such happening scheduled for last weekend—or was there?
+
+</div>
 
 As it turns out, there was. Wizards decided to surprise a handful of North American WPN locations with a visit from an R&D member at their Friday Night **Magic** event. That would be cool in and of itself, but to up the ante, each of the R&D members came armed with *Rise of the Eldrazi* intro packs to give the local players a pre-Prerelease look at their new Eldrazi overlords in action.
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: 14111a21425ff884d4a8b405b6ee240710d42a5bdd2530502e8dcef3daf93108
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If it's Wednesday (and we're pretty sure it is, unless you're reading this on some other day), it must be time for another update to the [***Magic** 2011* Product Section](https://web.archive.org/web/20100630000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2011)!
+
+</div>
 
 There's a brand new wallpaper and all the latest updates to the Visual Spoiler. It's the perfect preparation for the ***Magic** 2011* Prerelease on July 10-11.
 

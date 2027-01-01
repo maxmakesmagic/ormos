@@ -81,7 +81,13 @@ render_recovery:
   - Fists of the Anvil
   occurrences: 33
 ---
-![](https://i.ormos.uk/bc/32/bc32272dc26aa7a3b65a3d968aa899da7e9f4477d2d47488ac58247b5241364c.jpg) There was quite a bit of interest in this match-up. Both players were sitting on thirty-four points with 11-2-1 records on the weekend. The winner would be a shoe-in for Top 8 and the loser would be knocked back out beneath the Top 16. With six players above them with thirty-six points or better it also meant that one player with a 11-3 record would reach the Top 8 draft table.
+![](https://i.ormos.uk/bc/32/bc32272dc26aa7a3b65a3d968aa899da7e9f4477d2d47488ac58247b5241364c.jpg)
+
+<div class="drop-cap">
+
+There was quite a bit of interest in this match-up. Both players were sitting on thirty-four points with 11-2-1 records on the weekend. The winner would be a shoe-in for Top 8 and the loser would be knocked back out beneath the Top 16. With six players above them with thirty-six points or better it also meant that one player with a 11-3 record would reach the Top 8 draft table.
+
+</div>
 
 There had been some talk that it could be two players. Thirty-seven pointer Matt Larson was considering playing and potentially opening the door for another thirty-six point player to make it in. When he found he was paired with Turian he obviously decided to draw. 
 

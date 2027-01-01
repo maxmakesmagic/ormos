@@ -64,7 +64,11 @@ render_recovery:
   - the Ravnica trailer
   occurrences: 1
 ---
+<div class="drop-cap">
+
 As I looked again at the art on Boros cards, and as I read the flavor text and bits from the *Ravnica* novel, I could not help but hear it. I heard a pulse, a heartbeat almost. It was echoing from my past. I heard it and I continue to hear it, appropriately accompanying my thoughts and visions of the great and mighty Boros Legion. “What is this anthem, this Boros soundtrack you speak of?” It is a song from 1987 called “Holy War,” by Manowar, and it rocks with all the might, pride, and glory of the Boros Legion. I encourage all of you who can to play it as you read this. I predict you will find yourself singing along and shaking your fist and burning in your belly for righteous war!
+
+</div>
 
 ### Fists Like Hammers Fill The Air
 

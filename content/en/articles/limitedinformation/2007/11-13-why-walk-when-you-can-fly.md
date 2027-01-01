@@ -1590,7 +1590,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This article doesn't need much of an introduction. It's the eagerly awaited first *Lorwyn* draft walkthrough. As the set is still new, picks are still uncertain, and people have yet to form clear and concise (and accurate) opinions about cards, there's more detail than normal. Note how most of the picks juggle tribal worth. At the beginning, tribal cards present diametrically opposed reactions. Some are powerful enough so that when you see them early, you dive into that archetype, whilst some just aren't powerful enough to warrant picking early because they only bloom in the right environment. It is a tricky line to walk between when picking a card is justified and when it is correct to pass it by. Let's crack some packs.
+
+</div>
 
 ### Pack 1
 

@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/36/9f/369f3e71dd72342ca8cac73deda0448bd0ca24c7ecd162f4bb302449124d4c97.jpg)
 
+<div class="drop-cap">
+
 Bryce Trevilyan is one of the returning members from last year's nationals team. Joe Connolly seems to think that his deck is terrible and that the only redeeming feature is that soon he will be able to leave the tournament and go to the local casino that is located nearby.
+
+</div>
 
 ### Game 1
 

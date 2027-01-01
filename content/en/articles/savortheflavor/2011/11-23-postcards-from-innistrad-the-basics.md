@@ -153,7 +153,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It was a few months ago when Doug took you all on [a trip through the nonbasic lands of *Innistrad*](/en/articles/savortheflavor/2011/09-21-postcards-from-innistrad-the-nonbasics). Now the moon is safely waning again, just enough light to give you another glimpse of this world fraught with fear.
+
+</div>
 
 ### Not-so-Basic Lands
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: be56c5c2296da34a733cafcc97444dd86d7ec0b82ee1aa9d8bf730f5e8442f52
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time once again for your weekly dose of Limited **Magic** and today I'll be discussing the draft pick that was covered at the end of [last week's article](/en/articles/limitedinformation/2005/02-14-wrapping-up-betrayers). Hopefully you all took the time to fill in the poll last week to let me know what you thought the right pick would be. I'll be getting to the results shortly. So you don't have to flick back and forth between the two articles here again is the draft pick in question:
+
+</div>
 
 You find yourself in a standard *Champions-Champions-Betrayers* booster draft. Thoughout the first *Champions* booster your picks were:
 

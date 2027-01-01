@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/79/cd/79cd50db841d70e17a5ca67e7766c0356d7b49b3755d87a68a76af9e72b1a820.jpg)
 
+<div class="drop-cap">
+
 Former World Champion Carlos Romao has one of the Pro Tour's biggest smiles. Despite his usually jolly appearance, he plays the game with a quiet intensity. That's just fine with Jin Okamoto, one of Japan's most lettered players. He plays a very careful game. These two clashed at 2-1, and Romao was not optimistic about the matchup.
+
+</div>
 
 Romao couldn't contain a smile as he kept his opening hand. It turned out it was a smile of resignation. While his first play was a [Skeleton Shard](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skeleton+Shard) on turn three, Okamoto was firing with Aether Spellbomb, [Copper Myr](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copper+Myr) and [Tel-Jilad Exile](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Exile). [Irradiate](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Irradiate) took care of the Myr, complicating Okamoto's mana, but he had [Chromatic Sphere](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere) at the ready. It let him bounce Romao's next play of [Pewter Golem](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pewter+Golem) and send for more damage. Next came [Mask of Memory](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mask+of+Memory), and Romao was in serious trouble.
 

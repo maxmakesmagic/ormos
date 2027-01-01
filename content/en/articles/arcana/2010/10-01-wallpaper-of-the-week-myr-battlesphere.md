@@ -71,7 +71,11 @@ archive_source:
   sha256: 71d1a0a5ac9069c66860377f799033e49bf56a462cbb296b1cbb81ada9151f38
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Franz Vohwinkel's [Myr Battlesphere](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Battlesphere) artwork from *[Scars of Mirrodin](https://web.archive.org/web/20101001000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/scarsofmirrodin)*. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

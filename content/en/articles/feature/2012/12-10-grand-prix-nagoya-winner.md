@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Congratulations to Yuuji Okita, your Grand Prix Nagoya champion. You can find complete coverage of [Grand Prix Nagoya](https://web.archive.org/web/20121210000000/https://magic.wizards.com/en/events/coverage/okitas-glorious-rise-nagoya) on the official event coverage page. 
+
+</div>
 
 <section class="archive-deck" data-deck id="yuuji_okita">
 <h2>Yuuji Okita</h2>

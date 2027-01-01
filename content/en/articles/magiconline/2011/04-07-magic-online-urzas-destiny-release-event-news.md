@@ -68,7 +68,11 @@ archive_source:
   sha256: 02279916f39c4b9fdb7ba81a39e3df57e22abd89609235ee4a90ea44f37b67e4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In *Urza's Destiny*, the ancient Planeswalker seeks to complete his epic struggle across Dominaria and silence the Phyrexian campaign of terror. 
+
+</div>
 
 *Urza's Destiny*, the third set in the *Urza's Saga* block, goes on sale in the **Magic Online** Store on Monday, Aprill 11 at 9:00 AM PDT (16:00 UTC). *Urza's Destiny* is legal in ALL appropriate Legacy and Classic-based formats as of March 30. 
 

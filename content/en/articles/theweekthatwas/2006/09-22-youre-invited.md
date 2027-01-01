@@ -84,7 +84,11 @@ render_recovery:
   - Juzam Djinn
   occurrences: 1
 ---
+<div class="drop-cap">
+
 If you have been paying any attention to the Pro Tour over the past year or so (and if you are reading this column I have every reason to believe that you do), you are aware that there have been multiple changes and improvements made to enhance players' experiences on the Pro Tour.
+
+</div>
 
 There have been big showy changes, such as bringing players to far-flung locations such as Honolulu, Prague, Kobe, and Paris for Pro Tour events. In addition to moving the Pro Tour to these highly desirable vacation spots, players who qualify for the Pro Tour on the Pro Tour Qualifier level get their airfare paid for as part of the PTQ prize – a far cry from the insufficient travel vouchers of days gone by. 
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 247cbe6403ccb5fcb4f7cbb155de79452439bb211ce46beb26ad589e648feeb0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We hope you all enjoyed the ***Magic** 2012* Prerelease last weekend, whetting your appetite for the new core set. Well now you can get your hands on as much as you want when the new set goes on sale Friday! Check out a [launch party](https://web.archive.org/web/20110714000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/release-facts) this weekend lots of opportunities to play Sealed Deck, Booster Draft, Standard, and much more with ***Magic** 2012* and start working on that new deck! 
+
+</div>
 
 *   **Standard on Magic Online**
 

@@ -57,7 +57,11 @@ render_recovery:
   - Supreme Verdict
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Congratulations to Ivan Floch, who won last weekend's [Grand Prix Lisbon](/en/events/2012/gplis12/floch-reins-supreme-in-lisbon) with an Azorius build that featured Supreme Verdict. Just like that Grand Prix, the current PTQs season also runs *Return to Ravnica* Limited, so check out the Top 8 lists from that tournament for insights into the format! Find a PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#gtc). In the meantime, see what other people are putting together in this season's PTQs with the decklists here. Enjoy! 
+
+</div>
 
 *   **Pro Tour *Gatecrash* Qualifier Season (Standard)**
 

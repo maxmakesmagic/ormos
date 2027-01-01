@@ -43,7 +43,11 @@ archive_source:
   sha256: e437f169846b0003ba00ba8f6581bfa2fcec11fca7e29cd1339b40cd70d05035
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Osyp figured himself for a large favorite in this match. He has double Icy and [Crystal Shard](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Shard) - three broken artifacts to take control of the match. However, Rob did have a few answers in [Annul](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annul), [Goblin Replica](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Replica), and [Echoing Ruin](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Ruin).
+
+</div>
 
 Osyp mulliganed to start the first game, having only one land in his opening draw. He kept his second hand of [Island](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island), [Swamp](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) x2, [Irradiate](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Irradiate), [Nim Shrieker](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nim+Shrieker), and [Echoing Truth](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Truth). Rob kept his initial seven.
 

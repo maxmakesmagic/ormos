@@ -191,7 +191,11 @@ render_recovery:
   - Patriarch's Bidding
   occurrences: 129
 ---
+<div class="drop-cap">
+
 Red decks have a special place in the hearts of many a player. Whether it be a weenie strategy, land destruction, control decks or pure burn, most of us have given in to the allure of Mountains at one time or another.
+
+</div>
 
 The most successful and – I will venture – the most important red deck ever is Sligh. This name references a mono-red deck featuring small, fast creatures combined with direct damage. This archetype is especially key because it advanced the overall **Magic** strategy by making the concept of *mana curve* mainstream. Mana curve is an application of math to **Magic** where you attempt to maximize your chances of utilizing every point of mana that you are able to generate every single turn. That means playing with a certain number of creatures/spells that cost one mana, two mana, three mana, etc. The math an original Sligh deck was built upon breaks down approximately like this:
 

@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Happy new year! 
+
+</div>
 
 Exciting, huh? 2005! What, you aren't impressed? Ok, so maybe it's very similar to, say...five years ago, but not every year can be the new millennium, you know! I decided to kick this year off with another tribal deck, newly inspired by *Champions of Kamigawa* – Rats. Now, it would be really cool if it were the Chinese year of the Rat, and I could say that was the excuse for talking about this Rat deck, but alas...we would have to wait until 2008, and the Chinese New Year isn't on January 1 anyhow. 
 

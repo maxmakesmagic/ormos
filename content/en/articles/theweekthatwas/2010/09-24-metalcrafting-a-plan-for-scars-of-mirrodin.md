@@ -121,7 +121,11 @@ render_recovery:
   - Liquimetal Coating
   occurrences: 85
 ---
+<div class="drop-cap">
+
 I have spent the last week in the Wizards offices poring over photo contact sheets, rummaging through old deck lists, and assembling video tributes in my capacity as the Pro Tour Historian. A big part of that role is in service to the Pro Tour Hall of Fame and the induction ceremony for the incoming class at the World Championships. With only Worlds remaining on this year's Pro Tour schedule it makes sense that I would time my trip so that it takes place after that third PT event and the announcement of the incoming class. 
+
+</div>
 
 ![](https://i.ormos.uk/c1/d5/c1d5f3824235ae9cd87802f896d98842ace786b53d0170688f0c1f359a2cd24d.jpg)
 

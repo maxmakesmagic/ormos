@@ -76,7 +76,11 @@ render_recovery:
   - Shattering Blow
   occurrences: 10
 ---
+<div class="drop-cap">
+
 Now that *Gatecrash* is on shelves, it's time to see if you can recognize cards just from the background details. Let's go!
+
+</div>
 
   
 

@@ -455,7 +455,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Though it takes a bit of work to actually go over the decklists and figure out what changes are being made from week to week, to watch how the metagame flows, grows, reacts to itself, running the tallies for most Constructed PTQ seasons is not generally difficult. It is usually a matter of counting out which decks seem dominant by population and which ones rise to the occasion at the end of three rounds of single elimination play. Team Trios is a different animal entirely.
+
+</div>
 
 Let's assume that we were going to run the Grand Prix Madison Top 4 according to the "normal" tallies we've been working from the past year or two. It would look something like this:
 

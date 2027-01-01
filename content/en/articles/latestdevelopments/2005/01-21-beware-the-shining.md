@@ -106,7 +106,11 @@ render_recovery:
   - Eerie Procession
   occurrences: 10
 ---
+<div class="drop-cap">
+
 Sometimes **Magic** R&D is like the BASF company. “We don't make the \[insert random item here\], we make it better.” *Betrayers'* new twist on an old favorite cycle is one such example of our ability to improve on the past.
+
+</div>
 
 Back in the early ‘70's, Golden Age R&Ders like Skaff Elias and Jim Lin were putting together a hot little set called “*Alliances*” that contained a cycle of spells that would go on to become legendary--the “pitch spells.” Said cards each cost five mana normally, but each could be played for no mana if a card of the same color was removed from the game (some also required a payment of one life). Okay, maybe only Force of Will--the premier card of that cycle--has ascended to legendary status, but its “freeness” has made it one of the most powerful cards in the game's history.
 

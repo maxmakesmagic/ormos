@@ -70,7 +70,11 @@ archive_source:
   sha256: 2cce50cf68d2bd5626b488af4602aac5f53e8e60789f5ae37adaeb534977ab8d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back once to again to Sketches! Today's card is ***Magic** 2011*'s [Greater Basilisk](https://web.archive.org/web/20100727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Basilisk), the latest in a line of [basilisks](https://web.archive.org/web/20100727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?%20subtype=+%5Bbasilisk%5D) that stretches all the way back to [Thicket Basilisk](https://web.archive.org/web/20100727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thicket+Basilisk) at the dawn of time.
+
+</div>
 
 ### Artist Portfolio
 

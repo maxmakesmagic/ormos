@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 If the rumbling stampede of creatures didn't tip you off already perhaps the piercing burst of voice should: it's Battle Cry Week here, celebrating one of the newest mechanics to join **Magic**. In the face of the enemy, Mirrans charge forward and attack! 
+
+</div>
 
 ![](https://i.ormos.uk/af/93/af936a2c481cc701b34eca267770d08a569f9a7798c9455b4bef6da38d1bb5f2.jpg)
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 7043c2ecfe359aa8f94e685c68ed2816422f41492cb59c8113bc370105bcf911
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We are always looking at ways to improve the **Magic Online** experience for our players, especially when they are just starting out. Each year, when the Core Set launches, we update the **Magic Online** New Account Starter kit as part of this process. This ensures that new players get the latest Core Set booster, the newest cards, and the most recent Planeswalker Deck Pack. In addition, this year we are adding something completely new: New Player Tickets! 
+
+</div>
 
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/b1/6c/b16c45ef7d232100f134a9012b14c3fda0c0bf375bdf8f6206061ea555ebc9cd.jpg"></td>&#10;				</tr></tbody></table>
 

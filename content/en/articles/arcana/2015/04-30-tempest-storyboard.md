@@ -66,7 +66,11 @@ render_recovery: []
 
 *This feature originally appeared in* Duelist *#20. It is presented here in its entirety.*
 
+<div class="drop-cap">
+
 T*empest* is the first set to illustrate its entire story from start to finish in its artwork. But why explain when we can just show you…
+
+</div>
 
 ![](https://i.ormos.uk/5f/f3/5ff37b0622b12a2d7287e3f015477050e2bf6a41e5bcb9cc662057e32389b3a0.jpg)
 

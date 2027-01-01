@@ -78,7 +78,11 @@ archive_source:
   sha256: 7b13c1880a85fa6e639c56e117444303652fe3f0484006a7437cdc304cb04ad0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Some of you may already be familiar with this Meletian fellow, he's definitely going to be popular among the Commander crowd (and other Johnny gamers I'm sure). The art, while focusing on the male in the foreground, is wonderfully detailed and something I wanted to take a closer look at.
+
+</div>
 
 ![](https://i.ormos.uk/0b/f1/0bf16dbfebac0ff8f17311921545dd0fd5f7b47a27b02aa8513a9aa9fe836cdc.jpg)
 

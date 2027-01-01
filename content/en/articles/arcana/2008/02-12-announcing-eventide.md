@@ -76,7 +76,11 @@ archive_source:
   sha256: c4ad7ff431dadf6f40a4c81fc51c737d69e55ec7580a17fdc24876d4d05371f1
 render_recovery: []
 ---
+<div class="drop-cap">
+
  **Magic**'s July 2008 small set, code-named "Doughnut" and the second set of the "Jelly / Doughnut" block, is called *Eventide*. 
+
+</div>
 
 ![Eventide](https://i.ormos.uk/69/8e/698ef7d290b98a88c7595571732ce8c0f97b9e5eab276d66f415392b7df1bbd2.jpg "Eventide") 
 

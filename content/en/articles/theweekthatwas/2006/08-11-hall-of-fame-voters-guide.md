@@ -80,7 +80,11 @@ render_recovery: []
 
 Hot off the presses! Wizards of the Coast released its 2007 Pro Tour schedule after my deadline, so we can't go into great detail today. But check it out [here](https://web.archive.org/web/20060811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/announce/dci20060811a) and we'll be back next week to break it all down. Hot topics will undoubtedly include the two European stops (Geneva and Valencia) and the new Two-Headed Giant Limited format for next year's team Pro Tour.
 
+<div class="drop-cap">
+
 There are 47 players eligible to be inducted into the Pro Tour Hall of Fame at the end of this month. Over the next two weeks I am going to providing you with a little background on each player that includes career highlights and some of their outside contributions. This week I tackled players from the Year One class who remain eligible.
+
+</div>
 
 ### David Bachmann
 

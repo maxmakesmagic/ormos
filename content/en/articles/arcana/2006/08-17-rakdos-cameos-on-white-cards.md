@@ -128,7 +128,11 @@ render_recovery:
 ---
  ![Harrier Griffin](https://i.ormos.uk/d7/10/d71017bfe4c286cefe0b10ba12ec4afc71fd4213620c4280e9703822f4359110.jpg) 
 
+<div class="drop-cap">
+
 What could impede a guild determined to satisfy its every sadistic desire? What force could rise up to oppose a demon-led guild of over-the-top miscreants? *What stops Rakdos?*
+
+</div>
 
 Could it be… white spells?
 

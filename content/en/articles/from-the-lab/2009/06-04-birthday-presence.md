@@ -136,7 +136,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/1c/ac/1cac622ce29bec2d067d81b86e19733841621485bfb65d58ed53681e33630f3e.jpg)
 
+<div class="drop-cap">
+
 Hello, Johnnies one and all, and welcome back to the Lab. I'm sure that many of you readers out there are anxiously awaiting today's article (just as I hope you do every week, of course) so I'm pleased to end all the dramatic built-up tension about this Magical contest of sorts. That is, after I talk about this week's theme, which, if you haven't been paying attention, is all about Origin Stories. So you've got a couple of paragraphs to go before I blow the lid off of this hopefully fun deck-building exercise.
+
+</div>
 
 Until then, I think I will plunge headfirst into this interesting theme, just as I try to do every other week. Hmm ... Origin Stories. I suppose it's vague enough that I could talk about anything to do with either "origins" or "stories." (Preferably both.) How about the riveting story of myself seeing *X-Men Origins: Wolverine* in theaters? First, I paid for my ticket, and then I bought a large popcorn. Then I walked down the aisle and (this is the exciting part) sat in a seat. Finally, I watched two hours of badass mutant action scenes, and then I left to go home.
 

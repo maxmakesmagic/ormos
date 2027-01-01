@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/34/1b/341bea4a9b217604a244ac94c655fc44eda61eb230d2fca9bbf1dba1aa6edd18.jpg)*Pierre Canali and Raphael Levy have met countless times…*
 
+<div class="drop-cap">
+
 These guys have met countless times before on the European GP circuit and belong to the most consistent crowd among the Pro Tour regulars. His consistency has carried Raphael to his 49th consecutive Pro Tour, an achievement honored by his introduction into the **Magic** Pro Tour Hall of Fame this very morning. It's their home country (even though Raphael is living in Sweden), they are two friends up on the very top of the **Magic** summit, and they are about to kick off the 2006 World Championships in Paris!
+
+</div>
 
 Pierre Canali brought a blue-white control deck to the table, sporting Teferi and [Skeletal Vampire](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skeletal+Vampire). Raphael was siding with the John F. Rizzos of the world and played [Crypt Champion](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crypt+Champion) in combination with Saffi to abuse [Soul Warden](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Warden) and Teysa.
 

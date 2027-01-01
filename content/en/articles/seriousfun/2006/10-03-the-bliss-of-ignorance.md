@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When I'm not writing columns for you folks, my day job is the Editor-in-Chief at [StarCityGames.com](http://www.starcitygames.com/), one of the major independent **Magic** strategy sites. And at least three times a year, I spend my days dodging bullets. 
+
+</div>
 
 "*No!*" I cry, shielding my eyes from the web page. "*Say nothing!*" say I, as I slam the phone down on my co-workers and friends. "*Away wi' ye!*" I type as I send another email spiraling into the "Deleted Items" folder. 
 

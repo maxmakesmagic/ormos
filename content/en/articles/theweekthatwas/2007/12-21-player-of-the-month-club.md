@@ -92,7 +92,11 @@ render_recovery:
   - Decklist
   occurrences: 9
 ---
+<div class="drop-cap">
+
 As original column programming on **Magicthegathering.com** for the year comes to a close, it is time to look back on the 2007 season. For the most part, premier-level Magic is an event-based system and we often don't think about a player's accomplishments outside of a given event. To review 2007, I am going to break down the year month by month and select a player of each month. I hope everyone is enjoying their holiday season and look forward to seeing you all in the New Year!
+
+</div>
 
 ### January: Rookie Warm-ups
 

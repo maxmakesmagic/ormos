@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 While [Birthing Pod](https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) may be the most well-known archetype in Modern, today's deck is about as far from "normal" [Birthing Pod](https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) decks as possible. You only have to look at a brief sampling of the deck's creatures to see that, as the lineup includes [Tuktuk the Explorer](https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tuktuk+the+Explorer), [Phyrexian Obliterator](https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Obliterator), [Massacre Wurm](https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Massacre+Wurm), [Wall of Omens](https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Omens), [Glen Elendra Archmage](https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glen+Elendra+Archmage), and [Huntmaster of the Fells](https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells). Yes, that's all five colors, along with ![White mana](/assets/mana/white.svg), ![Blue mana](/assets/mana/blue.svg), ![Red mana](/assets/mana/red.svg), ![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg), and ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg) mana symbols floating around. 
+
+</div>
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Obliterator)](https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Obliterator)
 

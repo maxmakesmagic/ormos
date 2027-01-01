@@ -388,7 +388,11 @@ render_recovery:
   - Gristleback
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Here are the solutions to [Monday's Magic: The Puzzling puzzles](/en/articles/feature/2006/02-27-magic-the-puzzlingguildpact).
+
+</div>
 
   
 

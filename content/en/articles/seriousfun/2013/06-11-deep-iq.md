@@ -103,7 +103,11 @@ render_recovery:
   - Vigilance
   occurrences: 30
 ---
+<div class="drop-cap">
+
 Two **Magic**-related things that make me sad are unopened packs of **Magic** cards and no one to play against. 
+
+</div>
 
 For me, the two are closely intertwined. I hate opening a pack of **Magic** cards in a way that doesn't involve getting more out of it. When I crack open a pack and enjoy that New Card Smell®, I want to be determining which card to pick first in the draft, or which of the cards I'll include in my sealed pool. It feels like such a waste to rip open packs just to fan through them, review the rare, then add the contents to my collection, where they may or may not ever get into a deck. I'd like to see all my cards at least detour through some Limited format before I start sorting them into my collection.[1](#1) 
 

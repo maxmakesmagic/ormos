@@ -104,7 +104,11 @@ render_recovery:
 
 Gift of Immortality | Art by [Matt Stewart](https://web.archive.org/web/20130925000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22matt%20stewart%22])
 
+<div class="drop-cap">
+
 With the *Theros* Prerelease just behind us, it's time to start looking forward to the Release weekend, and then months of Limited play. I have to say, *Theros* looks promising. It seems to have a bit of everything; monocolored cards, gold cards, cards that have activated abilities that are different colors than their casting cost (do these have a name?), artifacts, enchantments, legendary artifact enchantments. Even legendary enchantment creature Gods. 
+
+</div>
 
 New mechanics, too. Bestow, heroic, devotion and monstrosity. One of my favorite mechanics—scry—is making its return as well. Oh and flying. Love flying.
 

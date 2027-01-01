@@ -82,7 +82,11 @@ render_recovery: []
 > 
 > —*Future Sight* by Scott McGough and John Delaney
 
+<div class="drop-cap">
+
 Nicol Bolas is an incredibly ancient and powerful dragon planeswalker with an almost limitless hunger for knowledge and power. He's the combination of genius-level intelligence, archmage-level magical aptitude, multiverse-spanning resources of lore and mana, and diabolical cruelty and power-lust.
+
+</div>
 
 When it comes down to it, Bolas's goals are simple. He desires only two things: omniscience and omnipotence. His methods are equally simple: do whatever it takes.
 

@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## Digging into the flavor behind Ravnica's Selesnyan guild.
 
+<div class="drop-cap">
+
 Greetings friends. This week marks Taste The Magic's first whack at tackling **magicthegathering.com's** weekly theme. It's a good time too, since the theme is pretty much driven by flavor anyway. It's Selesnya week, our first official trip into the world of *Ravnica's* guilds. While the guilds have plenty of effect on the mechanics of *Ravnica* cards, they have even more impact on the creative aspects, and you know what that means- sweet juicy flavor!
+
+</div>
 
 <table><tbody><tr><td><i>Fascinated by the lore of ancient struggles, the Archaeologist searches incessantly for remnants of an earlier, more powerful era.</i><br><img src="https://i.ormos.uk/ac/e2/ace2e5535cc3ac2d9e9c275ece2233a6f34b771b174fcc79c2d793c7d7137e89.jpg"><br>&#10;			Professor Tad, Archaeologist</td>&#10;		</tr></tbody></table>
 

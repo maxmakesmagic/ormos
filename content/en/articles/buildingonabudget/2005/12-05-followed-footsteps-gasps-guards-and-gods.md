@@ -894,7 +894,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I'm not sure I fully appreciated how difficult this deck evolution would be. The difficulty isn't due to Followed Footsteps, [the card you've chosen](/en/articles/buildingonabudget/2005/11-28-followed-footsteps-dimirs-pitter-patter) for me to base my House Dimir deck upon. No, Followed Footsteps is a cool card with lots of juicy deckbuilding possibilities. What's difficult is keeping this evolution both interesting and unique from what I've done previously. If I push too hard on the Ninja angle, I get [a Blue/Black Ninja deck](/en/articles/buildingonabudget/2005/03-18-secret-sword). If I push too hard on the Spirits angle, I have something much like [my Thief of Time deck](/en/articles/buildingonabudget/2005/08-22-blood-clock-tool-time). If I push too hard on the reanimation angle, it starts to resemble either [Ratimation](/en/articles/buildingonabudget/2005/06-06-rats-nest-the-many-flavors-of-rat) or [Dead World](/en/articles/buildingonabudget/2005/09-26-dead-aflame-death-sorceries-and-a-mirage). If I push too hard on the control elements of the deck, it starts to drift away from the focus on Followed Footsteps. Add to this list the fact that I'm bound to a Black/Blue deck, Standard cardpool, and a deck that hopes to embody the ideals of House Dimir, and I find myself with a lot of dead ends in my thinking. 
+
+</div>
 
 Then again, the deck is already fun to play and winning more than I expected. I'm confident that with some playtesting the deck I outlined last week can become something that's fun, respectable, budget-friendly, and that stands on its own as a deck apart from others I've done. 
 

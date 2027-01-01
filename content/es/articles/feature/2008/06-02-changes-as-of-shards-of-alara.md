@@ -63,7 +63,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 Comenzando con la colección *Fragmentos de Alara* que se lanza el 3 de octubre de 2008, Wizards of the Coast hará varios cambios al juego de cartas intercambiables **Magic: the Gathering** y productos publicados. Aquí encontrarás una lista completa de los cambios que haremos. 
+
+</div>
 
 ### Cambios del Producto de Cartas Intercambiables
 

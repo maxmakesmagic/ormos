@@ -98,7 +98,11 @@ render_recovery:
 ---
 ### Mana Leak vs. Memory Lapse
 
+<div class="drop-cap">
+
 Welcome to the third week of [Selecting *Ninth Edition*](/en/articles/selecting9e/2004/06-13-selecting-ninth-edition)! Following on the heels of the hotly debated Blinding Angel vs. Dawn Elemental vote, this week features another choice that's likely to generate a lot of discussion. So how did [last week](/en/articles/selecting9e/2004/06-21-selecting-ninth-edition-week-2-2)'s vote turn out? 
+
+</div>
 
 ![Blinding Angel beats Dawn Elemental](https://i.ormos.uk/47/bc/47bc0f4667d5d84eb3be30d162e20efe642a1c85b90b002418a8c4223240ed8f.jpg)  
 **Blinding Angel takes it in a close one!**  

@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 12
 ---
+<div class="drop-cap">
+
 This weekend, we'll have our first opportunity to play Modern Pro Tour Qualifiers. Modern is one of the most exciting PTQ seasons. Given the current state of the format, it seems as if we may see completely different archetypes enjoying success from week to week. Today, we'll be taking a look at the most successful Modern decks from the last week's **Magic Online** events.
+
+</div>
 
 ![](https://i.ormos.uk/cc/3d/cc3d4d9df95efe6695520071284d9e3f9a56199b52f267b29a1fcbe2c59820ca.jpg)
 

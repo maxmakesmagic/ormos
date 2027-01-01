@@ -71,7 +71,11 @@ archive_source:
   sha256: 6eb1b6866ac1a6fb0d6aec6deca09dea95ef8bf201295b17ac751d98cd8e678b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features a brooding golem: Jason Chan's [Corrupted Conscience](https://web.archive.org/web/20110304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corrupted+Conscience) artwork from [*Mirrodin Besieged*](https://web.archive.org/web/20110304000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/mirrodinbesieged). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

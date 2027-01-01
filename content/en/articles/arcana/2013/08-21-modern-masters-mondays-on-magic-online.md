@@ -62,7 +62,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/0f/e1/0fe1436e02c08a1ab95894e5fcfee47a3788977861581bb4888d59941f8c9661.jpg)
 
+<div class="drop-cap">
+
 September is going to have its Mondays made just a little better. And by a little, I mean a lot. The folks over at **Magic Online** are running *Modern Masters* drafts every Monday of the month!
+
+</div>
 
 Do you have **Magic Online**? No? [Download it now](/en/articles/magiconline/2011/10-17-download-magic-online) for Windows! Also if you're looking for more Magic Online news, follow [@MagicOnline](/en/articles/event-coverage/undated/pro-tour-gatecrash-qualifier-season-top-8-standard-decklists-43).
 

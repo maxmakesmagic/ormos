@@ -416,7 +416,11 @@ render_recovery:
 
 ### Elf Speaks! MTGO Changes
 
+<div class="drop-cap">
+
 Hi everyone, this is Michael "elf" Feuell. I'm a Senior Software Developer at Wizards of the Coast and I'm here to talk about some of the changes coming to ***Magic** Online* with the release of *Coldsnap*.
+
+</div>
 
 First, automated posters were creating so much traffic and posting so frequently to the Message Board room that it was causing the client to either lag, hang, or crash. Our solution came in 3 parts: 
 

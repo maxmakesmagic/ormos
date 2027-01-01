@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 If you have been following the PTQ results coming into the Tournament Center over the past few weeks—or reading this column or Top Decks—you will have seen a handful of familiar names that will be making their Pro Tour return on the sunny beaches of Hawaii. [Pro Tour–Honolulu](https://web.archive.org/web/20090320000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/pthon06/welcome) Top 8 competitor and owl aficionado Tiago Chan picked up a blue envelope as did everyone's favorite tie-dyed keeper of dragons, Brian Kibler. Included on the list of blue envelope recipients were a pair of Pro Tour champions from New Jersey; Sliver Kid Chris Lachmann won a Philadelphia PTQ playing Elves while Osyp Lebedowicz took down an invite in his home state a few weeks back. 
+
+</div>
 
 I talked with the two PT champions about how they came to play **Magic**, win a Pro Tour, and then fight their way back onto it through the PTQ circuit. First up was Osyp, who has been off the Pro Tour for a little over a year since starting a full time job as a marketing analyst, although he is quick to point out that he did not fall off the train due to any atrophy of his skills.
 

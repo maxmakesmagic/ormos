@@ -63,7 +63,11 @@ archive_source:
   sha256: d6d4f6e460f6476c4e609591406a23241b8f067fda37d46d34d6337219bda312
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Keranos, God of Storms from *Journey into Nyx* by Daarken. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/ae/02/ae02ffd748b11abd24150075602e4bd8313c086e16dd16bb8e4f298d2cbea67f.jpg"></td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Keranos, God of Storms" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Keranos%2C+God+of+Storms"></div>&#10;			</div>&#10;			</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

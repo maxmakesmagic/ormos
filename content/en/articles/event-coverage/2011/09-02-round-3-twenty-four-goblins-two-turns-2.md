@@ -52,7 +52,11 @@ render_recovery:
 ---
 ## Patrick Chapin ([Signal Pest](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Signal%2BPest) [Splinter Twin](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Splinter%2BTwin)) vs. Jon Finkel ([Pyromancer Ascension](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension))
 
+<div class="drop-cap">
+
 The third round threw together two of the biggest names in ****Magic****: Patrick "The Innovator" Chapin and Jon "Jon Finkel" Finkel, a man who had never needed much more of a nickname than his own name. Both players had managed to lose one of their first two rounds, and that gave this feature match some added bite. A 2-1 record would set the winner up for a run towards an excellent 4-1 record in the first day of Modern competition, while the loser would be heading towards the wrong end of the standings table.
+
+</div>
 
 As they took their seats under the heat of the lights, Pat Chapin was his usual jittery self, while Finkel carried himself with a deliberate and unhurried pace—he would not be rushed. Chapin was packing the [Splinter Twin](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) combo deck, while Jon Finkel was also in blue-red with the [Pyromancer Ascension](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension) combo at his command.
 
