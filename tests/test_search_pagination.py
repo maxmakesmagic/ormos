@@ -441,3 +441,26 @@ assert.match(status.textContent,/No results/);
 assert.equal(more.hidden,true);
 """
     )
+
+
+def test_history_restores_the_query_that_produced_the_cached_results() -> None:
+    """Keep the loaded pages and restore the search bar without another request."""
+    _run_search(
+        """
+const q = 'body:/Magic (Online|Missile)/ -column:treasure-chests -column:player-rewards';
+await searchFor(q, response([hit("one")], true));
+await showMore(response([hit("two")], false, 2));
+for (const next of ["", "title:Tribal"]) {
+  input.value = next;
+  browser.window.listeners.pageshow({persisted: true});
+  assert.equal(input.value, q);
+  assert.deepEqual(titles(), ["one", "two"]);
+  assert.equal(requests.length, 2);
+}
+controls["#edit-search"].listeners.click();
+fields.q.value = "Vanguard";
+advanced.listeners.input({target: fields.q});
+browser.window.listeners.pageshow({persisted: true});
+assert.equal(input.value, "Vanguard");
+"""
+    )

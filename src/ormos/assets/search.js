@@ -278,5 +278,9 @@ sort.addEventListener("change", () => {
 more.addEventListener("click", () => current.expired ? search() : loadPage(current));
 window.addEventListener("popstate", search);
 window.addEventListener("pageshow", (event) => {
-  if (!event.persisted || results.getAttribute("aria-busy") === "true") search();
+  if (!event.persisted || !current || results.getAttribute("aria-busy") === "true") {
+    return search();
+  }
+  // Back and Forward can restore the results with the next search still in the bar.
+  if (!view.hidden) input.value = current.request.q;
 });
