@@ -11,6 +11,7 @@ import pytest
 import zstandard
 from msgspec import msgpack
 
+from ormos.body_letters import build_letters
 from ormos.content import Document, Person
 from ormos.media_search import MediaSearchRecord
 from ormos.paths import site_file, write_new
@@ -31,6 +32,13 @@ def _unpack(path: Path) -> sqlite3.Connection:
     dbfile = path.with_suffix(".db")
     assert dbfile.write_bytes(b"".join(pieces)) == size
     return sqlite3.connect(dbfile)
+
+
+def _letter_key(word: str) -> int:
+    """Encode letters first and append a lowercase bit for each position."""
+    letters = "".join(f"{ord(c.lower()) - 96:05b}" for c in word)
+    case = "".join("1" if c.islower() else "0" for c in word)
+    return int(letters + case, 2)
 
 
 def test_snapshot(tmp_path: Path) -> None:
@@ -114,6 +122,36 @@ def test_snapshot(tmp_path: Path) -> None:
         (output / (name + ".db")).unlink()
     with closing(_unpack(output / "title-length.pack")) as db:
         assert db.execute("SELECT id FROM lengths WHERE n=2").fetchall() == [(1,)]
+    with closing(_unpack(output / "body-letters.pack")) as db:
+        expected = {_letter_key("deck"): b"\x01"}
+        for term in ("Blac", "lack", "Black", "Lotu", "otus", "Lotus"):
+            expected[_letter_key(term)] = b"\x02"
+        assert dict(db.execute("SELECT id,docs FROM postings")) == expected
+
+
+def test_letter_postings(tmp_path: Path) -> None:
+    """Keep case, boundaries and increasing IDs across the native helper."""
+    with (
+        closing(sqlite3.connect(":memory:")) as source,
+        closing(sqlite3.connect(":memory:")) as db,
+    ):
+        source.execute("CREATE TABLE words(body TEXT)")
+        source.executemany(
+            "INSERT INTO words(rowid,body) VALUES(?,?)",
+            (
+                (1, "Abcde Abcde abcde16 AB\nCD Karn ſeas"),
+                (2, ""),
+                (129, "Abcde"),
+                (16513, "Abcde"),
+            ),
+        )
+        build_letters(db, source, tmp_path)
+        rows = dict(db.execute("SELECT id,docs FROM postings"))
+        for term in ("Abcd", "Abcde", "bcde"):
+            assert rows[_letter_key(term)] == b"\x01\x80\x01\x80\x80\x01"
+        for term in ("abcd", "abcde", "Karn", "seas"):
+            assert rows[_letter_key(term)] == b"\x01"
+        assert len(rows) == 7
 
 
 def test_missing_page_and_public_output(tmp_path: Path) -> None:

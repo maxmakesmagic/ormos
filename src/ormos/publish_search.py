@@ -44,7 +44,7 @@ def _object_name(path: Path) -> str:
 
 
 def publish(container: ContainerClient, directory: Path, revision: str) -> None:
-    """Upload missing files and switch all five indexes in a single write."""
+    """Upload missing files and switch the entire snapshot in a single write."""
     if not re.fullmatch("[0-9a-f]{40}", revision):
         raise ValueError("Expected a full Git commit ID")
     paths = [directory / name for name in PACKS]
