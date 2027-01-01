@@ -167,11 +167,6 @@ render_recovery:
   - Rainbow Efreet
   - Mana Leak
   occurrences: 166
-- code: unsupported_embedded_media
-  element: object
-  target: http://media.wizards.com/images/magic/daily/features/weekZeroPreview.swf
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 This is Opening Hand Week.
 
@@ -558,3 +553,5 @@ If there is one thing I want you to take away from this article—besides actual
  -You
 
 * * *
+
+![Scars of Mirrodin preview: Infect](/flash/abfbe4892f546366d6d4cdf5c85ef5724670baca780f09d6e0026d1ac9d2f6d2)

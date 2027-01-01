@@ -79,11 +79,6 @@ render_recovery:
   element: img
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: embed
-  target: http://media.wizards.com/images/magic/daily/stf/lilianaZoom.swf
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 Liliana Vess had a problem.
 
@@ -138,6 +133,8 @@ Which brings Liliana to Innistrad.
 Concept art by [Vincent Proce](https://web.archive.org/web/20110831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Vincent+Proce%22%5D)
 
 The world of Innistrad suits Liliana well. It's crawling with undead—like a banquet composed entirely of naturally servile, unnaturally strong warriors—and it's suffused with darkness. The air is pleasantly masked with chilly fog most of the time, and the sky is almost completely unmarred by angels (those goody-two-wings annoy that Liliana to no end). And what can we say? The local fashions of Innistrad agree with her.
+
+![Liliana of the Veil by Steve Argyle](/flash/c66ca52c408a2e1b6c26473c85763612a245ff2771c9d8b9d9b72875fa9388f0)
 
 Liliana of the Veil | Art by [Steve Argyle](https://web.archive.org/web/20110831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Steve+Argyle%22%5D)
 

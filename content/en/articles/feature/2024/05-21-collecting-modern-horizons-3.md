@@ -62,22 +62,7 @@ archive_source:
   captured_at: '2024-06-25 18:41:59+00'
   template: contentful
   sha256: e4386b38f813f74000a82166f8cebb7774a7e89e2631a5b20cde0fc426c89243
-render_recovery:
-- code: unsupported_embedded_media
-  element: video
-  target: https://media.wizards.com/2024/images/daily/RRC7sav4QE9y.mp4
-  reason: The preview omitted the embedded video player.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: video
-  target: https://media.wizards.com/2024/images/daily/pFxapg7YOcfH1.mp4
-  reason: The preview omitted the embedded video player.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: video
-  target: https://media.wizards.com/2024/images/daily/ewRFnXdvoLAH1.mp4
-  reason: The preview omitted the embedded video player.
-  occurrences: 1
+render_recovery: []
 ---
 **Editor's Note: We have updated numbers to clarify the appearance of Booster Fun treatments in Collector Boosters.**
 
@@ -162,6 +147,8 @@ There are also 3 non-foil and traditional foil versions of the Eldrazi titans to
 
 ### Serialized Borderless Concept Eldrazi
 
+<video src="https://media.ormos.uk/08/d7/08d7bbfdb74e11c5814d7be2d69879f585d706653a75407e4224e4ac3bb6cede.mp4" width="400" controls playsinline preload="metadata" aria-label="Serialized Eldrazi with borderless concept art"></video>
+
 In addition to the non-foil and traditional foil borderless concept Eldrazi, there are double rainbow borderless serialized versions of the Eldrazi titans that can appear in *Modern Horizons 3* Collector Boosters. There are 250 serialized printings of each of the three titans featuring concept artwork in brilliant double rainbow foil.
 
 These cards are only in English but appear in all languages of Collector Boosters. They are mechanically identical to their non-serialized counterparts.
@@ -169,6 +156,8 @@ These cards are only in English but appear in all languages of Collector Booster
 ### Textured Foil
 
 0468a\_MTGMH3\_EclDFCPW: Ajani, Nacatl Pariah 
+
+<video src="https://media.ormos.uk/a6/f1/a6f172f0a9fa91516dd5a63f1ecb645a51c3e57a2a3bf075da45df762f70c9db.mp4" width="400" controls playsinline preload="metadata" aria-label="Textured foils from Modern Horizons 3"></video>
 
 First appearing in *Double Masters 2022*, the textured foil treatment is also available in *Modern Horizons 3* and is exclusive to Collector Boosters. In Collector Boosters, you can find either a borderless *Special Guests* Elemental (1.9%) or a borderless double-faced planeswalker (1.9%) with textured foiling. This unique approach to the foiling process truly makes these borderless treatments pop.
 
@@ -184,6 +173,8 @@ Our newest foil treatment features a subtle halo-like effect that ripples across
 ### Foil Etched
 
 0482\_MTGMH3\_FEModern: Laelia, the Blade Reforged 0483\_MTGMH3\_FEModern: Eladamri, Korvecdal 
+
+<video src="https://media.ormos.uk/8f/48/8f48d3a9a4099b3070a6856410cc8769a067d8175b1cb6f93e0a6e57606fd64d.mp4" width="400" controls playsinline preload="metadata" aria-label="Foil-etched cards from Modern Horizons 3"></video>
 
 Select cards and variants can also appear in the foil-etched treatment exclusive to Collector Boosters, including the 8 mythic rare commanders from regular Commander decks as well as 12 rares and 10 mythic rares from *Modern Horizons 3*.
 

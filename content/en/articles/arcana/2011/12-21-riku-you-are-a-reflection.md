@@ -79,11 +79,6 @@ render_recovery:
   - creatures
   - Riku of Two Reflections
   occurrences: 5
-- code: unsupported_embedded_media
-  element: object
-  target: http://media.wizards.com/images/magic/daily/arcana/riku.swf
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 *We're taking a two-week holiday break and will be back with new stuff on Monday, January 2, 2012. Until then, please enjoy our favorite Arcanas of 2011. This article originally ran June 21, 2011.* 
 
@@ -100,5 +95,7 @@ I mean, he copies stuff! On the cheap! And the art is stunning. What exactly is 
 Some of the details turned out differently, but the art is, in fact, an exact mirror image split down the middle! Even the signature is repeated and flipped.
 
 Check out the mirror effect and the details that were added to make each side unique by hovering over either side of this image:
+
+![Riku of Two Reflections by Izzy](/flash/2029ce8f03ae4128aacddbc4a84d507b231e97e0b63e4de9261f313513a648bd)
 
 Riku of Two Reflections | Illustration by [Izzy](https://web.archive.org/web/20111221000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Izzy%22])

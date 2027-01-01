@@ -50,12 +50,7 @@ archive_source:
   captured_at: '2021-12-09 13:37:21+00'
   template: drupal
   sha256: 2e30e245d9d563223f3670906a504f3ab3fa1f7fd340227ed61720735f44e03d
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://media.wizards.com/images/magic/digital/d12/Duels2012Slideshow.swf
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/8f/ca/8fcae586fbd8536a7936677944e9912899246c0b0cc3169f001419272358fdab.jpg)
 
@@ -69,6 +64,8 @@ render_recovery:
 [.](https://www.youtube.com/watch?v=h3EYtRgvDnE)
 
 [![](https://i.ormos.uk/23/0e/230e7ee90894dbf2c367c74da682c9011f6319f617e89b822255f953ce461136.jpg)](#)
+
+![Duels of the Planeswalkers 2012 screenshots](/flash/1ce4818a51ffd3f0c3c181e4153ad69bb2cd16b2328237ddabd017cf6b4c67b0)
 
 **Duels of the Planeswalkers** 2012 is part of the **Magic: The Gathering** 2012 product line, which also includes the ***Magic: The Gathering** 2012* core set. It will be released on Xbox LIVE® Arcade, PC via Steam®, and PlayStation® Network in summer of 2011.
 

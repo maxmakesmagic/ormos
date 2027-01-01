@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2024-05-18 01:12:33+00'
   template: contentful
   sha256: 6fb89902578445f0537201d065759ccff34c5d5c438d58f6e66e042b7b6f4f79
-render_recovery:
-- code: unsupported_embedded_media
-  element: video
-  target: https://media.wizards.com/2023/images/daily/0001-0483.mp4
-  reason: The preview omitted the embedded video player.
-  occurrences: 1
+render_recovery: []
 ---
 We'd agreed on a card sleeve. We had our April Fool's meeting, and folks talked about which teams had bandwidth and which didn't, discussed some ideas and options, and agreed it was a good time to finally do the weathered card back sleeve we'd been joking about for a few years. The plan was locked, and we started signing off the meeting.
 
@@ -112,6 +107,8 @@ My main contribution at this point is to note that the d20 is actually a spindow
 Then one of my absolute favorite things happened. Kevin and Xib organized a doodle party, and everyone from the art team got together to contribute to the graffiti on the battlefield. It turned into an opportunity for people to put their personal touch on the game and to commemorate 30 years of the greatest card game in the world.
 
 We hope this battlefield brought you even a fraction of the joy it brought the artists who made it.
+
+<video src="https://media.ormos.uk/cf/44/cf443e69e5d6f68ad37d564877d8e39748ee90998e313d66d39ae214d0c6d1ca.mp4" width="100%" controls playsinline preload="metadata" aria-label="The April Fools’ Day battlefield in MTG Arena"></video>
 
 P.S. To cover the three things I expect to hear the most in advance:
 

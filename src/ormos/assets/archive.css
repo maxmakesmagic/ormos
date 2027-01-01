@@ -282,7 +282,7 @@ h3 { font-size: 1.33rem; }
 .author-credits { margin: -.5rem 0 1.5rem; color: var(--muted); text-wrap: pretty; }
 .article-body { font: 1.17rem/1.67 var(--serif); overflow-wrap: anywhere; }
 .article-body :where(b, strong) { font-weight: 600; }
-.article-body :where(figure, img, video) { max-width: 100%; }
+.article-body :where(audio, figure, img, video) { max-width: 100%; }
 .article-body img { height: auto; }
 .article-body img[src^="/assets/mana/"] { width: auto; height: .9em; vertical-align: -.08em; }
 .article-body:has(.archive-float-left, .archive-float-right) { display: flow-root; }

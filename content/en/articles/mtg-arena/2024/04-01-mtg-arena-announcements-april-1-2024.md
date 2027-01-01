@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2024-06-07 08:38:33+00'
   template: contentful
   sha256: bf352a7893ffc6c60170c5e940c75c590912a011e7121827d12efbeee6a665ea
-render_recovery:
-- code: unsupported_embedded_media
-  element: video
-  target: https://media.wizards.com/2024/images/daily/Tinybones_Cointrick_Black_jkj6eta3kogf_2.mp4
-  reason: The preview omitted the embedded video player.
-  occurrences: 1
+render_recovery: []
 ---
 *Editor's Note: The April 2024 Ranked Season rewards have been updated to reflect it awards* Outlaws of Thunder Junction packs.
 
@@ -131,6 +126,8 @@ $24.99 USD
 ![Vraska Outlaws of Thunder Junction preorder sleeve](https://i.ormos.uk/61/5e/615e76adf72180b206579eeb5cd4be01dced2434420f40a74ca1d6b454688950.webp)
 
 ![Vraska, the Silencer card](https://media.wizards.com/2024/otj/en_00b909c6b1.png) 
+
+<video src="https://media.ormos.uk/09/09/09096386c4e0c0bc3680251079c55304cdd713367e42d81ab724d1bf0ab69d18.mp4" width="70%" controls playsinline preload="metadata" aria-label="Tinybones performs a coin trick"></video>
 
 ***Available at purchase**:* 
 

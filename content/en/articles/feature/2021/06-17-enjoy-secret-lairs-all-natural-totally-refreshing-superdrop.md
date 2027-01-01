@@ -74,12 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:01:45+00'
   template: contentful
   sha256: 6b2e92a20663e14111dec71570315c1ff54299be9dbc23a518ab34f4bb2a58d7
-render_recovery:
-- code: unsupported_embedded_media
-  element: video
-  target: https://media.wizards.com/2021/images/daily/WOTC1058_BoxAnimation.mp4
-  reason: The preview omitted the embedded video player.
-  occurrences: 1
+render_recovery: []
 ---
 On days like today, we like to crack open a nice, cool superdrop and watch the clouds roll by.
 
@@ -429,6 +424,8 @@ It's new. It's different. It's something a little special we're trying out. This
 *   Switzerland
 
 # Same Great *Secret Lair*, New Slimmer Box!
+
+<video src="https://media.ormos.uk/44/c0/44c0fbb2630e326947c7f597608216807aecacdaebb27fe34f3cddabeca27ba6.mp4" width="90%" controls playsinline preload="metadata" aria-label="The new Secret Lair box"></video>
 
 The sharpest sleuths among you may have noticed something even more surprising inside the images showcasing the tasty treats coming in the All-Natural, Totally Refreshing Superdrop—those little black boxes are now even littler!
 

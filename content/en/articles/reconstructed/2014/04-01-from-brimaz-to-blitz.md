@@ -84,11 +84,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 6
-- code: unsupported_embedded_media
-  element: video
-  target: http://media.wizards.com/images/magic/daily/features/iroh_kitty.mp4
-  reason: The preview omitted the embedded video player.
-  occurrences: 1
 ---
 Gavin was feeling a little under the weather, so I offered to cover for him this week.
 
@@ -210,7 +205,7 @@ Brimaz is a great card in the deck, offering some reach in the mid-game the deck
 
 [Flame Rift](https://web.archive.org/web/20140401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Rift) offers that reach we are looking for. An extra 4 points of damage to each opponent can be just what was needed to put your opponents in range of a flashed back [Firecat Blitz](https://web.archive.org/web/20140401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firecat+Blitz)! 
 
-  
+<video src="https://media.ormos.uk/a3/35/a3357481f86641fbd73a74517bc76fa58244b065791e851f8811d97fc3d09321.mp4" width="400" controls playsinline preload="metadata" aria-label="Iroh plays with a cat toy"></video>
 
 ![](https://i.ormos.uk/eb/cd/ebcd8f529617f5a371d3dd4ee9cb7d0fa21fa2ae42e3bfa7ff54d2e14cb0ab26.jpg)
 

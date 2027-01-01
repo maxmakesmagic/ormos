@@ -50,14 +50,11 @@ archive_source:
   captured_at: '2022-08-10 20:09:57+00'
   template: drupal
   sha256: ba1c0e57a7ab601a4c5f52b5e3159abf199e41bf04f9105c64432f5f6ebafbc4
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://media.wizards.com/images/magic/daily/arcana/2yriqmed04.swf
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 The wait is over: "Action" is *New Phyrexia*.
+
+![Translate Elesh Norn, Grand Cenobite from Phyrexian](/flash/e3fc96498c593803cede98d37c47df969f5d1a49ca69516c059cee3cecd8b1a6)
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
 

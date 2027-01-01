@@ -57,29 +57,11 @@ archive_source:
   captured_at: '2024-07-03 17:28:01+00'
   template: contentful
   sha256: f556bf6625024b9a159aeef467504295d77f1c913c99989de65ae83027939640
-render_recovery:
-- code: unsupported_embedded_media
-  element: video
-  target: https://media.wizards.com/2024/images/daily/SrJQUiN3Gz.mp4
-  reason: The preview omitted the embedded video player.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: video
-  target: https://media.wizards.com/2024/images/daily/GgCkjRL4If.mp4
-  reason: The preview omitted the embedded video player.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: video
-  target: https://media.wizards.com/2024/images/daily/z9mLUbrdUNgz.mp4
-  reason: The preview omitted the embedded video player.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: video
-  target: https://media.wizards.com/2024/images/daily/9z14g9ZJwITp.mp4
-  reason: The preview omitted the embedded video player.
-  occurrences: 1
+render_recovery: []
 ---
 The highest-profile murder needs the highest-profile detective. Uncover clues and follow leads to solve the mystery as Ravnica's greatest detective dives into the dizzying depths of intrigue with *Murders at Karlov Manor*.
+
+<video src="https://media.ormos.uk/93/0c/930c0dcacd3e3385a36941a82021d760916172013dcd1ffde0af7074e70ce2ed.mp4" width="100%" controls playsinline preload="metadata" aria-label="Murders at Karlov Manor teaser"></video>
 
 ![Alquist Proft, Master Sleuth](https://media.wizards.com/2024/mkm/en_f51b52853b.png)
 
@@ -172,6 +154,8 @@ Art by: [Chris Rallis](https://web.archive.org/web/20231205000000/https://gather
 ## Preview Cards (And the Play Booster Arrives)
 
 *Murders at Karlov Manor* is the first set to feature the [Play Booster](/en/articles/makingmagic/2023/10-16-what-are-play-boosters)—built for opening cool cards *and* jumping into a draft with friends.
+
+<video src="https://media.ormos.uk/ae/c0/aec0bd835977f5f79726609981ab96b67e50e35a91a91e657337571dff881af9.mp4" width="100%" controls playsinline preload="metadata" aria-label="Introducing Play Boosters"></video>
 
 So, what can you find inside *Murders at Karlov Manor* Play Boosters? How about some new faces and familiar friends—including the return of Lightning Helix to Standard!
 
@@ -301,11 +285,15 @@ From ordinary to extraordinary, all these beautiful treatments can be found in P
 
 Solving a case this big is a career achievement for any detective, and there are amazing mementos from the case you'll want keep to tell the tale for years.
 
+<video src="https://media.ormos.uk/93/6d/936db13b616054231672f370c33924f8a50680b424941e3df39af47b07c71841.mp4" width="400" controls playsinline preload="metadata" aria-label="Invisible ink on Alquist Proft, Master Sleuth"></video>
+
 ![Alquist Proft, Master Sleuth (Invisible Ink)](https://i.ormos.uk/a2/02/a20210fc605e8eb8bd8bf042449136729a699e8cb4f52983c1f5a12a9dc5ffe5.png)
 
 **Alquist Proft, Master Sleuth (Invisible Ink)**
 
 Cards with the showcase dossier treatment can also feature invisible ink—visible as you view the card at the right angles—adding mark-up in the margins direct from Proft himself.
+
+<video src="https://media.ormos.uk/a3/ec/a3ec124a9446e159b34b84fea13aa2068c44fbbaa5df7f96bbb4fee3bcddfda1.mp4" width="400" controls playsinline preload="metadata" aria-label="Serialized Aurelia, the Law Above"></video>
 
 ![Aurelia, the Law Above (Serialized)](https://media.wizards.com/2024/images/daily/en_9z14g9ZJwITp.png)
 
