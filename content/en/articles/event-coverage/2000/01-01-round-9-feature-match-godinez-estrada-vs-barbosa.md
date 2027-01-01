@@ -51,7 +51,7 @@ As the afternoon dragged on during the Latin America Championships, the top comp
 
 Game one started out slow, with a battle for mana using Fallow Earths and Rishadan Ports. Eventually, Gerardo played Ancient Hydra and began to attack the defenseless Francisco. When Francisco summoned a Masticore, he didn't have enough mana to regenerate and the hapless lion was burned away by Arc Lightning and a ping from the Hydra.
 
-The Hydra ran out of counters, but Francisco was getting dangerously low on life as Gerardo played a Blastoderm. A lucky Daze prevented Gerardo's Plow Under, so Francisco still had an opportunity topdeck an answer to the Blastoderm. He knocked his deck and drew� a Masticore. After waiting for the Blastoderm to fade out, Francisco use the Masticore to quickly win the game. "I kept drawing land!" Gerardo complained.
+The Hydra ran out of counters, but Francisco was getting dangerously low on life as Gerardo played a Blastoderm. A lucky Daze prevented Gerardo's Plow Under, so Francisco still had an opportunity topdeck an answer to the Blastoderm. He knocked his deck and drew... a Masticore. After waiting for the Blastoderm to fade out, Francisco use the Masticore to quickly win the game. "I kept drawing land!" Gerardo complained.
 
 As game two started, Gerardo played some small creatures as Francisco played three consecutive Accumulated Knowledges. By taking out Francisco's land, Gerardo managed to get some early beatdown and Francisco was at 1 life before using Treachery to regain control.
 

@@ -41,12 +41,11 @@ archive_source:
   captured_at: '2022-09-25 21:37:45+00'
   template: drupal
   sha256: d204c487b402e89c142fd125184023961e35b211b82d9eae72dbac99df44a7f4
-render_recovery:
-- code: damaged_text_encoding
+render_recovery: []
 ---
 *By Randy Buehler*
 
-Sturla Bingen predicts that a Swede will win the championship. "They're almost Norwegian � it's only been 95 years since the split." With only two names in the top 8 that are familiar to regular Pro Tour watchers, lots of people have lots of theories about who's going to win. 
+Sturla Bingen predicts that a Swede will win the championship. "They're almost Norwegian ... it's only been 95 years since the split." With only two names in the top 8 that are familiar to regular Pro Tour watchers, lots of people have lots of theories about who's going to win.
 
 *   1\. Boeken - Stompy
 *   8\. Coeckelbergh - Trinity Green

@@ -95,8 +95,8 @@ Sealed deck + Rochester draft (top 8)
 tba 
 
 **Cost**  
-Pre-payment : 10 � (Visa/Mastercard/Eurocard)  
-Payment on site : 13 � 
+Pre-payment : 10 £ (Visa/Mastercard/Eurocard)\
+Payment on site : 13 £
 
 **Advance registration required**  
 To register, call Wizards of the coast Customer Service from August 21 for Legend Members, and August 24 for Mana Members, between 10 am and 12 pm local time. 
@@ -121,7 +121,7 @@ USA and all other countries worldwide : +206 624 0933
 **GRAND PRIX TOURNAMENT** 
 
 **Divisions**  
-The main tournament at Grand Prix Manchester is open to **Magic: The Gathering�** players of all ages. In the event that a player who wins an invitation to Pro Tour Los Angeles at a Grand Prix event has already qualified for an invitation, the invitation shall be extended to the next-best finisher in that Grand Prix. Previous qualification may be through a Qualifier tournament, through performance at a professional tournament, or by being an invited DCI player (valid on the date of the official rank announcement for the appropriate professional tournament). 
+The main tournament at Grand Prix Manchester is open to **Magic: The Gathering®** players of all ages. In the event that a player who wins an invitation to Pro Tour Los Angeles at a Grand Prix event has already qualified for an invitation, the invitation shall be extended to the next-best finisher in that Grand Prix. Previous qualification may be through a Qualifier tournament, through performance at a professional tournament, or by being an invited DCI player (valid on the date of the official rank announcement for the appropriate professional tournament).
 
 **Tournament Structure**  
 Grand Prix Manchester will be modified Swiss-style (fifty-minute rounds; number of rounds determined by number of participants), with the Top 64 players advancing to the second day of competition for prizes and invitations. 

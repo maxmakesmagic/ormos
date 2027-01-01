@@ -108,7 +108,7 @@ The 2000 Latin America Championship is an invitation-only event. All citizens or
 The 2000 Latin America Championship invitation list is constructed as follows: 
 
 1.  The Top 8 players from each 2000 National Championship in the Latin America area.
-2.  Any *eligible* Latin America players ranked in the Top 25 of the 2000 **Magic: The Gathering**� Pro Tour™–Los Angeles professional standing.
+2.  Any *eligible* Latin America players ranked in the Top 25 of the 2000 **Magic: The Gathering**® Pro Tour™–Los Angeles professional standing.
 3.  The Top 150 DCI™ Composite-ranked players from the Latin America region who were previously uninvited. (DCI Composite invitations will be based on the ratings published approximately six weeks prior to the Latin America Championship.)
 
 **Latin America Championship Format and Structure:** 

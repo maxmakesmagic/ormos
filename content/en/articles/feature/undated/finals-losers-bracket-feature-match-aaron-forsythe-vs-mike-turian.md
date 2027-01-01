@@ -73,7 +73,7 @@ Aaron Forsythe 1, Mike Turian 0.
 
 This game was sort of a Legends battle. Aaron got out a quick Elf and Rofellos, Llanowar Emissary, prompting the crowd to say "Legend!" Mike answered with Arc Lightning. Aaron then got out a couple of creatures, a Deranged Hermit, and a Gaea's Cradle "Legend!" again. Aaron stole the tempo and was able to reduce Mike's life total with the Hermit and a Treetop Village.
 
-Finally, at six mana, Turian played an Ancient Hydra (technology in the mirror). The Hydra spat on a Birds of Paradise, but Turian was on the defensive� he followed up with "the Master," Masicore. Then Forsythe top-decked an Arc Lightning and aimed it at Mike.
+Finally, at six mana, Turian played an Ancient Hydra (technology in the mirror). The Hydra spat on a Birds of Paradise, but Turian was on the defensive... he followed up with "the Master," Masicore. Then Forsythe top-decked an Arc Lightning and aimed it at Mike.
 
 Aaron Forsythe 2, Mike Turian 0.
 

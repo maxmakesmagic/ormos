@@ -67,7 +67,7 @@ New Player Experiences
 
 Influential People as Novice
 
-"I wasn't really influenced by anyone because I was one of the first Magic players in France. I first started playing Magic at a store called the L\`�uf Cube, which was where all Magic in Paris evolved.
+"I wasn't really influenced by anyone because I was one of the first Magic players in France. I first started playing Magic at a store called the L'oeuf Cube, which was where all Magic in Paris evolved.
 
 Favorite Formats
 

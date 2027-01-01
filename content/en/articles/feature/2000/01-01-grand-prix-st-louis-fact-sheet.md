@@ -84,7 +84,7 @@ For advance registration, contact **Gray Matter Conventions at (800) 852-2442 (i
 
 *   **Divisions**
 
-> The main tournament at Grand Prix–St. Louis is open to 3-person teams consisting of **Magic**� players of all ages.
+> The main tournament at Grand Prix–St. Louis is open to 3-person teams consisting of **Magic**® players of all ages.
 > 
 > *In the event that a team who wins an invitation to a Pro Tour stop at a Grand Prix has already qualified for an invitation, the invitation shall be extended to the next-best finishing team in that Grand Prix. Previous qualification may be through a Qualifier tournament, through performances at a professional tournament, **or** by being an invited DCI™ team (valid upon the date of the official rank announcement for the appropriate professional tournament).*
 

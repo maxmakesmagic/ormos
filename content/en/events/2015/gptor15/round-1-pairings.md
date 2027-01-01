@@ -157,7 +157,7 @@ render_recovery: []
 | 94 | Bergeron, Matthew | vs. | Hain, Tim |
 | 190 | Bergeron, Matthew D. | vs. | McCormick, Greg |
 | 438 | Bergevin, Christophe | vs. | Friedman, Edan |
-| 343 | Bernier, Marc-AndrÃ� | vs. | Sidhu, Vick |
+| 343 | Bernier, Marc-André | vs. | Sidhu, Vick |
 | 98 | Bernt, Garrett | vs. | PINHEIRO, STEVE |
 |  | Berry, Evan C |  | \* Awarded Bye \* |
 | 158 | Berube Picard, Jeremi | vs. | Vuylsteke, Jory |
@@ -195,8 +195,8 @@ render_recovery: []
 |  | Borotsik, Zachary |  | \* Awarded Bye \* |
 |  | Boswell, Andrew |  | \* Awarded Bye \* |
 | 461 | Bouchard, Jonathan | vs. | McWhaw, Andrew |
-| 294 | Boucher, Ã�mile | vs. | Zimmerman, Tim |
-| 526 | Boucher, Ã�ric | vs. | MCINTYRE, CODY |
+| 294 | Boucher, Émile | vs. | Zimmerman, Tim |
+| 526 | Boucher, Éric | vs. | MCINTYRE, CODY |
 | 272 | Boucher, Rob R | vs. | Sutherland, David |
 | 531 | Bourdeau, Jean-Michel | vs. | Annan, Travers |
 | 124 | Bourdeau, Jonathan | vs. | Kikot, Kent |
@@ -329,7 +329,7 @@ render_recovery: []
 | 154 | Colby-robbins, Derek | vs. | Kmieciak, Chris |
 | 513 | Colette, Aiden | vs. | Rogers, Nick |
 | 332 | Colette, Richard | vs. | McKergow, Devin |
-| 44 | Conlon, DubhÃ�n | vs. | Sher, Adam |
+| 44 | Conlon, Dubhán | vs. | Sher, Adam |
 | 511 | Conrad, Cory | vs. | McHale, Matthew |
 |  | Cook, Bryant |  | \* Awarded Bye \* |
 |  | Cook, Cory |  | \* Awarded Bye \* |
@@ -338,14 +338,14 @@ render_recovery: []
 |  | Cooper, Adam |  | \* Awarded Bye \* |
 | 457 | Cooper, Cody | vs. | ZVIP Liu, Michael |
 |  | Cooper, Stacey |  | \* Awarded Bye \* |
-| 469 | Cope, Benjamin | vs. | Tsoller, MichaÃ�l |
+| 469 | Cope, Benjamin | vs. | Tsoller, Michaël |
 | 222 | Copenhaver, Dalton | vs. | Lewis, Kyle |
 | 320 | Corriveau, Maxence | vs. | LaCroix, Brent |
 |  | Costa, Matthew |  | \* Awarded Bye \* |
 |  | Couillard, Francis |  | \* Awarded Bye \* |
 | 36 | Courson, Dawson | vs. | Prudhomme, Martin |
 |  | Courtemanche, Matt |  | \* Awarded Bye \* |
-| 427 | Courville, FrÃ�dÃ�rick | vs. | Day, Paul |
+| 427 | Courville, Frédérick | vs. | Day, Paul |
 | 133 | Couture, Dan | vs. | Mustafa, Zuhair |
 |  | Couture, Mathieu |  | \* Awarded Bye \* |
 |  | Cox, Patrick |  | \* Awarded Bye \* |
@@ -376,7 +376,7 @@ render_recovery: []
 | 252 | Davison, John | vs. | Cooke, Jack |
 |  | Davoudi, Mani |  | \* Awarded Bye \* |
 | 238 | DAy, Mark | vs. | Trbulin, George |
-| 427 | Day, Paul | vs. | Courville, FrÃ�dÃ�rick |
+| 427 | Day, Paul | vs. | Courville, Frédérick |
 |  | Daye, Michael |  | \* Awarded Bye \* |
 |  | De Carolis, Paul |  | \* Awarded Bye \* |
 |  | De Jong, Tommy |  | \* Awarded Bye \* |
@@ -517,7 +517,7 @@ render_recovery: []
 | 161 | Fuhrmann, Ben | vs. | Feeley, Isabelle |
 |  | Fumerton, Jesse |  | \* Awarded Bye \* |
 |  | Fung, Kenny |  | \* Awarded Bye \* |
-| 168 | Funston, John | vs. | Le DÃ�, Benjamin |
+| 168 | Funston, John | vs. | Le Dû, Benjamin |
 | 100 | Gabriel, Alex | vs. | Palamar, Max |
 | 366 | Gadke, Stephanie | vs. | Kim, Nelson |
 | 150 | Gagne, Sebastien | vs. | LaCroix, Matt |
@@ -569,7 +569,7 @@ render_recovery: []
 | 528 | Grahn, Justin | vs. | Beach, Corey |
 | 338 | Grant, Bradley | vs. | Langlotz, Ben |
 | 198 | Grant, Drew | vs. | Meldrum, Michael |
-| 353 | Gravel, Jean-SÃ�bastien | vs. | ZVIP Neary, Andrew |
+| 353 | Gravel, Jean-Sébastien | vs. | ZVIP Neary, Andrew |
 | 486 | Gravelle, Cody | vs. | Moazen-Sayad, Pedram |
 |  | Graves, Robert |  | \* Awarded Bye \* |
 |  | Green, Kevin |  | \* Awarded Bye \* |
@@ -585,10 +585,10 @@ render_recovery: []
 | 322 | Guttman, Jonny | vs. | Huff, Gregory |
 | 97 | Gutwin, Emma | vs. | Boyington, Caleb |
 |  | Guy, Curtis A |  | \* Awarded Bye \* |
-|  | Guy-Blais, FrÃ�dÃ�ric |  | \* Awarded Bye \* |
+|  | Guy-Blais, Frédéric |  | \* Awarded Bye \* |
 | 125 | Ha, Raymond | vs. | Brellisford, Christian |
 | 303 | Hadley, Jeff J | vs. | Moore, Jordyn J |
-| 501 | Hahn, Alex | vs. | SÃ�guin, Alexandre |
+| 501 | Hahn, Alex | vs. | Séguin, Alexandre |
 | 94 | Hain, Tim | vs. | Bergeron, Matthew |
 | 411 | Haines, Patrick | vs. | Matthews, Austin |
 |  | Hall, David |  | \* Awarded Bye \* |
@@ -786,7 +786,7 @@ render_recovery: []
 | 316 | Lawrence, Joshua | vs. | Oh, Inn |
 | 504 | Lawson, Ben | vs. | ZVIP Ongena, Tyler |
 |  | (5) Lax, Ari |  | \* Awarded Bye \* |
-| 168 | Le DÃ�, Benjamin | vs. | Funston, John |
+| 168 | Le Dû, Benjamin | vs. | Funston, John |
 |  | Le Gendre, Randy |  | \* Awarded Bye \* |
 | 105 | Le, Ky-Phuong | vs. | Lou, Shen |
 |  | Lebeau, Jonathan |  | \* Awarded Bye \* |
@@ -852,7 +852,7 @@ render_recovery: []
 | 459 | Luong, Lucky | vs. | Pizzale, Gio |
 | 433 | Lynch, Sean | vs. | Stevenson, John |
 | 169 | Lyon, Alex | vs. | Graham, Mike |
-| 298 | MÃ�nard, Nicolas | vs. | ZVIP Hardie, Doug |
+| 298 | Ménard, Nicolas | vs. | ZVIP Hardie, Doug |
 | 426 | Ma, Ronald | vs. | Saunders, Matthew |
 | 296 | Ma, Will | vs. | Singleton, John |
 | 251 | MacCallum, Scott | vs. | Patullo, Stephen |
@@ -925,7 +925,7 @@ render_recovery: []
 | 511 | McHale, Matthew | vs. | Conrad, Cory |
 |  | McIelwain, Glenn |  | \* Awarded Bye \* |
 | 373 | McIlveen, Johnny | vs. | Cohn, Zachery |
-| 526 | MCINTYRE, CODY | vs. | Boucher, Ã�ric |
+| 526 | MCINTYRE, CODY | vs. | Boucher, Éric |
 | 324 | McKee, Josh | vs. | Trelford, Shawn |
 | 332 | McKergow, Devin | vs. | Colette, Richard |
 | 318 | McLain, Josh | vs. | Hardy, Ethan |
@@ -1134,7 +1134,7 @@ render_recovery: []
 | 356 | Qian, Jason | vs. | Savoie, Tyler |
 | 377 | Rafih, Joddat J | vs. | Nightingale, Tim |
 | 279 | Rambarran, Ricardo | vs. | Kotby, Michael |
-| 463 | Ramos, David | vs. | Renaud, SÃ�bastien |
+| 463 | Ramos, David | vs. | Renaud, Sébastien |
 | 523 | Rapien, Taylor | vs. | DePalma, Kyle |
 | 333 | Raschewski, Jameson | vs. | ZVIP Walter, AJ |
 |  | Ratajczak, Matthew |  | \* Awarded Bye \* |
@@ -1152,7 +1152,7 @@ render_recovery: []
 | 506 | Reinhardt, Adam | vs. | Joligon, Mark Louie |
 |  | Renaud, Benoit |  | \* Awarded Bye \* |
 |  | Renaud, Dominic |  | \* Awarded Bye \* |
-| 463 | Renaud, SÃ�bastien | vs. | Ramos, David |
+| 463 | Renaud, Sébastien | vs. | Ramos, David |
 | 307 | Renaud, Samson | vs. | Martone, Michael |
 |  | Repta, Joel |  | \* Awarded Bye \* |
 | 126 | Reszitnyk, Andrew | vs. | Sanzo-Goldstein, Max |
@@ -1196,7 +1196,7 @@ render_recovery: []
 |  | Roy, Vincent |  | \* Awarded Bye \* |
 |  | Rubin, Steve |  | \* Awarded Bye \* |
 | 397 | Rubin, Will | vs. | Eilersen, Connors |
-| 501 | SÃ�guin, Alexandre | vs. | Hahn, Alex |
+| 501 | Séguin, Alexandre | vs. | Hahn, Alex |
 |  | Sacino, Joey |  | \* Awarded Bye \* |
 | 331 | Sadikian, Garabed | vs. | Siu, Chavin |
 |  | Sagermann, Christian |  | \* Awarded Bye \* |
@@ -1237,7 +1237,7 @@ render_recovery: []
 | 140 | Shen, Zhiqi | vs. | ZVIP Garrod, Brad |
 |  | (10) Shenhar, Shahar |  | \* Awarded Bye \* |
 | 476 | Sheppard, Philip | vs. | Poudrier, Antoine |
-| 44 | Sher, Adam | vs. | Conlon, DubhÃ�n |
+| 44 | Sher, Adam | vs. | Conlon, Dubhán |
 | 24 | Sher, Mason | vs. | Lajoie, Guy |
 |  | Sherren, Kevin |  | \* Awarded Bye \* |
 |  | Shields, Terrance |  | \* Awarded Bye \* |
@@ -1249,7 +1249,7 @@ render_recovery: []
 |  | Shrestha, Bishwa |  | \* Awarded Bye \* |
 |  | Shrout, Andrew |  | \* Awarded Bye \* |
 | 418 | Shutov, Mike | vs. | Bechard, Ian |
-| 343 | Sidhu, Vick | vs. | Bernier, Marc-AndrÃ� |
+| 343 | Sidhu, Vick | vs. | Bernier, Marc-André |
 |  | Siecker, Tim |  | \* Awarded Bye \* |
 |  | Siembor, Michael |  | \* Awarded Bye \* |
 |  | Sigrist, Mike |  | \* Awarded Bye \* |
@@ -1373,7 +1373,7 @@ render_recovery: []
 |  | Tsang, Bill |  | \* Awarded Bye \* |
 |  | Tse, Felix |  | \* Awarded Bye \* |
 | 396 | Tsiligiannis, Evangelos | vs. | Laskar, David |
-| 469 | Tsoller, MichaÃ�l | vs. | Cope, Benjamin |
+| 469 | Tsoller, Michaël | vs. | Cope, Benjamin |
 |  | Tung, Joseph |  | \* Awarded Bye \* |
 | 217 | Turbitt, David | vs. | Tomiak, Christian |
 | 50 | Turner, Cameron | vs. | ZVIP DePoutiloff, Jonathan |
@@ -1521,7 +1521,7 @@ render_recovery: []
 | 328 | Ziegler, Anton | vs. | Bayers, John |
 | 382 | Zigelstein, Matt | vs. | Parsons, Cory M |
 | 475 | Zimmer, Michael | vs. | Perera, Aaron |
-| 294 | Zimmerman, Tim | vs. | Boucher, Ã�mile |
+| 294 | Zimmerman, Tim | vs. | Boucher, Émile |
 | 314 | Zink, Leighton | vs. | Huizar, Carlos |
 | 119 | ZUO, ZHOU | vs. | Owen, Derek |
 | 157 | ZVIP Adams, Andrew | vs. | Trentin, Mathew |
@@ -1577,7 +1577,7 @@ render_recovery: []
 | 302 | ZVIP Godden, Josh | vs. | Simpson, Ian |
 | 77 | ZVIP Grawey, Stephen | vs. | ZVIP Weatherall, Devin |
 | 420 | ZVIP Gregson, Shaun | vs. | Matteliano, Eddie |
-| 298 | ZVIP Hardie, Doug | vs. | MÃ�nard, Nicolas |
+| 298 | ZVIP Hardie, Doug | vs. | Ménard, Nicolas |
 |  | ZVIP Hawron, Richard |  | \* Awarded Bye \* |
 | 496 | ZVIP Hazra, Samir | vs. | Bennett, Jason |
 | 304 | ZVIP Hebert, Mark | vs. | Peng, Augustine |
@@ -1610,7 +1610,7 @@ render_recovery: []
 | 185 | ZVIP Moore, Jordan | vs. | Holt, Grayson |
 |  | ZVIP Morrison, Scott |  | \* Awarded Bye \* |
 | 533 | ZVIP Morun, Bogdan | vs. | Chodat, Shawn |
-| 353 | ZVIP Neary, Andrew | vs. | Gravel, Jean-SÃ�bastien |
+| 353 | ZVIP Neary, Andrew | vs. | Gravel, Jean-Sébastien |
 | 492 | ZVIP Nemeth, Patrick | vs. | Lau, Adrian |
 | 504 | ZVIP Ongena, Tyler | vs. | Lawson, Ben |
 | 488 | ZVIP Peers, Jennifer | vs. | Wilson, Peter |

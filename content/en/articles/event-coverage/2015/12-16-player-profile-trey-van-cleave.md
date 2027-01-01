@@ -80,7 +80,7 @@ Favorite Deck
 
 Favorite Opponent
 
-"Hmm� well, I particularly enjoyed beating Gary Wise at Worlds. He had said a lot of negative stuff about me on the net, and we ended up in the same pod during the Rochester Draft. Going in to the fifth Saga pack, I was clearly playing mono-red, and he was playing white. I should have gotten a fourth pick Shiv's Embrace, but he took it away from me and went white-red. I got paired up against him and I crushed him."
+"Hmm... well, I particularly enjoyed beating Gary Wise at Worlds. He had said a lot of negative stuff about me on the net, and we ended up in the same pod during the Rochester Draft. Going in to the fifth Saga pack, I was clearly playing mono-red, and he was playing white. I should have gotten a fourth pick Shiv's Embrace, but he took it away from me and went white-red. I got paired up against him and I crushed him."
 
 Best Player in the World
 

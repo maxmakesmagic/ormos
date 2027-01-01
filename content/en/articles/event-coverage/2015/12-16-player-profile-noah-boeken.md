@@ -108,7 +108,7 @@ Favorite Place in Magic Travels
 
 Deck Building Accomplishments
 
-"At PT Chicago, I made top 16 playing a four-color black deck that I built myself. It used Black Knights, Orders, Hymn to Tourach, Bolts, Emissaries, Ernham, 'Geddons� all sorts of good stuff. And I got to play with really weird stuff in my sideboard, like Forsaken Wastes. The Wastes turned out to be pretty good against Necro and Counterpost, which were the dominant decks of the environment."
+"At PT Chicago, I made top 16 playing a four-color black deck that I built myself. It used Black Knights, Orders, Hymn to Tourach, Bolts, Emissaries, Ernham, 'Geddons... all sorts of good stuff. And I got to play with really weird stuff in my sideboard, like Forsaken Wastes. The Wastes turned out to be pretty good against Necro and Counterpost, which were the dominant decks of the environment."
 
 Greatest Magic Accomplishment
 

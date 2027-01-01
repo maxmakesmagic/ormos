@@ -94,4 +94,4 @@ Some Facts:
 
 *   1 player from the Slovak Republic came to Porto and made 2nd day
 *   1 player from Poland played in the event and made 2nd day. He took part in the Magic Summercamp at the end of August!
-*   Ryan Fuller and his girlfriend Jamie Lynn are the only participants from Canada and they both made 2nd day. Apparently she only started playing a couple of months ago� And she's the only woman that made day 2!
+*   Ryan Fuller and his girlfriend Jamie Lynn are the only participants from Canada and they both made 2nd day. Apparently she only started playing a couple of months ago... And she's the only woman that made day 2!

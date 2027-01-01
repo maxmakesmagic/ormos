@@ -49,10 +49,10 @@ render_recovery: []
 
 Gert Coeckelbergh's main ambition coming into this tournament was to qualify for the World Championship, and he's already done that. Tomorrow he'll find out if he can go that step further and win the European Championships. He was disappointed to finish in fifth place at his National Championship, narrowly missing out on the Worlds Team.
 
-This fifth place finish earned him the right to play in these championships. Coming up to them he did a lot of testing with his favorite deck, Trinity Green. He build a slightly strange version of the deck with four Vine Trellis and four Blastoderms. Even more unusual is the fact that his Tangle Wires are in his sideboard. He explained � I got the metagame totally wrong. I thought that there would be lots of Stompy and Rebel decks, but instead today I played only Wildfire and Replenish decks. � Still this didn't seem to hurt him at all as he won his first five matches in the type two and then could intentionally draw into the top eight.
+This fifth place finish earned him the right to play in these championships. Coming up to them he did a lot of testing with his favorite deck, Trinity Green. He build a slightly strange version of the deck with four Vine Trellis and four Blastoderms. Even more unusual is the fact that his Tangle Wires are in his sideboard. He explained “I got the metagame totally wrong. I thought that there would be lots of Stompy and Rebel decks, but instead today I played only Wildfire and Replenish decks.” Still this didn't seem to hurt him at all as he won his first five matches in the type two and then could intentionally draw into the top eight.
 
-Things weren't so smooth on the first day, though. He did fairly well with a 4-2 record, but he would have liked to have done better. He said � I live in a fairly small town and it's difficult to get the boosters to practice with �
+Things weren't so smooth on the first day, though. He did fairly well with a 4-2 record, but he would have liked to have done better. He said “I live in a fairly small town and it's difficult to get the boosters to practice with”
 
-This is his first top eight in a premier event, and in the quarter-finals he will face Noah Boeken's Stompy deck. This is a match-up he would rather not have had - � He has Lumbering Satyr and Treetop Bracers in his sideboard, and they are difficult for me to deal with �
+This is his first top eight in a premier event, and in the quarter-finals he will face Noah Boeken's Stompy deck. This is a match-up he would rather not have had - “He has Lumbering Satyr and Treetop Bracers in his sideboard, and they are difficult for me to deal with”
 
 Whatever happens tomorrow morning he won't be displeased with his performance this weekend.

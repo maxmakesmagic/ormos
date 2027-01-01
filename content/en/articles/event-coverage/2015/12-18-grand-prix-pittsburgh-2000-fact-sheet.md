@@ -41,10 +41,9 @@ archive_source:
   captured_at: '2022-05-23 15:37:34+00'
   template: drupal
   sha256: 9260c02072e974ccfd1319134f38f09015cc9be468a27b98e95d7671f5d6af2e
-render_recovery:
-- code: damaged_text_encoding
+render_recovery: []
 ---
- **Magic: The Gathering**� **Pro Tour**™**–New York Qualifier**
+ **Magic: The Gathering**® **Pro Tour**™**–New York Qualifier**
 
 June 23-25, 2000
 
@@ -74,7 +73,7 @@ For advance registration, contact **Gray Matter Conventions at (800) 852-2442 (i
 
 > **Divisions**
 > 
-> The main tournament at Grand Prix–Pittsburgh is open to 3-person teams consisting of **Magic**� players of all ages.
+> The main tournament at Grand Prix–Pittsburgh is open to 3-person teams consisting of **Magic**® players of all ages.
 > 
 > *In the event that a team who wins an invitation to a Pro Tour stop at a Grand Prix has already qualified for an invitation, the invitation shall be extended to the next-best finishing team in that Grand Prix. Previous qualification may be through a Qualifier tournament, through performances at a professional tournament, **or** by being an invited DCI™ team (valid upon the date of the official rank announcement for the appropriate professional tournament).*
 > 
@@ -125,4 +124,4 @@ Finish Prize
 
  
 
-Wizards of the Coast, **Magic: The Gathering**, **Magic**, *Mercadian Masques,* *Nemesis, Prophecy*, DCI, and **Magic: The Gathering** Pro Tour are trademarks of Wizards of the Coast, Inc. �2000 Wizards.
+Wizards of the Coast, **Magic: The Gathering**, **Magic**, *Mercadian Masques,* *Nemesis, Prophecy*, DCI, and **Magic: The Gathering** Pro Tour are trademarks of Wizards of the Coast, Inc. ©2000 Wizards.

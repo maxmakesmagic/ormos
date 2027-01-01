@@ -53,7 +53,7 @@ In the first game, Fujita began with a Duress, revealing two Parallax Waves and 
 
 ![](https://i.ormos.uk/70/99/7099a4c139127a1938ffcf6c162da97e17dbabb736c64e982691734fdc27bb8f.jpg)
 
-Maki then played Mother of Runes and Lin Sivvi, which were slowed down a bit by Tangle Wire but which soon began to generate an unstoppable army. Fujita played two Skittering Skirges and animated a Lurking Evil, but the Parallax Waves kept him from mounting any sort of attack or defense. An Engineered Plague for "rebels" bought him very little time. Fujita cast Vampiric Tutor� and conceded when he found nothing useful in his library.
+Maki then played Mother of Runes and Lin Sivvi, which were slowed down a bit by Tangle Wire but which soon began to generate an unstoppable army. Fujita played two Skittering Skirges and animated a Lurking Evil, but the Parallax Waves kept him from mounting any sort of attack or defense. An Engineered Plague for "rebels" bought him very little time. Fujita cast Vampiric Tutor... and conceded when he found nothing useful in his library.
 
 Fujita had one swamp in his next opening hand, but he confidently kept it anyway. On the first turn, he removed Skittering Skirge to play Unmask, played a swamp, cast Dark Ritual, and played Phyrexian Negator. On the next turn he topdecked the land he needed to Vicious Hunger Maki's Sergeant. The Negator continued to beat down as Fujita used another Vicious Hunger and a Powder Keg to clear the path.
 
