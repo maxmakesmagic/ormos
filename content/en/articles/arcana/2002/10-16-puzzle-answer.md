@@ -69,39 +69,7 @@ archive_source:
   captured_at: '2008-05-03 18:59:14+00'
   template: classic_asp
   sha256: 215a6d43288746b3dd3aae381a9e4cb597ae073fdb9304fe1e06bde3399f757a
-render_recovery:
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Broodhatch_Nantuko')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Broodhatch Nantuko
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Slipstream_Eel')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Slipstream Eel
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Daru_Healer')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Daru Healer
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Biorhythm')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Biorhythm
-  occurrences: 1
+render_recovery: []
 ---
 Here is the answer to yesterday's [**Magic** Puzzle](/en/articles/arcana/2002/10-15-magic-the-puzzling):
 

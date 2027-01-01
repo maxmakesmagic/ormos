@@ -60,7 +60,7 @@ sources:
   capture_id: 1873673
   wayback_url: https://web.archive.org/web/20080503190834id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/303
   sha256: 004295002dcda5824c89f566c9c26ee97807f5b89505939e14a728c6037e0303
-source_selection: Kept the selected capture and recorded the matching sources.
+source_selection: Restored the link on the Nantuko Husk image from the original Wizards page.
 archive_source:
   document_id: 15d3h0p5
   capture_id: 179597
@@ -71,7 +71,7 @@ archive_source:
   sha256: 6d8d7751292566247ccd56ec40cb25f519907b9c6145b6d32ae2221d6bc8b5bc
 render_recovery: []
 ---
-![Nantuko Husk](https://i.ormos.uk/cf/97/cf97032bffe8ee8317474d8fec2509157774d4fbf3ac6b7c42933751a64d9b9e.jpg)
+[![Nantuko Husk](https://i.ormos.uk/cf/97/cf97032bffe8ee8317474d8fec2509157774d4fbf3ac6b7c42933751a64d9b9e.jpg)](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk)
 
 Here is our answer to Friday's [**Magic** puzzle](/en/articles/arcana/2003/03-07-magic-puzzle):
 
