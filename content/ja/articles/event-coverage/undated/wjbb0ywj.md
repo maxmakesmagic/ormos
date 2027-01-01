@@ -654,7 +654,7 @@ render_recovery:
 
 ### ２．黒コントロール
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/d2/a8/d2a8edcd37e08f26e9bfe4a0bd0e9dbd1e50e030448b5c595dfde98394339074.jpg"></td><td><img alt="" src="https://i.ormos.uk/81/b2/81b25d31d57a840febf1bb928dad7785877d538d27c202b2fb513d5c36250610.jpg"></td><td><img alt="" src="https://i.ormos.uk/82/8e/828e1b258c45956b4dfcf7c845615fe5438d3a5abfe41924eac2dd17ac3f17d5.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/4e/02/4e02de799db0661d48c6bebe0236ce19450e235fa0ffd78cdb1020e005094477.jpg"></td><td><img alt="Corrupt" src="https://i.ormos.uk/fc/5d/fc5da2c430bd0a6e132325d970d1d00004994315ad0d9b55016a9599d5a08d34.jpg"></td><td><img alt="" src="https://i.ormos.uk/1f/2e/1f2e15ffa4ff562b309115825209450a9a30f64b72b9f0981a43a3dbd04b7cb7.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/33/54/3354a42c7b89603c538b1b981942e781012db4791e3e0f368b48f79a18d13c9e.jpg"></td><td><img alt="" src="https://i.ormos.uk/86/12/861268c55a3cfea18fe45f2a7dac904d3c36f5df336597d7ce7ebcceae513637.jpg"></td><td><img alt="" src="https://i.ormos.uk/55/d0/55d0c7b06f91c98f072bf91c089463e4a2aace798bb3ac296634446b51616c7e.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame" data-border="white"><img alt="Corrupt" src="https://i.ormos.uk/fc/5d/fc5da2c430bd0a6e132325d970d1d00004994315ad0d9b55016a9599d5a08d34.jpg"></figure>
 
 １つ目が青緑なら２つ目はこれでしょって訳で黒単コントロールです。デッキの方は前環境のスタンダードやOBCと全く変わりなく極端なクリーチャーコントロールで場を制圧し、後は《堕落/Corrupt》で本体を攻撃するというまぁわかり易いデッキですね。このデッキの売りは、ほとんど初めてでもある程度プレーが簡単な事とプレイイングによってあまり差が出ない事で、デッキのほとんどがソーサリーなので撃つ順番さえ気をつけておけば大丈夫。まぁこれもお手軽さが１番の売りですね。とりあえずリストだします。
 
@@ -723,7 +723,7 @@ render_recovery:
 
 これは思ったよりはOBCと違いますねぇ。なんと言ってもメインボードはクリーチャーで殴る気がぜんぜん感じられないです。万が一相手の《消えないこだま/Haunting Echoes》で《堕落》が抜かれた時だけ《アンデッドの剣闘士/Undead Gladiator》で殴る事もあるかもしれませんが、基本的に《ミラーリ/Mirari》で《堕落》をコピーして勝つデッキです。いくつか変なカードが入ってますのでそれぞれについて少し解説します。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/d2/a8/d2a8edcd37e08f26e9bfe4a0bd0e9dbd1e50e030448b5c595dfde98394339074.jpg"></td><td><img alt="" src="https://i.ormos.uk/81/b2/81b25d31d57a840febf1bb928dad7785877d538d27c202b2fb513d5c36250610.jpg"></td><td><img alt="" src="https://i.ormos.uk/82/8e/828e1b258c45956b4dfcf7c845615fe5438d3a5abfe41924eac2dd17ac3f17d5.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/4e/02/4e02de799db0661d48c6bebe0236ce19450e235fa0ffd78cdb1020e005094477.jpg"></td><td><img alt="Necrologia" src="https://i.ormos.uk/8e/3c/8e3cfe172d5b8b5ab3b62050b10e7d6e42cc52b07ad2bd37ba1530ea228f3a13.jpg"></td><td><img alt="" src="https://i.ormos.uk/1f/2e/1f2e15ffa4ff562b309115825209450a9a30f64b72b9f0981a43a3dbd04b7cb7.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/33/54/3354a42c7b89603c538b1b981942e781012db4791e3e0f368b48f79a18d13c9e.jpg"></td><td><img alt="" src="https://i.ormos.uk/86/12/861268c55a3cfea18fe45f2a7dac904d3c36f5df336597d7ce7ebcceae513637.jpg"></td><td><img alt="" src="https://i.ormos.uk/55/d0/55d0c7b06f91c98f072bf91c089463e4a2aace798bb3ac296634446b51616c7e.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame" data-border="white"><img alt="Necrologia" src="https://i.ormos.uk/8e/3c/8e3cfe172d5b8b5ab3b62050b10e7d6e42cc52b07ad2bd37ba1530ea228f3a13.jpg"></figure>
 
 《ファイレクシアの闘技場/Phyrexian Arena》が、これでもかってぐらい弱くなりました。ただこのカードは現環境で一番多くのカードを引けるカードで、ライフをある程度残してうつ事ができたらほぼそのゲームには勝利できるでしょう。このカードを唱えるときのコツはまず少し多めにライフを支払うこと、余裕があるなら 8,9 枚に手札がなるように撃つと良いです。あとこのカードのライフ支払いは《占骨術/Skeletal Scrying》と違ってコストなのでカウンターされると引けないばかりかライフも失ってしまいます、青相手の時はくれぐれもご注意を。逆にコストなので《ミラーリ》でコピーしてもライフは減りません、8 マナで 20 枚引いてる時は最高に笑えます。ぜひ一度お試しを。
 
@@ -757,7 +757,7 @@ render_recovery:
 
 決めるのです！ってあーた決まらないでしょ？って言われると辛いのですが《霊魂焼却/Soul Burn》亡き後こんなんしか思いつきませんでした。後は増えた手札をディスカードすれば墓地もたまるので止まることはないでしょう。あと《極悪な死/Nefarious Lich》を使う時に１番大事なのはばれたら終わりって事。２本目からエンチャント破壊大量に入れられるとすぐ負けます（笑）。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/d2/a8/d2a8edcd37e08f26e9bfe4a0bd0e9dbd1e50e030448b5c595dfde98394339074.jpg"></td><td><img alt="" src="https://i.ormos.uk/81/b2/81b25d31d57a840febf1bb928dad7785877d538d27c202b2fb513d5c36250610.jpg"></td><td><img alt="" src="https://i.ormos.uk/82/8e/828e1b258c45956b4dfcf7c845615fe5438d3a5abfe41924eac2dd17ac3f17d5.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/4e/02/4e02de799db0661d48c6bebe0236ce19450e235fa0ffd78cdb1020e005094477.jpg"></td><td><img alt="compost" src="https://i.ormos.uk/a4/37/a437ea83910bee2b1aebc7c7b0b8cd4e2df17f5ec73b11d372d88281e8e6cd59.jpg"></td><td><img alt="" src="https://i.ormos.uk/1f/2e/1f2e15ffa4ff562b309115825209450a9a30f64b72b9f0981a43a3dbd04b7cb7.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/33/54/3354a42c7b89603c538b1b981942e781012db4791e3e0f368b48f79a18d13c9e.jpg"></td><td><img alt="" src="https://i.ormos.uk/86/12/861268c55a3cfea18fe45f2a7dac904d3c36f5df336597d7ce7ebcceae513637.jpg"></td><td><img alt="" src="https://i.ormos.uk/55/d0/55d0c7b06f91c98f072bf91c089463e4a2aace798bb3ac296634446b51616c7e.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame" data-border="white"><img alt="compost" src="https://i.ormos.uk/a4/37/a437ea83910bee2b1aebc7c7b0b8cd4e2df17f5ec73b11d372d88281e8e6cd59.jpg"></figure>
 
 以上が藤田流黒コントロールです。結局《たい肥/Compost》対策は思いつきませんでした。青緑の《たい肥/Compost》なら《東の聖騎士/Eastern Paladin》で何とかならなくも無いですが、赤緑の《たい肥/Compost》は最低です。という訳で黒使いなら１ターン目の《強迫/Duress》で抜きましょう。「黒が好きな人」と「OBCで黒コンやっててカード揃ってるしなぁ」って人、１度このデッキで遊んでみてはどうですか？
 

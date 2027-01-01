@@ -783,7 +783,7 @@ render_recovery:
 
 　やや重いのに問題はあるが、アーティファクトでクリーチャーを除去できる数少ないカードの１つ。スタックルールの採用によっても、このカードの価値は大きく跳ね上がったと言える。特に赤や黒以外のクリーチャーデッキには重宝されることだろう。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/d2/a8/d2a8edcd37e08f26e9bfe4a0bd0e9dbd1e50e030448b5c595dfde98394339074.jpg"></td><td><img alt="" src="https://i.ormos.uk/81/b2/81b25d31d57a840febf1bb928dad7785877d538d27c202b2fb513d5c36250610.jpg"></td><td><img alt="" src="https://i.ormos.uk/82/8e/828e1b258c45956b4dfcf7c845615fe5438d3a5abfe41924eac2dd17ac3f17d5.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/4e/02/4e02de799db0661d48c6bebe0236ce19450e235fa0ffd78cdb1020e005094477.jpg"></td><td><img alt="Plow Under" src="https://i.ormos.uk/b6/2b/b62b5fcb981de391d1783c242c11e0cb7cb2a9cd8d5c6a06c1c86389fb882ce6.jpg"></td><td><img alt="" src="https://i.ormos.uk/1f/2e/1f2e15ffa4ff562b309115825209450a9a30f64b72b9f0981a43a3dbd04b7cb7.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/33/54/3354a42c7b89603c538b1b981942e781012db4791e3e0f368b48f79a18d13c9e.jpg"></td><td><img alt="" src="https://i.ormos.uk/86/12/861268c55a3cfea18fe45f2a7dac904d3c36f5df336597d7ce7ebcceae513637.jpg"></td><td><img alt="" src="https://i.ormos.uk/55/d0/55d0c7b06f91c98f072bf91c089463e4a2aace798bb3ac296634446b51616c7e.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame" data-border="white"><img alt="Plow Under" src="https://i.ormos.uk/b6/2b/b62b5fcb981de391d1783c242c11e0cb7cb2a9cd8d5c6a06c1c86389fb882ce6.jpg"></figure>
 
 《すき込み/Plow Under》
 
@@ -835,7 +835,7 @@ render_recovery:
 
 　主にコンボデッキのお供としてサイドボードによく採用されている。対応型のデッキにはめっぽうよく効くが、速攻デッキのサイドボードにはあまり向かない。速攻デッキの基本構想は対処されてしまうより早くゲームを終わらせてしまおうという構想で作られているため、対処を妨害するためのカードにマナを使うことは無駄となりやすいためである。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/d2/a8/d2a8edcd37e08f26e9bfe4a0bd0e9dbd1e50e030448b5c595dfde98394339074.jpg"></td><td><img alt="" src="https://i.ormos.uk/81/b2/81b25d31d57a840febf1bb928dad7785877d538d27c202b2fb513d5c36250610.jpg"></td><td><img alt="" src="https://i.ormos.uk/82/8e/828e1b258c45956b4dfcf7c845615fe5438d3a5abfe41924eac2dd17ac3f17d5.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/4e/02/4e02de799db0661d48c6bebe0236ce19450e235fa0ffd78cdb1020e005094477.jpg"></td><td><img alt="Phyrexian Plaguelord" src="https://i.ormos.uk/bd/46/bd460b18cd96e9b9fb9ac1f82bd5add1e5b8688c97e42027c6907b97c330555f.jpg"></td><td><img alt="" src="https://i.ormos.uk/1f/2e/1f2e15ffa4ff562b309115825209450a9a30f64b72b9f0981a43a3dbd04b7cb7.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/33/54/3354a42c7b89603c538b1b981942e781012db4791e3e0f368b48f79a18d13c9e.jpg"></td><td><img alt="" src="https://i.ormos.uk/86/12/861268c55a3cfea18fe45f2a7dac904d3c36f5df336597d7ce7ebcceae513637.jpg"></td><td><img alt="" src="https://i.ormos.uk/55/d0/55d0c7b06f91c98f072bf91c089463e4a2aace798bb3ac296634446b51616c7e.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame" data-border="white"><img alt="Phyrexian Plaguelord" src="https://i.ormos.uk/bd/46/bd460b18cd96e9b9fb9ac1f82bd5add1e5b8688c97e42027c6907b97c330555f.jpg"></figure>
 
   
 《ファイレクシアの疫病王/Phyrexian Plaguelord》
@@ -876,7 +876,7 @@ render_recovery:
 
 　マッドネスエンジンとして使うには重いかもしれないが、デッキの潤滑剤としては損をしない程度に働いてくれるのではないだろうか。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/d2/a8/d2a8edcd37e08f26e9bfe4a0bd0e9dbd1e50e030448b5c595dfde98394339074.jpg"></td><td><img alt="" src="https://i.ormos.uk/81/b2/81b25d31d57a840febf1bb928dad7785877d538d27c202b2fb513d5c36250610.jpg"></td><td><img alt="" src="https://i.ormos.uk/82/8e/828e1b258c45956b4dfcf7c845615fe5438d3a5abfe41924eac2dd17ac3f17d5.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/4e/02/4e02de799db0661d48c6bebe0236ce19450e235fa0ffd78cdb1020e005094477.jpg"></td><td><img alt="Fecundity" src="https://i.ormos.uk/03/03/0303921b5f0d7b483d89f74e97afbf2cd741691c5ac2c95673468a64462b3846.jpg"></td><td><img alt="" src="https://i.ormos.uk/1f/2e/1f2e15ffa4ff562b309115825209450a9a30f64b72b9f0981a43a3dbd04b7cb7.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/33/54/3354a42c7b89603c538b1b981942e781012db4791e3e0f368b48f79a18d13c9e.jpg"></td><td><img alt="" src="https://i.ormos.uk/86/12/861268c55a3cfea18fe45f2a7dac904d3c36f5df336597d7ce7ebcceae513637.jpg"></td><td><img alt="" src="https://i.ormos.uk/55/d0/55d0c7b06f91c98f072bf91c089463e4a2aace798bb3ac296634446b51616c7e.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame" data-border="white"><img alt="Fecundity" src="https://i.ormos.uk/03/03/0303921b5f0d7b483d89f74e97afbf2cd741691c5ac2c95673468a64462b3846.jpg"></figure>
 
 《繁殖力/Fecundity》
 
@@ -927,7 +927,7 @@ render_recovery:
 
 　これまでもたびたび使用されてきたことから優秀であることがわかると思う。さらに《仕組まれた疫病/Engineered Plague》が無くなったことにより、エルフであるのはメリットでしかなくなったのはうれしいことだ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/d2/a8/d2a8edcd37e08f26e9bfe4a0bd0e9dbd1e50e030448b5c595dfde98394339074.jpg"></td><td><img alt="" src="https://i.ormos.uk/81/b2/81b25d31d57a840febf1bb928dad7785877d538d27c202b2fb513d5c36250610.jpg"></td><td><img alt="" src="https://i.ormos.uk/82/8e/828e1b258c45956b4dfcf7c845615fe5438d3a5abfe41924eac2dd17ac3f17d5.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/4e/02/4e02de799db0661d48c6bebe0236ce19450e235fa0ffd78cdb1020e005094477.jpg"></td><td><img alt="Glorious Anthem" src="https://i.ormos.uk/df/49/df494addf50b39851d028010d9c00cd2400981aca5836b363cf87fd70e8b8b2e.jpg"></td><td><img alt="" src="https://i.ormos.uk/1f/2e/1f2e15ffa4ff562b309115825209450a9a30f64b72b9f0981a43a3dbd04b7cb7.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/33/54/3354a42c7b89603c538b1b981942e781012db4791e3e0f368b48f79a18d13c9e.jpg"></td><td><img alt="" src="https://i.ormos.uk/86/12/861268c55a3cfea18fe45f2a7dac904d3c36f5df336597d7ce7ebcceae513637.jpg"></td><td><img alt="" src="https://i.ormos.uk/55/d0/55d0c7b06f91c98f072bf91c089463e4a2aace798bb3ac296634446b51616c7e.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame" data-border="white"><img alt="Glorious Anthem" src="https://i.ormos.uk/df/49/df494addf50b39851d028010d9c00cd2400981aca5836b363cf87fd70e8b8b2e.jpg"></figure>
 
   
 《栄光の頌歌/Glorious Anthem》
@@ -1014,7 +1014,7 @@ render_recovery:
 
 　コンボ専用だと思うが、どんなコンボにすればいいかは今のところわからない。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/d2/a8/d2a8edcd37e08f26e9bfe4a0bd0e9dbd1e50e030448b5c595dfde98394339074.jpg"></td><td><img alt="" src="https://i.ormos.uk/81/b2/81b25d31d57a840febf1bb928dad7785877d538d27c202b2fb513d5c36250610.jpg"></td><td><img alt="" src="https://i.ormos.uk/82/8e/828e1b258c45956b4dfcf7c845615fe5438d3a5abfe41924eac2dd17ac3f17d5.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/4e/02/4e02de799db0661d48c6bebe0236ce19450e235fa0ffd78cdb1020e005094477.jpg"></td><td><img alt="Mana Leak" src="https://i.ormos.uk/4c/b6/4cb66b7c83e5b708f21ddd06e7e331ec04ac77d1695ab2c0815a1ff40e8ab774.jpg"></td><td><img alt="" src="https://i.ormos.uk/1f/2e/1f2e15ffa4ff562b309115825209450a9a30f64b72b9f0981a43a3dbd04b7cb7.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/33/54/3354a42c7b89603c538b1b981942e781012db4791e3e0f368b48f79a18d13c9e.jpg"></td><td><img alt="" src="https://i.ormos.uk/86/12/861268c55a3cfea18fe45f2a7dac904d3c36f5df336597d7ce7ebcceae513637.jpg"></td><td><img alt="" src="https://i.ormos.uk/55/d0/55d0c7b06f91c98f072bf91c089463e4a2aace798bb3ac296634446b51616c7e.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame" data-border="white"><img alt="Mana Leak" src="https://i.ormos.uk/4c/b6/4cb66b7c83e5b708f21ddd06e7e331ec04ac77d1695ab2c0815a1ff40e8ab774.jpg"></figure>
 
   
 《マナ漏出/Mana Leak》
@@ -1055,7 +1055,7 @@ render_recovery:
 
 　山渡りということは、赤対決で使えそうに見える。が、赤には火力呪文があるので全然効果的でないしサイドボードからそんなカードを入れないだろう。じゃあメインボードに入るのかといえばそんなこともなく。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/d2/a8/d2a8edcd37e08f26e9bfe4a0bd0e9dbd1e50e030448b5c595dfde98394339074.jpg"></td><td><img alt="" src="https://i.ormos.uk/81/b2/81b25d31d57a840febf1bb928dad7785877d538d27c202b2fb513d5c36250610.jpg"></td><td><img alt="" src="https://i.ormos.uk/82/8e/828e1b258c45956b4dfcf7c845615fe5438d3a5abfe41924eac2dd17ac3f17d5.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/4e/02/4e02de799db0661d48c6bebe0236ce19450e235fa0ffd78cdb1020e005094477.jpg"></td><td><img alt="Choke" src="https://i.ormos.uk/f1/67/f1675e6097d207482e32d8774c9df1d7cae1dd9392bb9c1ddec58b9e32081dee.jpg"></td><td><img alt="" src="https://i.ormos.uk/1f/2e/1f2e15ffa4ff562b309115825209450a9a30f64b72b9f0981a43a3dbd04b7cb7.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/33/54/3354a42c7b89603c538b1b981942e781012db4791e3e0f368b48f79a18d13c9e.jpg"></td><td><img alt="" src="https://i.ormos.uk/86/12/861268c55a3cfea18fe45f2a7dac904d3c36f5df336597d7ce7ebcceae513637.jpg"></td><td><img alt="" src="https://i.ormos.uk/55/d0/55d0c7b06f91c98f072bf91c089463e4a2aace798bb3ac296634446b51616c7e.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame" data-border="white"><img alt="Choke" src="https://i.ormos.uk/f1/67/f1675e6097d207482e32d8774c9df1d7cae1dd9392bb9c1ddec58b9e32081dee.jpg"></figure>
 
 《窒息/Choke》
 
@@ -1108,7 +1108,7 @@ render_recovery:
 
 　サイズは申し分ないが、すでに上位互換がいるため使われなさそう。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/d2/a8/d2a8edcd37e08f26e9bfe4a0bd0e9dbd1e50e030448b5c595dfde98394339074.jpg"></td><td><img alt="" src="https://i.ormos.uk/81/b2/81b25d31d57a840febf1bb928dad7785877d538d27c202b2fb513d5c36250610.jpg"></td><td><img alt="" src="https://i.ormos.uk/82/8e/828e1b258c45956b4dfcf7c845615fe5438d3a5abfe41924eac2dd17ac3f17d5.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/4e/02/4e02de799db0661d48c6bebe0236ce19450e235fa0ffd78cdb1020e005094477.jpg"></td><td><img alt="Sudden Impact" src="https://i.ormos.uk/6a/56/6a56eb54ed0e5e865a59314b6dbd4f8a2781e8c158c8d3dfa744fb015a468891.jpg"></td><td><img alt="" src="https://i.ormos.uk/1f/2e/1f2e15ffa4ff562b309115825209450a9a30f64b72b9f0981a43a3dbd04b7cb7.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/33/54/3354a42c7b89603c538b1b981942e781012db4791e3e0f368b48f79a18d13c9e.jpg"></td><td><img alt="" src="https://i.ormos.uk/86/12/861268c55a3cfea18fe45f2a7dac904d3c36f5df336597d7ce7ebcceae513637.jpg"></td><td><img alt="" src="https://i.ormos.uk/55/d0/55d0c7b06f91c98f072bf91c089463e4a2aace798bb3ac296634446b51616c7e.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame" data-border="white"><img alt="Sudden Impact" src="https://i.ormos.uk/6a/56/6a56eb54ed0e5e865a59314b6dbd4f8a2781e8c158c8d3dfa744fb015a468891.jpg"></figure>
 
 《突然の衝撃/Sudden Impact》
 

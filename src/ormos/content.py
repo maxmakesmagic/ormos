@@ -174,7 +174,9 @@ _BODY_CLEANER = nh3.Cleaner(
                 "archive-missing-image-left",
                 "archive-missing-image-right",
                 "card-frame",
-            }
+            },
+            "data-border": {"white", "silver"},
+            "data-size": {"small"},
         },
         "img": {"class": {"archive-float-left", "archive-float-right"}},
         "p": {"class": {"archive-deck-subtitle", "drop-cap"}},

@@ -611,13 +611,42 @@ th { background: #f0e9dc; }
   width: max-content;
   max-width: 100%;
 }
+/* Leave room for three full cards across the article. */
+td:has(> .card-frame) { padding-inline: .5rem; }
+td > .card-frame:only-child { margin-block: 0; }
+.card-frame[data-border="white"] { --card-border: #fff; }
+.card-frame[data-border="silver"] { --card-border: #9a9a9a; }
 .card-frame > :is(img, a) {
   display: block;
   max-width: 100%;
   padding: 13px;
   border-radius: 13px;
-  background: #000;
+  background: var(--card-border, #000);
   box-shadow: -4px 5px 4px rgb(0 0 0 / 42%);
+}
+.article-body .card-frame[data-size="small"] {
+  /* Card of the Day used a 45px scan with a 3px border on each side. */
+  width: 51px;
+}
+.card-frame[data-size="small"] > :is(img, a) {
+  padding: 3px;
+  border-radius: 3px;
+  box-shadow: -2px 2px 2px rgb(0 0 0 / 42%);
+}
+@media (max-width: 49rem) {
+  /* Keep the card visible even when the next cell holds a long paragraph. */
+  td > .card-frame:not([data-size]) {
+    width: fit-content;
+    min-width: 72px;
+  }
+  td > .card-frame:not([data-size]) > :is(img, a) {
+    padding: 6px;
+    border-radius: 6px;
+  }
+}
+@media (max-width: 35rem) {
+  /* Stack the name and date beside the Card of the Day thumbnail. */
+  td:has(> .card-frame[data-size="small"]) ~ td { display: block; }
 }
 .card-frame > a > img { display: block; }
 .card-frame > figcaption {

@@ -390,7 +390,7 @@ Here is this week's installment of additional questions for the [*Unhinged* FAQ(
 
 Yes, you have my official permission when playing with *Unhinged* in non-English speaking places to agree at the beginning of play what native words will be represented by the Gotcha cards. Obviously try to pick words with very similar meanings.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/31/95/3195115cfd94e9463f37f598934c9439e674438b5bba16c806b335fbbbc8d886.jpg"></td><td><img alt="" src="https://i.ormos.uk/34/94/3494c9dc026e3f3cce5d6ea8c010c6bb2b84ae5976aa969b7cdbcfbc9fc8d914.jpg"></td><td><img alt="" src="https://i.ormos.uk/56/48/5648f6371b9647c7c63bd2dd1a71c0bbc2e4a23ce971bbcb42cc4e8a1938dad0.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/b3/e9/b3e958fa3109de31466be13eab35179efbe6b639829f2c003a2d233e772d952a.jpg"></td><td><img src="https://i.ormos.uk/03/45/0345ec2c7e20801f748991ed365913fbddabdcb44b154773a9d42d066384b8a7.jpg"></td><td><img alt="" src="https://i.ormos.uk/cd/6d/cd6d80951604fb08c7416365a2bb6ea3b0bb910976077d5a66c8535e5dee6d36.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/f3/1f/f31f35b5d5300a1ec10b44749db0dfbe26e3ac54cdf84c80f6b4890973ebb00d.jpg"></td><td><img alt="" src="https://i.ormos.uk/bf/b4/bfb41c09e490e02bf76b23852b58c9ae4d5327dfeae2cab5999f41c778fe7319.jpg"></td><td><img alt="" src="https://i.ormos.uk/dc/74/dc7470aa7bd4cb03b3dec76b75229878ced26790c1265092cb5e5ef4e419724d.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame" data-border="silver"><img src="https://i.ormos.uk/03/45/0345ec2c7e20801f748991ed365913fbddabdcb44b154773a9d42d066384b8a7.jpg"></figure>
 
 ### \_\_\_\_\_ (The Card With No Name)
 
@@ -410,7 +410,7 @@ No. The toughness is based off the size of the shoes you are wearing but rather 
 
 This is *Unhinged* so we are not afraid of fractions. Thus the card is obviously half-premium which means it gets half of the bonus, + ½ / + ½. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/31/95/3195115cfd94e9463f37f598934c9439e674438b5bba16c806b335fbbbc8d886.jpg"></td><td><img alt="" src="https://i.ormos.uk/34/94/3494c9dc026e3f3cce5d6ea8c010c6bb2b84ae5976aa969b7cdbcfbc9fc8d914.jpg"></td><td><img alt="" src="https://i.ormos.uk/56/48/5648f6371b9647c7c63bd2dd1a71c0bbc2e4a23ce971bbcb42cc4e8a1938dad0.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/b3/e9/b3e958fa3109de31466be13eab35179efbe6b639829f2c003a2d233e772d952a.jpg"></td><td><a><img alt="Form of the Squirrel" src="https://i.ormos.uk/13/1d/131dc3890d20c2899ba66429648b69f17f5a0cec77c4dd0e50be8292f402c873.jpg"></a></td><td><img alt="" src="https://i.ormos.uk/cd/6d/cd6d80951604fb08c7416365a2bb6ea3b0bb910976077d5a66c8535e5dee6d36.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/f3/1f/f31f35b5d5300a1ec10b44749db0dfbe26e3ac54cdf84c80f6b4890973ebb00d.jpg"></td><td><img alt="" src="https://i.ormos.uk/bf/b4/bfb41c09e490e02bf76b23852b58c9ae4d5327dfeae2cab5999f41c778fe7319.jpg"></td><td><img alt="" src="https://i.ormos.uk/dc/74/dc7470aa7bd4cb03b3dec76b75229878ced26790c1265092cb5e5ef4e419724d.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame" data-border="silver"><a><img alt="Form of the Squirrel" src="https://i.ormos.uk/13/1d/131dc3890d20c2899ba66429648b69f17f5a0cec77c4dd0e50be8292f402c873.jpg"></a></figure>
 
 ### Form of the Squirrel
 
@@ -442,7 +442,7 @@ This is a tricky one. Strictly speaking from an English standpoint an ellipses i
 
 No, because R&D's Secret Lair merely removes errata. It doesn't change the rules of the game. And the rules of the game clearly state what basic lands are capable of.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/31/95/3195115cfd94e9463f37f598934c9439e674438b5bba16c806b335fbbbc8d886.jpg"></td><td><img alt="" src="https://i.ormos.uk/34/94/3494c9dc026e3f3cce5d6ea8c010c6bb2b84ae5976aa969b7cdbcfbc9fc8d914.jpg"></td><td><img alt="" src="https://i.ormos.uk/56/48/5648f6371b9647c7c63bd2dd1a71c0bbc2e4a23ce971bbcb42cc4e8a1938dad0.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/b3/e9/b3e958fa3109de31466be13eab35179efbe6b639829f2c003a2d233e772d952a.jpg"></td><td><a><img alt="Rod of Spanking" src="https://i.ormos.uk/41/1e/411e30f9b88e446bf881e461e1f002f65d58da81fe688944fa53c60aff11c36c.jpg"></a></td><td><img alt="" src="https://i.ormos.uk/cd/6d/cd6d80951604fb08c7416365a2bb6ea3b0bb910976077d5a66c8535e5dee6d36.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/f3/1f/f31f35b5d5300a1ec10b44749db0dfbe26e3ac54cdf84c80f6b4890973ebb00d.jpg"></td><td><img alt="" src="https://i.ormos.uk/bf/b4/bfb41c09e490e02bf76b23852b58c9ae4d5327dfeae2cab5999f41c778fe7319.jpg"></td><td><img alt="" src="https://i.ormos.uk/dc/74/dc7470aa7bd4cb03b3dec76b75229878ced26790c1265092cb5e5ef4e419724d.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame" data-border="silver"><a><img alt="Rod of Spanking" src="https://i.ormos.uk/41/1e/411e30f9b88e446bf881e461e1f002f65d58da81fe688944fa53c60aff11c36c.jpg"></a></figure>
 
 ### Rod of Spanking
 
@@ -472,7 +472,7 @@ For purposes of determining converted mana cost of a multiple piece S.N.O.T., co
 
 You know that annoying thing that players do while holding their hand of cards where they flick them against one another. That's what the card's talking about.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/31/95/3195115cfd94e9463f37f598934c9439e674438b5bba16c806b335fbbbc8d886.jpg"></td><td><img alt="" src="https://i.ormos.uk/34/94/3494c9dc026e3f3cce5d6ea8c010c6bb2b84ae5976aa969b7cdbcfbc9fc8d914.jpg"></td><td><img alt="" src="https://i.ormos.uk/56/48/5648f6371b9647c7c63bd2dd1a71c0bbc2e4a23ce971bbcb42cc4e8a1938dad0.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/b3/e9/b3e958fa3109de31466be13eab35179efbe6b639829f2c003a2d233e772d952a.jpg"></td><td><a><img alt="Yet Another Aether Vortex" src="https://i.ormos.uk/e9/cc/e9cccde94c0b2a129ce8503d1c1423b53a37c10debb120ffcfac26703a90793f.jpg"></a></td><td><img alt="" src="https://i.ormos.uk/cd/6d/cd6d80951604fb08c7416365a2bb6ea3b0bb910976077d5a66c8535e5dee6d36.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/f3/1f/f31f35b5d5300a1ec10b44749db0dfbe26e3ac54cdf84c80f6b4890973ebb00d.jpg"></td><td><img alt="" src="https://i.ormos.uk/bf/b4/bfb41c09e490e02bf76b23852b58c9ae4d5327dfeae2cab5999f41c778fe7319.jpg"></td><td><img alt="" src="https://i.ormos.uk/dc/74/dc7470aa7bd4cb03b3dec76b75229878ced26790c1265092cb5e5ef4e419724d.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame" data-border="silver"><a><img alt="Yet Another Aether Vortex" src="https://i.ormos.uk/e9/cc/e9cccde94c0b2a129ce8503d1c1423b53a37c10debb120ffcfac26703a90793f.jpg"></a></figure>
 
 ### Yet Another Aether Vortex
 
