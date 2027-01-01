@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-05-26 04:42:22+00'
   template: drupal
   sha256: 6b50e11dfa98489d6c78365f7875d5f1dcba2d7a2230dc4e7f06d647a43b97d7
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 ## A stroll amongst the sweet-smelling flavor flowers of Planar Chaos.
 
@@ -109,12 +104,12 @@ I think this bit of juxtaposition could have been more deftly delivered, but I e
 [Retether](https://web.archive.org/web/20070308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retether)  
  This card name is a victory. I can't remember who busted this one out, but whoever you are, thank you. It does exactly what we wanted *Time Spiral* block names to do: fit the card it's presently on while paying homage to a sister card of the past. [Retether](https://web.archive.org/web/20070308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retether) retains the visual look (similar length and key letterforms) as Replenish, retains the same cadence (accent on syllable two), and describes perfectly the "re-attaching" of Aura cards from the graveyard. Nice math… 1 = a lot.
 
+![Auramancer's Guise](https://i.ormos.uk/4e/da/4eda78610b098f5fb250fbb64597da6daa456cebbf7e5f710a84ef0ca065dd95.jpg)
+
 [Auramancer's Guise](https://web.archive.org/web/20070308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auramancer%27s+Guise)  
 *"Consider not what the mask hides, but what it can reveal."*
 
 I like this whole package for a number of reasons. First of all, "Aruamancer's Guise" works for me on two levels. We can read "[Auramancer's Guise](https://web.archive.org/web/20070308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auramancer%27s+Guise)" as a spell created by an auramancer, a magical mask which confers some power related to the auramancer's province, enchantments. It can also be read as the look of the auramancer himself. "Use this **Magic** and you will be like me, an auramancer, thriving with the power of enchantments."
-
-![](https://i.ormos.uk/4e/da/4eda78610b098f5fb250fbb64597da6daa456cebbf7e5f710a84ef0ca065dd95.jpg)
 
 I also like the way the flavor text spins the mask not as a tool of disguise, but rather as a sort of lens, worn on the face to provide a permanent, hands-free new perspective on the world.
 
