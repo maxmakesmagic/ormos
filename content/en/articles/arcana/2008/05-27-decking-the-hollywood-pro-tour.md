@@ -50,11 +50,6 @@ archive_source:
   captured_at: '2021-11-27 06:20:06+00'
   template: drupal
   sha256: 7dd511ffa0bfe6dac2c7f0a4b45669f322b1f81d0e413233e3550d13db9ca885
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 6
 ---
 Hollywood's breakout star of 2008? Try Charles Gindy. The American made his Pro Tour Top 8 debut last weekend at [Pro Tour–Hollywood](https://web.archive.org/web/20080527000000/https://magic.wizards.com/en/events/coverage/gindy-puts-name-lights) and walked away a champion.
 
@@ -68,43 +63,21 @@ But there was much more to the weekend than Gindy's performance. The Pros took t
 
 ## TOURNAMENT CENTER DECK TECHS
 
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
+<div class="archive-image-links">
 
-#### Pro Tour-Hollywood Deck Tech: Ten Commandments
+[![](https://i.ormos.uk/4a/91/4a913c6feceb5c9dd639ab77d0463142d759514ca3bff2bee27d720d9f0ce931.jpg)<br>Pro Tour-Hollywood Deck Tech: Ten Commandments](https://www.youtube.com/watch?v=V4f1uo5SywY&list=PL98A04126D802227D&index=1)
 
-[.](https://www.youtube.com/watch?v=V4f1uo5SywY&list=PL98A04126D802227D&index=1)
+[![](https://i.ormos.uk/e5/01/e501de3436d941e217379fe9de1d4471c96943194132c9f0a22ce2f327d36c26.jpg)<br>Pro Tour-Hollywood Deck Tech: Red-green Aggro](https://www.youtube.com/watch?v=Wu81lqPvz_s&list=PL98A04126D802227D&index=2)
 
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
+[![](https://i.ormos.uk/5f/a4/5fa401dc8b9d8946c34e1c4f7c835b317d1ac223f99f1067d2ad49bdcc5870ea.jpg)<br>Pro Tour-Hollywood Deck Tech: Project 420.5n](https://www.youtube.com/watch?v=7Ed8iexr0bM&list=PL98A04126D802227D&index=3)
 
-#### Pro Tour-Hollywood Deck Tech: Red-green Aggro
+[![](https://i.ormos.uk/a0/7a/a07ac2c28409f47eb05a7be3be10a0437235a0a140613c8b129f2744c5e7d9a1.jpg)<br>Pro Tour-Hollywood Deck Tech: Red-black Tokens](https://www.youtube.com/watch?v=_tDsXSu9lZA&list=PL98A04126D802227D&index=4)
 
-[.](https://www.youtube.com/watch?v=Wu81lqPvz_s&list=PL98A04126D802227D&index=2)
+[![](https://i.ormos.uk/85/53/855375cb4884b87871a61aa09acc5af4b83e1c6bf94083a3376e30fd5e89f5ec.jpg)<br>Pro Tour-Hollywood Deck Tech: Quick 'n Toast](https://www.youtube.com/watch?v=26qIz71U5Es&list=PL98A04126D802227D&index=5)
 
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
+[![](https://i.ormos.uk/22/52/2252d348e1c9a4ab865e50d80da94a822fa0416707db0e95b2e4e3ed74a73b88.jpg)<br>Pro Tour-Hollywood Deck Tech: Elf Grenade](https://www.youtube.com/watch?v=d6esx8XyD2I&list=PL98A04126D802227D&index=6)
 
-#### Pro Tour-Hollywood Deck Tech: Project 420.5n
-
-[.](https://www.youtube.com/watch?v=7Ed8iexr0bM&list=PL98A04126D802227D&index=3)
-
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour-Hollywood Deck Tech: Red-black Tokens
-
-[.](https://www.youtube.com/watch?v=_tDsXSu9lZA&list=PL98A04126D802227D&index=4)
-
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour-Hollywood Deck Tech: Quick 'n Toast
-
-[.](https://www.youtube.com/watch?v=26qIz71U5Es&list=PL98A04126D802227D&index=5)
-
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour-Hollywood Deck Tech: Elf Grenade
-
-[.](https://www.youtube.com/watch?v=d6esx8XyD2I&list=PL98A04126D802227D&index=6)
-
-[](#) [](#) [](#) [](#) [](#) [](#)
+</div>
 
 1.  **Ten Commandments** with Kenneth Ellis (Lorwyn Block Constructed)
 2.  **Red-green Aggro** with Hall of Famer Zvi Mowshowitz

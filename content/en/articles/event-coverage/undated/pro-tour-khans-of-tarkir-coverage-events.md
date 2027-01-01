@@ -43,61 +43,6 @@ render_recovery:
   - See more
   - show more articles
   occurrences: 4
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  labels:
-  - 'Pro Tour Khans of Tarkir: Day One Wrap'
-  - Pro Tour Khans of Tarkir Top 8 Wrap-up
-  - 'Pro Tour Khans of Tarkir Finals (Standard): Shaun McLaren vs. Ari Lax'
-  - 'Pro Tour Khans of Tarkir Semifinals (Standard): Shaun McLaren vs. Mike Sigrist'
-  - 'Pro Tour Khans of Tarkir Semifinals (Standard): Ari Lax vs. Thiago Saporito'
-  - 'Pro Tour Khans of Tarkir Quarterfinals (Standard): Shaun McLaren vs. Lee Shi
-    Tian'
-  - 'Pro Tour Khans of Tarkir Quarterfinals (Standard): Ivan Floch vs. Mike Sigrist'
-  - 'Pro Tour Khans of Tarkir Quarterfinals (Standard): Thiago Saporito vs. Ondrej
-    Strasky'
-  - 'Pro Tour Khans of Tarkir Quarterfinals (Standard): Yuuya Watanabe vs. Ari Lax'
-  - 'Pro Tour Khans of Tarkir, Round 16 (Standard): Owen Turtenwald vs. Yuuya Watanabe'
-  - Pro Tour Khans of Tarkir Day Two Wrap-Up
-  - 'Pro Tour Khans of Tarkir, Round 15 (Standard): Owen Turtenwald vs. Mike Sigrist'
-  - 'Pro Tour Khans of Tarkir Deck Tech: Esper Control with Greg Orange'
-  - 'Pro Tour Khans of Tarkir, Round 14: Ondrej Strasky vs. Ari Lax'
-  - 'Pro Tour Khans of Tarkir, Round 13 (Standard): Owen Turtenwald vs. Masashi Osio'
-  - 'Pro Tour Khans of Tarkir Tournament Center: Spell/Counterspell - Standard Edition'
-  - 'Pro Tour Khans of Tarkir Deck Tech: White Red Tokens with Brad Nelson'
-  - 'Pro Tour Khans of Tarkir Round 12 (Standard): Raphael Levy vs. Andrew Cuneo'
-  - 'Pro Tour Khans of Tarkir Deck Tech: Jeskai Wins (Jeskai Aggro)'
-  - 'Pro Tour Khans of Tarkir Deck Tech: Whidisi with Christian Seibold'
-  - 'Pro Tour Khans of Tarkir, Round 11 (Draft): Shaun McLaren vs. Ivan Floch'
-  - 'Pro Tour Khans of Tarkri, Round 10 (Draft): Gabriel Nassif vs. Jon Finkel'
-  - 'Pro Tour Khans of Tarkir Tournament Center: Spell/Counterspell'
-  - Pro Tour Khans of Tarkir Organized Play Announcement with Helene Bergeot
-  - 'Pro Tour Khans of Tarkir: So What Now? drafting feature'
-  - 'Pro Tour Khans of Tarkir Round 9 (Draft): Yuuya Watanabe vs. Mike Sigrist'
-  - 'Pro Tour Khans of Tarkir Day 2 Draft: Yuuya Watanabe'
-  - 'Pro Tour Khans of Takrir Day 2 Draft: Mike Sigrist'
-  - 'Pro Tour Khans of Tarkir, Round 8 (Standard): Brad Nelson vs. Jamie Parke'
-  - 'Pro Tour Khans of Tarkir Deck Tech: Abzan Midrange with Mike Sigrist'
-  - 'Pro Tour Khans of Tarkir, Round 7 (Standard): Dave Williams vs. Fabian Thiele'
-  - 'Pro Tour Khans of Tarkir Deck Tech: UB Control with Stanislav Cifka'
-  - 'Pro Tour Khans of Tarkir, Round 6 (Standard): Yuuya Watanabe vs. Jon Finkel'
-  - 'Pro Tour Khans of Tarkir Deck Tech: Azorius Soul Blade with Todd Anderson'
-  - 'Pro Tour Khans of Tarkir Deck Tech: Kung Fu Tokens with Peter Steinaa'
-  - 'Pro Tour Khans of Tarkir Deck Tech: Jeskai Ascendancy Combo with Guillaume Matignon'
-  - 'Pro Tour Khans of Tarkir: Standard overview with Randy Buehler'
-  - '2014 Magic Pro Tour Hall of Fame: Makihito Mihara'
-  - '2014 Magic Pro Tour Hall of Fame: Paul Rietzl'
-  - '2014 Magic Pro Tour Hall of Fame: Guillaume Wafo-Tapa'
-  - 'Pro Tour Khans of Tarkir, Round 5 (Standard): Peter Steinna vs. Shaun McLaren'
-  - 'Pro Tour Khans of Tarkir Round 4 (Standard): Ben Stark vs. Raphael Levy'
-  - 'Pro Tour Khans of Tarkir, Round 3 (draft): Dave Williams vs. Paul Rietzl'
-  - Pro Tour Khans of Tarkir Draft Viewer with Jon Stern
-  - 'Pro Tour Khans of Tarkir Round 2 (Draft): Craig Wescoe vs. Stanislav Cifka'
-  - 'Pro Tour Khans of Tarkir Draft 1, Day 1: Reid Duke'
-  - 'Pro Tour Khans of Tarkir Round 1 (Draft): Jeremy Dezani vs. Seth Manfield'
-  - 'Pro Tour Khans of Tarkir: Jeremy Dezani''s first draft'
-  occurrences: 49
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -804,301 +749,55 @@ See more
 
 ## VIDEO ARCHIVE
 
-![Pro Tour Khans of Tarkir: Day One Wrap](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir: Day One Wrap
-
-[](https://www.youtube.com/watch?v=SU0n0bwMS0Y) 
-
-![Pro Tour Khans of Tarkir Top 8 Wrap-up](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir Top 8 Wrap-up
-
-[](https://www.youtube.com/watch?v=AW66GGkSSds) 
-
-![Pro Tour Khans of Tarkir Finals (Standard): Shaun McLaren vs. Ari Lax](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir Finals (Standard): Shaun McLaren vs. Ari Lax
-
-[](https://www.youtube.com/watch?v=wUGpgSnOvWg) 
-
-![Pro Tour Khans of Tarkir Semifinals (Standard): Shaun McLaren vs. Mike Sigrist](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir Semifinals (Standard): Shaun McLaren vs. Mike Sigrist
-
-[](https://www.youtube.com/watch?v=4H63rWJ6wpo) 
-
-![Pro Tour Khans of Tarkir Semifinals (Standard): Ari Lax vs. Thiago Saporito](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir Semifinals (Standard): Ari Lax vs. Thiago Saporito
-
-[](https://www.youtube.com/watch?v=Y0fONP-8JY4) 
-
-![Pro Tour Khans of Tarkir Quarterfinals (Standard): Shaun McLaren vs. Lee Shi Tian](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir Quarterfinals (Standard): Shaun McLaren vs. Lee Shi Tian
-
-[](https://www.youtube.com/watch?v=pIONACMFuIc) 
-
-![Pro Tour Khans of Tarkir Quarterfinals (Standard): Ivan Floch vs. Mike Sigrist](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir Quarterfinals (Standard): Ivan Floch vs. Mike Sigrist
-
-[](https://www.youtube.com/watch?v=VnpwJtWir6M) 
-
-![Pro Tour Khans of Tarkir Quarterfinals (Standard): Thiago Saporito vs. Ondrej Strasky](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir Quarterfinals (Standard): Thiago Saporito vs. Ondrej Strasky
-
-[](https://www.youtube.com/watch?v=FZwrDMtRqRo) 
-
-![Pro Tour Khans of Tarkir Quarterfinals (Standard): Yuuya Watanabe vs. Ari Lax](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir Quarterfinals (Standard): Yuuya Watanabe vs. Ari Lax
-
-[](https://www.youtube.com/watch?v=FnOZ25O44Ok) 
-
-![Pro Tour Khans of Tarkir, Round 16 (Standard): Owen Turtenwald vs. Yuuya Watanabe](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir, Round 16 (Standard): Owen Turtenwald vs. Yuuya Watanabe
-
-[](https://www.youtube.com/watch?v=abw9OJxD_CA) 
-
-![Pro Tour Khans of Tarkir Day Two Wrap-Up](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir Day Two Wrap-Up
-
-[](https://www.youtube.com/watch?v=_29FLeNw5eQ) 
-
-![Pro Tour Khans of Tarkir, Round 15 (Standard): Owen Turtenwald vs. Mike Sigrist](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir, Round 15 (Standard): Owen Turtenwald vs. Mike Sigrist
-
-[](https://www.youtube.com/watch?v=CZgzZ3vrnRI) 
-
-![Pro Tour Khans of Tarkir Deck Tech: Esper Control with Greg Orange](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir Deck Tech: Esper Control with Greg Orange
-
-[](https://www.youtube.com/watch?v=cpn2fc4GLzs) 
-
-![Pro Tour Khans of Tarkir, Round 14: Ondrej Strasky vs. Ari Lax](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir, Round 14: Ondrej Strasky vs. Ari Lax
-
-[](https://www.youtube.com/watch?v=1WHmhtq65H4) 
-
-![Pro Tour Khans of Tarkir, Round 13 (Standard): Owen Turtenwald vs. Masashi Osio](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir, Round 13 (Standard): Owen Turtenwald vs. Masashi Osio
-
-[](https://www.youtube.com/watch?v=oV6taf2It8c) 
-
-![Pro Tour Khans of Tarkir Tournament Center: Spell/Counterspell - Standard Edition](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir Tournament Center: Spell/Counterspell - Standard Edition
-
-[](https://www.youtube.com/watch?v=ORqkfZEKc1U) 
-
-![Pro Tour Khans of Tarkir Deck Tech: White Red Tokens with Brad Nelson](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir Deck Tech: White Red Tokens with Brad Nelson
-
-[](https://www.youtube.com/watch?v=S5oH78ZvMGM) 
-
-![Pro Tour Khans of Tarkir Round 12 (Standard): Raphael Levy vs. Andrew Cuneo](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir Round 12 (Standard): Raphael Levy vs. Andrew Cuneo
-
-[](https://www.youtube.com/watch?v=FKgsBHfLnIs) 
-
-![Pro Tour Khans of Tarkir Deck Tech: Jeskai Wins (Jeskai Aggro)](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir Deck Tech: Jeskai Wins (Jeskai Aggro)
-
-[](https://www.youtube.com/watch?v=pBW_m7m-Grw) 
-
-![Pro Tour Khans of Tarkir Deck Tech: Whidisi with Christian Seibold](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir Deck Tech: Whidisi with Christian Seibold
-
-[](https://www.youtube.com/watch?v=m5j79EGUtS8) 
-
-![Pro Tour Khans of Tarkir, Round 11 (Draft): Shaun McLaren vs. Ivan Floch](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir, Round 11 (Draft): Shaun McLaren vs. Ivan Floch
-
-[](https://www.youtube.com/watch?v=98_0cgU8svk) 
-
-![Pro Tour Khans of Tarkri, Round 10 (Draft): Gabriel Nassif vs. Jon Finkel](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkri, Round 10 (Draft): Gabriel Nassif vs. Jon Finkel
-
-[](https://www.youtube.com/watch?v=w5WCHi0gm_c) 
-
-![Pro Tour Khans of Tarkir Tournament Center: Spell/Counterspell](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir Tournament Center: Spell/Counterspell
-
-[](https://www.youtube.com/watch?v=tByMMW6EI54) 
-
-![Pro Tour Khans of Tarkir Organized Play Announcement with Helene Bergeot](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir Organized Play Announcement with Helene Bergeot
-
-[](https://www.youtube.com/watch?v=6inWWTwqDGo) 
-
-![Pro Tour Khans of Tarkir: So What Now? drafting feature](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir: So What Now? drafting feature
-
-[](https://www.youtube.com/watch?v=iS7ZCiPWOKM) 
-
-![Pro Tour Khans of Tarkir Round 9 (Draft): Yuuya Watanabe vs. Mike Sigrist](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir Round 9 (Draft): Yuuya Watanabe vs. Mike Sigrist
-
-[](https://www.youtube.com/watch?v=KwS2_1HwhZk) 
-
-![Pro Tour Khans of Tarkir Day 2 Draft: Yuuya Watanabe](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir Day 2 Draft: Yuuya Watanabe
-
-[](https://www.youtube.com/watch?v=1T11FDP8u_Y) 
-
-![Pro Tour Khans of Takrir Day 2 Draft: Mike Sigrist](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Takrir Day 2 Draft: Mike Sigrist
-
-[](https://www.youtube.com/watch?v=ueC0pFCnJjA) 
-
-![Pro Tour Khans of Tarkir: Day One Wrap](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir: Day One Wrap
-
-[](https://www.youtube.com/watch?v=SU0n0bwMS0Y) 
-
-![Pro Tour Khans of Tarkir, Round 8 (Standard): Brad Nelson vs. Jamie Parke](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir, Round 8 (Standard): Brad Nelson vs. Jamie Parke
-
-[](https://www.youtube.com/watch?v=cAgtEySUsRw) 
-
-![Pro Tour Khans of Tarkir Deck Tech: Abzan Midrange with Mike Sigrist](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir Deck Tech: Abzan Midrange with Mike Sigrist
-
-[](https://www.youtube.com/watch?v=WtBFw4h0SOw) 
-
-![Pro Tour Khans of Tarkir, Round 7 (Standard): Dave Williams vs. Fabian Thiele](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir, Round 7 (Standard): Dave Williams vs. Fabian Thiele
-
-[](https://www.youtube.com/watch?v=UgZvDh0Oyz4) 
-
-![Pro Tour Khans of Tarkir Deck Tech: UB Control with Stanislav Cifka](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir Deck Tech: UB Control with Stanislav Cifka
-
-[](https://www.youtube.com/watch?v=GtZQZRKtZDw) 
-
-![Pro Tour Khans of Tarkir, Round 6 (Standard): Yuuya Watanabe vs. Jon Finkel](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir, Round 6 (Standard): Yuuya Watanabe vs. Jon Finkel
-
-[](https://www.youtube.com/watch?v=T9xTe2jhMq4) 
-
-![Pro Tour Khans of Tarkir Deck Tech: Azorius Soul Blade with Todd Anderson](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir Deck Tech: Azorius Soul Blade with Todd Anderson
-
-[](https://www.youtube.com/watch?v=2a0JP6nE3xE) 
-
-![Pro Tour Khans of Tarkir Deck Tech: Kung Fu Tokens with Peter Steinaa](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir Deck Tech: Kung Fu Tokens with Peter Steinaa
-
-[](https://www.youtube.com/watch?v=L3eQFDt067E) 
-
-![Pro Tour Khans of Tarkir Deck Tech: Jeskai Ascendancy Combo with Guillaume Matignon](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir Deck Tech: Jeskai Ascendancy Combo with Guillaume Matignon
-
-[](https://www.youtube.com/watch?v=MVVd-D72CVs) 
-
-![Pro Tour Khans of Tarkir: Standard overview with Randy Buehler](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir: Standard overview with Randy Buehler
-
-[](https://www.youtube.com/watch?v=mT2U7PF_3tE) 
-
-![2014 Magic Pro Tour Hall of Fame: Makihito Mihara](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### 2014 Magic Pro Tour Hall of Fame: Makihito Mihara
-
-[](https://www.youtube.com/watch?v=TNxsffxrgy0) 
-
-![2014 Magic Pro Tour Hall of Fame: Paul Rietzl](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### 2014 Magic Pro Tour Hall of Fame: Paul Rietzl
-
-[](https://www.youtube.com/watch?v=KQPPAC36RKU) 
-
-![2014 Magic Pro Tour Hall of Fame: Guillaume Wafo-Tapa](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### 2014 Magic Pro Tour Hall of Fame: Guillaume Wafo-Tapa
-
-[](https://www.youtube.com/watch?v=w_CZQl4yZDQ) 
-
-![Pro Tour Khans of Tarkir, Round 5 (Standard): Peter Steinna vs. Shaun McLaren](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir, Round 5 (Standard): Peter Steinna vs. Shaun McLaren
-
-[](https://www.youtube.com/watch?v=44hjpjgoYLI) 
-
-![Pro Tour Khans of Tarkir Round 4 (Standard): Ben Stark vs. Raphael Levy](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir Round 4 (Standard): Ben Stark vs. Raphael Levy
-
-[](https://www.youtube.com/watch?v=uj2Bfloz0XM) 
-
-![Pro Tour Khans of Tarkir, Round 3 (draft): Dave Williams vs. Paul Rietzl](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir, Round 3 (draft): Dave Williams vs. Paul Rietzl
-
-[](https://www.youtube.com/watch?v=WgKwgY0c3uA) 
-
-![Pro Tour Khans of Tarkir Draft Viewer with Jon Stern](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir Draft Viewer with Jon Stern
-
-[](https://www.youtube.com/watch?v=ACEQTi5muig) 
-
-![Pro Tour Khans of Tarkir Round 2 (Draft): Craig Wescoe vs. Stanislav Cifka](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir Round 2 (Draft): Craig Wescoe vs. Stanislav Cifka
-
-[](https://www.youtube.com/watch?v=YPsDbhXlkR8) 
-
-![Pro Tour Khans of Tarkir Draft 1, Day 1: Reid Duke](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir Draft 1, Day 1: Reid Duke
-
-[](https://www.youtube.com/watch?v=-UecSQFc2Po) 
-
-![Pro Tour Khans of Tarkir Round 1 (Draft): Jeremy Dezani vs. Seth Manfield](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir Round 1 (Draft): Jeremy Dezani vs. Seth Manfield
-
-[](https://www.youtube.com/watch?v=DlzkNZMmZ9k) 
-
-![Pro Tour Khans of Tarkir: Jeremy Dezani's first draft](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Khans of Tarkir: Jeremy Dezani's first draft
-
-[](https://www.youtube.com/watch?v=yJfvI9Bp2TU) 
-
-[Pro Tour Khans of Tarkir: Day One Wrap](#) [Pro Tour Khans of Tarkir Top 8 Wrap-up](#) [Pro Tour Khans of Tarkir Finals (Standard): Shaun McLaren vs. Ari Lax](#) [Pro Tour Khans of Tarkir Semifinals (Standard): Shaun McLaren vs. Mike Sigrist](#) [Pro Tour Khans of Tarkir Semifinals (Standard): Ari Lax vs. Thiago Saporito](#) [Pro Tour Khans of Tarkir Quarterfinals (Standard): Shaun McLaren vs. Lee Shi Tian](#) [Pro Tour Khans of Tarkir Quarterfinals (Standard): Ivan Floch vs. Mike Sigrist](#) [Pro Tour Khans of Tarkir Quarterfinals (Standard): Thiago Saporito vs. Ondrej Strasky](#) [Pro Tour Khans of Tarkir Quarterfinals (Standard): Yuuya Watanabe vs. Ari Lax](#) [Pro Tour Khans of Tarkir, Round 16 (Standard): Owen Turtenwald vs. Yuuya Watanabe](#) [Pro Tour Khans of Tarkir Day Two Wrap-Up](#) [Pro Tour Khans of Tarkir, Round 15 (Standard): Owen Turtenwald vs. Mike Sigrist](#) [Pro Tour Khans of Tarkir Deck Tech: Esper Control with Greg Orange](#) [Pro Tour Khans of Tarkir, Round 14: Ondrej Strasky vs. Ari Lax](#) [Pro Tour Khans of Tarkir, Round 13 (Standard): Owen Turtenwald vs. Masashi Osio](#) [Pro Tour Khans of Tarkir Tournament Center: Spell/Counterspell - Standard Edition](#) [Pro Tour Khans of Tarkir Deck Tech: White Red Tokens with Brad Nelson](#) [Pro Tour Khans of Tarkir Round 12 (Standard): Raphael Levy vs. Andrew Cuneo](#) [Pro Tour Khans of Tarkir Deck Tech: Jeskai Wins (Jeskai Aggro)](#) [Pro Tour Khans of Tarkir Deck Tech: Whidisi with Christian Seibold](#) [Pro Tour Khans of Tarkir, Round 11 (Draft): Shaun McLaren vs. Ivan Floch](#) [Pro Tour Khans of Tarkri, Round 10 (Draft): Gabriel Nassif vs. Jon Finkel](#) [Pro Tour Khans of Tarkir Tournament Center: Spell/Counterspell](#) [Pro Tour Khans of Tarkir Organized Play Announcement with Helene Bergeot](#) [Pro Tour Khans of Tarkir: So What Now? drafting feature](#) [Pro Tour Khans of Tarkir Round 9 (Draft): Yuuya Watanabe vs. Mike Sigrist](#) [Pro Tour Khans of Tarkir Day 2 Draft: Yuuya Watanabe](#) [Pro Tour Khans of Takrir Day 2 Draft: Mike Sigrist](#) [Pro Tour Khans of Tarkir: Day One Wrap](#) [Pro Tour Khans of Tarkir, Round 8 (Standard): Brad Nelson vs. Jamie Parke](#) [Pro Tour Khans of Tarkir Deck Tech: Abzan Midrange with Mike Sigrist](#) [Pro Tour Khans of Tarkir, Round 7 (Standard): Dave Williams vs. Fabian Thiele](#) [Pro Tour Khans of Tarkir Deck Tech: UB Control with Stanislav Cifka](#) [Pro Tour Khans of Tarkir, Round 6 (Standard): Yuuya Watanabe vs. Jon Finkel](#) [Pro Tour Khans of Tarkir Deck Tech: Azorius Soul Blade with Todd Anderson](#) [Pro Tour Khans of Tarkir Deck Tech: Kung Fu Tokens with Peter Steinaa](#) [Pro Tour Khans of Tarkir Deck Tech: Jeskai Ascendancy Combo with Guillaume Matignon](#) [Pro Tour Khans of Tarkir: Standard overview with Randy Buehler](#) [2014 Magic Pro Tour Hall of Fame: Makihito Mihara](#) [2014 Magic Pro Tour Hall of Fame: Paul Rietzl](#) [2014 Magic Pro Tour Hall of Fame: Guillaume Wafo-Tapa](#) [Pro Tour Khans of Tarkir, Round 5 (Standard): Peter Steinna vs. Shaun McLaren](#) [Pro Tour Khans of Tarkir Round 4 (Standard): Ben Stark vs. Raphael Levy](#) [Pro Tour Khans of Tarkir, Round 3 (draft): Dave Williams vs. Paul Rietzl](#) [Pro Tour Khans of Tarkir Draft Viewer with Jon Stern](#) [Pro Tour Khans of Tarkir Round 2 (Draft): Craig Wescoe vs. Stanislav Cifka](#) [Pro Tour Khans of Tarkir Draft 1, Day 1: Reid Duke](#) [Pro Tour Khans of Tarkir Round 1 (Draft): Jeremy Dezani vs. Seth Manfield](#) [Pro Tour Khans of Tarkir: Jeremy Dezani's first draft](#) 
+- [Pro Tour Khans of Tarkir: Day One Wrap](https://www.youtube.com/watch?v=SU0n0bwMS0Y)
+- [Pro Tour Khans of Tarkir Top 8 Wrap-up](https://www.youtube.com/watch?v=AW66GGkSSds)
+- [Pro Tour Khans of Tarkir Finals (Standard): Shaun McLaren vs. Ari Lax](https://www.youtube.com/watch?v=wUGpgSnOvWg)
+- [Pro Tour Khans of Tarkir Semifinals (Standard): Shaun McLaren vs. Mike Sigrist](https://www.youtube.com/watch?v=4H63rWJ6wpo)
+- [Pro Tour Khans of Tarkir Semifinals (Standard): Ari Lax vs. Thiago Saporito](https://www.youtube.com/watch?v=Y0fONP-8JY4)
+- [Pro Tour Khans of Tarkir Quarterfinals (Standard): Shaun McLaren vs. Lee Shi Tian](https://www.youtube.com/watch?v=pIONACMFuIc)
+- [Pro Tour Khans of Tarkir Quarterfinals (Standard): Ivan Floch vs. Mike Sigrist](https://www.youtube.com/watch?v=VnpwJtWir6M)
+- [Pro Tour Khans of Tarkir Quarterfinals (Standard): Thiago Saporito vs. Ondrej Strasky](https://www.youtube.com/watch?v=FZwrDMtRqRo)
+- [Pro Tour Khans of Tarkir Quarterfinals (Standard): Yuuya Watanabe vs. Ari Lax](https://www.youtube.com/watch?v=FnOZ25O44Ok)
+- [Pro Tour Khans of Tarkir, Round 16 (Standard): Owen Turtenwald vs. Yuuya Watanabe](https://www.youtube.com/watch?v=abw9OJxD_CA)
+- [Pro Tour Khans of Tarkir Day Two Wrap-Up](https://www.youtube.com/watch?v=_29FLeNw5eQ)
+- [Pro Tour Khans of Tarkir, Round 15 (Standard): Owen Turtenwald vs. Mike Sigrist](https://www.youtube.com/watch?v=CZgzZ3vrnRI)
+- [Pro Tour Khans of Tarkir Deck Tech: Esper Control with Greg Orange](https://www.youtube.com/watch?v=cpn2fc4GLzs)
+- [Pro Tour Khans of Tarkir, Round 14: Ondrej Strasky vs. Ari Lax](https://www.youtube.com/watch?v=1WHmhtq65H4)
+- [Pro Tour Khans of Tarkir, Round 13 (Standard): Owen Turtenwald vs. Masashi Osio](https://www.youtube.com/watch?v=oV6taf2It8c)
+- [Pro Tour Khans of Tarkir Tournament Center: Spell/Counterspell - Standard Edition](https://www.youtube.com/watch?v=ORqkfZEKc1U)
+- [Pro Tour Khans of Tarkir Deck Tech: White Red Tokens with Brad Nelson](https://www.youtube.com/watch?v=S5oH78ZvMGM)
+- [Pro Tour Khans of Tarkir Round 12 (Standard): Raphael Levy vs. Andrew Cuneo](https://www.youtube.com/watch?v=FKgsBHfLnIs)
+- [Pro Tour Khans of Tarkir Deck Tech: Jeskai Wins (Jeskai Aggro)](https://www.youtube.com/watch?v=pBW_m7m-Grw)
+- [Pro Tour Khans of Tarkir Deck Tech: Whidisi with Christian Seibold](https://www.youtube.com/watch?v=m5j79EGUtS8)
+- [Pro Tour Khans of Tarkir, Round 11 (Draft): Shaun McLaren vs. Ivan Floch](https://www.youtube.com/watch?v=98_0cgU8svk)
+- [Pro Tour Khans of Tarkri, Round 10 (Draft): Gabriel Nassif vs. Jon Finkel](https://www.youtube.com/watch?v=w5WCHi0gm_c)
+- [Pro Tour Khans of Tarkir Tournament Center: Spell/Counterspell](https://www.youtube.com/watch?v=tByMMW6EI54)
+- [Pro Tour Khans of Tarkir Organized Play Announcement with Helene Bergeot](https://www.youtube.com/watch?v=6inWWTwqDGo)
+- [Pro Tour Khans of Tarkir: So What Now? drafting feature](https://www.youtube.com/watch?v=iS7ZCiPWOKM)
+- [Pro Tour Khans of Tarkir Round 9 (Draft): Yuuya Watanabe vs. Mike Sigrist](https://www.youtube.com/watch?v=KwS2_1HwhZk)
+- [Pro Tour Khans of Tarkir Day 2 Draft: Yuuya Watanabe](https://www.youtube.com/watch?v=1T11FDP8u_Y)
+- [Pro Tour Khans of Takrir Day 2 Draft: Mike Sigrist](https://www.youtube.com/watch?v=ueC0pFCnJjA)
+- [Pro Tour Khans of Tarkir: Day One Wrap](https://www.youtube.com/watch?v=SU0n0bwMS0Y)
+- [Pro Tour Khans of Tarkir, Round 8 (Standard): Brad Nelson vs. Jamie Parke](https://www.youtube.com/watch?v=cAgtEySUsRw)
+- [Pro Tour Khans of Tarkir Deck Tech: Abzan Midrange with Mike Sigrist](https://www.youtube.com/watch?v=WtBFw4h0SOw)
+- [Pro Tour Khans of Tarkir, Round 7 (Standard): Dave Williams vs. Fabian Thiele](https://www.youtube.com/watch?v=UgZvDh0Oyz4)
+- [Pro Tour Khans of Tarkir Deck Tech: UB Control with Stanislav Cifka](https://www.youtube.com/watch?v=GtZQZRKtZDw)
+- [Pro Tour Khans of Tarkir, Round 6 (Standard): Yuuya Watanabe vs. Jon Finkel](https://www.youtube.com/watch?v=T9xTe2jhMq4)
+- [Pro Tour Khans of Tarkir Deck Tech: Azorius Soul Blade with Todd Anderson](https://www.youtube.com/watch?v=2a0JP6nE3xE)
+- [Pro Tour Khans of Tarkir Deck Tech: Kung Fu Tokens with Peter Steinaa](https://www.youtube.com/watch?v=L3eQFDt067E)
+- [Pro Tour Khans of Tarkir Deck Tech: Jeskai Ascendancy Combo with Guillaume Matignon](https://www.youtube.com/watch?v=MVVd-D72CVs)
+- [Pro Tour Khans of Tarkir: Standard overview with Randy Buehler](https://www.youtube.com/watch?v=mT2U7PF_3tE)
+- [2014 Magic Pro Tour Hall of Fame: Makihito Mihara](https://www.youtube.com/watch?v=TNxsffxrgy0)
+- [2014 Magic Pro Tour Hall of Fame: Paul Rietzl](https://www.youtube.com/watch?v=KQPPAC36RKU)
+- [2014 Magic Pro Tour Hall of Fame: Guillaume Wafo-Tapa](https://www.youtube.com/watch?v=w_CZQl4yZDQ)
+- [Pro Tour Khans of Tarkir, Round 5 (Standard): Peter Steinna vs. Shaun McLaren](https://www.youtube.com/watch?v=44hjpjgoYLI)
+- [Pro Tour Khans of Tarkir Round 4 (Standard): Ben Stark vs. Raphael Levy](https://www.youtube.com/watch?v=uj2Bfloz0XM)
+- [Pro Tour Khans of Tarkir, Round 3 (draft): Dave Williams vs. Paul Rietzl](https://www.youtube.com/watch?v=WgKwgY0c3uA)
+- [Pro Tour Khans of Tarkir Draft Viewer with Jon Stern](https://www.youtube.com/watch?v=ACEQTi5muig)
+- [Pro Tour Khans of Tarkir Round 2 (Draft): Craig Wescoe vs. Stanislav Cifka](https://www.youtube.com/watch?v=YPsDbhXlkR8)
+- [Pro Tour Khans of Tarkir Draft 1, Day 1: Reid Duke](https://www.youtube.com/watch?v=-UecSQFc2Po)
+- [Pro Tour Khans of Tarkir Round 1 (Draft): Jeremy Dezani vs. Seth Manfield](https://www.youtube.com/watch?v=DlzkNZMmZ9k)
+- [Pro Tour Khans of Tarkir: Jeremy Dezani's first draft](https://www.youtube.com/watch?v=yJfvI9Bp2TU)
 
 ## TOP 8 DECKLISTS
 

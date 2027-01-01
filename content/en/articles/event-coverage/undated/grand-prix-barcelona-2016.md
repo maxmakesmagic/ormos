@@ -50,14 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  labels:
-  - 'Grand Prix Barcelona 2016 Finals: Fabrizio Anteri vs. Mehdi Saadi (Draft)'
-  - Grand Prix Barcelona 2016 Semifinals
-  - Grand Prix Barcelona 2016 Quarterfinals
-  occurrences: 3
 - code: broad_content_selector
 ---
 ## GRAND PRIX BARCELONA 2016
@@ -1071,25 +1063,9 @@ Ferran Vila
 
 ## Video Playlist
 
-![Grand Prix Barcelona 2016 Finals: Fabrizio Anteri vs. Mehdi Saadi (Draft)](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Barcelona 2016 Finals: Fabrizio Anteri vs. Mehdi Saadi (Draft)
-
-[](https://www.youtube.com/watch?v=I9hzA7rNyuY) 
-
-![Grand Prix Barcelona 2016 Semifinals](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Barcelona 2016 Semifinals
-
-[](https://www.youtube.com/watch?v=zDjwEKtTL_g) 
-
-![Grand Prix Barcelona 2016 Quarterfinals](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Barcelona 2016 Quarterfinals
-
-[](https://www.youtube.com/watch?v=lvgppoO4PFU) 
-
-[Grand Prix Barcelona 2016 Finals: Fabrizio Anteri vs. Mehdi Saadi (Draft)](#) [Grand Prix Barcelona 2016 Semifinals](#) [Grand Prix Barcelona 2016 Quarterfinals](#) 
+- [Grand Prix Barcelona 2016 Finals: Fabrizio Anteri vs. Mehdi Saadi (Draft)](https://www.youtube.com/watch?v=I9hzA7rNyuY)
+- [Grand Prix Barcelona 2016 Semifinals](https://www.youtube.com/watch?v=zDjwEKtTL_g)
+- [Grand Prix Barcelona 2016 Quarterfinals](https://www.youtube.com/watch?v=lvgppoO4PFU)
 
 ## TOP 8 BRACKET
 

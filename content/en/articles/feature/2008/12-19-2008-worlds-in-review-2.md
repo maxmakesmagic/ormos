@@ -50,11 +50,6 @@ archive_source:
   captured_at: '2022-08-18 14:19:21+00'
   template: drupal
   sha256: d30157ec67246dd34a41be4a375f9ad40c3877f7efffbca6b690c04f8f095de1
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 5
 ---
 T he 2008 **Magic** season came to a close at the [2008 World Championships](/ja/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships) last weekend in Memphis, Tennessee, but that doesn't mean the analysis is over. The individual portion of Worlds showcased both Standard and Extended. Did Elves! continue its dominace from Pro Tour–Berlin? Is Faeries still the top dog in Standard? Paul Jordan crunched the numbers for all the major deck archetypes. If you're looking for the hard numbers on what beat what, you won't want to miss it.
 
@@ -70,34 +65,8 @@ Rich Hagon sums up the four days of Worlds, the Player of the Year and Rookie of
 
 And if you missed the Top 8 webcast, Evan Erwin has edited the individual and team finals down to highlight clips that you can watch right here. If you want the full story, sit back and check out the [complete Top 8 videos](https://web.archive.org/web/20081219000000/http://archive.wizards.com/magic/Magazine/Events.aspx?x=mtgevent/webcast/home).
 
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### 2008 Worlds Finals: Game 1 Highlights
-
-[.](https://www.youtube.com/watch?v=8Yd_aj4aJkg) 
-
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### 2008 Worlds Finals: Game 2 Highlights
-
-[.](https://www.youtube.com/watch?v=JGPQLB8XKIU) 
-
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### 2008 Worlds Finals: Game 3 Highlights
-
-[.](https://www.youtube.com/watch?v=zZ81sNEzMGs) 
-
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### 2008 Worlds Finals: Game 4 Highlights
-
-[.](https://www.youtube.com/watch?v=3QVF4tUXa9k) 
-
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### National Team Finals (USA vs. Australia) and Awards Ceremony
-
-[.](https://www.youtube.com/watch?v=2IOp2yvr4rI) 
-
-[](#) [](#) [](#) [](#) [](#)
+- [2008 Worlds Finals: Game 1 Highlights](https://www.youtube.com/watch?v=8Yd_aj4aJkg)
+- [2008 Worlds Finals: Game 2 Highlights](https://www.youtube.com/watch?v=JGPQLB8XKIU)
+- [2008 Worlds Finals: Game 3 Highlights](https://www.youtube.com/watch?v=zZ81sNEzMGs)
+- [2008 Worlds Finals: Game 4 Highlights](https://www.youtube.com/watch?v=3QVF4tUXa9k)
+- [National Team Finals (USA vs. Australia) and Awards Ceremony](https://www.youtube.com/watch?v=2IOp2yvr4rI)

@@ -66,11 +66,6 @@ archive_source:
   captured_at: '2022-08-18 17:10:14+00'
   template: drupal
   sha256: 0969ba2b9616b87ed33c1d503fc0aebb461b69c7821e40c0a864db9adb16126f
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 In this column, we often talk about discipline. Discipline is an important component to improving strategically, and when it comes to card evaluation as well. It also pops up fairly regularly during the draft and even the deck-build portion. The temptation to splash for a card we really shouldn't, or to draft a bomb that is off color, is strong. Normally, I would be the one to tell you to straighten up and stay the course. But this week, we are going to take a look at the other side of this particular coin.
 
@@ -116,13 +111,7 @@ In my case, it helped me put up my best Grand Prix finish to date. In my third G
 
 (I was even lucky enough to get a feature match in the event; you can watch it at [this link](http://www.youtube.com/watch?v=ndCTiOSSnhM&safe=active).)
 
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### GP AUSTIN RD 3 SHIPLER V SUTCLIFFE
-
-[.](https://www.youtube.com/watch?v=ndCTiOSSnhM) 
-
-[GP AUSTIN RD 3 SHIPLER V SUTCLIFFE](#) 
+[GP AUSTIN RD 3 SHIPLER V SUTCLIFFE](https://www.youtube.com/watch?v=ndCTiOSSnhM)
 
 If I hadn't pushed myself and tried out the [Burning Vengeance](https://web.archive.org/web/20140305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Vengeance) deck in prior drafts, I never would have found the build that carried me to Day Two in [Austin](https://web.archive.org/web/20140305000000/https://magic.wizards.com/en/events/coverage/levys-tempo-delivers-beats-austin). I had an [Olivia Voldaren](https://web.archive.org/web/20140305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Olivia+Voldaren) in that pool too, and that was essentially the best Limited card in the format. Instead, I ran [Burning Vengeance](https://web.archive.org/web/20140305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Vengeance) , and it led to a successful Grand Prix.
 

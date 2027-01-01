@@ -58,14 +58,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  labels:
-  - 'Grand Prix Indianapolis 2016 Finals: Brandon Burton vs. Rob Pisano (Modern)'
-  - Grand Prix Indianapolis 2016 Semifinals
-  - Grand Prix Indianapolis 2016 Quarterfinals
-  occurrences: 3
 - code: broad_content_selector
 ---
 ## GRAND PRIX INDIANAPOLIS 2016
@@ -969,25 +961,9 @@ Brandon Pascal
 
 ## VIDEO ARCHIVE
 
-![Grand Prix Indianapolis 2016 Finals: Brandon Burton vs. Rob Pisano (Modern)](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Indianapolis 2016 Finals: Brandon Burton vs. Rob Pisano (Modern)
-
-[](https://www.youtube.com/watch?v=O_iBODV9QWk) 
-
-![Grand Prix Indianapolis 2016 Semifinals](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Indianapolis 2016 Semifinals
-
-[](https://www.youtube.com/watch?v=PJRySCtqyEg) 
-
-![Grand Prix Indianapolis 2016 Quarterfinals](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Indianapolis 2016 Quarterfinals
-
-[](https://www.youtube.com/watch?v=Q1_OYRw2T3A) 
-
-[Grand Prix Indianapolis 2016 Finals: Brandon Burton vs. Rob Pisano (Modern)](#) [Grand Prix Indianapolis 2016 Semifinals](#) [Grand Prix Indianapolis 2016 Quarterfinals](#) 
+- [Grand Prix Indianapolis 2016 Finals: Brandon Burton vs. Rob Pisano (Modern)](https://www.youtube.com/watch?v=O_iBODV9QWk)
+- [Grand Prix Indianapolis 2016 Semifinals](https://www.youtube.com/watch?v=PJRySCtqyEg)
+- [Grand Prix Indianapolis 2016 Quarterfinals](https://www.youtube.com/watch?v=Q1_OYRw2T3A)
 
 ## PAIRINGS, RESULTS, AND STANDINGS
 

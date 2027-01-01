@@ -58,14 +58,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  labels:
-  - 'Grand Prix Prague 2016 Finals: Nicolas Tholance vs. Rodrigo Togores (Legacy)'
-  - Grand Prix Prague 2016 Semifinals
-  - Grand Prix Prague 2016 Quarterfinals
-  occurrences: 3
 - code: broad_content_selector
 ---
 ## GRAND PRIX PRAGUE 2016
@@ -1008,25 +1000,9 @@ Arnaud Baglin
 
 ## Video Playlist
 
-![Grand Prix Prague 2016 Finals: Nicolas Tholance vs. Rodrigo Togores (Legacy)](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Prague 2016 Finals: Nicolas Tholance vs. Rodrigo Togores (Legacy)
-
-[](https://www.youtube.com/watch?v=SPitPk-qiaA) 
-
-![Grand Prix Prague 2016 Semifinals](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Prague 2016 Semifinals
-
-[](https://www.youtube.com/watch?v=L-1TqZUGJ0A) 
-
-![Grand Prix Prague 2016 Quarterfinals](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Prague 2016 Quarterfinals
-
-[](https://www.youtube.com/watch?v=_nF_9EH68e8) 
-
-[Grand Prix Prague 2016 Finals: Nicolas Tholance vs. Rodrigo Togores (Legacy)](#) [Grand Prix Prague 2016 Semifinals](#) [Grand Prix Prague 2016 Quarterfinals](#) 
+- [Grand Prix Prague 2016 Finals: Nicolas Tholance vs. Rodrigo Togores (Legacy)](https://www.youtube.com/watch?v=SPitPk-qiaA)
+- [Grand Prix Prague 2016 Semifinals](https://www.youtube.com/watch?v=L-1TqZUGJ0A)
+- [Grand Prix Prague 2016 Quarterfinals](https://www.youtube.com/watch?v=_nF_9EH68e8)
 
 ## PAIRINGS, RESULTS, AND STANDINGS
 

@@ -50,16 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  labels:
-  - 'Grand Prix Miami 2015 Finals: Corey Baumeister (G/W Devotion) vs. Daniel Cecchetti
-    (G/W Devotion)'
-  - Grand Prix Miami 2015 Semifinals
-  - 'Grand Prix Miami 2015 Quarterfinals: Corey Baumeister vs. Zan Syed'
-  - 'Grand Prix Miami 2015 Quarterfinals: Andrew Boswell vs. Chad Kastel'
-  occurrences: 4
 - code: broad_content_selector
 ---
 ## GRAND PRIX MIAMI 2015
@@ -842,31 +832,10 @@ Select a Deck
 
 ## VIDEO ARCHIVE
 
-![Grand Prix Miami 2015 Finals: Corey Baumeister (G/W Devotion) vs. Daniel Cecchetti (G/W Devotion)](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Miami 2015 Finals: Corey Baumeister (G/W Devotion) vs. Daniel Cecchetti (G/W Devotion)
-
-[](http://youtu.be/ifOzccS28Zk) 
-
-![Grand Prix Miami 2015 Semifinals](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Miami 2015 Semifinals
-
-[](http://youtu.be/KfJ3frE1T6g) 
-
-![Grand Prix Miami 2015 Quarterfinals: Corey Baumeister vs. Zan Syed](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Miami 2015 Quarterfinals: Corey Baumeister vs. Zan Syed
-
-[](http://youtu.be/qgFDQHR1wjU) 
-
-![Grand Prix Miami 2015 Quarterfinals: Andrew Boswell vs. Chad Kastel](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Miami 2015 Quarterfinals: Andrew Boswell vs. Chad Kastel
-
-[](http://youtu.be/KaCPQErsu_Y) 
-
-[Grand Prix Miami 2015 Finals: Corey Baumeister (G/W Devotion) vs. Daniel Cecchetti (G/W Devotion)](#) [Grand Prix Miami 2015 Semifinals](#) [Grand Prix Miami 2015 Quarterfinals: Corey Baumeister vs. Zan Syed](#) [Grand Prix Miami 2015 Quarterfinals: Andrew Boswell vs. Chad Kastel](#) 
+- [Grand Prix Miami 2015 Finals: Corey Baumeister (G/W Devotion) vs. Daniel Cecchetti (G/W Devotion)](http://youtu.be/ifOzccS28Zk)
+- [Grand Prix Miami 2015 Semifinals](http://youtu.be/KfJ3frE1T6g)
+- [Grand Prix Miami 2015 Quarterfinals: Corey Baumeister vs. Zan Syed](http://youtu.be/qgFDQHR1wjU)
+- [Grand Prix Miami 2015 Quarterfinals: Andrew Boswell vs. Chad Kastel](http://youtu.be/KaCPQErsu_Y)
 
 ## TOP 8 BRACKET
 

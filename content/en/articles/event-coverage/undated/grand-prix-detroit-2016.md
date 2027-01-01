@@ -50,14 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  labels:
-  - 'Grand Prix Detroit 2016 Finals: Ralph Betesh vs. Evan Buchholz (Modern)'
-  - Grand Prix Detroit 2016 Semifinals
-  - Grand Prix Detroit 2016 Quarterfinals
-  occurrences: 3
 - code: broad_content_selector
 ---
 ## GRAND PRIX DETROIT 2016
@@ -970,25 +962,9 @@ Article Coverage [Video Coverage](https://www.youtube.com/watch?v=6BEOIrzrl-I)
 
 ## VIDEO ARCHIVE
 
-![Grand Prix Detroit 2016 Finals: Ralph Betesh vs. Evan Buchholz (Modern)](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Detroit 2016 Finals: Ralph Betesh vs. Evan Buchholz (Modern)
-
-[](https://www.youtube.com/watch?v=ukXHZTwrQtM) 
-
-![Grand Prix Detroit 2016 Semifinals](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Detroit 2016 Semifinals
-
-[](https://www.youtube.com/watch?v=wq_Z7dxYpwU) 
-
-![Grand Prix Detroit 2016 Quarterfinals](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Detroit 2016 Quarterfinals
-
-[](https://www.youtube.com/watch?v=6BEOIrzrl-I) 
-
-[Grand Prix Detroit 2016 Finals: Ralph Betesh vs. Evan Buchholz (Modern)](#) [Grand Prix Detroit 2016 Semifinals](#) [Grand Prix Detroit 2016 Quarterfinals](#) 
+- [Grand Prix Detroit 2016 Finals: Ralph Betesh vs. Evan Buchholz (Modern)](https://www.youtube.com/watch?v=ukXHZTwrQtM)
+- [Grand Prix Detroit 2016 Semifinals](https://www.youtube.com/watch?v=wq_Z7dxYpwU)
+- [Grand Prix Detroit 2016 Quarterfinals](https://www.youtube.com/watch?v=6BEOIrzrl-I)
 
 ## PAIRINGS, RESULTS, AND STANDINGS
 

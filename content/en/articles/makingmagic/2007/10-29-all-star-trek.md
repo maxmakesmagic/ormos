@@ -94,10 +94,6 @@ archive_source:
   template: contentful
   sha256: 4ee627a2fc335f6be9743985ded65eb8990eeb08ad7afc0705f16a5f632d7d23
 render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 5
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -136,13 +132,11 @@ Let's begin by looking at one of the defining traits of the event—the formats.
 
 I was going to take time to describe each format to you but then it dawned on me that I already did that work. For the Invitational I recorded five short videos explaining each format. I'm going to start the section on each format by showing you the video to explain the format at hand. Be forewarned that this is about as low tech as it comes. The whole thing was me in a tiny meeting room about twenty feet from Scott Johns's desk. I was told there were going to be some jazzy graphics but I suspect that nothing was able to compete with my wildly gesticulating hands. If you've never heard me do a podcast, this will also be a chance for you to hear my voice for the first time. I've been told by many that it isn't what they expect. The line "I thought it'd be deeper" seems to come up a lot. Anyway, here's the first video.
 
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
+<div class="archive-image-links">
 
-#### 2007 Magic Invitational: Introduction and Cube Draft
+[![](https://i.ormos.uk/80/e6/80e6b2fd1eb36f6fe5e29276862dcc2087b2dabf2605ad0834b4944700f966bd.jpg)<br>2007 Magic Invitational: Introduction and Cube Draft](https://www.youtube.com/watch?v=CizAh377UHg)
 
-[.](https://www.youtube.com/watch?v=CizAh377UHg)
-
-[2007 Magic Invitational: Introduction and Cube Draft](#)
+</div>
 
 That's what I sound like. And look like, but you've had the little picture of me to give you a rough idea since the column started. And yes, I've aged since that picture was taken (while I was petting a cheetah at the **Magic** Invitational in Cape Town a little over six years ago).
 
@@ -297,13 +291,7 @@ Note that some cards were swapped out based on our early Cube drafts, so you mig
 
 First, a little word from me:
 
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### 2007 Magic Invitational: Auction of the People
-
-[.](https://www.youtube.com/watch?v=hldNj4DfgfI)
-
-[2007 Magic Invitational: Auction of the People](#)
+[2007 Magic Invitational: Auction of the People](https://www.youtube.com/watch?v=hldNj4DfgfI)
 
 Was it obvious that we didn't bother practicing?
 
@@ -321,13 +309,7 @@ If you haven't yet seen this year's decks, check them out [here](/en/articles/ev
 
 Explaining this draft is what led to the idea of doing the videos as Winston is so much easier to explain if you can just show people. By the way, the other person in this video is **Magic** creative manager Jake Theis.
 
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### 2007 Magic Invitational: Winston Draft
-
-[.](https://www.youtube.com/watch?v=0_H4WDrhD5Y)
-
-[2007 Magic Invitational: Winston Draft](#)
+[2007 Magic Invitational: Winston Draft](https://www.youtube.com/watch?v=0_H4WDrhD5Y)
 
 Some formats were chosen to point up certain aspects of the game. Others, like Winston Draft, were chosen for no other reason than we wanted the public to see it. Booster draft is a lot of fun, but it requires eight people. Often times it's hard to get eight people. But **Magic** has two-person drafting formats. One of them, Solomon Draft, was a staple at the Invitational for years. So why didn't we use Solomon Draft this year? Because the format has proven to have a few problems. One, it takes forever.
 
@@ -343,13 +325,11 @@ Of the five formats we showcased in the Invitational, none has received more imm
 
 Once again I'll send you over to Video Mark:
 
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
+<div class="archive-image-links">
 
-#### 2007 Magic Invitational: Choose Your Own Standard
+[![](https://i.ormos.uk/a2/e9/a2e9a09f05e3b8df1f6f0a5e853ee88ccc7a0070f6d90bf0ee4ddc40c1c76092.jpg)<br>2007 Magic Invitational: Choose Your Own Standard](https://www.youtube.com/watch?v=D9iu_0GWGH8)
 
-[.](https://www.youtube.com/watch?v=D9iu_0GWGH8)
-
-[2007 Magic Invitational: Choose Your Own Standard](#)
+</div>
 
 How many of you caught what my pointer was? Yes, you can go back and look. It's a lightsaber. I needed a pointer and that was all we could find in the cubicles near the meeting room we shot the video in. Why am I holding a red lightsaber? Hmm.
 
@@ -365,13 +345,11 @@ Why was it so important to try out? Because R&D was unsure whether the format wo
 
 Not much of a video for this one but how can you not finish the cycle:
 
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
+<div class="archive-image-links">
 
-#### 2007 Magic Invitational: Vintage
+[![](https://i.ormos.uk/ee/84/ee84edfcbb7a823ec876c8b41d1c9681ef8ada373ae811bd418d4b2389773786.jpg)<br>2007 Magic Invitational: Vintage](https://www.youtube.com/watch?v=ld6AvRYlwMI)
 
-[.](https://www.youtube.com/watch?v=ld6AvRYlwMI)
-
-[2007 Magic Invitational: Vintage](#)
+</div>
 
 The Invitational can show off cool formats and even test out new ones, but it does have one other use. The Invitational is a good place to pay homage to formats that are hard to use elsewhere. R&D is a fan of Vintage as a format, but the limitations in the availability of the card pool, especially outside the U.S., make it a format that we can't really push in high-level play. The Invitational, though, is the one high-profile event that we do which is able to handle formats like Vintage. And so we've made a conscious choice to use the Invitational as a means to show off formats we like but have trouble supporting on a grander scale.
 

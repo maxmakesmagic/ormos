@@ -41,11 +41,6 @@ archive_source:
   captured_at: '2022-10-04 06:01:14+00'
   template: drupal
   sha256: cf62b1ca12d85d3ccf073cac52698fcc90b4fed9b33c0d1cde9b76519e08dc8b
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Catch up on all the action from previous days at the **Magic** Invitational.
 
@@ -143,13 +138,11 @@ Thursday, the 16 giants of the gaming tables go head to head with the Auction of
 
 The brains behind the Invitational, the one and only Mark Rosewater, introduces the formats and takes you inside the Cube Draft, which no doubt forced players into draft decisions they never thought they'd have to make. [Time Walk](https://web.archive.org/web/20071019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Walk) or Bob?
 
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
+<div class="archive-image-links">
 
-#### 2007 Magic Invitational: Introduction and Cube Draft
+[![](https://i.ormos.uk/80/e6/80e6b2fd1eb36f6fe5e29276862dcc2087b2dabf2605ad0834b4944700f966bd.jpg)<br>2007 Magic Invitational: Introduction and Cube Draft](https://www.youtube.com/watch?v=CizAh377UHg)
 
-[.](https://www.youtube.com/watch?v=CizAh377UHg) 
-
-[2007 Magic Invitational: Introduction and Cube Draft](#) 
+</div>
 
  
 
@@ -251,13 +244,7 @@ It's Thursday morning, and time to get the **Magic** Invitational 2007 under way
 
 This year's auction is alphabet-themed, where each deck had to contain at least one non-land card starting with each letter of the alphabet. Mark Rosewater breaks it down.
 
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### 2007 Magic Invitational: Auction of the People
-
-[.](https://www.youtube.com/watch?v=hldNj4DfgfI) 
-
-[![](https://i.ormos.uk/80/e6/80e6b2fd1eb36f6fe5e29276862dcc2087b2dabf2605ad0834b4944700f966bd.jpg)2007 Magic Invitational: Auction of the People](#) 
+[2007 Magic Invitational: Auction of the People](https://www.youtube.com/watch?v=hldNj4DfgfI)
 
  
 
