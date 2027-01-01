@@ -82,13 +82,6 @@ archive_source:
   captured_at: '2022-01-28 22:48:02+00'
   template: drupal
   sha256: cc3db2f4bde6e0b4f4ade61363e0a048d46e126d043b71dd3398561fba2796d4
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  labels:
-  - Sicken
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -122,7 +115,7 @@ Pre-tournament, at least a tournament I care about, I'm going to get in games. I
 
 The "why" of **Magic** is next week's topic, but there is plenty of relevance to this one as well. Essentially, before you commit the time and money to a major (or minor) tournament, ask yourself why you want to play. Have fun? Test yourself? See friends? Win a trip to some exciting foreign locale? Combinations thereof?
 
-[](https://web.archive.org/web/20080325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sicken)
+[<img class="archive-float-right" src="https://i.ormos.uk/68/72/6872edce5db71958ce4bf6488d28a770d0273508480b74e6279970899cf22410.jpg" width="300" height="194" alt="Sicken">](https://web.archive.org/web/20080325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sicken)
 
 The "why" may seem superfluous, but it relates to everything else. While in my youth I would play anything and everything, these days my time is a little more precious. In addition, while I used to play whenever the opportunity presented, oftentimes it was a mistake—for example, when I was sick. I am the world's worst ill **Magic** player. I mean, it's embarrassing how poorly I play when I've got the sniffles. God only knows how much time and cash I've thrown away by forcing myself to play when I wasn't feeling healthy. An expensive lesson, but I think it's (finally) taken. If you can play quality **Magic** on your sickbed you're a stronger person than me. For the rest of us, when you're sneezing and hacking, do yourself and everyone else a favor and sit this one out.
 
@@ -174,7 +167,7 @@ Games are tough and fun. Games intersect with luck, but you might be surprised h
 
 You fight and you fight and you don't stop fighting until the other person is done. You never stop scrapping, trying to take some edge and slip into some nook. You exploit what's given to you and you scramble for the rest. You fight as hard as you can, refusing to give up ground and inch towards victory. This is not the time to be lazy.
 
-[Kamahl, Pit Fighter](https://web.archive.org/web/20080325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kamahl%252C%2BPit%2BFighter)
+[<img class="archive-float-right" src="https://i.ormos.uk/f4/6c/f46c259c3cf21ebfcacce4a0ebd9d7d51f9318f9d80b5283e087919a14bb048e.jpg" width="300" height="223" alt="Kamahl, Pit Fighter">](https://scryfall.com/card/10e/214/kamahl-pit-fighter)
 
 If you want to win, and it's okay if you don't, you need to work. And the tough part isn't playing a *turn* correctly, it's playing every turn correctly. Despite numerous [Magic: The Puzzling](/en/articles/feature/2006/11-27-magic-the-puzzling-copy-that) episodes, most games are not won when the board gets laughably complex and you pull out the key sequence to take the gold. Oh, those do happen of course, and they're quite memorable. But most games are won simply by playing the correct turn, every turn. You look at your situation, you execute your best play, and then you do it again. And again and again, until oops, you've won. Simple, no?
 
@@ -265,3 +258,9 @@ Your best move is to play [Weight of Conscience](https://web.archive.org/web/200
 ### Post
 
 I hope this has better explained how I approach the game. I try to show respect, I fight hard, and I generally have a good time. As long as I'm drinking water, hanging out with friends and learning stuff, things seem to go fine. Hopefully I didn't play too badly, but if so, there's always another tournament down the road. These topics were criminally under-explored, and we didn't even talk about mulligans! If there was something you'd like to see in more detail, I'm sure New Guy would love to hear about where I got it wrong. In the meantime, next week is the last column for this interim fellow. As always, thanks for reading.
+
+<div class="archive-note">
+
+We couldn’t find the original image file for Sicken. Wizards used the same artwork in [Building a Better Mousetrap](/en/articles/makingmagic/2014/06-09-building-a-better-mousetrap), so we used that copy here.
+
+</div>

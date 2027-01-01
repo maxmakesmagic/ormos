@@ -82,13 +82,6 @@ archive_source:
   captured_at: '2022-01-20 07:10:50+00'
   template: drupal
   sha256: 79af4ae1e05783ed8e8cf6894fcf82c8bafded85cb1f3f60b22e63cf0a896915
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  labels:
-  - Mise
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -118,7 +111,7 @@ Luck is the name you give to a random occurrence for when it favours or disfavou
 
 People make their own 'luck.' If you walk around smiling, more people are likely to smile back and your day will be 'luckier.' Conversely, if you walk around being miserable, people will be less inclined to do you favours and you will be more 'unlucky.' This idea of positive energy I find very attractive and can be applied to all aspects of life. However, it does little to explain or dissipate the idea people have that there are people out there who are inherently lucky or unlucky—"that guy always topdecks / opens the best Sealed."
 
-[](https://web.archive.org/web/20071127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mise)We all topdeck every once in a while, we do it more often when we cater for it but we tend to forget the games where we topdeck and remember those in which we get topdecked. Tournament winners are not lucky—there is, believe it or not, a winner of every tournament that happens. In every single one, there is a winner, so lucky.
+[<img class="archive-float-right" src="https://i.ormos.uk/76/ee/76ee511023a3c2a9cdecb1bd94ac4c46630067569d32e2e08a5a0ebb974db61b.jpg" width="300" height="220" alt="Mise">](https://web.archive.org/web/20071127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mise)We all topdeck every once in a while, we do it more often when we cater for it but we tend to forget the games where we topdeck and remember those in which we get topdecked. Tournament winners are not lucky—there is, believe it or not, a winner of every tournament that happens. In every single one, there is a winner, so lucky.
 
 Most people are people who, when it comes to 'luck' situations, have an equal ratio of an occurrence working out for them as for when it doesn't; they're the average and the vast majority of us. Then there are some who, mathematically, will have things fall in their favour more often than not, and then there are those who will have the adverse and will mathematically, lose more. It is nothing to do with the individuals or the actions involved, simply that in rare case at the extreme of a bell curve, there will be those who win a lot of coin flips and those who lose a lot and in between with be the multitudes who remain average. 
 
@@ -193,3 +186,9 @@ Don't get me wrong—the role of random occurrences in **Magic** is huge. It's t
 Wherever you are, best of luck with your next tournament.
 
 Q
+
+<div class="archive-note">
+
+We couldn’t find the original image file for [Mise](https://scryfall.com/card/unh/38/mise). The illustration here comes from Scryfall’s card scan.
+
+</div>
