@@ -1,38 +1,54 @@
 ---
-id: cmh4they
+id: 5gz2bxpm
 kind: article
 lang: en
-title: Scourge Fat Pack puzzle
+title: Scourge Fat Pack puzzle (full size)
 published: '2003-06-05'
 column_slug: arcana
 column: Arcana
-authors:
-- slug: wizardsofthecoast
-  name: Wizards of the Coast
+authors: []
 detected_lang: en
+unresolved_authors:
+- Scourge puzzle
 metadata_evidence:
   title:
-    page_key: magic.wizards.com/en/articles/archive/scourge-fat-pack-puzzle-2003-06-05-0
+    page_key: wizards.com/default.asp?x=mtgcom/arcana/362b
     lang_detected: en
-    capture_id: 1170425
-    url: https://magic.wizards.com/en/articles/archive/scourge-fat-pack-puzzle-2003-06-05-0
-    captured_at: '2022-06-29 13:24:46+00'
-    rule: meta.og_title
+    capture_id: 1878564
+    url: http://www.wizards.com/default.asp?x=mtgcom/arcana/362b,0
+    captured_at: '2004-11-06 03:06:00+00'
+    rule: html.title
   published:
-    page_key: magic.wizards.com/en/articles/archive/scourge-fat-pack-puzzle-2003-06-05-0
+    page_key: wizards.com/default.asp?x=mtgcom/arcana/362b
     lang_detected: en
-    capture_id: 1170425
-    url: https://magic.wizards.com/en/articles/archive/scourge-fat-pack-puzzle-2003-06-05-0
-    captured_at: '2022-06-29 13:24:46+00'
-    rule: drupal.posted_in_date
+    capture_id: 1878564
+    url: http://www.wizards.com/default.asp?x=mtgcom/arcana/362b,0
+    captured_at: '2004-11-06 03:06:00+00'
+    rule: classic.legacy_date_rule
   authors:
-    page_key: magic.wizards.com/en/articles/archive/scourge-fat-pack-puzzle-2003-06-05-0
+    page_key: wizards.com/default.asp?x=mtgcom/arcana/362b
     lang_detected: en
-    capture_id: 1170425
-    url: https://magic.wizards.com/en/articles/archive/scourge-fat-pack-puzzle-2003-06-05-0
-    captured_at: '2022-06-29 13:24:46+00'
-    rule: drupal.div_author
+    capture_id: 1878564
+    url: http://www.wizards.com/default.asp?x=mtgcom/arcana/362b,0
+    captured_at: '2004-11-06 03:06:00+00'
+    rule: classic.legacy_author_rule
+  column:
+    page_key: wizards.com/default.asp?x=mtgcom/arcana/362b
+    lang_detected: en
+    capture_id: 1878564
+    url: http://www.wizards.com/default.asp?x=mtgcom/arcana/362b,0
+    captured_at: '2004-11-06 03:06:00+00'
+    rule: classic.legacy_column_rule
+    registry_match: registry.explicit
 sources:
+- document_id: 5gz2bxpm
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/362b,0
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/362b
+  lang: en
+  template: classic_asp
+  captured_at: '2004-11-06 03:06:00+00'
+  capture_id: 1878564
+  wayback_url: https://web.archive.org/web/20041106030600id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/362b,0
 - document_id: cmh4they
   url: https://magic.wizards.com/en/articles/archive/scourge-fat-pack-puzzle-2003-06-05-0
   page_key: magic.wizards.com/en/articles/archive/scourge-fat-pack-puzzle-2003-06-05-0
@@ -41,15 +57,16 @@ sources:
   captured_at: '2022-06-29 13:24:46+00'
   capture_id: 1170425
   wayback_url: https://web.archive.org/web/20220629132446id_/https://magic.wizards.com/en/articles/archive/scourge-fat-pack-puzzle-2003-06-05-0
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: cmh4they
-  capture_id: 1170425
-  url: https://magic.wizards.com/en/articles/archive/scourge-fat-pack-puzzle-2003-06-05-0
-  wayback_url: https://web.archive.org/web/20220629132446id_/https://magic.wizards.com/en/articles/archive/scourge-fat-pack-puzzle-2003-06-05-0
-  captured_at: '2022-06-29 13:24:46+00'
-  template: drupal
   sha256: 1462c839e19571a8bdc2695fff2d2d91f26b56672fe36eed15ed42a77c55a177
+source_selection: Both captures show the same full-size Scourge puzzle.
+archive_source:
+  document_id: 5gz2bxpm
+  capture_id: 1878564
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/362b,0
+  wayback_url: https://web.archive.org/web/20041106030600id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/362b,0
+  captured_at: '2004-11-06 03:06:00+00'
+  template: classic_asp
+  sha256: 7feba87bcb35e0687e1fe200c00f70b4ccf427cc25d427961f382e54d3bd332f
 render_recovery: []
 ---
 You can click on each card to see an enlarged version of it.
