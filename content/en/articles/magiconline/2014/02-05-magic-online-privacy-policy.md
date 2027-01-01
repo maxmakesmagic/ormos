@@ -41,14 +41,6 @@ archive_source:
   captured_at: '2016-05-03 17:33:58+00'
   template: drupal
   sha256: 58ae6a50f6abbc95a08b5042217885b967032b531069c9707aca4b6e069968d7
-render_recovery:
-- code: image_without_source
-  element: img
-  target: data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAKT2lDQ1BQaG90b3Nob3AgSUNDIHByb2ZpbGUAAHjanVNnVFPpFj333vRCS4iAlEtvUhUIIFJCi4AUkSYqIQkQSoghodkVUcERRUUEG8igiAOOjoCMFVEsDIoK2AfkIaKOg6OIisr74Xuja9a89+bN/rXXPues852zzwfACAyWSDNRNYAMqUIeEeCDx8TG4eQuQIEKJHAAEAizZCFz/SMBAPh+PDwrIs…
-  reason: The preview omitted the image because it had no usable source address.
-  labels:
-  - 'Call: (800) 324-6496'
-  occurrences: 1
 ---
 ***MAGIC ONLINE* PRIVACY POLICY**
 
@@ -161,6 +153,6 @@ Wizards of the Coast
  Phone Support  
  Seven Days a Week  
  7am - 7pm (Pacific Time)  
- Phone: (800) 324-6496[](# "Call: (800) 324-6496")
+ Phone: (800) 324-6496
 
 Submit a help request (requires creating an account or signing in to your account): [http://wizards.custhelp.com/](http://wizards.custhelp.com/)

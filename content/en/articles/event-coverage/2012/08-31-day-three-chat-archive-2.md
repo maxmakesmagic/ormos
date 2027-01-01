@@ -55,10 +55,6 @@ render_recovery:
   labels:
   - Click here to view the event
   occurrences: 1
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 5
 - code: unsupported_link
   element: a
   target: javascript:void(0);
