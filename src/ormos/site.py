@@ -980,9 +980,9 @@ class Site:
         for language, path in search_pages.items():
             filter_options = []
             for name, label in (
-                ("column", "Column"),
                 ("author", "Author"),
-                ("year", "Publication year"),
+                ("column", "Column"),
+                ("year", "Year"),
                 ("event", "Video event"),
             ):
                 choices = [

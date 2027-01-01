@@ -375,7 +375,7 @@ def test_articles_landing_page(tmp_path: Path) -> None:
     assert "Browse 9 archived articles." in landing
     start = landing.index('aria-label="Browse articles"')
     browse = landing[start : landing.index("</nav>", start)]
-    assert 'href="/search?scope=titles"' in browse
+    assert 'href="/search">Advanced search' in browse
     assert site_file(tmp_path, "/search").exists()
     for path in ("/columns", "/authors", "/years", "/articles/all"):
         assert f'href="{path}"' in browse
@@ -413,14 +413,18 @@ def test_search_filters_use_local_document_metadata(tmp_path: Path) -> None:
 
     english = site_file(tmp_path, "/search").read_text(encoding="utf-8")
     translated = site_file(tmp_path, "/search/fr").read_text(encoding="utf-8")
-    assert '<option value="titles">Page titles</option>' in english
+    assert 'href="/search">Advanced search' in site_file(tmp_path, "/").read_text()
     assert '<input type="search" id="query" name="q"' in english
     for panel in (english, translated):
         assert panel.count('id="query"') == 1
         assert "connect-src 'self' https://search.ormos.uk;" in panel
         assert 'data-endpoint="https://search.ormos.uk/v1/search"' in panel
-        assert 'name="scope" form="search"' in panel
-        assert 'name="author" form="search"' in panel
+        assert 'id="advanced-search"' in panel
+        assert 'name="title" type="text"' in panel
+        assert 'name="body" type="text"' in panel
+        assert 'name="author" type="text" list="search-author-options"' in panel
+        assert 'id="edit-search"' in panel
+        assert "Search in" not in panel
     for page in ("/", "/articles", "/authors", "/columns", dated.path, french.path):
         content = site_file(tmp_path, page).read_text()
         action = "/search/fr" if page == french.path else "/search"
@@ -432,20 +436,21 @@ def test_search_filters_use_local_document_metadata(tmp_path: Path) -> None:
     assert suggestions["/authors/markrosewater"] == "Mark Rosewater"
     assert suggestions["/columns/makingmagic"] == "Making Magic"
     assert all(site_file(tmp_path, path).exists() for path in suggestions)
-    assert '<fieldset id="search-filters" hidden>' in english
-    assert english.count('value="markrosewater" data-scopes="article text titles"') == 1
-    assert 'value="makingmagic" data-scopes="article text titles"' in english
+    assert (
+        english.count('data-key="markrosewater" data-scopes="article text titles"') == 1
+    )
+    assert 'data-key="makingmagic" data-scopes="article text titles"' in english
     assert 'value="2024" data-scopes="article text titles"' in english
     assert 'value="undated" data-scopes="article text titles"' in english
     assert 'value="1970"' not in english
     assert 'value="2025" data-scopes="article text"' in english
-    assert 'value="event-author" data-scopes="article text"' in english
-    assert 'value="author-fr"' not in english
+    assert 'data-key="event-author" data-scopes="article text"' in english
+    assert 'data-key="author-fr"' not in english
     assert (
-        'value="author-fr" data-scopes="article text titles">Auteur français'
+        'data-key="author-fr" data-scopes="article text titles">Auteur français'
         in translated
     )
-    assert 'value="markrosewater"' not in translated
+    assert 'data-key="markrosewater"' not in translated
     assert 'value="2023"' in translated
 
 
@@ -475,7 +480,7 @@ def test_search_exclusion_keeps_article_and_column(tmp_path: Path) -> None:
         f'href="{article.path}"' in site_file(tmp_path, "/columns/series").read_text()
     )
     search = site_file(tmp_path, "/search").read_text()
-    assert 'value="series"' not in search
+    assert 'data-key="series"' not in search
     assert 'value="2012"' not in search
     assert 'value="2013"' in search
 

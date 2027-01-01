@@ -22,7 +22,8 @@ class Element {
     this.dataset = {};
     this.parentElement = {};
   }
-  get options() { return this.children; }
+  focus() {}
+  get options() { return this.tagName === "select" ? this.children : undefined; }
   get selectedOptions() { return this.options.filter(option => option.value === this.value); }
   addEventListener(event, callback) { this.listeners[event] = callback; }
   append(...children) { this.children.push(...children); }
@@ -39,39 +40,55 @@ function select(name, ...values) {
   return el;
 }
 
+function field(name) {
+  const field = new Element("input");
+  field.name = name;
+  return field;
+}
 const input = new Element("input");
-const scope = select("scope", "text", "titles", "article", "video", "podcast");
+const kind = ["", "article", "video", "podcast"].map(value => ({ value }));
+kind.value = "";
 const sort = select("sort", "relevance", "newest", "oldest", "title-asc", "title-desc");
 const language = select("lang",
   {value: "en", dataset: {path: "/search"}}, {value: "fr", dataset: {path: "/search/fr"}},
   {value: "hu", dataset: {path: "/search/hu", transcriptsOnly: ""}},
   {value: "hun", dataset: {path: "/search/hun"}});
-const column = select("column", "", {
-  value: "magiconline", textContent: "Magic Online",
-  dataset: { scopes: "text titles", aliases: "mtgo-articles" },
+const column = field("column");
+column.list = select("columns", {
+  value: "Magic Online", dataset: { key: "magiconline", scopes: "text titles", aliases: "mtgo-articles" },
 });
-const author = select("author", "", {
-  value: "writer", textContent: "Writer",
-  dataset: { scopes: "text titles", aliases: "old-name older-name" },
+const author = field("author");
+author.list = select("authors", {
+  value: "Writer", dataset: { key: "writer", scopes: "text titles", aliases: "old-name older-name" },
 });
-const filters = new Element("fieldset");
-filters.querySelectorAll = () => [column, author];
+const year = select("year", "", {value: "2002", textContent:"2002", dataset:{scopes:"text video"}});
+const advanced = new Element("form");
+const fields = { kind, q: field("q"), title: field("title"), body: field("body"),
+                 column, author, year, lang: language };
+advanced.reset = () => {
+  for (const control of Object.values(fields)) control.value = "";
+  language.value = "en";
+};
+advanced.elements = fields;
+advanced.querySelectorAll = () => [column, author, year];
+const event = { preventDefault() {} };
+const submit = () => advanced.listeners.submit(event);
 const status = new Element("p");
 const results = new Element("ol");
 const more = new Element("button");
 results.dataset.endpoint = "https://search.ormos.uk/v1/search";
 const controls = {
-  "#search": new Element("form"),
+  "#advanced-search": advanced,
+  "#search-view": new Element("div"),
+  "#edit-search": new Element("button"),
+  "#search-cancel": new Element("button"),
+  "#search-clear": new Element("button"),
   "#query": input,
   "#search-language": language,
-  "#search-scope": scope,
   "#search-sort": sort,
   "#search-status": status,
   "#search-results": results,
   "#search-more": more,
-  "#search-filters": filters,
-  "#filter-toggle": new Element("button"),
-  ".search-tips": new Element("details"),
 };
 const requests = [];
 const timeouts = new Set();
@@ -79,7 +96,7 @@ const browser = {
   document: {
     documentElement: { lang: "en" },
     querySelector: selector => controls[selector],
-    querySelectorAll: () => column.options,
+    querySelectorAll: () => column.list.options,
     createElement: tag => new Element(tag),
   },
   window: new Element("window"),
@@ -107,8 +124,8 @@ function hit(title) {
   return {url: "/" + title, title, lang: "en", kind: "article", authors: ["Writer"],
           column: "magiconline", date: "2002-09-23", excerpt: ""};
 }
-function searchFor(term, reply) {
-  input.value = term;
+function searchFor(term, reply, scope = "text") {
+  browser.location.search = new URLSearchParams({q:term, scope, sort:sort.value});
   respond = () => reply;
   return search();
 }
@@ -141,13 +158,14 @@ def test_saved_search_uses_filter_aliases() -> None:
         """
 browser.location.search = "?column=mtgo-articles&author=older-name";
 browser.window.listeners.pageshow({persisted: false});
-assert.equal(column.value, "magiconline");
-assert.equal(author.value, "writer");
-assert.deepEqual(requests[0].body.filters, {column:"magiconline", author:"writer"});
+assert.equal(requests[0].body.q, 'column:"magiconline" author:"writer"');
+assert.equal(input.value, requests[0].body.q);
 browser.location.search = "?column=magiconline&author=old-name";
 await browser.window.listeners.popstate();
-assert.equal(column.value, "magiconline");
-assert.equal(author.value, "writer");
+assert.equal(requests[1].body.q, requests[0].body.q);
+controls["#edit-search"].listeners.click();
+assert.equal(column.value, "Magic Online");
+assert.equal(author.value, "Writer");
 browser.location.search = "?column=unknown&author=name";
 await browser.window.listeners.popstate();
 assert.equal(column.value, "");
@@ -158,35 +176,98 @@ assert.deepEqual(titles(), []);
     )
 
 
-def test_search_keeps_scope_query_and_language() -> None:
-    """Preserve query syntax and reset incompatible filters on a scope change."""
+def test_advanced_search_builds_one_editable_query() -> None:
+    """Preview the terms and navigate to the same URL as a typed search."""
     _run_search(
         r"""
-const q = 'author:"Mark Rosewater" title:/^Tribal\\s/i';
-input.value = q;
-author.value = "writer";
-await filters.listeners.change();
+await search();
+assert.equal(advanced.hidden, false);
+fields.title.value = "Tribal";
+author.value = "Mark Rosewater";
+year.value = "2002";
+advanced.listeners.input({ target: year });
+const q = 'title:"Tribal" author:"Mark Rosewater" year:2002';
+assert.equal(input.value, q);
+assert.equal(requests.length, 0);
+let next;
+browser.location.assign = url => { next = url; };
+submit();
+assert.equal(next.pathname, "/search");
+assert.deepEqual([...next.searchParams], [["q", q]]);
+assert.equal(requests.length, 0);
+browser.location = next;
+await search();
+assert.equal(advanced.hidden, true);
+assert.equal(input.value, q);
 const first = requests[0];
 assert.equal(first.url, results.dataset.endpoint);
 assert.equal(first.method, "POST");
 assert.equal(first.headers["Content-Type"], "application/json");
-assert.deepEqual(first.body, {
-  q, scope:"text", lang:"en", sort:"relevance", filters:{author:"writer"}, page:1,
-});
-assert.equal(browser.location.searchParams.get("q"),q);
-scope.value = "video";
-await scope.listeners.change();
-assert.equal(author.disabled,true);
-assert.deepEqual(requests[1].body.filters,{});
-assert.equal(requests[1].body.scope,"video");
+assert.deepEqual(first.body, {q, scope:"text", lang:"en", sort:"relevance", page:1});
+sort.value = "newest";
+await sort.listeners.change();
+assert.equal(requests[1].body.q, q);
+assert.equal(input.value, q);
+assert.equal(browser.location.searchParams.get("q"), q);
+controls["#edit-search"].listeners.click();
+assert.equal(fields.title.value, "Tribal");
+assert.equal(author.value, "Mark Rosewater");
+assert.equal(year.value, "2002");
+controls["#search-clear"].listeners.click();
+assert.equal(input.value, "");
+assert.equal(author.value, "");
+controls["#search-cancel"].listeners.click();
+assert.equal(input.value, q);
+assert.equal(requests.length, 2);
+"""
+    )
+
+
+def test_advanced_search_preserves_typed_expressions() -> None:
+    """Keep literal quotes separate from typed regular expressions and repeated terms."""
+    _run_search(
+        r"""
+const q = 'body:/^Black\\s+Lotus/i author:"A Writer" author:"B Writer"';
+await searchFor(q, response());
+controls["#edit-search"].listeners.click();
+assert.equal(fields.q.value, q);
+fields.title.value = 'The "Best" Card';
+fields.body.value = "Black Lotus";
 let next;
 browser.location.assign = url => { next = url; };
+submit();
+const expected = 'title:"The \\"Best\\" Card" body:"Black Lotus" ' + q;
+assert.equal(next.searchParams.get("q"), expected);
+browser.location = next;
+await search();
+assert.equal(input.value, expected);
+controls["#edit-search"].listeners.click();
+assert.equal(fields.title.value, 'The "Best" Card');
+assert.equal(fields.body.value, "Black Lotus");
+assert.equal(fields.q.value, q);
+"""
+    )
+
+
+def test_advanced_search_format_and_language() -> None:
+    """Only include the terms that apply to the selected format."""
+    _run_search(
+        """
+await search();
+fields.title.value = "Tribal";
+author.value = "Writer";
+kind.value = "video";
+advanced.listeners.input({ target: {name:"kind"} });
+assert.equal(author.disabled, true);
+assert.equal(fields.title.disabled, true);
+assert.equal(input.value, "kind:video");
 language.value = "fr";
-language.listeners.change();
-assert.equal(next.pathname,"/search/fr");
-assert.equal(next.searchParams.get("q"),q);
-assert.equal(next.searchParams.get("scope"),"video");
-assert.equal(requests.length,2);
+let next;
+browser.location.assign = url => { next = url; };
+submit();
+assert.equal(next.pathname, "/search/fr");
+assert.deepEqual([...next.searchParams], [["q", "kind:video lang:fr"]]);
+assert.equal(requests.length, 0);
 """
     )
 
@@ -247,8 +328,7 @@ assert.equal(first.children[2].textContent,"<b>Test</b>");
 assert.equal(first.children[1].children[0],"Writer · Magic Online · ");
 assert.equal(first.children[1].children[1].dateTime,"2002-09-23");
 assert.equal(second.children[1].children.join(""),"Video · Pro Tour Kobe · JA · Undated");
-scope.value = "titles";
-await searchFor("Magic", response([article]));
+await searchFor("Magic", response([article]), "titles");
 assert.equal(results.children[0].children.length,2);
 """
     )
@@ -306,7 +386,7 @@ def test_timeout_offers_retry() -> None:
     """Cancel a stalled request and allow the reader to retry the same page."""
     _run_search(
         """
-input.value = "Magic";
+browser.location.search = "?q=Magic";
 respond = () => new Promise((resolve,reject) => {
   requests[0].signal.addEventListener("abort", () => reject(new Error("Aborted")));
 });

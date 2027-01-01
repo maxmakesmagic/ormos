@@ -69,7 +69,7 @@ def test_treasure_chests_column(tmp_path: Path) -> None:
     assert "/columns/treasure-chests" in page("/columns")
     assert "treasure-chests" not in page("/minisites")
     assert "treasure-chests" not in page("/columns/other")
-    assert 'value="treasure-chests"' in page("/search")
+    assert 'data-key="treasure-chests"' in page("/search")
     assert f'href="{column}"' in page(first)
     for version in (first, revised, guide):
         assert 'href="/assets/history.css"' in page(version)

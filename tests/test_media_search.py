@@ -195,21 +195,17 @@ def test_media_search_keeps_the_article_plan(tmp_path: Path) -> None:
             assert 'value="2014" data-scopes="podcast text">2014</option>' in panel
             assert 'id="search-event"' not in panel
         else:
-            assert 'value="Pro Tour Kobe (2004)" data-scopes="text video"' in panel
+            assert 'data-key="Pro Tour Kobe (2004)" data-scopes="text video"' in panel
             assert 'value="2014"' not in panel
-        scope = _select(panel, "search-scope")
-        assert 'name="scope"' in scope[1]
-        assert re.findall(r'<option\b[^>]*\bvalue="([^"]*)"', scope[2]) == [
-            "text",
-            "article",
-            "titles",
-            "podcast",
-            "video",
-        ]
-        assert all(
-            "selected" not in option
-            for option in re.findall(r"<option\b[^>]*>", scope[2])[1:]
+        formats = re.findall(
+            r'<input type="radio" name="kind" value="([^"]*)"( checked)?>', panel
         )
+        assert formats == [
+            ("", " checked"),
+            ("article", ""),
+            ("podcast", ""),
+            ("video", ""),
+        ]
 
         languages = _select(panel, "search-language")
         destinations = {}
@@ -220,7 +216,7 @@ def test_media_search_keeps_the_article_plan(tmp_path: Path) -> None:
             destinations[value] = attributes["data-path"]
             if re.search(r"\bselected\b", option):
                 selected.append(value)
-        assert destinations == {"en": "/search", "ja": "/search/ja"}
+        assert destinations == {"any": "/search", "en": "/search", "ja": "/search/ja"}
         assert selected == [locale]
 
 

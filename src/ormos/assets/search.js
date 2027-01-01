@@ -1,20 +1,20 @@
-const form = document.querySelector("#search");
 const input = document.querySelector("#query");
-const scope = document.querySelector("#search-scope");
+const advanced = document.querySelector("#advanced-search");
+const fields = advanced.elements;
 const language = document.querySelector("#search-language");
 const sort = document.querySelector("#search-sort");
-const filters = document.querySelector("#search-filters");
-const toggle = document.querySelector("#filter-toggle");
+const view = document.querySelector("#search-view");
+const edit = document.querySelector("#edit-search");
+const cancel = document.querySelector("#search-cancel");
 const status = document.querySelector("#search-status");
 const results = document.querySelector("#search-results");
 const more = document.querySelector("#search-more");
-const tips = document.querySelector(".search-tips");
 const locale = document.documentElement.lang.toLowerCase();
-const filterOptions = new Map([...filters.querySelectorAll("select")].map((select) =>
-  [select, [...select.options]]
+const filterOptions = new Map([...advanced.querySelectorAll("input[list], #search-year")].map((field) =>
+  [field, [...(field.list || field).options]]
 ));
-const columnLabels = new Map(Array.from(document.querySelectorAll("#search-column option"),
-  (option) => [option.value, option.textContent]));
+const columnLabels = new Map(Array.from(document.querySelectorAll("#search-column-options option"),
+  (option) => [option.dataset.key, option.value]));
 const mediaLabels = new Map([["podcast", "Podcast"], ["video", "Video"]]);
 const dateFormat = new Intl.DateTimeFormat("en-GB", { dateStyle: "long", timeZone: "UTC" });
 let current;
@@ -55,30 +55,77 @@ function resultRow(item, titlesOnly) {
   return row;
 }
 
-function activeFilters() {
-  return Object.fromEntries([...filterOptions.keys()]
-    .filter((select) => !select.disabled && select.value)
-    .map((select) => [select.name, select.value]));
-}
-
-function expandFilters(open) {
-  filters.hidden = !open || toggle.hidden;
-  toggle.setAttribute("aria-expanded", String(!filters.hidden));
-}
-
-function showFilters() {
-  for (const [select, options] of filterOptions) {
-    const value = select.value;
+function showFields() {
+  const scope = fields.kind.value || "text";
+  fields.title.disabled = mediaLabels.has(scope);
+  fields.title.parentElement.hidden = fields.title.disabled;
+  for (const [field, options] of filterOptions) {
     const available = options.filter((option) =>
-      !option.value || option.dataset.scopes.split(" ").includes(scope.value)
+      !option.value || option.dataset.scopes.split(" ").includes(scope)
     );
-    select.replaceChildren(...available);
-    select.value = available.some((option) => option.value === value) ? value : "";
-    select.disabled = available.length < 2;
-    select.parentElement.hidden = select.disabled;
+    const value = field.value;
+    (field.list || field).replaceChildren(...available);
+    field.disabled = !available.some((option) => option.value);
+    field.parentElement.hidden = field.disabled;
+    field.value = available.some((option) => option.value === value) ? value : "";
   }
-  toggle.hidden = [...filterOptions.keys()].every((select) => select.disabled);
-  expandFilters(!filters.hidden);
+}
+
+function filterOption(field, value) {
+  if (!value) return;
+  const options = [...(field.list || field).options];
+  return options.find((option) =>
+    option.dataset.key === value || option.dataset.aliases?.split(" ").includes(value)
+  ) || options.find((option) => option.value.toLowerCase() === value.toLowerCase());
+}
+
+// The advanced form writes the same query that a reader can type into the header.
+function buildQuery() {
+  const terms = [];
+  if (fields.kind.value) terms.push("kind:" + fields.kind.value);
+  for (const field of [fields.title, fields.body, ...filterOptions.keys()]) {
+    if (field.disabled || !field.value.trim()) continue;
+    let value = field.value.trim();
+    if (field.name === "event") value = filterOption(field, value)?.dataset.key || value;
+    terms.push(field.name + ":" + (field.name === "year" ? value : JSON.stringify(value)));
+  }
+  if (language.value !== "en") terms.push("lang:" + language.value);
+  if (fields.q.value.trim()) terms.push(fields.q.value.trim());
+  return terms.join(" ");
+}
+
+function fillForm(q) {
+  advanced.reset();
+  showFields();
+  // Read just the literal fields the form writes. Keep regular expressions,
+  // repeated fields and other hand-written syntax intact in Keywords.
+  const prefix = /^(kind|title|body|author|column|year|event|lang):(?:"((?:[^"\\]|\\.)+)"|([a-z0-9-]+))(?=\s|$)/;
+  const seen = new Set();
+  let rest = q;
+  while (rest) {
+    const match = prefix.exec(rest);
+    if (!match) break;
+    const [, name, phrase, word] = match;
+    const field = fields[name];
+    if (!field || field.disabled || seen.has(name)) break;
+    const value = phrase ? phrase.replace(/\\(["\\])/g, "$1") : word;
+    if (name === "kind") {
+      if (seen.size || ![...field].some((radio) => radio.value === value)) break;
+      field.value = value;
+      showFields();
+    } else {
+      if (field.options && ![...field.options].some((option) => option.value === value)) break;
+      field.value = field.list ? filterOption(field, value)?.value || value : value;
+    }
+    seen.add(name);
+    rest = rest.slice(match[0].length).trimStart();
+  }
+  fields.q.value = rest;
+}
+
+function showForm(open) {
+  view.hidden = open;
+  advanced.hidden = !open;
 }
 
 async function loadPage(state) {
@@ -136,76 +183,79 @@ async function loadPage(state) {
 
 function search() {
   current?.controller?.abort();
-  const request = {
-    q: input.value, lang: locale, scope: scope.value, sort: sort.value, filters: activeFilters(),
-  };
+  const query = new URLSearchParams(location.search);
+  sort.value = query.get("sort") || "relevance";
+  if (!sort.value) sort.value = "relevance";
+
+  // Older links stored the scope and directory slugs outside the query.
+  const scope = ["article", "titles", "video", "podcast"].includes(query.get("scope"))
+    ? query.get("scope") : "text";
+  const terms = [];
+  for (const [field, options] of filterOptions) {
+    const key = query.get(field.name);
+    if (!key) continue;
+    const option = options.find((item) => item.dataset.scopes?.split(" ").includes(scope) &&
+      ((item.dataset.key || item.value) === key || item.dataset.aliases?.split(" ").includes(key)));
+    if (option) terms.push(field.name + ":" + JSON.stringify(option.dataset.key || option.value));
+  }
+  if (query.get("q")?.trim()) terms.push(query.get("q"));
+  input.value = terms.join(" ");
+  const request = { q: input.value, lang: locale, scope, sort: sort.value };
   current = { request, page: 0 };
   results.replaceChildren();
   results.setAttribute("aria-busy", "false");
   more.hidden = true;
   status.textContent = "";
-  const empty = !request.q.trim() && !Object.keys(request.filters).length;
+  const empty = !request.q;
   sort.parentElement.hidden = empty;
-  tips.open = empty;
-  if (!empty) return loadPage(current);
+  cancel.hidden = empty;
+  showForm(empty);
+  if (empty) fillForm("");
+  else return loadPage(current);
 }
 
-function restoreQuery() {
-  const query = new URLSearchParams(location.search);
-  input.value = query.get("q") || "";
-  for (const control of [scope, sort]) {
-    const selected = query.get(control.name);
-    control.value = [...control.options].some((option) => option.value === selected)
-      ? selected : control.options[0].value;
-  }
-  language.value = locale;
-  showFilters();
-  for (const select of filterOptions.keys()) {
-    const value = query.get(select.name);
-    const match = [...select.options].find((option) =>
-      option.value === value || option.dataset.aliases?.split(" ").includes(value)
-    );
-    select.value = match?.value || "";
-  }
-  expandFilters(!input.value || Object.keys(activeFilters()).length > 0);
-  return search();
-}
-
-function updateQuery() {
-  const query = new URLSearchParams(activeFilters());
-  if (scope.value !== "text") query.set("scope", scope.value);
-  if (sort.value !== "relevance") query.set("sort", sort.value);
-  if (input.value.trim()) query.set("q", input.value);
-  const url = new URL(language.selectedOptions[0].dataset.path, location.origin);
-  url.search = query;
-  if (language.value !== locale) {
-    location.assign(url);
-    return;
-  }
-  if (location.href !== url.href) history.pushState(null, "", url);
-  return search();
-}
-
-form.addEventListener("submit", (event) => {
-  event.preventDefault();
-  updateQuery();
-});
 const languageNames = new Intl.DisplayNames(["en"], { type: "language" });
 for (const option of language.options) {
+  if (option.value === "any") continue;
   const name = languageNames.of(option.value);
   const label = name === option.value ? option.value.toUpperCase() : name;
   option.textContent = "transcriptsOnly" in option.dataset ? label + " (transcripts only)" : label;
 }
-toggle.addEventListener("click", () => expandFilters(filters.hidden));
-scope.addEventListener("change", () => {
-  showFilters();
-  updateQuery();
+advanced.addEventListener("input", (event) => {
+  if (event.target.name === "kind") showFields();
+  input.value = buildQuery();
 });
-language.addEventListener("change", updateQuery);
-sort.addEventListener("change", updateQuery);
-filters.addEventListener("change", updateQuery);
+advanced.addEventListener("submit", (event) => {
+  event.preventDefault();
+  input.value = buildQuery();
+  const url = new URL(language.selectedOptions[0].dataset.path, location.origin);
+  url.searchParams.set("q", input.value);
+  location.assign(url);
+});
+document.querySelector("#search-clear").addEventListener("click", () => {
+  fillForm("");
+  input.value = "";
+  fields.q.focus();
+});
+edit.addEventListener("click", () => {
+  fillForm(input.value);
+  showForm(true);
+  fields.q.focus();
+});
+cancel.addEventListener("click", () => {
+  input.value = current.request.q;
+  showForm(false);
+  edit.focus();
+});
+sort.addEventListener("change", () => {
+  const url = new URL(location.href);
+  if (sort.value === "relevance") url.searchParams.delete("sort");
+  else url.searchParams.set("sort", sort.value);
+  if (location.href !== url.href) history.pushState(null, "", url);
+  return search();
+});
 more.addEventListener("click", () => current.expired ? search() : loadPage(current));
-window.addEventListener("popstate", restoreQuery);
+window.addEventListener("popstate", search);
 window.addEventListener("pageshow", (event) => {
-  if (!event.persisted || results.getAttribute("aria-busy") === "true") restoreQuery();
+  if (!event.persisted || results.getAttribute("aria-busy") === "true") search();
 });
