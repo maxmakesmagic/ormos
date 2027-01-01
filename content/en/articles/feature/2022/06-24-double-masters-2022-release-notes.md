@@ -81,7 +81,7 @@ Compiled by Jess Dunks
 Document last modified April 4, 2022
 
 **PDF Download Links:**  
-[English](http://media.wizards.com/2022/downloads/2X2_Release_Notes/EN_MTG2X2_Release%20Notes_20220418.pdf) | [中国话,汉语;中文](http://media.wizards.com/2022/downloads/2X2_Release_Notes/CS_MTG2X2_Release%20Notes_20220418.pdf) | [Français](http://media.wizards.com/2022/downloads/2X2_Release_Notes/FR_MTG2X2_Release%20Notes_20220418.pdf) | [Deutsch](http://media.wizards.com/2022/downloads/2X2_Release_Notes/DE_MTG2X2_Release%20Notes_20220418.pdf) | [日本語](http://media.wizards.com/2022/downloads/2X2_Release_Notes/JP_MTG2X2_Release%20Notes_20220418.pdf)
+[English](https://media.ormos.uk/09/59/09598b7b77b0ee3bcc29fc7e2342b66b66f44b08f0a6dcb3bbc6dacfef879979.pdf) | [中国话,汉语;中文](https://media.ormos.uk/36/9c/369c07ac44cd72cc0b2cb7e8acda274559db0cb2d9483ce38af7a0fdb38da36e.pdf) | [Français](https://media.ormos.uk/fa/79/fa79d2a18765f570b63dd01e366a3517b72c5f8e55b0cfde665382cfc80f0d4e.pdf) | [Deutsch](https://media.ormos.uk/49/2c/492cde218427fd18f273d2516da35a300864a428d85cb1a4911105143accbf74.pdf) | [日本語](https://media.ormos.uk/0d/d5/0dd5e9496510302d47e9e0d838644f0e0e01dc632a3fd8a78a5485ebd99a3648.pdf)
 
 The Release Notes include information concerning the release of a new *Magic: The Gathering* set, as well as a collection of clarifications and rulings involving that set's cards. As future sets are released, updates to the *Magic* rules may cause some of this information to become outdated. Go to [Magic.Wizards.com/Rules](https://web.archive.org/web/20220624000000/https://magic.wizards.com/rules) to find the most up-to-date rules.
 

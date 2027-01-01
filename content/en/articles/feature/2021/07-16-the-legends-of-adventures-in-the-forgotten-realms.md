@@ -234,7 +234,7 @@ Vrondiss hopes to earn fortune and glory on his adventures. As a member of the b
 
 # Heroes—Brimstone Angels
 
-Learn more about these legendary characters in author Erin M. Evans' *Brimstone Angels* series: *Brimstone Angels*, *Brimstone Angels: Lesser Evils*, *The Adversary*, *Fire in the Blood*, *Ashes of the Tyrant*, and *The Devil You Know*. Also see [Farideh](https://media.wizards.com/2014/downloads/dnd/MM_Farideh.pdf) on [dnd.wizards.com](https://web.archive.org/web/20210716000000/https://dnd.wizards.com/).
+Learn more about these legendary characters in author Erin M. Evans' *Brimstone Angels* series: *Brimstone Angels*, *Brimstone Angels: Lesser Evils*, *The Adversary*, *Fire in the Blood*, *Ashes of the Tyrant*, and *The Devil You Know*. Also see [Farideh](https://media.ormos.uk/29/9b/299bcf35ae96920dfcc729d2e08ca37718a8e4cba0a8a47980de66259be9ee29.pdf) on [dnd.wizards.com](https://web.archive.org/web/20210716000000/https://dnd.wizards.com/).
 
 **Farideh, Devil's Chosen**
 
@@ -252,7 +252,7 @@ Lorcan is a cambion, the offspring of a fiend and a human. As a way of gaining i
 
 # Heroes—Legends of Baldur's Gate
 
-Learn more about these legendary characters in IDW's *Legends of Baldur's Gate* comic. Also check out *Idle Champions of the Forgotten Realms*, or bring them to life in your D&D game with [character sheets](http://media.wizards.com/2017/dnd/dragon/DnDFGF_CharacterSheets.pdf) for these three and their other companions.
+Learn more about these legendary characters in IDW's *Legends of Baldur's Gate* comic. Also check out *Idle Champions of the Forgotten Realms*, or bring them to life in your D&D game with [character sheets](https://media.ormos.uk/05/d3/05d39df4fb206b8ad9ed15096ccb1e7274cc3bdba1a5b1bde740b8162d3e6619.pdf) for these three and their other companions.
 
 Minsc was introduced in the *Baldur's Gate* video games and has appeared in a variety of other places. His most recent appearance in a card game was in *Dungeon Mayhem: Battle for Baldur's Gate*.
 

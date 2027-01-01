@@ -93,7 +93,7 @@ Registration for the Grand Prix main event closes Friday night. There will be no
 
 The main tournament at Grand Prix Mexico City is open to *Magic* players of all ages.
 
-Players must have a signed waiver and consent form to compete at Grand Prix Mexico City. Forms can be [downloaded here](http://media.wizards.com/2016/docs/MTG_GP_Waiver_2017.pdf) and will be available on-site. Minors must have a parent of guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions.
+Players must have a signed waiver and consent form to compete at Grand Prix Mexico City. Forms can be [downloaded here](https://media.ormos.uk/d5/0a/d50a98585c92441cb9784fc8242e6a9e409c5c370368050bc9a49337b2db697b.pdf) and will be available on-site. Minors must have a parent of guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions.
 
 *   Players should review the [*Magic* Tournament Rules](https://web.archive.org/web/20221023030824/http://wpn.wizards.com/en/document/magic-gathering-tournament-rules) for the rules specific to Team Tournaments, paying particular attention to the following sections:
 

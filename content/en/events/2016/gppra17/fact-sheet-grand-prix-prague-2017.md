@@ -99,7 +99,7 @@ Registration for the Grand Prix main event closes Friday night. There will be no
 
 The main tournament at Grand Prix Prague is open to *Magic* players of all ages.
 
-Players must have a signed waiver and consent form to compete at Grand Prix Prague. Forms can be [downloaded here](http://media.wizards.com/2016/docs/MTG_GP_Waiver_2017.pdf) and will be available on-site. Minors must have a parent of guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions.
+Players must have a signed waiver and consent form to compete at Grand Prix Prague. Forms can be [downloaded here](https://media.ormos.uk/d5/0a/d50a98585c92441cb9784fc8242e6a9e409c5c370368050bc9a49337b2db697b.pdf) and will be available on-site. Minors must have a parent of guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions.
 
 *   *Kaladesh*/*Aether Revolt* [Limited](https://web.archive.org/web/20220707174529/http://magic.wizards.com/en/gameinfo/gameplay/formats/sealeddeck)
 *   Day One: Sealed Deck

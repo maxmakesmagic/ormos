@@ -128,4 +128,4 @@ I would. Thank you, and I hope you enjoy *Gatecrash: The Secretist, Part Two*.
 
 ![](https://i.ormos.uk/f8/3c/f83c69df727cb5808cb0962aeb6154c241b29c9cb44a6a5d4b9d8abb8afb276f.jpg)
 
-**[Download a Sample Chapter](http://media.wizards.com/images/magic/merchandise/ebooks/The_Secretist_Part2_CH1.pdf)**
+**[Download a Sample Chapter](https://media.ormos.uk/cf/cb/cfcb7546942a94f89bad9e4c1bc73c750915838392ddd3da1bb499222770ad80.pdf)**

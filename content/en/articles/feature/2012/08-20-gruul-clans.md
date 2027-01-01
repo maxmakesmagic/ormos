@@ -115,7 +115,7 @@ Wizards invites you to ask us whatever questions you may have about using the Wi
 
 Thank you in advance for your cooperation with this Guild Kit Policy.
 
-[Download the Gruul Fan Kit](http://media.wizards.com/images/magic/tcg/resources/fankits/Gruul.zip)
+[Download the Gruul Fan Kit](https://media.ormos.uk/57/ff/57fff23774c5794d0960afc35548a3cbb46ad2530610ffd94f36bfa5c113bba1.zip)
 
 Gruul:EN
 

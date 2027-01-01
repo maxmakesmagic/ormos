@@ -115,7 +115,7 @@ Wizards invites you to ask us whatever questions you may have about using the Wi
 
 Thank you in advance for your cooperation with this Guild Kit Policy.
 
-[Download the Simic Fan Kit](http://media.wizards.com/images/magic/tcg/resources/fankits/Simic.zip)
+[Download the Simic Fan Kit](https://media.ormos.uk/a9/58/a95801cac3b8b738a3049a5bb946e359ba728d5c89d3a2396b961d09bdbbac53.zip)
 
 Simic:EN
 

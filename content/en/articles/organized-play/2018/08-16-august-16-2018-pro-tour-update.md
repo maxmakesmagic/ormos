@@ -67,7 +67,7 @@ Here's what we'll cover today:
 
 *   The first Pro Tour in 2019 will be February 22–24 in Cleveland, Ohio, United States. The format will be announced eight to twelve weeks prior to the tournament.
 *   Achieving a level in the Pro Club will now grant you that level for two cycles, rather than one.
-*   Team Series rules have been [posted here](https://media.wizards.com/2018/downloads/2018-19_Team%20Series_Eligibility_and_Rules.pdf), including updates to invites for the Top 8 teams.
+*   Team Series rules have been [posted here](https://media.ormos.uk/87/93/8793ae606152f5ad6afcf62a8ee2712f89970de1eb3a73a4dcaede1be0b61f1e.pdf), including updates to invites for the Top 8 teams.
 *   The full Pro Tour schedule will be announced in early September on [Weekly MTG](/podcasts/e20e289d7653cb2301a8220751dc0addc74e7dfbf06692aa7b875c36785fc35f).
 *   We will be hiring three pro players as advisers to help us work on more details for next season and beyond.
 
@@ -81,7 +81,7 @@ This change starts with statuses gained by the end of the 2017–18 season. So, 
 
 # Team Series Rules
 
-You can find updated Team Series rules [posted here](https://media.wizards.com/2018/downloads/2018-19_Team%20Series_Eligibility_and_Rules.pdf). There are two items in particular we want to highlight.
+You can find updated Team Series rules [posted here](https://media.ormos.uk/87/93/8793ae606152f5ad6afcf62a8ee2712f89970de1eb3a73a4dcaede1be0b61f1e.pdf). There are two items in particular we want to highlight.
 
 The Top 8 teams after the third Pro Tour in the 2018–19 season (the second Pro Tour of calendar year 2019) will receive invites and airfare to the fourth Pro Tour of the season. This is not actually a change in rules, but we wanted to call it out because the Top 16 were invited this past season due to the special nature of Pro Tour 25th Anniversary.
 

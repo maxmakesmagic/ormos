@@ -76,7 +76,7 @@ With [Saheeli and Huatli's story available already](/en/articles/magic-story/202
 
 ![SLD Pride Savor the Moment](https://media.wizards.com/2022/images/daily/en_4hrBH2CfP0.png)
 
-Below is the interview featured in the zine, formatted for DailyMTG. (The way it appears in [the zine is a treat you'll want to see for yourself today](https://media.wizards.com/2022/downloads/sld_pridezine/SLD_PrideZine_J9Q6qnF7vm.pdf)!)
+Below is the interview featured in the zine, formatted for DailyMTG. (The way it appears in [the zine is a treat you'll want to see for yourself today](https://media.ormos.uk/d2/8e/d28e80831ba8a5964777df946b212871060f11ed5d2a83f956973127af3c2ea6.pdf)!)
 
 * * *
 

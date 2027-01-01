@@ -68,7 +68,7 @@ We introduced the [Battle the Horde](/en/articles/arcana/2013/11-26-battle-the-h
 
  
 
-> **Multiplayer rules:** Follow the rules as printed [on the playmat](http://media.wizards.com/images/magic/daily/arcana/EN_9lakm7zfyxoe.pdf) for the Minotaur deck. All players facing the Minotaurs will have a shared life total of 20 life. For each additional player in the game the Minotaur deck flips an additional card. So if you and a friend are facing the horde, each turn the Minotaur deck flips three cards.
+> **Multiplayer rules:** Follow the rules as printed [on the playmat](https://media.ormos.uk/5e/4a/5e4a47d1512e43fb7d40c6ce676c2ce5174d04c56b37539e642e08907ed28d16.pdf) for the Minotaur deck. All players facing the Minotaurs will have a shared life total of 20 life. For each additional player in the game the Minotaur deck flips an additional card. So if you and a friend are facing the horde, each turn the Minotaur deck flips three cards.
 
 Now be sure to battle the horde and collect the next hero card for your Hero's Path! And if you really enjoy beating down on the Minotaur horde, you can even talk to your store about purchasing your own copy of the deck.
 

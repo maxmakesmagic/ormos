@@ -100,7 +100,7 @@ Jace, the mind-reading mage with a penchant for uncovering secrets he shouldn't 
 
 This novella is called *The Secretist*, and it's being released in eBook form in three parts. The first part is called ***Return to Ravnica: The Secretist Part One*** , and it's [available now](/en/articles/feature/2012/09-13-magic-the-gathering-ebooks).
 
-If you'd like to read an introductory sample of Part One, you can read it right here: [Free Sample](http://media.wizards.com/images/magic/merchandise/ebooks/The_Secretist_Part1_CH1.pdf)!
+If you'd like to read an introductory sample of Part One, you can read it right here: [Free Sample](https://media.ormos.uk/5a/32/5a32fba1cdda5782de0c24257f9eb6d6e7f1e00675d420e55c2370a613497bf3.pdf)!
 
 If you'd like to read all of Part One, check it out at any of these eBook retailers:
 

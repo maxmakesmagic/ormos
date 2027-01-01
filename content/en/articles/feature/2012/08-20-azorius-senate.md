@@ -115,7 +115,7 @@ Wizards invites you to ask us whatever questions you may have about using the Wi
 
 Thank you in advance for your cooperation with this Guild Kit Policy.
 
-[Download the Azorius Fan Kit](http://media.wizards.com/images/magic/tcg/resources/fankits/Azorius.zip)
+[Download the Azorius Fan Kit](https://media.ormos.uk/4e/01/4e0169f2c4851d340d415fb68467b61ad4cd6be091d1f001b1262ce86123a954.zip)
 
 Azorius:EN
 

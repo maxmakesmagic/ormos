@@ -73,4 +73,4 @@ One last reminder from Wizards' legal. We love to see all the amazingly creative
 
 Thank you in advance for your cooperation with this Policy.
 
-[ACCEPT AND DOWNLOAD](http://media.wizards.com/2016/downloads/SOI_Fankit.zip)
+[ACCEPT AND DOWNLOAD](https://media.ormos.uk/73/29/73298f32dc799e29e5bb79c5e8517d252246c818b01747e44fea09dab109ef33.zip)

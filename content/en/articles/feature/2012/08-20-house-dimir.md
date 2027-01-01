@@ -115,7 +115,7 @@ Wizards invites you to ask us whatever questions you may have about using the Wi
 
 Thank you in advance for your cooperation with this Guild Kit Policy.
 
-[Download the Dimir Fan Kit](http://media.wizards.com/images/magic/tcg/resources/fankits/Dimir.zip)
+[Download the Dimir Fan Kit](https://media.ormos.uk/74/90/749094d46de7cde2483a8b15019ec8bb8ae304b635b005ef2afb9218d706c6fb.zip)
 
 Dimir:EN
 

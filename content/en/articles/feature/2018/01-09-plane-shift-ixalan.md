@@ -74,7 +74,7 @@ render_recovery: []
 
 —*Captain Lannery Storm*
 
-[![](https://i.ormos.uk/40/b3/40b3336f2d4e2adf5172046872b83b0293acbedff9c3a5bca55e4454a3e41806.png)](https://media.wizards.com/2018/downloads/magic/plane-shift_ixalan.pdf)
+[![](https://i.ormos.uk/40/b3/40b3336f2d4e2adf5172046872b83b0293acbedff9c3a5bca55e4454a3e41806.png)](https://media.ormos.uk/56/c0/56c0f5a90d4c396b88358fc2156f3dd14e29eb0cc77d344246747403dd85a411.pdf)
 
 Four mighty peoples face off in a desperate search for a legendary city of gold, hidden deep in the heart of Ixalan. Will you join the vampires of the Legion of Dusk in their march of conquest? Will you stand with the folk of the Sun Empire—and the dinosaurs that serve them—in defending their lands and heritage? Will you join the cunning merfolk of the River Heralds to trick and misdirect the invaders within the great forests? Or will you sail the Stormwreck Sea with the pirates of the Brazen Coalition, seeking plunder and power?
 

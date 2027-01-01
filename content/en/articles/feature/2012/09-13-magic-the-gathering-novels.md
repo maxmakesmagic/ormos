@@ -74,7 +74,7 @@ Once buried in past, the code resurfaces as Ravnica's power-hungry mage guilds, 
 
 Jace knows that he can't crack the code on his own, not while the guilds task teams of mages to unravel the mysteries, but he also knows that the danger of the quest is too great to include his friends. As the mystery begins to unravel, the choice may not be his alone.
 
-[**Download Sample Chapter**](http://media.wizards.com/images/magic/merchandise/ebooks/The_Secretist_Part1_CH1.pdf)
+[**Download Sample Chapter**](https://media.ormos.uk/5a/32/5a32fba1cdda5782de0c24257f9eb6d6e7f1e00675d420e55c2370a613497bf3.pdf)
 
 [Buy on Kindle](http://www.amazon.com/Return-Ravnica-Secretist-Part-ebook/dp/B009MYB82Y/) | [Buy on Nook](http://www.barnesandnoble.com/w/return-to-ravnica-doug-beyer/1113498102) | [Buy on Google Play](https://play.google.com/store/books/details/Doug_Beyer_Return_to_Ravnica?id=_bg8MXK51DIC&feature=search_result#?t=W251bGwsMSwyLDEsImJvb2stX2JnOE1YSzUxRElDIl0)
 

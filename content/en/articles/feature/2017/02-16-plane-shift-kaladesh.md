@@ -65,7 +65,7 @@ render_recovery: []
 —*Herald of the Inventors' Fair*  
   
 
-[![](https://i.ormos.uk/3f/03/3f03eb6a09d5aa9035911b2ba709537cea922fe49d02dee1b8c870b14d71b252.png)](http://media.wizards.com/2017/downloads/magic/Plane-Shift_Kaladesh.pdf)
+[![](https://i.ormos.uk/3f/03/3f03eb6a09d5aa9035911b2ba709537cea922fe49d02dee1b8c870b14d71b252.png)](https://media.ormos.uk/c5/13/c51384aaa614058a8600b2879437fe68e082f57a8d161ca5c25b269658eaf906.pdf)
 
 If the optimism, innovation, and spirit of creativity pervading the world of Kaladesh kindled your drive for adventure, we have what you're looking for. If *The Art of Magic: The Gathering—Kaladesh* made you long to experience the aether-swept landscapes and brilliant inventions of *Magic*'s latest plane for yourself, these pages have what you need. Like a renegade inventor tinkering in a secluded workshop, author James Wyatt has crafted a set of rules to bring your *Dungeons & Dragons* adventures to life on Kaladesh, including new races, new monsters, and a distinctly aether-flavored take on crafting the marvelous and ingenious magic items that define this plane.
 

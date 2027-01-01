@@ -174,7 +174,7 @@ Sunday
 
 *   Planeswalker Points Multiplier 12x (Lifetime Total only), REL: Professional
 *   Players are required to use the same Modern deck for Day One, Day Two, and the Top 8 playoff
-*   Players are responsible for knowing all DCI rules and [professional tournament rules](http://media.wizards.com/2015/images/daily/Professional_Tournament_Rules_2015-01-13.pdf)
+*   Players are responsible for knowing all DCI rules and [professional tournament rules](https://media.ormos.uk/19/b4/19b4e01480fb31a4ae3bac6e22afe2445f154c913ac788a5f9b54e936e3cda11.pdf)
 
 Players are responsible for bringing their own appropriate counters or tokens.
 

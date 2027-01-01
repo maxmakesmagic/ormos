@@ -103,7 +103,7 @@ Compiled by Mark Rosewater and Jess Dunks
 Document last modified: October 7, 2022
 
 **PDF Download Links:**  
-[English](http://media.wizards.com/2022/downloads/UNF_Release_Notes/EN_MTGUNF_ReleaseNotes_20221007.pdf)
+[English](https://media.ormos.uk/c1/4f/c14f3f2ecee80ff0a92cb9c360ea56548ff94d0449ef57ddeb24e08a0fd43001.pdf)
 
 The Release Notes include information concerning the release of a new *Magic: The Gathering* set, as well as a collection of clarifications and rulings involving that set's cards. They are intended to make playing with the new cards more fun by clearing up the common misconceptions and confusion inevitably caused by new mechanics and interactions. As future sets are released, updates to the *Magic* rules may cause some of this information to become outdated. Go to [Magic.Wizards.com/Rules](https://web.archive.org/web/20221007000000/http://magic.wizards.com/rules) to find the most up-to-date rules.
 

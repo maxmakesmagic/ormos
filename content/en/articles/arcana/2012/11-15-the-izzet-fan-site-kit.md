@@ -111,4 +111,4 @@ Thank you in advance for your cooperation with this Guild Kit Policy.
 
 In fact, all ten guilds have fan kits, and they're all available on the guild [Fan Kit page](https://web.archive.org/web/20140218115654/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/guilds/fankits). But this is Izzet week, so they get special treatment. You can download all 35MB of the Izzet Fan Kit on this page. In fact, right here:
 
-[Download the Izzet Fan Kit](http://media.wizards.com/images/magic/tcg/resources/fankits/Izzet.zip).
+[Download the Izzet Fan Kit](https://media.ormos.uk/0e/9a/0e9a12766c31a6cb6f083f79b10d2eafadfe5c39fe2acbfe1ad04e62c3f62afc.zip).

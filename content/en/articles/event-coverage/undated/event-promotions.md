@@ -223,28 +223,28 @@ Download the PDF
 
 ### 
 
-[More](https://media.wizards.com/2020/downloads/promo_packs/M21_Promo_Pack_06202020.pdf)
+[More](https://media.ormos.uk/95/bc/95bc4b52fd77bdab9a5cf7eede8edf31350f3f6268ddc8514e7d2e6c99562aa7.pdf)
 
 *   [Overview](#product-parade-item_1-overview)
 
 ### 
 
-[More](https://media.wizards.com/2020/downloads/promo_packs/IKO_Promo_Pack_04172020.pdf)
+[More](https://media.ormos.uk/96/c1/96c1045c886bed1d53fc5877d2969fd05562bd14ff26976818b45de9a92d5139.pdf)
 
 *   [Overview](#product-parade-item_2-overview)
 
 ### 
 
-[More](https://media.wizards.com/2020/downloads/promo_packs/THB_Promo_Pack_01202020.pdf)
+[More](https://media.ormos.uk/92/9f/929f9f8a47e0477fe986bcf05e0f0627eea6d49505dacb6e5f5cd708ed355bff.pdf)
 
 *   [Overview](#product-parade-item_3-overview)
 
 ### 
 
-[More](https://media.wizards.com/2019/downloads/promo_packs/ELD_Promo_Pack_10022019.pdf)
+[More](https://media.ormos.uk/93/84/9384a9339821503e032acd8f5970e557edc463cbfa00233275ae1b7bdaead936.pdf)
 
 *   [Overview](#product-parade-item_4-overview)
 
 ### 
 
-[More](https://media.wizards.com/2019/downloads/promo_packs/M20_Promo_Pack_08162019.pdf)
+[More](https://media.ormos.uk/06/89/0689a8911a4a7b9d9383ce51de6e7d05bf81bbde6d36cb76b8747098c4a63377.pdf)

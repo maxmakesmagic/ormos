@@ -105,7 +105,7 @@ In addition, by coming to the Pro Tour and entering into a drawing, you'll have 
 *   *Entry tickets will be available beginning at 10:00 a.m. Friday, August 1, until 2:30 p.m. Sunday, August 3, at the Event Host desk located at the front of the tournament hall. During those hours, attendees may submit one entry ticket per hour.*
 *   *There is no limit to the total number of entry tickets submitted; odds of winning depend on total entries received.*
 *   *The drawing for the ten art prizes will be on Sunday, August 3, at 3:00 p.m., local time. You **must** be present to win.*
-*   *[Click here](http://media.wizards.com/2014/docs/PT_M15_Live_Art_drawing_Official_Rules.pdf) to download the official rules.*
+*   *[Click here](https://media.ormos.uk/5a/28/5a287a4069049789f9a5c1a7de2e49d7467fcb3e4205ca50ba119933371ee391.pdf) to download the official rules.*
 
 Pro Tour Exclusives
 

@@ -131,7 +131,7 @@ The Extra Life team will email you the codes within one week after the end of th
 
 **How should I promote my team?**
 
-Promote your team in your content! You can find Extra Life graphics, overlay options, and a variety of other assets [here](https://www.extra-life.org/index.cfm?fuseaction=cms.page&id=1091). You can download our *Magic* Extra life creator package [here](http://media.wizards.com/2019/company/ExtraLife/ExtraLife.zip).
+Promote your team in your content! You can find Extra Life graphics, overlay options, and a variety of other assets [here](https://www.extra-life.org/index.cfm?fuseaction=cms.page&id=1091). You can download our *Magic* Extra life creator package [here](https://media.ormos.uk/98/d7/98d7b28c1de65897f24912b4fdb9564fe7957c20da10ace45f06ef6dcd61eaec.zip).
 
 There are tons of fun ways to promote your team and your fundraising efforts! Make sure to bring it up consistently in your content and to update your overlay. Post about your campaign on social media! You can run other giveaways alongside our fundraising or rewards for your community if you hit certain goals, like specialty streams.
 
