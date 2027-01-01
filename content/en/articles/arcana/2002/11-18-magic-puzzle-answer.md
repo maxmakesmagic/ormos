@@ -61,95 +61,7 @@ archive_source:
   captured_at: '2008-05-03 19:01:16+00'
   template: classic_asp
   sha256: e5e5764f84ec86d53699a26cc6359c547a5072a1b5b1f823ed8fec2969c5d294
-render_recovery:
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Contested_Cliffs')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Contested Cliffs
-  occurrences: 5
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Goblin_Pyromancer')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Goblin Pyromancer
-  occurrences: 2
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Tranquil_Thicket')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Tranquil Thicket
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Threaten')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Threaten
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Krosan_Groundshaker')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Krosan Groundshaker
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Goblin_Sledder')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Goblin Sledder
-  occurrences: 2
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Charging_Slateback')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Charging Slateback
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Riptide_Biologist')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Riptide Biologist
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Sparksmith')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Sparksmith
-  occurrences: 2
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Elven_Riders')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Elven Riders
-  occurrences: 3
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Venomspout_Brackus')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Venomspout Brackus
-  occurrences: 1
+render_recovery: []
 ---
 If you haven't worked through the **Magic** Puzzle that went up on Friday, click **[here](/en/articles/arcana/2002/11-15-magic-puzzle)**. The answer appears below.
 
@@ -177,7 +89,7 @@ If you haven't worked through the **Magic** Puzzle that went up on Friday, click
 
 The thing to remember is that you need to deal with both the Groundshaker and the Riders this turn. Here is the answer.
 
-1.   <figure class="card-frame"><a><img alt="Contested Cliffs" src="https://i.ormos.uk/b4/f7/b4f72a7bb7be52db05046df4bc89b14c5e41b23f7f89c6b5fa91ea2650eee3d1.jpg"></a></figure>
+1.   <figure class="card-frame"><a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contested+Cliffs"><img alt="Contested Cliffs" src="https://i.ormos.uk/b4/f7/b4f72a7bb7be52db05046df4bc89b14c5e41b23f7f89c6b5fa91ea2650eee3d1.jpg"></a></figure>
 
      Put the cards back on top of your library so [Contested Cliffs](https://web.archive.org/web/20021118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contested+Cliffs) is on top and [Goblin Pyromancer](https://web.archive.org/web/20021118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Pyromancer) is second. (You won't get to the other two cards.)
 2.   Tap a forest for ![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) and cycle [Tranquil Thicket](https://web.archive.org/web/20021118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tranquil+Thicket). You draw [Contested Cliffs](https://web.archive.org/web/20021118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contested+Cliffs).

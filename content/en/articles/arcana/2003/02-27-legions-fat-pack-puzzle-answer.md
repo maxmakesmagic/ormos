@@ -69,135 +69,7 @@ archive_source:
   captured_at: '2008-05-03 19:07:47+00'
   template: classic_asp
   sha256: 06b7c2bd0b2be9e1543317c85df7710d817998d3fdd0c1afb430d2230a5a91f0
-render_recovery:
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Aven_Warhawk')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Aven Warhawk
-  occurrences: 6
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Grand_Coliseum')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Grand Coliseum
-  occurrences: 3
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Echo_Tracer')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Echo Tracer
-  occurrences: 4
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Crookclaw_Elder')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Crookclaw Elder
-  occurrences: 2
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Riptide_Mangler')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Riptide Mangler
-  occurrences: 9
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Chromeshell_Crab')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Chromeshell Crab
-  occurrences: 5
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Airdrop_Condor')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Airdrop Condor
-  occurrences: 2
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Aven_Envoy')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Aven Envoy
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Gravel_Slinger')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Gravel Slinger
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Gustcloak_Harrier')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Gustcloak Harrier
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Keeneye_Aven')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Keeneye Aven
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Screeching_Buzzard')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Screeching Buzzard
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Sootfeather_Flock')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Sootfeather Flock
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Stoic_Champion')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Stoic Champion
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Mistform_Mutant')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Mistform Mutant
-  occurrences: 4
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Primoc_Escapee')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Primoc Escapee
-  occurrences: 1
+render_recovery: []
 ---
 * * *
 
@@ -205,7 +77,7 @@ If you haven't tried your hand at the puzzle from the *Legions* Fat Pack, do so 
 
 ### Puzzle Solution:
 
-1.   <figure class="card-frame"><a><img alt="Aven Warhawk" src="https://i.ormos.uk/37/ca/37ca4a38641266101b57aa1c6f375047cb810b9d32a175adb0b13909d0db343e.jpg"></a></figure>
+1.   <figure class="card-frame"><a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Warhawk"><img alt="Aven Warhawk" src="https://i.ormos.uk/37/ca/37ca4a38641266101b57aa1c6f375047cb810b9d32a175adb0b13909d0db343e.jpg"></a></figure>
 
      Tap six swamps, six islands, and nine plains to add six black, six blue, and nine white mana to your mana pool. (All but six blue and one white will be used as generic mana. You’re left with two swamps, an island, and a [Grand Coliseum](https://web.archive.org/web/20030227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Coliseum) untapped.)
 2.   Spend one blue and two generic mana to turn [Echo Tracer](https://web.archive.org/web/20030227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echo+Tracer) face up. When [Echo Tracer](https://web.archive.org/web/20030227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echo+Tracer) is turned face up, return [Aven Warhawk](https://web.archive.org/web/20030227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Warhawk) to your hand.
