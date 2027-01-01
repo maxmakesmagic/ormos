@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-11-27 03:29:38+00'
   template: drupal
   sha256: 7a41cd81a0de83d6e91c2675b24e8448efd3079328de0c1ae82273af3c831b42
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Whenever a new set comes out there are plenty of cards that don't get the kind of respect they deserve. I remember drafting at the *Ravnica* Prerelease and seeing [Halcyon Glaze](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Halcyon+Glaze)s and [Mark of Eviction](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mark+of+Eviction)s go 15th pick before they found their homes in people sideboards, never to see the light of day ever again. Two weeks later, [Halcyon Glaze](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Halcyon+Glaze) and [Mark of Eviction](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mark+of+Eviction) were both considered easy first picks.
 

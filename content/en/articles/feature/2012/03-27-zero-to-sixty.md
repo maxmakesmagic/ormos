@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-06 03:55:58+00'
   template: drupal
   sha256: 9a0e4c54751c48c3a89135f4fe72c57526757a1f15bdf9221ec398582bd418ca
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to ReConstructed!
 

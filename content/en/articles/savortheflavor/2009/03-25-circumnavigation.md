@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-15 22:07:49+00'
   template: drupal
   sha256: 3dbb65b2f5829f3d4eea75e4e912f3c497245904669f9a09c8fd2b1030bdf278
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 It's a strange time for the mages of Alara. As the war between the shards proceeds on all fronts, the study of magic deepens rapidly. New revelations have bred new magical specialties. Mages' new insight into their enemies has honed their spellcraft into tailor-made, shard-hating weaponry.
 

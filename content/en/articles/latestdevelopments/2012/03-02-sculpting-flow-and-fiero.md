@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-27 05:47:34+00'
   template: drupal
   sha256: cd7615ce358494389bdb819690be4986bde6ce87b3e75221eff3e018204118b0
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Occasionally, at some kind of conference or expo or gathering or what-have-you, somebody asks me to take off my goofy **Magic**-developer-dragon hat (you should check it out sometime?it's sorta like Mickey's in Fantasia, only "edgier," in accordance with our style guide) and speak in broader strokes about game design as an intellectual discipline. Today, I want to do something similar.
 

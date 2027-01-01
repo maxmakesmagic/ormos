@@ -57,11 +57,6 @@ archive_source:
   captured_at: '2021-10-24 00:51:29+00'
   template: drupal
   sha256: 100ecc90a1db66d85ca61dd1270759355b8e43b461f02d037f941718c7dfe38f
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 If you were at the **Magic** panel at San Diego Comic Con this weekend, you already know this. But if you weren't, you may be interested to know that **Magic**'s February 2013 set, code-named "Line," is called *Gatecrash*.
 

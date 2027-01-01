@@ -83,10 +83,6 @@ archive_source:
   template: contentful
   sha256: 768727b4e241450d72a10b395df500c1f9e9370f2a39c45bb45633af82e6ac70
 render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 - code: unsupported_embedded_media
   element: embed
   target: http://www.youtube.com/v/LdDXMG9jvwg?fs=1amp;amp;hl=en_USamp;amp;rel=0

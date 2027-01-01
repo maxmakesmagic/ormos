@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-17 12:39:05+00'
   template: drupal
   sha256: ffec4cff2499612791c58f712bafcbae31809708816e56ec5501ef89f6af9453
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 In the benighted, vampire-afflicted province of Stensia, there was a man called Traft, and the creatures of the night feared him.
 

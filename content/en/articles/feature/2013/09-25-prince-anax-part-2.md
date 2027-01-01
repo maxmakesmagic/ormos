@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2024-05-18 03:46:45+00'
   template: contentful
   sha256: 9c4cdc8a24bcf846b02704fd9b3f1bacc2289b6e34c0fc619c3563c8463d67fe
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *(Read [Part 1 here](https://web.archive.org/web/20130925000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/ur/265).)*
 

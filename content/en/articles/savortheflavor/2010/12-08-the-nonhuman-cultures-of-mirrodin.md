@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-01-29 05:30:04+00'
   template: drupal
   sha256: 0e8ca7f8bd1f70d45b7b9a3a7616f74831e24213fecc821368b895df8d2bd8a2
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 A few weeks ago we talked about The Human Cultures of Mirrodin ([here](https://web.archive.org/web/20101208000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/117), for those that missed it), those five color-aligned tribes that represent humanity on the plane. Today we crack open the Scars of Mirrodin style guide once again to study those Mirrodin humanoids who are not human—the leonin and loxodons, the vedalken, the nim, the goblins, and the elves. These nonhuman humanoids, plus the humans we read about before—plus a smattering of myr, golems, and a few other artifact creatures—represent the sum total of those beings we call Mirrans. Future archaeologists and planeswalking historians, take note—this represents the last collection of knowledge about Mirrodin's cultures from a time before the full-scale planar war. Even at the point of these early writings, many of these cultures were beginning to show changes due to the incursion of Phyrexia—and soon, none will escape the realities of war.
 

@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-10-20 04:35:20+00'
   template: drupal
   sha256: 193e0c06fd0e2301b6172d20a61912525891259aa0a7710a020163b722d2c043
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 It's time to get our hands dirty. The dust has settled on the initial wave of *Gatecrash* action and now we have real information to work with. I have been tirelessly drafting on **Magic Online**, searching for the perfect deck. I make this sacrifice for you, dear reader, and in the next few columns I'll be sharing some of what I have found. 
 

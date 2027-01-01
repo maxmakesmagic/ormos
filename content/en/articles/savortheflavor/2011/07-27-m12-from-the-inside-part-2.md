@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-26 20:50:45+00'
   template: drupal
   sha256: d992f4960e46c041ed1fe54a174e1fc4a1229c20aa0e6a4e414b79b1c2793e05
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 A fortnight ago, we were nibbling on the freshly-baked batch of cards from the ***Magic** 2012* Core Set, and I was opening up my recipe box to [tell you the tales](/en/articles/savortheflavor/2011/07-13-m12-from-the-inside-part-1) of what went into each one. Today we complete our review of this year's core set from the point of view of a flavor-obsessed M12 designer .
 

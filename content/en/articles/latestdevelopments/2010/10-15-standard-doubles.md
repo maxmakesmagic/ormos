@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-30 18:47:30+00'
   template: drupal
   sha256: 12d4af4d74875f906ea1f6da38f073259dc1e8bb4e26ab291ef52fd1a3dc9325
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 This past weekend was an exciting one for the **Magic** development team. For many years, whether run by us or by independent tournament organizers, the State Championships has been the first large-scale debut of a new Standard format after a big set release. This year's State Championships was this past weekend, and it was the first time we got to see the results of all our work on Constructed with *Scars of Mirrodin*.
 

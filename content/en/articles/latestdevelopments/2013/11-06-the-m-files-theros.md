@@ -58,11 +58,6 @@ archive_source:
   captured_at: '2015-12-25 14:44:41+00'
   template: drupal
   sha256: 7a86b58ce498c07b9e6e59ed9c97fcd44cd190855957a6035697fcc74a0319fe
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *Beginning with this article, Sam's series where he explores Multiverse comments will be known as the M Files. Look for the M Files image in the future if you're a fan of this popular series!*
 

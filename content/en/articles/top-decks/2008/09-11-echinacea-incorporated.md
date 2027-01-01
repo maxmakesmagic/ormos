@@ -73,11 +73,6 @@ archive_source:
   captured_at: '2022-01-17 08:30:05+00'
   template: drupal
   sha256: 0c1aae4f8ff42a7212e1ae83b8bbc07e9a0c900f194422c000780b695a2dfaf5
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 [![](https://i.ormos.uk/58/ff/58ffcd372d295d1ce5b25f434dcaa9940cbf2503f62e824f3b0a1bec5b720693.jpg)](https://web.archive.org/web/20080911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordered+Migration)
 

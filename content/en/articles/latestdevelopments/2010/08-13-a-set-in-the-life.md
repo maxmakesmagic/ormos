@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-10 13:40:09+00'
   template: drupal
   sha256: e9d5cb5a348e4ce7df483839bcd45afe3519b30c600832cce7832608c7cb5ec4
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 One of my favorite kinds of columns to write is the mass Multiverse dump. Working at Wizards is a joy because of the rewarding work we do and the amazing people we do it with, and Multiverse both shows how much fun we all have together and gives you a behind-the-scenes window into how we think about **Magic**. When I do this, I usually try to find some kind of story to tell. Maybe I just pick all the funniest [comments](/en/articles/latestdevelopments/2009/12-04-zendikar-multiverse-outtakes), or I talk about the [commons](/en/articles/latestdevelopments/2010/04-23-rise-of-the-eldrazi-common-knowledge) from a set. 
 

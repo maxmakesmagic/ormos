@@ -82,11 +82,6 @@ archive_source:
   captured_at: '2024-05-18 04:08:59+00'
   template: contentful
   sha256: 1c55e442ddf826420becc3249cbb7e5533e5cc386bf00a34aac8df8dd8a5fd1d
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to *Conflux* Previews, Week 1 (of 2—small sets have two previews weeks while large sets have three). I have a preview card for you as always, but I'm going to wait a little before I show it off. First I need to set the stage. And with this block, it is truly a world stage.
 

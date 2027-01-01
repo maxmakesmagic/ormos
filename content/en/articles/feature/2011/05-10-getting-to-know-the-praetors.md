@@ -58,11 +58,6 @@ archive_source:
   captured_at: '2024-05-20 06:25:45+00'
   template: contentful
   sha256: 3b23ba13c461615b982cafa2078f4818e55c39beddc1ac294f018ea9f0909250
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 It's Praetor Week, so today we'll take a look at these walking (or lurching, or skittering) symbols of power who rule the five factions of New Phyrexia. These are icons of Phyrexia viewed through the lenses of the five colors of mana, each one of them a representation of the dark principles and twisted philosophies of its faction.
 

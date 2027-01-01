@@ -58,11 +58,6 @@ archive_source:
   captured_at: '2015-05-23 06:58:27+00'
   template: drupal
   sha256: bcb270a22012e4f0e99b76638d6d0c4f2ed39424180590c45acd86abfd5f7a83
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Last week, we had an entire cycle of common creatures called Gatekeepers for [our *Dragon's Maze* preview](/en/articles/limitedinformation/2013/04-10-guildgate-go) here on Limited Information. Many of you noted how powerful these creatures are. Theories abound about when to take Gates, when to take Gatekeepers, and how it all may fit together. 
 

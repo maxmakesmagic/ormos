@@ -82,11 +82,6 @@ archive_source:
   captured_at: '2022-06-30 07:21:42+00'
   template: drupal
   sha256: 6cab0583f8cbb9b2c2c80e59094661d2dea0476e6e6a8137d2350085ef2f0241
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Last week, [we looked at a complex and exciting new cycle](/en/articles/limitedinformation/2014/01-15-divine-inspiration) of creatures for our *Born of the Gods* previews. This week, our preview cards are a bit different. We have yet another full cycle of cards from *Born of the Gods*, but this time they are a bit more familiar. This week's cards are also at the common rarity, so they will have a bigger impact on our Draft and Sealed Deck events going forward. 
 

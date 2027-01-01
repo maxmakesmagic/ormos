@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-25 08:14:15+00'
   template: drupal
   sha256: 011eb6ab4ed545995f0e107ee1ee321c4567936b6d28a68ceceaf335c905ef74
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Multiplayer **Magic** is on a whole different plane from the usual duel variety. Facing just one other player excludes a lot of things present in gaming in general, the most important of which is genuine cooperation. How can you work *with* your opponents when, at all times, they are your opponents?
 

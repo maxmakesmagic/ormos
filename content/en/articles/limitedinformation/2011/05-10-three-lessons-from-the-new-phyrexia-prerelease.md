@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-30 17:15:27+00'
   template: drupal
   sha256: 2e5784e605ff5c628a5cf3905b9fb3cd283abc5525e3089247706ca22403ab98
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 I hope that you were able to make it to a *New Phyrexia* Prerelease last weekend. If you didn't get a chance to play last weekend, or if you did and you're hungry for more, don't worry—there will be [Launch Parties](https://web.archive.org/web/20110510000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/release-facts) for you to play in this weekend.
 

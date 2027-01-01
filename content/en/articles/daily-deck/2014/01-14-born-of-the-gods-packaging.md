@@ -57,11 +57,6 @@ archive_source:
   captured_at: '2021-09-24 02:25:55+00'
   template: drupal
   sha256: baf905ad233b67237109de742813d68baafd6fd92ef242d85788e3f948ae62b0
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Let's take a look at what the packaging for *Born of the Gods* looks like! You might recognize some of these faces, but you'll learn in the coming weeks about the others you don't know yet.
 

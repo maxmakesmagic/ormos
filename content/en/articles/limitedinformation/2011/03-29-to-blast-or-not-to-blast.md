@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-06 06:36:24+00'
   template: drupal
   sha256: 05a59868ac59624dbf2ad70651d1fc3a4f620bcbe24815a2a46a7cb0b43d80ea
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 When you are playing against an infect deck, you need to use your resources in a very different way than you would normally.
 

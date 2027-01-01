@@ -48,11 +48,6 @@ archive_source:
   captured_at: '2021-10-27 07:13:59+00'
   template: drupal
   sha256: 66d4b50dd95a278660f4156412e75abca9820503a666a100ea9ebf25b04de8bb
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Ryan Barger's Phenax, God of Deception, from *Born of the Gods*. Enjoy. 
 

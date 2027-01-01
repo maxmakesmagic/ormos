@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2024-05-18 04:09:20+00'
   template: contentful
   sha256: d9c30a69d38663487369fd64f752fe295d67cf6da35c81b079a0fb5a4552a394
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 It's time for what's become a bit of a tradition the week after the set's out. I have a lot of cool stories about individual cards so I write a column where I tell them. This is that column. If you have an irrational fear of columns combined out of lots of small stories, run screaming now.
 

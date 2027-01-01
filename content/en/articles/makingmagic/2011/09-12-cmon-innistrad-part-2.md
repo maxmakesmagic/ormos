@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-03 23:28:02+00'
   template: drupal
   sha256: e7648bd1690620ed2f264c10948fde06956f2f63f2ae4e334a22ebd057ef9fe6
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to Week 3 of *Innistrad* previews. Today I will continue the story of *Innistrad* design and show off a preview card that is as top down as they come. If you haven't read the previous two articles ([Every Two Sides Has a Story](/en/articles/makingmagic/2011/08-29-every-two-sides-has-a-story) and [Part 1 of this article](/en/articles/makingmagic/2011/09-05-cmon-innistrad-part-1) ), I urge you read them first, as I'm writing this article assuming you have.
 

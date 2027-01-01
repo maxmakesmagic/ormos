@@ -57,11 +57,6 @@ archive_source:
   captured_at: '2021-10-26 00:24:56+00'
   template: drupal
   sha256: 33961653af5c4fad2c0d5b580703f62e68671a32243271d6f8a4cb7481988b9b
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Have you recovered from the *Theros* Game Day? You know, where you faced down the Hydra? We got a lot of awesome feedback from people who took part in it, and we're excited to tell you all that we've got a new, though similar, challenge lined up for the *Born of the Gods* Game Day! 
 

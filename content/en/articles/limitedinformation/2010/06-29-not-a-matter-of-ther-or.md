@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-15 04:11:42+00'
   template: drupal
   sha256: f142c691a65ab102752d23db31a17fa861b9c4cccdab4cf9f1cea6a41e15a50e
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Regardless of the format, you need to find productive ways to live long enough to win a race with your evasion creatures, dominate the game with incredibly powerful spells, or simply swarm your opponent. 
 

@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-15 15:09:13+00'
   template: drupal
   sha256: 7e2433632f008c530a58056f1ae0c5ac1ffdc663921da9384cf9493d6c00e2a8
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to Draft Week. This week we'll be examining the fun world of drafting. As Making Magic is a design column, the topic seems rather straightforward: How do we design cards for drafting? Just as I was about to put words to paper, I remembered something important. This wasn't the first Draft Week. We had done the theme back in March of 2005. 
 

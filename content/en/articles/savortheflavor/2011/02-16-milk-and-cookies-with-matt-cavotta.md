@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-03 20:00:20+00'
   template: drupal
   sha256: 169ad763eafebd75218b1d5470c87bef8fc5ffdd711fb144517b23c31ee0b5a2
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to Milk and Cookies version 2.0! Back when Savor the Flavor was known as Taste the Magic, author Matt Cavotta (a **Magic** artist himself) would occasionally sit down for a friendly chat with one of **Magic**'s artists, a recurring feature he called [Milk and Cookies](https://web.archive.org/web/20110216000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?tag=Milk%20and%20Cookies).
 

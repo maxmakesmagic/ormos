@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-11-29 21:01:12+00'
   template: drupal
   sha256: c907d26efaeb39495ed63b174d4670581bc7bb9d78b337228245102e0dc67640
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Ready or not, the [***Magic** 2010* rules changes](https://web.archive.org/web/20090623000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/42a) go into effect on July 11. The rules changes mean that some cards will get better (toughness enhancing cards like [Kabuto Moth](https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabuto+Moth) are better now than they used to be, as people have to order blockers before you choose what to pump) and some cards will get worse (cards that are commonly activated after lethal damage was stacked, such as [Mogg Fanatic](https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic) and [Thopter Foundry](https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thopter+Foundry), take big hits). 
 

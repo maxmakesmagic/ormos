@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-05 12:37:39+00'
   template: drupal
   sha256: 0e3e11078d4debcf02480483fc2d6bc411fe598d5986f1b2602f47e8073d38b9
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 The *Dark Ascension* Prerelease is this weekend, and I'm eagerly counting down the days until I get my chance to pull ahead early with Gather the Townsfolk, mug incoming creatures with Nephalia Seakite, and fill my graveyard with flashback spells thanks to Thought Scour.
 

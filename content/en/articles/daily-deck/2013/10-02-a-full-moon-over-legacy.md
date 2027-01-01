@@ -76,10 +76,6 @@ archive_source:
   template: drupal
   sha256: 0453dd6e84acaf396a769d3a774058a9c9b6b3fe4247d975d6019dff97336057
 render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: http://archive.wizards.com/magic/flipcards/flipcard.html?ca=hanweirwatchkeepamp;cb=baneofhanweiramp;lang=en

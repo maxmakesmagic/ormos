@@ -82,11 +82,6 @@ archive_source:
   captured_at: '2017-07-02 19:43:40+00'
   template: drupal
   sha256: 70138e82fc8f7010a8c440054147514a58ed86e5fcfe008f6dce9f80d44f2ba5
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 The act of blocking a relatively large attacking creature with a smaller creature (that will die without killing your opponent's creature) is often referred to as "chump blocking." There are times when you simply have to chump block, since that's the only play that will allow you to survive an incoming attack.
 

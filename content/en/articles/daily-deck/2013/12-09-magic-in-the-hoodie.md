@@ -48,11 +48,6 @@ archive_source:
   captured_at: '2016-05-11 02:39:19+00'
   template: drupal
   sha256: 44fdb7b319b3832d8ec2fea2fdb0f23362439a72a939931047aa0b866bc91a33
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 In [today's Serious Fun article](/en/articles/seriousfun/2013/12-10-tis-the-season), Bruce Richard provides a buyer's guide for the **Magic** player on your list (or for you, if you hand the article to your loved ones!). One of the gift ideas he mentions are [mana hoodies](http://www.mtgmerch.com/catalogsearch/result/?q=hoodie) from [MTGMerch.com](http://www.mtgmerch.com/).
 

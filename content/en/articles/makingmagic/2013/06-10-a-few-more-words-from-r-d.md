@@ -58,11 +58,6 @@ archive_source:
   captured_at: '2022-09-26 03:52:10+00'
   template: drupal
   sha256: ae243016d4555d672ee4eb28e4950d1c31ec116fcc74332b8756db021e0b73e3
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 A little more than eight years ago, I wrote an article entitled "[A Few Words from Ramp;D](/en/articles/makingmagic/2005/01-24-a-few-words-from-r-d)," in which I listed a bunch of Ramp;D lingo that I then went on to define. Well, in the last eight years, we've managed to come up with a lot more lingo, so I thought I would write a follow-up with an entire article of even more Ramp;D vocabulary explained. 
 

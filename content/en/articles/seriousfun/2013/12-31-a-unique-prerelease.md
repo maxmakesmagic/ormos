@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-06 16:52:40+00'
   template: drupal
   sha256: 2c06de339e33d4e423523dca9c5295789518cf6f8d3bd1293e483fd12f2b12fd
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *I see these Prerelease photo essays as an opportunity to encourage you, the readers, to make a difference in your **Magic** community. And besides, who doesn't love pictures of the smallest members of the community playing **Magic**?*
 

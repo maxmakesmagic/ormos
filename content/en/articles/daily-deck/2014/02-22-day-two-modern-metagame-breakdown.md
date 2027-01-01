@@ -65,11 +65,6 @@ archive_source:
   captured_at: '2021-10-18 04:34:31+00'
   template: drupal
   sha256: c0ea7b816c10b4d1d6226103d47be7077b3e6269a24e662d31644aee4a892184
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Day One is in the books here at Pro Tour *Born of the Gods*! If you've been paying attention to the coverage, you know that only Michael Hetrick and his Living End deck ended up undefeated after a full day of play. There were a number of surprises on Day One, but Hetrick's rise to the top of the standings was not among them. After the banning of [Deathrite Shaman](https://web.archive.org/web/20140222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman), many of the graveyard-based decks in the format got a much needed reprieve and are well-positioned in the current view of Modern. Hetrick has been streaming Living End for the better part of a year, so he is very familiar with the deck. The combination is a recipe for success, as is evidenced by his incredible Day One run. 
 

@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-27 15:48:16+00'
   template: drupal
   sha256: beebf2610a215ebc40b6eeaa9d13eb8cfc3baf4b1d5864cf5d964ef66df0d83b
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 There are many events going on during **Magic** Weekend Paris. The Pro Tour is the largest event of its kind with nearly 500 players signed up for the inaugural PT of the 2011 season. The Grand Prix taking place here on Saturday is likely to set a record for pairs of players taking part in a card game tournament with attendance expectations hovering just around the 2700 - 2800 mark.
 

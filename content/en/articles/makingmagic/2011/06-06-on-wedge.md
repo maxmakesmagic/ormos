@@ -82,11 +82,6 @@ archive_source:
   captured_at: '2024-05-18 03:57:53+00'
   template: contentful
   sha256: b25805af29d2c3eb7f8d124ea92ea0f91d72c81ec4786f722f58720b7cb55180
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to ***Magic: The Gathering** Commander* Preview Week! This week we'll be previewing a unique product that represents something we haven't made in **Magic** in over seventeen years: a nonrandomized product with mechanically new cards. I'm going to talk today about why we chose to do that. I'm going to introduce you to the set's design team. I'm going to hit upon a very important issue for a subset of our players: wedge cards. (If you don't know what that means, I'll explain it when I get there.) And I'm going to show you a cool preview card. So kick back and enjoy a trip through one of this year's most unique products.
 

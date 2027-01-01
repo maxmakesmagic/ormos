@@ -82,11 +82,6 @@ archive_source:
   captured_at: '2024-05-18 03:57:39+00'
   template: contentful
   sha256: 8b0851bd5d8571f082e7655748e0225055cd62a4067436e97c250e8cdab6e442
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 It's the first non-theme week following the release of a new set. That means it's time for the "Mark tells stories about cards from the set" column. Ah, like the swallows returning to Capistrano, let us return to this fine tradition to hear some design stories and other miscellaneous stuff.
 

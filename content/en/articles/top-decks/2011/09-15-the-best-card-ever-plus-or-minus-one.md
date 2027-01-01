@@ -73,11 +73,6 @@ archive_source:
   captured_at: '2022-06-28 02:48:27+00'
   template: drupal
   sha256: 7f360c04a93b37c4fa83e8795d0a0637f39ef642facd1901ebaa50b1a4a9188c
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Back around 1997 and 1998 there was a well-traveled catchphrase that [Impulse](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impulse) was the greatest **Magic** card of all time. [Impulse](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impulse)... Really?
 

@@ -90,11 +90,6 @@ archive_source:
   captured_at: '2024-05-18 03:46:45+00'
   template: contentful
   sha256: 9093e8cb210149ce0bdbc23b750d544f8ffb6031d77f7a4634ca2341e6e67f39
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *They've ruled for far too long.*
 

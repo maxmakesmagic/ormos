@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-05 08:50:35+00'
   template: drupal
   sha256: 6ab2eb864bce018d0159b669f30fea5032850574eef14e321f54a40355b455d6
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Why go back? How to do it? It's been over six years since the doors slammed shut on the *Mirrodin* block. The plane of Mirrodin sustained its requisite narrative licks, endured a two-hit combo of tragedy and triumph, and eventually, rotated its way out of **Magic** player consciousness. But even after all that, it's not as if Mirrodin *went* anywhere. Like the Space Needle or some similar landmark in your own hometown, it's still a big metallic structure, waiting there patiently, flashing in your side mirror occasionally as you go about your life. There's nothing really stopping you from going back there, but it's just one of those things—without something new about the place, or some uninitiated visitors who've never gone to see it, you and yours just haven't had occasion to visit it again.
 

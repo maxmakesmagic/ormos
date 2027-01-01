@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-29 04:45:39+00'
   template: drupal
   sha256: b2e96f456cc69ac6da26f7c6d06f2c3705eb367308a3a1dc9a6c2a39c46e7306
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 United States Nationals in Indianapolis have come and gone, and in their wake they have left a national team helmed by Ali Aintrazi, with David Ochoa and Haibing Hu as his wingmen. The players navigated eight rounds of Standard and six rounds of ***Magic** 2012* Booster Draft before cutting to Top 8—a Top 8 that will be remembered for having six of eight players piloting Caw-Blade despite a wide variety of decks performing at the top of the Standard pack.
 

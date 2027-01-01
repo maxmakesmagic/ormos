@@ -82,11 +82,6 @@ archive_source:
   captured_at: '2022-07-05 01:39:12+00'
   template: drupal
   sha256: a385191bfc0b3e1512f8a81ec02042c7135649655a9482062fa0d4f87b3be3b7
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
  *Tom LaPille wrote about the design of the original [**Magic Online** Cube here](/en/articles/magiconline/2012/04-30-the-cube-has-six-faces) and I wrote a follow-up article about the difference between the standard Cube and [the Holiday Cube here](/en/articles/makingmagic/2012/11-27-power-cubed). Today, I want to talk about a different aspect of Cube design—how we think about and focus on each color.* 
 

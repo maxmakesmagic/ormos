@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-12-01 13:44:53+00'
   template: drupal
   sha256: 014b33303a93e28259ffcefb6f517058b25c681208e1702609d723131d6cbb43
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 When you take a houseplant home from the garden center—bear with me here—you don't just plop it in the ground straight away. The first thing you do is *hurt* it a little by gently breaking up its roots. You intentionally disturb the in-grown root patterns caused by the shape of its plastic container—destructively, but with love—to prepare the plant for new growth. 
 

@@ -73,11 +73,6 @@ archive_source:
   captured_at: '2022-08-10 09:10:34+00'
   template: drupal
   sha256: 2e3f7da147da589f55b31b3030f4f5b535009e2856745479bbcb940584a98c69
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 > *"There are no wrong threats. Only wrong answers." —Dave Price, King of Beatdown*
 

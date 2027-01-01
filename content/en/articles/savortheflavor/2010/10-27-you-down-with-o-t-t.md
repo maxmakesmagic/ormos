@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-10 08:15:04+00'
   template: drupal
   sha256: 1e7e0c70fa118056d5eefcc18fe31af973bf79b8ffe4a385b6328034020a74e0
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 It was just over five years ago now that Matt Cavotta introduced [Taste the Magic](/en/articles/savortheflavor/2005/08-24-the-flavor-of-magic), the first **Magic** flavor column on magicthegathering.com. (Everybody feel the chill hand of Father Time? You're welcome.) It feels satisfyingly full-circle that my buddy Matt, whose text-wrangling job I inherited, is back inside these Wizardy halls again. Matt is now hard at work behind the scenes, keeping the aesthetics of **Magic** strong as the game grows. So clinkety-clink with the Champagne and all that, and here's to the next five years of mouthwatering **Magic** flavor, and to bizarro *Future Sight* flavor texts we concocted paving the way for entire block [stories](/en/articles/feature/2010/03-29-the-eldrazi-arisen). May [Glem the Lonebard](https://web.archive.org/web/20101027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glem+the+Lonebard) and his peculiar prose see print again someday, and may heaven have mercy on us when he does.
 

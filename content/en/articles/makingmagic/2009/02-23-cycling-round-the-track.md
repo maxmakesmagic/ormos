@@ -90,11 +90,6 @@ archive_source:
   captured_at: '2024-05-18 04:19:33+00'
   template: contentful
   sha256: cc5c8bb44ed79a3e97bb999d1e840871a81a9eebf643293dfe8dae09e96826b3
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to Cycling Week! Wait, you say, didn't we already have a Cycling Week in late March of 2004? Very good, we can't get anything by you. We did. But much as cycling was the first "block" keyword to be repeated so too is Cycling Week the first theme week to be repeated. (I can already see the letters pointing out all the other repeat theme weeks we've done.)
 

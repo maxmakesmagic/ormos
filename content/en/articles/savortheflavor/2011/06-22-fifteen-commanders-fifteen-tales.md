@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-15 21:46:13+00'
   template: drupal
   sha256: 1a533121158047a456dd03c303a9336cf220ef59fb0ec0f55d2cc23d5fc7b60d
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 If you pick up all of the ***Magic: The Gathering** Commander* decks, your hands will feel the heft of fifteen all-new legendary creatures in your hands. Sure, there are *also* a bunch of other newly designed cards and hand-picked goodies *besides* the legends, but it's especially those legendary creatures who stir my Vorthosian coals. Who are these two- and three-colored personalities from around the Multiverse? What are the doubtless-oddball stories behind this motley assemblage? Why does [Ghave](https://web.archive.org/web/20110622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghave%2C+Guru+of+Spores) hate mammals, and what exactly are [Nin](https://web.archive.org/web/20110622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nin%2C+the+Pain+Artist)'s thoughts on the subject of nerve endings?
 

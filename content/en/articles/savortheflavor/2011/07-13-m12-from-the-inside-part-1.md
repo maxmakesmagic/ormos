@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-15 07:06:36+00'
   template: drupal
   sha256: 1515480a88b9e7265c77b3db417f5a4731f2f39ca819dfd150e178b74b1b67b7
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 The ***Magic** 2012* design team had an empty saddle, and it was apparently shaped like my butt. As I've [mentioned before](/en/articles/savortheflavor/2010/08-11-m11-from-the-inside), my main job is not to conjure up rules text; I am one of those flavormongers who slings art descriptions, card names, flavor text, world-building material, and other creative writing for **Magic**. But hey. When the saddle calls, you get your hindquarters in it. Besides, I can't refuse the mewling voices of all the core set cards that strive for some sweet fantasy resonance. My heart goes out to those little cardboard soldiers of Vorthos, and I want to be there to help them on their mission. So I was happy to join the crew.
 

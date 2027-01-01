@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-28 11:56:20+00'
   template: drupal
   sha256: b8de7746c119974fac36298e9d524b11490f66e7f63d5b12d425495ff27aec24
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 The artifact-rich world of Mirrodin forces players to adapt in interesting ways. It isn't difficult to get enough playable cards, but you need to make sure that your deck actually does interesting/powerful enough things for it to be able to win consistently.
 

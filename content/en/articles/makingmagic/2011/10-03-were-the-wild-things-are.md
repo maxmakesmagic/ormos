@@ -83,10 +83,6 @@ archive_source:
   template: contentful
   sha256: b9b427c4a7c3ac2aa6a8a03d50cf5aa01f2f56c6cd189245e732a78e273753e5
 render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: http://archive.wizards.com/magic/flipcards/flipnoncard.html?ca=mm163_ptdamp;cb=mm163_ptnamp;w=620amp;h=381amp;lang=enamp;uad=www.wizards.com/mtg/images/daily/mm/amp;sb=1amp;sat=Turn%20overamp;sbt=Turn%20over

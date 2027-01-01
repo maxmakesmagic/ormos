@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-07 17:53:20+00'
   template: drupal
   sha256: 493ec75c9869529d8e0ba3ebb3430cbdcdee4185d90f6e1cfdd0efcfbc6d891a
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 The best cards in your deck typically serve as your opponents' archenemies, the cards that ultimately swing the most games and tend to have an enormous effect on how your opponents play even when they are not physically cast. 
 

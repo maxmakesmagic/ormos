@@ -48,11 +48,6 @@ archive_source:
   captured_at: '2016-05-08 11:29:34+00'
   template: drupal
   sha256: ca6a3ae0743a68801455b3ab202a465bed55b6d357780929ee861503a249e4ae
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *A stolen moment on a utopian Bant savannah. A whiff of the sulfurous air of Shiv. A glimpse of the ætherscape of Iquatana. The four planeswalkers pursued one another from plane to plane, wielding realities like weapons, their sparks igniting wild magical effects as they ventured through the unknown reaches of the Multiverse.*
 

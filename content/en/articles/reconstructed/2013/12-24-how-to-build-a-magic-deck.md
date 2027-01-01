@@ -65,11 +65,6 @@ archive_source:
   captured_at: '2022-06-26 19:59:44+00'
   template: drupal
   sha256: 7d61e1c46ed8add8607993d1032c1e71c79ec951ce88c2afce244a2e0d29c49a
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 To unlock the many great things you can do in **Magic**, there's something you need to do first: have a deck.
 

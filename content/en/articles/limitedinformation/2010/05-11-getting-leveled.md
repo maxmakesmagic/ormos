@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-01 14:36:45+00'
   template: drupal
   sha256: 5e3bafbed9df76a30843ec8f4e95adf089fd5b1944dac8a9f7dfe0b36e2540d9
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 The earliest reports about *Rise of the Eldrazi* indicated that the format would be slow. Much slower than anything we've seen in years. However, that does not mean that you can't get significant value out of drafting an aggressive deck, especially if that aggressive deck has a good mid-late game to fall back on.
 

@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-05 07:44:01+00'
   template: drupal
   sha256: de8ba40a227bf5dad77ad982ed874cebad971c774f5a23697ba6d56c7879ab7f
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Today is the last day of Burn Week. It's been over a month since I did an article that went card-by-card, with occasional Multiverse comments, so I think we're about due. Today, I'll be taking a tour of the burn cards of Standard and musing about things when I feel inspired.
 

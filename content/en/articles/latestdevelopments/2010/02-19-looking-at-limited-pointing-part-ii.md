@@ -76,11 +76,6 @@ archive_source:
   captured_at: '2022-08-08 16:13:06+00'
   template: drupal
   sha256: 6ff03c3658b25312a5f567f5cdac621a6147394aaad68765c5fb48ecfb064f1d
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Hello! I'm back. Thanks for treating my fellow developer Erik Lauer so well during his [guest column](/en/articles/latestdevelopments/2010/02-12-looking-at-limited-pointing) last week. He's the man behind our new and improved pointing system, and I hope you enjoyed both his perspective and the chance to use the system he built. This article won't make much sense if you didn't read last week's column first, so I encourage you to go back and do that if you haven't yet.
 

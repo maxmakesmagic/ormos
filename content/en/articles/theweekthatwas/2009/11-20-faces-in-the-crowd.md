@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-09 17:50:43+00'
   template: drupal
   sha256: 75cbac1c76cb564bde44d412d7d74e8703271c285aa52beedf7de8d3b17f58a3
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 By the time this article goes up, we will already be halfway through the Swiss rounds of the 2009 **Magic: The Gathering** World Championships. Six rounds of Standard—which is looking a lot more lively than the Jund-mongers would have you believe—will be completed, and we should be halfway through the *Zendikar* drafting for this event. I thought I would catch you up on some of the sights from the days leading up to the event, some of the goings-on that took place before Round One, and the faces you should be keeping an eye out for in the coverage that will continue all weekend, right up to the Sunday webcast when we will see the Top 8 players battle it out for the title of **Magic: The Gathering** World Champion.
 

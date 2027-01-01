@@ -73,11 +73,6 @@ archive_source:
   captured_at: '2021-10-26 22:28:07+00'
   template: drupal
   sha256: e8753fcc0c7425e3f8fd3676b853c27f3be23d68d80211d000bbca802c8e5c9b
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Once upon a time, peeling back the pages more than ten years distant, there was released a summer set called *Urza's Destiny*. 
 

@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-10-23 12:32:17+00'
   template: drupal
   sha256: 872f46c3d1f9dd285b539e8e8d40c89e5408cccd86a7fb53f0065d960b413e4c
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Like any good game, **Magic** is many things to many people. 
 

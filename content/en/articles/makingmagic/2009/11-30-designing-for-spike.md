@@ -82,11 +82,6 @@ archive_source:
   captured_at: '2024-05-18 04:04:15+00'
   template: contentful
   sha256: b057d4fef144edb75c5e215c2fc84c703a9695692947fdbf4e3f633d19a54877
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to Spike Week, part three of three of our series of player psychographic theme weeks. (Timmy Week was back in March and Johnny Week was in August – you can see "Designing for Timmy" [here](https://web.archive.org/web/20091130000000/https://magic.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/mm/29) and "Designing for Johnny" [here](https://web.archive.org/web/20091130000000/https://magic.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/mm/50).) If you're unfamiliar with our player psychographics, I suggest reading my most recent article on them, "[Timmy, Johnny and Spike Revisited](https://web.archive.org/web/20091130000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mr220)". If you're wondering where Melvin and Vorthos are, they're not player psychographics (which I explain in my column on them, "[Melvin and Vorthos](https://web.archive.org/web/20091130000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mr278)"), but I'm sure they're eventually get their own theme weeks as theme weeks are hungry monsters and Kelly (Digges, our editor) is always looking for things to feed them. Now that I have all of the required reading out of the way, let's get to what you all came here for. In this column I am going to explain how we design for the Spike psychographic.
 

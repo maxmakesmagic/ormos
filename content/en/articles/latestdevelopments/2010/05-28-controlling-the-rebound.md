@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-25 10:48:19+00'
   template: drupal
   sha256: 34f581f7b806886a9143f11cba8cec9bcde5d34fd9865f12abe7e6ba95bf9046
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Earlier this week, Mark Rosewater wrote about how the rebound mechanic was one of the last pieces to be added to the design of *Rise of the Eldrazi*. By that point, the designers were almost done with their work, and although a few of their rebound cards made it all the way through to print, most of their effort was focused on making sure that rebound was a fun mechanic overall rather than making sure that individual rebound cards were as strong as they could be. Once they were satisfied that it was fun, they left the task of worrying about each individual rebound card to the developers. 
 

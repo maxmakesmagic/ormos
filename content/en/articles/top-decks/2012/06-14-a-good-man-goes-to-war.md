@@ -73,11 +73,6 @@ archive_source:
   captured_at: '2022-06-26 07:42:11+00'
   template: drupal
   sha256: 95f1b133086bdad0167f20b5ff3a34e7515ec906c1f7b4ae636e44eed47069c5
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Special lands come in all different varieties. Sometimes they seem innocuous while pushing the envelope toward nuclear Armageddon superpowers ([Polluted Delta](https://web.archive.org/web/20120614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polluted+Delta)), and other times they play like [Rishadan Port](https://web.archive.org/web/20120614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rishadan+Port), [Wasteland](https://web.archive.org/web/20120614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland), and [Strip Mine](https://web.archive.org/web/20120614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strip+Mine)—they aren't ambiguous at all on that whole "power level" thing; there is nothing vague about how they make **Magic**ians miserable. Can you believe when I was playing my first PTQ they let you run *four* [Strip Mine](https://web.archive.org/web/20120614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strip+Mine)s? And I didn't? *Don't know which is worse...*
 

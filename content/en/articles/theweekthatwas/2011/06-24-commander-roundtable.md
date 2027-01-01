@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-04 09:22:30+00'
   template: drupal
   sha256: 4a296a6e2933c3fc8ac96ac94b9d76a502bcbef946ba4af4e3f016d4e3993815
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 It has been five long weeks of high-level competition that saw the pro contingent zig-zag across the globe from Booster Draft in Prague to Legacy in Providence on to Standard in Singapore and Block Constructed in Nagoya, before coming back to see Luis Scott-Vargas win Grand Prix Kansas City in the format the whole quintathlon started in.
 

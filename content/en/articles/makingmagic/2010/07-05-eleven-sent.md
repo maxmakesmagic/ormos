@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-03 21:36:28+00'
   template: drupal
   sha256: f9d3ddc48e8a56a9f7c94fb38f18985a1d7457cd97c4ce78f6c66a8abf9f4c09
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to ***Magic** 2011* Preview Week 2. I talked about the challenges of designing ***Magic** 2011*[last week](/en/articles/makingmagic/2010/06-28-magic-goes-to-eleven). This week is a little more of a potpourri. I'm going to talk about different issues that came up during the design. And yes, I have a preview card. If that sounds like fun, on to the next paragraph.
 

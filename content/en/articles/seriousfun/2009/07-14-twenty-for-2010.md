@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-12-02 03:46:41+00'
   template: drupal
   sha256: 58cfaa491742d3d80ed0c60b61976b7575e3945f96b4e43b3923c002d906c4bf
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 As you might be aware if you've been to the site in the last several weeks, ***Magic** 2010* hit the Prerelease circuit this past weekend. I myself wasn't able to make it out this time due to mismanaged temporal concordance (otherwise known as a scheduling conflict), but I hope those of you who did had a blast.
 

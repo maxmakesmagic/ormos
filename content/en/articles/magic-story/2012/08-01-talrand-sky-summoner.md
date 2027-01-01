@@ -90,11 +90,6 @@ archive_source:
   captured_at: '2024-05-18 03:51:39+00'
   template: contentful
   sha256: b27fcb7dcf5816d016f612df976866cd236f921fe8f7a8db43f217933d523eeb
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Talrand%2C+Sky+Summoner)](https://web.archive.org/web/20120801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talrand%2C+Sky+Summoner)
 

@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-02-04 16:51:25+00'
   template: drupal
   sha256: 45f7420a46d9dcb71c14117e52932c49fce1d668c4667f832ec2437f1ad65105
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Today we have a banquet of Ally-centric Magical flavor for you. We'll nibble on a few creative-team design stories relating to those linearly linking land-explorers, feast on some backstory on every single one of the Allies printed to date, and sweeten things up with some tasty art. 
 

@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-13 11:27:21+00'
   template: drupal
   sha256: 1dbe8254ec213e182779bf27df3478016a35fd9a46e9373775f3594fb7ee370e
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 It is pretty rare that I get to write on-theme with the rest of the regular columnists, but as I prepared to write about this year's winners of the Player of the Year and Rookie of the Year trophies I could not avoid the theme even if I wanted to. Neither Player of the Year winner Owen Turtenwald nor Rookie of the Year winner Matthias Hunt came out of the very first event of the 2011 season with a win, but for each of them it was crucial step along the way to winning their respective trophies.
 

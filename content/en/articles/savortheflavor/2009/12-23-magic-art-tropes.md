@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-15 14:59:44+00'
   template: drupal
   sha256: 4d52c16f085a7db5381f325f46c7691e81cfcbdf7ced227ed615eb8442002a14
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *This article was stuck to the roof of my brain like so much conceptual peanut butter. For months I had wanted to take a week to talk about some of the classic patterns in **Magic** art, but I kept getting stymied—other topics kept looming larger on the priority scale. But this article refused to come unstuck from my neurons, and back in April (on April Fool's Day, in fact, although the article was 100% legit), I finally got it down on virtual paper. It took some research (where the word "research" here means "looking at a lot of **Magic** art"—your semantic mileage may vary), but the result is, I think, a worthy snapshot at the process of **Magic** art concepting through a wide-angle, setting-spanning lens.* 
 

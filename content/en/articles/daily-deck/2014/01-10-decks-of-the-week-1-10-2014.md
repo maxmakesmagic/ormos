@@ -56,11 +56,6 @@ archive_source:
   captured_at: '2022-06-29 08:53:19+00'
   template: drupal
   sha256: 919762cf3bdd8c19ef0794eebbf4950f14c1ac168ed399f28b3156381c9b56b1
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Waaaay back in 2013, Ryo Nakada battled his way past roughly 1,800 other contenders to take the title at the final Grand Prix of the calendar year, in [Shizuoka, Japan](/en/events/2013/gpshi13/nakadas-orzhov-army-marches-to-victory). Congratulations, Nakada-*san*! With his victory, Ryo Nakada will be competing in Pro Tour *Journey into Nyx* in May. If you'd like to go up against him in Atlanta in May, one way to do so is win a Pro Tour Qualifier. This season's format is Standard, so be sure to brush up on the Standard metagame! Find a PTQ near you with [this handy link](https://web.archive.org/web/20140110000000/https://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/protour/qualifierlist#jou)! Good luck; have fun! 
 

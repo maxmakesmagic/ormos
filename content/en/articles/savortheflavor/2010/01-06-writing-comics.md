@@ -82,11 +82,6 @@ archive_source:
   captured_at: '2022-08-19 20:08:18+00'
   template: drupal
   sha256: bdb20e162856064a0eeada90537dc2a6bbccad9b46e7e3b9309a9ee07d3d4682
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 [![](https://i.ormos.uk/3a/18/3a1828825e0eea32c275f6b2ab56aef09dfb5343e5edbc0aece8e4f9a6ad1036.jpg)](https://web.archive.org/web/20100106000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/357)
 

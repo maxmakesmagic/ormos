@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-01-27 08:22:17+00'
   template: drupal
   sha256: 9c887e6819df2e57852f8cfd004d6c48642ea7364e41edc6d7d5b6581c5d7f93
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 G*atecrash* preview season is now behind us, and that means we can start forming a picture of what the Limited landscape looks like. This is a daunting task, especially considering that *Gatecrash* is a large set.
 

@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-05-10 21:47:25+00'
   template: drupal
   sha256: 9226575fe1b11f239d693492ddfd2d06cfbfdc3abf374de9f449ef846381533e
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Things are not going well for our heroes, the humans of Innistrad, because—I mean, it's the second set of the block. Things *never* seem to be going well for the heroes around this time of year.
 

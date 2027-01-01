@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-15 18:56:53+00'
   template: drupal
   sha256: a250abaff9328f95b15f8c09b90c3f198b5f9905acfd343bdf7056883d930d33
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to *Zendikar* Previews, Week 2! This week we're continuing our peek into the new fall set. My column is the second part of a three-part column about *Zendikar*'s design. I'm assuming you've read [last week's article](https://web.archive.org/web/20090914000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/55), so if you haven't, you might want to read it first. Note that I am going to be liberally referencing cards from the [*Zendikar* visual spoiler](https://web.archive.org/web/20090914000000/https://magic.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/zendikar/spoiler). If you don't want to know what's in the set—more power to you—please come back in two weeks after the [Prerelease](https://web.archive.org/web/20090914000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtgcom/events/prereleases) and read this column.
 

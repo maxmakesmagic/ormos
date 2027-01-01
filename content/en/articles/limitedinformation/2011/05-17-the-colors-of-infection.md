@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-11 22:11:22+00'
   template: drupal
   sha256: b86427e9196ca95f1e4070cd54218aa9f4d0f927d0b4b83d21c19a4b429ef9ad
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 I did my first *New Phyrexia / Mirrodin Besieged / Scars of Mirrodin* draft last week. Going into the draft, I had was looking to build a hyper-aggressive deck, but I didn't end up getting anywhere near enough two-drops in my *New Phyrexia* pack so I had to scrap that idea. In the end I wound up putting together a solid, but somewhat unremarkable, green-red dinosaur deck.
 

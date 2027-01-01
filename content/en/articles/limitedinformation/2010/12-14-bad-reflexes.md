@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-15 05:49:03+00'
   template: drupal
   sha256: 626c7e6c969bdb9effead4857cf162f1967086283261efc6b137c02a1cc892ad
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 It's round thirteen of Grand Prix–Nashville. I'm currently 10-2 and playing to 3-0 my pod against Todd Anderson. This is a very important match for both of us. Three more wins and I'll be able to draw my way into the Top 8, three wins and a loss and I'll still Top 16 and get a much needed invitation to Pro Tour–Paris. 
 

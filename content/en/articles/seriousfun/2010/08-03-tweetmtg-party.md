@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-10-25 14:08:12+00'
   template: drupal
   sha256: 4212736af0a5c3225eb93766c4ea01cee250e0b461f924eb7665f9e3fc95bb63
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 As you may already know, it's Feedback Week! While I'm sure there's room for fun things with cards like [Parallectric Feedback](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Parallectric+Feedback) and the original [Feedback](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feedback) itself, Feedback Week is all about you: the readers and players who bring your mental muscle to our weekly articles.
 

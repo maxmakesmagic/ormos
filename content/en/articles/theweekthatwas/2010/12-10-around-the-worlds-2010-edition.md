@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-07 13:26:16+00'
   template: drupal
   sha256: cd49ccefed683247022b4e2020804e124e20f689616c8bc7a86e93e8508b2c6f
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Worlds is always an odd event for me when it comes to deadline time for my column since by the time [The Week That Was](https://web.archive.org/web/20101210000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?tag=The%20Week%20That%20Wasamp;description=The%20Week%20That%20Was) rolls around it is still the week that is with between one and two days of World Championship **Magic** in the books. Fortunately, I have access to Pro Tour photographer extraordinaire Craig Gibson to help me out with a look around the hall at the pieces that assemble into **Magic**'s four finest days of the year. 
 

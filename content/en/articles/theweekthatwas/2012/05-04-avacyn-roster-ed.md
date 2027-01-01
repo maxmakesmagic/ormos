@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-06 20:11:38+00'
   template: drupal
   sha256: 9dfb78d074dd5d2620734c7bccd51bef2d72015e37374967f6aab65b9a8730da
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 This is one of the longest weeks of the year. I just want the Pro Tour *Avacyn Restored* to get here already and I don't want to have to wait seven more days to go on the air. There is a brand new draft format to explore, the *Innistrad* Block Constructed format gets a 244-card infusion, and—of course—the best and the brightest players will be gathered in Barcelona, Spain, to put all those cards through their paces. It will be a full seven days from the time this article goes live until we can see what those players will do with those cards, and until then, we are left to our own devices...
 

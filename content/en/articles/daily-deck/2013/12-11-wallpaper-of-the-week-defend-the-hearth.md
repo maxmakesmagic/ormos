@@ -48,11 +48,6 @@ archive_source:
   captured_at: '2022-06-30 23:52:22+00'
   template: drupal
   sha256: 8e0bc8f3db7d081cf61cf673d30153460584dfdb99503d212aa8d50a6a4fa9c2
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Raymond Swanland's [Defend the Hearth](https://web.archive.org/web/20131211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Defend+the+Hearth) from *Theros*. Enjoy. 
 

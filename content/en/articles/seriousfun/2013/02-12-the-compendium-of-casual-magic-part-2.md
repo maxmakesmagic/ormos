@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-10-24 00:17:45+00'
   template: drupal
   sha256: ddeae26955b7ee2fbd34881e9ce73ba574bf7f721b613cc90212dc20a8ab7b52
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Let's over-generalize for a moment. There are two types of players: 
 

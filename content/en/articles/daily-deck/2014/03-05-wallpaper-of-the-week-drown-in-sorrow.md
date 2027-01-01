@@ -48,11 +48,6 @@ archive_source:
   captured_at: '2020-11-11 20:28:14+00'
   template: drupal
   sha256: 24d14c81c89dcb796ca982e89b1b0a9e9026b2b7e77f5b5934fc5a487417247d
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to **Wallpaper of the Week**! This week's wallpaper features [Drown in Sorrow](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drown+in+Sorrow) artwork from *Born of the Gods* by Noah Bradley. Enjoy. 
 

@@ -66,11 +66,6 @@ archive_source:
   captured_at: '2022-06-30 01:55:53+00'
   template: drupal
   sha256: 9b2ad38d0f2177ecafcdab1665c7784c67a3674e0790554fe99d33540e0df938
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 To most people, Hall of Famer Kai Budde is the German [Juggernaut](https://web.archive.org/web/20140221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut), a Sunday killer, and one of the best players of all time. To his fans, he's a legend, a **Magic** player whose legacy is secure, and one of the greatest minds the game has ever seen. 
 

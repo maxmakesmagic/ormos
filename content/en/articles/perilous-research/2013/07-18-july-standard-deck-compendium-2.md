@@ -58,10 +58,6 @@ archive_source:
   template: drupal
   sha256: 2948801c138fb7a8c0dbdfac5409291844fc0eb2960fc6df01cc12d0ab47385c
 render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: http://archive.wizards.com/magic/flipcards/flipcard.html?ca=huntmasterofthefellsamp;cb=ravagerofthefellsamp;lang=en

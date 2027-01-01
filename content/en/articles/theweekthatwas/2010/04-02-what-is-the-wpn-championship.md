@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-16 16:49:31+00'
   template: drupal
   sha256: 2415184245592553278114048f14ed1c2bed84d1eb6ccaadb39993d0d300738e
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 I had the opportunity this past weekend to attend PAX East. I have never been to PAX Prime in Seattle and was excited to check out their "little" gaming convention's East Coast iteration. I assumed I would be able to manage the whole event in one day and only made plans to attend the opening day of the event on Friday.
 

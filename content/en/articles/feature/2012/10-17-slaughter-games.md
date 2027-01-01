@@ -82,11 +82,6 @@ archive_source:
   captured_at: '2024-05-18 03:50:29+00'
   template: contentful
   sha256: 9f354c0c9f1f89453ac648e7efdb11243bacca38db95f64614c7e10bbdf44a77
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Maritta slammed the door and slammed down the crossbar. It landed with a solid thud, barring her family's door and protecting them from The Rakdos outside. The guild was on parade, filling the streets with a dreadful cacophony of dragging chains, mad cackling, and the screams of agony by those who were swept up in their gruesome marching carnival.
 

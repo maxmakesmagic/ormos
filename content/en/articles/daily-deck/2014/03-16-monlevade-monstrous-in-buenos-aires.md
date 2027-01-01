@@ -48,11 +48,6 @@ archive_source:
   captured_at: '2021-10-27 18:02:17+00'
   template: drupal
   sha256: 51c2de19bdbb3cbb367636c22eb20cba72336a3004b266608dc23ce653272272
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 deck_sources:
 - capture_id: 279439
   url: http://magic.wizards.com/en/articles/archive/daily-deck/monlevade-monstrous-buenos-aires-2014-03-12

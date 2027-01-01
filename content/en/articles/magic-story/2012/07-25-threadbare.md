@@ -91,10 +91,6 @@ archive_source:
   template: contentful
   sha256: 2c006fbfe8b7a9bceb78c6e8d2f434b8c4ef5fc2d0b526c13a8a18eee2743a17
 render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 2
 - code: unsupported_link
   element: a
   target: javascript:void(0);

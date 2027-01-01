@@ -82,11 +82,6 @@ archive_source:
   captured_at: '2024-05-18 04:08:46+00'
   template: contentful
   sha256: 1c50c2d4262ba8eaa118fe2ca34f22fdf916743b050f82c0802b3b7c4b196699
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%5Bcard%5D)](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%5Bcard%5D)
 

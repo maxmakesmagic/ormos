@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-10-27 19:16:45+00'
   template: drupal
   sha256: 56b3391466d37263e129a6593d27c89d8fc686f3c43ad0e11ba3f2d3f0b96f70
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 In case you haven't noticed, it's Spike Week here which means it's time to celebrate the best and brightest players and the competitive spirit of the game. While Timmy has all the fun and Johnny makes all the new decks, Spike goes and gets all the glory, right?
 

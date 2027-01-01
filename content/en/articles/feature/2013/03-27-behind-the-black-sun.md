@@ -82,11 +82,6 @@ archive_source:
   captured_at: '2024-05-18 03:47:46+00'
   template: contentful
   sha256: eb675ac725e27af3fd44ec6d9002a5b8258dfded65487cf32fbdb3270972a6cd
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 The candle flickered.
 

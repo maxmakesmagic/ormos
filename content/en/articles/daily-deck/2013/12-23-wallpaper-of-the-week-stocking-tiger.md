@@ -48,11 +48,6 @@ archive_source:
   captured_at: '2021-10-19 17:59:16+00'
   template: drupal
   sha256: d5ff2596c9ffd0b799539453f779360e01ed947d94a3ac51f4f8276e166b8745
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Terese Nielsen's Stocking Tiger from the **Magic Online** Holiday Cube. Enjoy. 
 

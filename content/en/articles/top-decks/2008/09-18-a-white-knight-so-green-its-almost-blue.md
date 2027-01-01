@@ -73,11 +73,6 @@ archive_source:
   captured_at: '2022-01-19 00:53:57+00'
   template: drupal
   sha256: 875e54c133f7f334facc371917af20be6301a7297ef3a5215838f66f521d3918
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Today most of you know Matt Place as a member of the secret team of card-tapping commandos who design and develop your favorite game and mine up in Renton, WA. Rumor has it that long before the Pros had figured out never to let even an off-color "[Karoo](https://web.archive.org/web/20080918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karoo)" pass in *Ravnica* Block Booster Draft, Matt was, you know, not letting Karoos go by in booster draft... As a member of **Magic** Ramp;D, he was ahead of the curve in managing his lands. But long before this gig as a member of that shadowy cadre who produce this game we love, Matt was a standout Pro Tour player, and even a Rochester draft Pro Tour winner! But even before that, he was managing his lands in outstanding fashion.
 

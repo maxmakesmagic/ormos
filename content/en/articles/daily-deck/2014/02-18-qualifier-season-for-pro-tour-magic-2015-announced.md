@@ -73,11 +73,6 @@ archive_source:
   captured_at: '2022-06-26 07:43:27+00'
   template: drupal
   sha256: aa2dcf6d06b7a8316411e0ea450eeb4bb6b18b717840e60097ff6b7e0e0a7f75
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Information for the next Pro Tour Qualifier season has been released. Store-run PTQs for Pro Tour ***Magic** 2015* start March 15 and run until June 1. The Swiss format is Sealed Deck, with a Booster Draft Top 8. The *Journey into Nyx* set will be released midway through the season, so all PTQs run after May 2, 2014, will incorporate the new set. 
 

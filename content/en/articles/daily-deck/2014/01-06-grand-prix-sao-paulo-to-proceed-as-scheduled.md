@@ -73,11 +73,6 @@ archive_source:
   captured_at: '2021-10-27 04:50:52+00'
   template: drupal
   sha256: d340ba8498070af37a6c5d5bd691550e6cf0ced97f6293e08ab7cdca3119e47c
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Several players and judges have recently expressed concern about the potential impact to travel and availability of accommodations due to the proximity of Grand Prix São Paulo (May 30–June 1) to the 2014 FIFA World Cup, which begins on June 12.
 

@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-02 16:45:31+00'
   template: drupal
   sha256: 4223763606ceb96105e963ba12046197f84d7e542b5b7ad38d2f9c0a125be7fd
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 In most sets that exist outside of the world of Mirrodin, artifacts tend to be good picks because they are easy to cast (you just need lands, doesn't matter what color they are!) and they require no color commitment. You might first pick a [Juggernaut](https://web.archive.org/web/20100914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut) in a ***Magic** 2011* draft, not because it's the most abstractly powerful card in the pack, nor because nothing can stop it, but because you know that you will be getting a good card for your deck no matter what color(s) you end up drafting.
 

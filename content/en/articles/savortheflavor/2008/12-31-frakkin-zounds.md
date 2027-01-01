@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-12-04 02:06:15+00'
   template: drupal
   sha256: ba54892d6bc86dc8d33fb0f66c4f55f462e21a09461f854943a754d9b1a0b016
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 You're a hoodlum of the Gruul Clans, belching out a string of frank profanities at priggish Azorius passersby.
 

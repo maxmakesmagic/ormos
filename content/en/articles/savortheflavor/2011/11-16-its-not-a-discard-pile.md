@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2017-08-17 18:10:41+00'
   template: drupal
   sha256: 45f81d86ed6ecb1aeb08377a25a854f217fabe1d1b6d2edb770deb1ab700e660
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 I mean, it *is* a discard pile. You strip away the layers of flavor and imaginative relabeling and the graveyard is a place where your *cards* simply get *dissed*. It's no different from the already-played, one-and-done discard pile in any other card game. Functionally the graveyard is simply an arbitrarily assigned area of your table where you chuck the not-currently-important cards.
 

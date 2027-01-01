@@ -73,11 +73,6 @@ archive_source:
   captured_at: '2022-06-26 08:30:20+00'
   template: drupal
   sha256: 430782a1396756d38af49c1d8378fe08d3be450022ee712e9df5e83c08720bf0
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 So what are your interests outside of **Magic**?"
 

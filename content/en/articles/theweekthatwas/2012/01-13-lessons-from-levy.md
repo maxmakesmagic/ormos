@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-05 21:59:09+00'
   template: drupal
   sha256: 3af9292f06e38db13a1c3708607df331b7fff36c061c2c4a54c169f178647f11
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 If you have not already [read the text coverage](/en/events/2012/gpaus12/levys-tempo-delivers-the-beats-in-austin) and [seen the video commentary](http://www.youtube.com/watch?v=Z8PKYWD73NM) that I, Rich Hagon, and Nate Price did, then you missed out on a pretty sweet event to kick off the 2012 schedule. Grand Prix Austin was attended by more than a thousand competitors looking to get in one of the last triple-*Innistrad* Limited events before *Dark Ascension* Prerelease weekend shakes things up in just two weeks.
 

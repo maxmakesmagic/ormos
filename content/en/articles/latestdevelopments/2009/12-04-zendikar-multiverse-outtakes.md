@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-10 11:37:12+00'
   template: drupal
   sha256: 99efcb5ecd25c73e793e9a0b5cebcfb171a65d5eed633f115692b9b9657a9f1f
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 M**agic** Ramp;D is a fun place to work. We do most of our work in the Pit, a group of low-walled cubicles that contains lots of tables to play games and allows us to talk to each other while we work. However, we also do much of our work in Multiverse, our internal card set database, and Multiverse is just as fun a place as the pit. The developer comments field is often full of bits of humor, and the *Zendikar* Multiverse file is one of the funniest ones I've seen. Today, I'll show you some of the things that made me laugh while we worked on *Zendikar*. 
 

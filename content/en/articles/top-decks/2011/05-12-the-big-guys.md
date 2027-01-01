@@ -73,11 +73,6 @@ archive_source:
   captured_at: '2022-07-06 14:12:08+00'
   template: drupal
   sha256: e6d4cbdb53c4a8e3aa126de02693b65f19b8592602e7cf084c0337d67ae61ddc
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 What do we love about big guys?
 

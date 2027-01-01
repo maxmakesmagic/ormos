@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-17 02:09:51+00'
   template: drupal
   sha256: 42b313db18a52e3de3918cfa2a06261ca9421a3fff62a8c59e0f89eaf5232b63
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 While it's true that you can't know with 100% certainty what your neighbor to your right is taking, in many situations, you actually have a better chance of figuring out what your neighbor to your right has been taking than you have of figuring out what your neighbor to your left will take out of the pack(s) that you've passed.
 

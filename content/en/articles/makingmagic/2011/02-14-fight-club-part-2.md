@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-26 08:58:20+00'
   template: drupal
   sha256: 427028cba98f26eb27a88cdf718ef628df3af09b753880ec48c39238d9c01675
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Last week was Battle Cry Week here at **magicthegathering.com**, so I decided to talk about combat mechanics. As I dug into the nitty-gritty of how they were designed I found that I kept hitting upon key points about larger **Magic** design issues. I realized I was touching upon one of my design truisms: In the micro lies the macro. The idea behind this truism is that good design permeates a set from its largest components down to its smallest. If you want to see what makes a game tick, you can just as easily look at the smallest details as the big picture. Today is Part 2 of last week's column. I strongly urge you to read [Part 1](/en/articles/makingmagic/2011/02-07-fight-club-part-1) if you haven't, as Part 2 assumes you have. 
 

@@ -73,11 +73,6 @@ archive_source:
   captured_at: '2022-07-05 05:46:39+00'
   template: drupal
   sha256: 0f67aafe632e411f2b8a61c127f1b1f92265dcf6f67421ce3c3eed7480e3c57d
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Hello all, and welcome back to the Lab. This week happens to be Multiplayer Week, a week fully dedicated to playing our favorite game with at least three people. Of course, this number could be four, or seven, or even eleven (I've seen giant games from each number of players.) It's the beauty of **Magic** that allows the game play to remain just as stimulating and exciting in a larger environment of players.
 

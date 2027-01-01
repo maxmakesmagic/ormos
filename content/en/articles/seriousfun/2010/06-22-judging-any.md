@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-06 04:27:28+00'
   template: drupal
   sha256: a0471677e97414e3466ce89a661b09dd243d6a927655911bf5e4102f244209a5
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Even the most simplistic of games have specific rules that must be followed to participate. The unstated goal of playing a game is to find a path or process to achieve a desired outcome: generally speaking, *to win*. Games like "Tag" are as simplistic as the brevity of their rules would suggest, while **Magic** is as complicated as dealing with more than 11,000 unique pieces and dense, multi-page rules structure would imply. Rules are important for reasons beyond simply outlining how to play; they provide a consistent experience across anyone engaged in the same game.
 

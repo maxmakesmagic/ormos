@@ -73,11 +73,6 @@ archive_source:
   captured_at: '2022-07-01 17:18:31+00'
   template: drupal
   sha256: 7875a12da3f71eea9ba75977e3b6f45b36038705030ca2da5fcf472b4ec4acb5
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *We celebrated **Magic**'s twentieth anniversary this year. That week, I took a look at the 2013 World Championship. We learned a lot while watching the World Championship, this column identifies twenty lessons to be learned from this momentous occasion, one for every year of **Magic**.*
 

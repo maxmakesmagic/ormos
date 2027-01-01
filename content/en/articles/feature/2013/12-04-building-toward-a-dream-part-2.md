@@ -90,11 +90,6 @@ archive_source:
   captured_at: '2024-05-18 03:40:53+00'
   template: contentful
   sha256: 25e8f2083e457b6b7942f11771b92a29221d4ba2d0a0b6682deb424e93a45310
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 ( *Read [Part 1](/en/articles/feature/2013/11-27-building-toward-a-dream-part-1) here* .)
 

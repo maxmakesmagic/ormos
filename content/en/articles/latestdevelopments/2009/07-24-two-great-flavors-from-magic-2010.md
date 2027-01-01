@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-12-08 13:12:06+00'
   template: drupal
   sha256: dc741ea2188df68ad3416edea0bb54aa8061314ca2f52e18efc7699961bebde3
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Favorite Flavor Week presents me with an interesting challenge. People come to **Magic** for many reasons, and by far the biggest reason I came to **Magic** was that its game play was amazing. For me, **Magic** replaced games like chess and go. I approached **Magic** for years as just another classic game and was almost completely blind to flavor. 
 

@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-27 19:00:02+00'
   template: drupal
   sha256: 4a60d7258c8cf4831c20f1e8884a74c6171a9433435dafc865cc6d427dda2275
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to Multiplayer Week. This week we'll be exploring the wonderful world of **Magic** outside the safe confines of two-player play. It turns out there's a lot of ways to play **Magic** and some of them involve—gasp—lots of other people. In the last few years, Ramp;D has been creating products specifically to cater to the multiplayer crowd with such products as [*Planechase*](https://web.archive.org/web/20100719000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/planechase/productinfo), [*Archenemy*](https://web.archive.org/web/20100719000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/archenemy/productinfo), and future exciting, but not yet announced things. 
 

@@ -82,11 +82,6 @@ archive_source:
   captured_at: '2024-05-18 04:06:36+00'
   template: contentful
   sha256: 79788e57e85e9e7827c23f145b1b340b6338d7c1df6ba6ff567a4c5672b24deb
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 **If you're interested in working for Wizards of the Coast, make sure you check out the end of this column.**
 

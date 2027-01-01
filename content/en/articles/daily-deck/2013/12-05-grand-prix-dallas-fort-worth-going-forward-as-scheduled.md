@@ -57,11 +57,6 @@ archive_source:
   captured_at: '2021-10-27 14:47:29+00'
   template: drupal
   sha256: 04a101b2b52db66f5cc7fec535d259998ffc4538b978b7fc6d1730e53483dddf
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Legion Events, the organizer for Grand Prix Dallas/Fort Worth, has reiterated that the Grand Prix will continue as scheduled this weekend, despite concerns of the inclement weather hitting the Dallas region.
 

@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-28 21:12:16+00'
   template: drupal
   sha256: 2740a46126cb9b171f2c4e4e213fa0d539957fe1ad2a6a81e982069cb1f1aba2
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 There will never be another card named [Lightning Bolt](https://web.archive.org/web/20110112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt).
 

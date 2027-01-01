@@ -90,11 +90,6 @@ archive_source:
   captured_at: '2024-05-18 04:10:35+00'
   template: contentful
   sha256: 0b8cf7c3feb5afed5a57cd7a43b0f947032b561f788aa2c9dee951fb580225c8
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Flavor text is near and dear to my heart. I have been writing these little gems for close to a decade now and I am still amazed at how much fun, wisdom, intrigue, smackdown, and sass can be packed into a few, carefully chosen words.
 

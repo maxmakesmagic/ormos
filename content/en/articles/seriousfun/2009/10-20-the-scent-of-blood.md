@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-12-03 05:24:52+00'
   template: drupal
   sha256: f6c03280cf8f9e4189dfafd913cd8fa986b3981cf1d691bd6c87077baad7b012
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 It's Vampire Week here at **magicthegathering.com**! In pop culture, vampires are suave, predatory creatures of the night built up in myth, legend, and airport bookstores.
 

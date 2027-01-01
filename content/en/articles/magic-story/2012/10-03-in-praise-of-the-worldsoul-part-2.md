@@ -82,11 +82,6 @@ archive_source:
   captured_at: '2024-05-18 03:50:32+00'
   template: contentful
   sha256: 114436f6b0c85cc63d39d93c940aa2973e4daff22137bded40ab5476742ad12b
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *See Part 1 of this story [here](/en/articles/magic-story/2012/09-25-in-praise-of-the-worldsoul-part-1).*
 

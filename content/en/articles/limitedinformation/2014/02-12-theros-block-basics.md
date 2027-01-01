@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-05 16:03:21+00'
   template: drupal
   sha256: 362d0b7361b040ca6b3c8e35be04cc086d9ab0e9f06e4cc189508f3db0006f82
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Whenever we get a new set, the flashy new cards and mechanics take most of our attention. This is normal, as exciting new cards are what keep us playing **Magic**. We talked about the inspired mechanic [last week](/en/articles/limitedinformation/2014/02-05-born-of-the-gods-early-spotlights), and how it can be tricky to get online. We also touched on an interesting way to evaluate the tribute mechanic as we get a feel for it. But what may be the most important mechanic in *Born of the Gods* for us Limited players is still bestow. 
 

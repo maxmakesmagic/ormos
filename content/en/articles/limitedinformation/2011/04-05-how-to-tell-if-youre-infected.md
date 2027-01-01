@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-03 06:59:20+00'
   template: drupal
   sha256: 475182eee3c88ab41164cc44cd074bfdb289e1c34549a949225f726b2249e3a8
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 It is clear that the infection has spread across the land. The Phyrexians have already taken over, and we would all do well to welcome our overlords with open arms into our hearts, our homes, and our decks.
 

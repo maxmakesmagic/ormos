@@ -73,11 +73,6 @@ archive_source:
   captured_at: '2021-10-22 22:26:08+00'
   template: drupal
   sha256: b35c53cd43c0fbd4cca05a1d72f4947d32238a1568588ed084a301935602c044
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Today I am going to talk about commitment.
 

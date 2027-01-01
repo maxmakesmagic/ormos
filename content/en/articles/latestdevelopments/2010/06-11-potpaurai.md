@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-30 10:18:03+00'
   template: drupal
   sha256: 5f2048f65cb10974b306e0e30ce93375272fcea498ca2926a1900a534b132c01
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 This is Aura Week. Auras are a big topic, and I had more ideas than I could fit into one article. Here are three of them!
 

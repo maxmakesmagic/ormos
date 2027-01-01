@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-09 14:25:41+00'
   template: drupal
   sha256: b7f0184fb9a2694ed50897b191112e59115b9a508849dd7de93fa7c8ba8c1181
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Whether the *Rise of the Eldrazi* Prerelease will be your two-thousandth tournament or your first, you should do your best to try to make it out to a Prerelease event this weekend. While competitive tournaments like Pro Tour Qualifiers are admittedly not for everyone, Prereleases are tons of fun for longtime pros and first-time tournament entrants alike. 
 

@@ -58,11 +58,6 @@ archive_source:
   captured_at: '2016-05-07 08:11:58+00'
   template: drupal
   sha256: 3adb76fc1bb4dcf7c15e912d17dcb51fd171da47028e145ccaadae1d17e0d31a
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Two weeks ago I did a [mailbag column](/en/articles/makingmagic/2010/07-12-know-how-part-1) where I answered questions all beginning with the word "how." Today is the second part of the article. Less recap, more questions:
 

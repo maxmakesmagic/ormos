@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-12 22:07:44+00'
   template: drupal
   sha256: 01f36c7a0f10b83e5b8fc86fb2c6e813c497a252aa41b56fac2bc35204cbb18c
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to *Worldwake* Previews, Week 1. It's time to shake the present that is *Worldwake* and see what we can deduce. Quite a bit, I hope, as I helped wrap the thing. Mostly what I'm going to do today is walk you through one of *Worldwake*'s major themes (including showing you a preview card) and then talk a bit about the challenges of designing a second set. Actually those are backwards. What I need to do is explain how we design a second set first because that will explain why the major theme we have is the major theme. So if you're at all interested in what *Worldwake* has to offer (and if you aren't, what are you, made of stone?), stick around.
 

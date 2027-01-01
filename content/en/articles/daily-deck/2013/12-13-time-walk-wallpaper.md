@@ -57,11 +57,6 @@ archive_source:
   captured_at: '2016-05-11 02:30:54+00'
   template: drupal
   sha256: 79f368b9d4659485626c5f462a28e5bc230b4cf116c5ff7db423b6d50cbfce35
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Chris Rahn's [Time Walk](https://web.archive.org/web/20131213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Walk) from **Magic Online** Holiday Cube. Enjoy. 
 

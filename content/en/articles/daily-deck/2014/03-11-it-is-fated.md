@@ -48,11 +48,6 @@ archive_source:
   captured_at: '2021-10-23 09:32:16+00'
   template: drupal
   sha256: 7f8a0ce9ea4f47756842be80686493431cbe6fdb1e068ad1d937e68e945cc53b
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 It's Fated Week here at DailyMTG.com, so let's look at [the Fated cycle](https://web.archive.org/web/20140311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;sort=cn+amp;name=+%5Bfated%5D) from *Born of the Gods*! Trick took [a close-up look at one](/en/articles/arcana/2014/01-30-fated-retribution-2) already, but since Mark Rosewater wrote this week about [the history behind the cycle's design](/en/articles/makingmagic/2014/03-10-twist-of-fate), today we're going to show off all five art pieces. 
 

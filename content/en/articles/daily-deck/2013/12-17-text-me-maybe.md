@@ -57,11 +57,6 @@ archive_source:
   captured_at: '2016-04-26 22:41:05+00'
   template: drupal
   sha256: 9dc25840f906e6dcea59bb09ffe0d873a0cc4e5125daeb85db4be0e0ea79821a
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to **Magic Online** Week! I'm going to use this chance to talk about one of our most powerful design tools in the duel scene: blue text. I've touched on it in articles in the past, but today we're going to dive in head first. 
 

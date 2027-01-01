@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-12-02 04:49:52+00'
   template: drupal
   sha256: e195de924eabec6934a93a247e9998ef4a7e075d493894c7acfb99cc046d83b8
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Some cards combo very well with other cards. An [Arrogant Wurm](https://web.archive.org/web/20090908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrogant+Wurm) goes well with a [Wild Mongrel](https://web.archive.org/web/20090908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel), an [Illusions of Grandeur](https://web.archive.org/web/20090908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusions+of+Grandeur) goes well with a [Donate](https://web.archive.org/web/20090908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Donate), a [Royal Assassin](https://web.archive.org/web/20090908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Royal+Assassin) goes well with a [Blinding Mage](https://web.archive.org/web/20090908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Mage), etc.
 

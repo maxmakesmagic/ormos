@@ -57,11 +57,6 @@ archive_source:
   captured_at: '2015-10-04 14:54:12+00'
   template: drupal
   sha256: 36e3f5264b4dbd7967af7a643ab4ce1827f44da5f96a516506a368a15949aede
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *If it's possible for a man to be in love with a **Magic** product, then* Planechase *and I are a match made in [Serra's Realm](https://web.archive.org/web/20091214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra%27s+Realm).* Planechase *appeals to both the randomness-loving kitchen-table player in me and the flavor-goobing backstory-reader in me. I'm enchanted with the correspondences of mechanics to planar flavor and with the jaw-dropping, enormous, landscape-aspect art. I adore saying "I'm going to planeswalk out of here" as a legitimate game action. Whatever demographic this product was designed for, I exist entirely inside its borders.*
 

@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-01 17:00:02+00'
   template: drupal
   sha256: c46f06268df06b6d55c2ccfef93ad24ae4dceec06d03bf0857be94816a790ba4
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to *Mirrodin Besieged* Preview Week 2. Last week, I [introduced](/en/articles/makingmagic/2011/01-17-under-besiege-part-1) you to the design team and the two new mechanics. This week I'm going to talk about the big picture and many of the moving parts that went into designing *Mirrodin Besieged*. What's a preview column without a preview card, so sometime before I sign off I'll show you something you probably haven't seen yet. It's both a cool build-around-me Johnny card and one of my favorite Limited cards in the set. 
 

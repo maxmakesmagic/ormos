@@ -58,11 +58,6 @@ archive_source:
   captured_at: '2016-05-05 10:38:55+00'
   template: drupal
   sha256: 1ffeb056207a238536fc471e4582639d80ab8814ddef8af43f26450acdfac26d
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 It's my last article of the year, so I've decided to write something a little different than normal for my farewell article of 2013. You see, earlier this year, I was giving some advice to a friend and I realized it was something applicable to all of you because it has to do with living one's life and being a gamer. Since all of you (or possibly just most of you—maybe there's a few non-gamers reading my column. Hi Mom!) fit into both categories, life-livers and gamers, I thought this article might hit a chord.
 

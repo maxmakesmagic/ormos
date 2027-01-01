@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-26 07:45:21+00'
   template: drupal
   sha256: 271abeaad77eeff890f9be992d166c2ad369dd4e92a7c6575366a1977a782815
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *OMGOMGOMGOMGOMGOMGOMGOMGOMGOMGOMGOMGOMGOMGOMGOMGOMGOMGOMGOMG!!!!!\**
 

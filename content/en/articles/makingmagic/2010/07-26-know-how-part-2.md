@@ -66,11 +66,6 @@ archive_source:
   captured_at: '2024-05-18 04:03:35+00'
   template: contentful
   sha256: c1d000850f8c7fd22e617dcca24af0b63f44f91baa1ab81c7b7a3dfce0dadb52
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Two weeks ago I did a [mailbag column](/en/articles/makingmagic/2010/07-12-know-how-part-1) where I answered questions all beginning with the word "how." Today is the second part of the article. Less recap, more questions:
 

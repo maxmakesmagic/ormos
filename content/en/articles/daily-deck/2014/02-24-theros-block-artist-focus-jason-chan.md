@@ -65,11 +65,6 @@ archive_source:
   captured_at: '2021-10-23 09:07:26+00'
   template: drupal
   sha256: fb79eb4146180ed9a8e5be6ef0de09f7ea74f878df95c2e5c31927448b02806f
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 To date, [Jason Chan](http://www.jasonchanart.com/) has created [sixty-eight fantastic pieces of art](https://web.archive.org/web/20140224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Jason+Chan%22%5D) used on **Magic** cards, and one [token](https://i.ormos.uk/6f/5d/6f5d6afebb1eeb21f96a35fac871b92c8d82cda215c6976cbf4045020b3c0ed3.jpg). 
 

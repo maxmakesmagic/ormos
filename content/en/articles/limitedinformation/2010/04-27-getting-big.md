@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-16 18:54:39+00'
   template: drupal
   sha256: c0f0b83e6bf67bd74d8b46851bf6b05bc8756b5b3b1712607ba341a79d431493
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 In *Zendikar / Worldwake* Limited, the most common successful strategies tend to be very aggressive. While there is definitely an opportunity to build a good controlling deck, they are definitely the exceptions and not the rule. 
 

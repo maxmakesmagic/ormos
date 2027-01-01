@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-08 19:44:41+00'
   template: drupal
   sha256: 4dae707e3ea5c4bce528ba6e93006e907bc63d9ca3a7de9c6b49b7dab8e24a5e
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 If your opponent is attacking you with a [Grave Titan](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan), and you have a [Hoarding Dragon](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hoarding+Dragon) on defense, then you can call on a lot of different tricks to take care of the extremely threatening mythic rare. But you better be ready with a [Condemn](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condemn), a [Lightning Bolt](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), a [Giant-Growth](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant-Growth)-like effect (or two) or else you aren't going to have much time to try to get back in the game.
 

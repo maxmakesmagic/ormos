@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-25 07:24:37+00'
   template: drupal
   sha256: f39de0f8ad48c967143acc13cec6c33d879fbe62923e8a313035499387acd39c
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Planeswalkers taste the way you'd think.
 

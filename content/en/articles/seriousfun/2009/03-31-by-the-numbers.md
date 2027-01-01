@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-15 19:40:10+00'
   template: drupal
   sha256: 8499f4d93dc2017f3130a0561c67d0478f4a3f2794e4a1e9ccd194f2981866d5
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Unlike a lot of people, I don't have a regular "**Magic** night" or a group of friends I always get together with—the weekly Wednesday gathering I mentioned at one point only ended up actually meeting two or three times running, which rather stretches the meaning of "weekly." Partly that's because I'm lucky enough to know lots of people who play, and a regular night couldn't possibly accommodate all of them. Partly, of course, it's because we all lead busy lives, something I'm sure many of you can relate to.
 

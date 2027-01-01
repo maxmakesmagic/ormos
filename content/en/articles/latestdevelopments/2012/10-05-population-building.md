@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-10-25 00:10:47+00'
   template: drupal
   sha256: 48aa5ab4820092c1b9668ba274cd52b81bc46d62a30d5cf42aa94aae187bb7bf
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 One of the least-understood distinctions in **Magic** Ramp;D is the distinction between design and development. I'm not sure I even understood it that well for a good few years when I started working here. Both roles involve making cards and tweaking environments. If you had forced me two years ago to put a fine point on the difference, I'm not sure I would have done a great job. After leading a few sets through development, though, I think I understand how it works. Now, I would say that it is design's job to come up with a vision for how a card set should work and get as close as possible to having it actually work that way. It's development's job to make sure the design team's idea is cool, then get it the rest of the way. 
 

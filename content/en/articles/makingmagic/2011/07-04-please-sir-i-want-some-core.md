@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-03 06:55:24+00'
   template: drupal
   sha256: 2a9b845e6b9edfc7b13c61769e9774eb1ef0d6956af592c5c57481b15603455b
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to Week 2 of ***Magic** 2012* Previews. [Last week](/en/articles/makingmagic/2011/06-27-putting-on-a-core-set) I talked about what the lead designer of a core set has to think about when he or she puts it together. This week I thought I would do what I often do during preview weeks: tell stories about the set's design. The only problem is that I wasn't on this design team so I don't have any stories. Then it dawned on me that I have plenty of stories about core set designs, just not this one. So for today, I thought it would be fun to look back at some of my core set designs from days gone by.
 

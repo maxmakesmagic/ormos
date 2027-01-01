@@ -90,11 +90,6 @@ archive_source:
   captured_at: '2024-05-18 03:48:07+00'
   template: contentful
   sha256: e64eac82fda13e4dd7a9fbde9f70ba6a74e5f7d2e86ce3ab4c785741fa89b42b
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *"Why do guards always look surprised when we bash them?" asked Ruric.  
 "I think they expect a bribe," said Thar.*

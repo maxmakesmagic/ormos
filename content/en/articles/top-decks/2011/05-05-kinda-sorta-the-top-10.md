@@ -73,11 +73,6 @@ archive_source:
   captured_at: '2022-07-05 00:26:40+00'
   template: drupal
   sha256: 23f613f2b135b48645d5389f87d571be419ca35983b730ede4e245541c0d9b1a
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 N*ew Phyrexia* is awesome!
 

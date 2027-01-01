@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-05-18 12:36:55+00'
   template: drupal
   sha256: a2a9cec2713c01d6d3b32c576cab60e4d49810f9bacbc813462288c035a29a90
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Last time, we saw how Sorin, the grandson to the forefather of all of Innistrad's vampires, [came to create the angel called Avacyn](/en/articles/savortheflavor/2012/01-11-sorins-homecoming).
 

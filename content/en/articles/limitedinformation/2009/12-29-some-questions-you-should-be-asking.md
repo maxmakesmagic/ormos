@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-18 01:30:40+00'
   template: drupal
   sha256: df6587feb9c713ee79b386f9d8e42277fa1a6104acbd6def57d64069aab882f5
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *A question such as "What am I supposed to do here?" is a mere placeholder for the real questions that you need to ask in order to determine the correct play. This article by no means contains all the questions you should ask, but I feel that it does a good job of demonstrating what types of questions to look for.*
 

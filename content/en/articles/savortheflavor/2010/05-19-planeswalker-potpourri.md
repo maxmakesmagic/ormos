@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-25 16:58:58+00'
   template: drupal
   sha256: 1c1bda7efa7fb7931d4d51525f748a40535d9db629b57b1ad43526c1db3aa8cb
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 There are a few questions that have been buzzing around my head lately. Questions about planeswalkers and the cards that embody them. Questions that have come up not so much from your letters (click the email link at the bottom of the page!), but from discussions around **Magic** Ramp;D. Questions that inspire me to write in sentence fragments, apparently. Ready? The first question has to do with a planeswalker's mana cost—what delicious bits of flavor-*fond* can we deglaze from it?
 

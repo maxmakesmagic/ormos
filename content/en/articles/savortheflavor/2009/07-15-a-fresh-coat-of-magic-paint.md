@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-12-09 09:23:31+00'
   template: drupal
   sha256: f0f9876de5901f36476cd3805598b590fbfeb7bd9ecea94add371c2310937b43
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 M***agic** 2010* is a new kind of Core Set, with a charter of powerful fantasy resonance equally as important as game-play simplicity. It should play smoothly, generate fun, and feel like comfort food, all while it teaches the basics of **Magic** to fledgling planeswalkers.
 

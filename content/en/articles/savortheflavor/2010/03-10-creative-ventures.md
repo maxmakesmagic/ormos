@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-13 02:52:58+00'
   template: drupal
   sha256: a0d2066f85ac13ec93a470f8cc12e72d13ef2143e4de6ac9555c6f6a54996793
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 It's Adventure Week, and we're going to get to some of the creative ventures you guys sent in. But first I thought we'd go on a little scavenger hunt.
 

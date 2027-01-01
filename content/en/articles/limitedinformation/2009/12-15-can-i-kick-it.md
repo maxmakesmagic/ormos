@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-19 08:30:23+00'
   template: drupal
   sha256: 1386b55ce45e08f92776198f051579b97a51ff790a354781319a8d9085dd4fc0
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 When you have a card that can get significantly better if you wait to cast it, then you should probably wait to cast it, right? Well, not always. 
 

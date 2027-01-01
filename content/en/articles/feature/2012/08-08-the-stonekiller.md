@@ -90,11 +90,6 @@ archive_source:
   captured_at: '2024-05-18 03:51:40+00'
   template: contentful
   sha256: 98a6e6a5378144c72ed5848763e5b99fe82aacbd89d9d79e2728404c515dd6b1
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Servant+of+Nefarox)](https://web.archive.org/web/20120808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Servant+of+Nefarox)
 

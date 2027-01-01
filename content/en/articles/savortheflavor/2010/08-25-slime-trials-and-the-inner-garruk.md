@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-30 23:11:53+00'
   template: drupal
   sha256: 23abbd3d57467696d0dfcabfce0904f4a81b0a6c6a21053932e07c72be26c13e
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *Today, Savor the Flavor is written by **Magic** Creative team member Adam Lee. Doug Beyer returns next week.*
 

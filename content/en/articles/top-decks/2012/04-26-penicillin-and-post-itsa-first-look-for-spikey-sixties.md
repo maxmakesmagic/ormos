@@ -73,11 +73,6 @@ archive_source:
   captured_at: '2022-07-01 11:14:57+00'
   template: drupal
   sha256: c71308787ce1c78032d4dfc619c6c7f89dcc417f82100a69277b494654403c96
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 I was all set to write the 999th edition of "[Delver of Secrets](https://web.archive.org/web/20120426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) is quite a good card in the Standard format," highlighting some of the newest innovations in flipping up [Insectile Aberration](https://web.archive.org/web/20120426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insectile+Aberration) on the second turn, but then I realized this weekend is the *Avacyn Restored* Prerelease (which you should totally go to), reducing our PTQ count to "precious few."
 

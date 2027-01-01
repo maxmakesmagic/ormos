@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-06 16:13:17+00'
   template: drupal
   sha256: 2497b8ab8fda8286cccc93de366c70e3a21d0d4a32d519190b92b57a72815ae5
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Grand Prix Prague got 2014 rolling, and there was a significant shake-up in the **Magic** Top 25 Pro Rankings—a shake-up that looked extremely unlikely halfway through Day One of [the Grand Prix](/en/events/2013/gppra14/hrvatskas-horvat-crowned-master-of-modern-in-prague). 
 

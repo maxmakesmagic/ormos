@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-16 10:03:09+00'
   template: drupal
   sha256: 2dc17ea87a8a5f57cbdc573b4766e1d90f9515249bacee1224f3a3e2fd135ce6
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 There comes a moment in every draft when you choose your own destiny. You make a pick that firmly sets you down the road towards your final deck. You might not realize how critical that pick will end up being when you make it, or you might be making a deliberate decision to send your draft in a specific direction.
 

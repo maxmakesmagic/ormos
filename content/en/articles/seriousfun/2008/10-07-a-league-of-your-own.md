@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-10-06 18:09:16+00'
   template: drupal
   sha256: 7b1ffd44eea4e00b320aab1c727fbed77e27faa7ac192f69cb7c90ff1775e8e7
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%5Bcard%5D)](https://web.archive.org/web/20081007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%5Bcard%5D)
 

@@ -48,11 +48,6 @@ archive_source:
   captured_at: '2022-06-26 07:16:22+00'
   template: drupal
   sha256: 2652b31db408096b54c323f540b37415a0105c0bd23f558f90dee16f87633130
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 ![](http://wizards.com//mtg/images/daily/events/gpdfw13/closing.jpg)  
 

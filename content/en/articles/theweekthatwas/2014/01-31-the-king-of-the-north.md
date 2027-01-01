@@ -82,11 +82,6 @@ archive_source:
   captured_at: '2022-07-01 22:14:40+00'
   template: drupal
   sha256: 3a20ce669c3fc4ed8cedb8fdb259d034225e6b6be44d6811621629a0da9415f1
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 The first time I remember hearing about Alexander Hayne was after he made the finals of [Grand Prix Montreal](/en/events/2011/gpmon11/theres-no-place-like-hoaen) before falling to Richard Hoaen. Hayne apparently made enough of an impression on the Limited master and GP Champion that Hoaen took Hayne under his wing to help him navigate the choppy waters of forty-card decks. Hayne would go on early the next year to win [Pro Tour *Avacyn Restored*](/en/events/2012/ptavr12/angels-carry-hayne-to-miraculous-victory) and has been a fixture on the Pro Tour ever since. During the last two years, he has been the Canadian National Champion, played in the [Players Championship](https://web.archive.org/web/20140131000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/tpc12/welcome), and added four more Grand Prix Top 8s to his resume—including his victory in [Vancouver this past weekend](/en/events/2014/gpvan14/hayne-wins-third-gp-in-six-months). 
 

@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-03 03:45:25+00'
   template: drupal
   sha256: a29cc654d0a0eba791697641e1d05763348e321f18adb4ec3f30fab6684ade45
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 The ***Magic** 2011* Prerelease is this weekend, and I'm looking forward to it. 
 

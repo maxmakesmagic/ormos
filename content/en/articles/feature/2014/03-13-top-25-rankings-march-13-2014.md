@@ -66,11 +66,6 @@ archive_source:
   captured_at: '2022-05-23 09:04:32+00'
   template: drupal
   sha256: 7684b134f207c751ea55ab65fd0638b6347ac7f32b908f1877becca4fe5841ae
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 There were a lot of record-breaking numbers in the world of **Magic** this past week, but most of them happened away from the Top 25 Pro Rankings. [Richmond](/en/events/2014/gprich14/liu-shatters-the-richmond-record) was the venue for the crazy-huge Grand Prix that saw over 4,300 competitors sleeve up their Modern deck of choice across an epic two days of competition. That *any* well-known names managed to claw their way to the Top 8 was impressive; that Oscar Jones, Jamie Parke, Josh McClain, Ben Friedman, and Luis Scott-Vargas all made it to the knockout rounds was frankly astonishing. 
 

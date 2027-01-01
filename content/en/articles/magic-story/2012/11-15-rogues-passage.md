@@ -57,11 +57,6 @@ archive_source:
   captured_at: '2015-09-06 17:07:24+00'
   template: drupal
   sha256: eb165e4fd51002dbe73483957c6f7fb82255c58c3b9e2cc968498c445cfd8b84
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Tanek awoke lying shirtless on his back. The smoke-masked sun was already high in the sky, and the exhaust pipe next to him blasted a long jet of steam.
 

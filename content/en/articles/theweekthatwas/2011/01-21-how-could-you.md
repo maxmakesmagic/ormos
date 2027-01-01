@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-30 15:01:20+00'
   template: drupal
   sha256: 45b5d6c210ad5296fa510b091d7206984fd8c776267f57e3468c65ce272c70b0
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 It is preview week and, judging by the cards we have seen so far, the war between Phyrexians and Mirrans is shaping up to be quite the brouhaha. As you should already know, when you go to the Prerelease you will be asked to choose a side and will get factionalized booster packs based upon your answer. Do you know which side you are going to pick? I have been listening to both sides and I really like what the Phyrexians have to say. When it comes to Prerelease weekend I plan to vote Phyrexian—and vote often. 
 

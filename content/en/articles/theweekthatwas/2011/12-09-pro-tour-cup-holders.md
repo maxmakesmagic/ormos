@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-30 13:55:35+00'
   template: drupal
   sha256: b19d5e5dab6a9a4f67cfe65a786ff807a7cb7226e0ae8b3bc50b5969b126b12b
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 In last week's column we took a look at the 2011 season from the perspective of the Player and Rookie of the Year winners—two players whose success was deeply rooted in their Grand Prix performances. This week we are going to catch up with the three Pro Tour winners before wrapping up our end of year review with the end of year Champions from the World Championships.
 

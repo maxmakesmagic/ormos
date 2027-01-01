@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-25 08:50:54+00'
   template: drupal
   sha256: f325e777f2f494998234d49dd9cb62a1ee251f30579455d9d8d02d08a4809506
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 I don't remember how I learned to play **Magic**. It's true. I know the two friends who taught me, and I remember one of the first cards I owned. But the actual demonstration and guided tour of the rules, functions, and cards is lost in a haze.
 

@@ -93,11 +93,6 @@ archive_source:
   captured_at: '2022-07-01 14:15:36+00'
   template: drupal
   sha256: 11b7563fdbf31d79e71f599382bb66efc0a0e1f91cf4996e9c66eb65a17b3823
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 When Development wants an intern, they tend to check on the Pro Tour and see if there are any players that fit a certain profile that has proven successful in the past to find new developers. When Design wants an intern, we run a reality show. (This is partly because finding a design intern is a bit harder than finding a development intern and partly because I'm a fan of reality shows—not all of them, but the good ones.)
 

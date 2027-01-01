@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-01 17:19:30+00'
   template: drupal
   sha256: e85209491c77a226a99e0307753e1c4dde998578c965d6f962033fa5e4a42831
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 I love filling my decks with cheap spells, even if that means that I have to give up a bit of raw power in the late game. When your curve is low, you're far less likely to run into mana problems than you would be if you were playing a deck that needed to get to four or five mana before it could start making relevant plays.
 

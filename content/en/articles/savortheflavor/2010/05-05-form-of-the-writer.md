@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-07 04:49:43+00'
   template: drupal
   sha256: 2f7951b60d9fe1ce3f12b30c589175f39cf37c217ab3b85ff5a4ccc3336419eb
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Everybody in Ramp;D wears a lot of hats, changing roles as needed for the sake of the—
 

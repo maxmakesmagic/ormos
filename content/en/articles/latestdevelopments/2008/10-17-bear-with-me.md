@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-10-06 14:23:27+00'
   template: drupal
   sha256: 19138e065165797eff5778414757d5803ae6a4a1ac55a2447404e20374ad0d3d
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *As part of a special series, Latest Developments will be hosting a whole run of guest slots from some of the many people who work on **Magic** development. Enjoy!*  
  –Kelly Digges, **magicthegathering.com** editor 

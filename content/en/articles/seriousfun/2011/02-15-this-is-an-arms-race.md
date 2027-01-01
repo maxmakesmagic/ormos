@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-30 00:38:57+00'
   template: drupal
   sha256: 1e23ffb42b8b60ed0cf4ffceb51c71b26732fcec2d2d4d993a713b59df89b0b3
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *It was a Saturday evening but I'm not sure of the time. The throngs that had piled into the hotel ballroom had only just begun to wane. The dull, dingy lighting cast everything a hue of yellow but, by this point, I was already accustomed to it.*
 

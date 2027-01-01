@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-04 21:23:50+00'
   template: drupal
   sha256: c6a1fa35b4fb58c35f1888eb65dc2f36efa7c2a34477ff8f24ef9f177fecc5a9
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 If you draw and cast [Bloodcrazed Neonate](https://web.archive.org/web/20111018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodcrazed+Neonate) at the wrong time, it will do next to nothing.
 

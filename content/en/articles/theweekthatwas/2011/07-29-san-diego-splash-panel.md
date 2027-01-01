@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-07 13:41:55+00'
   template: drupal
   sha256: 86bba640928f57c6f76558790a5784fa50d48a1b052997c0d10700e58ba9a1fd
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 [![](https://i.ormos.uk/72/29/722993c7a3969a750ba4ad4291fce73c3dc4e0d2799facfdfe661417a9de8f67.jpg)](http://www.comic-con.org/)
 

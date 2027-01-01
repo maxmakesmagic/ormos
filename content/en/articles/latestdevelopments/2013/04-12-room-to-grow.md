@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-12-01 12:48:13+00'
   template: drupal
   sha256: 22c6ddb6095d629fde57d0a409641ca8340127f65e95d598b69c61b3ffe74d0d
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 The first week of previews for *Dragon's Maze* is coming to an end, but don't fret—we have plenty of new cards that will be revealed today, and plenty more through the next week. *Dragon's Maze* is a dense expansion, and with cards from all ten guilds, there is a lot for players to do. **Magic** is very much about bringing new cards and ideas to the players—it's the reason every player I've ever met loves [preview season](https://web.archive.org/web/20130412000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/dragonsmaze/cig). **Magic** expansions keep every environment's metagame fresh by constantly supplying established decks something else that players might want to include and putting out powerful cards that encourage new decks to emerge, ensuring that things never get stale. 
 

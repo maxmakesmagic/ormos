@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-29 15:54:28+00'
   template: drupal
   sha256: 3e8a2ac40e543ed91a5ff21882c6fcc36970921122319045f82081aee1b4fdbc
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 T raditionally, one of the biggest problems with Equipment is the fact that it really sucks when you don't have a creature to put it on. 
 

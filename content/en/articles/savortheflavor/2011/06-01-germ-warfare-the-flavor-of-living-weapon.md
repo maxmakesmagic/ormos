@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-29 18:45:18+00'
   template: drupal
   sha256: 7cb98acae26b379fd3a37d6df0474033d3486563a58dd75f1351bfcacb15602c
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *Bad news, flavor fans—Doug's out sick this week. In "honor" of this unfortunate circumstance, and of the reign of New Phyrexia, we're rerunning Doug's article from Living Weapon Week, which details the oil-dripping flavor of the living weapon mechanic.*
 

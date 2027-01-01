@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-12 05:14:25+00'
   template: drupal
   sha256: fb09b0d42c21002c8ccd5c57053a5cbfcbeb0c5a8eb7e761a587ab6e7586e5cd
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Phyrexia has a home plane once more, and their triumph played out in true Phyrexian style: it infected a world, it grew and evolved within its host, and then it metastasized into victory. All the boxes are checked, the ballpoint ichor-etchers are clicked, and the flesh-and-metal clipboards are put away. Operation Turn Mirrodin into New Phyrexia is now concluded. There's cake in the conference room.
 

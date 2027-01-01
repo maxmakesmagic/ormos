@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-11-28 07:12:58+00'
   template: drupal
   sha256: f5870dfe50ead576bab1ae821d0913028e0ccaafdc26c96383b9460316e68cb1
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 M*asters Edition III* and *Masters Edition IV* are two of the more interesting projects I've ever worked on during my time at Wizards. Although I wrote preview articles for both sets, I have wanted for a while to write a crunchy development column about the *Masters* development process. This is that article.
 

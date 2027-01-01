@@ -48,11 +48,6 @@ archive_source:
   captured_at: '2021-10-27 07:51:05+00'
   template: drupal
   sha256: 6c3242941f1519850ce5548de7bdadd68cef10461d62517c0e3254c6f91a92e9
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 The newest set, *Born of the Gods*, goes on sale today! It will almost certainly have an effect on Standard, which is the format for this season's Pro Tour Qualifier (PTQ) season. Although it's still entirely too early to know how the set will change the metagame, many brewers are already putting out ideas, including Hall of Famer Luis Scott-Vargas in this week's [Top Decks](/en/articles/top-decks/2014/02-07-return-of-the-king). Find a PTQ near you with [this handy link](https://web.archive.org/web/20140207000000/https://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/protour/qualifierlist#jou). Good luck; have fun! 
 

@@ -65,11 +65,6 @@ archive_source:
   captured_at: '2022-07-06 23:22:38+00'
   template: drupal
   sha256: 062bb9fc9f18fdc1422d2517afdb78621a2668b1afba5e9ea8de9e24d965f123
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Infusing life stories into my writing has always been a core part of my **Magic** articles. While I don't get to do this as often with a deck-focused column like ReConstructed, I'm glad that every now and then I can take the opportunity to write something like this.
 

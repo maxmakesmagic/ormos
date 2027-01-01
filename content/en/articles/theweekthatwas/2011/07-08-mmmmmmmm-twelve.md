@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-03 17:31:11+00'
   template: drupal
   sha256: b4d20f4907b483db5dda3689f13eb19e0a183982687466ecdc2bf9a4b7c32567
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 After weeks of previews and speculation, we are finally on the eve of the ***Magic** 2012* Prerelease, our first opportunity to get our collective mitts on these freshly baked cards, hot from the oven. The set is chock full of cards I know I am going to want for Constructed formats ranging from Standard to Commander to Legacy. This week I am going to talk about a dozen of them and share some of the brainstorming I have done while waiting for this weekend to finally get here.
 

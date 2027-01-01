@@ -73,11 +73,6 @@ archive_source:
   captured_at: '2022-08-15 07:15:03+00'
   template: drupal
   sha256: 04375173553447f0baad475d084566315b1d1dce04df09a58e8165a6b859ec55
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 At the point that you're reading this, the *Scars of Mirrodin* Visual Spoiler will already be complete, and the time for new card previews will be over ... but the conversation over this powerful new set will have just begun.
 

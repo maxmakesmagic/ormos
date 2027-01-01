@@ -82,11 +82,6 @@ archive_source:
   captured_at: '2022-07-01 23:18:23+00'
   template: drupal
   sha256: a11ff9afbd38dc54d93d0631a9ee99525d9a750eef9b5c9dc71784e417b94964
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 I am flat-out excited about playing with this week's preview card and the mechanic featured on the card. The mechanic is perfectly named to capture the eagerness with which I dove into Gatherer upon seeing this card and knowing that there would be more cards that play in this same sandbox. Let's not waste any more time preambling about the subject at hand and take a look at the newest tool in the deck builder's toolbox.
 

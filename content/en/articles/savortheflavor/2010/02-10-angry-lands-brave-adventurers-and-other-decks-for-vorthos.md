@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-10-25 15:25:21+00'
   template: drupal
   sha256: e83e53737726f748e972ef4b8e1ddfda844bd4aa92829ada1eccef1716b07594
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 L[iliana Vess](https://web.archive.org/web/20100210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=iliana+Vess) and [Garruk Wildspeaker](https://web.archive.org/web/20100210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Wildspeaker) hate each other's guts. They begin battering each other on sight, fastballing the nastiest spells they know at each other from moment one, leaving each other off of party invitations, and just generally wishing each other painful forms of death.
 

@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-06 11:32:25+00'
   template: drupal
   sha256: 87e1bb3a84c39e2541f6480fdd09b1d161792e8de697338fa677b6f49faa8a0a
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Mechanically, infect represents the spread of the Phyrexian oil throughout Mirrodin. Just like the Phyrexian influence never leaves a being that has been corrupted, the poison counters and -1/-1 counters infect leaves behind never go away. In a similar way, the influence of infect slowly but inexorably spread across *Scars of Mirrodin* as the set was developed. Although many Mirran cards do not appear on the face to have been affected by Phyrexia's touch, few cards were unaffected by infect's presence. Today, we'll look through the set and see what the oily tendrils of infect's influence have done.
 

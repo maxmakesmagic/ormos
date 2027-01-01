@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-29 06:55:37+00'
   template: drupal
   sha256: b6362869c97dc8ec0cea7f77a49799f56e813929a8f3497bb864412116747058
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Two weeks ago, I started going through *Scars of Mirrodin* to tell some stories about individual cards (Part 1 is [here](/en/articles/makingmagic/2010/11-22-thats-going-to-leave-scars-part-1)). I only got through "D," so it was clear that I needed a second part (and possibly more, but we'll see how it goes today). I'll cut my thesis paragraph short today to make room for more card-by-card stories.
 

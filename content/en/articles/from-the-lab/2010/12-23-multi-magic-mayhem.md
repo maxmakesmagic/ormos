@@ -73,11 +73,6 @@ archive_source:
   captured_at: '2022-06-27 07:35:29+00'
   template: drupal
   sha256: 890b5aa39418f8f3d3af6cce7401e9e11eabde4f0373a18d90ebdc93e427b2b0
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *I always try to experiment with my style over the course of a **Magic** year, and 2010 alone has seen multiple forays from the usual deck-building schtick. This year included various contests, my ode to burn spells, and even a World Cup influenced article. My favorite of these detours was multi-magic mayhem by far, though. Switching up the usual three wacky decks for three wacky multiplayer formats seemed an elegant idea, and I was delighted to receive praise through email for my zany creations!*
 

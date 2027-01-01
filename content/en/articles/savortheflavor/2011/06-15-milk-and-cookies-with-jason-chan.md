@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-11 20:04:14+00'
   template: drupal
   sha256: ecaf2ca373bd72ab0423520dc97c2394af7c0ae33e4cf159f4307f544b361c38
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 This edition of [Milk and Cookies](https://web.archive.org/web/20110615000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?tag=Milk%20and%20Cookies) features the Spectacular Jason Chan (much like the Spectacular Spiderman, except Jason was bitten by a radioactive fantasy artist in college).
 

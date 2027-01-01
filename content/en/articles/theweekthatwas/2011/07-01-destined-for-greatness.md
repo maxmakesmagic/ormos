@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-10-26 18:07:56+00'
   template: drupal
   sha256: 9fa02b127689fa7319d675e314f34e45a8432a09b9bacdb87e5c11ba7de6e8d1
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 When you look at a new card for the first time, what do you think about?
 

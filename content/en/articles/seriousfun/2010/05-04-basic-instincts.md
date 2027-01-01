@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-25 14:25:55+00'
   template: drupal
   sha256: 684e1924ad2466d7cad3ceff97dc71f8f11e029854832e7212419f190227ffdb
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 M**agic** is a game. That statement is both true and descriptive: players use the same set of rules, with the same functions on the same available cards, to engage in an interactive event. However, the "rules of the game" are not the only governing force over a player when they sit down. Different players have their own ideas that drive their thought processes and deck building, the cards they like and the cards they don't enjoy, and the ways they want games to play out. **Magic** is a game, but each player is unique.
 

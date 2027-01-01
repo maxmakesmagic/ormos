@@ -67,11 +67,6 @@ archive_source:
   captured_at: '2022-07-06 03:44:48+00'
   template: drupal
   sha256: d1e812b77e77ae4e44516b16e898aeafbbbe5fbd84152ec586c16e5c857745e7
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 This past weekend crowned a number of new 2010 [National Champions](/en/articles/feature/2010/08-22-utter-leyton-johannsen-and-jackson-crowned-national-champs). Even better—especially for you at home, who were not lucky enough to view the action in real life—we have some awesome new looks at some of our favorite archetypes ... plus a couple of brand new ones! One of the most diverse—inspired even—Standard formats in years continues with names you might already know, like Mythic Conscription and [Pyromancer Ascension](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension), plus soon-to-be favorites like Dredge-uh-Vine and Soul Sisters. Let's go!
 

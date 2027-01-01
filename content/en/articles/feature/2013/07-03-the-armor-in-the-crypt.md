@@ -90,11 +90,6 @@ archive_source:
   captured_at: '2024-05-18 03:43:32+00'
   template: contentful
   sha256: c9a2cc8c2817628ac9b9c8bc5cc98aff6591a1adf3d71dde742f538851d09cda
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 The day was unusually hot. Not that the summers were mild here, but the oppressive heat had an uncharacteristically early start today. The heat visibly radiated off the black stones of the castle walls, and the sentries clung to patches of shade cast by the crenellations. On most mornings, Borico Gavish, son of the castle's lord, could be seen up on the battlements coordinating the castle's defenses against various imagined attackers. In this, he was an unquestioned master, for under his command, no such force had yet to breech the walls.
 

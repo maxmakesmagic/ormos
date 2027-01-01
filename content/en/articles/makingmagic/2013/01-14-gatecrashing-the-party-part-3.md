@@ -82,11 +82,6 @@ archive_source:
   captured_at: '2022-10-04 23:56:56+00'
   template: drupal
   sha256: c286238f93e3105b74aa041803e12b4ecf4e96b351c6071037a92d40f03f6eca
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 display_title: <i>Gatecrash</i>ing the Party, Part 3
 ---
 Welcome to week three of *Gatecrash* previews. Today I'm going to talk about the last two guilds, Orzhov and Gruul. I even have a fun preview card to show you (well, fun for you; your opponent may not agree). If you haven't read [Part 1](/en/articles/makingmagic/2012/12-31-gatecrashing-the-party-part-1) and [Part 2](/en/articles/makingmagic/2013/01-07-gatecrashing-the-party-part-2), you might want to check them out first, because I'll be writing assuming you have. 
