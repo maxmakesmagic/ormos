@@ -49,7 +49,16 @@ sources:
   captured_at: '2008-05-03 18:58:13+00'
   capture_id: 1864303
   wayback_url: https://web.archive.org/web/20080503185813id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/196
-source_selection: The catalog's primary source rendered.
+- document_id: m6kh02bc
+  url: https://magic.wizards.com/en/articles/archive/magic-puzzling-1994-2002-09-25
+  page_key: magic.wizards.com/en/articles/archive/magic-puzzling-1994-2002-09-25
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 02:10:12+00'
+  capture_id: 832719
+  wayback_url: https://web.archive.org/web/20220625021012id_/https://magic.wizards.com/en/articles/archive/magic-puzzling-1994-2002-09-25
+  sha256: d1294957cef51e7777300c20dbe6f96b29ac0d40828270214589b33d56532758
+source_selection: The original includes the instructions and the wording of the puzzle.
 archive_source:
   document_id: hzzc65jg
   capture_id: 1864303
@@ -58,63 +67,15 @@ archive_source:
   captured_at: '2008-05-03 18:58:13+00'
   template: classic_asp
   sha256: 8383a4d9ef82301d3217661f5de1fbc35d566b0efd40ba15451be4fd67745b34
-render_recovery:
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Clone')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Clone
-  occurrences: 2
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Paralyze')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - paralyzed
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Hill_Giant')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Hill Giant
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Weakness')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - weakened
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Black_Knight')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Black Knight
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Black_Vise')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Black Vise
-  occurrences: 1
+render_recovery: []
 ---
 * * *
 
-Here is an old-school **Magic** puzzle that is quite significant. No, not because it features Clone which was just rereleased in *Onslaught*, but because it is the first puzzle Mark Rosewater ever had published, leading him down the long path that ended up at WotC R&D.
+Here is an old-school **Magic** puzzle that is quite significant. No, not because it features [Clone](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone) which was just rereleased in *Onslaught*, but because it is the first puzzle Mark Rosewater ever had published, leading him down the long path that ended up at WotC R&D.
 
 This puzzle appeared in *The Duelist Supplement* in May of 1994, before *Legends* was released, and features only original base set cards.
 
-The text at the top says it all: "Your opponent is Sarah. The duel has gone back and forth with each of you taking bites out of each other's hide. You finally had the edge when Sarah took the initiative, paralyzed your Hill Giant, weakened your Black Knight Clone, and squeezed you with a Black Vise. Realizing that you cannot survive another attack of Sarah's creatures, you have decided to make your move. It's the beginning of your \[first\] main phase; defeat Sarah this turn without dying yourself."
+The text at the top says it all: "Your opponent is Sarah. The duel has gone back and forth with each of you taking bites out of each other's hide. You finally had the edge when Sarah took the initiative, [paralyzed](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paralyze) your [Hill Giant](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hill+Giant), [weakened](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weakness) your [Black Knight](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Knight) [Clone](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone), and squeezed you with a [Black Vise](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Vise). Realizing that you cannot survive another attack of Sarah's creatures, you have decided to make your move. It's the beginning of your \[first\] main phase; defeat Sarah this turn without dying yourself."
 
 You can click on the cards in the puzzle to see larger versions of them. The answer still works under current rules, and we'll publish that answer tomorrow!
 

@@ -60,7 +60,16 @@ sources:
   captured_at: '2022-06-26 01:38:05+00'
   capture_id: 832659
   wayback_url: https://web.archive.org/web/20220626013805id_/https://magic.wizards.com/en/articles/archive/magic-puzzle-2003-03-07
-source_selection: Kept the selected capture and recorded the matching sources.
+- document_id: g7efemnx
+  url: https://magic.wizards.com/en/articles/archive/arcana/puzzle-itself-2003-03-07
+  page_key: magic.wizards.com/en/articles/archive/arcana/puzzle-itself-2003-03-07
+  lang: en
+  template: drupal
+  captured_at: '2022-06-28 19:23:28+00'
+  capture_id: 188987
+  wayback_url: https://web.archive.org/web/20220628192328id_/https://magic.wizards.com/en/articles/archive/arcana/puzzle-itself-2003-03-07
+  sha256: ad1fdd0a59b3b577c498f05c74db298f7663f3635ba73a7c90c4f673bfa3c6a2
+source_selection: The complete article includes the same image and card links as The Puzzle Itself.
 archive_source:
   document_id: bg8pcrbw
   capture_id: 832659

@@ -2,7 +2,7 @@
 id: 7628pchk
 kind: article
 lang: en
-title: Legions Fat Pack puzzle
+title: Legions Fat Pack puzzle (full size)
 published: '2003-02-26'
 column_slug: arcana
 column: Arcana
@@ -49,7 +49,16 @@ sources:
   captured_at: '2004-12-21 22:40:44+00'
   capture_id: 1872977
   wayback_url: https://web.archive.org/web/20041221224044id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/295b,0
-source_selection: The catalog's primary source rendered.
+- document_id: y50ecwx1
+  url: https://magic.wizards.com/en/articles/archive/arcana/legions-fat-pack-puzzle-2003-02-26-0
+  page_key: magic.wizards.com/en/articles/archive/arcana/legions-fat-pack-puzzle-2003-02-26-0
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 13:11:16+00'
+  capture_id: 173304
+  wayback_url: https://web.archive.org/web/20211026131116id_/https://magic.wizards.com/en/articles/archive/arcana/legions-fat-pack-puzzle-2003-02-26-0
+  sha256: 351cf5ddf73881e098823f8db3b998915f5e1429005998c202ad2236d9a97fde
+source_selection: Both captures show the same full-size Legions puzzle.
 archive_source:
   document_id: 7628pchk
   capture_id: 1872977

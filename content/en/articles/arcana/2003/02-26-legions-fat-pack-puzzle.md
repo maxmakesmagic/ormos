@@ -73,4 +73,4 @@ render_recovery: []
 ---
 The *Legions* Fat Pack Player's Guide contains a **Magic** Puzzle that uses *Onslaught* and *Legions* cards. Here is the puzzle, and tune in tomorrow for the answer.
 
-[![Legions puzzle -- click to enlarge](https://i.ormos.uk/13/db/13dbd18f1607f01c4f1d6ea3804098c95119c5f2b19159929ae2cf1843fb1513.jpg)](/en/articles/arcana/2003/02-26-legions-fat-pack-puzzle-4)
+[![Legions puzzle -- click to enlarge](https://i.ormos.uk/13/db/13dbd18f1607f01c4f1d6ea3804098c95119c5f2b19159929ae2cf1843fb1513.jpg)](/en/articles/arcana/2003/02-26-legions-fat-pack-puzzle-full-size)

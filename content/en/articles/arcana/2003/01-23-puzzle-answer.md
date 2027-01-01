@@ -49,7 +49,16 @@ sources:
   captured_at: '2008-05-03 19:05:55+00'
   capture_id: 1870931
   wayback_url: https://web.archive.org/web/20080503190555id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/272
-source_selection: The catalog's primary source rendered.
+- document_id: h0awpybp
+  url: https://magic.wizards.com/en/articles/archive/puzzle-answer-2003-01-23
+  page_key: magic.wizards.com/en/articles/archive/puzzle-answer-2003-01-23
+  lang: en
+  template: drupal
+  captured_at: '2022-07-05 01:54:17+00'
+  capture_id: 1145224
+  wayback_url: https://web.archive.org/web/20220705015417id_/https://magic.wizards.com/en/articles/archive/puzzle-answer-2003-01-23
+  sha256: 06e9543749fcc61be51d57a4152a1baa0884b1d260ff633c9d71be3870d1904e
+source_selection: The original links the words “Dragon Lairs” to Rith’s Grove.
 archive_source:
   document_id: 74r7nvhe
   capture_id: 1870931
@@ -58,161 +67,17 @@ archive_source:
   captured_at: '2008-05-03 19:05:55+00'
   template: classic_asp
   sha256: c0c446f3a53b2f8f1389adb8c4c7daacaef44f77cb2c96aff23f6279e6aeec9f
-render_recovery:
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Brushland')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Brushland
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Living_Wish')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Living Wish
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Mirari')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Mirari
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Mountain')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Mountain
-  occurrences: 2
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Skizzik')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Skizzik
-  occurrences: 3
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Blistering_Firecat')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Blistering Firecat
-  occurrences: 3
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Swamp')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Swamp
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Laquatus[s_Champion')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Laquatus's Champion
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Island')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Island
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Shifty_Doppelganger')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Shifty Doppelganger
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Spiritmonger')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Spiritmonger
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Quirion_Sentinel')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Quirion Sentinel
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Halam_Djinn')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Halam Djinn
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Venerable_Monk')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Venerable Monk
-  occurrences: 2
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Dedicated_Martyr')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Dedicated Martyr
-  occurrences: 3
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Menacing_Ogre')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Menacing Ogre
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Rith[s_Grove')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Dragon Lairs
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Archaeological_Dig')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Archaeological Dig
-  occurrences: 1
+render_recovery: []
 ---
 * * *
 
 As expected, there were multiple answers to [Tuesday's puzzle](/en/articles/arcana/2003/01-21-magic-puzzle). Some are a little crazier than others. All of the solutions begin with:
 
-1.  Tap Brushland and two other painlands for ![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif).
-2.  Play Living Wish and copy it with Mirari, leaving ![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) in your mana pool.
+1.  Tap [Brushland](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brushland) and two other painlands for ![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif).
+2.  Play [Living Wish](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Wish) and copy it with [Mirari](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari), leaving ![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) in your mana pool.
 
 From there, all that changes are the Wish targets. One of the targets must be used to either fix your mana or gain you life, and the other is used to win the game. Death from mana burn must also be taken into consideration. Here are the ten viable combinations we could find.
 
-<table><tbody><tr><td><b>Mana or Life</b></td>&#10;<td><b>Win Condition</b></td>&#10;</tr>&#10;<tr><td><a>Mountain</a></td>&#10;<td><a>Skizzik</a> (played with kicker)</td>&#10;</tr>&#10;<tr><td><a>Mountain</a></td>&#10;<td><a>Blistering Firecat</a> (played face down and then morphed)</td>&#10;</tr>&#10;<tr><td><a>Swamp</a></td>&#10;<td><a>Laquatus's Champion</a></td>&#10;</tr>&#10;<tr><td><a>Island</a></td>&#10;<td><a>Shifty Doppelganger</a> (activated to put <a>Spiritmonger</a> into play)</td>&#10;</tr>&#10;<tr><td><a>Quirion Sentinel</a></td>&#10;<td><a>Halam Djinn</a></td>&#10;</tr>&#10;<tr><td><a>Venerable Monk</a></td>&#10;<td><a>Blistering Firecat</a> (played face up)</td>&#10;</tr>&#10;<tr><td><a>Venerable Monk</a></td>&#10;<td><a>Skizzik</a></td>&#10;</tr>&#10;<tr><td><a>Dedicated Martyr</a></td>&#10;<td><a>Blistering Firecat</a> (either face up or face down and morphed)</td>&#10;</tr>&#10;<tr><td><a>Dedicated Martyr</a></td>&#10;<td><a>Skizzik</a> (either with kicker or without)</td>&#10;</tr>&#10;<tr><td><a>Dedicated Martyr</a></td>&#10;<td><a>Menacing Ogre</a> (with a bid of 2 life)</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><b>Mana or Life</b></td>&#10;<td><b>Win Condition</b></td>&#10;</tr>&#10;<tr><td><a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain">Mountain</a></td>&#10;<td><a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skizzik">Skizzik</a> (played with kicker)</td>&#10;</tr>&#10;<tr><td><a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain">Mountain</a></td>&#10;<td><a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blistering+Firecat">Blistering Firecat</a> (played face down and then morphed)</td>&#10;</tr>&#10;<tr><td><a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp">Swamp</a></td>&#10;<td><a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Laquatus%27s+Champion">Laquatus's Champion</a></td>&#10;</tr>&#10;<tr><td><a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island">Island</a></td>&#10;<td><a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shifty+Doppelganger">Shifty Doppelganger</a> (activated to put <a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiritmonger">Spiritmonger</a> into play)</td>&#10;</tr>&#10;<tr><td><a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quirion+Sentinel">Quirion Sentinel</a></td>&#10;<td><a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Halam+Djinn">Halam Djinn</a></td>&#10;</tr>&#10;<tr><td><a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venerable+Monk">Venerable Monk</a></td>&#10;<td><a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blistering+Firecat">Blistering Firecat</a> (played face up)</td>&#10;</tr>&#10;<tr><td><a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venerable+Monk">Venerable Monk</a></td>&#10;<td><a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skizzik">Skizzik</a></td>&#10;</tr>&#10;<tr><td><a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dedicated+Martyr">Dedicated Martyr</a></td>&#10;<td><a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blistering+Firecat">Blistering Firecat</a> (either face up or face down and morphed)</td>&#10;</tr>&#10;<tr><td><a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dedicated+Martyr">Dedicated Martyr</a></td>&#10;<td><a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skizzik">Skizzik</a> (either with kicker or without)</td>&#10;</tr>&#10;<tr><td><a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dedicated+Martyr">Dedicated Martyr</a></td>&#10;<td><a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Menacing+Ogre">Menacing Ogre</a> (with a bid of 2 life)</td>&#10;</tr>&#10;</tbody></table>
 
-In the four answers that involve Wishing for a land, the land may be replaced by any of the appropriately colored Dragon Lairs from *Planeshift* or *Invasion*'s Archaeological Dig.
+In the four answers that involve Wishing for a land, the land may be replaced by any of the appropriately colored [Dragon Lairs](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rith%27s+Grove) from *Planeshift* or *Invasion*'s [Archaeological Dig](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archaeological+Dig).

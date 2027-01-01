@@ -49,7 +49,16 @@ sources:
   captured_at: '2008-05-03 18:59:08+00'
   capture_id: 1865158
   wayback_url: https://web.archive.org/web/20080503185908id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/205
-source_selection: The catalog's primary source rendered.
+- document_id: c123wjbp
+  url: https://magic.wizards.com/en/articles/archive/magic-puzzling-2002-10-15
+  page_key: magic.wizards.com/en/articles/archive/magic-puzzling-2002-10-15
+  lang: en
+  template: drupal
+  captured_at: '2022-06-27 18:41:16+00'
+  capture_id: 832723
+  wayback_url: https://web.archive.org/web/20220627184116id_/https://magic.wizards.com/en/articles/archive/magic-puzzling-2002-10-15
+  sha256: 9d71efe3ad55fc446dc5f54e940d7a32b2a199a98ee2eb979f5538656e07175b
+source_selection: The original includes the instructions for the clickable cards.
 archive_source:
   document_id: abjj7m57
   capture_id: 1865158
@@ -58,45 +67,13 @@ archive_source:
   captured_at: '2008-05-03 18:59:08+00'
   template: classic_asp
   sha256: b36f02d722a38a1fbfd0b7d44ba8999892ab60f070d55be6aeeb579abb9c0b8d
-render_recovery:
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Mistform_Skyreaver')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Mistform Skyreaver
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Slipstream_Eel')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Slipstream Eel
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Biorhythm')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Biorhythm
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Information_Dealer')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Information Dealer
-  occurrences: 1
+render_recovery: []
 ---
 * * *
 
 ### "About Face" - by Mark L. Gottlieb
 
-You're playing British Prime Minister Tony Blair in a game following an *Onslaught* two-person draft. This turn, Tony drew and played a Mistform Skyreaver. It is now Tony's combat phase, and he's attacking you with a Slipstream Eel. You have nothing but a face-down creature in play and a Biorhythm in your hand. You have only 2 life left, while Tony is at a robust 17. Thanks to an earlier Information Dealer, you know that the top card of your library is a swamp. But don't be discouraged by the situation--you're going to win the game on your next turn! **Figure out what your face-down card must be.**
+You're playing British Prime Minister Tony Blair in a game following an *Onslaught* two-person draft. This turn, Tony drew and played a [Mistform Skyreaver](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Skyreaver). It is now Tony's combat phase, and he's attacking you with a [Slipstream Eel](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slipstream+Eel). You have nothing but a face-down creature in play and a [Biorhythm](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Biorhythm) in your hand. You have only 2 life left, while Tony is at a robust 17. Thanks to an earlier [Information Dealer](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Information+Dealer), you know that the top card of your library is a swamp. But don't be discouraged by the situation--you're going to win the game on your next turn! **Figure out what your face-down card must be.**
 
 (All card images are clickable.)
 

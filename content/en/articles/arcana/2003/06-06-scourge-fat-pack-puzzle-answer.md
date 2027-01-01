@@ -209,7 +209,7 @@ render_recovery:
 ---
 * * *
 
-Here is the answer to yesterday's [Magic: The Puzzling](/en/articles/arcana/2003/06-05-scourge-fat-pack-puzzle-2), from the *Scourge* Fat Pack Player's Guide:
+Here is the answer to yesterday's [Magic: The Puzzling](/en/articles/arcana/2003/06-05-scourge-fat-pack-puzzle), from the *Scourge* Fat Pack Player's Guide:
 
 <figure class="card-frame"><a><img alt="Faces of the Past" src="https://i.ormos.uk/29/22/2922485f78f02727845c8eb4c8f4bffc04a0958d711204996ee9a8cec3706ac5.jpg"></a></figure>
 
