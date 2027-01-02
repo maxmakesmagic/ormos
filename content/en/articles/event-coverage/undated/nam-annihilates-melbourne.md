@@ -212,7 +212,7 @@ Streaming video coverage of Grand Prix Melbourne provided by Ray Walkinshaw, Ril
 
 ## pairings, results, standings
 
-[Final](/en/articles/event-coverage/2014/03-02-grand-prix-melbourne-coverage-final-standings)
+[Final](/en/events/2014/gpmel14/grand-prix-melbourne-coverage-final-standings)
 
 Pairings
 

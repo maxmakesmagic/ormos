@@ -2,7 +2,7 @@
 id: w8rwvmw3
 kind: article
 lang: en
-title: SOLVING THE CUBE
+title: Solving the Cube
 published: '2014-03-28'
 column_slug: feature
 column: Feature
@@ -12,11 +12,11 @@ authors:
 detected_lang: en
 metadata_evidence:
   title:
-    page_key: magic.wizards.com/en/articles/archive/solving-cube-2014-03-28
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/solving-cube-2014-03-28
     lang_detected: en
-    capture_id: 1195690
-    url: https://magic.wizards.com/en/articles/archive/solving-cube-2014-03-28
-    captured_at: '2022-07-05 04:10:00+00'
+    capture_id: 586430
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/solving-cube-2014-03-28
+    captured_at: '2021-11-29 21:36:50+00'
     rule: meta.og_title
   published:
     page_key: magic.wizards.com/en/articles/archive/solving-cube-2014-03-28
@@ -49,6 +49,16 @@ sources:
   captured_at: '2022-07-05 04:10:00+00'
   capture_id: 1195690
   wayback_url: https://web.archive.org/web/20220705041000id_/https://magic.wizards.com/en/articles/archive/solving-cube-2014-03-28
+  sha256: 68263d12736a530d71a869c7c26329b3a9f43c7153b01207c06555e7a605e0ac
+- document_id: pdkfcm81
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/solving-cube-2014-03-28
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/solving-cube-2014-03-28
+  lang: en
+  template: drupal
+  captured_at: '2021-11-29 21:36:50+00'
+  capture_id: 586430
+  wayback_url: https://web.archive.org/web/20211129213650id_/https://magic.wizards.com/en/articles/archive/event-coverage/solving-cube-2014-03-28
+  sha256: 18c8516219c5c1b4ca012760e48343871cf0b4531fea8041a0cb398b3f16e54d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: w8rwvmw3

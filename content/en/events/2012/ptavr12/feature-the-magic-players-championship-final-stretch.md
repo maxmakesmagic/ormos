@@ -6,7 +6,9 @@ title: 'Feature: The Magic Players Championship Final Stretch'
 published: '2012-05-11'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: nate-price-0a72a9e2
+  name: Nate Price
 event_code: ptavr12
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/featureFinalStretch
     captured_at: '2014-03-07 18:41:45+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/feature-magic-players-championship-final-stretch-2012-05-11
+    lang_detected: en
+    capture_id: 626227
+    url: https://magic.wizards.com/en/articles/archive/feature/feature-magic-players-championship-final-stretch-2012-05-11
+    captured_at: '2022-01-18 20:09:32+00'
+    rule: drupal.div_author
 sources:
 - document_id: fh0xq50x
   url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-magic-players-championship-final-stretch-2012-05-11
@@ -40,6 +49,7 @@ sources:
   captured_at: '2021-12-07 00:31:45+00'
   capture_id: 349643
   wayback_url: https://web.archive.org/web/20211207003145id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-magic-players-championship-final-stretch-2012-05-11
+  sha256: 17165db4fba468e4522878709e766328901535d2f6d1723c2830e1237bde119a
 - document_id: fh0xq50x
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/featureFinalStretch
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptavr12/featurefinalstretch
@@ -48,6 +58,15 @@ sources:
   captured_at: '2014-03-07 18:41:45+00'
   capture_id: 522531
   wayback_url: https://web.archive.org/web/20140307184145id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/featureFinalStretch
+- document_id: k7peszhx
+  url: https://magic.wizards.com/en/articles/archive/feature/feature-magic-players-championship-final-stretch-2012-05-11
+  page_key: magic.wizards.com/en/articles/archive/feature/feature-magic-players-championship-final-stretch-2012-05-11
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 20:09:32+00'
+  capture_id: 626227
+  wayback_url: https://web.archive.org/web/20220118200932id_/https://magic.wizards.com/en/articles/archive/feature/feature-magic-players-championship-final-stretch-2012-05-11
+  sha256: 44cd5d8449127becbb3ec74f87c6b738ff15c1b7bf87551222d4725f0cf24977
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fh0xq50x

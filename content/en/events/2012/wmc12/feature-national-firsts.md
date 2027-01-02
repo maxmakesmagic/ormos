@@ -6,7 +6,9 @@ title: 'Feature: National Firsts'
 published: '2012-08-18'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: nate-price-0a72a9e2
+  name: Nate Price
 event_code: wmc12
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/national_firsts
     captured_at: '2014-03-07 21:53:05+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/feature-national-firsts-2012-08-18
+    lang_detected: en
+    capture_id: 626240
+    url: https://magic.wizards.com/en/articles/archive/feature/feature-national-firsts-2012-08-18
+    captured_at: '2022-08-15 07:22:11+00'
+    rule: drupal.div_author
 sources:
 - document_id: ghtx5wz0
   url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-national-firsts-2012-08-18
@@ -40,6 +49,7 @@ sources:
   captured_at: '2022-05-29 03:30:51+00'
   capture_id: 350177
   wayback_url: https://web.archive.org/web/20220529033051id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-national-firsts-2012-08-18
+  sha256: 2505871f54f7dde026d0d76f61ef45b8f1911125a14214d2c652a9c38f76d923
 - document_id: ghtx5wz0
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/national_firsts
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wmc12/national_firsts
@@ -48,6 +58,15 @@ sources:
   captured_at: '2014-03-07 21:53:05+00'
   capture_id: 556635
   wayback_url: https://web.archive.org/web/20140307215305id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/national_firsts
+- document_id: 3p7201a1
+  url: https://magic.wizards.com/en/articles/archive/feature/feature-national-firsts-2012-08-18
+  page_key: magic.wizards.com/en/articles/archive/feature/feature-national-firsts-2012-08-18
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 07:22:11+00'
+  capture_id: 626240
+  wayback_url: https://web.archive.org/web/20220815072211id_/https://magic.wizards.com/en/articles/archive/feature/feature-national-firsts-2012-08-18
+  sha256: ba0171e3f73385bba175c6f4666df2b1714a0446e87b0d418b0fd0596205949c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ghtx5wz0

@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-30 14:52:09+00'
   capture_id: 499188
   wayback_url: https://web.archive.org/web/20130630145209id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mocs12/res7
+  sha256: 4ce7c2d318a0b7d8cfd457449ee5c696e06941681aa4f40cdc3f49689f2aad90
+- document_id: 93z9hjfd
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-7-results-2013-02-22
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-7-results-2013-02-22
+  lang: en
+  template: drupal
+  captured_at: '2021-12-07 07:55:44+00'
+  capture_id: 451093
+  wayback_url: https://web.archive.org/web/20211207075544id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-7-results-2013-02-22
+  sha256: ecd947fb8fbf87fbb787c4fc34e60b15e29d09180232386a6c41e3aade18328b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: h0ar81nj

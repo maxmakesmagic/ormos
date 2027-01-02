@@ -40,6 +40,25 @@ sources:
   captured_at: '2022-06-25 23:52:34+00'
   capture_id: 97550
   wayback_url: https://web.archive.org/web/20220625235234id_/https://magic.wizards.com/en/events/coverage/gppar14/grand-prix-paris-coverage-round-15-pairings-2014-02-16
+  sha256: 78b32734e800320c3f615432c6b86e54e788381e9aa9552015568de19f9cbe5d
+- document_id: f91e4dxv
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppar14/pair15
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppar14/pair15
+  lang: de
+  template: aspx
+  captured_at: '2014-03-05 09:45:18+00'
+  capture_id: 457570
+  wayback_url: https://web.archive.org/web/20140305094518id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppar14/pair15
+  sha256: c1e95277bbee89d3cbf491bc406bd4fd0b0e82366148a37dcc4f8833cec748ee
+- document_id: afdfjtyb
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-15-pairings-2014-02-15
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-15-pairings-2014-02-15
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 21:05:33+00'
+  capture_id: 512733
+  wayback_url: https://web.archive.org/web/20220626210533id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-15-pairings-2014-02-15
+  sha256: 49304eb70fa6f67e64f730ddb4838286c43e792497b7378733248c15d37c155a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7xa12bkd

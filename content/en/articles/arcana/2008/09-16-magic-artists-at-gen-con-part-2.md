@@ -49,6 +49,16 @@ sources:
   captured_at: '2009-06-04 07:39:07+00'
   capture_id: 348050
   wayback_url: https://web.archive.org/web/20090604073907id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1678
+  sha256: 06f08f7473fdd07ad1d8f796f02faf7dc6b8a1572b61ad6dcf6285d2dbe7725b
+- document_id: k7ntgsgs
+  url: https://magic.wizards.com/en/articles/archive/feature/magic-artists-gen-con-part-2-2008-09-16
+  page_key: magic.wizards.com/en/articles/archive/feature/magic-artists-gen-con-part-2-2008-09-16
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 13:53:07+00'
+  capture_id: 641673
+  wayback_url: https://web.archive.org/web/20211201135307id_/https://magic.wizards.com/en/articles/archive/feature/magic-artists-gen-con-part-2-2008-09-16
+  sha256: 29d94e659acf5ac2d2eebbc4781c2332dd25a5e69e8dd38b61ff95765aeec4a4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jk392rpg

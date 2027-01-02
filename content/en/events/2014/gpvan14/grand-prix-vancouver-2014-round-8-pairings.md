@@ -40,6 +40,25 @@ sources:
   captured_at: '2022-06-28 10:31:46+00'
   capture_id: 1420735
   wayback_url: https://web.archive.org/web/20220628103146id_/https://magic.wizards.com/en/events/coverage/gpvan14/grand-prix-vancouver-2014-round-8-pairings-2014-01-25
+  sha256: 5f9146a71f70ce9592b00082df466e9a0de4ead1d8f21007a285a074dd722399
+- document_id: ch6kafxe
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpvan14/pair8
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpvan14/pair8
+  lang: de
+  template: aspx
+  captured_at: '2014-03-05 18:40:30+00'
+  capture_id: 485477
+  wayback_url: https://web.archive.org/web/20140305184030id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpvan14/pair8
+  sha256: 9c4a2b7f7370fb2d0db523f8dfa7d763cd103dfdfee46a5b69ee2ce3eef26e43
+- document_id: fth47x37
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/grand-prix-vancouver-2014-round-8-pairings-2014-01-25
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/grand-prix-vancouver-2014-round-8-pairings-2014-01-25
+  lang: en
+  template: drupal
+  captured_at: '2022-07-02 17:34:16+00'
+  capture_id: 277011
+  wayback_url: https://web.archive.org/web/20220702173416id_/https://magic.wizards.com/en/articles/archive/daily-deck/grand-prix-vancouver-2014-round-8-pairings-2014-01-25
+  sha256: 58a7795ebb3d1e1061c46b767b8094859ccf1b3f9872e97062a31acc91b093d8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1jgvy8m7

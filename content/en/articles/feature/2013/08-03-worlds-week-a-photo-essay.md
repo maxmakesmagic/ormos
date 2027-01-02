@@ -52,6 +52,16 @@ sources:
   captured_at: '2022-08-13 22:01:09+00'
   capture_id: 1244503
   wayback_url: https://web.archive.org/web/20220813220109id_/https://magic.wizards.com/en/articles/archive/worlds-week-photo-essay-2013-08-03
+  sha256: ccb8a04c43930cf777ce377a7ff10227fddb4794643575ea915963bf44470381
+- document_id: h8374ed0
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/worlds-week-photo-essay-2013-08-03
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/worlds-week-photo-essay-2013-08-03
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 18:05:35+00'
+  capture_id: 598607
+  wayback_url: https://web.archive.org/web/20220519180535id_/https://magic.wizards.com/en/articles/archive/event-coverage/worlds-week-photo-essay-2013-08-03
+  sha256: b92c629bb077dca24f8e41c3a1c746a0fdb70c9beb961f8ea6f2d8f6697ced84
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tbzhs0zg

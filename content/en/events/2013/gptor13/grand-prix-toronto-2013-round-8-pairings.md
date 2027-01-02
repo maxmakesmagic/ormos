@@ -40,6 +40,33 @@ sources:
   captured_at: '2013-12-06 13:10:48+00'
   capture_id: 483232
   wayback_url: https://web.archive.org/web/20131206131048id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gptor13/pair8
+  sha256: b39620dc2eec0b51b5dc7ea17f3924db6a15977693beae99483472ef7995a62e
+- document_id: 66bwvmn6
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-toronto-2013-round-8-pairings-2013-11-30
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-toronto-2013-round-8-pairings-2013-11-30
+  lang: en
+  template: drupal
+  captured_at: '2021-10-27 20:00:50+00'
+  capture_id: 433107
+  wayback_url: https://web.archive.org/web/20211027200050id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-toronto-2013-round-8-pairings-2013-11-30
+  sha256: 14ae776422cc0ad64e9a410c7ec5e5a7970831073de510e042e7e3ac3c02ace1
+- document_id: 66bwvmn6
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-toronto-2013-round-8-pairings-2013-11-30-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-toronto-2013-round-8-pairings-2013-11-30-0
+  lang: en
+  template: drupal
+  captured_at: '2016-08-09 07:18:16+00'
+  capture_id: 433108
+  wayback_url: https://web.archive.org/web/20160809071816id_/http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-toronto-2013-round-8-pairings-2013-11-30-0
+- document_id: b53erxhr
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-toronto-2013-round-8-pairings-2013-11-30-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-toronto-2013-round-8-pairings-2013-11-30-0
+  lang: nob
+  template: drupal
+  captured_at: '2022-01-19 04:04:18+00'
+  capture_id: 433123
+  wayback_url: https://web.archive.org/web/20220119040418id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-toronto-2013-round-8-pairings-2013-11-30-0
+  sha256: 195944e61cac4a5209ab30620bd05d0d79fae79a9cbf9188af67cedea4823916
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: b87xj0s5

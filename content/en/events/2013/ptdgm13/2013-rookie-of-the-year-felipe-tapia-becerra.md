@@ -6,7 +6,9 @@ title: '2013 Rookie of the Year: Felipe Tapia Becerra'
 published: '2013-05-19'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: adam-styborski-0fc03aad
+  name: Adam Styborski
 event_code: ptdgm13
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Rookie_of_the_Year
     captured_at: '2013-08-14 00:38:56+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/2013-rookie-year-felipe-tapia-becerra-2013-05-19
+    lang_detected: en
+    capture_id: 138107
+    url: https://magic.wizards.com/en/articles/archive/2013-rookie-year-felipe-tapia-becerra-2013-05-19
+    captured_at: '2022-08-08 21:47:02+00'
+    rule: drupal.div_author
 sources:
 - document_id: 9b1rgk9k
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Rookie_of_the_Year
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-08-14 00:38:56+00'
   capture_id: 527363
   wayback_url: https://web.archive.org/web/20130814003856id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Rookie_of_the_Year
+  sha256: 2f616cee8725e820285d82231e6dd0930780895b138bd8ea28c2f93a4ffab68f
 - document_id: 9b1rgk9k
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg%2Fdaily%2Feventcoverage%2Fptdgm13%2FRookie_of_the_Year
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg%2Fdaily%2Feventcoverage%2Fptdgm13%2FRookie_of_the_Year
@@ -48,6 +58,24 @@ sources:
   captured_at: '2013-08-11 21:07:10+00'
   capture_id: 527362
   wayback_url: https://web.archive.org/web/20130811210710id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg%2Fdaily%2Feventcoverage%2Fptdgm13%2FRookie_of_the_Year
+- document_id: 4beehqzf
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/2013-rookie-year-felipe-tapia-becerra-2013-05-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2013-rookie-year-felipe-tapia-becerra-2013-05-19
+  lang: en
+  template: drupal
+  captured_at: '2022-10-05 12:27:28+00'
+  capture_id: 331004
+  wayback_url: https://web.archive.org/web/20221005122728id_/https://magic.wizards.com/en/articles/archive/event-coverage/2013-rookie-year-felipe-tapia-becerra-2013-05-19
+  sha256: 20ce530a94f631fb0301f13ab45fda0fb6645a656f239e270af006acd877b2fa
+- document_id: 0hcqnvsq
+  url: https://magic.wizards.com/en/articles/archive/2013-rookie-year-felipe-tapia-becerra-2013-05-19
+  page_key: magic.wizards.com/en/articles/archive/2013-rookie-year-felipe-tapia-becerra-2013-05-19
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 21:47:02+00'
+  capture_id: 138107
+  wayback_url: https://web.archive.org/web/20220808214702id_/https://magic.wizards.com/en/articles/archive/2013-rookie-year-felipe-tapia-becerra-2013-05-19
+  sha256: b75777aa8c933feae35d4cfd540a9682734b8ba611978c73af5fae6ef7bc16e9
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9b1rgk9k

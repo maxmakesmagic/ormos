@@ -40,6 +40,33 @@ sources:
   captured_at: '2022-09-29 08:28:40+00'
   capture_id: 1363730
   wayback_url: https://web.archive.org/web/20220929082840id_/https://magic.wizards.com/en/events/coverage/gpsac14/grand-prix-sacramento-2014-round-6-pairings-2014-01-18
+  sha256: 5e3153d0e61ff9453c3c9827165f6edf9319b602b7d8b095ea077c2a02736179
+- document_id: xbwp6mwn
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsac14/pair6
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsac14/pair6
+  lang: de
+  template: aspx
+  captured_at: '2014-01-25 03:14:29+00'
+  capture_id: 463224
+  wayback_url: https://web.archive.org/web/20140125031429id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsac14/pair6
+  sha256: 609f9c4fcc15fd29c3c97a00c11fce63132167d66c1527b8cdd0632d45a21db5
+- document_id: 0vv003na
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/grand-prix-sacramento-2014-round-6-pairings-2014-01-18
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/grand-prix-sacramento-2014-round-6-pairings-2014-01-18
+  lang: en
+  template: drupal
+  captured_at: '2022-07-01 21:08:02+00'
+  capture_id: 276798
+  wayback_url: https://web.archive.org/web/20220701210802id_/https://magic.wizards.com/en/articles/archive/daily-deck/grand-prix-sacramento-2014-round-6-pairings-2014-01-18
+  sha256: de940481bc4afbf43d938e7112023a6f247d51624f51708e84e99a70ef9461ee
+- document_id: 0vv003na
+  url: https://magic.wizards.com/en/articles/archive/grand-prix-sacramento-2014-round-6-pairings-2014-02-06
+  page_key: magic.wizards.com/en/articles/archive/grand-prix-sacramento-2014-round-6-pairings-2014-02-06
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 17:36:08+00'
+  capture_id: 702114
+  wayback_url: https://web.archive.org/web/20220625173608id_/https://magic.wizards.com/en/articles/archive/grand-prix-sacramento-2014-round-6-pairings-2014-02-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0aee3j47

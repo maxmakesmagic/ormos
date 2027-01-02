@@ -82,10 +82,10 @@ This past weekend, the Community Team sought sweet revenge in the 2013 Community
 
 The formats for the Community Cup included:
 
-*   Modern Masters Draft ([view the decklists](/en/articles/event-coverage/2012/08-30-modern-masters-decklists) and the [results](/en/articles/event-coverage/2013/08-30-modern-masters-results))
-*   [Wacky Draft](/en/events/2013/mtgoccup13/wacky-draft-rules-and-restrictions) ([view the decklists](/en/articles/event-coverage/2012/08-30-wacky-draft-decklists) and the [results](/en/articles/event-coverage/2013/08-30-wacky-draft-results))
-*   ["Ironroot Chef" Constructed](/en/events/2013/mtgoccup13/ironroot-chef-rules-and-judging) ([view the decklists](/en/articles/event-coverage/2013/08-31-ironroot-chef-decklists) and the [results](/en/articles/event-coverage/2013/08-30-ironroot-chef-results))
-*   Cube Draft ([view the decklists](/en/articles/event-coverage/2012/08-31-cube-draft-decklists) and the [results](/en/articles/event-coverage/2013/08-31-cube-draft-results))
+*   Modern Masters Draft ([view the decklists](/en/articles/event-coverage/2012/08-30-modern-masters-decklists) and the [results](/en/events/2013/mtgoccup13/modern-masters-results))
+*   [Wacky Draft](/en/events/2013/mtgoccup13/wacky-draft-rules-and-restrictions) ([view the decklists](/en/articles/event-coverage/2012/08-30-wacky-draft-decklists) and the [results](/en/events/2013/mtgoccup13/wacky-draft-results))
+*   ["Ironroot Chef" Constructed](/en/events/2013/mtgoccup13/ironroot-chef-rules-and-judging) ([view the decklists](/en/articles/event-coverage/2013/08-31-ironroot-chef-decklists) and the [results](/en/events/2013/mtgoccup13/ironroot-chef-results))
+*   Cube Draft ([view the decklists](/en/articles/event-coverage/2012/08-31-cube-draft-decklists) and the [results](/en/events/2013/mtgoccup13/cube-draft-results))
 
 There's [more Community Cup 2013 coverage](/en/articles/event-coverage/undated/2013-magic-online-community-cup) over on the Daily MTG.
 

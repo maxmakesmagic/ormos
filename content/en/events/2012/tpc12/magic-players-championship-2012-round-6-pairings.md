@@ -40,6 +40,25 @@ sources:
   captured_at: '2014-03-07 22:01:52+00'
   capture_id: 551434
   wayback_url: https://web.archive.org/web/20140307220152id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/tpc12/pair6
+  sha256: 2700a5e0923d80ef5f29eb189665c0d2c1c3a83e12f8ad23e2d5ed54ba835192
+- document_id: 0rpafweb
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-6-pairings-2012-08-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-6-pairings-2012-08-29
+  lang: en
+  template: drupal
+  captured_at: '2022-09-28 19:20:04+00'
+  capture_id: 451363
+  wayback_url: https://web.archive.org/web/20220928192004id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-6-pairings-2012-08-29
+  sha256: 98f745f482648b2ba1b7ee80b7ac603ec8f728a0ee9fe5ed869d34236cd7284e
+- document_id: 56yt14eb
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-6-pairings-2012-08-29-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-6-pairings-2012-08-29-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-21 19:58:59+00'
+  capture_id: 451364
+  wayback_url: https://web.archive.org/web/20220521195859id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-6-pairings-2012-08-29-0
+  sha256: bc8c85bf91ff6c206cb21dcedbe74174687e16d72832a296de3aa11f427314c4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0k2hrs9w

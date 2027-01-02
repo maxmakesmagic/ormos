@@ -6,7 +6,9 @@ title: World Magic Cup 2012 Stage 1 Round 1 Results
 published: '2012-08-18'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: eventcoveragestaff
+  name: Event Coverage Staff
 event_code: wmc12
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wmc12/stage1res1
     captured_at: '2014-03-07 22:13:18+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/organized-play/results-stage-1-round-1-2012-08-18
+    lang_detected: en
+    capture_id: 1126653
+    url: https://magic.wizards.com/en/articles/archive/organized-play/results-stage-1-round-1-2012-08-18
+    captured_at: '2022-08-09 13:54:43+00'
+    rule: drupal.div_author
 sources:
 - document_id: c45tzfgq
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wmc12/stage1res1
@@ -40,6 +49,25 @@ sources:
   captured_at: '2014-03-07 22:13:18+00'
   capture_id: 556966
   wayback_url: https://web.archive.org/web/20140307221318id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wmc12/stage1res1
+  sha256: dcf86be1f932a86b76f13c878e100764e8fd5ca98cb4d2c8f3550de3f0babcb5
+- document_id: r3gd7cr9
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/world-magic-cup-2012stage-1-round-1-results-2012-08-18
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/world-magic-cup-2012stage-1-round-1-results-2012-08-18
+  lang: en
+  template: drupal
+  captured_at: '2022-05-28 17:11:57+00'
+  capture_id: 598013
+  wayback_url: https://web.archive.org/web/20220528171157id_/https://magic.wizards.com/en/articles/archive/event-coverage/world-magic-cup-2012stage-1-round-1-results-2012-08-18
+  sha256: ba6814e534f4b62bc6db9b067e8f32ede54576a0bc50c95463c07e2f2f0bc433
+- document_id: p221sgs5
+  url: https://magic.wizards.com/en/articles/archive/organized-play/results-stage-1-round-1-2012-08-18
+  page_key: magic.wizards.com/en/articles/archive/organized-play/results-stage-1-round-1-2012-08-18
+  lang: en
+  template: drupal
+  captured_at: '2022-08-09 13:54:43+00'
+  capture_id: 1126653
+  wayback_url: https://web.archive.org/web/20220809135443id_/https://magic.wizards.com/en/articles/archive/organized-play/results-stage-1-round-1-2012-08-18
+  sha256: 9400627437cb4c37e0b1843602cec07cca21ca6402c82dbb4ec46704bdd6236d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: c45tzfgq

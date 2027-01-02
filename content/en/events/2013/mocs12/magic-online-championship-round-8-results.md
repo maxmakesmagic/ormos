@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-30 01:34:06+00'
   capture_id: 499207
   wayback_url: https://web.archive.org/web/20130630013406id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mocs12/res8
+  sha256: 8c9f1a1351c7bc0e837b77fc026a1bd202836ae6d53b8d760051190650511a64
+- document_id: 4gcrpqnx
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-8-results-2013-02-23
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-8-results-2013-02-23
+  lang: en
+  template: drupal
+  captured_at: '2021-12-07 15:18:10+00'
+  capture_id: 451109
+  wayback_url: https://web.archive.org/web/20211207151810id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-8-results-2013-02-23
+  sha256: 4fa4d6aea9d6bf8643ebca02c98b788afc74a347d6da5f9cb6e8f40173513d5c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rrqfpn13

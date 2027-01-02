@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-01 00:17:51+00'
   capture_id: 497786
   wayback_url: https://web.archive.org/web/20130701001751id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mocs12/pair5
+  sha256: d5026645fe98cc876d378b38795261f19572665a803e473ae3cae3fe31320748
+- document_id: 2w07j8x6
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-5-pairings-2013-02-22
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-5-pairings-2013-02-22
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 22:48:54+00'
+  capture_id: 451059
+  wayback_url: https://web.archive.org/web/20211201224854id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-5-pairings-2013-02-22
+  sha256: 9cdd134fd402c9030802a1258f208cecd2341af4db61bba3044724f0215c14b5
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kj82z57s

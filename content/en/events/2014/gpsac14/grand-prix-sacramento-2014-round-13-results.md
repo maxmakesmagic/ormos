@@ -40,6 +40,25 @@ sources:
   captured_at: '2022-09-29 09:33:24+00'
   capture_id: 1363659
   wayback_url: https://web.archive.org/web/20220929093324id_/https://magic.wizards.com/en/events/coverage/gpsac14/grand-prix-sacramento-2014-round-13-results-2014-01-18
+  sha256: 46511222f3742e7aba91a4873b4fdcaf5776d90ba6c7aaa700f045edf6178e6e
+- document_id: xvaqjkk4
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsac14/res13
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsac14/res13
+  lang: de
+  template: aspx
+  captured_at: '2014-01-25 03:27:52+00'
+  capture_id: 463232
+  wayback_url: https://web.archive.org/web/20140125032752id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsac14/res13
+  sha256: 98119fb65dcc2b48e2eaea98bfb7ee31871426e419700f345203a431fb4761de
+- document_id: 3fszstc7
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/grand-prix-sacramento-2014-round-13-results-2014-01-19
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/grand-prix-sacramento-2014-round-13-results-2014-01-19
+  lang: en
+  template: drupal
+  captured_at: '2021-10-22 10:59:01+00'
+  capture_id: 276775
+  wayback_url: https://web.archive.org/web/20211022105901id_/https://magic.wizards.com/en/articles/archive/daily-deck/grand-prix-sacramento-2014-round-13-results-2014-01-19
+  sha256: 2b8d38cc325f906b5e79615bb76e42ec4c01b4e6dbe0bb980f42f4785d17adf9
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xexepqe5

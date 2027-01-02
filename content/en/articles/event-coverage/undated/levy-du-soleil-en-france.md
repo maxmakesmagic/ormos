@@ -66,7 +66,7 @@ Congratulations to the French team: Raphaël Lévy, Yann Guthmann, Timothée Sim
 *   [**Top 8 Unified Standard Decklists**](/en/articles/event-coverage/2013/08-03-top-8-standard-decklists)
 *   [**Check out the second stream with live video coverage at Nico Nico (in English)**](http://live.nicovideo.jp/watch/lv147257807)
 *   [**Follow the #mtgwmc conversation on Twitter**](https://twitter.com/search?q=%23mtgwmc)
-*   [**Stage 1 Pools**](/en/articles/event-coverage/2013/08-02-day-two-stage-1-pools) | [**Stage 2 Pools**](/en/articles/event-coverage/2013/08-02-day-two-stage-2-pools)
+*   [**Stage 1 Pools**](/en/events/2013/wmc13/day-two-stage-1-pools) | [**Stage 2 Pools**](/en/events/2013/wmc13/day-two-stage-2-pools)
 *   **Features and Match Coverage: [Friday](#fri) | [Saturday](#sat) | [Sunday](#sun)**
 
 ## top 8 bracket
@@ -205,7 +205,7 @@ Hungary, 2-1
 
 *   *by Event Coverage Staff*
 
-    [Feature](/en/articles/event-coverage/2013/08-02-day-two-stage-2-pools):
+    [Feature](/en/events/2013/wmc13/day-two-stage-2-pools):
 
     Day 2 Stage 2 Pools
 
@@ -247,7 +247,7 @@ Hungary, 2-1
 
 *   *by Craig Gibson & Josh Bennett*
 
-    [Feature](/en/articles/event-coverage/2013/08-03-worlds-week-a-photo-essay):
+    [Feature](/en/articles/feature/2013/08-03-worlds-week-a-photo-essay):
 
     Worlds Week - A Photo Essay
 
@@ -277,7 +277,7 @@ Hungary, 2-1
 
 *   *by Josh Bennett*
 
-    [Feature](/en/articles/event-coverage/2013/08-03-marathon-men-at-world-magic-cup):
+    [Feature](/en/articles/feature/2013/08-03-marathon-men-at-world-magic-cup):
 
     Marathon Men at World **Magic** Cup
 
@@ -291,7 +291,7 @@ Hungary, 2-1
 
 *   *by Event Coverage Staff*
 
-    [Feature](/en/articles/event-coverage/2013/08-02-day-two-stage-1-pools):
+    [Feature](/en/events/2013/wmc13/day-two-stage-1-pools):
 
     Pools for Day 2
 

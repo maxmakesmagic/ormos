@@ -40,6 +40,24 @@ sources:
   captured_at: '2013-08-13 19:46:10+00'
   capture_id: 558463
   wayback_url: https://web.archive.org/web/20130813194610id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wmc13/day2pools
+  sha256: 9a9114a266aadfd0e8b2a0287fa98bd1931aaad397cf08a1f72b448034621087
+- document_id: nksdmr59
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/day-two-stage-1-pools-2013-08-02
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/day-two-stage-1-pools-2013-08-02
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 17:21:04+00'
+  capture_id: 341548
+  wayback_url: https://web.archive.org/web/20220808172104id_/https://magic.wizards.com/en/articles/archive/event-coverage/day-two-stage-1-pools-2013-08-02
+  sha256: 521a0e96b39cc7252ee3d1334d72e00048cd7d5f576ab8506e5ea7fbf6197202
+- document_id: nksdmr59
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/day-two-stage-1-pools-2013-08-02-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/day-two-stage-1-pools-2013-08-02-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-22 21:30:25+00'
+  capture_id: 341554
+  wayback_url: https://web.archive.org/web/20220522213025id_/https://magic.wizards.com/en/articles/archive/event-coverage/day-two-stage-1-pools-2013-08-02-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: y9g0dp8h

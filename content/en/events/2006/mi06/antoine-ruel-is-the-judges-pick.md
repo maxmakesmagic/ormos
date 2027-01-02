@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-05-21 10:12:05+00'
   capture_id: 1089215
   wayback_url: https://web.archive.org/web/20130521101205id_/http://wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/mi06/judgespick
+  sha256: d71d2d8b18d1e6699115f1229b9694c2427ee5c838ac6826768d02aa476bfe71
+- document_id: 4d53wewh
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/antoine-ruel-judges-pick-2006-02-24
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/antoine-ruel-judges-pick-2006-02-24
+  lang: en
+  template: drupal
+  captured_at: '2022-08-09 12:02:06+00'
+  capture_id: 332115
+  wayback_url: https://web.archive.org/web/20220809120206id_/https://magic.wizards.com/en/articles/archive/event-coverage/antoine-ruel-judges-pick-2006-02-24
+  sha256: caccfe6d4d75efb5428f831a8d5df051c509386170696353234bec517bf7dee5
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1fg7hbe4

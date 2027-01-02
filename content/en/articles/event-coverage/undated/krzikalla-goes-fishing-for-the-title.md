@@ -183,7 +183,7 @@ Pairings
 
 Results
 
-[14](/en/events/2008/gernat08/results-round-14) [13](/en/articles/event-coverage/2008/08-29-results-round-13) [12](/en/articles/event-coverage/2008/08-29-results-round-12-2) [11](/en/events/2008/gernat08/results-round-11) [10](/en/events/2008/gernat08/results-round-10)
+[14](/en/events/2008/gernat08/results-round-14) [13](/en/events/2008/gernat08/results-round-13) [12](/en/events/2008/gernat08/results-round-12) [11](/en/events/2008/gernat08/results-round-11) [10](/en/events/2008/gernat08/results-round-10)
 
 [9](/en/events/2008/gernat08/results-round-9) [8](/en/events/2008/gernat08/results-round-8) [7](/en/events/2008/gernat08/results-round-7) [6](/en/events/2008/gernat08/results-round-6) [5](/en/events/2008/gernat08/results-round-5) [4](/en/events/2008/gernat08/results-round-4) [3](/en/events/2008/gernat08/results-round-3) [2](/en/events/2008/gernat08/results-round-2) [1](/en/events/2008/gernat08/results-round-1)
 

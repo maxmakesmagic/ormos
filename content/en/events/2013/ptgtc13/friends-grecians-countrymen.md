@@ -6,7 +6,9 @@ title: Friends, Grecians, Countrymen
 published: '2013-02-16'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: blake-rasmussen-d7ec22f7
+  name: Blake Rasmussen
 event_code: ptgtc13
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Grecians
     captured_at: '2013-12-03 23:34:02+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/friends-grecians-countrymen-2013-02-16
+    lang_detected: en
+    capture_id: 698161
+    url: https://magic.wizards.com/en/articles/archive/friends-grecians-countrymen-2013-02-16
+    captured_at: '2022-08-16 02:12:05+00'
+    rule: drupal.div_author
 sources:
 - document_id: vzvy2dje
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Grecians
@@ -40,6 +49,25 @@ sources:
   captured_at: '2013-12-03 23:34:02+00'
   capture_id: 530600
   wayback_url: https://web.archive.org/web/20131203233402id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Grecians
+  sha256: 47fa59372ed46408d8ff7ea54a08f0ca134ae561a9a5641dad294f1bb1dd988e
+- document_id: ygdx6q35
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/friends-grecians-countrymen-2013-02-16
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/friends-grecians-countrymen-2013-02-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 23:11:27+00'
+  capture_id: 359042
+  wayback_url: https://web.archive.org/web/20220526231127id_/https://magic.wizards.com/en/articles/archive/event-coverage/friends-grecians-countrymen-2013-02-16
+  sha256: aec38acfd9cf2d5d1630e19da9e3d74b4b7b7b597dbc186d6d48ea1c9419c321
+- document_id: dapwxea4
+  url: https://magic.wizards.com/en/articles/archive/friends-grecians-countrymen-2013-02-16
+  page_key: magic.wizards.com/en/articles/archive/friends-grecians-countrymen-2013-02-16
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 02:12:05+00'
+  capture_id: 698161
+  wayback_url: https://web.archive.org/web/20220816021205id_/https://magic.wizards.com/en/articles/archive/friends-grecians-countrymen-2013-02-16
+  sha256: 287a05a7598c3942023e2c08d5d2a9a0ec7cffaf28a8ed8780138672855d61d4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vzvy2dje

@@ -40,6 +40,33 @@ sources:
   captured_at: '2022-09-29 09:04:03+00'
   capture_id: 1363741
   wayback_url: https://web.archive.org/web/20220929090403id_/https://magic.wizards.com/en/events/coverage/gpsac14/grand-prix-sacramento-2014-round-7-pairings-2014-01-18
+  sha256: 1eae2e0a70c36d4931762ef89468bf849a777d51fe2d6e03734a7543efba08c7
+- document_id: 2cwsschd
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsac14/pair7
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsac14/pair7
+  lang: de
+  template: aspx
+  captured_at: '2014-01-25 03:14:34+00'
+  capture_id: 463225
+  wayback_url: https://web.archive.org/web/20140125031434id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsac14/pair7
+  sha256: acc8537cc74c6864d11e4ea01ffdca22714c407758cd6af3cdea3a7d4c616930
+- document_id: 0xfdm93k
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/grand-prix-sacramento-2014-round-7-pairings-2014-01-18
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/grand-prix-sacramento-2014-round-7-pairings-2014-01-18
+  lang: en
+  template: drupal
+  captured_at: '2022-07-07 04:28:12+00'
+  capture_id: 276801
+  wayback_url: https://web.archive.org/web/20220707042812id_/https://magic.wizards.com/en/articles/archive/daily-deck/grand-prix-sacramento-2014-round-7-pairings-2014-01-18
+  sha256: 687ae1486bbe373ee64f0f24c880a748d1da7e894baac0552466278083dbb5ad
+- document_id: 0xfdm93k
+  url: https://magic.wizards.com/en/articles/archive/grand-prix-sacramento-2014-round-7-pairings-2014-02-06
+  page_key: magic.wizards.com/en/articles/archive/grand-prix-sacramento-2014-round-7-pairings-2014-02-06
+  lang: en
+  template: drupal
+  captured_at: '2022-06-28 18:29:39+00'
+  capture_id: 702115
+  wayback_url: https://web.archive.org/web/20220628182939id_/https://magic.wizards.com/en/articles/archive/grand-prix-sacramento-2014-round-7-pairings-2014-02-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 639836cm

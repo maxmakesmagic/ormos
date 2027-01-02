@@ -6,7 +6,9 @@ title: Wacky Draft Results
 published: '2013-08-30'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: eventcoveragestaff
+  name: Event Coverage Staff
 event_code: mtgoccup13
 detected_lang: afr
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup13/wackydraftres
     captured_at: '2013-09-04 01:35:21+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/wacky-draft-results-2013-08-30
+    lang_detected: en
+    capture_id: 1228934
+    url: http://magic.wizards.com/en/articles/archive/wacky-draft-results-2013-08-30
+    captured_at: '2015-12-02 20:28:05+00'
+    rule: drupal.div_author
 sources:
 - document_id: 8m1ajtny
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup13/wackydraftres
@@ -40,6 +49,25 @@ sources:
   captured_at: '2013-09-04 01:35:21+00'
   capture_id: 500027
   wayback_url: https://web.archive.org/web/20130904013521id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup13/wackydraftres
+  sha256: 23efab4cd7b672392a7a50d57abe42cfb35f9fe2b2a0a143bf12a8149b7c7e50
+- document_id: x2r7ssht
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/wacky-draft-results-2013-08-30
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/wacky-draft-results-2013-08-30
+  lang: en
+  template: drupal
+  captured_at: '2021-12-04 09:09:32+00'
+  capture_id: 597479
+  wayback_url: https://web.archive.org/web/20211204090932id_/https://magic.wizards.com/en/articles/archive/event-coverage/wacky-draft-results-2013-08-30
+  sha256: 050489e48eec911ee02cfa56864482f28059d60b7d710a8e27dddb5cd34331f2
+- document_id: kyat872z
+  url: http://magic.wizards.com/en/articles/archive/wacky-draft-results-2013-08-30
+  page_key: magic.wizards.com/en/articles/archive/wacky-draft-results-2013-08-30
+  lang: en
+  template: drupal
+  captured_at: '2015-12-02 20:28:05+00'
+  capture_id: 1228934
+  wayback_url: https://web.archive.org/web/20151202202805id_/http://magic.wizards.com/en/articles/archive/wacky-draft-results-2013-08-30
+  sha256: 2ef6877966d53954ee0cf2f3e3e224a83fe528729b8f83a78666e29b144e1628
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8m1ajtny

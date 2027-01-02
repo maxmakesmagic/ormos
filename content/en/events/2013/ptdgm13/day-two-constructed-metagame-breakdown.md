@@ -6,7 +6,9 @@ title: Day Two Constructed Metagame Breakdown
 published: '2013-05-18'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: nate-price-0a72a9e2
+  name: Nate Price
 event_code: ptdgm13
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Day_2_Metagame
     captured_at: '2014-04-13 14:32:36+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/day-two-constructed-metagame-breakdown-2013-05-18
+    lang_detected: en
+    capture_id: 295207
+    url: https://magic.wizards.com/en/articles/archive/day-two-constructed-metagame-breakdown-2013-05-18
+    captured_at: '2022-08-17 23:14:54+00'
+    rule: drupal.div_author
 sources:
 - document_id: n69s9bfb
   url: https://magic.wizards.com/en/articles/archive/event-coverage/day-two-constructed-metagame-breakdown-2013-05-18
@@ -40,6 +49,7 @@ sources:
   captured_at: '2022-09-28 13:22:14+00'
   capture_id: 341378
   wayback_url: https://web.archive.org/web/20220928132214id_/https://magic.wizards.com/en/articles/archive/event-coverage/day-two-constructed-metagame-breakdown-2013-05-18
+  sha256: 77359785ebcd0f055cd9b89a645972b6fe439bf03f52d27cf4830d918efd2fa7
 - document_id: n69s9bfb
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Day_2_Metagame
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/day_2_metagame
@@ -48,6 +58,15 @@ sources:
   captured_at: '2014-04-13 14:32:36+00'
   capture_id: 527008
   wayback_url: https://web.archive.org/web/20140413143236id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Day_2_Metagame
+- document_id: d3tdkzw2
+  url: https://magic.wizards.com/en/articles/archive/day-two-constructed-metagame-breakdown-2013-05-18
+  page_key: magic.wizards.com/en/articles/archive/day-two-constructed-metagame-breakdown-2013-05-18
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 23:14:54+00'
+  capture_id: 295207
+  wayback_url: https://web.archive.org/web/20220817231454id_/https://magic.wizards.com/en/articles/archive/day-two-constructed-metagame-breakdown-2013-05-18
+  sha256: c45c0eef36c077bcdcad5d400710774aff507ff8719f15aa09e30ed569721138
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: n69s9bfb

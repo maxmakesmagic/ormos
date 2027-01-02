@@ -49,6 +49,16 @@ sources:
   captured_at: '2013-02-14 07:07:19+00'
   capture_id: 332555
   wayback_url: https://web.archive.org/web/20130214070719id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1025
+  sha256: bea703911cc02a90b6314c82f189f0805ec120fe98195958d862c8cd0aad5659
+- document_id: r8bz2d41
+  url: https://magic.wizards.com/en/articles/archive/feature/vault-realms-info-2012-07-27
+  page_key: magic.wizards.com/en/articles/archive/feature/vault-realms-info-2012-07-27
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 08:03:43+00'
+  capture_id: 688666
+  wayback_url: https://web.archive.org/web/20220815080343id_/https://magic.wizards.com/en/articles/archive/feature/vault-realms-info-2012-07-27
+  sha256: 5413cd884745f5323851a86a51f0965e7c4416307e2b8ee398f62f37f43155e2
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ecgqqsh8

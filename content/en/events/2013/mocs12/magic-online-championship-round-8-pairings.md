@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-01 08:05:38+00'
   capture_id: 497801
   wayback_url: https://web.archive.org/web/20130701080538id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mocs12/pair8
+  sha256: 93eb28135c150a5191ca23cd57adbbb10ad70c7bb108fd4019ed65cb75ac341d
+- document_id: 4scpnx9t
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-8-pairings-2013-02-23
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-8-pairings-2013-02-23
+  lang: en
+  template: drupal
+  captured_at: '2021-11-27 21:48:39+00'
+  capture_id: 451104
+  wayback_url: https://web.archive.org/web/20211127214839id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-8-pairings-2013-02-23
+  sha256: 06e108451e4739159837396b69e1116a483b3d77f3695f9bb9006204490e28b4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yh2m4vpa

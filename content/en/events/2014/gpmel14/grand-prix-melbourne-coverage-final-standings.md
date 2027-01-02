@@ -6,7 +6,9 @@ title: Grand Prix Melbourne Coverage Final Standings
 published: '2014-03-02'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gpmel14
 detected_lang: nl
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpmel14/standfin
     captured_at: '2014-05-07 17:15:16+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/grand-prix-melbourne-2014-final-standings-2014-04-09
+    lang_detected: en
+    capture_id: 701659
+    url: https://magic.wizards.com/en/articles/archive/grand-prix-melbourne-2014-final-standings-2014-04-09
+    captured_at: '2022-10-04 06:19:14+00'
+    rule: drupal.div_author
 sources:
 - document_id: yq48y28q
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpmel14/standfin
@@ -40,6 +49,25 @@ sources:
   captured_at: '2014-05-07 17:15:16+00'
   capture_id: 443505
   wayback_url: https://web.archive.org/web/20140507171516id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpmel14/standfin
+  sha256: ae5b670499237d1e8ecda1e608fc6e1d5db3c2b83bf987c85f21e67a341151f4
+- document_id: zsem4edd
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-melbourne-coverage-final-standings-2014-03-02
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-melbourne-coverage-final-standings-2014-03-02
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 19:34:47+00'
+  capture_id: 412481
+  wayback_url: https://web.archive.org/web/20211026193447id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-melbourne-coverage-final-standings-2014-03-02
+  sha256: 591d0bde736c7249d8a564375cd7f6883b94e37db00cfea20d384b6bfa7bd9c5
+- document_id: p2j12s9d
+  url: https://magic.wizards.com/en/articles/archive/grand-prix-melbourne-2014-final-standings-2014-04-09
+  page_key: magic.wizards.com/en/articles/archive/grand-prix-melbourne-2014-final-standings-2014-04-09
+  lang: en
+  template: drupal
+  captured_at: '2022-10-04 06:19:14+00'
+  capture_id: 701659
+  wayback_url: https://web.archive.org/web/20221004061914id_/https://magic.wizards.com/en/articles/archive/grand-prix-melbourne-2014-final-standings-2014-04-09
+  sha256: 268e50cd4754b96ba34e2e3db1668c3a4307e410e9aed471a1e5798af7ed42ac
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yq48y28q

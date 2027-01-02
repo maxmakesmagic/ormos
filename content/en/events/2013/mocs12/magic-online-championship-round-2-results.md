@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-30 08:49:34+00'
   capture_id: 499141
   wayback_url: https://web.archive.org/web/20130630084934id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mocs12/res2
+  sha256: 80b029a67f52aadf66e3d2f81ffed0b7756f8de7d2e4942e142dd1a5b5af2ec7
+- document_id: hb1cespt
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-2-results-2013-02-22
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-2-results-2013-02-22
+  lang: en
+  template: drupal
+  captured_at: '2021-12-05 16:01:10+00'
+  capture_id: 451022
+  wayback_url: https://web.archive.org/web/20211205160110id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-2-results-2013-02-22
+  sha256: 1ce219c99300a393165400ac287d572ff8566c8a09e44826867476c673a7bf20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pjhg69b7

@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-01 18:30:33+00'
   capture_id: 499918
   wayback_url: https://web.archive.org/web/20130701183033id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup12/unifiedresults
+  sha256: 1f5b6ff95d3c38f69be3874496e8846fdf019c0fcc548e134de9c296c4bb866c
+- document_id: jac5b6n4
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/unified-rgd-r-constructed-results-2012-10-25
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/unified-rgd-r-constructed-results-2012-10-25
+  lang: en
+  template: drupal
+  captured_at: '2021-12-06 19:50:43+00'
+  capture_id: 593511
+  wayback_url: https://web.archive.org/web/20211206195043id_/https://magic.wizards.com/en/articles/archive/event-coverage/unified-rgd-r-constructed-results-2012-10-25
+  sha256: b81635d5d86f86d924d9ea15c504742a83786d51708cdc97122d9fabb5d7893d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rdnttdwc

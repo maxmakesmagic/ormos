@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-30 15:00:19+00'
   capture_id: 497816
   wayback_url: https://web.archive.org/web/20130630150019id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mocs12/res10
+  sha256: 7abb2bfb9c2f89b844187de133e69a08b76775348833160290040ae233e4b71d
+- document_id: 2nd5h3f9
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-10-results-2013-02-23
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-10-results-2013-02-23
+  lang: en
+  template: drupal
+  captured_at: '2021-12-06 14:11:46+00'
+  capture_id: 450998
+  wayback_url: https://web.archive.org/web/20211206141146id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-10-results-2013-02-23
+  sha256: 33d03ecea41a27e5a29653b6f05b0687436d15fcffdb4267475fec9e85c760dd
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 59y3qjgq

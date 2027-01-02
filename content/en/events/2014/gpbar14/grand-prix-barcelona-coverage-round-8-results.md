@@ -40,6 +40,16 @@ sources:
   captured_at: '2021-10-26 19:35:23+00'
   capture_id: 23180
   wayback_url: https://web.archive.org/web/20211026193523id_/https://magic.wizards.com/en/events/coverage/gpbar14/grand-prix-barcelona-coverage-round-8-results-2014-03-01
+  sha256: 07fbb251b30aaebbda9e75f15c9f3c613fb8bd03a338f54e366e40113861471e
+- document_id: maxs1s7s
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpbar14/res8
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpbar14/res8
+  lang: swe
+  template: aspx
+  captured_at: '2014-03-09 09:56:19+00'
+  capture_id: 3728942
+  wayback_url: https://web.archive.org/web/20140309095619id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpbar14/res8
+  sha256: 83aa23456ed06e4b1bde6b9eba0b0705108eb1fca2eeb9f71f248eb1018fddd6
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0a7bz8ga

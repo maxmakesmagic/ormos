@@ -49,6 +49,7 @@ sources:
   captured_at: '2008-01-09 01:38:39+00'
   capture_id: 1261333
   wayback_url: https://web.archive.org/web/20080109013839id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db9&=RSS-MTGCOM
+  sha256: 6e26cec216e706992afaaef36ffe1129265c59bcb33d6245aac117a6ffaeb797
 - document_id: 8vntd777
   url: https://www.wizards.com/magic/magazine/Article.aspx?x=mtgcom/daily/db9
   page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/db9
@@ -65,6 +66,15 @@ sources:
   captured_at: '2008-05-08 19:58:08+00'
   capture_id: 1949161
   wayback_url: https://web.archive.org/web/20080508195808id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db9
+- document_id: c7k48g8n
+  url: https://magic.wizards.com/en/articles/archive/feature/book-kith-and-kin-2007-11-07
+  page_key: magic.wizards.com/en/articles/archive/feature/book-kith-and-kin-2007-11-07
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 14:57:09+00'
+  capture_id: 610264
+  wayback_url: https://web.archive.org/web/20220630145709id_/https://magic.wizards.com/en/articles/archive/feature/book-kith-and-kin-2007-11-07
+  sha256: 5e9df8b1dd8c08a6cb3c9ec56afbe4363eeb98bfc560234accc362dae300d21f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: q47eh4s4

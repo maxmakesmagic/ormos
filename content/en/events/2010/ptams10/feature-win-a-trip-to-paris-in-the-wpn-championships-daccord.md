@@ -40,15 +40,25 @@ sources:
   captured_at: '2014-02-19 23:01:58+00'
   capture_id: 503525
   wayback_url: https://web.archive.org/web/20140219230158id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptams10/featureWPN
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: jdhcd9qx
-  capture_id: 503525
-  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptams10/featureWPN
-  wayback_url: https://web.archive.org/web/20140219230158id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptams10/featureWPN
-  captured_at: '2014-02-19 23:01:58+00'
-  template: aspx
   sha256: e73bbaaf9c2fd0529ed8076849646dc1df7aab83dcd1edb9e1544f73eaf0d6c3
+- document_id: rwb47jcz
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-win-trip-paris-wpn-championships-d%E2%80%99accord-2010-09-05
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/feature-win-trip-paris-wpn-championships-d%E2%80%99accord-2010-09-05
+  lang: en
+  template: drupal
+  captured_at: '2022-10-06 16:07:31+00'
+  capture_id: 353785
+  wayback_url: https://web.archive.org/web/20221006160731id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-win-trip-paris-wpn-championships-d%E2%80%99accord-2010-09-05
+  sha256: b4576f4ec127b40ab29e623d6ec846aebae0558d3c39fdeb69127df02e4f76fb
+source_selection: This copy keeps the pictures and captions together without a layout table.
+archive_source:
+  document_id: rwb47jcz
+  capture_id: 353785
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-win-trip-paris-wpn-championships-d%E2%80%99accord-2010-09-05
+  wayback_url: https://web.archive.org/web/20221006160731id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-win-trip-paris-wpn-championships-d%E2%80%99accord-2010-09-05
+  captured_at: '2022-10-06 16:07:31+00'
+  template: drupal
+  sha256: b4576f4ec127b40ab29e623d6ec846aebae0558d3c39fdeb69127df02e4f76fb
 render_recovery: []
 ---
 Who fancies a trip to Paris, France for **Magic** Weekend, including both a Pro Tour and a Grand Prix, flights and hotel included? A hotel room in Paris you say? The weekend of Valentine's day? That sounds none too shabby to me, and there were plenty of players this weekend that agreed, signing up to the Wizards Play Network Championship to try to win just that.
@@ -61,4 +71,4 @@ The finals was a Mythic Conscription mirror match where Tomas Vanek of the Czech
 
 The Wizards Play Network is a program that supports play at all levels around the world, from your local store all the way to up to things like the WPN Championship here at the Pro Tour. It worked for Tomas Vanek—it could work for you too.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/7f/47/7f470b344a5d51d6e729fe8fffc575f357f5069b1a52e0b91cb8e6cdef741f76.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Matthijs Nijboer, right, is heading home with an uncut foil rare sheet, and winner Tomas Vanek is headed to Magic Weekend in Paris!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+![](https://i.ormos.uk/7f/47/7f470b344a5d51d6e729fe8fffc575f357f5069b1a52e0b91cb8e6cdef741f76.jpg)*Matthijs Nijboer, right, is heading home with an uncut foil rare sheet, and winner Tomas Vanek is headed to Magic Weekend in Paris!*

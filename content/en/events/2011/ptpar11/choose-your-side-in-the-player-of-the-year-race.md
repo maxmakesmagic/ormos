@@ -40,6 +40,24 @@ sources:
   captured_at: '2014-02-19 15:23:56+00'
   capture_id: 538273
   wayback_url: https://web.archive.org/web/20140219152356id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptpar11/feature/choose
+  sha256: dbd3de862ae7f857ca0f4311b38c636f9c2fdecfe9ded3b9f1317f1e1a2f8801
+- document_id: v95z5ksh
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/choose-your-side-player-year-race-2011-02-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/choose-your-side-player-year-race-2011-02-11
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 18:13:37+00'
+  capture_id: 335607
+  wayback_url: https://web.archive.org/web/20220625181337id_/https://magic.wizards.com/en/articles/archive/event-coverage/choose-your-side-player-year-race-2011-02-11
+  sha256: d4d24e117ba6f46a882c29c01bf274ddfc94c148238c026c3d674fdd426b4355
+- document_id: v95z5ksh
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/choose-your-side-player-year-race-2011-02-11-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/choose-your-side-player-year-race-2011-02-11-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 03:32:44+00'
+  capture_id: 335612
+  wayback_url: https://web.archive.org/web/20220128033244id_/https://magic.wizards.com/en/articles/archive/event-coverage/choose-your-side-player-year-race-2011-02-11-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7nkmj8b3

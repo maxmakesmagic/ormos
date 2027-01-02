@@ -6,7 +6,9 @@ title: Meet Lee Shi Tian
 published: '2013-08-01'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: nate-price-0a72a9e2
+  name: Nate Price
 event_code: wc13
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/MeetLee
     captured_at: '2013-09-05 23:43:21+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/meet-lee-shi-tian-2013-08-01
+    lang_detected: en
+    capture_id: 940134
+    url: https://magic.wizards.com/en/articles/archive/meet-lee-shi-tian-2013-08-01
+    captured_at: '2021-12-06 00:23:42+00'
+    rule: drupal.div_author
 sources:
 - document_id: 2m7apn3a
   url: https://magic.wizards.com/en/articles/archive/event-coverage/meet-lee-shi-tian-2013-08-01
@@ -40,6 +49,7 @@ sources:
   captured_at: '2022-05-29 04:44:29+00'
   capture_id: 452908
   wayback_url: https://web.archive.org/web/20220529044429id_/https://magic.wizards.com/en/articles/archive/event-coverage/meet-lee-shi-tian-2013-08-01
+  sha256: e3315606a243132e3e115e1da0a2c060424853d5d62f62823d5b3f03cbaf523c
 - document_id: 2m7apn3a
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/MeetLee
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/meetlee
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-09-05 23:43:21+00'
   capture_id: 555182
   wayback_url: https://web.archive.org/web/20130905234321id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/MeetLee
+- document_id: gr7f6qct
+  url: https://magic.wizards.com/en/articles/archive/meet-lee-shi-tian-2013-08-01
+  page_key: magic.wizards.com/en/articles/archive/meet-lee-shi-tian-2013-08-01
+  lang: en
+  template: drupal
+  captured_at: '2021-12-06 00:23:42+00'
+  capture_id: 940134
+  wayback_url: https://web.archive.org/web/20211206002342id_/https://magic.wizards.com/en/articles/archive/meet-lee-shi-tian-2013-08-01
+  sha256: cf231926fa0c5b3aa158916346cdb3865cffb495d99a1724a521304405540bf7
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2m7apn3a

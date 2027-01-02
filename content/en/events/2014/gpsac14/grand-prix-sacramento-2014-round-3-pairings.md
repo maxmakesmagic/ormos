@@ -40,6 +40,25 @@ sources:
   captured_at: '2022-09-29 09:36:38+00'
   capture_id: 1363698
   wayback_url: https://web.archive.org/web/20220929093638id_/https://magic.wizards.com/en/events/coverage/gpsac14/grand-prix-sacramento-2014-round-3-pairings-2014-01-18
+  sha256: a20c800e9f6242ab9ba3f0759a0eb701aa0c48362aebb3d56d33118ad4700244
+- document_id: zszs1esf
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsac14/pair3
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsac14/pair3
+  lang: de
+  template: aspx
+  captured_at: '2014-01-25 03:27:25+00'
+  capture_id: 463221
+  wayback_url: https://web.archive.org/web/20140125032725id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsac14/pair3
+  sha256: c95c428d58abc9b3ec1b40f4765a77beb302716c45a8a5f81367ec73188eb0cc
+- document_id: rzt2stvn
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/grand-prix-sacramento-2014-round-3-pairings-2014-01-18
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/grand-prix-sacramento-2014-round-3-pairings-2014-01-18
+  lang: en
+  template: drupal
+  captured_at: '2021-10-25 07:39:27+00'
+  capture_id: 276786
+  wayback_url: https://web.archive.org/web/20211025073927id_/https://magic.wizards.com/en/articles/archive/daily-deck/grand-prix-sacramento-2014-round-3-pairings-2014-01-18
+  sha256: 73d9651c39840946dd7512e486243f0687cbd2c398a41375e0ea6725f272ead6
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0y7jkbb0

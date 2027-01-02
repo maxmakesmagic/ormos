@@ -6,7 +6,9 @@ title: 'Feature: Serious Business, a Photo Essay'
 published: '2012-08-18'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: timwilloughby
+  name: Tim Willoughby
 event_code: wmc12
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/photo_essay
     captured_at: '2014-03-07 22:16:14+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/feature-serious-business-photo-essay-2012-08-18
+    lang_detected: en
+    capture_id: 626268
+    url: https://magic.wizards.com/en/articles/archive/feature/feature-serious-business-photo-essay-2012-08-18
+    captured_at: '2021-12-09 05:51:46+00'
+    rule: drupal.div_author
 sources:
 - document_id: 382zc5vq
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/photo_essay
@@ -40,6 +49,25 @@ sources:
   captured_at: '2014-03-07 22:16:14+00'
   capture_id: 556703
   wayback_url: https://web.archive.org/web/20140307221614id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/photo_essay
+  sha256: 6e955f57bf7795a0c56db8bed1885daeae376b831c7f9b207e1bff03bc9556af
+- document_id: ag5vq1t5
+  url: https://magic.wizards.com/en/articles/archive/feature/feature-serious-business-photo-essay-2012-08-18
+  page_key: magic.wizards.com/en/articles/archive/feature/feature-serious-business-photo-essay-2012-08-18
+  lang: en
+  template: drupal
+  captured_at: '2021-12-09 05:51:46+00'
+  capture_id: 626268
+  wayback_url: https://web.archive.org/web/20211209055146id_/https://magic.wizards.com/en/articles/archive/feature/feature-serious-business-photo-essay-2012-08-18
+  sha256: 9927c2eeeff096e0363a8c5aa2e44302d3f1b7f03e3ce4963d8b0bfc3a38124f
+- document_id: skftqs4p
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-serious-business-photo-essay-2012-08-18
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/feature-serious-business-photo-essay-2012-08-18
+  lang: en
+  template: drupal
+  captured_at: '2022-05-16 23:31:17+00'
+  capture_id: 350411
+  wayback_url: https://web.archive.org/web/20220516233117id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-serious-business-photo-essay-2012-08-18
+  sha256: b48cf98d88987aa7854e8958803e754f6efe429505b6d69b4b13d4d0e4652fc3
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 382zc5vq
@@ -49,16 +77,7 @@ archive_source:
   captured_at: '2014-03-07 22:16:14+00'
   template: aspx
   sha256: 6e955f57bf7795a0c56db8bed1885daeae376b831c7f9b207e1bff03bc9556af
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void()
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Sphere of Law
-  - Slave of Bolas
-  - Nicol Bolas
-  occurrences: 4
+render_recovery: []
 ---
 For those of you sitting by yourself reading the coverage, we bring you the World **Magic** Cup in photos! 
 
@@ -106,7 +125,7 @@ For those of you sitting by yourself reading the coverage, we bring you the Worl
 
 ![](https://i.ormos.uk/37/7d/377d6c090284df0f774cb2e1f864593e655691e7efd071208d9cfa6fc9bcd85e.jpg) 
 
-*"You have the right to remain silent. Any spell you cast can and will be used against you in a Sphere of Law."* 
+*"You have the right to remain silent. Any spell you cast can and will be used against you in a [Sphere of Law](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphere+of+Law)."*
 
   
 
@@ -118,7 +137,7 @@ For those of you sitting by yourself reading the coverage, we bring you the Worl
 
 ![](https://i.ormos.uk/44/d2/44d2d89c9c8cd2505804e899863e3ce75c0a504a136ee42c4279721876e89099.jpg) 
 
- *Rich Hagon, Slave of Bolas.* 
+ *Rich Hagon, [Slave of Bolas](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slave+of+Bolas).*
 
   
 
@@ -130,7 +149,7 @@ For those of you sitting by yourself reading the coverage, we bring you the Worl
 
 ![](https://i.ormos.uk/a8/50/a8504e6b0985783419d885ed62e9e8fe22a4d1b11fe12ee8a9b2dd66a19da34a.jpg) 
 
- *Nicol Bolas wants a hug too. Why doesn't Nicol Bolas get a hug?* 
+ *[Nicol Bolas](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+Planeswalker) wants a hug too. Why doesn't [Nicol Bolas](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+Planeswalker) get a hug?*
 
   
 

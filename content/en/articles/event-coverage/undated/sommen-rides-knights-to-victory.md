@@ -174,7 +174,7 @@ Ciro Bonaventura, 2-1
 
 Pairings
 
-[16](/en/articles/event-coverage/2011/10-22-grand-prix-amsterdam-2011-round-16-pairings) [15](/en/articles/event-coverage/2011/10-22-grand-prix-amsterdam-2011-round-15-pairings) [14](/en/events/2011/gpams11/grand-prix-amsterdam-2011-round-14-pairings) [13](/en/events/2011/gpams11/grand-prix-amsterdam-2011-round-13-pairings) [12](/en/events/2011/gpams11/grand-prix-amsterdam-2011-round-12-pairings) [11](/en/events/2011/gpams11/grand-prix-amsterdam-2011-round-11-pairings) [10](/en/events/2011/gpams11/grand-prix-amsterdam-2011-round-10-pairings)
+[16](/en/articles/event-coverage/2011/10-22-grand-prix-amsterdam-2011-round-16-pairings) [15](/en/events/2011/gpams11/grand-prix-amsterdam-2011-round-15-pairings) [14](/en/events/2011/gpams11/grand-prix-amsterdam-2011-round-14-pairings) [13](/en/events/2011/gpams11/grand-prix-amsterdam-2011-round-13-pairings) [12](/en/events/2011/gpams11/grand-prix-amsterdam-2011-round-12-pairings) [11](/en/events/2011/gpams11/grand-prix-amsterdam-2011-round-11-pairings) [10](/en/events/2011/gpams11/grand-prix-amsterdam-2011-round-10-pairings)
 
 Results
 

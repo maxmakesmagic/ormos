@@ -40,6 +40,25 @@ sources:
   captured_at: '2014-03-07 22:11:37+00'
   capture_id: 551452
   wayback_url: https://web.archive.org/web/20140307221137id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/tpc12/pair8
+  sha256: b5dc9681ce01a34381df12a934ce6d8ffdb3e24ae9e0556ec32404dc81199a85
+- document_id: gtm6xc0b
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-8-pairings-2012-08-30
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-8-pairings-2012-08-30
+  lang: en
+  template: drupal
+  captured_at: '2022-09-28 12:37:24+00'
+  capture_id: 451390
+  wayback_url: https://web.archive.org/web/20220928123724id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-8-pairings-2012-08-30
+  sha256: 47c27cc201dc7d65d31fd9be5f504ef9758f024e6af5628ad09eaa22e6cefac9
+- document_id: rtb2e6eg
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-8-pairings-2012-08-30-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-8-pairings-2012-08-30-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-18 04:11:50+00'
+  capture_id: 451391
+  wayback_url: https://web.archive.org/web/20220518041150id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-8-pairings-2012-08-30-0
+  sha256: 9c4ab78b7cc6428ceb72bc89c263c8a882cd6b81e7842ed5f0b2a5a4f3df73dc
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fqc538rt

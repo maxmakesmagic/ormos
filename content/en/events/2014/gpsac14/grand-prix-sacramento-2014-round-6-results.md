@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-09-29 08:30:05+00'
   capture_id: 1363734
   wayback_url: https://web.archive.org/web/20220929083005id_/https://magic.wizards.com/en/events/coverage/gpsac14/grand-prix-sacramento-2014-round-6-results-2014-01-18
+  sha256: 28597c3b91b8f9c63f51d1719ff5337c6f2f856779939d240f43e3bbd7a20028
+- document_id: a72ejkk1
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsac14/res6
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsac14/res6
+  lang: de
+  template: aspx
+  captured_at: '2014-01-25 03:20:08+00'
+  capture_id: 463239
+  wayback_url: https://web.archive.org/web/20140125032008id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsac14/res6
+  sha256: 6701669ab9971d66dc3d369b1f00da69b5a24570bcc793698ed7a11185c21022
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: b46vee7m

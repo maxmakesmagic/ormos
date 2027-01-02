@@ -40,6 +40,25 @@ sources:
   captured_at: '2014-03-07 21:43:32+00'
   capture_id: 551516
   wayback_url: https://web.archive.org/web/20140307214332id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/tpc12/res11
+  sha256: 52d6616471b567265b92e16298234814841087cf46723897e08e508ad2812393
+- document_id: fnbs0kcb
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-11-results-2012-08-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-11-results-2012-08-29
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 01:24:02+00'
+  capture_id: 451286
+  wayback_url: https://web.archive.org/web/20220526012402id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-11-results-2012-08-29
+  sha256: c8f18e6520f85a5407d09c6713cfa2ca7640872133f2fbeb0aab721555ad2272
+- document_id: rq6520gg
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-11-results-2012-08-29-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-11-results-2012-08-29-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 00:27:43+00'
+  capture_id: 451287
+  wayback_url: https://web.archive.org/web/20220524002743id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-11-results-2012-08-29-0
+  sha256: 2635cf2b0a660775730905665abfb7ef61b55e26e1fb9d2625cee9b55e377b5c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gxpkhe4d
