@@ -152,7 +152,7 @@ _BODY_CLEANER = nh3.Cleaner(
         "img": {"src", "alt", "title", "width", "height"},
         "li": {"data-quantity"},
         "ol": {"start"},
-        "section": {"data-deck"},
+        "section": {"data-deck", "data-draws"},
         "span": {"data-coords", "data-list-label"},
         "td": {"colspan", "rowspan"},
         "th": {"colspan", "rowspan", "scope"},
@@ -182,6 +182,7 @@ _BODY_CLEANER = nh3.Cleaner(
                 "illustrated-story",
                 "image-map-pair",
                 "image-reveals",
+                "random-pages",
                 "story-art",
             },
         },
@@ -817,7 +818,9 @@ class ArticleSource:
             article_parts=article_parts,
             body=body,
             sortable=document.kind in {"article", "event"},
-            script=f"/assets/{ASSOCIATED_PAGES_SCRIPT}" if random_branches else "",
+            script=f"/assets/{ASSOCIATED_PAGES_SCRIPT}"
+            if random_branches or 'class="random-pages"' in body
+            else "",
         )
 
 

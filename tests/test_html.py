@@ -115,6 +115,30 @@ def test_image_map_keeps_links_and_labels_without_archived_scripts() -> None:
     assert "image-map.js" not in ArticleSource(document, "Text only").render()
 
 
+def test_random_pages_keep_the_text_and_draw_order_without_inline_scripts() -> None:
+    """Keep every page readable and load the random picker only where needed."""
+    document = Document.read(
+        {"id": "book", "kind": "article", "path": "/en/articles/book", "title": "Book"}
+    )
+    body = (
+        '<div class="random-pages">\n'
+        '<figure><a href="#pages"><img src="/cover.jpg" alt="Book"></a></figure>\n'
+        '<p><a href="#pages">Read all pages</a></p>\n'
+        '<div id="pages">\n'
+        '<section id="one" data-draws="1 2" onclick="discard()">\n\n### First\n\n</section>\n'
+        '<section id="two" data-draws="2 2" hidden>\n\n### Secret\n\n</section>\n'
+        "</div>\n</div>"
+    )
+    page = ArticleSource(document, body).render()
+    assert '<div class="random-pages">' in page
+    assert '<a href="#pages">Read all pages</a>' in page
+    assert '<section id="one" data-draws="1 2">' in page and "<h3>First</h3>" in page
+    assert '<section id="two" data-draws="2 2">' in page and "<h3>Secret</h3>" in page
+    assert "discard()" not in page
+    assert '<script type="module" src="/assets/associated-pages.js"></script>' in page
+    assert "associated-pages.js" not in ArticleSource(document, "Text only").render()
+
+
 def test_section_tabs_keep_links_and_bodies_without_javascript() -> None:
     """Let readers follow the section links with or without the tab script."""
     document = Document.read(
