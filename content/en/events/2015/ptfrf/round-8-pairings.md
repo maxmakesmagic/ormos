@@ -6,7 +6,9 @@ title: ROUND 8 PAIRINGS
 published: '2015-02-06'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: ptfrf
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/ptfrf/round-8-pairings
     captured_at: '2016-05-10 20:14:39+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/343846
+    lang_detected: en
+    capture_id: 2508529
+    url: http://magic.wizards.com/en/node/343846
+    captured_at: '2016-06-04 04:38:55+00'
+    rule: drupal.div_author
 sources:
 - document_id: nmj1fbkv
   url: http://magic.wizards.com/en/events/coverage/ptfrf/round-8-pairings
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-05-10 20:14:39+00'
   capture_id: 1464122
   wayback_url: https://web.archive.org/web/20160510201439id_/http://magic.wizards.com/en/events/coverage/ptfrf/round-8-pairings
+  sha256: 4b388780e0b653f42d4d6a450a5821a4d88d624912336288233b0ffa0438ee96
+- document_id: arz38s3g
+  url: http://magic.wizards.com/en/node/343846
+  page_key: magic.wizards.com/en/node/343846
+  lang: en
+  template: drupal
+  captured_at: '2016-06-04 04:38:55+00'
+  capture_id: 2508529
+  wayback_url: https://web.archive.org/web/20160604043855id_/http://magic.wizards.com/en/node/343846
+  sha256: efe0fc5ba00cd8dd970b338b2350aab4eac271ebb40c870b98f003373fe088c7
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nmj1fbkv

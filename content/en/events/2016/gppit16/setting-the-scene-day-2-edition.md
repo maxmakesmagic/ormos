@@ -6,7 +6,9 @@ title: Setting the Scene, Day 2 Edition
 published: '2016-06-26'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: marc-calderaro-9c70bf34
+  name: Marc Calderaro
 event_code: gppit16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gppit16/setting-the-scene-day-2-2016-06-26
     captured_at: '2017-04-15 10:06:10+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1031986
+    lang_detected: en
+    capture_id: 2478460
+    url: http://magic.wizards.com/en/node/1031986
+    captured_at: '2016-07-01 22:09:09+00'
+    rule: drupal.div_author
 sources:
 - document_id: 876apwkf
   url: http://magic.wizards.com/en/events/coverage/gppit16/setting-the-scene-day-2-2016-06-26
@@ -40,6 +49,16 @@ sources:
   captured_at: '2017-04-15 10:06:10+00'
   capture_id: 101784
   wayback_url: https://web.archive.org/web/20170415100610id_/http://magic.wizards.com/en/events/coverage/gppit16/setting-the-scene-day-2-2016-06-26
+  sha256: a25eeb07f1e158aeeda46e533f03501973bae6a337d5db23651c8ccf7dfd8dfc
+- document_id: kjy26zpy
+  url: http://magic.wizards.com/en/node/1031986
+  page_key: magic.wizards.com/en/node/1031986
+  lang: en
+  template: drupal
+  captured_at: '2016-07-01 22:09:09+00'
+  capture_id: 2478460
+  wayback_url: https://web.archive.org/web/20160701220909id_/http://magic.wizards.com/en/node/1031986
+  sha256: c08ce7db515f36f4a219fe16bbf4f8098ecb418cb06e519ec6f0bdc38c78d8c9
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 876apwkf

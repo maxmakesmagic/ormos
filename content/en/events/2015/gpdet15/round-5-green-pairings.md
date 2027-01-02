@@ -6,7 +6,9 @@ title: ROUND 5 GREEN PAIRINGS
 published: '2015-08-15'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gpdet15
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gpdet15/round-5-green-pairings-2015-08-15
     captured_at: '2016-05-11 15:41:30+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/457901
+    lang_detected: en
+    capture_id: 2514407
+    url: http://magic.wizards.com/en/node/457901
+    captured_at: '2016-06-04 14:48:11+00'
+    rule: drupal.div_author
 sources:
 - document_id: 61xmc04m
   url: http://magic.wizards.com/en/events/coverage/gpdet15/round-5-green-pairings-2015-08-15
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-05-11 15:41:30+00'
   capture_id: 46568
   wayback_url: https://web.archive.org/web/20160511154130id_/http://magic.wizards.com/en/events/coverage/gpdet15/round-5-green-pairings-2015-08-15
+  sha256: ffd4f0969a9641e61b9cef29087868d75e25e38dd16aa369e60c40a2fdf7ba5a
+- document_id: cn3w82pn
+  url: http://magic.wizards.com/en/node/457901
+  page_key: magic.wizards.com/en/node/457901
+  lang: en
+  template: drupal
+  captured_at: '2016-06-04 14:48:11+00'
+  capture_id: 2514407
+  wayback_url: https://web.archive.org/web/20160604144811id_/http://magic.wizards.com/en/node/457901
+  sha256: 43950a79e021ad5ee8bb04c4e16c2f4c3c3184f9c12b711a58c1b5e4f05486c1
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 61xmc04m

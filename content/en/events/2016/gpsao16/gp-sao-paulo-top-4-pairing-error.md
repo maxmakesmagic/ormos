@@ -6,7 +6,9 @@ title: GP Sao Paulo Top 4 Pairing Error
 published: '2016-07-03'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gpsao16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/gpsao16/gp-sao-paulo-top-4-pairing-error-2016-07-03
     captured_at: '2021-12-06 17:03:29+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1033016
+    lang_detected: en
+    capture_id: 2478599
+    url: http://magic.wizards.com/en/node/1033016
+    captured_at: '2016-07-10 14:28:35+00'
+    rule: drupal.div_author
 sources:
 - document_id: rk3a8w84
   url: https://magic.wizards.com/en/events/coverage/gpsao16/gp-sao-paulo-top-4-pairing-error-2016-07-03
@@ -40,6 +49,16 @@ sources:
   captured_at: '2021-12-06 17:03:29+00'
   capture_id: 1370750
   wayback_url: https://web.archive.org/web/20211206170329id_/https://magic.wizards.com/en/events/coverage/gpsao16/gp-sao-paulo-top-4-pairing-error-2016-07-03
+  sha256: 742e593b4f8f48a2702359067d35e44e6af670144984db031fb1a72a6b701149
+- document_id: 7shd7rqk
+  url: http://magic.wizards.com/en/node/1033016
+  page_key: magic.wizards.com/en/node/1033016
+  lang: en
+  template: drupal
+  captured_at: '2016-07-10 14:28:35+00'
+  capture_id: 2478599
+  wayback_url: https://web.archive.org/web/20160710142835id_/http://magic.wizards.com/en/node/1033016
+  sha256: 7be0094dbc7b23a3e07236817d8b13c6430cfc1900b6990bc37dab31eda000ab
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rk3a8w84

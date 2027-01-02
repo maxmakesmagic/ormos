@@ -6,7 +6,9 @@ title: ROUND 7 STANDINGS
 published: '2016-06-11'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gpcol16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/gpcol16/round-7-standings-2016-06-11
     captured_at: '2022-10-04 04:05:55+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1028606
+    lang_detected: en
+    capture_id: 2478053
+    url: http://magic.wizards.com/en/node/1028606
+    captured_at: '2016-06-18 03:36:01+00'
+    rule: drupal.div_author
 sources:
 - document_id: jtw92mnm
   url: https://magic.wizards.com/en/events/coverage/gpcol16/round-7-standings-2016-06-11
@@ -40,6 +49,16 @@ sources:
   captured_at: '2022-10-04 04:05:55+00'
   capture_id: 37784
   wayback_url: https://web.archive.org/web/20221004040555id_/https://magic.wizards.com/en/events/coverage/gpcol16/round-7-standings-2016-06-11
+  sha256: 8833cae732b4bf32bf175e270356ed08c99281c65d4e70d954f6fd7807117644
+- document_id: zqmtgj0y
+  url: http://magic.wizards.com/en/node/1028606
+  page_key: magic.wizards.com/en/node/1028606
+  lang: en
+  template: drupal
+  captured_at: '2016-06-18 03:36:01+00'
+  capture_id: 2478053
+  wayback_url: https://web.archive.org/web/20160618033601id_/http://magic.wizards.com/en/node/1028606
+  sha256: 83f02c7b10418f9504b4222f1c3588d07c27ff42124035faa65343ee1395f80d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jtw92mnm

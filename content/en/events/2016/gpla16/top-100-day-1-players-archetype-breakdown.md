@@ -6,7 +6,9 @@ title: Top 100 Day 1 Players' Archetype Breakdown
 published: '2016-05-22'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: marc-calderaro-9c70bf34
+  name: Marc Calderaro
 event_code: gpla16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gpla16/top-100-day-1-players-archetype-breakdown-2016-05-22
     captured_at: '2017-04-15 13:06:06+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1024321
+    lang_detected: en
+    capture_id: 2477468
+    url: http://magic.wizards.com/en/node/1024321
+    captured_at: '2016-06-01 21:08:35+00'
+    rule: drupal.div_author
 sources:
 - document_id: sdv85jkq
   url: http://magic.wizards.com/en/events/coverage/gpla16/top-100-day-1-players-archetype-breakdown-2016-05-22
@@ -40,6 +49,16 @@ sources:
   captured_at: '2017-04-15 13:06:06+00'
   capture_id: 62539
   wayback_url: https://web.archive.org/web/20170415130606id_/http://magic.wizards.com/en/events/coverage/gpla16/top-100-day-1-players-archetype-breakdown-2016-05-22
+  sha256: 5b97cf589d329be4a24c1342a005159b13e04a7d3194ef98515a17b1d6bc321a
+- document_id: 284yq4t0
+  url: http://magic.wizards.com/en/node/1024321
+  page_key: magic.wizards.com/en/node/1024321
+  lang: en
+  template: drupal
+  captured_at: '2016-06-01 21:08:35+00'
+  capture_id: 2477468
+  wayback_url: https://web.archive.org/web/20160601210835id_/http://magic.wizards.com/en/node/1024321
+  sha256: e8ace71b4e6ec5adf4f0f50fb199d2eec7147aceba5a4c670295f0419861c25d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: sdv85jkq

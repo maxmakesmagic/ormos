@@ -6,7 +6,9 @@ title: 2016 and 2017 Premier Play Updates Announced at PTSOI
 published: '2016-04-24'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: helene-bergeot-a550c59a
+  name: Helene Bergeot
 event_code: ptsoi
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/ptsoi/2016-and-2017-premier-play-updates-announced-at-ptsoi-2016-04-24
     captured_at: '2022-10-11 21:42:46+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1018661
+    lang_detected: en
+    capture_id: 2476845
+    url: http://magic.wizards.com/en/node/1018661
+    captured_at: '2016-06-29 23:39:52+00'
+    rule: drupal.div_author
 sources:
 - document_id: h69sy9j1
   url: https://magic.wizards.com/en/events/coverage/ptsoi/2016-and-2017-premier-play-updates-announced-at-ptsoi-2016-04-24
@@ -40,6 +49,16 @@ sources:
   captured_at: '2022-10-11 21:42:46+00'
   capture_id: 1493817
   wayback_url: https://web.archive.org/web/20221011214246id_/https://magic.wizards.com/en/events/coverage/ptsoi/2016-and-2017-premier-play-updates-announced-at-ptsoi-2016-04-24
+  sha256: be1435ec93a8a60cab51433ffc0c564131e2e477b55c44657072a6a2272dc04e
+- document_id: m9qq1q3h
+  url: http://magic.wizards.com/en/node/1018661
+  page_key: magic.wizards.com/en/node/1018661
+  lang: en
+  template: drupal
+  captured_at: '2016-06-29 23:39:52+00'
+  capture_id: 2476845
+  wayback_url: https://web.archive.org/web/20160629233952id_/http://magic.wizards.com/en/node/1018661
+  sha256: b2a943478f09d2517562a33f84f55a5d7cd75a0f0ad438e2780a2be5e981f445
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: h69sy9j1

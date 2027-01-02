@@ -150,7 +150,7 @@ render_recovery: []
 
 * * *
 
-In [the banned and restricted announcement for Historic in June](/en/articles/feature/2021/06-09-june-9-2021-banned-and-restricted-announcement), we mentioned that we were keeping an eye on the high play rate and perceived dominance of blue-red decks in general and [Brainstorm](https://web.archive.org/web/20210721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) in particular.
+In [the banned and restricted announcement for Historic in June](/en/articles/announcements/2021/06-09-june-9-2021-banned-and-restricted-announcement), we mentioned that we were keeping an eye on the high play rate and perceived dominance of blue-red decks in general and [Brainstorm](https://web.archive.org/web/20210721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) in particular.
 
 As we watched, we saw an interesting pattern emerge. Though decks like Izzet Phoenix and Jeskai Control represented a metagame share that usually indicates a dominantly powerful deck, their win rates have generally been fair and healthy. For example, Izzet Phoenix was approximately 30% of the metagame in the July *Strixhaven* League Weekend, which is a very high percentage for one deck to claim. But its win rate there was only 51.5%, far from dominating or threatening. This matches our internal data, which consistently showed Izzet Phoenix with a win rate a bit above 52% and Jeskai Control a bit above 51% in high-level Best-of-Three play.
 

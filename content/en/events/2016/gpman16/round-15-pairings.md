@@ -6,7 +6,9 @@ title: ROUND 15 PAIRINGS
 published: '2016-05-29'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gpman16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gpman16/round-15-pairings-2016-05-29
     captured_at: '2016-08-06 04:44:46+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1025311
+    lang_detected: en
+    capture_id: 2477587
+    url: http://magic.wizards.com/en/node/1025311
+    captured_at: '2016-06-12 17:16:03+00'
+    rule: drupal.div_author
 sources:
 - document_id: va8pyfab
   url: http://magic.wizards.com/en/events/coverage/gpman16/round-15-pairings-2016-05-29
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-08-06 04:44:46+00'
   capture_id: 77340
   wayback_url: https://web.archive.org/web/20160806044446id_/http://magic.wizards.com/en/events/coverage/gpman16/round-15-pairings-2016-05-29
+  sha256: 84c0a0f306fd0d704e164de6dca961ff0fbfed6f5dd43a91a2e6c3877046bc96
+- document_id: pa66j79p
+  url: http://magic.wizards.com/en/node/1025311
+  page_key: magic.wizards.com/en/node/1025311
+  lang: en
+  template: drupal
+  captured_at: '2016-06-12 17:16:03+00'
+  capture_id: 2477587
+  wayback_url: https://web.archive.org/web/20160612171603id_/http://magic.wizards.com/en/node/1025311
+  sha256: d45f91747e271da435368f3fe70ecacfcd845e3e05d7cc5f5ff8192233ce3c95
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: va8pyfab

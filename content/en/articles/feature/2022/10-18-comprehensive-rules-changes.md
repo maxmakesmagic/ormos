@@ -220,6 +220,6 @@ New rule 707.14 explains how [Magar of the Magic Strings](https://web.archive.or
 
 * * *
 
-[Introduction](/en/articles/feature/2022/10-18-unfinity-update-bulletin)  
+[Introduction](/en/articles/announcements/2022/10-18-unfinity-update-bulletin)\
 Comprehensive Rules Changes  
 [Oracle Changes](/en/articles/feature/2022/10-18-oracle-changes)

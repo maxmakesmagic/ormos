@@ -193,6 +193,6 @@ Goblin Girder Gang gets +1/+0 for each result stored on it.
 
 * * *
 
-[Introduction](/en/articles/feature/2022/10-18-unfinity-update-bulletin)  
+[Introduction](/en/articles/announcements/2022/10-18-unfinity-update-bulletin)\
 [Comprehensive Rules Changes](/en/articles/feature/2022/10-18-comprehensive-rules-changes)  
 Oracle Changes

@@ -48,6 +48,16 @@ sources:
   captured_at: '2021-12-07 04:20:27+00'
   capture_id: 706667
   wayback_url: https://web.archive.org/web/20211207042027id_/https://magic.wizards.com/en/articles/archive/how-build/almost-there-green-white-cats-2018-08-10
+  sha256: bf0dc261f79722062f5e1334d071ee61fcdee95d5173fbac061f8b290984c559
+- document_id: 6eb8stks
+  url: https://magic.wizards.com/en/news/feature/almost-there-green-white-cats-2018-08-10
+  page_key: magic.wizards.com/en/news/feature/almost-there-green-white-cats-2018-08-10
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:41:01+00'
+  capture_id: 165537
+  wayback_url: https://web.archive.org/web/20240518024101id_/https://magic.wizards.com/en/news/feature/almost-there-green-white-cats-2018-08-10
+  sha256: 676db107b5826c1e1734f09c9d35989dfb20a23de5b24bc440630ee31363c9f8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0j0dccxc

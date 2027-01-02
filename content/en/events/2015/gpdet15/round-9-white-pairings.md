@@ -6,7 +6,9 @@ title: ROUND 9 WHITE PAIRINGS
 published: '2015-08-15'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gpdet15
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/gpdet15/round-9-white-pairings-2015-08-15
     captured_at: '2022-01-29 02:14:56+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/508196
+    lang_detected: en
+    capture_id: 2518066
+    url: http://magic.wizards.com/en/node/508196
+    captured_at: '2016-06-04 14:56:04+00'
+    rule: drupal.div_author
 sources:
 - document_id: 1q4r7zda
   url: https://magic.wizards.com/en/events/coverage/gpdet15/round-9-white-pairings-2015-08-15
@@ -40,6 +49,16 @@ sources:
   captured_at: '2022-01-29 02:14:56+00'
   capture_id: 46713
   wayback_url: https://web.archive.org/web/20220129021456id_/https://magic.wizards.com/en/events/coverage/gpdet15/round-9-white-pairings-2015-08-15
+  sha256: 87d0d258f768ae048b29648000162f512725ced2873eb88e7d9cb86a2249b375
+- document_id: 9sak4e90
+  url: http://magic.wizards.com/en/node/508196
+  page_key: magic.wizards.com/en/node/508196
+  lang: en
+  template: drupal
+  captured_at: '2016-06-04 14:56:04+00'
+  capture_id: 2518066
+  wayback_url: https://web.archive.org/web/20160604145604id_/http://magic.wizards.com/en/node/508196
+  sha256: 1daf3db131bb5eb1d5b8fd986cc442c042b46508721abc634b4671be6fab817d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1q4r7zda

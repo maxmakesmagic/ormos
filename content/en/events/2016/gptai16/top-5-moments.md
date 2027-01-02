@@ -6,7 +6,9 @@ title: Top 5 Moments
 published: '2016-06-26'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: chapman-sim-ebd72977
+  name: Chapman Sim
 event_code: gptai16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gptai16/top-5-moments-2016-06-26
     captured_at: '2016-08-23 23:16:03+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1032011
+    lang_detected: en
+    capture_id: 2478465
+    url: http://magic.wizards.com/en/node/1032011
+    captured_at: '2016-07-01 16:46:45+00'
+    rule: drupal.div_author
 sources:
 - document_id: yc42dyny
   url: http://magic.wizards.com/en/events/coverage/gptai16/top-5-moments-2016-06-26
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-08-23 23:16:03+00'
   capture_id: 1408242
   wayback_url: https://web.archive.org/web/20160823231603id_/http://magic.wizards.com/en/events/coverage/gptai16/top-5-moments-2016-06-26
+  sha256: cf29beafe8e2206b24a28f20f6cd21dbe0ef647fde6853e4250e19c1d8bc6bf9
+- document_id: 9t9xcagk
+  url: http://magic.wizards.com/en/node/1032011
+  page_key: magic.wizards.com/en/node/1032011
+  lang: en
+  template: drupal
+  captured_at: '2016-07-01 16:46:45+00'
+  capture_id: 2478465
+  wayback_url: https://web.archive.org/web/20160701164645id_/http://magic.wizards.com/en/node/1032011
+  sha256: d241b10110f48e82ecf6fb35f26923ae7148a2dce10ed0668f84c27fcd2725dc
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yc42dyny

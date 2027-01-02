@@ -6,7 +6,9 @@ title: ROUND 13 RESULTS
 published: '2015-06-21'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gppro15
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/gppro15/round-13-results-2015-06-21
     captured_at: '2022-09-28 02:26:13+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/404746
+    lang_detected: en
+    capture_id: 2511953
+    url: http://magic.wizards.com/en/node/404746
+    captured_at: '2016-06-03 08:27:46+00'
+    rule: drupal.div_author
 sources:
 - document_id: r5kswxwv
   url: https://magic.wizards.com/en/events/coverage/gppro15/round-13-results-2015-06-21
@@ -40,6 +49,16 @@ sources:
   captured_at: '2022-09-28 02:26:13+00'
   capture_id: 1351676
   wayback_url: https://web.archive.org/web/20220928022613id_/https://magic.wizards.com/en/events/coverage/gppro15/round-13-results-2015-06-21
+  sha256: 91d51a3314186faf1cfcb7b95df1f514ce54829bf9db0d55f8d858154265a158
+- document_id: h3839ddh
+  url: http://magic.wizards.com/en/node/404746
+  page_key: magic.wizards.com/en/node/404746
+  lang: en
+  template: drupal
+  captured_at: '2016-06-03 08:27:46+00'
+  capture_id: 2511953
+  wayback_url: https://web.archive.org/web/20160603082746id_/http://magic.wizards.com/en/node/404746
+  sha256: 001e11f733f3c7bf1bbb7a131cd82f5fd4665521dd755ad7308c7d4d087d93f7
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: r5kswxwv

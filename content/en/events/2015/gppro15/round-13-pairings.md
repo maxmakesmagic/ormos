@@ -6,7 +6,9 @@ title: ROUND 13 PAIRINGS
 published: '2015-06-21'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gppro15
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/gppro15/round-13-pairings-2015-06-21
     captured_at: '2022-10-02 11:59:33+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/404656
+    lang_detected: en
+    capture_id: 2511914
+    url: http://magic.wizards.com/en/node/404656
+    captured_at: '2016-06-02 11:48:22+00'
+    rule: drupal.div_author
 sources:
 - document_id: dradsnkr
   url: https://magic.wizards.com/en/events/coverage/gppro15/round-13-pairings-2015-06-21
@@ -40,6 +49,16 @@ sources:
   captured_at: '2022-10-02 11:59:33+00'
   capture_id: 1351668
   wayback_url: https://web.archive.org/web/20221002115933id_/https://magic.wizards.com/en/events/coverage/gppro15/round-13-pairings-2015-06-21
+  sha256: 0e2cd240887da97b3a87b9a1998385bc322d5717445efdc0e50039b59b459304
+- document_id: 6k6savkt
+  url: http://magic.wizards.com/en/node/404656
+  page_key: magic.wizards.com/en/node/404656
+  lang: en
+  template: drupal
+  captured_at: '2016-06-02 11:48:22+00'
+  capture_id: 2511914
+  wayback_url: https://web.archive.org/web/20160602114822id_/http://magic.wizards.com/en/node/404656
+  sha256: 810b7ebab15a97fd8901729d4377a11ede64afc38682512fbc726d406dc4e3b7
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dradsnkr

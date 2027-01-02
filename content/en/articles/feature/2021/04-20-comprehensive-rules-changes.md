@@ -49,6 +49,7 @@ sources:
   captured_at: '2022-01-28 03:13:13+00'
   capture_id: 1095308
   wayback_url: https://web.archive.org/web/20220128031313id_/https://magic.wizards.com/en/articles/archive/news/comprehensive-rules-changes-2021-04-20
+  sha256: aec568842b4b01d9b65b54ef10b7093e20461e7c8d96bbe2fe77b51743d5b3d1
 - document_id: j6hwfgtf
   url: https://magic.wizards.com//en/articles/archive/news/comprehensive-rules-changes-2021-04-20
   page_key: magic.wizards.com//en/articles/archive/news/comprehensive-rules-changes-2021-04-20
@@ -65,6 +66,15 @@ sources:
   captured_at: '2021-04-20 14:45:45+00'
   capture_id: 1095311
   wayback_url: https://web.archive.org/web/20210420144545id_/https://magic.wizards.com/en/articles/archive/news/comprehensive-rules-changes-2021-04-20?ASd
+- document_id: pfkwx2nj
+  url: https://magic.wizards.com/en/news/announcements/comprehensive-rules-changes-2021-04-20
+  page_key: magic.wizards.com/en/news/announcements/comprehensive-rules-changes-2021-04-20
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:04:37+00'
+  capture_id: 127431
+  wayback_url: https://web.archive.org/web/20240518020437id_/https://magic.wizards.com/en/news/announcements/comprehensive-rules-changes-2021-04-20
+  sha256: 747af58eceabc483798d2ba8143cfc12544602e02bd3046a24b4859929b95ae0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: j6hwfgtf
@@ -150,6 +160,6 @@ Object now includes "an emblem" in its definition.
 
 * * *
 
-[Introduction](/en/articles/feature/2021/04-20-strixhaven-school-of-mages-update-bulletin)  
+[Introduction](/en/articles/announcements/2021/04-20-strixhaven-school-of-mages-update-bulletin)\
  Comprehensive Rules Changes  
 [Oracle Changes](/en/articles/feature/2021/04-20-oracle-changes)

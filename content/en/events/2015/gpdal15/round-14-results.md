@@ -6,7 +6,9 @@ title: ROUND 14 RESULTS
 published: '2015-07-26'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gpdal15
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/gpdal15/round-14-results-2015-07-26
     captured_at: '2022-05-19 19:53:05+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/429211
+    lang_detected: en
+    capture_id: 2512886
+    url: http://magic.wizards.com/en/node/429211
+    captured_at: '2016-06-01 12:18:24+00'
+    rule: drupal.div_author
 sources:
 - document_id: 0ws050p6
   url: https://magic.wizards.com/en/events/coverage/gpdal15/round-14-results-2015-07-26
@@ -40,6 +49,16 @@ sources:
   captured_at: '2022-05-19 19:53:05+00'
   capture_id: 41093
   wayback_url: https://web.archive.org/web/20220519195305id_/https://magic.wizards.com/en/events/coverage/gpdal15/round-14-results-2015-07-26
+  sha256: cea57d2b49f5f8a923d44b415621d70ff7d99c34fa86d19716029d38593db828
+- document_id: zq78d6wr
+  url: http://magic.wizards.com/en/node/429211
+  page_key: magic.wizards.com/en/node/429211
+  lang: en
+  template: drupal
+  captured_at: '2016-06-01 12:18:24+00'
+  capture_id: 2512886
+  wayback_url: https://web.archive.org/web/20160601121824id_/http://magic.wizards.com/en/node/429211
+  sha256: 8b9cdc721a9224ad685a753c6ef518dc222b4541140f4645e0ed553ee073d4f2
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0ws050p6

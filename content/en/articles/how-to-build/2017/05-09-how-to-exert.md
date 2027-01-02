@@ -48,6 +48,16 @@ sources:
   captured_at: '2021-12-07 21:36:10+00'
   capture_id: 707494
   wayback_url: https://web.archive.org/web/20211207213610id_/https://magic.wizards.com/en/articles/archive/how-build/how-exert-2017-05-09
+  sha256: 66a9d8f622fd2b936dd288b18275e4cc937e101413488a264e79cd816d8c003e
+- document_id: kyew9h7e
+  url: https://magic.wizards.com/en/news/feature/how-exert-2017-05-09
+  page_key: magic.wizards.com/en/news/feature/how-exert-2017-05-09
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:47:39+00'
+  capture_id: 184347
+  wayback_url: https://web.archive.org/web/20240518024739id_/https://magic.wizards.com/en/news/feature/how-exert-2017-05-09
+  sha256: f2423fcced1785e1aa0c56bbac82a322b5fc97923bb044ebf0057733c3bf7410
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hwkp8x1m

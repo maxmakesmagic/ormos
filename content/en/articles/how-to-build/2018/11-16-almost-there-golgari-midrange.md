@@ -48,6 +48,16 @@ sources:
   captured_at: '2022-10-07 18:21:36+00'
   capture_id: 706655
   wayback_url: https://web.archive.org/web/20221007182136id_/https://magic.wizards.com/en/articles/archive/how-build/almost-there-golgari-midrange-2018-11-16
+  sha256: 9c05208a471fb7d4d8ba8cee767a9c7777abda1f77c776401329ba55771ca734
+- document_id: a249t295
+  url: https://magic.wizards.com/en/news/feature/almost-there-golgari-midrange-2018-11-16
+  page_key: magic.wizards.com/en/news/feature/almost-there-golgari-midrange-2018-11-16
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:35:39+00'
+  capture_id: 165532
+  wayback_url: https://web.archive.org/web/20240518023539id_/https://magic.wizards.com/en/news/feature/almost-there-golgari-midrange-2018-11-16
+  sha256: cee1a5bdd90fd3ccc5d838a99367cb483163dda9d3e3c49342d545601fb78eb3
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rr3gnw9a

@@ -6,7 +6,9 @@ title: TOP 8 PLAYER PROFILES
 published: '2016-05-29'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: jacobvanlunen
+  name: Jacob Van Lunen
 event_code: gpmin16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gpmin16/top-8-player-profiles-2016-05-29
     captured_at: '2016-09-22 07:54:09+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1026061
+    lang_detected: en
+    capture_id: 2477738
+    url: http://magic.wizards.com/en/node/1026061
+    captured_at: '2016-06-03 15:00:36+00'
+    rule: drupal.div_author
 sources:
 - document_id: xg58j3et
   url: http://magic.wizards.com/en/events/coverage/gpmin16/top-8-player-profiles-2016-05-29
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-09-22 07:54:09+00'
   capture_id: 85023
   wayback_url: https://web.archive.org/web/20160922075409id_/http://magic.wizards.com/en/events/coverage/gpmin16/top-8-player-profiles-2016-05-29
+  sha256: e78516bc100126cca5b2f373febedd6060f785a5e5e56ff85ac62ca958a98ce3
+- document_id: gcbyvq1e
+  url: http://magic.wizards.com/en/node/1026061
+  page_key: magic.wizards.com/en/node/1026061
+  lang: en
+  template: drupal
+  captured_at: '2016-06-03 15:00:36+00'
+  capture_id: 2477738
+  wayback_url: https://web.archive.org/web/20160603150036id_/http://magic.wizards.com/en/node/1026061
+  sha256: 9892cd94bce6dfdc3596d6c9765ac55c59860086f4e0538a8a2006b67a39b0d4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xg58j3et

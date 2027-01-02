@@ -6,7 +6,9 @@ title: ROUND 5 RESULTS
 published: '2015-06-20'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gppro15
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/gppro15/round-5-results-2015-06-20
     captured_at: '2022-10-07 06:54:56+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/404701
+    lang_detected: en
+    capture_id: 2511934
+    url: http://magic.wizards.com/en/node/404701
+    captured_at: '2016-06-02 05:47:31+00'
+    rule: drupal.div_author
 sources:
 - document_id: 348499k9
   url: https://magic.wizards.com/en/events/coverage/gppro15/round-5-results-2015-06-20
@@ -40,6 +49,16 @@ sources:
   captured_at: '2022-10-07 06:54:56+00'
   capture_id: 1351871
   wayback_url: https://web.archive.org/web/20221007065456id_/https://magic.wizards.com/en/events/coverage/gppro15/round-5-results-2015-06-20
+  sha256: b426c0cb45b55b961fdbcda6f70dbbad95450a1def6bbdd18a91fd425b21089d
+- document_id: q4ab12kq
+  url: http://magic.wizards.com/en/node/404701
+  page_key: magic.wizards.com/en/node/404701
+  lang: en
+  template: drupal
+  captured_at: '2016-06-02 05:47:31+00'
+  capture_id: 2511934
+  wayback_url: https://web.archive.org/web/20160602054731id_/http://magic.wizards.com/en/node/404701
+  sha256: 9e39bf87713b2376a54cb9e8a3e23cc70a273d79015cecad1e4003f9b8c911ca
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 348499k9

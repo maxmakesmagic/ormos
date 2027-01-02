@@ -6,7 +6,9 @@ title: Top 5 Moments
 published: '2016-05-30'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: jacobvanlunen
+  name: Jacob Van Lunen
 event_code: gpmin16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gpmin16/top-moments-2016-05-29
     captured_at: '2016-08-12 04:45:54+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1026111
+    lang_detected: en
+    capture_id: 2477748
+    url: http://magic.wizards.com/en/node/1026111
+    captured_at: '2016-06-04 06:46:29+00'
+    rule: drupal.div_author
 sources:
 - document_id: hswvz0h8
   url: http://magic.wizards.com/en/events/coverage/gpmin16/top-moments-2016-05-29
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-08-12 04:45:54+00'
   capture_id: 85033
   wayback_url: https://web.archive.org/web/20160812044554id_/http://magic.wizards.com/en/events/coverage/gpmin16/top-moments-2016-05-29
+  sha256: 87c3dcf31e8d003c33ec8555944ad052bf4817b77e4f2a53a2a847c5b1c79f12
+- document_id: nx4bpcw7
+  url: http://magic.wizards.com/en/node/1026111
+  page_key: magic.wizards.com/en/node/1026111
+  lang: en
+  template: drupal
+  captured_at: '2016-06-04 06:46:29+00'
+  capture_id: 2477748
+  wayback_url: https://web.archive.org/web/20160604064629id_/http://magic.wizards.com/en/node/1026111
+  sha256: d8eff7677741eaae47234eae9af5c706fc52c26733b7cef3ee647b7220da2133
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hswvz0h8

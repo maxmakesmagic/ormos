@@ -6,7 +6,9 @@ title: 'Classic Modern Match-Ups: Abzan versus Affinity'
 published: '2016-05-22'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: meghan-wolff-8f665abe
+  name: Meghan Wolff
 event_code: gpcha16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gpcha16/classic-modern-match-ups-abzan-vs-affinity-2016-05-22
     captured_at: '2017-04-15 13:31:53+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1024316
+    lang_detected: en
+    capture_id: 2477466
+    url: http://magic.wizards.com/en/node/1024316
+    captured_at: '2016-06-01 21:45:41+00'
+    rule: drupal.div_author
 sources:
 - document_id: cd3tw12h
   url: http://magic.wizards.com/en/events/coverage/gpcha16/classic-modern-match-ups-abzan-vs-affinity-2016-05-22
@@ -40,6 +49,16 @@ sources:
   captured_at: '2017-04-15 13:31:53+00'
   capture_id: 33736
   wayback_url: https://web.archive.org/web/20170415133153id_/http://magic.wizards.com/en/events/coverage/gpcha16/classic-modern-match-ups-abzan-vs-affinity-2016-05-22
+  sha256: 3ccbfcd3f1972de5c5315d306abef6d28bc2a4e309a5af373a2cc36b5d8d23f3
+- document_id: 3wrw12pz
+  url: http://magic.wizards.com/en/node/1024316
+  page_key: magic.wizards.com/en/node/1024316
+  lang: en
+  template: drupal
+  captured_at: '2016-06-01 21:45:41+00'
+  capture_id: 2477466
+  wayback_url: https://web.archive.org/web/20160601214541id_/http://magic.wizards.com/en/node/1024316
+  sha256: eb76c6c214a604c0d9579e6aa94004f3f40aac37d01ba66ac70e279672218b6a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cd3tw12h

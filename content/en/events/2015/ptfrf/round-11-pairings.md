@@ -6,7 +6,9 @@ title: ROUND 11 PAIRINGS
 published: '2015-02-07'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: ptfrf
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/ptfrf/round-11-pairings
     captured_at: '2016-05-10 14:56:42+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/343891
+    lang_detected: en
+    capture_id: 2508559
+    url: http://magic.wizards.com/en/node/343891
+    captured_at: '2016-06-09 22:58:17+00'
+    rule: drupal.div_author
 sources:
 - document_id: gr15cfcx
   url: http://magic.wizards.com/en/events/coverage/ptfrf/round-11-pairings
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-05-10 14:56:42+00'
   capture_id: 1462212
   wayback_url: https://web.archive.org/web/20160510145642id_/http://magic.wizards.com/en/events/coverage/ptfrf/round-11-pairings
+  sha256: 2d2369aafca0d75cedab982812953ba467e5f6148ca131c3c11d7cd2e98a4382
+- document_id: a0xe0ndp
+  url: http://magic.wizards.com/en/node/343891
+  page_key: magic.wizards.com/en/node/343891
+  lang: en
+  template: drupal
+  captured_at: '2016-06-09 22:58:17+00'
+  capture_id: 2508559
+  wayback_url: https://web.archive.org/web/20160609225817id_/http://magic.wizards.com/en/node/343891
+  sha256: 4aa507d128276b4422ec4c19f2a31e3259cac5f3a28a6d28c863f1d3091b6b11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gr15cfcx

@@ -6,7 +6,9 @@ title: Blue-Red Flyers with Tamoharu Saito
 published: '2016-05-29'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: jacobvanlunen
+  name: Jacob Van Lunen
 event_code: gpmin16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/gpmin16/blue-red-flyers-with-tamoharu-saito-2016-05-29
     captured_at: '2017-10-29 12:25:51+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1025991
+    lang_detected: en
+    capture_id: 2477726
+    url: http://magic.wizards.com/en/node/1025991
+    captured_at: '2016-06-04 18:45:49+00'
+    rule: drupal.div_author
 sources:
 - document_id: jhhcjmzb
   url: https://magic.wizards.com/en/events/coverage/gpmin16/blue-red-flyers-with-tamoharu-saito-2016-05-29
@@ -40,6 +49,16 @@ sources:
   captured_at: '2017-10-29 12:25:51+00'
   capture_id: 84455
   wayback_url: https://web.archive.org/web/20171029122551id_/https://magic.wizards.com/en/events/coverage/gpmin16/blue-red-flyers-with-tamoharu-saito-2016-05-29
+  sha256: dfa4ae944b6c845e51d9112d7cff0b72ac7da6c9104901f55598559bcc8a3012
+- document_id: 5wc5y57f
+  url: http://magic.wizards.com/en/node/1025991
+  page_key: magic.wizards.com/en/node/1025991
+  lang: en
+  template: drupal
+  captured_at: '2016-06-04 18:45:49+00'
+  capture_id: 2477726
+  wayback_url: https://web.archive.org/web/20160604184549id_/http://magic.wizards.com/en/node/1025991
+  sha256: 0870d9678b862d8cdd421955c099af516431be5b9ca9364ee30dfa774f8fdd80
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jhhcjmzb

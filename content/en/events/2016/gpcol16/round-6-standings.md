@@ -6,7 +6,9 @@ title: ROUND 6 STANDINGS
 published: '2016-06-11'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gpcol16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/gpcol16/round-6-standings-2016-06-11
     captured_at: '2022-09-29 09:02:53+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1028601
+    lang_detected: en
+    capture_id: 2478050
+    url: http://magic.wizards.com/en/node/1028601
+    captured_at: '2016-06-18 03:09:26+00'
+    rule: drupal.div_author
 sources:
 - document_id: mveyhkee
   url: https://magic.wizards.com/en/events/coverage/gpcol16/round-6-standings-2016-06-11
@@ -40,6 +49,16 @@ sources:
   captured_at: '2022-09-29 09:02:53+00'
   capture_id: 37757
   wayback_url: https://web.archive.org/web/20220929090253id_/https://magic.wizards.com/en/events/coverage/gpcol16/round-6-standings-2016-06-11
+  sha256: b4b4b495c4d049d62cb3732be74ec9da03190890c3fcbeff190d91bc00a602f0
+- document_id: mxdcbcjj
+  url: http://magic.wizards.com/en/node/1028601
+  page_key: magic.wizards.com/en/node/1028601
+  lang: en
+  template: drupal
+  captured_at: '2016-06-18 03:09:26+00'
+  capture_id: 2478050
+  wayback_url: https://web.archive.org/web/20160618030926id_/http://magic.wizards.com/en/node/1028601
+  sha256: d19d6258104b77b024049c824145d374bee714452f8df1439074ea53e54317fd
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mveyhkee

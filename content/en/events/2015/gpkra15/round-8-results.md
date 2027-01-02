@@ -6,7 +6,9 @@ title: ROUND 8 RESULTS
 published: '2015-04-18'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gpkra15
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gpkra15/round-8-results-2015-04-18
     captured_at: '2016-05-10 18:05:23+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/378336
+    lang_detected: en
+    capture_id: 2510428
+    url: http://magic.wizards.com/en/node/378336
+    captured_at: '2016-06-04 04:37:08+00'
+    rule: drupal.div_author
 sources:
 - document_id: 6fb8097d
   url: http://magic.wizards.com/en/events/coverage/gpkra15/round-8-results-2015-04-18
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-05-10 18:05:23+00'
   capture_id: 58282
   wayback_url: https://web.archive.org/web/20160510180523id_/http://magic.wizards.com/en/events/coverage/gpkra15/round-8-results-2015-04-18
+  sha256: 77cd0e42b6fab7be355477f18da1d304dbc66e93875abbd68c04f0916f67cf72
+- document_id: 30hafg4v
+  url: http://magic.wizards.com/en/node/378336
+  page_key: magic.wizards.com/en/node/378336
+  lang: en
+  template: drupal
+  captured_at: '2016-06-04 04:37:08+00'
+  capture_id: 2510428
+  wayback_url: https://web.archive.org/web/20160604043708id_/http://magic.wizards.com/en/node/378336
+  sha256: cdc173a96d0f72b4183ce70ce8b73c96163573effb27b1b72cff72b8e071ae03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6fb8097d

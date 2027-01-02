@@ -6,7 +6,9 @@ title: ROUND 10 PAIRINGS
 published: '2015-02-07'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: ptfrf
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/ptfrf/round-10-pairings
     captured_at: '2016-05-10 14:57:54+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/343886
+    lang_detected: en
+    capture_id: 2508556
+    url: http://magic.wizards.com/en/node/343886
+    captured_at: '2016-06-04 02:51:36+00'
+    rule: drupal.div_author
 sources:
 - document_id: agd84fqy
   url: http://magic.wizards.com/en/events/coverage/ptfrf/round-10-pairings
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-05-10 14:57:54+00'
   capture_id: 1462089
   wayback_url: https://web.archive.org/web/20160510145754id_/http://magic.wizards.com/en/events/coverage/ptfrf/round-10-pairings
+  sha256: 4100ed51e61898e97a92f97ddf9ab7381b8c1763aa3eadc047c57d35387d49f2
+- document_id: j2epb4wv
+  url: http://magic.wizards.com/en/node/343886
+  page_key: magic.wizards.com/en/node/343886
+  lang: en
+  template: drupal
+  captured_at: '2016-06-04 02:51:36+00'
+  capture_id: 2508556
+  wayback_url: https://web.archive.org/web/20160604025136id_/http://magic.wizards.com/en/node/343886
+  sha256: d2349c9f814a570300b1d43de94f83b0057a83c90909b9ea137477bbf2318c25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: agd84fqy

@@ -6,7 +6,9 @@ title: ROUND 12 STANDINGS
 published: '2015-08-16'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gpdet15
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gpdet15/round-12-standings-2015-08-16
     captured_at: '2016-05-05 03:56:00+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/458606
+    lang_detected: en
+    capture_id: 2514490
+    url: http://magic.wizards.com/en/node/458606
+    captured_at: '2016-06-04 14:27:39+00'
+    rule: drupal.div_author
 sources:
 - document_id: e91b2yen
   url: http://magic.wizards.com/en/events/coverage/gpdet15/round-12-standings-2015-08-16
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-05-05 03:56:00+00'
   capture_id: 46409
   wayback_url: https://web.archive.org/web/20160505035600id_/http://magic.wizards.com/en/events/coverage/gpdet15/round-12-standings-2015-08-16
+  sha256: 2ce6547be5bb4646bee98d4875cb5d5088f32fef39ff829589a790e313e247d7
+- document_id: n2d90by4
+  url: http://magic.wizards.com/en/node/458606
+  page_key: magic.wizards.com/en/node/458606
+  lang: en
+  template: drupal
+  captured_at: '2016-06-04 14:27:39+00'
+  capture_id: 2514490
+  wayback_url: https://web.archive.org/web/20160604142739id_/http://magic.wizards.com/en/node/458606
+  sha256: 868243c1a45a94bb929b97af34993d99387754e8781e29c8aaccb5947c28724b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: e91b2yen

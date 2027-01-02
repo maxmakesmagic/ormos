@@ -6,7 +6,9 @@ title: Complete Day 2 Metagame Breakdown
 published: '2016-06-05'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: marc-calderaro-9c70bf34
+  name: Marc Calderaro
 event_code: gpcos16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gpcos16/complete-day-2-metagame-breakdown-2016-06-05
     captured_at: '2016-08-12 05:27:26+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1027496
+    lang_detected: en
+    capture_id: 2477890
+    url: http://magic.wizards.com/en/node/1027496
+    captured_at: '2016-06-12 08:01:37+00'
+    rule: drupal.div_author
 sources:
 - document_id: db375gqv
   url: http://magic.wizards.com/en/events/coverage/gpcos16/complete-day-2-metagame-breakdown-2016-06-05
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-08-12 05:27:26+00'
   capture_id: 40295
   wayback_url: https://web.archive.org/web/20160812052726id_/http://magic.wizards.com/en/events/coverage/gpcos16/complete-day-2-metagame-breakdown-2016-06-05
+  sha256: 1feb43183e114c278e7e91c7542c18aba49f2335f5a2571f1eec0588466093f3
+- document_id: e53bnxg3
+  url: http://magic.wizards.com/en/node/1027496
+  page_key: magic.wizards.com/en/node/1027496
+  lang: en
+  template: drupal
+  captured_at: '2016-06-12 08:01:37+00'
+  capture_id: 2477890
+  wayback_url: https://web.archive.org/web/20160612080137id_/http://magic.wizards.com/en/node/1027496
+  sha256: d981beadf0ca715b57abfae6542178a50a6598ca4d3810a8b83f3ff723064d37
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: db375gqv

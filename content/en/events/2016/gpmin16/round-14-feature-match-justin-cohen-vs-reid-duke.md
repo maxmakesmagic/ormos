@@ -6,7 +6,9 @@ title: 'Round 14 Feature Match: Justin Cohen vs Reid Duke'
 published: '2016-05-29'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: melissa-detora-b431380a
+  name: Melissa DeTora
 event_code: gpmin16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gpmin16/round-14-feature-match-cohen-vs-duke-2016-05-29
     captured_at: '2016-08-06 04:12:01+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1026001
+    lang_detected: en
+    capture_id: 2477731
+    url: http://magic.wizards.com/en/node/1026001
+    captured_at: '2016-06-12 17:29:43+00'
+    rule: drupal.div_author
 sources:
 - document_id: f4cfn6p1
   url: http://magic.wizards.com/en/events/coverage/gpmin16/round-14-feature-match-cohen-vs-duke-2016-05-29
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-08-06 04:12:01+00'
   capture_id: 84696
   wayback_url: https://web.archive.org/web/20160806041201id_/http://magic.wizards.com/en/events/coverage/gpmin16/round-14-feature-match-cohen-vs-duke-2016-05-29
+  sha256: e73436439b1743a1937b8cc80d7d2842f438bc5e2035985043929886d38c452e
+- document_id: wbrqj7fr
+  url: http://magic.wizards.com/en/node/1026001
+  page_key: magic.wizards.com/en/node/1026001
+  lang: en
+  template: drupal
+  captured_at: '2016-06-12 17:29:43+00'
+  capture_id: 2477731
+  wayback_url: https://web.archive.org/web/20160612172943id_/http://magic.wizards.com/en/node/1026001
+  sha256: 6482a2fa0bdeda115505a3fcd503de4cda12c351d1ddfcd1792020cab1dcdbc4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f4cfn6p1

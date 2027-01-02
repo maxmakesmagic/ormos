@@ -6,7 +6,9 @@ title: Top 5 Moments
 published: '2016-06-13'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: corbin-hosler-64016cda
+  name: Corbin Hosler
 event_code: gpcol16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gpcol16/top-5-moments-2016-06-12
     captured_at: '2016-08-16 16:16:42+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1029251
+    lang_detected: en
+    capture_id: 2478130
+    url: http://magic.wizards.com/en/node/1029251
+    captured_at: '2016-06-19 01:32:08+00'
+    rule: drupal.div_author
 sources:
 - document_id: wah7r99f
   url: http://magic.wizards.com/en/events/coverage/gpcol16/top-5-moments-2016-06-12
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-08-16 16:16:42+00'
   capture_id: 37955
   wayback_url: https://web.archive.org/web/20160816161642id_/http://magic.wizards.com/en/events/coverage/gpcol16/top-5-moments-2016-06-12
+  sha256: e3f64a3c0d9a9db03352de2b77ae977bb63af158aa1e2ba41a1b83a6d50c28ba
+- document_id: dvrkr537
+  url: http://magic.wizards.com/en/node/1029251
+  page_key: magic.wizards.com/en/node/1029251
+  lang: en
+  template: drupal
+  captured_at: '2016-06-19 01:32:08+00'
+  capture_id: 2478130
+  wayback_url: https://web.archive.org/web/20160619013208id_/http://magic.wizards.com/en/node/1029251
+  sha256: c400e67b2c5b78351f09de1d24f7e3dfdb62f693cd571472ab13462c91d3f467
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wah7r99f

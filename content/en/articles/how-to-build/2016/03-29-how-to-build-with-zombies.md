@@ -48,6 +48,16 @@ sources:
   captured_at: '2021-08-05 19:53:18+00'
   capture_id: 707433
   wayback_url: https://web.archive.org/web/20210805195318id_/https://magic.wizards.com/en/articles/archive/how-build/how-build-zombies-2016-03-29
+  sha256: b1fc6dca1738040db4ccd773183cda3f3ed44eede9489a0bf93d323d9d5da53f
+- document_id: 45q76tc2
+  url: https://magic.wizards.com/en/news/feature/how-build-zombies-2016-03-29
+  page_key: magic.wizards.com/en/news/feature/how-build-zombies-2016-03-29
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:02:45+00'
+  capture_id: 184317
+  wayback_url: https://web.archive.org/web/20240518030245id_/https://magic.wizards.com/en/news/feature/how-build-zombies-2016-03-29
+  sha256: 06530aaa2d3a4f93040a7016c57d46d66a94f521c0c59ae5cdb6188cac9f99b5
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ae2ez4bj

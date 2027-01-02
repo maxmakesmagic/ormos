@@ -77,7 +77,7 @@ render_recovery: []
 ---
 # Historic Banned List Update
 
-[Time Warp will be banned in Historic](/en/articles/feature/2021/06-09-june-9-2021-banned-and-restricted-announcement) effective June 10. After updating to the latest client, players will receive a mythic rare wildcard for each copy of [Time Warp](https://web.archive.org/web/20210609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Warp) they have in their collection.
+[Time Warp will be banned in Historic](/en/articles/announcements/2021/06-09-june-9-2021-banned-and-restricted-announcement) effective June 10. After updating to the latest client, players will receive a mythic rare wildcard for each copy of [Time Warp](https://web.archive.org/web/20210609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Warp) they have in their collection.
 
 Since the Mystical Archive Styles: Blue bundle of Japanese alternate art card styles contains the card style for Time Warp, the bundle will be removed from the Store while we update it. The bundle will return to the Store on June 17 at the reduced price of 2,100 gems or 10,500 gold, which excludes the cost of the Time Warp card style—you will still receive the Time Warp Japanese card style if you purchase the bundle, however.
 

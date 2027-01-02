@@ -6,7 +6,9 @@ title: June 9, 2021 Banned and Restricted Announcement
 published: '2021-06-09'
 column_slug: announcements
 column: Announcements
-authors: []
+authors:
+- slug: jay-parker-5e47c994
+  name: Jay Parker
 detected_lang: en
 metadata_evidence:
   title:
@@ -30,6 +32,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/news/announcements/june-9-2021-banned-and-restricted-announcement
     captured_at: '2024-03-05 13:09:09+00'
     rule: url.article_section
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/news/june-9-2021-banned-and-restricted-announcement
+    lang_detected: en
+    capture_id: 1100437
+    url: https://magic.wizards.com/en/articles/archive/news/june-9-2021-banned-and-restricted-announcement
+    captured_at: '2022-08-17 12:44:23+00'
+    rule: drupal.div_author
 sources:
 - document_id: 8a645e3m
   url: https://magic.wizards.com/en/news/announcements/june-9-2021-banned-and-restricted-announcement
@@ -39,6 +48,24 @@ sources:
   captured_at: '2024-03-05 13:09:09+00'
   capture_id: 135738
   wayback_url: https://web.archive.org/web/20240305130909id_/https://magic.wizards.com/en/news/announcements/june-9-2021-banned-and-restricted-announcement
+  sha256: d37b09e412fddc5b387433c95c79562eb6aab551f6e8bd922f92c83f4d07ea52
+- document_id: y4b465ay
+  url: https://magic.wizards.com/en/articles/archive/news/june-9-2021-banned-and-restricted-announcement
+  page_key: magic.wizards.com/en/articles/archive/news/june-9-2021-banned-and-restricted-announcement
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 12:44:23+00'
+  capture_id: 1100437
+  wayback_url: https://web.archive.org/web/20220817124423id_/https://magic.wizards.com/en/articles/archive/news/june-9-2021-banned-and-restricted-announcement
+  sha256: 26b19f3131713b512a46a02dacb7d74f4f92147ddca0912ebbefdda03be29398
+- document_id: y4b465ay
+  url: https://magic.wizards.com//en/articles/archive/news/june-9-2021-banned-and-restricted-announcement
+  page_key: magic.wizards.com//en/articles/archive/news/june-9-2021-banned-and-restricted-announcement
+  lang: en
+  template: drupal
+  captured_at: '2021-06-22 07:30:12+00'
+  capture_id: 1100424
+  wayback_url: https://web.archive.org/web/20210622073012id_/https://magic.wizards.com//en/articles/archive/news/june-9-2021-banned-and-restricted-announcement
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8a645e3m

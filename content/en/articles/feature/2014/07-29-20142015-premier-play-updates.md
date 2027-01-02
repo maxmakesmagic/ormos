@@ -41,6 +41,16 @@ sources:
   captured_at: '2016-04-20 23:57:12+00'
   capture_id: 138159
   wayback_url: https://web.archive.org/web/20160420235712id_/http://magic.wizards.com/en/articles/archive/2014-2015-premier-play-updates-2014-07-29
+  sha256: 7398cb4817ae7d172ee3ce026a105aaf67920dc36c528bc49634482504be4c8d
+- document_id: 5wxh77ky
+  url: http://magic.wizards.com/en/articles/archive/2014%E2%80%932015-premier-play-updates-2014-07-29-events
+  page_key: magic.wizards.com/en/articles/archive/2014%E2%80%932015-premier-play-updates-2014-07-29-events
+  lang: en
+  template: drupal
+  captured_at: '2014-08-25 13:54:02+00'
+  capture_id: 138120
+  wayback_url: https://web.archive.org/web/20140825135402id_/http://magic.wizards.com/en/articles/archive/2014%E2%80%932015-premier-play-updates-2014-07-29-events
+  sha256: c7df12110a3b8c06d4baaeaf46720d1501bd0d142e5ea700a568f66744dc6032
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wtv8d6m5

@@ -6,7 +6,9 @@ title: 'Finals: (1) Seth Manfield (Green-White Tokens) vs. Brandon Fischer (Naya
 published: '2016-06-06'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: marc-calderaro-9c70bf34
+  name: Marc Calderaro
 event_code: gpcos16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gpcos16/seth-manfield-vs-brandon-fischer-2016-06-05
     captured_at: '2017-04-15 11:42:13+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1027606
+    lang_detected: en
+    capture_id: 2477903
+    url: http://magic.wizards.com/en/node/1027606
+    captured_at: '2016-06-11 21:11:52+00'
+    rule: drupal.div_author
 sources:
 - document_id: 5bzp8awb
   url: http://magic.wizards.com/en/events/coverage/gpcos16/seth-manfield-vs-brandon-fischer-2016-06-05
@@ -40,6 +49,16 @@ sources:
   captured_at: '2017-04-15 11:42:13+00'
   capture_id: 40629
   wayback_url: https://web.archive.org/web/20170415114213id_/http://magic.wizards.com/en/events/coverage/gpcos16/seth-manfield-vs-brandon-fischer-2016-06-05
+  sha256: f58a1f56b51cd151d7da3a2cc9cf927c0f424559839e0e786361382b672f5907
+- document_id: ahey1hk0
+  url: http://magic.wizards.com/en/node/1027606
+  page_key: magic.wizards.com/en/node/1027606
+  lang: en
+  template: drupal
+  captured_at: '2016-06-11 21:11:52+00'
+  capture_id: 2477903
+  wayback_url: https://web.archive.org/web/20160611211152id_/http://magic.wizards.com/en/node/1027606
+  sha256: 878090edc6bffa00279f89795a3d8f170b3d44a7b032c88b874c262a6c5e573d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5bzp8awb

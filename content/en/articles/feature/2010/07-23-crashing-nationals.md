@@ -49,6 +49,16 @@ sources:
   captured_at: '2022-01-27 12:45:35+00'
   capture_id: 616633
   wayback_url: https://web.archive.org/web/20220127124535id_/https://magic.wizards.com/en/articles/archive/feature/crashing-nationals-2010-07-23
+  sha256: 96c4957a1aed9ac430f9840caf67a4463bbdb0a08fba1a808551dcc443c9c79b
+- document_id: jq9k50p2
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/500
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/500
+  lang: en
+  template: aspx
+  captured_at: '2010-09-29 16:57:03+00'
+  capture_id: 326584
+  wayback_url: https://web.archive.org/web/20100929165703id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/500
+  sha256: 4c8bfe0d246385665c1a28692875cdc5c92dd640fd4cf6e54a99323659000fca
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 172gzgtc

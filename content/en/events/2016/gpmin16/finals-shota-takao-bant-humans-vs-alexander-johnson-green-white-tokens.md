@@ -6,7 +6,9 @@ title: 'Finals: Shota Takao ( Bant Humans) vs. Alexander Johnson (Green-White To
 published: '2016-05-30'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: melissa-detora-b431380a
+  name: Melissa DeTora
 event_code: gpmin16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gpmin16/finals-shota-takao-vs-alexander-johnson-2016-05-29
     captured_at: '2016-08-06 04:20:19+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1026106
+    lang_detected: en
+    capture_id: 2477746
+    url: http://magic.wizards.com/en/node/1026106
+    captured_at: '2016-06-05 23:06:34+00'
+    rule: drupal.div_author
 sources:
 - document_id: yd65h814
   url: http://magic.wizards.com/en/events/coverage/gpmin16/finals-shota-takao-vs-alexander-johnson-2016-05-29
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-08-06 04:20:19+00'
   capture_id: 84505
   wayback_url: https://web.archive.org/web/20160806042019id_/http://magic.wizards.com/en/events/coverage/gpmin16/finals-shota-takao-vs-alexander-johnson-2016-05-29
+  sha256: 1bba124ed62b5e0dc66777015e8a9bc349f7b2476382808fa1ab79ab8fb6af6e
+- document_id: j3rad5s0
+  url: http://magic.wizards.com/en/node/1026106
+  page_key: magic.wizards.com/en/node/1026106
+  lang: en
+  template: drupal
+  captured_at: '2016-06-05 23:06:34+00'
+  capture_id: 2477746
+  wayback_url: https://web.archive.org/web/20160605230634id_/http://magic.wizards.com/en/node/1026106
+  sha256: 8ad3a8dd37f493a96005886a228f3de44cf35c0d849ed501dd768139374ae14b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yd65h814

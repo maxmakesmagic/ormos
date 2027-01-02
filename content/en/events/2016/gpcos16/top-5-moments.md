@@ -6,7 +6,9 @@ title: Top 5 Moments
 published: '2016-06-06'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: marc-calderaro-9c70bf34
+  name: Marc Calderaro
 event_code: gpcos16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gpcos16/top-5-moments-2016-06-05
     captured_at: '2016-08-09 12:59:23+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1027631
+    lang_detected: en
+    capture_id: 2477905
+    url: http://magic.wizards.com/en/node/1027631
+    captured_at: '2016-06-11 21:09:45+00'
+    rule: drupal.div_author
 sources:
 - document_id: v6g0fx7q
   url: http://magic.wizards.com/en/events/coverage/gpcos16/top-5-moments-2016-06-05
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-08-09 12:59:23+00'
   capture_id: 40739
   wayback_url: https://web.archive.org/web/20160809125923id_/http://magic.wizards.com/en/events/coverage/gpcos16/top-5-moments-2016-06-05
+  sha256: 68d930778c3304f5c5264b7b8d2536355766075e2230f096188acf079a56642e
+- document_id: 4n9mp0d8
+  url: http://magic.wizards.com/en/node/1027631
+  page_key: magic.wizards.com/en/node/1027631
+  lang: en
+  template: drupal
+  captured_at: '2016-06-11 21:09:45+00'
+  capture_id: 2477905
+  wayback_url: https://web.archive.org/web/20160611210945id_/http://magic.wizards.com/en/node/1027631
+  sha256: d3ab5e0a9414ad0b0ea70cb82ed2f7b0fcf62233fc02b3ee928b74d52bc8555c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: v6g0fx7q

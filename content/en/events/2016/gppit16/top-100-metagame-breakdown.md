@@ -6,7 +6,9 @@ title: Top 100 Metagame Breakdown
 published: '2016-06-26'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: corbin-hosler-64016cda
+  name: Corbin Hosler
 event_code: gppit16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gppit16/top-100-metagame-breakdown
     captured_at: '2017-04-15 10:05:49+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1032006
+    lang_detected: en
+    capture_id: 2478463
+    url: http://magic.wizards.com/en/node/1032006
+    captured_at: '2016-07-01 12:37:53+00'
+    rule: drupal.div_author
 sources:
 - document_id: ckvyt992
   url: http://magic.wizards.com/en/events/coverage/gppit16/top-100-metagame-breakdown
@@ -40,6 +49,16 @@ sources:
   captured_at: '2017-04-15 10:05:49+00'
   capture_id: 101914
   wayback_url: https://web.archive.org/web/20170415100549id_/http://magic.wizards.com/en/events/coverage/gppit16/top-100-metagame-breakdown
+  sha256: d69a6c7b5aec1c6f25f56a1213e474af2404306e3db6c912478f7fc3b124029d
+- document_id: g9tgwh8b
+  url: http://magic.wizards.com/en/node/1032006
+  page_key: magic.wizards.com/en/node/1032006
+  lang: en
+  template: drupal
+  captured_at: '2016-07-01 12:37:53+00'
+  capture_id: 2478463
+  wayback_url: https://web.archive.org/web/20160701123753id_/http://magic.wizards.com/en/node/1032006
+  sha256: 453c070ea9b22f857db397b194040f0589916e7cf905a3a72dc832da42c90663
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ckvyt992

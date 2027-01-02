@@ -6,7 +6,9 @@ title: ROUND 14 PAIRINGS
 published: '2015-02-07'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: ptfrf
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/ptfrf/round-14-pairings
     captured_at: '2016-05-05 07:08:58+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/343906
+    lang_detected: en
+    capture_id: 2508568
+    url: http://magic.wizards.com/en/node/343906
+    captured_at: '2016-06-04 03:10:59+00'
+    rule: drupal.div_author
 sources:
 - document_id: pkypgd0z
   url: http://magic.wizards.com/en/events/coverage/ptfrf/round-14-pairings
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-05-05 07:08:58+00'
   capture_id: 1462435
   wayback_url: https://web.archive.org/web/20160505070858id_/http://magic.wizards.com/en/events/coverage/ptfrf/round-14-pairings
+  sha256: a39c85b35d8805be2b6829dbc95a9dd90d0bb596c106ad3f43527f3b2d7d312a
+- document_id: 0w0jnc8g
+  url: http://magic.wizards.com/en/node/343906
+  page_key: magic.wizards.com/en/node/343906
+  lang: en
+  template: drupal
+  captured_at: '2016-06-04 03:10:59+00'
+  capture_id: 2508568
+  wayback_url: https://web.archive.org/web/20160604031059id_/http://magic.wizards.com/en/node/343906
+  sha256: 92d6d85b68289fee5d359082876488a37c0cf1561647d5b4e2fa3fb2f54c5b40
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pkypgd0z

@@ -3,10 +3,12 @@ id: mgveskmj
 kind: event
 lang: en
 title: 'Pro Tour–Kyoto Qualifying Season: Top 8 Decklists'
-published: null
+published: '2008-10-08'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: kyoto09ptq
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/kyoto09ptq/1004columbus
     captured_at: '2013-07-01 04:26:38+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93kyoto-qualifying-season-top-8-decklists-2008-10-08
+    lang_detected: en
+    capture_id: 657351
+    url: https://magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93kyoto-qualifying-season-top-8-decklists-2008-10-08
+    captured_at: '2021-10-16 19:10:48+00'
+    rule: drupal.div_author
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93kyoto-qualifying-season-top-8-decklists-2008-10-08
+    lang_detected: en
+    capture_id: 461671
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93kyoto-qualifying-season-top-8-decklists-2008-10-08
+    captured_at: '2022-07-03 18:28:37+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: mgveskmj
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/kyoto09ptq/1004columbus
@@ -33,6 +49,25 @@ sources:
   captured_at: '2013-07-01 04:26:38+00'
   capture_id: 1086719
   wayback_url: https://web.archive.org/web/20130701042638id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/kyoto09ptq/1004columbus
+  sha256: 442c281e563999f762d81f76514a99be05f20150fde67e5dbd6d45b6b1eb6a0d
+- document_id: 8xee5dv5
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93kyoto-qualifying-season-top-8-decklists-2008-10-08
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93kyoto-qualifying-season-top-8-decklists-2008-10-08
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 18:28:37+00'
+  capture_id: 461671
+  wayback_url: https://web.archive.org/web/20220703182837id_/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93kyoto-qualifying-season-top-8-decklists-2008-10-08
+  sha256: 4f6dee0647bfe59e34e22c45f600ef81309a57059283aadeca8424f921e890c1
+- document_id: qwm8pksc
+  url: https://magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93kyoto-qualifying-season-top-8-decklists-2008-10-08
+  page_key: magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93kyoto-qualifying-season-top-8-decklists-2008-10-08
+  lang: en
+  template: drupal
+  captured_at: '2021-10-16 19:10:48+00'
+  capture_id: 657351
+  wayback_url: https://web.archive.org/web/20211016191048id_/https://magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93kyoto-qualifying-season-top-8-decklists-2008-10-08
+  sha256: 0a05804b73f194831ce0e40586f0dc265ed14617ccaebffeb0fa1e5908d1f3b8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mgveskmj
@@ -42,184 +77,11 @@ archive_source:
   captured_at: '2013-07-01 04:26:38+00'
   template: aspx
   sha256: 442c281e563999f762d81f76514a99be05f20150fde67e5dbd6d45b6b1eb6a0d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void()
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Forest
-  - Jund Panorama
-  - Mountain
-  - Naya Panorama
-  - Swamp
-  - Algae Gharial
-  - Bloodpyre Elemental
-  - Caldera Hellion
-  - Cylian Elf
-  - Exuberant Firestoker
-  - Hell's Thunder
-  - Hissing Iguanar
-  - Jund Battlemage
-  - Mosstodon
-  - Predator Dragon
-  - Ridge Rannet
-  - Rip-Clan Crasher
-  - Sprouting Thrinax
-  - Blightning
-  - Magma Spray
-  - Necrogenesis
-  - Obelisk of Grixis
-  - Obelisk of Naya
-  - Skeletonize
-  - Soul's Fire
-  - Violent Ultimatum
-  - Bant Panorama
-  - Dragon's Herald
-  - Dreg Reaver
-  - Hindering Light
-  - Incurable Ogre
-  - Lush Growth
-  - Marble Chalice
-  - Naturalize
-  - Sangrite Surge
-  - Seaside Citadel
-  - Soul's Might
-  - Undead Leotau
-  - Viashino Skeleton
-  - Volcanic Submersion
-  - Esper Panorama
-  - Island
-  - Plains
-  - Battlegrace Angel
-  - Deft Duelist
-  - Etherium Sculptor
-  - Guardians of Akrasa
-  - Kathari Screecher
-  - Knight of the Skyward Eye
-  - Metallurgeon
-  - Sanctum Gargoyle
-  - Sigiled Paladin
-  - Tidehollow Sculler
-  - Tidehollow Strix
-  - Tower Gargoyle
-  - Welkin Guide
-  - Angelic Benediction
-  - Call to Heel
-  - Courier's Capsule
-  - Dispeller's Capsule
-  - Sigil of Distinction
-  - Spell Snip
-  - Cradle of Vitality
-  - Dregscape Zombie
-  - Elvish Visionary
-  - Grixis Battlemage
-  - Gustrider Exuberant
-  - Jhessian Lookout
-  - Ooze Garden
-  - Puppet Conjurer
-  - Resounding Scream
-  - Soul's Grace
-  - Sphinx's Herald
-  - Steelclad Serpent
-  - Vicious Shadows
-  - Cavern Thoctar
-  - Court Archers
-  - Druid of the Anima
-  - Drumhunter
-  - Godsire
-  - Rakeclaw Gargantuan
-  - Steward of Valeron
-  - Wild Nacatl
-  - Woolly Thoctar
-  - Branching Bolt
-  - Oblivion Ring
-  - Resounding Thunder
-  - Sigil Blessing
-  - Banewasp Affliction
-  - Carrion Thrash
-  - Cathartic Adept
-  - Coma Veil
-  - Goblin Mountaineer
-  - Godtoucher
-  - Lightning Talons
-  - Onyx Goblet
-  - Rockcaster Platoon
-  - Rockslide Elemental
-  - Savage Hunger
-  - Shadowfeed
-  - Sunseed Nurturer
-  - Yoked Plowbeast
-  - Grixis Panorama
-  - Akrasan Squire
-  - Cloudheath Drake
-  - Corpse Connoisseur
-  - Dawnray Archer
-  - Outrider of Jhess
-  - Scavenger Drake
-  - Shore Snapper
-  - Vectis Silencers
-  - Agony Warp
-  - Esper Charm
-  - Executioner's Capsule
-  - Obelisk of Esper
-  - Resounding Silence
-  - Resounding Wave
-  - Bloodthorn Taunter
-  - Brilliant Ultimatum
-  - Cancel
-  - Etherium Astrolabe
-  - Kederekt Leviathan
-  - Scourge Devil
-  - Skill Borrower
-  - Where Ancients Tread
-  - Blister Beetle
-  - Blood Cultist
-  - Bull Cerodon
-  - Fleshbag Marauder
-  - Rhox Charger
-  - Thunder-Thrash Elder
-  - Obelisk of Jund
-  - Resounding Roar
-  - Angel's Herald
-  - Gift of the Gargantuan
-  - Mighty Emergence
-  - Relic of Progenitus
-  - Empyrial Archangel
-  - Esper Battlemage
-  - Kederekt Creeper
-  - Knight-Captain of Eos
-  - Ajani Vengeant
-  - Covenant of Minds
-  - Gather Specimens
-  - Grixis Charm
-  - Obelisk of Bant
-  - Angelsong
-  - Goblin Deathraiders
-  - Swerve
-  - Fatestitcher
-  - Jhessian Infiltrator
-  - Rhox War Monk
-  - Sighted-Caste Sorcerer
-  - Waveskimmer Aven
-  - Elspeth, Knight-Errant
-  - Excommunicate
-  - Glaze Fiend
-  - Tortoise Formation
-  - Crumbling Necropolis
-  - Fire-Field Ogre
-  - Sedraxis Specter
-  - Windwright Mage
-  - Kiss of the Amesha
-  - Bant Battlemage
-  - Dragon Fodder
-  - Protomatter Powder
-  - Punish Ignorance
-  occurrences: 320
+render_recovery: []
 ---
 *Thanks to tournament organizer Mike Guptil for the decklists.* 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="kevin_boddy">
 <h2>Kevin Boddy</h2>
 <p class="archive-deck-subtitle">Shards of Alara Draft</p>
 <div class="archive-deck-lists">
@@ -296,7 +158,7 @@ render_recovery:
 
 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="adam_yurchick">
 <h2>Adam Yurchick</h2>
 <p class="archive-deck-subtitle">Shards of Alara Draft</p>
 <div class="archive-deck-lists">
@@ -373,7 +235,7 @@ render_recovery:
 
 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="andres_miguel">
 <h2>Andres Miguel</h2>
 <p class="archive-deck-subtitle">Shards of Alara Draft</p>
 <div class="archive-deck-lists">
@@ -447,7 +309,7 @@ render_recovery:
 
 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="karl_swank">
 <h2>Karl Swank</h2>
 <p class="archive-deck-subtitle">Shards of Alara Draft</p>
 <div class="archive-deck-lists">
@@ -525,7 +387,7 @@ render_recovery:
 
 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="joe_gagliardi">
 <h2>Joe Gagliardi</h2>
 <p class="archive-deck-subtitle">Shards of Alara Draft</p>
 <div class="archive-deck-lists">
@@ -603,7 +465,7 @@ render_recovery:
 
 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="gerry_thompson">
 <h2>Gerry Thompson</h2>
 <p class="archive-deck-subtitle">Shards of Alara Draft</p>
 <div class="archive-deck-lists">
@@ -680,7 +542,7 @@ render_recovery:
 
 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="ari_lax">
 <h2>Ari Lax</h2>
 <p class="archive-deck-subtitle">Shards of Alara Draft</p>
 <div class="archive-deck-lists">
@@ -756,7 +618,7 @@ render_recovery:
 
 
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="malcolm_kim">
 <h2>Malcolm Kim</h2>
 <p class="archive-deck-subtitle">Shards of Alara Draft</p>
 <div class="archive-deck-lists">
