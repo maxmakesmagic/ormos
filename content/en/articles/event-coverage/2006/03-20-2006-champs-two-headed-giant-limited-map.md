@@ -41,15 +41,7 @@ archive_source:
   captured_at: '2022-06-30 03:46:50+00'
   template: drupal
   sha256: e9b3ce22cae4768c2bfedf898ef3611fa9365082f6b393cf7e4766f4483ef03d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: hhttp://magic.wizards.com/en/articles/archive/event-coverage/2006-champs-two-headed-giant-limited-2006-03-20-17
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - Kentucky
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/06/37/0637d612e30a176d5732233fc10b20ad1b6157e3f595242848e30b53a1b2433d.jpg)
 
@@ -84,7 +76,7 @@ render_recovery:
 *   [Indiana](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-6)
 *   [Iowa](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-45)
 *   [Kansas](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-15)
-*   Kentucky
+*   [Kentucky](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-22)
 *   [Louisiana](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-7)
 *   [Maine](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-27)
 *   Maryland

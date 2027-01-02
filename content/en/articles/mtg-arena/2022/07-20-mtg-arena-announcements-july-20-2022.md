@@ -89,15 +89,7 @@ archive_source:
   captured_at: '2024-05-18 01:36:37+00'
   template: contentful
   sha256: c92ffb633af9e8251995da2ac42ee1d9d4c20083f3012facc0cced46878cf0a8
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: http://Check out the July Arena Open article for full event details.
-  reason: The archived link could not be resolved as a web address. The preview kept
-    its text.
-  labels:
-  - Arena Open July 30–31
-  occurrences: 1
+render_recovery: []
 ---
 # Introducing Historic Anthology 6 and Explorer Anthology 1!
 
@@ -242,7 +234,7 @@ Check out all the available card styles and find event details in [the Dragons &
 
 *Day 2 entry window is two hours only, from 6 a.m. PT (13:00 UTC) until 8 a.m. PT (15:00 UTC).*
 
-*   Arena Open July 30–31
+*   [Arena Open July 30–31](/en/articles/mtg-arena/2022/07-20-july-2022-arena-open-alchemy-horizons-baldurs-gate-limited)
     *   Day 1, July 30: *Alchemy Horizons: Baldur's Gate* Sealed
          Best-of-One and Best-of-Three
     *   Day 2, July 31: *Alchemy Horizons: Baldur's Gate* Draft

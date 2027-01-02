@@ -35,20 +35,6 @@ archive_source:
   template: drupal
   sha256: 2366031a6fd6727d95aa4722dd459e457c3b0db8fc70f845ceb6d4b706e24afd
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:makeWinXY(
-  reason: The archived link runs JavaScript. The preview kept its text.
-  labels:
-  - 'Video Intro: Olivier Ruel MPG-4 Movie'
-  - 'Video Intro: Farid Meraghni MPG-4 Movie'
-  - 'Video Intro: Kamiel Cornelissen MPG-4 Movie'
-  - 'Video Intro: Aeo Paquette MPG-4 Movie'
-  - 'Video Intro: Michael Turian MPG-4 Movie'
-  - 'Video Intro: Nicolai Herzog MPG-4 Movie'
-  - 'Video Intro: Osamu Fujita MPG-4 Movie'
-  - 'Video Intro: Anton Jonsson MPG-4 Movie'
-  occurrences: 8
 - code: broad_content_selector
 ---
 [日本語の取材へ](https://web.archive.org/web/20211128124145/http://archive.wizards.com/default.asp?x=sideboard/events/ptams04ja)
@@ -142,35 +128,35 @@ Osamu Fujita, 3-2
 
     *by Toby Wachter*
 
-*   Video Intro: Olivier Ruel MPG-4 MovieVideo Intro: Olivier Ruel
+*   [Video Intro](https://media.ormos.uk/12/57/1257de5bdcb3838e93bf39fb63464619c2c8179a4121d9aafb849c56167f6c2f.mp4): Olivier Ruel
 
     MPG-4 Movie
 
-*   Video Intro: Farid Meraghni MPG-4 MovieVideo Intro: Farid Meraghni
+*   [Video Intro](https://media.ormos.uk/38/ad/38add7967bca0a093c585b40083c2296239fc32f5dbfa5ad5293f36d3a88f3af.mp4): Farid Meraghni
 
     MPG-4 Movie
 
-*   Video Intro: Kamiel Cornelissen MPG-4 MovieVideo Intro: Kamiel Cornelissen
+*   [Video Intro](https://media.ormos.uk/63/df/63dffb065bda003678f849f9f26075cb05340525d3d89837b56461fcccfcaa83.mp4): Kamiel Cornelissen
 
     MPG-4 Movie
 
-*   Video Intro: Aeo Paquette MPG-4 MovieVideo Intro: Aeo Paquette
+*   [Video Intro](https://media.ormos.uk/b8/9b/b89b89c9a31295e9cd8f4f332e5e01fe9181016f609bc5a36771aac79b5ea1f2.mp4): Aeo Paquette
 
     MPG-4 Movie
 
-*   Video Intro: Michael Turian MPG-4 MovieVideo Intro: Michael Turian
+*   [Video Intro](https://media.ormos.uk/be/46/be46c8b57f1e58f1c8b7f275335cd5a2313a25af4420374e5f8e4068671f0aa4.mp4): Michael Turian
 
     MPG-4 Movie
 
-*   Video Intro: Nicolai Herzog MPG-4 MovieVideo Intro: Nicolai Herzog
+*   [Video Intro](https://media.ormos.uk/e8/49/e849d5ccda746ceb705fa5fd308a329826d24c95483e0bb50732857dd4cfc262.mp4): Nicolai Herzog
 
     MPG-4 Movie
 
-*   Video Intro: Osamu Fujita MPG-4 MovieVideo Intro: Osamu Fujita
+*   [Video Intro](https://media.ormos.uk/05/d2/05d279ce15c2f63334e8b414256640e190bd79f971dea42009de927969968782.mp4): Osamu Fujita
 
     MPG-4 Movie
 
-*   Video Intro: Anton Jonsson MPG-4 MovieVideo Intro: Anton Jonsson
+*   [Video Intro](https://media.ormos.uk/69/12/6912c988b89657374ceb283ce6a33e8bbb6938380fca43c39207cdda73984b4c.mp4): Anton Jonsson
 
     MPG-4 Movie
 

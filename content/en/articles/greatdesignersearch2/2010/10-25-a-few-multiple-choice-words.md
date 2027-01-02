@@ -134,14 +134,6 @@ render_recovery:
   - Apocalypse Hydra
   - Banefire
   occurrences: 90
-- code: unsupported_link
-  element: a
-  target: http:%20//www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/37
-  reason: The archived link could not be resolved as a web address. The preview kept
-    its text.
-  labels:
-  - a whole article
-  occurrences: 1
 ---
 **Currently showing the answers.**
 
@@ -926,7 +918,7 @@ A: 16 (2.03%)
  D: 12 (1.52%)  
  E: 191 (24.24%)
 
-One of the biggest problems applicants have with the multiple-choice test is overthinking. This question is a perfect example. The question is asking about what is the most important feature for design. Note it isn't asking about card design but just design in general. For the design of the game, which is the most important? All games need a catch-up feature, but **Magic** has other catch-up features. We like that **Magic** allows lesser-skilled players to have the chance to win some of the time, but that's far from the most important feature. Suspense is good, but lower on the list. Having an area for new card design is a plus, but if **Magic** could never manipulate the library there would still be plenty left to do. By far the greatest advantage for the overall design of the game is the randomness it provides. I spent a whole article talking about how important randomness is to games in general and **Magic** in particular.
+One of the biggest problems applicants have with the multiple-choice test is overthinking. This question is a perfect example. The question is asking about what is the most important feature for design. Note it isn't asking about card design but just design in general. For the design of the game, which is the most important? All games need a catch-up feature, but **Magic** has other catch-up features. We like that **Magic** allows lesser-skilled players to have the chance to win some of the time, but that's far from the most important feature. Suspense is good, but lower on the list. Having an area for new card design is a plus, but if **Magic** could never manipulate the library there would still be plenty left to do. By far the greatest advantage for the overall design of the game is the randomness it provides. I spent [a whole article](/en/articles/makingmagic/2009/05-04-kind-acts-of-randomness) talking about how important randomness is to games in general and **Magic** in particular.
 
 **41) According to current design standards, which of the following is *least* likely to be a common card?**
 

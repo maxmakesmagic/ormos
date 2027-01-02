@@ -117,13 +117,6 @@ render_recovery:
   occurrences: 1
 - code: unsupported_link
   element: a
-  target: javascript:makeWinXY('http://www.wizards.com/sideboard/images/ptams04/final-edit.mp4',300,225)
-  reason: The archived link runs JavaScript. The preview kept its text.
-  labels:
-  - a 2-minute highlight reel
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: "\n\t\t\tmailto:\n\t\t\tlatestdevelopments@wizards.com"
   reason: The archived link opens an email client. The preview kept its text.
   labels:

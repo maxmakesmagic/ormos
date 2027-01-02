@@ -41,15 +41,7 @@ archive_source:
   captured_at: '2021-10-24 16:39:37+00'
   template: drupal
   sha256: 49326fe2deed5acfe8ac95653cfacbb3667807f2dc074e3136c77411631479e7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: hhttp://magic.wizards.com/en/articles/archive/event-coverage/2006-champs-two-headed-giant-limited-2006-03-20-17
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - Kentucky
-  occurrences: 1
+render_recovery: []
 ---
 Congratulations to Semion Bezrukov (Maryland), Guillaume Daoust (Quebec), Aaron Breider (Michigan), Brett McCleaf (Kansas), Thomas Evaristo (Delaware), Wilbert Yeung (Rhode Island), Robert Kadlec (Indiana), Scott Markeson (Minnesota), and Tom Ross (Texas/Louisiana) for their back-to-back wins in 2006 Champs events.
 
@@ -86,7 +78,7 @@ Congratulations to Semion Bezrukov (Maryland), Guillaume Daoust (Quebec), Aaron 
 *   [Indiana](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-6)
 *   [Iowa](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-45)
 *   [Kansas](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-15)
-*   Kentucky
+*   [Kentucky](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-22)
 *   [Louisiana](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-7)
 *   [Maine](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-27)
 *   Maryland
