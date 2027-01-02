@@ -3,10 +3,12 @@ id: wewjgz4k
 kind: event
 lang: en
 title: Grand Prix–Dallas 2007
-published: null
+published: '2006-12-18'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: dallas07
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/dallas07
     captured_at: '2013-07-07 13:54:37+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/grand-prix%E2%80%93dallas-2007-2006-12-18
+    lang_detected: en
+    capture_id: 700319
+    url: https://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93dallas-2007-2006-12-18
+    captured_at: '2022-09-30 02:28:25+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/grand-prix%E2%80%93dallas-2007-2006-12-18
+    lang_detected: en
+    capture_id: 700319
+    url: https://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93dallas-2007-2006-12-18
+    captured_at: '2022-09-30 02:28:25+00'
+    rule: drupal.div_author
 sources:
 - document_id: wewjgz4k
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/dallas07
@@ -33,6 +49,7 @@ sources:
   captured_at: '2013-07-07 13:54:37+00'
   capture_id: 816302
   wayback_url: https://web.archive.org/web/20130707135437id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/dallas07
+  sha256: 19b3f4d31613614c3d423f4b2fc4530baf9537524524fd01cc21b8d3b72e2686
 - document_id: wewjgz4k
   url: http://www.wizards.com/default.asp?x=mtgcom/grandprix/dallas07
   page_key: wizards.com/default.asp?x=mtgcom/grandprix/dallas07
@@ -41,6 +58,15 @@ sources:
   captured_at: '2008-05-08 16:34:55+00'
   capture_id: 2026001
   wayback_url: https://web.archive.org/web/20080508163455id_/http://www.wizards.com/default.asp?x=mtgcom/grandprix/dallas07
+- document_id: rdymkgmx
+  url: https://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93dallas-2007-2006-12-18
+  page_key: magic.wizards.com/en/articles/archive/grand-prix%E2%80%93dallas-2007-2006-12-18
+  lang: en
+  template: drupal
+  captured_at: '2022-09-30 02:28:25+00'
+  capture_id: 700319
+  wayback_url: https://web.archive.org/web/20220930022825id_/https://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93dallas-2007-2006-12-18
+  sha256: 6b790bf1e6208fa72cb9f1fbb407dda893351eda55365b6605cd412c5dfffac4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wewjgz4k

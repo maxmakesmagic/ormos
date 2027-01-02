@@ -6,7 +6,9 @@ title: Pro Tour–Amsterdam Event Information
 published: '2010-07-09'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: amsterdam10
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/tcg/events.aspx?x=mtgcom/protour/amsterdam10
     captured_at: '2014-02-19 23:01:35+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-event-information-2010-07-09
+    lang_detected: en
+    capture_id: 1144264
+    url: https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-event-information-2010-07-09
+    captured_at: '2021-12-04 22:08:20+00'
+    rule: drupal.div_author
 sources:
 - document_id: qwk5xrn9
   url: http://www.wizards.com/Magic/tcg/events.aspx?x=mtgcom/protour/amsterdam10
@@ -40,6 +49,7 @@ sources:
   captured_at: '2014-02-19 23:01:35+00'
   capture_id: 4010355
   wayback_url: https://web.archive.org/web/20140219230135id_/http://www.wizards.com/Magic/tcg/events.aspx?x=mtgcom/protour/amsterdam10
+  sha256: 37c16c05c6a313d151d5d51491839ad72340044b9ae1b90d930ec73aad1d1e9e
 - document_id: qwk5xrn9
   url: http://wizards.com/magic/magazine/Article.aspx?x=mtgcom/protour/amsterdam10
   page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/protour/amsterdam10
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-05-30 03:06:25+00'
   capture_id: 819651
   wayback_url: https://web.archive.org/web/20130530030625id_/http://wizards.com/magic/magazine/Article.aspx?x=mtgcom/protour/amsterdam10
+- document_id: 7nmyax0j
+  url: https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-event-information-2010-07-09
+  page_key: magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-event-information-2010-07-09
+  lang: en
+  template: drupal
+  captured_at: '2021-12-04 22:08:20+00'
+  capture_id: 1144264
+  wayback_url: https://web.archive.org/web/20211204220820id_/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-event-information-2010-07-09
+  sha256: 3dfa52b5093443d48f090bed09eac3ae43b1bfe8da5a1812c509f97a5ce7eadb
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qwk5xrn9

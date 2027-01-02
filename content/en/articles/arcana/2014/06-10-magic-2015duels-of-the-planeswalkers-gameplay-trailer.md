@@ -60,23 +60,35 @@ sources:
   captured_at: '2021-12-09 08:31:30+00'
   capture_id: 175134
   wayback_url: https://web.archive.org/web/20211209083130id_/https://magic.wizards.com/en/articles/archive/arcana/magic-2015%E2%80%94duels-planeswalkers-gameplay-trailer-2014-06-10-0
-source_selection: Kept the illustrated capture and recorded both sources.
-archive_source:
-  document_id: v5r9m2dv
-  capture_id: 175134
-  url: https://magic.wizards.com/en/articles/archive/arcana/magic-2015%E2%80%94duels-planeswalkers-gameplay-trailer-2014-06-10-0
-  wayback_url: https://web.archive.org/web/20211209083130id_/https://magic.wizards.com/en/articles/archive/arcana/magic-2015%E2%80%94duels-planeswalkers-gameplay-trailer-2014-06-10-0
-  captured_at: '2021-12-09 08:31:30+00'
-  template: drupal
   sha256: e4058ff9523d005a7ec8ee891c2de84045e9e6b9934c003f4db774a043e08406
+- document_id: z63khktx
+  url: https://magic.wizards.com/en/articles/archive/arcana/magic-2015%E2%80%94duels-planeswalkers-gameplay-trailer-2014-06-10
+  page_key: magic.wizards.com/en/articles/archive/arcana/magic-2015%E2%80%94duels-planeswalkers-gameplay-trailer-2014-06-10
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 15:51:27+00'
+  capture_id: 175118
+  wayback_url: https://web.archive.org/web/20211201155127id_/https://magic.wizards.com/en/articles/archive/arcana/magic-2015%E2%80%94duels-planeswalkers-gameplay-trailer-2014-06-10
+  sha256: d7277ab75924126b2dc24714b7afd7b3030772e7edf290f7635ca80613d3c59b
+- document_id: z63khktx
+  url: http://magic.wizards.com/en/articles/archive/magic-2015%E2%80%94duels-planeswalkers-gameplay-trailer-2014-06-10
+  page_key: magic.wizards.com/en/articles/archive/magic-2015%E2%80%94duels-planeswalkers-gameplay-trailer-2014-06-10
+  lang: en
+  template: drupal
+  captured_at: '2014-06-23 23:07:56+00'
+  capture_id: 758860
+  wayback_url: https://web.archive.org/web/20140623230756id_/http://magic.wizards.com/en/articles/archive/magic-2015%E2%80%94duels-planeswalkers-gameplay-trailer-2014-06-10
+source_selection: The catalog's primary source rendered.
+archive_source:
+  document_id: z63khktx
+  capture_id: 175118
+  url: https://magic.wizards.com/en/articles/archive/arcana/magic-2015%E2%80%94duels-planeswalkers-gameplay-trailer-2014-06-10
+  wayback_url: https://web.archive.org/web/20211201155127id_/https://magic.wizards.com/en/articles/archive/arcana/magic-2015%E2%80%94duels-planeswalkers-gameplay-trailer-2014-06-10
+  captured_at: '2021-12-01 15:51:27+00'
+  template: drupal
+  sha256: d7277ab75924126b2dc24714b7afd7b3030772e7edf290f7635ca80613d3c59b
 render_recovery: []
 ---
-<div class="drop-cap">
-
 Over the weekend, we debuted the gameplay trailer for ***Magic** 2015—Duels of the Planeswalkers* over on Gametrailers.com. It offers a first look at [new features](/en/articles/arcana/2014/04-11-magic-2015duels-of-the-planeswalkers), improved gameplay, and a far more frightening AI—not to mention the terrifying visage of Garruk hunting bigger game: You.
 
-</div>
-
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)[.](http://www.youtube.com/embed/5bhAXuDg7MA)
-
-[](#)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5bhAXuDg7MA">Magic 2015—Duels of the Planeswalkers Game-Play Trailer</a>

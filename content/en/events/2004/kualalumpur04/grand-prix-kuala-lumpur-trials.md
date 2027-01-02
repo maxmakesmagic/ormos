@@ -3,10 +3,12 @@ id: b4xydb0q
 kind: event
 lang: en
 title: Grand Prix - Kuala Lumpur Trials
-published: null
+published: '2004-06-04'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: kualalumpur04
 detected_lang: ind
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=grandprix/kualalumpur04/trials&amp
     captured_at: '2004-09-24 21:20:49+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-kuala-lumpur-trials-2004-06-04
+    lang_detected: en
+    capture_id: 631025
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-kuala-lumpur-trials-2004-06-04
+    captured_at: '2021-10-24 13:49:05+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-kuala-lumpur-trials-2004-06-04
+    lang_detected: en
+    capture_id: 631025
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-kuala-lumpur-trials-2004-06-04
+    captured_at: '2021-10-24 13:49:05+00'
+    rule: drupal.div_author
 sources:
 - document_id: b4xydb0q
   url: http://www.wizards.com/default.asp?x=grandprix/kualalumpur04/trials&amp
@@ -33,6 +49,16 @@ sources:
   captured_at: '2004-09-24 21:20:49+00'
   capture_id: 1279622
   wayback_url: https://web.archive.org/web/20040924212049id_/http://www.wizards.com/default.asp?x=grandprix/kualalumpur04/trials&amp
+  sha256: af7007031722157d3f59e4e17569cbb95155797405da9dd4d5942ee779a7e61e
+- document_id: e8c58138
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-kuala-lumpur-trials-2004-06-04
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-kuala-lumpur-trials-2004-06-04
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 13:49:05+00'
+  capture_id: 631025
+  wayback_url: https://web.archive.org/web/20211024134905id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-kuala-lumpur-trials-2004-06-04
+  sha256: 51e1e0828f4f8e457312e2fc56077a8cac4f2a687acc9843897b46a43f21737a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: b4xydb0q

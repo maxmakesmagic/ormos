@@ -3,10 +3,12 @@ id: assn4k4d
 kind: event
 lang: en
 title: 2007 Magic Scholarship Series
-published: null
+published: '2006-11-08'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: mss-champfacts
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/mss-champfacts
     captured_at: '2013-07-02 15:23:00+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/2007-magic-scholarship-series-2006-11-08
+    lang_detected: en
+    capture_id: 600515
+    url: https://magic.wizards.com/en/articles/archive/feature/2007-magic-scholarship-series-2006-11-08
+    captured_at: '2021-10-27 19:28:47+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/2007-magic-scholarship-series-2006-11-08
+    lang_detected: en
+    capture_id: 600515
+    url: https://magic.wizards.com/en/articles/archive/feature/2007-magic-scholarship-series-2006-11-08
+    captured_at: '2021-10-27 19:28:47+00'
+    rule: drupal.div_author
 sources:
 - document_id: assn4k4d
   url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/mss-champfacts
@@ -33,6 +49,7 @@ sources:
   captured_at: '2013-07-02 15:23:00+00'
   capture_id: 4008580
   wayback_url: https://web.archive.org/web/20130702152300id_/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/mss-champfacts
+  sha256: fab41bff4434dc1ee12cd6a68bc83c3c9b26018bfca9c2c52e91b014cc991b24
 - document_id: assn4k4d
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/mss-champfacts
   page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/events/mss-champfacts
@@ -49,6 +66,15 @@ sources:
   captured_at: '2007-11-23 08:09:12+00'
   capture_id: 2004103
   wayback_url: https://web.archive.org/web/20071123080912id_/http://www.wizards.com/default.asp?x=mtgcom/events/mss-champfacts
+- document_id: 7kwf3pnw
+  url: https://magic.wizards.com/en/articles/archive/feature/2007-magic-scholarship-series-2006-11-08
+  page_key: magic.wizards.com/en/articles/archive/feature/2007-magic-scholarship-series-2006-11-08
+  lang: en
+  template: drupal
+  captured_at: '2021-10-27 19:28:47+00'
+  capture_id: 600515
+  wayback_url: https://web.archive.org/web/20211027192847id_/https://magic.wizards.com/en/articles/archive/feature/2007-magic-scholarship-series-2006-11-08
+  sha256: 19425e0425d714bb5caee9915079bcc4fbd476a63ae4be6b1ac0aced91361408
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: assn4k4d

@@ -198,7 +198,7 @@ Felipe Alves Pellegrini, 2-1.
 
     *by Event Coverage Staff*
 
-*   [Info](/en/articles/feature/2008/04-03-grand-prixbuenos-aires): Fact Sheet
+*   [Info](/en/events/2008/buenosaires08/grand-prixbuenos-aires): Fact Sheet
 
     *by Event Coverage Staff*
 

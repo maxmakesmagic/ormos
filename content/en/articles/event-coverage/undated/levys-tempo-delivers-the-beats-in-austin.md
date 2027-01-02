@@ -188,7 +188,7 @@ Follow live streaming video coverage of Grand Prix Austin at ggslive.com with Ra
     [Day 1 Blog](/en/articles/event-coverage/2012/01-07-grand-prix-austin-day-1)
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2011/12-16-grand-prix-austin-event-information): Fact Sheet
+    [Info](/en/events/2011/austin12/grand-prix-austin-event-information): Fact Sheet
 
 ## INFORMATION
 

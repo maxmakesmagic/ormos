@@ -6,7 +6,9 @@ title: Grand Prix Richmond Event Information
 published: '2014-01-15'
 column_slug: feature
 column: Feature
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -31,6 +33,13 @@ metadata_evidence:
     captured_at: '2022-06-25 13:07:26+00'
     rule: drupal.posted_in_link
     registry_match: registry.explicit
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-richmond-event-information-2014-01-15
+    lang_detected: en
+    capture_id: 631887
+    url: http://magic.wizards.com/en/articles/archive/feature/grand-prix-richmond-event-information-2014-01-15
+    captured_at: '2017-08-11 12:29:43+00'
+    rule: drupal.div_author
 sources:
 - document_id: 4gvz8a4s
   url: https://magic.wizards.com/en/articles/archive/grand-prix-richmond-event-information-2014-01-15
@@ -40,6 +49,16 @@ sources:
   captured_at: '2022-06-25 13:07:26+00'
   capture_id: 702098
   wayback_url: https://web.archive.org/web/20220625130726id_/https://magic.wizards.com/en/articles/archive/grand-prix-richmond-event-information-2014-01-15
+  sha256: 717679c067ec1f76701e65a3a7f4efc90c12ee2fde15cf75c9a4da232fbee31d
+- document_id: y4t789r6
+  url: http://magic.wizards.com/en/articles/archive/feature/grand-prix-richmond-event-information-2014-01-15
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-richmond-event-information-2014-01-15
+  lang: en
+  template: drupal
+  captured_at: '2017-08-11 12:29:43+00'
+  capture_id: 631887
+  wayback_url: https://web.archive.org/web/20170811122943id_/http://magic.wizards.com/en/articles/archive/feature/grand-prix-richmond-event-information-2014-01-15
+  sha256: 52106a0a05e4517f751690651f5114f38a44075076ce1cbb534eff9bf57d1f87
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4gvz8a4s

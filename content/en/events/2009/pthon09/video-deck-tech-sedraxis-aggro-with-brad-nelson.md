@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-03 01:02:09+00'
   capture_id: 532571
   wayback_url: https://web.archive.org/web/20130703010209id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/pthon09/decktech6
+  sha256: bf91bd7d2ebfd0b273e4a41a925a57dc7529ea647387187adbd1a07a963f1e37
+- document_id: 9pkneqpe
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-sedraxis-aggro-brad-nelson-2009-06-06
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-sedraxis-aggro-brad-nelson-2009-06-06
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 01:18:17+00'
+  capture_id: 594283
+  wayback_url: https://web.archive.org/web/20211024011817id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-sedraxis-aggro-brad-nelson-2009-06-06
+  sha256: 552e6e24fa95851eef1c2c04e77068d1d23947c49115ef28dab473957676cf9c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xgvpjxxa

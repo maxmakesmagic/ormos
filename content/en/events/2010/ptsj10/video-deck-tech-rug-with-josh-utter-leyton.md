@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 08:52:23+00'
   capture_id: 548462
   wayback_url: https://web.archive.org/web/20130702085223id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsj10/videodt5
+  sha256: c801e253e50ef4e663fe9f08feb31bce2d991c0ea22f2644be7100f0886c7d94
+- document_id: t206pn0f
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-rug-josh-utter-leyton-2010-05-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-rug-josh-utter-leyton-2010-05-29
+  lang: nob
+  template: drupal
+  captured_at: '2021-05-03 16:49:12+00'
+  capture_id: 594261
+  wayback_url: https://web.archive.org/web/20210503164912id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-rug-josh-utter-leyton-2010-05-29
+  sha256: b72ab361efc490fc8dbd5970d6085c69aeab27ca140a7555d95b74fdccf916df
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: sg07vfyp

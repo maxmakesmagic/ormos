@@ -98,7 +98,7 @@ You can play any deck you have against the Face the Hydra Challenge Deck, includ
 
 The great seer Dave Guskin (actual title: experience game designer) anticipated some questions you might have about the Face the Hydra Challenge Deck and [answered them](/en/articles/feature/2013/09-16-heros-path-faq-2#challenge), as well as general [Quest #3 questions](/en/articles/feature/2013/09-16-heros-path-faq-2#hydra), in the [Hero's Path FAQ](/en/articles/feature/2013/09-16-heros-path-faq-2). 
 
-Our friends at LoadingReadyRun have also taken up the call to heroism and scouted out the hydra for you. Go (humorously) forewarned and forearmed against your own Face the Hydra challenge with "[The Trial](/en/articles/feature/2013/10-16-friday-nights-the-trial)." 
+Our friends at LoadingReadyRun have also taken up the call to heroism and scouted out the hydra for you. Go (humorously) forewarned and forearmed against your own Face the Hydra challenge with "[The Trial](/en/articles/friday-night-magic/2013/10-16-friday-nights-the-trial)."
 
 Lastly, we expect that some players will want to bring home their own copy of the Face the Hydra Challenge Deck to battle against in the future. Fortunately for you, stores will be able to sell Challenge Decks starting with the Game Day event this weekend!
 

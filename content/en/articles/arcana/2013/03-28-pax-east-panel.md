@@ -49,6 +49,16 @@ sources:
   captured_at: '2013-07-01 06:07:38+00'
   capture_id: 189516
   wayback_url: https://web.archive.org/web/20130701060738id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1199&print=true
+  sha256: f723e881ea257c39173f624ac61b45043c7fb5794248106fe746e7f6c0ab24f4
+- document_id: cnf50c5q
+  url: https://magic.wizards.com/en/articles/archive/feature/pax-east-panel-2013-03-28
+  page_key: magic.wizards.com/en/articles/archive/feature/pax-east-panel-2013-03-28
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 06:03:47+00'
+  capture_id: 654468
+  wayback_url: https://web.archive.org/web/20220818060347id_/https://magic.wizards.com/en/articles/archive/feature/pax-east-panel-2013-03-28
+  sha256: 017d7a79e1a8ba5a8760eb4ea48b7975397266d5c3c7f03a9c1a64324b54909e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vzgp1atz

@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-09-17 16:33:35+00'
   capture_id: 546290
   wayback_url: https://web.archive.org/web/20130917163335id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/video17
+  sha256: a175cd19e117eec424c3a51653f71c1e9b5f5e9fb889dc8314d3eaaac95779fd
+- document_id: hmgvjcka
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-announcing-modern-masters-2012-10-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-announcing-modern-masters-2012-10-20
+  lang: en
+  template: drupal
+  captured_at: '2022-05-29 02:29:48+00'
+  capture_id: 596706
+  wayback_url: https://web.archive.org/web/20220529022948id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-announcing-modern-masters-2012-10-20
+  sha256: 6f5e9619aaf78d454c987a1c25f43cc3871e106d6031a3d149cb22d13385297e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qjkfddpg

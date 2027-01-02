@@ -53,6 +53,16 @@ sources:
   captured_at: '2004-08-15 19:17:51+00'
   capture_id: 1950540
   wayback_url: https://web.archive.org/web/20040815191751id_/http://www.wizards.com/default.asp?x=mtgcom/daily/dm9,,ja
+  sha256: 9ef6fd2e0deeaef1d0493a66b5ad59db30384649edefce58a347f528a3d276b8
+- document_id: jmwyeatd
+  url: https://magic.wizards.com/en/articles/archive/magic-online/one-team-two-team%E2%80%A6-2004-04-06
+  page_key: magic.wizards.com/en/articles/archive/magic-online/one-team-two-team%E2%80%A6-2004-04-06
+  lang: en
+  template: drupal
+  captured_at: '2022-01-22 02:22:46+00'
+  capture_id: 803144
+  wayback_url: https://web.archive.org/web/20220122022246id_/https://magic.wizards.com/en/articles/archive/magic-online/one-team-two-team%E2%80%A6-2004-04-06
+  sha256: 993da3d2a281212276a4a74dc970b8e6a9d780c6aaff234a73bcd887a79fe2cf
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 59yfejdh

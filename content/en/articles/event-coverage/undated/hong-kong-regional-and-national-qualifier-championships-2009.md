@@ -6,7 +6,9 @@ title: Hong Kong Regional and National Qualifier Championships 2009
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/regionals/hongkong
     captured_at: '2010-01-06 18:29:33+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/hong-kong-regional-and-national-qualifier-championships-2009-2009-04-27
+    lang_detected: en
+    capture_id: 704508
+    url: https://magic.wizards.com/en/articles/archive/hong-kong-regional-and-national-qualifier-championships-2009-2009-04-27
+    captured_at: '2021-10-18 11:59:03+00'
+    rule: drupal.div_author
 sources:
 - document_id: jr7amse7
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/regionals/hongkong
@@ -25,6 +34,16 @@ sources:
   captured_at: '2010-01-06 18:29:33+00'
   capture_id: 4008166
   wayback_url: https://web.archive.org/web/20100106182933id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/regionals/hongkong
+  sha256: 5187fa2fb0feacb8b2e830d77e52fcd33ea499ce8d6def7f372a2b4db6120fa3
+- document_id: dd3f08x6
+  url: https://magic.wizards.com/en/articles/archive/hong-kong-regional-and-national-qualifier-championships-2009-2009-04-27
+  page_key: magic.wizards.com/en/articles/archive/hong-kong-regional-and-national-qualifier-championships-2009-2009-04-27
+  lang: en
+  template: drupal
+  captured_at: '2021-10-18 11:59:03+00'
+  capture_id: 704508
+  wayback_url: https://web.archive.org/web/20211018115903id_/https://magic.wizards.com/en/articles/archive/hong-kong-regional-and-national-qualifier-championships-2009-2009-04-27
+  sha256: 4c3245bc41d236df567cabc2ea96c1a9e0580b20486dc4e8b07ec78018f1f569
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jr7amse7

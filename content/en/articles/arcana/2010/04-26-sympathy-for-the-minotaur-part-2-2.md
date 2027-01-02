@@ -126,4 +126,4 @@ Tethered by a Kor, to a Kor, and impaled by his own sword being ridden, like a s
 
 [Smite](https://web.archive.org/web/20100426000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smite) | Illustration by [Cyril Van Der Haegen](https://web.archive.org/web/20100426000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Cyril%20Van%20Der%20Haegen%22%5D)
 
-O, [woe is the minotaur](/en/articles/feature/2009/06-23-sympathy-for-the-minotaur).
+O, [woe is the minotaur](/en/articles/arcana/2009/06-23-sympathy-for-the-minotaur).

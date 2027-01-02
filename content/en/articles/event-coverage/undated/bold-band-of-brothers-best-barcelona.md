@@ -164,7 +164,7 @@ Streaming video coverage of Grand Prix Barcelona provided by Matej Zatlkaj, Pro 
     [Day 1 Blog](https://web.archive.org/web/20170802165423/http://magic.wizards.com/en/articles/archive/event-coverage/day-1-coverage-grand-prix-barcelona-2014-03-01)
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2013/12-04-grand-prix-barcelona-event-information-2): Fact Sheet
+    [Info](/en/articles/feature/2013/12-04-grand-prix-barcelona-event-information): Fact Sheet
 
 ## pairings, results, standings
 

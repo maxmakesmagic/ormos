@@ -179,7 +179,7 @@ Patrick B Cox, 2-0
     [Day 1 Blog](https://web.archive.org/web/20170721050427/http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-denver-2013-day-1-coverage-2013-01-05)
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2012/11-05-grand-prix-denver-event-information-2): Fact Sheet
+    [Info](/en/articles/feature/2012/11-05-grand-prix-denver-event-information): Fact Sheet
 
 ## INFORMATION
 

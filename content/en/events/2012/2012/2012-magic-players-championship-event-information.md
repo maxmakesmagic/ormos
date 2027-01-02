@@ -3,7 +3,7 @@ id: sgjz9k28
 kind: event
 lang: en
 title: 2012 Magic Players Championship Event Information
-published: null
+published: '2012-08-29'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/playerschamp/2012/info
     captured_at: '2014-04-19 17:31:33+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/info-event-information-2012-08-29
+    lang_detected: en
+    capture_id: 437881
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/info-event-information-2012-08-29
+    captured_at: '2022-08-10 05:59:47+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: sgjz9k28
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/playerschamp/2012/info
@@ -33,6 +40,16 @@ sources:
   captured_at: '2014-04-19 17:31:33+00'
   capture_id: 4004088
   wayback_url: https://web.archive.org/web/20140419173133id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/playerschamp/2012/info
+  sha256: 69775a449759517115f54ed8da4d90ee3b7fc9d595a56c154424507696fd4632
+- document_id: w2excqxn
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/info-event-information-2012-08-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/info-event-information-2012-08-29
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 05:59:47+00'
+  capture_id: 437881
+  wayback_url: https://web.archive.org/web/20220810055947id_/https://magic.wizards.com/en/articles/archive/event-coverage/info-event-information-2012-08-29
+  sha256: 009036d9b50590407736664b4e18ec6561a5d3a6a678d31ad0a2727464c80be8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: sgjz9k28
@@ -68,7 +85,7 @@ The official Twitter hashtag for the 2012 **Magic** Players Championship is [#mt
 
 ### Media Requests
 
-Please send an email to press@wizards.com if you wish to set up a media credential for the 2012 **Magic** Players Championship. Wizards of the Coast asks that all media requests be submitted by August 15 (two weeks prior to the event). Requests made after that date, including requests made on-site, may be denied.
+Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a media credential for the 2012 **Magic** Players Championship. Wizards of the Coast asks that all media requests be submitted by August 15 (two weeks prior to the event). Requests made after that date, including requests made on-site, may be denied.
 
 ### Event Location
 

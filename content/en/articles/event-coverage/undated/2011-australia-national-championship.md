@@ -6,7 +6,9 @@ title: 2011 Australia National Championship
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/tcg/nationals/australia
     captured_at: '2013-06-30 04:29:42+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/2011-australia-national-championship-2009-04-06
+    lang_detected: en
+    capture_id: 600674
+    url: https://magic.wizards.com/en/articles/archive/feature/2011-australia-national-championship-2009-04-06
+    captured_at: '2021-10-23 20:03:24+00'
+    rule: drupal.div_author
 sources:
 - document_id: bce7x6gm
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/tcg/nationals/australia
@@ -25,6 +34,16 @@ sources:
   captured_at: '2013-06-30 04:29:42+00'
   capture_id: 4006270
   wayback_url: https://web.archive.org/web/20130630042942id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/tcg/nationals/australia
+  sha256: 6e640b2133205a93f107e76c8eff998eeb8e88c92bc3ac079580b8187c219ad6
+- document_id: 2s0b5h5c
+  url: https://magic.wizards.com/en/articles/archive/feature/2011-australia-national-championship-2009-04-06
+  page_key: magic.wizards.com/en/articles/archive/feature/2011-australia-national-championship-2009-04-06
+  lang: en
+  template: drupal
+  captured_at: '2021-10-23 20:03:24+00'
+  capture_id: 600674
+  wayback_url: https://web.archive.org/web/20211023200324id_/https://magic.wizards.com/en/articles/archive/feature/2011-australia-national-championship-2009-04-06
+  sha256: abd8cf088f74e13327cb810a0954278affe54fdc6a0f580ad8dd3bfc812af3c5
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bce7x6gm

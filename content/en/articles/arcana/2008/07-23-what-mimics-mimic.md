@@ -41,6 +41,24 @@ sources:
   captured_at: '2021-10-20 16:24:56+00'
   capture_id: 1242137
   wayback_url: https://web.archive.org/web/20211020162456id_/https://magic.wizards.com/en/articles/archive/what-mimics-mimic-2008-07-23
+  sha256: 3921cced5590199bc92d7dcfdb8324a7212c7becfffdcfb3d757c5f121cd90bf
+- document_id: rjganh6n
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1639
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1639
+  lang: en
+  template: aspx
+  captured_at: '2009-06-04 07:31:49+00'
+  capture_id: 750756
+  wayback_url: https://web.archive.org/web/20090604073149id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1639
+  sha256: c263d72fd757cfe0b19df9aff5ecbb34e50695c7bd84892d602297b469d97288
+- document_id: rjganh6n
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1639,0
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1639
+  lang: en
+  template: classic_asp
+  captured_at: '2008-08-16 16:17:19+00'
+  capture_id: 1860787
+  wayback_url: https://web.archive.org/web/20080816161719id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1639,0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cfa43z5t

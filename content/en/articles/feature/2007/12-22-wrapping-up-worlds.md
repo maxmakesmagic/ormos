@@ -78,7 +78,7 @@ render_recovery: []
 ---
 <div class="drop-cap">
 
-As the calendar heads deeper into December, it's time to say goodbye to the 2007 Pro Tour season. The [World Championships](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds-3) wrapped up an exciting season of new players breaking through for Pro Tour glory, established players tasting major victory for the first time, and a Hall of Famer having the best season of his illustrious career.
+As the calendar heads deeper into December, it's time to say goodbye to the 2007 Pro Tour season. The [World Championships](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds) wrapped up an exciting season of new players breaking through for Pro Tour glory, established players tasting major victory for the first time, and a Hall of Famer having the best season of his illustrious career.
 
 </div>
 

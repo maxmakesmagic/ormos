@@ -8,7 +8,7 @@ column_slug: null
 column: null
 authors: []
 event_code: sapporo02
-translation_of: ksgxzp94
+translation_of: gdn97rn9
 detected_lang: ja
 metadata_evidence:
   title:

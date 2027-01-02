@@ -40,6 +40,33 @@ sources:
   captured_at: '2013-07-01 05:17:18+00'
   capture_id: 537997
   wayback_url: https://web.archive.org/web/20130701051718id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/video3
+  sha256: 5bc4fea1066bd522f97574719305c548fb360e46a68b6b32b3ce241b08496cc2
+- document_id: wj16w527
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-magic-2012-card-previews-2011-06-10-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-magic-2012-card-previews-2011-06-10-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-19 13:32:29+00'
+  capture_id: 597183
+  wayback_url: https://web.archive.org/web/20220119133229id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-magic-2012-card-previews-2011-06-10-0
+  sha256: d6d507135311d211cadb538b1d58c760563a48eb733cfb8c1fe5857d7ebfaa24
+- document_id: xaj2gs1h
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-magic-2012-card-previews-2011-06-09
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-magic-2012-card-previews-2011-06-09
+  lang: en
+  template: drupal
+  captured_at: '2022-01-20 00:04:10+00'
+  capture_id: 597175
+  wayback_url: https://web.archive.org/web/20220120000410id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-magic-2012-card-previews-2011-06-09
+  sha256: 6278c96019a4a4b8a09531ed1a6cc2d9fa81c52cebb30e273962d0d9ede4fe09
+- document_id: xaj2gs1h
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/video-feature-magic-2012-card-previews-2011-06-10
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-magic-2012-card-previews-2011-06-10
+  lang: en
+  template: drupal
+  captured_at: '2015-10-20 02:03:45+00'
+  capture_id: 597176
+  wayback_url: https://web.archive.org/web/20151020020345id_/http://magic.wizards.com/en/articles/archive/event-coverage/video-feature-magic-2012-card-previews-2011-06-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5qdzaq8f

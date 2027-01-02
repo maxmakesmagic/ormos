@@ -52,6 +52,24 @@ sources:
   captured_at: '2014-06-03 00:14:51+00'
   capture_id: 601679
   wayback_url: https://web.archive.org/web/20140603001451id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/301wtp
+  sha256: 0c76103591e50b690465023cb72891960536a24d0a22b24b4d0d21d982948343
+- document_id: j1bw182e
+  url: https://magic.wizards.com/en/articles/archive/making-magic/walking-planes-tilt-2014-05-30
+  page_key: magic.wizards.com/en/articles/archive/making-magic/walking-planes-tilt-2014-05-30
+  lang: en
+  template: drupal
+  captured_at: '2022-09-29 20:36:41+00'
+  capture_id: 935276
+  wayback_url: https://web.archive.org/web/20220929203641id_/https://magic.wizards.com/en/articles/archive/making-magic/walking-planes-tilt-2014-05-30
+  sha256: 2b58271038f6b0ffb401543e74cf350cf8cd79b2119592e1b23d10e869a9f4bb
+- document_id: w4f3a5w2
+  url: https://magic.wizards.com/en/articles/archive/walking-planes/walking-planes-tilt-2014-05-30
+  page_key: magic.wizards.com/en/articles/archive/walking-planes/walking-planes-tilt-2014-05-30
+  lang: en
+  template: drupal
+  captured_at: '2022-01-20 15:10:15+00'
+  capture_id: 1229095
+  wayback_url: https://web.archive.org/web/20220120151015id_/https://magic.wizards.com/en/articles/archive/walking-planes/walking-planes-tilt-2014-05-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: d7pnyd1e

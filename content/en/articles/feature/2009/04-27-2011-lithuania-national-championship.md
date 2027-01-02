@@ -49,6 +49,16 @@ sources:
   captured_at: '2022-05-21 04:15:54+00'
   capture_id: 600732
   wayback_url: https://web.archive.org/web/20220521041554id_/https://magic.wizards.com/en/articles/archive/feature/2011-lithuania-national-championship-2009-04-27
+  sha256: 5a1f37e6363cde43f40af27411ed0bafdde2df3c80f422bf01e0eb073674bed0
+- document_id: 7nzz09wv
+  url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/lithuania
+  page_key: wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/lithuania
+  lang: en
+  template: aspx
+  captured_at: '2013-06-15 20:28:33+00'
+  capture_id: 4007266
+  wayback_url: https://web.archive.org/web/20130615202833id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/lithuania
+  sha256: dae44a28b77e9843baabfd2aca4685beec38c138ffb286b916678eb5301bf375
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f1ndw933
@@ -69,7 +79,7 @@ The **Magic: the Gathering** Lithuania National Championship is National Champio
 
 ### Contact information
 
-**Email**: kaupo@procard.ee  
+**Email**: <a href="mailto:" data-archived-email="kaupo@procard.ee">kaupo@procard.ee</a>
 **Telephone**: +37256702568  
 **Website**: [www.zaisk.lt](http://www.zaisk.lt/)
 

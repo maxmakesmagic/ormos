@@ -3,7 +3,7 @@ id: cs0qhb87
 kind: event
 lang: en
 title: Round 3 Standings
-published: null
+published: '2006-06-16'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/stand3
     captured_at: '2014-01-03 01:10:01+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-3-standings-2006-06-16
+    lang_detected: en
+    capture_id: 528069
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-3-standings-2006-06-16
+    captured_at: '2022-05-25 03:20:24+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: cs0qhb87
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/stand3
@@ -33,6 +40,7 @@ sources:
   captured_at: '2014-01-03 01:10:01+00'
   capture_id: 1093612
   wayback_url: https://web.archive.org/web/20140103011001id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/stand3
+  sha256: 7368eac9fced496c4d9c033e537c703c34687fb443a593ca23ae877efa218b44
 - document_id: cs0qhb87
   url: http://www.wizards.com/default.asp?x=mtgevent/ptcha06/stand3
   page_key: wizards.com/default.asp?x=mtgevent/ptcha06/stand3
@@ -41,6 +49,15 @@ sources:
   captured_at: '2007-09-14 23:18:29+00'
   capture_id: 2092208
   wayback_url: https://web.archive.org/web/20070914231829id_/http://www.wizards.com/default.asp?x=mtgevent/ptcha06/stand3
+- document_id: qjc984v0
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-3-standings-2006-06-16
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-3-standings-2006-06-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 03:20:24+00'
+  capture_id: 528069
+  wayback_url: https://web.archive.org/web/20220525032024id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-standings-2006-06-16
+  sha256: dc4f8baa1ae3e5c5f0db16bfc4e361ca65f0986f7a66b1ef9822f9a1d3bba3f4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cs0qhb87

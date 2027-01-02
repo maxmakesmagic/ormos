@@ -109,7 +109,7 @@ render_recovery: []
 
     *by Event Coverage Staff*
 
-*   [Day1 Coverage](/ja/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships-day-1)
+*   [Day1 Coverage](/ja/events/2008/worlds08/japanese-coverage-of-the-2008-magic-world-championships-day-1)
 
     *by Event Coverage Staff*
 

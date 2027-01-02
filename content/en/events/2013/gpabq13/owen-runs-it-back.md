@@ -40,6 +40,7 @@ sources:
   captured_at: '2014-02-18 20:26:19+00'
   capture_id: 399333
   wayback_url: https://web.archive.org/web/20140218202619id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpabq13/welcome
+  sha256: 04a5c5b51a535357fee8f317e3b6bf389c396042e31106395a23cd8ba822fc93
 - document_id: vz3m1thy
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtg/daily/eventcoverage/gpabq13/welcome
   page_key: wizards.com/magic/magazine/events.aspx?x=mtg/daily/eventcoverage/gpabq13/welcome
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-12-04 10:03:24+00'
   capture_id: 987409
   wayback_url: https://web.archive.org/web/20131204100324id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtg/daily/eventcoverage/gpabq13/welcome
+- document_id: 53v6zcde
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/owen-runs-it-back-2013-11-20
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/owen-runs-it-back-2013-11-20
+  lang: en
+  template: drupal
+  captured_at: '2022-01-24 04:33:41+00'
+  capture_id: 279915
+  wayback_url: https://web.archive.org/web/20220124043341id_/https://magic.wizards.com/en/articles/archive/daily-deck/owen-runs-it-back-2013-11-20
+  sha256: 556ab7d311e04473d99da1a94e147495197cbca263126cd1e72cdf5210448ec7
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vz3m1thy
@@ -249,7 +259,7 @@ The last spell has been cast, the last attack declared, and history has been mad
    
   
 
-*   ### Top 8 Undefeated Decklists
+*   ### <span id="0"></span>Top 8 Undefeated Decklists
 
     *by Event Coverage Staff*
   

@@ -48,6 +48,16 @@ sources:
   captured_at: '2011-05-29 07:58:45+00'
   capture_id: 390589
   wayback_url: https://web.archive.org/web/20110529075845id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/650
+  sha256: 7928130464b215a79e34cf46c4838bac111e2c2545b092420d359cae81712a4c
+- document_id: p6bv1nvm
+  url: https://magic.wizards.com/en/articles/archive/feature/mono-white-quest-2011-02-18
+  page_key: magic.wizards.com/en/articles/archive/feature/mono-white-quest-2011-02-18
+  lang: en
+  template: drupal
+  captured_at: '2021-03-03 14:53:48+00'
+  capture_id: 648837
+  wayback_url: https://web.archive.org/web/20210303145348id_/https://magic.wizards.com/en/articles/archive/feature/mono-white-quest-2011-02-18
+  sha256: fef67a96ae30865d40ad3405dc18fb4de6bfc3f31a40dd0d1cf03adc5a860238
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zj986ef7

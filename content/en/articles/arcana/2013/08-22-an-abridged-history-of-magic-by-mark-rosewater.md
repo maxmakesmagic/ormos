@@ -49,6 +49,16 @@ sources:
   captured_at: '2014-04-09 02:01:25+00'
   capture_id: 341600
   wayback_url: https://web.archive.org/web/20140409020125id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1304
+  sha256: 9b11d106194888ff7157be1f9f54129aaf4e4fbfc29b169026160bc4f70a2a91
+- document_id: evhrhwwn
+  url: https://magic.wizards.com/en/articles/archive/arcana/abridged-history-magic-mark-rosewater-2013-08-22
+  page_key: magic.wizards.com/en/articles/archive/arcana/abridged-history-magic-mark-rosewater-2013-08-22
+  lang: en
+  template: drupal
+  captured_at: '2022-06-27 18:40:34+00'
+  capture_id: 146742
+  wayback_url: https://web.archive.org/web/20220627184034id_/https://magic.wizards.com/en/articles/archive/arcana/abridged-history-magic-mark-rosewater-2013-08-22
+  sha256: 2ff101ecce9cf43e3003eb0cc99b13db4467433aa88d63d5a3730eeab6141b50
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: erv330fv

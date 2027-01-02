@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-06-29 19:45:53+00'
   capture_id: 548431
   wayback_url: https://web.archive.org/web/20130629194553id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsj10/videodt1
+  sha256: 4d0b4c652dd85cbd37eb7c44acbc4319677c6e032ee948570b1e65866ddab6b8
+- document_id: 93rfytj9
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-next-level-bant-tom-martell-standard-2010-05-28-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-next-level-bant-tom-martell-standard-2010-05-28-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 07:43:00+00'
+  capture_id: 594187
+  wayback_url: https://web.archive.org/web/20220520074300id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-next-level-bant-tom-martell-standard-2010-05-28-0
+  sha256: a25826a7a673079d17d9fabcde90ec1380880912d8fdf106787da79db04f7abc
+- document_id: wvkywat8
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-next-level-bant-tom-martell-standard-2010-05-28
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-next-level-bant-tom-martell-standard-2010-05-28
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 16:49:56+00'
+  capture_id: 594185
+  wayback_url: https://web.archive.org/web/20210503164956id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-next-level-bant-tom-martell-standard-2010-05-28
+  sha256: 60a1ccc4dcdc1766cd10be83c2b58090ef1aec5569a0f5a1c3ef1e83b39c5505
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wbnyn6bn

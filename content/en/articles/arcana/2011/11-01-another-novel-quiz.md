@@ -70,7 +70,7 @@ render_recovery: []
 ---
 <div class="drop-cap">
 
-It's time for another novel quiz! In case you've forgotten (which would be completely understandable, since the only other time we've done this was [in 2009](/en/articles/arcana/2009/01-20-novel-quiz-2)), this is where we show the opening passages from a variety of **Magic** novels and you guess which novel each one came from.
+It's time for another novel quiz! In case you've forgotten (which would be completely understandable, since the only other time we've done this was [in 2009](/en/articles/arcana/2009/01-20-novel-quiz)), this is where we show the opening passages from a variety of **Magic** novels and you guess which novel each one came from.
 
 </div>
 

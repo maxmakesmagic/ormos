@@ -6,7 +6,9 @@ title: Grand Prix Milan Event Information
 published: '2011-07-06'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: milan11
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/milan11
     captured_at: '2013-07-01 16:17:13+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-milan-event-information-2011-07-06
+    lang_detected: en
+    capture_id: 631369
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-milan-event-information-2011-07-06
+    captured_at: '2021-10-24 17:05:13+00'
+    rule: drupal.div_author
 sources:
 - document_id: esr545cf
   url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/milan11
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-01 16:17:13+00'
   capture_id: 4002583
   wayback_url: https://web.archive.org/web/20130701161713id_/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/milan11
+  sha256: 7b4aafd2442319df0423f5b94df1f384390ff8a492388cb17c7c0ec891ea2ad5
 - document_id: esr545cf
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/milan11
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/event/grandprix/milan11
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-06-30 14:55:59+00'
   capture_id: 721794
   wayback_url: https://web.archive.org/web/20130630145559id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/milan11
+- document_id: ckcg3w65
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-milan-event-information-2011-07-06
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-milan-event-information-2011-07-06
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 17:05:13+00'
+  capture_id: 631369
+  wayback_url: https://web.archive.org/web/20211024170513id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-milan-event-information-2011-07-06
+  sha256: bae6b691751795131d642900ae9ddf79181d78f174868b94824f2ec56699d855
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: esr545cf

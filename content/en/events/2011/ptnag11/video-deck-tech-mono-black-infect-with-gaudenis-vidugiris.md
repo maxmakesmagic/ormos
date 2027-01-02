@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-07-01 05:58:53+00'
   capture_id: 537947
   wayback_url: https://web.archive.org/web/20130701055853id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/video13
+  sha256: 779e61e57b5d2f46dd7d1cc58d1b70cf6b147d0f631eb4de32293d2c37ce6378
+- document_id: srx9k9nf
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-black-infect-gaudenis-vidugiris-2011-06-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-black-infect-gaudenis-vidugiris-2011-06-11
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 00:30:38+00'
+  capture_id: 594087
+  wayback_url: https://web.archive.org/web/20220817003038id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-black-infect-gaudenis-vidugiris-2011-06-11
+  sha256: 9fb45aa739e9218c41ff728bc72e66da88d85747c401f2799107888794ecc95c
+- document_id: drfv55gp
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-black-infect-gaudenis-vidugiris-2011-06-11-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-black-infect-gaudenis-vidugiris-2011-06-11-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 17:16:36+00'
+  capture_id: 594094
+  wayback_url: https://web.archive.org/web/20220117171636id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-black-infect-gaudenis-vidugiris-2011-06-11-0
+  sha256: 27a63638f8e08294efdbd862fd7966751778d820b8f35bab1f3e96eaf9449d21
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6jzf9wsa

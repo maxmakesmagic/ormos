@@ -49,6 +49,16 @@ sources:
   captured_at: '2013-05-11 10:32:22+00'
   capture_id: 334134
   wayback_url: https://web.archive.org/web/20130511103222id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1082
+  sha256: b8a85ba486eaf5e0a218a7d4e8fdcb8208841ea75e365859c7be91e66770d1bf
+- document_id: d7pdfhkr
+  url: https://magic.wizards.com/en/articles/archive/feature/where-law-made-2012-10-16
+  page_key: magic.wizards.com/en/articles/archive/feature/where-law-made-2012-10-16
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 12:42:00+00'
+  capture_id: 692734
+  wayback_url: https://web.archive.org/web/20220629124200id_/https://magic.wizards.com/en/articles/archive/feature/where-law-made-2012-10-16
+  sha256: 4ac5d594aa06d64a4972013e3a870c03e69c819aa1277cfafd36971a3a66091f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3kdvj7tn

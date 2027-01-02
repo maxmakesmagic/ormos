@@ -40,6 +40,7 @@ sources:
   captured_at: '2013-06-28 15:12:54+00'
   capture_id: 1100011
   wayback_url: https://web.archive.org/web/20130628151254id_/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptgen07/video
+  sha256: cde8b9b2adbc403be1c9b2d30ae36aa554659890f305d0c2584765ef357f1983
 - document_id: gvzywq9s
   url: http://www.wizards.com/default.asp?x=mtgevent/ptgen07/video
   page_key: wizards.com/default.asp?x=mtgevent/ptgen07/video
@@ -48,6 +49,15 @@ sources:
   captured_at: '2007-02-19 22:25:30+00'
   capture_id: 2094647
   wayback_url: https://web.archive.org/web/20070219222530id_/http://www.wizards.com/default.asp?x=mtgevent/ptgen07/video
+- document_id: b5skqrzt
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-geneva-video-2007-02-09
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/pro-tour-geneva-video-2007-02-09
+  lang: en
+  template: drupal
+  captured_at: '2022-08-11 15:33:18+00'
+  capture_id: 467977
+  wayback_url: https://web.archive.org/web/20220811153318id_/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-geneva-video-2007-02-09
+  sha256: 4076ae7bae2308c708676858f2f1ba693f6dd0df732c038552636f6374a3e33e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gvzywq9s

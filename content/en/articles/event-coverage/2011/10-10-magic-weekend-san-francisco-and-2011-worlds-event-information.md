@@ -6,7 +6,9 @@ title: Magic Weekend San Francisco and 2011 Worlds Event Information
 published: '2011-10-10'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -23,6 +25,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=events/magic/worlds
     captured_at: '2014-01-15 00:49:59+00'
     rule: aspx.byline_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/magic-weekend-san-francisco-and-2011-worlds-event-information-2011-10-10
+    lang_detected: en
+    capture_id: 644091
+    url: https://magic.wizards.com/en/articles/archive/feature/magic-weekend-san-francisco-and-2011-worlds-event-information-2011-10-10
+    captured_at: '2021-05-03 08:37:38+00'
+    rule: drupal.div_author
 sources:
 - document_id: smw7esrn
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=events/magic/worlds
@@ -32,6 +41,16 @@ sources:
   captured_at: '2014-01-15 00:49:59+00'
   capture_id: 3999623
   wayback_url: https://web.archive.org/web/20140115004959id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=events/magic/worlds
+  sha256: 66bc24290e6831d3a1ade85ed0d53827e3c8208d62794aa8fe46785e56be7df8
+- document_id: v9yre1xt
+  url: https://magic.wizards.com/en/articles/archive/feature/magic-weekend-san-francisco-and-2011-worlds-event-information-2011-10-10
+  page_key: magic.wizards.com/en/articles/archive/feature/magic-weekend-san-francisco-and-2011-worlds-event-information-2011-10-10
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 08:37:38+00'
+  capture_id: 644091
+  wayback_url: https://web.archive.org/web/20210503083738id_/https://magic.wizards.com/en/articles/archive/feature/magic-weekend-san-francisco-and-2011-worlds-event-information-2011-10-10
+  sha256: 6f6e287afb422d45e2cb01680d54c5a0ed1c91787d5ce96b59efe392837d76b0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: smw7esrn
@@ -84,7 +103,7 @@ Wednesday, November 16: 2 p.m. - 10 p.m.
 
  
 
-### Public Events
+### <span id="publicevents"></span>Public Events
 
 Looking for the ultimate **Magic** experience? Get yourself to **Magic** Weekend San Francisco and take part in one of the many events open to the public. Standard, Modern, Extended, Booster Draft, Sealed Deck, Legacy, Vintage, Two-Headed Giant, Commander, **Magic Online** Phantom Drafts...it's all here! These events feature prizes such as airfare and invitations to Pro Tour *Dark Ascension* in Honolulu, foil versions of every card legal in Standard, iPad® devices, all four *From the Vault* sets, an Xbox® 360 Game System, uncut foil card sheets, and more. The biggest **Magic** weekend of the year kicks off in style Wednesday night with 8-player single elimination events from 2 p.m . to 9 p.m.—all Booster Drafts are $10 and Constructed events are $5 (while supplies last)! 
 
@@ -180,8 +199,8 @@ This year's **Magic: The Gathering** World Championships will be held in the For
 **Key Transportation Information**  
  **Bay Area-wide**: [www.511.org](http://www.511.org/) or call 817-1717 or 511 from any area code  
 **East Bay BART**: [www.bart.gov](http://www.bart.gov/) / (510) 465-2278  
-**North Bay Golden Gate Transit**:  [www.goldengate.org](http://www.goldengate.org/) / (415) 455-2000  
-**Peninsula/South Bay CalTrain**:  [www.caltrain.com](http://www.caltrain.com/) / (800) 660-4287  
+**North Bay Golden Gate Transit**:  [www.goldengate.org](http://www.goldengate.org/) / (415) 455-2000
+**Peninsula/South Bay CalTrain**:  [www.caltrain.com](http://www.caltrain.com/) / (800) 660-4287
 **San Francisco MUNI**:  [www.sfmuni.com](http://www.sfmuni.com/) / (415) 673-6864
 
   
@@ -224,7 +243,7 @@ Dive in to volumes of **Magic** history by reading in-depth coverage from past W
 *   [2010](/en/events/2010/worlds10/theres-no-jace-like-guillaume): There's No Jace Like Guillaume
 *   [2009](/en/events/2009/worlds09/all-roads-lead-to-victory-for-coimbra-china): All Roads Lead to Victory for Coimbra, China
 *   [2008](/en/events/2008/worlds08/malin-team-usa-crowned-kings-of-magic): Malin, USA Crowned Kings of **Magic**
-*   [2007](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds-3): Peleg, Swiss Take Home World Titles
+*   [2007](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds): Peleg, Swiss Take Home World Titles
 *   [2006](/en/events/2006/worlds06/mihara-dutch-crowned-world-champions): Mihara, Dutch Crowned World Champions
 *   [2005](/en/events/2005/worlds05/worlds-2005-japans-crowning-achievement): Japan's Crowning Achievement
 *   [2003-04](/en/events/2004/worlds04/nuijten-nassif-dominate-worlds): Nuijten, Nassif dominate Worlds

@@ -49,6 +49,16 @@ sources:
   captured_at: '2016-07-30 04:14:51+00'
   capture_id: 621442
   wayback_url: https://web.archive.org/web/20160730041451id_/http://magic.wizards.com/en/articles/archive/feature/dream-jobs-open-now-2007-06-20
+  sha256: fd204809cf162a653cdc311cd5ea29d054f894bdb02686ff947631c3a70ccb7d
+- document_id: 7mccpp91
+  url: http://www.wizards.com/default.asp?x=mtgcom/feature/jobs
+  page_key: wizards.com/default.asp?x=mtgcom/feature/jobs
+  lang: en
+  template: classic_asp
+  captured_at: '2007-10-10 01:51:30+00'
+  capture_id: 2024491
+  wayback_url: https://web.archive.org/web/20071010015130id_/http://www.wizards.com/default.asp?x=mtgcom/feature/jobs
+  sha256: aeaf1ef75692ac519d26c37821117564cfcff939032705e745b65b6188b8c6ee
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jgtt2cc9

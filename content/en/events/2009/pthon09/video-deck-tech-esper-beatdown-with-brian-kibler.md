@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 11:55:03+00'
   capture_id: 532551
   wayback_url: https://web.archive.org/web/20130702115503id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/pthon09/decktech4
+  sha256: 17cc0303d4a6ff2f9560c56b83eecbb267819444b2eac73404ab46bb1a7e5a2f
+- document_id: s98r09ej
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-esper-beatdown-brian-kibler-2009-06-05
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-esper-beatdown-brian-kibler-2009-06-05
+  lang: en
+  template: drupal
+  captured_at: '2017-10-29 04:36:18+00'
+  capture_id: 593882
+  wayback_url: https://web.archive.org/web/20171029043618id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-esper-beatdown-brian-kibler-2009-06-05
+  sha256: 5d0f2028f37084007c29e48ba5c3e31557c07613481b19136829949bf0f0002c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cwrejf1k

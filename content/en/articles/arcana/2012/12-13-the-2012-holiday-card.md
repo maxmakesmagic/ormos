@@ -49,6 +49,16 @@ sources:
   captured_at: '2013-09-07 08:02:53+00'
   capture_id: 334756
   wayback_url: https://web.archive.org/web/20130907080253id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1124
+  sha256: 227324bb1e967cbbee9bd49434634a7414b7b8051130518af73229ac017180d2
+- document_id: 6r921zr1
+  url: https://magic.wizards.com/en/articles/archive/feature/2012-holiday-card-2012-12-13
+  page_key: magic.wizards.com/en/articles/archive/feature/2012-holiday-card-2012-12-13
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 05:10:05+00'
+  capture_id: 600847
+  wayback_url: https://web.archive.org/web/20220818051005id_/https://magic.wizards.com/en/articles/archive/feature/2012-holiday-card-2012-12-13
+  sha256: 54d49365d586620e35c1307b6be2c6d18a724699698e1cb11ad773fa34e46bff
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: annhed7n

@@ -6,7 +6,9 @@ title: 2011 Hong Kong/Macau National Championship
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/hongkong
     captured_at: '2013-06-15 20:42:03+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/2011-hong-kongmacau-national-championship-2009-04-27
+    lang_detected: en
+    capture_id: 600725
+    url: https://magic.wizards.com/en/articles/archive/feature/2011-hong-kongmacau-national-championship-2009-04-27
+    captured_at: '2022-05-25 16:58:53+00'
+    rule: drupal.div_author
 sources:
 - document_id: 28nf24zz
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/hongkong
@@ -25,6 +34,16 @@ sources:
   captured_at: '2013-06-15 20:42:03+00'
   capture_id: 4006985
   wayback_url: https://web.archive.org/web/20130615204203id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/hongkong
+  sha256: 28fcf6d81ff63c85f97673eab670e9f1d005e535843fd4f2afce9d482a9d2a5c
+- document_id: 9k84vrkc
+  url: https://magic.wizards.com/en/articles/archive/feature/2011-hong-kongmacau-national-championship-2009-04-27
+  page_key: magic.wizards.com/en/articles/archive/feature/2011-hong-kongmacau-national-championship-2009-04-27
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 16:58:53+00'
+  capture_id: 600725
+  wayback_url: https://web.archive.org/web/20220525165853id_/https://magic.wizards.com/en/articles/archive/feature/2011-hong-kongmacau-national-championship-2009-04-27
+  sha256: 2922e0b2e1a9264c99b4e110990470b972e0a3fa020c5a6c1cdfd1674c9bde4c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 28nf24zz

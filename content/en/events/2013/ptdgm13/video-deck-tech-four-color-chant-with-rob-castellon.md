@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-09 09:06:25+00'
   capture_id: 528184
   wayback_url: https://web.archive.org/web/20130609090625id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/video9
+  sha256: 285aa06ecc512f31097cee6dc09b1126448c3d3666b000fafdc24e63958ab502
+- document_id: 9apt66z8
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-four-color-chant-rob-castellon-2013-05-18
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-four-color-chant-rob-castellon-2013-05-18
+  lang: en
+  template: drupal
+  captured_at: '2021-10-23 18:43:16+00'
+  capture_id: 593952
+  wayback_url: https://web.archive.org/web/20211023184316id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-four-color-chant-rob-castellon-2013-05-18
+  sha256: ae180096ebe3400bad13d86ca5030750ee9b38fdecbd42daebefb2117f7da465
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4fek53bh

@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-07 10:32:40+00'
   capture_id: 530297
   wayback_url: https://web.archive.org/web/20130707103240id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/videodt8
+  sha256: c47127fa5d85aff7b604faaa6ea62b52365391549ecb03e85f36f7f74ef33450
+- document_id: ehxj02s4
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-spirit-delver-jon-finkel-2012-02-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-spirit-delver-jon-finkel-2012-02-11
+  lang: en
+  template: drupal
+  captured_at: '2022-10-02 13:00:03+00'
+  capture_id: 594316
+  wayback_url: https://web.archive.org/web/20221002130003id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-spirit-delver-jon-finkel-2012-02-11
+  sha256: 6f5b681b86aadffb984df3c777445bbdfa1b224e0e32744685f8ece05f18c377
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: srd4rjzy

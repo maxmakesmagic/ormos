@@ -148,7 +148,7 @@ Xu Bin, 2-0
     [Info](/en/articles/event-coverage/2011/07-01-china-national-championship-player-list): Player List
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2009/05-13-2011-china-nationals-fact-sheet): Fact Sheet
+    [Info](/en/articles/event-coverage/undated/2011-china-nationals-fact-sheet): Fact Sheet
 
 ## INFORMATION
 

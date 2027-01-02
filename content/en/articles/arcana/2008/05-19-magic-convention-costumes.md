@@ -49,6 +49,16 @@ sources:
   captured_at: '2013-09-20 19:52:55+00'
   capture_id: 748994
   wayback_url: https://web.archive.org/web/20130920195255id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1593
+  sha256: e5b0ff173dbc067ae7de0fd24acda29a2469a38ab7640e7bfff66e30e896097a
+- document_id: mnktvv19
+  url: https://magic.wizards.com/en/articles/archive/magic-convention-costumes-2008-05-19
+  page_key: magic.wizards.com/en/articles/archive/magic-convention-costumes-2008-05-19
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 05:09:49+00'
+  capture_id: 763253
+  wayback_url: https://web.archive.org/web/20211028050949id_/https://magic.wizards.com/en/articles/archive/magic-convention-costumes-2008-05-19
+  sha256: f9233a31bfff1bab90995dd4bc1f181645d0ebc52bfd9d80517b02b9b8a3a2eb
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dnfrbaen

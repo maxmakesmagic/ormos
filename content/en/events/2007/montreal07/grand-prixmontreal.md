@@ -3,10 +3,12 @@ id: 9pr0pyv9
 kind: event
 lang: en
 title: Grand Prix–Montreal
-published: null
+published: '2006-12-18'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: montreal07
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/montreal07
     captured_at: '2013-07-07 11:34:34+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/grand-prix%E2%80%93montreal-2006-12-18
+    lang_detected: en
+    capture_id: 700349
+    url: https://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93montreal-2006-12-18
+    captured_at: '2021-05-03 18:23:19+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/grand-prix%E2%80%93montreal-2006-12-18
+    lang_detected: en
+    capture_id: 700349
+    url: https://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93montreal-2006-12-18
+    captured_at: '2021-05-03 18:23:19+00'
+    rule: drupal.div_author
 sources:
 - document_id: 9pr0pyv9
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/montreal07
@@ -33,6 +49,7 @@ sources:
   captured_at: '2013-07-07 11:34:34+00'
   capture_id: 816450
   wayback_url: https://web.archive.org/web/20130707113434id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/montreal07
+  sha256: badfb58b1eb7c0bd4e6f4284d27adf48a0f6028fdbbedbaa8ca3cfb0b6ebb16e
 - document_id: 9pr0pyv9
   url: http://www.wizards.com/default.asp?x=mtgcom/grandprix/montreal07
   page_key: wizards.com/default.asp?x=mtgcom/grandprix/montreal07
@@ -41,6 +58,15 @@ sources:
   captured_at: '2007-12-21 09:02:03+00'
   capture_id: 2026193
   wayback_url: https://web.archive.org/web/20071221090203id_/http://www.wizards.com/default.asp?x=mtgcom/grandprix/montreal07
+- document_id: 8y5gb929
+  url: https://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93montreal-2006-12-18
+  page_key: magic.wizards.com/en/articles/archive/grand-prix%E2%80%93montreal-2006-12-18
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 18:23:19+00'
+  capture_id: 700349
+  wayback_url: https://web.archive.org/web/20210503182319id_/https://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93montreal-2006-12-18
+  sha256: cd8015821e6239b7c123c9a59a72fe8a05157f6586705a1e351a727a256b41a9
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9pr0pyv9

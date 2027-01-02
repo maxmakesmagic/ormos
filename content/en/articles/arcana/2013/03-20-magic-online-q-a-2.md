@@ -49,6 +49,16 @@ sources:
   captured_at: '2014-02-17 23:26:28+00'
   capture_id: 336945
   wayback_url: https://web.archive.org/web/20140217232628id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1193
+  sha256: 9f2fc0591f38bee4aaff90774ca37a633c6b3cfc0a0ec09211195771a1ea1ae9
+- document_id: fn34pkxh
+  url: https://magic.wizards.com/en/articles/archive/feature/magic-online-qa-2-2013-03-20
+  page_key: magic.wizards.com/en/articles/archive/feature/magic-online-qa-2-2013-03-20
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 08:17:29+00'
+  capture_id: 642436
+  wayback_url: https://web.archive.org/web/20220816081729id_/https://magic.wizards.com/en/articles/archive/feature/magic-online-qa-2-2013-03-20
+  sha256: 5c95bc1b734b89daa5810339ae82affb4ed59b948f9de0c2ebf9e9e56be4572f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nqhjy2gf

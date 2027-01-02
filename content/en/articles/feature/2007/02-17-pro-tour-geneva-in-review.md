@@ -54,7 +54,7 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/4d/ec/4dece220f0c88a5b5d84824ef646f2eef69b7245e2dd63e4e770ae758c89e3e8.jpg)
 
-Did you miss out on all the excitement of [Pro Tour-Geneva](/en/articles/event-coverage/undated/hrons-victory-years-in-the-making)? Let Richard Hagon take you through all three days of the first event of the 2007 season. If you're not a regular reader of event coverage, this is a great starting place to learn the top players and storylines we'll be following all season. With exclusive player interviews, analysis of draft strategies, explanations of formats and the PT season, and much more, it's a cornucopia of information.
+Did you miss out on all the excitement of [Pro Tour-Geneva](/en/events/2007/ptgen07/hrons-victory-years-in-the-making)? Let Richard Hagon take you through all three days of the first event of the 2007 season. If you're not a regular reader of event coverage, this is a great starting place to learn the top players and storylines we'll be following all season. With exclusive player interviews, analysis of draft strategies, explanations of formats and the PT season, and much more, it's a cornucopia of information.
 
 **PRO TOUR-GENEVA IN REVIEW**
 

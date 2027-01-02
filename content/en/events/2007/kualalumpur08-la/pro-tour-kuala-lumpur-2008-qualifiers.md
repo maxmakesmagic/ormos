@@ -33,6 +33,24 @@ sources:
   captured_at: '2007-10-15 07:45:42+00'
   capture_id: 2027763
   wayback_url: https://web.archive.org/web/20071015074542id_/http://wizards.com/default.asp?x=mtgcom/protour/kualalumpur08-la,0
+  sha256: 163aaf0ad435fc112dcc42c3db7d380fd5cee9133a49cc4d92729104e3643583
+- document_id: g137p0w3
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/kualalumpur08-la
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/protour/kualalumpur08-la
+  lang: es
+  template: aspx
+  captured_at: '2009-06-03 16:00:58+00'
+  capture_id: 819988
+  wayback_url: https://web.archive.org/web/20090603160058id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/kualalumpur08-la
+  sha256: 807a8b63761e949d6a3854d8578a15846c2da4cc3d733cd618903d78eb7a558f
+- document_id: g137p0w3
+  url: http://www.wizards.com/default.asp?x=mtgcom/protour/kualalumpur08-la
+  page_key: wizards.com/default.asp?x=mtgcom/protour/kualalumpur08-la
+  lang: es
+  template: classic_asp
+  captured_at: '2008-02-12 05:16:22+00'
+  capture_id: 2027762
+  wayback_url: https://web.archive.org/web/20080212051622id_/http://www.wizards.com/default.asp?x=mtgcom/protour/kualalumpur08-la
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fr9pg1cs

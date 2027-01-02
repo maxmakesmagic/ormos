@@ -3,10 +3,12 @@ id: vnv6sbn6
 kind: event
 lang: en
 title: Grand Prix–Vancouver
-published: null
+published: '2007-11-15'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: vancouver08
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/vancouver08
     captured_at: '2013-06-26 22:57:59+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93vancouver-2007-11-15
+    lang_detected: en
+    capture_id: 629173
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93vancouver-2007-11-15
+    captured_at: '2022-02-17 04:33:10+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93vancouver-2007-11-15
+    lang_detected: en
+    capture_id: 629173
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93vancouver-2007-11-15
+    captured_at: '2022-02-17 04:33:10+00'
+    rule: drupal.div_author
 sources:
 - document_id: vnv6sbn6
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/vancouver08
@@ -33,6 +49,7 @@ sources:
   captured_at: '2013-06-26 22:57:59+00'
   capture_id: 818740
   wayback_url: https://web.archive.org/web/20130626225759id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/vancouver08
+  sha256: 39e5c87763aa741a777d3843ca93a3e0973ff6b615b9a0e0bfe5759bd057b730
 - document_id: vnv6sbn6
   url: http://www.wizards.com/default.asp?x=mtgcom/grandprix/vancouver08
   page_key: wizards.com/default.asp?x=mtgcom/grandprix/vancouver08
@@ -41,6 +58,15 @@ sources:
   captured_at: '2008-04-28 07:15:39+00'
   capture_id: 2026334
   wayback_url: https://web.archive.org/web/20080428071539id_/http://www.wizards.com/default.asp?x=mtgcom/grandprix/vancouver08
+- document_id: 3pwrka7n
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93vancouver-2007-11-15
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93vancouver-2007-11-15
+  lang: en
+  template: drupal
+  captured_at: '2022-02-17 04:33:10+00'
+  capture_id: 629173
+  wayback_url: https://web.archive.org/web/20220217043310id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93vancouver-2007-11-15
+  sha256: de576b226f26acf186109f6893a437389ec6dc5648138bff026819b51966f4ce
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vnv6sbn6

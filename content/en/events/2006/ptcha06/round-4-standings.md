@@ -3,7 +3,7 @@ id: s8vqtwpr
 kind: event
 lang: en
 title: Round 4 Standings
-published: null
+published: '2006-06-16'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/stand4
     captured_at: '2014-01-03 01:35:58+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-4-standings-2006-06-16
+    lang_detected: en
+    capture_id: 535959
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-4-standings-2006-06-16
+    captured_at: '2022-05-25 04:35:34+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: s8vqtwpr
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/stand4
@@ -33,6 +40,16 @@ sources:
   captured_at: '2014-01-03 01:35:58+00'
   capture_id: 1093620
   wayback_url: https://web.archive.org/web/20140103013558id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/stand4
+  sha256: 2ebf435799c9deffb1ebc8f15939dbfba2fd043b3be97b6e1c7d485e06766352
+- document_id: kygeqctv
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-4-standings-2006-06-16
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-4-standings-2006-06-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 04:35:34+00'
+  capture_id: 535959
+  wayback_url: https://web.archive.org/web/20220525043534id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-standings-2006-06-16
+  sha256: f21897bd274b92fce492e2101fe0ac2f4ab8d61a82539b49578fba68d37ecdfe
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s8vqtwpr

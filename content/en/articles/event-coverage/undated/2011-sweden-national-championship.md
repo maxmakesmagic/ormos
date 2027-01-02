@@ -6,7 +6,9 @@ title: 2011 Sweden National Championship
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/sweden
     captured_at: '2013-06-15 21:34:47+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/2011-sweden-national-championship-2009-04-27
+    lang_detected: en
+    capture_id: 600784
+    url: https://magic.wizards.com/en/articles/archive/feature/2011-sweden-national-championship-2009-04-27
+    captured_at: '2022-05-24 15:35:34+00'
+    rule: drupal.div_author
 sources:
 - document_id: 4y5cyvg7
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/sweden
@@ -25,6 +34,16 @@ sources:
   captured_at: '2013-06-15 21:34:47+00'
   capture_id: 4007884
   wayback_url: https://web.archive.org/web/20130615213447id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/sweden
+  sha256: 87944da952f820c857d8f6559fa183c21db02cded406487f6e427d8e04ef3d0a
+- document_id: nvq3t87x
+  url: https://magic.wizards.com/en/articles/archive/feature/2011-sweden-national-championship-2009-04-27
+  page_key: magic.wizards.com/en/articles/archive/feature/2011-sweden-national-championship-2009-04-27
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 15:35:34+00'
+  capture_id: 600784
+  wayback_url: https://web.archive.org/web/20220524153534id_/https://magic.wizards.com/en/articles/archive/feature/2011-sweden-national-championship-2009-04-27
+  sha256: ace0dc0ccb0aaad2711047d4fb75b4d58ce5973bd679bebc36f0e0e8bcc2a069
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4y5cyvg7

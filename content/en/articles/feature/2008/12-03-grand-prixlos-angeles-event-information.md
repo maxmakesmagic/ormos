@@ -76,13 +76,13 @@ Bring your shades, shorts and sandals. January in Los Angeles means 68ºF (20ºC
 
 </div>
 
-The 2009 Grand Prix season kicks off [January 17-18 in Los Angeles](/en/articles/feature/2008/12-19-grand-prixlos-angeles-trials) and showcases the Extended format across two days of exciting tournament action. Like with all Grand Prix, Day 1 is open to all players--no invitation needed! Day 2 features the new 2009 policy on second-day cuts with all players X-2 or better advancing to Sunday.
+The 2009 Grand Prix season kicks off [January 17-18 in Los Angeles](/en/events/2009/losangeles09-trials/grand-prixlos-angeles-trials) and showcases the Extended format across two days of exciting tournament action. Like with all Grand Prix, Day 1 is open to all players--no invitation needed! Day 2 features the new 2009 policy on second-day cuts with all players X-2 or better advancing to Sunday.
 
 The Entertainment Capital of the World opens its arms once again to host a stellar weekend of playing with the stars. With invites to Pro Tour–Honolulu on the line you can count on an outrageous weekend of fun, foils, foreign cards, excitement, and dreaming. 
 
 Jody Godard, Sunmesa Events, and Wizards of the Coast invite you to “California Dreaming on a Winter’s Day.”
 
-*   [Complete Grand Prix–Los Angeles Information](/en/articles/feature/2008/12-19-grand-prixlos-angeles-trials)
+*   [Complete Grand Prix–Los Angeles Information](/en/events/2009/losangeles09-trials/grand-prixlos-angeles-trials)
 
 For more information about Grand Prix, [click here](https://web.archive.org/web/20081203000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=grandprix/welcome). We hope to see you in Los Angeles and many other Grand Prix throughout the year!
 

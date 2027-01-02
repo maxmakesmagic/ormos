@@ -225,7 +225,7 @@ It was an interesting adventure where Slimefoot certainly made its mark.
 
 Slimefoot, the Stowaway | Art by [Alex Konstad](https://web.archive.org/web/20220822000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Alex%20Konstad%22%5D)
 
-While Slimefoot's Survey is a card that isn't destined for my Slimefoot Commander deck, it is exactly the kind of card that helps bring five-color decks to life. I'd suggest swapping it into [the *Dominaria United* Painbow Commander Deck](/en/articles/feature/2022/08-19-dominaria-united-commander-decklists-2) if you find getting more lands—and digging to find something powerful to cast with them—is helpful for you.
+While Slimefoot's Survey is a card that isn't destined for my Slimefoot Commander deck, it is exactly the kind of card that helps bring five-color decks to life. I'd suggest swapping it into [the *Dominaria United* Painbow Commander Deck](/en/articles/feature/2022/08-19-dominaria-united-commander-decklists) if you find getting more lands—and digging to find something powerful to cast with them—is helpful for you.
 
 What *is* a likely addition to my favorite Commander deck is Weatherlight Completed as a two mana way to repeatedly scry—then draw—cards without spending any extra mana: exactly the kind of effect my deck can use.
 

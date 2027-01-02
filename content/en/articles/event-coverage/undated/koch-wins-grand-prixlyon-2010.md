@@ -152,7 +152,7 @@ Tobias Gräfensteiner (2-0)
     [Day 1:](/en/articles/event-coverage/2010/05-08-grand-prixlyon-day-1-archive) Blog Coverage, Podcasts, Featured Matches and more.
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2010/02-15-grand-prixlyon-event-information): Fact Sheet
+    [Info](/en/events/2010/lyon10/grand-prixlyon-event-information): Fact Sheet
 
 ## pairings, results, standings
 

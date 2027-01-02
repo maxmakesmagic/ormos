@@ -33,6 +33,7 @@ sources:
   captured_at: '2013-06-28 23:27:21+00'
   capture_id: 936558
   wayback_url: https://web.archive.org/web/20130628232721id_/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/videofeature&print=true
+  sha256: 44f66ec883f0049d607fb170bc2e41b7cfca514708cb1489e4101a52d9a4ee1e
 - document_id: jqg49wk6
   url: http://www.wizards.com/default.asp?x=mtgevent/worlds07/videofeature
   page_key: wizards.com/default.asp?x=mtgevent/worlds07/videofeature
@@ -41,6 +42,15 @@ sources:
   captured_at: '2008-06-17 02:16:59+00'
   capture_id: 2126247
   wayback_url: https://web.archive.org/web/20080617021659id_/http://www.wizards.com/default.asp?x=mtgevent/worlds07/videofeature
+- document_id: 1r7exq12
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent_worlds07_videofeature
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgevent_worlds07_videofeature
+  lang: en
+  template: aspx
+  captured_at: '2009-06-03 18:58:34+00'
+  capture_id: 829470
+  wayback_url: https://web.archive.org/web/20090603185834id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent_worlds07_videofeature
+  sha256: 24210752567d255e20e803564c78cb4411bb955ebe404570bce9d1b2dc7c2081
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jqg49wk6

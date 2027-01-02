@@ -3,10 +3,12 @@ id: 6sfy7jwd
 kind: event
 lang: en
 title: Pro Tour–Amsterdam Travel Information
-published: null
+published: '2010-07-06'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: amsterdam10-travel
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/amsterdam10-travel
     captured_at: '2010-11-19 17:15:41+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-travel-information-2010-07-06
+    lang_detected: en
+    capture_id: 1144267
+    url: https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-travel-information-2010-07-06
+    captured_at: '2022-01-25 00:16:35+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-travel-information-2010-07-06
+    lang_detected: en
+    capture_id: 1144267
+    url: https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-travel-information-2010-07-06
+    captured_at: '2022-01-25 00:16:35+00'
+    rule: drupal.div_author
 sources:
 - document_id: 6sfy7jwd
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/amsterdam10-travel
@@ -33,6 +49,16 @@ sources:
   captured_at: '2010-11-19 17:15:41+00'
   capture_id: 4010466
   wayback_url: https://web.archive.org/web/20101119171541id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/amsterdam10-travel
+  sha256: 904a1df39cce75343cff6201c55323c3ae795cf041b42f19f749dfbcc6bdfe84
+- document_id: y6ka6cjn
+  url: https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-travel-information-2010-07-06
+  page_key: magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-travel-information-2010-07-06
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 00:16:35+00'
+  capture_id: 1144267
+  wayback_url: https://web.archive.org/web/20220125001635id_/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-travel-information-2010-07-06
+  sha256: e8c7eeb615af81534ca16177222620dcf4e0a1c9724ea4480ba38be757d522a3
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6sfy7jwd

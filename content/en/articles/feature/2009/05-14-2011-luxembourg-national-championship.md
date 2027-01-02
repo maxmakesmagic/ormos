@@ -49,6 +49,16 @@ sources:
   captured_at: '2021-10-25 08:20:27+00'
   capture_id: 600733
   wayback_url: https://web.archive.org/web/20211025082027id_/https://magic.wizards.com/en/articles/archive/feature/2011-luxembourg-national-championship-2009-05-14
+  sha256: f58f19a279e6f5f3b5c58f1da10326c618953ce4e5f2648080b1761db83f1f4f
+- document_id: vyv0k01y
+  url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/luxembourg
+  page_key: wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/luxembourg
+  lang: en
+  template: aspx
+  captured_at: '2013-06-15 21:26:16+00'
+  capture_id: 4007290
+  wayback_url: https://web.archive.org/web/20130615212616id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/luxembourg
+  sha256: 208f23f1c4837497a1138b6b78cccac9c4ef4d833832fb6388cc13eb18295d5f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 16gwpx1x
@@ -69,7 +79,7 @@ The **Magic: the Gathering** Luxembourg Championship is open to all citizens or 
 
 ### Contact information
 
-**Email**: nigel@twiddleskeep.com  
+**Email**: <a href="mailto:" data-archived-email="nigel@twiddleskeep.com">nigel@twiddleskeep.com</a>
 **Telephone**: +352 691 254 103  
 **Website**: [www.twiddleskeep.com](http://www.twiddleskeep.com/)
 

@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-01 05:25:51+00'
   capture_id: 398665
   wayback_url: https://web.archive.org/web/20130701052551id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gernat10/day1
+  sha256: d6995d042865da8ba83f868072f7feeda29e0d0ac8b8da4c4dffe757c6e839df
+- document_id: qbtxbjjw
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/day-1-coverage-2010-08-20-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/day-1-coverage-2010-08-20-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-19 01:11:58+00'
+  capture_id: 338079
+  wayback_url: https://web.archive.org/web/20220119011158id_/https://magic.wizards.com/en/articles/archive/event-coverage/day-1-coverage-2010-08-20-0
+  sha256: 6742392b6d1bcbc7fe9942bcf72c6a46db3725a6a515142d55334d63dd4ecb72
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 609e8e7p

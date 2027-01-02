@@ -51,6 +51,16 @@ sources:
   captured_at: '2015-08-09 06:02:20+00'
   capture_id: 285017
   wayback_url: https://web.archive.org/web/20150809060220id_/http://magic.wizards.com/en/articles/archive/daily-deck/walking-planes-stranger-2013-04-25
+  sha256: 6d39f90bd48f2bfa045aefab7a3eebb732cf7a70dd5a75b16aa975d862bad284
+- document_id: bd2b9cbk
+  url: http://magic.wizards.com/en/articles/archive/daily-deck/walking-planes-stranger-2013-05-02
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/walking-planes-stranger-2013-05-02
+  lang: en
+  template: drupal
+  captured_at: '2015-08-09 06:02:26+00'
+  capture_id: 285018
+  wayback_url: https://web.archive.org/web/20150809060226id_/http://magic.wizards.com/en/articles/archive/daily-deck/walking-planes-stranger-2013-05-02
+  sha256: aced78c069f98c9819f9a746e4cb9776733338bb84ac44a1111fd9c545499bbc
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: q0p5zxhn

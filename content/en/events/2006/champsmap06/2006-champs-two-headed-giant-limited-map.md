@@ -40,6 +40,7 @@ sources:
   captured_at: '2013-06-29 19:23:20+00'
   capture_id: 911114
   wayback_url: https://web.archive.org/web/20130629192320id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/champsmap06/2hg&print=true
+  sha256: 3fa9106d5adb7f1470196fc93858b99951c68630858daed80b6a26740ea37799
 - document_id: scsmn9jy
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent_champsmap06_2hg
   page_key: wizards.com/magic/magazine/article.aspx?x=mtgevent_champsmap06_2hg
@@ -56,6 +57,15 @@ sources:
   captured_at: '2006-07-25 17:10:41+00'
   capture_id: 2036770
   wayback_url: https://web.archive.org/web/20060725171041id_/http://www.wizards.com/default.asp?x=mtgevent/champsmap06/2hg
+- document_id: pmqdgjas
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/2006-champs-two-headed-giant-limited-map-2006-03-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2006-champs-two-headed-giant-limited-map-2006-03-20
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 03:46:50+00'
+  capture_id: 322805
+  wayback_url: https://web.archive.org/web/20220630034650id_/https://magic.wizards.com/en/articles/archive/event-coverage/2006-champs-two-headed-giant-limited-map-2006-03-20
+  sha256: e9b3ce22cae4768c2bfedf898ef3611fa9365082f6b393cf7e4766f4483ef03d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: scsmn9jy
@@ -67,7 +77,7 @@ archive_source:
   sha256: 3fa9106d5adb7f1470196fc93858b99951c68630858daed80b6a26740ea37799
 render_recovery: []
 ---
- Mouse over the map to see the Champs winners in your state or province, and then click on a state or province to see the Top 4 Two-Headed Giant decklists.
+Mouse over the map to see the Champs winners in your state or province, and then click on a state or province to see the Top 4 Two-Headed Giant decklists.
 
 <span class="image-map" data-list-label="Available results by region"><img src="https://i.ormos.uk/06/37/0637d612e30a176d5732233fc10b20ad1b6157e3f595242848e30b53a1b2433d.jpg" alt="2006 Champs: Two-Headed Giant Limited Map" width="910" height="836">
 <span data-coords="285,271,358,279,348,438,309,435,308,416,269,360">Alberta · Shaun McLaren &amp; Dean McLaren</span>
@@ -79,3 +89,70 @@ render_recovery: []
 <span data-coords="412,453,415,488,484,488,473,448">North Dakota · Trever Reis &amp; Kevin Moos</span>
 <a href="/en/events/2006/champs06/2006-champs-two-headed-giant-limited-2" data-coords="385,702,426,702,423,634,453,633,459,662,475,668,503,674,520,668,530,673,532,693,541,710,538,723,503,746,496,762,498,782,478,778,471,764,441,728,424,730,420,741,403,732">Texas · Billy Moreno &amp; Kyle Sanchez · Decklists</a>
 <a href="/en/events/2006/champs06/2006-champs-two-headed-giant-limited" data-coords="606,639,629,634,649,685,617,694,621,702,612,701">Alabama · John DeAngelo &amp; Brian Grimmer · Decklists</a></span>
+
+## Canada
+
+*   [Alberta](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-10)
+*   [British Columbia](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-8)
+*   [Manitoba](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-44)
+*   New Brunswick
+*   [Newfoundland](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-2)
+*   [Nova Scotia](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-40)
+*   [Ontario](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-9)
+*   [Prince Edward Island](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-35)
+*   [Quebec](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-52)
+*   [Saskatchewan](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-26)
+
+## United States
+
+*   [Alabama](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-30)
+*   Alaska
+*   [Arizona](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-39)
+*   [Arkansas](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-19)
+*   [California](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-23)
+*   Colorado
+*   [Connecticut](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-24)
+*   Delaware
+*   [Florida](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-25)
+*   [Georgia](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-14)
+*   [Hawaii](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-5)
+*   [Idaho](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-46)
+*   [Illinois](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-29)
+*   [Indiana](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-6)
+*   [Iowa](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-45)
+*   [Kansas](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-15)
+*   [Kentucky](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-22)
+*   [Louisiana](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-7)
+*   [Maine](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-27)
+*   Maryland
+*   [Massachusetts](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-51)
+*   [Michigan](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-49)
+*   [Minnesota](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-20)
+*   [Mississippi](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-43)
+*   [Missouri](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited)
+*   [Montana](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-2-2)
+*   [Nebraska](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-11)
+*   [Nevada](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-28)
+*   [New Hampshire](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-4)
+*   New Jersey
+*   [New Mexico](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-21)
+*   [New York](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-32)
+*   [North Dakota](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-16)
+*   [North Carolina](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-47)
+*   [Ohio](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-50)
+*   Oklahoma
+*   [Oregon](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-36)
+*   [Pennsylvania](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-38)
+*   [Puerto Rico](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-48)
+*   [Rhode Island](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-17)
+*   [South Carolina](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-41)
+*   [South Dakota](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-31)
+*   [Tennessee](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-12)
+*   [Texas](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-3)
+*   Utah
+*   [Vermont](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-13)
+*   [Virginia](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-37)
+*   Washington
+*   [West Virginia](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-42)
+*   [Wisconsin](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-33)
+*   [Wyoming](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-18)

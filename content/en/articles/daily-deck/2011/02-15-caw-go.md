@@ -48,6 +48,16 @@ sources:
   captured_at: '2011-09-15 04:21:37+00'
   capture_id: 202917
   wayback_url: https://web.archive.org/web/20110915042137id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/647&print=true
+  sha256: 464c74b6c6fd68d28f018d1f7d7920e4e1690f846ba3414dc34c3a7427eec471
+- document_id: 9p0wccng
+  url: https://magic.wizards.com/en/articles/archive/feature/caw-go-2011-02-15
+  page_key: magic.wizards.com/en/articles/archive/feature/caw-go-2011-02-15
+  lang: en
+  template: drupal
+  captured_at: '2021-10-22 23:53:35+00'
+  capture_id: 613593
+  wayback_url: https://web.archive.org/web/20211022235335id_/https://magic.wizards.com/en/articles/archive/feature/caw-go-2011-02-15
+  sha256: 466e87ddec64ca338a369964df02b9c5d6edf56a5fa09de0fadbeb08a778f15e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rvrx6amw

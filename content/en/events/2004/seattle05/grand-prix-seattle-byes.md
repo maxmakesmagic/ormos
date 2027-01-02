@@ -6,7 +6,9 @@ title: Grand Prix Seattle Byes
 published: null
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: seattle05
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,13 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=grandprix/seattle05/byes
     captured_at: '2005-03-02 21:24:44+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-seattle-byes-2005-02-03
+    lang_detected: en
+    capture_id: 632113
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-seattle-byes-2005-02-03
+    captured_at: '2022-08-16 19:33:28+00'
+    rule: drupal.div_author
 sources:
 - document_id: hkhs26w6
   url: http://www.wizards.com/default.asp?x=grandprix/seattle05/byes
@@ -33,6 +42,16 @@ sources:
   captured_at: '2005-03-02 21:24:44+00'
   capture_id: 1786129
   wayback_url: https://web.archive.org/web/20050302212444id_/http://www.wizards.com/default.asp?x=grandprix/seattle05/byes
+  sha256: e3cb00acf0412564157f72fa04e04c5ee0b8240d35ab1f6e93760e74ee7af7df
+- document_id: gycbdqkq
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-seattle-byes-2005-02-03
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-seattle-byes-2005-02-03
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 19:33:28+00'
+  capture_id: 632113
+  wayback_url: https://web.archive.org/web/20220816193328id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-seattle-byes-2005-02-03
+  sha256: 03fe71596c99bb90f47002f99518df6ec0b40caa9c4adc43e587474ef0a89d34
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hkhs26w6

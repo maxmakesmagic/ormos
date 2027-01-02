@@ -6,7 +6,9 @@ title: Grand Prix Las Vegas Event Information
 published: '2013-06-03'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: lasvegas13
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/lasvegas13
     captured_at: '2014-04-12 21:49:02+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-las-vegas-event-information-2013-06-03
+    lang_detected: en
+    capture_id: 631096
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-las-vegas-event-information-2013-06-03
+    captured_at: '2022-08-22 16:46:29+00'
+    rule: drupal.div_author
 sources:
 - document_id: arbjrhr2
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/lasvegas13
@@ -40,6 +49,7 @@ sources:
   captured_at: '2014-04-12 21:49:02+00'
   capture_id: 4002199
   wayback_url: https://web.archive.org/web/20140412214902id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/lasvegas13
+  sha256: 923f0e6ddca9c495c9426194cdd7e57c8eb1c2938e43347404e72b07af3623e7
 - document_id: arbjrhr2
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/lasvegas13
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/event/grandprix/lasvegas13
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-06-18 05:12:26+00'
   capture_id: 721763
   wayback_url: https://web.archive.org/web/20130618051226id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/lasvegas13
+- document_id: 6k1etv3r
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-las-vegas-event-information-2013-06-03
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-las-vegas-event-information-2013-06-03
+  lang: en
+  template: drupal
+  captured_at: '2022-08-22 16:46:29+00'
+  capture_id: 631096
+  wayback_url: https://web.archive.org/web/20220822164629id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-las-vegas-event-information-2013-06-03
+  sha256: fb0c2a7771c2fef056e0ba208ec62c8807d6eb0bb88202c8e729d84013a7f906
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: arbjrhr2

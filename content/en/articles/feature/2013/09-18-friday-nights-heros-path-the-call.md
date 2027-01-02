@@ -49,6 +49,16 @@ sources:
   captured_at: '2013-09-22 17:24:29+00'
   capture_id: 598186
   wayback_url: https://web.archive.org/web/20130922172429id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/265a
+  sha256: 6560190ea67aee6e4b15041e87f442a70f52ef78feff85031f23fd5f228bebdf
+- document_id: z289z0bj
+  url: https://magic.wizards.com/en/articles/archive/making-magic/friday-nights-heros-path%E2%80%94-call-2013-09-18
+  page_key: magic.wizards.com/en/articles/archive/making-magic/friday-nights-heros-path%E2%80%94-call-2013-09-18
+  lang: en
+  template: drupal
+  captured_at: '2022-10-01 02:02:57+00'
+  capture_id: 882570
+  wayback_url: https://web.archive.org/web/20221001020257id_/https://magic.wizards.com/en/articles/archive/making-magic/friday-nights-heros-path%E2%80%94-call-2013-09-18
+  sha256: 643d03f8f33c1bd7640034f054b2b1ab33b5d5653e5abf305ba5db7dd00b74ef
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: thahem2v

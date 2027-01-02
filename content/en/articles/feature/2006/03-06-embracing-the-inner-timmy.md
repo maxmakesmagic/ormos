@@ -74,7 +74,7 @@ When I was initially conferring with our esteemed editor on what turned into the
 
 </div>
 
-There must be an explanation for why Scott should bestow upon me what I considered such an awkward label, so I decided to probe further. I searched through the **magicthegathering.com**'s archives and managed to unearth Mark Rosewater's [original](/en/articles/makingmagic/2002/03-11-timmy-johnny-and-spike-3)[article](/en/articles/makingmagic/2002/03-11-timmy-johnny-and-spike-2) explaining the mythical characters of Timmy, Johnny and Spike. Right there, in the black-and-white phosphorescent glow of my computer screen, was the familiar explanation of Timmy:
+There must be an explanation for why Scott should bestow upon me what I considered such an awkward label, so I decided to probe further. I searched through the **magicthegathering.com**'s archives and managed to unearth Mark Rosewater's [original](/en/articles/makingmagic/2002/03-11-timmy-johnny-and-spike)[article](/en/articles/makingmagic/2002/03-11-timmy-johnny-and-spike-2) explaining the mythical characters of Timmy, Johnny and Spike. Right there, in the black-and-white phosphorescent glow of my computer screen, was the familiar explanation of Timmy:
 
 > *“Timmy is what we in R&D call the 'power gamer.' Timmy likes to win big. He doesn't want to eke out a last minute victory. Timmy wants to smash his opponents. He likes his cards to be impressive, and he enjoys playing big creatures and big spells.”*
 

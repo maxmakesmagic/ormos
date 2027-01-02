@@ -104,7 +104,7 @@ A black 2/4? Huh??
 
 Ubul Sar Gatekeepers is only the second four-mana black 2/4 common creature [ever printed](https://web.archive.org/web/20130410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=1450). The first one was from *Legends*, before such standards were truly in place. These Gatekeepers are breaking the mold, and R&D doesn't do that without good reason.
 
-Also of note: If we put any of these to the [Vanilla Test](/en/articles/event-coverage/2012/10-20-video-feature-the-vanilla-test), they all pass. Sure, a 2/4 for four isn't particularly exciting, but it's rarely irrelevant, and it's usually acceptable. Interestingly, each one passes the Vanilla Test to a different degree. In an aggressive red deck, Smelt-Ward Gatekeepers as a vanilla 2/4 is pretty mediocre. In a controlling black deck, Ubul Sar Gatekeepers is a ground-clogging blocker that black doesn't always have access to.
+Also of note: If we put any of these to the [Vanilla Test](/en/events/2012/ptrtr12/video-feature-the-vanilla-test), they all pass. Sure, a 2/4 for four isn't particularly exciting, but it's rarely irrelevant, and it's usually acceptable. Interestingly, each one passes the Vanilla Test to a different degree. In an aggressive red deck, Smelt-Ward Gatekeepers as a vanilla 2/4 is pretty mediocre. In a controlling black deck, Ubul Sar Gatekeepers is a ground-clogging blocker that black doesn't always have access to.
 
 Still, they all pass.
 

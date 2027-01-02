@@ -176,7 +176,7 @@ Fondum, Tim
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2011/09-21-grand-prix-brisbane-event-information): Fact Sheet
+    [Info](/en/events/2011/brisbane11/grand-prix-brisbane-event-information): Fact Sheet
 
 ## INFORMATION
 

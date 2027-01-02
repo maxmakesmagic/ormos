@@ -50,6 +50,7 @@ sources:
   captured_at: '2009-06-03 16:51:12+00'
   capture_id: 259805
   wayback_url: https://web.archive.org/web/20090603165112id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/447&print=true
+  sha256: 55c25306867615e50c7f558eebf87c8229926e121f265b742ffefd14ec46078e
 - document_id: mp34a5ng
   url: http://www.wizards.com/default.asp?x=mtgcom/feature/447&=RSS-MTGCOM
   page_key: wizards.com/default.asp?=RSS-MTGCOM&x=mtgcom/feature/447
@@ -66,6 +67,15 @@ sources:
   captured_at: '2008-04-30 15:28:36+00'
   capture_id: 2019625
   wayback_url: https://web.archive.org/web/20080430152836id_/http://www.wizards.com/default.asp?x=mtgcom/feature/447
+- document_id: xngqhw6j
+  url: https://magic.wizards.com/en/articles/archive/magic-ad-archive-2008-03-03
+  page_key: magic.wizards.com/en/articles/archive/magic-ad-archive-2008-03-03
+  lang: en
+  template: drupal
+  captured_at: '2021-12-05 16:32:44+00'
+  capture_id: 763094
+  wayback_url: https://web.archive.org/web/20211205163244id_/https://magic.wizards.com/en/articles/archive/magic-ad-archive-2008-03-03
+  sha256: ce9e69e6903a52be7150f5232b2d44c5d050cf9b0f2dc141ddd2deb66fb8423f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mp34a5ng

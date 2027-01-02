@@ -40,6 +40,34 @@ sources:
   captured_at: '2013-07-01 08:00:54+00'
   capture_id: 538016
   wayback_url: https://web.archive.org/web/20130701080054id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/video5
+  sha256: bbafad18c61ee688fa0d7118cd3c07ff369185c5a21e1b6ff8792383917dd043
+- document_id: 2yeeqb42
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-white-weenie-pat-cox-2011-06-11-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-white-weenie-pat-cox-2011-06-11-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 02:35:27+00'
+  capture_id: 596510
+  wayback_url: https://web.archive.org/web/20220117023527id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-white-weenie-pat-cox-2011-06-11-0
+  sha256: dcd08e1bd86e35e6fd113bbf52d380ea58c8c92a6938cfe46cb35e4475885c1a
+- document_id: ywytqydd
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-white-weenie-pat-cox-2011-06-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-white-weenie-pat-cox-2011-06-11
+  lang: en
+  template: drupal
+  captured_at: '2022-08-12 17:58:18+00'
+  capture_id: 596509
+  wayback_url: https://web.archive.org/web/20220812175818id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-white-weenie-pat-cox-2011-06-11
+  sha256: 58f8673225b8dd2007de6e04f96edbe8d1fe4faca531bfe0b0d65ca577c88d5c
+- document_id: 2x84sa0m
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-white-weenie-pat-cox-2011-06-11-1
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-white-weenie-pat-cox-2011-06-11-1
+  lang: en
+  template: drupal
+  captured_at: '2022-01-24 03:15:12+00'
+  capture_id: 596517
+  wayback_url: https://web.archive.org/web/20220124031512id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-white-weenie-pat-cox-2011-06-11-1
+  sha256: 490a4e0a0f1bea042fbd8bfd6904fa2103b524b57c57af5c28a968a5a2a0493b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 50xxg3pt

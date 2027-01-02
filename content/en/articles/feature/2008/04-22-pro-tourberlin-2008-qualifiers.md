@@ -64,7 +64,7 @@ render_recovery:
 *   [Europe](https://web.archive.org/web/20080422000000/https://magic.wizards.com/en/articles/archive/pro-tour-berlin-08-qualifiers-2008-04-18)
 *   [Great Britain & Ireland](https://web.archive.org/web/20080422000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/berlin08-uk)
 *   [Italy](https://web.archive.org/web/20080422000000/https://magic.wizards.com/en/articles/archive/pro-tour-berlin-08-qualifiers-2008-06-09)
-*   [Asia](/en/articles/feature/2008/05-02-pro-tour-berlin-08-qualifiers)
+*   [Asia](/en/events/2009/berlin08-asia/pro-tour-berlin-08-qualifiers)
 *   [Japan](https://web.archive.org/web/20080422000000/https://magic.wizards.com/en/node/640271)
 *   [Australia and New Zealand](https://web.archive.org/web/20080422000000/https://magic.wizards.com/en/articles/archive/pro-tour-berlin-qualifier-season-2008-05-13)
 

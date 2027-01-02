@@ -48,6 +48,25 @@ sources:
   captured_at: '2022-07-05 09:28:49+00'
   capture_id: 698138
   wayback_url: https://web.archive.org/web/20220705092849id_/https://magic.wizards.com/en/articles/archive/friday-night-magic/friday-nights-ordeal-2014-02-25
+  sha256: b6daa05030747e5ea87c72f40c71975288fb2a213e3f721c25800517fd5d89a1
+- document_id: 402epwcf
+  url: https://magic.wizards.com/en/articles/archive/making-magic/friday-nights-ordeal-2014-02-26
+  page_key: magic.wizards.com/en/articles/archive/making-magic/friday-nights-ordeal-2014-02-26
+  lang: en
+  template: drupal
+  captured_at: '2022-05-28 04:50:37+00'
+  capture_id: 882576
+  wayback_url: https://web.archive.org/web/20220528045037id_/https://magic.wizards.com/en/articles/archive/making-magic/friday-nights-ordeal-2014-02-26
+  sha256: af844cb67fc141e223b27b88607c9670ecf07421e16d19addcb66cd6dce78f89
+- document_id: a6265xqa
+  url: https://magic.wizards.com/en/articles/archive/feature/friday-nights-ordeal-2014-02-26
+  page_key: magic.wizards.com/en/articles/archive/feature/friday-nights-ordeal-2014-02-26
+  lang: en
+  template: drupal
+  captured_at: '2021-10-20 14:47:08+00'
+  capture_id: 627825
+  wayback_url: https://web.archive.org/web/20211020144708id_/https://magic.wizards.com/en/articles/archive/feature/friday-nights-ordeal-2014-02-26
+  sha256: 447c2288782d29d6523355bcea216dfee6e42ab98507b426911b96034af30ad6
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vjmt2qfx

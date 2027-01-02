@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-02-19 06:19:53+00'
   capture_id: 556386
   wayback_url: https://web.archive.org/web/20140219061953id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/video1
+  sha256: 68e49542bff3728a1215bc7198a12d728c31c407573cab592c5cc85b42a86d50
+- document_id: c917sm6a
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-gruul-aggro-brian-kibler-2013-07-31
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-gruul-aggro-brian-kibler-2013-07-31
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 11:14:50+00'
+  capture_id: 594009
+  wayback_url: https://web.archive.org/web/20220525111450id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-gruul-aggro-brian-kibler-2013-07-31
+  sha256: 821cd8ce7336f90930762de3f58a6a70dfca92265a4164279d7a1dbc3009e029
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: q8hj16vz

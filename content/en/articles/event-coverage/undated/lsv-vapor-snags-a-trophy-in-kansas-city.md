@@ -183,7 +183,7 @@ Follow live streaming video coverage of Grand Prix Kansas City at ggslive.com wi
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2011/04-20-grand-prix-kansas-city-event-information): Fact Sheet
+    [Info](/en/events/2011/kansascity11/grand-prix-kansas-city-event-information): Fact Sheet
 
 ## INFORMATION
 

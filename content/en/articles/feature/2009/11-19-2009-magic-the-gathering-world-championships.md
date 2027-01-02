@@ -224,7 +224,7 @@ Ready to take the first steps on the Road to Worlds? Here's how you can qualify 
 Dive in to volumes of **Magic** history by reading in-depth coverage from past World Championships.
 
 *   [2008](/ja/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships): Malin, USA Crowned Kings of **Magic**
-*   [2007](/en/articles/event-coverage/undated/historic-wins-for-peleg-swiss-at-worlds-2): Peleg, Swiss Take Home World Titles
+*   [2007](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds): Peleg, Swiss Take Home World Titles
 *   [2006](https://web.archive.org/web/20091119000000/http://magic.wizards.com/en/events/coverage/mihara-dutch-crowned-world-champions): Mihara, Dutch Crowned World Champions
 *   [2005](https://web.archive.org/web/20091119000000/http://magic.wizards.com/en/events/coverage/worlds-2005-japans-crowning-achievement): Japan's Crowning Achievement
 *   [2003-04](https://web.archive.org/web/20091119000000/http://magic.wizards.com/en/events/coverage/nuijten-nassif-dominate-worlds): Nuijten, Nassif dominate Worlds

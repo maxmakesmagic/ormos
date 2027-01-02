@@ -164,7 +164,7 @@ Yukuhiro, Ken 2-0
     [Day 1 Blog](/en/articles/event-coverage/2012/02-18-grand-prix-kobe-day-1-blog)
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2012/01-12-grand-prix-kobe-event-information): Fact Sheet
+    [Info](/en/events/2012/kobe2012/grand-prix-kobe-event-information): Fact Sheet
 
 ## INFORMATION
 

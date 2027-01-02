@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 06:34:23+00'
   capture_id: 548384
   wayback_url: https://web.archive.org/web/20130702063423id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsj10/videoart
+  sha256: 2be01befc242967082150cfc7ce25328e222136f9097d1ed5534da31e5bfee8b
+- document_id: xnx0p6qs
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-john-avons-zendikar-lands-2010-05-28
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-john-avons-zendikar-lands-2010-05-28
+  lang: en
+  template: drupal
+  captured_at: '2022-01-22 23:19:54+00'
+  capture_id: 597164
+  wayback_url: https://web.archive.org/web/20220122231954id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-john-avons-zendikar-lands-2010-05-28
+  sha256: 6b3b6d57a0ba3091ecceec9081137fe12f4469694949b481533b9c687806603e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8h2zeq6v

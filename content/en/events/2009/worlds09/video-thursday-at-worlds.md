@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 20:45:33+00'
   capture_id: 569401
   wayback_url: https://web.archive.org/web/20130702204533id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/video11
+  sha256: 7934542951c9beebf3e0d05b4bd95d75dfe53da57a8ec91bc504d9345d86b63c
+- document_id: rjet6bvf
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-thursday-worlds-2009-11-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-thursday-worlds-2009-11-20
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 11:53:44+00'
+  capture_id: 597414
+  wayback_url: https://web.archive.org/web/20220520115344id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-thursday-worlds-2009-11-20
+  sha256: f019844cbc8934415a79a3cb12893ec0ab6a085c65c1c196a9f5ad5b9b9d1ee9
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zz3ngpeg

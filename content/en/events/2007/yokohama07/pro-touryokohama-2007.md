@@ -3,10 +3,12 @@ id: 081wbzn4
 kind: event
 lang: en
 title: Pro Tour–Yokohama 2007
-published: null
+published: '2007-02-05'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: yokohama07
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/yokohama07
     captured_at: '2013-06-30 08:27:43+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93yokohama-2007-2007-02-05
+    lang_detected: en
+    capture_id: 657399
+    url: https://magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93yokohama-2007-2007-02-05
+    captured_at: '2021-05-03 18:25:41+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93yokohama-2007-2007-02-05
+    lang_detected: en
+    capture_id: 657399
+    url: https://magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93yokohama-2007-2007-02-05
+    captured_at: '2021-05-03 18:25:41+00'
+    rule: drupal.div_author
 sources:
 - document_id: 081wbzn4
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/yokohama07
@@ -33,6 +49,7 @@ sources:
   captured_at: '2013-06-30 08:27:43+00'
   capture_id: 820261
   wayback_url: https://web.archive.org/web/20130630082743id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/yokohama07
+  sha256: cdefb52a37b5c3f7ab00efed94310e8499f321848a4f61db8310b42f79c2d27e
 - document_id: 081wbzn4
   url: http://wizards.com/default.asp?x=mtgcom/protour/yokohama07
   page_key: wizards.com/default.asp?x=mtgcom/protour/yokohama07
@@ -41,6 +58,15 @@ sources:
   captured_at: '2007-10-22 07:59:00+00'
   capture_id: 2027955
   wayback_url: https://web.archive.org/web/20071022075900id_/http://wizards.com/default.asp?x=mtgcom/protour/yokohama07
+- document_id: j8ap0av9
+  url: https://magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93yokohama-2007-2007-02-05
+  page_key: magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93yokohama-2007-2007-02-05
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 18:25:41+00'
+  capture_id: 657399
+  wayback_url: https://web.archive.org/web/20210503182541id_/https://magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93yokohama-2007-2007-02-05
+  sha256: de7be73972e7376d15a2890badf6ec6980a22a3bcc38078b72ff985d96fd6a9f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 081wbzn4
@@ -82,7 +108,7 @@ Yokohama, Japan
 
 *   Click [here](https://media.ormos.uk/f7/fc/f7fcb8f669254ef335499995382c0f85e8e4c43ee6aa9a7081a38f2ef61ca6b4.pdf) for information about traveling to and inside Japan, including instructions on getting from Narita Airport to Yokohama (949 KB pdf).
 
-<table><tbody><tr><td><h3>Pro Tour Registration</h3><p><b>Date:</b> April 19, 2007<br><b>Time:</b> 6 p.m. - 9 p.m.<br><b>Location: </b><a href="https://web.archive.org/web/20130630082743/https://www.wizards.com/Site/LeavingWizards.aspx?url=http://www.pacifico.co.jp/english/">Pacific Convention Plaza Yokohama</a><br> 1-1-1, Minato Mirai, Nishi-ku<br> Yokohama, Japan</p><p>Players must have a signed waiver and consent form to compete at Pro Tour-Geneva. Forms can be downloaded at <a href="https://web.archive.org/web/20080914060352/http://www.wizards.com/default.asp?x=protour">www.wizards.com/protour</a> and will be available onsite. Minors must have a parent or guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!</p><p>Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.</p><p>To register, all participants must present one of the following forms of identification:</p><ul><li>a driver’s license, or</li><li>a passport, or</li><li>a copy of a birth certificate and photo IDs (school IDs are acceptable).</li></ul><p>We encourage players to attend mandatory registration on Thursday. However we understand that delays might cause players to miss this and we have a registration on Friday morning between 7:30 a.m. and 8:30 a.m. Players at late registration do not always receive the same gifts as those at mandatory registration.</p><p>Players not registered by 8:30 a.m. on April 20 may be denied entry to the Pro Tour.</p><p>If you anticipate any difficulty registering during the official registration hours, please contact please contact Scott Larabee at (206) 793-3534 or scott.larabee@wizards.com.</p></td></tr></tbody></table>
+<table><tbody><tr><td><h3>Pro Tour Registration</h3><p><b>Date:</b> April 19, 2007<br><b>Time:</b> 6 p.m. - 9 p.m.<br><b>Location: </b><a href="https://web.archive.org/web/20130630082743/https://www.wizards.com/Site/LeavingWizards.aspx?url=http://www.pacifico.co.jp/english/">Pacific Convention Plaza Yokohama</a><br> 1-1-1, Minato Mirai, Nishi-ku<br> Yokohama, Japan</p><p>Players must have a signed waiver and consent form to compete at Pro Tour-Geneva. Forms can be downloaded at <a href="https://web.archive.org/web/20080914060352/http://www.wizards.com/default.asp?x=protour">www.wizards.com/protour</a> and will be available onsite. Minors must have a parent or guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!</p><p>Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.</p><p>To register, all participants must present one of the following forms of identification:</p><ul><li>a driver’s license, or</li><li>a passport, or</li><li>a copy of a birth certificate and photo IDs (school IDs are acceptable).</li></ul><p>We encourage players to attend mandatory registration on Thursday. However we understand that delays might cause players to miss this and we have a registration on Friday morning between 7:30 a.m. and 8:30 a.m. Players at late registration do not always receive the same gifts as those at mandatory registration.</p><p>Players not registered by 8:30 a.m. on April 20 may be denied entry to the Pro Tour.</p><p>If you anticipate any difficulty registering during the official registration hours, please contact please contact Scott Larabee at (206) 793-3534 or <a href="mailto:" data-archived-email="scott.larabee@wizards.com">scott.larabee@wizards.com</a>.</p></td></tr></tbody></table>
 
 ### Tournament Format and Schedule
 

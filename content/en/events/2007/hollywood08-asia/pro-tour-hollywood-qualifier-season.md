@@ -33,6 +33,24 @@ sources:
   captured_at: '2008-05-07 19:28:11+00'
   capture_id: 2027621
   wayback_url: https://web.archive.org/web/20080507192811id_/http://www.wizards.com/default.asp?x=mtgcom/protour/hollywood08-asia,0
+  sha256: b8b1d5326559d9888f9efae8d397e085e1f1779fb9a9311006aa159c9d392a26
+- document_id: 1tb8kr50
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/hollywood08-asia
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/protour/hollywood08-asia
+  lang: jav
+  template: aspx
+  captured_at: '2009-06-03 16:24:32+00'
+  capture_id: 819862
+  wayback_url: https://web.archive.org/web/20090603162432id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/hollywood08-asia
+  sha256: dab0deaf986c1655128133ff29245a77ca0dc50d06d555d826e4c34b62aa2e00
+- document_id: 1tb8kr50
+  url: http://www.wizards.com/default.asp?x=mtgcom/protour/hollywood08-asia
+  page_key: wizards.com/default.asp?x=mtgcom/protour/hollywood08-asia
+  lang: jav
+  template: classic_asp
+  captured_at: '2008-02-20 22:47:09+00'
+  capture_id: 2027613
+  wayback_url: https://web.archive.org/web/20080220224709id_/http://www.wizards.com/default.asp?x=mtgcom/protour/hollywood08-asia
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4qchemqy

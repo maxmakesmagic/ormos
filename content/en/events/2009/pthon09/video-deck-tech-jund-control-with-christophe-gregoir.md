@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 16:29:10+00'
   capture_id: 532581
   wayback_url: https://web.archive.org/web/20130702162910id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/pthon09/decktech7
+  sha256: 6d85c9372fdee5d71251f3135cc6e3869a9985f540617a1c79ca9f46de72dce2
+- document_id: sznd6t69
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-jund-control-christophe-gregoir-2009-06-06
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-jund-control-christophe-gregoir-2009-06-06
+  lang: en
+  template: drupal
+  captured_at: '2022-05-22 09:14:22+00'
+  capture_id: 594039
+  wayback_url: https://web.archive.org/web/20220522091422id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-jund-control-christophe-gregoir-2009-06-06
+  sha256: 5e4900ed9146c124289d569acf94211934bdcdb23d0b084c716ee550267251ed
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 197w0bj3

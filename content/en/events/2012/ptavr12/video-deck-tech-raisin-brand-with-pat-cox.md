@@ -40,6 +40,25 @@ sources:
   captured_at: '2014-03-07 19:02:46+00'
   capture_id: 524205
   wayback_url: https://web.archive.org/web/20140307190246id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/videodt3
+  sha256: c2688690be58a529eceb0451da7a8f8dd24a3dfbe4843ebe6a63f81259e581ab
+- document_id: d5431tn4
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-raisin-brand-pat-cox-2012-05-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-raisin-brand-pat-cox-2012-05-11
+  lang: en
+  template: drupal
+  captured_at: '2015-10-29 07:24:33+00'
+  capture_id: 594213
+  wayback_url: https://web.archive.org/web/20151029072433id_/http://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-raisin-brand-pat-cox-2012-05-11
+  sha256: 98fc65f328612fd1eee12564c6aba95d14f893642507f353ed5651c87bc72489
+- document_id: hp6bfkxz
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-raisin-brand-pat-cox-2012-05-11-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-raisin-brand-pat-cox-2012-05-11-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 02:20:04+00'
+  capture_id: 594220
+  wayback_url: https://web.archive.org/web/20220125022004id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-raisin-brand-pat-cox-2012-05-11-0
+  sha256: bd5bfeb431afd6060ee4fe1969654d4ca576459bd1ebac030262376aae17b0e4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kgbhqxzy

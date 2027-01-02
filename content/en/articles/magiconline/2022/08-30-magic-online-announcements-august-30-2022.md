@@ -152,7 +152,7 @@ For more information about Limited Challenges, check out [the Dominaria United a
 
 The new set's two Commander Decks—Painbow and Legends' Legacy—join the MTGO store starting Thursday at 10 a.m. PT (17:00 UTC). Painbow is a five-color-matters deck led by Jared Carthalion, while Legends' Legacy is a red-white-black legendaries-matter deck led by Dihada, Binder of Wills. Each deck is $29.99 plus applicable taxes.
 
-Check out the [decklists and preview content for the *Dominaria United* Commander decks](/en/articles/feature/2022/08-19-dominaria-united-commander-decklists-2).
+Check out the [decklists and preview content for the *Dominaria United* Commander decks](/en/articles/feature/2022/08-19-dominaria-united-commander-decklists).
 
 * * *
 

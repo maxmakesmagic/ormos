@@ -40,6 +40,33 @@ sources:
   captured_at: '2013-07-02 08:35:13+00'
   capture_id: 574771
   wayback_url: https://web.archive.org/web/20130702083513id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/videodt9
+  sha256: ee3d1b6cb55756ed64e538c36cda13af953180b338498ee96309f5d544e3e4fc
+- document_id: fgbz92wd
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-blue-white-stoneforge-david-ochoa-legacy-2011-11-18
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-blue-white-stoneforge-david-ochoa-legacy-2011-11-18
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 22:04:48+00'
+  capture_id: 593780
+  wayback_url: https://web.archive.org/web/20220817220448id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-blue-white-stoneforge-david-ochoa-legacy-2011-11-18
+  sha256: 91afcba672a13973d1026678f7304c36920054726435fe0c089c7c623e5ecf17
+- document_id: fgbz92wd
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-blue-white-stoneforge-david-ochoa-legacy-2011-11-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-blue-white-stoneforge-david-ochoa-legacy-2011-11-19
+  lang: en
+  template: drupal
+  captured_at: '2015-10-08 04:48:24+00'
+  capture_id: 593782
+  wayback_url: https://web.archive.org/web/20151008044824id_/http://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-blue-white-stoneforge-david-ochoa-legacy-2011-11-19
+- document_id: z76d1rwn
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-blue-white-stoneforge-david-ochoa-legacy-2011-11-1-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-blue-white-stoneforge-david-ochoa-legacy-2011-11-1-0
+  lang: en
+  template: drupal
+  captured_at: '2021-12-04 01:45:16+00'
+  capture_id: 593775
+  wayback_url: https://web.archive.org/web/20211204014516id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-blue-white-stoneforge-david-ochoa-legacy-2011-11-1-0
+  sha256: 30453caae83ef888cb6e180477bb84e0488625b10b95d5db7262854b3fdc92d5
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fx2rnpsr

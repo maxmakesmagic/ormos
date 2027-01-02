@@ -3,10 +3,12 @@ id: 37cymjxm
 kind: event
 lang: en
 title: Grand Prix–Auckland
-published: null
+published: '2008-08-26'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: auckland08
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/grandprix/auckland08
     captured_at: '2013-07-23 21:32:09+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/grand-prix%E2%80%93auckland-2008-08-26
+    lang_detected: en
+    capture_id: 700296
+    url: http://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93auckland-2008-08-26
+    captured_at: '2016-08-04 05:51:04+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/grand-prix%E2%80%93auckland-2008-08-26
+    lang_detected: en
+    capture_id: 700296
+    url: http://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93auckland-2008-08-26
+    captured_at: '2016-08-04 05:51:04+00'
+    rule: drupal.div_author
 sources:
 - document_id: 37cymjxm
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/grandprix/auckland08
@@ -33,6 +49,7 @@ sources:
   captured_at: '2013-07-23 21:32:09+00'
   capture_id: 816156
   wayback_url: https://web.archive.org/web/20130723213209id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/grandprix/auckland08
+  sha256: 6e1ac8e242a93bfc777ab13a203d901ff594151edc5e10a0e24d9f091bae79d6
 - document_id: 37cymjxm
   url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/auckland08
   page_key: wizards.com/magic/tcg/events.aspx?x=mtgcom/grandprix/auckland08
@@ -41,6 +58,15 @@ sources:
   captured_at: '2013-06-30 12:38:29+00'
   capture_id: 4009765
   wayback_url: https://web.archive.org/web/20130630123829id_/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/auckland08
+- document_id: 171k2ask
+  url: http://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93auckland-2008-08-26
+  page_key: magic.wizards.com/en/articles/archive/grand-prix%E2%80%93auckland-2008-08-26
+  lang: en
+  template: drupal
+  captured_at: '2016-08-04 05:51:04+00'
+  capture_id: 700296
+  wayback_url: https://web.archive.org/web/20160804055104id_/http://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93auckland-2008-08-26
+  sha256: 9e87eb9236b2684dcfbea1e7d270e1d66e8f7f4027b58c7c4cccd9abe5c7c990
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 37cymjxm

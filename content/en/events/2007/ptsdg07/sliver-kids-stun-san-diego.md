@@ -33,6 +33,7 @@ sources:
   captured_at: '2013-11-28 07:36:02+00'
   capture_id: 1119586
   wayback_url: https://web.archive.org/web/20131128073602id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptsdg07/welcome
+  sha256: 9ccd02803951199733ff875c3acb60084e2c42b56982cb57ba312a82d7c3ce80
 - document_id: chcgrme6
   url: http://www.wizards.com/default.asp?x=mtgevent/ptsdg07/welcome
   page_key: wizards.com/default.asp?x=mtgevent/ptsdg07/welcome
@@ -41,6 +42,32 @@ sources:
   captured_at: '2008-07-04 14:18:04+00'
   capture_id: 2108605
   wayback_url: https://web.archive.org/web/20080704141804id_/http://www.wizards.com/default.asp?x=mtgevent/ptsdg07/welcome
+- document_id: 1ffxxwxg
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent_ptsdg07_welcome
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgevent_ptsdg07_welcome
+  lang: en
+  template: aspx
+  captured_at: '2009-06-03 17:15:23+00'
+  capture_id: 829432
+  wayback_url: https://web.archive.org/web/20090603171523id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent_ptsdg07_welcome
+  sha256: c738bf6a13e4730e70060e342285979944b9e0c595792c2201da6c2eb85cdf53
+- document_id: ktf5tnn9
+  url: https://magic.wizards.com/en/events/coverage/sliver-kids-stun-san-diego
+  page_key: magic.wizards.com/en/events/coverage/sliver-kids-stun-san-diego
+  lang: en
+  template: drupal
+  captured_at: '2022-09-09 16:24:37+00'
+  capture_id: 1501536
+  wayback_url: https://web.archive.org/web/20220909162437id_/https://magic.wizards.com/en/events/coverage/sliver-kids-stun-san-diego
+  sha256: f4f0071273c42d7fc8ee9d87b624f48f3f776e79ba26dd1b7f498570ca8775c7
+- document_id: ktf5tnn9
+  url: http://magic.wizards.com/en/events/coverage/ptsd07
+  page_key: magic.wizards.com/en/events/coverage/ptsd07
+  lang: en
+  template: drupal
+  captured_at: '2016-06-01 22:22:10+00'
+  capture_id: 1493462
+  wayback_url: https://web.archive.org/web/20160601222210id_/http://magic.wizards.com/en/events/coverage/ptsd07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: chcgrme6

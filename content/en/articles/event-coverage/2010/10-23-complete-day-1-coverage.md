@@ -114,7 +114,7 @@ render_recovery:
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2010/07-23-grand-prixtoronto-event-information): Fact Sheet
+    [Info](/en/events/2010/toronto10/grand-prixtoronto-event-information): Fact Sheet
 
   
 

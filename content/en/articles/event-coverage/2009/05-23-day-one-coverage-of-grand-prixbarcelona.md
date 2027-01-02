@@ -179,7 +179,7 @@ Sunday is the day of deck tech. While today we have refrained from posting deck-
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2009/03-27-grand-prixbarcelona-event-information): Fact Sheet
+    [Info](/en/events/2009/barcelona09/grand-prixbarcelona-event-information): Fact Sheet
 
 ## Blog: Saturday, 10:28 a.m. – Catching up with the Innovator
 

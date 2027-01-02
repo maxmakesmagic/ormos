@@ -40,6 +40,24 @@ sources:
   captured_at: '2014-03-07 19:41:16+00'
   capture_id: 524127
   wayback_url: https://web.archive.org/web/20140307194116id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/video1
+  sha256: 239701b1e5c4c841716fd733c599c7e8cb780bbdabf8f690d236db85f5320ee3
+- document_id: 9kqr5c3r
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-preview-cards-watch-2012-05-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-preview-cards-watch-2012-05-11
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 05:07:51+00'
+  capture_id: 597369
+  wayback_url: https://web.archive.org/web/20220817050751id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-preview-cards-watch-2012-05-11
+  sha256: 76b03f005580eea8bba89ed15e193c1ca8d39c84d01f904fd366b861d275a431
+- document_id: 9kqr5c3r
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-preview-cards-watch-2012-05-11-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-preview-cards-watch-2012-05-11-0
+  lang: en
+  template: drupal
+  captured_at: '2021-12-07 15:10:43+00'
+  capture_id: 597374
+  wayback_url: https://web.archive.org/web/20211207151043id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-preview-cards-watch-2012-05-11-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2878jktg

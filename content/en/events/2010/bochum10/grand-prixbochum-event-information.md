@@ -6,7 +6,9 @@ title: Grand Prix–Bochum Event Information
 published: '2010-08-04'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: bochum10
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/bochum10
     captured_at: '2013-07-02 12:54:39+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93bochum-event-information-2010-08-04
+    lang_detected: en
+    capture_id: 629021
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93bochum-event-information-2010-08-04
+    captured_at: '2021-10-22 00:25:35+00'
+    rule: drupal.div_author
 sources:
 - document_id: 5ew17y3y
   url: https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/bochum10
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-02 12:54:39+00'
   capture_id: 721626
   wayback_url: https://web.archive.org/web/20130702125439id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/bochum10
+  sha256: dcfc7da43e51d6cce93dcad87519a1540f4e2ef71bbeac55cfd85b613f11d968
 - document_id: 5ew17y3y
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/bochum10
   page_key: wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/bochum10
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-07-02 07:45:25+00'
   capture_id: 4001560
   wayback_url: https://web.archive.org/web/20130702074525id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/bochum10
+- document_id: ka8kn3xb
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93bochum-event-information-2010-08-04
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93bochum-event-information-2010-08-04
+  lang: en
+  template: drupal
+  captured_at: '2021-10-22 00:25:35+00'
+  capture_id: 629021
+  wayback_url: https://web.archive.org/web/20211022002535id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93bochum-event-information-2010-08-04
+  sha256: a0f11dfc79acbfd74ffa8d7952acb6670fcaa6413cc8f26c9ff2b75523cb1522
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5ew17y3y

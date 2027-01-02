@@ -49,6 +49,16 @@ sources:
   captured_at: '2010-01-16 09:01:46+00'
   capture_id: 332631
   wayback_url: https://web.archive.org/web/20100116090146id_/http://wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/103
+  sha256: 4c009c2d81a35b43354ec467763156f623957ce9692f32c9cdef72c83c79af5d
+- document_id: wsmv2v0w
+  url: https://magic.wizards.com/en/articles/archive/feature/efficient-costuming-2009-01-14
+  page_key: magic.wizards.com/en/articles/archive/feature/efficient-costuming-2009-01-14
+  lang: en
+  template: drupal
+  captured_at: '2022-10-06 19:53:32+00'
+  capture_id: 622127
+  wayback_url: https://web.archive.org/web/20221006195332id_/https://magic.wizards.com/en/articles/archive/feature/efficient-costuming-2009-01-14
+  sha256: bce2727bde7ffa2c3cac753187b2861093b4cc6c9e45f0607cd9e619ed72863a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: j4dj161v

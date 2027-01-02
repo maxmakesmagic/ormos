@@ -3,7 +3,7 @@ id: x46p1c3s
 kind: event
 lang: en
 title: Top 8 Profiles
-published: null
+published: '2008-02-16'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkl08/top8
     captured_at: '2013-07-02 10:51:20+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/top-8-profiles-2008-02-16
+    lang_detected: en
+    capture_id: 592013
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/top-8-profiles-2008-02-16
+    captured_at: '2022-10-05 13:00:31+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: x46p1c3s
   url: https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkl08/top8
@@ -33,6 +40,7 @@ sources:
   captured_at: '2013-07-02 10:51:20+00'
   capture_id: 1104820
   wayback_url: https://web.archive.org/web/20130702105120id_/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkl08/top8
+  sha256: 6f7a5c65504a035b524b9694b982ac9140346c2a6694ea58e923943d61207145
 - document_id: x46p1c3s
   url: http://www.wizards.com/default.asp?x=mtgevent/ptkl08/top8
   page_key: wizards.com/default.asp?x=mtgevent/ptkl08/top8
@@ -41,6 +49,15 @@ sources:
   captured_at: '2008-05-03 03:44:10+00'
   capture_id: 2095915
   wayback_url: https://web.archive.org/web/20080503034410id_/http://www.wizards.com/default.asp?x=mtgevent/ptkl08/top8
+- document_id: mrh89254
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/top-8-profiles-2008-02-16
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/top-8-profiles-2008-02-16
+  lang: en
+  template: drupal
+  captured_at: '2022-10-05 13:00:31+00'
+  capture_id: 592013
+  wayback_url: https://web.archive.org/web/20221005130031id_/https://magic.wizards.com/en/articles/archive/event-coverage/top-8-profiles-2008-02-16
+  sha256: 2003c0cab3a94dd772076b25e3be9e867837d96af4480abbc3c5c1a873b243c1
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: x46p1c3s
@@ -151,7 +168,7 @@ I want Obama to win the election
  (According to the Ruels and Pierre Canali)  
  Young French man VVWM looking for a GF
 
-If interested please contact guillaume@wafo-tapa.com
+If interested please contact <a href="mailto:" data-archived-email="guillaume@wafo-tapa.com">guillaume@wafo-tapa.com</a>
 
 I love pasta, particularly since winning 40k in Yokohama allowed me to buy cheese.
 

@@ -74,6 +74,16 @@ sources:
   captured_at: '2008-05-19 23:30:46+00'
   capture_id: 1261701
   wayback_url: https://web.archive.org/web/20080519233046id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr332&=RSS-MTGCOM
+  sha256: 13354a63fa6f2e0486d1a4278e6ed5c25e1d8b13abcfb068ff3da4275f92f713
+- document_id: azn45dh1
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr332a&print=true
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mr332a
+  lang: en
+  template: aspx
+  captured_at: '2009-06-04 15:06:14+00'
+  capture_id: 256832
+  wayback_url: https://web.archive.org/web/20090604150614id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr332a&print=true
+  sha256: 1c967603ec3d91c2ab2f812959b915562272a1f8a5f4c4859ce3fe171ef9b8f6
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 9v7qewt3

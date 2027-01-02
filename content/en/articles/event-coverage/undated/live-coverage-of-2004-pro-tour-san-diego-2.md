@@ -149,7 +149,7 @@ Antoine Ruel, 3-2
 
     *by Event Coverage Staff*
 
-*   [Top 8](/en/articles/event-coverage/2004/05-16-top-8-player-profiles): Player Profiles
+*   [Top 8](/en/events/2004/ptsd04/top-8-player-profiles): Player Profiles
 
     *by Event Coverage Staff*
 
@@ -217,7 +217,7 @@ Antoine Ruel, 3-2
 
     *by Aaron Forsythe*
 
-*   [Feature](/en/articles/event-coverage/2004/05-15-feature-player-of-the-year-race-heats-up): Player of the Year Race Heats Up
+*   [Feature](/en/events/2004/ptsd04/feature-player-of-the-year-race-heats-up): Player of the Year Race Heats Up
 
     *by Josh Bennett*
 

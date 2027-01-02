@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-12-16 03:51:45+00'
   capture_id: 548889
   wayback_url: https://web.archive.org/web/20131216035145id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptths13/video6
+  sha256: b634bf08c77dc1c9f2be1ff89e77632e5b4fc3654f27105884e0ac1202f3bd27
+- document_id: 4w5t0d2t
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-danube-blue-matej-zatlkaj-2013-10-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-danube-blue-matej-zatlkaj-2013-10-12
+  lang: en
+  template: drupal
+  captured_at: '2021-01-27 02:02:15+00'
+  capture_id: 593852
+  wayback_url: https://web.archive.org/web/20210127020215id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-danube-blue-matej-zatlkaj-2013-10-12
+  sha256: ffde38f920c8b56c9bc2cd3a9b7ac595ee5af9cb214c0f61b877a0eb3eccc89d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 593cqa7h

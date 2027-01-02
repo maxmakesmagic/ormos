@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-12-16 04:21:18+00'
   capture_id: 548891
   wayback_url: https://web.archive.org/web/20131216042118id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptths13/video7
+  sha256: f3dda105b9d8d5bb9f52b308d2bd2b4538cbd7c85d995f418b73a1e43edeb4eb
+- document_id: r2cgcrbc
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-green-white-hexproof-michael-derczo-2013-10-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-green-white-hexproof-michael-derczo-2013-10-12
+  lang: en
+  template: drupal
+  captured_at: '2021-06-19 21:36:47+00'
+  capture_id: 593994
+  wayback_url: https://web.archive.org/web/20210619213647id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-green-white-hexproof-michael-derczo-2013-10-12
+  sha256: 089e9cfee2a6c412451797367486ffbb3b7b0a1e36e2422a5b07c26dc5a6cc30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vd86wg58

@@ -256,7 +256,7 @@ Mark Rosewater
 
 ### But Wait, There's More
 
-Before I leave for today, two quick things. First, I wanted to plug a cool contest we're doing. It involves tribal themes and cookies. We mentioned the contest once in an Arcana but I wanted to make sure all of my readers had a chance to see it. [Check it out](/en/articles/arcana/2007/11-27-magic-holiday-cookie-contest-2).
+Before I leave for today, two quick things. First, I wanted to plug a cool contest we're doing. It involves tribal themes and cookies. We mentioned the contest once in an Arcana but I wanted to make sure all of my readers had a chance to see it. [Check it out](/en/articles/arcana/2007/11-27-magic-holiday-cookie-contest).
 
 Second, I wanted to start a new holiday tradition for Making Magic. I talk a lot about my family so I thought it would be nice in my last column each year to share with you the holiday card that my family sends out. If columns like [To Err Is Human](/en/articles/makingmagic/2005/03-07-topical-blend-1-to-err-is-human) and [Life Lessons](/en/articles/makingmagic/2007/01-01-life-lessons-parts-i-ii) haven't spelled this out, I'm a writer who intertwines my private and public life. Sharing my holiday card with all of you is my way of letting you know that I take this column very personally and that it means a lot to me to have all of you as my readers.
 

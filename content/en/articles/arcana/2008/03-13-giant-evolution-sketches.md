@@ -49,6 +49,16 @@ sources:
   captured_at: '2008-05-16 11:02:31+00'
   capture_id: 1858710
   wayback_url: https://web.archive.org/web/20080516110231id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1546
+  sha256: eeea46d89ace90486cea9e76b98f89405406018b2b3a35b11b91b73e8d7c287d
+- document_id: p2wmerb7
+  url: http://magic.wizards.com/en/articles/archive/giant-evolution-sketches-2008-03-13
+  page_key: magic.wizards.com/en/articles/archive/giant-evolution-sketches-2008-03-13
+  lang: en
+  template: drupal
+  captured_at: '2017-08-27 23:46:26+00'
+  capture_id: 700037
+  wayback_url: https://web.archive.org/web/20170827234626id_/http://magic.wizards.com/en/articles/archive/giant-evolution-sketches-2008-03-13
+  sha256: d6d9c8907579ea4231fc19ff4e44062c1dfdc8513aeb58ca9e2385bf7d965238
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 55mj51df

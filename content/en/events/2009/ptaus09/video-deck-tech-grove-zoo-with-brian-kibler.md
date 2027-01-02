@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-03-30 19:46:44+00'
   capture_id: 517566
   wayback_url: https://web.archive.org/web/20140330194644id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptaus09/decktech8
+  sha256: 11135670eedc3c9e30f7404bb6585b623cf6ebf61cc795196d93b9fb73c88dff
+- document_id: tq1df30q
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-grove-zoo-brian-kibler-2009-10-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-grove-zoo-brian-kibler-2009-10-17
+  lang: en
+  template: drupal
+  captured_at: '2021-12-06 14:15:21+00'
+  capture_id: 594008
+  wayback_url: https://web.archive.org/web/20211206141521id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-grove-zoo-brian-kibler-2009-10-17
+  sha256: 75aef3b751a0dcc8bcb3e817f5beadeda49a06d7310aebd415651742de0b3dc6
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m3mkj0ps

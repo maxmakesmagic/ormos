@@ -49,6 +49,16 @@ sources:
   captured_at: '2022-05-18 01:38:04+00'
   capture_id: 600704
   wayback_url: https://web.archive.org/web/20220518013804id_/https://magic.wizards.com/en/articles/archive/feature/2011-cyprus-national-championship-2011-05-31
+  sha256: b2f8551e3b075040e2b645535694317eb1da0ab7e6701714284f724f134f0b33
+- document_id: k2s1w7jb
+  url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/cyprus
+  page_key: wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/cyprus
+  lang: en
+  template: aspx
+  captured_at: '2013-06-15 22:40:51+00'
+  capture_id: 4006622
+  wayback_url: https://web.archive.org/web/20130615224051id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/cyprus
+  sha256: 09d3d3bc7c0e0237c1427b425db424053cbb0da64719ed8419e280bbb54a86c6
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gk50h1hk
@@ -69,7 +79,7 @@ The **Magic: the Gathering** Cyprus National National Championship is open to al
 
 ### Contact information
 
-**Email**: mtgcyprus@gmail.com, michalis@mpviolins.com  
+**Email**: <a href="mailto:" data-archived-email="mtgcyprus@gmail.com">mtgcyprus@gmail.com</a>, <a href="mailto:" data-archived-email="michalis@mpviolins.com">michalis@mpviolins.com</a>
 **Telephone**: 00357-99352605, 00357-99122775  
 **Website**: [http://www.facebook.com/group.php?gid=109287369106242](http://www.facebook.com/group.php?gid=109287369106242) 
 

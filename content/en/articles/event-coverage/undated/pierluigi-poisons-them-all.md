@@ -171,7 +171,7 @@ Nicola Landoni, 2-1
     [Info](/en/events/2010/gpflo10/grand-prix-florence-day-1-blue-playerlist): Day 1 Blue Playerlist
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2010/10-04-grand-prixflorence-event-information): Fact Sheet
+    [Info](/en/events/2010/florence10/grand-prixflorence-event-information): Fact Sheet
 
 ## INFORMATION
 

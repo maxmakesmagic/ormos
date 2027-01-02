@@ -6,7 +6,9 @@ title: 2011 Malaysia National Championship
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/malaysia
     captured_at: '2013-06-15 21:33:59+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/2011-malaysia-national-championship-2009-04-27-0
+    lang_detected: en
+    capture_id: 600744
+    url: https://magic.wizards.com/en/articles/archive/feature/2011-malaysia-national-championship-2009-04-27-0
+    captured_at: '2021-10-25 16:28:16+00'
+    rule: drupal.div_author
 sources:
 - document_id: aqah3aj6
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/malaysia
@@ -25,6 +34,16 @@ sources:
   captured_at: '2013-06-15 21:33:59+00'
   capture_id: 4007340
   wayback_url: https://web.archive.org/web/20130615213359id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/malaysia
+  sha256: 7c1f9c80781b2d786ea635fdbd80d180ca01b8bf589029f8c68955f65a820867
+- document_id: bpsqbb0y
+  url: https://magic.wizards.com/en/articles/archive/feature/2011-malaysia-national-championship-2009-04-27-0
+  page_key: magic.wizards.com/en/articles/archive/feature/2011-malaysia-national-championship-2009-04-27-0
+  lang: en
+  template: drupal
+  captured_at: '2021-10-25 16:28:16+00'
+  capture_id: 600744
+  wayback_url: https://web.archive.org/web/20211025162816id_/https://magic.wizards.com/en/articles/archive/feature/2011-malaysia-national-championship-2009-04-27-0
+  sha256: 3a7bf6c1ff315c2e72fdb45da048e0c42d892301701d061c4b34cc0f9566f8e8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: aqah3aj6

@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-03-25 22:58:51+00'
   capture_id: 459425
   wayback_url: https://web.archive.org/web/20140325225851id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppra14/welcome
+  sha256: ef3aabb8cae31703e32842aa9baef28e615f2f9e7d203d823191ff0321e92405
+- document_id: c5p61hjy
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/hrvatskas-horvat-crowned-master-modern-prague-2014-01-09
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/hrvatskas-horvat-crowned-master-modern-prague-2014-01-09
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 00:54:58+00'
+  capture_id: 277188
+  wayback_url: https://web.archive.org/web/20220629005458id_/https://magic.wizards.com/en/articles/archive/daily-deck/hrvatskas-horvat-crowned-master-modern-prague-2014-01-09
+  sha256: 4157d309f4e04ad79d584528179d337db1ab709f016b16a1f472d193853413c3
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 980d2p0g

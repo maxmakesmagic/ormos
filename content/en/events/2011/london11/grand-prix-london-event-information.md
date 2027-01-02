@@ -6,7 +6,9 @@ title: Grand Prix London Event Information
 published: '2011-02-22'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: london11
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/london11
     captured_at: '2013-06-30 18:55:04+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-london-event-information-2011-02-22
+    lang_detected: en
+    capture_id: 631131
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-london-event-information-2011-02-22
+    captured_at: '2022-09-26 03:37:33+00'
+    rule: drupal.div_author
 sources:
 - document_id: 0dksa9w6
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/london11
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-06-30 18:55:04+00'
   capture_id: 4002323
   wayback_url: https://web.archive.org/web/20130630185504id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/london11
+  sha256: 029c2fe1b5952132bade150ef26a2f49ab071dabfbd349d26338969540a29a9e
 - document_id: 0dksa9w6
   url: https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/london11
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/event/grandprix/london11
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-06-29 13:58:02+00'
   capture_id: 721770
   wayback_url: https://web.archive.org/web/20130629135802id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/london11
+- document_id: 7em7xxqk
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-london-event-information-2011-02-22
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-london-event-information-2011-02-22
+  lang: en
+  template: drupal
+  captured_at: '2022-09-26 03:37:33+00'
+  capture_id: 631131
+  wayback_url: https://web.archive.org/web/20220926033733id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-london-event-information-2011-02-22
+  sha256: 1bff7fec25f6e8f73670f3303202da74f312da2894dbb506882dcf5285b3eccb
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0dksa9w6

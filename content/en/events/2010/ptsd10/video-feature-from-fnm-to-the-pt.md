@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 05:09:04+00'
   capture_id: 546837
   wayback_url: https://web.archive.org/web/20130702050904id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsd10/fnmvideo
+  sha256: c85883159fe99868620236c746232db9e95eac2d77bf3aef3ae6bda504dab757
+- document_id: jchcgd0k
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-fnm-pt-2010-02-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-fnm-pt-2010-02-19
+  lang: en
+  template: drupal
+  captured_at: '2022-09-25 23:31:40+00'
+  capture_id: 597120
+  wayback_url: https://web.archive.org/web/20220925233140id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-fnm-pt-2010-02-19
+  sha256: ca9c3b2e71af628ea7b326e3dd64867b077bbdee95c3a34424ac36a84669e69c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1f1vhwba

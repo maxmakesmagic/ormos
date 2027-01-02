@@ -3,10 +3,12 @@ id: y71kz09b
 kind: event
 lang: en
 title: Grand Prix - Melbourne
-published: null
+published: '2002-09-03'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: melbourne02
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/melbourne02/facts
     captured_at: '2013-07-07 16:50:07+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-melbourne-2002-09-03
+    lang_detected: en
+    capture_id: 631237
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-melbourne-2002-09-03
+    captured_at: '2017-10-29 19:50:04+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-melbourne-2002-09-03
+    lang_detected: en
+    capture_id: 631237
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-melbourne-2002-09-03
+    captured_at: '2017-10-29 19:50:04+00'
+    rule: drupal.div_author
 sources:
 - document_id: y71kz09b
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/melbourne02/facts
@@ -33,6 +49,7 @@ sources:
   captured_at: '2013-07-07 16:50:07+00'
   capture_id: 314473
   wayback_url: https://web.archive.org/web/20130707165007id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/melbourne02/facts
+  sha256: 42f22ce4c1f41fb6f8bb0241842588aecf01ef489227b91df714d402e3c391ed
 - document_id: y71kz09b
   url: http://www.wizards.com/default.asp?x=grandprix/melbourne02/facts
   page_key: wizards.com/default.asp?x=grandprix/melbourne02/facts
@@ -41,6 +58,15 @@ sources:
   captured_at: '2006-04-23 22:06:25+00'
   capture_id: 1785472
   wayback_url: https://web.archive.org/web/20060423220625id_/http://www.wizards.com/default.asp?x=grandprix/melbourne02/facts
+- document_id: fgvt041t
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-melbourne-2002-09-03
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-melbourne-2002-09-03
+  lang: en
+  template: drupal
+  captured_at: '2017-10-29 19:50:04+00'
+  capture_id: 631237
+  wayback_url: https://web.archive.org/web/20171029195004id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-melbourne-2002-09-03
+  sha256: e8ee17acf7e83ec3f9981a345e210932bfcce1bda4de665c015f9b40201b5c4f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: y71kz09b
@@ -140,7 +166,7 @@ The main tournament at Grand Prix-Melbourne is open to **Magic** players of all 
 **SIDE EVENTS**  
  **CONTACT: Andrew Varga**  
  **PHONE: +61 417 029 122 (0417 029 122)**  
- **EMAIL: vargs@tpg.com.au** 
+ **EMAIL: <a href="mailto:" data-archived-email="vargs@tpg.com.au">vargs@tpg.com.au</a>**
 
 ### Grand Prix Melbourne – Side Event Schedule
 
@@ -206,7 +232,7 @@ Each trial will start as soon as there is 32 players.
 **Drafts on Request**.: Anytime there are 8 players ready there will be a draft. Signup sheets will be located at the side event area. 6 boosters for 1st, 3 for 2nd.
 
 For any extra information contact:  
- Andrew Varga – 0417 029 122 or vargs@tpg.com.au
+ Andrew Varga – 0417 029 122 or <a href="mailto:" data-archived-email="vargs@tpg.com.au">vargs@tpg.com.au</a>
 
 **Magic: The Gathering Trading Space**  
  Limited space is available for professional traders. If you are interested in reserving space, please email Dan Gow at dan.gow@wizards.com for details.

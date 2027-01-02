@@ -3,10 +3,12 @@ id: p8t68av9
 kind: event
 lang: en
 title: Grand Prix Sevilla Byes
-published: null
+published: '2002-12-20'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: sevilla03
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=grandprix/sevilla03/byes
     captured_at: '2003-02-19 04:12:21+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-sevilla-byes-2002-12-20
+    lang_detected: en
+    capture_id: 632131
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-sevilla-byes-2002-12-20
+    captured_at: '2022-08-19 05:40:09+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-sevilla-byes-2002-12-20
+    lang_detected: en
+    capture_id: 632131
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-sevilla-byes-2002-12-20
+    captured_at: '2022-08-19 05:40:09+00'
+    rule: drupal.div_author
 sources:
 - document_id: p8t68av9
   url: http://www.wizards.com/default.asp?x=grandprix/sevilla03/byes
@@ -33,6 +49,16 @@ sources:
   captured_at: '2003-02-19 04:12:21+00'
   capture_id: 1786220
   wayback_url: https://web.archive.org/web/20030219041221id_/http://www.wizards.com/default.asp?x=grandprix/sevilla03/byes
+  sha256: c48ea0d73d3787424bd4a6d436dcf3d8ada806903c88ad0888f2c98d2bb30025
+- document_id: jsqrhjcm
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-sevilla-byes-2002-12-20
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-sevilla-byes-2002-12-20
+  lang: en
+  template: drupal
+  captured_at: '2022-08-19 05:40:09+00'
+  capture_id: 632131
+  wayback_url: https://web.archive.org/web/20220819054009id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-sevilla-byes-2002-12-20
+  sha256: 321970b5bc7c449d39fa067b71918e1e089861bd252a3ff21ff3638e2dc779f8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: p8t68av9

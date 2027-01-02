@@ -3,10 +3,12 @@ id: rjafrg4g
 kind: event
 lang: en
 title: Grand Prix Leipzig Byes
-published: null
+published: '2005-02-17'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: leipzig05
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=grandprix/leipzig05/byes
     captured_at: '2005-12-20 04:35:45+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-leipzig-byes-2005-02-17
+    lang_detected: en
+    capture_id: 630978
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-leipzig-byes-2005-02-17
+    captured_at: '2021-10-21 21:56:46+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-leipzig-byes-2005-02-17
+    lang_detected: en
+    capture_id: 630978
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-leipzig-byes-2005-02-17
+    captured_at: '2021-10-21 21:56:46+00'
+    rule: drupal.div_author
 sources:
 - document_id: rjafrg4g
   url: http://www.wizards.com/default.asp?x=grandprix/leipzig05/byes
@@ -33,6 +49,16 @@ sources:
   captured_at: '2005-12-20 04:35:45+00'
   capture_id: 1785300
   wayback_url: https://web.archive.org/web/20051220043545id_/http://www.wizards.com/default.asp?x=grandprix/leipzig05/byes
+  sha256: 39181cfd66f161c9f5fea973b57c75695b0a7b921c6c910f110bb522520e3051
+- document_id: q3qtppnk
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-leipzig-byes-2005-02-17
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-leipzig-byes-2005-02-17
+  lang: en
+  template: drupal
+  captured_at: '2021-10-21 21:56:46+00'
+  capture_id: 630978
+  wayback_url: https://web.archive.org/web/20211021215646id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-leipzig-byes-2005-02-17
+  sha256: d6bff36575b50f2ab21a7e43a7572107e910042f90dda9caa412aef784efc009
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rjafrg4g

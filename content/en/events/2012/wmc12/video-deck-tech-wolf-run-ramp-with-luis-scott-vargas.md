@@ -6,7 +6,9 @@ title: 'Video Deck Tech: Wolf Run Ramp with Luis Scott-Vargas'
 published: '2012-08-17'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: briandavidmarshall
+  name: Brian David-Marshall
 event_code: wmc12
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/video4
     captured_at: '2014-03-07 21:53:10+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-wolf-run-ramp-luis-scott-vargas-2012-08-17
+    lang_detected: en
+    capture_id: 1128788
+    url: https://magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-wolf-run-ramp-luis-scott-vargas-2012-08-17
+    captured_at: '2022-08-18 14:32:00+00'
+    rule: drupal.div_author
 sources:
 - document_id: jdfjxyvr
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/video4
@@ -40,6 +49,25 @@ sources:
   captured_at: '2014-03-07 21:53:10+00'
   capture_id: 557286
   wayback_url: https://web.archive.org/web/20140307215310id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/video4
+  sha256: e323d9bf832a56f7ee99c579131f63602005b1e4f0bddf4907820aab9815e845
+- document_id: d3d5ekc7
+  url: https://magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-wolf-run-ramp-luis-scott-vargas-2012-08-17
+  page_key: magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-wolf-run-ramp-luis-scott-vargas-2012-08-17
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 14:32:00+00'
+  capture_id: 1128788
+  wayback_url: https://web.archive.org/web/20220818143200id_/https://magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-wolf-run-ramp-luis-scott-vargas-2012-08-17
+  sha256: e96bab4edbd89e7ddb5954153c2c45745f44dbeee7b6055ca5b745dfe4aea443
+- document_id: m74nznzw
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-wolf-run-ramp-luis-scott-vargas-2012-08-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-wolf-run-ramp-luis-scott-vargas-2012-08-17
+  lang: en
+  template: drupal
+  captured_at: '2022-05-17 12:20:27+00'
+  capture_id: 596522
+  wayback_url: https://web.archive.org/web/20220517122027id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-wolf-run-ramp-luis-scott-vargas-2012-08-17
+  sha256: 1a8e83297192080f38a7607c34e2d521c62ebdd4bc9bd839606af12df7ad8ce5
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jdfjxyvr

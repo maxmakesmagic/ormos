@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-02-19 23:01:33+00'
   capture_id: 516162
   wayback_url: https://web.archive.org/web/20140219230133id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptams10/video4
+  sha256: b08d1d9c2065a44a32654fd133ae11dada17963f12d98aa29817ffeee65925ff
+- document_id: fy34xva8
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-extended-roundtable-2010-09-03
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-extended-roundtable-2010-09-03
+  lang: en
+  template: drupal
+  captured_at: '2022-09-30 20:10:11+00'
+  capture_id: 597084
+  wayback_url: https://web.archive.org/web/20220930201011id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-extended-roundtable-2010-09-03
+  sha256: 04a09eea392c0f0abb8218da35490455ff06f54f9c9b6d97e24e362d26d89455
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wy288add

@@ -25,6 +25,16 @@ sources:
   captured_at: '2014-03-21 15:16:26+00'
   capture_id: 4004737
   wayback_url: https://web.archive.org/web/20140321151626id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/protour/qualifiers/portland14
+  sha256: 5682555d72cce143fa205ff6ee04eda0d4e6ad9571287f6e44974757f56b3c23
+- document_id: 0p30recn
+  url: https://magic.wizards.com/en/articles/archive/qualifiers-pro-tour-magic-2015-portland-2014-02-11
+  page_key: magic.wizards.com/en/articles/archive/qualifiers-pro-tour-magic-2015-portland-2014-02-11
+  lang: en
+  template: drupal
+  captured_at: '2022-07-07 08:06:40+00'
+  capture_id: 1145271
+  wayback_url: https://web.archive.org/web/20220707080640id_/https://magic.wizards.com/en/articles/archive/qualifiers-pro-tour-magic-2015-portland-2014-02-11
+  sha256: af24c67b2c7662856a654942b46998dc7d222c117034406198e80e2aa4713e4a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f64vr5xt

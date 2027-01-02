@@ -6,7 +6,9 @@ title: Grand Prix Vienna Event Information
 published: '2014-02-20'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: vienna14
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/vienna14
     captured_at: '2014-03-17 15:23:35+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-vienna-event-information-2014-02-20
+    lang_detected: en
+    capture_id: 632520
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-vienna-event-information-2014-02-20
+    captured_at: '2022-01-18 17:59:15+00'
+    rule: drupal.div_author
 sources:
 - document_id: 3rzx5a64
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/vienna14
@@ -40,6 +49,25 @@ sources:
   captured_at: '2014-03-17 15:23:35+00'
   capture_id: 4003723
   wayback_url: https://web.archive.org/web/20140317152335id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/vienna14
+  sha256: f93f92890b40e1439d5936fdba10a3620dddd646bd598d1534d098aa3e7fff71
+- document_id: jbfdxbra
+  url: https://magic.wizards.com/en/articles/archive/grand-prix-vienna-event-information-2014-02-19
+  page_key: magic.wizards.com/en/articles/archive/grand-prix-vienna-event-information-2014-02-19
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 23:20:39+00'
+  capture_id: 702217
+  wayback_url: https://web.archive.org/web/20220625232039id_/https://magic.wizards.com/en/articles/archive/grand-prix-vienna-event-information-2014-02-19
+  sha256: 83350da95aae0f368daf0010b97d455700c21ba392af46a780c5f2dfa076968c
+- document_id: vbr585k3
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-vienna-event-information-2014-02-20
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-vienna-event-information-2014-02-20
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 17:59:15+00'
+  capture_id: 632520
+  wayback_url: https://web.archive.org/web/20220118175915id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-vienna-event-information-2014-02-20
+  sha256: b57fb6db32d4dff3e87aaca5c968a7a375ae5dac994f551ca2f0a3e363222517
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3rzx5a64

@@ -115,7 +115,7 @@ This feature will peer into the future and the past. Each day we will tell you o
 
 <table><tbody><tr><td><p><i>What does </i>Torment<i>’s packaging look like?</i></p><p><img src="https://i.ormos.uk/e4/58/e45848b2bc424620d7115af05ee93814f8251a6124d1698c3688b35ffc2bd2b2.jpg"></p>&#10;					</td>&#10;				</tr></tbody></table>
 
-### [Ask Wizards](/en/articles/feature/2005/01-03-ask-wizards-january-2005)
+### [Ask Wizards](/en/articles/askwizards/2005/01-03-ask-wizards-january-2005)
 
 Is there something about **Magic** or Wizards of the Coast you’d like to know? Send a question to ask@wizards.com. Once each day we will pick a question sent in by a reader and have it answered by the most appropriate Wizards employee. Anything’s fair game, so start sending those questions in.
 

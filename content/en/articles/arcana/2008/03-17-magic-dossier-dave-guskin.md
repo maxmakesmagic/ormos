@@ -102,7 +102,7 @@ Outside of a few elective college courses, most of my programming knowledge is s
 
 **Previous Responsibilities within the Company:** Previously I have done development work supporting the forums and future as-yet-unreleased projects, including features related to the Gleemax social networking website, and various brands including Wizards' many (non-game) book lines.
 
-**Magic playing accomplishments:** I qualified for [PT Geneva](/en/articles/event-coverage/undated/hrons-victory-years-in-the-making) and attended, going 3-3 and barely missing Day 2 when I fell to former GP winner Guillame Cardin's excellent RG deck in round 6. Other than that PTQ win, I've had many PTQ Top 8s in San Diego and the Boston area, and a few X-2 "one win short" finishes at GPs along the eastern U.S. seaboard.
+**Magic playing accomplishments:** I qualified for [PT Geneva](/en/events/2007/ptgen07/hrons-victory-years-in-the-making) and attended, going 3-3 and barely missing Day 2 when I fell to former GP winner Guillame Cardin's excellent RG deck in round 6. Other than that PTQ win, I've had many PTQ Top 8s in San Diego and the Boston area, and a few X-2 "one win short" finishes at GPs along the eastern U.S. seaboard.
 
 **Expansions or projects you've worked on:** I submitted a few hole designs for "Rock," the Fall 2008 expansion, which appear to be testing and playing well thus far! I'm pretty excited about those, but I unfortunately can't talk about them quite yet. :-)
 

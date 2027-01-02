@@ -172,7 +172,7 @@ Andre Mueller, 2-0
 
     *by Richard Hagon*
 
-*   [Info](/en/articles/feature/2007/03-19-tournament-fact-sheet): Fact Sheet
+*   [Info](/en/events/2007/stockholm07/tournament-information-side-events-entertainment-travel-information-contact): Fact Sheet
 
     *by Event Coverage Staff*
 

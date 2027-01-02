@@ -49,15 +49,25 @@ sources:
   captured_at: '2022-01-28 19:37:28+00'
   capture_id: 616005
   wayback_url: https://web.archive.org/web/20220128193728id_/https://magic.wizards.com/en/articles/archive/feature/community-spotlight-roundup-2010-04-16
+  sha256: 208aad5c88c55dae9467b644b08f52a4e2ddf5ea0d1aabdb25b1409ba7c32220
+- document_id: rk1vmpvf
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/430
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/430
+  lang: en
+  template: aspx
+  captured_at: '2010-04-18 03:08:14+00'
+  capture_id: 326336
+  wayback_url: https://web.archive.org/web/20100418030814id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/430
+  sha256: 062a3506223d35b3ea80630e7dab95b8538429c77f10b66c16decd641e5d13bd
 source_selection: The catalog's primary source rendered.
 archive_source:
-  document_id: 0njyybjw
-  capture_id: 616005
-  url: https://magic.wizards.com/en/articles/archive/feature/community-spotlight-roundup-2010-04-16
-  wayback_url: https://web.archive.org/web/20220128193728id_/https://magic.wizards.com/en/articles/archive/feature/community-spotlight-roundup-2010-04-16
-  captured_at: '2022-01-28 19:37:28+00'
-  template: drupal
-  sha256: 208aad5c88c55dae9467b644b08f52a4e2ddf5ea0d1aabdb25b1409ba7c32220
+  document_id: rk1vmpvf
+  capture_id: 326336
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/430
+  wayback_url: https://web.archive.org/web/20100418030814id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/430
+  captured_at: '2010-04-18 03:08:14+00'
+  template: aspx
+  sha256: 062a3506223d35b3ea80630e7dab95b8538429c77f10b66c16decd641e5d13bd
 render_recovery: []
 ---
 <div class="drop-cap">
@@ -74,17 +84,11 @@ More information is [available here](https://web.archive.org/web/20100416000000/
 
 ### Playing the Game and Seeing the World
 
-On Star City Games, Alexander West shared a story of [Grand Prix–Kuala Lumpur](http://www.starcitygames.com/magic/misc/19148_Best_of_the_West_Play_The_Game_See_The_World_Kuala_Lumpur.html). Well, really it's just about the many non-**Magic** activities he and his crew got up to during that leg of their swing through the Asian Grand Prix circuit.
+On Star City Games, Alexander West shared a story of [Grand Prix–Kuala Lumpur](http://www.starcitygames.com/magic/misc/19148_best_of_the_west_play_the_game_see_the_world_kuala_lumpur.html). Well, really it's just about the many non-**Magic** activities he and his crew got up to during that leg of their swing through the Asian Grand Prix circuit.
 
 We're highlighting this article for two reasons. First, it has a great picture of fish eating dead skin off of feet. Creepy! And second, it gives us an excuse to show our video of the monkey-laden Batu Caves from the Pro Tour in Kuala Lumpur in 2008.
 
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### 
-
-[.](https://www.youtube.com/watch?v=O8Wo6cwydvM)
-
-[![](https://i.ormos.uk/ae/5a/ae5acd51114cfd73d87eb949257d528e3a8ae364bdfa35518dd392be34e9058b.jpg)](#)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=O8Wo6cwydvM">Pro Tour-Kuala Lumpur: Play the Game, See the Monkeys</a>
 
 ### San Juan 2010
 

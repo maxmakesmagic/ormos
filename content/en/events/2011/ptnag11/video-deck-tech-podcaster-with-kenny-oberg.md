@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-07-01 21:19:43+00'
   capture_id: 538006
   wayback_url: https://web.archive.org/web/20130701211943id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/video4
+  sha256: 1293fc18d6178667bdcefe8624ad9cc40db5c60536f259016983b28df898d1a2
+- document_id: 970x1ge3
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-podcaster-kenny-%C3%B6berg-2011-06-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-podcaster-kenny-%C3%B6berg-2011-06-11
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 22:33:39+00'
+  capture_id: 594194
+  wayback_url: https://web.archive.org/web/20220810223339id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-podcaster-kenny-%C3%B6berg-2011-06-11
+  sha256: 408f7ed2b36442910693f9cca2885d6ddcd4121062e58b3e35fe352486e19fde
+- document_id: aam852xr
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-podcaster-kenny-%C3%B6berg-2011-06-11-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-podcaster-kenny-%C3%B6berg-2011-06-11-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-21 11:57:06+00'
+  capture_id: 594200
+  wayback_url: https://web.archive.org/web/20220121115706id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-podcaster-kenny-%C3%B6berg-2011-06-11-0
+  sha256: 8e753a04c7221f2c842611923bc9bb8b461e3ea73c5925711ad7c7367db6fee3
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: y04rk2pg

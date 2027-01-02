@@ -3,10 +3,12 @@ id: pa4ra4sg
 kind: event
 lang: en
 title: Grand Prix Reims Byes
-published: null
+published: '2002-10-26'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: reims02
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=grandprix/reims02/byes
     captured_at: '2002-12-21 19:22:41+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-reims-byes-2002-10-26
+    lang_detected: en
+    capture_id: 631874
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-reims-byes-2002-10-26
+    captured_at: '2022-08-17 20:29:24+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-reims-byes-2002-10-26
+    lang_detected: en
+    capture_id: 631874
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-reims-byes-2002-10-26
+    captured_at: '2022-08-17 20:29:24+00'
+    rule: drupal.div_author
 sources:
 - document_id: pa4ra4sg
   url: http://www.wizards.com/default.asp?x=grandprix/reims02/byes
@@ -33,6 +49,16 @@ sources:
   captured_at: '2002-12-21 19:22:41+00'
   capture_id: 1785951
   wayback_url: https://web.archive.org/web/20021221192241id_/http://www.wizards.com/default.asp?x=grandprix/reims02/byes
+  sha256: e5dfae214792063429cd901bfe5e829e8fbcaedf8f8648d83aad59690b15a6a7
+- document_id: m88apyhw
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-reims-byes-2002-10-26
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-reims-byes-2002-10-26
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 20:29:24+00'
+  capture_id: 631874
+  wayback_url: https://web.archive.org/web/20220817202924id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-reims-byes-2002-10-26
+  sha256: 58b8d4554bf4b957b66a9adb90d5310921d4f4536855bb144f148df8f8c05088
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pa4ra4sg

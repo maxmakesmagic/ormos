@@ -40,6 +40,24 @@ sources:
   captured_at: '2014-03-07 22:06:58+00'
   capture_id: 557294
   wayback_url: https://web.archive.org/web/20140307220658id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/video5
+  sha256: 4340adc8228372671ce9c9f153996abb977cf66b9441780acc444c1be56964da
+- document_id: kh6ezsbt
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-trading-post-peter-vieren-2012-08-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-trading-post-peter-vieren-2012-08-17
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 19:17:14+00'
+  capture_id: 594398
+  wayback_url: https://web.archive.org/web/20220816191714id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-trading-post-peter-vieren-2012-08-17
+  sha256: b8b4ed63da69f5b44540063b4cf2341579f60d99806333a3fc0d94b65898f8f1
+- document_id: kh6ezsbt
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-trading-post-peter-vieren-2012-08-17-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-trading-post-peter-vieren-2012-08-17-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-22 21:28:51+00'
+  capture_id: 594399
+  wayback_url: https://web.archive.org/web/20220522212851id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-trading-post-peter-vieren-2012-08-17-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: keaf0jf7

@@ -49,6 +49,16 @@ sources:
   captured_at: '2021-10-24 12:41:23+00'
   capture_id: 600770
   wayback_url: https://web.archive.org/web/20211024124123id_/https://magic.wizards.com/en/articles/archive/feature/2011-romania-national-championship-2009-05-12
+  sha256: bfa370bc37d9ccdc1e0edc61ffd2b7cc6d7bf194fa9447d43a22df1c6ac27eb6
+- document_id: qhvxjhr5
+  url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/romania
+  page_key: wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/romania
+  lang: en
+  template: aspx
+  captured_at: '2013-06-15 22:11:38+00'
+  capture_id: 4007645
+  wayback_url: https://web.archive.org/web/20130615221138id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/romania
+  sha256: 892d56e132d1e525179a11638c7023bbde0cbc6ba6b3a2a1c0deeeb18330df55
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 477fk2th
@@ -69,7 +79,7 @@ The **Magic: the Gathering** Romania Championship is open to all citizens or per
 
 ### Contact information
 
-**Email**: contact@gamesstop.ro  
+**Email**: <a href="mailto:" data-archived-email="contact@gamesstop.ro">contact@gamesstop.ro</a>
 **Telephone**: 0372776206  
 **Website**: [www.gamesstop.ro](http://www.gamesstop.ro/)
 

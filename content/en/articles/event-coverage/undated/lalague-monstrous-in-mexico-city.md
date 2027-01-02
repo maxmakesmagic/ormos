@@ -165,7 +165,7 @@ Marcelino Freeman, 2-1
     [Day 1 Blog](https://web.archive.org/web/20211201230457/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-mexico-city-2014-day-1-coverage-2014-02-15)
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2013/12-12-grand-prix-mexico-city-event-information-2): Fact Sheet
+    [Info](/en/articles/feature/2013/12-12-grand-prix-mexico-city-event-information): Fact Sheet
 
 ## INFORMATION
 

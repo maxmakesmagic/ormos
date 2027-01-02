@@ -40,6 +40,16 @@ sources:
   captured_at: '2021-10-17 10:29:14+00'
   capture_id: 1473499
   wayback_url: https://web.archive.org/web/20211017102914id_/https://magic.wizards.com/en/events/coverage/ptjin14/video-deck-tech-jason-ellis-mono-black-aggro-2014-05-17
+  sha256: 5d9488857b613766bc53e6673ea819d3445aa5cc8bf75e0d75b6a08f7bf581fb
+- document_id: f20345ed
+  url: https://magic.wizards.com/en/articles/archive/video-deck-tech-jason-ellis-mono-black-aggro-2014-05-17
+  page_key: magic.wizards.com/en/articles/archive/video-deck-tech-jason-ellis-mono-black-aggro-2014-05-17
+  lang: en
+  template: drupal
+  captured_at: '2022-05-27 15:15:17+00'
+  capture_id: 1226905
+  wayback_url: https://web.archive.org/web/20220527151517id_/https://magic.wizards.com/en/articles/archive/video-deck-tech-jason-ellis-mono-black-aggro-2014-05-17
+  sha256: e34e24ff031f392e04a086f5e49702e504f052c6aefe84e3abc7c5b774282236
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rvs0v1hk

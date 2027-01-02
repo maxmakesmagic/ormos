@@ -6,7 +6,9 @@ title: Grand Prix–Manila Event Information
 published: '2010-03-29'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: manila10
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/manila10
     captured_at: '2013-06-29 01:14:15+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93manila-event-information-2010-03-29
+    lang_detected: en
+    capture_id: 629098
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93manila-event-information-2010-03-29
+    captured_at: '2021-10-15 23:39:20+00'
+    rule: drupal.div_author
 sources:
 - document_id: 6jtg147p
   url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/manila10
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-06-29 01:14:15+00'
   capture_id: 4002500
   wayback_url: https://web.archive.org/web/20130629011415id_/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/manila10
+  sha256: e5f92ad69551a2552bee26c32e9a29cd59c5da4a3864ef838fc700bc5379e4e0
 - document_id: 6jtg147p
   url: http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/manila10
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/event/grandprix/manila10
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-04-01 10:32:37+00'
   capture_id: 721785
   wayback_url: https://web.archive.org/web/20130401103237id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/manila10
+- document_id: 0ehj5ctf
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93manila-event-information-2010-03-29
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93manila-event-information-2010-03-29
+  lang: en
+  template: drupal
+  captured_at: '2021-10-15 23:39:20+00'
+  capture_id: 629098
+  wayback_url: https://web.archive.org/web/20211015233920id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93manila-event-information-2010-03-29
+  sha256: a3f3ed9e307a9e77e825bd73b170980580aa6c06a6f17c67364668da0607ddcb
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6jtg147p

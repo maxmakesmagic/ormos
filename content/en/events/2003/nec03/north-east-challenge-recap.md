@@ -3,7 +3,7 @@ id: xxgwzqx4
 kind: event
 lang: en
 title: North East Challenge Recap
-published: null
+published: '2003-07-18'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=sideboard/nec03/recap
     captured_at: '2005-03-01 07:50:18+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/north-east-challenge-recap-2003-07-18
+    lang_detected: en
+    capture_id: 453482
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/north-east-challenge-recap-2003-07-18
+    captured_at: '2021-10-28 11:42:47+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: xxgwzqx4
   url: http://www.wizards.com/default.asp?x=sideboard/nec03/recap
@@ -33,6 +40,16 @@ sources:
   captured_at: '2005-03-01 07:50:18+00'
   capture_id: 2348275
   wayback_url: https://web.archive.org/web/20050301075018id_/http://www.wizards.com/default.asp?x=sideboard/nec03/recap
+  sha256: 5eaedfadcac1b241fc05f355eeb2fd826cc07d66137756def6f43487e9f9df2c
+- document_id: q073s7v4
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/north-east-challenge-recap-2003-07-18
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/north-east-challenge-recap-2003-07-18
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 11:42:47+00'
+  capture_id: 453482
+  wayback_url: https://web.archive.org/web/20211028114247id_/https://magic.wizards.com/en/articles/archive/event-coverage/north-east-challenge-recap-2003-07-18
+  sha256: c24c5e04d14f0059092100a973311f17d2977ebafb492cc7c792046bb5a338f9
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xxgwzqx4

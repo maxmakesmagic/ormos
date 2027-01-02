@@ -49,6 +49,16 @@ sources:
   captured_at: '2009-06-04 07:37:49+00'
   capture_id: 350533
   wayback_url: https://web.archive.org/web/20090604073749id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1695
+  sha256: c0edc25a9c2155f30023928dafd21039f60247801736f0a22fe70d332677d9d7
+- document_id: ftr8ppmd
+  url: https://magic.wizards.com/en/articles/archive/feature/shards-alara-art-quiz-2008-10-09
+  page_key: magic.wizards.com/en/articles/archive/feature/shards-alara-art-quiz-2008-10-09
+  lang: en
+  template: drupal
+  captured_at: '2021-11-28 11:12:38+00'
+  capture_id: 669868
+  wayback_url: https://web.archive.org/web/20211128111238id_/https://magic.wizards.com/en/articles/archive/feature/shards-alara-art-quiz-2008-10-09
+  sha256: a673b38a83197b4ec2319c0b0583c54c9362d38a25e411ed7c9df5fc0e9782fa
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dys8dyh0

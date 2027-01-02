@@ -6,7 +6,9 @@ title: 'Video Deck Tech: Black-White Tokens with Rob Dougherty'
 published: '2012-02-10'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: briandavidmarshall
+  name: Brian David-Marshall
 event_code: ptdka12
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/videodt2
     captured_at: '2013-07-01 03:49:28+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-black-white-tokens-rob-dougherty-2012-02-10
+    lang_detected: en
+    capture_id: 1128766
+    url: https://magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-black-white-tokens-rob-dougherty-2012-02-10
+    captured_at: '2022-08-07 19:25:54+00'
+    rule: drupal.div_author
 sources:
 - document_id: mek33ejk
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/videodt2
@@ -40,6 +49,25 @@ sources:
   captured_at: '2013-07-01 03:49:28+00'
   capture_id: 530213
   wayback_url: https://web.archive.org/web/20130701034928id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/videodt2
+  sha256: b8f125ec6f76703357370bbee8e8420f40a74f7c97e86c0cffbe1aebebe4ef0c
+- document_id: 5cz01g27
+  url: https://magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-black-white-tokens-rob-dougherty-2012-02-10
+  page_key: magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-black-white-tokens-rob-dougherty-2012-02-10
+  lang: en
+  template: drupal
+  captured_at: '2022-08-07 19:25:54+00'
+  capture_id: 1128766
+  wayback_url: https://web.archive.org/web/20220807192554id_/https://magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-black-white-tokens-rob-dougherty-2012-02-10
+  sha256: 0b1499ac1b28a1dc6e7cfcf33ab81d447ab5fe339f551c9701e3b6400668058d
+- document_id: t5343n3z
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-black-white-tokens-rob-dougherty-2012-02-10
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-black-white-tokens-rob-dougherty-2012-02-10
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 21:54:50+00'
+  capture_id: 593715
+  wayback_url: https://web.archive.org/web/20220526215450id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-black-white-tokens-rob-dougherty-2012-02-10
+  sha256: 31dbd517cc35ca7b092250b9d2e80935175c50064a61a6f34dbaf7b38a231653
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mek33ejk

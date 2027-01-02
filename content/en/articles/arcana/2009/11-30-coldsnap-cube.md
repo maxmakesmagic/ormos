@@ -49,6 +49,16 @@ sources:
   captured_at: '2009-12-28 16:52:38+00'
   capture_id: 356827
   wayback_url: https://web.archive.org/web/20091228165238id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/331
+  sha256: b24ffab2d84233a3240b664d91a585174b8703e676c985c2116cb27a90325d11
+- document_id: 7zxm5dta
+  url: https://magic.wizards.com/en/articles/archive/feature/coldsnap-cube-2009-11-30
+  page_key: magic.wizards.com/en/articles/archive/feature/coldsnap-cube-2009-11-30
+  lang: en
+  template: drupal
+  captured_at: '2022-05-29 01:26:03+00'
+  capture_id: 614755
+  wayback_url: https://web.archive.org/web/20220529012603id_/https://magic.wizards.com/en/articles/archive/feature/coldsnap-cube-2009-11-30
+  sha256: cbdd340ce1922477d072f3991ce234dc1204adfa6dd07a9e9a2b064f9cc9edef
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3sfck813

@@ -6,7 +6,9 @@ title: 2011Canada National Championship
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: https://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/canada
     captured_at: '2013-06-30 21:24:29+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/2011-canada-national-championship-2009-05-06
+    lang_detected: en
+    capture_id: 600694
+    url: https://magic.wizards.com/en/articles/archive/feature/2011-canada-national-championship-2009-05-06
+    captured_at: '2022-07-06 11:42:23+00'
+    rule: drupal.div_author
 sources:
 - document_id: xrfk2dre
   url: https://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/canada
@@ -25,6 +34,16 @@ sources:
   captured_at: '2013-06-30 21:24:29+00'
   capture_id: 4006460
   wayback_url: https://web.archive.org/web/20130630212429id_/https://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/canada
+  sha256: 9400f5f716281c8a5a50614eaa198609c1c60d411b33ec750dea6f56f37beae5
+- document_id: vshjttjq
+  url: https://magic.wizards.com/en/articles/archive/feature/2011-canada-national-championship-2009-05-06
+  page_key: magic.wizards.com/en/articles/archive/feature/2011-canada-national-championship-2009-05-06
+  lang: en
+  template: drupal
+  captured_at: '2022-07-06 11:42:23+00'
+  capture_id: 600694
+  wayback_url: https://web.archive.org/web/20220706114223id_/https://magic.wizards.com/en/articles/archive/feature/2011-canada-national-championship-2009-05-06
+  sha256: 0c86747a23540e1785721ae8bc440372219f979ea7537893f621bebacdb4c9a7
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xrfk2dre

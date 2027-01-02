@@ -41,6 +41,16 @@ sources:
   captured_at: '2022-09-27 11:31:19+00'
   capture_id: 704238
   wayback_url: https://web.archive.org/web/20220927113119id_/https://magic.wizards.com/en/articles/archive/happy-holidays-2008-12-22
+  sha256: 061464d20aaf8c7ce01131c854f3dddb6fbbc5f202340b44f8c7f00d523d4893
+- document_id: twxr4gdr
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/86
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/86
+  lang: en
+  template: aspx
+  captured_at: '2010-01-15 03:03:49+00'
+  capture_id: 329951
+  wayback_url: https://web.archive.org/web/20100115030349id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/86
+  sha256: 8bbdd56ba49eea9404454bf5b4d4e4110d47bb0bd25f392f88ca773841e5ecd7
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bvwgz680

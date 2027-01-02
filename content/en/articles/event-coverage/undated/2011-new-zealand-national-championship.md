@@ -6,7 +6,9 @@ title: 2011 New Zealand National Championship
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/newzealand
     captured_at: '2013-06-15 20:31:39+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/2011-new-zealand-national-championship-2009-04-06
+    lang_detected: en
+    capture_id: 600760
+    url: https://magic.wizards.com/en/articles/archive/feature/2011-new-zealand-national-championship-2009-04-06
+    captured_at: '2022-01-21 12:54:34+00'
+    rule: drupal.div_author
 sources:
 - document_id: f11cq8d6
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/newzealand
@@ -25,6 +34,16 @@ sources:
   captured_at: '2013-06-15 20:31:39+00'
   capture_id: 4007445
   wayback_url: https://web.archive.org/web/20130615203139id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/newzealand
+  sha256: 492505390d8a679cfd0a2eb9325e5a630c2d97d64d85811ab0f89f89ee64021e
+- document_id: smbb4834
+  url: https://magic.wizards.com/en/articles/archive/feature/2011-new-zealand-national-championship-2009-04-06
+  page_key: magic.wizards.com/en/articles/archive/feature/2011-new-zealand-national-championship-2009-04-06
+  lang: en
+  template: drupal
+  captured_at: '2022-01-21 12:54:34+00'
+  capture_id: 600760
+  wayback_url: https://web.archive.org/web/20220121125434id_/https://magic.wizards.com/en/articles/archive/feature/2011-new-zealand-national-championship-2009-04-06
+  sha256: 47815f98dc54a652b4d70974e418095cba3bfd1f53d760fa68947c0f7fa2a855
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f11cq8d6
@@ -156,5 +175,5 @@ Auckland is a visitor’s paradise with a huge range of accommodation options. A
 
 Novotel and Ibis Auckland Ellerslie  
  Phone: +64 9 529 9090  
- Email: h3060-re03@accor.com  
+ Email: <a href="mailto:" data-archived-email="h3060-re03@accor.com">h3060-re03@accor.com</a>
 [http://www.aucklandnz.com/](http://www.aucklandnz.com/)

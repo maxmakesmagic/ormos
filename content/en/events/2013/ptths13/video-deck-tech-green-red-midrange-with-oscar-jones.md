@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-12-16 03:30:58+00'
   capture_id: 548883
   wayback_url: https://web.archive.org/web/20131216033058id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptths13/video3
+  sha256: c296fd7e5db33db53cc2cbe3aa88a9a46ddfc3836a8d26568c5aef4f0a55751a
+- document_id: dxc89fwz
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-green-red-midrange-oscar-jones-2013-10-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-green-red-midrange-oscar-jones-2013-10-11
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 05:13:40+00'
+  capture_id: 593984
+  wayback_url: https://web.archive.org/web/20220519051340id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-green-red-midrange-oscar-jones-2013-10-11
+  sha256: 5d1bcfa2c67e0ca65363a2f36bdb68bab6565015bd07dd40cd4e9aa2f9bdec43
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0n66ggmw

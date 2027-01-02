@@ -40,6 +40,7 @@ sources:
   captured_at: '2022-05-27 19:06:24+00'
   capture_id: 2102
   wayback_url: https://web.archive.org/web/20220527190624id_/https://magic.wizards.com/en/events/coverage/2011-player-of-the-year-match
+  sha256: 95053ce58333edb28caef61531cf0814619b9a57cc50f8c334d96d97c75c5891
 - document_id: qmg4sy13
   url: http://magic.wizards.com/en/articles/archive/event-coverage/player-year-match-full-nelson-2011-02-12-0
   page_key: magic.wizards.com/en/articles/archive/event-coverage/player-year-match-full-nelson-2011-02-12-0
@@ -56,6 +57,15 @@ sources:
   captured_at: '2014-02-19 08:20:20+00'
   capture_id: 538330
   wayback_url: https://web.archive.org/web/20140219082020id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptpar11/feature/poy
+- document_id: 74r9tvax
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/player-year-match-full-nelson-2011-02-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/player-year-match-full-nelson-2011-02-12
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 07:09:23+00'
+  capture_id: 455713
+  wayback_url: https://web.archive.org/web/20220625070923id_/https://magic.wizards.com/en/articles/archive/event-coverage/player-year-match-full-nelson-2011-02-12
+  sha256: 733d075770b95e15b70a61ffbb297f20b5d024237636666927cf3adb15b8692a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qmg4sy13

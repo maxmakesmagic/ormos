@@ -3,10 +3,12 @@ id: nkqe6xqd
 kind: event
 lang: en
 title: Grand Prix–Philadelphia
-published: null
+published: '2008-01-22'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: philadelphia08-trials
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/philadelphia08-trials
     captured_at: '2009-04-17 08:42:52+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/grand-prix%E2%80%93philadelphia-2008-01-22
+    lang_detected: en
+    capture_id: 700366
+    url: http://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93philadelphia-2008-01-22
+    captured_at: '2016-09-03 07:27:15+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/grand-prix%E2%80%93philadelphia-2008-01-22
+    lang_detected: en
+    capture_id: 700366
+    url: http://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93philadelphia-2008-01-22
+    captured_at: '2016-09-03 07:27:15+00'
+    rule: drupal.div_author
 sources:
 - document_id: nkqe6xqd
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/philadelphia08-trials
@@ -33,6 +49,7 @@ sources:
   captured_at: '2009-04-17 08:42:52+00'
   capture_id: 816481
   wayback_url: https://web.archive.org/web/20090417084252id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/philadelphia08-trials
+  sha256: e0c649a0b8df452fb9f10a461e90fbd90885f45f51813389576698cf3589325d
 - document_id: nkqe6xqd
   url: http://www.wizards.com/default.asp?x=mtgcom/grandprix/philadelphia08-trials
   page_key: wizards.com/default.asp?x=mtgcom/grandprix/philadelphia08-trials
@@ -41,6 +58,15 @@ sources:
   captured_at: '2008-06-08 23:17:46+00'
   capture_id: 2026214
   wayback_url: https://web.archive.org/web/20080608231746id_/http://www.wizards.com/default.asp?x=mtgcom/grandprix/philadelphia08-trials
+- document_id: wys1k718
+  url: http://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93philadelphia-2008-01-22
+  page_key: magic.wizards.com/en/articles/archive/grand-prix%E2%80%93philadelphia-2008-01-22
+  lang: en
+  template: drupal
+  captured_at: '2016-09-03 07:27:15+00'
+  capture_id: 700366
+  wayback_url: https://web.archive.org/web/20160903072715id_/http://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93philadelphia-2008-01-22
+  sha256: 2217a3c3724170cd94b09bd27afce8b5dba67438617095163242e6da82b169f7
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nkqe6xqd

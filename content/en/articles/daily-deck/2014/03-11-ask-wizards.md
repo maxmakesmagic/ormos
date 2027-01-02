@@ -48,6 +48,16 @@ sources:
   captured_at: '2021-10-24 23:57:25+00'
   capture_id: 273637
   wayback_url: https://web.archive.org/web/20211024235725id_/https://magic.wizards.com/en/articles/archive/daily-deck/ask-wizards-2014-03-10
+  sha256: 62190591420d9f86ba6445f7045a2bf17dd5609a4a8c1db567b91424d7999f39
+- document_id: bm6fs7p6
+  url: https://magic.wizards.com/en/articles/archive/feature/ask-wizards-2014-03-11
+  page_key: magic.wizards.com/en/articles/archive/feature/ask-wizards-2014-03-11
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 11:55:15+00'
+  capture_id: 607529
+  wayback_url: https://web.archive.org/web/20220126115515id_/https://magic.wizards.com/en/articles/archive/feature/ask-wizards-2014-03-11
+  sha256: 6d173dda9ac672111d72b72bff0e389e8a3e2dfc019ab5113f7f1f2c0b656e82
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: r9pes0qq

@@ -3,10 +3,12 @@ id: 235tr9g2
 kind: event
 lang: en
 title: Grand Prix–Kansas City
-published: null
+published: '2008-08-21'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: kansascity08
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/kansascity08&dcmp=ILC-MTGFPEV
     captured_at: '2013-10-19 20:11:23+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93kansas-city-2008-08-21
+    lang_detected: en
+    capture_id: 629066
+    url: http://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93kansas-city-2008-08-21
+    captured_at: '2017-08-16 04:44:32+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93kansas-city-2008-08-21
+    lang_detected: en
+    capture_id: 629066
+    url: http://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93kansas-city-2008-08-21
+    captured_at: '2017-08-16 04:44:32+00'
+    rule: drupal.div_author
 sources:
 - document_id: 235tr9g2
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/kansascity08&dcmp=ILC-MTGFPEV
@@ -33,6 +49,16 @@ sources:
   captured_at: '2013-10-19 20:11:23+00'
   capture_id: 3996524
   wayback_url: https://web.archive.org/web/20131019201123id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/kansascity08&dcmp=ILC-MTGFPEV
+  sha256: 928d1fb13d0a03babff191d2c1e08d152156f87001709e196a286a2a11c5c575
+- document_id: w0gchmbq
+  url: http://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93kansas-city-2008-08-21
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93kansas-city-2008-08-21
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 04:44:32+00'
+  capture_id: 629066
+  wayback_url: https://web.archive.org/web/20170816044432id_/http://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93kansas-city-2008-08-21
+  sha256: bcdfb0048ed66563ab17268212cd1a27d9db74da5adf6faebd2eb22f4e7ec113
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 235tr9g2

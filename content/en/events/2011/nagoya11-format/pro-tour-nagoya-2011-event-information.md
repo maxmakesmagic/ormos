@@ -3,10 +3,12 @@ id: a964yj9e
 kind: event
 lang: en
 title: Pro Tour Nagoya 2011 Event Information
-published: null
+published: '2011-03-31'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: nagoya11-format
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/protour/nagoya11-format
     captured_at: '2011-06-13 03:59:08+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-nagoya-2011-event-information-2011-03-31
+    lang_detected: en
+    capture_id: 658823
+    url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-nagoya-2011-event-information-2011-03-31
+    captured_at: '2021-10-20 17:29:37+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-nagoya-2011-event-information-2011-03-31
+    lang_detected: en
+    capture_id: 658823
+    url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-nagoya-2011-event-information-2011-03-31
+    captured_at: '2021-10-20 17:29:37+00'
+    rule: drupal.div_author
 sources:
 - document_id: a964yj9e
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/protour/nagoya11-format
@@ -33,6 +49,16 @@ sources:
   captured_at: '2011-06-13 03:59:08+00'
   capture_id: 4004275
   wayback_url: https://web.archive.org/web/20110613035908id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/protour/nagoya11-format
+  sha256: a768a507eddb9d365a03895ff9f466c483bb8817dc1489146acd1cf9092fc7e6
+- document_id: vj66jsqm
+  url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-nagoya-2011-event-information-2011-03-31
+  page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-nagoya-2011-event-information-2011-03-31
+  lang: en
+  template: drupal
+  captured_at: '2021-10-20 17:29:37+00'
+  capture_id: 658823
+  wayback_url: https://web.archive.org/web/20211020172937id_/https://magic.wizards.com/en/articles/archive/feature/pro-tour-nagoya-2011-event-information-2011-03-31
+  sha256: bd23f75dd3d1bca959761b0234e84ba7369f5feb456b05de05a6063dfc844bc5
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a964yj9e

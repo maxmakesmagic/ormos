@@ -3,10 +3,12 @@ id: ahexm4vn
 kind: event
 lang: en
 title: Grand Prix Atlanta Byes
-published: null
+published: '2003-06-24'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: atlanta03
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=grandprix/atlanta03/byes
     captured_at: '2003-08-02 23:52:51+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-atlanta-byes-2003-06-24
+    lang_detected: en
+    capture_id: 629236
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-atlanta-byes-2003-06-24
+    captured_at: '2021-10-19 21:08:50+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-atlanta-byes-2003-06-24
+    lang_detected: en
+    capture_id: 629236
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-atlanta-byes-2003-06-24
+    captured_at: '2021-10-19 21:08:50+00'
+    rule: drupal.div_author
 sources:
 - document_id: ahexm4vn
   url: http://www.wizards.com/default.asp?x=grandprix/atlanta03/byes
@@ -33,6 +49,16 @@ sources:
   captured_at: '2003-08-02 23:52:51+00'
   capture_id: 1784394
   wayback_url: https://web.archive.org/web/20030802235251id_/http://www.wizards.com/default.asp?x=grandprix/atlanta03/byes
+  sha256: 94e7f36159212aa75562065d8704365ab4584765b2452e121b3f78012e8e5ccd
+- document_id: e98n3w5x
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-atlanta-byes-2003-06-24
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-atlanta-byes-2003-06-24
+  lang: en
+  template: drupal
+  captured_at: '2021-10-19 21:08:50+00'
+  capture_id: 629236
+  wayback_url: https://web.archive.org/web/20211019210850id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-atlanta-byes-2003-06-24
+  sha256: af48e27fed329f2f0e0e2ed7d4084b65e73fae31047b8060f53df54562e22fe8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ahexm4vn

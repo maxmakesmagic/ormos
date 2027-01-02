@@ -92,7 +92,7 @@ There are a lot of things to stay on top of in a regular tournament, but add in 
 
 Lévy went 14–1–1 in his matches on the weekend, playing in every leg of the event, which must have gone a long way to building that trust. "I didn't want anyone to coach me as I make some atrocious mistakes when someone talks to me at the same time. At the end of Game Two in the semifinals against Iceland and for the first time of the tournament, Stephane came to sit next to me, he started to think with me on a play, and I totally messed up. It turns out I was dead anyway, but I'm glad they trusted me enough to let me play on my own."
 
-Lévy felt so good about the playtesting process that he plans to rejoin forces with the team for Pro Tour *Theros* in Dublin. Plus, they will need to show off the brand-new hair styles they promised in their post-WMC interview with Nathan Holt of [Walking the Planes](/en/articles/makingmagic/2013/08-22-walking-the-planes-redemption). Not that Lévy was waiting until Dublin to hold up his end of that promise despite any objections his girlfriend might have had. 
+Lévy felt so good about the playtesting process that he plans to rejoin forces with the team for Pro Tour *Theros* in Dublin. Plus, they will need to show off the brand-new hair styles they promised in their post-WMC interview with Nathan Holt of [Walking the Planes](/en/articles/feature/2013/08-22-walking-the-planes-redemption). Not that Lévy was waiting until Dublin to hold up his end of that promise despite any objections his girlfriend might have had.
 
  *Raphaël Lévy after his World **Magic** Cup victory shave* 
 

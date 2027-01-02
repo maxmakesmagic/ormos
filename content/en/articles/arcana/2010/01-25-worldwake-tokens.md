@@ -49,6 +49,16 @@ sources:
   captured_at: '2010-04-08 01:55:07+00'
   capture_id: 357734
   wayback_url: https://web.archive.org/web/20100408015507id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/371
+  sha256: 8bda00591f8defcfb9f0a5bd3c45e16cae5e71ab09a5bc7644a3206373143ab2
+- document_id: s6qpjgcw
+  url: https://magic.wizards.com/en/articles/archive/feature/worldwake-tokens-2010-01-25
+  page_key: magic.wizards.com/en/articles/archive/feature/worldwake-tokens-2010-01-25
+  lang: en
+  template: drupal
+  captured_at: '2021-12-07 04:11:47+00'
+  capture_id: 695785
+  wayback_url: https://web.archive.org/web/20211207041147id_/https://magic.wizards.com/en/articles/archive/feature/worldwake-tokens-2010-01-25
+  sha256: 0641a684b19163c4b2786a948fb237a3c37448bd819c6cf7aadce4f0eead442f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7xag3n82

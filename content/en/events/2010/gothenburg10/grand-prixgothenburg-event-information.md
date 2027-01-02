@@ -6,7 +6,9 @@ title: Grand Prix–Gothenburg Event Information
 published: '2010-07-01'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gothenburg10
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/gothenburg10
     captured_at: '2013-07-06 20:24:53+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93gothenburg-event-information-2010-07-01
+    lang_detected: en
+    capture_id: 629051
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93gothenburg-event-information-2010-07-01
+    captured_at: '2022-05-25 15:37:33+00'
+    rule: drupal.div_author
 sources:
 - document_id: dsv0m1c4
   url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/gothenburg10
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-06 20:24:53+00'
   capture_id: 4001893
   wayback_url: https://web.archive.org/web/20130706202453id_/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/gothenburg10
+  sha256: a7f26d3313a2742a36d222c905ac37eb86c381f050f2535e8ee8481ac1e08cd9
 - document_id: dsv0m1c4
   url: http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/gothenburg10
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/event/grandprix/gothenburg10
@@ -48,6 +58,15 @@ sources:
   captured_at: '2010-11-11 03:38:36+00'
   capture_id: 721701
   wayback_url: https://web.archive.org/web/20101111033836id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/gothenburg10
+- document_id: av5g5xv6
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93gothenburg-event-information-2010-07-01
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93gothenburg-event-information-2010-07-01
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 15:37:33+00'
+  capture_id: 629051
+  wayback_url: https://web.archive.org/web/20220525153733id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93gothenburg-event-information-2010-07-01
+  sha256: e9f707d8ad6a5ea6e880572c75e106ebe4610f52276c3024b3c773c5657af484
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dsv0m1c4

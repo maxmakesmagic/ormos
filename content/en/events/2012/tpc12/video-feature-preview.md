@@ -40,6 +40,33 @@ sources:
   captured_at: '2014-03-07 22:08:40+00'
   capture_id: 551804
   wayback_url: https://web.archive.org/web/20140307220840id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/video1
+  sha256: 0d03086bb31adbafae6552f2d1cd3266a7f4a29be8c69b16f99807b21b157ad8
+- document_id: z46bxyqf
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-preview-2012-08-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-preview-2012-08-29
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 11:09:48+00'
+  capture_id: 597297
+  wayback_url: https://web.archive.org/web/20220525110948id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-preview-2012-08-29
+  sha256: e8198e663566c00fd47d6ac89b7aaf4691b2dccdb9ab5b158d46e611311ff82a
+- document_id: cnjg7wzh
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-preview-2013-08-28
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-preview-2013-08-28
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 04:22:53+00'
+  capture_id: 597302
+  wayback_url: https://web.archive.org/web/20220117042253id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-preview-2013-08-28
+  sha256: fb90f418092fd9cb0a2e6cb3ad4bcbdcc52524a1191068eee969cf25a96049c7
+- document_id: cnjg7wzh
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/video-feature-preview-2013-08-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-preview-2013-08-29
+  lang: en
+  template: drupal
+  captured_at: '2017-06-02 23:56:33+00'
+  capture_id: 597304
+  wayback_url: https://web.archive.org/web/20170602235633id_/http://magic.wizards.com/en/articles/archive/event-coverage/video-feature-preview-2013-08-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2sheq2vx

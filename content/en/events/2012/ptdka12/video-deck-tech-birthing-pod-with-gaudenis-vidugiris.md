@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-01 01:36:34+00'
   capture_id: 530229
   wayback_url: https://web.archive.org/web/20130701013634id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/videodt4
+  sha256: 874e27cb0e1067c1e9fe54b870e8b73c9e7b5a3204d15fd690371e64416d8b2e
+- document_id: 1ydfzphp
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-birthing-pod-gaudenis-vidugiris-2012-02-10
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-birthing-pod-gaudenis-vidugiris-2012-02-10
+  lang: dan
+  template: drupal
+  captured_at: '2022-05-23 10:30:30+00'
+  capture_id: 593703
+  wayback_url: https://web.archive.org/web/20220523103030id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-birthing-pod-gaudenis-vidugiris-2012-02-10
+  sha256: 3219dd757cea0f4bf56a4f4f8f55619b72c032d432093df943fe33b919ffea9f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cae8ttkm

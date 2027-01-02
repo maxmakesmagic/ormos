@@ -6,7 +6,9 @@ title: 2011 Finland National Championship
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/finland
     captured_at: '2013-06-15 22:32:02+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/2011-finland-national-championship-2009-04-27
+    lang_detected: en
+    capture_id: 600708
+    url: https://magic.wizards.com/en/articles/archive/feature/2011-finland-national-championship-2009-04-27
+    captured_at: '2021-10-16 03:39:58+00'
+    rule: drupal.div_author
 sources:
 - document_id: g7k186pn
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/finland
@@ -25,6 +34,16 @@ sources:
   captured_at: '2013-06-15 22:32:02+00'
   capture_id: 4006791
   wayback_url: https://web.archive.org/web/20130615223202id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/finland
+  sha256: 59b841d06862c946339089b03c55bde7792b64584ae9cc37d92093f14e65e111
+- document_id: 1gnad67q
+  url: https://magic.wizards.com/en/articles/archive/feature/2011-finland-national-championship-2009-04-27
+  page_key: magic.wizards.com/en/articles/archive/feature/2011-finland-national-championship-2009-04-27
+  lang: en
+  template: drupal
+  captured_at: '2021-10-16 03:39:58+00'
+  capture_id: 600708
+  wayback_url: https://web.archive.org/web/20211016033958id_/https://magic.wizards.com/en/articles/archive/feature/2011-finland-national-championship-2009-04-27
+  sha256: f48e5c59b609a4ab8fb27b73800b38512e75d93c2027796f579825222a622cb6
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: g7k186pn

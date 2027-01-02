@@ -6,7 +6,9 @@ title: Grand Prix Phoenix Event Information
 published: '2014-01-16'
 column_slug: feature
 column: Feature
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -31,6 +33,13 @@ metadata_evidence:
     captured_at: '2021-10-21 22:17:42+00'
     rule: drupal.posted_in_link
     registry_match: registry.explicit
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-phoenix-event-information-2014-01-16
+    lang_detected: en
+    capture_id: 631775
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-phoenix-event-information-2014-01-16
+    captured_at: '2022-01-18 16:34:01+00'
+    rule: drupal.div_author
 sources:
 - document_id: 6fvmsbvk
   url: https://magic.wizards.com/en/articles/archive/grand-prix-phoenix-event-information-2014-01-16
@@ -40,6 +49,16 @@ sources:
   captured_at: '2021-10-21 22:17:42+00'
   capture_id: 702057
   wayback_url: https://web.archive.org/web/20211021221742id_/https://magic.wizards.com/en/articles/archive/grand-prix-phoenix-event-information-2014-01-16
+  sha256: 4d97b8a22d67250be4ec5cb3476e2419e753033f70f03a79de684a8b1d9cc040
+- document_id: sva2ryk5
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-phoenix-event-information-2014-01-16
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-phoenix-event-information-2014-01-16
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 16:34:01+00'
+  capture_id: 631775
+  wayback_url: https://web.archive.org/web/20220118163401id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-phoenix-event-information-2014-01-16
+  sha256: f8be271452118abb5a521d201c9b7b66e3b94075df770b99b6f9228526eceb7c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6fvmsbvk

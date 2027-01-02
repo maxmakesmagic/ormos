@@ -72,7 +72,7 @@ The **Magic** rules system is actually a number of subsystems that all work toge
 
 But that's tomorrow. For today, please enjoy this small number of updates. Many thanks to my partners on the Oracle team and to the members of the community who brought issues to our attention over the last few months. If you have a card or rule you'd like us to take a look at, please let us know by clicking one of those links at the bottom of the page.
 
-Until next time, [I'm the rules manager](/en/articles/makingmagic/2013/09-13-walking-the-planes-hes-not-that-good-anymore), and you will do as I say. Please? 
+Until next time, [I'm the rules manager](/en/articles/feature/2013/09-13-walking-the-planes-hes-not-that-good-anymore), and you will do as I say. Please?
 
 > *   Introduction
 > *   [Oracle Changes](/en/articles/feature/2013/09-24-theros-update-bulletin-2)

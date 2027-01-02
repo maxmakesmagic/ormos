@@ -160,7 +160,7 @@ Danny Ecker, 2-0
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2009/09-10-grand-prixparis-event-information) : Fact Sheet
+    [Info](/en/events/2009/paris09/grand-prixparis-event-information) : Fact Sheet
 
 ## INFORMATION
 

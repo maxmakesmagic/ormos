@@ -40,6 +40,24 @@ sources:
   captured_at: '2013-07-03 16:18:49+00'
   capture_id: 574759
   wayback_url: https://web.archive.org/web/20130703161849id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/videodt7
+  sha256: c68e79c4ea15657add56a5575464af89767797092bab9b31b7ec72ec8914b3c5
+- document_id: ken4ke71
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-decktech-mono-red-david-caplan-standard-2011-11-18
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-decktech-mono-red-david-caplan-standard-2011-11-18
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 19:51:53+00'
+  capture_id: 596553
+  wayback_url: https://web.archive.org/web/20220814195153id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-decktech-mono-red-david-caplan-standard-2011-11-18
+  sha256: 2a7b2f945a906635b0e7972cba36f8c1457ff6db4c66f61fc453ab68042b5317
+- document_id: ken4ke71
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-decktech-mono-red-david-caplan-standard-2011-11-18-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-decktech-mono-red-david-caplan-standard-2011-11-18-0
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 19:40:03+00'
+  capture_id: 596556
+  wayback_url: https://web.archive.org/web/20211201194003id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-decktech-mono-red-david-caplan-standard-2011-11-18-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gv2pnvg9

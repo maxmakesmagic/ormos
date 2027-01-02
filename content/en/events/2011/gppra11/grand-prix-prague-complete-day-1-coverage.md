@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-29 05:14:00+00'
   capture_id: 458942
   wayback_url: https://web.archive.org/web/20130629051400id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppra11/day1
+  sha256: 0adc39908faa97d74d88110aaa106777ef5ecf06481de9e42f90c40ea772a544
+- document_id: zjfhj3dm
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-prague-complete-day-1-coverage-2011-05-21
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-prague-complete-day-1-coverage-2011-05-21
+  lang: en
+  template: drupal
+  captured_at: '2017-10-30 12:42:03+00'
+  capture_id: 422634
+  wayback_url: https://web.archive.org/web/20171030124203id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-prague-complete-day-1-coverage-2011-05-21
+  sha256: c49a0bb7da3e38f1e743ea1eebde810a748e8827f7945d4d3df35f8969a897d1
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bqvvtya3
@@ -1018,7 +1028,7 @@ On turn three Summersberger followed things up with his other rare 4/4 flyer: Mo
    
   
 
-*   ### Saturday, 4:19 p.m. – Choose Your Own Adventure
+*   ### <span id="8"></span>Saturday, 4:19 p.m. – Choose Your Own Adventure
 
      *by David Sutcliffe*
 

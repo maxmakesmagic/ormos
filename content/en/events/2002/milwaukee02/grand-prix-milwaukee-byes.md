@@ -3,10 +3,12 @@ id: 3x4nzknp
 kind: event
 lang: en
 title: Grand Prix Milwaukee Byes
-published: null
+published: '2002-04-22'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: milwaukee02
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=grandprix/milwaukee02/byes
     captured_at: '2002-06-14 23:33:51+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-milwaukee-byes-2002-04-22
+    lang_detected: en
+    capture_id: 631375
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-milwaukee-byes-2002-04-22
+    captured_at: '2021-10-25 10:53:52+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-milwaukee-byes-2002-04-22
+    lang_detected: en
+    capture_id: 631375
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-milwaukee-byes-2002-04-22
+    captured_at: '2021-10-25 10:53:52+00'
+    rule: drupal.div_author
 sources:
 - document_id: 3x4nzknp
   url: http://www.wizards.com/default.asp?x=grandprix/milwaukee02/byes
@@ -33,6 +49,16 @@ sources:
   captured_at: '2002-06-14 23:33:51+00'
   capture_id: 1785486
   wayback_url: https://web.archive.org/web/20020614233351id_/http://www.wizards.com/default.asp?x=grandprix/milwaukee02/byes
+  sha256: 1860780e34ff9cb1f724fd6651c59dcaad1c8959a74d6119585436cbdbc016c6
+- document_id: 642k0e7w
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-milwaukee-byes-2002-04-22
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-milwaukee-byes-2002-04-22
+  lang: en
+  template: drupal
+  captured_at: '2021-10-25 10:53:52+00'
+  capture_id: 631375
+  wayback_url: https://web.archive.org/web/20211025105352id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-milwaukee-byes-2002-04-22
+  sha256: 6e7c009530060fedb471aec4633135b46e3ece02ab621680061c78a7ca0454a0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3x4nzknp

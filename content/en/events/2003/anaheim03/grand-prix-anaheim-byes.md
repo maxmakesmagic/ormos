@@ -3,10 +3,12 @@ id: vy8jwzsd
 kind: event
 lang: en
 title: Grand Prix Anaheim Byes
-published: null
+published: '2003-10-23'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: anaheim03
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=grandprix/anaheim03/byes
     captured_at: '2003-12-22 18:20:27+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-anaheim-byes-2003-10-23
+    lang_detected: en
+    capture_id: 629209
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-anaheim-byes-2003-10-23
+    captured_at: '2021-10-24 01:22:11+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-anaheim-byes-2003-10-23
+    lang_detected: en
+    capture_id: 629209
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-anaheim-byes-2003-10-23
+    captured_at: '2021-10-24 01:22:11+00'
+    rule: drupal.div_author
 sources:
 - document_id: vy8jwzsd
   url: http://www.wizards.com/default.asp?x=grandprix/anaheim03/byes
@@ -33,6 +49,16 @@ sources:
   captured_at: '2003-12-22 18:20:27+00'
   capture_id: 1784377
   wayback_url: https://web.archive.org/web/20031222182027id_/http://www.wizards.com/default.asp?x=grandprix/anaheim03/byes
+  sha256: 5a4100195e405f7b584ff9a14af80c70daa9efe546432d1e0f0d01db0c3182e1
+- document_id: hnw6vgp3
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-anaheim-byes-2003-10-23
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-anaheim-byes-2003-10-23
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 01:22:11+00'
+  capture_id: 629209
+  wayback_url: https://web.archive.org/web/20211024012211id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-anaheim-byes-2003-10-23
+  sha256: 49aebc0cf1c06751ef1dec6641655ff64b046711e93d524e001574d42cc88afa
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vy8jwzsd

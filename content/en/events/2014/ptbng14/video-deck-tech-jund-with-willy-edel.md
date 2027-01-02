@@ -6,7 +6,9 @@ title: 'Video Deck Tech: Jund with Willy Edel'
 published: '2014-02-21'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: zac-hill-263da3f4
+  name: Zac Hill
 event_code: ptbng14
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/video4
     captured_at: '2014-05-04 14:09:47+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/video-deck-tech-jund-willy-edel-2014-02-21
+    lang_detected: en
+    capture_id: 1226933
+    url: https://magic.wizards.com/en/articles/archive/video-deck-tech-jund-willy-edel-2014-02-21
+    captured_at: '2022-10-05 15:45:21+00'
+    rule: drupal.div_author
 sources:
 - document_id: d0696mn1
   url: http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/video4
@@ -40,6 +49,43 @@ sources:
   captured_at: '2014-05-04 14:09:47+00'
   capture_id: 526876
   wayback_url: https://web.archive.org/web/20140504140947id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/video4
+  sha256: 5a797f469c6de2f8be0bb92c659cc664f5d7c824b935075d01ab897781a06e9f
+- document_id: kt0jap9z
+  url: https://magic.wizards.com/en/events/coverage/ptbng/video-deck-tech-jund-with-willy-edel-2014-02-21
+  page_key: magic.wizards.com/en/events/coverage/ptbng/video-deck-tech-jund-with-willy-edel-2014-02-21
+  lang: en
+  template: drupal
+  captured_at: '2022-10-07 20:08:03+00'
+  capture_id: 1452113
+  wayback_url: https://web.archive.org/web/20221007200803id_/https://magic.wizards.com/en/events/coverage/ptbng/video-deck-tech-jund-with-willy-edel-2014-02-21
+  sha256: 1a244c3fa5d2672f276d5b65b2c9cc88836e91c9036451449fe41b08b71803fa
+- document_id: nhb0ab6b
+  url: https://magic.wizards.com/en/events/coverage/ptbng/video-deck-tech-jund-with-willy-edel-2014-02-21
+  page_key: magic.wizards.com/en/events/coverage/ptbng/video-deck-tech-jund-with-willy-edel-2014-02-21
+  lang: nob
+  template: drupal
+  captured_at: '2021-05-03 14:36:38+00'
+  capture_id: 1452112
+  wayback_url: https://web.archive.org/web/20210503143638id_/https://magic.wizards.com/en/events/coverage/ptbng/video-deck-tech-jund-with-willy-edel-2014-02-21
+  sha256: e8b563001d18935c273159350dea97fa96cdaeb03b3ca8be943e3acd46b393c8
+- document_id: t71n2a3p
+  url: https://magic.wizards.com/en/articles/archive/video-deck-tech-jund-willy-edel-2014-02-21
+  page_key: magic.wizards.com/en/articles/archive/video-deck-tech-jund-willy-edel-2014-02-21
+  lang: en
+  template: drupal
+  captured_at: '2022-10-05 15:45:21+00'
+  capture_id: 1226933
+  wayback_url: https://web.archive.org/web/20221005154521id_/https://magic.wizards.com/en/articles/archive/video-deck-tech-jund-willy-edel-2014-02-21
+  sha256: a7321adf4f6dfb19ae44e764a3795fe559e5e08c5c66903562f9154ab80a4879
+- document_id: 1f1dnvnr
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/video-deck-tech-jund-willy-edel-2014-02-21
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/video-deck-tech-jund-willy-edel-2014-02-21
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 07:30:12+00'
+  capture_id: 284918
+  wayback_url: https://web.archive.org/web/20220626073012id_/https://magic.wizards.com/en/articles/archive/daily-deck/video-deck-tech-jund-willy-edel-2014-02-21
+  sha256: 08e6d9c3c270b53999857bfff03a9df27f93f6e9ec90571fa024f52fdb13ec3f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: d0696mn1

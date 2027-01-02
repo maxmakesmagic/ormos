@@ -116,7 +116,7 @@ Does Syndic of Tithes live up to its proud lineage?
 
 ### Put it to The Test
 
-Before we talk about extort, let's put Syndic of Tithes to [the Vanilla Test](/en/articles/event-coverage/2012/10-20-video-feature-the-vanilla-test). Bears—2 power and 2 toughness for two mana—are in many ways the gold standard of the Vanilla Test. They have long been playable in Limited and this Syndic is no exception. Even if the extort keyword were absent from the card, it would be a reasonable inclusion in most Limited decks. 
+Before we talk about extort, let's put Syndic of Tithes to [the Vanilla Test](/en/events/2012/ptrtr12/video-feature-the-vanilla-test). Bears—2 power and 2 toughness for two mana—are in many ways the gold standard of the Vanilla Test. They have long been playable in Limited and this Syndic is no exception. Even if the extort keyword were absent from the card, it would be a reasonable inclusion in most Limited decks.
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/li229_wp8lf799mj.jpg)
 

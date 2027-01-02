@@ -6,7 +6,9 @@ title: Grand Prix Kobe Event Information
 published: '2012-01-12'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: kobe2012
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/kobe2012
     captured_at: '2013-07-02 08:32:47+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-kobe-event-information-2012-01-12
+    lang_detected: en
+    capture_id: 630995
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-kobe-event-information-2012-01-12
+    captured_at: '2022-05-22 17:30:28+00'
+    rule: drupal.div_author
 sources:
 - document_id: 7pb06n2m
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/kobe2012
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-02 08:32:47+00'
   capture_id: 721752
   wayback_url: https://web.archive.org/web/20130702083247id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/kobe2012
+  sha256: 32355c74b97e1f82749f6e986904223710de3c3a8ce30b6b2f81245193604026
 - document_id: 7pb06n2m
   url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/kobe2012
   page_key: wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/kobe2012
@@ -48,6 +58,23 @@ sources:
   captured_at: '2013-06-30 10:00:18+00'
   capture_id: 4002136
   wayback_url: https://web.archive.org/web/20130630100018id_/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/kobe2012
+- document_id: 6gn7anfb
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-kobe-event-information-2012-01-12
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-kobe-event-information-2012-01-12
+  lang: en
+  template: drupal
+  captured_at: '2022-05-22 17:30:28+00'
+  capture_id: 630995
+  wayback_url: https://web.archive.org/web/20220522173028id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-kobe-event-information-2012-01-12
+  sha256: 2ea9db9d222b727a7463974bee958c6a25049f33dd74f28c86e842cfe5aa7c27
+- document_id: 6gn7anfb
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-kobe-event-information-2012-01-12-0
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-kobe-event-information-2012-01-12-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 00:06:45+00'
+  capture_id: 631000
+  wayback_url: https://web.archive.org/web/20220519000645id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-kobe-event-information-2012-01-12-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7pb06n2m

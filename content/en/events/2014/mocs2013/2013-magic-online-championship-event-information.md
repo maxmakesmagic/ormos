@@ -60,7 +60,7 @@ The sixteen 2013 **Magic Online** Championship finalists include:
 *   Two MOCS Player-of-the-Year Championship winners
 *   One MOCS Last-Chance Qualifier winner
 
-Think you have the skills to make it to the 2014 **Magic Online** Championship? The 2014 **Magic Online** Championship Series is under way now. Visit [this page](/en/articles/feature/2013/11-04-2014-magic-online-championship-series-2) for more information and a full schedule of season championships. 
+Think you have the skills to make it to the 2014 **Magic Online** Championship? The 2014 **Magic Online** Championship Series is under way now. Visit [this page](/en/articles/feature/2013/11-04-2014-magic-online-championship-series) for more information and a full schedule of season championships.
 
 * * *
 

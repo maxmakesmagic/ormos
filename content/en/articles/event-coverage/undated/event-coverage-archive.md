@@ -301,7 +301,7 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
  ![](https://i.ormos.uk/21/2a/212a3858f463c86607ce7783450b2bcbbe8811f5c10a1a2f030040a37a323e42.jpg)
 
 **Championships**  
-[World Championships](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds-3) (New York, December 6-9, 2007)  
+[World Championships](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds) (New York, December 6-9, 2007)
 [Canada National Championship](/en/events/2007/canat07/pharmacy-student-has-the-prescription-for-victory) (September 8-9, 2007)  
 [Japan National Championship](/en/events/2007/jpnat07/champs-fall-rookies-rise-in-japan) (August 31-September 2, 2007)  
 [Germany National Championship](/en/events/2007/gernat07/veteran-stages-triumphant-return) (August 31-September 2, 2007)  

@@ -6,7 +6,9 @@ title: 2011 Ireland National Championship
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/ireland
     captured_at: '2013-06-15 22:03:55+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/2011-ireland-national-championship-2009-06-22
+    lang_detected: en
+    capture_id: 600729
+    url: https://magic.wizards.com/en/articles/archive/feature/2011-ireland-national-championship-2009-06-22
+    captured_at: '2022-05-26 23:02:20+00'
+    rule: drupal.div_author
 sources:
 - document_id: rg51xs0m
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/ireland
@@ -25,6 +34,16 @@ sources:
   captured_at: '2013-06-15 22:03:55+00'
   capture_id: 4007087
   wayback_url: https://web.archive.org/web/20130615220355id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/ireland
+  sha256: 71c926b7e23bfa8a3732e8fc6f55621d4160e97d7af06a1b09af30129b3ef879
+- document_id: q36pj7n0
+  url: https://magic.wizards.com/en/articles/archive/feature/2011-ireland-national-championship-2009-06-22
+  page_key: magic.wizards.com/en/articles/archive/feature/2011-ireland-national-championship-2009-06-22
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 23:02:20+00'
+  capture_id: 600729
+  wayback_url: https://web.archive.org/web/20220526230220id_/https://magic.wizards.com/en/articles/archive/feature/2011-ireland-national-championship-2009-06-22
+  sha256: 764bdae283dcc3e612d827b2ebedccb9a8fbc3bf29203ec372e6022939a4fcef
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rg51xs0m

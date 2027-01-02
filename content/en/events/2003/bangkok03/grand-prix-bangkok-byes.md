@@ -3,10 +3,12 @@ id: c6vfvf1h
 kind: event
 lang: en
 title: Grand Prix Bangkok Byes
-published: null
+published: '2003-04-30'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: bangkok03
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=grandprix/bangkok03/byes
     captured_at: '2004-11-30 22:42:44+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-bangkok-byes-2003-04-30
+    lang_detected: en
+    capture_id: 629289
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-bangkok-byes-2003-04-30
+    captured_at: '2021-10-16 04:00:16+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-bangkok-byes-2003-04-30
+    lang_detected: en
+    capture_id: 629289
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-bangkok-byes-2003-04-30
+    captured_at: '2021-10-16 04:00:16+00'
+    rule: drupal.div_author
 sources:
 - document_id: c6vfvf1h
   url: http://www.wizards.com/default.asp?x=grandprix/bangkok03/byes
@@ -33,6 +49,16 @@ sources:
   captured_at: '2004-11-30 22:42:44+00'
   capture_id: 1784425
   wayback_url: https://web.archive.org/web/20041130224244id_/http://www.wizards.com/default.asp?x=grandprix/bangkok03/byes
+  sha256: ba0fd5e1aa8439baedb026cba47ec3a0d9eec5c544ad5d8458c6103205231c68
+- document_id: ddbkx2g8
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-bangkok-byes-2003-04-30
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-bangkok-byes-2003-04-30
+  lang: en
+  template: drupal
+  captured_at: '2021-10-16 04:00:16+00'
+  capture_id: 629289
+  wayback_url: https://web.archive.org/web/20211016040016id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-bangkok-byes-2003-04-30
+  sha256: 4101ee440f57b6f703d7a30eeeb9826175c7a8aa8880c0ec09f434e8a1a18268
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: c6vfvf1h

@@ -33,6 +33,7 @@ sources:
   captured_at: '2013-12-05 02:57:39+00'
   capture_id: 1124331
   wayback_url: https://web.archive.org/web/20131205025739id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/welcome
+  sha256: 3bbfb6030dec927990090a2c127c8c3b2b87898f11ef3d4b91b81a48716e9243
 - document_id: 8fpja3f4
   url: http://www.wizards.com/default.asp?x=mtgevent/ptval07/welcome
   page_key: wizards.com/default.asp?x=mtgevent/ptval07/welcome
@@ -41,6 +42,32 @@ sources:
   captured_at: '2008-04-24 04:09:01+00'
   capture_id: 2112279
   wayback_url: https://web.archive.org/web/20080424040901id_/http://www.wizards.com/default.asp?x=mtgevent/ptval07/welcome
+- document_id: kss7advx
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent_ptval07_welcome
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgevent_ptval07_welcome
+  lang: en
+  template: aspx
+  captured_at: '2009-06-03 17:41:36+00'
+  capture_id: 829435
+  wayback_url: https://web.archive.org/web/20090603174136id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent_ptval07_welcome
+  sha256: cec4a50d71f5aa016775dc3448a0a029adf7bf8cb7ab28eafc58a9b86e894508
+- document_id: 8wxk8602
+  url: https://magic.wizards.com/en/events/coverage/ptvale07
+  page_key: magic.wizards.com/en/events/coverage/ptvale07
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 19:52:45+00'
+  capture_id: 1498072
+  wayback_url: https://web.archive.org/web/20220815195245id_/https://magic.wizards.com/en/events/coverage/ptvale07
+  sha256: e088e88b88dc468cb38c5bc4664107f51efcc56a94af94898c84ba8cc81126bd
+- document_id: 8wxk8602
+  url: http://magic.wizards.com/en/events/coverage/fortier-reigns-spain
+  page_key: magic.wizards.com/en/events/coverage/fortier-reigns-spain
+  lang: en
+  template: drupal
+  captured_at: '2016-08-20 03:49:40+00'
+  capture_id: 17199
+  wayback_url: https://web.archive.org/web/20160820034940id_/http://magic.wizards.com/en/events/coverage/fortier-reigns-spain
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8fpja3f4

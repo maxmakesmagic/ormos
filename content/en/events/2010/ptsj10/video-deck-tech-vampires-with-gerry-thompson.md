@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 03:53:23+00'
   capture_id: 548439
   wayback_url: https://web.archive.org/web/20130702035323id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsj10/videodt2
+  sha256: 759d9bc24ce166ede9b562b1c3f3c0fa5f90b69fda2284dcec99aa757276c139
+- document_id: b8ezm0bw
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-vampires-gerry-thompson-2010-05-28
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-vampires-gerry-thompson-2010-05-28
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 16:55:32+00'
+  capture_id: 596496
+  wayback_url: https://web.archive.org/web/20210503165532id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-vampires-gerry-thompson-2010-05-28
+  sha256: 9b968657e8a97071853f9f3b2776e6c44c699caddbddb22463215fdfe2c884fb
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mje7agvk

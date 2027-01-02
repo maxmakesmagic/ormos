@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-12-16 04:07:32+00'
   capture_id: 548896
   wayback_url: https://web.archive.org/web/20131216040732id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptths13/video9
+  sha256: 73ad82da222ee0db90e9551f7b153ad90579c5f728d822c888383941e16572d8
+- document_id: epq3712n
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-demons-and-dragons-lukas-jaklovsky-2013-10-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-demons-and-dragons-lukas-jaklovsky-2013-10-12
+  lang: en
+  template: drupal
+  captured_at: '2022-05-21 15:06:07+00'
+  capture_id: 593858
+  wayback_url: https://web.archive.org/web/20220521150607id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-demons-and-dragons-lukas-jaklovsky-2013-10-12
+  sha256: 7e553bd2e4509ea83e23b4367ad871edc6fbf34e24ddd25a0cf831d6f1525617
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: eabk8n7x

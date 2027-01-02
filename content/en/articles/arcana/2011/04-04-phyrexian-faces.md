@@ -49,6 +49,16 @@ sources:
   captured_at: '2011-11-27 22:20:39+00'
   capture_id: 372241
   wayback_url: https://web.archive.org/web/20111127222039id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/681
+  sha256: 36d1d9ea40b216709ffe8ceefebe01ef82f5e9a4fe020f40f15d34f2dba02b1c
+- document_id: rwvt3tct
+  url: https://magic.wizards.com/en/articles/archive/phyrexian-faces-2011-04-04
+  page_key: magic.wizards.com/en/articles/archive/phyrexian-faces-2011-04-04
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 21:54:43+00'
+  capture_id: 1133005
+  wayback_url: https://web.archive.org/web/20220127215443id_/https://magic.wizards.com/en/articles/archive/phyrexian-faces-2011-04-04
+  sha256: 04a8a2270aed88da01ae66ffdf3135a41fc2767e6cd28768886488ec77126e6d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3p0bmg9v

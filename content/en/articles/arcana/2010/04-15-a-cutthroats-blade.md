@@ -49,6 +49,16 @@ sources:
   captured_at: '2010-06-23 05:19:40+00'
   capture_id: 359500
   wayback_url: https://web.archive.org/web/20100623051940id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/429
+  sha256: cb9e56800772e52a92861582bc11298a65dbf9e705b2710b3fd67bd2d9ed8425
+- document_id: sf7fywft
+  url: https://magic.wizards.com/en/articles/archive/feature/cutthroats-blade-2010-04-15
+  page_key: magic.wizards.com/en/articles/archive/feature/cutthroats-blade-2010-04-15
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 01:45:58+00'
+  capture_id: 616863
+  wayback_url: https://web.archive.org/web/20211201014558id_/https://magic.wizards.com/en/articles/archive/feature/cutthroats-blade-2010-04-15
+  sha256: 4811eb5e714507d5c44054a3ace16c27b084f2b389ba85d9af68e12dafe21a29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: aft8wp8b

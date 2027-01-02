@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 23:10:30+00'
   capture_id: 569574
   wayback_url: https://web.archive.org/web/20130702231030id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/video7
+  sha256: 447718261f221e205e7e35d16e7bae8c21af998c4262f11103216412c2500c00
+- document_id: e4tt4s1y
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-jacerator-2009-11-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-jacerator-2009-11-19
+  lang: en
+  template: drupal
+  captured_at: '2021-09-21 14:06:09+00'
+  capture_id: 594029
+  wayback_url: https://web.archive.org/web/20210921140609id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-jacerator-2009-11-19
+  sha256: 860a15bfbdd9d5187e94b894b326fb3569b373e136fec05d79cdfcda5ed350fd
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6qkj859n

@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 07:42:16+00'
   capture_id: 566572
   wayback_url: https://web.archive.org/web/20130702074216id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/preview
+  sha256: 6be289167dadd3373fd4e047fe078e5ca88def736bd51c541e9b02caaafc0b18
+- document_id: be1eqkv5
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-2009-world-championships-preview-2009-11-18
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-2009-world-championships-preview-2009-11-18
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 13:59:31+00'
+  capture_id: 593640
+  wayback_url: https://web.archive.org/web/20220525135931id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-2009-world-championships-preview-2009-11-18
+  sha256: ae513c3a376164e04fcaa36071ee756b5e93643e45d248f2d29a54fe9876d0b3
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dba37vx1

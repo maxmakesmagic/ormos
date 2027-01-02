@@ -40,6 +40,7 @@ sources:
   captured_at: '2013-06-30 14:19:32+00'
   capture_id: 1125180
   wayback_url: https://web.archive.org/web/20130630141932id_/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/video
+  sha256: dd88b4a6651cf554411adfd867e74f3f7030a5362384a18d20721092008a32ed
 - document_id: t2pm4j53
   url: http://www.wizards.com/default.asp?x=mtgevent/ptyok07/video
   page_key: wizards.com/default.asp?x=mtgevent/ptyok07/video
@@ -48,6 +49,15 @@ sources:
   captured_at: '2008-06-04 07:52:52+00'
   capture_id: 2112709
   wayback_url: https://web.archive.org/web/20080604075252id_/http://www.wizards.com/default.asp?x=mtgevent/ptyok07/video
+- document_id: tm18djvy
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-yokohama-video-2007-04-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/pro-tour-yokohama-video-2007-04-19
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 13:39:21+00'
+  capture_id: 471124
+  wayback_url: https://web.archive.org/web/20220808133921id_/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-yokohama-video-2007-04-19
+  sha256: cfc0204d146d39bf22a2854c62826729a6e6e1fc0dc4e0b48d8aa9142d30fd2d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: t2pm4j53
@@ -65,7 +75,7 @@ Experience Pro Tour-Yokohama as if you were here by watching all the Tournament 
 
  
 
-### Finals Highlights
+### <span id="finals"></span>Finals Highlights
 
 ### Finals: Game 1
 
@@ -83,7 +93,7 @@ Experience Pro Tour-Yokohama as if you were here by watching all the Tournament 
 
 <a class="youtube-video" href="https://www.youtube.com/watch?v=kLVDjNiNBZc">Pro Tour-Yokohama Finals: Game 4 and Awards Ceremony</a>
 
-### News and Updates
+### <span id="news"></span>News and Updates
 
 ### Friday, 10:46 a.m.: Episode 1 -- Welcome to Yokohama!
 
@@ -129,7 +139,7 @@ Experience Pro Tour-Yokohama as if you were here by watching all the Tournament 
 
 <a class="youtube-video" href="https://www.youtube.com/watch?v=9PguwBhwjZo">Pro Tour-Yokohama 10: Day Three Wrap</a>
 
-### Deck Tech
+### <span id="decktech"></span>Deck Tech
 
 Along with the regular updates, we'll be bringing you inside information on how to play the top decks at Yokohama from the players themselves.
 
@@ -157,7 +167,7 @@ Along with the regular updates, we'll be bringing you inside information on how 
 
 <a class="youtube-video" href="https://www.youtube.com/watch?v=lxySSAw5HIo">Yokohama Deck Tech: Angry Germit</a>
 
-### Japanese Language Video
+### <span id="japanese"></span>Japanese Language Video
 
 ### Friday, 1:38 p.m.: プロツアー横浜へようこそ！
 

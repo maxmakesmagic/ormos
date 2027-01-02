@@ -52,6 +52,16 @@ sources:
   captured_at: '2022-05-29 01:58:12+00'
   capture_id: 627597
   wayback_url: https://web.archive.org/web/20220529015812id_/https://magic.wizards.com/en/articles/archive/feature/friday-night-countdown-pro-tour-born-gods-2014-03-04
+  sha256: 80733c32b6ff8c4dd8e0ae91dd18fa0768f86af349afff72f5f826af7874d48f
+- document_id: ykkx46j1
+  url: https://magic.wizards.com/en/articles/archive/making-magic/friday-night-countdown-pro-tour-born-gods-2014-03-04
+  page_key: magic.wizards.com/en/articles/archive/making-magic/friday-night-countdown-pro-tour-born-gods-2014-03-04
+  lang: en
+  template: drupal
+  captured_at: '2022-05-29 02:21:37+00'
+  capture_id: 882471
+  wayback_url: https://web.archive.org/web/20220529022137id_/https://magic.wizards.com/en/articles/archive/making-magic/friday-night-countdown-pro-tour-born-gods-2014-03-04
+  sha256: 4863c82157def92c553f82f480991dc00ccc5ed0e51ccfd5d6cc942c0a8c7a3c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wt81nmqt

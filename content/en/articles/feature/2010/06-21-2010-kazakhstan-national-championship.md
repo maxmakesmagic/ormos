@@ -49,6 +49,16 @@ sources:
   captured_at: '2022-05-27 20:22:57+00'
   capture_id: 600650
   wayback_url: https://web.archive.org/web/20220527202257id_/https://magic.wizards.com/en/articles/archive/feature/2010-kazakhstan-national-championship-2010-06-21
+  sha256: 50b24a6efc1d512b312d9eaf17ac430bc7388b2453b03c114175412a60185f8e
+- document_id: knhryx15
+  url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/kazakhstan
+  page_key: wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/kazakhstan
+  lang: en
+  template: aspx
+  captured_at: '2010-08-29 09:13:39+00'
+  capture_id: 4007215
+  wayback_url: https://web.archive.org/web/20100829091339id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/kazakhstan
+  sha256: 7fbf4052c70b9e3e52787df05c8afd15f8755ad818f1fec00153c853a1ccf903
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3036jzed
@@ -67,7 +77,7 @@ render_recovery: []
 
 ### Contact information
 
-**Email**: anuar4ever@gmail.com  
+**Email**: <a href="mailto:" data-archived-email="anuar4ever@gmail.com">anuar4ever@gmail.com</a>
 **Telephone**: +7 701 788 15 11  
 
 ### Format

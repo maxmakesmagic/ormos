@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-06-30 15:43:06+00'
   capture_id: 543109
   wayback_url: https://web.archive.org/web/20130630154306id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/video16
+  sha256: ed4cb457611bcd6d4134105c0c3d8a25a7871c27d9f47f543324c707f4c74d0d
+- document_id: ks80415g
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-splinter-twin-josh-hakakian-2011-09-03-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-splinter-twin-josh-hakakian-2011-09-03-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-22 22:30:22+00'
+  capture_id: 594333
+  wayback_url: https://web.archive.org/web/20220522223022id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-splinter-twin-josh-hakakian-2011-09-03-0
+  sha256: 88f261954684f6977c7496ee8b8364618176ff38c0b0f2aaa343a29174f533fd
+- document_id: rjt81wer
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-splinter-twin-josh-hakakian-2011-09-03
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-splinter-twin-josh-hakakian-2011-09-03
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 18:14:46+00'
+  capture_id: 594330
+  wayback_url: https://web.archive.org/web/20210503181446id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-splinter-twin-josh-hakakian-2011-09-03
+  sha256: bae2cd7866685b0c2432d1b71aaeae4821dc18f96ab05ab9cf651d67634d4a59
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: x8azx360

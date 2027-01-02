@@ -6,7 +6,9 @@ title: Grand Prix–Sendai Event Information
 published: '2010-04-02'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: sendai10
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/sendai10
     captured_at: '2013-07-01 18:07:54+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93sendai-event-information-2010-04-02
+    lang_detected: en
+    capture_id: 629152
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93sendai-event-information-2010-04-02
+    captured_at: '2022-01-26 04:45:39+00'
+    rule: drupal.div_author
 sources:
 - document_id: nf9ybzj1
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/sendai10
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-01 18:07:54+00'
   capture_id: 4003389
   wayback_url: https://web.archive.org/web/20130701180754id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/sendai10
+  sha256: c40fba7f2567c54f7e7e79068cfb1f77ecef70bd7f6bbd5c76bb4bcf0af1ed61
 - document_id: nf9ybzj1
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/sendai10
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/event/grandprix/sendai10
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-04-11 21:50:34+00'
   capture_id: 721905
   wayback_url: https://web.archive.org/web/20130411215034id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/sendai10
+- document_id: a4d71748
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93sendai-event-information-2010-04-02
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93sendai-event-information-2010-04-02
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 04:45:39+00'
+  capture_id: 629152
+  wayback_url: https://web.archive.org/web/20220126044539id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93sendai-event-information-2010-04-02
+  sha256: cf3adb4d16eef5016b9159a0c90731d2fda278d19cad7311b9e62c75d4f47c42
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nf9ybzj1

@@ -49,6 +49,16 @@ sources:
   captured_at: '2013-12-05 15:52:30+00'
   capture_id: 598351
   wayback_url: https://web.archive.org/web/20131205155230id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/267c
+  sha256: 5319f4733bb678f3604e97cdf57537bbe5d32e0ba9d716341c9dc9c77991bc84
+- document_id: mzhhpay6
+  url: https://magic.wizards.com/en/articles/archive/making-magic/friday-nights-packs-packs-2013-10-04
+  page_key: magic.wizards.com/en/articles/archive/making-magic/friday-nights-packs-packs-2013-10-04
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 18:51:57+00'
+  capture_id: 882591
+  wayback_url: https://web.archive.org/web/20220526185157id_/https://magic.wizards.com/en/articles/archive/making-magic/friday-nights-packs-packs-2013-10-04
+  sha256: fc443af47d5a15ab263cf8f479643e80e7a7c28f65807697c9c46522636bb21b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4p7q6cfy

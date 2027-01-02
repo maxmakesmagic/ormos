@@ -497,36 +497,36 @@ See more
 
 DECKS
 
-[Article](/en/articles/feature/2014/05-17-video-deck-tech-raphael-levy-with-ub-inspired)
+[Article](/en/events/2016/ptjin14/video-deck-tech-raphael-levy-with-ub-inspired)
 
 May 17 2014 
 
-[VIDEO DECK TECH: RAPHAEL LEVY WITH UB INSPIRED](/en/articles/feature/2014/05-17-video-deck-tech-raphael-levy-with-ub-inspired) [by Brian David-Marshall](/en/articles/feature/2014/05-17-video-deck-tech-raphael-levy-with-ub-inspired)
+[VIDEO DECK TECH: RAPHAEL LEVY WITH UB INSPIRED](/en/events/2016/ptjin14/video-deck-tech-raphael-levy-with-ub-inspired) [by Brian David-Marshall](/en/events/2016/ptjin14/video-deck-tech-raphael-levy-with-ub-inspired)
 
 Brian David-Marshall talks with Hall of Famer Raphael Levy about his UB Inspired deck.
 
-[Learn More](/en/articles/feature/2014/05-17-video-deck-tech-raphael-levy-with-ub-inspired)
+[Learn More](/en/events/2016/ptjin14/video-deck-tech-raphael-levy-with-ub-inspired)
 
-[Article](/en/articles/feature/2014/05-17-video-deck-tech-andrew-baeckstrom-with-bant-planeswalkers)
+[Article](/en/events/2016/ptjin14/video-deck-tech-andrew-baeckstrom-with-bant-planeswalkers)
 
 May 17 2014 
 
-[VIDEO DECK TECH: ANDREW BAECKSTROM WITH BANT PLANESWALKERS](/en/articles/feature/2014/05-17-video-deck-tech-andrew-baeckstrom-with-bant-planeswalkers) [by Brian David-Marshall](/en/articles/feature/2014/05-17-video-deck-tech-andrew-baeckstrom-with-bant-planeswalkers)
+[VIDEO DECK TECH: ANDREW BAECKSTROM WITH BANT PLANESWALKERS](/en/events/2016/ptjin14/video-deck-tech-andrew-baeckstrom-with-bant-planeswalkers) [by Brian David-Marshall](/en/events/2016/ptjin14/video-deck-tech-andrew-baeckstrom-with-bant-planeswalkers)
 
 Brian David-Marshall talks with Andrew Baeckstrom about his Bant Planeswalkers Block deck.
 
-[Learn More](/en/articles/feature/2014/05-17-video-deck-tech-andrew-baeckstrom-with-bant-planeswalkers)
+[Learn More](/en/events/2016/ptjin14/video-deck-tech-andrew-baeckstrom-with-bant-planeswalkers)
 
   
   
 
-[![](https://i.ormos.uk/a8/96/a896c9144e50a2d161bf49e2e131b7687cb12506e54982ee38291d9014a2c875.jpg)](/en/articles/feature/2014/05-17-video-deck-tech-jason-ellis-with-mono-black-aggro) 
+[![](https://i.ormos.uk/a8/96/a896c9144e50a2d161bf49e2e131b7687cb12506e54982ee38291d9014a2c875.jpg)](/en/events/2016/ptjin14/video-deck-tech-jason-ellis-with-mono-black-aggro)
 
-[Article](/en/articles/feature/2014/05-17-video-deck-tech-jason-ellis-with-mono-black-aggro) May 17, 2014 
+[Article](/en/events/2016/ptjin14/video-deck-tech-jason-ellis-with-mono-black-aggro) May 17, 2014
 
-[VIDEO DECK TECH: JASON ELLIS WITH MONO-BLACK AGGRO](/en/articles/feature/2014/05-17-video-deck-tech-jason-ellis-with-mono-black-aggro)
+[VIDEO DECK TECH: JASON ELLIS WITH MONO-BLACK AGGRO](/en/events/2016/ptjin14/video-deck-tech-jason-ellis-with-mono-black-aggro)
 
-[by](/en/articles/feature/2014/05-17-video-deck-tech-jason-ellis-with-mono-black-aggro)
+[by](/en/events/2016/ptjin14/video-deck-tech-jason-ellis-with-mono-black-aggro)
 
 Jason Ellis and Randy Buehler discuss his build of the Block Mono-Black Aggro deck. 
 
@@ -540,33 +540,33 @@ Jason Ellis and Randy Buehler discuss his build of the Block Mono-Black Aggro de
 
 Ivan Floch and Zac Hill discuss his RW Heroic Block deck for Pro Tour Journey into Nyx. 
 
-[![](https://i.ormos.uk/a8/96/a896c9144e50a2d161bf49e2e131b7687cb12506e54982ee38291d9014a2c875.jpg)](/en/articles/feature/2014/05-16-video-deck-tech-joel-larsson-with-rg-elspeth) 
+[![](https://i.ormos.uk/a8/96/a896c9144e50a2d161bf49e2e131b7687cb12506e54982ee38291d9014a2c875.jpg)](/en/events/2016/ptjin14/video-deck-tech-joel-larsson-with-rg-elspeth)
 
-[Article](/en/articles/feature/2014/05-16-video-deck-tech-joel-larsson-with-rg-elspeth) May 16, 2014 
+[Article](/en/events/2016/ptjin14/video-deck-tech-joel-larsson-with-rg-elspeth) May 16, 2014
 
-[VIDEO DECK TECH: JOEL LARSSON WITH RG ELSPETH](/en/articles/feature/2014/05-16-video-deck-tech-joel-larsson-with-rg-elspeth)
+[VIDEO DECK TECH: JOEL LARSSON WITH RG ELSPETH](/en/events/2016/ptjin14/video-deck-tech-joel-larsson-with-rg-elspeth)
 
-[by Zac Hill](/en/articles/feature/2014/05-16-video-deck-tech-joel-larsson-with-rg-elspeth)
+[by Zac Hill](/en/events/2016/ptjin14/video-deck-tech-joel-larsson-with-rg-elspeth)
 
 Swedish competitor Joel Larsson discusses RG Elspeth with Zac Hill for Pro Tour Journey into Nyx. 
 
-[![](https://i.ormos.uk/a8/96/a896c9144e50a2d161bf49e2e131b7687cb12506e54982ee38291d9014a2c875.jpg)](/en/articles/feature/2014/05-16-video-deck-tech-craig-wescoe-with-deal-or-no-ordeal) 
+[![](https://i.ormos.uk/a8/96/a896c9144e50a2d161bf49e2e131b7687cb12506e54982ee38291d9014a2c875.jpg)](/en/events/2016/ptjin14/video-deck-tech-craig-wescoe-with-deal-or-no-ordeal)
 
-[Article](/en/articles/feature/2014/05-16-video-deck-tech-craig-wescoe-with-deal-or-no-ordeal) May 16, 2014 
+[Article](/en/events/2016/ptjin14/video-deck-tech-craig-wescoe-with-deal-or-no-ordeal) May 16, 2014
 
-[VIDEO DECK TECH: CRAIG WESCOE WITH DEAL OR NO ORDEAL](/en/articles/feature/2014/05-16-video-deck-tech-craig-wescoe-with-deal-or-no-ordeal)
+[VIDEO DECK TECH: CRAIG WESCOE WITH DEAL OR NO ORDEAL](/en/events/2016/ptjin14/video-deck-tech-craig-wescoe-with-deal-or-no-ordeal)
 
-[by Brian David-Marshall](/en/articles/feature/2014/05-16-video-deck-tech-craig-wescoe-with-deal-or-no-ordeal)
+[by Brian David-Marshall](/en/events/2016/ptjin14/video-deck-tech-craig-wescoe-with-deal-or-no-ordeal)
 
 Craig Wescoe talks to Brian David-Marshall about his White-Blue Heroic deck for Pro Tour Journey into Nyx Block Constructed. 
 
-[![](https://i.ormos.uk/a8/96/a896c9144e50a2d161bf49e2e131b7687cb12506e54982ee38291d9014a2c875.jpg)](/en/articles/feature/2014/05-16-video-deck-tech-shaheen-soorani-with-esper-control) 
+[![](https://i.ormos.uk/a8/96/a896c9144e50a2d161bf49e2e131b7687cb12506e54982ee38291d9014a2c875.jpg)](/en/events/2014/ptjou14/video-deck-tech-shaheen-soorani-with-esper-control)
 
-[Article](/en/articles/feature/2014/05-16-video-deck-tech-shaheen-soorani-with-esper-control) May 16, 2014 
+[Article](/en/events/2014/ptjou14/video-deck-tech-shaheen-soorani-with-esper-control) May 16, 2014
 
-[VIDEO DECK TECH: SHAHEEN SOORANI WITH ESPER CONTROl](/en/articles/feature/2014/05-16-video-deck-tech-shaheen-soorani-with-esper-control)
+[VIDEO DECK TECH: SHAHEEN SOORANI WITH ESPER CONTROl](/en/events/2014/ptjou14/video-deck-tech-shaheen-soorani-with-esper-control)
 
-[by Brian David-Marshall](/en/articles/feature/2014/05-16-video-deck-tech-shaheen-soorani-with-esper-control)
+[by Brian David-Marshall](/en/events/2014/ptjou14/video-deck-tech-shaheen-soorani-with-esper-control)
 
 Shaheen Soorani talks to Brian David-Marshall about his Esper Control deck for Theros Block Constructed. 
 

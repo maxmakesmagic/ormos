@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-09-05 20:24:34+00'
   capture_id: 556396
   wayback_url: https://web.archive.org/web/20130905202434id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/video3
+  sha256: 7302d32ffaac6395f307141209ddba9b0cfa201f2e4dfabafc183f5b6aeb9f36
+- document_id: ytvmv8hp
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-uwr-flash-ben-stark-shuuhei-nakamura-2013-07-31
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-uwr-flash-ben-stark-shuuhei-nakamura-2013-07-31
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 13:24:34+00'
+  capture_id: 596484
+  wayback_url: https://web.archive.org/web/20220520132434id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-uwr-flash-ben-stark-shuuhei-nakamura-2013-07-31
+  sha256: f8e242c2cce42975f7d94f23bcd6251f7782d703ac73bf5463dbb7e9456b2252
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9ja4ys1c

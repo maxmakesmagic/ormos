@@ -153,7 +153,7 @@ Commute. First floor café. Cubicle. The Web.
 
 ![Flood](https://i.ormos.uk/48/87/4887a0ae9be0675cebbbefcb397dc1cdc7436a77f116daae8cbb24467f11b1d7.jpg)
 
-I couldn't tell it from the parking lot, but I can tell now that I'm inside. It's a little more vacant around R&D, because several people from the office are starting to head off to Spain for [Pro Tour–Valencia](/en/articles/event-coverage/undated/fortier-reigns-in-spain-2). We don't know yet that it's about to [rain elephants and giraffes](https://web.archive.org/web/20211023053303/https://magic.wizards.com/en/node/539186) all around the venue at the end of the week, and flood out the first day of the PT. There is a lot of buzz on the usual web sites about Extended.
+I couldn't tell it from the parking lot, but I can tell now that I'm inside. It's a little more vacant around R&D, because several people from the office are starting to head off to Spain for [Pro Tour–Valencia](/en/events/2007/ptval07/fortier-reigns-in-spain). We don't know yet that it's about to [rain elephants and giraffes](https://web.archive.org/web/20211023053303/https://magic.wizards.com/en/node/539186) all around the venue at the end of the week, and flood out the first day of the PT. There is a lot of buzz on the usual web sites about Extended.
 
 **Chronological date: Tuesday, October 9, 2007**  
 **Mental date: Fall, 2008**

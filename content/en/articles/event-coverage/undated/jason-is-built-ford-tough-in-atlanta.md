@@ -160,7 +160,7 @@ Follow live streaming video coverage of Grand Prix Atlanta at ggslive.com with R
       
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2010/12-16-grand-prix-atlanta-event-information): Fact Sheet
+    [Info](/en/events/2010/atlanta11/grand-prix-atlanta-event-information): Fact Sheet
 
 ## INFORMATION
 

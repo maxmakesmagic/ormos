@@ -3,10 +3,12 @@ id: 2gmtqhcs
 kind: event
 lang: en
 title: Pro Tour Honolulu 2009 - Qualifiers
-published: null
+published: '2009-01-12'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: honolulu09-aunz
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/honolulu09-aunz&tablesort=7
     captured_at: '2009-06-03 16:37:37+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-honolulu-2009-qualifiers-2009-01-12-0
+    lang_detected: en
+    capture_id: 657960
+    url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-honolulu-2009-qualifiers-2009-01-12-0
+    captured_at: '2022-01-25 07:41:25+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-honolulu-2009-qualifiers-2009-01-12-0
+    lang_detected: en
+    capture_id: 657960
+    url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-honolulu-2009-qualifiers-2009-01-12-0
+    captured_at: '2022-01-25 07:41:25+00'
+    rule: drupal.div_author
 sources:
 - document_id: 2gmtqhcs
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/honolulu09-aunz&tablesort=7
@@ -33,6 +49,16 @@ sources:
   captured_at: '2009-06-03 16:37:37+00'
   capture_id: 3998146
   wayback_url: https://web.archive.org/web/20090603163737id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/honolulu09-aunz&tablesort=7
+  sha256: 7469d81bc0f0f5500e4e9c2a1af1544ffebdd0b534e7d30a4dda418d4c75f8d6
+- document_id: 61rc0z9x
+  url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-honolulu-2009-qualifiers-2009-01-12-0
+  page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-honolulu-2009-qualifiers-2009-01-12-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 07:41:25+00'
+  capture_id: 657960
+  wayback_url: https://web.archive.org/web/20220125074125id_/https://magic.wizards.com/en/articles/archive/feature/pro-tour-honolulu-2009-qualifiers-2009-01-12-0
+  sha256: bc7e8b0395764b6853bf8ef804ae53402cb5a500eceb723c3fc655e1408380ec
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2gmtqhcs

@@ -49,6 +49,16 @@ sources:
   captured_at: '2010-05-04 21:48:04+00'
   capture_id: 358294
   wayback_url: https://web.archive.org/web/20100504214804id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/389
+  sha256: 5637d0dd14aef9f100a4437fadeba8eea32ab0e0d0eeb0d1b3accaa44cc45761
+- document_id: dsndtewk
+  url: https://magic.wizards.com/en/articles/archive/feature/visualizing-vampires-2010-02-18
+  page_key: magic.wizards.com/en/articles/archive/feature/visualizing-vampires-2010-02-18
+  lang: en
+  template: drupal
+  captured_at: '2021-12-07 23:53:23+00'
+  capture_id: 689853
+  wayback_url: https://web.archive.org/web/20211207235323id_/https://magic.wizards.com/en/articles/archive/feature/visualizing-vampires-2010-02-18
+  sha256: c96281e4e4fb0a923d6b4575081f1432d90cd9d0d23dcd2e627b02616edc4beb
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 48ak4dph

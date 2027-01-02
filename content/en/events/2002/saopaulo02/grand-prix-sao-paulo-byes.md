@@ -3,10 +3,12 @@ id: ybs71vk7
 kind: event
 lang: en
 title: Grand Prix Sao Paulo Byes
-published: null
+published: '2002-04-22'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: saopaulo02
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=grandprix/saopaulo02/byes
     captured_at: '2002-08-22 11:30:01+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-sao-paulo-byes-2002-04-22
+    lang_detected: en
+    capture_id: 632090
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-sao-paulo-byes-2002-04-22
+    captured_at: '2022-08-17 04:30:02+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-sao-paulo-byes-2002-04-22
+    lang_detected: en
+    capture_id: 632090
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-sao-paulo-byes-2002-04-22
+    captured_at: '2022-08-17 04:30:02+00'
+    rule: drupal.div_author
 sources:
 - document_id: ybs71vk7
   url: http://www.wizards.com/default.asp?x=grandprix/saopaulo02/byes
@@ -33,6 +49,16 @@ sources:
   captured_at: '2002-08-22 11:30:01+00'
   capture_id: 1785994
   wayback_url: https://web.archive.org/web/20020822113001id_/http://www.wizards.com/default.asp?x=grandprix/saopaulo02/byes
+  sha256: 364041287cbe930ac5c6911ae0a3f274434308fbb8bff8708c0ab275a02085f8
+- document_id: sm369kq1
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-sao-paulo-byes-2002-04-22
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-sao-paulo-byes-2002-04-22
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 04:30:02+00'
+  capture_id: 632090
+  wayback_url: https://web.archive.org/web/20220817043002id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-sao-paulo-byes-2002-04-22
+  sha256: 0dea81e0a30abc757124d9a2539a94cad8e72654748e7a5b0f82419f9ae6652f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ybs71vk7

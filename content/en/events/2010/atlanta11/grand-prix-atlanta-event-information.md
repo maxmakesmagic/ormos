@@ -6,7 +6,9 @@ title: Grand Prix Atlanta Event Information
 published: '2010-12-16'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: atlanta11
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/atlanta11
     captured_at: '2013-07-06 05:15:07+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-atlanta-event-information-2010-12-16-0
+    lang_detected: en
+    capture_id: 629242
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-atlanta-event-information-2010-12-16-0
+    captured_at: '2022-05-21 13:00:32+00'
+    rule: drupal.div_author
 sources:
 - document_id: yfxxxv1g
   url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/atlanta11
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-06 05:15:07+00'
   capture_id: 4001269
   wayback_url: https://web.archive.org/web/20130706051507id_/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/atlanta11
+  sha256: eb4ff53b9c682881aa1ab9b2221bf7b97352e98d945ec041694c725e2ca2a0c5
 - document_id: yfxxxv1g
   url: https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/atlanta11
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/event/grandprix/atlanta11
@@ -48,6 +58,23 @@ sources:
   captured_at: '2013-06-28 19:23:01+00'
   capture_id: 721594
   wayback_url: https://web.archive.org/web/20130628192301id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/atlanta11
+- document_id: s5k96xry
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-atlanta-event-information-2010-12-16-0
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-atlanta-event-information-2010-12-16-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-21 13:00:32+00'
+  capture_id: 629242
+  wayback_url: https://web.archive.org/web/20220521130032id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-atlanta-event-information-2010-12-16-0
+  sha256: 098938fbbadfa489dcdaa0c7075dcaed8121141862eeefc7fbe5a299107b8d60
+- document_id: yx3810kh
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-atlanta-event-information-2010-12-16
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-atlanta-event-information-2010-12-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 18:12:29+00'
+  capture_id: 629241
+  wayback_url: https://web.archive.org/web/20220519181229id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-atlanta-event-information-2010-12-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yfxxxv1g

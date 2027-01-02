@@ -3,7 +3,7 @@ id: wn52et95
 kind: event
 lang: en
 title: Day 1 Player List / Team Roster
-published: null
+published: '2006-06-16'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=mtgevent/ptcha06/player1
     captured_at: '2006-08-22 17:17:23+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/day-1-player-list-team-roster-2006-06-16
+    lang_detected: en
+    capture_id: 339639
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/day-1-player-list-team-roster-2006-06-16
+    captured_at: '2022-05-25 04:26:14+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: wn52et95
   url: http://www.wizards.com/default.asp?x=mtgevent/ptcha06/player1
@@ -33,6 +40,25 @@ sources:
   captured_at: '2006-08-22 17:17:23+00'
   capture_id: 2092203
   wayback_url: https://web.archive.org/web/20060822171723id_/http://www.wizards.com/default.asp?x=mtgevent/ptcha06/player1
+  sha256: 9bcb0c267465a8f379fa87f61cc570388bda539a307225ee54ec0252c194dba6
+- document_id: 5vy4p987
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/day-1-player-list-team-roster-2006-06-16
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/day-1-player-list-team-roster-2006-06-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 04:26:14+00'
+  capture_id: 339639
+  wayback_url: https://web.archive.org/web/20220525042614id_/https://magic.wizards.com/en/articles/archive/event-coverage/day-1-player-list-team-roster-2006-06-16
+  sha256: a5dc71f52214c3b074808ed0be548698c2389a96d47d6165dff27080202c3ad3
+- document_id: 6gzavf0f
+  url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/player1
+  page_key: wizards.com/magic/magazine/events.aspx?x=mtgevent/ptcha06/player1
+  lang: cym
+  template: aspx
+  captured_at: '2014-01-02 21:20:02+00'
+  capture_id: 1093407
+  wayback_url: https://web.archive.org/web/20140102212002id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/player1
+  sha256: 230795ccc23de848584e13becaa1287de77b94c89f57b68180ed96ad8fb27f2c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wn52et95

@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 15:32:24+00'
   capture_id: 569485
   wayback_url: https://web.archive.org/web/20130702153224id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/video2
+  sha256: fe0322e7b1e26feec93659a8e9ddb5e39ff8b75f10382a13e19118344020c5c5
+- document_id: w3mg3yey
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-white-weenie-2009-11-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-white-weenie-2009-11-19
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 04:20:24+00'
+  capture_id: 596503
+  wayback_url: https://web.archive.org/web/20220524042024id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-white-weenie-2009-11-19
+  sha256: 7ff5baeee245418b281bf5c55b97c461a850a55442511c08c62664c5562645a9
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: t3jxqtxn

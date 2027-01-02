@@ -160,7 +160,7 @@ Follow live streaming video coverage of Grand Prix Indianapolis at ggslive.com w
     [Day 1 Blog](/en/articles/event-coverage/2012/03-10-grand-prix-indianapolis-day-1-coverage)
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2012/03-06-grand-prix-indianapolis-event-information): Fact Sheet
+    [Info](/en/events/2012/indianapolis12/grand-prix-indianapolis-event-information): Fact Sheet
 
 ## INFORMATION
 

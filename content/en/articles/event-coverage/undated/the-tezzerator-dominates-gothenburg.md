@@ -192,7 +192,7 @@ Anton Jonsson (2-1)
       
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2010/07-01-grand-prixgothenburg-event-information): Fact Sheet
+    [Info](/en/events/2010/gothenburg10/grand-prixgothenburg-event-information): Fact Sheet
 
 ## INFORMATION
 

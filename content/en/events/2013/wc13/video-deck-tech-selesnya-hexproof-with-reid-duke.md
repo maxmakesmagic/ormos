@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-09-05 18:30:54+00'
   capture_id: 556400
   wayback_url: https://web.archive.org/web/20130905183054id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/video5
+  sha256: 7c5f41eb43de8b4489de9ddfbedc309e9b4b1574361951f6be999264cf4cea29
+- document_id: bdz3je89
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-selesnya-hexproof-reid-duke-2013-07-31
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-selesnya-hexproof-reid-duke-2013-07-31
+  lang: en
+  template: drupal
+  captured_at: '2022-05-17 02:22:08+00'
+  capture_id: 594287
+  wayback_url: https://web.archive.org/web/20220517022208id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-selesnya-hexproof-reid-duke-2013-07-31
+  sha256: f431836f04382d39756b40f06ce1b3f4c432a70c214079e81b61d400f66feef4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8qc6nkcp

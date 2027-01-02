@@ -90,7 +90,7 @@ After the *Mercadian Masques* set was finished, Production decided that they cou
 
 After *Masques*, **Magic** cards went back to using mana symbols wherever possible. The older cards received errata in Oracle so that they couldn't be affected by color-changing effects like [Mind Bend](https://web.archive.org/web/20080401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Bend).
 
-P.S. I tackled the "add ![1 generic mana](/assets/mana/colorless1.svg)" vs. "add one colorless mana" question in an Ask Wizards on [April 21, 2003](/en/articles/feature/2003/04-01-ask-wizards-april-2003)."
+P.S. I tackled the "add ![1 generic mana](/assets/mana/colorless1.svg)" vs. "add one colorless mana" question in an Ask Wizards on [April 21, 2003](/en/articles/askwizards/2003/04-01-ask-wizards-april-2003)."
 
 *(This question and answer originally ran on January 21, 2005.)*
 

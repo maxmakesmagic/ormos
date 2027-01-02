@@ -6,7 +6,9 @@ title: Grand Prix Denver Event Information
 published: '2011-01-13'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: denver11
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/denver11
     captured_at: '2013-07-07 07:08:52+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-denver-event-information-2011-01-13
+    lang_detected: en
+    capture_id: 629838
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-denver-event-information-2011-01-13
+    captured_at: '2021-10-19 05:37:20+00'
+    rule: drupal.div_author
 sources:
 - document_id: 0trvrn87
   url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/denver11
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-07 07:08:52+00'
   capture_id: 4001815
   wayback_url: https://web.archive.org/web/20130707070852id_/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/denver11
+  sha256: cdbc7fdd6147582d89bdae0a5190f78e14505e2a39d90160d6e8c2ed58fd29cd
 - document_id: 0trvrn87
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/denver11
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/event/grandprix/denver11
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-06-28 01:55:21+00'
   capture_id: 721687
   wayback_url: https://web.archive.org/web/20130628015521id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/denver11
+- document_id: jravk72a
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-denver-event-information-2011-01-13
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-denver-event-information-2011-01-13
+  lang: en
+  template: drupal
+  captured_at: '2021-10-19 05:37:20+00'
+  capture_id: 629838
+  wayback_url: https://web.archive.org/web/20211019053720id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-denver-event-information-2011-01-13
+  sha256: d582c6d7e7a3ca202cfe736658490d1845591e1fc4ce226b8563b66ea867a101
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0trvrn87

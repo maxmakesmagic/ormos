@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 19:10:07+00'
   capture_id: 569549
   wayback_url: https://web.archive.org/web/20130702191007id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/video5
+  sha256: 17bcc2c2d6a58e53c14a9784365805ddf23ccd64306b4de9a216a83f5fff6aae
+- document_id: ak31dwyb
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-green-white-aggro-2009-11-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-green-white-aggro-2009-11-19
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 14:11:57+00'
+  capture_id: 593986
+  wayback_url: https://web.archive.org/web/20220525141157id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-green-white-aggro-2009-11-19
+  sha256: b2dea084b2d7d5aba83eb15a97a745b08949a2000c1e29d36a0ad8795cdb44ed
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mb26kcxm

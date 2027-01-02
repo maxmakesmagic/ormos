@@ -6,7 +6,9 @@ title: 'Video Deck Tech: Craig Wescoe with Deal or No Ordeal'
 published: '2014-05-16'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: briandavidmarshall
+  name: Brian David-Marshall
 event_code: ptjin14
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/ptjin14/video-deck-tech-craig-wescoe-deal-or-no-ordeal-2014-05-16
     captured_at: '2021-10-22 05:56:55+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/video-deck-tech-craig-wescoe-deal-or-no-ordeal-2014-05-16
+    lang_detected: en
+    capture_id: 1226861
+    url: https://magic.wizards.com/en/articles/archive/video-deck-tech-craig-wescoe-deal-or-no-ordeal-2014-05-16
+    captured_at: '2022-05-18 16:48:40+00'
+    rule: drupal.div_author
 sources:
 - document_id: q23fzqkm
   url: https://magic.wizards.com/en/events/coverage/ptjin14/video-deck-tech-craig-wescoe-deal-or-no-ordeal-2014-05-16
@@ -40,6 +49,16 @@ sources:
   captured_at: '2021-10-22 05:56:55+00'
   capture_id: 1473493
   wayback_url: https://web.archive.org/web/20211022055655id_/https://magic.wizards.com/en/events/coverage/ptjin14/video-deck-tech-craig-wescoe-deal-or-no-ordeal-2014-05-16
+  sha256: 1f19cc0bfe4a2d5004a88a730499fb0780a8073098df07282110927ceac0b7be
+- document_id: js8mejhy
+  url: https://magic.wizards.com/en/articles/archive/video-deck-tech-craig-wescoe-deal-or-no-ordeal-2014-05-16
+  page_key: magic.wizards.com/en/articles/archive/video-deck-tech-craig-wescoe-deal-or-no-ordeal-2014-05-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-18 16:48:40+00'
+  capture_id: 1226861
+  wayback_url: https://web.archive.org/web/20220518164840id_/https://magic.wizards.com/en/articles/archive/video-deck-tech-craig-wescoe-deal-or-no-ordeal-2014-05-16
+  sha256: 4b945a4e71ad150629131585204b6806e70dfbcbc48e3e933430c1188d308767
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: q23fzqkm

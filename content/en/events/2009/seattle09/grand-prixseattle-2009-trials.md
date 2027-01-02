@@ -3,10 +3,12 @@ id: 9ktd7dzw
 kind: event
 lang: en
 title: Grand Prix–Seattle 2009 Trials
-published: null
+published: '2009-03-16'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: seattle09
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/seattle09/trials&tablesort=4b
     captured_at: '2009-06-03 20:19:53+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93seattle-2009-trials-2009-03-16
+    lang_detected: en
+    capture_id: 629141
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93seattle-2009-trials-2009-03-16
+    captured_at: '2022-05-25 09:09:25+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93seattle-2009-trials-2009-03-16
+    lang_detected: en
+    capture_id: 629141
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93seattle-2009-trials-2009-03-16
+    captured_at: '2022-05-25 09:09:25+00'
+    rule: drupal.div_author
 sources:
 - document_id: 9ktd7dzw
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/seattle09/trials&tablesort=4b
@@ -33,6 +49,16 @@ sources:
   captured_at: '2009-06-03 20:19:53+00'
   capture_id: 3997678
   wayback_url: https://web.archive.org/web/20090603201953id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/seattle09/trials&tablesort=4b
+  sha256: 2ea06f2773dfa4080842d3034ce1d48d3aca2331df3ebcb285a7ae421ca10bba
+- document_id: 75wv2dw5
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93seattle-2009-trials-2009-03-16
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93seattle-2009-trials-2009-03-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 09:09:25+00'
+  capture_id: 629141
+  wayback_url: https://web.archive.org/web/20220525090925id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93seattle-2009-trials-2009-03-16
+  sha256: df030c033463409b69492b517e9e0134fe746f993b617242591aaebb8be7b8f2
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9ktd7dzw

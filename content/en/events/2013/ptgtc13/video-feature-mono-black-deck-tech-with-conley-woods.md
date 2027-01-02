@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-12-04 00:15:17+00'
   capture_id: 532237
   wayback_url: https://web.archive.org/web/20131204001517id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/video4
+  sha256: 6e6c91d67f25501bf71bffd5784f89c7ce8234ed6cfe87315deaaceca5fe14e6
+- document_id: xxapwrd8
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-mono-black-deck-tech-conley-woods-2013-02-15
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-mono-black-deck-tech-conley-woods-2013-02-15
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 03:25:52+00'
+  capture_id: 597215
+  wayback_url: https://web.archive.org/web/20210503032552id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-mono-black-deck-tech-conley-woods-2013-02-15
+  sha256: 060fe385c3ee559a105f614e1fbce520831015257a3243b9a4b866745203fd9d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m94m88ch

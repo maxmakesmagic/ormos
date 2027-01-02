@@ -40,6 +40,7 @@ sources:
   captured_at: '2014-03-04 21:11:38+00'
   capture_id: 987816
   wayback_url: https://web.archive.org/web/20140304211138id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtg/daily/eventcoverage/gppar14/welcome
+  sha256: 577566d2832a6831512faadbb2d578f342e24e957377481821d5fffd5a306ebb
 - document_id: wvcv61qn
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppar14/welcome&print=true
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppar14/welcome
@@ -48,6 +49,15 @@ sources:
   captured_at: '2014-03-04 20:56:11+00'
   capture_id: 208312
   wayback_url: https://web.archive.org/web/20140304205611id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppar14/welcome&print=true
+- document_id: y5csz5vq
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/dominguez-dominates-grand-prix-paris-2014-02-12
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/dominguez-dominates-grand-prix-paris-2014-02-12
+  lang: en
+  template: drupal
+  captured_at: '2021-10-22 23:40:53+00'
+  capture_id: 274968
+  wayback_url: https://web.archive.org/web/20211022234053id_/https://magic.wizards.com/en/articles/archive/daily-deck/dominguez-dominates-grand-prix-paris-2014-02-12
+  sha256: e6f51ec222c0d4db618ac7eff727248080b279aa6d0280b16a255097eb4354de
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wvcv61qn
@@ -281,6 +291,14 @@ With a Grand Prix in Spain in two weeks we might not have to wait long before se
   
   
   
+
+### Top 8 video coverage
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=nMvbDNxbb14">Grand Prix Paris 2014 Finals: Javier Dominguez vs. Maxime Gilles (Legacy)</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ivGyUfwT8nQ">Grand Prix Paris 2014: Semifinals (Legacy)</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=E3k7fxQ7jso">Grand Prix Paris 2014: Quarterfinals (Legacy)</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;    </td><td>Quarterfinals </td>&#10;    <td> </td>&#10;    <td>Semifinals </td>&#10;    <td> </td>&#10;    <td>Finals </td>&#10;    <td> </td>&#10;    <td>Champion </td>&#10;  </tr>&#10;  <tr>&#10;    <td>1</td>&#10;    <td>&#10;      Loïc Le Briand&#10;    </td>&#10;    <td rowspan="2"> </td>&#10;    <td rowspan="2">&#10;      Loïc Le Briand, 2-1&#10;    </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td rowspan="3"> </td>&#10;    <td rowspan="3"> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>8</td>&#10;    <td>&#10;      Paulo Vitor Damo da Rosa&#10;    </td>&#10;    <td rowspan="3"> </td>&#10;    <td rowspan="3">&#10;      Javier Dominguez, 2-1&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>4</td>&#10;    <td>&#10;      Jóse Manuel Fernández Castelló&#10;    </td>&#10;    <td rowspan="2"> </td>&#10;    <td rowspan="2">&#10;      Javier Dominguez, 2-1&#10;    </td>&#10;    <td rowspan="5"> </td>&#10;    <td rowspan="5">&#10;      Javier Dominguez, 2-1&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>5</td>&#10;    <td>&#10;      Javier Dominguez&#10;    </td>&#10;    <td rowspan="3"> </td>&#10;    <td rowspan="3"> </td>&#10;  </tr>&#10;  <tr>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2</td>&#10;    <td>&#10;      Maxime Gilles&#10;    </td>&#10;    <td rowspan="2"> </td>&#10;    <td rowspan="2">&#10;      Maxime Gilles, 2-0&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>7</td>&#10;    <td>&#10;      Stefan Böttcher&#10;    </td>&#10;    <td rowspan="3"> </td>&#10;    <td rowspan="3">&#10;      Maxime Gilles, 2-0&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>3</td>&#10;    <td>&#10;      Jean-Mary Accart&#10;    </td>&#10;    <td rowspan="2"> </td>&#10;    <td rowspan="2">&#10;      Philipp Schönegger, 2-0&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>6</td>&#10;    <td>&#10;      Philipp Schönegger&#10;    </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;</tbody></table>
 

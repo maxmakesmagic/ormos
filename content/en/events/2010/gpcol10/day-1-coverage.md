@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-01 22:08:59+00'
   capture_id: 416968
   wayback_url: https://web.archive.org/web/20130701220859id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpcol10/day1
+  sha256: 2d8f308955b572de6d8cdd4e8b752487053d7c5869890ca95dd48219331ed276
+- document_id: 92zagqyn
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/day-1-coverage-2010-07-31-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/day-1-coverage-2010-07-31-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 20:37:10+00'
+  capture_id: 338067
+  wayback_url: https://web.archive.org/web/20220117203710id_/https://magic.wizards.com/en/articles/archive/event-coverage/day-1-coverage-2010-07-31-0
+  sha256: cf8b13c104ab5e1d35ff59fe4a25c1eecdee90e9874d141efc0e3c88f0b784e1
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yysw971b

@@ -3,10 +3,12 @@ id: vxhx7eej
 kind: event
 lang: en
 title: Pro Tour Austin 2009 - Qualifiers
-published: null
+published: '2009-04-21'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: austin09-aunz
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtgcom/protour/austin09-aunz&tablesort=8b
     captured_at: '2009-06-02 12:44:23+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/node/639971
+    lang_detected: en
+    capture_id: 2523993
+    url: https://magic.wizards.com/en/node/639971
+    captured_at: '2022-06-26 23:47:23+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/node/639971
+    lang_detected: en
+    capture_id: 2523993
+    url: https://magic.wizards.com/en/node/639971
+    captured_at: '2022-06-26 23:47:23+00'
+    rule: drupal.div_author
 sources:
 - document_id: vxhx7eej
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtgcom/protour/austin09-aunz&tablesort=8b
@@ -33,6 +49,16 @@ sources:
   captured_at: '2009-06-02 12:44:23+00'
   capture_id: 3998263
   wayback_url: https://web.archive.org/web/20090602124423id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtgcom/protour/austin09-aunz&tablesort=8b
+  sha256: 5fbc500d16afeb3f6a0e429a54d8d72a57e69f4ff1c06cc45f9552fcaa169f0f
+- document_id: ehehqr0r
+  url: https://magic.wizards.com/en/node/639971
+  page_key: magic.wizards.com/en/node/639971
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 23:47:23+00'
+  capture_id: 2523993
+  wayback_url: https://web.archive.org/web/20220626234723id_/https://magic.wizards.com/en/node/639971
+  sha256: f50cafc5b02317d1f9bf1042e4393a608227714ba13b0135180d86554a768123
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vxhx7eej

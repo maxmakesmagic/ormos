@@ -49,6 +49,16 @@ sources:
   captured_at: '2014-02-18 20:43:59+00'
   capture_id: 334857
   wayback_url: https://web.archive.org/web/20140218204359id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1131
+  sha256: 7d8d43d9ce14947934f224064622267923c211a67700ffdc90c588ed2ad1efbe
+- document_id: hkkcfw3w
+  url: https://magic.wizards.com/en/articles/archive/feature/blood-artists-subject-2012-12-24
+  page_key: magic.wizards.com/en/articles/archive/feature/blood-artists-subject-2012-12-24
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 14:25:22+00'
+  capture_id: 610113
+  wayback_url: https://web.archive.org/web/20220630142522id_/https://magic.wizards.com/en/articles/archive/feature/blood-artists-subject-2012-12-24
+  sha256: 990044b11d710f12ae0b3c2839741940909e52a604920a3d2b3c5995e7c536e5
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 22aqmp74

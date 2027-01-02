@@ -78,7 +78,7 @@ Team Ultra PRO is one of several "super teams" that emerged in the wake of the s
 *   Matt Sperling, multiple Pro Tour Top 8 finisher
 *   Ari Lax, new to the team for *Oath of the Gatewatch* and [Pro Tour *Khans of Tarkir*](/en/articles/event-coverage/undated/pro-tour-khans-of-tarkir-coverage-events) Champion
 *   Tom Martell, [Pro Tour *Gatecrash*](https://web.archive.org/web/20160125000000/http://magic.wizards.com/en/eventcoverage/ptgc) Champion
-*   Mike Hron, new to the team for *Oath of the Gatewatch* and [Pro Tour Geneva 2007](/en/articles/event-coverage/undated/hrons-victory-years-in-the-making) Champion
+*   Mike Hron, new to the team for *Oath of the Gatewatch* and [Pro Tour Geneva 2007](/en/events/2007/ptgen07/hrons-victory-years-in-the-making) Champion
 *   Rich Hoaen, Pro Tour Top 8 finisher
 *   Justin Cohen, 2015 Rookie of the Year and finalist at [Pro Tour *Fate Reforged*](/en/articles/event-coverage/undated/pro-tour-fate-reforged)
 *   Corey Burkhart, new to the team for *Oath of the Gatewatch* and [Grand Prix Pittsburgh 2015](/en/articles/event-coverage/undated/grand-prix-pittsburgh-2015) Top 8 finisher

@@ -40,6 +40,25 @@ sources:
   captured_at: '2014-03-07 21:16:00+00'
   capture_id: 551878
   wayback_url: https://web.archive.org/web/20140307211600id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/video2
+  sha256: ec7f1621b868fb5d7324457ff499b000b5af79cc06b4110395b57f668073a18a
+- document_id: ny98dhm2
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-cube-draft-tech-reid-duke-2012-08-29-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-cube-draft-tech-reid-duke-2012-08-29-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 06:34:14+00'
+  capture_id: 596797
+  wayback_url: https://web.archive.org/web/20220523063414id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-cube-draft-tech-reid-duke-2012-08-29-0
+  sha256: 88f279ab2da335e3d448ac5e330782675440b2b232fc71610a73327b2a1a217c
+- document_id: 762d118g
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/video-feature-cube-draft-tech-reid-duke-2012-08-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-cube-draft-tech-reid-duke-2012-08-29
+  lang: en
+  template: drupal
+  captured_at: '2015-11-20 20:50:13+00'
+  capture_id: 596794
+  wayback_url: https://web.archive.org/web/20151120205013id_/http://magic.wizards.com/en/articles/archive/event-coverage/video-feature-cube-draft-tech-reid-duke-2012-08-29
+  sha256: e55339b9abc4f95319f2e223a7a24696ff07e41182b3595fca8865dbbedf008f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cb6wsfc2

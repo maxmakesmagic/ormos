@@ -266,7 +266,7 @@ There was a lot of back and forth in this one, as I answered my opponent's first
 
 ### How Many Auras Can Dance on the Head of a King?
 
-For my next trick, I'd like to refer you to a recent [Ask Wizards question](/en/articles/feature/2008/08-01-ask-wizards-august-2008#0820):
+For my next trick, I'd like to refer you to a recent [Ask Wizards question](/en/articles/askwizards/2008/08-01-ask-wizards-august-2008#0820):
 
 Q: In the spirit of "What would a 1/1 colorless Sliver be if every other Sliver were on the field?" I was wondering what would Reaper King be if it was enchanted with every two-color Aura (Runes of the Deus, Clout of the Dominus) from *Shadowmoor* and *Eventide*?  
  –Tapani, Finland

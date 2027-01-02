@@ -6,7 +6,9 @@ title: Grand Prix Singapore Event Information
 published: '2011-03-31'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: singapore11
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/singapore11
     captured_at: '2013-07-06 12:07:23+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-singapore-event-information-2011-03-31
+    lang_detected: en
+    capture_id: 632169
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-singapore-event-information-2011-03-31
+    captured_at: '2021-10-26 13:22:28+00'
+    rule: drupal.div_author
 sources:
 - document_id: jq68mzn5
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/singapore11
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-06 12:07:23+00'
   capture_id: 721919
   wayback_url: https://web.archive.org/web/20130706120723id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/singapore11
+  sha256: 95c330df23bbafe6bf2a51238e01db4a4c7c725bbfbb75b2f00a9eac4fa39ddb
 - document_id: jq68mzn5
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/singapore11
   page_key: wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/singapore11
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-07-03 12:03:54+00'
   capture_id: 4003438
   wayback_url: https://web.archive.org/web/20130703120354id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/singapore11
+- document_id: rfm7ana2
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-singapore-event-information-2011-03-31
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-singapore-event-information-2011-03-31
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 13:22:28+00'
+  capture_id: 632169
+  wayback_url: https://web.archive.org/web/20211026132228id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-singapore-event-information-2011-03-31
+  sha256: 3054aa01865e14e09145fe37d322d0d74e9703a9d0faab22619b65c3f56d3a52
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jq68mzn5

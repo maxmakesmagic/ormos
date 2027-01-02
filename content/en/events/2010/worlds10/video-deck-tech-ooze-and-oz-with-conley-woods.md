@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-29 09:51:11+00'
   capture_id: 572693
   wayback_url: https://web.archive.org/web/20130629095111id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds10/videodecktech5
+  sha256: 0fe18129563ca6dab8c065a6fd3a0a99865d24f82a318a209dc0ef5c14292dcc
+- document_id: 95jq4exy
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-ooze-and-oz-conley-woods-2010-12-10
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-ooze-and-oz-conley-woods-2010-12-10
+  lang: en
+  template: drupal
+  captured_at: '2021-11-30 11:56:53+00'
+  capture_id: 594191
+  wayback_url: https://web.archive.org/web/20211130115653id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-ooze-and-oz-conley-woods-2010-12-10
+  sha256: dc038b641959a909b9cedbc9eb8c44b8afe01d84a3ff9c1f55f653316d1bce5e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7dsy0reg

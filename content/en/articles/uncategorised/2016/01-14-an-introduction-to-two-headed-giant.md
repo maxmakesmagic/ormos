@@ -71,7 +71,7 @@ render_recovery: []
 
 And it's about teammates.
 
-To drive that point home, Prereleases all over the world will be hosting Two-Headed Giant events where you and a friend play as one, trying to defeat other two-person teams. So today, in preparation for the *Oath of the Gatewatch* Prerelease, we'll be discussing Two-Headed Giant—my favorite *Magic* format ever, and one I have had [a little bit of success with](/en/articles/event-coverage/undated/sliver-kids-stun-san-diego-2).
+To drive that point home, Prereleases all over the world will be hosting Two-Headed Giant events where you and a friend play as one, trying to defeat other two-person teams. So today, in preparation for the *Oath of the Gatewatch* Prerelease, we'll be discussing Two-Headed Giant—my favorite *Magic* format ever, and one I have had [a little bit of success with](/en/events/2007/ptsdg07/sliver-kids-stun-san-diego).
 
 Two-Headed Giant is a multiplayer format where teams of two face off against each other. Each team starts with 30 life and turns are shared by teammates. Each player is allowed one free mulligan, but it should be noted that the new scry 1 rule when taking a mulligan only applies if we're starting the game with six or fewer cards.
 

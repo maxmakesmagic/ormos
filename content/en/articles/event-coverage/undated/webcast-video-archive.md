@@ -140,7 +140,7 @@ Daily Wrap-ups: [Friday](http://www.youtube.com/watch?v=aojNViI8bwg) | [Saturday
 
 ![](https://i.ormos.uk/21/2a/212a3858f463c86607ce7783450b2bcbbe8811f5c10a1a2f030040a37a323e42.jpg)
 
-[**2007 World Championships**](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds-3) (December 6-9, 2007)
+[**2007 World Championships**](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds) (December 6-9, 2007)
 
 Finals: Uri Peleg vs. Patrick Chapin: [179 MB zip](https://media.ormos.uk/a3/b4/a3b44629a7a78034125cae04013c593ee1131cd192b1c1ba51eedcec2ec2446c.mp4)
 

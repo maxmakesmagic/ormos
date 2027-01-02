@@ -293,7 +293,7 @@ Take a walk down memory lane by downloading [one of these classic matches from P
   
  ![](https://i.ormos.uk/21/2a/212a3858f463c86607ce7783450b2bcbbe8811f5c10a1a2f030040a37a323e42.jpg)
 
-[**2007 World Championships**](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds-3) (December 6-9, 2007)  
+[**2007 World Championships**](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds) (December 6-9, 2007)
  Finals: Uri Peleg vs. Patrick Chapin: [179 MB zip](https://media.ormos.uk/a3/b4/a3b44629a7a78034125cae04013c593ee1131cd192b1c1ba51eedcec2ec2446c.mp4)  
  Finals Highlights: [Game 1](http://www.youtube.com/watch?v=p3pqQTqv4mQ) | [Game 2](http://www.youtube.com/watch?v=IVbmoLXuIOc) | [Game 3](http://www.youtube.com/watch?v=9oQOjVR7alM) | [Game 4](http://www.youtube.com/watch?v=r48xVEECeEU)  
  Semifinals: [150 MB zip](https://media.ormos.uk/34/73/34730e396ff3eeaf371f29e02eaba3bc1a7b1b6e2a4d010c1a76e8177d2c11cd.mp4)  

@@ -49,6 +49,16 @@ sources:
   captured_at: '2011-03-20 11:47:49+00'
   capture_id: 363271
   wayback_url: https://web.archive.org/web/20110320114749id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/573
+  sha256: 4497fcb3eb359a781bc62550a40034187c26a06f2c706fcf8c160df18a778c63
+- document_id: mz0nts2t
+  url: https://magic.wizards.com/en/articles/archive/last-reveler-2010-11-03
+  page_key: magic.wizards.com/en/articles/archive/last-reveler-2010-11-03
+  lang: en
+  template: drupal
+  captured_at: '2022-07-02 01:53:12+00'
+  capture_id: 717750
+  wayback_url: https://web.archive.org/web/20220702015312id_/https://magic.wizards.com/en/articles/archive/last-reveler-2010-11-03
+  sha256: b31d99d91a0f02195268b39ff33213589ad95d38b24b6fec4908d28d8e3c1ef5
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: d4z99bja

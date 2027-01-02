@@ -48,6 +48,24 @@ sources:
   captured_at: '2011-03-20 11:16:44+00'
   capture_id: 390325
   wayback_url: https://web.archive.org/web/20110320111644id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/601
+  sha256: 2674027f4e86bc52ad50cdd399278f029756c32a1928d27b84f3c11152fc1986
+- document_id: 1ngkfh5p
+  url: https://magic.wizards.com/en/articles/archive/feature/brian-kiblers-caw-go-2010-12-13
+  page_key: magic.wizards.com/en/articles/archive/feature/brian-kiblers-caw-go-2010-12-13
+  lang: en
+  template: drupal
+  captured_at: '2021-04-13 07:53:14+00'
+  capture_id: 611452
+  wayback_url: https://web.archive.org/web/20210413075314id_/https://magic.wizards.com/en/articles/archive/feature/brian-kiblers-caw-go-2010-12-13
+  sha256: 42a458ec6f70df29c1ae4f4d86b124862a4b974e928d7b17aba43b6f03c2ed6d
+- document_id: r86q36bm
+  url: https://magic.wizards.com/en/news/feature/brian-kiblers-caw-go-2010-12-13
+  page_key: magic.wizards.com/en/news/feature/brian-kiblers-caw-go-2010-12-13
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:00:44+00'
+  capture_id: 166309
+  wayback_url: https://web.archive.org/web/20240518040044id_/https://magic.wizards.com/en/news/feature/brian-kiblers-caw-go-2010-12-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7herfvd6

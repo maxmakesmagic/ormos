@@ -3,10 +3,12 @@ id: k69b0ypm
 kind: event
 lang: en
 title: Grand Prix–San Francisco
-published: null
+published: '2007-05-10'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: sanfrancisco07
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/sanfrancisco07
     captured_at: '2013-06-30 12:09:11+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93san-francisco-2007-05-10
+    lang_detected: en
+    capture_id: 629139
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93san-francisco-2007-05-10
+    captured_at: '2021-10-23 03:15:21+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93san-francisco-2007-05-10
+    lang_detected: en
+    capture_id: 629139
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93san-francisco-2007-05-10
+    captured_at: '2021-10-23 03:15:21+00'
+    rule: drupal.div_author
 sources:
 - document_id: k69b0ypm
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/sanfrancisco07
@@ -33,6 +49,7 @@ sources:
   captured_at: '2013-06-30 12:09:11+00'
   capture_id: 816509
   wayback_url: https://web.archive.org/web/20130630120911id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/sanfrancisco07
+  sha256: 20e5d08cd0c51ad64058dcbce88af51a4ab0b90dd4f626701866b148568f83af
 - document_id: k69b0ypm
   url: http://www.wizards.com/default.asp?x=mtgcom/grandprix/sanfrancisco07
   page_key: wizards.com/default.asp?x=mtgcom/grandprix/sanfrancisco07
@@ -41,6 +58,15 @@ sources:
   captured_at: '2007-12-21 09:02:13+00'
   capture_id: 2026226
   wayback_url: https://web.archive.org/web/20071221090213id_/http://www.wizards.com/default.asp?x=mtgcom/grandprix/sanfrancisco07
+- document_id: r4016a4b
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93san-francisco-2007-05-10
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93san-francisco-2007-05-10
+  lang: en
+  template: drupal
+  captured_at: '2021-10-23 03:15:21+00'
+  capture_id: 629139
+  wayback_url: https://web.archive.org/web/20211023031521id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93san-francisco-2007-05-10
+  sha256: d74ca212178f5adc1216e2812f0aaa72c62eca0e54d4698352a229fc414a3dd8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: k69b0ypm

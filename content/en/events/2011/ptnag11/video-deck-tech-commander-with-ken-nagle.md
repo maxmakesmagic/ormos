@@ -40,6 +40,33 @@ sources:
   captured_at: '2013-07-02 02:42:28+00'
   capture_id: 538048
   wayback_url: https://web.archive.org/web/20130702024228id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/video9
+  sha256: 3d870b82a6393181634b60ea7c155f501a5b87923fe3e773d251f4e244aec66c
+- document_id: 9km3ev06
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-commander-ken-nagle-2011-06-10
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-commander-ken-nagle-2011-06-10
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 13:24:16+00'
+  capture_id: 593821
+  wayback_url: https://web.archive.org/web/20220818132416id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-commander-ken-nagle-2011-06-10
+  sha256: fdb68c8bd4fcac3ef4c261c978e6b3a8a16efbba2a13bbd30a06f050901aa43e
+- document_id: 9km3ev06
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-commander-ken-nagle-2011-06-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-commander-ken-nagle-2011-06-11
+  lang: en
+  template: drupal
+  captured_at: '2015-10-20 01:57:22+00'
+  capture_id: 593822
+  wayback_url: https://web.archive.org/web/20151020015722id_/http://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-commander-ken-nagle-2011-06-11
+- document_id: cf7gr8jr
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-commander-ken-nagle-2011-06-11-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-commander-ken-nagle-2011-06-11-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 09:58:24+00'
+  capture_id: 593830
+  wayback_url: https://web.archive.org/web/20220127095824id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-commander-ken-nagle-2011-06-11-0
+  sha256: a76df86f098061db2896866cf4955fa68db4c1c5094b99154fc79b6bb23aed08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f147kfza

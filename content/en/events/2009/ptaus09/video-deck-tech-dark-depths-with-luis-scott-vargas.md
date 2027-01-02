@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-03-30 19:17:46+00'
   capture_id: 517503
   wayback_url: https://web.archive.org/web/20140330191746id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptaus09/decktech1
+  sha256: ec3541b35dab1159c4cf7c8ad6d7d854f7f9ddc0cbbf33033a8aae5d0c0eebbb
+- document_id: z5ewt7rw
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-dark-depths-luis-scott-vargas-2009-10-16
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-dark-depths-luis-scott-vargas-2009-10-16
+  lang: en
+  template: drupal
+  captured_at: '2021-12-06 11:20:11+00'
+  capture_id: 593855
+  wayback_url: https://web.archive.org/web/20211206112011id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-dark-depths-luis-scott-vargas-2009-10-16
+  sha256: f5ac7a8ba2a2ab24c12c1b34acfff079a6514b0f8fa9c9a13d88a5449d44056d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kstkwqms

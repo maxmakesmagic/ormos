@@ -49,6 +49,16 @@ sources:
   captured_at: '2014-01-13 11:38:29+00'
   capture_id: 341863
   wayback_url: https://web.archive.org/web/20140113113829id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1311
+  sha256: 1db49f976f4cab1262e5a49f2d4d34375014f6da583357f29e9d24a19a229bc4
+- document_id: xbwks5ba
+  url: https://magic.wizards.com/en/articles/archive/theros-trailer-2013-09-02
+  page_key: magic.wizards.com/en/articles/archive/theros-trailer-2013-09-02
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 01:32:44+00'
+  capture_id: 1198542
+  wayback_url: https://web.archive.org/web/20220815013244id_/https://magic.wizards.com/en/articles/archive/theros-trailer-2013-09-02
+  sha256: 1f421b8182faac3aae835a68093d7f9d78e62bff8d009d78836fd83f8fd43824
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3ear05fh

@@ -6,7 +6,9 @@ title: Grand Prix–Prague Event Information
 published: '2009-07-16'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: prague09
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/prague09
     captured_at: '2013-07-01 10:29:44+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93prague-event-information-2009-07-16
+    lang_detected: en
+    capture_id: 629136
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93prague-event-information-2009-07-16
+    captured_at: '2021-10-21 01:11:32+00'
+    rule: drupal.div_author
 sources:
 - document_id: rd31xnq1
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/prague09
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-01 10:29:44+00'
   capture_id: 4010121
   wayback_url: https://web.archive.org/web/20130701102944id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/prague09
+  sha256: cd51f39fa61659203c1d5c0ec067a09ec299d0e4f05ab457443b1ca14116d4bf
 - document_id: rd31xnq1
   url: http://www.wizards.com/Magic/magazine/Article.aspx?x=mtgcom/grandprix/prague09
   page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/grandprix/prague09
@@ -48,6 +58,15 @@ sources:
   captured_at: '2010-01-17 13:42:53+00'
   capture_id: 816488
   wayback_url: https://web.archive.org/web/20100117134253id_/http://www.wizards.com/Magic/magazine/Article.aspx?x=mtgcom/grandprix/prague09
+- document_id: c25yg40d
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93prague-event-information-2009-07-16
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93prague-event-information-2009-07-16
+  lang: en
+  template: drupal
+  captured_at: '2021-10-21 01:11:32+00'
+  capture_id: 629136
+  wayback_url: https://web.archive.org/web/20211021011132id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93prague-event-information-2009-07-16
+  sha256: 2136287367a46bb66d41d9cfb3a4de3aa5a546badf11a4e9de01d3ad7a6a9781
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rd31xnq1
@@ -250,7 +269,7 @@ Travel information can easily be found at the venue website [www.incheba.cz](htt
 
 **Wizards of the Coast**  
  **Web**: [www.wizards.com](https://web.archive.org/web/20090716000000/http://www.wizards.com/)  
-**email**: custserv@hasbro.be  
+**email**: <a href="mailto:" data-archived-email="custserv@hasbro.be">custserv@hasbro.be</a>
 **Phone**: +32.70.233.277
 
 **Venue address**  

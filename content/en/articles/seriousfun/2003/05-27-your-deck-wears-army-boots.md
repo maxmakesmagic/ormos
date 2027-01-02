@@ -49,6 +49,24 @@ sources:
   captured_at: '2021-10-19 13:13:10+00'
   capture_id: 1183547
   wayback_url: https://web.archive.org/web/20211019131310id_/https://magic.wizards.com/en/articles/archive/serious-fun/your-deck-wears-army-boots-2003-05-27
+  sha256: 272df952f5fba5a18dd2c10960421e33ec9527666fda4ced2411a5b768205395
+- document_id: xdx0xfa3
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/aa73
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/aa73
+  lang: en
+  template: aspx
+  captured_at: '2009-06-03 19:09:55+00'
+  capture_id: 777391
+  wayback_url: https://web.archive.org/web/20090603190955id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/aa73
+- document_id: xdx0xfa3
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/aa73,,pt
+  page_key: wizards.com/default.asp?x=mtgcom/daily/aa73
+  lang: en
+  template: classic_asp
+  captured_at: '2005-01-01 11:35:33+00'
+  capture_id: 1924246
+  wayback_url: https://web.archive.org/web/20050101113533id_/http://www.wizards.com/default.asp?x=mtgcom/daily/aa73,,pt
+  sha256: e2bc46454f8cacea2f1fbe9aef67b71f3183830bc703a5b92a7e48249085796a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: w4v8cs4k
@@ -284,4 +302,4 @@ I think my favorite part of this deck is the way you can keep the [Spike Soldier
 
 Use [Soldier of Fortune](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+of+Fortune) liberally. You'll need it.
 
-*Anthony may be reached at seriousfun@wizards.com.*
+*Anthony may be reached at <a href="mailto:" data-archived-email="seriousfun@wizards.com">seriousfun@wizards.com</a>.*

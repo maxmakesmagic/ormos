@@ -180,7 +180,7 @@ render_recovery:
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2009/09-10-grand-prixparis-event-information) : Fact Sheet
+    [Info](/en/events/2009/paris09/grand-prixparis-event-information) : Fact Sheet
 
 ## Saturday, 10:50 a.m. – Make a Wish
 

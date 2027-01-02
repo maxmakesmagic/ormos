@@ -193,7 +193,7 @@ Vidugiris, Gaudenis 2-1
     [Day 1 Coverage](/en/articles/event-coverage/2009/02-21-grand-prix-hanover-day-1-blog): Check out our exciting coverage of GP Hanover: Day 1!
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2009/02-05-grand-prixhanover-event-information): Fact Sheet
+    [Info](/en/events/2009/hanover09/grand-prixhanover-event-information): Fact Sheet
 
 ## INFORMATION
 

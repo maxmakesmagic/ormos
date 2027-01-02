@@ -194,7 +194,7 @@ Follow live streaming video coverage of Grand Prix Orlando at ggslive.com with R
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2012/01-09-grand-prix-orlando-event-information): Fact Sheet
+    [Info](/en/events/2011/orlando12/grand-prix-orlando-event-information): Fact Sheet
 
 ## INFORMATION
 

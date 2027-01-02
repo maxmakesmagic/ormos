@@ -6,7 +6,9 @@ title: 'Video Deck Tech: Project Melira with Lukas Jaklovsky'
 published: '2011-09-03'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: briandavidmarshall
+  name: Brian David-Marshall
 event_code: ptphi11
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/video12
     captured_at: '2013-07-03 09:04:50+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/video/video-deck-tech-project-melira-lukas-jaklovsky-2011-09-03
+    lang_detected: en
+    capture_id: 1228346
+    url: https://magic.wizards.com/en/articles/archive/video/video-deck-tech-project-melira-lukas-jaklovsky-2011-09-03
+    captured_at: '2021-05-03 18:11:54+00'
+    rule: drupal.div_author
 sources:
 - document_id: a25zj1cw
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/video12
@@ -40,6 +49,25 @@ sources:
   captured_at: '2013-07-03 09:04:50+00'
   capture_id: 543028
   wayback_url: https://web.archive.org/web/20130703090450id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/video12
+  sha256: 803e32361ab0150893d5318cdbc13ba2d0436fbf317311d18261d722829e0108
+- document_id: 7x3taybk
+  url: https://magic.wizards.com/en/articles/archive/video/video-deck-tech-project-melira-lukas-jaklovsky-2011-09-03
+  page_key: magic.wizards.com/en/articles/archive/video/video-deck-tech-project-melira-lukas-jaklovsky-2011-09-03
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 18:11:54+00'
+  capture_id: 1228346
+  wayback_url: https://web.archive.org/web/20210503181154id_/https://magic.wizards.com/en/articles/archive/video/video-deck-tech-project-melira-lukas-jaklovsky-2011-09-03
+  sha256: 68fd2c6a45a42bdd31a3b32298c462253813dafc75ee38508af1a51be35b9456
+- document_id: 2vxjejw1
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-project-melira-lukas-jaklovsky-2011-09-03
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-project-melira-lukas-jaklovsky-2011-09-03
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 06:14:13+00'
+  capture_id: 594205
+  wayback_url: https://web.archive.org/web/20220525061413id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-project-melira-lukas-jaklovsky-2011-09-03
+  sha256: f5314e3975c8a748b8eeb5ad72a493f1d5b98f524a20eaf5fa26d8e99f6ab377
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a25zj1cw

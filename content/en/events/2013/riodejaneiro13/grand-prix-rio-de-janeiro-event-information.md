@@ -33,6 +33,16 @@ sources:
   captured_at: '2013-03-05 14:39:38+00'
   capture_id: 4003166
   wayback_url: https://web.archive.org/web/20130305143938id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg%2Fevent%2Fgrandprix%2Friodejaneiro13
+  sha256: ad7126dcfbd7dad217d8f59e280c5dacd7ba22a90fb730bdff6af3bac057a196
+- document_id: m9j0v2rz
+  url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/riodejaneiro13
+  page_key: wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/riodejaneiro13
+  lang: en
+  template: aspx
+  captured_at: '2013-05-15 16:31:14+00'
+  capture_id: 4003171
+  wayback_url: https://web.archive.org/web/20130515163114id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/riodejaneiro13
+  sha256: e887becf695a3c5501a00e1ff00bbb4d06097f6cac0630f790f0dc94eaa338fb
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3195kcfc

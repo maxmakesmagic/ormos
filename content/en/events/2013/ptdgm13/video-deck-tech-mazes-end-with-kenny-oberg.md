@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-02-19 06:19:48+00'
   capture_id: 528141
   wayback_url: https://web.archive.org/web/20140219061948id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/video10
+  sha256: 6b439bb4aa5f1306b168ef9cc8130f783cfba25034a985d7e80490052a00ec37
+- document_id: d3jzyz5b
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mazes-end-kenny-%C3%B6berg-2013-05-18
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mazes-end-kenny-%C3%B6berg-2013-05-18
+  lang: en
+  template: drupal
+  captured_at: '2022-09-26 01:14:36+00'
+  capture_id: 594079
+  wayback_url: https://web.archive.org/web/20220926011436id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mazes-end-kenny-%C3%B6berg-2013-05-18
+  sha256: 8f1e884bd6efa50f0b8f543f311377e1203f69bf4b3f6756ffcfa9d794657c99
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: w126vkbb

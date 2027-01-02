@@ -33,6 +33,7 @@ sources:
   captured_at: '2013-07-06 02:55:35+00'
   capture_id: 1102620
   wayback_url: https://web.archive.org/web/20130706025535id_/http://www.wizards.com/magic/magazine/events.aspx?x=mtgevent/pthol08/welcome
+  sha256: a807735045930fd1e4ef2da9fcec0c439bf14eb255eef0f8aae0ff5b589b92fb
 - document_id: 0k687zyt
   url: http://www.wizards.com/default.asp?x=mtgevent/pthol08/welcome
   page_key: wizards.com/default.asp?x=mtgevent/pthol08/welcome
@@ -41,6 +42,24 @@ sources:
   captured_at: '2008-05-26 17:16:34+00'
   capture_id: 2094951
   wayback_url: https://web.archive.org/web/20080526171634id_/http://www.wizards.com/default.asp?x=mtgevent/pthol08/welcome
+- document_id: 2j5g1rmd
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent_pthol08_welcome
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgevent_pthol08_welcome
+  lang: en
+  template: aspx
+  captured_at: '2009-06-03 17:56:46+00'
+  capture_id: 829417
+  wayback_url: https://web.archive.org/web/20090603175646id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent_pthol08_welcome
+  sha256: 3accca8ed6fa117e56857fd2d3016a426fe66baf90452f5e9cadcba980759395
+- document_id: rat36xfh
+  url: https://magic.wizards.com/en/events/coverage/pthol08
+  page_key: magic.wizards.com/en/events/coverage/pthol08
+  lang: en
+  template: drupal
+  captured_at: '2022-08-19 23:00:16+00'
+  capture_id: 1467235
+  wayback_url: https://web.archive.org/web/20220819230016id_/https://magic.wizards.com/en/events/coverage/pthol08
+  sha256: 2f60eedf1edf7d5e83f6bbbb7639f03e3f601f7ca788eb0586d8c687f99d5de8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0k687zyt
@@ -60,16 +79,6 @@ render_recovery:
   - Chameleon Colossus
   - Imperious Perfect
   occurrences: 3
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/p/98A04126D802227D
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/p/AF582506FEEDE470
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 [日本語の取材へ](https://web.archive.org/web/20130706025535/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://mtg.takaratomy.co.jp/others/column/protour2008/hollywood/index.html&origin=) 
 
@@ -78,6 +87,28 @@ render_recovery:
 ![](https://i.ormos.uk/29/8c/298c7950293e48174ae5365082f1a6f22c07a4ca7c7bceb4395a64b41059598e.jpg) 
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <b>VIDEO: TOURNAMENT CENTER</b>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=iB3dhBbHJu8">Pro Tour-Hollywood 8: Day Three Wrap</a>        &#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;        <b>Day Three Wrap</b>&#10;      </div>&#10;      <ul>&#10;        <li>&#10;          <a href="http://www.youtube.com/profile?user=wizardsmtg">Magic Pro Tour on YouTube.com</a>&#10;        </li>&#10;      </ul>&#10;      <hr>&#10;      <div>&#10;        <b>TOP 8 DOWNLOADS</b>&#10;      </div>&#10;      <ul>&#10;        <li>&#10;          <a href="https://media.ormos.uk/7a/53/7a53a42aff86826800e0ca2c65a7be631960699e385c31dbaa457ba44a3249f5.mp4">Finals</a> (52.6 MB zip)</li>&#10;        <li>&#10;          <a href="https://media.ormos.uk/86/21/862113ba4947fb1ed9e2aef0e3adb0a03e459a930eeb314b8e4f5d3e7691a369.mp4">Semifinals</a> (89.7 MB zip)</li>&#10;        <li>&#10;          <a href="https://media.ormos.uk/42/29/422932e6c67cb9bd96d23bdd67bc188913072d1e62ca17a12e5115a0b832341e.mp4">Quarterfinals</a> (77.8 MB zip)</li>&#10;        <li>&#10;          <a href="https://media.ormos.uk/57/2e/572e4d55ba04bb4710939f42363c8a100661056bcf9ee9268bd336e8061289a7.mp4">Prelude to the Top 8</a> (17.9 MB zip)</li>&#10;      </ul>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+
+<details>
+<summary>Tournament Center videos</summary>
+
+* [Pro Tour-Hollywood Finals Highlights: Game 1](https://www.youtube.com/watch?v=iA14t_vWwvc)
+* [Pro Tour-Hollywood Finals Highlights: Game 2](https://www.youtube.com/watch?v=YIXnFSjOlS4)
+* [Pro Tour-Hollywood Finals Highlights: Game 3](https://www.youtube.com/watch?v=MjHcjdVw2hU)
+* [Pro Tour-Hollywood 7: Day Two Wrap](https://www.youtube.com/watch?v=dQRrK799j8g)
+* [Pro Tour-Hollywood 6: In the Thick of It](https://www.youtube.com/watch?v=heA_0LoxI2k)
+* [Pro Tour-Hollywood 5: Movers and Shakers](https://www.youtube.com/watch?v=D25vtSQRwX8)
+* [Pro Tour-Hollywood 4: Day One Wrap](https://www.youtube.com/watch?v=93kSBk7xAXE)
+* [Pro Tour-Hollywood 3: Establishing the Metagame](https://www.youtube.com/watch?v=MemroGU1xGc)
+* [Pro Tour-Hollywood 2: Looking at the Field](https://www.youtube.com/watch?v=ogVkHQlvYFk)
+* [Pro Tour-Hollywood: Preview](https://www.youtube.com/watch?v=hjIzYOlDOMo)
+* [Pro Tour-Hollywood Deck Tech: Ten Commandments](https://www.youtube.com/watch?v=V4f1uo5SywY)
+* [Pro Tour-Hollywood Deck Tech: Red-green Aggro](https://www.youtube.com/watch?v=Wu81lqPvz_s)
+* [Pro Tour-Hollywood Deck Tech: Project 420.5n](https://www.youtube.com/watch?v=7Ed8iexr0bM)
+* [Pro Tour-Hollywood Deck Tech: Red-black Tokens](https://www.youtube.com/watch?v=_tDsXSu9lZA)
+* [Pro Tour-Hollywood Deck Tech: Quick 'n Toast](https://www.youtube.com/watch?v=26qIz71U5Es)
+* [Pro Tour-Hollywood Deck Tech: Elf Grenade](https://www.youtube.com/watch?v=d6esx8XyD2I)
+
+</details>
 
 Charles Gindy, welcome to Hollywood...a land where dreams come true and stars are made. The 22-year-old American, who has been playing **Magic** for half his life, became Tinseltown’s latest break-out performer when he swept Jan Ruess in the Pro Tour-Hollywood finals.  
   

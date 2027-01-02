@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-09-05 20:03:08+00'
   capture_id: 556398
   wayback_url: https://web.archive.org/web/20130905200308id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/video4
+  sha256: b79a7f85085c03a4fbb7a2c82f2693e53face8ad3d96b90de038e27ad7deffc1
+- document_id: av01kk55
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-uwr-flash-tom-martell-2013-07-31
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-uwr-flash-tom-martell-2013-07-31
+  lang: en
+  template: drupal
+  captured_at: '2022-05-18 21:17:18+00'
+  capture_id: 596485
+  wayback_url: https://web.archive.org/web/20220518211718id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-uwr-flash-tom-martell-2013-07-31
+  sha256: 7834b3a3cc6b531c84ec0bfa0a183ef89f185b4083eaf4848b92c14aebb83019
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bfv28y6f

@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 08:33:28+00'
   capture_id: 554107
   wayback_url: https://web.archive.org/web/20130702083328id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat10/day2
+  sha256: 76659ebb3e48be25a6bf41b4d1bf061698b58c0fa53467eacb76f5edfab2a126
+- document_id: 5j83fdj0
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/day-2-coverage-2010-08-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/day-2-coverage-2010-08-20
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 15:10:27+00'
+  capture_id: 340332
+  wayback_url: https://web.archive.org/web/20220519151027id_/https://magic.wizards.com/en/articles/archive/event-coverage/day-2-coverage-2010-08-20
+  sha256: 2cbd6f0e7a56b98face633ca8cfe6e7bf835329e15d22cac86b0160f839d9ef4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: d4qr8yrf

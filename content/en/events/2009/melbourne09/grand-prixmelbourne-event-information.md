@@ -6,7 +6,9 @@ title: Grand Prix–Melbourne Event Information
 published: '2009-07-24'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: melbourne09
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/melbourne09
     captured_at: '2013-07-02 05:54:37+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93melbourne-event-information-2009-07-24
+    lang_detected: en
+    capture_id: 629102
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93melbourne-event-information-2009-07-24
+    captured_at: '2022-01-20 18:35:28+00'
+    rule: drupal.div_author
 sources:
 - document_id: 2wh1yvyw
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/melbourne09
@@ -40,6 +49,16 @@ sources:
   captured_at: '2013-07-02 05:54:37+00'
   capture_id: 4009963
   wayback_url: https://web.archive.org/web/20130702055437id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/melbourne09
+  sha256: 552fe4239baedcf84c29c9f06fdf265ab7ddc202b382ba2503b042c53ccf337f
+- document_id: 3f04nasg
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93melbourne-event-information-2009-07-24
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93melbourne-event-information-2009-07-24
+  lang: en
+  template: drupal
+  captured_at: '2022-01-20 18:35:28+00'
+  capture_id: 629102
+  wayback_url: https://web.archive.org/web/20220120183528id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93melbourne-event-information-2009-07-24
+  sha256: ec18dc0b059d4472012ef907f634db665be60b4af8fa0440ed3a9bf29c88b23c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2wh1yvyw
@@ -252,7 +271,7 @@ The Mercure Hotel
  13 Spring Street  
  Melbourne VIC 3000  
  Reservations: 1300 65 65 65  
- Email: reservations@mecuremelbourne.com.au  
+ Email: <a href="mailto:" data-archived-email="reservations@mecuremelbourne.com.au">reservations@mecuremelbourne.com.au</a>
  www.mecure.com.au  
  15 minute walk 
 
@@ -270,7 +289,7 @@ Mantra Hotel Group
  Melbourne VIC 3002  
  Reservations: John Holland  
  Ph: 03 9940 2100  
- Email: jolimont.res@mantra.com.auf  
+ Email: <a href="mailto:" data-archived-email="jolimont.res@mantra.com.auf">jolimont.res@mantra.com.auf</a>
  10 minute walk 
 
 Medina Executive Flinders Street  
@@ -278,7 +297,7 @@ Medina Executive Flinders Street
  88 Flinders Street  
  Melbourne VIC 3000  
  Reservations: 03 9536 0096  
- Email: mefs@medina.com.au  
+ Email: <a href="mailto:" data-archived-email="mefs@medina.com.au">mefs@medina.com.au</a>
  10 minute walk 
 
 Grand Hyatt Melbourne  
@@ -300,7 +319,7 @@ Quest Apartments – Jolimont
  East Melbourne VIC 3002  
  Reservations: Natasha McNamara  
  03 9668 1200  
- Email: nmcnamara@questapartments.com.au  
+ Email: <a href="mailto:" data-archived-email="nmcnamara@questapartments.com.au">nmcnamara@questapartments.com.au</a>
  10 minute walk 
 
 Sofitel Melbourne  

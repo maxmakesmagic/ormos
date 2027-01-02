@@ -6,7 +6,9 @@ title: 'Video Deck Tech: UWR with Jeremy Dezani'
 published: '2014-02-21'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: zac-hill-263da3f4
+  name: Zac Hill
 event_code: ptbng14
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/video2
     captured_at: '2014-05-04 14:09:42+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/video-deck-tech-uwr-jeremy-dezani-2014-02-21
+    lang_detected: en
+    capture_id: 1227009
+    url: https://magic.wizards.com/en/articles/archive/video-deck-tech-uwr-jeremy-dezani-2014-02-21
+    captured_at: '2022-10-05 16:51:58+00'
+    rule: drupal.div_author
 sources:
 - document_id: x2mscxja
   url: http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/video2
@@ -40,6 +49,34 @@ sources:
   captured_at: '2014-05-04 14:09:42+00'
   capture_id: 526851
   wayback_url: https://web.archive.org/web/20140504140942id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/video2
+  sha256: fc14265bbde31612c6838dc567a662fa39a8f915cbbbe1b33d28df856a926d3f
+- document_id: wewya3pg
+  url: https://magic.wizards.com/en/events/coverage/ptbng/video-deck-tech-uwr-with-jeremy-dezani-2014-02-21
+  page_key: magic.wizards.com/en/events/coverage/ptbng/video-deck-tech-uwr-with-jeremy-dezani-2014-02-21
+  lang: en
+  template: drupal
+  captured_at: '2022-09-27 04:04:40+00'
+  capture_id: 1452127
+  wayback_url: https://web.archive.org/web/20220927040440id_/https://magic.wizards.com/en/events/coverage/ptbng/video-deck-tech-uwr-with-jeremy-dezani-2014-02-21
+  sha256: 9364fd03c781b57f6ba8adac337abbcb8c41e17fce5498e5d59f5d82a7b177d4
+- document_id: 4h1n2arm
+  url: https://magic.wizards.com/en/articles/archive/video-deck-tech-uwr-jeremy-dezani-2014-02-21
+  page_key: magic.wizards.com/en/articles/archive/video-deck-tech-uwr-jeremy-dezani-2014-02-21
+  lang: en
+  template: drupal
+  captured_at: '2022-10-05 16:51:58+00'
+  capture_id: 1227009
+  wayback_url: https://web.archive.org/web/20221005165158id_/https://magic.wizards.com/en/articles/archive/video-deck-tech-uwr-jeremy-dezani-2014-02-21
+  sha256: bd782615b4ea3bc061152c600b1235877e85de74e57c9ba15ed5668120c646e3
+- document_id: 3e4752e9
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/video-deck-tech-uwr-jeremy-dezani-2014-02-21
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/video-deck-tech-uwr-jeremy-dezani-2014-02-21
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 23:20:12+00'
+  capture_id: 284932
+  wayback_url: https://web.archive.org/web/20220703232012id_/https://magic.wizards.com/en/articles/archive/daily-deck/video-deck-tech-uwr-jeremy-dezani-2014-02-21
+  sha256: d7c72c678655e67c1a03ba4070b0656482611426680762d2a259b900f7dc3a92
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: x2mscxja

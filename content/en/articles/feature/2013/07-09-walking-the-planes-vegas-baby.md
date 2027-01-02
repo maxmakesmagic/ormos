@@ -52,6 +52,25 @@ sources:
   captured_at: '2014-04-13 14:24:59+00'
   capture_id: 595923
   wayback_url: https://web.archive.org/web/20140413142459id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/255b
+  sha256: 303a1269c6a64fae411170bfc0f4cf49c4a5c539006ba63534976fb53d41b4ec
+- document_id: kbdc2mss
+  url: https://magic.wizards.com/en/articles/archive/making-magic/walking-planes-vegas-baby-2013-07-09
+  page_key: magic.wizards.com/en/articles/archive/making-magic/walking-planes-vegas-baby-2013-07-09
+  lang: en
+  template: drupal
+  captured_at: '2022-09-29 11:32:54+00'
+  capture_id: 935283
+  wayback_url: https://web.archive.org/web/20220929113254id_/https://magic.wizards.com/en/articles/archive/making-magic/walking-planes-vegas-baby-2013-07-09
+  sha256: bb8cec97191bfe28d7a3152fc28af256c910741947d4392b7282d9f3d47c1036
+- document_id: nbn8tbqz
+  url: http://magic.wizards.com/en/articles/archive/daily-deck/walking-planes-vegas-baby-2013-07-08
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/walking-planes-vegas-baby-2013-07-08
+  lang: en
+  template: drupal
+  captured_at: '2015-01-02 11:16:13+00'
+  capture_id: 285021
+  wayback_url: https://web.archive.org/web/20150102111613id_/http://magic.wizards.com/en/articles/archive/daily-deck/walking-planes-vegas-baby-2013-07-08
+  sha256: 5cb1f98d6d190b971a510b77bf83d6b8496e5948ee6963ca5377675c674896d8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 66twbwqe

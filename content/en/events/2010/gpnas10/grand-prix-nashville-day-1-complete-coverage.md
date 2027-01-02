@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-26 12:17:01+00'
   capture_id: 449132
   wayback_url: https://web.archive.org/web/20130626121701id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpnas10/day1coverage
+  sha256: d858c6f7372a1d6612fd31b7b6ebff0c86f4a321c93a9087b9995243cdfdd67b
+- document_id: pbm7n98x
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-nashville-day-1-complete-coverage-2010-11-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-nashville-day-1-complete-coverage-2010-11-20
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 07:37:21+00'
+  capture_id: 415894
+  wayback_url: https://web.archive.org/web/20220817073721id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-nashville-day-1-complete-coverage-2010-11-20
+  sha256: edc62fe3d2417805b8de18a0bb7de4212c33f9a37367c543b37209184a7225d7
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f26gp55a

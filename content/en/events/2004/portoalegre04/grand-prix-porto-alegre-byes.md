@@ -3,10 +3,12 @@ id: tr0trhgb
 kind: event
 lang: en
 title: Grand Prix Porto Alegre Byes
-published: null
+published: '2004-08-24'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: portoalegre04
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=grandprix/portoalegre04/byes
     captured_at: '2005-03-08 05:56:50+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-porto-alegre-byes-2004-08-24
+    lang_detected: en
+    capture_id: 631812
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-porto-alegre-byes-2004-08-24
+    captured_at: '2022-08-13 12:10:27+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-porto-alegre-byes-2004-08-24
+    lang_detected: en
+    capture_id: 631812
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-porto-alegre-byes-2004-08-24
+    captured_at: '2022-08-13 12:10:27+00'
+    rule: drupal.div_author
 sources:
 - document_id: tr0trhgb
   url: http://www.wizards.com/default.asp?x=grandprix/portoalegre04/byes
@@ -33,6 +49,16 @@ sources:
   captured_at: '2005-03-08 05:56:50+00'
   capture_id: 1785879
   wayback_url: https://web.archive.org/web/20050308055650id_/http://www.wizards.com/default.asp?x=grandprix/portoalegre04/byes
+  sha256: 6f9d37693e276c7aa2ac4252a0131c0d8a5fa11165b151d358ce473982be7daf
+- document_id: ye2wxbsa
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-porto-alegre-byes-2004-08-24
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-porto-alegre-byes-2004-08-24
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 12:10:27+00'
+  capture_id: 631812
+  wayback_url: https://web.archive.org/web/20220813121027id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-porto-alegre-byes-2004-08-24
+  sha256: 4b8f2ac677c083e52602d64938cf061048915d2570dff3438abfb45b654434eb
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tr0trhgb

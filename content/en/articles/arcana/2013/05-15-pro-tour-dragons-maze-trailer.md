@@ -49,6 +49,16 @@ sources:
   captured_at: '2014-02-17 20:10:21+00'
   capture_id: 338660
   wayback_url: https://web.archive.org/web/20140217201021id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1233
+  sha256: 197bf6a577ee32f28c871f4c120adbdeb5a58a00b8661b60fb8da7e9913b06d0
+- document_id: xyag4t1f
+  url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-dragons-maze-trailer-2013-05-15
+  page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-dragons-maze-trailer-2013-05-15
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 01:37:51+00'
+  capture_id: 657835
+  wayback_url: https://web.archive.org/web/20220814013751id_/https://magic.wizards.com/en/articles/archive/feature/pro-tour-dragons-maze-trailer-2013-05-15
+  sha256: 02206ea83832587e494ed48e9430bd89e306e0ec8c5982579164057d0459690a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: c2sz60ab

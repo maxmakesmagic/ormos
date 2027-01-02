@@ -40,6 +40,25 @@ sources:
   captured_at: '2014-03-07 19:48:36+00'
   capture_id: 524213
   wayback_url: https://web.archive.org/web/20140307194836id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/videodt4
+  sha256: d0830b3f40dab30b348d2b371808eccd3773232ee129557f40bfcab3bf0982e5
+- document_id: aefcsdq2
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-blue-white-control-alexander-hayne-2012-05-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-blue-white-control-alexander-hayne-2012-05-12
+  lang: en
+  template: drupal
+  captured_at: '2022-08-07 19:01:09+00'
+  capture_id: 593756
+  wayback_url: https://web.archive.org/web/20220807190109id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-blue-white-control-alexander-hayne-2012-05-12
+  sha256: 4e8beafbbcd40ffaf20f46b0a29961bc48a150cbe663f787591da7ed45797744
+- document_id: f2cz6x0v
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-blue-white-control-alexander-hayne-2012-05-12-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-blue-white-control-alexander-hayne-2012-05-12-0
+  lang: en
+  template: drupal
+  captured_at: '2021-10-25 08:24:27+00'
+  capture_id: 593761
+  wayback_url: https://web.archive.org/web/20211025082427id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-blue-white-control-alexander-hayne-2012-05-12-0
+  sha256: a25723eaac31d413376f46e5b7d0a959bd83307142df6369da12d4018ad491ec
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: v9ndjcp2

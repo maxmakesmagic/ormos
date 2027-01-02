@@ -164,7 +164,7 @@ Shiraki, Takahiro, 2-0
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2011/08-22-grand-prix-hiroshima-event-information): Fact Sheet
+    [Info](/en/events/2011/hiroshima11/grand-prix-hiroshima-event-information): Fact Sheet
 
 ## INFORMATION
 

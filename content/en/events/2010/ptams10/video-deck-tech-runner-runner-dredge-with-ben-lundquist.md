@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-02-19 23:05:09+00'
   capture_id: 516933
   wayback_url: https://web.archive.org/web/20140219230509id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptams10/videodecktech6
+  sha256: 6ed562ddf45e82e986364cf8367739338d6912d36ed8703bfee051a233472bb9
+- document_id: skvnx8tg
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-runner-runner-dredge-ben-lundquist-2010-09-03
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-runner-runner-dredge-ben-lundquist-2010-09-03
+  lang: en
+  template: drupal
+  captured_at: '2021-12-06 11:26:44+00'
+  capture_id: 594265
+  wayback_url: https://web.archive.org/web/20211206112644id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-runner-runner-dredge-ben-lundquist-2010-09-03
+  sha256: cd502425c48fc0fc10cca8fc70c9ab908622e6c1bb41c98aab30f45fb6899fa1
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0avy5mxv

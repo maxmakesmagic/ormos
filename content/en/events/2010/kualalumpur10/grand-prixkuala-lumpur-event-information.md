@@ -6,7 +6,9 @@ title: Grand Prix–Kuala Lumpur Event Information
 published: '2010-01-15'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: kualalumpur10
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/tcg/events.aspx?x=mtg/event/grandprix/kualalumpur10
     captured_at: '2013-07-02 00:11:10+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93kuala-lumpur-event-information-2010-01-15
+    lang_detected: en
+    capture_id: 629092
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93kuala-lumpur-event-information-2010-01-15
+    captured_at: '2021-10-26 12:38:48+00'
+    rule: drupal.div_author
 sources:
 - document_id: vgtvzvjn
   url: http://www.wizards.com/Magic/tcg/events.aspx?x=mtg/event/grandprix/kualalumpur10
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-02 00:11:10+00'
   capture_id: 4002147
   wayback_url: https://web.archive.org/web/20130702001110id_/http://www.wizards.com/Magic/tcg/events.aspx?x=mtg/event/grandprix/kualalumpur10
+  sha256: 27e0803d7bcd3eb0cdb5a50e07880c3dd21e0a4d39d9cc1423ad4c9cf46432f8
 - document_id: vgtvzvjn
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/kualalumpur10
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/event/grandprix/kualalumpur10
@@ -48,6 +58,15 @@ sources:
   captured_at: '2011-09-13 21:47:02+00'
   capture_id: 721757
   wayback_url: https://web.archive.org/web/20110913214702id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/kualalumpur10
+- document_id: tc7bmjwc
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93kuala-lumpur-event-information-2010-01-15
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93kuala-lumpur-event-information-2010-01-15
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 12:38:48+00'
+  capture_id: 629092
+  wayback_url: https://web.archive.org/web/20211026123848id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93kuala-lumpur-event-information-2010-01-15
+  sha256: 3630214ad732203b4dc3400b510996fa716809b288ed73afaf31e3cf7fb21ef5
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vgtvzvjn

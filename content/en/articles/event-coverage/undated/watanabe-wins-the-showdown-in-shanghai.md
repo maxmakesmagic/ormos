@@ -177,7 +177,7 @@ Yuuya Watanabe 2-1
     [Day 1 Blog](/en/articles/event-coverage/2011/08-20-grand-prix-shanghai-2011-day-1-blog)
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2011/06-14-grand-prix-shanghai-event-information): Fact Sheet
+    [Info](/en/events/2011/shanghai11/grand-prix-shanghai-event-information): Fact Sheet
 
 ## INFORMATION
 

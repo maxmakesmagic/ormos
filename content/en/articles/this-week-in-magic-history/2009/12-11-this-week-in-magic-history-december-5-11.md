@@ -6,7 +6,9 @@ title: 'This Week in Magic History: December 5-11'
 published: '2009-12-11'
 column_slug: this-week-in-magic-history
 column: This Week in Magic History
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -30,6 +32,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/340
     captured_at: '2010-01-17 12:05:44+00'
     rule: aspx.archive_link_column
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/week-magic-history-december-5-11-2009-12-11
+    lang_detected: en
+    capture_id: 691061
+    url: https://magic.wizards.com/en/articles/archive/feature/week-magic-history-december-5-11-2009-12-11
+    captured_at: '2022-01-20 21:34:01+00'
+    rule: drupal.div_author
 sources:
 - document_id: yxy87q86
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/340
@@ -39,6 +48,16 @@ sources:
   captured_at: '2010-01-17 12:05:44+00'
   capture_id: 326061
   wayback_url: https://web.archive.org/web/20100117120544id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/340
+  sha256: 41fee25914693317ed59cbfdd84d68544de8c8931acf0415a0f1c70b0f6a4c7d
+- document_id: b5fabx5b
+  url: https://magic.wizards.com/en/articles/archive/feature/week-magic-history-december-5-11-2009-12-11
+  page_key: magic.wizards.com/en/articles/archive/feature/week-magic-history-december-5-11-2009-12-11
+  lang: en
+  template: drupal
+  captured_at: '2022-01-20 21:34:01+00'
+  capture_id: 691061
+  wayback_url: https://web.archive.org/web/20220120213401id_/https://magic.wizards.com/en/articles/archive/feature/week-magic-history-december-5-11-2009-12-11
+  sha256: 131dd4b0fc2f44e2ebf3e595be0b3d817db219b77e11905480da3fe63318681f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yxy87q86
@@ -74,6 +93,6 @@ Peleg advanced to the finals with a win over Kotaro Otsuka, ending Japan's hopes
 
   
 
-*   [Read More Coverage](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds-3)
+*   [Read More Coverage](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds)
 
 <a class="youtube-video" href="https://www.youtube.com/watch?v=CmB0nlpz_2Y">Instant Classic: Nassif vs. Chapin</a>

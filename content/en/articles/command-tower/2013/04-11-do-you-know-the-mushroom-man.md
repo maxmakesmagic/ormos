@@ -81,7 +81,7 @@ Of all the ways to play **Magic**, it's Commander that best lends itself to usin
 
 </div>
 
-It's a good thing that isn't the case. Those of you who followed along with [the PAX East panel](/en/articles/feature/2013/03-28-pax-east-panel) will already be familiar with Ruric Thar, the Unbowed. The hero of the Gruul is impressive, to say the least. (Pro Tip: Keeping your eye on the [*Dragon's Maze* Card Image Gallery](https://web.archive.org/web/20140404015522/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/dragonsmaze/cig) will highlight any other champions that have come through.) Today, we have the pleasure of meeting another new option for heading up a Commander deck.
+It's a good thing that isn't the case. Those of you who followed along with [the PAX East panel](/en/articles/arcana/2013/03-28-pax-east-panel) will already be familiar with Ruric Thar, the Unbowed. The hero of the Gruul is impressive, to say the least. (Pro Tip: Keeping your eye on the [*Dragon's Maze* Card Image Gallery](https://web.archive.org/web/20140404015522/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/dragonsmaze/cig) will highlight any other champions that have come through.) Today, we have the pleasure of meeting another new option for heading up a Commander deck.
 
 Meet the champion of the Golgari: Varolz, the Scar-Striped.
 

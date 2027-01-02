@@ -131,7 +131,7 @@ Melira Pod, Splinter Twin, and Affinity were the big players in the room today, 
     [Day 2 Blog](/en/articles/event-coverage/2014/05-11-day-2-grand-prix-minneapolis-coverage)
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2014/03-04-grand-prix-minneapolis-2014-event-information-2): Fact Sheet
+    [Info](/en/articles/feature/2014/03-04-grand-prix-minneapolis-2014-event-information): Fact Sheet
 
 ## Grand Prix Trial Winning Decklists
 

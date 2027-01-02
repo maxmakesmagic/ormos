@@ -6,7 +6,9 @@ title: Grand Prix–Hanover Event Information
 published: '2009-02-05'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: hanover09
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/hanover09
     captured_at: '2013-06-26 13:07:07+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93hanover-event-information-2009-02-05
+    lang_detected: en
+    capture_id: 629054
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93hanover-event-information-2009-02-05
+    captured_at: '2022-09-27 06:15:01+00'
+    rule: drupal.div_author
 sources:
 - document_id: kfd3jy23
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/hanover09
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-06-26 13:07:07+00'
   capture_id: 4009861
   wayback_url: https://web.archive.org/web/20130626130707id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/hanover09
+  sha256: 71237b34e90a2b8a85cd9e12d68605442ec0e4cf5a00ef2ea179b1a9a1b0d9f7
 - document_id: kfd3jy23
   url: http://wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/hanover09
   page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/grandprix/hanover09
@@ -48,6 +58,15 @@ sources:
   captured_at: '2010-01-15 16:35:01+00'
   capture_id: 816332
   wayback_url: https://web.archive.org/web/20100115163501id_/http://wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/hanover09
+- document_id: xdw0sxqc
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93hanover-event-information-2009-02-05
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93hanover-event-information-2009-02-05
+  lang: en
+  template: drupal
+  captured_at: '2022-09-27 06:15:01+00'
+  capture_id: 629054
+  wayback_url: https://web.archive.org/web/20220927061501id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93hanover-event-information-2009-02-05
+  sha256: b6f70dd4fbc2597aa3a21bd14225f81b1fccb210044137b59f0a73937a8f7b65
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kfd3jy23
@@ -280,7 +299,7 @@ If you want to explore Hanover, you can take a look at the website [www.hannover
 
 **Wizards of the Coast**  
  **Web**: [www.wizards.com](https://web.archive.org/web/20090205000000/http://www.wizards.com/)  
-**email**: custserv@hasbro.be  
+**email**: <a href="mailto:" data-archived-email="custserv@hasbro.be">custserv@hasbro.be</a>
 **Phone**: +32.70.233.277
 
 **Venue address**  

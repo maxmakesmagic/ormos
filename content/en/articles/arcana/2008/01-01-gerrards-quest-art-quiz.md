@@ -49,6 +49,16 @@ sources:
   captured_at: '2008-05-03 18:52:55+00'
   capture_id: 1857715
   wayback_url: https://web.archive.org/web/20080503185255id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1494
+  sha256: 20426ba619f2e567dab3420fe516bb8b0c63934c9f732345dc50293b8c9c2feb
+- document_id: hdba66wn
+  url: https://magic.wizards.com/en/articles/archive/gerrard%E2%80%99s-quest-art-quiz-2008-01-01
+  page_key: magic.wizards.com/en/articles/archive/gerrard%E2%80%99s-quest-art-quiz-2008-01-01
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 22:35:09+00'
+  capture_id: 699851
+  wayback_url: https://web.archive.org/web/20220630223509id_/https://magic.wizards.com/en/articles/archive/gerrard%E2%80%99s-quest-art-quiz-2008-01-01
+  sha256: eaa78dc8995dbbe377ce8694bb351d274757dff70782642853602992049317de
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 90j6bjnm
@@ -165,6 +175,11 @@ render_recovery:
   reason: The archived link uses the old Wizards card popup. The preview kept the
     card text.
   occurrences: 1
+supplemental_sources:
+- url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1494
+  wayback_url: https://web.archive.org/web/20080503185255id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1494
+  captured_at: '2008-05-03 18:52:55+00'
+  sha256: 20426ba619f2e567dab3420fe516bb8b0c63934c9f732345dc50293b8c9c2feb
 ---
 * * *
 

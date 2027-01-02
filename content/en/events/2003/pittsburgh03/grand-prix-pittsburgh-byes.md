@@ -3,10 +3,12 @@ id: wwg2v23y
 kind: event
 lang: en
 title: Grand Prix Pittsburgh Byes
-published: null
+published: '2003-04-12'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: pittsburgh03
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=grandprix/pittsburgh03/byes
     captured_at: '2003-04-22 09:28:44+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-pittsburgh-byes-2003-04-12
+    lang_detected: en
+    capture_id: 631785
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-pittsburgh-byes-2003-04-12
+    captured_at: '2022-08-10 09:24:13+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-pittsburgh-byes-2003-04-12
+    lang_detected: en
+    capture_id: 631785
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-pittsburgh-byes-2003-04-12
+    captured_at: '2022-08-10 09:24:13+00'
+    rule: drupal.div_author
 sources:
 - document_id: wwg2v23y
   url: http://www.wizards.com/default.asp?x=grandprix/pittsburgh03/byes
@@ -33,6 +49,16 @@ sources:
   captured_at: '2003-04-22 09:28:44+00'
   capture_id: 1785844
   wayback_url: https://web.archive.org/web/20030422092844id_/http://www.wizards.com/default.asp?x=grandprix/pittsburgh03/byes
+  sha256: 5f70d5f54f4de95774bbeaf1756335f5fa27d8b73b12261d71a8b7677b59e88e
+- document_id: z65y3s68
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-pittsburgh-byes-2003-04-12
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-pittsburgh-byes-2003-04-12
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 09:24:13+00'
+  capture_id: 631785
+  wayback_url: https://web.archive.org/web/20220810092413id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-pittsburgh-byes-2003-04-12
+  sha256: 0113643fe10632a2094fa1260f0c458c5ff07def7f9ed22dd4db29730973a895
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wwg2v23y

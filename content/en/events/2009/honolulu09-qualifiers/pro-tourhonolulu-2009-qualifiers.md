@@ -6,7 +6,9 @@ title: Pro Tour–Honolulu 2009 Qualifiers
 published: '2009-01-05'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: honolulu09-qualifiers
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/honolulu09-qualifiers
     captured_at: '2013-06-30 09:24:43+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/pro-tour%E2%80%93honolulu-2009-qualifiers-2009-01-05
+    lang_detected: en
+    capture_id: 1144291
+    url: https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93honolulu-2009-qualifiers-2009-01-05
+    captured_at: '2021-12-07 09:17:26+00'
+    rule: drupal.div_author
 sources:
 - document_id: 9y5tdkpb
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/honolulu09-qualifiers
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-06-30 09:24:43+00'
   capture_id: 4010786
   wayback_url: https://web.archive.org/web/20130630092443id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/honolulu09-qualifiers
+  sha256: f6afa975e954901755df69d18aebb7e379eb6f9099192215fd1ec58d167dd778
 - document_id: 9y5tdkpb
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/honolulu09-qualifiers
   page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/protour/honolulu09-qualifiers
@@ -48,6 +58,15 @@ sources:
   captured_at: '2009-01-16 07:21:35+00'
   capture_id: 819926
   wayback_url: https://web.archive.org/web/20090116072135id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/honolulu09-qualifiers
+- document_id: h7rs6p1e
+  url: https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93honolulu-2009-qualifiers-2009-01-05
+  page_key: magic.wizards.com/en/articles/archive/pro-tour%E2%80%93honolulu-2009-qualifiers-2009-01-05
+  lang: en
+  template: drupal
+  captured_at: '2021-12-07 09:17:26+00'
+  capture_id: 1144291
+  wayback_url: https://web.archive.org/web/20211207091726id_/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93honolulu-2009-qualifiers-2009-01-05
+  sha256: 04e79f69a84a4bbcd786635ca6d33149744873de834dda53f4c19ce966be0d15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9y5tdkpb
@@ -122,6 +141,6 @@ Players already holding an invitation to Pro Tour–Honolulu are prohibited from
 ### Registration Information
 
 *   Players who want more specific local tournament or registration information should call their local contact phone number.
-*   Players who have general questions about the **Magic: The Gathering** trading card game, Wizards of the Coast LLC, the **Magic: The Gathering** Pro Tour, DCI players’ organization, Qualifier tournaments, the **Magic** World Championships, National Championships, or Regionals should call Wizards of the Coast at (800) 324-6496, or send email to custserv@wizards.com.
+*   Players who have general questions about the **Magic: The Gathering** trading card game, Wizards of the Coast LLC, the **Magic: The Gathering** Pro Tour, DCI players’ organization, Qualifier tournaments, the **Magic** World Championships, National Championships, or Regionals should call Wizards of the Coast at (800) 324-6496, or send email to <a href="mailto:" data-archived-email="custserv@wizards.com">custserv@wizards.com</a>.
 
 WIZARDS OF THE COAST, **Magic: The Gathering**, **Magic**, Shards *of Alara*, *Conflux*, and **MAGIC: THE GATHERING** PRO TOUR are trademarks of Wizards of the Coast LLC. ©2009 Wizards of the Coast LLC.

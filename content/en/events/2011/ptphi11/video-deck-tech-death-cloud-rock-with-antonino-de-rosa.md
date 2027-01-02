@@ -6,7 +6,9 @@ title: 'Video Deck Tech: Death Cloud Rock with Antonino De Rosa'
 published: '2011-09-02'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: briandavidmarshall
+  name: Brian David-Marshall
 event_code: ptphi11
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/video4
     captured_at: '2013-06-30 16:30:12+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/video/video-deck-tech-death-cloud-rock-antonino-de-rosa-2011-09-02
+    lang_detected: en
+    capture_id: 1228315
+    url: https://magic.wizards.com/en/articles/archive/video/video-deck-tech-death-cloud-rock-antonino-de-rosa-2011-09-02
+    captured_at: '2021-05-03 18:11:48+00'
+    rule: drupal.div_author
 sources:
 - document_id: s2gxymk8
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/video4
@@ -40,6 +49,25 @@ sources:
   captured_at: '2013-06-30 16:30:12+00'
   capture_id: 544392
   wayback_url: https://web.archive.org/web/20130630163012id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/video4
+  sha256: 3bedaf220aeee08996bc448eb81604eca37080aaa2b2a1e7e1289f4c0d6c29a7
+- document_id: dw2y1nnx
+  url: https://magic.wizards.com/en/articles/archive/video/video-deck-tech-death-cloud-rock-antonino-de-rosa-2011-09-02
+  page_key: magic.wizards.com/en/articles/archive/video/video-deck-tech-death-cloud-rock-antonino-de-rosa-2011-09-02
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 18:11:48+00'
+  capture_id: 1228315
+  wayback_url: https://web.archive.org/web/20210503181148id_/https://magic.wizards.com/en/articles/archive/video/video-deck-tech-death-cloud-rock-antonino-de-rosa-2011-09-02
+  sha256: 28d3b3e742c650025d5b29e51c99a26ea2ecac367f21da486d6277fa2d9c030d
+- document_id: a2vh4xw8
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-death-cloud-rock-antonino-de-rosa-2011-09-02
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-death-cloud-rock-antonino-de-rosa-2011-09-02
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 07:33:40+00'
+  capture_id: 593857
+  wayback_url: https://web.archive.org/web/20220525073340id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-death-cloud-rock-antonino-de-rosa-2011-09-02
+  sha256: 6baea416854e598b38882c329a8eb041e7cb5ba5ab81d33d0dcae252d0f156b2
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s2gxymk8

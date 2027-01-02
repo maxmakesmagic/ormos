@@ -3,10 +3,12 @@ id: 8ma7vdqx
 kind: event
 lang: en
 title: Pro Tour–Valencia 07 Qualifiers
-published: null
+published: '2007-05-23'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: valencia07-qualifiers
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/valencia07-qualifiers
     captured_at: '2013-07-06 11:29:42+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/tournois-qualificatifs-pro-tour-valencia-07-2007-05-23
+    lang_detected: en
+    capture_id: 687408
+    url: https://magic.wizards.com/en/articles/archive/feature/tournois-qualificatifs-pro-tour-valencia-07-2007-05-23
+    captured_at: '2021-12-07 09:57:22+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: 8ma7vdqx
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/valencia07-qualifiers
@@ -33,6 +42,7 @@ sources:
   captured_at: '2013-07-06 11:29:42+00'
   capture_id: 820239
   wayback_url: https://web.archive.org/web/20130706112942id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/valencia07-qualifiers
+  sha256: c894900799a985b24208b23c174ff530ee900ea8b19fbd85c780028729b84a96
 - document_id: 8ma7vdqx
   url: http://www.wizards.com/default.asp?x=mtgcom/protour/valencia07-qualifiers
   page_key: wizards.com/default.asp?x=mtgcom/protour/valencia07-qualifiers
@@ -41,40 +51,45 @@ sources:
   captured_at: '2008-02-12 10:43:31+00'
   capture_id: 2027934
   wayback_url: https://web.archive.org/web/20080212104331id_/http://www.wizards.com/default.asp?x=mtgcom/protour/valencia07-qualifiers
+- document_id: ge1mmk9y
+  url: https://magic.wizards.com/en/articles/archive/feature/tournois-qualificatifs-pro-tour-valencia-07-2007-05-23
+  page_key: magic.wizards.com/en/articles/archive/feature/tournois-qualificatifs-pro-tour-valencia-07-2007-05-23
+  lang: en
+  template: drupal
+  captured_at: '2021-12-07 09:57:22+00'
+  capture_id: 687408
+  wayback_url: https://web.archive.org/web/20211207095722id_/https://magic.wizards.com/en/articles/archive/feature/tournois-qualificatifs-pro-tour-valencia-07-2007-05-23
+  sha256: 52bc962b4190a0900cef73ef95e594dc7e6c151cdc01b6eb560a5dcaac0b041a
 source_selection: The catalog's primary source rendered.
 archive_source:
-  document_id: 8ma7vdqx
-  capture_id: 820239
-  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/valencia07-qualifiers
-  wayback_url: https://web.archive.org/web/20130706112942id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/valencia07-qualifiers
-  captured_at: '2013-07-06 11:29:42+00'
-  template: aspx
-  sha256: c894900799a985b24208b23c174ff530ee900ea8b19fbd85c780028729b84a96
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/U1fYQ8SGJUQ
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+  document_id: ge1mmk9y
+  capture_id: 687408
+  url: https://magic.wizards.com/en/articles/archive/feature/tournois-qualificatifs-pro-tour-valencia-07-2007-05-23
+  wayback_url: https://web.archive.org/web/20211207095722id_/https://magic.wizards.com/en/articles/archive/feature/tournois-qualificatifs-pro-tour-valencia-07-2007-05-23
+  captured_at: '2021-12-07 09:57:22+00'
+  template: drupal
+  sha256: 52bc962b4190a0900cef73ef95e594dc7e6c151cdc01b6eb560a5dcaac0b041a
+render_recovery: []
 ---
-<table><tbody><tr><td><b>Play the Game, See the World</b></td></tr><tr><td><li><a href="https://media.ormos.uk/6e/48/6e48dcc06f8e8fc347fbdce8edef85d6cccaea34c0ac03dcd79d4fc36299d231.mp4">Download now!</a> (26.1 MB zip WMP)</li></td></tr></tbody></table>
+## Play the Game, See the World
 
-*   [North America](/en/events/2007/valencia07-northamerica/pro-tour-valencia-qualifier-season)
-*   [Europe](https://web.archive.org/web/20071016094852/http://wizards.com/default.asp?x=mtgcom/protour/valencia07-eu)
-*   [Latin America](https://web.archive.org/web/20071016094907/http://wizards.com/default.asp?x=mtgcom/protour/valencia07-la)
-*   [Asia](https://web.archive.org/web/20071016094844/http://wizards.com/default.asp?x=mtgcom/protour/valencia07-asia)
-*   [Japan](/en/events/2007/valencia07-japan/pro-tourvalencia-07-qualifiers)
-*   [Australia and New Zealand](https://web.archive.org/web/20071016094847/http://wizards.com/default.asp?x=mtgcom/protour/valencia07-aunz)
-*   [Great Britain and Ireland](/en/events/2007/valencia07-gb/pro-tour-valencia-07-qualifiers)
-*   [France](https://web.archive.org/web/20130706112942/https://www.wizards.com/Default.asp?x=mtgcom/protour/valencia07-qualifiers,,fr)
+[Download now!](https://media.ormos.uk/6e/48/6e48dcc06f8e8fc347fbdce8edef85d6cccaea34c0ac03dcd79d4fc36299d231.mp4) (26.1 MB zip WMP)
 
-*   [Pro Tour–Valencia Invitation List](/en/events/2007/valencia07-invitations/pro-tourvalencia-2007)
+*   [North America](https://web.archive.org/web/20070523000000/https://magic.wizards.com/en/articles/archive/pro-tour-valencia-qualifier-season-2007-05-23)
+*   [Europe](https://web.archive.org/web/20211020142618/https://magic.wizards.com/en/articles/archive/pro-tour-valencia-qualifier-season-2007-07-03)
+*   [Latin America](https://web.archive.org/web/20070523000000/https://magic.wizards.com/en/articles/archive/pro-tour-valencia-qualifier-season-2007-05-31)
+*   [Asia](https://web.archive.org/web/20211024140402/https://magic.wizards.com/en/articles/archive/pro-tour-valencia-qualifier-season-2007-05-24)
+*   [Japan](https://web.archive.org/web/20070523000000/https://magic.wizards.com/en/node/641671)
+*   [Australia and New Zealand](https://web.archive.org/web/20070523000000/https://magic.wizards.com/en/articles/archive/pro-tour-valencia-07-qualifiers-2007-07-02)
+*   [Great Britain and Ireland](https://web.archive.org/web/20070523000000/https://magic.wizards.com/en/articles/archive/pro-tour-valencia-07-qualifiers-2007-05-03)
+*   [France](https://web.archive.org/web/20070523000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/valencia07-qualifiers,,fr)
+*   [Pro Tour–Valencia Invitation List](https://web.archive.org/web/20070523000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93valencia-2007-2007-06-01)
 
 ### Entry Fee
 
 Entry fee varies from location to location. Check with local organizer for specific information.
 
-[](/en/events/2007/valencia07ptq/pro-tourvalencia-qualifying-season-top-8-decklists-27)
+[![](https://i.ormos.uk/8c/17/8c172986520dcaa2903f4f79a8453a44ac60eb3dcfa184cca748c774f595f2af.jpg)](/en/articles/event-coverage/undated/pro-tourvalencia-qualifying-season-top-8-decklists)
 
 ### Tournament Structure
 
@@ -89,7 +104,7 @@ The format for Pro Tour–Valencia Qualifier tournaments is Time Spiral™ Block
 *   Swiss rounds - 50 minutes per round
 *   Number of Swiss rounds based on attendance according to the following chart:
 
-    <table><tbody><tr><td>Attendance</td><td>Number of<br>Swiss rounds</td></tr><tr><td>17 - 32</td><td>5</td></tr><tr><td>33 - 64</td><td>6</td></tr><tr><td>65 - 128</td><td>7</td></tr><tr><td>129 - 226</td><td>8</td></tr><tr><td>227 - 410</td><td>9</td></tr><tr><td>411 or higher</td><td>10</td></tr></tbody></table>
+    <table><tbody><tr><td>Attendance</td>&#10;				<td>Number of<br>&#10;				Swiss rounds</td>&#10;			</tr><tr><td>17 - 32</td>&#10;				<td>5</td>&#10;			</tr><tr><td>33 - 64</td>&#10;				<td>6</td>&#10;			</tr><tr><td>65 - 128</td>&#10;				<td>7</td>&#10;			</tr><tr><td>129 - 226</td>&#10;				<td>8</td>&#10;			</tr><tr><td>227 - 410</td>&#10;				<td>9</td>&#10;			</tr><tr><td>411 or higher</td>&#10;				<td>10</td>&#10;			</tr></tbody></table>
 
 ### Advancement
 

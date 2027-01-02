@@ -137,7 +137,7 @@ render_recovery:
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2010/08-04-grand-prixsydney-event-information): Fact Sheet
+    [Info](/en/events/2010/sydney10/grand-prixsydney-event-information): Fact Sheet
 
 ## Saturday, 10:13 a.m. – Grand Prix Trial Decklists
 

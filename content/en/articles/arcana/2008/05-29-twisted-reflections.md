@@ -49,6 +49,24 @@ sources:
   captured_at: '2022-06-28 12:21:57+00'
   capture_id: 217308
   wayback_url: https://web.archive.org/web/20220628122157id_/https://magic.wizards.com/en/articles/archive/arcana/twisted-reflections-2008-05-29
+  sha256: e567c814ade097fe7a857a64c77a2c07754346e5a636c45d5d7fb6f04f39e20b
+- document_id: 4pb814gf
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1600
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1600
+  lang: en
+  template: aspx
+  captured_at: '2008-09-27 02:39:01+00'
+  capture_id: 749065
+  wayback_url: https://web.archive.org/web/20080927023901id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1600
+  sha256: ccea00982217d4d2e81186548cff99fdcbb6b1a5e8fd84683a64fe7ad9ac6364
+- document_id: 4pb814gf
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1600,0
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1600
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-01 05:02:44+00'
+  capture_id: 1859692
+  wayback_url: https://web.archive.org/web/20080601050244id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1600,0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7cepxjqg

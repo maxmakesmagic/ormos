@@ -49,6 +49,16 @@ sources:
   captured_at: '2012-02-29 10:08:49+00'
   capture_id: 360781
   wayback_url: https://web.archive.org/web/20120229100849id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/487
+  sha256: 9aeb35a41ac47e34214d9386bdf51fbcd153921c7a86eefd853dc523fc1c542e
+- document_id: w6f9kp9f
+  url: https://magic.wizards.com/en/articles/archive/feature/magic-2011-videos-2010-07-06
+  page_key: magic.wizards.com/en/articles/archive/feature/magic-2011-videos-2010-07-06
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 05:36:03+00'
+  capture_id: 641386
+  wayback_url: https://web.archive.org/web/20220128053603id_/https://magic.wizards.com/en/articles/archive/feature/magic-2011-videos-2010-07-06
+  sha256: bc63a58e45d42b03e5dac9128489afa116020a87385ad0622e40d4ecb02b5d3c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: sktje5rk

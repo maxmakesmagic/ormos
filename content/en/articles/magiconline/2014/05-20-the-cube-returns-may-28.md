@@ -80,7 +80,7 @@ May 28-June 4: *Kamigawa* Block
 
 ### MOCS May Promo
 
-[![](https://i.ormos.uk/f6/f8/f6f86e504e7bcda25b2983cbaa44eaa9d8ab7ecf1aa0aacdf804b88628f47743.png)](/en/articles/feature/2013/11-04-2014-magic-online-championship-series-2)  
+[![](https://i.ormos.uk/f6/f8/f6f86e504e7bcda25b2983cbaa44eaa9d8ab7ecf1aa0aacdf804b88628f47743.png)](/en/articles/feature/2013/11-04-2014-magic-online-championship-series)
 *[Bayou](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bayou)*
 
 ### MOPR May Event Promo

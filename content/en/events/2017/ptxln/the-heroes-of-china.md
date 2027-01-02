@@ -60,7 +60,7 @@ Qi and the rest of team MTGSheep are doing their best to deliver. And the run th
 ![](https://i.ormos.uk/2e/e5/2ee5c056187d8cb34eadca9095b006eff2bf22c3a8a9cbb90bfbf764dc593c5d.jpg)\
 *Qi Wentao at Pro Tour* Ixalan
 
-There have been exactly two Chinese players to ever make the Top 8 of a Pro Tour. Xu Ming accomplished the feat at [Pro Tour Kuala Lumpur in 2008](/en/articles/event-coverage/undated/the-magic-is-back-2), advancing to the semifinals before losing to Mario Pascoli. It was a crowning achievement for the Chinese *Magic* community, and one that looked like it might lead to a rise in professional play in the region.
+There have been exactly two Chinese players to ever make the Top 8 of a Pro Tour. Xu Ming accomplished the feat at [Pro Tour Kuala Lumpur in 2008](/en/events/2008/ptkl08/the-magic-is-back), advancing to the semifinals before losing to Mario Pascoli. It was a crowning achievement for the Chinese *Magic* community, and one that looked like it might lead to a rise in professional play in the region.
 
 But it wasn't to be. The country languished for almost a decade before another competitor made it to the Sunday competition. That player was Liu Yuchen, who made the quarterfinals of [Pro Tour *Aether Revolt*](/en/articles/event-coverage/undated/pro-tour-aether-revolt) last season, though he fell to Eduardo Sajgalik in a tight five-game match.
 

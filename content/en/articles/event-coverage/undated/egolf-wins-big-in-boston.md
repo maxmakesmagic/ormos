@@ -160,7 +160,7 @@ Stark, Ben
     [Info](/en/articles/event-coverage/2009/08-01-day-1-blog-archive-grand-prixboston): Day 1 Archive
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2009/06-23-grand-prixboston-event-information): Fact Sheet
+    [Info](/en/events/2009/boston09/grand-prixboston-event-information): Fact Sheet
 
 ## INFORMATION
 

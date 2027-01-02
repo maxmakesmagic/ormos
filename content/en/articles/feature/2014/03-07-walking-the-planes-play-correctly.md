@@ -52,6 +52,25 @@ sources:
   captured_at: '2014-03-17 04:40:45+00'
   capture_id: 219285
   wayback_url: https://web.archive.org/web/20140317044045id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/289c&print=true
+  sha256: f13e1e5730b675b64c8200d8e62584a28bfee581ddb1fb40f8a9f56f3e294970
+- document_id: f9w9692t
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/walking-planes-play-correctly-2014-03-06
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/walking-planes-play-correctly-2014-03-06
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 05:12:26+00'
+  capture_id: 285013
+  wayback_url: https://web.archive.org/web/20211028051226id_/https://magic.wizards.com/en/articles/archive/daily-deck/walking-planes-play-correctly-2014-03-06
+  sha256: 79409ab9f67a4dd27276894c5f6252a6b80fa035892b68b5d1559c74640d641f
+- document_id: 8bd19gnv
+  url: https://magic.wizards.com/en/articles/archive/making-magic/walking-planes-play-correctly-2014-03-07
+  page_key: magic.wizards.com/en/articles/archive/making-magic/walking-planes-play-correctly-2014-03-07
+  lang: en
+  template: drupal
+  captured_at: '2022-01-21 07:28:01+00'
+  capture_id: 935268
+  wayback_url: https://web.archive.org/web/20220121072801id_/https://magic.wizards.com/en/articles/archive/making-magic/walking-planes-play-correctly-2014-03-07
+  sha256: 9dd6a049e7c85724052f0fb00f2e4edc758828136bd259eb916c1993358d6a5a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mks0nymd

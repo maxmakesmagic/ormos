@@ -49,6 +49,16 @@ sources:
   captured_at: '2011-09-14 09:56:56+00'
   capture_id: 198632
   wayback_url: https://web.archive.org/web/20110914095656id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/649&print=true
+  sha256: 6cc3dffd4132b2cc5ed871387820383582feb8247c059150c533798c46b9f6bd
+- document_id: 9x8sfq74
+  url: https://magic.wizards.com/en/articles/archive/unnaturally-predated-2011-02-17
+  page_key: magic.wizards.com/en/articles/archive/unnaturally-predated-2011-02-17
+  lang: en
+  template: drupal
+  captured_at: '2022-06-27 05:29:55+00'
+  capture_id: 1223901
+  wayback_url: https://web.archive.org/web/20220627052955id_/https://magic.wizards.com/en/articles/archive/unnaturally-predated-2011-02-17
+  sha256: eb15bdeacf3fecbc4420d991caa515f8be6112dec7bebe564d61432a21de7a12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4eg8j7pn

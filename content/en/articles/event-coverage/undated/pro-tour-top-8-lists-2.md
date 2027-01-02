@@ -268,7 +268,7 @@ render_recovery: []
  7) Sam Stein  
  8) Makihito Mihara
 
- **[2007 World Championships](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds-3)**  
+ **[2007 World Championships](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds)**
  1) Uri Peleg  
  2) Patrick Chapin  
  3) Gabriel Nassif  

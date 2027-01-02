@@ -6,7 +6,9 @@ title: 2011 Chinese Taipei National Championship
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/taipei
     captured_at: '2013-06-15 21:35:18+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/2011-chinese-taipei-national-championship-2009-04-27-0
+    lang_detected: en
+    capture_id: 600702
+    url: https://magic.wizards.com/en/articles/archive/feature/2011-chinese-taipei-national-championship-2009-04-27-0
+    captured_at: '2022-01-27 10:15:35+00'
+    rule: drupal.div_author
 sources:
 - document_id: e0zzdexm
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/taipei
@@ -25,6 +34,16 @@ sources:
   captured_at: '2013-06-15 21:35:18+00'
   capture_id: 4007933
   wayback_url: https://web.archive.org/web/20130615213518id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/taipei
+  sha256: e13c0bbde0053ad9346b45261006f0904748c64b4c1f1b813200175655c7dad7
+- document_id: gnk3y63y
+  url: https://magic.wizards.com/en/articles/archive/feature/2011-chinese-taipei-national-championship-2009-04-27-0
+  page_key: magic.wizards.com/en/articles/archive/feature/2011-chinese-taipei-national-championship-2009-04-27-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 10:15:35+00'
+  capture_id: 600702
+  wayback_url: https://web.archive.org/web/20220127101535id_/https://magic.wizards.com/en/articles/archive/feature/2011-chinese-taipei-national-championship-2009-04-27-0
+  sha256: f3f5687f30e9beed7657b43db3e16cfb854fcb5a7142d8f2a3d0ac8f77f0c531
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: e0zzdexm

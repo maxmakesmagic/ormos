@@ -40,6 +40,24 @@ sources:
   captured_at: '2013-06-30 17:02:21+00'
   capture_id: 437650
   wayback_url: https://web.archive.org/web/20130630170221id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gplon11/day1
+  sha256: f14ef4f898fb831c97bbe1a0574ea3973b3babe91664f7900e707a8d8fd5b0df
+- document_id: 7b1aw69a
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-london-day-1-complete-coverage-2011-04-30-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-london-day-1-complete-coverage-2011-04-30-0
+  lang: en
+  template: drupal
+  captured_at: '2022-08-20 00:31:26+00'
+  capture_id: 406783
+  wayback_url: https://web.archive.org/web/20220820003126id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-london-day-1-complete-coverage-2011-04-30-0
+  sha256: 766b6782a3e6ff4bde950155729f9c92690965e5ca6dcce3f17153f503bf2da2
+- document_id: 7b1aw69a
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-london-day-1-complete-coverage-2011-04-30
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-london-day-1-complete-coverage-2011-04-30
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 05:07:03+00'
+  capture_id: 406782
+  wayback_url: https://web.archive.org/web/20220810050703id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-london-day-1-complete-coverage-2011-04-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5gaqkrg8

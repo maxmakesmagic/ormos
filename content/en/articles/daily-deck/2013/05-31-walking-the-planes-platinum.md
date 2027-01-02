@@ -59,6 +59,16 @@ sources:
   captured_at: '2014-04-28 20:30:32+00'
   capture_id: 595658
   wayback_url: https://web.archive.org/web/20140428203032id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/249d
+  sha256: cd3e0d394f5cfa938ef7b4e4c40e3677dce85878652e8d59f32808d2ab4beb84
+- document_id: 04ab3j99
+  url: https://magic.wizards.com/en/articles/archive/making-magic/walking-planes-platinum-2013-05-31
+  page_key: magic.wizards.com/en/articles/archive/making-magic/walking-planes-platinum-2013-05-31
+  lang: en
+  template: drupal
+  captured_at: '2022-09-29 20:26:54+00'
+  capture_id: 935267
+  wayback_url: https://web.archive.org/web/20220929202654id_/https://magic.wizards.com/en/articles/archive/making-magic/walking-planes-platinum-2013-05-31
+  sha256: ace6f9aad64aaef7d60cce218fd4771420746dfd448bd9fb9a1ecd47cb7db5f7
 source_selection: Use the archived capture with more complete content and retain the matching sources.
 archive_source:
   document_id: repnvznj

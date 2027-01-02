@@ -40,6 +40,7 @@ sources:
   captured_at: '2014-05-08 20:15:19+00'
   capture_id: 408063
   wayback_url: https://web.archive.org/web/20140508201519id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpbar14/welcome
+  sha256: f1e27c857a27c1667eef4438292d95b17442eabc39ee98446b52106820621302
 - document_id: yzp86fs6
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtg/daily/eventcoverage/gpbar14/welcome
   page_key: wizards.com/magic/magazine/events.aspx?x=mtg/daily/eventcoverage/gpbar14/welcome
@@ -48,6 +49,15 @@ sources:
   captured_at: '2014-05-07 15:47:27+00'
   capture_id: 987463
   wayback_url: https://web.archive.org/web/20140507154727id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtg/daily/eventcoverage/gpbar14/welcome
+- document_id: 6w4f9f88
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/bold-band-brothers-best-barcelona-2014-02-27
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/bold-band-brothers-best-barcelona-2014-02-27
+  lang: en
+  template: drupal
+  captured_at: '2021-10-16 18:45:15+00'
+  capture_id: 273806
+  wayback_url: https://web.archive.org/web/20211016184515id_/https://magic.wizards.com/en/articles/archive/daily-deck/bold-band-brothers-best-barcelona-2014-02-27
+  sha256: 294c863052a3478a5520e857b98f521911ef043b62fa23c51e120fcdbc22639c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yzp86fs6

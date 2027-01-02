@@ -61,7 +61,7 @@ render_recovery: []
 ---
 In the coming struggle for the future of Dominaria, every being will be essential, including the tokens! To aid in the fight, [*Dominaria United*](https://web.archive.org/web/20220826000000/https://magic.wizards.com/products/dominaria-united) brings 36 beautiful full-art tokens and two Planeswalker emblems to the battlefield. You can find 24 of these tokens plus the two emblems in Draft and Set Boosters; in Collector Boosters you'll find these as double-sided tokens in a variety of combinations, all in the traditional foil treatment!
 
-There are [two *Dominaria United* Commander decks](/en/articles/feature/2022/08-19-dominaria-united-commander-decklists-2) that bring 12 additional token types. Each deck includes ten double-sided tokens that will ensure you've got the forces necessary to stand your ground against opponents.
+There are [two *Dominaria United* Commander decks](/en/articles/feature/2022/08-19-dominaria-united-commander-decklists) that bring 12 additional token types. Each deck includes ten double-sided tokens that will ensure you've got the forces necessary to stand your ground against opponents.
 
 Build your forces and your collection! Preorder *Dominaria United* Booster Displays, Bundles, Commander decks, and more from your [local game store](https://web.archive.org/web/20220826000000/https://locator.wizards.com/) and online retailers like [Amazon](https://gtly.to/HZV8BGWl_).
 

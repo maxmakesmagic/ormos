@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-29 05:41:00+00'
   capture_id: 546688
   wayback_url: https://web.archive.org/web/20130629054100id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsd10/dv1
+  sha256: a9cb73619c58e8da91a6c061923c0f606a8648bc862cb86e72fadd54e1d84923
+- document_id: xrgdskmm
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-inside-draft-viewer-2010-02-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-inside-draft-viewer-2010-02-19
+  lang: en
+  template: drupal
+  captured_at: '2021-04-21 13:34:57+00'
+  capture_id: 596611
+  wayback_url: https://web.archive.org/web/20210421133457id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-inside-draft-viewer-2010-02-19
+  sha256: 0131fba7e11b343291074c8edecbdcf9033dd1a623dc1064fecfa2c8e9e2d47e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: je6mrvck

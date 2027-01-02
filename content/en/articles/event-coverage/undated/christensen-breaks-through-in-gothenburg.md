@@ -184,7 +184,7 @@ Streaming video coverage of Grand Prix Gothenburg provided Matej Zatlkaj, Simon 
     [Day 1 Blog](/en/articles/event-coverage/2013/06-08-coverage-of-grand-prix-gothenburg-day-1)
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2013/06-03-grand-prix-gothenburg-event-information): Fact Sheet
+    [Info](/en/events/2013/gothenburg13/grand-prix-gothenburg-event-information): Fact Sheet
 
 ## INFORMATION
 

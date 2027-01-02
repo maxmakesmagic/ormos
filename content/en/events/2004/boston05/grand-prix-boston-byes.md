@@ -6,7 +6,9 @@ title: Grand Prix Boston Byes
 published: null
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: boston05
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,13 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=grandprix/boston05/byes
     captured_at: '2005-03-02 21:19:52+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-boston-byes-2005-02-03
+    lang_detected: en
+    capture_id: 629397
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-boston-byes-2005-02-03
+    captured_at: '2021-10-17 16:47:47+00'
+    rule: drupal.div_author
 sources:
 - document_id: w9fy006e
   url: http://www.wizards.com/default.asp?x=grandprix/boston05/byes
@@ -33,6 +42,16 @@ sources:
   captured_at: '2005-03-02 21:19:52+00'
   capture_id: 1784534
   wayback_url: https://web.archive.org/web/20050302211952id_/http://www.wizards.com/default.asp?x=grandprix/boston05/byes
+  sha256: a7f1e23b810184746d54e9df15e29d58df853c2c51378eab3787232df0d19342
+- document_id: q1vzj951
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-boston-byes-2005-02-03
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-boston-byes-2005-02-03
+  lang: en
+  template: drupal
+  captured_at: '2021-10-17 16:47:47+00'
+  capture_id: 629397
+  wayback_url: https://web.archive.org/web/20211017164747id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-boston-byes-2005-02-03
+  sha256: 874f76e8ddd5a46430222b455f0bfd51cb7d08b725cfe28d2f242517faeb64fb
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: w9fy006e

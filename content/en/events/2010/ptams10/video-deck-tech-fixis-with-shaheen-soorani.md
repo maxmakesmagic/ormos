@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-02-19 23:03:30+00'
   capture_id: 516801
   wayback_url: https://web.archive.org/web/20140219230330id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptams10/videodecktech4
+  sha256: 5f8946a67a2b14fd3979f72669c83527855502f30d55207303304915f02577a7
+- document_id: s4yg66vt
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-fixis-shaheen-soorani-2010-09-03
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-fixis-shaheen-soorani-2010-09-03
+  lang: en
+  template: drupal
+  captured_at: '2022-10-04 18:00:25+00'
+  capture_id: 593950
+  wayback_url: https://web.archive.org/web/20221004180025id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-fixis-shaheen-soorani-2010-09-03
+  sha256: d777c3cf9a45027906fc3a7f59abf0b36ab4b5c013e2d5c2d767f6be0de03be8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m1tgsrcr

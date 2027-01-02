@@ -142,7 +142,7 @@ Spanish Coverage: [Metropolis Usera](http://www.mtgmetropolis.com/) | [Devir](ht
 
     *by Rui Oliveira*
 
-*   [Barcelona](/en/articles/event-coverage/2002/03-23-barcelona)
+*   [Barcelona](/en/events/2002/gpbar02/barcelona)
 *   [Judge List](/en/articles/event-coverage/2002/03-23-grand-prix-barcelona-judges)
 *   [Player List](/en/articles/event-coverage/2002/03-23-grand-prix-barcelona-player-list)
 *   [Fact Sheet](https://web.archive.org/web/20170802154523/http://archive.wizards.com/grandprix/main.asp?x=GP_Barcelona_2002_Facts)

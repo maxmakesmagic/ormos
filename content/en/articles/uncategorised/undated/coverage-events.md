@@ -490,8 +490,8 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
     
 **Pro Tour**  
 [Berlin](https://web.archive.org/web/20160704152006/http://magic.wizards.com/en/eventcoverage/ptber08) (October 31-November 2, 2008) – Extended  
-[Hollywood](/en/articles/event-coverage/undated/gindy-puts-name-in-lights-2) (May 23-25, 2008) – Standard  
-[Kuala Lumpur](/en/articles/event-coverage/undated/the-magic-is-back-2) (February 15-17, 2008) – *Lorwyn* Booster Draft  
+[Hollywood](/en/events/2008/pthol08/gindy-puts-name-in-lights) (May 23-25, 2008) – Standard
+[Kuala Lumpur](/en/events/2008/ptkl08/the-magic-is-back) (February 15-17, 2008) – *Lorwyn* Booster Draft
     
 **Grand Prix**  
 [Auckland](https://web.archive.org/web/20160704152006/http://magic.wizards.com/en/eventcoverage/gpauc08) (December 6-7, 2008) – *Shards of Alara* Sealed with Booster Draft  
@@ -510,7 +510,7 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
 [Indianapolis](/en/articles/event-coverage/undated/no-stopping-jelger-2) (June 21-22, 2008) – *Shadowmoor* Sealed with Booster Draft  
 [Birmingham](/en/articles/event-coverage/undated/lee-shi-tian-trumps-birmingham-2) (May 30-June 1, 2008) – *Lorwyn/Shadowmoor* Block Constructed  
 [Brussels](/en/articles/event-coverage/undated/cornelissen-claims-victory-in-brussels-2) (May 3-4, 2008) – *Shadowmoor* Sealed with Booster Draft  
-[Philadelphia](/en/articles/feature/2008/01-22-grand-prixphiladelphia) (March 15-16, 2008) – Extended  
+[Philadelphia](/en/events/2008/philadelphia08-trials/grand-prixphiladelphia) (March 15-16, 2008) – Extended
 [Vienna](/en/articles/event-coverage/undated/polish-level-blue-polishes-off-dredge-2) (March 15-16, 2008) – Extended  
 [Shizuoka](/en/articles/event-coverage/undated/faeries-fly-high-in-shizuoka-2) (March 8-9, 2008) – Standard  
 [Vancouver](/en/articles/event-coverage/undated/cheon-conquers-canada-2) (February 23-24, 2008) – Extended  
@@ -519,7 +519,7 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
 ## 2007 Season
 
 **Championships**  
-[World Championships](/en/articles/event-coverage/undated/historic-wins-for-peleg-swiss-at-worlds-2) (New York, December 6-9, 2007)  
+[World Championships](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds) (New York, December 6-9, 2007)
 [Canada National Championship](/en/articles/event-coverage/undated/pharmacy-student-has-the-prescription-for-victory-2) (September 8-9, 2007)  
 [Japan National Championship](/en/articles/event-coverage/undated/champs-fall-rookies-rise-in-japan-2) (August 31-September 2, 2007)  
 [Germany National Championship](/en/articles/event-coverage/undated/veteran-stages-triumphant-return-2) (August 31-September 2, 2007)  
@@ -531,10 +531,10 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
 [Magic Invitational](/en/articles/event-coverage/undated/tiago-triumphant-2) (October 18-21, 2007)  
     
 **Pro Tours**  
-[Valencia](/en/articles/event-coverage/undated/fortier-reigns-in-spain-2) (October 12-14, 2007) – Extended  
-[San Diego](/en/articles/event-coverage/undated/sliver-kids-stun-san-diego-2) (June 29-July 1, 2007) – *Time Spiral* Two-Headed Giant Booster Draft  
-[Yokohama](/en/articles/event-coverage/undated/wafo-tapa-tops-them-all-2) (April 20-22, 2007) – *Time Spiral* Block Constructed  
-[Geneva](/en/articles/event-coverage/undated/hrons-victory-years-in-the-making) (February 9-11, 2007) – *Time Spiral* Booster Draft  
+[Valencia](/en/events/2007/ptval07/fortier-reigns-in-spain) (October 12-14, 2007) – Extended
+[San Diego](/en/events/2007/ptsdg07/sliver-kids-stun-san-diego) (June 29-July 1, 2007) – *Time Spiral* Two-Headed Giant Booster Draft
+[Yokohama](/en/events/2007/ptyok07/wafo-tapa-tops-them-all) (April 20-22, 2007) – *Time Spiral* Block Constructed
+[Geneva](/en/events/2007/ptgen07/hrons-victory-years-in-the-making) (February 9-11, 2007) – *Time Spiral* Booster Draft
     
 **Grand Prix**  
 [Daytona Beach](/en/articles/event-coverage/undated/manfield-triumphs-in-daytona-beach-2) (November 17-18, 2007) – *Lorwyn* Sealed with Booster Draft  
@@ -568,7 +568,7 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
 [Italy National Championship](https://web.archive.org/web/20160704152006/http://magic.wizards.com/it/events/coverage/alvisi-wins-italian-championship) (July 29-30, 2006)  
 [Australia National Championship](https://web.archive.org/web/20160704152006/http://magic.wizards.com/node/525836) (July 22-23, 2006)  
 [France National Championship](https://web.archive.org/web/20160704152006/http://magic.wizards.com/fr/events/coverage/championnat-de-france-2006) (July 22-23, 2006)  
-[Magic Invitational](/en/articles/event-coverage/undated/ruel-invokes-invitationalists-for-victory-2) (May 10-12, 2006)  
+[Magic Invitational](/en/events/2006/mi06/ruel-invokes-invitationalists-for-victory) (May 10-12, 2006)
     
 **Pro Tours**  
 [Kobe](/en/articles/event-coverage/undated/merkels-time-is-now-2) (October 20-22, 2006) – *Time Spiral* Booster Draft  
@@ -598,7 +598,7 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
 [Richmond, Virginia, USA](/en/articles/event-coverage/undated/draft-master-destroys-richmond-2) (February 4-5, 2006) – Sealed with Booster Draft  
 [Hasselt, Belgium](/en/articles/event-coverage/undated/brits-and-boros-team-in-hasselt-2) (January 28-29, 2006) – Sealed with Booster Draft  
 [Charlotte, North Carolina, USA](/en/articles/event-coverage/undated/decks-krumbled-by-ichorid-2) (December 18-19, 2005) – Extended  
-[Lille, France](/en/articles/event-coverage/undated/fortier-reigns-in-spain-2) (December 18-19, 2005) – Legacy
+[Lille, France](/en/events/2007/ptval07/fortier-reigns-in-spain) (December 18-19, 2005) – Legacy
 
 ## 2005 Season
 
@@ -675,7 +675,7 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
 [Seattle](/en/articles/event-coverage/undated/live-coverage-of-2004-pro-tour-seattle-2) (July 9-11, 2004) – Team Limited  
 [San Diego](/en/articles/event-coverage/undated/live-coverage-of-2004-pro-tour-san-diego-2) (May 14-16, 2004) – Booster  
 [Kobe](/en/articles/event-coverage/undated/live-coverage-of-2004-pro-tour-kobe-2) (Feb. 27-29, 2004) – Block Constructed  
-[Amsterdam](/en/articles/event-coverage/undated/live-coverage-of-2004-pro-tour-amsterdam-3) (Jan. 16-18, 2004) – Rochester  
+[Amsterdam](/en/articles/event-coverage/undated/live-coverage-of-2004-pro-tour-amsterdam) (Jan. 16-18, 2004) – Rochester
 [New Orleans](/en/articles/event-coverage/undated/live-coverage-of-2003-pro-tour-new-orleans) (Oct. 31- Nov 2, 2003) – Extended  
 [Boston](/en/articles/event-coverage/undated/live-coverage-of-2003-pro-tour-boston-2) (Sep. 12-14, 2003) – Team Limited  
     

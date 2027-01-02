@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-03-30 19:04:33+00'
   capture_id: 517321
   wayback_url: https://web.archive.org/web/20140330190433id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptaus09/blog2
+  sha256: c5c7ea2b00306a3184f2be2d10cadc95281243799eb69b62a32ee01065396dd8
+- document_id: f0nsncm0
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93austin-blog-day-2-2009-10-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93austin-blog-day-2-2009-10-17
+  lang: en
+  template: drupal
+  captured_at: '2022-10-06 17:32:55+00'
+  capture_id: 456156
+  wayback_url: https://web.archive.org/web/20221006173255id_/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93austin-blog-day-2-2009-10-17
+  sha256: 05a84ce7a9e87ab91bb808c2ac31bcb3114e574dd0349f82e3ca2d7a5a39fc06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9e6nmsdy
@@ -374,7 +384,7 @@ Luis Scott-Vargas: I'm going to play in the Vintage, do some side drafts, and pl
 
  
 
-*   **Saturday, October 17, 1:19 p.m. – Undefeated Limited Decklists**
+*   **<span id="5"></span>Saturday, October 17, 1:19 p.m. – Undefeated Limited Decklists**
 
     *by Bill Stark*
 

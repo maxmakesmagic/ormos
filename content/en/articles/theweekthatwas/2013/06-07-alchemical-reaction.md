@@ -110,7 +110,7 @@ LSV is no stranger to rattling off wins in San Diego, once famously winning eigh
 
 Next season will be the tenth of LSV's Pro Tour career, which began at [PT San Diego 2004](/en/articles/event-coverage/undated/live-coverage-of-2004-pro-tour-san-diego-2), and, as such, he will be eligible for induction in the Pro Tour Hall of Fame with 350+ lifetime Pro Points and nearly a quarter of a million dollars in lifetime winnings. He has been penciled onto the top of my ballot for several years and I fully expect to see him take the stage in Dublin and be enshrined alongside the game's all-time greatest players. In the meanwhile, he will be joining the video coverage team for Worlds Week, and we are thrilled to have him.
 
-Owen Turtenwald once won the Player of the Year title without ever making the Top 8 of a Pro Tour. Seven Grand Prix Top 8s in one year will do that for a player, but he crossed himself off the list of most accomplished players without a Sunday appearance when he broke through at [Pro Tour *Gatecrash*](https://web.archive.org/web/20130607000000/https://magic.wizards.com/en/events/coverage/ptgtc13) . The twenty-four-year-old American player has been playing **Magic** more than half his life and playing on the Pro Tour since his debut at [PT Valencia](/en/articles/event-coverage/undated/fortier-reigns-in-spain-2) in 2007, where he finished in an impressive 18th place. His finish in San Diego was nothing to write home about but it still carried him past the 200 Pro Point mark for his lifetime total.
+Owen Turtenwald once won the Player of the Year title without ever making the Top 8 of a Pro Tour. Seven Grand Prix Top 8s in one year will do that for a player, but he crossed himself off the list of most accomplished players without a Sunday appearance when he broke through at [Pro Tour *Gatecrash*](https://web.archive.org/web/20130607000000/https://magic.wizards.com/en/events/coverage/ptgtc13) . The twenty-four-year-old American player has been playing **Magic** more than half his life and playing on the Pro Tour since his debut at [PT Valencia](/en/events/2007/ptval07/fortier-reigns-in-spain) in 2007, where he finished in an impressive 18th place. His finish in San Diego was nothing to write home about but it still carried him past the 200 Pro Point mark for his lifetime total.
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw250_turtenwald.png)
 
@@ -246,7 +246,7 @@ Finally, I got a chance to talk to Player of the Year, United States National Ch
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw250_jul_pt_rtr.jpg)
 
-*Utter-Leyton talking about his top picks for an Azorius deck. Click to see the [video](/en/articles/event-coverage/2012/10-19-video-draft-tech-azorius).*
+*Utter-Leyton talking about his top picks for an Azorius deck. Click to see the [video](/en/events/2012/ptrtr12/video-draft-tech-azorius).*
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw244_bdm.jpg)
 

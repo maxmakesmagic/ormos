@@ -120,7 +120,7 @@ He currently holds a 16-point lead over Willy Edel and is 17 points ahead of Pro
 
 "Worth noting that he has been this good for a few years now, but many people are only realizing it because he won the **Magic** Players Championship," said Pro Tour Hall of Famer Patrick Chapin of Yuuya Watanabe's kickoff to the 2012–13 season. "People love a winner!" 
 
-Watanabe has basically been winning throughout his Pro Tour career. He started off with a Rookie of the Year title in 2007—clinching the title at the same event that saw Chapin return to the Sunday stage at [Worlds in New York](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds-3). He clinched the title with his 61st-place finish at that event and needed every single point of it, as he was trying to overcome the joint win by Chris Lachmann and Jacob Van Lunen at [Pro Tour San Diego](/en/events/2007/ptsdg07/sliver-kids-stun-san-diego). 
+Watanabe has basically been winning throughout his Pro Tour career. He started off with a Rookie of the Year title in 2007—clinching the title at the same event that saw Chapin return to the Sunday stage at [Worlds in New York](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds). He clinched the title with his 61st-place finish at that event and needed every single point of it, as he was trying to overcome the joint win by Chris Lachmann and Jacob Van Lunen at [Pro Tour San Diego](/en/events/2007/ptsdg07/sliver-kids-stun-san-diego).
 
 Winning [Grand Prix Kyoto](/en/events/2007/gpkyo07/amateur-wins-in-kyoto) earlier that year was also a big slice of that victory pie and was the first of seventeen Top 8s he would amass from that point forward. 
 

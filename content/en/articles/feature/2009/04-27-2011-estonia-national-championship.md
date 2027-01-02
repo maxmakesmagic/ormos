@@ -49,6 +49,16 @@ sources:
   captured_at: '2022-05-24 00:57:48+00'
   capture_id: 600707
   wayback_url: https://web.archive.org/web/20220524005748id_/https://magic.wizards.com/en/articles/archive/feature/2011-estonia-national-championship-2009-04-27
+  sha256: 55374089352d5f6f20ea65ae631b90acd2c751116cc7dd41603050656b523eb0
+- document_id: bg52fscq
+  url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/estonia
+  page_key: wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/estonia
+  lang: en
+  template: aspx
+  captured_at: '2013-06-15 22:47:50+00'
+  capture_id: 4006766
+  wayback_url: https://web.archive.org/web/20130615224750id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/estonia
+  sha256: aa3456619bce09ccd3151dc317db5f97886e010072698b0bd4997f15ea438df3
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fhtm8fv8
@@ -69,7 +79,7 @@ The **Magic: the Gathering** Estonia Championship is open to all citizens or per
 
 ### Contact information
 
-**Email**: kaupo@procard.ee  
+**Email**: <a href="mailto:" data-archived-email="kaupo@procard.ee">kaupo@procard.ee</a>
 **Telephone**: +37256702568  
 **Website**: [www.maagia.net](http://www.maagia.net/)
 

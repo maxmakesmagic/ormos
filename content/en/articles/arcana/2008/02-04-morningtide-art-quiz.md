@@ -57,6 +57,16 @@ sources:
   captured_at: '2008-04-30 15:28:00+00'
   capture_id: 1858194
   wayback_url: https://web.archive.org/web/20080430152800id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1518
+  sha256: abe79c7378df916823329dded7a7ad36c260567b10fbab42b4afa4dfbc930cbf
+- document_id: wjy8gkgr
+  url: https://magic.wizards.com/en/articles/archive/morningtide-art-quiz-2008-02-04
+  page_key: magic.wizards.com/en/articles/archive/morningtide-art-quiz-2008-02-04
+  lang: en
+  template: drupal
+  captured_at: '2022-07-02 01:56:48+00'
+  capture_id: 947496
+  wayback_url: https://web.archive.org/web/20220702015648id_/https://magic.wizards.com/en/articles/archive/morningtide-art-quiz-2008-02-04
+  sha256: c32556fd86254d86d720bab4feb8b2aed2f29da3c9bb496b83f8db3cba16c547
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: n02zn2ja
@@ -97,6 +107,11 @@ render_recovery:
   reason: The archived link uses the old Wizards card popup. The preview kept the
     card text.
   occurrences: 1
+supplemental_sources:
+- url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1518
+  wayback_url: https://web.archive.org/web/20080430152800id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1518
+  captured_at: '2008-04-30 15:28:00+00'
+  sha256: abe79c7378df916823329dded7a7ad36c260567b10fbab42b4afa4dfbc930cbf
 ---
 * * *
 

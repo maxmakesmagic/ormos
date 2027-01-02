@@ -6,7 +6,11 @@ title: 'Video Feature: Players to Watch'
 published: '2011-09-02'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: rich-hagon-a21ed988
+  name: Rich Hagon
+- slug: briandavidmarshall
+  name: Brian David-Marshall
 event_code: ptphi11
 detected_lang: en
 metadata_evidence:
@@ -31,6 +35,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/video1
     captured_at: '2013-07-06 18:03:32+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/video/video-feature-players-watch-2011-09-02
+    lang_detected: en
+    capture_id: 1228401
+    url: https://magic.wizards.com/en/articles/archive/video/video-feature-players-watch-2011-09-02
+    captured_at: '2022-08-14 01:03:59+00'
+    rule: drupal.div_author
 sources:
 - document_id: 1f7vtcvr
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/video1
@@ -40,6 +51,25 @@ sources:
   captured_at: '2013-07-06 18:03:32+00'
   capture_id: 542954
   wayback_url: https://web.archive.org/web/20130706180332id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/video1
+  sha256: 026aa343538457f7758b35dd64a860820f15f77d020ed52f92ef4fcd2f4e888c
+- document_id: 1tzs1639
+  url: https://magic.wizards.com/en/articles/archive/video/video-feature-players-watch-2011-09-02
+  page_key: magic.wizards.com/en/articles/archive/video/video-feature-players-watch-2011-09-02
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 01:03:59+00'
+  capture_id: 1228401
+  wayback_url: https://web.archive.org/web/20220814010359id_/https://magic.wizards.com/en/articles/archive/video/video-feature-players-watch-2011-09-02
+  sha256: 83208db69bffc3ae2762ea7790f3ec7d0cd717ff54aa6a856ed845dbdaae5589
+- document_id: 50a8d6td
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-players-watch-2011-09-02
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-players-watch-2011-09-02
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 14:06:05+00'
+  capture_id: 597275
+  wayback_url: https://web.archive.org/web/20220523140605id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-players-watch-2011-09-02
+  sha256: c1eb9b3af7ae9f12dccbd387a24dea44af56c9b460e4fd3e594f2376844cdbe5
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1f7vtcvr

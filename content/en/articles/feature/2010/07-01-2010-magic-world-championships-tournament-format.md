@@ -49,43 +49,30 @@ sources:
   captured_at: '2021-04-29 12:48:00+00'
   capture_id: 600659
   wayback_url: https://web.archive.org/web/20210429124800id_/https://magic.wizards.com/en/articles/archive/feature/2010-magic-world-championships-tournament-format-2010-07-01
+  sha256: ef417a0492449f4cab8933ad1391cb84cd6e29090ce62a4516ba8647531c494d
+- document_id: r706fz43
+  url: http://www.wizards.com/Magic/TCG/Events.aspx?x=events/magic/worlds10-format
+  page_key: wizards.com/magic/tcg/events.aspx?x=events/magic/worlds10-format
+  lang: en
+  template: aspx
+  captured_at: '2011-03-16 21:16:39+00'
+  capture_id: 3999796
+  wayback_url: https://web.archive.org/web/20110316211639id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=events/magic/worlds10-format
+  sha256: 3ad0731cc317fa3210b7df4ae0d2933aedc965ad97ab3a958614f8259b0df09e
 source_selection: The catalog's primary source rendered.
 archive_source:
-  document_id: 974g5ezz
-  capture_id: 600659
-  url: https://magic.wizards.com/en/articles/archive/feature/2010-magic-world-championships-tournament-format-2010-07-01
-  wayback_url: https://web.archive.org/web/20210429124800id_/https://magic.wizards.com/en/articles/archive/feature/2010-magic-world-championships-tournament-format-2010-07-01
-  captured_at: '2021-04-29 12:48:00+00'
-  template: drupal
-  sha256: ef417a0492449f4cab8933ad1391cb84cd6e29090ce62a4516ba8647531c494d
+  document_id: r706fz43
+  capture_id: 3999796
+  url: http://www.wizards.com/Magic/TCG/Events.aspx?x=events/magic/worlds10-format
+  wayback_url: https://web.archive.org/web/20110316211639id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=events/magic/worlds10-format
+  captured_at: '2011-03-16 21:16:39+00'
+  template: aspx
+  sha256: 3ad0731cc317fa3210b7df4ae0d2933aedc965ad97ab3a958614f8259b0df09e
 render_recovery: []
 ---
 *All Universal Tournament Rules and Magic: the Gathering Floor Rules are in effect for this event unless specifically overruled by information in this Format Document*
 
-**Main Event Registration**
-
-**Time:** 6 p.m. - 9 p.m., Wednesday, December 8 
-
-**Location:** [Makuhari Messe](http://www.m-messe.co.jp/en/index.html)  
- 2-1, Nakase, Mihama-ku, Chiba-city, 261-0023 Japan 
-
-Players playing in the World Championships must have a signed waiver and consent form in order to compete at the World Championships. Forms can be downloaded at [www.wizards.com/protour](https://web.archive.org/web/20100701000000/https://magic.wizards.com/en/node/730476) and will be available onsite. 
-
-**Minors must have a parent or guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!**
-
-Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.
-
-To register, all participants must present one of the following forms of identification:
-
-*   a driver’s license, or
-*   a passport, or
-*   a copy of a birth certificate and photo IDs (school IDs are acceptable).
-
-We encourage players to attend mandatory registration on Wednesday. However we understand that delays might cause players to miss this and we have a registration on Thursday morning between 7:30 a.m. and 8:30 a.m. Players at late registration do not always receive the same gifts as those at mandatory registration.
-
-Players not registered by 8:30 a.m. on December 9 may be denied entry to the World Championships.
-
-If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at at +1-206-793-3534 or <a href="mailto:" data-archived-email="scott.larabee@wizards.com">scott.larabee@wizards.com</a>.
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>Main Event Registration</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>&#10;                    <b>Time:</b> 6 p.m. - 9 p.m., Wednesday, December 8 </p>&#10;                  <p>&#10;                    <b>Location:</b>&#10;                    <a href="http://www.m-messe.co.jp/en/index.html">Makuhari Messe</a>&#10;                    <br> 2-1, Nakase, Mihama-ku, Chiba-city, 261-0023 Japan </p>&#10;                  <p>Players playing in the World Championships must have a signed waiver and consent form in order to compete at the World Championships. Forms can be downloaded at <a href="/en/articles/event-coverage/undated/pro-tour">www.wizards.com/protour</a> and will be available onsite. </p>&#10;                  <p>&#10;                    <b>Minors must have a parent or guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!</b>&#10;                  </p>&#10;                  <p>Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.</p>&#10;                  <p>To register, all participants must present one of the following forms of identification:</p>&#10;                  <ul>&#10;                    <li>a driver’s license, or</li>&#10;                    <li>a passport, or</li>&#10;                    <li>a copy of a birth certificate and photo IDs (school IDs are acceptable).</li>&#10;                  </ul>&#10;                  <p>We encourage players to attend mandatory registration on Wednesday. However we understand that delays might cause players to miss this and we have a registration on Thursday morning between 7:30 a.m. and 8:30 a.m. Players at late registration do not always receive the same gifts as those at mandatory registration.</p>&#10;                  <p>Players not registered by 8:30 a.m. on December 9 may be denied entry to the World Championships.</p>&#10;                  <p>If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at at +1-206-793-3534 or <a href="mailto:" data-archived-email="scott.larabee@wizards.com">scott.larabee@wizards.com</a>.</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Format
 

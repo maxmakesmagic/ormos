@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-02-19 23:02:54+00'
   capture_id: 516513
   wayback_url: https://web.archive.org/web/20140219230254id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptams10/video9
+  sha256: 68ca4b765ef8bc2f2a5e4e8122d20b8e83fb5720ce796e0fd2246bf14a0b715c
+- document_id: f1rp3pkc
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-pro-tour-hall-fame-class-2010-2010-09-05
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-pro-tour-hall-fame-class-2010-2010-09-05
+  lang: en
+  template: drupal
+  captured_at: '2022-09-27 19:44:21+00'
+  capture_id: 597308
+  wayback_url: https://web.archive.org/web/20220927194421id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-pro-tour-hall-fame-class-2010-2010-09-05
+  sha256: ec9be2e42063c7855616161435c13757e267c3631be3dc0d4649b18716f6fbcc
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s2dka4xx

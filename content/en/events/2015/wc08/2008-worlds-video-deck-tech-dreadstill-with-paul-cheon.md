@@ -40,6 +40,16 @@ sources:
   captured_at: '2021-10-21 09:42:36+00'
   capture_id: 1514353
   wayback_url: https://web.archive.org/web/20211021094236id_/https://magic.wizards.com/en/events/coverage/wc08/2008-worlds-video-deck-tech-dreadstill-with-paul-cheon-2008-12-13
+  sha256: 08009b440b4479cede27c60d503e4ed0355c2e4e1b664773b57f56a12ea9354b
+- document_id: qrdwxktb
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/2008-worlds-video-deck-tech-dreadstill-paul-cheon-2008-12-13
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2008-worlds-video-deck-tech-dreadstill-paul-cheon-2008-12-13
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 08:36:53+00'
+  capture_id: 324071
+  wayback_url: https://web.archive.org/web/20210503083653id_/https://magic.wizards.com/en/articles/archive/event-coverage/2008-worlds-video-deck-tech-dreadstill-paul-cheon-2008-12-13
+  sha256: 7ebdd1b43e547aa1efc510de335306a795c97a0cda15d781b3d73c29a6c29004
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5q631r4y

@@ -40,6 +40,24 @@ sources:
   captured_at: '2013-07-03 15:19:42+00'
   capture_id: 574733
   wayback_url: https://web.archive.org/web/20130703151942id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/videodt5
+  sha256: bd752d483457c9a0f2441d6a959ecfc46c06adf167ef7c2640b1c3b9b6e8df08
+- document_id: wgab0dda
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-blue-white-black-control-jeremy-neeman-2011-11-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-blue-white-black-control-jeremy-neeman-2011-11-17
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 07:53:55+00'
+  capture_id: 593750
+  wayback_url: https://web.archive.org/web/20220815075355id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-blue-white-black-control-jeremy-neeman-2011-11-17
+  sha256: 5e27996c0639947a6ba7be9d3524345ebb6329694e1c2b07b06346bbd9e5756b
+- document_id: wgab0dda
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-blue-white-black-control-jeremy-neeman-2011-11-17-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-blue-white-black-control-jeremy-neeman-2011-11-17-0
+  lang: en
+  template: drupal
+  captured_at: '2021-11-27 02:46:06+00'
+  capture_id: 593752
+  wayback_url: https://web.archive.org/web/20211127024606id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-blue-white-black-control-jeremy-neeman-2011-11-17-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: z95hp226

@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-28 23:00:54+00'
   capture_id: 1119446
   wayback_url: https://web.archive.org/web/20130628230054id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptsdg07/video
+  sha256: f105e38f38ad2629e6c3a1c1578d276605e987d55910567bfb738e049bfb1efe
+- document_id: nrh46qzg
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-san-diego-video-2007-06-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/pro-tour-san-diego-video-2007-06-29
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 23:55:58+00'
+  capture_id: 470970
+  wayback_url: https://web.archive.org/web/20211024235558id_/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-san-diego-video-2007-06-29
+  sha256: 40620cd191ff2eeec0797eadc4f2d647ac97e2cb1dbd552d14c3cab51f82660e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tk99v91h
@@ -57,7 +67,7 @@ Experience Pro Tour-San Diego as if you were here by watching all the Tournament
 
  
 
-### Top 4 Highlights
+### <span id="finals"></span>Top 4 Highlights
 
 ### Semifinals
 
@@ -67,7 +77,7 @@ Experience Pro Tour-San Diego as if you were here by watching all the Tournament
 
 <a class="youtube-video" href="https://www.youtube.com/watch?v=IIjnecxi-P8">Pro Tour-San Diego Finals and Awards Ceremony</a>
 
-### Friday
+### <span id="friday"></span>Friday
 
 ### Episode 1: Preview
 
@@ -105,7 +115,7 @@ Experience Pro Tour-San Diego as if you were here by watching all the Tournament
 
 <a class="youtube-video" href="https://www.youtube.com/watch?v=qy-zKOcOreo">Pro Tour-San Diego 9: Day One Wrap</a>
 
-### Saturday
+### <span id="saturday"></span>Saturday
 
 ### Episode 10: Passion for Poison
 
@@ -131,7 +141,7 @@ Experience Pro Tour-San Diego as if you were here by watching all the Tournament
 
 <a class="youtube-video" href="https://www.youtube.com/watch?v=CNuovDgAlew">The Complete Pro Tour Scene</a>
 
-### Sunday
+### <span id="sunday"></span>Sunday
 
 ### Episode 15: Cut to the Top 4
 

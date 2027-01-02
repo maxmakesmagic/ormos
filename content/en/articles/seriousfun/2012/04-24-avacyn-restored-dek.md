@@ -413,7 +413,7 @@ There are two other cards I'm really excited about, although they are tangent to
 
   
 
-[Noel deCordova handled the preview](/en/articles/from-the-lab/2012/04-19-mirrored-infinity-3) for this, but the powerful pull of awesome things is too much for me to ignore. While it isn't a combo with one of my other favorite themes (tokens), it does provide some serious ammunition to our shenanigan potential. Since you can cast it targeting *any* creature, not just those you already control, it provides another way to make the most of our opponents' efforts. Primeval Titan, any of the non-legendary Eldrazi, or most tribal lords can turn a meager force into an unbelievable powerhouse. To make it happen, I think Minion Reflector can be replaced.
+[Noel deCordova handled the preview](/en/articles/from-the-lab/2012/04-19-mirrored-infinity) for this, but the powerful pull of awesome things is too much for me to ignore. While it isn't a combo with one of my other favorite themes (tokens), it does provide some serious ammunition to our shenanigan potential. Since you can cast it targeting *any* creature, not just those you already control, it provides another way to make the most of our opponents' efforts. Primeval Titan, any of the non-legendary Eldrazi, or most tribal lords can turn a meager force into an unbelievable powerhouse. To make it happen, I think Minion Reflector can be replaced.
 
 The other card is one just as powerful, but for entirely subtle reasons.
 

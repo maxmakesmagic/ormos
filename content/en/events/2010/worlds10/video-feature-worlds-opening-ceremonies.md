@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-28 03:01:56+00'
   capture_id: 572589
   wayback_url: https://web.archive.org/web/20130628030156id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds10/video5
+  sha256: b5fc553f8819f0e6a926aa885c4d3e563a1c4569bbcc4b6dec544326bc838ff8
+- document_id: ebycc532
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-worlds-opening-ceremonies-2010-12-09
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-worlds-opening-ceremonies-2010-12-09
+  lang: en
+  template: drupal
+  captured_at: '2021-11-29 23:33:07+00'
+  capture_id: 597344
+  wayback_url: https://web.archive.org/web/20211129233307id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-worlds-opening-ceremonies-2010-12-09
+  sha256: b82596675d94328e02eb31879500ce8a52ab83569712bc8190f0c7585c2ba09d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: df3kd2c6

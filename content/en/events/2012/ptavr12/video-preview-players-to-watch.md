@@ -40,6 +40,24 @@ sources:
   captured_at: '2014-03-07 19:02:11+00'
   capture_id: 524132
   wayback_url: https://web.archive.org/web/20140307190211id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/video2
+  sha256: b72e479235e4a6c5c677b1d65d3945366b4b9832a5fbbb30a80b7d2cd17117be
+- document_id: w4rbp6re
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-preview-players-watch-2012-05-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-preview-players-watch-2012-05-11
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 02:13:08+00'
+  capture_id: 597394
+  wayback_url: https://web.archive.org/web/20220817021308id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-preview-players-watch-2012-05-11
+  sha256: 0d577f1b355e03a1efbf41b028c1deaf08a8d1894365a47caf580441fe01aa43
+- document_id: w4rbp6re
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-preview-players-watch-2012-05-11-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-preview-players-watch-2012-05-11-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 01:10:59+00'
+  capture_id: 597398
+  wayback_url: https://web.archive.org/web/20220125011059id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-preview-players-watch-2012-05-11-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: th3ywcgk

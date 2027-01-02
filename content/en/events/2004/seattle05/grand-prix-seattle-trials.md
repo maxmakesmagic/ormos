@@ -3,7 +3,7 @@ id: fsqwme9s
 kind: event
 lang: en
 title: Grand Prix - Seattle Trials
-published: null
+published: '2004-12-20'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=grandprix/seattle05/trials
     captured_at: '2005-03-02 21:32:07+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-seattle-trials-2004-12-20
+    lang_detected: en
+    capture_id: 632121
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-seattle-trials-2004-12-20
+    captured_at: '2021-10-27 06:12:53+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: fsqwme9s
   url: http://www.wizards.com/default.asp?x=grandprix/seattle05/trials
@@ -33,6 +40,16 @@ sources:
   captured_at: '2005-03-02 21:32:07+00'
   capture_id: 1786141
   wayback_url: https://web.archive.org/web/20050302213207id_/http://www.wizards.com/default.asp?x=grandprix/seattle05/trials
+  sha256: 21fbdac8b5d7576a7aca7e58921971de91a67f80e462a9560e047ab380238ab4
+- document_id: 0vkbn160
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-seattle-trials-2004-12-20
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-seattle-trials-2004-12-20
+  lang: en
+  template: drupal
+  captured_at: '2021-10-27 06:12:53+00'
+  capture_id: 632121
+  wayback_url: https://web.archive.org/web/20211027061253id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-seattle-trials-2004-12-20
+  sha256: 289fd013c86bd165e5bc2ab279aac6f0b1f264983b296c562c21693074f8b646
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fsqwme9s

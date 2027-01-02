@@ -385,7 +385,7 @@ Last week's poll was about how I should share my cube with you.
 
 While there was another slight glitch in the poll, it's overwhelmingly clear that an old-school draft is preferred! Awesome!
 
-And, yes, I did get a handful of emails asking about [Rochester Draft](/en/articles/feature/2007/11-26-one-delicious-draft-2). While I share appreciation for that method, I want to be able to spend some time discussing my cube and cards. Recapping a full Rochester is much more detailed than I want to cover at first blush (see Kelly Digges's awesome feature article linked above), but I am looking at the logistics to see how to make it happen someday!
+And, yes, I did get a handful of emails asking about [Rochester Draft](/en/articles/feature/2007/11-26-one-delicious-draft). While I share appreciation for that method, I want to be able to spend some time discussing my cube and cards. Recapping a full Rochester is much more detailed than I want to cover at first blush (see Kelly Digges's awesome feature article linked above), but I am looking at the logistics to see how to make it happen someday!
 
 * * *
 

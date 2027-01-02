@@ -3,7 +3,7 @@ id: qa45w2wr
 kind: event
 lang: en
 title: Round 4 Pairings
-published: null
+published: '2006-06-16'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/pair4
     captured_at: '2014-01-03 00:28:52+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2006-06-16
+    lang_detected: en
+    capture_id: 531874
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2006-06-16
+    captured_at: '2022-05-25 04:45:35+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: qa45w2wr
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/pair4
@@ -33,6 +40,16 @@ sources:
   captured_at: '2014-01-03 00:28:52+00'
   capture_id: 1093356
   wayback_url: https://web.archive.org/web/20140103002852id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/pair4
+  sha256: da3f3289402fca76e53cf9bb73af0ea81891e59bee737a5e0cd88555a6a37d11
+- document_id: dwn9v10k
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2006-06-16
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2006-06-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 04:45:35+00'
+  capture_id: 531874
+  wayback_url: https://web.archive.org/web/20220525044535id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2006-06-16
+  sha256: cf86b01bf1c39c7f1c434fba768bdf140294a201c42e5101aa4f5cebbe3739a7
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qa45w2wr

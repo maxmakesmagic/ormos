@@ -130,7 +130,7 @@ Because two more rounds of booster draft would take place tomorrow morning (foll
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2009/05-13-2011-china-nationals-fact-sheet): Fact Sheet
+    [Info](/en/articles/event-coverage/undated/2011-china-nationals-fact-sheet): Fact Sheet
 
 ## INFORMATION
 

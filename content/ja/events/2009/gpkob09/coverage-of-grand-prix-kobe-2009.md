@@ -40,6 +40,7 @@ sources:
   captured_at: '2013-07-06 23:10:18+00'
   capture_id: 432306
   wayback_url: https://web.archive.org/web/20130706231018id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpkob09/jawelcome
+  sha256: 7cc32d464356d5064a919ef48470cafd349e0c84a9dc7f3092381c652962164b
 - document_id: 5z2sa6rh
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg_daily_eventcoverage_gpkob09_jawelcome
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg_daily_eventcoverage_gpkob09_jawelcome
@@ -48,6 +49,15 @@ sources:
   captured_at: '2009-06-04 15:20:29+00'
   capture_id: 724646
   wayback_url: https://web.archive.org/web/20090604152029id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg_daily_eventcoverage_gpkob09_jawelcome
+- document_id: 30580j31
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/coverage-grand-prix-kobe-2009-2009-04-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/coverage-grand-prix-kobe-2009-2009-04-19
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 22:09:09+00'
+  capture_id: 336165
+  wayback_url: https://web.archive.org/web/20220814220909id_/https://magic.wizards.com/en/articles/archive/event-coverage/coverage-grand-prix-kobe-2009-2009-04-19
+  sha256: 92f42368755f9909ca2b256a428ab789e11cf70b3f728a781708923816cb9795
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5z2sa6rh

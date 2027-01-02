@@ -3,10 +3,12 @@ id: m0r60583
 kind: event
 lang: en
 title: Grand Prix Zurich Byes
-published: null
+published: '2004-05-25'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: zurich04
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=grandprix/zurich04/byes
     captured_at: '2004-08-26 09:47:07+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-zurich-byes-2004-05-25
+    lang_detected: en
+    capture_id: 632512
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-zurich-byes-2004-05-25
+    captured_at: '2022-08-14 20:46:29+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-zurich-byes-2004-05-25
+    lang_detected: en
+    capture_id: 632512
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-zurich-byes-2004-05-25
+    captured_at: '2022-08-14 20:46:29+00'
+    rule: drupal.div_author
 sources:
 - document_id: m0r60583
   url: http://www.wizards.com/default.asp?x=grandprix/zurich04/byes
@@ -33,6 +49,16 @@ sources:
   captured_at: '2004-08-26 09:47:07+00'
   capture_id: 1786859
   wayback_url: https://web.archive.org/web/20040826094707id_/http://www.wizards.com/default.asp?x=grandprix/zurich04/byes
+  sha256: 5791cfa35728638138c4b77c2bb9ac8d56549527f3be69708bb07956cb46bef4
+- document_id: pk24d598
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-zurich-byes-2004-05-25
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-zurich-byes-2004-05-25
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 20:46:29+00'
+  capture_id: 632512
+  wayback_url: https://web.archive.org/web/20220814204629id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-zurich-byes-2004-05-25
+  sha256: 1117a5dd67fa94384aedaced5566988662e91f01f616d8b3e337fc474a328760
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m0r60583

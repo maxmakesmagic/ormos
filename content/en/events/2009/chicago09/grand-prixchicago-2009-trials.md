@@ -3,10 +3,12 @@ id: ww4sf0dy
 kind: event
 lang: en
 title: Grand Prix–Chicago 2009 Trials
-published: null
+published: '2009-01-30'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: chicago09
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/chicago09/trials&tablesort=4b
     captured_at: '2009-06-04 01:06:37+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93chicago-2009-trials-2009-01-30
+    lang_detected: en
+    capture_id: 629030
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93chicago-2009-trials-2009-01-30
+    captured_at: '2022-05-20 22:59:23+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93chicago-2009-trials-2009-01-30
+    lang_detected: en
+    capture_id: 629030
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93chicago-2009-trials-2009-01-30
+    captured_at: '2022-05-20 22:59:23+00'
+    rule: drupal.div_author
 sources:
 - document_id: ww4sf0dy
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/chicago09/trials&tablesort=4b
@@ -33,6 +49,16 @@ sources:
   captured_at: '2009-06-04 01:06:37+00'
   capture_id: 3997675
   wayback_url: https://web.archive.org/web/20090604010637id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/chicago09/trials&tablesort=4b
+  sha256: 1bcde33f8d9ab3f038e285e4a6cdbdb088eabb99f0966ef42cd10db5edbaf356
+- document_id: jnqx1cem
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93chicago-2009-trials-2009-01-30
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93chicago-2009-trials-2009-01-30
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 22:59:23+00'
+  capture_id: 629030
+  wayback_url: https://web.archive.org/web/20220520225923id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93chicago-2009-trials-2009-01-30
+  sha256: 5105ad25e7269794956222f7c8a776fa561b12bc29332056c9a23e1ec3be36db
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ww4sf0dy

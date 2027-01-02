@@ -33,6 +33,16 @@ sources:
   captured_at: '2014-02-17 19:33:07+00'
   capture_id: 4002425
   wayback_url: https://web.archive.org/web/20140217193307id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/madrid12
+  sha256: 5d64a29a1146c8b9d1758d8ddcef058d47837b178beb9ee226fd85b5b9bbdad4
+- document_id: g5j1ssk9
+  url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg%2Fevent%2Fgrandprix%2Fmadrid12
+  page_key: wizards.com/magic/tcg/events.aspx?x=mtg%2Fevent%2Fgrandprix%2Fmadrid12
+  lang: en
+  template: aspx
+  captured_at: '2012-01-12 17:42:35+00'
+  capture_id: 4002395
+  wayback_url: https://web.archive.org/web/20120112174235id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg%2Fevent%2Fgrandprix%2Fmadrid12
+  sha256: ce5659be603bd2ff0459fd1f660ff13c14ad77fe1c482204f78f67679462dbc8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1ksnrmnp

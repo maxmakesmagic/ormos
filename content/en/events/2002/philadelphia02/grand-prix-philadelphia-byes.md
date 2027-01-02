@@ -3,10 +3,12 @@ id: 5xjyebdb
 kind: event
 lang: en
 title: Grand Prix Philadelphia Byes
-published: null
+published: '2002-08-29'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: philadelphia02
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=grandprix/philadelphia02/byes
     captured_at: '2002-10-21 11:51:20+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-philadelphia-byes-2002-08-29
+    lang_detected: en
+    capture_id: 631750
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-philadelphia-byes-2002-08-29
+    captured_at: '2022-08-16 16:18:21+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-philadelphia-byes-2002-08-29
+    lang_detected: en
+    capture_id: 631750
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-philadelphia-byes-2002-08-29
+    captured_at: '2022-08-16 16:18:21+00'
+    rule: drupal.div_author
 sources:
 - document_id: 5xjyebdb
   url: http://www.wizards.com/default.asp?x=grandprix/philadelphia02/byes
@@ -33,6 +49,16 @@ sources:
   captured_at: '2002-10-21 11:51:20+00'
   capture_id: 1785815
   wayback_url: https://web.archive.org/web/20021021115120id_/http://www.wizards.com/default.asp?x=grandprix/philadelphia02/byes
+  sha256: c41e875a38efdf94ef5928f7328f1b40afcc9bb33b0de5de1fbe7108a9170fb9
+- document_id: njjvyy8h
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-philadelphia-byes-2002-08-29
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-philadelphia-byes-2002-08-29
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 16:18:21+00'
+  capture_id: 631750
+  wayback_url: https://web.archive.org/web/20220816161821id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-philadelphia-byes-2002-08-29
+  sha256: ef088cc23d6460299761709094b81c8c380a331fed9d30dc42456187b0eb0d1b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5xjyebdb

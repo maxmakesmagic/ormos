@@ -48,6 +48,16 @@ sources:
   captured_at: '2022-01-22 10:01:41+00'
   capture_id: 267220
   wayback_url: https://web.archive.org/web/20220122100141id_/https://magic.wizards.com/en/articles/archive/card-preview/zendikar-rising-commander-decklists-2020-09-09
+  sha256: 6f19b2ff237fb0e28d3162ba6317d56f6a838acbfd1751ec06df9f28bfe490a6
+- document_id: zfcr387z
+  url: https://magic.wizards.com/en/news/card-preview/zendikar-rising-commander-decklists-2020-09-09
+  page_key: magic.wizards.com/en/news/card-preview/zendikar-rising-commander-decklists-2020-09-09
+  lang: en
+  template: contentful
+  captured_at: '2024-06-13 20:41:26+00'
+  capture_id: 164144
+  wayback_url: https://web.archive.org/web/20240613204126id_/https://magic.wizards.com/en/news/card-preview/zendikar-rising-commander-decklists-2020-09-09
+  sha256: 13e0326f2453308faf1c8c339b4fd8c9139cb8c684bbb0e9d8f95104dcbd1748
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ajb615xe

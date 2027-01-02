@@ -40,6 +40,24 @@ sources:
   captured_at: '2014-02-19 08:36:20+00'
   capture_id: 539266
   wayback_url: https://web.archive.org/web/20140219083620id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptpar11/videodrafttech2
+  sha256: 13165f57fc0160989b721fa6fa084d1c0d75c34477436196d29f4c8f74f1d2e4
+- document_id: m5apq0h7
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-mirrodin-besieged-patrick-chapin-2011-02-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-mirrodin-besieged-patrick-chapin-2011-02-11
+  lang: en
+  template: drupal
+  captured_at: '2022-07-05 19:45:29+00'
+  capture_id: 596663
+  wayback_url: https://web.archive.org/web/20220705194529id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-mirrodin-besieged-patrick-chapin-2011-02-11
+  sha256: 5c9c0422d5dedcff9a8de1d6be71e0435467fcf0027ad1cfb2f68c8a5f322e25
+- document_id: m5apq0h7
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-mirrodin-besieged-patrick-chapin-2011-02-11-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-mirrodin-besieged-patrick-chapin-2011-02-11-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 03:59:43+00'
+  capture_id: 596667
+  wayback_url: https://web.archive.org/web/20220128035943id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-mirrodin-besieged-patrick-chapin-2011-02-11-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qky5nbzv

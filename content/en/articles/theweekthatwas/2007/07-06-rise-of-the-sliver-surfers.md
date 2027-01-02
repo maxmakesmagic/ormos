@@ -78,7 +78,7 @@ render_recovery: []
 ---
 <div class="drop-cap">
 
-Just after the start of Round 3 of [Pro Tour–San Diego](/en/articles/event-coverage/undated/sliver-kids-stun-san-diego-2), I came across an ebullient Jacob Van Lunen loitering near the retail booth. I assumed the Pro Tour rookie was looking down the barrel of a game loss for missing the start of the round but little did I know he had just made history.
+Just after the start of Round 3 of [Pro Tour–San Diego](/en/events/2007/ptsdg07/sliver-kids-stun-san-diego), I came across an ebullient Jacob Van Lunen loitering near the retail booth. I assumed the Pro Tour rookie was looking down the barrel of a game loss for missing the start of the round but little did I know he had just made history.
 
 </div>
 

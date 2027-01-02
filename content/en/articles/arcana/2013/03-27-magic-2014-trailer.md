@@ -49,6 +49,16 @@ sources:
   captured_at: '2014-02-16 14:12:46+00'
   capture_id: 337085
   wayback_url: https://web.archive.org/web/20140216141246id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1198
+  sha256: c48afa6e160bcaea96897a82fca70b2f3c894b036bd656cf495e5549e48c65c2
+- document_id: nx39cjy0
+  url: https://magic.wizards.com/en/articles/archive/feature/magic-2014-trailer-2013-03-27
+  page_key: magic.wizards.com/en/articles/archive/feature/magic-2014-trailer-2013-03-27
+  lang: en
+  template: drupal
+  captured_at: '2022-07-04 08:22:24+00'
+  capture_id: 641553
+  wayback_url: https://web.archive.org/web/20220704082224id_/https://magic.wizards.com/en/articles/archive/feature/magic-2014-trailer-2013-03-27
+  sha256: 727510c541339ef1b0ddf12159d52d94e78eafdc4186ed13e6a6642fb336609e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ttcywq2k

@@ -169,7 +169,7 @@ render_recovery: []
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/event-coverage/2011/04-30-grand-prix-london-day-1-complete-coverage)
+    [Info](/en/events/2011/gplon11/grand-prix-london-day-1-complete-coverage)
 
     Day 1 Event Coverage
 

@@ -131,7 +131,7 @@ Masashiro Kuroda, 2-0
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2010/01-15-grand-prixyokohama-event-information): Fact Sheet
+    [Info](/en/events/2010/yokohama10/grand-prixyokohama-event-information): Fact Sheet
 
 <table><thead><tr><th> </th>&#10;			<th> </th>&#10;		</tr></thead><tbody><tr><td>1. <b>Mori, Katsuhiro</b></td>&#10;			<td>$3,500</td>&#10;		</tr><tr><td>2. <b>Kuroda, Masashiro</b></td>&#10;			<td>$2,300</td>&#10;		</tr><tr><td>3. <b>Kim, Min-su</b></td>&#10;			<td>$1,500</td>&#10;		</tr><tr><td>4. <b>Ishihara, Takashi</b></td>&#10;			<td>$1,500</td>&#10;		</tr><tr><td>5. <b>Kuo, Tzu Ching C</b></td>&#10;			<td>$1,000</td>&#10;		</tr><tr><td>6. <b>Baba, Yasunori</b></td>&#10;			<td>$1,000</td>&#10;		</tr><tr><td>7. <b>Se, Atsuo</b></td>&#10;			<td>$1,000</td>&#10;		</tr><tr><td>8. <b>Honnami, Tomoyuki</b></td>&#10;			<td>$1,000</td>&#10;		</tr></tbody></table>
 

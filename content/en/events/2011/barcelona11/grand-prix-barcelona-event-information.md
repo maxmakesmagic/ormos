@@ -6,7 +6,9 @@ title: Grand Prix Barcelona Event Information
 published: '2011-02-04'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: barcelona11
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/barcelona11
     captured_at: '2013-07-07 09:54:10+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-barcelona-event-information-2011-02-04
+    lang_detected: en
+    capture_id: 629301
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-barcelona-event-information-2011-02-04
+    captured_at: '2022-05-19 08:55:07+00'
+    rule: drupal.div_author
 sources:
 - document_id: e1e30gvh
   url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/barcelona11
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-07 09:54:10+00'
   capture_id: 4001467
   wayback_url: https://web.archive.org/web/20130707095410id_/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/barcelona11
+  sha256: 51990138de797ffe2afad6922408f36ff0a520f6b8c84496632868229a398a88
 - document_id: e1e30gvh
   url: https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/barcelona11
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/event/grandprix/barcelona11
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-06-26 14:23:35+00'
   capture_id: 721617
   wayback_url: https://web.archive.org/web/20130626142335id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/barcelona11
+- document_id: nqwcf83c
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-barcelona-event-information-2011-02-04
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-barcelona-event-information-2011-02-04
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 08:55:07+00'
+  capture_id: 629301
+  wayback_url: https://web.archive.org/web/20220519085507id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-barcelona-event-information-2011-02-04
+  sha256: 811fc70f70a67ea46541a860b53dd7baea85cf0da94db09e2408bb22605bb88e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: e1e30gvh

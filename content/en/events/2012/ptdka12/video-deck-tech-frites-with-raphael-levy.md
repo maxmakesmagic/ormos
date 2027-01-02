@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-12-03 06:38:48+00'
   capture_id: 530280
   wayback_url: https://web.archive.org/web/20131203063848id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/videodt7
+  sha256: d38d9be9909bb97e07debe94f4ec91dcf7da15a55f2393f62245b93701ed4c05
+- document_id: 7z81w0pq
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-frites-raphael-levy-2012-02-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-frites-raphael-levy-2012-02-11
+  lang: en
+  template: drupal
+  captured_at: '2022-05-27 07:35:42+00'
+  capture_id: 593962
+  wayback_url: https://web.archive.org/web/20220527073542id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-frites-raphael-levy-2012-02-11
+  sha256: a79ed57d693d1c89db03a9902c369a95a0a388017973bea97d06275178f6f92d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f81hrn7k

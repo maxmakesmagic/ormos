@@ -120,7 +120,7 @@ render_recovery:
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2011/09-16-grand-prix-san-diego-event-information): Fact Sheet
+    [Info](/en/events/2011/sandiego11/grand-prix-san-diego-event-information): Fact Sheet
 
 ## Saturday, 1:11 p.m. – Aggro Sealed
 

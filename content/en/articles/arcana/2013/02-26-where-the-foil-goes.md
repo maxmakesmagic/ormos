@@ -49,6 +49,16 @@ sources:
   captured_at: '2014-02-18 01:26:51+00'
   capture_id: 336710
   wayback_url: https://web.archive.org/web/20140218012651id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1177
+  sha256: 431d80c04f7f5451ceceed4017e118074ee90e6dc416572b2fbabd7858b2b3ed
+- document_id: 28z1xph1
+  url: https://magic.wizards.com/en/articles/archive/feature/where-foil-goes-2013-02-26
+  page_key: magic.wizards.com/en/articles/archive/feature/where-foil-goes-2013-02-26
+  lang: en
+  template: drupal
+  captured_at: '2022-05-29 03:42:48+00'
+  capture_id: 692732
+  wayback_url: https://web.archive.org/web/20220529034248id_/https://magic.wizards.com/en/articles/archive/feature/where-foil-goes-2013-02-26
+  sha256: d75167d9a6fc2c9ad5f12d8d247279396c02cdfb37999d19b195f671528f0ae0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cv4s265j

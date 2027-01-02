@@ -96,7 +96,7 @@ Check in weekly for the latest updates!
 
 ## Pauper Banned List Update
 
-As announced in [yesterday's article](/en/articles/feature/2022/09-19-september-19-2022-banned-and-restricted-announcement), four cards have been added to the Banned List in Pauper:
+As announced in [yesterday's article](/en/articles/announcements/2022/09-19-september-19-2022-banned-and-restricted-announcement), four cards have been added to the Banned List in Pauper:
 
 *   [Aarakocra Sneak](https://web.archive.org/web/20220920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aarakocra+Sneak)
 *   [Stirring Bard](https://web.archive.org/web/20220920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stirring+Bard)

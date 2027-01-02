@@ -88,7 +88,7 @@ render_recovery: []
 
 <div class="drop-cap">
 
-The [Ask Wizards](/en/articles/feature/2003/04-01-ask-wizards-april-2003) mailbox is bombarded each week with questions about the flavor and setting of **Magic**. Most of the questions are about the current expansions… why Akroma looks the way she does, or why Soldiers have no mouths. But one older topic that seems to generate a lot of mail is "The Love Song of Night and Day."
+The [Ask Wizards](/en/articles/askwizards/2003/04-01-ask-wizards-april-2003) mailbox is bombarded each week with questions about the flavor and setting of **Magic**. Most of the questions are about the current expansions… why Akroma looks the way she does, or why Soldiers have no mouths. But one older topic that seems to generate a lot of mail is "The Love Song of Night and Day."
 
 </div>
 

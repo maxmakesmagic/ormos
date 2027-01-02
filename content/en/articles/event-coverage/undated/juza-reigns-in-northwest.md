@@ -172,7 +172,7 @@ Thomas Kiene, 2-0
       
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2010/06-28-grand-prixportland-event-information): Fact Sheet
+    [Info](/en/events/2010/portland10/grand-prixportland-event-information): Fact Sheet
 
 ## INFORMATION
 

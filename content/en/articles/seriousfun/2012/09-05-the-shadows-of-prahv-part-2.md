@@ -49,6 +49,7 @@ sources:
   captured_at: '2022-08-30 18:45:47+00'
   capture_id: 1180003
   wayback_url: https://web.archive.org/web/20220830184547id_/https://magic.wizards.com/en/articles/archive/serious-fun/shadows-prahv-part-2-2012-09-05
+  sha256: 5c82f08cd5d9def43f03f27b19a41f23e0c05980316c1448cc941a2e86a56062
 - document_id: n8zqr0c8
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ur/211
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/ur/211
@@ -65,18 +66,27 @@ sources:
   captured_at: '2022-08-10 05:26:56+00'
   capture_id: 1220702
   wayback_url: https://web.archive.org/web/20220810052656id_/https://magic.wizards.com/en/articles/archive/uncharted-realms/shadows-prahv-part-2-2012-09-04
+- document_id: nssx6wsc
+  url: https://magic.wizards.com/en/news/magic-story/the-shadows-of-prahv-part-2
+  page_key: magic.wizards.com/en/news/magic-story/the-shadows-of-prahv-part-2
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:53:47+00'
+  capture_id: 209896
+  wayback_url: https://web.archive.org/web/20240518035347id_/https://magic.wizards.com/en/news/magic-story/the-shadows-of-prahv-part-2
+  sha256: bb1172726ad2c346e7b9de33f1a422765e70841c3ea19680f094f99ce10a0e08
 source_selection: The catalog's primary source rendered.
 archive_source:
-  document_id: n8zqr0c8
-  capture_id: 1180003
-  url: https://magic.wizards.com/en/articles/archive/serious-fun/shadows-prahv-part-2-2012-09-05
-  wayback_url: https://web.archive.org/web/20220830184547id_/https://magic.wizards.com/en/articles/archive/serious-fun/shadows-prahv-part-2-2012-09-05
-  captured_at: '2022-08-30 18:45:47+00'
-  template: drupal
-  sha256: 5c82f08cd5d9def43f03f27b19a41f23e0c05980316c1448cc941a2e86a56062
+  document_id: nssx6wsc
+  capture_id: 209896
+  url: https://magic.wizards.com/en/news/magic-story/the-shadows-of-prahv-part-2
+  wayback_url: https://web.archive.org/web/20240518035347id_/https://magic.wizards.com/en/news/magic-story/the-shadows-of-prahv-part-2
+  captured_at: '2024-05-18 03:53:47+00'
+  template: contentful
+  sha256: bb1172726ad2c346e7b9de33f1a422765e70841c3ea19680f094f99ce10a0e08
 render_recovery: []
 ---
-[*Find Part 1 here*.](https://web.archive.org/web/20120905000000/https://magic.wizards.com/en/node/695996)
+[*Find Part 1 here*.](/en/articles/magic-story/2012/08-28-the-shadows-of-prahv-part-1)
 
 Javy's cryptic note led Relov to a disreputable tenement building. Fourth floor. East End. Javy was waiting for him in a dim corridor that smelled of rat poison. Despite the sordid surroundings, she looked as immaculate as always. Her Boros uniform fitted her as if it had been sewn by the best on Tailor's Row.
 
@@ -88,7 +98,7 @@ Javy's cryptic note led Relov to a disreputable tenement building. Fourth floor.
 
 ![](https://i.ormos.uk/27/a9/27a9541dc9f1dd6aee9f1c1eab78795a59df25eb807000533bf38ccb50d90363.jpg)
 
-Art by [Scott Chou](https://web.archive.org/web/20120905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Scott%20Chou%22%5D)
+Art by [Scott Chou](https://web.archive.org/web/20120409000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=[%22Scott%20Chou%22])
 
 Javy motioned to the room behind them. "See if you recognize him."
 
@@ -108,7 +118,7 @@ Zivan had been a legendary legislator, but Relov only knew the man by his reputa
 
 ![](https://i.ormos.uk/70/8a/708af64ad846f1a8fb7b66eb50b3d8186727008a65efbf0bbd3d32bbc8e8f516.jpg)
 
-Transguild Promenade | Art by [Noah Bradley](https://web.archive.org/web/20120905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Noah%20Bradley%22%5D)
+Transguild Promenade | Art by [Noah Bradley](https://web.archive.org/web/20120409000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=[%22Noah%20Bradley%22])
 
 Later, Relov sat with Javy on a bench in the Transguild Promenade. Light streamed through gaps in the ceremonial archways and a cool breeze rustled the trees along the footpath. It was a workday afternoon, and pedestrian traffic was light. Relov loved the promenade, where the bustle of the city was muted by Azorius noise wards.
 
@@ -138,7 +148,7 @@ Relov looked more closely and saw that she was correct. They were all deceased. 
 
 ![](https://i.ormos.uk/ab/65/ab658d9add3585b3d21e616e0e41100ee47f55f7b77b11a93b816417195629c0.jpg)
 
-Art by [Johannes Voss](https://web.archive.org/web/20120905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Johannes%20Voss%22%5D)
+Art by [Johannes Voss](https://web.archive.org/web/20120409000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=[%22Johannes%20Voss%22])
 
 "Some of these gentlemen were quite old..."
 
@@ -158,7 +168,7 @@ Javy whipped her head toward him and bared her teeth, like a little dog about to
 
 ![](https://i.ormos.uk/16/14/1614d3ddd45d7fe763d181ba5edd1910016192071c75c9c6dbf03f55f013a09b.jpg)
 
-Hallowed Fountain | Art by [Jung Park](https://web.archive.org/web/20120905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jung%20Park%22%5D)
+Hallowed Fountain | Art by [Jung Park](https://web.archive.org/web/20120409000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=[%22Jung%20Park%22])
 
 "Why do you think that?" Relov asked. "Based on this document? How did you find this anyway?"
 
@@ -196,7 +206,7 @@ Her comment annoyed him, but he held his tongue. It was near midnight, and someh
 
 ![](https://i.ormos.uk/fa/1c/fa1cdc282f8a83e1372591f257900ae1468591106d722da325a252b4e68390c4.jpg)
 
-Art by [Svetlin Velinov](https://web.archive.org/web/20120905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Svetlin%20Velinov%22%5D)
+Art by [Svetlin Velinov](https://web.archive.org/web/20120409000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=[%22Svetlin%20Velinov%22])
 
 "He was one of the guards during the Golgari raid. He should've faced trial and been held accountable."
 
@@ -216,7 +226,7 @@ Art by [Svetlin Velinov](https://web.archive.org/web/20120905000000/http://gathe
 
 ![](https://i.ormos.uk/87/62/8762a948793b11fd6895d9ecefda0ed6b4044a5992ed5bd1744382e527571a1f.jpg)
 
-Art by [Karl Kopinski](https://web.archive.org/web/20120905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Karl%20Kopinski%22%5D)
+Art by [Karl Kopinski](https://web.archive.org/web/20120409000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=[%22Karl%20Kopinski%22])
 
 "You used to," Javy agreed. "But not anymore. Do you remember those people we helped? Ever think about them? Wonder if you're just killing them now, instead of then?"
 
@@ -250,7 +260,7 @@ There was a loud thud outside in the hall. He jumped to his feet. Javy didn't mo
 
 ![](https://i.ormos.uk/2f/6b/2f6b50cbcff11f01be572b436c03269b223fe56c63fca617dc4a42cb1ff7e6a3.jpg)
 
-Vraska the Unseen | Art by [Aleksi Briclot](https://web.archive.org/web/20120905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Aleksi%20Briclot%22%5D)
+Vraska the Unseen | Art by [Aleksi Briclot](https://web.archive.org/web/20120409000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=[%22Aleksi%20Briclot%22])
 
 "Don't look her in the face," Javy ordered Relov as the gorgon swept into the room.
 
@@ -294,7 +304,7 @@ There was a loud thud outside in the hall. He jumped to his feet. Javy didn't mo
 
 ![](https://i.ormos.uk/2f/6b/2f6b50cbcff11f01be572b436c03269b223fe56c63fca617dc4a42cb1ff7e6a3.jpg)
 
-Vraska the Unseen | Art by [Aleksi Briclot](https://web.archive.org/web/20120905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Aleksi%20Briclot%22%5D)
+Vraska the Unseen | Art by [Aleksi Briclot](https://web.archive.org/web/20120409000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=[%22Aleksi%20Briclot%22])
 
 "Don't look her in the face," Javy ordered Relov as the gorgon swept into the room.
 

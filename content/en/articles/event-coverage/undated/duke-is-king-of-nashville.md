@@ -192,7 +192,7 @@ Todd Anderson 2-1
     [Day 1 Blog](/en/articles/event-coverage/2012/03-17-grand-prix-nashville-day-1-coverage)
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2012/03-13-grand-prix-nashville-event-information): Fact Sheet
+    [Info](/en/events/2012/nashville12/grand-prix-nashville-event-information): Fact Sheet
 
 ## INFORMATION
 

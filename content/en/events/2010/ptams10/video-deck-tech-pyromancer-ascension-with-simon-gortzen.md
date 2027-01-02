@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-02-19 23:05:16+00'
   capture_id: 516725
   wayback_url: https://web.archive.org/web/20140219230516id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptams10/videodecktech3
+  sha256: 6ba95ca867b56bf140fe907e0561618057fd92fd98e32419d4455fc5744ff109
+- document_id: q71yawrh
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-pyromancer-ascension-simon-g%C3%B6rtzen-2010-09-03
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-pyromancer-ascension-simon-g%C3%B6rtzen-2010-09-03
+  lang: en
+  template: drupal
+  captured_at: '2022-09-30 23:02:57+00'
+  capture_id: 594209
+  wayback_url: https://web.archive.org/web/20220930230257id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-pyromancer-ascension-simon-g%C3%B6rtzen-2010-09-03
+  sha256: 54498aaba26db871e7baf400d34f1b8d5fad19b0417a8e5f10d5749236f24cad
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6xhxmk6q

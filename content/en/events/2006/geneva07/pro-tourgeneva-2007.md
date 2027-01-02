@@ -3,10 +3,12 @@ id: vjma49h5
 kind: event
 lang: en
 title: Pro Tour–Geneva 2007
-published: null
+published: '2006-12-22'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: geneva07
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/geneva07
     captured_at: '2013-06-28 15:51:58+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93geneva-2007-2006-12-22
+    lang_detected: en
+    capture_id: 657340
+    url: https://magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93geneva-2007-2006-12-22
+    captured_at: '2021-05-03 02:27:43+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93geneva-2007-2006-12-22
+    lang_detected: en
+    capture_id: 657340
+    url: https://magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93geneva-2007-2006-12-22
+    captured_at: '2021-05-03 02:27:43+00'
+    rule: drupal.div_author
 sources:
 - document_id: vjma49h5
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/geneva07
@@ -33,6 +49,7 @@ sources:
   captured_at: '2013-06-28 15:51:58+00'
   capture_id: 819805
   wayback_url: https://web.archive.org/web/20130628155158id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/geneva07
+  sha256: 530aa5b1fb58ddc849a3c29b387505d9eb453eaba98542083f75195b10f5b931
 - document_id: vjma49h5
   url: http://www.wizards.com/default.asp?x=mtgcom/protour/geneva07
   page_key: wizards.com/default.asp?x=mtgcom/protour/geneva07
@@ -41,6 +58,15 @@ sources:
   captured_at: '2008-03-24 14:52:16+00'
   capture_id: 2027581
   wayback_url: https://web.archive.org/web/20080324145216id_/http://www.wizards.com/default.asp?x=mtgcom/protour/geneva07
+- document_id: wt9pw7pg
+  url: https://magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93geneva-2007-2006-12-22
+  page_key: magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93geneva-2007-2006-12-22
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 02:27:43+00'
+  capture_id: 657340
+  wayback_url: https://web.archive.org/web/20210503022743id_/https://magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93geneva-2007-2006-12-22
+  sha256: 8f4e421356b323f1dc78fd295ffb918121120cc25dcfb3f5d49878c3ba246da3
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vjma49h5
@@ -81,7 +107,7 @@ Geneva Palexpo
  +41-022-761-11-11  
 [www.genevapalexpo.ch](https://web.archive.org/web/20130628155158/https://www.wizards.com/Site/LeavingWizards.aspx?url=http://www.genevapalexpo.ch)
 
-<table><tbody><tr><td><h3>Pro Tour Registration and Player Party</h3><p><b>Date:</b> February 8, 2007<br><b>Time:</b> 5 p.m. - 9 p.m.<br><b>Location: </b><a href="https://web.archive.org/web/20130628155158/https://www.wizards.com/Site/LeavingWizards.aspx?url=http://www.genevapalexpo.ch&amp;origin=mtgcom_protour_geneva07">Geneva Palexpo</a><br> Congress Centre<br> CH-1218 Grand-Saconnex<br> Geneva, Switzerland</p><p>Players must have a signed waiver and consent form to compete at Pro Tour-Geneva. Forms can be downloaded at <a href="https://web.archive.org/web/20080914060352/http://www.wizards.com/default.asp?x=protour">www.wizards.com/protour</a> and will be available onsite. Minors must have a parent or guardian’s signature on these forms.</p><p>Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.</p><p>To register, all participants must present one of the following forms of identification:</p><ul><li>a driver’s license, or</li><li>a passport, or</li><li>a copy of a birth certificate and photo IDs (school IDs are acceptable).</li></ul><p>We encourage players to attend mandatory registration on Thursday. However we understand that delays might cause players to miss this and we have a registration on Friday morning between 7:30 a.m. and 8:30 a.m. Players at late registration do not always receive the same gifts as those at mandatory registration.</p><p>Players not registered by 8:30 a.m. on February 9 may be denied entry to the Pro Tour.</p><p>If you anticipate any difficulty registering during the official registration hours, please contact please contact Scott Larabee at (206) 793-3534 or scott.larabee@wizards.com.</p></td></tr></tbody></table>
+<table><tbody><tr><td><h3>Pro Tour Registration and Player Party</h3><p><b>Date:</b> February 8, 2007<br><b>Time:</b> 5 p.m. - 9 p.m.<br><b>Location: </b><a href="https://web.archive.org/web/20130628155158/https://www.wizards.com/Site/LeavingWizards.aspx?url=http://www.genevapalexpo.ch&amp;origin=mtgcom_protour_geneva07">Geneva Palexpo</a><br> Congress Centre<br> CH-1218 Grand-Saconnex<br> Geneva, Switzerland</p><p>Players must have a signed waiver and consent form to compete at Pro Tour-Geneva. Forms can be downloaded at <a href="https://web.archive.org/web/20080914060352/http://www.wizards.com/default.asp?x=protour">www.wizards.com/protour</a> and will be available onsite. Minors must have a parent or guardian’s signature on these forms.</p><p>Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.</p><p>To register, all participants must present one of the following forms of identification:</p><ul><li>a driver’s license, or</li><li>a passport, or</li><li>a copy of a birth certificate and photo IDs (school IDs are acceptable).</li></ul><p>We encourage players to attend mandatory registration on Thursday. However we understand that delays might cause players to miss this and we have a registration on Friday morning between 7:30 a.m. and 8:30 a.m. Players at late registration do not always receive the same gifts as those at mandatory registration.</p><p>Players not registered by 8:30 a.m. on February 9 may be denied entry to the Pro Tour.</p><p>If you anticipate any difficulty registering during the official registration hours, please contact please contact Scott Larabee at (206) 793-3534 or <a href="mailto:" data-archived-email="scott.larabee@wizards.com">scott.larabee@wizards.com</a>.</p></td></tr></tbody></table>
 
 ### Tournament Hall Hours
 

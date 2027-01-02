@@ -3,10 +3,12 @@ id: www7bx69
 kind: event
 lang: en
 title: Pro Tour Gatecrash Event Information
-published: null
+published: '2012-11-19'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gatecrash13
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/gatecrash13
     captured_at: '2013-12-03 21:47:46+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-gatecrash-event-information-2012-11-19
+    lang_detected: en
+    capture_id: 657936
+    url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-gatecrash-event-information-2012-11-19
+    captured_at: '2021-10-19 03:03:02+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-gatecrash-event-information-2012-11-19
+    lang_detected: en
+    capture_id: 657936
+    url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-gatecrash-event-information-2012-11-19
+    captured_at: '2021-10-19 03:03:02+00'
+    rule: drupal.div_author
 sources:
 - document_id: www7bx69
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/gatecrash13
@@ -33,6 +49,16 @@ sources:
   captured_at: '2013-12-03 21:47:46+00'
   capture_id: 4004245
   wayback_url: https://web.archive.org/web/20131203214746id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/gatecrash13
+  sha256: e72e028376aadb40b4eeef0cf76f2b9de8f71d38cf2931c5d24f47eb3d84d25e
+- document_id: g26z7q46
+  url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-gatecrash-event-information-2012-11-19
+  page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-gatecrash-event-information-2012-11-19
+  lang: en
+  template: drupal
+  captured_at: '2021-10-19 03:03:02+00'
+  capture_id: 657936
+  wayback_url: https://web.archive.org/web/20211019030302id_/https://magic.wizards.com/en/articles/archive/feature/pro-tour-gatecrash-event-information-2012-11-19
+  sha256: f2fce1446e48d0537898b76ab1573f2fdb592f85b782c670e609c636575d2557
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: www7bx69

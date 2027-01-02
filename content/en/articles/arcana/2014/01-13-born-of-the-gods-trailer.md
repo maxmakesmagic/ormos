@@ -49,6 +49,16 @@ sources:
   captured_at: '2014-04-12 22:21:37+00'
   capture_id: 344010
   wayback_url: https://web.archive.org/web/20140412222137id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1406
+  sha256: e3eb5820d1187cd3a8fae2e756b48ea3254a4c8477694c532963b90a9ff0916a
+- document_id: g02vs9ne
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/born-gods-trailer-2014-01-10
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/born-gods-trailer-2014-01-10
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 02:19:28+00'
+  capture_id: 273982
+  wayback_url: https://web.archive.org/web/20220123021928id_/https://magic.wizards.com/en/articles/archive/daily-deck/born-gods-trailer-2014-01-10
+  sha256: 65aaa2151dfc218d9d6b66c62f8aa554a2328211038fd0a0ee1b243fb544c6e1
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: etwr05xe

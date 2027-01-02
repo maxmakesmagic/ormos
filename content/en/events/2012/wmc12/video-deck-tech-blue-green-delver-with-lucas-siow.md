@@ -6,7 +6,9 @@ title: 'Video Deck Tech: Blue-Green Delver with Lucas Siow'
 published: '2012-08-17'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: briandavidmarshall
+  name: Brian David-Marshall
 event_code: wmc12
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/video8
     captured_at: '2014-03-07 22:39:51+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-blue-green-delver-lucas-siow-2012-08-17
+    lang_detected: en
+    capture_id: 1128768
+    url: https://magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-blue-green-delver-lucas-siow-2012-08-17
+    captured_at: '2022-01-25 15:08:15+00'
+    rule: drupal.div_author
 sources:
 - document_id: 699zjmj9
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/video8
@@ -40,6 +49,25 @@ sources:
   captured_at: '2014-03-07 22:39:51+00'
   capture_id: 558346
   wayback_url: https://web.archive.org/web/20140307223951id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/video8
+  sha256: e6325cd12d29aaacbcde8cbe3dfe2ceda1bb3414bdc74831784ca4a4c03d62f9
+- document_id: f912k17v
+  url: https://magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-blue-green-delver-lucas-siow-2012-08-17
+  page_key: magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-blue-green-delver-lucas-siow-2012-08-17
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 15:08:15+00'
+  capture_id: 1128768
+  wayback_url: https://web.archive.org/web/20220125150815id_/https://magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-blue-green-delver-lucas-siow-2012-08-17
+  sha256: 858cf4fbae57ebe9c7bf86aa6e821ef2d79b1fce26f7ed40d88bb378a0e0e5e5
+- document_id: d45f9xem
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-blue-green-delver-lucas-siow-2012-08-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-blue-green-delver-lucas-siow-2012-08-17
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 08:00:35+00'
+  capture_id: 593735
+  wayback_url: https://web.archive.org/web/20220520080035id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-blue-green-delver-lucas-siow-2012-08-17
+  sha256: dc015cb85d13b15aa0db0c022f1c171cab8aa937457cb3ca496a4b894004c9b7
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 699zjmj9

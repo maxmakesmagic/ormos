@@ -49,6 +49,16 @@ sources:
   captured_at: '2022-05-27 06:35:59+00'
   capture_id: 600728
   wayback_url: https://web.archive.org/web/20220527063559id_/https://magic.wizards.com/en/articles/archive/feature/2011-indonesia-national-championship-2009-04-29
+  sha256: 59e3f4521e269c59ee01968eb15f17ac450abf24d43664e7860ade9fdc4043ab
+- document_id: bcc1br69
+  url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/indonesia
+  page_key: wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/indonesia
+  lang: en
+  template: aspx
+  captured_at: '2013-06-15 21:45:51+00'
+  capture_id: 4007061
+  wayback_url: https://web.archive.org/web/20130615214551id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/indonesia
+  sha256: 0aef95ba42d3387d51b33cf326069f06fabc393eff20ec14a8737739122041a6
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: sp87v3dk
@@ -69,7 +79,7 @@ The **Magic: the Gathering** Indonesia National Championship is open to all citi
 
 ### Contact information
 
-**Email**: mugination@yahoo.com  
+**Email**: <a href="mailto:" data-archived-email="mugination@yahoo.com">mugination@yahoo.com</a>
 **Telephone**: +628567077079
 
 ### Format

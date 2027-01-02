@@ -40,6 +40,34 @@ sources:
   captured_at: '2014-03-04 22:22:08+00'
   capture_id: 526877
   wayback_url: https://web.archive.org/web/20140304222208id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/video5
+  sha256: d08b4a6ca142cacb82b6539c4ee7721f97aaa45e1f9a7941d6b29ab62ba7fa5f
+- document_id: nxeeg4s2
+  url: https://magic.wizards.com/en/events/coverage/ptbng/video-deck-tech-tarmo-twin-with-patrick-dickmann-2014-02-22
+  page_key: magic.wizards.com/en/events/coverage/ptbng/video-deck-tech-tarmo-twin-with-patrick-dickmann-2014-02-22
+  lang: en
+  template: drupal
+  captured_at: '2022-10-03 12:11:14+00'
+  capture_id: 1452123
+  wayback_url: https://web.archive.org/web/20221003121114id_/https://magic.wizards.com/en/events/coverage/ptbng/video-deck-tech-tarmo-twin-with-patrick-dickmann-2014-02-22
+  sha256: f1c588ff30b0779912903b116881c50bcce59f931f5181745bc5d2acd2490a06
+- document_id: yjrft7k1
+  url: https://magic.wizards.com/en/articles/archive/video-deck-tech-tarmo-twin-patrick-dickmann-2014-02-22
+  page_key: magic.wizards.com/en/articles/archive/video-deck-tech-tarmo-twin-patrick-dickmann-2014-02-22
+  lang: en
+  template: drupal
+  captured_at: '2022-09-30 22:50:22+00'
+  capture_id: 1226995
+  wayback_url: https://web.archive.org/web/20220930225022id_/https://magic.wizards.com/en/articles/archive/video-deck-tech-tarmo-twin-patrick-dickmann-2014-02-22
+  sha256: d478b6a0900832f3b9717dfaea771c366b5837576dd81e745aab4f862ea316f8
+- document_id: rgv3m2zf
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/video-deck-tech-tarmo-twin-patrick-dickmann-2014-02-22
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/video-deck-tech-tarmo-twin-patrick-dickmann-2014-02-22
+  lang: en
+  template: drupal
+  captured_at: '2021-10-20 00:39:32+00'
+  capture_id: 284931
+  wayback_url: https://web.archive.org/web/20211020003932id_/https://magic.wizards.com/en/articles/archive/daily-deck/video-deck-tech-tarmo-twin-patrick-dickmann-2014-02-22
+  sha256: f66a1dc145f61ac9e089e90db1ca3ebaa4ed462bb7a3620af2141e3d6d040a76
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2pkt14z8

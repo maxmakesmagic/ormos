@@ -6,7 +6,9 @@ title: Grand Prix–Minneapolis Event Information
 published: '2009-09-21'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: minneapolis09
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/minneapolis09
     captured_at: '2013-06-30 14:41:22+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93minneapolis-event-information-2009-09-21
+    lang_detected: en
+    capture_id: 629104
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93minneapolis-event-information-2009-09-21
+    captured_at: '2021-10-19 01:38:05+00'
+    rule: drupal.div_author
 sources:
 - document_id: rm9zfv8g
   url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/minneapolis09
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-06-30 14:41:22+00'
   capture_id: 4009973
   wayback_url: https://web.archive.org/web/20130630144122id_/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/minneapolis09
+  sha256: 6cfdc7c7fffc46df97e7685aeeb8be5ee9b3c9999aa1b9180c5ffa323c8e8331
 - document_id: rm9zfv8g
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/minneapolis09
   page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/grandprix/minneapolis09
@@ -48,6 +58,15 @@ sources:
   captured_at: '2010-03-05 04:40:16+00'
   capture_id: 816445
   wayback_url: https://web.archive.org/web/20100305044016id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/minneapolis09
+- document_id: 8xg2acx1
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93minneapolis-event-information-2009-09-21
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93minneapolis-event-information-2009-09-21
+  lang: en
+  template: drupal
+  captured_at: '2021-10-19 01:38:05+00'
+  capture_id: 629104
+  wayback_url: https://web.archive.org/web/20211019013805id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93minneapolis-event-information-2009-09-21
+  sha256: 9fd0b4bfc3748c63ffc83ba96ae0f6f172d4d0c312eca163cbdcfd053711a0ea
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rm9zfv8g

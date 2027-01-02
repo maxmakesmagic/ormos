@@ -48,6 +48,16 @@ sources:
   captured_at: '2017-07-01 01:34:59+00'
   capture_id: 707147
   wayback_url: https://web.archive.org/web/20170701013459id_/http://magic.wizards.com/en/articles/archive/how-build/how-build-blue-2016-11-28
+  sha256: d904a9b43b5a02b1b3c7c06cc5d69226ca735969f5b02cd669f5f9415f743fc1
+- document_id: s7mwxrx3
+  url: https://magic.wizards.com/en/news/feature/how-build-blue-2016-11-28
+  page_key: magic.wizards.com/en/news/feature/how-build-blue-2016-11-28
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:53:34+00'
+  capture_id: 184231
+  wayback_url: https://web.archive.org/web/20240518025334id_/https://magic.wizards.com/en/news/feature/how-build-blue-2016-11-28
+  sha256: f3718bf680e5b137d35476065939b55533863c8629bf189cc96107c0b6044ff3
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: h8q120gc

@@ -41,6 +41,16 @@ sources:
   captured_at: '2021-10-18 12:00:12+00'
   capture_id: 138201
   wayback_url: https://web.archive.org/web/20211018120012id_/https://magic.wizards.com/en/articles/archive/2014-magic-online-championship-series-2013-11-04-1
+  sha256: 6f5ee151fc184f68eaf6f4f0b7eceb1ae0fa567cb621aade7f6a020786287245
+- document_id: sdganp3y
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/110413/MOCS2014
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/110413/mocs2014
+  lang: en
+  template: aspx
+  captured_at: '2013-11-11 06:32:12+00'
+  capture_id: 666382
+  wayback_url: https://web.archive.org/web/20131111063212id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/110413/MOCS2014
+  sha256: 931578992630cd0a214a410544eb9c2305e1005a90ec1e09fd1050173abb94f6
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cba5a1yz
@@ -101,7 +111,7 @@ The sixteen 2014 **Magic Online** Championship finalists will be comprised of:
 
 Players can start earning 2014 **Magic Online** Championship Series (MOCS) Qualifier Points on November 27, 2013. December (Season 1) QPs will be returned to players on January 29 to facilitate entry into the December Make-up Preliminaries and Finals.
 
-## How to Earn MOCS Promo Cards
+## <span id="promos"></span>How to Earn MOCS Promo Cards
 
 [Top](#top)
 
@@ -211,7 +221,7 @@ Qualifier Points are season-specific and can only be used for the season in whic
 
 It is the player's responsibility to verify that they have the correct number of QPs required to enter and join the Season Preliminaries and/or Season Finals PRIOR to its start time. If a player believes he or she should be qualified and is unable to join the Season Preliminaries or Season Finals, they will need to contact customer service prior to the start of the event.
 
-## 2014 Magic Online Championship Series Schedule
+## <span id="schedule"></span>2014 Magic Online Championship Series Schedule
 
 [Top](#top)
 
@@ -267,7 +277,7 @@ The winner of each Season Finals will be contacted by email within one (1) week 
 
 If you win a Season Finals and have not heard from Wizards of the Coast after one week has passed, please email <a href="mailto:" data-archived-email="robert.schuster@wizards.com">robert.schuster@wizards.com</a> so that we can send you details about the 2014 **Magic Online** Championship and verify your personal information.
 
-## 2014 Magic Online Championship Series Player of the Year Championship
+## <span id="poy"></span>2014 Magic Online Championship Series Player of the Year Championship
 
 [Top](#top)
 

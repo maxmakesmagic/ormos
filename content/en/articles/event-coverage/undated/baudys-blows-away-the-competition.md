@@ -164,19 +164,19 @@ Lucas Blohon, 2-0
 
 *   *by Event Coverage Staff*
 
-    [Day 2](/en/articles/event-coverage/2011/05-21-grand-prix-prague-complete-day-2-coverage):
+    [Day 2](/en/events/2011/gppra11/grand-prix-prague-complete-day-2-coverage):
 
     Complete Coverage
 
 *   *by Event Coverage Staff*
 
-    [Day 1](/en/articles/event-coverage/2011/05-21-grand-prix-prague-complete-day-1-coverage):
+    [Day 1](/en/events/2011/gppra11/grand-prix-prague-complete-day-1-coverage):
 
     Complete Coverage
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2011/03-23-grand-prix-prague-event-information): Fact Sheet
+    [Info](/en/events/2011/prague11/grand-prix-prague-event-information): Fact Sheet
 
 ## INFORMATION
 

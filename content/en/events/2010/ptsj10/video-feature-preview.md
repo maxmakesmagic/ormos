@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-01 23:38:45+00'
   capture_id: 548512
   wayback_url: https://web.archive.org/web/20130701233845id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsj10/videopreview1
+  sha256: 982b6433e9fc27e3fcaef043a8af02ecbda998af015afd1e652cb9edf27c9c4d
+- document_id: p4y6k5nx
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-preview-2010-05-28
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-preview-2010-05-28
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 16:45:27+00'
+  capture_id: 597296
+  wayback_url: https://web.archive.org/web/20220128164527id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-preview-2010-05-28
+  sha256: 03ef1a0aa8ec5619f46d13ecc6695a91fae42b36e8f24ac6baab15fcf505e230
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hsgrqrs7

@@ -128,7 +128,7 @@ Owen Turtenwald, 2-0
 
     *by Brian David-Marshall*
 
-*   [Info](/en/articles/feature/2006/12-18-grand-prixcolumbus): Fact Sheet
+*   [Info](/en/events/2007/columbus07/grand-prixcolumbus): Fact Sheet
 
     *by Event Coverage Staff*
 

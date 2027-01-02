@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-30 10:06:55+00'
   capture_id: 548408
   wayback_url: https://web.archive.org/web/20130630100655id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsj10/videoday3
+  sha256: f56bfbd1f5546eda74304ed872ab301339408131c9b22b42201e4c7e408e3ec5
+- document_id: mc7ky51x
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-three-wrap-2010-05-30
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-three-wrap-2010-05-30
+  lang: en
+  template: drupal
+  captured_at: '2022-01-22 23:16:51+00'
+  capture_id: 596925
+  wayback_url: https://web.archive.org/web/20220122231651id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-three-wrap-2010-05-30
+  sha256: 0cc7967bf652c82d81a615d6d5a0e419fbb86c810d104613e9788db88ee69a36
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: n15w3f46

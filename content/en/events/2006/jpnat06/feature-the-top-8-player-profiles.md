@@ -3,7 +3,7 @@ id: d6fvxzaj
 kind: event
 lang: en
 title: 'Feature: The Top 8 Player Profiles'
-published: null
+published: '2006-08-27'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/jpnat06/t8profs
     captured_at: '2013-06-30 16:42:03+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/feature-top-8-player-profiles-2006-08-27
+    lang_detected: en
+    capture_id: 353652
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-top-8-player-profiles-2006-08-27
+    captured_at: '2022-08-18 17:48:59+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: d6fvxzaj
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/jpnat06/t8profs
@@ -33,6 +40,7 @@ sources:
   captured_at: '2013-06-30 16:42:03+00'
   capture_id: 1085888
   wayback_url: https://web.archive.org/web/20130630164203id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/jpnat06/t8profs
+  sha256: bb42c901d86fe7b7c71f612406aa71a16e2fc10a68ff6f1c961b92bf18321590
 - document_id: d6fvxzaj
   url: http://www.wizards.com/default.asp?x=mtgevent/jpnat06/t8profs
   page_key: wizards.com/default.asp?x=mtgevent/jpnat06/t8profs
@@ -41,6 +49,15 @@ sources:
   captured_at: '2007-09-08 04:21:56+00'
   capture_id: 2086470
   wayback_url: https://web.archive.org/web/20070908042156id_/http://www.wizards.com/default.asp?x=mtgevent/jpnat06/t8profs
+- document_id: jrgjbwvq
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-top-8-player-profiles-2006-08-27
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/feature-top-8-player-profiles-2006-08-27
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 17:48:59+00'
+  capture_id: 353652
+  wayback_url: https://web.archive.org/web/20220818174859id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-top-8-player-profiles-2006-08-27
+  sha256: 689480f9c078da01d0656fba343cf4f12c658758fab07739a8b260690cd6c354
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: d6fvxzaj

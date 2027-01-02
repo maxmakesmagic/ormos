@@ -3,7 +3,7 @@ id: sgd98e44
 kind: event
 lang: en
 title: Round 4 Results
-published: null
+published: '2006-06-16'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/res4
     captured_at: '2014-01-03 01:38:27+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-4-results-2006-06-16
+    lang_detected: en
+    capture_id: 534917
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-4-results-2006-06-16
+    captured_at: '2022-05-25 04:48:40+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: sgd98e44
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/res4
@@ -33,6 +40,16 @@ sources:
   captured_at: '2014-01-03 01:38:27+00'
   capture_id: 1093490
   wayback_url: https://web.archive.org/web/20140103013827id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/res4
+  sha256: d73e130a96ed43b28e0c1b45660d6508660afb22ca88ee1c3443a246b6e47e9c
+- document_id: w6e90gpg
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-4-results-2006-06-16
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-4-results-2006-06-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 04:48:40+00'
+  capture_id: 534917
+  wayback_url: https://web.archive.org/web/20220525044840id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-results-2006-06-16
+  sha256: bc58b91bd3f1d22b7b607a80a93dccb4c32e574d6f9e3eca04ead1ba4b0353db
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: sgd98e44

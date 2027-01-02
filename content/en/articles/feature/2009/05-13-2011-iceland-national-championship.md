@@ -49,6 +49,16 @@ sources:
   captured_at: '2022-05-23 09:06:15+00'
   capture_id: 600727
   wayback_url: https://web.archive.org/web/20220523090615id_/https://magic.wizards.com/en/articles/archive/feature/2011-iceland-national-championship-2009-05-13
+  sha256: 8c10b292b9c068e576fda123878c2678367a0d4a9e68308ac881c0f7c7069f29
+- document_id: zpkvcycc
+  url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/iceland
+  page_key: wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/iceland
+  lang: en
+  template: aspx
+  captured_at: '2013-06-15 20:32:36+00'
+  capture_id: 4007036
+  wayback_url: https://web.archive.org/web/20130615203236id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/iceland
+  sha256: 831a76f1747aa3f50b1dce896a8470e77274e52ab83ac9bf70bafcad46a6589b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7ex7k2ft
@@ -69,7 +79,7 @@ The **Magic: the Gathering** Iceland Championship is open to all citizens or per
 
 ### Contact information
 
-**Email**: unnsteinnb@gmail.com
+**Email**: <a href="mailto:" data-archived-email="unnsteinnb@gmail.com">unnsteinnb@gmail.com</a>
 
 ### Format
 

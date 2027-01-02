@@ -156,7 +156,7 @@ How crazy is that? This is the impetus behind [Basilica Screecher](https://web.a
 
 If you take away nothing other than that point from the article, you are still coming out ahead. Orzhov wants the cheapest, extortiest cards possible. Grab those, pay for extort often, and experience happiness.
 
-For more great content (this time with my coverage partner and former Wizards of the Coast R&D developer [Zac Hill](https://web.archive.org/web/20140530202858/http://www.wizards.com/magic/magazine/archive.aspx?author=Zac%20Hill)) watch this [draft tech video with Ben Stark](/en/articles/event-coverage/2013/02-16-video-feature-draft-tech-with-ben-stark).
+For more great content (this time with my coverage partner and former Wizards of the Coast R&D developer [Zac Hill](https://web.archive.org/web/20140530202858/http://www.wizards.com/magic/magazine/archive.aspx?author=Zac%20Hill)) watch this [draft tech video with Ben Stark](/en/events/2013/ptgtc13/video-feature-draft-tech-with-ben-stark).
 
 ### Dimir
 

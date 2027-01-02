@@ -64,7 +64,7 @@ render_recovery: []
 
 <div class="drop-cap">
 
-Don't miss a minute of action from the [2007 **Magic** World Championships](/en/articles/event-coverage/undated/historic-wins-for-peleg-swiss-at-worlds-2). Let Richard Hagon and Ben Coleman be your guides through the crowning moments of the 2007 Pro Tour season. If you're not a regular reader of event coverage, this is a great starting place to learn the top players and storylines that have shaped this season. With exclusive player interviews, analysis of deckbuilding strategies, explanations of formats and the PT season, and much more, it's a cornucopia of information. 
+Don't miss a minute of action from the [2007 **Magic** World Championships](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds). Let Richard Hagon and Ben Coleman be your guides through the crowning moments of the 2007 Pro Tour season. If you're not a regular reader of event coverage, this is a great starting place to learn the top players and storylines that have shaped this season. With exclusive player interviews, analysis of deckbuilding strategies, explanations of formats and the PT season, and much more, it's a cornucopia of information.
 
 </div>
 

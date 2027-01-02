@@ -49,6 +49,16 @@ sources:
   captured_at: '2013-05-20 01:03:32+00'
   capture_id: 334030
   wayback_url: https://web.archive.org/web/20130520010332id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1073
+  sha256: 2a272a4526defdf0ea8f5e3311f706ab19eb6c9e84ea9b48389747e30644dd77
+- document_id: zxdvx1q2
+  url: https://magic.wizards.com/en/articles/archive/guild-riddles-2012-10-03
+  page_key: magic.wizards.com/en/articles/archive/guild-riddles-2012-10-03
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 09:43:24+00'
+  capture_id: 704147
+  wayback_url: https://web.archive.org/web/20220816094324id_/https://magic.wizards.com/en/articles/archive/guild-riddles-2012-10-03
+  sha256: 2ced7d6bbbccc01b7ccc386b61af79ac69ab81fd7a71d22856fb01987c7efe79
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 655pqc5e

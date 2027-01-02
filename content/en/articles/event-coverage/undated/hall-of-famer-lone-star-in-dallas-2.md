@@ -119,7 +119,7 @@ Paul Cheon, 2-1
 
     *by Event Coverage Staff*
 
-*   [Info](/en/articles/feature/2006/12-18-grand-prixdallas-2007): Fact Sheet
+*   [Info](/en/events/2007/dallas07/grand-prixdallas-2007): Fact Sheet
 
     *by Event Coverage Staff*
 

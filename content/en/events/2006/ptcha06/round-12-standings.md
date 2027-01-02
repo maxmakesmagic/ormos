@@ -3,7 +3,7 @@ id: tzv8n22n
 kind: event
 lang: en
 title: Round 12 Standings
-published: null
+published: '2006-06-17'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/stand12
     captured_at: '2014-01-03 00:22:12+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2006-06-17
+    lang_detected: en
+    capture_id: 501508
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2006-06-17
+    captured_at: '2022-05-25 04:54:48+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: tzv8n22n
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/stand12
@@ -33,6 +40,16 @@ sources:
   captured_at: '2014-01-03 00:22:12+00'
   capture_id: 1093577
   wayback_url: https://web.archive.org/web/20140103002212id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/stand12
+  sha256: a99ff65d2d7808295b5e3d20f13857c555012b023532ea380f0b1563c1d11ca0
+- document_id: rhp7x2vd
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2006-06-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2006-06-17
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 04:54:48+00'
+  capture_id: 501508
+  wayback_url: https://web.archive.org/web/20220525045448id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2006-06-17
+  sha256: 37df130eb1dc826a7cf92394cd877f63ae2057fa52a089d5407a8e8e6784736b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tzv8n22n

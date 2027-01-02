@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-03 01:03:46+00'
   capture_id: 533460
   wayback_url: https://web.archive.org/web/20130703010346id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/pthon09/videofeature2
+  sha256: da1719d0d330cc339688c3813fe0b72b6230b498f9a7652d80fbd72b9b568050
+- document_id: vhe154sm
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-quick-questions-2009-06-06
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-quick-questions-2009-06-06
+  lang: en
+  template: drupal
+  captured_at: '2021-10-22 14:12:12+00'
+  capture_id: 597317
+  wayback_url: https://web.archive.org/web/20211022141212id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-quick-questions-2009-06-06
+  sha256: 6e437e719843c9a24f21a2aca51ef063e65fbcba6e1f330bcce4183b49e49473
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 689tkf5k

@@ -4,10 +4,12 @@ kind: event
 lang: en
 title: Tournament Information Side Events Entertainment Travel Information Contact
   information All European Grand Prix
-published: null
+published: '2007-12-04'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: madrid08
 detected_lang: en
 metadata_evidence:
@@ -25,6 +27,20 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/madrid08
     captured_at: '2013-07-03 16:15:52+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/factsheet-tournament-information-2007-12-04-0
+    lang_detected: en
+    capture_id: 625783
+    url: https://magic.wizards.com/en/articles/archive/feature/factsheet-tournament-information-2007-12-04-0
+    captured_at: '2022-09-29 07:57:54+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/factsheet-tournament-information-2007-12-04-0
+    lang_detected: en
+    capture_id: 625783
+    url: https://magic.wizards.com/en/articles/archive/feature/factsheet-tournament-information-2007-12-04-0
+    captured_at: '2022-09-29 07:57:54+00'
+    rule: drupal.div_author
 sources:
 - document_id: 7xw6myag
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/madrid08
@@ -34,6 +50,7 @@ sources:
   captured_at: '2013-07-03 16:15:52+00'
   capture_id: 816403
   wayback_url: https://web.archive.org/web/20130703161552id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/madrid08
+  sha256: 79232e3944caa6159d3a3bdcbdf8316382e46da75cb4a777daa354b52f49e7da
 - document_id: 7xw6myag
   url: http://www.wizards.com/default.asp?x=mtgcom/grandprix/madrid08,0
   page_key: wizards.com/default.asp?x=mtgcom/grandprix/madrid08
@@ -42,6 +59,15 @@ sources:
   captured_at: '2008-05-05 12:10:34+00'
   capture_id: 2026156
   wayback_url: https://web.archive.org/web/20080505121034id_/http://www.wizards.com/default.asp?x=mtgcom/grandprix/madrid08,0
+- document_id: am4y59k3
+  url: https://magic.wizards.com/en/articles/archive/feature/factsheet-tournament-information-2007-12-04-0
+  page_key: magic.wizards.com/en/articles/archive/feature/factsheet-tournament-information-2007-12-04-0
+  lang: en
+  template: drupal
+  captured_at: '2022-09-29 07:57:54+00'
+  capture_id: 625783
+  wayback_url: https://web.archive.org/web/20220929075754id_/https://magic.wizards.com/en/articles/archive/feature/factsheet-tournament-information-2007-12-04-0
+  sha256: 740333358e32297445027f9cc056c7bd558368d00807b9792ebce260c10ee2fa
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7xw6myag

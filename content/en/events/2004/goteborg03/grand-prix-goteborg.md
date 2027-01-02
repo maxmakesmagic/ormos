@@ -6,7 +6,9 @@ title: Grand Prix - Göteborg
 published: '2003-11-22'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: goteborg03
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/goteborg03/facts
     captured_at: '2013-07-02 07:08:23+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-g%C3%B6teborg-2003-11-22
+    lang_detected: en
+    capture_id: 629895
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-g%C3%B6teborg-2003-11-22
+    captured_at: '2017-10-31 03:34:34+00'
+    rule: drupal.div_author
 sources:
 - document_id: wd0x3ccz
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/goteborg03/facts
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-02 07:08:23+00'
   capture_id: 314314
   wayback_url: https://web.archive.org/web/20130702070823id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/goteborg03/facts
+  sha256: 58d60bf165669b3ae5365cbd0bdaaab808bfbf40c1914267cc06d040f7b4b3de
 - document_id: wd0x3ccz
   url: http://www.wizards.com/default.asp?x=grandprix/goteborg03/facts
   page_key: wizards.com/default.asp?x=grandprix/goteborg03/facts
@@ -48,6 +58,15 @@ sources:
   captured_at: '2005-04-15 02:26:26+00'
   capture_id: 1785104
   wayback_url: https://web.archive.org/web/20050415022626id_/http://www.wizards.com/default.asp?x=grandprix/goteborg03/facts
+- document_id: w56mb4na
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-g%C3%B6teborg-2003-11-22
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-g%C3%B6teborg-2003-11-22
+  lang: en
+  template: drupal
+  captured_at: '2017-10-31 03:34:34+00'
+  capture_id: 629895
+  wayback_url: https://web.archive.org/web/20171031033434id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-g%C3%B6teborg-2003-11-22
+  sha256: 5e6fc19c1071a19cb4a4492a59fd7a6440ed79ba70d210bda3c563c834091b57
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wd0x3ccz

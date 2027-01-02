@@ -52,6 +52,16 @@ sources:
   captured_at: '2014-05-09 13:16:39+00'
   capture_id: 598849
   wayback_url: https://web.archive.org/web/20140509131639id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/273a
+  sha256: 1b4b7da84109a7230e41a642792024f10f080541d202cc395ada0779ff807e4e
+- document_id: mqsdqqkp
+  url: https://magic.wizards.com/en/articles/archive/making-magic/walking-planes-eternal-2013-11-15
+  page_key: magic.wizards.com/en/articles/archive/making-magic/walking-planes-eternal-2013-11-15
+  lang: en
+  template: drupal
+  captured_at: '2022-05-27 07:07:16+00'
+  capture_id: 935256
+  wayback_url: https://web.archive.org/web/20220527070716id_/https://magic.wizards.com/en/articles/archive/making-magic/walking-planes-eternal-2013-11-15
+  sha256: 69ee73a534c1fc633886da06db1db93d54d6eb98a5e44518c30b39c10e10279c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4z0234d8

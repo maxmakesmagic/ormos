@@ -48,6 +48,25 @@ sources:
   captured_at: '2022-01-22 00:01:56+00'
   capture_id: 698133
   wayback_url: https://web.archive.org/web/20220122000156id_/https://magic.wizards.com/en/articles/archive/friday-night-magic/friday-nights-%E2%80%93-rotation-2013-09-05
+  sha256: a77f43fb7d14561349f20f2f6e42715a21ed039f81152d9c0ad349937e08bd12
+- document_id: saed3ten
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/263f
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/263f
+  lang: en
+  template: aspx
+  captured_at: '2014-02-17 12:32:53+00'
+  capture_id: 598002
+  wayback_url: https://web.archive.org/web/20140217123253id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/263f
+  sha256: c2dd2529f8229a7e2a4482614f7b6d02ca28d30c03784ad8bd70cbdaf92ade86
+- document_id: hf33gp40
+  url: https://magic.wizards.com/en/articles/archive/making-magic/friday-nights-%E2%80%93-rotation-2013-09-06
+  page_key: magic.wizards.com/en/articles/archive/making-magic/friday-nights-%E2%80%93-rotation-2013-09-06
+  lang: en
+  template: drupal
+  captured_at: '2022-05-16 11:56:13+00'
+  capture_id: 882543
+  wayback_url: https://web.archive.org/web/20220516115613id_/https://magic.wizards.com/en/articles/archive/making-magic/friday-nights-%E2%80%93-rotation-2013-09-06
+  sha256: c79166806dc0cca7629b4bda86769b3ee36458599af6d2958054a8d2253a6b6e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9tydss7f

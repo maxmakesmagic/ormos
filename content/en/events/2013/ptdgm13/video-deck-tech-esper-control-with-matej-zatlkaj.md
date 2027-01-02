@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-02-18 11:41:28+00'
   capture_id: 528155
   wayback_url: https://web.archive.org/web/20140218114128id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/video2
+  sha256: 19f1946817dc5ed3ccb8bcb9c32c236ed7a0cf45c3a5f3eb80367d8447a8b38e
+- document_id: 44qft00w
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-esper-control-matej-zatlkaj-2013-05-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-esper-control-matej-zatlkaj-2013-05-17
+  lang: en
+  template: drupal
+  captured_at: '2022-10-07 07:23:15+00'
+  capture_id: 593913
+  wayback_url: https://web.archive.org/web/20221007072315id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-esper-control-matej-zatlkaj-2013-05-17
+  sha256: 337e4d348162b2ff5d87ce777bd6ecb1af7a5b374c8a4c97571276146a8dcff8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vczaxvag

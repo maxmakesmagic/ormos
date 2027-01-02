@@ -82,7 +82,7 @@ It's going to be a great event, as the World *Magic* Cup always seems to be—es
 
 # Two-Headed Giant
 
-On perhaps a smaller stage, one common team *Magic* variant is played far more often than any other: Two-Headed Giant. A brilliant name for a quirky way to play our game, players team up in groups of two, building decks from a pool of eight booster packs. Two-Headed Giant is generally reserved for more casual events at local game stores, but there was even a [Two-Headed Giant Pro Tour](/en/articles/event-coverage/undated/sliver-kids-stun-san-diego-2) once.
+On perhaps a smaller stage, one common team *Magic* variant is played far more often than any other: Two-Headed Giant. A brilliant name for a quirky way to play our game, players team up in groups of two, building decks from a pool of eight booster packs. Two-Headed Giant is generally reserved for more casual events at local game stores, but there was even a [Two-Headed Giant Pro Tour](/en/events/2007/ptsdg07/sliver-kids-stun-san-diego) once.
 
 The brilliance of Two-Headed Giant is that it takes what is usually an individual game and turns it truly into a team game. Even in Team Sealed, which we talked about above, the games themselves are played deck-versus-deck, player-versus-player (with help from teammates). But in Two-Headed Giant, you are melded anatomically with your teammate such that anything that hurts them hurts you too.
 

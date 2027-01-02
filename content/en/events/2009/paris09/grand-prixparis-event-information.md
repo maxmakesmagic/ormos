@@ -6,7 +6,9 @@ title: Grand Prix–Paris Event Information
 published: '2009-09-10'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: paris09
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/paris09
     captured_at: '2013-07-02 12:12:01+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93paris-event-information-2009-09-10
+    lang_detected: en
+    capture_id: 629124
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93paris-event-information-2009-09-10
+    captured_at: '2022-09-29 09:22:09+00'
+    rule: drupal.div_author
 sources:
 - document_id: 50f61mhf
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/paris09
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-02 12:12:01+00'
   capture_id: 4010111
   wayback_url: https://web.archive.org/web/20130702121201id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/paris09
+  sha256: 34998ec0111dde90d0528511783ae40a117c212963b8f03296acc4bca7674e0a
 - document_id: 50f61mhf
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/paris09
   page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/grandprix/paris09
@@ -48,6 +58,15 @@ sources:
   captured_at: '2010-01-22 19:00:23+00'
   capture_id: 816471
   wayback_url: https://web.archive.org/web/20100122190023id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/paris09
+- document_id: m5kvwb4s
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93paris-event-information-2009-09-10
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93paris-event-information-2009-09-10
+  lang: en
+  template: drupal
+  captured_at: '2022-09-29 09:22:09+00'
+  capture_id: 629124
+  wayback_url: https://web.archive.org/web/20220929092209id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93paris-event-information-2009-09-10
+  sha256: 11119e21e850380f1ee7aafd41c307af0db067760d98e6e220af917071262892
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 50f61mhf
@@ -195,7 +214,7 @@ Byes will be given to players in the Grand Prix based on the following criteria 
  22 rue Hector Malot  
  75012 Paris  
  Téléphone : 01.43.40.90.46  
- E-mail : troll2jeux@wanadoo.fr 
+ E-mail : <a href="mailto:" data-archived-email="troll2jeux@wanadoo.fr">troll2jeux@wanadoo.fr</a>
 
 Registration : 14h  
  Fee : 23€  
@@ -209,7 +228,7 @@ The store will do registration for GP Paris until the evening of Friday, Novembe
  13 rue Amelot  
  75011 Paris  
  Téléphone : 01.48.05.02.06  
- E-mail : contact@magiccorporation.com
+ E-mail : <a href="mailto:" data-archived-email="contact@magiccorporation.com">contact@magiccorporation.com</a>
 
 Registration : 14h  
  Fee : 21€  
@@ -312,7 +331,7 @@ Should you need any information on your reservations, the Disneyland Paris Busin
 
 **Wizards of the Coast**  
  **Web**: [www.wizards.com](https://web.archive.org/web/20090910000000/http://www.wizards.com/)  
-**email**: custserv@hasbro.be  
+**email**: <a href="mailto:" data-archived-email="custserv@hasbro.be">custserv@hasbro.be</a>
 **Phone**: +32.70.233.277
 
 **Venue address**  

@@ -178,7 +178,7 @@ Follow live streaming video coverage of Grand Prix Denver at ggslive.com with Ra
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2011/01-13-grand-prix-denver-event-information): Fact Sheet
+    [Info](/en/events/2011/denver11/grand-prix-denver-event-information): Fact Sheet
 
 ## INFORMATION
 

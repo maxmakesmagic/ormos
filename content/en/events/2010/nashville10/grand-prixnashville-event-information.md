@@ -6,7 +6,9 @@ title: Grand Prix–Nashville Event Information
 published: '2010-08-26'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: nashville10
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/nashville10
     captured_at: '2013-07-02 12:12:49+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93nashville-event-information-2010-08-26
+    lang_detected: en
+    capture_id: 629108
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93nashville-event-information-2010-08-26
+    captured_at: '2022-01-17 10:31:19+00'
+    rule: drupal.div_author
 sources:
 - document_id: 1h57gzns
   url: https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/nashville10
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-02 12:12:49+00'
   capture_id: 721813
   wayback_url: https://web.archive.org/web/20130702121249id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/nashville10
+  sha256: a99a3821c18194be5d5bbeb403ccbd14f9b1ea2334933cc87921e059dc809b56
 - document_id: 1h57gzns
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/nashville10
   page_key: wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/nashville10
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-06-26 06:40:44+00'
   capture_id: 4002706
   wayback_url: https://web.archive.org/web/20130626064044id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/nashville10
+- document_id: wn83cjay
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93nashville-event-information-2010-08-26
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93nashville-event-information-2010-08-26
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 10:31:19+00'
+  capture_id: 629108
+  wayback_url: https://web.archive.org/web/20220117103119id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93nashville-event-information-2010-08-26
+  sha256: 8c25039030099d3ae8bd7c5192f08b6beadfbb66a8d4c9f57281da0aec0aa131
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1h57gzns

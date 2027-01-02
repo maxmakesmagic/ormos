@@ -40,6 +40,7 @@ sources:
   captured_at: '2014-03-28 21:02:32+00'
   capture_id: 485517
   wayback_url: https://web.archive.org/web/20140328210232id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpvan14/welcome
+  sha256: 518b65ac8787168b06017522a9d0f3da7ff9dacddac1c91f8b3d7ec3c7721c8a
 - document_id: tdrgaaaf
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtg/daily/eventcoverage/gpvan14/welcome
   page_key: wizards.com/magic/magazine/events.aspx?x=mtg/daily/eventcoverage/gpvan14/welcome
@@ -48,6 +49,15 @@ sources:
   captured_at: '2014-03-04 20:56:36+00'
   capture_id: 988712
   wayback_url: https://web.archive.org/web/20140304205636id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtg/daily/eventcoverage/gpvan14/welcome
+- document_id: zh4010ab
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/hayne-wins-third-gp-six-months-2014-01-22
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/hayne-wins-third-gp-six-months-2014-01-22
+  lang: en
+  template: drupal
+  captured_at: '2021-10-16 18:20:36+00'
+  capture_id: 277174
+  wayback_url: https://web.archive.org/web/20211016182036id_/https://magic.wizards.com/en/articles/archive/daily-deck/hayne-wins-third-gp-six-months-2014-01-22
+  sha256: 8b7abc6dc53fa2bf9d9e4b55e7532e258f470022debba0a931f7b46b01cc6018
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tdrgaaaf

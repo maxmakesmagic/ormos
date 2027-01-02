@@ -181,7 +181,7 @@ Follow live streaming video coverage of Grand Prix Dallas/Fort Worth at ggslive.
     [Info](/en/articles/event-coverage/2011/04-09-grand-prix-dallas-day-1-country-breakdown): Day 1 Country Breakdown
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2011/03-07-grand-prix-dallas-fort-worth-event-information): Fact Sheet
+    [Info](/en/events/2011/dallas11/grand-prix-dallas-fort-worth-event-information): Fact Sheet
 
 ## INFORMATION
 

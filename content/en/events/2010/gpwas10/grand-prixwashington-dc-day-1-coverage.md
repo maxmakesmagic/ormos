@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-01 08:00:31+00'
   capture_id: 486085
   wayback_url: https://web.archive.org/web/20130701080031id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpwas10/day1
+  sha256: 7fea04f957af77a12c969c34f6261239892cd25c1e1f97f20436c3c66b87a9fc
+- document_id: t78td3x1
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix%E2%80%93washington-dc-day-1-coverage-2010-05-22
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix%E2%80%93washington-dc-day-1-coverage-2010-05-22
+  lang: en
+  template: drupal
+  captured_at: '2022-01-22 04:51:48+00'
+  capture_id: 363902
+  wayback_url: https://web.archive.org/web/20220122045148id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix%E2%80%93washington-dc-day-1-coverage-2010-05-22
+  sha256: 7c422c53eaccd89a9c10ac725be4f76800589e735bda8d1133d709103dc57dbb
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kwhrjaqt

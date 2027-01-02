@@ -6,7 +6,9 @@ title: Grand Prix–Boston Event Information
 published: '2009-06-23'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: boston09
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/boston09&dcmp=ILC-MTGFPEV
     captured_at: '2013-10-19 21:06:15+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93boston-event-information-2009-06-23
+    lang_detected: en
+    capture_id: 629026
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93boston-event-information-2009-06-23
+    captured_at: '2021-05-02 23:34:36+00'
+    rule: drupal.div_author
 sources:
 - document_id: fewrg9w9
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/boston09&dcmp=ILC-MTGFPEV
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-10-19 21:06:15+00'
   capture_id: 3996521
   wayback_url: https://web.archive.org/web/20131019210615id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/boston09&dcmp=ILC-MTGFPEV
+  sha256: 4fc25cabad2810743fdf8df39fe42d494af1c5deff0908dfd251933383785ce9
 - document_id: fewrg9w9
   url: http://www.wizards.com/magic/magazine/Article.aspx?x=mtgcom/grandprix/boston09
   page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/grandprix/boston09
@@ -48,6 +58,15 @@ sources:
   captured_at: '2012-09-15 04:10:24+00'
   capture_id: 816210
   wayback_url: https://web.archive.org/web/20120915041024id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtgcom/grandprix/boston09
+- document_id: b7kq8y73
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93boston-event-information-2009-06-23
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93boston-event-information-2009-06-23
+  lang: en
+  template: drupal
+  captured_at: '2021-05-02 23:34:36+00'
+  capture_id: 629026
+  wayback_url: https://web.archive.org/web/20210502233436id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93boston-event-information-2009-06-23
+  sha256: a5eda0f5e78452cca000f1a9822bc33a254068c57adadb88d7f5e33218204f81
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fewrg9w9
@@ -130,7 +149,7 @@ The main tournament at Grand Prix–Boston is open to **Magic** players of all a
 *   Where necessary, the standings after the Swiss rounds will still be used to determine final order in the standings.
 
 **Judges**  
- The Head Judge for Grand Prix–Boston is Frank Wareman. If you wish to volunteer as a judge at Grand Prix–Boston, please contact Eric Shukan at eshukan1@rcn.com.
+ The Head Judge for Grand Prix–Boston is Frank Wareman. If you wish to volunteer as a judge at Grand Prix–Boston, please contact Eric Shukan at <a href="mailto:" data-archived-email="eshukan1@rcn.com">eshukan1@rcn.com</a>.
 
 **Notes**  
  
@@ -427,7 +446,7 @@ Within a three-block walk of the Hynes Convention Center are numerous parking ga
 ### Contact Information
 
 Rob Dougherty  
- Email: GrandPrixBoston@gmail.com  
+ Email: <a href="mailto:" data-archived-email="GrandPrixBoston@gmail.com">GrandPrixBoston@gmail.com</a>
  Telephone: 617-666-5799 (Your Move Games)
 
 **Venue Address** 

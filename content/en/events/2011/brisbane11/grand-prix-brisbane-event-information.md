@@ -6,7 +6,9 @@ title: Grand Prix Brisbane Event Information
 published: '2011-09-21'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: brisbane11
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/brisbane11
     captured_at: '2013-07-02 06:49:08+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-brisbane-event-information-2011-09-21
+    lang_detected: en
+    capture_id: 629416
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-brisbane-event-information-2011-09-21
+    captured_at: '2021-10-16 15:32:20+00'
+    rule: drupal.div_author
 sources:
 - document_id: 9vkeqpfq
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/brisbane11
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-02 06:49:08+00'
   capture_id: 4001622
   wayback_url: https://web.archive.org/web/20130702064908id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/brisbane11
+  sha256: ab0ace6a4efd660e95d3e09910ddfa57694e5b7c4369177e1126f5cf4a92c6df
 - document_id: 9vkeqpfq
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/brisbane11
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/event/grandprix/brisbane11
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-06-30 03:03:42+00'
   capture_id: 721663
   wayback_url: https://web.archive.org/web/20130630030342id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/brisbane11
+- document_id: kdw7aqrf
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-brisbane-event-information-2011-09-21
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-brisbane-event-information-2011-09-21
+  lang: en
+  template: drupal
+  captured_at: '2021-10-16 15:32:20+00'
+  capture_id: 629416
+  wayback_url: https://web.archive.org/web/20211016153220id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-brisbane-event-information-2011-09-21
+  sha256: d2f8a2fbd36d08e252649d51e3117fe0529f7af4af2c42de271745d9d7fd18ac
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9vkeqpfq

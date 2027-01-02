@@ -118,7 +118,7 @@ The first ruling I made at a Grand Prix is another one I'll never forget, and it
 
 ![](https://i.ormos.uk/d4/15/d41565a76897be4cb0b2958da51c9cfb9fdc9ff53cc16b5093ff5785ec807c10.jpg)*Raven Fox, level 2 judge in the United States*
 
-Being a Level 2 Judge was great. I kept a balance of judging Constructed events while battling whenever the format was Sealed Deck. I helped teach some of my friends about judging events, and we had an absolute blast working tournaments together. Eventually, I got to Head Judge my first PTQ and even got flown to Spain to judge [Pro Tour Valencia](/en/articles/event-coverage/undated/fortier-reigns-in-spain-2).
+Being a Level 2 Judge was great. I kept a balance of judging Constructed events while battling whenever the format was Sealed Deck. I helped teach some of my friends about judging events, and we had an absolute blast working tournaments together. Eventually, I got to Head Judge my first PTQ and even got flown to Spain to judge [Pro Tour Valencia](/en/events/2007/ptval07/fortier-reigns-in-spain).
 
 In 2006, I was brought down to Pro Tour Charleston to help run Public Events. Slated for a night shift on Friday, I jumped into the Sealed PTQ in the morning. Two rounds and two wins in, I had a great feeling about the day and told my boss I might not be able to work that night, as I was about to win that PTQ. Well, I was right, and this Level 2 Judge was bound for Japan! (where, in case you were wondering, I made Day Two, but was a win shy of qualifying for the next Pro Tour)
 

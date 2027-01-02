@@ -3,10 +3,12 @@ id: jyfv0mra
 kind: event
 lang: en
 title: Grand Prix Vienna Byes
-published: null
+published: '2004-08-24'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: vienna04
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=grandprix/vienna04/byes
     captured_at: '2005-12-20 05:21:34+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-vienna-byes-2004-08-24
+    lang_detected: en
+    capture_id: 632508
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-vienna-byes-2004-08-24
+    captured_at: '2022-08-14 21:44:20+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-vienna-byes-2004-08-24
+    lang_detected: en
+    capture_id: 632508
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-vienna-byes-2004-08-24
+    captured_at: '2022-08-14 21:44:20+00'
+    rule: drupal.div_author
 sources:
 - document_id: jyfv0mra
   url: http://www.wizards.com/default.asp?x=grandprix/vienna04/byes
@@ -33,6 +49,16 @@ sources:
   captured_at: '2005-12-20 05:21:34+00'
   capture_id: 1786600
   wayback_url: https://web.archive.org/web/20051220052134id_/http://www.wizards.com/default.asp?x=grandprix/vienna04/byes
+  sha256: 960766200aa0e7ba75831eb7419ec94f045fc95992fe1527a96b375b99d836f3
+- document_id: 7kxe6rmm
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-vienna-byes-2004-08-24
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-vienna-byes-2004-08-24
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 21:44:20+00'
+  capture_id: 632508
+  wayback_url: https://web.archive.org/web/20220814214420id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-vienna-byes-2004-08-24
+  sha256: 5d1faee3aac7eaf341f63e5604ace5210a16605e008edd63df411d20e7a9071b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jyfv0mra

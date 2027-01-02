@@ -518,7 +518,7 @@ A while back I began doing **Magic** design seminar for R&D. Since I was already
 
 It was Esper Week, and Blue got a chance to explain how Blue sees the world.
 
-**Week #361 (November 24, 2008) – "**[**80,000 Words (with Director Commentary)**](/en/articles/makingmagic/2008/11-24-80-000-words-with-directors-commentary-3)**"**
+**Week #361 (November 24, 2008) – "**[**80,000 Words (with Director Commentary)**](/en/articles/makingmagic/2008/11-24-80-000-words-with-directors-commentary)**"**
 
 ![](https://i.ormos.uk/68/ba/68ba1f447d155e17acb6565919ff5fbffe2322f2dc7aa71189adfe8178f080d2.jpg)![](https://i.ormos.uk/ea/ff/eaff8cd025312498bfdfeb219d1c1b6b8468531a94186a0e5a76f39d8682bb0d.jpg)
 
@@ -530,7 +530,7 @@ I had always wanted to do a column with director's commentary of a previous colu
 
 It was Jund Week, and Red finally got a chance to talk. Of all my shard columns, I especially like how this one turned out as Red is a very misunderstood color.
 
-**Week #363 (December 8, 2008) – "**[**80,000 Words (with Director Commentary), Part II**](/en/articles/makingmagic/2008/12-08-80-000-words-with-directors-commentary-part-ii-5)**"**
+**Week #363 (December 8, 2008) – "**[**80,000 Words (with Director Commentary), Part II**](/en/articles/makingmagic/2008/12-08-80-000-words-with-directors-commentary-part-ii)**"**
 
 ![](https://i.ormos.uk/68/ba/68ba1f447d155e17acb6565919ff5fbffe2322f2dc7aa71189adfe8178f080d2.jpg)![](https://i.ormos.uk/66/90/6690bcad210c353de938b45bd5e7adce3c7255097b9b32b6f94a2ecca36cd4ab.jpg)
 

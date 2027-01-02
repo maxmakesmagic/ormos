@@ -6,7 +6,9 @@ title: Grand Prix Gothenburg Event Information
 published: '2013-06-03'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gothenburg13
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/gothenburg13
     captured_at: '2013-10-08 05:07:06+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-gothenburg-event-information-2013-06-03
+    lang_detected: en
+    capture_id: 630895
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-gothenburg-event-information-2013-06-03
+    captured_at: '2022-05-21 04:04:41+00'
+    rule: drupal.div_author
 sources:
 - document_id: 2h7gjp94
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/gothenburg13
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-10-08 05:07:06+00'
   capture_id: 4001906
   wayback_url: https://web.archive.org/web/20131008050706id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/gothenburg13
+  sha256: 6e3f3d283ae63c84fe3e73c30399217ad36eb7e7720dfb6a839b16f32533f2ab
 - document_id: 2h7gjp94
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/gothenburg13
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/event/grandprix/gothenburg13
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-06-18 05:03:35+00'
   capture_id: 721706
   wayback_url: https://web.archive.org/web/20130618050335id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/gothenburg13
+- document_id: s8mwpnk1
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-gothenburg-event-information-2013-06-03
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-gothenburg-event-information-2013-06-03
+  lang: en
+  template: drupal
+  captured_at: '2022-05-21 04:04:41+00'
+  capture_id: 630895
+  wayback_url: https://web.archive.org/web/20220521040441id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-gothenburg-event-information-2013-06-03
+  sha256: fb1d941c580b0282c71d3ad078633ec5801e7fbbd4c8d96988852a838da8c941
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2h7gjp94

@@ -82,7 +82,7 @@ Your launch promo is Breaking & Entering, a new split card!
 
   
 
-The Buy-a-Box promo is for Render Silent, which you might have learned about listening to [this week's DailyMTGCast](/en/articles/uncategorised/2013/04-09-dailymtg-com-podcast-13).
+The Buy-a-Box promo is for Render Silent, which you might have learned about listening to [this week's DailyMTGCast](/en/articles/feature/2013/04-09-dailymtg-com-podcast-13).
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/0f/d0/0fd02c1d5c1578f3a5bad6a4fa8656ed39fc0dc53ef6f47c8fe1c0a03faad87e.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/0c/ee/0cee37f8df95aa1fd7f2d6b49ce078ba754f45ed898c3b6892197f0bb1af4b7f.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

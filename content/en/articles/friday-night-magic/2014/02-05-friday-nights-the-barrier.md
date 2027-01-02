@@ -48,6 +48,34 @@ sources:
   captured_at: '2022-07-04 02:08:50+00'
   capture_id: 698135
   wayback_url: https://web.archive.org/web/20220704020850id_/https://magic.wizards.com/en/articles/archive/friday-night-magic/friday-nights-barrier-2014-02-04
+  sha256: 45f35355e175eea97e807ab3876d05bc1d7871e31fcca49ca6ceae762e17db66
+- document_id: 5pea5eqj
+  url: https://magic.wizards.com/en/articles/archive/feature/friday-nights-barrier-2014-02-05
+  page_key: magic.wizards.com/en/articles/archive/feature/friday-nights-barrier-2014-02-05
+  lang: en
+  template: drupal
+  captured_at: '2021-10-20 18:12:11+00'
+  capture_id: 627682
+  wayback_url: https://web.archive.org/web/20211020181211id_/https://magic.wizards.com/en/articles/archive/feature/friday-nights-barrier-2014-02-05
+  sha256: 140d2e8f138e1489983ae8392925b183c169e9ba43df704f31659773b7e867d1
+- document_id: 6etv2tz5
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/285b
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/285b
+  lang: en
+  template: aspx
+  captured_at: '2014-02-05 13:23:41+00'
+  capture_id: 599449
+  wayback_url: https://web.archive.org/web/20140205132341id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/285b
+  sha256: 077dd1c5e1f349b6d5bc6ad061c24e5ac39c049fa84b3f0529dbdc7484f275e9
+- document_id: ahr0fvmf
+  url: https://magic.wizards.com/en/articles/archive/making-magic/friday-nights-barrier-2014-02-05
+  page_key: magic.wizards.com/en/articles/archive/making-magic/friday-nights-barrier-2014-02-05
+  lang: en
+  template: drupal
+  captured_at: '2022-09-28 20:14:19+00'
+  capture_id: 882565
+  wayback_url: https://web.archive.org/web/20220928201419id_/https://magic.wizards.com/en/articles/archive/making-magic/friday-nights-barrier-2014-02-05
+  sha256: 5a33779d44d4e39dcd419094236e802ac17392d78a191b4f262209d080284196
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5qvm0ar1

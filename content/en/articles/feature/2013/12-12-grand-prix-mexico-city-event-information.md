@@ -6,7 +6,9 @@ title: Grand Prix Mexico City Event Information
 published: '2013-12-12'
 column_slug: feature
 column: Feature
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -31,6 +33,13 @@ metadata_evidence:
     captured_at: '2022-07-03 11:53:08+00'
     rule: drupal.posted_in_link
     registry_match: registry.explicit
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-mexico-city-event-information-2013-12-12
+    lang_detected: en
+    capture_id: 631346
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-mexico-city-event-information-2013-12-12
+    captured_at: '2022-01-18 17:21:23+00'
+    rule: drupal.div_author
 sources:
 - document_id: d5pqsy5k
   url: https://magic.wizards.com/en/articles/archive/grand-prix-mexico-city-event-information-2013-12-12
@@ -40,6 +49,16 @@ sources:
   captured_at: '2022-07-03 11:53:08+00'
   capture_id: 701740
   wayback_url: https://web.archive.org/web/20220703115308id_/https://magic.wizards.com/en/articles/archive/grand-prix-mexico-city-event-information-2013-12-12
+  sha256: 52121fb141cada07cd8ed475039ee6248be59e32d4b548a88f7225bb21b89f3a
+- document_id: sbd34gy9
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-mexico-city-event-information-2013-12-12
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-mexico-city-event-information-2013-12-12
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 17:21:23+00'
+  capture_id: 631346
+  wayback_url: https://web.archive.org/web/20220118172123id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-mexico-city-event-information-2013-12-12
+  sha256: a70eb32afe83df5e15db87879314cf118e7124f7b5347fc1e43f6c93cbf3923b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: d5pqsy5k

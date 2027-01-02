@@ -33,6 +33,16 @@ sources:
   captured_at: '2013-05-11 11:24:25+00'
   capture_id: 4003147
   wayback_url: https://web.archive.org/web/20130511112425id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/rimini13
+  sha256: 2bb7c892e927b416dbd4440c19d306555f383ab7f5798b0648d9a5b9d2c480e4
+- document_id: crh0rsqh
+  url: https://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/rimini-13
+  page_key: wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/rimini-13
+  lang: en
+  template: aspx
+  captured_at: '2013-06-29 11:55:16+00'
+  capture_id: 4003141
+  wayback_url: https://web.archive.org/web/20130629115516id_/https://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/rimini-13
+  sha256: f1451758a32b65bf6333408cc2c38c519ba889de1e84d2d3b102c53b0bc92185
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 75s0xzab

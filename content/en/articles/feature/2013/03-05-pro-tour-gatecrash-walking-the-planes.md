@@ -52,6 +52,25 @@ sources:
   captured_at: '2013-06-30 11:54:11+00'
   capture_id: 594593
   wayback_url: https://web.archive.org/web/20130630115411id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/237
+  sha256: ef5c3a0e9cc35fa22608f3088e26ccd027ab5d402cff01fc5f8d76d57ebf318a
+- document_id: zgsxca3m
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/pro-tour-gatecrash-walking-planes-2013-03-04
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/pro-tour-gatecrash-walking-planes-2013-03-04
+  lang: en
+  template: drupal
+  captured_at: '2021-10-21 12:54:57+00'
+  capture_id: 280380
+  wayback_url: https://web.archive.org/web/20211021125457id_/https://magic.wizards.com/en/articles/archive/daily-deck/pro-tour-gatecrash-walking-planes-2013-03-04
+  sha256: 8948d74750020b82297639eafa169de8d64dad3e0666557f21f86edb56d2a0ef
+- document_id: 4t9byb47
+  url: https://magic.wizards.com/en/articles/archive/making-magic/pro-tour-gatecrash-walking-planes-2013-03-05
+  page_key: magic.wizards.com/en/articles/archive/making-magic/pro-tour-gatecrash-walking-planes-2013-03-05
+  lang: en
+  template: drupal
+  captured_at: '2022-09-30 19:49:40+00'
+  capture_id: 905707
+  wayback_url: https://web.archive.org/web/20220930194940id_/https://magic.wizards.com/en/articles/archive/making-magic/pro-tour-gatecrash-walking-planes-2013-03-05
+  sha256: e3dfb97f333eda852e23ec1188efb509070c21e4b078e7bed0dd76519739d3a4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jp1s1haw

@@ -1460,7 +1460,7 @@ So there you have the JSS Challenge Top 8 decklists. Don't dismiss them because 
 
 I was expecting to return to the Team Sealed Deck pool this week but decided to put it off for seven days leading into the opening weekend of the Team PTQ season—the opening of the season for me anyway with a PTQ on the 10th in Philadelphia. It is actually a pretty tough pool of cards to work with and with the Grand Prix I didn't have the time to really dwell on them they way I would like. 
 
-You can go back and look at the cards in [last week's column](/en/articles/swimmingwithsharks/2004/03-24-scanning-the-horizon-2). For those of you looking for more card pools to practice with, each Day One feature match from Grand Prix Columbus contains the Sealed Deck card pool—main deck and sideboard—for each player. If you combine the cards you will get the same thing you would get in a Team Sealed card pool that you can pore over with your friends for free construction practice.
+You can go back and look at the cards in [last week's column](/en/articles/learningcurve/2004/03-24-scanning-the-horizon). For those of you looking for more card pools to practice with, each Day One feature match from Grand Prix Columbus contains the Sealed Deck card pool—main deck and sideboard—for each player. If you combine the cards you will get the same thing you would get in a Team Sealed card pool that you can pore over with your friends for free construction practice.
 
 * * *
 

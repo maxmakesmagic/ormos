@@ -6,7 +6,9 @@ title: Grand Prix Miami Event Information
 published: '2013-06-17'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: miami13
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/miami13
     captured_at: '2013-06-23 20:18:56+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-miami-event-information-2013-06-17
+    lang_detected: en
+    capture_id: 631358
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-miami-event-information-2013-06-17
+    captured_at: '2022-01-20 16:18:38+00'
+    rule: drupal.div_author
 sources:
 - document_id: eb9dngdz
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/miami13
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-06-23 20:18:56+00'
   capture_id: 721787
   wayback_url: https://web.archive.org/web/20130623201856id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/miami13
+  sha256: 9446990ed56615ac4913004447f9820714c6a5c70a993d8a892ec4231ecd862c
 - document_id: eb9dngdz
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/miami13
   page_key: wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/miami13
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-06-11 20:44:04+00'
   capture_id: 4002568
   wayback_url: https://web.archive.org/web/20130611204404id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/miami13
+- document_id: 9sgj4jgp
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-miami-event-information-2013-06-17
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-miami-event-information-2013-06-17
+  lang: en
+  template: drupal
+  captured_at: '2022-01-20 16:18:38+00'
+  capture_id: 631358
+  wayback_url: https://web.archive.org/web/20220120161838id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-miami-event-information-2013-06-17
+  sha256: b1d93610e77977a150f71e943330843b1fcfb34f2d7f796ed4362957ad82b8e6
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: eb9dngdz

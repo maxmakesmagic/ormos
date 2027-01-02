@@ -178,7 +178,7 @@ Vipin Chackonal, 2-0
     [Day 1 Blog](https://web.archive.org/web/20210503173724/https://magic.wizards.com/en/articles/archive/event-coverage/day-1-coverage-grand-prix-richmond-2014-03-08)
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2014/01-15-grand-prix-richmond-event-information-2): Fact Sheet
+    [Info](/en/articles/feature/2014/01-15-grand-prix-richmond-event-information): Fact Sheet
 
 ## INFORMATION
 

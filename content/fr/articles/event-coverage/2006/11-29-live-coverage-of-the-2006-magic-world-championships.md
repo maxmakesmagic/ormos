@@ -194,7 +194,7 @@ Ryo Ogura, 3-2
 
     *by Event Coverage Staff*
 
-*   [Info](/en/articles/feature/2011/10-10-magic-weekend-san-francisco-and-2011-worlds-event-information): Fact Sheet
+*   [Info](/en/articles/event-coverage/2011/10-10-magic-weekend-san-francisco-and-2011-worlds-event-information): Fact Sheet
 
     *by Event Coverage Staff*
 

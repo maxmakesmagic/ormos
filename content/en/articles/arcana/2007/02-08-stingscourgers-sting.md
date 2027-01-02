@@ -49,6 +49,16 @@ sources:
   captured_at: '2008-05-03 18:37:57+00'
   capture_id: 1852439
   wayback_url: https://web.archive.org/web/20080503183757id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1266
+  sha256: ca6885a05dd7304c5a0a6ec3b86196bbee4a84d83501320e07f5d3948ecb50d0
+- document_id: ke38kcnq
+  url: https://magic.wizards.com/en/articles/archive/arcana/stingscourgers-sting-2007-02-08
+  page_key: magic.wizards.com/en/articles/archive/arcana/stingscourgers-sting-2007-02-08
+  lang: en
+  template: drupal
+  captured_at: '2021-12-06 21:35:51+00'
+  capture_id: 215404
+  wayback_url: https://web.archive.org/web/20211206213551id_/https://magic.wizards.com/en/articles/archive/arcana/stingscourgers-sting-2007-02-08
+  sha256: 0af72ca0e456ddd1d97260fbddf827e79e52d5905486e909f35e691ff1bac2e8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0q90d2na

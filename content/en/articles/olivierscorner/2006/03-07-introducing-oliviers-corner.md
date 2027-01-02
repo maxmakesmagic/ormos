@@ -6,10 +6,10 @@ title: Introducing Olivier's Corner
 published: '2006-03-07'
 column_slug: olivierscorner
 column: Olivier's Corner
-authors: []
+authors:
+- slug: wotc-europe-marketing-team-050973d3
+  name: WotC Europe Marketing Team
 detected_lang: en
-unresolved_authors:
-- WotC Europe Marketing Team
 metadata_evidence:
   title:
     page_key: wizards.com/default.asp?x=mtgcom/corner/1
@@ -26,12 +26,12 @@ metadata_evidence:
     captured_at: '2007-10-09 16:02:24+00'
     rule: classic.byline_date
   authors:
-    page_key: wizards.com/default.asp?x=mtgcom/corner/1
+    page_key: magic.wizards.com/en/articles/archive/feature/introducing-oliviers-corner-2006-03-07
     lang_detected: en
-    capture_id: 1334949
-    url: http://www.wizards.com/default.asp?x=mtgcom/corner/1&amp;
-    captured_at: '2007-10-09 16:02:24+00'
-    rule: classic.authorarchive_link
+    capture_id: 636352
+    url: https://magic.wizards.com/en/articles/archive/feature/introducing-oliviers-corner-2006-03-07
+    captured_at: '2021-10-18 08:41:39+00'
+    rule: drupal.div_author
   column:
     page_key: wizards.com/default.asp?x=mtgcom/corner/1
     lang_detected: en
@@ -49,6 +49,16 @@ sources:
   captured_at: '2007-10-09 16:02:24+00'
   capture_id: 1334949
   wayback_url: https://web.archive.org/web/20071009160224id_/http://www.wizards.com/default.asp?x=mtgcom/corner/1&amp;
+  sha256: ea17f7a3adba24f109c9be439ad4849cea140183464857062812b6699ab97318
+- document_id: 7406vpnj
+  url: https://magic.wizards.com/en/articles/archive/feature/introducing-oliviers-corner-2006-03-07
+  page_key: magic.wizards.com/en/articles/archive/feature/introducing-oliviers-corner-2006-03-07
+  lang: en
+  template: drupal
+  captured_at: '2021-10-18 08:41:39+00'
+  capture_id: 636352
+  wayback_url: https://web.archive.org/web/20211018084139id_/https://magic.wizards.com/en/articles/archive/feature/introducing-oliviers-corner-2006-03-07
+  sha256: 2635f1f6665a1a740dd2b3e651767a61db95dcffd447bbae517f141c88392728
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qbnd13ht

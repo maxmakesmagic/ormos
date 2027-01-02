@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-03-07 22:23:02+00'
   capture_id: 551913
   wayback_url: https://web.archive.org/web/20140307222302id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/video6
+  sha256: b0ba5cc031a820ddd822c58ec4698fec3201c4fc9d407fae647150b8add2f57a
+- document_id: c1wzzdc5
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-zoo-paulo-vitor-damo-da-rosa-2012-08-29-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-zoo-paulo-vitor-damo-da-rosa-2012-08-29-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 10:43:57+00'
+  capture_id: 596541
+  wayback_url: https://web.archive.org/web/20220526104357id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-zoo-paulo-vitor-damo-da-rosa-2012-08-29-0
+  sha256: 2c881a0b839557dfd09a4b0172b034bc0cfbfb1643fb94393fa36a748494b92a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: j1m2jvdj

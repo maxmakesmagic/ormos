@@ -6,7 +6,9 @@ title: GB National Qualifiers 2009
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=events/magic/regionals-gb&tablesort=5
     captured_at: '2012-11-11 04:20:50+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/gb-national-qualifiers-2009-2007-04-12
+    lang_detected: en
+    capture_id: 628386
+    url: https://magic.wizards.com/en/articles/archive/feature/gb-national-qualifiers-2009-2007-04-12
+    captured_at: '2021-10-15 21:25:41+00'
+    rule: drupal.div_author
 sources:
 - document_id: k9k7kgyb
   url: http://www.wizards.com/magic/tcg/events.aspx?x=events/magic/regionals-gb&tablesort=5
@@ -25,6 +34,16 @@ sources:
   captured_at: '2012-11-11 04:20:50+00'
   capture_id: 3997742
   wayback_url: https://web.archive.org/web/20121111042050id_/http://www.wizards.com/magic/tcg/events.aspx?x=events/magic/regionals-gb&tablesort=5
+  sha256: 0a5552da353b2c86ce677a14ed9fd26f05c591c57095458e552e7603fe6ed99e
+- document_id: 62wzxhke
+  url: https://magic.wizards.com/en/articles/archive/feature/gb-national-qualifiers-2009-2007-04-12
+  page_key: magic.wizards.com/en/articles/archive/feature/gb-national-qualifiers-2009-2007-04-12
+  lang: en
+  template: drupal
+  captured_at: '2021-10-15 21:25:41+00'
+  capture_id: 628386
+  wayback_url: https://web.archive.org/web/20211015212541id_/https://magic.wizards.com/en/articles/archive/feature/gb-national-qualifiers-2009-2007-04-12
+  sha256: 47fd819f82b90e49c45fa5a03f3a48c1754802a8ead4c1d6e88f7616d374b460
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: k9k7kgyb

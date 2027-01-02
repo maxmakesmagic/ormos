@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-07-06 15:28:24+00'
   capture_id: 543048
   wayback_url: https://web.archive.org/web/20130706152824id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/video13
+  sha256: 0f682a4c0effd39f1f31bb4c4c5f5177a8ddcec1bb1442142bf5309ea1e532fb
+- document_id: g72m1yg7
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-through-breach-antonio-fedon-2011-09-03
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-through-breach-antonio-fedon-2011-09-03
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 02:44:06+00'
+  capture_id: 594394
+  wayback_url: https://web.archive.org/web/20220526024406id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-through-breach-antonio-fedon-2011-09-03
+  sha256: 61edde35a5359a2b8d7801265b05a3394bfd55ddddffe99abdc2b0ec54a6aee8
+- document_id: 8kt5def4
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-through-breach-antonio-fedon-2011-09-03-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-through-breach-antonio-fedon-2011-09-03-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 07:40:13+00'
+  capture_id: 594396
+  wayback_url: https://web.archive.org/web/20220525074013id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-through-breach-antonio-fedon-2011-09-03-0
+  sha256: b25054bec3eefd1cb16c4ed1a655dd038a6b3658d910d2be1e7f2459aa5110d4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: b184e6zv

@@ -49,6 +49,16 @@ sources:
   captured_at: '2005-01-24 21:46:11+00'
   capture_id: 1930851
   wayback_url: https://web.archive.org/web/20050124214611id_/http://www.wizards.com/default.asp?x=mtgcom/daily/as4,0
+  sha256: 7e0cae996f38281c81a2fd3ec33abb3fbb97dd012a06d993ba27b9f023397f3b
+- document_id: ezceea77
+  url: https://magic.wizards.com/en/articles/archive/feature/sundering-titan-2004-03-03
+  page_key: magic.wizards.com/en/articles/archive/feature/sundering-titan-2004-03-03
+  lang: en
+  template: drupal
+  captured_at: '2022-10-05 09:16:53+00'
+  capture_id: 682702
+  wayback_url: https://web.archive.org/web/20221005091653id_/https://magic.wizards.com/en/articles/archive/feature/sundering-titan-2004-03-03
+  sha256: 3c97307c0665f87e84393ed1c728a58052b4ae6705e21068056e8e7005d28e13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: axp4xb7b

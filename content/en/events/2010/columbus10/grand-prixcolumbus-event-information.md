@@ -6,7 +6,9 @@ title: Grand Prix–Columbus Event Information
 published: '2010-04-13'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: columbus10
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/columbus10
     captured_at: '2013-07-30 18:04:09+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93columbus-event-information-2010-04-13
+    lang_detected: en
+    capture_id: 629038
+    url: http://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93columbus-event-information-2010-04-13
+    captured_at: '2017-07-19 23:10:10+00'
+    rule: drupal.div_author
 sources:
 - document_id: 9y27hkdr
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/columbus10
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-30 18:04:09+00'
   capture_id: 4001739
   wayback_url: https://web.archive.org/web/20130730180409id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/columbus10
+  sha256: 7926411a2ef2c0f6e6ef7b57f0d20a6a0be575fcd869a1495e54686a461bb729
 - document_id: 9y27hkdr
   url: http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/columbus10
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/event/grandprix/columbus10
@@ -48,6 +58,15 @@ sources:
   captured_at: '2011-01-11 10:50:49+00'
   capture_id: 721667
   wayback_url: https://web.archive.org/web/20110111105049id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/columbus10
+- document_id: 9757xr9n
+  url: http://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93columbus-event-information-2010-04-13
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93columbus-event-information-2010-04-13
+  lang: en
+  template: drupal
+  captured_at: '2017-07-19 23:10:10+00'
+  capture_id: 629038
+  wayback_url: https://web.archive.org/web/20170719231010id_/http://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93columbus-event-information-2010-04-13
+  sha256: 2e3a079e2772b93bff9d56c46d6b2c6d7c1b1ad548bbeaf6da1a72cb1846b4a6
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9y27hkdr

@@ -228,7 +228,7 @@ But there's more to draft than just an excuse to crack packs (a mighty fine reas
 *   Group Game Draft: four packs, four to six friends, a few hours of multiplayer fun
 *   Cube Draft: randomly assigned cards in packs, six to eight (or more) friends, endless fun after a lot of prep work
 
-And all of these can be played in an incredibly fun way: Rotisserie Draft. Kelly did a great job [covering all of the awesomeness](/en/articles/feature/2007/11-26-one-delicious-draft-2) that's involved in a Rotisserie Draft so I don't need to harp on it further. However this is another variation on drafting some of you may find fun: "Pick-Your-Packs" Draft. It works as you might expect: when sitting down for a draft you pick whatever packs you want instead of a more traditional series of packs.
+And all of these can be played in an incredibly fun way: Rotisserie Draft. Kelly did a great job [covering all of the awesomeness](/en/articles/feature/2007/11-26-one-delicious-draft) that's involved in a Rotisserie Draft so I don't need to harp on it further. However this is another variation on drafting some of you may find fun: "Pick-Your-Packs" Draft. It works as you might expect: when sitting down for a draft you pick whatever packs you want instead of a more traditional series of packs.
 
 ![](https://i.ormos.uk/b3/ef/b3ef95b272dab78368904de2ed3dd9907f8579e0190fe6a21da5dd9f7612f82d.jpg) 
 

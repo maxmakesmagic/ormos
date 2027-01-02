@@ -6,7 +6,9 @@ title: 2011 Netherlands National Championship
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/netherlands
     captured_at: '2013-06-15 21:02:50+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/2011-netherlands-national-championship-2009-04-27
+    lang_detected: en
+    capture_id: 600759
+    url: https://magic.wizards.com/en/articles/archive/feature/2011-netherlands-national-championship-2009-04-27
+    captured_at: '2022-05-17 02:28:05+00'
+    rule: drupal.div_author
 sources:
 - document_id: 5exre4mg
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/netherlands
@@ -25,6 +34,16 @@ sources:
   captured_at: '2013-06-15 21:02:50+00'
   capture_id: 4007417
   wayback_url: https://web.archive.org/web/20130615210250id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/netherlands
+  sha256: eca6498b9b1739524a41e5633c7c51c41a02d95df56241c1a004f305effe3126
+- document_id: 18m8s3gn
+  url: https://magic.wizards.com/en/articles/archive/feature/2011-netherlands-national-championship-2009-04-27
+  page_key: magic.wizards.com/en/articles/archive/feature/2011-netherlands-national-championship-2009-04-27
+  lang: en
+  template: drupal
+  captured_at: '2022-05-17 02:28:05+00'
+  capture_id: 600759
+  wayback_url: https://web.archive.org/web/20220517022805id_/https://magic.wizards.com/en/articles/archive/feature/2011-netherlands-national-championship-2009-04-27
+  sha256: d7aa734f0cd1f7948071c8e64028fdc4b2b3b0fc05b1d6fabc8a8017cbfd746f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5exre4mg

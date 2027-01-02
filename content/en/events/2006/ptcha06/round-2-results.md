@@ -3,7 +3,7 @@ id: gpf58fs3
 kind: event
 lang: en
 title: Round 2 Results
-published: null
+published: '2006-06-16'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/res2
     captured_at: '2014-01-03 00:19:08+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-2-results-2006-06-16
+    lang_detected: en
+    capture_id: 520039
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-2-results-2006-06-16
+    captured_at: '2022-05-25 04:19:40+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: gpf58fs3
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/res2
@@ -33,6 +40,16 @@ sources:
   captured_at: '2014-01-03 00:19:08+00'
   capture_id: 1093474
   wayback_url: https://web.archive.org/web/20140103001908id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/res2
+  sha256: 0bf8ea30b9a684a88ade23d5d227cfc4296d19fd2a8687ed5f0a74df2a83561a
+- document_id: y3441z2j
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-2-results-2006-06-16
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-2-results-2006-06-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 04:19:40+00'
+  capture_id: 520039
+  wayback_url: https://web.archive.org/web/20220525041940id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-2-results-2006-06-16
+  sha256: 532e1eebad0c34607d273f4969e3b67f22f4cf567b53aff1a8b9104f98aa92d0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gpf58fs3

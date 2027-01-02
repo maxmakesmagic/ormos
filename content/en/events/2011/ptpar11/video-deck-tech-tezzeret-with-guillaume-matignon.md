@@ -40,6 +40,33 @@ sources:
   captured_at: '2014-02-19 00:44:59+00'
   capture_id: 539204
   wayback_url: https://web.archive.org/web/20140219004459id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptpar11/videodecktech2
+  sha256: f665bd575fe3df22e73cbfd70e7199bf96774e632bd9f547068937057d02fe67
+- document_id: 9nzjr92g
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-tezzeret-guillaume-matignon-2011-02-09
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-tezzeret-guillaume-matignon-2011-02-09
+  lang: en
+  template: drupal
+  captured_at: '2022-07-06 04:01:19+00'
+  capture_id: 594376
+  wayback_url: https://web.archive.org/web/20220706040119id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-tezzeret-guillaume-matignon-2011-02-09
+  sha256: dd2c351a44bdb495826a2afd54607c6056bb0aa3876ed68845e407cab84a19e3
+- document_id: 9nzjr92g
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-tezzeret-guillaume-matignon-2011-02-10-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-tezzeret-guillaume-matignon-2011-02-10-0
+  lang: en
+  template: drupal
+  captured_at: '2015-09-11 10:58:24+00'
+  capture_id: 594382
+  wayback_url: https://web.archive.org/web/20150911105824id_/http://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-tezzeret-guillaume-matignon-2011-02-10-0
+- document_id: ag3v7309
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-tezzeret-guillaume-matignon-2011-02-10-1
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-tezzeret-guillaume-matignon-2011-02-10-1
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 03:58:45+00'
+  capture_id: 594386
+  wayback_url: https://web.archive.org/web/20220128035845id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-tezzeret-guillaume-matignon-2011-02-10-1
+  sha256: 6b28d22d7bd94620b1eafdb5518503ee7cf63d2a52eede3ccafeb693378f0a6c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xg3dbzx7

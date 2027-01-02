@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-08-11 21:04:04+00'
   capture_id: 3729837
   wayback_url: https://web.archive.org/web/20130811210404id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/video13
+  sha256: 8a69e4332ffd9bd14faedc3cdd4dc510e43ecf30824295aa8dd3c53908c87c2f
+- document_id: jw8qkrvr
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-selesnya-aggro-craig-wescoe-2013-05-18
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-selesnya-aggro-craig-wescoe-2013-05-18
+  lang: en
+  template: drupal
+  captured_at: '2021-10-18 20:23:03+00'
+  capture_id: 594285
+  wayback_url: https://web.archive.org/web/20211018202303id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-selesnya-aggro-craig-wescoe-2013-05-18
+  sha256: c0231879d38c46c815825477da9cc5009129c37218b745b1dc2fcdce7eedad5b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nbyd8ak9

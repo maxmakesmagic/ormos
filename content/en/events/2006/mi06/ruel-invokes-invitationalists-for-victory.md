@@ -33,6 +33,7 @@ sources:
   captured_at: '2013-06-28 21:14:17+00'
   capture_id: 927602
   wayback_url: https://web.archive.org/web/20130628211417id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/mi06/welcome&print=true
+  sha256: 9964b636ec7abba660bdd95ff38637ef90c571e36c57c288a2c4306c9805c2ac
 - document_id: abrhhcmm
   url: http://www.wizards.com/default.asp?x=mtgevent/mi06/welcome
   page_key: wizards.com/default.asp?x=mtgevent/mi06/welcome
@@ -41,6 +42,24 @@ sources:
   captured_at: '2008-05-14 15:59:12+00'
   capture_id: 2089913
   wayback_url: https://web.archive.org/web/20080514155912id_/http://www.wizards.com/default.asp?x=mtgevent/mi06/welcome
+- document_id: bn5b767w
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent_mi06_welcome
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgevent_mi06_welcome
+  lang: en
+  template: aspx
+  captured_at: '2009-06-04 08:12:25+00'
+  capture_id: 829405
+  wayback_url: https://web.archive.org/web/20090604081225id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent_mi06_welcome
+  sha256: 2d4589a4a2b53fe314baf2853e6dac50ad23400bcf3762f94abcd7d39be93576
+- document_id: j9y48gse
+  url: https://magic.wizards.com/en/events/coverage/mi06
+  page_key: magic.wizards.com/en/events/coverage/mi06
+  lang: en
+  template: drupal
+  captured_at: '2022-09-30 03:54:14+00'
+  capture_id: 1436020
+  wayback_url: https://web.archive.org/web/20220930035414id_/https://magic.wizards.com/en/events/coverage/mi06
+  sha256: eb57edbab5d45a10c40ebff0ee0342dfc35957564744dc754589c5f0b0ae2334
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: abrhhcmm
@@ -318,7 +337,7 @@ Removal is everywhere, and the decks divide into those backing it up with fast g
 
   
 
-*   **Friday, 2:21 p.m.: Let's Go to the Videotape!**
+*   **<span id="7"></span>Friday, 2:21 p.m.: Let's Go to the Videotape!**
 
     *by Mike Turian*
 

@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 02:02:46+00'
   capture_id: 548415
   wayback_url: https://web.archive.org/web/20130702020246id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsj10/videodraft1
+  sha256: 8fa78fa10445be65aa889955d8ebdd0e33b3e81f0fd74b953aa7988c0b65abfd
+- document_id: y05sphcf
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-six-picks-brian-kibler-2010-05-28
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-six-picks-brian-kibler-2010-05-28
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 03:58:07+00'
+  capture_id: 596690
+  wayback_url: https://web.archive.org/web/20220128035807id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-six-picks-brian-kibler-2010-05-28
+  sha256: 2ae2bd4f8b384ba1ec6744ca7f1d216afedbf034690cc42b85f35128e9637172
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pwr8j45c

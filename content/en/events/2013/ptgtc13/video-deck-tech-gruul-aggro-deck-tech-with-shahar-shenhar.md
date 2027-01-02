@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-05-20 07:05:32+00'
   capture_id: 532171
   wayback_url: https://web.archive.org/web/20140520070532id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/video12
+  sha256: 501b778a7c8563749f50b092ba8ccfc081eeb1415c190bd03dd08ce0081f3035
+- document_id: nwfmvanc
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-gruul-aggro-deck-tech-shahar-shenhar-2013-02-16
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-gruul-aggro-deck-tech-shahar-shenhar-2013-02-16
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 03:28:11+00'
+  capture_id: 594012
+  wayback_url: https://web.archive.org/web/20220125032811id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-gruul-aggro-deck-tech-shahar-shenhar-2013-02-16
+  sha256: 30295dd6983018f847d8464c1b3164a7f87ff335d1a1f34349ce10abe2d43cbf
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: sxny7bmf

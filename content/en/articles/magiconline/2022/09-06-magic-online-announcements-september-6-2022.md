@@ -118,7 +118,7 @@ Please note that this league will only be available for the first two weeks of *
 
 The new set's two Commander Decks—Painbow and Legends' Legacy—join the *Magic Online* store starting Thursday at 10 a.m. PT (17:00 UTC). Painbow is a five-color deck led by Jared Carthalion, while Legends' Legacy is a red-white-black legendaries-matter deck led by Dihada, Binder of Wills. Each deck is $29.99 plus applicable taxes.
 
-Check out the [decklists and preview content for the *Dominaria United* Commander decks](/en/articles/feature/2022/08-19-dominaria-united-commander-decklists-2).
+Check out the [decklists and preview content for the *Dominaria United* Commander decks](/en/articles/feature/2022/08-19-dominaria-united-commander-decklists).
 
 * * *
 

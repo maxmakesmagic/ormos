@@ -3,7 +3,7 @@ id: 622xvxj1
 kind: event
 lang: en
 title: Grand Prix - Brussels
-published: null
+published: '2004-03-04'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=grandprix/brussels04/facts&lt
     captured_at: '2004-10-26 22:21:15+00'
     rule: url.event_code
+  published:
+    page_key: wizards.com/magic/magazine/article.aspx?x=grandprix/brussels04/facts
+    lang_detected: en
+    capture_id: 314239
+    url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/brussels04/facts
+    captured_at: '2013-06-30 08:51:08+00'
+    rule: aspx.byline_date
 sources:
 - document_id: 622xvxj1
   url: http://www.wizards.com/default.asp?x=grandprix/brussels04/facts&lt
@@ -33,6 +40,33 @@ sources:
   captured_at: '2004-10-26 22:21:15+00'
   capture_id: 1380135
   wayback_url: https://web.archive.org/web/20041026222115id_/http://www.wizards.com/default.asp?x=grandprix/brussels04/facts&lt
+  sha256: 1404e00e7ff6a36dc6eaacdc67048fe6cb192113d55505c0f5a6dafc26d5f4f3
+- document_id: q4wq6ky7
+  url: http://www.wizards.com/default.asp?x=grandprix/brussels04/facts&quot
+  page_key: wizards.com/default.asp?quot&x=grandprix/brussels04/facts
+  lang: en
+  template: classic_asp
+  captured_at: '2004-10-29 06:38:40+00'
+  capture_id: 1432678
+  wayback_url: https://web.archive.org/web/20041029063840id_/http://www.wizards.com/default.asp?x=grandprix/brussels04/facts&quot
+  sha256: 1404e00e7ff6a36dc6eaacdc67048fe6cb192113d55505c0f5a6dafc26d5f4f3
+- document_id: v78hjsyz
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/brussels04/facts
+  page_key: wizards.com/magic/magazine/article.aspx?x=grandprix/brussels04/facts
+  lang: en
+  template: aspx
+  captured_at: '2013-06-30 08:51:08+00'
+  capture_id: 314239
+  wayback_url: https://web.archive.org/web/20130630085108id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/brussels04/facts
+  sha256: 8b760abdeed059234f978d2cd7aac5528c2e8bee80d5bf59aa21b1d2f222808f
+- document_id: v78hjsyz
+  url: http://www.wizards.com/default.asp?x=grandprix/brussels04/facts
+  page_key: wizards.com/default.asp?x=grandprix/brussels04/facts
+  lang: en
+  template: classic_asp
+  captured_at: '2005-09-02 15:09:22+00'
+  capture_id: 1784566
+  wayback_url: https://web.archive.org/web/20050902150922id_/http://www.wizards.com/default.asp?x=grandprix/brussels04/facts
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 622xvxj1

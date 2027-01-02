@@ -6,7 +6,9 @@ title: 'Video Deck Tech: Infect Combo with Martin Juza'
 published: '2011-09-03'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: rich-hagon-a21ed988
+  name: Rich Hagon
 event_code: ptphi11
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/video7
     captured_at: '2013-07-03 09:44:17+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/video/video-deck-tech-infect-combo-martin-juza-2011-09-03
+    lang_detected: en
+    capture_id: 1228333
+    url: https://magic.wizards.com/en/articles/archive/video/video-deck-tech-infect-combo-martin-juza-2011-09-03
+    captured_at: '2021-05-03 18:11:43+00'
+    rule: drupal.div_author
 sources:
 - document_id: ay1g7rc4
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/video7
@@ -40,6 +49,25 @@ sources:
   captured_at: '2013-07-03 09:44:17+00'
   capture_id: 544552
   wayback_url: https://web.archive.org/web/20130703094417id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/video7
+  sha256: ad97e218a64e97a7a726a23afc2c0f4491e240ddef07ef41fd672383122b5d48
+- document_id: 4xega4te
+  url: https://magic.wizards.com/en/articles/archive/video/video-deck-tech-infect-combo-martin-juza-2011-09-03
+  page_key: magic.wizards.com/en/articles/archive/video/video-deck-tech-infect-combo-martin-juza-2011-09-03
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 18:11:43+00'
+  capture_id: 1228333
+  wayback_url: https://web.archive.org/web/20210503181143id_/https://magic.wizards.com/en/articles/archive/video/video-deck-tech-infect-combo-martin-juza-2011-09-03
+  sha256: a5b019f806dd98db1d9cbb123737ea097cb208a5d142083f1f4c524458289867
+- document_id: zcrtam1q
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-infect-combo-martin-juza-2011-09-03
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-infect-combo-martin-juza-2011-09-03
+  lang: en
+  template: drupal
+  captured_at: '2022-05-21 07:12:23+00'
+  capture_id: 594019
+  wayback_url: https://web.archive.org/web/20220521071223id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-infect-combo-martin-juza-2011-09-03
+  sha256: c8538d2d598091936154525f1dec401480a790190cebf23a73f8fc471962065b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ay1g7rc4

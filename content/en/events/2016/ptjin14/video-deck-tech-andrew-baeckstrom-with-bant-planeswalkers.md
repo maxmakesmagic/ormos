@@ -6,7 +6,9 @@ title: 'Video Deck Tech: Andrew Baeckstrom with Bant Planeswalkers'
 published: '2014-05-17'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: briandavidmarshall
+  name: Brian David-Marshall
 event_code: ptjin14
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/ptjin14/video-deck-tech-andrew-baeckstrom-bant-planeswalkers-2014-05-17
     captured_at: '2022-05-28 22:21:23+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/video-deck-tech-andrew-baeckstrom-bant-planeswalkers-2014-05-17
+    lang_detected: en
+    capture_id: 1226829
+    url: https://magic.wizards.com/en/articles/archive/video-deck-tech-andrew-baeckstrom-bant-planeswalkers-2014-05-17
+    captured_at: '2022-01-19 08:52:19+00'
+    rule: drupal.div_author
 sources:
 - document_id: h9zawnh5
   url: https://magic.wizards.com/en/events/coverage/ptjin14/video-deck-tech-andrew-baeckstrom-bant-planeswalkers-2014-05-17
@@ -40,6 +49,16 @@ sources:
   captured_at: '2022-05-28 22:21:23+00'
   capture_id: 1473491
   wayback_url: https://web.archive.org/web/20220528222123id_/https://magic.wizards.com/en/events/coverage/ptjin14/video-deck-tech-andrew-baeckstrom-bant-planeswalkers-2014-05-17
+  sha256: 5d02ea1c390e0d33b5e70c33ebc84e0b1e208cb87aff98b1d2b14f915a9240cf
+- document_id: qmc8dba2
+  url: https://magic.wizards.com/en/articles/archive/video-deck-tech-andrew-baeckstrom-bant-planeswalkers-2014-05-17
+  page_key: magic.wizards.com/en/articles/archive/video-deck-tech-andrew-baeckstrom-bant-planeswalkers-2014-05-17
+  lang: en
+  template: drupal
+  captured_at: '2022-01-19 08:52:19+00'
+  capture_id: 1226829
+  wayback_url: https://web.archive.org/web/20220119085219id_/https://magic.wizards.com/en/articles/archive/video-deck-tech-andrew-baeckstrom-bant-planeswalkers-2014-05-17
+  sha256: 7e64aef45fd61930103f03c491dcedd93c468b7e2e6bbeb5c7a5af373dd28c97
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: h9zawnh5

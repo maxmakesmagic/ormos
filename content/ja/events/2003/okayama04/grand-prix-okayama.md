@@ -8,7 +8,7 @@ column_slug: null
 column: null
 authors: []
 event_code: okayama04
-translation_of: qbqmadc4
+translation_of: nxdha86r
 detected_lang: ja
 metadata_evidence:
   title:
@@ -48,7 +48,7 @@ render_recovery: []
 **マジック：ザ・ギャザリング プロツアー・神戸予選  
  2004 年 1 月 24-25 日**
 
-[English Fact Sheet](/en/events/2003/okayama04/grand-prix-okayama-2)  
+[English Fact Sheet](/en/events/2003/okayama04/grand-prix-okayama)
 [グランプリ岡山トライアル日程](/ja/events/2003/okayama04/grand-prix-okayama-trial-schedule)
 
 **マジック：ザ・ギャザリング**のグランプリ・トーナメント・シリーズは、プロツアーへの招待権と多額の賞金が獲得できる、国際的で大規模な予選大会です。

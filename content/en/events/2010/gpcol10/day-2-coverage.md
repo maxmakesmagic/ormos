@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-07-01 06:12:16+00'
   capture_id: 416976
   wayback_url: https://web.archive.org/web/20130701061216id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpcol10/day2
+  sha256: 42b69b6a846f1d3436f9f32fd26e3ba4043e33889d4a168358a0f545b0c7bad5
+- document_id: v8qwmk56
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/day-2-coverage-2010-08-01
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/day-2-coverage-2010-08-01
+  lang: en
+  template: drupal
+  captured_at: '2021-12-08 19:03:33+00'
+  capture_id: 340319
+  wayback_url: https://web.archive.org/web/20211208190333id_/https://magic.wizards.com/en/articles/archive/event-coverage/day-2-coverage-2010-08-01
+  sha256: 18efb1f156d583e2655d7889c0b49841c237bb4209215bf34b3f2f3f78f27537
+- document_id: t6ys2dmt
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/day-2-coverage-2010-08-01-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/day-2-coverage-2010-08-01-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-22 17:58:30+00'
+  capture_id: 340321
+  wayback_url: https://web.archive.org/web/20220122175830id_/https://magic.wizards.com/en/articles/archive/event-coverage/day-2-coverage-2010-08-01-0
+  sha256: 449a662213828edf5241c019c2c71708db30a7add61978f43c61073b6efb9dbd
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5bd1pb0s

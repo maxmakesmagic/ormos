@@ -167,15 +167,15 @@ Matt Sperling, 2-1
 
 *   *by Event Coverage Staff*
 
-    [Day 2](/en/articles/event-coverage/2009/11-14-grand-prix-minneapolis-day-2-coverage): Catch up with coverage of GP Minneapolis Day 2!  
+    [Day 2](/en/events/2009/gpmin09/grand-prix-minneapolis-day-2-coverage): Catch up with coverage of GP Minneapolis Day 2!
 
 *   *by Event Coverage Staff*
 
-    [Day 1](/en/articles/event-coverage/2009/11-14-grand-prix-minneapolis-day-1-coverage): Catch up with coverage of GP Minneapolis Day 1!  
+    [Day 1](/en/events/2009/gpmin09/grand-prix-minneapolis-day-1-coverage): Catch up with coverage of GP Minneapolis Day 1!
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2009/09-21-grand-prixminneapolis-event-information): Fact Sheet
+    [Info](/en/events/2009/minneapolis09/grand-prixminneapolis-event-information): Fact Sheet
 
 ## INFORMATION
 

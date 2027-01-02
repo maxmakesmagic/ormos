@@ -69,7 +69,7 @@ render_recovery: []
 *   [**Tournament Schedule (PDF)**](https://media.ormos.uk/3c/c1/3cc18312bd43d0b66b4a69d51e891ac01296552bab234864238add2733e53c46.pdf)
 
 *   [**Format & Schedule**](https://web.archive.org/web/20070315000000/https://magic.wizards.com/en/articles/archive/feature/events/nationals/gb)
-*   [**Qualifier Fact Sheet**](/en/articles/feature/2007/04-12-gb-national-qualifiers-2009)
+*   [**Qualifier Fact Sheet**](/en/articles/event-coverage/undated/gb-national-qualifiers-2009)
 *   [**Qualifier Locations**](/en/articles/feature/2008/03-27-2008-national-qualifier-locations)
 *   [**Invitation List**](/en/articles/feature/2007/05-31-2008-great-british-national-championshipinvitation-list)
 *   [**Coverage**](https://web.archive.org/web/20070315000000/https://magic.wizards.com/en/events/coverage/2008-great-britain-national-championship)

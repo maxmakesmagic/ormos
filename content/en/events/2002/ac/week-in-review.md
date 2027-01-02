@@ -57,7 +57,7 @@ Summary of the week's interesting events plus looks at upcoming events, trivia, 
 *   [January 17-23, 2002](/en/articles/event-coverage/undated/week-in-review-january-17-23-2002)
 *   [January 10-17, 2002](/en/articles/event-coverage/undated/week-in-review-january-10-17-2002)
 *   [January 2-9, 2002](/en/articles/event-coverage/undated/week-in-review-january-2-9)
-*   [End of 2001](/en/articles/event-coverage/undated/week-in-review-end-of-2001)
+*   [End of 2001](/en/articles/event-coverage/2002/01-02-week-in-review-end-of-2001)
 *   [November 30-December 5, 2001](/en/articles/event-coverage/undated/week-in-review-november-30-december-5)
 *   [November 23-29, 2001](https://web.archive.org/web/20021212135855/http://www.wizards.com/sideboard/article.asp?x=sb20011130b)
 *   [November 15-22, 2001](https://web.archive.org/web/20021212135855/http://www.wizards.com/sideboard/article.asp?x=sb20011127a)

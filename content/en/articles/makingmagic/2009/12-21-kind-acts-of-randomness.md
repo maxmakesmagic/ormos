@@ -51,6 +51,7 @@ sources:
   captured_at: '2024-05-18 04:03:33+00'
   capture_id: 222436
   wayback_url: https://web.archive.org/web/20240518040333id_/https://magic.wizards.com/en/news/making-magic/kind-acts-randomness-2009-12-14
+  sha256: 2f4427d30efedbe550ed700e43ff5901049c6e4c5f5603a107b7eac7590d3a12
 - document_id: bqnyhvxg
   url: https://magic.wizards.com/en/news/making-magic/kind-acts-randomness-2009-12-21
   page_key: magic.wizards.com/en/news/making-magic/kind-acts-randomness-2009-12-21
@@ -83,6 +84,15 @@ sources:
   captured_at: '2013-07-01 14:32:51+00'
   capture_id: 653575
   wayback_url: https://web.archive.org/web/20130701143251id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/mm/70
+- document_id: jny1gw01
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/70&page=2
+  page_key: wizards.com/magic/magazine/article.aspx?page=2&x=mtg/daily/mm/70
+  lang: en
+  template: aspx
+  captured_at: '2009-12-27 06:20:58+00'
+  capture_id: 173535
+  wayback_url: https://web.archive.org/web/20091227062058id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/70&page=2
+  sha256: abe36df8c994fc1757e933d17212a621a3b86eaea9787bc86cccaa2ebfb3628d
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: bqnyhvxg
@@ -150,7 +160,7 @@ Anyway, in the book, Jesse Schell defines numerous game design–related terms. 
 
 The answer is the unknown. Surprises are things that are unexpected. Curiosity is a desire to learn about things you don't know about. Problem-solving is finding solutions that you are unaware of when you begin. At its crux, gaming is about discovery of the unknown. As luck would have it, **Magic** is all about discovery of the unknown. How does this all tie back into randomness? Because games at every level from the macro to the micro need to have some unknown built into them.
 
-But wait, not every game has randomness in it. How about a game like chess? That's an excellent question and brings up a cool aside I'm more than happy to talk about, but that aside is a bit tangential to today's topic, so here's what I'm going to do. I'm going to put that aside in its own mini-article, which you can find [here](/en/articles/makingmagic/2009/12-21-kind-acts-of-randomness-3). If you're interested take a peek. If not, you don't need to read it to get the crux of today's column.
+But wait, not every game has randomness in it. How about a game like chess? That's an excellent question and brings up a cool aside I'm more than happy to talk about, but that aside is a bit tangential to today's topic, so here's what I'm going to do. I'm going to put that aside in its own mini-article, which you can find [here](#chess). If you're interested take a peek. If not, you don't need to read it to get the crux of today's column.
 
 ### Flip of the Coin
 
@@ -328,7 +338,7 @@ Join me next week when we finally get to hear from hybrid.
 
 Until then, may you enjoy responding to the random events of your own life.
 
-### Randomness In Chess
+### <span id="chess"></span>Randomness In Chess
 
 Back in the day, Richard Garfield set up a folder for R&D to argue about game-related theory, and "Does chess have randomness?" was a popular topic. Since it seemed to apply to today's column but is slightly off-topic, I decided to write a short little extra section for those that are interested.
 

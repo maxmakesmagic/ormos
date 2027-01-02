@@ -137,7 +137,7 @@ render_recovery: []
 
 **A:** From **Matt Place**, **Magic** R&D:
 
-"'Timmy, Johnny, Spike' are terms we use here in R&D to describe the different types of **Magic** players. To find out what each name means (and which one you are!), click on this link: '[Timmy, Johnny, and Spike](/en/articles/makingmagic/2002/03-11-timmy-johnny-and-spike-3)'"  
+"'Timmy, Johnny, Spike' are terms we use here in R&D to describe the different types of **Magic** players. To find out what each name means (and which one you are!), click on this link: '[Timmy, Johnny, and Spike](/en/articles/makingmagic/2002/03-11-timmy-johnny-and-spike)'"
 
 ### December 26, 2005
 
@@ -147,7 +147,7 @@ render_recovery: []
 
 **A:** From **Scott Johns**, **magicthegathering.com** Content Manager:
 
-"It's a rare occurrence Andrew, but when it does happen there are normally three possible explanations. Most often, it's because that particular question is getting asked so much at Ask Wizards that it's worth reprinting every once in a great while. For example, we get asked about the different corners on Alpha and Beta cards on almost a daily basis. An answer by Richard Garfield was posted back on [September 25, 2002](/en/articles/feature/2002/09-02-ask-wizards-september-2002). Because we were getting the question so often I felt it was reasonable to repeat the answer on [July 19th, 2005](/en/articles/askwizards/2005/07-01-ask-wizards-july-2005), nearly three years later.
+"It's a rare occurrence Andrew, but when it does happen there are normally three possible explanations. Most often, it's because that particular question is getting asked so much at Ask Wizards that it's worth reprinting every once in a great while. For example, we get asked about the different corners on Alpha and Beta cards on almost a daily basis. An answer by Richard Garfield was posted back on [September 25, 2002](/en/articles/askwizards/2002/09-02-ask-wizards-september-2002). Because we were getting the question so often I felt it was reasonable to repeat the answer on [July 19th, 2005](/en/articles/askwizards/2005/07-01-ask-wizards-july-2005), nearly three years later.
 
 Another possibility is that it's around the end of the calendar year. **Magicthegathering.com** closes down for the last two weeks of each December to give everyone a break around the holidays, but we run 'best of' content each weekday on the site during that time. So any time you visit the site during that period it's likely that all the daily Ask Wizards you see were run sometime previously that year.
 

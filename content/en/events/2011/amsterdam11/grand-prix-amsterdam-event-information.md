@@ -6,7 +6,9 @@ title: Grand Prix Amsterdam Event Information
 published: '2011-07-06'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: amsterdam11
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/amsterdam11
     captured_at: '2013-07-06 02:55:20+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-amsterdam-event-information-2011-07-06
+    lang_detected: en
+    capture_id: 629203
+    url: http://magic.wizards.com/en/articles/archive/feature/grand-prix-amsterdam-event-information-2011-07-06
+    captured_at: '2017-03-02 10:56:25+00'
+    rule: drupal.div_author
 sources:
 - document_id: 7aj13vkm
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/amsterdam11
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-06 02:55:20+00'
   capture_id: 4001210
   wayback_url: https://web.archive.org/web/20130706025520id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/amsterdam11
+  sha256: 902efca9baee1cd3c6b8b45b9dd8f271b906d35a15dc31f50d8a0f24b9ad0664
 - document_id: 7aj13vkm
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/amsterdam11
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/event/grandprix/amsterdam11
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-06-30 09:10:43+00'
   capture_id: 721589
   wayback_url: https://web.archive.org/web/20130630091043id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/amsterdam11
+- document_id: x9knze5b
+  url: http://magic.wizards.com/en/articles/archive/feature/grand-prix-amsterdam-event-information-2011-07-06
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-amsterdam-event-information-2011-07-06
+  lang: en
+  template: drupal
+  captured_at: '2017-03-02 10:56:25+00'
+  capture_id: 629203
+  wayback_url: https://web.archive.org/web/20170302105625id_/http://magic.wizards.com/en/articles/archive/feature/grand-prix-amsterdam-event-information-2011-07-06
+  sha256: c38efa6c93c782e1269fbb6b56da2e985563a55cb5b38d7a445d2500e4810d5b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7aj13vkm

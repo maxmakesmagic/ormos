@@ -6,7 +6,9 @@ title: Grand Prix Kuala Lumpur Event Information
 published: '2013-12-07'
 column_slug: feature
 column: Feature
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -31,6 +33,13 @@ metadata_evidence:
     captured_at: '2022-07-02 05:55:51+00'
     rule: drupal.posted_in_link
     registry_match: registry.explicit
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-kuala-lumpur-event-information-2013-12-07
+    lang_detected: en
+    capture_id: 631024
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-kuala-lumpur-event-information-2013-12-07
+    captured_at: '2022-09-29 07:23:51+00'
+    rule: drupal.div_author
 sources:
 - document_id: 01vazc96
   url: https://magic.wizards.com/en/articles/archive/grand-prix-kuala-lumpur-event-information-2013-12-07
@@ -40,6 +49,16 @@ sources:
   captured_at: '2022-07-02 05:55:51+00'
   capture_id: 700648
   wayback_url: https://web.archive.org/web/20220702055551id_/https://magic.wizards.com/en/articles/archive/grand-prix-kuala-lumpur-event-information-2013-12-07
+  sha256: 097ceea86f4d98a0bb77d45d31c8edf7e6edcbaa664f3d9afd23b5fa14d47e60
+- document_id: qver5a9f
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-kuala-lumpur-event-information-2013-12-07
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-kuala-lumpur-event-information-2013-12-07
+  lang: en
+  template: drupal
+  captured_at: '2022-09-29 07:23:51+00'
+  capture_id: 631024
+  wayback_url: https://web.archive.org/web/20220929072351id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-kuala-lumpur-event-information-2013-12-07
+  sha256: 32af8c1506f794cae30c73655d1cc6934936840219e685c641d1024c6a37efd8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 01vazc96

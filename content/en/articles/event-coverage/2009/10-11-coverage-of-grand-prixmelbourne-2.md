@@ -132,7 +132,7 @@ render_recovery:
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2009/07-24-grand-prixmelbourne-event-information): Fact Sheet
+    [Info](/en/events/2009/melbourne09/grand-prixmelbourne-event-information): Fact Sheet
 
 ## Saturday, October 10: 9:34a.m. – Round 1: Photo Feature
 

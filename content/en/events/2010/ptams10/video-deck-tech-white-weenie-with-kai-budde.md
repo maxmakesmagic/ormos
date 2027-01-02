@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-02-19 23:03:23+00'
   capture_id: 516589
   wayback_url: https://web.archive.org/web/20140219230323id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptams10/videodecktech1
+  sha256: e327f0100f35cb09ba2f8e335d89ab7003c70f583ce6b6638e2f3282f06c3595
+- document_id: hdtc5n53
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-white-weenie-kai-budde-2010-09-03
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-white-weenie-kai-budde-2010-09-03
+  lang: en
+  template: drupal
+  captured_at: '2022-09-27 23:54:24+00'
+  capture_id: 596507
+  wayback_url: https://web.archive.org/web/20220927235424id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-white-weenie-kai-budde-2010-09-03
+  sha256: 4614f7b12487221e09f3ea83873add0b8a4b45c2f4e9a74ca2afb269cfdeadda
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wetshzks

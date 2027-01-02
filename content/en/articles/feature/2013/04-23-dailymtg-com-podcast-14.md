@@ -49,6 +49,16 @@ sources:
   captured_at: '2022-01-23 08:33:17+00'
   capture_id: 616917
   wayback_url: https://web.archive.org/web/20220123083317id_/https://magic.wizards.com/en/articles/archive/feature/dailymtgcom-podcast-14-2013-04-23
+  sha256: 18aa628e6682439073f7ef51d1bc91c0d1050392cb5349bc88f440d730319245
+- document_id: d6zkws53
+  url: https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/activity/1217&print=true
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1217
+  lang: en
+  template: aspx
+  captured_at: '2013-07-02 16:36:08+00'
+  capture_id: 184578
+  wayback_url: https://web.archive.org/web/20130702163608id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/activity/1217&print=true
+  sha256: 0c6ceea8a63d2e3268bb57531848eca5f01823231b4e8e8681b46ebb9aa5802d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wv266h2m

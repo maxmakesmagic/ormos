@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-06 05:45:32+00'
   capture_id: 569492
   wayback_url: https://web.archive.org/web/20130706054532id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/video20
+  sha256: 4379fac3aebd3fbfe93a47b4911bdf976e572a45eb222e294eea6c04bd43fcb4
+- document_id: 1nrr6r3x
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-highlander-blue-white-combo-control-frank-karsten
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-highlander-blue-white-combo-control-frank-karsten
+  lang: en
+  template: drupal
+  captured_at: '2021-09-29 01:41:00+00'
+  capture_id: 594014
+  wayback_url: https://web.archive.org/web/20210929014100id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-highlander-blue-white-combo-control-frank-karsten
+  sha256: a9cf3af7f4cff7bec34a3d00936d1156e79701d0ff3ac886c96b4f3ffe3c1158
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 87xrb2aa

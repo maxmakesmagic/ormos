@@ -6,7 +6,9 @@ title: 2011 Greece National Championship
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/greece
     captured_at: '2013-06-15 21:29:13+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/2011-greece-national-championship-2009-06-22
+    lang_detected: en
+    capture_id: 600723
+    url: https://magic.wizards.com/en/articles/archive/feature/2011-greece-national-championship-2009-06-22
+    captured_at: '2021-10-28 00:16:27+00'
+    rule: drupal.div_author
 sources:
 - document_id: fbn55evk
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/greece
@@ -25,6 +34,16 @@ sources:
   captured_at: '2013-06-15 21:29:13+00'
   capture_id: 4006932
   wayback_url: https://web.archive.org/web/20130615212913id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/greece
+  sha256: 677e29f99dc750acd40135a4308e4f232e290517d8b4ecf5dfb414bef2336183
+- document_id: 80r1j0mh
+  url: https://magic.wizards.com/en/articles/archive/feature/2011-greece-national-championship-2009-06-22
+  page_key: magic.wizards.com/en/articles/archive/feature/2011-greece-national-championship-2009-06-22
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 00:16:27+00'
+  capture_id: 600723
+  wayback_url: https://web.archive.org/web/20211028001627id_/https://magic.wizards.com/en/articles/archive/feature/2011-greece-national-championship-2009-06-22
+  sha256: f505545f4fd14009b614557f465fb6fadd9f3b6c53e44c9f930f09ada0547c01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fbn55evk

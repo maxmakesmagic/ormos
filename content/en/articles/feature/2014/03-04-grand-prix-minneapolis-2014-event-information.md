@@ -6,7 +6,9 @@ title: Grand Prix Minneapolis 2014 Event Information
 published: '2014-03-04'
 column_slug: feature
 column: Feature
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -31,6 +33,13 @@ metadata_evidence:
     captured_at: '2022-01-28 20:51:05+00'
     rule: drupal.posted_in_link
     registry_match: registry.explicit
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-minneapolis-2014-event-information-2014-03-04
+    lang_detected: en
+    capture_id: 631387
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-minneapolis-2014-event-information-2014-03-04
+    captured_at: '2022-10-03 11:24:23+00'
+    rule: drupal.div_author
 sources:
 - document_id: 3dxrhnfm
   url: https://magic.wizards.com/en/articles/archive/grand-prix-minneapolis-2014-event-information-2014-03-04
@@ -40,6 +49,16 @@ sources:
   captured_at: '2022-01-28 20:51:05+00'
   capture_id: 701742
   wayback_url: https://web.archive.org/web/20220128205105id_/https://magic.wizards.com/en/articles/archive/grand-prix-minneapolis-2014-event-information-2014-03-04
+  sha256: cccb6b2c4718b1f4f032a0ad3e9555ba3661b5204beea016b8d0ed75b6b0fd26
+- document_id: 8f8edq0d
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-minneapolis-2014-event-information-2014-03-04
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-minneapolis-2014-event-information-2014-03-04
+  lang: en
+  template: drupal
+  captured_at: '2022-10-03 11:24:23+00'
+  capture_id: 631387
+  wayback_url: https://web.archive.org/web/20221003112423id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-minneapolis-2014-event-information-2014-03-04
+  sha256: 1800cbdb573a48291a7ddebe00266e2f8b4881ff94dc4b9dd2b91beb8a58f735
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3dxrhnfm

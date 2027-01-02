@@ -133,7 +133,7 @@ After 7 rounds of intense competition, Mai Jun Wei (pictured left) remains the o
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2009/05-13-2011-china-nationals-fact-sheet): Fact Sheet
+    [Info](/en/articles/event-coverage/undated/2011-china-nationals-fact-sheet): Fact Sheet
 
 ## INFORMATION
 

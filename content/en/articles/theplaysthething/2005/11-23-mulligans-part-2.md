@@ -57,6 +57,16 @@ sources:
   captured_at: '2007-09-10 23:56:27+00'
   capture_id: 2003265
   wayback_url: https://web.archive.org/web/20070910235627id_/http://www.wizards.com/default.asp?x=mtgcom/daily/zm20
+  sha256: f6d3b4d2a279aa186f88777cf1d82ab6d081bdb127b0c99bca3775458fd0bff7
+- document_id: kn8xjpm7
+  url: https://magic.wizards.com/en/articles/archive/mulligans-part-2-2005-11-23
+  page_key: magic.wizards.com/en/articles/archive/mulligans-part-2-2005-11-23
+  lang: en
+  template: drupal
+  captured_at: '2022-08-11 02:00:40+00'
+  capture_id: 1080164
+  wayback_url: https://web.archive.org/web/20220811020040id_/https://magic.wizards.com/en/articles/archive/mulligans-part-2-2005-11-23
+  sha256: def088bfb580efc31f31ee0bc366f64f267933b22c4eba667dfb990e20545095
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 3n7ex5fn
@@ -1129,7 +1139,7 @@ Click on the icon in the upper right hand corner of the decklist to open the sam
 
 Let's look at a few sample hands from this deck. One of the biggest advantages of using Pikula's deck here is that there is no complex plan involved. Your plan is to mix good removal, discard and creatures. It's not trivial to play correctly but all the cards speak for themselves, which makes it perfect for this kind of mulligan discussion. For now, assume you're playing against an unknown opponent:
 
-![](https://i.ormos.uk/a9/de/a9de7e27554fa5b00c46e1aed876653964d3e1d46a6186910a7e826cbf4f5713.jpg)  
+![](https://i.ormos.uk/a9/de/a9de7e27554fa5b00c46e1aed876653964d3e1d46a6186910a7e826cbf4f5713.jpg)
 *Nantuko Shade, Nantuko Shade, Dark Confidant, Sinkhole, Tainted Field, Scrubland, Swamp*
 
 <details class="reveal">
@@ -1139,7 +1149,7 @@ Let's look at a few sample hands from this deck. One of the biggest advantages o
 
 </details>
 
-![](https://i.ormos.uk/c1/1f/c11fad062e51548375053fef12b30410cd337fa797f109fdea4893f7753c35df.jpg)  
+![](https://i.ormos.uk/c1/1f/c11fad062e51548375053fef12b30410cd337fa797f109fdea4893f7753c35df.jpg)
 *Engineered Plague, Duress, Dark Ritual, Hymn to Tourach, Vindicate, Wasteland, Wasteland*
 
 <details class="reveal">
@@ -1149,7 +1159,7 @@ Let's look at a few sample hands from this deck. One of the biggest advantages o
 
 </details>
 
-![](https://i.ormos.uk/e3/78/e37885808b1649fcbf670960d0c24caa8bcdfd7064d702e3924dc1b9234f5daa.jpg)  
+![](https://i.ormos.uk/e3/78/e37885808b1649fcbf670960d0c24caa8bcdfd7064d702e3924dc1b9234f5daa.jpg)
 *Scrubland, Dark Ritual, Dark Ritual, Dark Confidant, Dark Confidant, Nantuko Shade, Duress*
 
 <details class="reveal">
@@ -1159,7 +1169,7 @@ Let's look at a few sample hands from this deck. One of the biggest advantages o
 
 </details>
 
-![](https://i.ormos.uk/22/ab/22abe1f233c332a2a03f4e0704bef9af8a0182c3b86d325a63495ba307136636.jpg)  
+![](https://i.ormos.uk/22/ab/22abe1f233c332a2a03f4e0704bef9af8a0182c3b86d325a63495ba307136636.jpg)
 *Swamp, Dark Ritual, Hypnotic Specter, Hymn to Tourach, Hymn to Tourach, Cursed Scroll, Gerrard's Verdict*
 
 <details class="reveal">
@@ -1179,7 +1189,7 @@ If you decide to take a mulligan, resist the temptation to find out what would h
 
 <a href="#reveal-hand5">Now how about this hand, from a *Ravnica* draft</a>:
 
-![](https://i.ormos.uk/f7/a1/f7a1bb95c49119eb1afb40574cab2ec7892fa233072e0bdc3ed899ebc55bbdb6.jpg)  
+![](https://i.ormos.uk/f7/a1/f7a1bb95c49119eb1afb40574cab2ec7892fa233072e0bdc3ed899ebc55bbdb6.jpg)
 *Forest, Forest, Civic Wayfinder, Gaze of the Gorgon, Golgari Brownscale, Golgari Rotwurm, Strands of Undeath*
 
   
@@ -1282,7 +1292,7 @@ You are playing Geoffrey Siron's deck from the top eight of [Pro Tour: London](/
 
   
 
-![](https://i.ormos.uk/95/de/95deeb9dfbf712dd6e630a832d9da29918f5085d6036c3a7118b8730e561f10e.jpg)  
+![](https://i.ormos.uk/95/de/95deeb9dfbf712dd6e630a832d9da29918f5085d6036c3a7118b8730e561f10e.jpg)
 Akki Underling, Frostling, Sokenzan Spellblade, Undying Flames, Plains, Plains, Captive Flame
 
 <details class="reveal">
@@ -1349,7 +1359,7 @@ Now let's move into the modern era: This is using Scott Wills' draft deck from [
 
   
 
-![](https://i.ormos.uk/0d/3d/0d3d279efd813fae533d4e33686a8cbd14623a59439c55d892fc61a71ffd9869.jpg)  
+![](https://i.ormos.uk/0d/3d/0d3d279efd813fae533d4e33686a8cbd14623a59439c55d892fc61a71ffd9869.jpg)
 *Forest, Forest, Forest, Selesnya Signet, Seeds of Strength, Gaze of the Gorgon, Golgari Rotwurm*
 
 <details class="reveal">
@@ -1359,7 +1369,7 @@ Now let's move into the modern era: This is using Scott Wills' draft deck from [
 
 </details>
 
-![](https://i.ormos.uk/ec/9d/ec9d35b257ffac418c0a6c0c6cee87a728325803f318e8f27e8ba90e62039a8a.jpg)  
+![](https://i.ormos.uk/ec/9d/ec9d35b257ffac418c0a6c0c6cee87a728325803f318e8f27e8ba90e62039a8a.jpg)
 *Siege Wurm, Swamp, Golgari Signet, Pollenbright Wings, Forest, Plains, Gaze of the Gorgon*
 
 <details class="reveal">

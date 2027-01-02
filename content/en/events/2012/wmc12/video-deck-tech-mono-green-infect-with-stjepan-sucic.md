@@ -40,6 +40,25 @@ sources:
   captured_at: '2014-03-07 21:24:36+00'
   capture_id: 558358
   wayback_url: https://web.archive.org/web/20140307212436id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/video9
+  sha256: e72e7645186290c4c195f0c9fd5b5fb07532178c579f8fe828305ff7b5e36460
+- document_id: 06tjxdzv
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-green-infect-stjepan-su%C4%8Di%C4%87-2012-08-18
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-green-infect-stjepan-su%C4%8Di%C4%87-2012-08-18
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 00:11:52+00'
+  capture_id: 594110
+  wayback_url: https://web.archive.org/web/20211026001152id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-green-infect-stjepan-su%C4%8Di%C4%87-2012-08-18
+  sha256: dba975fabfd251177228d4e7f32884c38ef777be334a6e41efdf696ce6437ccd
+- document_id: fh90d6c7
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-green-infect-stjepan-su%C4%8Di%C4%87-2012-08-18-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-green-infect-stjepan-su%C4%8Di%C4%87-2012-08-18-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 19:17:02+00'
+  capture_id: 594116
+  wayback_url: https://web.archive.org/web/20220523191702id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-green-infect-stjepan-su%C4%8Di%C4%87-2012-08-18-0
+  sha256: 243889cbc508eee6952da69e1e4b48437fe2bf47bc3ccd5e9b292cc6058a4909
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xx0jge3r

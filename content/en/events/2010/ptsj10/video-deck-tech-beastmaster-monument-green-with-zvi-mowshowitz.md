@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-01 22:02:59+00'
   capture_id: 548469
   wayback_url: https://web.archive.org/web/20130701220259id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsj10/videodt6
+  sha256: 336bf0f2231b07399a2ed4ada277548b03d826254e649731944c3de605a112ae
+- document_id: ged6tdys
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-beastmastermonument-green-zvi-mowshowitz-2010-05-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-beastmastermonument-green-zvi-mowshowitz-2010-05-29
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 16:55:20+00'
+  capture_id: 593689
+  wayback_url: https://web.archive.org/web/20210503165520id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-beastmastermonument-green-zvi-mowshowitz-2010-05-29
+  sha256: 4aae6c3122c4df3168505352df7241135fc3ea1061100fb2b4853649ab3cab82
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 84t79zj7

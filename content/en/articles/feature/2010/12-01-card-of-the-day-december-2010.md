@@ -78,7 +78,7 @@ render_recovery: []
 
 ![Final Revels](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Final+Revels)
 
-**[Final Revels](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Revels)** – *Lorwyn* uncommon. Have you seen the skull hidden in the art of [Final Revels](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Revels)? [This arcana](/en/articles/arcana/2010/11-03-the-last-reveler-2) will show it to you!
+**[Final Revels](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Revels)** – *Lorwyn* uncommon. Have you seen the skull hidden in the art of [Final Revels](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Revels)? [This arcana](/en/articles/arcana/2010/11-03-the-last-reveler) will show it to you!
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1996_World_Champion.jpg)
 

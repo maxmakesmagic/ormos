@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 06:19:29+00'
   capture_id: 547563
   wayback_url: https://web.archive.org/web/20130702061929id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsd10/wrap2
+  sha256: 39a85cf9abe75553ff0a6654473620455480a2a0811e2bba5b0ebd31e0072c10
+- document_id: y6bcv70n
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-two-wrap-2010-02-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-two-wrap-2010-02-20
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 18:53:38+00'
+  capture_id: 596978
+  wayback_url: https://web.archive.org/web/20220526185338id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-two-wrap-2010-02-20
+  sha256: 1c061f2ed1034503b9ea32a38e8abab0763d2e3181d05870b05b54bedf0f0a85
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6c2xe6rm

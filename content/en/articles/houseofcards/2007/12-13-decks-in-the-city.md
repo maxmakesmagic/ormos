@@ -2222,7 +2222,7 @@ render_recovery:
 
 <div class="drop-cap">
 
-With [Worlds 2007](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds-3) set to take place in New York City, I knew I would have to attend. A common misconception is that because I have a column on this site, people think that I work at the Wizards of the Coast offices in Renton. I do not. I am merely a contract writer who lives far, far away. I had nothing to do with making Tarmogoyf, I can't ban Goblin Ringleader, and I don't get to talk to **Magic** Head Designer Mark Rosewater, Director of **Magic** R&D Aaron Forsythe, or **magicthegathering.com** editor Kelly Digges on a daily basis. In fact, until this weekend, I had never even met any of them before, a sad fact which provided further incentive for my trip.
+With [Worlds 2007](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds) set to take place in New York City, I knew I would have to attend. A common misconception is that because I have a column on this site, people think that I work at the Wizards of the Coast offices in Renton. I do not. I am merely a contract writer who lives far, far away. I had nothing to do with making Tarmogoyf, I can't ban Goblin Ringleader, and I don't get to talk to **Magic** Head Designer Mark Rosewater, Director of **Magic** R&D Aaron Forsythe, or **magicthegathering.com** editor Kelly Digges on a daily basis. In fact, until this weekend, I had never even met any of them before, a sad fact which provided further incentive for my trip.
 
 </div>
 

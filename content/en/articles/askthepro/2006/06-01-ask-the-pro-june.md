@@ -6,10 +6,10 @@ title: 'Ask the Pro: June'
 published: '2006-06-01'
 column_slug: askthepro
 column: Ask The Pro
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
-unresolved_authors:
-- column archive
 metadata_evidence:
   title:
     page_key: wizards.com/default.asp?x=mtgcom/askthepro/0606
@@ -26,12 +26,12 @@ metadata_evidence:
     captured_at: '2007-01-01 14:57:09+00'
     rule: classic.byline_date
   authors:
-    page_key: wizards.com/default.asp?x=mtgcom/askthepro/0606
+    page_key: magic.wizards.com/en/articles/archive/ask-pro-june-2006-06-01
     lang_detected: en
-    capture_id: 1260161
-    url: http://www.wizards.com/default.asp?x=mtgcom/askthepro/0606&
-    captured_at: '2007-01-01 14:57:09+00'
-    rule: classic.authorarchive_link
+    capture_id: 221994
+    url: https://magic.wizards.com/en/articles/archive/ask-pro-june-2006-06-01
+    captured_at: '2021-10-19 14:50:43+00'
+    rule: drupal.div_author
   column:
     page_key: wizards.com/default.asp?x=mtgcom/askthepro/0606
     lang_detected: en
@@ -49,6 +49,16 @@ sources:
   captured_at: '2007-01-01 14:57:09+00'
   capture_id: 1260161
   wayback_url: https://web.archive.org/web/20070101145709id_/http://www.wizards.com/default.asp?x=mtgcom/askthepro/0606&
+  sha256: e33699c1cd0a8d44eb79a5b50f7ac80c3b4322f8f298456d61d4fc080efd441a
+- document_id: 5efmnd71
+  url: https://magic.wizards.com/en/articles/archive/ask-pro-june-2006-06-01
+  page_key: magic.wizards.com/en/articles/archive/ask-pro-june-2006-06-01
+  lang: en
+  template: drupal
+  captured_at: '2021-10-19 14:50:43+00'
+  capture_id: 221994
+  wayback_url: https://web.archive.org/web/20211019145043id_/https://magic.wizards.com/en/articles/archive/ask-pro-june-2006-06-01
+  sha256: 2d8dc010c06ad81a1d863baa046e0fd269a746f3d9aa7a4589d8a2795be42d28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: v8td049t
@@ -159,7 +169,7 @@ For more of Olivier Ruel's writings, check out his [column archive](/en/authors/
 
   
 
-<table><tbody><tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td> <b>June 10, 2006</b></td>&#10;<td> </td>&#10;<td><img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td colspan="3">&#10;<table>&#10;<tbody><tr>&#10;<td><p><b>Q</b>: How confident are you when you enter a Pro Tour? Do you ever get worried about your chances of doing well? <br> -- Shain<br></p>&#10;<p><b>A:</b> I always am both confident and worried. Confident because if I prepared well for an event, I always feel like I'm going to win when I sit at the table. I understood how important confidence is in <b>Magic</b>, so now I try to prepare well enough to maximize this confidence when the tournament actually starts. </p>&#10;<p>For instance, before Pro Tour-Prague, I had spent a week at Julien Nuijten's place testing with Pros only a brand new format (<i>Ravnica-Guildpact-Dissension</i> Booster Draft). After posting good results there, I was confident in my drafting and in my play. (If, just like me, you feel like the word confident comes back too regularly, send me a synonym at olivierscorner@hotmail.com and make my English vocabulary better!) </p>&#10;<p>From then I didn't fear anyone, and even when players like Tomoharu Saito, Katsuhiro Mori or Shuhei Nakamura sat in front of me, I didn't consider losing before I was actually dead. </p>&#10;<p>In Constructed I'm a bit scared in the first three rounds of a tournament. Is my deck good? Did I take the good archetype? Is the metagame what I had predicted? </p>&#10;<p>At Pro Tour-Los Angeles, I got extremely lucky to catch top 16, as my Affinity deck was an aberration in the second day's field, so I was very stressed on Day Two. </p>&#10;<p>I usually cut Pro Tours into three steps: </p>&#10;<p><b>Step one: Round 3</b><br></p><li>If I'm 3-0, I feel I'm going to make Top 8. </li>&#10;<li>2-1, I can make Top 8 but I'll have to win a lot today </li>&#10;<li>1-2, I try not to lose a single match and I'll see what happens </li>&#10;<li>0-3 I go hang myself, or actually, I try and win all to catch Top 128 and then only I go and hang myself. </li>&#10;<p></p>&#10;<p><b>Step two: end of Day One</b><br></p><li>8-0, never tried, must be nice </li>&#10;<li>7-1, I'm going to make Top 8 if I can maintain a two third wins average. </li>&#10;<li>6-2, I'll try and win the nest three and then I'll see. </li>&#10;<li>5-3, I'll try and catch a money finish. </li>&#10;<p></p>&#10;<p><b>Step three: Final line</b><br> All Day Two is a final line to me, I calculate way less, I try to win all my matches, with Top 8 as my only goal. If I can't make Top 8 anymore, Top 16 then, and so on. I prefer to feel confident when I arrive at a table, and the best way to do so is to always look up, not down. I would be very glad to be Top 16 on every Pro tour, but I won't consider it before I can't actually make the Top 8.</p>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td> <b>June 10, 2006</b></td>&#10;<td> </td>&#10;<td><img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td colspan="3">&#10;<table>&#10;<tbody><tr>&#10;<td><p><b>Q</b>: How confident are you when you enter a Pro Tour? Do you ever get worried about your chances of doing well? <br> -- Shain<br></p>&#10;<p><b>A:</b> I always am both confident and worried. Confident because if I prepared well for an event, I always feel like I'm going to win when I sit at the table. I understood how important confidence is in <b>Magic</b>, so now I try to prepare well enough to maximize this confidence when the tournament actually starts. </p>&#10;<p>For instance, before Pro Tour-Prague, I had spent a week at Julien Nuijten's place testing with Pros only a brand new format (<i>Ravnica-Guildpact-Dissension</i> Booster Draft). After posting good results there, I was confident in my drafting and in my play. (If, just like me, you feel like the word confident comes back too regularly, send me a synonym at <a href="mailto:" data-archived-email="olivierscorner@hotmail.com">olivierscorner@hotmail.com</a> and make my English vocabulary better!) </p>&#10;<p>From then I didn't fear anyone, and even when players like Tomoharu Saito, Katsuhiro Mori or Shuhei Nakamura sat in front of me, I didn't consider losing before I was actually dead. </p>&#10;<p>In Constructed I'm a bit scared in the first three rounds of a tournament. Is my deck good? Did I take the good archetype? Is the metagame what I had predicted? </p>&#10;<p>At Pro Tour-Los Angeles, I got extremely lucky to catch top 16, as my Affinity deck was an aberration in the second day's field, so I was very stressed on Day Two. </p>&#10;<p>I usually cut Pro Tours into three steps: </p>&#10;<p><b>Step one: Round 3</b><br></p><li>If I'm 3-0, I feel I'm going to make Top 8. </li>&#10;<li>2-1, I can make Top 8 but I'll have to win a lot today </li>&#10;<li>1-2, I try not to lose a single match and I'll see what happens </li>&#10;<li>0-3 I go hang myself, or actually, I try and win all to catch Top 128 and then only I go and hang myself. </li>&#10;<p></p>&#10;<p><b>Step two: end of Day One</b><br></p><li>8-0, never tried, must be nice </li>&#10;<li>7-1, I'm going to make Top 8 if I can maintain a two third wins average. </li>&#10;<li>6-2, I'll try and win the nest three and then I'll see. </li>&#10;<li>5-3, I'll try and catch a money finish. </li>&#10;<p></p>&#10;<p><b>Step three: Final line</b><br> All Day Two is a final line to me, I calculate way less, I try to win all my matches, with Top 8 as my only goal. If I can't make Top 8 anymore, Top 16 then, and so on. I prefer to feel confident when I arrive at a table, and the best way to do so is to always look up, not down. I would be very glad to be Top 16 on every Pro tour, but I won't consider it before I can't actually make the Top 8.</p>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
   
 

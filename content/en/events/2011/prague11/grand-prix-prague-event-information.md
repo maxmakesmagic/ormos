@@ -6,7 +6,9 @@ title: Grand Prix Prague Event Information
 published: '2011-03-23'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: prague11
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/prague11
     captured_at: '2013-07-03 02:37:42+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-prague-event-information-2011-03-23
+    lang_detected: en
+    capture_id: 631830
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-prague-event-information-2011-03-23
+    captured_at: '2022-05-25 09:13:49+00'
+    rule: drupal.div_author
 sources:
 - document_id: a4wyw7es
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/prague11
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-03 02:37:42+00'
   capture_id: 721851
   wayback_url: https://web.archive.org/web/20130703023742id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/prague11
+  sha256: b23e7aacd4d7255deaed1602d3e55d4a144309e9308d282ff36744cc28fa4358
 - document_id: a4wyw7es
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/prague11
   page_key: wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/prague11
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-07-02 04:12:19+00'
   capture_id: 4002945
   wayback_url: https://web.archive.org/web/20130702041219id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/prague11
+- document_id: ykqt5s05
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-prague-event-information-2011-03-23
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-prague-event-information-2011-03-23
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 09:13:49+00'
+  capture_id: 631830
+  wayback_url: https://web.archive.org/web/20220525091349id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-prague-event-information-2011-03-23
+  sha256: e1b2ef28b5dad6cdf62e9613edca2e4e23247d3561f1499e9fa64cf208e38c68
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a4wyw7es

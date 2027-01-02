@@ -49,6 +49,16 @@ sources:
   captured_at: '2010-01-17 12:36:39+00'
   capture_id: 352044
   wayback_url: https://web.archive.org/web/20100117123639id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/181
+  sha256: 69fe52b8753716cb79af3d0fcf2d60fb26a910051b9ffdab86639153b3392e81
+- document_id: ypr0psbs
+  url: https://magic.wizards.com/en/articles/archive/feature/alara-reborn-art-quiz-2009-05-04
+  page_key: magic.wizards.com/en/articles/archive/feature/alara-reborn-art-quiz-2009-05-04
+  lang: en
+  template: drupal
+  captured_at: '2021-12-06 20:24:37+00'
+  capture_id: 603666
+  wayback_url: https://web.archive.org/web/20211206202437id_/https://magic.wizards.com/en/articles/archive/feature/alara-reborn-art-quiz-2009-05-04
+  sha256: a070c529155b48bd220d82340a74249f13383a76d0b4b291c12159f584cb2039
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f0yvrxh2

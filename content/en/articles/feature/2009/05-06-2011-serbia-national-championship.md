@@ -49,6 +49,16 @@ sources:
   captured_at: '2022-05-29 09:17:30+00'
   capture_id: 600774
   wayback_url: https://web.archive.org/web/20220529091730id_/https://magic.wizards.com/en/articles/archive/feature/2011-serbia-national-championship-2009-05-06
+  sha256: 0b05e4d08a34515dcf9170bebe90a625ed79a860a580e6b2d81dafaee066f9f2
+- document_id: 1avd1kv4
+  url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/serbia
+  page_key: wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/serbia
+  lang: en
+  template: aspx
+  captured_at: '2013-06-15 21:22:47+00'
+  capture_id: 4007696
+  wayback_url: https://web.archive.org/web/20130615212247id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/serbia
+  sha256: 21fe395b0141450c7b3c15613dea7891f0cac4dae0ae33ea04dcdd0b12515248
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gzcc9fgx
@@ -69,7 +79,7 @@ The **Magic: the Gathering** Serbia Championship is open to all citizens or perm
 
 ### Contact information
 
-**Email**: dragongamesdoo@gmail.com  
+**Email**: <a href="mailto:" data-archived-email="dragongamesdoo@gmail.com">dragongamesdoo@gmail.com</a>
 **Telephone**: 063624038  
 **Website**: [www.dragon.rs](http://www.dragon.rs/)
 

@@ -50,7 +50,7 @@ render_recovery:
   - Decklist
   occurrences: 14
 ---
-[Day 3 Coverage](/en/articles/event-coverage/undated/daniel-royde-crowned-king-of-great-britain) [Day 2 Coverage](/en/articles/feature/2009/05-13-2011-great-britain-national-championship) 
+[Day 3 Coverage](/en/articles/event-coverage/undated/daniel-royde-crowned-king-of-great-britain) [Day 2 Coverage](/en/articles/event-coverage/undated/2011-great-britain-national-championship)
 
 ## EVENT COVERAGE
 
@@ -140,7 +140,7 @@ render_recovery:
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2009/05-13-2011-great-britain-national-championship): Fact Sheet
+    [Info](/en/articles/event-coverage/undated/2011-great-britain-national-championship): Fact Sheet
 
  
 

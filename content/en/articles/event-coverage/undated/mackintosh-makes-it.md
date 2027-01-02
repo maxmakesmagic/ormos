@@ -187,7 +187,7 @@ Jeremy Neeman
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2009/04-06-2011-australia-national-championship): Fact Sheet
+    [Info](/en/articles/event-coverage/undated/2011-australia-national-championship): Fact Sheet
 
      
 

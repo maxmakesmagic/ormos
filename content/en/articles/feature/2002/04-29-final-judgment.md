@@ -50,6 +50,16 @@ sources:
   captured_at: '2004-11-30 13:40:05+00'
   capture_id: 2018599
   wayback_url: https://web.archive.org/web/20041130134005id_/http://www.wizards.com/default.asp?x=mtgcom/feature/41,,de,0
+  sha256: b3ad175d2c7b2d6a89a6c5dc756dd34aa7363f53f0a074c93d102b0cb44338a4
+- document_id: szc7fsbr
+  url: https://magic.wizards.com/en/articles/archive/feature/final-judgment-2002-04-29
+  page_key: magic.wizards.com/en/articles/archive/feature/final-judgment-2002-04-29
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 06:47:09+00'
+  capture_id: 626512
+  wayback_url: https://web.archive.org/web/20211026064709id_/https://magic.wizards.com/en/articles/archive/feature/final-judgment-2002-04-29
+  sha256: 356f81db5e6bc57af72701077ae87381f1fcd6351647598d6a7564568e2d1ca5
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6fc07hb4

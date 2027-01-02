@@ -3,7 +3,7 @@ id: 5b0wb137
 kind: event
 lang: en
 title: Round 7 Pairings
-published: null
+published: '2006-06-16'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/pair7
     captured_at: '2014-01-03 01:33:34+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-2006-06-16
+    lang_detected: en
+    capture_id: 560498
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-2006-06-16
+    captured_at: '2022-05-25 04:24:01+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: 5b0wb137
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/pair7
@@ -33,6 +40,16 @@ sources:
   captured_at: '2014-01-03 01:33:34+00'
   capture_id: 1093381
   wayback_url: https://web.archive.org/web/20140103013334id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/pair7
+  sha256: 5b83d7ef152989f412e5b3252197ec46a9003181b1ca581a061816b3ca600e13
+- document_id: 2fvsrt1w
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-2006-06-16
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-2006-06-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 04:24:01+00'
+  capture_id: 560498
+  wayback_url: https://web.archive.org/web/20220525042401id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-2006-06-16
+  sha256: 49dbb23ba42ae87f09b5b2f45b6a25da55947189586edc610de7000ef57d5749
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5b0wb137

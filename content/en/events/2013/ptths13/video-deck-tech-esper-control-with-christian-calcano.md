@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-12-16 03:51:40+00'
   capture_id: 548881
   wayback_url: https://web.archive.org/web/20131216035140id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptths13/video2
+  sha256: d7ac6fb0a8b4deb34d014830f33f68c0e6654351cdb6be911d11d55935d463ef
+- document_id: y98m0qex
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-esper-control-christian-calcano-2013-10-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-esper-control-christian-calcano-2013-10-11
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 16:17:03+00'
+  capture_id: 593905
+  wayback_url: https://web.archive.org/web/20220519161703id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-esper-control-christian-calcano-2013-10-11
+  sha256: 06f84f8b01c91de7f8cbbcb810201c71e1f10415b9c1c52a47ddfeddbfb7d6c8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ezcpj23a

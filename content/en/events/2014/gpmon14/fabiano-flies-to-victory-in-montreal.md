@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-04-10 03:23:35+00'
   capture_id: 448485
   wayback_url: https://web.archive.org/web/20140410032335id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpmon14/welcome
+  sha256: 27430be98f43a0cb72e1701bfd2e3bd2edfab635f8ae781e3627086cf284aa2d
+- document_id: jm1hep2y
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/fabiano-flies-victory-montreal-2014-03-12
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/fabiano-flies-victory-montreal-2014-03-12
+  lang: en
+  template: drupal
+  captured_at: '2021-10-20 19:05:38+00'
+  capture_id: 275124
+  wayback_url: https://web.archive.org/web/20211020190538id_/https://magic.wizards.com/en/articles/archive/daily-deck/fabiano-flies-victory-montreal-2014-03-12
+  sha256: 619c24c7c1e57283fdbc3dfaae8fc08c3be7f15c74719dfaf72f46531cfd96dc
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zgv5rsn5
@@ -358,7 +368,7 @@ Will white continue to reign as the color du jour from *Born of the Gods*? Grand
    
   
 
-*   ### Top 8 Decklists
+*   ### <span id="1"></span>Top 8 Decklists
 
     *by Adam Styborski*
   

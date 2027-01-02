@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-07-06 22:05:33+00'
   capture_id: 543069
   wayback_url: https://web.archive.org/web/20130706220533id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/video14
+  sha256: 5d787bc84a07719fe78fa7d6b5833e8cbd533982247ee4f8ae7a0415d539a8d3
+- document_id: zsp1fwfe
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-blue-infect-sam-black-2011-09-03
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-blue-infect-sam-black-2011-09-03
+  lang: en
+  template: drupal
+  captured_at: '2022-09-26 03:29:09+00'
+  capture_id: 594106
+  wayback_url: https://web.archive.org/web/20220926032909id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-blue-infect-sam-black-2011-09-03
+  sha256: a6e76f73b7b831b92aef511d9c35c08a4b76ec458fcbe8f6652cbb8f87c28169
+- document_id: qvmb4ass
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-blue-infect-sam-black-2011-09-03-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-blue-infect-sam-black-2011-09-03-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 08:05:14+00'
+  capture_id: 594108
+  wayback_url: https://web.archive.org/web/20220525080514id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-blue-infect-sam-black-2011-09-03-0
+  sha256: e3dcfb85e34ccf0e7f6e891699a0bfd7609623364089915ef1da09ffcaa673c1
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: h2ewry4k

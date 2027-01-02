@@ -40,6 +40,33 @@ sources:
   captured_at: '2013-07-03 18:10:57+00'
   capture_id: 537933
   wayback_url: https://web.archive.org/web/20130703181057id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/video11
+  sha256: 5b448df251a3743e954f6fd04a187ff5562b829b09e08acc178b87803cf51eac
+- document_id: 52yxt4kk
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-one-wrap-2011-06-10-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-one-wrap-2011-06-10-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 11:01:11+00'
+  capture_id: 596882
+  wayback_url: https://web.archive.org/web/20220125110111id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-one-wrap-2011-06-10-0
+  sha256: 851fe3cd7f538ffb4cc8af93dcefe77acfd66ab581802239d7a6af4ad400763f
+- document_id: v6x7yqcw
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-one-wrap-2011-06-09
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-one-wrap-2011-06-09
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 13:46:08+00'
+  capture_id: 596876
+  wayback_url: https://web.archive.org/web/20220813134608id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-one-wrap-2011-06-09
+  sha256: 79214e4d845c128c6fb8bab29632c5d15fe572e3ea16d57a3cfaf6a63430f959
+- document_id: v6x7yqcw
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-one-wrap-2011-06-10
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-one-wrap-2011-06-10
+  lang: en
+  template: drupal
+  captured_at: '2015-09-11 10:58:44+00'
+  capture_id: 596877
+  wayback_url: https://web.archive.org/web/20150911105844id_/http://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-one-wrap-2011-06-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f9cvsr4e

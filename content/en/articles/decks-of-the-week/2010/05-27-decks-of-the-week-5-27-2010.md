@@ -76,7 +76,7 @@ Another week, another dose of top Standard decks from around the world. First an
 *   **Grand Prix–Washington D.C. (Standard)**
 
 *   [Top 8](/en/articles/event-coverage/2010/05-22-top-8-decklists)
-*   [Day 1 Undefeated Decks](/en/articles/event-coverage/2010/05-23-grand-prixwashington-dc-day-2-coverage)
+*   [Day 1 Undefeated Decks](/en/events/2010/gpwas10/grand-prixwashington-dc-day-2-coverage)
 
 *   **Pro Tour–Amsterdam Qualifier (Standard)**
 

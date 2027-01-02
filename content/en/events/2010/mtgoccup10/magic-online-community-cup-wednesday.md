@@ -40,6 +40,16 @@ sources:
   captured_at: '2010-08-23 22:12:27+00'
   capture_id: 499554
   wayback_url: https://web.archive.org/web/20100823221227id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup10/wednesday
+  sha256: b4e5f5bf6671f3ed054b5b43194c8f17f7842c813d65232598aea36ceabdce73
+- document_id: s1xmtts2
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-online-community-cup-wednesday-2010-06-09
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-online-community-cup-wednesday-2010-06-09
+  lang: en
+  template: drupal
+  captured_at: '2021-12-09 11:31:03+00'
+  capture_id: 451222
+  wayback_url: https://web.archive.org/web/20211209113103id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-online-community-cup-wednesday-2010-06-09
+  sha256: dd522595b2ac1daac6fdd45c1840db9e59484a01feb0ebc67f958bd99ea68105
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f1p05jhv

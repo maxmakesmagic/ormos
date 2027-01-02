@@ -6,7 +6,9 @@ title: Grand Prix–Portland Event Information
 published: '2010-06-28'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: portland10
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/portland10
     captured_at: '2013-06-25 06:29:43+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93portland-event-information-2010-06-28
+    lang_detected: en
+    capture_id: 629134
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93portland-event-information-2010-06-28
+    captured_at: '2022-05-23 11:31:44+00'
+    rule: drupal.div_author
 sources:
 - document_id: 3a8m98dc
   url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/portland10
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-06-25 06:29:43+00'
   capture_id: 4002891
   wayback_url: https://web.archive.org/web/20130625062943id_/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/portland10
+  sha256: be8f648c072e0a3928e10d14b468092031514c70cc4f2eab7923fffebddc997f
 - document_id: 3a8m98dc
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/portland10
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/event/grandprix/portland10
@@ -48,6 +58,15 @@ sources:
   captured_at: '2010-08-03 07:19:10+00'
   capture_id: 721845
   wayback_url: https://web.archive.org/web/20100803071910id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/portland10
+- document_id: qn7kbxhh
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93portland-event-information-2010-06-28
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93portland-event-information-2010-06-28
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 11:31:44+00'
+  capture_id: 629134
+  wayback_url: https://web.archive.org/web/20220523113144id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93portland-event-information-2010-06-28
+  sha256: de5646cfe520fc1eaf4c08174ce46dd1a3bbe1d665b9d2c509d9f047fb6cc688
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3a8m98dc

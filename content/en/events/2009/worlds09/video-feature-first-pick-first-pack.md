@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 21:23:11+00'
   capture_id: 569410
   wayback_url: https://web.archive.org/web/20130702212311id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/video12
+  sha256: 779f60848b82aab9165157b3ac0391f82bba495e64df1f7b760a2f5185c63d1b
+- document_id: 8qbg14vy
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-first-pick-first-pack-2009-11-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-first-pick-first-pack-2009-11-20
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 11:00:00+00'
+  capture_id: 597115
+  wayback_url: https://web.archive.org/web/20220520110000id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-first-pick-first-pack-2009-11-20
+  sha256: 1530c9cbd60d09ab116254e9c9493fb3d46055bad3b9631d5df44adf45b48e2e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bn1ny073

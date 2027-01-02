@@ -84,7 +84,7 @@ Please visit the [**Magic Online** Weekly Announcements](https://web.archive.org
 
 *   #### [Magic Online Championship](https://web.archive.org/web/20130712000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/278k)
 
-*   #### [2014 MOCS Full Rules](/en/articles/feature/2013/11-04-2014-magic-online-championship-series-2)
+*   #### [2014 MOCS Full Rules](/en/articles/feature/2013/11-04-2014-magic-online-championship-series)
 
 *   #### [2014 MOCS Player of the Year](/en/articles/magic-online-results/undated/2009-magic-online-player-of-the-year-standings-5)
 

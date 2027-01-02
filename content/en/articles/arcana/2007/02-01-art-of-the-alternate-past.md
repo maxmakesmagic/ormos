@@ -49,6 +49,16 @@ sources:
   captured_at: '2008-05-03 18:37:42+00'
   capture_id: 1852396
   wayback_url: https://web.archive.org/web/20080503183742id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1261
+  sha256: f186bdffe42186655dc49082194faf41af748bc7b186fe1bc5f13c428d9ad27f
+- document_id: 9nzrjp5g
+  url: https://magic.wizards.com/en/articles/archive/art-alternate-past-2007-02-01
+  page_key: magic.wizards.com/en/articles/archive/art-alternate-past-2007-02-01
+  lang: en
+  template: drupal
+  captured_at: '2021-11-29 08:21:48+00'
+  capture_id: 221930
+  wayback_url: https://web.archive.org/web/20211129082148id_/https://magic.wizards.com/en/articles/archive/art-alternate-past-2007-02-01
+  sha256: f6692e0419ee396dbdb170741d87c8d3b9885827956f33b0e3505189e7725649
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2e9w5p9f

@@ -6,7 +6,9 @@ title: Pro Tour–San Diego 2007
 published: null
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: sandiego07-invitations
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/sandiego07-invitations
     captured_at: '2009-06-03 16:07:44+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93san-diego-2007-2007-02-05
+    lang_detected: en
+    capture_id: 657430
+    url: https://magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93san-diego-2007-2007-02-05
+    captured_at: '2021-05-03 02:33:45+00'
+    rule: drupal.div_author
 sources:
 - document_id: xksces78
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/sandiego07-invitations
@@ -33,6 +42,16 @@ sources:
   captured_at: '2009-06-03 16:07:44+00'
   capture_id: 820086
   wayback_url: https://web.archive.org/web/20090603160744id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/sandiego07-invitations
+  sha256: deb805cfaca0e9b4eca40d12841319dde113a22060dc79e113d40dedaa3034ab
+- document_id: ddhqr07w
+  url: https://magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93san-diego-2007-2007-02-05
+  page_key: magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93san-diego-2007-2007-02-05
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 02:33:45+00'
+  capture_id: 657430
+  wayback_url: https://web.archive.org/web/20210503023345id_/https://magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93san-diego-2007-2007-02-05
+  sha256: 65b249f7c1585fe0cf7fff6fa46af13271f074be50d1f0e9a42398b2cb4c3953
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xksces78
@@ -51,7 +70,7 @@ Invitations to Pro Tour-San Diego are awarded in the following manner:
 *   Any team of two players whose members' combined Pro Tour Players Club levels equal 5 or greater.
 
 1.  **Example**: Player A has a Pro Players Club level of 2 and Player B has a Pro Players Club level of 3. The total of these levels is 5. This team is invited to Pro Tour San Diego.
-2.  If you believe there is an error with your Pro Points or Pro Club Level, please contact Andy Heckt at andy.heckt@wizards.com
+2.  If you believe there is an error with your Pro Points or Pro Club Level, please contact Andy Heckt at <a href="mailto:" data-archived-email="andy.heckt@wizards.com">andy.heckt@wizards.com</a>
 
 *   The Top 50 DCI-ranked players in the Two-headed Giant – Limited format on May 16, 2007. The Top 50 invited players select a team mate of their choice.
 *   The Top 8 finishing teams of each Grand Prix tournament that feeds Pro Tour-San Diego.

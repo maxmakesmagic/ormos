@@ -137,7 +137,7 @@ Paul Cheon, 2-1
 
     *by Noah Weil*
 
-*   [Info](/en/articles/feature/2006/12-18-grand-prixmontreal): Fact Sheet
+*   [Info](/en/events/2007/montreal07/grand-prixmontreal): Fact Sheet
 
     *by Event Coverage Staff*
 

@@ -6,7 +6,9 @@ title: Grand Prix–Washington D.C. Event Information
 published: '2010-03-09'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: washingtondc10
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/tcg/events.aspx?x=mtg/event/grandprix/washingtondc10
     captured_at: '2013-07-30 20:09:19+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93washington-dc-event-information-2010-03-09
+    lang_detected: en
+    capture_id: 629177
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93washington-dc-event-information-2010-03-09
+    captured_at: '2017-10-30 12:10:34+00'
+    rule: drupal.div_author
 sources:
 - document_id: gn857sj4
   url: http://www.wizards.com/Magic/tcg/events.aspx?x=mtg/event/grandprix/washingtondc10
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-30 20:09:19+00'
   capture_id: 4003764
   wayback_url: https://web.archive.org/web/20130730200919id_/http://www.wizards.com/Magic/tcg/events.aspx?x=mtg/event/grandprix/washingtondc10
+  sha256: 87260ab4f3606514beca7363735f02afe9fccb2508b5f38186a467a9e57e1561
 - document_id: gn857sj4
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/washingtondc10
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/event/grandprix/washingtondc10
@@ -48,6 +58,15 @@ sources:
   captured_at: '2012-04-19 14:47:14+00'
   capture_id: 721936
   wayback_url: https://web.archive.org/web/20120419144714id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/washingtondc10
+- document_id: cyph214m
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93washington-dc-event-information-2010-03-09
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93washington-dc-event-information-2010-03-09
+  lang: en
+  template: drupal
+  captured_at: '2017-10-30 12:10:34+00'
+  capture_id: 629177
+  wayback_url: https://web.archive.org/web/20171030121034id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93washington-dc-event-information-2010-03-09
+  sha256: e44c740413f06a5750a9c0fe096214713a4a431d515363f1d1c7d685ca462d83
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gn857sj4

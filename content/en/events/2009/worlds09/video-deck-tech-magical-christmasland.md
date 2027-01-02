@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 08:01:07+00'
   capture_id: 569541
   wayback_url: https://web.archive.org/web/20130702080107id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/video4
+  sha256: a161a5e0edcdc275457653d8cb061fc368a6370c959640566c713061d24d4dd1
+- document_id: 3n9ttrny
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-magical-christmasland-2009-11-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-magical-christmasland-2009-11-19
+  lang: en
+  template: drupal
+  captured_at: '2021-09-29 02:37:10+00'
+  capture_id: 594072
+  wayback_url: https://web.archive.org/web/20210929023710id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-magical-christmasland-2009-11-19
+  sha256: b53c5ccd9a1360e4374e46aa7895b2043b3915242c429ceff2994699a568e322
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4rtnebkz

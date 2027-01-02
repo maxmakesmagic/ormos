@@ -3,7 +3,7 @@ id: 1c2a5213
 kind: event
 lang: en
 title: Grand Prix - Orlando Trials
-published: null
+published: '2004-04-21'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=grandprix/orlando04/trials&amp
     captured_at: '2004-09-19 14:53:46+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-orlando-trials-2004-04-21
+    lang_detected: en
+    capture_id: 631678
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-orlando-trials-2004-04-21
+    captured_at: '2022-08-17 23:50:03+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: 1c2a5213
   url: http://www.wizards.com/default.asp?x=grandprix/orlando04/trials&amp
@@ -33,6 +40,16 @@ sources:
   captured_at: '2004-09-19 14:53:46+00'
   capture_id: 1279657
   wayback_url: https://web.archive.org/web/20040919145346id_/http://www.wizards.com/default.asp?x=grandprix/orlando04/trials&amp
+  sha256: 9247218a998c3df89a3e2229bd8c5f43401a357099b9e3cca5468f72ba4d036d
+- document_id: yjh3bv1e
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-orlando-trials-2004-04-21
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-orlando-trials-2004-04-21
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 23:50:03+00'
+  capture_id: 631678
+  wayback_url: https://web.archive.org/web/20220817235003id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-orlando-trials-2004-04-21
+  sha256: 3ca8e6124b22e95154812bceff626c3a98efe8df7ea3a9c6bc0a78287b3ccf76
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1c2a5213

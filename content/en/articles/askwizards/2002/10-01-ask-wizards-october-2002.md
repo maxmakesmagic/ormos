@@ -49,6 +49,7 @@ sources:
   captured_at: '2009-01-14 02:30:59+00'
   capture_id: 770409
   wayback_url: https://web.archive.org/web/20090114023059id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/askwizards/1002
+  sha256: 62b6d19c2291d3ac399bdb24f5d2fd442fef1dd331e8e7e91d904b6ca3393201
 - document_id: s4p03r6t
   url: http://wizards.com/default.asp?x=mtgcom/askwizards/1002,0
   page_key: wizards.com/default.asp?x=mtgcom/askwizards/1002
@@ -57,6 +58,15 @@ sources:
   captured_at: '2005-11-27 10:21:10+00'
   capture_id: 1911886
   wayback_url: https://web.archive.org/web/20051127102110id_/http://wizards.com/default.asp?x=mtgcom/askwizards/1002,0
+- document_id: thecnrfm
+  url: https://magic.wizards.com/en/articles/archive/ask-wizards-october-2002-2002-10-01
+  page_key: magic.wizards.com/en/articles/archive/ask-wizards-october-2002-2002-10-01
+  lang: en
+  template: drupal
+  captured_at: '2022-01-19 05:48:29+00'
+  capture_id: 225633
+  wayback_url: https://web.archive.org/web/20220119054829id_/https://magic.wizards.com/en/articles/archive/ask-wizards-october-2002-2002-10-01
+  sha256: 553c4d1f49284eb085962d05803294fe5c19baa21cbd4d6029d5b393756d9c4f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s4p03r6t
@@ -437,7 +447,7 @@ render_recovery:
 ---
 ![Ask Wizards](https://i.ormos.uk/d6/f4/d6f424a993034678586e3d97ea5f5146cac810e84a7a21f1c8a8cebf1ded2c7e.jpg) 
 
-*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to ask@wizards.com. We'll post a new question and answer each day.* 
+*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to <a href="mailto:" data-archived-email="ask@wizards.com">ask@wizards.com</a>. We'll post a new question and answer each day.*
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>October 31, 2002</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/c7/c1/c7c1fe5cf49f58117fbd931561f1b60bd3183ad6276cf758a8fd3c7d6702fe27.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>&#10;                    <b>Q:</b> &quot;<a>Goblin King</a> and <a>Elvish Champion</a> both cost 3 mana to play. On the other hand, <a>Lord of Atlantis</a> costs only 2. Are they supposed to be some kind of cycle? If so, why does Lord of Atlantis costs less?&quot;<br> -- Ciro Duran Santilli, Santos, Brazil</p>&#10;                  <p>&#10;                    <b>A: </b>From<b> Robert Gutschera</b>, Research &amp; Development:<br> &quot;They're related cards, but they're not exactly a cycle. They weren't all designed at the same time. Our ideas of what's appropriate have changed, and that's part of the reason things are different (our making <a>Elvish Champion</a> is a way of saying we think <a>Goblin King</a> is closer to being right than <a>Lord of Atlantis</a> is). </p>&#10;                  <p>&quot;Of course, <a>Goblin King</a> and <a>Lord of Atlantis</a> date from the same time period. At that time (way back before Alpha), people thought the Goblin deck was pretty good and the Merfolk deck was weak, so the <a>Lord of Atlantis</a> needed to be better to make up for that. The fact that there was only one actual Merfolk card may have had something to do with it. These days, with so many good Merfolk and Goblins available, the Lord seems overpowered compared to the <a>Goblin King</a>.&quot;</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

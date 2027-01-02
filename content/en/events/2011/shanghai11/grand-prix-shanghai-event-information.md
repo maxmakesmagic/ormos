@@ -6,7 +6,9 @@ title: Grand Prix Shanghai Event Information
 published: '2011-06-14'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: shanghai11
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/tcg/events.aspx?x=mtg/event/grandprix/shanghai11
     captured_at: '2013-07-01 18:01:43+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-shanghai-event-information-2011-06-14
+    lang_detected: en
+    capture_id: 632136
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-shanghai-event-information-2011-06-14
+    captured_at: '2022-01-23 05:29:03+00'
+    rule: drupal.div_author
 sources:
 - document_id: fjz595b4
   url: https://www.wizards.com/Magic/tcg/events.aspx?x=mtg/event/grandprix/shanghai11
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-01 18:01:43+00'
   capture_id: 4003399
   wayback_url: https://web.archive.org/web/20130701180143id_/https://www.wizards.com/Magic/tcg/events.aspx?x=mtg/event/grandprix/shanghai11
+  sha256: 26429deb9407d5f1d35c2f8d3df8fb5a62aade16363af5a5d4952c055f8c1e91
 - document_id: fjz595b4
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/shanghai11
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/event/grandprix/shanghai11
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-06-28 08:43:46+00'
   capture_id: 721909
   wayback_url: https://web.archive.org/web/20130628084346id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/shanghai11
+- document_id: 46qexb2f
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-shanghai-event-information-2011-06-14
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-shanghai-event-information-2011-06-14
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 05:29:03+00'
+  capture_id: 632136
+  wayback_url: https://web.archive.org/web/20220123052903id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-shanghai-event-information-2011-06-14
+  sha256: cede63ae345c009be1f638978c81c4c6447e9d49538f21892c03abb5f8be013c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fjz595b4

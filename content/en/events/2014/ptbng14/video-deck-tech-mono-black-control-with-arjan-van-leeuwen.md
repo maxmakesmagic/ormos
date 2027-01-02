@@ -6,7 +6,9 @@ title: 'Video Deck Tech: Mono-Black Control with Arjan Van Leeuwen'
 published: '2014-02-22'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: briandavidmarshall
+  name: Brian David-Marshall
 event_code: ptbng14
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/video7
     captured_at: '2014-05-04 14:09:52+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/video-deck-tech-mono-black-control-arjan-van-leeuwen-2014-02-22
+    lang_detected: en
+    capture_id: 1226946
+    url: https://magic.wizards.com/en/articles/archive/video-deck-tech-mono-black-control-arjan-van-leeuwen-2014-02-22
+    captured_at: '2022-10-05 15:29:01+00'
+    rule: drupal.div_author
 sources:
 - document_id: 6hhm981x
   url: http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/video7
@@ -40,6 +49,34 @@ sources:
   captured_at: '2014-05-04 14:09:52+00'
   capture_id: 526894
   wayback_url: https://web.archive.org/web/20140504140952id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/video7
+  sha256: 5ce0bf25f47ceaa2eca8e84445052208de9c5a6068109df83c498c110cb7155d
+- document_id: zg0ah6s1
+  url: https://magic.wizards.com/en/events/coverage/ptbng/mono-black-control-with-arjan-van-leeuwen-2014-02-22
+  page_key: magic.wizards.com/en/events/coverage/ptbng/mono-black-control-with-arjan-van-leeuwen-2014-02-22
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 06:17:22+00'
+  capture_id: 1451949
+  wayback_url: https://web.archive.org/web/20211028061722id_/https://magic.wizards.com/en/events/coverage/ptbng/mono-black-control-with-arjan-van-leeuwen-2014-02-22
+  sha256: 84e27c994780459f35d7c3d9b5b84ead9c7207d08637c0b692195193063db52a
+- document_id: qsrgzrqq
+  url: https://magic.wizards.com/en/articles/archive/video-deck-tech-mono-black-control-arjan-van-leeuwen-2014-02-22
+  page_key: magic.wizards.com/en/articles/archive/video-deck-tech-mono-black-control-arjan-van-leeuwen-2014-02-22
+  lang: en
+  template: drupal
+  captured_at: '2022-10-05 15:29:01+00'
+  capture_id: 1226946
+  wayback_url: https://web.archive.org/web/20221005152901id_/https://magic.wizards.com/en/articles/archive/video-deck-tech-mono-black-control-arjan-van-leeuwen-2014-02-22
+  sha256: 738a7afeb221ded40853612c24547f152f8cfd94c56313171e6a068d8e5f95f1
+- document_id: 6gtq2515
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/video-deck-tech-mono-black-control-arjan-van-leeuwen-2014-02-22
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/video-deck-tech-mono-black-control-arjan-van-leeuwen-2014-02-22
+  lang: en
+  template: drupal
+  captured_at: '2021-07-25 06:28:23+00'
+  capture_id: 284927
+  wayback_url: https://web.archive.org/web/20210725062823id_/https://magic.wizards.com/en/articles/archive/daily-deck/video-deck-tech-mono-black-control-arjan-van-leeuwen-2014-02-22
+  sha256: 7c0856c69ce0c2647220a9d8e2001ba160e63db299f26ce9cc8077a2d559e451
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6hhm981x

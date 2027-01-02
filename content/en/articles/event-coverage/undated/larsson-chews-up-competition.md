@@ -139,7 +139,7 @@ Tomoharu Saitou, 2-1
 
     *by Event Coverage Staff*
 
-*   [Info](/en/articles/feature/2007/12-04-tournament-fact-sheet): Fact Sheet
+*   [Info](/en/events/2007/copenhagen08/tournament-information-side-events-entertainment-travel-information-contact): Fact Sheet
 
     *by Event Coverage Staff*
 

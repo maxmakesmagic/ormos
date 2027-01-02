@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-29 10:16:29+00'
   capture_id: 572551
   wayback_url: https://web.archive.org/web/20130629101629id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds10/video14
+  sha256: 0b209eee7dec02845e7b8514ce8326d83ee13ede78bfd99384903f80f080ae06
+- document_id: pe0jcf7q
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-magic-online-day-3-2010-12-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-magic-online-day-3-2010-12-11
+  lang: en
+  template: drupal
+  captured_at: '2021-11-29 00:35:28+00'
+  capture_id: 597192
+  wayback_url: https://web.archive.org/web/20211129003528id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-magic-online-day-3-2010-12-11
+  sha256: 9e21a560cc6723aeaf593d59ce1f72a9fd4e6bfe504aee2e0a7ef259fe27032a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4sfnqmby

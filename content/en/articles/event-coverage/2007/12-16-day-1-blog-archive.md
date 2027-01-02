@@ -128,7 +128,7 @@ Tomorrow, we leave the randomness of Sealed deck and enter the ordered world of 
 
     *by Event Coverage Staff*
 
-*   [Info](/en/articles/feature/2007/11-05-tournament-fact-sheet): Fact Sheet
+*   [Info](/en/events/2007/stuttgart07/tournament-information-side-events-entertainment-travel-information-contact): Fact Sheet
 
     *by Event Coverage Staff*
 

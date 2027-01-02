@@ -6,7 +6,9 @@ title: Grand Prix–Niigata Event Information
 published: '2009-07-20'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: niigata09
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/niigata09
     captured_at: '2013-07-04 05:11:36+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93niigata-event-information-2009-07-20
+    lang_detected: en
+    capture_id: 629118
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93niigata-event-information-2009-07-20
+    captured_at: '2021-11-30 18:27:44+00'
+    rule: drupal.div_author
 sources:
 - document_id: x8wa4pdg
   url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/niigata09
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-04 05:11:36+00'
   capture_id: 4009982
   wayback_url: https://web.archive.org/web/20130704051136id_/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/niigata09
+  sha256: 4378e13c203488fefc80007b6b73023098afb8ea2ea9c9bbf6255bba49b09fea
 - document_id: x8wa4pdg
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/niigata09
   page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/grandprix/niigata09
@@ -48,6 +58,15 @@ sources:
   captured_at: '2010-01-17 11:33:18+00'
   capture_id: 816455
   wayback_url: https://web.archive.org/web/20100117113318id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/niigata09
+- document_id: 6s423pqb
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93niigata-event-information-2009-07-20
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93niigata-event-information-2009-07-20
+  lang: en
+  template: drupal
+  captured_at: '2021-11-30 18:27:44+00'
+  capture_id: 629118
+  wayback_url: https://web.archive.org/web/20211130182744id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93niigata-event-information-2009-07-20
+  sha256: 2bd4d7cc4df12e7c12b5985e9da23e4ac5968e0d1e427584323a9f538a0f2324
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: x8wa4pdg
@@ -152,7 +171,7 @@ The main tournament at Grand Prix–Niigata is open to **Magic** players of all 
 *   Where necessary, the standings after the Swiss rounds will still be used to determine final order in the standings.
 
 **Judges**  
- The head judge for Grand Prix–Niigata will be David Vogin. If you are interested in volunteering for Grand Prix–Niigata as a judge, please contact Ron Foster (ron.foster@wizards.com) by July 31, 2009.
+ The head judge for Grand Prix–Niigata will be David Vogin. If you are interested in volunteering for Grand Prix–Niigata as a judge, please contact Ron Foster (<a href="mailto:" data-archived-email="ron.foster@wizards.com">ron.foster@wizards.com</a>) by July 31, 2009.
 
 **Notes**  
  
@@ -277,7 +296,7 @@ Niigata is located northwest of Tokyo, and is reachable by train from Tokyo or b
 
 ### Contact Information
 
-For additional information about the event, please contact Ron Foster, Japan Organized Play Manager, at ron.foster@wizards.com
+For additional information about the event, please contact Ron Foster, Japan Organized Play Manager, at <a href="mailto:" data-archived-email="ron.foster@wizards.com">ron.foster@wizards.com</a>
 
 **Venue address**  
 Toki Messe  

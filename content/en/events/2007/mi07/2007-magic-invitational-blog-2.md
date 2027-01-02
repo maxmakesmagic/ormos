@@ -3,7 +3,7 @@ id: jkz3g6pv
 kind: event
 lang: en
 title: 2007 Magic Invitational Blog
-published: null
+published: '2007-10-19'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/mi07/blog1
     captured_at: '2013-06-26 13:06:50+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/2007-magic-invitational-blog-2007-10-19
+    lang_detected: en
+    capture_id: 322958
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/2007-magic-invitational-blog-2007-10-19
+    captured_at: '2022-10-04 06:01:14+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: jkz3g6pv
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/mi07/blog1
@@ -33,6 +40,7 @@ sources:
   captured_at: '2013-06-26 13:06:50+00'
   capture_id: 1090547
   wayback_url: https://web.archive.org/web/20130626130650id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/mi07/blog1
+  sha256: 7a7fe72e013ab13f6e03ad879f46e0296e4d3ce1c33ec117adc684027c38f804
 - document_id: jkz3g6pv
   url: http://www.wizards.com/default.asp?x=mtgevent/mi07/blog1
   page_key: wizards.com/default.asp?x=mtgevent/mi07/blog1
@@ -41,6 +49,15 @@ sources:
   captured_at: '2008-02-12 05:32:00+00'
   capture_id: 2089941
   wayback_url: https://web.archive.org/web/20080212053200id_/http://www.wizards.com/default.asp?x=mtgevent/mi07/blog1
+- document_id: evjjv5vy
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/2007-magic-invitational-blog-2007-10-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2007-magic-invitational-blog-2007-10-19
+  lang: en
+  template: drupal
+  captured_at: '2022-10-04 06:01:14+00'
+  capture_id: 322958
+  wayback_url: https://web.archive.org/web/20221004060114id_/https://magic.wizards.com/en/articles/archive/event-coverage/2007-magic-invitational-blog-2007-10-19
+  sha256: cf62b1ca12d85d3ccf073cac52698fcc90b4fed9b33c0d1cde9b76519e08dc8b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jkz3g6pv

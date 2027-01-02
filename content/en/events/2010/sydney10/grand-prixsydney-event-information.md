@@ -6,7 +6,9 @@ title: Grand Prix–Sydney Event Information
 published: '2010-08-04'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: sydney10
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/sydney10
     captured_at: '2013-07-01 17:42:30+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93sydney-event-information-2010-08-04
+    lang_detected: en
+    capture_id: 629164
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93sydney-event-information-2010-08-04
+    captured_at: '2022-08-11 07:51:16+00'
+    rule: drupal.div_author
 sources:
 - document_id: f5gc2s99
   url: https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/sydney10
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-01 17:42:30+00'
   capture_id: 721925
   wayback_url: https://web.archive.org/web/20130701174230id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/sydney10
+  sha256: 7373d21664c27c4199ae4c35d7cfa4ef023c52426911572b6b7efb6afd1690c2
 - document_id: f5gc2s99
   url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/sydney10
   page_key: wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/sydney10
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-06-28 11:32:46+00'
   capture_id: 4003518
   wayback_url: https://web.archive.org/web/20130628113246id_/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/sydney10
+- document_id: 63jrvb3v
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93sydney-event-information-2010-08-04
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93sydney-event-information-2010-08-04
+  lang: en
+  template: drupal
+  captured_at: '2022-08-11 07:51:16+00'
+  capture_id: 629164
+  wayback_url: https://web.archive.org/web/20220811075116id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93sydney-event-information-2010-08-04
+  sha256: 8d5d9718863e4a55297f24e78259fcedc03d614a76a592174387ad8a14093b19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f5gc2s99
@@ -264,7 +283,7 @@ Byes will be given to players in the Grand Prix based on the following criteria 
  $20 a player / $40 a team
 
 **5pm: Foil *Scars of Mirrodin* Rotisserie draft! (Invite only)**  
- What better way to top off the weekend than a Rotisserie draft! A Rotisserie draft is when the whole set of cards are layed out on the table and then picking cards begins. Drafting the cards is over when no cards remain. [Article on Rotisserie Draft](/en/articles/feature/2007/11-26-one-delicious-draft-2) 
+ What better way to top off the weekend than a Rotisserie draft! A Rotisserie draft is when the whole set of cards are layed out on the table and then picking cards begins. Drafting the cards is over when no cards remain. [Article on Rotisserie Draft](/en/articles/feature/2007/11-26-one-delicious-draft)
 
 *Please note schedule and prize structure may be subject to change.* 
 

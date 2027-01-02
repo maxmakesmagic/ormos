@@ -49,6 +49,16 @@ sources:
   captured_at: '2022-01-20 00:13:12+00'
   capture_id: 600778
   wayback_url: https://web.archive.org/web/20220120001312id_/https://magic.wizards.com/en/articles/archive/feature/2011-slovenia-national-championship-2009-05-13
+  sha256: 5c2d4c7c6f3896081cb3fdc131a5f213cb2c742249eb3e876d4c2e6b5a20003a
+- document_id: pyq87dvq
+  url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/slovenia
+  page_key: wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/slovenia
+  lang: en
+  template: aspx
+  captured_at: '2013-06-15 21:01:20+00'
+  capture_id: 4007773
+  wayback_url: https://web.archive.org/web/20130615210120id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/slovenia
+  sha256: b5647e2a9fb84b24ae90f90dbeeb910f92f67dba50e08c7ba3e9623238b80539
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vgedsq79
@@ -69,7 +79,7 @@ The **Magic: the Gathering** Slovenia Championship is open to all citizens or pe
 
 ### Contact information
 
-**Email**: magic@irts.si  
+**Email**: <a href="mailto:" data-archived-email="magic@irts.si">magic@irts.si</a>
 **Telephone**: 041891509  
 **Website**: [www.irts.si](http://www.irts.si/)
 

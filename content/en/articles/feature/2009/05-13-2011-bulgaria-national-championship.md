@@ -49,6 +49,16 @@ sources:
   captured_at: '2022-05-17 07:24:31+00'
   capture_id: 600678
   wayback_url: https://web.archive.org/web/20220517072431id_/https://magic.wizards.com/en/articles/archive/feature/2011-bulgaria-national-championship-2009-05-13
+  sha256: 78cf2f07cfe0bcefc4cb6cc23597b64f70eabbf2e2efb23feafdeb7549dbc16f
+- document_id: sv0aqgbp
+  url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/bulgaria
+  page_key: wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/bulgaria
+  lang: en
+  template: aspx
+  captured_at: '2013-06-15 21:34:30+00'
+  capture_id: 4006433
+  wayback_url: https://web.archive.org/web/20130615213430id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/bulgaria
+  sha256: af477af847e921792ace7901a7c48904025518e27437ae9eda12febf18cad784
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yj0yf66r
@@ -69,7 +79,7 @@ The **Magic: the Gathering** Bulgaria Championship is open to all citizens or pe
 
 ### Contact information
 
-**Email**: ilian@paladium-games.com  
+**Email**: <a href="mailto:" data-archived-email="ilian@paladium-games.com">ilian@paladium-games.com</a>
 **Telephone**: 359 2 9586143  
 **Website**: [www.paladium-games.com](http://www.paladium-games.net/)
 

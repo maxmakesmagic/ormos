@@ -3,10 +3,12 @@ id: gdn97rn9
 kind: event
 lang: en
 title: Grand Prix - Sapporo
-published: null
+published: '2002-07-02'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: sapporo02
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=grandprix/sapporo02/facts,,
     captured_at: '2003-08-13 08:19:25+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-sapporo-2002-07-02
+    lang_detected: en
+    capture_id: 631996
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-sapporo-2002-07-02
+    captured_at: '2022-08-13 00:02:19+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-sapporo-2002-07-02
+    lang_detected: en
+    capture_id: 631996
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-sapporo-2002-07-02
+    captured_at: '2022-08-13 00:02:19+00'
+    rule: drupal.div_author
 sources:
 - document_id: gdn97rn9
   url: http://www.wizards.com/default.asp?x=grandprix/sapporo02/facts,,
@@ -33,6 +49,33 @@ sources:
   captured_at: '2003-08-13 08:19:25+00'
   capture_id: 1786045
   wayback_url: https://web.archive.org/web/20030813081925id_/http://www.wizards.com/default.asp?x=grandprix/sapporo02/facts,,
+  sha256: 466bf7e043f987e29ee34e10a8e690223f5a1058ecdaf1cc272b99a7edb3f27a
+- document_id: ksgxzp94
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/sapporo02/facts
+  page_key: wizards.com/magic/magazine/article.aspx?x=grandprix/sapporo02/facts
+  lang: en
+  template: aspx
+  captured_at: '2013-07-06 02:31:01+00'
+  capture_id: 314653
+  wayback_url: https://web.archive.org/web/20130706023101id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/sapporo02/facts
+  sha256: e5b9dce6c336a509b8c454f1e07ba6a3ae47fb35547c75a2aecace02fbd02882
+- document_id: ksgxzp94
+  url: http://www.wizards.com/default.asp?x=grandprix/sapporo02/facts
+  page_key: wizards.com/default.asp?x=grandprix/sapporo02/facts
+  lang: en
+  template: classic_asp
+  captured_at: '2005-04-15 07:17:45+00'
+  capture_id: 1786041
+  wayback_url: https://web.archive.org/web/20050415071745id_/http://www.wizards.com/default.asp?x=grandprix/sapporo02/facts
+- document_id: rtg91yn6
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-sapporo-2002-07-02
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-sapporo-2002-07-02
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 00:02:19+00'
+  capture_id: 631996
+  wayback_url: https://web.archive.org/web/20220813000219id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-sapporo-2002-07-02
+  sha256: 23be5610643d04e351a7a0d3b998ec729185a46b58bdc0014ca185578aacf408
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gdn97rn9

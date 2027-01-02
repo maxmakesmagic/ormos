@@ -133,7 +133,7 @@ render_recovery: []
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2011/07-22-grand-prix-santiago-event-information): Fact Sheet
+    [Info](/en/events/2011/santiago11/grand-prix-santiago-event-information): Fact Sheet
 
 ## Local Flavor
 

@@ -6,7 +6,9 @@ title: Ask Wizards
 published: '2014-05-27'
 column_slug: askwizards
 column: Ask Wizards
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   column_correction:
@@ -37,6 +39,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1502
     captured_at: '2014-05-31 05:16:26+00'
     rule: aspx.archive_link_column
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/ask-wizards-2014-05-27
+    lang_detected: en
+    capture_id: 607543
+    url: https://magic.wizards.com/en/articles/archive/feature/ask-wizards-2014-05-27
+    captured_at: '2022-01-29 00:28:39+00'
+    rule: drupal.div_author
 sources:
 - document_id: bk5s3jr2
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1502
@@ -46,6 +55,24 @@ sources:
   captured_at: '2014-05-31 05:16:26+00'
   capture_id: 325137
   wayback_url: https://web.archive.org/web/20140531051626id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1502
+  sha256: 618109e4cfe0ba44b8b18810e5a8f07a4a873572f7619bc16ebc08150346ffd8
+- document_id: evxbscg8
+  url: https://magic.wizards.com/en/articles/archive/feature/ask-wizards-2014-05-27
+  page_key: magic.wizards.com/en/articles/archive/feature/ask-wizards-2014-05-27
+  lang: en
+  template: drupal
+  captured_at: '2022-01-29 00:28:39+00'
+  capture_id: 607543
+  wayback_url: https://web.archive.org/web/20220129002839id_/https://magic.wizards.com/en/articles/archive/feature/ask-wizards-2014-05-27
+  sha256: 1b944c3d79c2d3927f6c201a0d44cc47f420b428f20c21b1a364c4b37c290ce1
+- document_id: evxbscg8
+  url: https://magic.wizards.com/en/articles/archive/feature/ask-wizards-2014-05-27-0
+  page_key: magic.wizards.com/en/articles/archive/feature/ask-wizards-2014-05-27-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-21 03:34:06+00'
+  capture_id: 607544
+  wayback_url: https://web.archive.org/web/20220121033406id_/https://magic.wizards.com/en/articles/archive/feature/ask-wizards-2014-05-27-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bk5s3jr2

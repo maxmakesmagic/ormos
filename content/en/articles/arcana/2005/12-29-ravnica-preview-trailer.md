@@ -49,6 +49,16 @@ sources:
   captured_at: '2008-05-03 20:41:05+00'
   capture_id: 1908629
   wayback_url: https://web.archive.org/web/20080503204105id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/981
+  sha256: adaebf7df7a48016c2a64e9aadab8a223a2f4a41de46b2e28a977ba2ff009caf
+- document_id: q84vrvq5
+  url: https://magic.wizards.com/en/articles/archive/feature/ravnica-preview-trailer-2005-12-29
+  page_key: magic.wizards.com/en/articles/archive/feature/ravnica-preview-trailer-2005-12-29
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 02:28:36+00'
+  capture_id: 661516
+  wayback_url: https://web.archive.org/web/20220118022836id_/https://magic.wizards.com/en/articles/archive/feature/ravnica-preview-trailer-2005-12-29
+  sha256: 8ebb30a4112998d6e62a089431da7a9be7fbf2b4edfc92da06fbbb2ebc2eae96
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: se31sr1n

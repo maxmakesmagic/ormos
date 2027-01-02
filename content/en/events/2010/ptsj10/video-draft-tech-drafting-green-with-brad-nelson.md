@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-01 21:50:21+00'
   capture_id: 548423
   wayback_url: https://web.archive.org/web/20130701215021id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsj10/videodraft2
+  sha256: f1587fd4f1db67aaf7112894ee6447d01b7b6e83ea2342aa1c3a6ca1fd243725
+- document_id: 4zjvy1ng
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-drafting-green-brad-nelson-2010-05-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-drafting-green-brad-nelson-2010-05-29
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 00:29:39+00'
+  capture_id: 596586
+  wayback_url: https://web.archive.org/web/20220123002939id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-drafting-green-brad-nelson-2010-05-29
+  sha256: 94497f921de46bb7962f86d026ffe1a5457b26514bb13b8a054c5b37c6e5ba53
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qakk2z3c

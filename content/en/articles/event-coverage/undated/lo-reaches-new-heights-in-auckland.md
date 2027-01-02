@@ -124,7 +124,7 @@ Tung, Nick 2-1
 
     *by Event Coverage Staff*
 
-*   [Info](/en/articles/feature/2008/08-26-grand-prixauckland): Fact Sheet
+*   [Info](/en/events/2008/auckland08/grand-prixauckland): Fact Sheet
 
     *by Event Coverage Staff*
 

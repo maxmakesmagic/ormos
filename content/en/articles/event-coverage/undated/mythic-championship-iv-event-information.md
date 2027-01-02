@@ -27,6 +27,7 @@ sources:
   captured_at: '2021-09-26 02:31:45+00'
   capture_id: 1525873
   wayback_url: https://web.archive.org/web/20210926023145id_/https://magic.wizards.com/en/events/premierplay/mythicseries/2019MC4?utm_source=ICO+Partners+Media+Contacts&utm_campaign=fc8007263a-EMAIL_CAMPAIGN_2019_07_26_09_25&utm_medium=email&utm_term=0_3cc7159252-fc8007263a-412580521&mc_cid=fc8007263a&mc_eid=517ff9110c
+  sha256: 568908e3aace5dc8071587c907cb488d05d732ca1aae89349874e63e3759be68
 - document_id: yyw67v1e
   url: https://magic.wizards.com/en/events/premierplay/mythicseries/2019MC4
   page_key: magic.wizards.com/en/events/premierplay/mythicseries/2019MC4
@@ -44,6 +45,15 @@ sources:
   captured_at: '2021-05-02 09:07:58+00'
   capture_id: 1525786
   wayback_url: https://web.archive.org/web/20210502090758id_/https://magic.wizards.com/en/events/premierplay/mythicseries/2019MC4/
+- document_id: z6yz1m8z
+  url: https://magic.wizards.com/en/events/premierplay/mythicseries/2019MC4?utm_source=ICO+Partners+Media+Contacts&utm_campaign=1ce8ba2bf1-EMAIL_CAMPAIGN_2019_07_26_10_14&utm_medium=email&utm_term=0_3cc7159252-1ce8ba2bf1-390019177&mc_cid=1ce8ba2bf1&mc_eid=07b526bc69
+  page_key: magic.wizards.com/en/events/premierplay/mythicseries/2019MC4?mc_cid=1ce8ba2bf1&mc_eid=07b526bc69
+  lang: en
+  template: drupal
+  captured_at: '2020-12-05 23:23:15+00'
+  capture_id: 1525872
+  wayback_url: https://web.archive.org/web/20201205232315id_/https://magic.wizards.com/en/events/premierplay/mythicseries/2019MC4?utm_source=ICO+Partners+Media+Contacts&utm_campaign=1ce8ba2bf1-EMAIL_CAMPAIGN_2019_07_26_10_14&utm_medium=email&utm_term=0_3cc7159252-1ce8ba2bf1-390019177&mc_cid=1ce8ba2bf1&mc_eid=07b526bc69
+  sha256: cf6794c41ac2f7d45801f8942be09d2c6317dcbc2539f3d19311ab973460befb
 source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: qmheqvhw

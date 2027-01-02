@@ -6,7 +6,9 @@ title: 'Video Deck Tech: Wolf-Run Ramp with Eric Froehlich'
 published: '2012-02-09'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: briandavidmarshall
+  name: Brian David-Marshall
 event_code: ptdka12
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/videodt1
     captured_at: '2013-11-23 18:03:21+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-wolf-run-ramp-eric-froehlich-2012-02-10
+    lang_detected: en
+    capture_id: 1128783
+    url: http://magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-wolf-run-ramp-eric-froehlich-2012-02-10
+    captured_at: '2015-10-29 07:33:24+00'
+    rule: drupal.div_author
 sources:
 - document_id: h7zdz8e0
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/videodt1
@@ -40,6 +49,25 @@ sources:
   captured_at: '2013-11-23 18:03:21+00'
   capture_id: 530192
   wayback_url: https://web.archive.org/web/20131123180321id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/videodt1
+  sha256: 37479191e0d8930dad7676a2f9f0d1dbfd4ad586d522fff110778cce82169132
+- document_id: 8p64jpft
+  url: http://magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-wolf-run-ramp-eric-froehlich-2012-02-10
+  page_key: magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-wolf-run-ramp-eric-froehlich-2012-02-10
+  lang: en
+  template: drupal
+  captured_at: '2015-10-29 07:33:24+00'
+  capture_id: 1128783
+  wayback_url: https://web.archive.org/web/20151029073324id_/http://magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-wolf-run-ramp-eric-froehlich-2012-02-10
+  sha256: 829ce4426800d7df7052f9a2221b4de7f423066d1beeffcd8f0b54dfd875d6a3
+- document_id: 57mdtp9d
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-wolf-run-ramp-eric-froehlich-2012-02-09
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-wolf-run-ramp-eric-froehlich-2012-02-09
+  lang: en
+  template: drupal
+  captured_at: '2022-05-28 11:13:05+00'
+  capture_id: 596521
+  wayback_url: https://web.archive.org/web/20220528111305id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-wolf-run-ramp-eric-froehlich-2012-02-09
+  sha256: f1f28f0c7d0c6dcc5f1c278c2935ec8e420daa004f356724402681949e489b24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: h7zdz8e0

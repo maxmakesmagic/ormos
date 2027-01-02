@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-03-30 19:47:10+00'
   capture_id: 517539
   wayback_url: https://web.archive.org/web/20140330194710id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptaus09/decktech5
+  sha256: da41ef9ee93efd07610f0bd09a4f63cd86b662d968aa00fe5411f1045338d12f
+- document_id: aj9gv95x
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-combo-gifts-lucas-siow-2009-10-16
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-combo-gifts-lucas-siow-2009-10-16
+  lang: en
+  template: drupal
+  captured_at: '2022-09-24 23:46:36+00'
+  capture_id: 593819
+  wayback_url: https://web.archive.org/web/20220924234636id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-combo-gifts-lucas-siow-2009-10-16
+  sha256: daf77e027f558fff0050f290192fadb31db5b81bd73baed1953adce9865250a4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qzz8m8aa

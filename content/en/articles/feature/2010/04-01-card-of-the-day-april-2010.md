@@ -142,7 +142,7 @@ render_recovery: []
 
 ![Razia, Boros Archangel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Razia%2C+Boros+Archangel)
 
-**[Razia, Boros Archangel](https://web.archive.org/web/20100401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razia%2C+Boros+Archangel)** – *Ravnica: City of Guilds* rare. To quote [Matt Cavotta](/en/articles/tastethemagic/2005/12-07-holy-war-the-boros-legion), "Razia has been the heart and soul of the Boros guild since the signing of the guildpact. She is more like a demi-god to the army than a military leader, inspiring greatness and giving hope, meaning, and destiny to her Boros devout. Just to keep the black-hearted honest, she does, on occasion, rip the battlefield with holy fire."
+**[Razia, Boros Archangel](https://web.archive.org/web/20100401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razia%2C+Boros+Archangel)** – *Ravnica: City of Guilds* rare. To quote [Matt Cavotta](/en/articles/savortheflavor/2005/12-07-holy-war-the-boros-legion), "Razia has been the heart and soul of the Boros guild since the signing of the guildpact. She is more like a demi-god to the army than a military leader, inspiring greatness and giving hope, meaning, and destiny to her Boros devout. Just to keep the black-hearted honest, she does, on occasion, rip the battlefield with holy fire."
 
 ![Elder Land Wurm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elder+Land+Wurm)
 

@@ -40,6 +40,16 @@ sources:
   captured_at: '2010-08-23 20:44:19+00'
   capture_id: 499552
   wayback_url: https://web.archive.org/web/20100823204419id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup10/thursday
+  sha256: 81376be9f36a944ea5c3ab4e9e1c28a50775a38e4b6a8dcbe9c14b4523435bee
+- document_id: ngxrsxfh
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-online-community-cup-thursday-2010-06-10
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-online-community-cup-thursday-2010-06-10
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 13:23:51+00'
+  capture_id: 451184
+  wayback_url: https://web.archive.org/web/20211201132351id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-online-community-cup-thursday-2010-06-10
+  sha256: 8a1b3858ed8b6dfd1442035551bf62bc6668800f1d6378a11cfec59ca1417308
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7v4t2gzs
@@ -296,7 +306,7 @@ It's not too late to root on the Community Team by checking out the various [Com
    
   
 
-*   **Thursday, 11:07 a.m. – Rise, Eldrazi, Rise**
+*   **<span id="1"></span>Thursday, 11:07 a.m. – Rise, Eldrazi, Rise**
 
     *by Nate Price*
 
@@ -428,7 +438,7 @@ In between Commander rounds, I caught up with the Community members to hear thei
    
   
 
-*   **Thursday, 7:02 p.m. – Commander Recap**
+*   **<span id="6"></span>Thursday, 7:02 p.m. – Commander Recap**
 
     *by Nate Price*
 

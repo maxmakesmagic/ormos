@@ -55,6 +55,16 @@ sources:
   captured_at: '2013-09-18 11:26:40+00'
   capture_id: 321637
   wayback_url: https://web.archive.org/web/20130918112640id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1322
+  sha256: a5ac31c1f85c9a4f30c661de7f636c95e8f62b7bdb7ef603fa59a148e3425d67
+- document_id: pnyk7xjp
+  url: https://magic.wizards.com/en/articles/archive/feature/ask-wizards-2013-09-17
+  page_key: magic.wizards.com/en/articles/archive/feature/ask-wizards-2013-09-17
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 06:00:35+00'
+  capture_id: 607500
+  wayback_url: https://web.archive.org/web/20220127060035id_/https://magic.wizards.com/en/articles/archive/feature/ask-wizards-2013-09-17
+  sha256: 70b1346a9251fb05b142cf20049e7229efe7b613aa77ee1e45f156d9fc0d6021
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0ngk5q11

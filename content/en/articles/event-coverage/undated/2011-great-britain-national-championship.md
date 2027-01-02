@@ -6,7 +6,9 @@ title: 2011 Great Britain National Championship
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/tcg/events.aspx?x=mtg/tcg/nationals/greatbritain
     captured_at: '2013-07-02 20:44:41+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/2011-great-britain-national-championship-2009-05-13
+    lang_detected: en
+    capture_id: 600721
+    url: https://magic.wizards.com/en/articles/archive/feature/2011-great-britain-national-championship-2009-05-13
+    captured_at: '2022-01-24 22:12:38+00'
+    rule: drupal.div_author
 sources:
 - document_id: xepar24w
   url: https://www.wizards.com/Magic/tcg/events.aspx?x=mtg/tcg/nationals/greatbritain
@@ -25,6 +34,16 @@ sources:
   captured_at: '2013-07-02 20:44:41+00'
   capture_id: 4006908
   wayback_url: https://web.archive.org/web/20130702204441id_/https://www.wizards.com/Magic/tcg/events.aspx?x=mtg/tcg/nationals/greatbritain
+  sha256: cac0caa70deea9c8941c3f30dfc00c5d7d0c7e6ff73495179a5edf858e46674e
+- document_id: eb28wv2r
+  url: https://magic.wizards.com/en/articles/archive/feature/2011-great-britain-national-championship-2009-05-13
+  page_key: magic.wizards.com/en/articles/archive/feature/2011-great-britain-national-championship-2009-05-13
+  lang: en
+  template: drupal
+  captured_at: '2022-01-24 22:12:38+00'
+  capture_id: 600721
+  wayback_url: https://web.archive.org/web/20220124221238id_/https://magic.wizards.com/en/articles/archive/feature/2011-great-britain-national-championship-2009-05-13
+  sha256: c9bb4d7d951a37ec91dd4fd916fac370bdb93a1fa08e0e2ec95e70e7e9c05022
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xepar24w

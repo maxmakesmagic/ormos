@@ -6,7 +6,9 @@ title: Grand Prix Indianapolis Event Information
 published: '2012-03-06'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: indianapolis12
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/indianapolis12
     captured_at: '2013-07-06 05:42:38+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-indianapolis-event-information-2012-03-06
+    lang_detected: en
+    capture_id: 630942
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-indianapolis-event-information-2012-03-06
+    captured_at: '2021-10-21 07:49:37+00'
+    rule: drupal.div_author
 sources:
 - document_id: 6b4j5293
   url: https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/indianapolis12
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-06 05:42:38+00'
   capture_id: 721720
   wayback_url: https://web.archive.org/web/20130706054238id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/indianapolis12
+  sha256: 7fc5bfa9329ae3838a6da9988deba0ab0dbb380851d9695a6b7e0463be44867d
 - document_id: 6b4j5293
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/indianapolis12
   page_key: wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/indianapolis12
@@ -48,6 +58,15 @@ sources:
   captured_at: '2012-11-17 13:00:20+00'
   capture_id: 4001989
   wayback_url: https://web.archive.org/web/20121117130020id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/indianapolis12
+- document_id: 02te0x94
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-indianapolis-event-information-2012-03-06
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-indianapolis-event-information-2012-03-06
+  lang: en
+  template: drupal
+  captured_at: '2021-10-21 07:49:37+00'
+  capture_id: 630942
+  wayback_url: https://web.archive.org/web/20211021074937id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-indianapolis-event-information-2012-03-06
+  sha256: f84d596ad9f4c36712c8d40284499608bbd2def4a08dd6dedcbc58debb533dc8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6b4j5293

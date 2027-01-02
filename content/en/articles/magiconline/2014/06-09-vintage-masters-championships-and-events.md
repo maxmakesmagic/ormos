@@ -95,7 +95,7 @@ render_recovery: []
 
 ### MOCS June Promo
 
-[![](https://i.ormos.uk/8c/86/8c86c7298598a70be7d8e0fac086f279fa576a287ecc53fb6999d3d8adf3fa69.png)](/en/articles/feature/2013/11-04-2014-magic-online-championship-series-2)  
+[![](https://i.ormos.uk/8c/86/8c86c7298598a70be7d8e0fac086f279fa576a287ecc53fb6999d3d8adf3fa69.png)](/en/articles/feature/2013/11-04-2014-magic-online-championship-series)
 *[Gaea's Cradle](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Cradle)*
 
 ### MOPR June Event Promo

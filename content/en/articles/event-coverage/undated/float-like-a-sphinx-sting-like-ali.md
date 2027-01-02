@@ -209,7 +209,7 @@ Brandon Nelson
     [Info](/en/articles/arcana/2011/07-19-magic-at-gen-con-2011): **Magic** at Gen Con
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2009/05-06-2011-united-states-national-championship): Fact Sheet
+    [Info](/en/articles/event-coverage/undated/2011-united-states-national-championship): Fact Sheet
 *   *by Event Coverage Staff*
 
     [Info](https://web.archive.org/web/20160504013952/http://archive.wizards.com/magic/tcg/events.aspx?x=events/magic/gencon2012): Gen Con Public Events Schedule

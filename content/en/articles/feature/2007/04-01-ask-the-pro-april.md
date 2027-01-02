@@ -82,7 +82,7 @@ Seventh on the lifetime Pro Points list, Raphaël began his Pro Tour career back
 
 **April 28, 2007**
 
-**Q**: Why did White Weenie perform so poorly at [Pro Tour–Yokohama](/en/articles/event-coverage/undated/wafo-tapa-tops-them-all-2)? Wasn't it supposed to be the best deck?  
+**Q**: Why did White Weenie perform so poorly at [Pro Tour–Yokohama](/en/events/2007/ptyok07/wafo-tapa-tops-them-all)? Wasn't it supposed to be the best deck?
  - Various readers  
 
 **A:** In the weeks before the PT, White Weenie was all over the place. It took most slots in Block Constructed premier-event Top 8s on **Magic Online**, and it sounded like the format was really unbalanced – possibly White Weenie would be as dominant as Affinity was in *Mirrodin* Block. 
@@ -96,7 +96,7 @@ In the end, White Weenie couldn't evolve to beat a well-prepared metagame.
   
 **April 26, 2007**
 
-**Q**: How did you pick you deck for [Pro Tour–Yokohama](/en/articles/event-coverage/undated/wafo-tapa-tops-them-all-2)? Is it PTQ viable?  
+**Q**: How did you pick you deck for [Pro Tour–Yokohama](/en/events/2007/ptyok07/wafo-tapa-tops-them-all)? Is it PTQ viable?
  - Various readers  
 
 **A:** The deck I played – "Make it Rain" – was designed by Julien Nuijten, John Pelcak, and Gadiel Szleifer. It consists in fast beatdown creatures and burn spells. In a field of White Weenie and blue-black control, it was a perfect choice. The deck performs quite well in both matchups. 
@@ -172,7 +172,7 @@ The viability of the deck will depend on how the format is going to evolve. If r
 
 Folks, Lévy has never and will never suspend Rift Bolt when Teferi's in play. Happy to resolve that, Lévy went to give blood before tithing his winnings to an orphanage. We hope that clears his good name. 
 
-Tune in later this week for more from Raph about making the Top 8 of [Pro Tour-Yokohama](/en/articles/event-coverage/undated/wafo-tapa-tops-them-all-2).
+Tune in later this week for more from Raph about making the Top 8 of [Pro Tour-Yokohama](/en/events/2007/ptyok07/wafo-tapa-tops-them-all).
 
   
 **April 21, 2007**
