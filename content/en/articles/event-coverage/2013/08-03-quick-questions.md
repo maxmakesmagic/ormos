@@ -6,7 +6,9 @@ title: Quick Questions
 published: '2013-08-03'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: joshbennett
+  name: Josh Bennett
 detected_lang: en
 metadata_evidence:
   title:
@@ -23,6 +25,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/quick-questions-2013-08-03
     captured_at: '2022-05-17 09:14:18+00'
     rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/quick-questions-2013-08-03
+    lang_detected: en
+    capture_id: 1145712
+    url: https://magic.wizards.com/en/articles/archive/quick-questions-2013-08-03
+    captured_at: '2022-08-19 16:46:16+00'
+    rule: drupal.div_author
 sources:
 - document_id: qrf5s6s1
   url: https://magic.wizards.com/en/articles/archive/event-coverage/quick-questions-2013-08-03
@@ -32,6 +41,16 @@ sources:
   captured_at: '2022-05-17 09:14:18+00'
   capture_id: 475835
   wayback_url: https://web.archive.org/web/20220517091418id_/https://magic.wizards.com/en/articles/archive/event-coverage/quick-questions-2013-08-03
+  sha256: 4366419aa0d87b14c4ca7e89532a9e3d45ffcca2feb634c847c06ddb0ed8a117
+- document_id: cvjw09af
+  url: https://magic.wizards.com/en/articles/archive/quick-questions-2013-08-03
+  page_key: magic.wizards.com/en/articles/archive/quick-questions-2013-08-03
+  lang: en
+  template: drupal
+  captured_at: '2022-08-19 16:46:16+00'
+  capture_id: 1145712
+  wayback_url: https://web.archive.org/web/20220819164616id_/https://magic.wizards.com/en/articles/archive/quick-questions-2013-08-03
+  sha256: 22e2fa59c3fc21132c12d3333788f80f2d935fc61adab9a5a9d24f6a32825552
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qrf5s6s1

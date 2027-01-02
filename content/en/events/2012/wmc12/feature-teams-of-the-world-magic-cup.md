@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-03-07 22:11:09+00'
   capture_id: 558450
   wayback_url: https://web.archive.org/web/20140307221109id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/world_teams
+  sha256: 01fc02385f295d676bff6c618077341ef0acc3038e895acb608873bdf6a08eec
+- document_id: wqfvk7sw
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-teams-world-magic-cup-2012-08-18
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/feature-teams-world-magic-cup-2012-08-18
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 12:22:35+00'
+  capture_id: 353539
+  wayback_url: https://web.archive.org/web/20220526122235id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-teams-world-magic-cup-2012-08-18
+  sha256: 8e161318a76370a8dc7626a3ceeeea96a3e7310653fc5ef7590422ae8da38b2d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: t7703h8t

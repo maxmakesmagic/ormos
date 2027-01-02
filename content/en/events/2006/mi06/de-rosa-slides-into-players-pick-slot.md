@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-05-21 03:11:32+00'
   capture_id: 1090266
   wayback_url: https://web.archive.org/web/20130521031132id_/http://wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/mi06/playerspick
+  sha256: efc15687be8b2e58824e3327f0cc43ba8386208076312c99ad2b1fae49d611f8
+- document_id: vwawm4yc
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/de-rosa-slides-players-pick-slot-2006-02-24
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/de-rosa-slides-players-pick-slot-2006-02-24
+  lang: en
+  template: drupal
+  captured_at: '2022-10-01 01:47:07+00'
+  capture_id: 341647
+  wayback_url: https://web.archive.org/web/20221001014707id_/https://magic.wizards.com/en/articles/archive/event-coverage/de-rosa-slides-players-pick-slot-2006-02-24
+  sha256: c8c7a29e413920c7f3621dedf2f71b304ac987a3df2914872b3e30f5978799d6
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mjddja49

@@ -32,6 +32,7 @@ sources:
   captured_at: '2021-12-06 05:21:58+00'
   capture_id: 468077
   wayback_url: https://web.archive.org/web/20211206052158id_/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-journey-nyx-qualifier-season-top-8-standard-decklists-20-21
+  sha256: 2b2517ffe6b19466b8da71c178aa2443d81b420254b5dec14a8496430a713fae
 - document_id: qt8ky7xq
   url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-journey-nyx-qualifier-season-top-8-standard-decklists-20-19
   page_key: magic.wizards.com/en/articles/archive/event-coverage/pro-tour-journey-nyx-qualifier-season-top-8-standard-decklists-20-19
@@ -40,6 +41,24 @@ sources:
   captured_at: '2021-11-30 21:56:53+00'
   capture_id: 468075
   wayback_url: https://web.archive.org/web/20211130215653id_/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-journey-nyx-qualifier-season-top-8-standard-decklists-20-19
+- document_id: s1cvvxjn
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/pro-tour-journey-nyx-qualifier-season-top-8-standard-decklists-2014-0-15
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/pro-tour-journey-nyx-qualifier-season-top-8-standard-decklists-2014-0-15
+  lang: en
+  template: drupal
+  captured_at: '2022-06-28 00:55:44+00'
+  capture_id: 280386
+  wayback_url: https://web.archive.org/web/20220628005544id_/https://magic.wizards.com/en/articles/archive/daily-deck/pro-tour-journey-nyx-qualifier-season-top-8-standard-decklists-2014-0-15
+  sha256: c9a10b3b046b1c91748ae1ba0a7e05ecdf5809625edd7946ee5acb3880f0edcb
+- document_id: v39gr21b
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/pro-tour-journey-nyx-qualifier-season-top-8-standard-decklists-2014-0-14
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/pro-tour-journey-nyx-qualifier-season-top-8-standard-decklists-2014-0-14
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 23:54:15+00'
+  capture_id: 280385
+  wayback_url: https://web.archive.org/web/20211026235415id_/https://magic.wizards.com/en/articles/archive/daily-deck/pro-tour-journey-nyx-qualifier-season-top-8-standard-decklists-2014-0-14
+  sha256: e3b4bb59c70e39b327a3343aae3300ebd71ffd4ada36e02a304a2476fcbb6c6b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qt8ky7xq
@@ -49,14 +68,7 @@ archive_source:
   captured_at: '2021-12-06 05:21:58+00'
   template: drupal
   sha256: 2b2517ffe6b19466b8da71c178aa2443d81b420254b5dec14a8496430a713fae
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 8
+render_recovery: []
 ---
 *   [**Pro Tour *Journey into Nyx* Qualifier Season Top 8 Decklists**](/en/events/2014/journeyintonyx14ptq/pro-tour-journey-into-nyx-qualifier-season-top-8-standard-decklists-3)
 

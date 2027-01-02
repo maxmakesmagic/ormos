@@ -83,7 +83,7 @@ render_recovery:
 ---
 What's next for *Magic: The Gathering*?
 
-The future is full of amazing *Magic*, from returning to where it all began with [*Dominaria United*](https://web.archive.org/web/20220818000000/https://magic.wizards.com/products/dominaria-united) on September 9—just in time to celebrate *Magic*'s 30th anniversary kickoff at [*Magic* 30, October 28–30 in Las Vegas](https://magic.gg/mtgfestivals/magic30)—to releasing [*Unfinity*](/en/articles/feature/2022/06-08-unfinity-coming-october-7) and the [*Universes Beyond Warhammer 40,000* collaboration](https://web.archive.org/web/20220818000000/https://magic.wizards.com/en/products/warhammer-40000-commander) even sooner on October 7.
+The future is full of amazing *Magic*, from returning to where it all began with [*Dominaria United*](https://web.archive.org/web/20220818000000/https://magic.wizards.com/products/dominaria-united) on September 9—just in time to celebrate *Magic*'s 30th anniversary kickoff at [*Magic* 30, October 28–30 in Las Vegas](https://magic.gg/mtgfestivals/magic30)—to releasing [*Unfinity*](/en/articles/announcements/2022/06-08-unfinity-coming-october-7) and the [*Universes Beyond Warhammer 40,000* collaboration](https://web.archive.org/web/20220818000000/https://magic.wizards.com/en/products/warhammer-40000-commander) even sooner on October 7.
 
 And we're not done yet. Wizards Presents takes us through the home stretch of 2022 and beyond, revealing the next year of *Magic* and more.
 

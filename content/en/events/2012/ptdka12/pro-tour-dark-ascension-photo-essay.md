@@ -6,7 +6,9 @@ title: Pro Tour Dark Ascension Photo Essay
 published: '2012-02-10'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: craig-gibson-cf21cc59
+  name: Craig Gibson
 event_code: ptdka12
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/photoessay
     captured_at: '2013-07-03 13:16:04+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/organized-play/pro-tour-dark-ascension-photo-essay-2012-02-10
+    lang_detected: en
+    capture_id: 1125942
+    url: https://magic.wizards.com/en/articles/archive/organized-play/pro-tour-dark-ascension-photo-essay-2012-02-10
+    captured_at: '2022-08-07 21:14:07+00'
+    rule: drupal.div_author
 sources:
 - document_id: f0ap5bh8
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/photoessay
@@ -40,6 +49,16 @@ sources:
   captured_at: '2013-07-03 13:16:04+00'
   capture_id: 528658
   wayback_url: https://web.archive.org/web/20130703131604id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/photoessay
+  sha256: 79919f2867693de65c6b93f9db2a4fdf50d5557c2af189d3a104cbdc4584d749
+- document_id: tt9s0e2r
+  url: https://magic.wizards.com/en/articles/archive/organized-play/pro-tour-dark-ascension-photo-essay-2012-02-10
+  page_key: magic.wizards.com/en/articles/archive/organized-play/pro-tour-dark-ascension-photo-essay-2012-02-10
+  lang: en
+  template: drupal
+  captured_at: '2022-08-07 21:14:07+00'
+  capture_id: 1125942
+  wayback_url: https://web.archive.org/web/20220807211407id_/https://magic.wizards.com/en/articles/archive/organized-play/pro-tour-dark-ascension-photo-essay-2012-02-10
+  sha256: 307b8e19e5e61442848c37c557cd1fe8bf0eee486994651c51afe31c303b6239
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f0ap5bh8

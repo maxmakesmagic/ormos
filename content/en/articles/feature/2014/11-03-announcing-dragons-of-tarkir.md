@@ -49,6 +49,16 @@ sources:
   captured_at: '2016-05-03 19:26:33+00'
   capture_id: 1083986
   wayback_url: https://web.archive.org/web/20160503192633id_/http://magic.wizards.com/en/articles/archive/news/announcing-dragons-tarkir-2014-11-03
+  sha256: f2bf4c88078ed7e0273782185d783467cd5a0ed41e62b4d47e7976cb4e97bfe9
+- document_id: 4gngef2z
+  url: http://magic.wizards.com/en/articles/archive/announcing-dragons-tarkir-2014-11-03
+  page_key: magic.wizards.com/en/articles/archive/announcing-dragons-tarkir-2014-11-03
+  lang: en
+  template: drupal
+  captured_at: '2014-12-03 15:06:15+00'
+  capture_id: 142182
+  wayback_url: https://web.archive.org/web/20141203150615id_/http://magic.wizards.com/en/articles/archive/announcing-dragons-tarkir-2014-11-03
+  sha256: 01e3cc39583dfdbda01a19112c72d4aa37152e029eaaa9f40a2b7823a410b81f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mmepxqda

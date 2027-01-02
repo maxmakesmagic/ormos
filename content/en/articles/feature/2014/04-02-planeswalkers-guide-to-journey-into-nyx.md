@@ -49,6 +49,33 @@ sources:
   captured_at: '2014-04-20 11:08:19+00'
   capture_id: 719040
   wayback_url: https://web.archive.org/web/20140420110819id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ur/293
+  sha256: 4455764f2078b0922d20bb33d4f809206a03491ef46366d8f1c2ec55ba8394af
+- document_id: zr2scfbw
+  url: https://magic.wizards.com/en/news/feature/planeswalkers-guide-journey-nyx-2014-04-02
+  page_key: magic.wizards.com/en/news/feature/planeswalkers-guide-journey-nyx-2014-04-02
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:38:39+00'
+  capture_id: 189228
+  wayback_url: https://web.archive.org/web/20240518033839id_/https://magic.wizards.com/en/news/feature/planeswalkers-guide-journey-nyx-2014-04-02
+  sha256: 658a8b9e89599ad910ca13e7226bb301029a098cd8c2852c116b4e64a58b687d
+- document_id: rs3y5vyy
+  url: https://magic.wizards.com/en/articles/archive/uncharted-realms/planeswalkers-guide-journey-nyx-2014-04-02
+  page_key: magic.wizards.com/en/articles/archive/uncharted-realms/planeswalkers-guide-journey-nyx-2014-04-02
+  lang: en
+  template: drupal
+  captured_at: '2022-01-16 23:14:43+00'
+  capture_id: 1219954
+  wayback_url: https://web.archive.org/web/20220116231443id_/https://magic.wizards.com/en/articles/archive/uncharted-realms/planeswalkers-guide-journey-nyx-2014-04-02
+  sha256: a0c19e1443cabef1a010f3fd9e4ab787ad5f2b6b8da388e74180eca8830faad8
+- document_id: rs3y5vyy
+  url: https://magic.wizards.com/en/articles/archive/planeswalkers-guide-journey-nyx-2014-04-01
+  page_key: magic.wizards.com/en/articles/archive/planeswalkers-guide-journey-nyx-2014-04-01
+  lang: en
+  template: drupal
+  captured_at: '2021-11-23 18:10:28+00'
+  capture_id: 1133220
+  wayback_url: https://web.archive.org/web/20211123181028id_/https://magic.wizards.com/en/articles/archive/planeswalkers-guide-journey-nyx-2014-04-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m0b1nhn8

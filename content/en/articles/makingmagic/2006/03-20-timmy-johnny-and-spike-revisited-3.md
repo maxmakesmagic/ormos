@@ -92,7 +92,6 @@ associated_pages:
   label: Click here to begin
   aliases:
   - /en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited
-  - /en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-6
 - path: /en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-4
   label: Skip the test and go on to the article
 ---

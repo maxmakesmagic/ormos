@@ -49,6 +49,16 @@ sources:
   captured_at: '2009-06-04 15:45:07+00'
   capture_id: 253293
   wayback_url: https://web.archive.org/web/20090604154507id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/af60c&print=true
+  sha256: 9187292c88a56264d4f945a71fbbf8ca240ba4baaa76a01c6d1589c9074715d8
+- document_id: 87pzaz6d
+  url: https://magic.wizards.com/en/articles/archive/latest-developments/out-control-2005-04-01-2
+  page_key: magic.wizards.com/en/articles/archive/latest-developments/out-control-2005-04-01-2
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 15:10:11+00'
+  capture_id: 729445
+  wayback_url: https://web.archive.org/web/20220813151011id_/https://magic.wizards.com/en/articles/archive/latest-developments/out-control-2005-04-01-2
+  sha256: 140a00f8088a37c75ad7f64362a1eb949da313e5ec134158242569af84ee06a5
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mq75b6ea
