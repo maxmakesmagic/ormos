@@ -83,13 +83,6 @@ render_recovery:
   labels:
   - Noble Templar
   occurrences: 4
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Orb of Insight
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Rampant_Growth')
@@ -125,7 +118,7 @@ My column last week taught me two important things. One, more people like [Trogd
 
 <figure class="card-frame"><a><img alt="Noble Templar" src="https://i.ormos.uk/b6/06/b606819483d5bc7ee2a44d6d1c637d50ea54076ce0e5d29bc9151687a092fb1a.jpg"></a></figure>
 
-I assume your eyes are drawn to the new keyword: plainscycling. That's good because today I'm going to walk you through the life and times of this new mechanic. Before we move on, let's take a visit to the *Scourge* Orb of Insight . For those unfamiliar with this little toy, it's a **MagicTheGathering.com** original that lets you see how many times any word exists on cards in *Scourge* (not counting flavor text). 
+I assume your eyes are drawn to the new keyword: plainscycling. That's good because today I'm going to walk you through the life and times of this new mechanic. Before we move on, let's take a visit to the *Scourge* [Orb of Insight](/orb-of-insight#scg). For those unfamiliar with this little toy, it's a **MagicTheGathering.com** original that lets you see how many times any word exists on cards in *Scourge* (not counting flavor text).
 
 According to the Orb (and believe me, you can trust the Orb), there are two cards with plainscycling, two with forestcycling, and one each of islandcycling, swampcycling, and mountaincycling. What the Orb won't tell you is that one of these cards is possibly the best card in the set. Is it Noble Templar? No. But that doesn't mean the Noble Templar doesn't have a story to tell. So sit right back, and I'll tell you a tale. A tale of a fateful trip. 
 

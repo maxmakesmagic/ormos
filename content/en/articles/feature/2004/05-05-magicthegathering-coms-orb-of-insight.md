@@ -68,16 +68,11 @@ archive_source:
   captured_at: '2005-12-25 02:17:44+00'
   template: classic_asp
   sha256: 2ffb0802e75dc08af25f029e79ffd861ae6afc2afc3a3d870571bf405162692f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  occurrences: 1
+render_recovery: []
 ---
 * * *
 
-![Click to launch the Orb of Insight!](https://i.ormos.uk/d8/d8/d8d8970396635988f376f07ed47b2d5d4bc756b8785172765b8e9709f16fb49e.jpg)
+[![Click to launch the Orb of Insight!](https://i.ormos.uk/d8/d8/d8d8970396635988f376f07ed47b2d5d4bc756b8785172765b8e9709f16fb49e.jpg)](/orb-of-insight#5dn)
 
 ### Instructions
 

@@ -1,0 +1,70 @@
+#orb form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 1rem;
+  padding: clamp(1rem, 4vw, 1.65rem);
+  background: #eee8db;
+  border-block: 1px solid var(--line);
+  font: 1rem/1.5 var(--sans);
+}
+
+#orb label {
+  flex: 1 1 11rem;
+  min-width: 0;
+}
+
+#orb label:first-child {
+  flex-basis: 13.5rem;
+}
+
+#orb :is(select, input, button) {
+  display: block;
+  width: 100%;
+  height: 2.9rem;
+  margin-top: .4rem;
+  padding: 0 .6rem;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid #988d7d;
+  border-radius: .2rem;
+  font: inherit;
+}
+
+#orb button {
+  flex: 1 1 9rem;
+  border-color: var(--accent);
+  background: var(--accent);
+  color: white;
+  cursor: pointer;
+}
+
+#orb button:hover {
+  background: var(--header);
+}
+
+#orb output {
+  flex: 1 1 100%;
+  font: 600 1.55rem/1.3 var(--serif);
+  text-align: center;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+#orb output:empty {
+  display: none;
+}
+
+#orb-examples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem 1rem;
+  margin-block: 1.1rem 2.5rem;
+  font: 1rem/1.6 var(--sans);
+}
+
+@media (max-width: 38rem) {
+  #orb :is(label, label:first-child, button) {
+    flex-basis: 100%;
+  }
+}

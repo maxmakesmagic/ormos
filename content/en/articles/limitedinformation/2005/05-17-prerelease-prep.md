@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2022-01-21 15:42:38+00'
   template: drupal
   sha256: 39851ec83b61025f84ce6b4df48510fad8a6d3cae5f5966fbf0f6b3e97dd7192
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:makeWinXY('/magic/orbofinsight_saviors.asp',%20445,%20635)
-  reason: The archived link runs JavaScript. The preview kept its text.
-  labels:
-  - Orb of Insight
-  occurrences: 1
+render_recovery: []
 ---
 [![](https://i.ormos.uk/78/b8/78b8ee7dd282cd02d726196a2f668e84a10b300e1b12b256ba1449646867baab.jpg)](https://web.archive.org/web/20050517000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/prereleases)
 
@@ -95,7 +88,7 @@ With [the pre-release events](https://web.archive.org/web/20050517000000/http://
 
 Prior to any set's release you can find out information on specific cards ahead of schedule. Sites like this one, and many of the different CCG magazines regularly preview cards and you'll usually find they preview the interesting ones that illustrate the new themes and mechanics in the set. If you think it spoils the fun by looking at them then by all means avoid them but there'll always be a ton of cards you haven't seen before the pre-release and being aware of a few doesn't really spoil the fun for most people.
 
-By being aware of what the set is about ahead of schedule you can then think about the existing cards you'll be playing with and how they interact with that set. Already we've seen cards like Okina Nightwatch, Thoughts of Ruin and Kagemaro that are dependent upon the number of cards in your hand. It's not unreasonable to assume that this “cards in your hand” theme may well be present on numerous cards throughout the set; indeed if we look up 'cards' in the Orb of Insight we get 56 occurrences of this word in the set, so who knows how many cards will fit this theme!
+By being aware of what the set is about ahead of schedule you can then think about the existing cards you'll be playing with and how they interact with that set. Already we've seen cards like Okina Nightwatch, Thoughts of Ruin and Kagemaro that are dependent upon the number of cards in your hand. It's not unreasonable to assume that this “cards in your hand” theme may well be present on numerous cards throughout the set; indeed if we look up 'cards' in the [Orb of Insight](/orb-of-insight#sok) we get 56 occurrences of this word in the set, so who knows how many cards will fit this theme!
 
 If the theme does end up being big (I don't know, I'm not a Wizards employee and have seen just as many cards as you guys!) then the blue Soratami flyers from *Champions of Kamigawa* might suddenly find their value rising even more than they are right now as they're able to ‘turn on' certain effects like those of this little guy that was previewed in Scrye:
 

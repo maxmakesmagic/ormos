@@ -179,7 +179,7 @@ Each week, we’ll give you all a chance to tell us what you think about a parti
 
 ### SPECIAL FEATURES
 
-### [Orb of Insight](#)
+<h3 id="orb"><a href="/orb-of-insight#tor">Orb of Insight</a></h3>
 
 My mom has a saying I’ve always admired: “You don’t prove by telling, you prove by doing.” It’s all nice and good to tell all of you how we plan to be different. Now it’s time to show you. I introduce the “Orb of Insight.” This little “artifact” is a tool for all of you to learn all you can about *Torment*.
 
