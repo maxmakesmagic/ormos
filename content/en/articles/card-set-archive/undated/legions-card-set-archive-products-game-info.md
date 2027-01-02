@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 04:50:13+00'
   template: drupal
   sha256: 9b3c74413224a4eddd48c2923420f810ea7825603fc367c6893c84fc82f5a514
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+The master illusionist Ixidor is banished, but the magic of the Mirari continues to mutate all life on Otaria. In the midst of this turmoil, Phage and Akroma draw armies to their sides. Thus, the Legions are born. And it’s time for war.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/36/6a/366aa0c485d9b370ed7fa29e47970d1b4fbedc49620e307292191a5440da1fe2.png)

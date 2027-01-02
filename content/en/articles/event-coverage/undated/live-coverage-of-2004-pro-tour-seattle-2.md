@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2021-05-03 15:50:46+00'
   template: drupal
   sha256: 5d288fac3caeb7513cf9e8d59659cdaaf5503d053a14914032844ad1fe75fa33
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 [日本語の取材へ](/ja/articles/event-coverage/2004/07-09-live-coverage-of-2004-pro-tour-seattle)
 

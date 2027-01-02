@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-08-14 06:44:43+00'
   template: drupal
   sha256: 1b9923132af61f8f4ccca4f49e9eb0fbcf0a9e63cff8b40a18307147b865752d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Zheng Soars in Atlanta
+
+Peiyuan Zheng makes it two GPs in a row for Bant Spirits
+
 [###### Twitter
 
 The hashtag for Grand Prix Atlanta is #GPATL. Join the conversation.](https://twitter.com/search "https://twitter.com/search?q=%23GPATL&src=typd")

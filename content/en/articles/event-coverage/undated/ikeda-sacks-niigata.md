@@ -42,7 +42,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 7
-- code: broad_content_selector
 ---
 [日本語の取材へ](http://mtg-jp.com/eventc/gpniigata09/)
 

@@ -49,8 +49,9 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: broad_content_selector
 ---
+Holy paladins, noble cavaliers, and swift skyhunters have vowed to hunt dragons to their death and restore order to the realm, once and for all. For dragonkind, the response is simple: Unleash a firestorm that no knight could ever hope to survive.
+
 ## PRODUCT INFORMATION
 
 ![](https://i.ormos.uk/9c/90/9c90462309b5b518b26d0ef469533bbe1562b916966c969ff5b0a1708a7a8865.png)

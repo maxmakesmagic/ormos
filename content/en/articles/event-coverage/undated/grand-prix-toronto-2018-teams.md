@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-09-28 00:43:15+00'
   template: drupal
   sha256: 2e4474f26a86a351fd3e44110807d46e5cf218a94d701ac60e8ce46d98b14d71
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## McLaughlin, Harabas, and Siow Defend Hometown Toronto!
+
+The Canadian Day 1 undefeated team finished off the competition and claimed the GP Toronto trophies!
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX TORONTO IS #GPTORONTO. JOIN THE CONVERSATION.](https://twitter.com/search "https://twitter.com/search?q=%23GPToronto&src=typd")

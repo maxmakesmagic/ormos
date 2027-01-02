@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2016-07-08 11:29:25+00'
   template: drupal
   sha256: 690857f8a7e974107338a110582f69cbb49c2d6ace71e8c2279d3d42a186b596
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Eldritch Moon Game Day
+
+*Eldritch Moon* Game Day takes place August 13-14, 2016.
+
 See how you match up against your local community, earn prizes, and become a champion in this unique day of competition taking place all around the world! Magic Game Day is an exciting opportunity for players around the world to join in playing Standard in their local communities with the newest cards Magic has to offer on a global scale.
 
 [FIND A STORE NEAR YOU](https://web.archive.org/web/20160708112925/http://locator.wizards.com/)

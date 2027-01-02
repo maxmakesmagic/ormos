@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-12-07 21:06:36+00'
   template: drupal
   sha256: 2e807a7d69006202ccbe264485304580650d0a2794edf2f88426bc2d05aea889
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Congratulations to Stefan Jedlicka, Champion of Grand Prix Prague!
 

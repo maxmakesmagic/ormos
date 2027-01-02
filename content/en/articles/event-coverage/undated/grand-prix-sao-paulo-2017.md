@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2017-08-27 08:59:33+00'
   template: drupal
   sha256: 09e5ffd3463d2a49e65e5838b9942393453f346494a1cb5ed8ad4184ef59bb6e
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Lelis, Not A Letdown!
+
+Congratulations to Joao Lelis, your Grand Prix São Paulo 2017 Champion!
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX São Paulo IS #GPSPAULO. JOIN THE CONVERSATION.](https://twitter.com/search?q=%23gpspaulo&src=typd "https://twitter.com/search?q=%23gpspaulo&src=typd")

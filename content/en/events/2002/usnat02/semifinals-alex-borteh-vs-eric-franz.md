@@ -41,7 +41,16 @@ sources:
   captured_at: '2005-11-29 00:07:34+00'
   capture_id: 2405980
   wayback_url: https://web.archive.org/web/20051129000734id_/http://www.wizards.com/default.asp?x=sideboard/usnat02/sf2,,de
-source_selection: The catalog's primary source rendered.
+- document_id: 60r5rq3z
+  url: http://www.wizards.com/magic/aconly.asp?x=sideboard/usnat02/sf2,0
+  page_key: wizards.com/magic/aconly.asp?x=sideboard/usnat02/sf2,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-11-29 15:24:55+00'
+  capture_id: 3469064
+  wayback_url: https://web.archive.org/web/20051129152455id_/http://www.wizards.com/magic/aconly.asp?x=sideboard/usnat02/sf2,0
+  sha256: 14a55b8ade494161c575c35c724cba6ec5bb61f9db180d7c0c3a9ffc0e73f531
+source_selection: The Show Card Images page contains only a heading and byline. The matching page supplies the full content.
 archive_source:
   document_id: nv0vakpd
   capture_id: 887341

@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-15 10:15:37+00'
   template: drupal
   sha256: 34767b85f50e0df692d1c603913b9632da1174b2c1efb2fcbdac7a8350c8ba40
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Harness the savage power of fifteen of the most brutal Magic cards ever unleashed. These limited-edition, black-bordered superweapons are legal in many tournament formats. Sweep the battlefield clean with this powerful arsenal and blast the opposition into oblivion.
+
 ## FROM THE VAULT: ANNIHILATION PRODUCT INFORMATION
 
 <img class="archive-float-left" src="https://i.ormos.uk/ec/45/ec45cd8f35d030102e21dcbf0e58a12037fd07d7821c9c72e36949a62e941bea.png" width="54" height="50" alt=""> These limited-edition, black-bordered super weapons are legal in many tournament formats. Sweep the battlefield clean with this powerful arsenal and blast the opposition into oblivion.

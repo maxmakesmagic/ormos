@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2017-08-31 16:09:17+00'
   template: drupal
   sha256: e9fb8b86a32146786c290e56192b4ae6ac18f22fa2daf45e71aca04636f755ac
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2000 Magic Invitational
 

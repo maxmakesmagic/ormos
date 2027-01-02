@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 12
-- code: broad_content_selector
 ---
+## The Jacksonville Crew Comes Through!
+
+Courson, Lopez and Perez defeated a team of pros to make their mark in Detroit.
+
 ## Pairings, Results, and Standings
 
 [FINAL STANDINGS](/en/events/2020/gpdet18/final-standings)

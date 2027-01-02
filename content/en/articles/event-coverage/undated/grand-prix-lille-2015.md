@@ -58,8 +58,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Bonanni Tops All in Lille
+
+Claudio Bonanni took the title and trophy of Grand Prix Lille 2015, the biggest Legacy event of the summer, defeating Olivier Ruel, who claimed his 28th Grand Prix Top 8 this weekend, in yet another Miracles-on-Miracles final match!
+
 ## GRAND PRIX LILLE 2015
 
 TOP 8 COVERAGE
@@ -1308,5 +1311,3 @@ The actual Grand Prix may not start until Saturday, but the action on a weekend 
 [FACT SHEET](https://web.archive.org/web/20200528072955/https://magic.wizards.com/en/events/coverage/gplil15/grand-prix-lille-fact-sheet-2015-07-01) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20200528072955/https://magic.wizards.com/en/events/coverage/gplil15/grand-prix-lille-fact-sheet-2015-07-01)
-
-show more articles

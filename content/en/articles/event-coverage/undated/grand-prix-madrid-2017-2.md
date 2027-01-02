@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2022-10-06 15:03:04+00'
   template: drupal
   sha256: f3ee2c166a846a6a3427ca36a36d7b1241a09a46be5bad6749f92f11adcdda0c
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Spain's Own Claim Victory in Madrid
+
+The Spanish trio of Rodrigo Togores, Cristian Ortiz Ros, and Adrian Ramiro Cano fought off the South American invaders in the finals and became the champions of the Team Modern Grand Prix Madrid 2017!
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX MADRID IS #GPMADRID. JOIN THE CONVERSATION.](https://twitter.com/search "https://twitter.com/search?q=%23gpmadrid&src=typd")

@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2022-08-08 07:43:36+00'
   template: drupal
   sha256: 80672965baafa9e8939fedacec8fbc633e2a4d8adc50507f512fddf2c3d45c5e
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**December 2-4, 2016**\
+[Presented by Mind Sports International](http://www.gpmadrid2016.com)
+
+**Official hashtag:** [#gpmadrid](http://twitter.com/hashtag/gpmadrid?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Madrid takes place **December 2-4, 2016**. The format for the main event is **[Standard Constructed](https://web.archive.org/web/20220808074336/http://magic.wizards.com/en/content/standard-formats-magic-gathering)**. The Grand Prix takes place at:

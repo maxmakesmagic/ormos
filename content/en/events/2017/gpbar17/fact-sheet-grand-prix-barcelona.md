@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2022-05-27 23:23:19+00'
   template: drupal
   sha256: 901de5152d7cb071200e78f04b544e221ead78a993e943734142f3c24d190887
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Grand Prix Barcelona 2017
+
+**Official hashtag:** [#gpbcn](https://twitter.com/search?f=tweets&q=%23gpbcn&src=typd)
+
 ## OVERVIEW
 
 Grand Prix Barcelona is presented by tournamentcenter.eu and takes place **March 10-12, 2017**. The format for the main event is [**Standard Constructed**](https://web.archive.org/web/20220527232319/http://magic.wizards.com/en/content/standard-formats-magic-gathering). 

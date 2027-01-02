@@ -45,7 +45,6 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 supplemental_sources:
 - url: http://magic.wizards.com:80/en/story/planes/theros
   wayback_url: https://web.archive.org/web/20161216094232id_/http://magic.wizards.com:80/en/story/planes/theros
@@ -467,8 +466,6 @@ There was no need to trouble the Agent for this; it simply required Adrasteia's 
 [by Matt Knicl](/en/articles/feature/2014/01-22-cowardice-of-the-hero)
 
 I hate the man who married my mother. My father died in an accident when I was too young to remember him. My mother always shied away from telling me what happened and I believe she instructed...
-
-show more articles
 
 
 <section id="other-planes">

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-07-19 09:13:26+00'
   template: drupal
   sha256: 99a6db03e341c1004f0898d3efa0224856d533fe3427907d0f7037ffefe373dd
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Battle For Zendikar Story
 

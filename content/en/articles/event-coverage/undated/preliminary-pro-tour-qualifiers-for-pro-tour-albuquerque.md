@@ -42,9 +42,10 @@ archive_source:
   captured_at: '2017-08-27 07:58:42+00'
   template: drupal
   sha256: d28fbbfd16e8cddb6f6a93cfa3122cd830a0f1d862c1c9d958dfec8168b11418
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Preliminary Pro Tour Qualifiers (PPTQs) for Pro Tour Ixalan take place from April 29, 2017 until July 2, 2017 in stores worldwide. The format for these PPTQs can be either Standard Constructed or Sealed Deck. Check with your local store for more details.
+
 ## Overview
 
 *   Preliminary Pro Tour Qualifiers for Pro Tour Ixalan start April 29, 2017 and will run until July 2, 2017.

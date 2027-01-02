@@ -37,8 +37,7 @@ archive_source:
   captured_at: '2016-07-08 11:07:35+00'
   template: drupal
   sha256: 2a177494645f8f4a70e6f0fcfc4bb2c6e02bed471ef16e79f1e0ab469cb176ad
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 supplemental_sources:
 - url: http://magic.wizards.com:80/en/story/planeswalkers/ugin-spirit-dragon
   wayback_url: https://web.archive.org/web/20150124193951id_/http://magic.wizards.com:80/en/story/planeswalkers/ugin-spirit-dragon

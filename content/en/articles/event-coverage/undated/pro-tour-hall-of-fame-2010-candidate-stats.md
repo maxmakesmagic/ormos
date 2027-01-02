@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-23 00:56:47+00'
   template: drupal
   sha256: b6b50b1e40803701acbf81e1b36d460ecac4bdd782846bf0339b919e472d9406
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2010 CANDIDATE STATS
 

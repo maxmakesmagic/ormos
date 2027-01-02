@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-26 14:59:35+00'
   template: drupal
   sha256: e34e3ff7a783041c61d1874ab314b0a7e8d7bf1b61420224c13cb295a671c3cf
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Zendikar Expeditions
 

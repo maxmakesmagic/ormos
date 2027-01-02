@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-10-02 02:35:57+00'
   template: drupal
   sha256: c770968f16cf3d3a768cb9eaed24e6359de8681eb940ac855e5b18dadb0d113a
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Invitations to the Regional Pro Tour Qualifiers for Pro Tour *Ixalan* are awarded in the following manner:
 

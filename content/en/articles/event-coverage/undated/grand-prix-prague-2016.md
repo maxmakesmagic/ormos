@@ -58,8 +58,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Togores Brings the Thunder in Prague
+
+Rodrigo Togores stormed to victory in Legacy, defeating all comers, including (19) Lukas Blohon, Thomas Enevoldsen, and finalist Nicolas Tholance to become champion of Grand Prix Prague 2016!
+
 ## GRAND PRIX PRAGUE 2016
 
 TOP 8 Coverage
@@ -1225,5 +1228,3 @@ As is tradition, Friday gave players their last chance to earn byes for today's 
 [FACT SHEET](https://web.archive.org/web/20161208084605/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-06-08) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161208084605/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-06-08)
-
-show more articles

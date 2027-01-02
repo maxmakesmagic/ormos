@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Matsumoto, Modern Master of Japan
+
+Yuki Matsumoto crusaded his way through 3,550 other players to secure the title of Grand Prix Chiba champion!
+
 ## GRAND PRIX CHIBA 2015
 
 TOP 8 COVERAGE
@@ -1399,5 +1402,3 @@ Modern Masters Weekend is set to be one of the most memorable Magic events to ta
 [Fact Sheet](https://web.archive.org/web/20161127064818/http://magic.wizards.com/en/events/coverage/gpchi15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161127064818/http://magic.wizards.com/en/events/coverage/gpchi15/fact-sheet)
-
-show more articles

@@ -49,8 +49,9 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: broad_content_selector
 ---
+If Innistrad's monstrous forces are too reckless, humanity will lose its tenuous grip on survival. As a vampire who feeds on human blood, Sorin can’t let that happen. But the young pain-mage Tibalt couldn’t care less about humanity’s plight. His only drive is his vicious whims. As the two Planeswalkers clash, neither will tolerate anything but each other’s utter defeat. Who will prevail? That’s up to you.
+
 ## PRODUCT INFORMATION
 
 ![](https://i.ormos.uk/e1/bd/e1bd89c91910b293f0bba1f3cc50117aae9e298dd9aae81d3baaef2dbab5031f.png)

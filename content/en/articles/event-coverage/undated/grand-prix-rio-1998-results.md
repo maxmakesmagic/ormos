@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-02-05 08:44:30+00'
   template: drupal
   sha256: 3fb23ff18106a0a9ef8bb69a8af38b7761c2be25d7e7a92daecd33d521e46b9a
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ### Grand Prix-Rio Was Hot, Hot, Hot!
 

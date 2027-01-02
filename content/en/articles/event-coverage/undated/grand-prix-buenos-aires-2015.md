@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## King Of The North Rules In The South
+
+Pascal Maynard grinded his way through all comers with his Abzan Megamorph Control deck and emerged victorious at Grand Prix Buenos Aires!
+
 ## GRAND PRIX BUENOS AIRES 2015
 
 TOP 8 COVERAGE
@@ -1369,5 +1372,3 @@ Yesterday, hundreds of Magic players came to the Grand Prix site to play side ev
 [FACT SHEET](https://web.archive.org/web/20170101235749/http://magic.wizards.com/en/events/coverage/gpbue15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20170101235749/http://magic.wizards.com/en/events/coverage/gpbue15/fact-sheet)
-
-show more articles

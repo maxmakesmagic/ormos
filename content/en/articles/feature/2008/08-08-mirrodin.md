@@ -98,7 +98,7 @@ Across the harsh landscape of *Mirrodin*, an orphaned elf must make her way, see
 
 #### Faqs
 
-*   [Online FAQ](/en/articles/faq/2003/09-23-mirrodin-frequently-asked-questions-2)
+*   [Online FAQ](/en/articles/faq/2003/09-23-mirrodin-frequently-asked-questions)
 *   [Download FAQ (.rtf)](https://media.ormos.uk/2b/84/2b84069ce74c9910f626515544d9ff41c69350dc9f78d6644ed6265b50e327c8.rtf)
 
 (For the Mirrodin FAQ, see the [Magic Set FAQs page](https://web.archive.org/web/20080512023950/http://www.wizards.com/default.asp?x=magic/rules/faqs).) 

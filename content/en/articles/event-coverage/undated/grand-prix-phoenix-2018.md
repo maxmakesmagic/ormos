@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2022-10-18 06:52:49+00'
   template: drupal
   sha256: 9542ce5cbf9e275417c5d0142a059e06f9342236b26e13dc55f42b1107c8889c
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Steve Has Arizona on Locke
+
+Steve Locke wins his second Grand Prix of the season as he pilots Humans to a victory in Phoenix.
+
 [###### LIVE VIDEO COVERAGE
 
 Follow live streaming video coverage of the Grand Prix on twitch.tv/magic!](http://www.twitch.tv/magic "http://www.twitch.tv/magic")

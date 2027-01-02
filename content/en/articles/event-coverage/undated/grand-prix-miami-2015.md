@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Cecchetti Manifests a Victory
+
+Daniel Cecchetti proves his mastery of manifest and the Green-White Devotion archetype with his win at Grand Prix Miami.
+
 ## GRAND PRIX MIAMI 2015
 
 Top 8 Coverage
@@ -1192,5 +1195,3 @@ Florida native Antonino De Rosa has come back home. The former U.S. national cha
 [FACT SHEET](https://web.archive.org/web/20161128053542/http://magic.wizards.com/en/events/coverage/gpmia15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161128053542/http://magic.wizards.com/en/events/coverage/gpmia15/fact-sheet)
-
-show more articles

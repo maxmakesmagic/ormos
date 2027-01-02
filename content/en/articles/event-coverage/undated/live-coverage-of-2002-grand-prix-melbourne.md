@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-10-22 21:56:16+00'
   template: drupal
   sha256: 9c3612dd0b0904439c37e059606759008560ee7205f05f0299f2c6d64d7e5dd5
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 As yet another Australian GP runs to a close we find a an old favourite winning on a second GP title this home on his home turf.
 

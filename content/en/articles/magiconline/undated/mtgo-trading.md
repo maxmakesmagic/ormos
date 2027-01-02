@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-07-25 01:45:18+00'
   template: drupal
   sha256: e78a9ef434103493d44d37674aeaeabd0ddb84a7cbff5469f92240bfe1f3af37
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Collection Scene
 

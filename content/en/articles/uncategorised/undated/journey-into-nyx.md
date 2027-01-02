@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2016-07-16 11:55:38+00'
   template: drupal
   sha256: 2ea5f79b0c191facc2f3000f67b766cbcd885b49371b366235c1ac4d7aa6d6ba
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+The Planeswalker Xenagos has boldly claimed a place in the pantheon of Theros. Heliod demands a champion to strike down the insolent deity.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/c2/3b/c23be6b90dfaa8a8a5d51955f9e1eb1ee609f61ab707bab8cbfd3517d22ea8e4.png)

@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 04:39:23+00'
   template: drupal
   sha256: 6f86b5fce0ebd5c230a3f014463222635d926ff62824e24661805255fe8159b2
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Konda's crime against the kami is revealed: He stole a living spirit. The abductee wasn't just any kami, either. It was a guardian of the boundary between the material and spirit worlds. As the war rises to a fever pitch, fueled by Konda’s pride and the kami’s fury, the veil between the material world and the spirit world is torn to tatters. Could Kamigawa's last hope for peace be the daimyo's sole heir?
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/f7/0e/f70e4ccf5bab93aaf9bf469ef61c6450f9acbdcd262034b1b1903a33786f46b3.png)

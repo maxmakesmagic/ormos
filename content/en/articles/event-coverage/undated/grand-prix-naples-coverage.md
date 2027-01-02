@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-10-22 21:54:58+00'
   template: drupal
   sha256: 427b6da4eb05016da035768b5bf2a34eec15801d90e9f072a883eac99ce0562e
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ![](https://i.ormos.uk/c0/17/c017c7e7fd1712a160981b283bc51f28c3fa43481c610f3a5fbc1b9b7f9e9ada.jpg)*Pierre Malherbaud*
 

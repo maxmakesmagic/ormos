@@ -58,8 +58,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Blohon's Big Sydney Victory
+
+Lukas Blohon took on the darkness and triumphed against multiple opponents that had Emrakul, the Promised End, winning $40,000 and the title of Pro Tour *Eldritch Moon* champion with White-Black Control!
+
 [![](https://i.ormos.uk/ae/05/ae05f8473cdcaeac1e09d95780e35040f81e353267ef80dd717f3c468253a82f.png)Discover Innistrad's Fate](https://web.archive.org/web/20181004195348/http://magic.wizards.com/home/eldritchmoon) 
 
 ## PRO TOUR ELDRITCH MOON
@@ -2116,5 +2119,3 @@ With Pro Tour *Eldritch Moon* only days away, the first half of Rich's preview c
 [Fact Sheet](https://web.archive.org/web/20181004195348/https://magic.wizards.com/en/events/coverage/ptemn/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20181004195348/https://magic.wizards.com/en/events/coverage/ptemn/fact-sheet)
-
-show more articles

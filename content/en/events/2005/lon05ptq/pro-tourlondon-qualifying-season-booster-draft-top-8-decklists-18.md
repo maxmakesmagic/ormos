@@ -33,7 +33,16 @@ sources:
   captured_at: '2006-01-05 11:10:04+00'
   capture_id: 2087316
   wayback_url: https://web.archive.org/web/20060105111004id_/http://www.wizards.com/default.asp?x=mtgevent/lon05ptq/0326portland
-source_selection: The catalog's primary source rendered.
+- document_id: 7f4tvqqx
+  url: http://www.wizards.com/magic/aconly.asp?x=mtgevent/lon05ptq/0326portland,0
+  page_key: wizards.com/magic/aconly.asp?x=mtgevent/lon05ptq/0326portland,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-11-29 07:59:32+00'
+  capture_id: 3468686
+  wayback_url: https://web.archive.org/web/20051129075932id_/http://www.wizards.com/magic/aconly.asp?x=mtgevent/lon05ptq/0326portland,0
+  sha256: 38bba3bcb50d0056c43cc664f94b915964462d42000967898d53992c04fdb149
+source_selection: The Show Card Images page contains only a heading and byline. The matching page supplies the full content.
 archive_source:
   document_id: 9sfwtay8
   capture_id: 2087316

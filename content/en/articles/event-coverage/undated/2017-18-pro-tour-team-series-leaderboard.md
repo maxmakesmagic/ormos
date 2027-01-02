@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2022-08-10 05:34:49+00'
   template: drupal
   sha256: b7bf7e64a83a77bbfb7f419ed99bd3cac6e99c749b6bc7112e04a99767c0f9e3
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Leaderboard
 

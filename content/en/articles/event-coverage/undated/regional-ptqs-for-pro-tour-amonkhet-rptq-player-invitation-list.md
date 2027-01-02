@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-05-02 18:30:31+00'
   template: drupal
   sha256: 4f0947516b34070eb4a0b9ae3496bb6f5022d644b1eeac4cb91ca44fe62d34ee
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Invitations to the Regional Pro Tour Qualifiers for Pro Tour *Amonkhet* are awarded in the following manner:
 

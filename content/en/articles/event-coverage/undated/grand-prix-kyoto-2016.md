@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 6
-- code: broad_content_selector
 ---
+## Matsumoto/Ichikawa/Takimura Burst Through in Kyoto
+
+Yuki Matsumoto, Yuuki Ichikawa, and Kazuyuki Takimura best 778 other teams to become the champions of GP Kyoto 2016
+
 ## GRAND PRIX KYOTO 2016
 
 Top 4 Coverage
@@ -889,5 +892,3 @@ One of the great things about Team Limited tournaments is the ability to play wi
 [FACT SHEET](https://web.archive.org/web/20170124194451/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-09-06-0) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20170124194451/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-09-06-0)
-
-show more articles

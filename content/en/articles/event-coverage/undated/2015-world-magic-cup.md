@@ -58,8 +58,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 24
-- code: broad_content_selector
 ---
+## Fantastica Italia!
+
+Marco Cammilluzzi, Andrea Mengucci, Francesco Bifero, and William Pizzi have cemented themselves into Italian *Magic* history as the 2015 World *Magic* Cup champions!
+
 ## 2015 WORLD MAGIC CUP
 
 DAY 3 COVERAGE
@@ -2899,5 +2902,3 @@ With the 2015 World *Magic* Cup fast approaching, Mike has all the info you'll n
 [FACT SHEET](https://web.archive.org/web/20210502022458/https://magic.wizards.com/en/events/coverage/2015wmc/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20210502022458/https://magic.wizards.com/en/events/coverage/2015wmc/fact-sheet)
-
-show more articles

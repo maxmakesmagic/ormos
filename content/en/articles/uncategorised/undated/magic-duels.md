@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2016-07-14 14:20:53+00'
   template: drupal
   sha256: 459145febc946bc779a5c2f202b241b855027968c0526c513a0886dcacfab8c9
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+*Eldritch Moon* comes to *Magic Duels* for Steam, iOS, and Xbox One on July 20!
+
 ## Eldritch Moon
 
 **More Cards. More Strategy. Bigger Story.**

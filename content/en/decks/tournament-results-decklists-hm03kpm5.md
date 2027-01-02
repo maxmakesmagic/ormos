@@ -22,8 +22,7 @@ archive_source:
   captured_at: '2021-05-03 03:39:15+00'
   template: drupal
   sha256: b531e74af18c48d1e53c6d3cec669b083a290429ce41b598df50b63ca4de6f65
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="sean_millers_red-white">
 <h2>Sean Miller's Red-White</h2>

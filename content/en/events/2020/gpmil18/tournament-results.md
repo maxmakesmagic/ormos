@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Wisconsin Brewer Pilots his Creation to Victory
+
+Adrian Sullivan exploded through the competition today at GP Milwaukee. 1,300 players began the tournament; 250 advanced to Day 2. One man and four dragons now stand alone with the trophy.
+
 ## Pairings, Results, and Standings
 
 [Final Standings](/en/events/2020/gpmil18/final-standings)

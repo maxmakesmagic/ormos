@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-12-06 09:36:33+00'
   template: drupal
   sha256: a7bdd991ae8dd5f73f271b0c2136167dfd05996294774bb514095d3b761889d2
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
  *[Click here for event information on the Regional Pro Tour Qualifiers for Pro Tour Eldritch Moon](/en/articles/event-coverage/undated/regional-ptqs-for-pro-tour-eldritch-moon).* 
 

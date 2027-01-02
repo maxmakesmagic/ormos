@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-10-25 16:43:56+00'
   template: drupal
   sha256: e31e36f5a86b507dd9f5d5724e7e9e60535ece399b79f3d4d92b145051b7781a
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 Sideboard Team Challenge Coverage
 

@@ -355,7 +355,7 @@ In this column I answer the following: Why R&D uses themes in set design? Why do
 
 Ever since my bad card article, I’ve gotten the rep as the guy that explains why Wizards does things some players don’t like. This column was my explanation of why we chose to change the card frames. I thought this column was honest yet informative and does a good job of explaining some of the bigger issues we have to think about. As one would expect, this column generated a large amount of feedback, both positive and negative.
 
-### Week #58 (February 3, 2003) – “[The Great White Way](/en/articles/makingmagic/2003/02-03-the-great-white-way-2)” (\*\*\*\*\*)
+### Week #58 (February 3, 2003) – “[The Great White Way](/en/articles/makingmagic/2003/02-03-the-great-white-way)” (\*\*\*\*\*)
 
 It was White Week, so this is my take on white’s flavor and philosophy. As with my other articles on color philosophy, this column got a very positive response. And once again, yes I know we still have to do Black Week and Red Week. We are going to do them. I promise.
 
@@ -369,7 +369,7 @@ This is what I consider to be my most innovative column. (And one of my funniest
 
 It was Banned and Restricted Week, so I decided to talk about Wizards’ philosophies concerning banned and restricted list. As a bonus I talk about the design of some of my contributions to the famous lists.
 
-### Week #61 (February 24, 2003) – “[Bursting With Flavor](/en/articles/makingmagic/2003/02-24-bursting-with-flavor-2)” (\*\*\*\*)
+### Week #61 (February 24, 2003) – “[Bursting With Flavor](/en/articles/makingmagic/2003/02-24-bursting-with-flavor)” (\*\*\*\*)
 
 I used this column to discuss a topic near and dear to my heart, flavor. I talk about why flavor is important and how it interacts with its cousin function. If you want to have some understanding on where the game is heading long term, this is another good column to read.
 
@@ -497,7 +497,7 @@ The only *Mirrodin* story better than the design of [Soul Foundry](https://web.a
 
 This column is a collection of various stories about *Mirrodin* design (codenamed Bacon, thus the title).
 
-### Week #92 (September 29, 2003) – “[Domo Arigato, Mr. Roboto](/en/articles/makingmagic/2003/09-29-domo-arigato-mr-roboto-2)” (\*\*)
+### Week #92 (September 29, 2003) – “[Domo Arigato, Mr. Roboto](/en/articles/makingmagic/2003/09-29-domo-arigato-mr-roboto)” (\*\*)
 
 It was Artifact Creature Week so I talked about the difficulties of designing artifact creatures. In addition, I talked about the design of a number of artifact creatures in *Mirrodin*.
 

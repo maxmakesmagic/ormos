@@ -22,8 +22,7 @@ archive_source:
   captured_at: '2021-10-24 15:39:27+00'
   template: drupal
   sha256: cf38c72e78c5ed543657e5d2b24c1a21519098cea147b76edd7b1b645632d666
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="shenhar_shahar_-_wu_gift">
 <h2>Shenhar, Shahar - WU Gift</h2>

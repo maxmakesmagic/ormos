@@ -47,7 +47,6 @@ render_recovery:
   labels:
   - See more
   occurrences: 2
-- code: broad_content_selector
 ---
 [###### LIVE VIDEO COVERAGE
 

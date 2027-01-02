@@ -41,7 +41,16 @@ sources:
   captured_at: '2005-12-01 04:59:05+00'
   capture_id: 2214825
   wayback_url: https://web.archive.org/web/20051201045905id_/http://www.wizards.com/default.asp?x=sideboard/gpcle02/tech2,,de
-source_selection: An alternate source supplies a usable body or more table rows.
+- document_id: kr8nzc55
+  url: http://www.wizards.com/magic/aconly.asp?x=sideboard/gpcle02/tech2,0
+  page_key: wizards.com/magic/aconly.asp?x=sideboard/gpcle02/tech2,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-12-08 00:59:56+00'
+  capture_id: 3468829
+  wayback_url: https://web.archive.org/web/20051208005956id_/http://www.wizards.com/magic/aconly.asp?x=sideboard/gpcle02/tech2,0
+  sha256: 262f9aa9dcefc1c7f4173339282eea363138cac9f7675606390e5aa8e7244b56
+source_selection: An alternate source supplies a usable body or more table rows. The article supplies the text. The Show Card Images page supplies the card list in its original order.
 archive_source:
   document_id: wmazapbs
   capture_id: 2214825
@@ -324,3 +333,32 @@ The deck is a great metagame choice when mono-black is so prevalent, and this cl
 </section>
 
 [Download in Magic Online Format](https://media.ormos.uk/9b/dd/9bddc2f9f85f8c5eaef90d536eb00a3e0b69131fd11a9cc4e2b7958b45abb642.dec)
+
+<details class="reveal">
+<summary>Show card images</summary>
+
+<div class="archive-image-links">
+
+![Burning Wish](https://i.ormos.uk/59/e0/59e010077c0e8fa7f0e5fc1dc8297758e0beb50efca323296010c0d903e63348.jpg)
+
+![Catalyst Stone](https://i.ormos.uk/7e/3d/7e3dd24befb1c610e0db1760321e3e2736e2021a4767de34621a5446addd39f3.jpg)
+
+![Innocent Blood](https://i.ormos.uk/a5/32/a53291520cb17a08eb5984d8133ff6688161b4f12219660238e5b3438db863b7.jpg)
+
+![Magnivore](https://i.ormos.uk/ad/31/ad31e12fe3d5329221256a25eaad8d3eacee39e2c38fb63e61bc8cba46a5a34c.jpg)
+
+![Mirari](https://i.ormos.uk/cf/79/cf79e7e4417cc57d85d25c7116199d4309c158f47982cfaec5d854b4990db190.jpg)
+
+![Morbid Hunger](https://i.ormos.uk/18/1f/181fcadddc79678da90cdd45bf956706f985cf1b4fc44b06bc8a2f101c6099bc.jpg)
+
+![Mutilate](https://i.ormos.uk/0a/5c/0a5cc4e9f71125d215553e9391a5f93cd42742abac37539378ae53bd6b017736.jpg)
+
+![Overmaster](https://i.ormos.uk/9c/49/9c4961c9ae709a1db5f51951d0093b04454313f7a074ce111a593cc2b0a72c22.jpg)
+
+![Recoup](https://i.ormos.uk/73/bb/73bb0c625e1573f2530f1d96c18252cdd65d9ade457c951095b689e509a71e35.jpg)
+
+![Tainted Pact](https://i.ormos.uk/aa/aa/aaaaeeec1c284d431921fd652010138a2af29c2beecbb6539ce1976556fe6539.jpg)
+
+</div>
+
+</details>

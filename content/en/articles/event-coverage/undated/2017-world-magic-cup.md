@@ -43,8 +43,11 @@ render_recovery:
   - See more
   - show more articles
   occurrences: 3
-- code: broad_content_selector
 ---
+## The Rising Suns
+
+Team Japan—comprised of Kenta Harane, Yuuya Watanabe, and Shota Yasooka—wins the 2017 World *Magic* Cup!
+
 [###### LIVE VIDEO COVERAGE
 
 Follow live streaming video coverage of the 2017 World Magic Cup on twitch.tv/magic!](http://www.twitch.tv/magic "http://www.twitch.tv/magic")
@@ -588,5 +591,3 @@ Team Unified Standard is weird. Frank Karsten makes it sound less weird, and bre
 [by Corbin Hosler](/en/events/2017/2017wmc/team-panama-back-for-more)
 
 Underdogs? Sure. But don't tell that to the United States, who fell to Panama in Round 1.
-
-show more articles

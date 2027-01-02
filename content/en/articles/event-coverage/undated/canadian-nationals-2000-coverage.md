@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 04:22:55+00'
   template: drupal
   sha256: b580b456c3dfc5a21445fc80476049a763ce33f8a5f877e7ec680b4c283a4ead
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/57/f7/57f763a16259b57631825ca97d98a132e57a70447962e8c18c6de75c0f39ab07.jpg"></td>&#10;			<td>&#10;			<h2>Canadian Nationals 2000 Coverage</h2>&#10;			</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

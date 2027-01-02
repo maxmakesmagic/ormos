@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-10-22 21:59:50+00'
   template: drupal
   sha256: 5fb00b56391f89cec1ea3d90d73d5a9c0c7aaf461a8088b64689973bc5d3d7a0
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Australia's inaugural Grand Prix commenced on a sweltering Valentine's Day morning at Melbourne's world-class Exhibition Centre (MECC). Neighboring a glittering and lively entertainment district, the window-lined MECC attracted hordes of spectators who paused to find out what the excitement was all about.
 

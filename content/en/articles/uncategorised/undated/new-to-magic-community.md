@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2016-06-13 04:19:27+00'
   template: drupal
   sha256: 29a81941e1e75628c9467a67aff0eb6cb94ea2d1352c2b8327507fd7226c0a3e
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## MAGIC IS COMMUNITY
+
+Play with friends and family around your kitchen table. Challenge opponents on your iPad. Meet new people at events in your area. No matter how you play, you're joining 20 million players worldwide in a global community.
+
 ## Join Your Local Community
 
 ![](https://i.ormos.uk/3d/98/3d98debaa831a565dd1a59c870bc2c49baf195cedf9431984c23285f10597592.png)

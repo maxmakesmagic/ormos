@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-21 07:41:46+00'
   template: drupal
   sha256: d8db668570898f531dcd8c3a53378fdeed39fb6c0086855e4db094064699e009
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 One key to the continued health of *Magic* is diversity. It is vitally important to ensure that there are multiple competitive decks for the tournament player to choose from. Why? If there were only a single viable deck to play, tournaments would quickly stagnate as players were forced to either play that deck or a deck built specifically to beat it. In addition, different players enjoy playing different types of decks. If there are plenty of viable options to play, there will be more players at more tournaments. 
 

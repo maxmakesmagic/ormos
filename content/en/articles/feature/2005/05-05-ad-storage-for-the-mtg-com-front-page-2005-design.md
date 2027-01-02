@@ -49,7 +49,7 @@ sources:
   captured_at: '2022-05-24 10:03:58+00'
   capture_id: 601213
   wayback_url: https://web.archive.org/web/20220524100358id_/https://magic.wizards.com/en/articles/archive/feature/ad-storage-mtgcom-front-page-2005-design-2005-05-05
-source_selection: The catalog's primary source rendered.
+source_selection: The saved ad names Saviors of Kamigawa in its image description. Only the link and description survive.
 archive_source:
   document_id: ghkynr2f
   capture_id: 601213
@@ -58,7 +58,6 @@ archive_source:
   captured_at: '2022-05-24 10:03:58+00'
   template: drupal
   sha256: fb10ed05d6401e1fbda4ca60c776ed692d19bb254c08bc6bb935e1b3f9e67684
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
-[](https://web.archive.org/web/20050505000000/http://archive.wizards.com/magic/displayexpansion.asp?set=sok&page=1&lang=en)
+[Saviors of Kamigawa](https://web.archive.org/web/20050505000000/http://archive.wizards.com/magic/displayexpansion.asp?set=sok&page=1&lang=en)

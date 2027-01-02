@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2018-01-22 20:44:22+00'
   template: drupal
   sha256: 9d31404c36120609785980afda5c26b7fe416be78e819134638dad01e5e1bd66
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2017-18 Premier Play Leaderboard
 

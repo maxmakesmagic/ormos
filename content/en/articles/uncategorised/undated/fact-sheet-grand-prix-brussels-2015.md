@@ -34,9 +34,17 @@ archive_source:
   captured_at: '2016-06-16 18:42:37+00'
   template: drupal
   sha256: 4e69764b0de618e9cb96146e786856a875d95c6c482589d0b8baf2f4e2c2f8ad
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**November 13-15, 2015**
+
+[Brussels Expo, Hal 7](http://www.brusselsexpo.be/EXEN/site/indexvis.aspx)\
+Esplanade 1\
+1020 Brussel\
+Belgium
+
+**Official hashtag:** [#gpbrussels](https://twitter.com/search?f=realtime&q=%23gpbrussels&src=typd)
+
 ## GENERAL INFORMATION
 
 Take part in a weekend of serious *Magic* fun with a bunch of exciting things to do! Join the Grand Prix, or play any of the Side Events. Win your trip to Seattle in the Super Sunday Series, meet *Magic* artists and get your cards signed, and battle against the Pros!

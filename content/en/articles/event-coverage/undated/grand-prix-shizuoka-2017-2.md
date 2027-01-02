@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-09-27 23:20:24+00'
   template: drupal
   sha256: ade3ff38194c8ed3080da8f79de8c481da92aa5fdf475d67e2c9aabd2cae7f19
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Abe-Hayakawa-Tachibana Conquer Shizuoka!
+
+Michio Abe, Syo Hayakawa and Kentarou Tachibana are your Grand Prix Shizuoka (Autumn) 2017 Champions!
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX SHIZUOKA 2017 IS #GPSHIZUOKA. JOIN THE CONVERSATION](https://twitter.com/hashtag/gpshizuoka "https://twitter.com/hashtag/gpshizuoka?src=hash")

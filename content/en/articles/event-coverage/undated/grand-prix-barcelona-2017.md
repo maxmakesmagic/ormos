@@ -61,8 +61,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Sochůrek: Top Cat in Barcelona
+
+Defeating three Mardu players in a row, including (1) Márcio Carvalho and eventually Matthew Pope in the finals, Petr Sochůrek and his Four-Color Copy Cat Standard deck claimed the title at Grand Prix Barcelona 2017!
+
 ## GRAND PRIX BARCELONA 2017
 
 Top 8 Coverage
@@ -1035,5 +1038,3 @@ Grand Prix events typically don't start until Saturday (although one Grand Prix 
 [FACT SHEET](https://web.archive.org/web/20170821075902/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-03-09) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20170821075902/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-03-09)
-
-show more articles

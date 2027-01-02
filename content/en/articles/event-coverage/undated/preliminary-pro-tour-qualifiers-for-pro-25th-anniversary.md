@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2021-12-08 07:53:50+00'
   template: drupal
   sha256: acc016e83ba71608b59858c9f80d2cddcfa09cb4822f6187df7f2a724e12df78
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Preliminary Pro Tour Qualifiers (PPTQs) for Pro Tour 25th Anniversary take place from January 20, 2018 and April 15, 2018 in stores worldwide. The format for these PPTQs can be either Standard Constructed or Sealed Deck. Check with your local store for more details.
+
 ## Overview
 
 *   Preliminary Pro Tour Qualifiers for Pro Tour 25th Anniversary start January 20, 2018 and run until April 15, 2018.

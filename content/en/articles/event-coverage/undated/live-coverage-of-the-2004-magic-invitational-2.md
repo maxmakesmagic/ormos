@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-12-01 21:41:48+00'
   template: drupal
   sha256: ba16879b9766a8f7aa5b257e99414633710a321b0ea1ec74c9706f6621314e17
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 **Asp's Grasp?! Can it be?!**
 

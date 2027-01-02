@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2022-11-06 15:33:32+00'
   template: drupal
   sha256: 16c5d5e3e6b4656a5353b8d9016bf4e407a0116449f3feec5c0da5fa49f1519d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## GRAND PRIX SAN ANTONIO 2017
+
+**Official hashtag:** [#gpsanant](http://twitter.com/hashtag/gpsanant?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix San Antonio is presented by [Cascade Games](http://cascadegames.com/) and takes place March 31 - April 2**,** 2017. The format for the main event is **[Team Unified Modern](https://web.archive.org/web/20221106153332/http://magic.wizards.com/en/game-info/gameplay/formats/team-unified)**.

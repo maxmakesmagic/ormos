@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-18 09:50:43+00'
   template: drupal
   sha256: 2d2a276934645a690463bc754fb6aa3f4f03eaf529ec24dbe9d0e4b3beb0bbc9
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Planeswalker Feroz tried to save this once-beautiful land from cataclysms, but he died in the process. Thousands of years later, the last people of Homelands face war, devastation, and a new vampire legion.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/67/6f/676faf23035cb9aeee53911916d46d03251a3e8c59e15130799ca700de1a3cfb.png)

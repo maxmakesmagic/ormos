@@ -50,7 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
 ## GRAND PRIX STRASBOURG 2014
 
@@ -1315,5 +1314,3 @@ For some people, a format is most interesting when it's first released. Others e
 [by Olle Rade](/en/events/2014/gpstr14/grand-prix-trial-winners)
 
 A whooping 33 Grand Prix Trials inaugurated the action in Strasbourg on Friday. Here are some of the amazing decks that people pulled out of their hats and went on to win with. We salute you, oh Grand Prix Trial winners! ...
-
-show more articles

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 05:18:00+00'
   template: drupal
   sha256: c745980ae0481fed11dedc14aa1186d43e11737a28c72180be06bc2d677752f5
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/fd/df/fddfee672c07d16fbb35b69d1c892b2453f3a711d8f9fb6f318517601453edca.gif"></td>&#10;			<td>&#10;			<h2>2001 Grand Prix Kobe Coverage</h2>&#10;			</td>&#10;		</tr></tbody></table>
 

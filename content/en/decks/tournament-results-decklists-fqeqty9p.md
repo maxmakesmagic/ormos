@@ -22,8 +22,7 @@ archive_source:
   captured_at: '2017-08-29 03:12:02+00'
   template: drupal
   sha256: de203abf89fe881bcc9d08da03dcc720842b0ccaba19870076911f1afa704bd6
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="francesco_fritto_hugonys_white-black">
 <h2>Francesco Fritto Hugony's White-Black</h2>

@@ -99,7 +99,7 @@ render_recovery:
 
 <div class="drop-cap">
 
-As you may have read during [White Week](/en/articles/makingmagic/2003/02-03-the-great-white-way-2) almost two years ago, White is not the color of *good*, but of peace and harmony by way of structure and organization. That structure and organization can sometimes take harsh forms -- in fact, nothing prevents White from taking a villainous role in a given setting, if circumstances are right.
+As you may have read during [White Week](/en/articles/makingmagic/2003/02-03-the-great-white-way) almost two years ago, White is not the color of *good*, but of peace and harmony by way of structure and organization. That structure and organization can sometimes take harsh forms -- in fact, nothing prevents White from taking a villainous role in a given setting, if circumstances are right.
 
 </div>
 

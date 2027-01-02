@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 04:27:22+00'
   template: drupal
   sha256: 959f4c724f999e89f395bb332d237a69b711858e861d1546dc76f86a5eae3a73
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Sol Malka wins Grand Prix Tampa! The People's Champion came out above 409 other competitors to take home the prize.
 

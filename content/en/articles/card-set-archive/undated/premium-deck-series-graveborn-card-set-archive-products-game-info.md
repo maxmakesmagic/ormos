@@ -49,8 +49,9 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: broad_content_selector
 ---
+Legions of corpses await your sinister command in this sixty-card, all-foil deck. Entomb, exhume, and reanimate some of the most powerful Magic creatures from all five colors of mana.
+
 ## PRODUCT INFORMATION
 
 ![](https://i.ormos.uk/aa/bd/aabd6de28716798d57a54c1117693cbcefa9c94dcbdf85b40955d5dc10ed9d83.png)

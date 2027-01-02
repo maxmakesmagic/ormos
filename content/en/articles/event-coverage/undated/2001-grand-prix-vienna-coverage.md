@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 05:06:13+00'
   template: drupal
   sha256: ecf7c163371a553b2e5a0b31a85815024ed43f1c3f3cbfca61bba64d12628ed0
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 Grand Prix Vienna Coverage
 

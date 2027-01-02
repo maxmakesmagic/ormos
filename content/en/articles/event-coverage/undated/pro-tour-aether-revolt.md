@@ -58,8 +58,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Heart of Berthoud
+
+Brazil’s Lucas Esper Berthoud rises above all other competitors with his Mardu Vehicles deck, winning $50,000, the invitation to the 2017 *Magic* World Championship, and the title of Pro Tour *Aether Revolt* champion!
+
 ## Pro Tour Aether Revolt
 
 Sunday Coverage
@@ -1964,5 +1967,3 @@ With the start of the Pro Tour Team Series, Pro Tour *Aether Revolt* marks the b
 [FACT SHEET](https://web.archive.org/web/20220125231821/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-01-30) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20220125231821/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-01-30)
-
-show more articles

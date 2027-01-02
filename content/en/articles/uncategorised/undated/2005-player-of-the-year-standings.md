@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-04 03:13:12+00'
   template: drupal
   sha256: 0555ffdc9fe52ccdb2a3fe56d0e5d1df65d75fb5610829c469bc03448fc03596
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2005 PLAYER OF THE YEAR STANDINGS
 

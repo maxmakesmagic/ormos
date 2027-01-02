@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-13 22:33:04+00'
   template: drupal
   sha256: a9c44668d9748e7c2a17c6f1254418ddf4a446ae80d252fd2bfafb82a55c1a82
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## GRAND PRIX BYE INFORMATION
 

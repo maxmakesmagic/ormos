@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2022-05-27 12:55:29+00'
   template: drupal
   sha256: 487308ded6038a8c9c7a8d2579be8a60484014f1dc2fb0008aa012584d6e7d3d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Janurary 6-8, 2017
+
+Official Hashtag: [#GPLousiville](http://twitter.com/hashtag/gplouisville?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Louisville is presented by [Star City Games](http://www.starcitygames.com/gplouisville) and takes place **January 6-8, 2017**. The format for the main event is [**Legacy Constructed**](https://web.archive.org/web/20220527125529/http://magic.wizards.com/en/game-info/gameplay/formats/legacy).

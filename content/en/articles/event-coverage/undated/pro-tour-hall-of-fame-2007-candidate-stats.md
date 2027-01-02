@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-22 23:52:07+00'
   template: drupal
   sha256: a3825c3baf08cf25317a0039141f9c8210ca06be5e0e4e2bce9046818dcbff1a
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2007 CANDIDATE STATS
 

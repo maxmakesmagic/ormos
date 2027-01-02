@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Lax Outlasts Tough Honolulu Field
+
+Gold-level pro Ari Lax defeated multiple Top 25 players en route to his win at Pro Tour Khans of Tarkir
+
 ## PRO TOUR KHANS OF TARKIR
 
 SUNDAY COVERAGE
@@ -2176,5 +2179,3 @@ At look at Pro Tour *Khans of Tarkir* before the event.
 [by Brian David-Marshall](/en/articles/theweekthatwas/2014/10-03-pro-tour-khans-of-tarkir-coverage-roundtable)
 
 The coverage team looks forward to Pro Tour *Khans of Tarkir*.
-
-show more articles

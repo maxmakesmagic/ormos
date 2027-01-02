@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## López peppers the competition in Chile
+
+Local hero Rodrigo López defeats end-boss Tomoharu Saito to win GP Santiago.
+
 ## GRAND PRIX Santiago 2015
 
 TOP 8 COVERAGE
@@ -1257,5 +1260,3 @@ I caught up with Josu Hernaiz, a local Chilean artist, who joined the Magic fold
 [FACT SHEET](https://web.archive.org/web/20161106023450/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2015-08-18) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161106023450/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2015-08-18)
-
-show more articles

@@ -84,7 +84,7 @@ Next week, I'm going to update my "Mechanical Color Pie" article from 2017, comp
 
 First up, my original series of five articles about color pie philosophy. These are very early articles and are a little raw, but it's fun to see how I first talked about the colors.
 
-["The Great White Way"](/en/articles/makingmagic/2003/02-03-the-great-white-way-2)
+["The Great White Way"](/en/articles/makingmagic/2003/02-03-the-great-white-way)
 
 ["True Blue"](/en/articles/makingmagic/2003/08-11-true-blue)
 
@@ -156,7 +156,7 @@ Now that we've finished all the cycled articles, here are various individual art
 
 ["The Value of Pie"](/en/articles/makingmagic/2003/08-18-the-value-of-pie)
 
-["Bursting with Flavor"](/en/articles/makingmagic/2003/02-24-bursting-with-flavor-2)
+["Bursting with Flavor"](/en/articles/makingmagic/2003/02-24-bursting-with-flavor)
 
 Next is an article about why colors are allies with one another.
 

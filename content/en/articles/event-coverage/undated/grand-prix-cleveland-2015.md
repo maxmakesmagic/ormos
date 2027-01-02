@@ -58,8 +58,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Tsang's Act Rocked Cleveland
+
+Bill Tsang displayed a mastery of aggression and became champion of Grand Prix Cleveland, defeating Jake Mondello in the finals!
+
 ## GRAND PRIX CLEVELAND 2015
 
 Top 8 Coverage
@@ -1432,5 +1435,3 @@ Hundreds of players attempted to earn themselves a few byes by entering Grand Pr
 [FACT SHEET](https://web.archive.org/web/20210502230128/https://magic.wizards.com/en/events/coverage/gpcle15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20210502230128/https://magic.wizards.com/en/events/coverage/gpcle15/fact-sheet)
-
-show more articles

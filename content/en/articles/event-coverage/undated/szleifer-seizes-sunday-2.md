@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2022-10-04 21:04:58+00'
   template: drupal
   sha256: 3f7d3a67a4ccb12c2cef5c470bc31766b0d60c268b8e3849c57c5c2435b0d7f0
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 [日本語の取材へ](/ja/articles/event-coverage/2005/05-03-szleifer-seizes-sunday)
 

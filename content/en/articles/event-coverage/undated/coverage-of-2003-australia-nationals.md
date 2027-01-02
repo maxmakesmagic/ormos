@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-08-03 14:21:18+00'
   template: drupal
   sha256: 42a227c755e5d08586d5bb7b5250919582b71dcc904b5a1bc5bbbdf896c860fc
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Andrew Varga is the Australian Champion for 2003! After playing a massive 33 matches over the weekend he finished with a 28-5 record, going an amazing 14-1 in the main event. Chris Allen was the other finalist but his R/G beatdown deck was no match for Varga's G/W Beasts deck. Rounding out the team was Bryce Trevilyan who narrowly defeated the returning champion Justin West in the play off for 3rd place with his Canuesque Opposition deck proving too strong for West's R/B land destruction Magnavore deck. Congratulations must go to all 4 players and we wish them the best of luck at worlds 2003!
 

@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## PATEL SMASHES BOLOGNA
+
+In the second White-Blue Eldrazi mirror match finals of the weekend, England's Kayure Patel beat Italy's own Alberto Mattioli 2-0 to become champion of Grand Prix Bologna 2016!
+
 ## GRAND PRIX BOLOGNA 2016
 
 Top 8 Coverage
@@ -1200,5 +1203,3 @@ Yesterday, loads of players competed in the Grand Prix Trials to earn byes in th
 [FACT SHEET](https://web.archive.org/web/20161127053348/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-02-17-1) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161127053348/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-02-17-1)
-
-show more articles

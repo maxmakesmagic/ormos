@@ -51,8 +51,11 @@ render_recovery:
   element: svg
   reason: The preview omitted the inline SVG graphic.
   occurrences: 16
-- code: broad_content_selector
 ---
+## Brad and the Longtusk Club!
+
+In a Top 8 for the ages, (7) Brad Nelson beats both his best bud Brian Braun-Duin and his brother Corey Baumeister in the Finals and Semifinals—while all playing the exact same Temur Energy deck. Yes, that's back-to-back for Brad and Baumeister.
+
 ## Video Playlist
 
 ![](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-placeholder-16x9.png)

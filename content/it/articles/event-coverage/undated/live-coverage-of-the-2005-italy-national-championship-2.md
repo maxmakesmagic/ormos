@@ -25,7 +25,7 @@ sources:
   captured_at: '2022-07-02 09:19:25+00'
   capture_id: 1431450
   wayback_url: https://web.archive.org/web/20220702091925id_/https://magic.wizards.com/en/events/coverage/itnat05
-source_selection: The catalog's primary source rendered.
+source_selection: The saved page ends inside the last deck widget. The archive keeps the card rows available in that copy.
 archive_source:
   document_id: ry2crznt
   capture_id: 1431450
@@ -42,7 +42,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 13
-- code: broad_content_selector
 ---
 ![](https://i.ormos.uk/7d/00/7d002bb89b7a40007eb71e3b33f3b0d53836484bd4e7a7e87a385fe7e943963a.jpg)
 

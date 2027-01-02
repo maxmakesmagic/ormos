@@ -41,7 +41,33 @@ sources:
   captured_at: '2008-05-27 20:40:30+00'
   capture_id: 2092221
   wayback_url: https://web.archive.org/web/20080527204030id_/http://www.wizards.com/default.asp?x=mtgevent/ptcha06/welcome
-source_selection: The catalog's primary source rendered.
+- document_id: 9eay3ht5
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/341&print=true
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/feature/341
+  lang: en
+  template: aspx
+  captured_at: '2009-06-03 16:53:08+00'
+  capture_id: 257611
+  wayback_url: https://web.archive.org/web/20090603165308id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/341&print=true
+- document_id: 9eay3ht5
+  url: http://wizards.com/default.asp?x=mtgcom/feature/341
+  page_key: wizards.com/default.asp?x=mtgcom/feature/341
+  lang: en
+  template: classic_asp
+  captured_at: '2007-10-14 20:34:47+00'
+  capture_id: 2016555
+  wayback_url: https://web.archive.org/web/20071014203447id_/http://wizards.com/default.asp?x=mtgcom/feature/341
+  sha256: 704ff7f0e5568c145e4696061c00364c84e76a96356626c105fd75216f99d947
+- document_id: ypepx5wq
+  url: http://www.wizards.com/magic/aconly.asp?x=mtgcom/feature/341,0
+  page_key: wizards.com/magic/aconly.asp?x=mtgcom/feature/341,0
+  lang: en
+  template: classic_asp
+  captured_at: '2006-07-18 22:38:00+00'
+  capture_id: 3468577
+  wayback_url: https://web.archive.org/web/20060718223800id_/http://www.wizards.com/magic/aconly.asp?x=mtgcom/feature/341,0
+  sha256: b8fa49c404d2008e460e9fce24e2a055de9e010b83d894636ebb808c41753b67
+source_selection: The feature Putting the Char in Pro Tour-Charleston redirected to this tournament coverage.
 archive_source:
   document_id: ean6r6v7
   capture_id: 928343

@@ -145,7 +145,7 @@ In my intro, I talked about how games can exist that skip one of the criteria (i
 
 > Besides having mechanics, a game wants to have a trapping. It wants to be about something. Sometimes this comes first and the game is built around it. Sometimes the mechanics come first and a flavor is found to match it. Either way, games are more fun if the elements of the game refer a story or an environment or a theme.
 
-Eight years ago, I wrote [a column about the importance of flavor](/en/articles/makingmagic/2003/02-24-bursting-with-flavor-2), and its role with function, in game design. The article makes a lot of good points so if you've never read it, I'd give it a look. Today, I will approach this issue from a different vantage point. A game designer has tools he or she uses to make a game. No tool, I will argue, is more potent than the tool of flavor. Let's walk through what it can do.
+Eight years ago, I wrote [a column about the importance of flavor](/en/articles/makingmagic/2003/02-24-bursting-with-flavor), and its role with function, in game design. The article makes a lot of good points so if you've never read it, I'd give it a look. Today, I will approach this issue from a different vantage point. A game designer has tools he or she uses to make a game. No tool, I will argue, is more potent than the tool of flavor. Let's walk through what it can do.
 
 ![](https://i.ormos.uk/f2/ca/f2caca47a4d9718b82c85027e6654589d72fd718ed85fbbd9deb798de154af1a.jpg)  
 

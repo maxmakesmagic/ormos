@@ -32,7 +32,16 @@ sources:
   captured_at: '2005-09-13 11:56:04+00'
   capture_id: 2395056
   wayback_url: https://web.archive.org/web/20050913115604id_/http://www.wizards.com/default.asp?x=sideboard/strategy/20020522a,,en
-source_selection: The catalog's primary source rendered.
+- document_id: 7mswvmv5
+  url: http://www.wizards.com/magic/aconly.asp?x=sideboard/strategy/20020522a,0
+  page_key: wizards.com/magic/aconly.asp?x=sideboard/strategy/20020522a,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-11-17 23:22:56+00'
+  capture_id: 3469028
+  wayback_url: https://web.archive.org/web/20051117232256id_/http://www.wizards.com/magic/aconly.asp?x=sideboard/strategy/20020522a,0
+  sha256: 1af6a473cd84d2640d9355c45d50d8e2977df627d43c12256fda092fc87f8a95
+source_selection: The article supplies the text. The Show Card Images page supplies the card list in its original order.
 archive_source:
   document_id: kkem4n2a
   capture_id: 2395056
@@ -205,3 +214,24 @@ Black is a good match for any of the other four colors, but the selection in *Ju
 
 **Cabal Therapy**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
  While there are cards in this format that will let you see your opponent's hand, without them this card is next to useless in Limited play. Now, if you could cast Duress first...
+
+<details class="reveal">
+<summary>Show card images</summary>
+
+<div class="archive-image-links">
+
+![Diligent Farmhand](https://i.ormos.uk/e8/81/e881cf5f0674488901a8051f716fad1b6e1077f812b96ec5c4aeb087e3755e7d.jpg)
+
+![Duress](https://i.ormos.uk/3a/12/3a12c80ee6f3d6a8124dbef0789a1e918377f5dc221c39224bdddc479ab8ec2a.jpg)
+
+![Filth](https://i.ormos.uk/3c/60/3c602468f4e3b1ddb58c2a94088a59a0ebb195c307b2bec7568f617738654d02.jpg)
+
+![Grave Consequences](https://i.ormos.uk/f3/03/f30378ba0960085f84b83818571ca606e200095bae59eded2c112fb629bc23c6.jpg)
+
+![Gravedigger](https://i.ormos.uk/66/89/66899ff1046135fd0ca72b7d4c07044ebad3b873dcb7a9bbd197c86a9abd4dc6.jpg)
+
+![Morgue Theft](https://i.ormos.uk/45/63/456371e206226983ae84431dc87e9cf7737aa01515ffce295925c8c2cb231eeb.jpg)
+
+</div>
+
+</details>

@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2022-05-29 02:13:35+00'
   template: drupal
   sha256: d852361711b1fddb9448dfe3636c6fc5bf8db3f28b90c182f8ed9eb5956dd04a
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Kassis and Desist
+
+Eli Kassis's sixth Grand Prix Top 8 proved the charm, finally netting him a piece of hardware. He and his Jeskai Control took down Brad Nelson with his techy Boros Angels in the Finals.
+
 [###### Twitter
 
 The hashtag for Grand Prix New Jersey is #GPNJ. Join the conversation.](https://twitter.com/search "https://twitter.com/search?q=%23GPNJ&src=typd")

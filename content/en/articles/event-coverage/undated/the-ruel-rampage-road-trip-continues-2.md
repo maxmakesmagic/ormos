@@ -42,7 +42,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
 ![](https://i.ormos.uk/d6/2e/d62e947bd389f34545fdd270fc7a9dda1ea7cf7aa3ff966cf25309c34b360305.jpg)*David Brucker, left, and champion Olivier Ruel.*
 

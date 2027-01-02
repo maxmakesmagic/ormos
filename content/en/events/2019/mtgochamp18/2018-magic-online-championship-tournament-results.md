@@ -42,9 +42,10 @@ archive_source:
   captured_at: '2021-12-03 20:05:36+00'
   template: drupal
   sha256: bde0fbbedc9db9594dcfbaf72df25d8987bc4dd45d10500811f471f5050e5915
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Mattia Oneto Rises Like a Phoenix
+
 ## Pairings, Results, and Standings
 
 [Final Standings](/en/events/2019/mtgochamp18/2018-magic-online-championship-final-standings)

@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 04:48:20+00'
   template: drupal
   sha256: ddc0d26afc3306f1128f9a57ce1d9575836b3b30043ab65653ddbfb056c2ab0e
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+The first-ever 100% multicolored Magic set! Nicol Bolas's violent plans have reached their cataclysmic culmination, and now all five shards have reconverged, resulting in unspeakable chaos and power. To live another day, you'll need to master this grotesquely unified plane.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/9e/7f/9e7f59003a0a1c14e57412ef6b804916584bf8e0003011a99ba650655463201c.png)

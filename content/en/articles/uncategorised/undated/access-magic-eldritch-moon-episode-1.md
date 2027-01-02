@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-26 10:21:53+00'
   template: drupal
   sha256: 4f9a04e320b92b0e930c75d27a3a1d65029227df0589b749aff440a508985179
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Prerelease: July 16-17
 

@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Fabrizio's Five
+
+Five. Five Grand Prix titles. Fabrizio Anteri turned his tenth Grand Prix Top 8 into his fifth win and took his place among the elite of the game, both as Platinum pro and as one of the most succesful Grand Prix players of all time.
+
 ## GRAND PRIX BARCELONA 2016
 
 TOP 8 COVERAGE
@@ -1386,5 +1389,3 @@ Before the Grand Prix itself come the Grand Prix Trials. As is tradition, on Fri
 [FACT SHEET](https://web.archive.org/web/20161208082949/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-04-05-1) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161208082949/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-04-05-1)
-
-show more articles

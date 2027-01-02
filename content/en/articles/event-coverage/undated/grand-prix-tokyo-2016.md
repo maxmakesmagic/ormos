@@ -58,8 +58,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Kumagai Crushes Tokyo!
+
+Riku Kumagai, triumphed over 3,334 other combats to be crowned the Grand Prix Tokyo 2016 champion! His Naya midrange deck will likely shake up and shape up the Standard metagame for the upcoming weeks and months!
+
 ## GRAND PRIX TOKYO 2016
 
 TOP 8 Coverage
@@ -1206,5 +1209,3 @@ To summarize the metagame a single sentence, Esper Dragons, White-Black Control 
 [FACT SHEET](https://web.archive.org/web/20210503023709/https://magic.wizards.com/en/events/coverage/gptok16/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20210503023709/https://magic.wizards.com/en/events/coverage/gptok16/fact-sheet)
-
-show more articles

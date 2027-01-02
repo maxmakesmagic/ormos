@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-01-27 18:26:26+00'
   template: drupal
   sha256: 75d93af933745b5d1527fe186aed1ea97a83cd73376ccc6a14051dbe213cae27
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Choca Triumphant in Turin
+
+Using Goreclaw to great effect, Joao Choca mauled all opposition in M19 Limited, including Michael Kundegraber in the finals, to become champion of Grand Prix Turin 2018!
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX TURIN IS #GPTURIN. JOIN THE CONVERSATION.](https://twitter.com/search "https://twitter.com/search?q=%23GPTurin&src=typd")

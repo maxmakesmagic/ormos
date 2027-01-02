@@ -54,8 +54,11 @@ render_recovery:
   element: iframe
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 19
-- code: broad_content_selector
 ---
+## Utter-Perfection
+
+Josh Utter-Leyton defeated a powerhouse field to win $25,000, an invitation to the 2017 *Magic* World Championship, and the title of *Magic Online* champion!
+
 ## 2016 MAGIC ONLINE CHAMPIONSHIP
 
 Top 4 Coverage
@@ -783,5 +786,3 @@ Sixteen players will be coming to Wizards HQ next month to compete for the title
 [FACT SHEET](https://web.archive.org/web/20170816200336/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-03-02) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20170816200336/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-03-02)
-
-show more articles

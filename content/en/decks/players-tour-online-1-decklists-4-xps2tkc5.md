@@ -22,8 +22,7 @@ archive_source:
   captured_at: '2022-09-26 21:29:13+00'
   template: drupal
   sha256: 9b8f10077c5d87cdff6a11dc77996ae0baf370f7659ff2f8b923c114012691eb
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="ringer_sebastian_-_temur_reclamation">
 <h2>Ringer, Sebastian - Temur Reclamation</h2>

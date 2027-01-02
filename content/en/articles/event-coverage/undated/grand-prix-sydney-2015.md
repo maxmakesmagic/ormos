@@ -58,8 +58,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Seaton Smashes Sydney!
+
+New Zealand’s John Seaton crushed the Grand Prix Sydney field, charging into the Top 8 with only a single loss to his name, defeating Japan’s Sugaya Hironobu in the quarterfinals, local Prads Pathirana in the semifinals, and Ireland’s Alex Ball in the finals.
+
 ## GRAND PRIX SYDNEY 2015
 
 TOP 8 COVERAGE
@@ -1291,5 +1294,3 @@ When you're opening a Sealed Pool at a Grand Prix, you're usually looking for so
 [FACT SHEET](https://web.archive.org/web/20210502202623/https://magic.wizards.com/en/events/coverage/gpsyd15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20210502202623/https://magic.wizards.com/en/events/coverage/gpsyd15/fact-sheet)
-
-show more articles

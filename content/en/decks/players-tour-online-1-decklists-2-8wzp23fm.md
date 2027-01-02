@@ -22,8 +22,7 @@ archive_source:
   captured_at: '2022-09-26 21:28:53+00'
   template: drupal
   sha256: 25a7cc3e2154ec5750ee828135ea6dfb4e30f5ed6a4e991d3092e36207ad4c4b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="grzgen_fabian_-_temur_reclamation">
 <h2>Görzgen, Fabian - Temur Reclamation</h2>

@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 04:39:48+00'
   template: drupal
   sha256: bdc44ae05f08b1da65db96e500274e4510a891b15a72c9e773fadddd9075f9ec
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Take a 100-year leap forward to a harsh Dominaria, where deadly pit fighting is the new world order. Odyssey features new mechanics designed to harness the power of your graveyard. It also marks the beginning of a new trilogy, with all-new races and locales.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/06/23/0623f80baf460b0b4826289f7ac47b56cb7864d35f63d38fe02230a00c716d88.png)

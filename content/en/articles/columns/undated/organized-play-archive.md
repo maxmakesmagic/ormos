@@ -42,24 +42,8 @@ render_recovery:
   labels:
   - See more results
   occurrences: 1
-- code: broad_content_selector
 ---
 ## Archive Organized Play
-
-Refine
-
-From
-
-To
-
-Sort by
-
-Relevance
-
-*   Newest
-*   Oldest
-
-Search
 
 [![2016's Seasonal Transition](https://i.ormos.uk/47/d9/47d93440f731d79926bb964239d23ae3237cb6162b27a990d83079106db9796b.jpg)](/en/articles/organized-play/2016/08-11-2016s-seasonal-transition) 
 

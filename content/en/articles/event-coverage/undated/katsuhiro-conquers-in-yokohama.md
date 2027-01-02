@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-07-06 09:41:28+00'
   template: drupal
   sha256: 47c00a3c854e62345adfec95f63d3d0e9f4bfc520fae7b135b36fcb4813d611a
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Grand Prix Yokohama 2010
 

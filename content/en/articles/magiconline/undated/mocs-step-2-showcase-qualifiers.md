@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-08-13 19:38:46+00'
   template: drupal
   sha256: 2bc16cfc9e04e7c117f4f819b7b958a920af77de7b66f94bf2e23aa9f7b2fa20
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Showcase Qualifiers
 

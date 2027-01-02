@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-01-23 01:18:21+00'
   template: drupal
   sha256: 5d846324713311b66fbe261029b96a1c4d27a1bfbac3c2fa5d9dbaa083b307c5
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## 2017 Candidate Statistics
+
+Take a dive into the statistics of the 2017 *Magic* Pro Tour Hall of Fame candidates.
+
 ## 2017 Candidate Stats
 
 *Editor's Note (July 10, 2017): After this data was published, it was discovered that Grand Prix Melbourne 2009 was not being accounted for in these statistics, in which candidate Tomoharu Saito finished in 2nd. That Grand Prix Top 8 is now reflected in his statistics.* 

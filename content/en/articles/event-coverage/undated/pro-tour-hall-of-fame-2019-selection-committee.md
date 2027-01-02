@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-23 01:06:22+00'
   template: drupal
   sha256: 21fa6558aee055b9882c71eecdbda923a9830ff3bde8a62fd14386dce5ef6115
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Selection Committee
 

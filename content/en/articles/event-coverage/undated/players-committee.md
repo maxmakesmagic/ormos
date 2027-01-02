@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-23 00:59:41+00'
   template: drupal
   sha256: 507d216801c153da02ec4e13079da7289f3e7fe2c2ee6462f42efa3a082f1364
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## PLAYERS COMMITTEE VOTING RESULTS
 

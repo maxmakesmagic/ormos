@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-10-25 16:27:44+00'
   template: drupal
   sha256: 9a2df9069be7e4efd77bcccfc28631be22860948d26543d98f40f51c055001fb
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/f4/ba/f4ba6aef94c7658baffbce5f5521932e3dca2d970aea04478ab45fa1b1c470e8.jpg"></td>&#10;			<td>&#10;			<h2>2000 Australian Nationals Coverage</h2>&#10;			</td>&#10;			<td><img alt="" src="https://i.ormos.uk/f1/3d/f13dea65d29b3f41e8f13a3d3de9fb74e92138b73fc46c6288eb5953fff81d74.jpg"></td>&#10;		</tr></tbody></table>
 

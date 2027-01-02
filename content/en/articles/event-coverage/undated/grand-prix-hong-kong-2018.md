@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-10-21 21:11:19+00'
   template: drupal
   sha256: bc03d60a529888460a3afc3119296c99b84c1f1c255f91c1b077563ebce13183
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Xu Fei Sets Up His Victory in Hong Kong!
+
+Xu Fei, piloting Mono-Green Tron, summoned a game-winning Ulamog, the Ceaseless Hunger to clinch his first Grand Prix title in his first Grand Prix Top 8 with no byes!
+
 [The hashtag for Grand Prix Hong Kong is #GPHK. Join the conversation.](https://twitter.com/search "https://twitter.com/search?q=%23GPHK&src=typd")
 
  

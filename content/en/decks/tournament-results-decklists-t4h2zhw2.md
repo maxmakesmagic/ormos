@@ -22,8 +22,7 @@ archive_source:
   captured_at: '2021-10-17 19:42:48+00'
   template: drupal
   sha256: 33e606baded095d7f2d657802206de89e5170e903afd8f03151bfaf64c3e8db4
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="andrew_cuneos_white-blue">
 <h2>Andrew Cuneo's White-Blue</h2>

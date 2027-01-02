@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2022-10-07 22:58:03+00'
   template: drupal
   sha256: e50c78e4d0c8de812a450e05e61db0b7698a74af79719b92c0f4ebbf0f3a1a72
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Butakov Returns to Glory
+
+Dmitriy Butakov has become the first ever two-time *Magic Online* Champion, crushing the competition all weekend with Bogles and winning $40,000 for his hard work!
+
 [###### Live Video Coverage
 
 Follow live streaming video coverage of the 2017 Magic Online Championship on twitch.tv/magic!](http://www.twitch.tv/magic "http://www.twitch.tv/magic")

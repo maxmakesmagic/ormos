@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-09-27 02:45:54+00'
   template: drupal
   sha256: 30f7aaacec426b8371381770105ee2390d8241493ddf6aa60315ef5cd064f03a
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Zhang Zhiyang Settles The Score in Beijing!
+
+After five trips to the Top 8, Zhang Zhiyang emerged victorious in his hometown. Not only did he earn his first Grand Prix title, he also made the entire local community beam with pride.
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX BEIJING IS #GPBEIJING. JOIN THE CONVERSATION.](https://twitter.com/search "https://twitter.com/search?q=%23GPBeijing&src=typd")

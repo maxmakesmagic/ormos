@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-07-06 13:28:07+00'
   template: drupal
   sha256: 125b471e48babd551311402c74a746873b14b0b63d55fb759d1a10b644fb8f1e
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## GET THE MOST OF OUT OF MAGIC, GET A WIZARDS ACCOUNT!
 

@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2022-08-12 03:40:24+00'
   template: drupal
   sha256: 0902280986ceefecae739cd1035b826e4859ab6b7fbda2d81200462bec31d5a5
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**March 4-6, 2016**\
+[Presented By Legacy Premier Events](http://www.gpbologna.eu)
+
+Official Hashtag: [#gpbol](http://twitter.com/hashtag/gpbol?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Bologna takes place March 4-6, 2016. The format for the main event is [Modern Constructed](https://web.archive.org/web/20220812034024/http://magic.wizards.com/en/gameinfo/gameplay/formats/modern). The Grand Prix takes place at:

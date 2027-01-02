@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-07-15 19:49:33+00'
   template: drupal
   sha256: 9fb6680c7c4576f8d797bc0445e1bf3db3fa56907a0b16dc304e62847ff4f93f
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 *   **MAGIC 2015 “GARRUK’S REVENGE” EXPANSION**
 

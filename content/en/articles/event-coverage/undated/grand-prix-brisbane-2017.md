@@ -49,8 +49,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Oks Locks Out the Competition in Brisbane
+
+Oliver Oks took the Lantern Control deck he'd been playing for the last year and used it to lock out his opponents all weekend, beating Zen Takahashi's Dredge deck in the finals to win Grand Prix Brisbane!
+
 ## GRAND PRIX BRISBANE 2017
 
 Top 8 Coverage
@@ -955,5 +958,3 @@ The aim of the game is to win. And to have fun, of course, but for many people, 
 [FACT SHEET](https://web.archive.org/web/20170816045418/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-02-16) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20170816045418/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-02-16)
-
-show more articles

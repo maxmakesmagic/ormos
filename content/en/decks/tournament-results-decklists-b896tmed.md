@@ -22,8 +22,7 @@ archive_source:
   captured_at: '2022-01-23 16:29:46+00'
   template: drupal
   sha256: 889c5d20d04e87e3a9c6521150649ad4337dcd3412d99beb53c4d92561d261d5
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="michio_abes_white-black">
 <h2>Michio Abe's White-Black</h2>

@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-10-04 17:26:58+00'
   template: drupal
   sha256: a888fde01a0f70027356501a8bc581b18b8ebb1b6786d1b26e7b214516fd3a21
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Pinto/Miani/Sajjad Best Bologna and Dominate Dominaria
+
+At the first premier event to feature *Dominaria* in Limited, the trio of Antonio Pinto, Davide Miani, and Usama Sajjad overcame all opposition to become champions of Grand Prix Bologna 2018!
+
 [###### LIVE VIDEO COVERAGE
 
 Follow live streaming video coverage of the Grand Prix on twitch.tv/magic!](https://www.twitch.tv/magic "https://www.twitch.tv/magic")

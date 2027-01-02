@@ -50,7 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
 ## GRAND PRIX KŌBE 2014
 
@@ -1258,5 +1257,3 @@ By Asako Seo, translated by Ben Swartz At last, Grand Prix Kōbe 2014 has starte
 [by Ben Swartz](/en/articles/uncategorised/2014/08-23-grand-prix-trials-winning-decklists)
 
 Twenty three last chance Grand Prix Trials were run on Friday at Grand Prix Kobe. Here are the decklists from the winners: Trial A - Ito Takuya, Chandra Zoo ...
-
-show more articles

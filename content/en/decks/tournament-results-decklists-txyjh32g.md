@@ -22,8 +22,7 @@ archive_source:
   captured_at: '2021-05-02 19:59:15+00'
   template: drupal
   sha256: e69bd15ebbd7f3a8ec41abe41b1cec9df258d3515a7f95225226908825bcc9c6
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="marc_purviss_red-white">
 <h2>Marc Purvis's Red-White</h2>

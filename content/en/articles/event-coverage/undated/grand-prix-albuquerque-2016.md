@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Wu Defends Home Turf!
+
+Local New Mexican Allen Wu and his Blue-Black deck overcame all obstacles, including the reigning World Champion, to win Grand Prix Albuquerque.
+
 ## GRAND PRIX ALBUQUERQUE 2016
 
 TOP 8 COVERAGE
@@ -1294,5 +1297,3 @@ Though the main event is technically the first time to play Grand Prix­–level
 [FACT SHEET](https://web.archive.org/web/20160624192043/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-04-05-0) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20160624192043/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-04-05-0)
-
-show more articles

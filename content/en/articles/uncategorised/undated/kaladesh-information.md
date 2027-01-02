@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-07-11 21:37:36+00'
   template: drupal
   sha256: 80f98890436dc865d2c42631ca696608479fecc8e60a143351e3523295c039ae
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 **"Invent Your Tomorrow" as we explore the plane we first caught a glimpse of in *Magic Origins*—Chandra’s home plane of Kaladesh. Imagination, invention, and ingenuity await when we debut *Kaladesh* at PAX West on September 2, 2016, and release it in stores September 30, 2016.**
 

@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-12 04:12:36+00'
   template: drupal
   sha256: 4bd19c041d6f63654fed12b6e692e9f25e0ab3ea0d248bf36277b0f09bc6ef12
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+On this idyllic plane, fabled races thrive in a land of dense forests, meandering rivers, and gently rolling meadows. The sun never quite dips below the horizon, and winter is entirely unknown. Mischievous Goblins, ruthless Elves, or valiant Kithkin ... which tribe will you choose?
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/6d/34/6d34de214c91c54a46c5d113f53ebc630106d4f6a7cebe47eaf450656774dd2d.png)

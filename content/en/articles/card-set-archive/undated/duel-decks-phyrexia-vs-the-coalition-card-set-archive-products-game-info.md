@@ -50,8 +50,9 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: broad_content_selector
 ---
+Single-minded and unyielding, the Phyrexian army uses black mana to fuel the efficient killing machines that seek to eliminate everything on Dominaria. But the Coalition, representing the five colors of mana, is determined to stop them and will fight till the end. Which will finally overpower the other?
+
 ## PRODUCT INFORMATION
 
 ![](https://i.ormos.uk/9f/a2/9fa23e7f767695aa8bf4e18c304ebb15134a4d52083c01cf2008871b14ebaa38.png)

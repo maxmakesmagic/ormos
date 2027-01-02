@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-06-25 10:20:06+00'
   template: drupal
   sha256: 11210e9f243e3c6b61f47b111cdda0a4b1f2f6e37451c52e160c9b9d18e17c8a
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## PREMIER EVENT STATISTICS
 

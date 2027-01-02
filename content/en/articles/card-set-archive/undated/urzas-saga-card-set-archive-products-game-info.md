@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 04:50:33+00'
   template: drupal
   sha256: ac04b537a09a8d74d3a68e3b378e9c21051ab118bceb13e1881f6f6b01edc671
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+From the fires of Shiv to the darkness of Phyrexia, Urza seeks one thing: vengeance. The power of the planes comes to your game with new magic, new powers, and new ways to defeat the Phyrexian forces that stalk you.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/54/f5/54f50fa53cb86c6642325582e0da1ff1e0a10f9e4b0b876ef0fbbd6f7f413c5f.png)

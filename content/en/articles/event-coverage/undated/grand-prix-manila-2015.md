@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Sclauzero Butchers the Opposition in Manila
+
+Joseph Sclauzero’s first Grand Prix exceeded all his expectations! The Australian amateur triumphed over 11-time GP Top 8er Tzu Ching Kuo in a nail-biting final to emerge victorious in Manila!
+
 ## GRAND PRIX MANILA 2015
 
 TOP 8 COVERAGE
@@ -1466,5 +1469,3 @@ A total of six Standard Grinder and four Sealed deck Grinders took place yesterd
 [FACT SHEET](https://web.archive.org/web/20150906104503/http://magic.wizards.com/en/events/coverage/gpman15/fact-sheet-2015-01-02) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20150906104503/http://magic.wizards.com/en/events/coverage/gpman15/fact-sheet-2015-01-02)
-
-show more articles

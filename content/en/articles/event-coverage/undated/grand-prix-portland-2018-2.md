@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-05-17 12:16:20+00'
   template: drupal
   sha256: 130e253bc627a56139752ff4cd34e4ec54d25596a9f93cc34e4b68ad8efa62ca
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Putnam Casts A Shadow Over Portland
+
+Tyler Putnam piloted Grixis Death's Shadow over Daniel Geiter, winning Grand Prix Portland 2018!
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX PORTLAND IS #GPPORTLAND. JOIN THE CONVERSATION.](https://twitter.com/search "https://twitter.com/search?q=%23GPPortland&src=typd")

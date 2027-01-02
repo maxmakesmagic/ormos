@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-26 14:59:29+00'
   template: drupal
   sha256: b1ec7e8b4c7ae3658dc129991481024c5250344fa9a9750a2c6c941c8c9f76aa
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Grand Prix are the biggest open Magic events run around the world. These exciting three-day festivals of all that is Magic feature a two-day main event with thousands of dollars in cash prizes. Plus, you’ll find artist signings and more side events than you could possibly play in your most fevered Magic-induced dreams.
 

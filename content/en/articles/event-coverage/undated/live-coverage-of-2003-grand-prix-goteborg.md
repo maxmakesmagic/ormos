@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-08-03 16:06:25+00'
   template: drupal
   sha256: dcf10df5e9c21cbb3386c59a7075fd1a51d58d9255d4ac2e8e2d52f27c653769
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Jelger Wiegersma is the champion of Grand Prix Göteborg!
 

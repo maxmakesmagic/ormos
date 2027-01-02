@@ -49,8 +49,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Mines Smashes Melbourne!
+
+Leading the Eldrazi invasion, David Mines defeated Maitland Cameron in White-Blue Eldrazi mirror 2-1 to become the Grand Prix Melbourne Champion!
+
 ## GRAND PRIX MELBOURNE 2016
 
 TOP 8 COVERAGE
@@ -1027,5 +1030,3 @@ As with every Grand Prix, players flocked to the venue on Friday to play in the 
 [FACT SHEET](https://web.archive.org/web/20161127115410/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-02-17-2) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161127115410/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-02-17-2)
-
-show more articles

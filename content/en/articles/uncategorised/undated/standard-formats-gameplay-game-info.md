@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-17 11:39:43+00'
   template: drupal
   sha256: 5ea9e646112688f80d65a4df9f8973bb7117365e835a0cfc6401f0e9aeeaa21c
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Standard is a rotating format where you build decks using cards from the most recently released *Magic* sets. Evolving gameplay and fresh strategies make it one of the most popular ways to play at home and in events like Friday Night *Magic*.
 

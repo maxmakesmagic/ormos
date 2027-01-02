@@ -40,8 +40,11 @@ render_recovery:
   target: https://player.twitch.tv/?channel=magic&autoplay=false&start_volume=25
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: broad_content_selector
 ---
+## Watt, Ha Convert 9-0 Into Top 8 in Montreal!
+
+Gauthier, Van Vaals and more clear the Sunday playoff cut.
+
 ![](https://i.ormos.uk/a5/c3/a5c3e9ed3fd37c115caebb04242335c81883b3b1bf9bf2c4078490349d95dd4d.png)
 
 [Watch Live on Twitch!](http://www.twitch.tv/magic) 

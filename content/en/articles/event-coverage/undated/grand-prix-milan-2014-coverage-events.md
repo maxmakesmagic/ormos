@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## JÉRÉMY DEZANI RECLAIMS NUMBER ONE SPOT IN MILAN
+
+Jérémy Dezani fought his way through a star-studded Top 8 in Milan to win his second Grand Prix title, defeating Marcio Carvalho and Nico Bohny along the way.
+
 ## GRAND PRIX MILAN 2014
 
 TOP 8 COVERAGE
@@ -1256,5 +1259,3 @@ As per tradition, one of the 1,147 players in the room was presented with a Seal
 [by Olle Rade](/en/articles/feature/2014/06-28-country-breakdown-grand-prix-milan-2014)
 
 The numbers are in. 1147 players have made the travel to Milan, Italy to enjoy the last limited Theros Block Grand Prix. Players from Europe, Asia, North & South America, even Africa have opted to...
-
-show more articles

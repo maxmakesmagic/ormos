@@ -42,24 +42,8 @@ render_recovery:
   labels:
   - See more results
   occurrences: 1
-- code: broad_content_selector
 ---
 ## Archive Limited Information
-
-Refine
-
-From
-
-To
-
-Sort by
-
-Relevance
-
-*   Newest
-*   Oldest
-
-Search
 
 [![A Surge of Support](https://i.ormos.uk/1a/38/1a38809ff32654401f9a9a6962e5c47803d5b5913495ba94ad127436d1ee450c.jpg)](/en/articles/limitedinformation/2016/01-06-a-surge-of-support) 
 

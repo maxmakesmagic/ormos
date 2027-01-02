@@ -51,8 +51,11 @@ render_recovery:
   element: svg
   reason: The preview omitted the inline SVG graphic.
   occurrences: 50
-- code: broad_content_selector
 ---
+## Salvatto Lights the Way
+
+Luis Salvatto of Hareruya Latin lights his own path to victory in Bilbao with Lantern Control, earning $50,000 and the title of Pro Tour *Rivals of Ixalan C*hampion!
+
 ## Deck Techs and Features Coverage
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-placeholder-16x9.png)

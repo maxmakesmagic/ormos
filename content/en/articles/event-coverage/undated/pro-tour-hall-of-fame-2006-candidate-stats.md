@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-23 00:22:13+00'
   template: drupal
   sha256: a102b7f7f8342c580734421330d62191fbc0a3238007bd12a481e5a4a486eb7e
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2006 CANDIDATE STATS
 

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-08-03 16:03:32+00'
   template: drupal
   sha256: 5b78c2a09bafa1f923a1d00b207207a93934b1c269813e998afd4045cbf3836f
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ### ![](https://i.ormos.uk/ad/b4/adb4128fe6fcd7c281d1f68d0806f4cc98a82e469a0fa26efafcd7db73806a0e.jpg)Congratulations to Yann Hamon, champion of GP Lyon!
 

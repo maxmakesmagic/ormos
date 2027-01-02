@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2015-04-20 01:37:23+00'
   template: drupal
   sha256: 14dd3af8ba67d56b4f0b85ac05a93970d72ad3f5ae214e1df2fb652392bfe4eb
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## WHAT IS THE MAGIC ONLINE CHAMPIONSHIP SERIES?
 

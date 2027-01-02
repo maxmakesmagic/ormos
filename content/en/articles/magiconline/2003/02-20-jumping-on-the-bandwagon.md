@@ -49,7 +49,16 @@ sources:
   captured_at: '2005-04-04 05:50:12+00'
   capture_id: 1822246
   wayback_url: https://web.archive.org/web/20050404055012id_/http://wizards.com/default.asp?x=magic/magiconline/articledm022003,,ja
-source_selection: The catalog's primary source rendered.
+- document_id: x6bhwvch
+  url: http://wizards.com/magic/aconly.asp?x=magic/magiconline/articledm022003,0
+  page_key: wizards.com/magic/aconly.asp?x=magic/magiconline/articledm022003,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-11-29 08:31:52+00'
+  capture_id: 3468188
+  wayback_url: https://web.archive.org/web/20051129083152id_/http://wizards.com/magic/aconly.asp?x=magic/magiconline/articledm022003,0
+  sha256: c6ab4f8240bcc21a406e07b0497f14ba74ffccb087f5d7d24541fb2b5af8dc15
+source_selection: The article supplies the text. The Show Card Images page supplies the card list in its original order.
 archive_source:
   document_id: eekw0kg8
   capture_id: 1822246
@@ -122,3 +131,18 @@ The one advantage I have in the Invitational is that, while I'd really like to w
 With those things in mind, I'll say that I can be swayed by argument and I'll look at whatever's put in front of me. And no, I don't have something against Mirari's Wake in and of itself. I'm just not terribly interested in blasting someone with Firecat Blitz for 180 points of damage ('tho that can be fun). In fact, I was already looking at a green-white Spirit deck that uses it.
 
 So send your ideas for Tribal Wars, Standard (with *Legions*) decks, and even your theme deck suggestions to mtgonlineeditor@wizards.com. With your help (and a lot of luck) maybe we'll get to see Mirri, Cat Warrior as an avatar.
+
+<details class="reveal">
+<summary>Show card images</summary>
+
+<div class="archive-image-links">
+
+![Firecat Blitz](https://i.ormos.uk/74/9e/749e6edd985189ab8856635a5b0b14032db37c9d6a84cd259a1f94e4234b52ef.jpg)
+
+![Mirari's Wake](https://i.ormos.uk/cd/2b/cd2b62e428fd33f69481f640d7c9b9d3b3ca2e9b0127dd35238a4ca0e38f60c5.jpg)
+
+![Mirri, Cat Warrior](https://i.ormos.uk/aa/95/aa95c60e80c4ac542c083473a57d8a48e4ae43d1f874c8907bde23154c69692f.jpg)
+
+</div>
+
+</details>

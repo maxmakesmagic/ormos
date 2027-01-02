@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Kelly Explodes as Eternal Weekend's Vintage Master!
+
+Brian Kelly's blend of Oath of Druids and an explosive surprise took him to the top of the Vintage world.
+
 ## 2015 Vintage Championship
 
 COVERAGE
@@ -1005,5 +1008,3 @@ What are you playing in the Vintage Championship, and why? The resurgence of Vin
 [by Mike Rosenberg](/en/articles/organized-play/2015/08-14-august-action)
 
 With multiple GPs, World *Magic* Cup Qualifiers, and PAX Prime on the horizon, August is full of intense *Magic* action!
-
-show more articles

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-02-10 03:58:20+00'
   template: drupal
   sha256: 52629c1d2939409b070e43cce9cca1338bb248249395f70c05f7e5bdedd82a1b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Language Chinese, Simplified 
 

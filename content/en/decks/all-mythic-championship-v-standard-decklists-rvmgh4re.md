@@ -22,8 +22,7 @@ archive_source:
   captured_at: '2022-09-15 23:56:14+00'
   template: drupal
   sha256: 33b0f8ed141739b671478c82e1547ead3d45b5097fa851b053f799a6bd755c1f
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="ole_andvik_-_bant_golos">
 <h2>Ole Andvik - Bant Golos</h2>

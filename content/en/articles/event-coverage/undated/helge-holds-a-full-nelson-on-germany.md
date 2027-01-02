@@ -42,7 +42,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 24
-- code: broad_content_selector
 ---
 ## 2011 Germany National Championship
 

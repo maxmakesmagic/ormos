@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-10-20 01:08:37+00'
   template: drupal
   sha256: 8923a81a9e56f043c9a7a9da4bdf9c2844022877a14e9aea225c97f50cd6c048
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 The Brockafellars are the 2003 Pro Tour - Boston champions! Armed only with their inborn talents and vast experience in Limited they edged out the Sealed deck portion with a 4-2 perfomance. Round seven was their first-ever *Onslaught* Block Team Rochester. When you're William Jensen, Brock Parker and Matt Linde, though, you can get away with forgoing practice drafts.
 

@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-05-17 10:12:18+00'
   template: drupal
   sha256: 384abfc977603e0f8551f1c5482282e9049ddcc02a980932697f918c47671501
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Song Seizes Shanghai!
+
+Congratulations to Song Huachao, the Grand Prix Shanghai 2017 Champion!
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX SHANGHAI IS #GPSHANGHAI. JOIN THE CONVERSATION.](https://twitter.com/search "https://twitter.com/search?q=%23gpshanghai&src=typd")

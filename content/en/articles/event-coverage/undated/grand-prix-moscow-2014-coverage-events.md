@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## GORBUNOV BURNS 'EM OFF IN MOSCOW
+
+Russian Igor Gorbunov returns to the big stage of Magic, winning Grand Prix Moscow after defeating countryman Sergey Zheleznov in the finals
+
 ## GRAND PRIX MOSCOW 2014
 
 TOP 8 COVERAGE
@@ -1281,5 +1284,3 @@ I sat down with Moscow residents Phillip Larin, who works at the "Club Portal", 
 [by Event Coverage Staff](/en/articles/uncategorised/2014/06-14-trial-winning-decklists)
 
 Yarullin Said - Jund Monsters ...
-
-show more articles

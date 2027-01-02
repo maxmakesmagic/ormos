@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-06-27 03:27:25+00'
   template: drupal
   sha256: 083a16c13519d9046fab1f32609c83b0669207103d469592060235c5b0fc96bc
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2015-16 Grand Prix Master Standings
 

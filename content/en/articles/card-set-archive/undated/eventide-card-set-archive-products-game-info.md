@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 04:50:08+00'
   template: drupal
   sha256: 90a2f05e4d0cc0c14917f282d01aef02aa68fe557629833a66a289c6b5796293
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+The plane’s eerie transformation from Lorwyn to Shadowmoor is complete. Creatures from the macabre fringes of folklore thrive in a permanent night. Their mischief and malice drive the Elves and Kithkin back to their strongholds, opening the door for sinister forces to reign.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/a3/c6/a3c6c68007f8616e18cecc6fcd43a742401a4ac98ac341507d8526ef41db640b.png)

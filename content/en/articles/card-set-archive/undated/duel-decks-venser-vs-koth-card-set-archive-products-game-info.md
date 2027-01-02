@@ -49,8 +49,9 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: broad_content_selector
 ---
+Two Planeswalkers—one compassionate, one calculating—are both on a mission to save the same world. There’s only one problem: the two have diametrically opposed methods. Koth would rather die than turn his back on his fellow Mirrans, but Venser believes they’ll all die if they fail to reach Karn, the metal plane’s creator. Who will win and save the world?
+
 ## PRODUCT INFORMATION
 
 ![](https://i.ormos.uk/93/53/935331b758e28c253c27f85c6090d64ca7b37ec295115d3439d26142ac0a7418.png)

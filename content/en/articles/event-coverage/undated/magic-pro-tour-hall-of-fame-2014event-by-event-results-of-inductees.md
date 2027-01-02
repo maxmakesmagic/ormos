@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-23 00:47:56+00'
   template: drupal
   sha256: f8f7e48237d2ac306575017658aad95b186f28ba0d279eba28044b58da7dd045
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## MAGIC PRO TOUR HALL OF FAME 2014 INDUCTEE RESULTS BY EVENT
 

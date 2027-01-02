@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Lévy's Cards Converge for Victory!
+
+Pro Tour Hall of Fame player Raphaël Lévy took a more colorful road to victory at Grand Prix Madison, defeating 2014 *Magic Online* Champion Magnus Lantto in the finals.
+
 ## GRAND PRIX MADISON 2015
 
 TOP 8 COVERAGE
@@ -1220,5 +1223,3 @@ Need byes for an upcoming Grand Prix? Your local game store may have a Grand Pri
 [FACT SHEET](https://web.archive.org/web/20161127150456/http://magic.wizards.com/en/events/coverage/gpwis15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161127150456/http://magic.wizards.com/en/events/coverage/gpwis15/fact-sheet)
-
-show more articles

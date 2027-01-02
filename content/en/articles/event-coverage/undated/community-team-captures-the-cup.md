@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-21 01:20:55+00'
   template: drupal
   sha256: eecb2985a1467ad8e32f8aeee09fca1e698cb0517fc5107b005a08203307ea99
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2010 Community Cup 
 

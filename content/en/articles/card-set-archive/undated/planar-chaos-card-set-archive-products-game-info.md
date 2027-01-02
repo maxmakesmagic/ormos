@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 04:43:04+00'
   template: drupal
   sha256: 9f618624e08bcea0c4b9f6aa77df071fb60aaf62cfd168cae37a7854ee389f88
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Dominaria’s time rifts are merging past with present, creating an overlap of bizarre, alternate histories. Can you mend the planar rifts before they corrode the whole Multiverse—and will you survive it?
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/ab/d7/abd7cc7ca51ce7829b68101d1d631535777e484aa5e2267194ca89d515dd7cbb.png)

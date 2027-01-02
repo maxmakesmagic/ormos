@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 6
-- code: broad_content_selector
 ---
+## THE PANTHEON CONQUERS PORTLAND
+
+Owen Turtenwald, Reid Duke, and William Jensen prove why they are the second, third, and fourth ranked players in the world with their win in the first Grand Prix weekend of the season.
+
 ## GRAND PRIX PORTLAND 2014
 
 TOP 8 COVERAGE
@@ -1112,5 +1115,3 @@ Grand Prix Portland marks the start of a new Premier Play season, and it does so
 [FACT SHEET](https://web.archive.org/web/20150906110533/http://magic.wizards.com/en/articles/archive/fact-sheet-2014-08-09) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20150906110533/http://magic.wizards.com/en/articles/archive/fact-sheet-2014-08-09)
-
-show more articles

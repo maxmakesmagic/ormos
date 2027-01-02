@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2022-09-28 00:31:57+00'
   template: drupal
   sha256: b620d768a55540fd482134a10bd6f38197b5bfccffe75e08172409879de4720a
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Danes Dominate Lyon
+
+In an all-Danish *Ixalan* Team Booster Draft finals, the trio of Thomas Enevoldsen, Christoffer Larsen, Michael Bonde bested Alexander Pasgaard, Kasper Nielsen, Marcus Hensing to become champions of Grand Prix Lyon 2017!
+
 [###### LIVE VIDEO COVERAGE
 
 Follow live streaming video coverage of the Grand Prix on twitch.tv/magic!](http://www.twitch.tv/magic "http://www.twitch.tv/magic")

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-01-24 01:20:10+00'
   template: drupal
   sha256: 959efdfcdbb2c483f9679480f2a0bbc6cae774c5cd969a9fcdd6baffa65bab89
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Uncharted Realms is your source for weekly installments of official *Magic* fiction. Here, you can follow the storyline, get to know our characters, and explore the worlds of *Magic*. From world-hopping epics to ordinary slices of life, the stories of *Magic* unfold right here.
 

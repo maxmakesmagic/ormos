@@ -58,24 +58,8 @@ render_recovery:
   labels:
   - See more results
   occurrences: 1
-- code: broad_content_selector
 ---
 ## Archive Making Magic
-
-Refine
-
-From
-
-To
-
-Sort by
-
-Relevance
-
-*   Newest
-*   Oldest
-
-Search
 
 [![It's Another Conspiracy](https://i.ormos.uk/13/ed/13ed8421740af3d80846eba4e03a3638abe530d8db85d6373ec0275af1ce2ab1.jpg)](/en/articles/makingmagic/2016/08-15-its-another-conspiracy) 
 

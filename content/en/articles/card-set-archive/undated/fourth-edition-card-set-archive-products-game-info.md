@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-18 09:45:24+00'
   template: drupal
   sha256: f4da2ac57a1c3febfffe3e634ff39b681118b04ebe5f5655274c8e307e9c9a05
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+In a continuing attempt to balance and add new flavor to the game, the 1995 version of the basic Magic set removed 51 cards and added 122 from previous expansions, bringing the total to 378. The rulebook was also updated, both for clarity and to include rules from the Legends expansion. The color of the printed cards was now much richer than in previous sets.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/b8/cb/b8cb0033a45e7bfd9fe388b7db924b3406257b4998bb398d6b773d9058ff2f25.png)

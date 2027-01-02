@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-06-24 23:10:07+00'
   template: drupal
   sha256: 0eecd57ab2f5bacd0c0f3aed47e98fefeb7d36b92b67b663397cbc0511541cd5
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Preliminary Pro Tour Qualifiers (PPTQ) for Pro Tour Amonkhet
+
+Preliminary Pro Tour Qualifiers (PPTQs) for Pro Tour *Amonkhet* take place from October 15, 2016 until January 8, 2017 in stores worldwide. The format for these PPTQs can be either Standard Constructed or Sealed Deck. Check with your local store for more details.
+
 ## Overview
 
 *   Preliminary Pro Tour Qualifiers for Pro Tour *Amonkhet* start on October 15, 2016 and will run until January 8, 2017.

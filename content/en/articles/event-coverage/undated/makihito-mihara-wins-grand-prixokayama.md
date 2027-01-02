@@ -42,7 +42,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
 [日本語の取材へ](https://web.archive.org/web/20211128105804/http://magic.wizards.com/ja/events/coverage/grand-prix%E2%80%93okayama-coverage)
 

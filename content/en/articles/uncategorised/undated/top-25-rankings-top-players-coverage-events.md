@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-01 21:55:19+00'
   template: drupal
   sha256: be11d670d0165fcec29552d2242a6cb659c3ce4a1d2055f1150224cb966a95eb
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## TOP 25 RANKINGS: May 26, 2016
 

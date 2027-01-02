@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-18 09:48:11+00'
   template: drupal
   sha256: 641a26d9b3d71e6bbfa016e5267acc4e02eb703f709dff6fff97b411eadfe3e5
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+It is a time of great peril. Ancient Thran artifacts are resurfacing in tremendous quantities, and brother vies against brother to wield their massively destructive power.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/3d/03/3d034800429e92e9e5f6b59638223644a475f683e6094637d65c3515b95c47fb.png)

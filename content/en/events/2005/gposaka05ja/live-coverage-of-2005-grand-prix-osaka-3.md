@@ -41,7 +41,16 @@ sources:
   captured_at: '2007-03-15 19:21:53+00'
   capture_id: 2068917
   wayback_url: https://web.archive.org/web/20070315192153id_/http://www.wizards.com/default.asp?x=mtgevent/gposaka05ja/vdecks
-source_selection: The catalog's primary source rendered.
+- document_id: psqny5bj
+  url: http://www.wizards.com/magic/aconly.asp?x=mtgevent/gposaka05ja/vdecks,0
+  page_key: wizards.com/magic/aconly.asp?x=mtgevent/gposaka05ja/vdecks,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-11-28 03:28:56+00'
+  capture_id: 3468616
+  wayback_url: https://web.archive.org/web/20051128032856id_/http://www.wizards.com/magic/aconly.asp?x=mtgevent/gposaka05ja/vdecks,0
+  sha256: 7a42c61232e7b1e990d8233e1014121801a1944b575c1978b66d617670c83132
+source_selection: The Show Card Images page contains only a heading and byline. The matching page supplies the full content.
 archive_source:
   document_id: e4j8vrct
   capture_id: 1056357

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-03-07 15:36:27+00'
   template: drupal
   sha256: 1f0d733d8c083444a162efce8acad0902dd31ee3738b077dec1cfddb81ba6c10
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 French Nationals is over, and the new National Champion is Stephane Damizet. The amateur blitzed through the swiss, then defeated past champion Yann Hamon in the quarterfinals, Olivier Ruel in the semifinal, and then Farid Meraghni in a very close and exciting Game 3 in the finals.
 

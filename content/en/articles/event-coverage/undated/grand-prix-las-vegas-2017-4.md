@@ -49,8 +49,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Vegas Bullseye for Bolov0
+
+Thiago "Bolov0" Saporito showcased his precision at Limited with a nearly unscathed sail to $10,000 and the second of three Grand Prix trophies being awarded in Vegas this weekend!
+
 ![](https://i.ormos.uk/f4/bc/f4bc2bc401552ba7fab5f35545bc2b8b5a77e8a10f5ca5c73c75cbe81f397610.png)
 
 ### 
@@ -999,5 +1002,3 @@ Team Channel Fireball Fire's Corey Burkhart sounds like a reasonable man. The fi
 [Fact Sheet](https://web.archive.org/web/20220626001534/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-05-26) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20220626001534/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-05-26)
-
-show more articles

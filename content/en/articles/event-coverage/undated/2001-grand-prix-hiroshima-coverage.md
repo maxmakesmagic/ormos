@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-08-03 03:15:06+00'
   template: drupal
   sha256: c54e2fdd5939f35f8dc9c2b18f43da4e9f750eb420e6a67663016ae995ced5e0
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 Grand Prix Hiroshima Coverage
 

@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2022-01-27 16:55:17+00'
   template: drupal
   sha256: 6262c908b5d89656ca4460865172e9676b38061080ec66e65f38e4d34e32a851
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**May 6-8, 2016**\
+[Presented by ChannelFireball](http://www.gpny2016.com/)
+
+**Official hashtag:** [#gpny](https://twitter.com/hashtag/gpny?f=realtime&src=hash)
+
 ## Overview
 
 Grand Prix New York takes place **May 6-8, 2016**. The format for the main event is [**Standard Constructed**](https://web.archive.org/web/20220127165517/http://magic.wizards.com/en/content/standard-formats-magic-gathering). The Grand Prix takes place at:

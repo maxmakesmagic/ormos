@@ -42,7 +42,6 @@ render_recovery:
   labels:
   - デッキリスト
   occurrences: 35
-- code: broad_content_selector
 ---
 ## 18–19 Point Pioneer Decks
 

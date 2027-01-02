@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2022-01-21 02:55:06+00'
   template: drupal
   sha256: 468598a6106037d904046ba8b2681ef11caad98c8ebcf6315334a253086b86bd
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**January 29-31, 2016**\
+[Presented by GameKeeper](http://gamekeeper.ca/gpvancouver/)
+
+**Official hashtag:** [#gpvan](https://twitter.com/hashtag/gpvan?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Vancouver BC takes place **January 29-31, 2016**. The format for the main event is ***Oath of the Gatewatch/Battle for Zendikar* Limited**. The Grand Prix takes place at:

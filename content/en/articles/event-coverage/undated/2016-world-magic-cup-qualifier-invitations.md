@@ -40,7 +40,6 @@ render_recovery:
   target: http://media.wizards.com/2016/data/wmcq_inv_16_unitedstatesQZ_2016_06_10.html
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: broad_content_selector
 ---
 ## 2016 WORLD MAGIC CUP QUALIFIER INVITATIONS
 

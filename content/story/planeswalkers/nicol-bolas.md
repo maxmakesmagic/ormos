@@ -46,7 +46,6 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 supplemental_sources:
 - url: https://magic.wizards.com/en/story/planeswalkers/nicol-bolas
   wayback_url: https://web.archive.org/web/20171026133059id_/https://magic.wizards.com/en/story/planeswalkers/nicol-bolas

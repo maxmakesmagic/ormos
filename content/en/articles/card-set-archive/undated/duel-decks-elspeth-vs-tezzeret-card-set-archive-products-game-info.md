@@ -49,8 +49,9 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: broad_content_selector
 ---
+Before the Conflux of Alara, Elspeth was an optimistic young knight starting a new life on a new world, and Tezzert was a promising young artificer. Then the evil denizens of Grixis came, devastating Elspeth’s new home and bringing a wrathful Tezzeret to the doorstep of an ancient evil: Nicol Bolas. What will be the fate of Bant, and who will survive when these two fated Planeswalkers collide?
+
 ## PRODUCT INFORMATION
 
 ![](https://i.ormos.uk/ae/0b/ae0bd38f7ebd915cc1e63568c9a29bb7beaa4cc09ac8f374064db8d12e7fb95c.png)

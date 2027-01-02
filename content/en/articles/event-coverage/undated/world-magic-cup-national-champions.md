@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-05-23 02:39:46+00'
   template: drupal
   sha256: fa496267c4af442860e92fd6f49c7f4b14a162b99446bb9b18b2c55010333ad1
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2018 World Magic Cup Invitation List
 

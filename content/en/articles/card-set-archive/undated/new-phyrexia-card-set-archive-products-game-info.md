@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 04:40:06+00'
   template: drupal
   sha256: f77cabc8b7fb2b1a3aa15dc64c53b2d7a651004b8363c16ae048ffae96169628
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+It came not in a fair contest of warriors, but as a wave of unstoppable slaughter. Though the Mirrans bravely resisted the onslaught from inside their own world, their efforts were for naught. Mirrodin is now New Phyrexia.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/a0/33/a033c8b011d670310dfe773ff4e5e30897a8e368f19c05191304fd96b7824e2d.png)

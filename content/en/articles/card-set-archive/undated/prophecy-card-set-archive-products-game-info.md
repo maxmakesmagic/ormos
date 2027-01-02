@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 05:03:18+00'
   template: drupal
   sha256: bd6b1c70ccc5773b022fe2ee827a676f3c2acd04203179e20f00e537699dd0f6
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Violent winds of Keldon prophecy threaten to bring about the end of Dominara, but the mana-rich lands of Jamuraa are far from defenseless. As powerful factions clash, giant Avatars fight by your side, and Rhystic spells give you more than you pay for …
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/ac/18/ac1814a2b59c331a1c44b55a2cdbb292b1c2595c0065cf2a6b43f3d5af2c9152.png)

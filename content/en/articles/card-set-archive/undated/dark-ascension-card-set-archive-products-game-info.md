@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 04:39:16+00'
   template: drupal
   sha256: 8a49dc1703a9c9b542c286e717ccc677b878e654cc917080f654be511fc842b2
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Vampires, werewolves, and zombies plague Innistrad. Forces of good valiantly fight to hold back the threat, but in this world of dark magic, only the most powerful will survive.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/18/78/187815f3ab8552f2b30f0d7a9409d405b33760734dedf90c47cbddcc81d52285.png)

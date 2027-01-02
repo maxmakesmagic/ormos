@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2014-06-23 23:11:08+00'
   template: drupal
   sha256: 847cd5014049e98bfe6abbc053963782655001cae9fc0820340809f106250f9d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Language Korean 
 

@@ -678,13 +678,13 @@ A cycle of five instant and sorcery cards in the *Fifth Dawn* set shuffle themse
 
 ### Affinity
 
-See the [*Mirrodin* FAQ](/en/articles/faq/2003/09-23-mirrodin-frequently-asked-questions-2) for information about the affinity ability.
+See the [*Mirrodin* FAQ](/en/articles/faq/2003/09-23-mirrodin-frequently-asked-questions) for information about the affinity ability.
 
 * * *
 
 ### Entwine
 
-See the [*Mirrodin* FAQ](/en/articles/faq/2003/09-23-mirrodin-frequently-asked-questions-2) for information about the entwine ability.
+See the [*Mirrodin* FAQ](/en/articles/faq/2003/09-23-mirrodin-frequently-asked-questions) for information about the entwine ability.
 
 * * *
 
@@ -692,7 +692,7 @@ See the [*Mirrodin* FAQ](/en/articles/faq/2003/09-23-mirrodin-frequently-asked-q
 
 <figure class="card-frame"><a><img alt="Sparring Collar" src="https://i.ormos.uk/a9/91/a9914580db4b69f94b523da4be491f5c32c3ad1e087e037abc7ef4cd8d5faf6b.jpg"></a></figure>
 
-See the [*Mirrodin* FAQ](/en/articles/faq/2003/09-23-mirrodin-frequently-asked-questions-2) for information about Equipment and the equip ability. Note that the Equipment reminder text has been shortened for the *Fifth Dawn* set to save space for other abilities on Equipment cards.
+See the [*Mirrodin* FAQ](/en/articles/faq/2003/09-23-mirrodin-frequently-asked-questions) for information about Equipment and the equip ability. Note that the Equipment reminder text has been shortened for the *Fifth Dawn* set to save space for other abilities on Equipment cards.
 
 In addition, there is a cycle of five common Equipment cards that all have the ability "\[cost\]: Attach \[card name\] to target creature you control." These abilities work just like the equip ability, except that they can be played any time their controller could play an instant. These are Healer's Headdress, Neurok Stealthsuit, Cranial Plating, Sparring Collar, and Horned Helm.
 
@@ -707,7 +707,7 @@ In addition, there is a cycle of five common Equipment cards that all have the a
 
 ### Imprint
 
-See the [*Mirrodin*](/en/articles/faq/2003/09-23-mirrodin-frequently-asked-questions-2) and [*Darksteel*](/en/articles/faq/2004/01-22-darksteel-frequently-asked-questions)TM FAQs for information about the imprint ability.
+See the [*Mirrodin*](/en/articles/faq/2003/09-23-mirrodin-frequently-asked-questions) and [*Darksteel*](/en/articles/faq/2004/01-22-darksteel-frequently-asked-questions)TM FAQs for information about the imprint ability.
 
 * * *
 

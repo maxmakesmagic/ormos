@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Ganz wins ad nauseam in Charlotte
+
+Andreas Ganz traveled all the way from Zurich, Switzerland to play in Grand Prix Charlotte. The past pro was confident that his Ad Nauseam deck was very strong and it wasn’t folly. Ganz overcame a massive field of 2400 players to combo his way to victory as he steamrolled the Top 8. Ganz needs to find room in his luggage for a trophy and get his wits about him as he prepares to play on the Pro Tour once more.
+
 ## GRAND PRIX CHARLOTTE 2016
 
 TOP 8 COVERAGE
@@ -1315,5 +1318,3 @@ Modern weekend is sure to highlight some of the format's newest and most excitin
 [FACT SHEET](https://web.archive.org/web/20161031113939/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-05-11) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161031113939/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-05-11)
-
-show more articles

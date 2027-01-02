@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2021-09-25 03:48:19+00'
   template: drupal
   sha256: bdf98575ee41469399f5b4c225da11f7007abcc1137ab9b881f617219393a4d2
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Mexicans Master Modern in Liverpool
+
+On their way to the upcoming World *Magic* Cup, Mexico's national team made a stop in Liverpool and finished first in Modern playing Death's Shadow, Bogles, and Ironworks!
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX LIVERPOOL IS #GPLIVERPOOL. JOIN THE CONVERSATION.](https://twitter.com/search "https://twitter.com/search?q=%23GPLiverpool&src=typd")

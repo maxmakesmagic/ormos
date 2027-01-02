@@ -158,7 +158,7 @@ render_recovery:
 ---
 <div class="drop-cap">
 
-Welcome to Black Week! This is the fourth in a series of themes weeks dedicated to the five colors of **Magic**. The previous three were “[It’s Not Easy Being Green](/en/articles/makingmagic/2002/10-21-its-not-easy-being-green)”, “[The Geat White Way](/en/articles/makingmagic/2003/02-03-the-great-white-way-2)”, and “[True Blue](/en/articles/makingmagic/2003/08-11-true-blue)”). As this series is very structured, anyone who’s read any of the other three articles should have sense of how this is going to work.
+Welcome to Black Week! This is the fourth in a series of themes weeks dedicated to the five colors of **Magic**. The previous three were “[It’s Not Easy Being Green](/en/articles/makingmagic/2002/10-21-its-not-easy-being-green)”, “[The Geat White Way](/en/articles/makingmagic/2003/02-03-the-great-white-way)”, and “[True Blue](/en/articles/makingmagic/2003/08-11-true-blue)”). As this series is very structured, anyone who’s read any of the other three articles should have sense of how this is going to work.
 
 </div>
 

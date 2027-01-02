@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-07-16 19:11:45+00'
   template: drupal
   sha256: ba177f8b717c9b68e74e3ef0333f7c48965672d4fb8d22f2b727110e3a2ee918
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## A GAME WITH A LEGENDARY STORY
 

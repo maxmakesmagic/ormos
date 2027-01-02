@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-22 23:35:15+00'
   template: drupal
   sha256: 5c0500da31cc646d69f64a3467e4c0ba6e8554e35649f70178a7f4d1f7d163bf
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2007 VOTING RESULTS
 

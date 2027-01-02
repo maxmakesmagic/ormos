@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 05:20:22+00'
   template: drupal
   sha256: a17424da4c23512b7a7059428ac77404649ab957bb62579909e90553b412f86b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 Grand Prix Valencia Coverage
 

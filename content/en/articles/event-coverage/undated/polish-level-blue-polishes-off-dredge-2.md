@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-08-08 19:55:27+00'
   template: drupal
   sha256: 010081933b4b30bd570f6021927293cc55c54d8ba42f8c3a13b88ead3cdbed98
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ![](https://i.ormos.uk/43/fe/43fe9ae62dd9cbdbcc43f61506ac358338af042e80c50b7b112ecfa3c1a30c54.jpg) *Champion Mateusz Kope* While the story of Grand Prix Vienna may have been [Dredge](https://web.archive.org/web/20220808195527/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dredge), which positioned four players in the top eight, including Player of the Year Tomoharu Saitou and Grand Prix Vienna 2004 winner Nikolaus Eisner, the lightning fast graveyard based beatdown deck did not take the crown.
 

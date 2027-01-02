@@ -61,8 +61,11 @@ render_recovery:
   labels:
   - See more
   occurrences: 1
-- code: broad_content_selector
 ---
+## Burchett's Mythic Victory
+
+Autumn Burchett put their Curious Obsession to work throughout the Top 8, winning their first—and the first—Mythic Championship of 2019!
+
 [###### Live Video Coverage
 
 Follow live streaming video coverage of Mythic Championship I on twitch.tv/magic!](http://www.twitch.tv/magic "http://www.twitch.tv/magic")

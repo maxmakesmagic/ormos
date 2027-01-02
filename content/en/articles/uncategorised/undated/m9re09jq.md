@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2015-05-23 06:58:52+00'
   template: drupal
   sha256: b3cd0cf454cb0383f3e98e70460913086fad79fece94e79f7a52f14354f2c095
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Language Chinese, Traditional 
 

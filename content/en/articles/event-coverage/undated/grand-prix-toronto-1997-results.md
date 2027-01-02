@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-05-05 17:44:34+00'
   template: drupal
   sha256: b55f77b66711266626f459783357f563f73263cd0744f5f4bb6e8d5b5349b8fe
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 1 Brian Kibler  
  2 Erik Lauer  

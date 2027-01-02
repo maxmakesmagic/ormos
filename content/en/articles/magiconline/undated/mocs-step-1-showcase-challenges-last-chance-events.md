@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-03-07 07:53:42+00'
   template: drupal
   sha256: 1ba881cadc910d1c1910d1ca9bc6c0f3e9d7d5e7daec92d3c6685861eb33f4c8
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Showcase Challenges & Last Chance Events
 

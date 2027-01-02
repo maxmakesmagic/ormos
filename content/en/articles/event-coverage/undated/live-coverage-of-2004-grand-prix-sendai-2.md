@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2021-12-09 12:26:53+00'
   template: drupal
   sha256: 8d526c2179c9e340e60421a735d1808299f0ee33f4257e935e1162ffe9a57594
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 [日本語の取材へ](/ja/articles/event-coverage/2004/03-19-live-coverage-of-2004-grand-prix-sendai)
 

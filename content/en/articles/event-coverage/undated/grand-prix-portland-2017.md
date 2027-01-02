@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2022-09-26 22:17:53+00'
   template: drupal
   sha256: bf11801c7b78bc33fda8338ea54c7932ab924d512a90b4991692e6ce8b8e61ee
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Shenhar Electrifies the Competition
+
+Two-time World Champion Shahar Shenhar took on the field of 1,700 with Temur Energy, emerging victorious.
+
 [###### LIVE VIDEO COVERAGE
 
 Follow twitch.tv/magic for video coverage and archives of this event and many more!](http://www.twitch.tv/magic "http://www.twitch.tv/magic")

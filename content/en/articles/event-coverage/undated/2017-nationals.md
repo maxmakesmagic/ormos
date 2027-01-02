@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2022-05-21 13:42:30+00'
   template: drupal
   sha256: 5db5148016391e2617c12bd133e631ef710cd3157ef462badecb4ac920e53220
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+2017 Nationals take place September 9-10, September 16-17, and October 14-15 in 73 countries. Make it to the finals of Nationals, and earn a spot on your country’s team in the 2017 World *Magic* Cup!
+
 ## OVERVIEW
 
 Your path to the global *Magic* stage—and your chance to play alongside your fellow countrymen for fame, fortune, and national pride—starts here with the 2017 Nationals!

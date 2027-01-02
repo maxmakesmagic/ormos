@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2018-12-01 11:46:53+00'
   template: drupal
   sha256: 4f910a1347c9d582b6ac08a4e4bb5310006098d494a33586e77b8d9a7a8a934e
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Kuisma Crowned King in Barcelona
+
+Dredge player Matti Kuisma defeated everyone and everything, including Louis-Samuel Deltour's Krark-Clan Ironworks in the finals, to become champion of Grand Prix Barcelona 2018!
+
 [###### Twitter
 
 The hashtag for Grand Prix Barcelona is #GPBCN. Join the conversation.](https://twitter.com/search?q=%23GPBCN&src=typd "https://twitter.com/search?q=%23GPBCN&src=typd")

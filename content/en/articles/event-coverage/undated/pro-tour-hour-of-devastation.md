@@ -51,8 +51,11 @@ render_recovery:
   - See more
   - show more articles
   occurrences: 4
-- code: broad_content_selector
 ---
+## PV's Hour of Glory
+
+Paulo Vitor Damo da Rosa cements his legacy in *Magic* history with a second Pro Tour win in his twelfth Top 8!
+
 [###### TWITTER
 
 THE HASHTAG FOR PRO TOUR HOUR OF DEVASTATION IS #PTHOU. JOIN THE CONVERSATION.](https://twitter.com/search "https://twitter.com/search?q=%23pthou&src=typd")
@@ -974,5 +977,3 @@ Rich recaps the races for year-end titles as we head into Pro Tour *Hour of Deva
 [Fact Sheet](https://web.archive.org/web/20220125211527/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-07-24) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20220125211527/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-07-24)
-
-show more articles

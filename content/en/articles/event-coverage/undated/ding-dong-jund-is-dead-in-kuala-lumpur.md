@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-09-25 00:17:52+00'
   template: drupal
   sha256: 6f7071ef8b1d3d5201c791149dcadfea06e74506e6c0496fd733f3fd3e0294fe
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 deck_sources:
 - capture_id: 55592
   url: http://magic.wizards.com/en/events/coverage/gpkl10

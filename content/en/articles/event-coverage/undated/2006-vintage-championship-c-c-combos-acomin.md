@@ -42,7 +42,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 9
-- code: broad_content_selector
 ---
 ![](https://i.ormos.uk/26/bf/26bfd0d7ea10c079fdb71327ec0cf877635be9f38a48ba0dc104832c6e8f4954.jpg)*Lookin' for Vintage, are ye? Step inside, if ye dare...*
 
@@ -955,3 +954,9 @@ Davide Cohen (Dark Gifts)
 </section>
 
 **Deck Analysis:** A double dose of Pitch Long, which was covered above. The sideboards here are significantly different, but both were so good that they went undefeated in the Swiss rounds before drawing into the Top 8.
+
+<div class="archive-note">
+
+The saved page ends just as the Top 8 photos begin.
+
+</div>

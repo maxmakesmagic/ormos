@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Dang Does It
+
+Denmark’s Martin Dang swiftly claims the Pro Tour *Dragons of Tarkir* championship title with his Red Aggro deck.
+
 ## PRO TOUR DRAGONS OF TARKIR
 
 SUNDAY COVERAGE
@@ -2008,5 +2011,3 @@ Here are the draft pods for Day One at Pro Tour *Dragons of Tarkir*.
 [FACT SHEET](https://web.archive.org/web/20150707135328/http://magic.wizards.com/en//events/coverage/ptdtk/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20150707135328/http://magic.wizards.com/en//events/coverage/ptdtk/fact-sheet)
-
-show more articles

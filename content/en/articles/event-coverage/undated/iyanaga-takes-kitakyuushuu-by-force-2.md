@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-11-28 13:07:22+00'
   template: drupal
   sha256: e9e3929612ff83f77dd477b34a973bff17873227498348204d981a1d4ee2ce7c
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 [日本語の取材へ](https://web.archive.org/web/20211128130722/http://magic.wizards.com/ja/events/coverage/welcome-2007-grand-prix-kitakyuushuu)
 

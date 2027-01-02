@@ -43,7 +43,6 @@ render_recovery:
   - See more
   - show more articles
   occurrences: 4
-- code: broad_content_selector
 ---
 ## GRAND PRIX NASHVILLE 2014
 
@@ -600,5 +599,3 @@ If you're new to the tournament Magic scene, or a sporadic spectator, you can be
 [FACT SHEET](https://web.archive.org/web/20161127080738/http://magic.wizards.com/en/articles/archive/fact-sheet-2014-10-30-0) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161127080738/http://magic.wizards.com/en/articles/archive/fact-sheet-2014-10-30-0)
-
-show more articles

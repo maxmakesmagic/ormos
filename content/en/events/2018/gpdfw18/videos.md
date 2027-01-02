@@ -51,8 +51,11 @@ render_recovery:
   element: svg
   reason: The preview omitted the inline SVG graphic.
   occurrences: 21
-- code: broad_content_selector
 ---
+## Professor Brown Teaches History
+
+Abilene, Texas's Robert Brown—a professor by day—tried his hand at a Grand Prix, and is now 1-for-1 as he defeated Will Craddock 2-0 in the Finals with his Red-White Aggro deck headlined by History of Benalia.
+
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-placeholder-16x9.png)
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-placeholder-16x9.png)

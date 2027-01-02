@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-01-14 03:44:39+00'
   template: drupal
   sha256: b46f67e073981124c4add919e47068753d10b655b44560c54e918aad0e596ff5
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2016-17 Premier Play Leaderboard
 

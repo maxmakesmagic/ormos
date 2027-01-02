@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-06-25 17:07:35+00'
   template: drupal
   sha256: 6c6ba76cc5b35154c77095c2f85815029566e391270e021adffea8313020a978
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2016-17 Standard Master Standings
 

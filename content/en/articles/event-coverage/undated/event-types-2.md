@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-06-25 21:46:56+00'
   template: drupal
   sha256: 95bf165d7a8bc076c4ae4f29b534e7af0ee627a80dca6806425e6e8e80acc599
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ![](https://magic.wizards.com/)
 

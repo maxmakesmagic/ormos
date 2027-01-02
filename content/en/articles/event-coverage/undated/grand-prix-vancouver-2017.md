@@ -49,8 +49,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Utter-Leyton Casts Shadows Over Vancouver
+
+Death’s Shadow Jund dominates at the hands of Utter-Leyton and teammates
+
 ## GRAND PRIX VANCOUVER 2017
 
 TOP 8 COVERAGE
@@ -1045,5 +1048,3 @@ Before they sat down to play on Saturday, Grand Prix Vancouver competitors had o
 [FACT SHEET](https://web.archive.org/web/20220801022203/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-02-16-0) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20220801022203/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-02-16-0)
-
-show more articles

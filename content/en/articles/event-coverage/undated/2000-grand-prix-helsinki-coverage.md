@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 04:35:18+00'
   template: drupal
   sha256: 2bc2881dcb148582d023cdaf54ba0627f73129cd3840dd3c6fa323a031e4f548
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/fd/df/fddfee672c07d16fbb35b69d1c892b2453f3a711d8f9fb6f318517601453edca.gif"></td>&#10;			<td>&#10;			<h2>2000 Grand Prix Helsinki Coverage</h2>&#10;			</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

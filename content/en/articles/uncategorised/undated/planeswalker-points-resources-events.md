@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-05-31 21:18:00+00'
   template: drupal
   sha256: 94bdd77d5a78b5a0bf55f907ece39c4793c8415032250135d3056c9ed8304975
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 What are Planeswalker Points? They’re a system that rewards players like you for competing in sanctioned Magic events. You can rack up rankings, badges, and unique achievements, all for doing what you already love—playing Magic! Rally your friends, defeat your foes, and climb to the top—let Planeswalker Points help you get there!
 

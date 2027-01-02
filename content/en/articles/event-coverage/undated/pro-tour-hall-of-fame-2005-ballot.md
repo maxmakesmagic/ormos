@@ -25,7 +25,16 @@ sources:
   captured_at: '2017-08-31 01:46:22+00'
   capture_id: 1501896
   wayback_url: https://web.archive.org/web/20170831014622id_/http://magic.wizards.com/en/events/coverage/top-players/pthof/2005/ballot
-source_selection: The catalog's primary source rendered.
+- document_id: dh8shzhh
+  url: https://magic.wizards.com/en/events/coverage/top-players/pthof/2005/ballot
+  page_key: magic.wizards.com/en/events/coverage/top-players/pthof/2005/ballot
+  lang: nl
+  template: drupal
+  captured_at: '2022-01-23 04:25:56+00'
+  capture_id: 1501903
+  wayback_url: https://web.archive.org/web/20220123042556id_/https://magic.wizards.com/en/events/coverage/top-players/pthof/2005/ballot
+  sha256: 89d3c791f65e235ba6dc8bef76669d8872f4777542bea76de165728895d868ca
+source_selection: Both captures contain the same ballot.
 archive_source:
   document_id: pspkce0j
   capture_id: 1501896
@@ -34,8 +43,7 @@ archive_source:
   captured_at: '2017-08-31 01:46:22+00'
   template: drupal
   sha256: b639f3aafe9b0aff89f201a3f06b6522898a52f5086d1cc5032d46e87088e220
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2005 Ballot
 

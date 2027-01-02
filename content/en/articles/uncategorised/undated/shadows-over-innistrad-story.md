@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-07-11 06:38:48+00'
   template: drupal
   sha256: 6e0bcf3ff5f2d8587ed39453991dc10d7ec39c9d3317410cc396e4250fcafdd5
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 [![](https://i.ormos.uk/45/1b/451bab69d4fda3df61cd0195ea468434e837e7e7dd39213423d0dc79feba903d.png)Explore Innistrad](https://web.archive.org/web/20160711063848/http://magic.wizards.com/innistradmap) 
 

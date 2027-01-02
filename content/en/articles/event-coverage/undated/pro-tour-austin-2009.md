@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-05-27 23:20:13+00'
   template: drupal
   sha256: 9e54640760cfc36fde4f560e369c9be27b8a14d00b16bea9b9d56c3155bc9dd7
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Get your Standard skills warmed up, because tickets to Austin are up for grabs this Pro Tour Qualifier season!
 

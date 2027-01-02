@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-07-08 08:57:40+00'
   template: drupal
   sha256: 5c7c8e95202854bdf1d9f2f3dc4e62bc09d94318cc6183b639bdad784ea5c75d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td>Card Name</td>&#10;			<td>Color</td>&#10;			<td>Outlet</td>&#10;		</tr><tr><td>Fortune’s Favor</td>&#10;			<td>BLUE</td>&#10;			<td><a href="http://www.toplevelpodcast.com/fortunes-favor/">Top Level Podcast</a></td>&#10;		</tr><tr><td>Dark Salvation</td>&#10;			<td>BLACK</td>&#10;			<td><a href="http://www.starcitygames.com/article/33231_Exclusive-Eldritch-Moon-Preview-Card-Dark-Salvation.html">StarCityGames</a></td>&#10;		</tr><tr><td>Bedlam Reveler</td>&#10;			<td>RED</td>&#10;			<td><a href="https://www.youtube.com/watch?v=FC17BwG34bA">Blacker Lotus</a></td>&#10;		</tr><tr><td>Nahiri’s Wrath</td>&#10;			<td>RED</td>&#10;			<td><a href="/en/articles/magic-story/2016/07-06-campaign-of-vengeance">Magic Story</a></td>&#10;		</tr><tr><td>Noose Constrictor</td>&#10;			<td>GREEN</td>&#10;			<td><a href="https://twitter.com/samstod/status/750756909825658880">@samstod</a></td>&#10;		</tr><tr><td>Wolfkin Bond</td>&#10;			<td>GREEN</td>&#10;			<td><a href="https://twitter.com/NorrYtt">@NorrYtt</a></td>&#10;		</tr><tr><td>Campaign of Vengeance</td>&#10;			<td>MULTICOLORED</td>&#10;			<td><a href="/en/articles/magic-story/2016/07-06-campaign-of-vengeance">Magic Story</a></td>&#10;		</tr><tr><td>Spell Queller</td>&#10;			<td>MULTICOLORED</td>&#10;			<td><a href="/en/articles/feature/2016/07-06-spell-queller">DailyMTG</a></td>&#10;		</tr></tbody></table>
 

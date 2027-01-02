@@ -43,8 +43,11 @@ render_recovery:
   - See more
   - show more articles
   occurrences: 3
-- code: broad_content_selector
 ---
+## DELVE THROUGH ETERNAL WEEKEND
+
+Its been an exciting weekend, with new cards like Dig Through Time and Treasure Cruise making a huge impact in the eternal scene!
+
 ## ETERNAL WEEKEND 2014
 
 VINTAGE COVERAGE
@@ -652,5 +655,3 @@ Until recently, (7) Ari Lax was widely considered one of the best Magic players 
 [by Jacob Van Lunen](/en/events/2014/eternalweekend14/the-new-legacy)
 
 The current Legacy is one of the most interesting and skill-testing formats in Magic's history. Legacy's sheer card volume usually means the format's development is slow and steady. Recently,...
-
-show more articles

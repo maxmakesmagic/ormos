@@ -112,7 +112,7 @@ render_recovery:
 ---
 * * *
 
-We discussed the card [Clone](https://web.archive.org/web/20021023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone) and its new art in a [previous article](/en/articles/uncommonknowledge/2002/09-18-attack-of-the-clones-2), but it's worth another look, especially if you weren't around when [Clone](https://web.archive.org/web/20021023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=clone) was in print the first time.
+We discussed the card [Clone](https://web.archive.org/web/20021023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone) and its new art in a [previous article](/en/articles/uncommonknowledge/2002/09-18-attack-of-the-clones), but it's worth another look, especially if you weren't around when [Clone](https://web.archive.org/web/20021023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=clone) was in print the first time.
 
 Julie Baroh's [Clone](https://web.archive.org/web/20021023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=clone), from Alpha, was an interesting piece rendered in colored pencil that showed two soldiers staring at each other, not sure what to make of one another. Over time, it became one of the more recognizable **Magic** pieces. Carl Critchlow reiterpreted it (using paint) for the reprint of [Clone](https://web.archive.org/web/20021023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone) in *Onslaught*. Same beach, same clothes, same soldiers, except they now brandish crossbows and look slightly more irritated. A fine homage to the original.
 

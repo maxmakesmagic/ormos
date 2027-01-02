@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2022-09-27 02:31:36+00'
   template: drupal
   sha256: 64c56749f850f9f8c51911387cc581cf72033100bb9b6580e19edae21f8e5b2a
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Moriyama Wins Japan Nationals!
+
+Masahide Moriyama became the National Champion of Japan by defeating Naoya Nanba in the finals. Both players will accompany (11) Ken Yukuhiro to the upcoming World *Magic* Cup in Barcelona.
+
 [###### LIVE VIDEO COVERAGE
 
 Watch recorded coverage of the 2018 Japan Nationals following the conclusion of GP Detroit each day on twitch.tv/magic!](https://www.twitch.tv/magic "https://www.twitch.tv/magic")

@@ -51,8 +51,11 @@ render_recovery:
   element: svg
   reason: The preview omitted the inline SVG graphic.
   occurrences: 18
-- code: broad_content_selector
 ---
+## Shenhar Electrifies the Competition
+
+Two-time World Champion Shahar Shenhar took on the field of 1,700 with Temur Energy, emerging victorious.
+
 ## Video Playlist
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-placeholder-16x9.png)

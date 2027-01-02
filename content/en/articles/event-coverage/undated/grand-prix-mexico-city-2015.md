@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Maynard Mighty in Mexico City!
+
+Pascal Maynard scores a hat trick and closes the deal at Grand Prix Mexico City!
+
 ## GRAND PRIX MEXICO CITY 2015
 
 TOP 8 COVERAGE
@@ -1420,5 +1423,3 @@ What common do you most hope to open in Fate Reforged Limited? Seth Manfield: Ei
 [FACT SHEET](https://web.archive.org/web/20150906110948/http://magic.wizards.com/en/events/coverage/gpmex15/fact-sheet-2015-01-27) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20150906110948/http://magic.wizards.com/en/events/coverage/gpmex15/fact-sheet-2015-01-27)
-
-show more articles

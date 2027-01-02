@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-08-05 21:58:51+00'
   template: drupal
   sha256: 3391dd2145150cebd54e36d39a34703fbe6fec901c41235bd8e6bc02b8e960c0
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 It is always our goal to provide players with the best possible experience. Unfortunately, there are times when *Magic Online* may encounter issues or bugs. Should you encounter an issue with *Magic Online*, whether in a casual match, while you’re viewing your collection, or in any other part of the game, we would like to know about it.
 

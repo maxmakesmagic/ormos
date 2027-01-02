@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-06-20 13:53:01+00'
   template: drupal
   sha256: 683ed04a7978d1bb93452f54868b0c6832ed562d8607884b0aeb6cfb03c54dbc
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+This set assembles fifteen of the most powerful legends in Magic history—all heralded for their devastating powers and fearsome abilities—and puts them in your hands as allies.
+
 ## PRODUCT INFORMATION
 
 <img class="archive-float-left" src="https://i.ormos.uk/1b/19/1b19c8ec0f6c2c369888fb0f84f9a28ad6d77e582351da479812a6b267eb2cb1.png" width="49" height="28" alt="">*Legends* features fifteen premium foil cards (including seven with new art), a collector’s guide, and a special-edition life counter. Each card is black-bordered, tournament-legal, and printed using a foil process unique to the *From the Vault* series.

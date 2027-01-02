@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-23 01:04:37+00'
   template: drupal
   sha256: 55ed44e03ed446cd055e5b90fe88edac1757112df35492eb2c5f158a5f1bc9b1
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Use these fun tools to build your skills at Magic by building sealed deck pools and practicing your draft skills, new challenges every week!
 

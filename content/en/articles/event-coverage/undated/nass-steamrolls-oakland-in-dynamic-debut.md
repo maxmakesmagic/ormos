@@ -42,7 +42,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
 ![](https://i.ormos.uk/5c/8b/5c8bb0773ee9a34bdf11ee1a2b14fee20b2d4ef25326bdb4b2e4bba4b566997c.jpg)*Matthew Nass*
 

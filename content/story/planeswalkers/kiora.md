@@ -37,8 +37,7 @@ archive_source:
   captured_at: '2016-07-11 21:03:47+00'
   template: drupal
   sha256: bc0e73fba6cd724fc8e0659d35a05fe4dfda828f880fad3540221036fb2bc348
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 supplemental_sources:
 - url: https://magic.wizards.com/en/story/kiora-planeswalker
   wayback_url: https://web.archive.org/web/20221209233001id_/https://magic.wizards.com/en/story/kiora-planeswalker

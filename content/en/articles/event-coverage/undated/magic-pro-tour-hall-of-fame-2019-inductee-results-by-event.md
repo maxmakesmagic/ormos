@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-23 00:48:10+00'
   template: drupal
   sha256: f6d3ca64c2e24882b58907833e0142c0d51b32cc71a143a734ad872d0e4d7c04
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2019 Inductee Results By Event
 

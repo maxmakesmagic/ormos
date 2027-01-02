@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 04:39:21+00'
   template: drupal
   sha256: 23ab249bbe81c543fbc97335954bdc9f0a3da13990b77b3a8cfd664d5aae20b8
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Veteran and aspiring players alike will find a haul of treasures inside this set. Up your game with oversized legendary creature cards, a specialized life counter, 18 premium cards—some with foil treatment for the first time—and more!
+
 ## PRODUCT INFORMATION
 
 ![](https://i.ormos.uk/b9/3e/b93ebfeb6c0729ff55db7a5e390267a9081447d90a2e6f0df360eb448d8575af.png)

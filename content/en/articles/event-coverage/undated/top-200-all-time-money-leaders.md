@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2021-12-02 08:01:27+00'
   template: drupal
   sha256: 43d0b811c33939f38aee14ae8c5c3ce4aba00801f3c634a90ac7f43ad2389eae
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Top 200 All-Time Money Leaders
 

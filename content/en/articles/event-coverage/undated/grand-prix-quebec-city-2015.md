@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Lanthier Commands Victory in Quebec City!
+
+Dan Lanthier makes it two-for-two in Grand Prix Top 8s and wins with a birthday victory over Omar Beldon at Quebec City!
+
 ## GRAND PRIX QUEBEC CITY 2015
 
 TOP 8 COVERAGE
@@ -1180,5 +1183,3 @@ The flurry of Friday activity before a Grand Prix is both early arrivals and eag
 [FACT SHEET](https://web.archive.org/web/20161128114246/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2015-10-22-0) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161128114246/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2015-10-22-0)
-
-show more articles

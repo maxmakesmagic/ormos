@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 04:46:13+00'
   template: drupal
   sha256: 54576da537562ae3c10e0a6d258ace814dacac8b2741b6db40c4c667c7a6fb62
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+For almost a year, the beleaguered nations of Jamuraa have fought the evil mage Kaervek. Femeref has fallen, Suq'Ata has closed its borders, and Zhalfir is overrun by refugees. But Kaervek's ally, Jolrael, has turned on him, and with her guidance and visions, there may be hope.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/c6/da/c6da8496b7b00a75514e038ab617beecf47f16f5d8688d2d409c31e5160daefb.png)

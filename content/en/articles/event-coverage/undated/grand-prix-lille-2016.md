@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Berger Becomes Immense in Lille
+
+Playing Infect in a Modern Top 8 which featured eight different archetypes, Meciek Berger defeated Gold pro Thomas Hendriks and his Death's Shadow deck in the finals to become champion of Grand Prix Lille 2016!
+
 ## GRAND PRIX LILLE 2016
 
 TOP 8 COVERAGE
@@ -1154,5 +1157,3 @@ This weekend the European Grand Prix train pulled into Lille. Eager Magic player
 [Fact Sheet](https://web.archive.org/web/20170201213113/http://magic.wizards.com/en/events/coverage/gplil16/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20170201213113/http://magic.wizards.com/en/events/coverage/gplil16/fact-sheet)
-
-show more articles

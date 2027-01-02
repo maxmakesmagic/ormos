@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-09-06 07:56:04+00'
   template: drupal
   sha256: 4ee024301f39ed07bd6fb29ec01f1bd85d261e1317e01a7231ae98a819eccfe6
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2012 Players Championship
 

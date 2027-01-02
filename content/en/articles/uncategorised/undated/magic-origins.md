@@ -42,8 +42,9 @@ render_recovery:
   labels:
   - See more results
   occurrences: 1
-- code: broad_content_selector
 ---
+Put your favorite Planeswalker’s origin story in your hands! Play now in your local game store or on your iPhone, iPad, Xbox One, and PC via Steam.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/69/1e/691e2f1d71625c590b14066062c3444456c818d39dd3ab7c27eb141461ddc0f2.png)
@@ -230,8 +231,4 @@ Chas celebrates Chandra Week with two decks that turn up the heat and come out b
 
 ### Articles CONSULT THE ARCHIVES FOR MORE ARTICLES!
 
-[CONSULT ARCHIVES](https://web.archive.org/web/20160707021631/http://magic.wizards.com/en/articles/archive) 
-
-See more results
-
-a:5:{s:5:"title";N;s:8:"headline";N;s:12:"link\_display";N;s:10:"link\_title";s:0:"";s:8:"link\_url";s:0:"";}
+[CONSULT ARCHIVES](https://web.archive.org/web/20160707021631/http://magic.wizards.com/en/articles/archive)

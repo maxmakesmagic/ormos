@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Markeson makes it all the way at Grand Prix Las Vegas!
+
+Scott Markeson made Magic history winning the second Grand Prix in Las Vegas over Modern Masters Weekend.
+
 ## GRAND PRIX LAS VEGAS 2015 (MAIN EVENT #2)
 
 TOP 8 COVERAGE
@@ -1447,5 +1450,3 @@ Modern Masters Weekend is set to be one of the most memorable Magic events to ta
 [FACT SHEET](https://web.archive.org/web/20161127064245/http://magic.wizards.com/en/events/coverage/gpveg15-1/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161127064245/http://magic.wizards.com/en/events/coverage/gpveg15-1/fact-sheet)
-
-show more articles

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-12-05 03:15:41+00'
   template: drupal
   sha256: f5dd7d057ba4948cfbbdb8051401784a500c50ecfd05239ce56fe32cd1063a28
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Invited Players
 

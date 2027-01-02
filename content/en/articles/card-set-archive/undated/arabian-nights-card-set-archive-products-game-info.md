@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-18 09:37:39+00'
   template: drupal
   sha256: 8a957351509f29c5237ae9cd26fa181901c24c7098c15eb392f51c399952459b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+This first-ever Magic expansion features some of the most powerful cards ever printed. Relive the tales of Sindbad and Aladdin, battle powerful djinns and efreets, and journey to strange exotic lands.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/ea/cd/eacd9c570783e9e3a4fc0c383cf491fa8a2adbbbca544fa9b9b5ea480474af35.png)

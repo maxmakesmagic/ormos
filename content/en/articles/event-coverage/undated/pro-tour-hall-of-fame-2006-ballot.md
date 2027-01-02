@@ -25,7 +25,16 @@ sources:
   captured_at: '2017-08-31 01:46:27+00'
   capture_id: 1502153
   wayback_url: https://web.archive.org/web/20170831014627id_/http://magic.wizards.com/en/events/coverage/top-players/pthof/2006/ballot
-source_selection: The catalog's primary source rendered.
+- document_id: vk0g664j
+  url: https://magic.wizards.com/en/events/coverage/top-players/pthof/2006/ballot
+  page_key: magic.wizards.com/en/events/coverage/top-players/pthof/2006/ballot
+  lang: nl
+  template: drupal
+  captured_at: '2022-01-28 03:49:28+00'
+  capture_id: 1502162
+  wayback_url: https://web.archive.org/web/20220128034928id_/https://magic.wizards.com/en/events/coverage/top-players/pthof/2006/ballot
+  sha256: daa43d05e02189acee325b325163a877b17d927d7aedb6e388810f9c32fcdad9
+source_selection: Both captures contain the same ballot.
 archive_source:
   document_id: 1nvv6tgx
   capture_id: 1502153
@@ -34,8 +43,7 @@ archive_source:
   captured_at: '2017-08-31 01:46:27+00'
   template: drupal
   sha256: a0c2a11a5dc3865b2e006c847a60be3ad5516c2678b4f2bd8f8650dc9396048d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2006 Ballot
 

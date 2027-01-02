@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2021-10-17 07:02:27+00'
   template: drupal
   sha256: ea5e109e07917ce320a0ac14268761816228901463d3a3274a3a144a54433232
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Three days, $500,000 in prize money, and a whole lot of Standard and *Ravnica Allegiance* Booster Draft are what you'll get from Mythic Championship I, part of MagicFest+ Cleveland!
+
 ## Overview
 
 **Date:** February 22-24, 2019  

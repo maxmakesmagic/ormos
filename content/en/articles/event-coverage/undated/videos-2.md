@@ -43,8 +43,11 @@ render_recovery:
   element: svg
   reason: The preview omitted the inline SVG graphic.
   occurrences: 10
-- code: broad_content_selector
 ---
+## Sleep-In Simon Slays Standard
+
+Piloting the most successful deck of the weekend, Black-Red Vehicles, Simon Nielsen defeated all comers, including Leo Lahonen in the finals, to become champion of Grand Prix Birmingham 2018 (Standard)!
+
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-placeholder-16x9.png)
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-placeholder-16x9.png)

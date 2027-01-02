@@ -40,7 +40,6 @@ render_recovery:
   target: http://www.coveritlive.com/index2.php/option=com_altcaster/task=viewaltcast/altcast_code=e6ed34fe5e/height=550/width=610
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: broad_content_selector
 ---
 [日本語の記事へ](/ja/articles/event-coverage/undated/2013-2) 
 

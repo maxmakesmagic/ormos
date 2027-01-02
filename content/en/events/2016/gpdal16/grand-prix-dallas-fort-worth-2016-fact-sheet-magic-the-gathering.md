@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2022-01-22 05:00:35+00'
   template: drupal
   sha256: 17856919fe5464248f99a985bcb038e3b920c3c0e312a6a4be0903d2fa65b833
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**November 4-6, 2016**\
+[Presented by Professional Event Services](http://www.professional-events.com/2016/GPDallas)
+
+**Official hashtag:** [#gpdfw](https://twitter.com/hashtag/gpdfw?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Dallas/Fort Worth takes place **November 4-6, 2016**. The format for the main event is [**Modern**](https://web.archive.org/web/20220122050035/http://magic.wizards.com/en/gameinfo/gameplay/formats/modern). The Grand Prix takes place at:

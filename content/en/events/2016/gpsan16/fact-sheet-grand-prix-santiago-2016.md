@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2021-06-15 01:31:13+00'
   template: drupal
   sha256: 9c4d006bd3fec7ca9610a07bc24564f2e036f08775378951a4dc3374b046f9a0
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**October 28-30, 2016**\
+[Presented By La Forja de Stone](http://www.grandprixchile.cl)
+
+**Official hashtag:** [#gpsantiago](https://twitter.com/hashtag/gpsantiago?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Santiago takes place **October 28-30**. The format for the main event is [**Standard Constructed**](https://web.archive.org/web/20210615013113/http://magic.wizards.com/en/content/standard-formats-magic-gathering). The Grand Prix takes place at:
@@ -163,4 +167,3 @@ Some of the hottest and most famous artists in Magic will be joining us at Grand
 
 **Tournament Organizer:** [La Forja de Stone](https://www.facebook.com/torneosdcichile/)  
 **Email:** <a href="mailto:" data-archived-email="gpsantiagoproduccion@gmail.com">gpsantiagoproduccion@gmail.com</a>\
-  

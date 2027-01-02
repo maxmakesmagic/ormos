@@ -42,7 +42,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
 ![](https://i.ormos.uk/5c/5f/5c5f9c42d694e5d885f3e85972ad9ef362423f37164d79418eac1a4ee7bcecf8.jpg) Aaron Nicastri came, he saw and he conquered. Armed with the "Aussie Assault" [Swans of Bryn Argoll](https://web.archive.org/web/20210503054017/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swans+of+Bryn+Argoll) deck his team gave him on Friday night, he remained undefeated all weekend until he started conceding to let friends into the Top 8. Once there, he bested two Faeries decks before taking down Brandon Lau's Black/Red Tokens deck in the finals. All credit to Brandon though, he made Aaron fight for it, taking the match to the fifth game and forcing him to actually attack with the Swans for the win. Joining Aaron and Brandon representing Australia at the World Championships later this year will be Justin Cheung and Marcus Rokman. Congratulations all 'round, lads!
 

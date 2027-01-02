@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 6
-- code: broad_content_selector
 ---
+## Baugh, Dobbin, and Tenjum Tower Over Denver
+
+A giant Moodmark Painter seals Grand Prix victory for the trio.
+
 ## Pairings, Results, and Standings
 
 [FINAL STANDINGS](/en/events/2018/gpden18/final-standings)

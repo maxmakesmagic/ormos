@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2022-10-30 12:10:43+00'
   template: drupal
   sha256: a910ddf069c6a8624e7b72aff32b00eefe68c9915d54eece58029f376bd9bb7b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 [日本語の取材へ](/ja/articles/event-coverage/2004/02-23-live-coverage-of-2004-pro-tour-kobe)
 

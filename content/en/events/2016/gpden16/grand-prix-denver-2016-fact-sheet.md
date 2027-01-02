@@ -42,9 +42,18 @@ archive_source:
   captured_at: '2021-10-23 02:12:51+00'
   template: drupal
   sha256: 352c46a838c90f8b4a1b4ee4fa134d92908901e2792cbfc92b633a6fad3fbce5
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**December 2-4, 2016**\
+Presented by [Cascade Games](http://gpdenver.cascadegames.com)
+
+[Crowne Plaza International Airport Hotel & Convention Center](http://www.cpdenverairport.com)\
+15500 E 40th Ave\
+Denver, Colorado\
+USA
+
+**Official hashtag:** [#gpden](http://twitter.com/hashtag/gpden?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Denver takes place **December 2-4, 2016**. The format for the main event is **[Standard Constructed](https://web.archive.org/web/20211023021251/http://magic.wizards.com/en/content/standard-formats-magic-gathering)**. The Grand Prix takes place at:

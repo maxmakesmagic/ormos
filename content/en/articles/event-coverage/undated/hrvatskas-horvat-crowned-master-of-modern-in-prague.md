@@ -42,7 +42,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 16
-- code: broad_content_selector
 ---
 ## GRAND PRIX PRAGUE 2014
 

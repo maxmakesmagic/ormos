@@ -49,8 +49,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Black Stands Victorious
+
+Samuel Black didn’t drop a single match, going 5-0-2 on Day One and winning his way through the playoffs to earn $6,000 and the title of 2016 Super Sunday Series Champion!
+
 ## 2016 SUPER SUNDAY SERIES CHAMPIONSHIP
 
 TOP 8 COVERAGE
@@ -1088,5 +1091,3 @@ The Super Sunday Series Championship is a unique event in the premier play offer
 [FACT SHEET](https://web.archive.org/web/20161130044522/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-01-18) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161130044522/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-01-18)
-
-show more articles

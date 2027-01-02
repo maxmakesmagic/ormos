@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Soh is No Average Joe!
+
+Joe Soh of Malaysia proved that he was no average Joe! After coming in 2nd at Grand Prix Kobe 2015, he improved upon his performance to take home the trophy this weekend!
+
 ## Grand Prix Kobe 2017
 
 Day 2 Coverage
@@ -983,5 +986,3 @@ Now that Round 15 is complete, we're ready to release all 9-0 decklists from yes
 [Fact Sheet](https://web.archive.org/web/20170809123438/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-05-19) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20170809123438/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-05-19)
-
-show more articles

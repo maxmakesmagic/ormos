@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2022-01-23 04:24:22+00'
   template: drupal
   sha256: ae41dca8816184ec927a16e9366eae7048618cf998aa34a86048eaa578907c0e
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+The following players are eligible for the 2018 *Magic* Pro Tour Hall of Fame.
+
 ## 2018 Ballot
 
 *   Samuel Black

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-11-28 21:25:51+00'
   template: drupal
   sha256: b90000fb0f97418360046a3a0d358d9f3e0f85fd122230e1a7f360ba4f0d595a
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 [日本語の取材へ](/ja/articles/event-coverage/2005/09-02-morofuji-oiso-shimura-form-team-japan)
 

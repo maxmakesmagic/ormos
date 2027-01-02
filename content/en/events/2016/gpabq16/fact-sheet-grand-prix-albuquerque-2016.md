@@ -52,9 +52,13 @@ archive_source:
   captured_at: '2022-01-22 10:06:29+00'
   template: drupal
   sha256: d71834f7ac4c1b2374efc8ef479d1cd9da2f01f8cdea65e732b8a0bb704a8451
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**April 15-17, 2016**\
+[Presented by Cascade Games](http://cascadegames.com/)
+
+**Official hashtag:** [#gpabq](https://twitter.com/hashtag/gpabq?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Albuquerque takes place **April 15-17, 2016**. The format for the main event is ***Shadows over Innistrad* Limited**. The Grand Prix takes place at:

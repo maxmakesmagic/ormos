@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 04:26:32+00'
   template: drupal
   sha256: acfcb9215dad7a14c354e9d67c1613e1573b65eea1947bd8d7dbe37ad4babc1b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ### Final Standings
 

@@ -50,7 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 20
-- code: broad_content_selector
 ---
 ## 2010 United States National Championship
 

@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-01-22 23:42:32+00'
   template: drupal
   sha256: 12ce1ca1e0c00088909ce358c4e4586b385707b1defbd4923aff1f5084e67054
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## 2015 CANDIDATE STATISTICS
+
+Take a dive into the statistics of the 2015 *Magic* Pro Tour Hall of Fame candidates.
+
 ## 2015 CANDIDATE STATS
 
  

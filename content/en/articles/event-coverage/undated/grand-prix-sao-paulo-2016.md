@@ -57,7 +57,6 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
 ## GRAND PRIX SÃO PAULO 2016
 
@@ -1013,5 +1012,3 @@ Want to see who is competing in Grand Prix São Paulo 2016? You can find the tea
 [FACT SHEET](https://web.archive.org/web/20210503164615/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-06-29) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20210503164615/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-06-29)
-
-show more articles

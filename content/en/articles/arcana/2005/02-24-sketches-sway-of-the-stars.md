@@ -49,7 +49,16 @@ sources:
   captured_at: '2008-05-03 20:24:40+00'
   capture_id: 1904498
   wayback_url: https://web.archive.org/web/20080503202440id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/764
-source_selection: The catalog's primary source rendered.
+- document_id: ve5wdsec
+  url: http://www.wizards.com/magic/aconly.asp?x=mtgcom/arcana/764,0
+  page_key: wizards.com/magic/aconly.asp?x=mtgcom/arcana/764,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-12-03 00:26:35+00'
+  capture_id: 3468355
+  wayback_url: https://web.archive.org/web/20051203002635id_/http://www.wizards.com/magic/aconly.asp?x=mtgcom/arcana/764,0
+  sha256: 8df7eb06bcda62c9e2a1f1de089bd1f38fc794b1bd4ef185a8ca7f00a67e3ac2
+source_selection: The article supplies the text. The Show Card Images page supplies the card list in its original order.
 archive_source:
   document_id: rbfmdg8j
   capture_id: 1904498
@@ -195,3 +204,28 @@ Nice, huh? In the final art you can see that the wizard has new runic detail in 
 And here's how you can see the card in its final state, in booster packs of *Betrayers of Kamigawa*. Get ready to reset the game-state (with a little help from Randy Gallegos) with Sway of the Stars!
 
 <figure class="card-frame"><a><img alt="Sway of the Stars" src="https://i.ormos.uk/83/38/8338adc92317811aa23b3ce1a895361c82991f036e79af29b5588efc1c670ea2.jpg"></a></figure>
+
+<details class="reveal">
+<summary>Show card images</summary>
+
+<div class="archive-image-links">
+
+![Accumulated Knowledge](https://i.ormos.uk/55/f7/55f7b292b6f169986c63926e1f5fa43b302ded500b33dce72939c07792aadea7.jpg)
+
+![Auriok Salvagers](https://i.ormos.uk/2c/b0/2cb095a618df3fbc924c3421108e98915df2d70089533713ab1da9b71a96f538.jpg)
+
+![Rashida Scalebane](https://i.ormos.uk/b7/c1/b7c1576ad9fb58545df3c25b8dd1a4836fd1f1bba2855ad9c2ef894a127df71f.jpg)
+
+![Sage Aven](https://i.ormos.uk/ab/c5/abc57841860e6b2f88bd2adf9d0de4ea63d094327975910dabd126b537c642b1.jpg)
+
+![Sleeper Agent](https://i.ormos.uk/51/87/5187f8fb1b3c571db259016b8b4ce3e740c498e5d733653a5efc47da53c3fe29.jpg)
+
+![Struggle for Sanity](https://i.ormos.uk/63/2d/632dd13d69d5dc8d4d32f71279ee97c3b080d1179d7b8708e6dbc74253242ab3.jpg)
+
+![Sway of the Stars](https://i.ormos.uk/83/38/8338adc92317811aa23b3ce1a895361c82991f036e79af29b5588efc1c670ea2.jpg)
+
+![Vexing Arcanix](https://i.ormos.uk/d3/6b/d36b01e86f2a171e33e5b3f2edbcb35ad1f1e054f218d86f0316d1ff30d83641.jpg)
+
+</div>
+
+</details>

@@ -57,8 +57,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Ryohei Kirino Wins GP Shizuoka
+
+Ryohei Kirino took Owen Turtenwald’s Mardu Ballista deck, entered his first Grand Prix ever...and won!
+
 ## Grand Prix Shizuoka 2017
 
 Top 8 Coverage
@@ -1005,5 +1008,3 @@ Yesterday, Grand Prix Shizuoka competitors had one last chance to earn two byes 
 [FACT SHEET](https://web.archive.org/web/20171230175939/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-03-09-0) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20171230175939/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-03-09-0)
-
-show more articles

@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-09-28 00:19:52+00'
   template: drupal
   sha256: d7c313086b5f92326a5888c1950303ec6635f1544aac1734f6858299c8da68ed
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Baeckstrom, Jůza, & Burkhart Conquer Ixalan
+
+Jůza and Burkhart, with new addition Baeckstrom, get their revenge on Peach Garden Oath!
+
 [###### VIDEO COVERAGE
 
 Follow twitch.tv/magic for video coverage and archives of this event and many more!](https://www.twitch.tv/magic "https://www.twitch.tv/magic")

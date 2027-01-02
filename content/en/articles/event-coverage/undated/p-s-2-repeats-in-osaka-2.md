@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-05-23 02:16:39+00'
   template: drupal
   sha256: d66fed5004512366a3173560bfae40442b1a30bf5da92c0d31a5a87516f84218
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 [日本語の取材へ](/ja/articles/event-coverage/2005/01-07-p-s-2-repeats-in-osaka)
 

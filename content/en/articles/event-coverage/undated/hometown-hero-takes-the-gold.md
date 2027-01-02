@@ -88,7 +88,6 @@ render_recovery:
   - Steam Vents
   - Glimpse of Nature
   occurrences: 124
-- code: broad_content_selector
 ---
 ## Grand Prix Hannover 2009
 

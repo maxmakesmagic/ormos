@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 6
-- code: broad_content_selector
 ---
+## Perfect Strangers Make Perfect Finish
+
+Surprise teammates Tenjum, Sochůrek, and Ingram menace DC.
+
 ## Pairings, Results, and Standings
 
 [FINAL STANDINGS](/en/events/2018/gpdc18/final-standings)

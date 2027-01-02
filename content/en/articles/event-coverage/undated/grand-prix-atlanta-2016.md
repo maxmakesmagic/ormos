@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Two in a Row for Romão!
+
+Former World Champion, Brazilian Carlos Romão nets back-to-back Grand Prix wins, defeating the previously undefeated Cash Turner in the finals here in Atlanta.
+
 ## GRAND PRIX ATLANTA 2016
 
 TOP 8 COVERAGE
@@ -1135,5 +1138,3 @@ On Friday morning, eager inventors swarmed the convention hall at Grand Prix Atl
 [FACT SHEET](https://web.archive.org/web/20211130090015/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-09-20-0) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20211130090015/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-09-20-0)
-
-show more articles

@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-09 21:46:26+00'
   template: drupal
   sha256: 12be005c644c119ae05e7f729637f63d86b1a07f6c031f4025f236f286b1e329
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+This second edition of *Planechase* introduces many new planes, plus an entirely new oversized card type: phenomena. Phenomena capture the events which transpire as you jump between planes, and add to the exciting and unpredictable events which unfold during your *Planechase* games.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/3f/5d/3f5d292564408a7d2d96791fd05391db33e3227c3855bf7b84b0efc9af4bb468.png)

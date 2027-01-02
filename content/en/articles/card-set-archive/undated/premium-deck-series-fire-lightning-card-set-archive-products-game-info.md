@@ -50,8 +50,9 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: broad_content_selector
 ---
+Blaze your path to victory with this sixty-card, all-foil deck, featuring famous flames and bolts from across Magic history—some never before released in foil!
+
 ## PRODUCT INFORMATION
 
 ![](https://i.ormos.uk/88/31/8831b34530e19975319e324aec335717721c49c1ee043f8e9f9b8aabbe3529d6.png)

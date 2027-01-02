@@ -42,38 +42,10 @@ render_recovery:
   labels:
   - See more results
   occurrences: 1
-- code: broad_content_selector
 ---
 ## DECKLISTS
 
 Check out the latest decks from *Magic Online* events! Download your favorite decklists, build them using your *Magic Online* collection, and try them out in the next big event.
-
-Refine
-
-From
-
-To
-
-Filter by
-
-Event Format
-
-*   Any Format
-*   Legacy
-*   Modern
-*   Pauper
-*   Sealed
-*   Standard
-*   Vintage
-
-Sort by
-
-Relevance
-
-*   Newest
-*   Oldest
-
-Search
 
 [![Competitive Legacy Constructed League](http://magic.wizards.com/sites/all/themes/wiz_mtg/images/global/MTKO_Decklist_Icon_Legacy.jpg)](/en/events/2016/competitive-legacy-constructed-league-2016-06-18/competitive-legacy-constructed-league) 
 

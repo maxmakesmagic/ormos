@@ -41,9 +41,14 @@ archive_source:
   captured_at: '2016-06-24 09:23:47+00'
   template: drupal
   sha256: 6e24114e759c1db796214fc536db8e6ffa5db8c43f9b98df11ee5f2b9844aa14
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Drawing on the powerful mana that surges through the roiling land, Zendikar's forces have joined together to defend their plane.
+
+The Eldrazi titans, trapped for thousands of years, have broken their bonds. Now their numberless spawn begin to overrun Zendikar.
+
+Can Zendikar resist this onslaught? Or will the Eldrazi triumph?
+
 ## PRODUCT INFORMATION
 
 **<img class="archive-float-left" src="https://i.ormos.uk/ad/b6/adb69f1c4fae2219bc530db863d8f3e54a632e4fbdb32ddda9a6512d61cf80da.png" width="21" height="18" alt="">Twitter Hashtag:** #MTGZVE\

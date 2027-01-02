@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2021-12-01 09:46:05+00'
   template: drupal
   sha256: f12ab45dc58a1ad99f3e40a893d6e07568da3e8013fc334a4ffd67cb96622503
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+[Presented by Big Magic](http://mtg.bigmagic.net/gp-nagoya2016/english)
+
+**Official hashtag:** [#gpnagoya](http://twitter.com/hashtag/gpnagoya?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Nagoya takes place **January 29-31, 2016**. The format for the main event is ***Oath of the Gatewatch/Battle for Zendikar* Limited**. The Grand Prix takes place at:

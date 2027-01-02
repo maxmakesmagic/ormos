@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Gerschenson Grabs GP Gold Again
+
+Immanuel Gerschenson returned to Spain this weekend to win his second Grand Prix in three months, using Blue/Black Control to defeat Pierre Sommen's Abzan in the finals.
+
 ## GRAND PRIX SEVILLE 2015
 
 TOP 8 COVERAGE
@@ -1311,5 +1314,3 @@ Yesterday, loads of players competed in the Grand Prix Trials to earn two byes i
 [FACT SHEET](https://web.archive.org/web/20161127082306/http://magic.wizards.com/en/events/coverage/gpsev15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161127082306/http://magic.wizards.com/en/events/coverage/gpsev15/fact-sheet)
-
-show more articles

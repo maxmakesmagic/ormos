@@ -44,9 +44,10 @@ archive_source:
   captured_at: '2016-06-14 10:25:27+00'
   template: drupal
   sha256: 2e650b26f2d55d5f2614130d163c9bdf8a1e75eb64d2f454887e2066df8c9a80
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Regional Pro Tour Qualifiers (RPTQs) for Pro Tour *Kaladesh* take place August 20-21, 2016 and August 27-28, 2016. The format for this round of RPTQs is Standard Constructed.
+
 ## Overview
 
 Bring your top strategies with you to a Regional Pro Tour Qualifier, and you may be one of the few to emerge from the event with an invitation and airfare to Pro Tour *Kaladesh*!

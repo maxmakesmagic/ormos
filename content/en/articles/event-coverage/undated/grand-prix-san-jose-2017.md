@@ -42,8 +42,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Asbach has the Tezzeret's Touch!
+
+John Asbach won Grand Prix San Jose without dropping a game in the Top 8—defeating Ari Hausman-Cohen in the Finals.
+
 ## GRAND PRIX SAN JOSE 2017
 
 TOP 8 COVERAGE
@@ -317,5 +320,3 @@ Just because a lot of the big-name pros were in Prague today doesn’t mean the 
 [FACT SHEET](https://web.archive.org/web/20170816042753/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-01-16) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20170816042753/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-01-16)
-
-show more articles

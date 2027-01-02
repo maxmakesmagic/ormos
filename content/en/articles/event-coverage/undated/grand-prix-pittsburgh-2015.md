@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Bianchi Silences the Crowd at Pittsburgh
+
+Alex Bianchi with Jeskai Twin was the last of 2,679 players standing in a weekend where Modern's classic archetypes made a comeback.
+
 ## GRAND PRIX PITTSBURGH 2015
 
 TOP 8 COVERAGE
@@ -1199,5 +1202,3 @@ As we countdown to the tournament’s open, hundreds of players chased byes in t
 [Fact Sheet](https://web.archive.org/web/20161111053637/http://magic.wizards.com/en/events/coverage/gppit15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161111053637/http://magic.wizards.com/en/events/coverage/gppit15/fact-sheet)
-
-show more articles

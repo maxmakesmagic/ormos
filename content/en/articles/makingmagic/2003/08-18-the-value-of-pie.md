@@ -94,7 +94,7 @@ render_recovery: []
 ---
 <div class="drop-cap">
 
-Last week I wrote about the role of blue in the color pie (“[True Blue](/en/articles/makingmagic/2003/08-11-true-blue)”). Whenever I write an article such as this (“[It’s Not Easy Being Green](/en/articles/makingmagic/2002/10-21-its-not-easy-being-green),” “[The Great White Way](/en/articles/makingmagic/2003/02-03-the-great-white-way-2),” etc.), I get feedback from a number of players that essentially says, “Enough with the color pie. R&D’s obsession with putting everything in its own tiny box is ruining the game.”
+Last week I wrote about the role of blue in the color pie (“[True Blue](/en/articles/makingmagic/2003/08-11-true-blue)”). Whenever I write an article such as this (“[It’s Not Easy Being Green](/en/articles/makingmagic/2002/10-21-its-not-easy-being-green),” “[The Great White Way](/en/articles/makingmagic/2003/02-03-the-great-white-way),” etc.), I get feedback from a number of players that essentially says, “Enough with the color pie. R&D’s obsession with putting everything in its own tiny box is ruining the game.”
 
 </div>
 

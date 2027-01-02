@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-09-27 09:09:29+00'
   template: drupal
   sha256: 85856a6ec39c18f1db656e38bc73be7b35cce2d0130dc496f4701245ffe24966
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Hon Outplays Players of the Year
+
+In the final Standard Grand Prix before rotation, Goblin Chainwhirler deals the winning blow in Alex Hon’s victory!
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX RICHMOND IS #GPRICHMOND. JOIN THE CONVERSATION.](https://twitter.com/search "https://twitter.com/search?q=%23GPRichmond&src=typd")

@@ -69,7 +69,6 @@ render_recovery:
   - Hero of Bladehold
   - Jace, the Mind Sculptor
   occurrences: 37
-- code: broad_content_selector
 ---
 ## Grand Prix Pittsburgh 2011
 

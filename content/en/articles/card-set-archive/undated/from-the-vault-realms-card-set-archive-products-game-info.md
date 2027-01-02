@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-15 10:29:09+00'
   template: drupal
   sha256: 88d10a2ce8664ab5d8681921476f2dc05582faba44f3423676eb614f550f8e98
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Only Planeswalkers can travel to worlds beyond their own and call on the unique mana of the various planes. Now fifteen of those most powerful lands are in this one formidable set.
+
 ## PRODUCT INFORMATION
 
 ![](https://i.ormos.uk/8e/f2/8ef238f58d18537f6fa1c53d0bbb12e5de5ac9803a32553b46fac4b10e6e04ff.png)

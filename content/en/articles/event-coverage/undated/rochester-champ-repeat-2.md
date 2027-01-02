@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-12-08 00:24:30+00'
   template: drupal
   sha256: 584fb1e62e3485ac1698148fdab70fffa2623d9a4110cc0f01504385b44476bd
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 [日本語の取材へ](/ja/articles/event-coverage/2004/11-19-kazuki-claims-yokohama)
 

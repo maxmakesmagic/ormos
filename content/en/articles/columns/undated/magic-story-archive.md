@@ -74,7 +74,6 @@ render_recovery:
   labels:
   - See more archives
   occurrences: 1
-- code: broad_content_selector
 ---
 ## IXALAN
 
@@ -773,21 +772,6 @@ The inquisitor towered over Brenalt, her face impassive and stern. "Explain to m
 [CONSULT ARCHIVES](https://web.archive.org/web/20171119125808/https://magic.wizards.com/en/articles/archive) 
 
 ## Archive Magic Story
-
-Refine
-
-From
-
-To
-
-Sort by
-
-Relevance
-
-*   Newest
-*   Oldest
-
-Search
 
 [#### Magic Story
 

@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2022-01-23 04:13:38+00'
   template: drupal
   sha256: a4e6c2fc2a6b25c9e54c5d80216e0dd1927def179077ee3cfdd2e93c4986619b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+The following players are eligible for the 2019 *Magic* Hall of Fame.
+
 ## 2019 Ballot
 
 *   Akira Asahara

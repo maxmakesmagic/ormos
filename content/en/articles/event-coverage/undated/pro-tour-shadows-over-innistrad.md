@@ -66,8 +66,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Rubin Transforms in Madrid
+
+Steve Rubin has transformed from consistent pro into a champion, making excellent use of Westvale Abbey in his Green-White Tokens deck to win $40,000 and the Pro Tour *Shadows over Innistrad* trophy.
+
 ## PRO TOUR SHADOWS OVER INNISTRAD
 
 SUNDAY COVERAGE
@@ -2066,5 +2069,3 @@ As the Pro Tour approaches, Rich looks into all the ways *Shadows over Innistrad
 [FACT SHEET](https://web.archive.org/web/20210503160122/https://magic.wizards.com/en/articles/archive/fact-sheet-2016-04-13) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20210503160122/https://magic.wizards.com/en/articles/archive/fact-sheet-2016-04-13)
-
-show more articles

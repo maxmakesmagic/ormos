@@ -43,7 +43,6 @@ render_recovery:
   - See more
   - show more articles
   occurrences: 3
-- code: broad_content_selector
 ---
 ## GRAND PRIX BALTIMORE 2015
 
@@ -745,5 +744,3 @@ As before ever Grand Prix, there are Grand Prix Trial events where players can e
 [FACT SHEET](https://web.archive.org/web/20160527120648/http://magic.wizards.com/en/articles/archive/fact-sheet-2014-12-13) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20160527120648/http://magic.wizards.com/en/articles/archive/fact-sheet-2014-12-13)
-
-show more articles

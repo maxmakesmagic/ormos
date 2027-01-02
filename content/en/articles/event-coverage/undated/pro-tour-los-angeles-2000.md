@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 04:50:08+00'
   template: drupal
   sha256: c768534599dd519f1df9914ec2e8b9e548c5cb5847a071f02a3bb94cb6426e6a
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/fe/c1/fec146303e36608c96fda209477a230759e4edb92c8754cfc363d81b5adae82f.gif"></td>&#10;			<td>&#10;			<p><b>Welcome to <i>Sideboard Online's</i> ongoing coverage of Pro Tour-Los Angeles 2000. Congratulations to Trevor Blackwell - winner of Pro Tour-Los Angeles 2000!</b></p>&#10;			</td>&#10;			<td><img alt="" src="https://i.ormos.uk/7c/c9/7cc9e2a4d806aed2bbb0f03c9390073ae77a668d1338c391a605e08cb8319987.jpg"></td>&#10;		</tr></tbody></table>
 

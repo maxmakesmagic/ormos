@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2018-03-25 09:53:09+00'
   template: drupal
   sha256: cc5d28eff689265a988c445d217dcaecbcf58adab92c9880b28a5131689a3c47
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Day 2 of Kyoto Underway!
+
+92 teams, return for Day 2, with Che/Ding/Lu and Sakuta/Matsumoto/Kawabata leading the way.
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX KYOTO IS #GPKYOTO. JOIN THE CONVERSATION.](https://twitter.com/search?q=%23gpkyoto&src=typd "https://twitter.com/search?q=%23gpkyoto&src=typd")

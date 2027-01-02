@@ -33,7 +33,16 @@ sources:
   captured_at: '2005-11-30 00:53:23+00'
   capture_id: 2069981
   wayback_url: https://web.archive.org/web/20051130005323id_/http://www.wizards.com/default.asp?x=mtgevent/gppari04/res6b,,pt,0
-source_selection: The catalog's primary source rendered.
+- document_id: mxzy09ex
+  url: http://www.wizards.com/magic/aconly.asp?x=mtgevent/gppari04/res6b,0
+  page_key: wizards.com/magic/aconly.asp?x=mtgevent/gppari04/res6b,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-11-12 16:41:49+00'
+  capture_id: 3468627
+  wayback_url: https://web.archive.org/web/20051112164149id_/http://www.wizards.com/magic/aconly.asp?x=mtgevent/gppari04/res6b,0
+  sha256: 327f80ceb7fb6e68ce82ed48c3fb553c833e55265107021570c651302e34f08f
+source_selection: The Show Card Images page contains only a heading and byline. The matching page supplies the full content.
 archive_source:
   document_id: gwsfcmch
   capture_id: 2069981

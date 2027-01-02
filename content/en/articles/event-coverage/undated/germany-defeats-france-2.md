@@ -42,7 +42,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
 ![](https://i.ormos.uk/ae/36/ae3602cacc7f514aca931ac324fcb0683d296b1ab0615e87ac0664922b3eef4c.jpg)*The two happy finalists of Grand Prix Dortmund, Julien Goron of France and David Brucker of Germany*
 

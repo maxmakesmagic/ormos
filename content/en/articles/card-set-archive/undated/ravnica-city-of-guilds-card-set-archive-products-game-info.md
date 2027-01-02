@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-07 02:10:40+00'
   template: drupal
   sha256: 8f119e5f4175adb540c8f32cf804e0f8c88e4208f8030ebac6a67e0d48f50fa8
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Ravnica is one vast megalopolis—a patchwork of grand halls, decrepit slums, and ancient ruins. Of the world's countless civic centers, one looms above all: the City of Ravnica, where the world’s guilds vie for power and control. Which guild will you choose?
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/7e/59/7e59ff69dc73de31206a054070130ecfeae6fcd28ab19b7dc5221338d79f83b9.png)

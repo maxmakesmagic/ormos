@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-23 01:16:07+00'
   template: drupal
   sha256: e7a82a99dddd4b3280c60d6c12f9d2e87344cb4207f4ac4dc6669995d11aab02
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2011 HALL OF FAME EVENT BY EVENT RESULTS
 

@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-09-06 01:00:03+00'
   template: drupal
   sha256: 08aa332860d364d7d73b4899c912dd33d613c579d3bbb738e8f83b4b7992178d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Turin Gives Dolar His Due
+
+Staying in control, in Blue-Black Control that is, all weekend long, Robin Dolar earned his Grand Prix trophy number two, or as the locals say: numero due!
+
 [###### LIVE VIDEO COVERAGE
 
 Follow twitch.tv/magic for video coverage and archives of this event and many more!](https://www.twitch.tv/magic "https://www.twitch.tv/magic")

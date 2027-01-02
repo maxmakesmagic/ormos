@@ -58,8 +58,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Martell Makes Good on Green!
+
+Tom Martell, *Battle for Zendikar–*green-card defender, defeats Owen Turtenwald in the finals to take home the Atlanta trophy!
+
 ## GRAND PRIX ATLANTA 2015
 
 TOP 8 COVERAGE
@@ -1354,5 +1357,3 @@ At a large event like this, there are always plenty of things to do Friday night
 [Fact Sheet](https://web.archive.org/web/20210502230214/https://magic.wizards.com/en/events/coverage/gpatl15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20210502230214/https://magic.wizards.com/en/events/coverage/gpatl15/fact-sheet)
-
-show more articles

@@ -55,8 +55,11 @@ render_recovery:
   labels:
   - See more
   occurrences: 2
-- code: broad_content_selector
 ---
+## Loveman Lands The Trophy
+
+Eli Loveman battled through a murderer's row of Modern players to take down the Top 8 at the second Mythic Championship of 2019.
+
 ![](https://i.ormos.uk/a5/c3/a5c3e9ed3fd37c115caebb04242335c81883b3b1bf9bf2c4078490349d95dd4d.png)
 
 [Watch Live on Twitch!](http://www.twitch.tv/magic) 

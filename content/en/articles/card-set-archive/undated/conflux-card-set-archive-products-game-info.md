@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 04:50:23+00'
   template: drupal
   sha256: 1f0837e474cdeb8588ad1520edbbaad2e7fddf87186b2a39c4925ea4429735d1
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Conflux heralds a tumultuous new environment: all five shards of Alara have begun to overlap and collide! Mayhem runs rampant, but with Basic Landcycling and Domain, you can make the anarchy work for you—and obliterate your enemies.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/ac/25/ac25db9be56a523ee73e07c8865fcf6087e0ec46cc57c7ca48ebfa3e527e48fa.png)

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-10-05 10:04:44+00'
   template: drupal
   sha256: ba90927a8f381067c30fd3fd49c21204e8168aa33a5611397a2e0a70b4569b90
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Grand Prix Kyoto 2013
 

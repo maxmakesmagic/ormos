@@ -42,7 +42,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: broad_content_selector
 ---
 ![](http://magic.wizards.com/sites/mtg/files/styles/rotator/public/images/featured/gpatl14_header3.png?itok=0U5b73my)
 
@@ -51,12 +50,6 @@ render_recovery:
 ### **STERN STANDS TALL IN ATLANTA**
 
 Jon Stern bested a 1298 player field and finalist Tomoharu Saito to win his second Grand Prix trophy, showcasing the power of blue-green in both Sealed and Draft.
-
-[TOP 8 COVERAGE](#none) 
-
-[DAY 2 COVERAGE](#none) 
-
-[DAY 1 COVERAGE](#none) 
 
 ## TOP 8 COVERAGE
 
@@ -197,8 +190,6 @@ Eight players entered the feature match area for the last round of Swiss in Atla
     DAY 1 UNDEFEATED DECKLISTS by Event Coverage Staff
 
     Alex Majlaton ...](http://magic.wizards.com/en/articles/archive/day-1-undefeated-decklists-2014-05-25)
-
-[SHOW MORE ARTICLES](#none) 
 
 ## DAY 1 COVERAGE
 
@@ -362,8 +353,6 @@ Swedish pro Denniz Rachid has amassed 21 Pro Points going into this weekend, but
     THINGS TO DO ON A FRIDAY by Tobi Henke
 
     While the main attraction of a Grand Prix weekend, that is, the actual Grand Prix itself, only begins on Saturday, mo...](http://magic.wizards.com/en/articles/archive/things-do-friday-2014-05-10)
-
-[SHOW MORE ARTICLES](#none) 
 
 ## TOP 8 PLAYERS
 
@@ -656,8 +645,6 @@ Grand Prix Atlanta 2014 - Round 4
 
 00:48:59
 
-[Previous](#none) [Next](#none) 
-
  
 
 GRAND PRIX ATLANTA 2014TOP 8 DECKLISTS
@@ -926,5 +913,3 @@ GRAND PRIX ATLANTA 2014TOP 8 DECKLISTS
     [GRAND PRIX ATLANTA 2014GRAND PRIX TRIAL WINNING DECKLISTSby Event Coverage Staff
 
     \[decklist\] Title: David Howard Format: Grand Prix Trials 10 Forest 7 Mountain 1 Nessian Asp 2 Staunch-Hearted Warrior 1 Vulpine Goliath ...](http://magic.wizards.com/en/articles/archive/grand-prix-trial-winning-decklists-2014-04-24)
-
-[SHOW MORE ARTICLES](#none)

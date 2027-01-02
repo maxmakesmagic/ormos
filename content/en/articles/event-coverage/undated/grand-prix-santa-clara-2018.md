@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2022-05-24 09:17:41+00'
   template: drupal
   sha256: 21786263cb27ce2a473061d74cb155cfb2d03b1244e0e416d5cd9d3e087f1fdc
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Martin, Ho, and Frye Tops at Team Trios
+
+The trio takes down the entire tournament at Grand Prix Santa Clara.
+
 [###### LIVE VIDEO COVERAGE
 
 Follow live streaming video coverage of the Grand Prix on twitch.tv/magic!](http://www.twitch.tv/magic "http://www.twitch.tv/magic")

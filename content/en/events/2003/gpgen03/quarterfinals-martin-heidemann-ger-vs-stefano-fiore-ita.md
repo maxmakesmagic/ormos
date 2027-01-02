@@ -41,7 +41,16 @@ sources:
   captured_at: '2005-12-08 11:40:24+00'
   capture_id: 2223794
   wayback_url: https://web.archive.org/web/20051208114024id_/http://www.wizards.com/default.asp?x=sideboard/gpgen03/qf1,,it
-source_selection: The catalog's primary source rendered.
+- document_id: 3xcxx5wk
+  url: http://www.wizards.com/magic/aconly.asp?x=sideboard/gpgen03/qf1,0
+  page_key: wizards.com/magic/aconly.asp?x=sideboard/gpgen03/qf1,0
+  lang: cat
+  template: classic_asp
+  captured_at: '2005-12-01 19:03:28+00'
+  capture_id: 3468841
+  wayback_url: https://web.archive.org/web/20051201190328id_/http://www.wizards.com/magic/aconly.asp?x=sideboard/gpgen03/qf1,0
+  sha256: 6aa06c91c1ea11e37e34eb9871d1165056327d13e8869f06b78424565d34c91a
+source_selection: The Show Card Images page contains only a heading and byline. The matching page supplies the full content.
 archive_source:
   document_id: 6pm1n31b
   capture_id: 847667

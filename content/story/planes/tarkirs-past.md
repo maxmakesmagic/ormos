@@ -36,8 +36,7 @@ archive_source:
   captured_at: '2016-07-09 20:40:19+00'
   template: drupal
   sha256: 7aba73fa75e5db4980ab9510e42f0971e45c2e30e600912d5fd4f63ac344cad8
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Over a thousand years before the present day, Tarkir is a rugged place, fraught with perils for dragon and human alike.
 

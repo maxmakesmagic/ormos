@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2020-11-25 07:35:21+00'
   template: drupal
   sha256: 777a6b8b5af8fbb2a7739e96b919e674edf9dc9277c61d18fcb1bd36ff39066b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 1.  Jim Herold (Germany)
 2.  Mikko Lintamo (Finland)

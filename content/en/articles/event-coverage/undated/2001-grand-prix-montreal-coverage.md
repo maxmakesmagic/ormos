@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 04:47:22+00'
   template: drupal
   sha256: cea6aa5487ec3c4f5cff4e291f5f82063095fe04d6e10bc512060705200785c1
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 Grand Prix Montreal Coverage
 

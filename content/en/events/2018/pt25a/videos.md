@@ -51,8 +51,11 @@ render_recovery:
   element: svg
   reason: The preview omitted the inline SVG graphic.
   occurrences: 38
-- code: broad_content_selector
 ---
+## Hotsauce Takes Top Honors
+
+Allen Wu, Ben Hull, and Gregory Orange of Hotsauce Games cemented themselves in Pro Tour history, with their team winning $150,000 and the Pro Tour 25th Anniversary champion title!
+
 ## Deck Techs and Features
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-placeholder-16x9.png)

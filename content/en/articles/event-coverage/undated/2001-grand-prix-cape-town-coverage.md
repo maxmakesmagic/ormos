@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 04:24:16+00'
   template: drupal
   sha256: 54c3b3f019652f5f59024063e729f92c5a4a48cab88adc4bf81f211847d58433
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 Grand Prix Cape Town Coverage
 

@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## WATANABE DOES WONDERS!
+
+Yuuya Watanabe triumphs over Sherwyn Pu to win his 7th total Grand Prix victory.
+
 ## GRAND PRIX BEIJING 2014
 
 TOP 8 COVERAGE
@@ -1289,5 +1292,3 @@ Zhiyang Zhang is one of China's better-recognised players, being a member of the
 [by Chapman Sim](/en/articles/uncategorised/2014/08-25-the-continuation-from-cincinnati)
 
 The Standard season is in full swing and we've had some time to digest what Born of the Gods has had to offer. With Grand Prix Cincinnati just concluded, let us take a quick peek at the state of the metagame and how we expect the Chinese to adapt accordingly. For ...
-
-show more articles

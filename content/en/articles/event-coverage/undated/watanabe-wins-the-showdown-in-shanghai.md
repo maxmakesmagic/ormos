@@ -56,7 +56,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
 ## Grand Prix Shanghai 2011
 

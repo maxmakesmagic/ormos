@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-09 10:28:11+00'
   template: drupal
   sha256: 9249f0a103c82c45b1617ab1be41589247abc9841d647f32b587bfcaa8f65c96
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 New Orleans Masters Coverage
 

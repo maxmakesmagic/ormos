@@ -41,8 +41,7 @@ archive_source:
   captured_at: '2015-07-05 05:29:56+00'
   template: drupal
   sha256: 75c8299adb36c64feb12b5183c2937422a0a4ab64c5a9d016f83a54a71cbebad
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Cards: 
 

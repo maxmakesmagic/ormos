@@ -50,7 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
 ## 2011 United States National Championship
 
@@ -1899,5 +1898,3 @@ Semifinal 1 – Mark Hornung vs. Ryan Glakin These guys are pretty good friends,
 [by Nate Price](/en/articles/event-coverage/2011/08-05-vintage-finals-paul-mastriano-vs-mark-hornung)
 
 Game One Hornung started the first game off with a Serum Powder, followed by a mulligan to six…then five, all in search of a Bazaar of Baghdad. He found it, and they were off. Both players...
-
-show more articles

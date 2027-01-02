@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-19 23:10:21+00'
   template: drupal
   sha256: aceb20f8e29664408bdcdf3247c66313dcb532ac20e5c521198ce65d2b7db7da
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## FRIDAY NIGHTS
 

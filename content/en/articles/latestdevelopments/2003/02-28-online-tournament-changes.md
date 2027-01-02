@@ -73,7 +73,16 @@ sources:
   captured_at: '2005-04-05 02:01:16+00'
   capture_id: 1991253
   wayback_url: https://web.archive.org/web/20050405020116id_/http://wizards.com/default.asp?x=mtgcom/daily/rb60,,pt
-source_selection: An alternate source supplies a usable body or more table rows.
+- document_id: 5270r7y6
+  url: http://wizards.com/magic/aconly.asp?x=mtgcom/daily/rb60,0
+  page_key: wizards.com/magic/aconly.asp?x=mtgcom/daily/rb60,0
+  lang: fr
+  template: classic_asp
+  captured_at: '2005-11-17 10:26:34+00'
+  capture_id: 3468542
+  wayback_url: https://web.archive.org/web/20051117102634id_/http://wizards.com/magic/aconly.asp?x=mtgcom/daily/rb60,0
+  sha256: 99553b2bf26a242b52a54f48eabd3a48ba0a532635caef5d7a27992ef80e4014
+source_selection: An alternate source supplies a usable body or more table rows. The Show Card Images page contains only a heading and byline. The matching page supplies the full content.
 archive_source:
   document_id: r0cpd9af
   capture_id: 805351

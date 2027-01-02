@@ -33,7 +33,16 @@ sources:
   captured_at: '2006-01-07 10:47:47+00'
   capture_id: 2091733
   wayback_url: https://web.archive.org/web/20060107104747id_/http://www.wizards.com/default.asp?x=mtgevent/phi05ptq/0226lapaz
-source_selection: The catalog's primary source rendered.
+- document_id: qzgv8t0j
+  url: http://www.wizards.com/magic/aconly.asp?x=mtgevent/phi05ptq/0226lapaz,0
+  page_key: wizards.com/magic/aconly.asp?x=mtgevent/phi05ptq/0226lapaz,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-11-27 16:35:35+00'
+  capture_id: 3468691
+  wayback_url: https://web.archive.org/web/20051127163535id_/http://www.wizards.com/magic/aconly.asp?x=mtgevent/phi05ptq/0226lapaz,0
+  sha256: b98c17df3b596239abb64bd1ecee108d1d26ef91e2b6d5a0d659b2cc769b45c6
+source_selection: The Show Card Images page contains only a heading and byline. The matching page supplies the full content.
 archive_source:
   document_id: vgx0rwy2
   capture_id: 2091733

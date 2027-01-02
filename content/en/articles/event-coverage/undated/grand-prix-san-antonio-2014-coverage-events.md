@@ -58,7 +58,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
 ## GRAND PRIX SAN ANTONIO 2014
 
@@ -1163,5 +1162,3 @@ What Card Do You Want to Play with that is Yet to Have a Deck? Standard is truly
 [by Marc Calderaro](/en/articles/event-coverage/2014/11-29-grand-prix-trial-standard-winners)
 
 Last night, any players in San Antonio at the event site had an opportunity to win themselves a couple byes by winning a Grand Prix Trial. Known to the world as “grinders” (to see if you can...
-
-show more articles

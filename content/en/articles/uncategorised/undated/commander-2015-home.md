@@ -42,7 +42,6 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
 ## The Commander Format
 
@@ -259,8 +258,6 @@ There's always room for improvement in Commander, and this week Stybs illustrate
 [by Adam Styborski](/en/articles/command-tower/2015/08-06-walk-all-over-you)
 
 Stybs shares a few Commander decks that are built to combat the current popularity of planeswalkers.
-
-show more articles
 
 ## Events
 

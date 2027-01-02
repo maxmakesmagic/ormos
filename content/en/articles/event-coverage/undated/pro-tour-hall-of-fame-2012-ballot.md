@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-23 01:05:49+00'
   template: drupal
   sha256: 677968126406660620062cf3eb8a76410e666d3b55e042f82cdf0186251572a7
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2012 BALLOT
 

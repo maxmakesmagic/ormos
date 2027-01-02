@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-09-27 23:22:42+00'
   template: drupal
   sha256: a49cd7afb3a517da026a8c6223c86b6630da50d00fb10493eec7a9f9b0eac5d2
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Kreijne, Geurts, Heijne Champions in Amsterdam
+
+Defeating Geoffrey Siron, Vincent Lemoine, and Davy Loeb in the finals, Jeroen Kreijne, Simon Geurts, and Pim Heijne became champions of the last Grand Prix to feature *Ixalan* Block in Limited!
+
 [###### TWITTER
 
 The hashtag for Grand Prix Amsterdam is #GPAmsterdam. Join the conversation.](https://twitter.com/search "https://twitter.com/search?q=%23GPAmsterdam&src=typd")

@@ -22,8 +22,7 @@ archive_source:
   captured_at: '2021-05-03 15:20:56+00'
   template: drupal
   sha256: 147158cf9345641cf38aa9e8837d32e0a90e78ff8db1a1e1ba5461d230e669f1
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="logan_nettles_temur_energy">
 <h2>Logan Nettle's Temur Energy</h2>

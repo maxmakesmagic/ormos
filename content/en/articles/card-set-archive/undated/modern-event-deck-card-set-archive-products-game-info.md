@@ -49,8 +49,9 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: broad_content_selector
 ---
+We are excited to introduce a new deck product to support the Modern format. This is meant to be in line with the Event Decks we have released for specific sets, except this is not set-specific and is for Modern, rather than for Standard.
+
 ## PRODUCT INFORMATION
 
 ![](https://i.ormos.uk/02/20/0220e6ba78d77f4fca7bbd171e5cb77d69f0aa1cf382703fbe62c74cbd8bb913.png)

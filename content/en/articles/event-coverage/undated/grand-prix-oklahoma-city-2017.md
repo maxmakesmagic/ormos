@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2022-10-06 14:52:20+00'
   template: drupal
   sha256: bb3b4e61bd5ea07d88ea07e2e2ef1956788496c94e88fda7603b45a914e66c81
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Titanic Shift for Modern as Li wins OKC
+
+Li rides Primeval Titan and Valakut, the Molten Pinnacle to victory at Grand Prix Oklahoma City!
+
 [###### VIDEO COVERAGE
 
 Follow twitch.tv/magic for video coverage and archives of this event and many more!](http://www.twitch.tv/magic "http://www.twitch.tv/magic")

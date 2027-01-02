@@ -72,7 +72,16 @@ sources:
   captured_at: '2005-12-03 04:15:37+00'
   capture_id: 1353800
   wayback_url: https://web.archive.org/web/20051203041537id_/http://www.wizards.com/default.asp?x=sideboard/news/20030326a,,ja&amp;tablesort=4
-source_selection: The catalog's primary source rendered.
+- document_id: 9ed5e8j5
+  url: http://www.wizards.com/magic/aconly.asp?x=sideboard/news/20030326a,0
+  page_key: wizards.com/magic/aconly.asp?x=sideboard/news/20030326a,0
+  lang: fr
+  template: classic_asp
+  captured_at: '2005-12-01 18:39:55+00'
+  capture_id: 3468968
+  wayback_url: https://web.archive.org/web/20051201183955id_/http://www.wizards.com/magic/aconly.asp?x=sideboard/news/20030326a,0
+  sha256: 56696755d6df700c3fb203e86ba276194f67821b47c797950baeea72049cca9a
+source_selection: The Show Card Images page contains only a heading and byline. The matching page supplies the full content.
 archive_source:
   document_id: 2mx4zyne
   capture_id: 1337323

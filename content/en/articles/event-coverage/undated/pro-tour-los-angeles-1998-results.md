@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-05-21 04:06:13+00'
   template: drupal
   sha256: 695e8ac5406e02c6dad53c77d232652b9237bec1ff062cc58df64a7d87d3e937
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ### Price Is Right
 

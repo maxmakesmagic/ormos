@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2017-07-21 04:28:38+00'
   template: drupal
   sha256: 50418b1a4fe175dfccc7759d10794db45a873f7263e818a0ca9bfa3f824933e7
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/c9/6c/c96c69dfac717ce405d52b47b9cb11c56c6027d087fa01cc07a13effa8fd0699.gif"></td>&#10;			<td>&#10;			<h2>2002 Masters Series San Diego Coverage</h2>&#10;			</td>&#10;			<td><img alt="" src="https://i.ormos.uk/07/be/07be5afa50717ab188de1d7d439b8e8d8688388f229bea7a27d0c62462b0125e.jpg"></td>&#10;		</tr></tbody></table>
 

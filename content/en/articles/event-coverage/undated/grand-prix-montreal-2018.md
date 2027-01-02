@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-09-27 23:19:36+00'
   template: drupal
   sha256: e995891d3cfda6ba33b723c97d045a759de75371c69a04bab9fdb1a6c533750c
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Leonard’s One-Two Punch Wins Montreal
+
+Christopher Leonard rules Ravnica after wild finish!
+
 [###### TWITTER
 
 The hashtag for Grand Prix Montreal is #GPMontreal. Join the conversation.](https://twitter.com/search "https://twitter.com/search?q=%23GPMontreal&src=typd")

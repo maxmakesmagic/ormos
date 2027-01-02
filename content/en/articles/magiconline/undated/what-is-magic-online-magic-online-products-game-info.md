@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-10 23:05:06+00'
   template: drupal
   sha256: dc4787efe6f247e738628e9462f024c6cea44d2a230b151f09fa87897babf723
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## WHAT IS MAGIC ONLINE?
 

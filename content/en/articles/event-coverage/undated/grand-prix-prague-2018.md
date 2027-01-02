@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-09-20 07:49:53+00'
   template: drupal
   sha256: 39bf987e08b1be73c151ce40dbbe56b75f7a63d88461148db460ba1d98cdde9d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Pispa Scales Heights in Prague
+
+Playing Hardened Scales in Modern, Lauri Pispa defeated all comers, including Theau Mery in the finals, to become champion of Grand Prix Prague 2018.
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX PRAGUE IS #GPPRAGUE. JOIN THE CONVERSATION.](https://twitter.com/search "https://twitter.com/search?q=%23GPPRAGUE&src=typd")

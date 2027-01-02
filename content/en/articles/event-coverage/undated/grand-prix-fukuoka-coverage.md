@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2020-10-25 19:25:26+00'
   template: drupal
   sha256: 7ca2627549d5ff8b8c0988a1c759b90e6bf097d8b612bbc54b1ca6068a60ce36
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ![](https://i.ormos.uk/fd/df/fddfee672c07d16fbb35b69d1c892b2453f3a711d8f9fb6f318517601453edca.gif)It was an epic finals. On one side, Masahiko Morita in his second Grand Prix finals appearance in three months. On the other, Grand Prix mainstay Alex Shvartsman in the fight for his third title. A drawn-out first game saw Morita take advantage of a mana-flood on Shvartsman's part. But then Shvartsman taught him respect in a second game that was little more than a bludgeoning. It all came down to the third game. Shvartsman was in control the whole way, but two big draws from Morita turned the tide. And just when it looked like Morita would walk away with it, Shvartsman pulled Balshan Collaborator to take the championship. Congratulations to Alex Shvartsman, Grand Prix - Fukuoka Champion!
 

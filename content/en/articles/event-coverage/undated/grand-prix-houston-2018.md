@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-10-07 13:05:50+00'
   template: drupal
   sha256: 6f3106c522a279be4685ac864987bf6bc3e38026f3618efee0c05ce0d6e9197f
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Martinez Soars in Space City
+
+Axel Martinez and his trusty Vampires take on all comers at Grand Prix Houston!
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX HOUSTON IS #GPHOUSTON. JOIN THE CONVERSATION.](https://twitter.com/search "https://twitter.com/search?q=%23gphouston&src=typd")

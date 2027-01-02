@@ -42,9 +42,10 @@ archive_source:
   captured_at: '2022-10-03 16:58:01+00'
   template: drupal
   sha256: 6e3990496eb0773b86e9a39955e5bdde16bddf724965376c7291b30571f29de7
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Regional Pro Tour Qualifiers (RPTQs) for Pro Tour *Ravnica Allegiance* take place December 1-2, 2018 and December 8-9, 2018. The format for this round of RPTQs is Modern Constructed.
+
 ## Overview
 
 Bring your top strategies with you to a Regional Pro Tour Qualifier, and you may be one of the few to emerge from the event with an invitation and airfare to Pro Tour *Ravnica Allegiance*!

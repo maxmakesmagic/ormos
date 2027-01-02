@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 04:48:57+00'
   template: drupal
   sha256: 4de31851a7dca09cfec1f2bd3095710c061d8b80c3cc5cddd95aef264f66ceea
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 Junior Super Series Coverage
 

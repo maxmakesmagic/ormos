@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-06-18 04:56:01+00'
   template: drupal
   sha256: ccff6bad6b3f41a733bf8e98ab33eaa6288a32fb7dcdb3f48ee1f7cbd5e33a7d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Portal was the first of the game’s introductory-level sets, specifically designed for new players. In later years, Wizards published sets like these under the name “Starter” sets.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/0c/20/0c201ef8f1792e1c2eccefe06ff4291e4da5b4d1c228b9dacc7fe62d66c1dc42.png)

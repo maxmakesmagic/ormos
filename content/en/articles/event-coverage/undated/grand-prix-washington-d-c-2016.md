@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 6
-- code: broad_content_selector
 ---
+## Hron, Severa, and Cohen Show Us the Truth!
+
+Mike Hron goes three-for-three at Team events, winning Grand Prix D.C. with fellow Madisonians Matt Severa and Justin Cohen!
+
 ## GRAND PRIX WASHINGTON D.C. 2016
 
 TOP 4 COVERAGE
@@ -1113,5 +1116,3 @@ Team Limited is at once the most beloved and the most intricate current Grand Pr
 [FACT SHEET](https://web.archive.org/web/20161127140332/http://magic.wizards.com/en/events/coverage/gpdc16/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161127140332/http://magic.wizards.com/en/events/coverage/gpdc16/fact-sheet)
-
-show more articles

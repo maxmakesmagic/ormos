@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## JACKSON TAKES GOLD AT SYDNEY OLYMPIC PARK
+
+Armed with his Spectra Ward-fuelled White/Blue deck, Perth’s Paul Jackson has defeated an all-star Top 8 to become the 2014 Grand Prix Sydney champion!
+
 ## GRAND PRIX SYDNEY 2014
 
 TOP 8 COVERAGE
@@ -1496,5 +1499,3 @@ In Magic 2015 sealed deck, would you prefer to play or draw? Jake Hart: Play. It
 [by Wizards of the Coast](https://web.archive.org/web/20151118063453/http://magic.wizards.com/en/events/coverage/gpsyd14/trials)
 
 Here are the Grinder winning Decklists from Grand Prix Sydney. GP Sydney - Standard Constructed Grinder...
-
-show more articles

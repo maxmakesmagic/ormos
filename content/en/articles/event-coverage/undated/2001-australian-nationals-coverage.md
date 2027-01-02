@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2017-08-02 23:30:22+00'
   template: drupal
   sha256: 7e871d002e3773a4480ff7f2f9df30257b5e70d0f654e0810d7d94001c4b01fa
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 Australian Nationals Coverage
 

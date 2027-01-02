@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-22 15:43:59+00'
   template: drupal
   sha256: 0235922810670459a79623e83f0915cec2db9d87362fcf4b3c9119dbbe9e5cc9
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 In this casual, multiplayer format, you start with a life total of 40 (rather than the usual 20) and choose a legendary creature to serve as your Commander. You then choose cards to match your Commander’s color identity to build your deck. A card's color identity is any mana symbol appearing on that card.
 

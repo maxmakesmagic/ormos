@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-11-01 01:51:34+00'
   template: drupal
   sha256: c821918a6cd1340800699033d32acc05beaeb30d8a0e22fd0bc5013441e7780f
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Tsuyoshi Fujita is the Grand Prix Bangkok Champion!
 

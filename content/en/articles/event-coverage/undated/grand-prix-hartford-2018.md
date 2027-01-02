@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2022-10-05 23:47:36+00'
   template: drupal
   sha256: 2ca4cb53a600bd5b163eb7ab8d8e64227301eabf8f85577727d13146cc51122d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Nass Scraps the Competition in Hartford
+
+Matthew Nass put together all the pieces of Ironworks Combo, overcoming a Grand Prix Hartford field packed with the full range of Modern's decks.
+
 [###### LIVE VIDEO COVERAGE
 
 Follow live streaming video coverage of the Grand Prix on twitch.tv/magic!](https://www.twitch.tv/magic "https://www.twitch.tv/magic")

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 05:02:48+00'
   template: drupal
   sha256: 89191b50d3cf40ce2170d96197da0b01bc2ca9ba311a33a1ffbaed180b26f3c4
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Noah Boeken defeated Raphael Levy, 3-2, in the finals of the 2000 European Championship in Paris. Boeken was playing Stompy; Levy was playing Replenish. Boeken, the top seed after the Swiss, is the first European Champion to come from the Netherlands; Joost Winter, who was second after the Swiss, is also Dutch
 

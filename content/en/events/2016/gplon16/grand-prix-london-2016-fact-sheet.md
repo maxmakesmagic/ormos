@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2021-11-29 06:59:20+00'
   template: drupal
   sha256: 232c788399aaa0e60d66468d20f4dd43ef87e8dd689d4f5c13c0bd082d1e1ce0
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**October 7 - October 9, 2016**\
+Presented by [ChannelFireball](http://gplondon2016.com)
+
+**Official hashtag:** [#gplondon](http://twitter.com/hashtag/gplondon?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix London takes place October **7-9, 2016**. The format for the main event is **[*Kaladesh* Limited](https://web.archive.org/web/20211129065920/http://magic.wizards.com/en/gameinfo/gameplay/formats/sealeddeck)**. The Grand Prix takes place at:
@@ -167,5 +171,3 @@ Some of the hottest and most famous artists in Magic will be joining us at Grand
 
 **Tournament Organizer:** [ChannelFireball](http://store.channelfireball.com/landing)  
 **Email:** <a href="mailto:" data-archived-email="events@channelfireball.com">events@channelfireball.com</a>
-  
-  

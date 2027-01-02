@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2020-11-11 18:11:05+00'
   template: drupal
   sha256: 9eed407a778987ff47896a03f66f4b14e7c2a48d5a15c0c97223d7ccf55b7205
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Preliminary Pro Tour Qualifiers (PPTQs) for Pro Tour London 2019 take place from October 6, 2018 and January 6, 2019 in stores worldwide. The format for these PPTQs can be either Standard Constructed or Sealed Deck. Check with your local store for more details.
+
 ## OVERVIEW
 
 *   Preliminary Pro Tour Qualifiers for Pro Tour London 2019 start October 6, 2018 and will run until January 6, 2019.

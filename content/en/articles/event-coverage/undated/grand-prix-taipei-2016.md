@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Ichikawa Takes Down Taipei!
+
+Yuuki Ichikawa takes down Taipei, defeating Huang Yung-Ming in the finals. Citing Collected Company as the best card in Standard and Bant Company as the best deck, Ichikawa's unwavering belief secured him a 2nd Grand Prix title!
+
 ## GRAND PRIX TAIPEI 2016
 
 TOP 8 COVERAGE
@@ -1040,5 +1043,3 @@ Despite the exciting tourist attractions and enticing night markets, we're all M
 [FACT SHEET](https://web.archive.org/web/20161101230100/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-06-14-0) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161101230100/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-06-14-0)
-
-show more articles

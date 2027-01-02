@@ -48,8 +48,11 @@ render_recovery:
   target: javascript:void(0)
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 24
-- code: broad_content_selector
 ---
+## Jensen’s Hometown Victory
+
+William Jensen breaks the curse of his Peach Garden Oath teammates, winning $100,000 and the title of 2017 *Magic: The Gathering* World Champion in his hometown of Boston.
+
 [###### VIDEO COVERAGE
 
 Follow twitch.tv/magic for video coverage and archives of this event and many more!](http://www.twitch.tv/magic "http://www.twitch.tv/magic")
@@ -899,5 +902,3 @@ A field of only 24 players and the largest prize pool yet offered at a Magic eve
 [Draft Viewer: Day One Pod 1](https://web.archive.org/web/20211207095106/https://magic.wizards.com/en/events/coverage/2017wc/draft-viewer-day-one-pod-1-2017-10-06) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20211207095106/https://magic.wizards.com/en/events/coverage/2017wc/draft-viewer-day-one-pod-1-2017-10-06)
-
-show more articles

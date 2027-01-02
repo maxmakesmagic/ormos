@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-06-28 09:58:40+00'
   template: drupal
   sha256: 5b6079fd6556161d626bd762a461898e3dcb954c60f1bcf2d387445403052648
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Premier Event Support and Digital Event Coordinators
 

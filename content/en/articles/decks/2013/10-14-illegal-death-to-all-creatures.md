@@ -41,8 +41,7 @@ archive_source:
   captured_at: '2015-08-01 10:58:01+00'
   template: drupal
   sha256: e3ccd30e22924da8d8372a00808b111ae5244f9d696b49201fbb9d596de05046
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Commander card: 
 

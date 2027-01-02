@@ -319,7 +319,7 @@ Having a name goes beyond merely allowing the players to have a shared vocabular
 
 ### #3 – They Add Flavor
 
-Back in February of 2003, I wrote a column entitled [Bursting with Flavor](/en/articles/makingmagic/2003/02-24-bursting-with-flavor-2). In it I talked about how fundamental flavor is to **Magic**. Every time we find a way to take some mechanical aspect and imbue it with flavor (without sacrificing the function of the mechanical aspect), we are enhancing the game. I will admit that the flavor is not the driving force behind ability words, but it is a nice fringe benefit.
+Back in February of 2003, I wrote a column entitled [Bursting with Flavor](/en/articles/makingmagic/2003/02-24-bursting-with-flavor). In it I talked about how fundamental flavor is to **Magic**. Every time we find a way to take some mechanical aspect and imbue it with flavor (without sacrificing the function of the mechanical aspect), we are enhancing the game. I will admit that the flavor is not the driving force behind ability words, but it is a nice fringe benefit.
 
 ### #4 – They Help Us Market the Set
 

@@ -42,24 +42,8 @@ render_recovery:
   labels:
   - See more results
   occurrences: 1
-- code: broad_content_selector
 ---
 ## Archive Reconstructed
-
-Refine
-
-From
-
-To
-
-Sort by
-
-Relevance
-
-*   Newest
-*   Oldest
-
-Search
 
 [![Kozilek's Return](https://i.ormos.uk/c1/c8/c1c832955599543c01e0e871399eba1bb83479d4c3d090705ed22e49da1ca496.jpg)](/en/articles/reconstructed/2016/01-04-kozileks-return) 
 

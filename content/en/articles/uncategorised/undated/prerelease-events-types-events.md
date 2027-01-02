@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2016-06-05 16:29:56+00'
   template: drupal
   sha256: 4d7182af090647c301fe997ecc882018089610b1d4ac8949cfe790afa54c1ced
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## PRERELEASE: APRIL 2–3
+
+Grab a sneak peek at the mysterious new cards of *Shadows over Innistrad*!
+
 Prereleases are your first chance to crack open packs and play with the newest cards in *Magic*. The fun takes place at your local game store, emphasizing social gameplay over competition**.**
 
 ## WHERE DO I PLAY?

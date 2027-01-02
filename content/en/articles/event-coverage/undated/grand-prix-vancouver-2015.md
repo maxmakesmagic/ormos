@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Lanthier's Twin Grabs Gold in Vancouver
+
+Canadian veteran Dan Lanthier, a former National Champion, piloted Blue-Red Splinter Twin to victory in his first Grand Prix Top 8
+
 ## GRAND PRIX VANCOUVER 2015
 
 TOP 8 COVERAGE
@@ -1387,5 +1390,3 @@ It's been a tradition since time immemorial—getting no sleep the night before 
 [FACT SHEET](https://web.archive.org/web/20161201234010/http://magic.wizards.com/en/events/coverage/gpvan15/fact-sheet-2015-02-17) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161201234010/http://magic.wizards.com/en/events/coverage/gpvan15/fact-sheet-2015-02-17)
-
-show more articles

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-10-22 20:32:25+00'
   template: drupal
   sha256: 9a4b15bf8477ac563d606c14da395fa98c89a5bbc8c8fc9c90c3488a35eed835
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ### No Stopping Steven O
 

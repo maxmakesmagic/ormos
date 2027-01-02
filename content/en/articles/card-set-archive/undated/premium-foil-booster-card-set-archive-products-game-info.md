@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 04:42:37+00'
   template: drupal
   sha256: ef2293fe71c526411379f1e951c7f41583207ca39c9647ebda14a86a98dfe107
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Return to Alara—and collect all 539 premium foils! Each of these collectible boosters contains 15 black-bordered foil cards from Shards of Alara, Conflux, and Alara Reborn.
+
 ## PRODUCT INFORMATION
 
 Contains 15 premium foil, black-bordered cards per pack, all from *Shards of Alara*, *Conflux*, and *Alara Reborn.*

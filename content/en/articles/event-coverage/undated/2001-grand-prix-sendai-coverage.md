@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2021-12-01 01:54:18+00'
   template: drupal
   sha256: 595bb517aa90e6d8cd089e78190666551541b238806732502122fdcd7d79a0f7
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/fd/df/fddfee672c07d16fbb35b69d1c892b2453f3a711d8f9fb6f318517601453edca.gif"></td>&#10;			<td>&#10;			<h2>2001 Grand Prix Sendai Coverage</h2>&#10;			</td>&#10;			<td><img alt="" src="https://i.ormos.uk/1a/de/1adebb766b71219ac7e1953fd92216327eeca65c4dea98ed22a52041d0498b0a.jpg"></td>&#10;		</tr></tbody></table>
 

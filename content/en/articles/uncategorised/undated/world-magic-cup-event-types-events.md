@@ -58,9 +58,10 @@ archive_source:
   captured_at: '2018-04-09 16:20:55+00'
   template: drupal
   sha256: 16db84dcf5693aeafdd43405025a69689fa2e05edb776884f87d1a2d0f6cfce1
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+The 2015 World *Magic* Cup takes place in Barcelona, Spain December 11-13. The format for this event is *Battle for Zendikar* Team Sealed and Team Unified Standard.
+
 The World Magic Cup is an annual Magic event, gathering representatives from nations all over the world to compete in a unique team format for the ultimate national bragging rights. Teams of four, representing more than 70 countries, face off every year over a multi-day, multi-format event to crown the World Magic Cup Champion.
 
 [2015 World Magic Cup Information](https://web.archive.org/web/20180409162055/http://magic.wizards.com/en/content/2015-world-magic-cup-event-information)

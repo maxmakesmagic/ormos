@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2016-07-17 12:53:12+00'
   template: drupal
   sha256: a33a3b7e6c088c65a21dd0f4cddcaf4cc01564a86dec64fda25a3e15af145cdc
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Magic is Strategy
+
+Each card is unique. Each game is different. Best laid plans change and evolve at every turn. Forge your own path to victory.
+
 ## How To Play
 
 In a game of *Magic*, you and your opponent are Planeswalkers, powerful mages each armed with a deck of *Magic* cards representing lands, creatures and spells. Each player summons creatures and casts spells, trying to knock the other down from 20 to 0 life and win the game.

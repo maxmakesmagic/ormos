@@ -36,9 +36,10 @@ archive_source:
   captured_at: '2016-06-07 16:37:56+00'
   template: drupal
   sha256: ee4656461057b9598aef0d0c668bb63983f08eadef8e8a97d9803c05e580d673
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Planeswalkers are powerful allies you can call on to fight by your side. But how do they work?
+
 Planeswalker cards are shuffled into your deck at the start of the game, just like any other card. You can cast a Planeswalker during either main phase of your turn (or any other time you could cast a sorcery spell). A Planeswalker is a permanent, so when a Planeswalker spell you control resolves, it enters the battlefield under your control. (Note that Planeswalkers are *not* creatures.)
 
 ## Anatomy of a Planeswalker Card

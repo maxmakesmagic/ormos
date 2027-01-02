@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-06-07 16:37:49+00'
   template: drupal
   sha256: 861bbee22db15ae86c7fe0736d942353eb198804fea2d8f83be564cbf7c25c48
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Satisfy your craving for out-of-print cards with Chronicles. More than half of the cards in this set of booster packs are from Legends. The rest are from Arabian Nights, Antiquities, and The Dark—all Magic classics.
+
 ## CHRONICLES PRODUCT INFORMATION
 
 The first Magic compilation set, *Chronicles* features 116 white-bordered cards from *Legends*, *Arabian Nights*, *Antiquities*, and *The Dark*. Many of the commons had 4 pieces of art, so for collectors this set has 125 cards.

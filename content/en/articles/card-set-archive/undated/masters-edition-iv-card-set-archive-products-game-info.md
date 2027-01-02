@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-06-19 00:34:09+00'
   template: drupal
   sha256: 2d9a63e7ba70dc34dc646e501360a0d6fc0f12ff290b2bc64bd5ae563b42cf67
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+First sold on January 10, 2011, Masters Edition IV is a Magic Online-exclusive set composed entirely of cards originally printed in previous Magic: The Gathering set, including Antiquities, Arabian Nights, Ice Age, Legends, Limited Edition Alpha, Portal, Portal Second Age, The Dark, and more. All cards appear with their original artwork and original-style card frames.
+
 ## PRODUCT INFORMATION
 
 ![](https://i.ormos.uk/3e/8a/3e8ad505e6b9155ade18274b717d0ca802087e01aa6cd68a2a5305d3bae42eb2.png)

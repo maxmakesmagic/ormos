@@ -34,9 +34,17 @@ archive_source:
   captured_at: '2022-07-25 02:33:45+00'
   template: drupal
   sha256: c6ce451382f4739e2d1a4eece839304c0a494bfca3de9e9bd36d20132051f209
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## 2016 Magic Online Championship
+
+Wizards of the Coast Headquarters\
+1600 Lind Ave SW\
+Renton, WA 98057\
+USA
+
+**Hashtag:** [#mtgochamp](https://twitter.com/hashtag/mtgochamp?src=hash)
+
 ## General Information
 
 Sixteen top *Magic: The Gathering* players will play at Wizards of the Coast offices in the game’s digital platform, *Magic Online*, from March 3-5, 2017.
@@ -88,5 +96,3 @@ In the event of a technical or administrative issue, Wizards of the Coast reserv
 <table><tbody><tr><td>Place</td>&#10;			<td>Prize Money</td>&#10;		</tr><tr><td>1</td>&#10;			<td>$25,000</td>&#10;		</tr><tr><td>2</td>&#10;			<td>$17,000</td>&#10;		</tr><tr><td>3-4</td>&#10;			<td>$9,000</td>&#10;		</tr><tr><td>5-8</td>&#10;			<td>$6,000</td>&#10;		</tr><tr><td>9-16</td>&#10;			<td>$4,000</td>&#10;		</tr></tbody></table>
 
 Winner will receive an invitation to the next *Magic Online* Championship in 2018, an invitation to the 2017 *Magic: The Gathering* World Championship, and Platinum status in the Pro Tour Players Club.
-
- 

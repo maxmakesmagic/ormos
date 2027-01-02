@@ -42,8 +42,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Campbell Wins. Scotland Wins. Magic Wins.
+
+A 2-0 victory over Poland's top pro Grzegorz Kowalski led to one of the most emotional triumphs ever, as Scotland's Gary Campbell claimed the title of champion of Grand Prix Birmingham 2018 (Legacy) after 25 years of playing *Magic*!
+
 ## Pairings, Results, and Standings
 
 [FINAL STANDINGS](/en/articles/event-coverage/2018/05-13-final-standings)

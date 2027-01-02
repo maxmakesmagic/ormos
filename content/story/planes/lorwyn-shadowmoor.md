@@ -36,8 +36,7 @@ archive_source:
   captured_at: '2016-07-11 20:05:40+00'
   template: drupal
   sha256: 4fe988229825ac225b9d6d85a229d52e25e1bf3f65bd590f89ec2db7296fa836
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 supplemental_sources:
 - url: https://magic.wizards.com/en/story/lorwyn-and-shadowmoor-plane
   wayback_url: https://web.archive.org/web/20221209021139id_/https://magic.wizards.com/en/story/lorwyn-and-shadowmoor-plane

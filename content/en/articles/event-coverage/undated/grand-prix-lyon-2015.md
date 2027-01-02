@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Damien's Demon Delivers Victory In Lyon
+
+Harnessing the power of Ob Nixilis Reignited, Damien Bouillot defeated all in *Battle for Zendikar* Limited, including finalist Christian Seibold, to become champion of Grand Prix Lyon 2015!
+
 ## GRAND PRIX LYON 2015
 
 TOP 8 COVERAGE
@@ -1336,5 +1339,3 @@ As is tradition, the Friday before this Grand Prix once again had hundreds of pl
 [FACT SHEET](https://web.archive.org/web/20161128053357/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2015-10-29) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161128053357/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2015-10-29)
-
-show more articles

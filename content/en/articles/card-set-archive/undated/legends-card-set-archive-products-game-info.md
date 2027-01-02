@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-18 09:40:18+00'
   template: drupal
   sha256: d25576fcc2cd55c121e862dc780e9b1ce393335d4bbf59d8433ca8a138d3c9e0
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+The Multiverse contains many worlds with many heroes: Johan, Gabriel Angelfire, Dakkon Blackblade, Hunding, and more. This powerful set introduces new spells, artifacts, and creatures, all steeped in the mythology of their worlds.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/de/dd/dedd44402954e97717e991420f15a71212353ec77475067ecb740d436f7d7eab.png)

@@ -49,8 +49,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Black, Severa and Cohen make their case in the Bluegrass State
+
+Friends, roommates and Madison natives Sam Black, Justin Cohen and Matt Severa went wire-to-wire as the favorites in Louisville and walk away the champions!
+
 ## GRAND PRIX LOUISVILLE 2016
 
 TOP 4 COVERAGE
@@ -901,5 +904,3 @@ More than 1,300 players have arrived in Kentucky to battle for the Grand Prix Lo
 [FACT SHEET](https://web.archive.org/web/20170722024922/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-09-06) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20170722024922/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-09-06)
-
-show more articles

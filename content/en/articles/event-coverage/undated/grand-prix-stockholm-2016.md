@@ -58,8 +58,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 7
-- code: broad_content_selector
 ---
+## Van Eeghen Emerges Victorious in Stockholm
+
+On the first weekend of *Eldritch Moon* being played at the premier level, Elmer van Eeghen used the emerge mechanic to great effect. He defeated all comers with his green-blue draft deck to become the champion of Grand Prix Stockholm!
+
 ## GRAND PRIX STOCKHOLM 2016
 
 TOP 8 COVERAGE
@@ -1224,5 +1227,3 @@ Grand Prix Stockholm was one of three events scheduled this weekend to celebrate
 [FACT SHEET](https://web.archive.org/web/20210503163420/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-07-08-0) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20210503163420/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-07-08-0)
-
-show more articles

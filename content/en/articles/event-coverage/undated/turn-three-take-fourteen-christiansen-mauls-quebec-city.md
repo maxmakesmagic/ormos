@@ -50,7 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 16
-- code: broad_content_selector
 ---
 ## Grand Prix Quebec 2013
 

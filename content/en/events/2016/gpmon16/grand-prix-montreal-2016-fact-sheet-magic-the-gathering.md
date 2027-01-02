@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2021-12-06 18:56:40+00'
   template: drupal
   sha256: cf9e850da2cf4e72329158f1a1c119e0d5f598ac60dc8ec16713fd1733b85194
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**July 29-31, 2016**\
+[Presented by GameKeeperOnline.com](http://www.gpmontreal.com)
+
+**Official hashtag:** [#gpmontreal](https://twitter.com/hashtag/gpmontreal?f=realtime&src=hash)
+
 ## Overview
 
 Grand Prix Montreal takes place **July 29-31, 2016**. The format for the main event is ***Shadows Over Innistrad/Eldritch Moon* Limited**. The Grand Prix takes place at:

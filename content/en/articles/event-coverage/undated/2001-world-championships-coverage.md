@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 05:08:00+00'
   template: drupal
   sha256: fb9f9b2785f23b4616b82353d9639c0b86652f7b250eca8a87b466b76644c2a0
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 World Championships Coverage
 

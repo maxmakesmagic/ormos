@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-08-04 17:06:06+00'
   template: drupal
   sha256: d2c565083e3e2837c7f1e501e51f2b8c2979323f81127c7864860f062e9d9e53
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## The Jacksonville Crew Comes Through!
+
+Courson, Lopez and Perez defeated a team of pros to make their mark in Detroit.
+
 [###### LIVE VIDEO COVERAGE
 
 Follow live streaming video coverage of the Grand Prix on twitch.tv/magic!](https://www.twitch.tv/magic "https://www.twitch.tv/magic")

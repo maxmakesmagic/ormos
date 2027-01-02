@@ -22,8 +22,7 @@ archive_source:
   captured_at: '2022-03-15 14:55:15+00'
   template: drupal
   sha256: ccf55f3515c778293d0043d821177dfa832f872d00e5ffe1f5e87d655a5a2c44
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="ashton_thomas_-_sultai_sacrifice">
 <h2>Ashton, Thomas - Sultai Sacrifice</h2>

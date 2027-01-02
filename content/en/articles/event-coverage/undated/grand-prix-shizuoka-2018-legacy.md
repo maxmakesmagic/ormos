@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-01-28 03:24:13+00'
   template: drupal
   sha256: 9369efd112791fe9b536683db11ab569b1f62fb18683f8208a49fd33e899e618
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Teruya’s Third Trophy!
+
+Congratulations to Teruya Kakumae for winning Grand Prix Shizuoka (Legacy) 2018, his third Grand Prix title!
+
 [###### Twitter
 
 The hashtag for Grand Prix Shizuoka is #GPShizuoka. Join the conversation.](https://twitter.com/search "https://twitter.com/search?q=%23GPShizuoka&src=typd")

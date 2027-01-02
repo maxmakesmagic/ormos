@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-11-09 01:17:21+00'
   template: drupal
   sha256: cbddfef4f9ef77335f5b0b6552f530ffe99f7ed53f218cf6d0c853d9ecc731ab
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Pro Tour London 2019 PPTQ Locations
 

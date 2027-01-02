@@ -49,8 +49,9 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+*Modern Masters 2015 Edition* takes players back to some of the most remarkable planes from recent history, including Zendikar, Mirrodin, Ravnica, Lorwyn, Kamigawa, and Alara.
+
 ## Products
 
 ![](https://i.ormos.uk/8f/67/8f67da6a01f2e1c9f036346aac598219a7617d0d7190e0f538a0791f456d21fe.png)
@@ -181,5 +182,3 @@ This week, Reid tackles the important question: What's the best way to kill an o
 [by Wizards of the Coast](/en/articles/arcana/2014/12-08-announcing-modern-masters-2015-edition)
 
 Draft Like A Master Modern Masters 2015 Edition takes players back to some of the most remarkable planes from recent history, including Zendikar, Mirrodin, Ravnica, Lorwyn, Kamigawa,...
-
-show more articles

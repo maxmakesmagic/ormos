@@ -45,7 +45,6 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 supplemental_sources:
 - url: https://magic.wizards.com/en/story/ravnica-plane
   wayback_url: https://web.archive.org/web/20221129015629id_/https://magic.wizards.com/en/story/ravnica-plane
@@ -373,8 +372,6 @@ Jace appeared on Ravnica already late, judging by the speed with which a courier
 [by Jenna Helland](/en/articles/magic-story/2012/07-18-krenko-mob-boss)
 
 Krenko had a strong stomach from a childhood of eating out of gutters, but Mr. Taz made him uneasy. This was the third time they'd met to discuss business, and Taz's strange appearance was always...
-
-show more articles
 
 
 <section id="other-planes">

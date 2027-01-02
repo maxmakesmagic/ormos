@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-09-25 20:48:29+00'
   template: drupal
   sha256: 6a9777c9de28467bfdcec80fffdbbb6db10299ed70c0ff307149d43de6cd1d9b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Grand Prix Sendai 2010
 

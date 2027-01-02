@@ -42,7 +42,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 12
-- code: broad_content_selector
 ---
 <div class="drop-cap">
 

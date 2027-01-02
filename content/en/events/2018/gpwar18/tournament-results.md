@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Walaoumpa Wins Warsaw
+
+Eduardo “Walaoumpa” Sajgalik is the winner of Grand Prix Warsaw 2018! It took him a long way and a long day to get there, but in the end he stood triumphant with his Golgari deck in the finals against Julien Berteaux and his beloved Boros.
+
 ## Pairings, Results, and Standings
 
 [Final Standings](/en/events/2018/gpwar18/final-standings)

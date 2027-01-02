@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 04:42:52+00'
   template: drupal
   sha256: cf05ae06ccecf9a442c04ce0cd62524bc7664b2c35b1ace6d8da5ad93bbcc635
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+The crew of the flying ship Weatherlight escapes the Dark Lord's plans and finds itself trapped on Mercadia, a world of secrets. Nothing is what it seems in this set, which is all about instant gratification.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/fa/86/fa86a13100fcce01f88d5adf32e563b594b46412367ecee890b3c564bfd2b669.png)

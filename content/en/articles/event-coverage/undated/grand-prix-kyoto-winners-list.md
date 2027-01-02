@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-10-22 21:32:53+00'
   template: drupal
   sha256: 5762e359fb843483aa572671296a0bb7da062486c729390fe2150b8677e2735e
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><colgroup span="3"></colgroup><tbody><tr><td>Place</td>&#10;			<td>Player</td>&#10;			<td>Payout</td>&#10;		</tr><tr><td>1</td>&#10;			<td>Yoshikazu Ishii</td>&#10;			<td>$2,400.00</td>&#10;		</tr><tr><td>2</td>&#10;			<td>Hiroshi Watanabe</td>&#10;			<td>$1,700.00</td>&#10;		</tr><tr><td>3</td>&#10;			<td>Masami Ibamoto</td>&#10;			<td>$1,200.00</td>&#10;		</tr><tr><td>4</td>&#10;			<td>Tsuyoshi Fujita</td>&#10;			<td>$1,000.00</td>&#10;		</tr><tr><td>5</td>&#10;			<td>Tadayoshi Komiya</td>&#10;			<td>$800.00</td>&#10;		</tr><tr><td>6</td>&#10;			<td>Hirobumi Nakamura</td>&#10;			<td>$800.00</td>&#10;		</tr><tr><td>7</td>&#10;			<td>Hideaki Amano</td>&#10;			<td>$800.00</td>&#10;		</tr><tr><td>8</td>&#10;			<td>Eisaku Sueyoshi</td>&#10;			<td>$800.00</td>&#10;		</tr><tr><td>9</td>&#10;			<td>Ryuichi Arita</td>&#10;			<td>$500.00</td>&#10;		</tr><tr><td>10</td>&#10;			<td>Toshiki Tsukamoto</td>&#10;			<td>$500.00</td>&#10;		</tr><tr><td>11</td>&#10;			<td>Kenichi Fujita</td>&#10;			<td>$500.00</td>&#10;		</tr><tr><td>12</td>&#10;			<td>Satoshi Nakamura</td>&#10;			<td>$500.00</td>&#10;		</tr><tr><td>13</td>&#10;			<td>Kenji Matsui</td>&#10;			<td>$500.00</td>&#10;		</tr><tr><td>14</td>&#10;			<td>Goro Matsuo</td>&#10;			<td>$500.00</td>&#10;		</tr><tr><td>15</td>&#10;			<td>Rod Ho</td>&#10;			<td>$500.00</td>&#10;		</tr><tr><td>16</td>&#10;			<td>Kiyoaki Niimi</td>&#10;			<td>$500.00</td>&#10;		</tr></tbody></table>
 

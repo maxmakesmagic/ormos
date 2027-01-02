@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-10-06 17:29:37+00'
   template: drupal
   sha256: 6d7009772b5f3397925f452386586d89adaa037ed2b157efd521518d0d8f6233
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## It's Miller Time!
+
+Navy vet, Tetris competitor, student, and nicest-guy-in-Magic candidate Sean Miller defeats the reigning nice-guy champion (2) Reid Duke 2-1 to clinch Grand Prix Phoenix!
+
 [###### VIDEO COVERAGE
 
 Follow twitch.tv/magic for video coverage and archives of this event and many more!](http://www.twitch.tv/magic "http://www.twitch.tv/magic")

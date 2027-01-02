@@ -92,7 +92,7 @@ Welcome to Zombie Week. This week we'll be exploring the zombie. Mindless brain 
 
 ### They Won't Let It Die
 
-As I explained [last week](/en/articles/makingmagic/2003/02-24-bursting-with-flavor-2), I'm the flavor guy of the designers and developers. Also, I'm one of the more public faces in R&D. As such, years ago, I became the liaison between R&D and the various creature races. We don't talk about this much, but each of the creature types has a union to make sure that they're properly represented on cards.
+As I explained [last week](/en/articles/makingmagic/2003/02-24-bursting-with-flavor), I'm the flavor guy of the designers and developers. Also, I'm one of the more public faces in R&D. As such, years ago, I became the liaison between R&D and the various creature races. We don't talk about this much, but each of the creature types has a union to make sure that they're properly represented on cards.
 
 You have to understand that the unions don't necessarily care if they're presented in a negative light (although a few, like soldiers, throw a fit whenever you do), they just want to make sure that they're not misrepresented. Different races care about very different issues. The angels, for example, are constantly bugging me about what artist are being used. (They think Matt Wilson lives to do nothing but illustrate them.) The dwarves are sensitive about height jokes. And the merfolk? Don't get me started. I have a pile of letters I haven't even gotten to yet.
 

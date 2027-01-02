@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Dosimont Defeats All in Paris
+
+Playing Abzan Aggro, Amand Dosimont defeated all comers, including Antonio Del Moral León in the semifinals and Zan Syed in the finals, to claim the trophy of Grand Prix Paris 2015!
+
 ## GRAND PRIX PARIS 2015
 
 TOP 8 COVERAGE
@@ -1169,5 +1172,3 @@ The actual Grand Prix may not start until Saturday, but that doesn't mean people
 [FACT SHEET](https://web.archive.org/web/20150912050451/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2015-05-06-0) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20150912050451/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2015-05-06-0)
-
-show more articles

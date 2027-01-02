@@ -42,9 +42,10 @@ archive_source:
   captured_at: '2022-06-29 17:10:36+00'
   template: drupal
   sha256: 2981c721a2595c696cf020b9bf4d1e2841e70f726fed622011170fb8403ee358
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**Official Hashtag:** [#gppitt](http://twitter.com/hashtag/gppitt?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Pittsburgh is presented by [Pastimes](http://www.pastimes.net/) and takes place **February 10-12, 2017**. The format for the main event is **[Standard Constructed](https://web.archive.org/web/20220629171036/http://magic.wizards.com/en/content/standard-formats-magic-gathering)**.

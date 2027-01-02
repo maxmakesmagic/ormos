@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-09-02 21:35:04+00'
   template: drupal
   sha256: 2d0dfb938adc440fdfd5df7c7fa45df957d1b977725d1eb00a29f7f495d8c31e
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 [日本語の取材へ](/ja/articles/event-coverage/2006/04-07-tanii-monogatari-rule-hamamatsu)
 

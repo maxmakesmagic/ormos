@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Texas is Still a Red State!
+
+Austinite Kevin Mackie takes down the largest-ever Texas Grand Prix with Skred Red, keeping Texas *Magic*'s Mono-Red tradition alive!
+
 ## GRAND PRIX DALLAS/FORT WORTH 2016
 
 TOP 8 COVERAGE
@@ -1158,5 +1161,3 @@ Showing up to a Modern Grand Prix certainly requires some guts. There are always
 [FACT SHEET](https://web.archive.org/web/20220524001015/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-10-28) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20220524001015/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-10-28)
-
-show more articles

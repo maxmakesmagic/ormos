@@ -41,7 +41,16 @@ sources:
   captured_at: '2005-09-20 21:50:12+00'
   capture_id: 2255120
   wayback_url: https://web.archive.org/web/20050920215012id_/http://www.wizards.com/default.asp?x=sideboard/gpmil02/day1breakdown,,en
-source_selection: The catalog's primary source rendered.
+- document_id: 9s186nkm
+  url: http://www.wizards.com/magic/aconly.asp?x=sideboard/gpmil02/day1breakdown,0
+  page_key: wizards.com/magic/aconly.asp?x=sideboard/gpmil02/day1breakdown,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-11-30 11:27:12+00'
+  capture_id: 3468876
+  wayback_url: https://web.archive.org/web/20051130112712id_/http://www.wizards.com/magic/aconly.asp?x=sideboard/gpmil02/day1breakdown,0
+  sha256: 28d6afc5242a81d2bd368de89b9345e032b49327056c16773742db1e4fd09511
+source_selection: The Show Card Images page contains only a heading and byline. The matching page supplies the full content.
 archive_source:
   document_id: myj36chz
   capture_id: 856808

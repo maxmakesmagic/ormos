@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-07 01:44:54+00'
   template: drupal
   sha256: 275e8567f7bbf85a1682b48c3298f4109b3afee5f449b60a27f5d723f7f280db
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Gerrard and the Weatherlight crew brave the depths of Volrath's stronghold, battling the twisted creations of an evil mind. Will they rescue their imprisoned comrades in time? And what dark secrets will they discover about their enemies, their allies … and themselves?
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/0a/03/0a03e4991f39de11340889476e23b9bd39b25551fd33929289e47f5a03b3732b.png)

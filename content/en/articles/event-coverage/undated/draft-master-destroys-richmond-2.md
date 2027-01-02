@@ -50,7 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
 ![](https://i.ormos.uk/eb/20/eb20a6ff814fdff133943bf839f7835b19a32aca26dcdf9803afa65cab295d6d.jpg)*Head Judge Sheldon Menery hands the trophy to Rich Hoaen.*
 

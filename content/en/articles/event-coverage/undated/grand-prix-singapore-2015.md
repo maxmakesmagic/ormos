@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Masaaki’s Machines March to Victory in Singapore
+
+Hitomi Masaaki’s Robots rocked ‘em and socked ‘em as he piloted his Affinity deck through a diverse Modern metagame to become the Grand Prix Singapore Champion for 2015.
+
 ## GRAND PRIX SINGAPORE 2015
 
 TOP 8 COVERAGE
@@ -1450,5 +1453,3 @@ This isn't the first time the Grand Prix train has stopped at Singapore station.
 [FACT SHEET](https://web.archive.org/web/20150917051924/http://magic.wizards.com/en/events/coverage/gpsin15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20150917051924/http://magic.wizards.com/en/events/coverage/gpsin15/fact-sheet)
-
-show more articles

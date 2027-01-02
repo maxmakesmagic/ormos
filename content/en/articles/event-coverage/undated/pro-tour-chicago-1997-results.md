@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-08-08 07:51:14+00'
   template: drupal
   sha256: 912e4f7dd545a61557f66233b60d00d1d9f1a433dc767c561f2b8d2542d7d749
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ### Sweet Home Chicago
 

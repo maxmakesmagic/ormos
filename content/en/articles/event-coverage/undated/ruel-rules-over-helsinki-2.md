@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-12-08 01:46:32+00'
   template: drupal
   sha256: 98185c2b20a102ffdec0fee395536fb463a82c66e8464f3b58ec0e0695d01cf2
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Olivier Ruel is the 2004 Grand Prix Helsinki Champion!
 

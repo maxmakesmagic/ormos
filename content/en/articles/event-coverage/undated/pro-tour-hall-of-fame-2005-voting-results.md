@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-22 23:20:33+00'
   template: drupal
   sha256: 52db1393c0fa2cfb72071898a20690679c659d2ba7432fadb3adddb121938671
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2005 Selection Committee Voting Results
 

@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2022-05-24 22:43:02+00'
   template: drupal
   sha256: 7e06e987f2265e1e5a4204cf9b1a455b3db3d3020a7d8b6db88803ced1115581
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 French Nationals Coverage
 

@@ -49,8 +49,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Vuillot Goes Ballistic in Utrecht
+
+Samuel Vuillot took the trophy at Grand Prix Utrecht, using a transformational planeswalker plan in a Mardu Ballista mirror to defeat Fabrizio Campanino in the finals!
+
 ## GRAND PRIX UTRECHT 2017
 
 TOP 8 COVERAGE
@@ -1112,5 +1115,3 @@ Yesterday, Grand Prix Utrecht competitors had one last chance to earn two byes f
 [FACT SHEET](https://web.archive.org/web/20211114085002/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-02-19) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20211114085002/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-02-19)
-
-show more articles

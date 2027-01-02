@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-11-09 08:48:50+00'
   template: drupal
   sha256: a9778c20fc569bf8f1a105e86ea3b89fce06786ca1d73efcd4bea8784fc745d9
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Ward Takes the Title in Toronto!
+
+Dan Ward’s Bogles topple the Top 8!
+
 [###### LIVE VIDEO COVERAGE
 
 Follow live streaming video coverage of the Grand Prix on twitch.tv/magic!](http://www.twitch.tv/magic "http://www.twitch.tv/magic")

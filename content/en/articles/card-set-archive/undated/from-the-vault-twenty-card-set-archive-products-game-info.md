@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-15 10:33:39+00'
   template: drupal
   sha256: ebba43c9c3da4b1aacd38b7db8fae455e58910f9a77a54a5de15f4230c8fa8f8
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Created for the twentieth anniversary of Magic: The Gathering, this special twenty-card set draws on the power of some of the most influential cards in Magic history. Each was a key part of a premier tournament-winning deck from each of the past twenty years. Learn their secrets, harness their strengths, and use them to boost your own ultimate deck.
+
 ## FROM THE VAULT: TWENTY PRODUCT INFORMATION
 
 ![](https://i.ormos.uk/bf/20/bf204c11899d03293ad7e60ef502372966c34e6aae864d4af68b452d9f1569fe.png)

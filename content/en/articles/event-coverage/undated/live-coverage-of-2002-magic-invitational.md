@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-02-07 18:28:27+00'
   template: drupal
   sha256: ec0a3f415aec7ad3d3f139d4d5ff79a94914e4f3cb7d1c05408c0e5b8514ca2f
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 [](https://web.archive.org/web/20210207182827/http://archive.wizards.com/default.asp?x=magic/magiconline/downloadlinks)**Jens Thoren has defaeted Tomi Walamies for the championship of the 2002 Magic Invitational!** And you can watch the replay at home!
 

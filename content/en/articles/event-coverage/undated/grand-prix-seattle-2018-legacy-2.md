@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2018-04-06 20:50:45+00'
   template: drupal
   sha256: fae83b4cc607da004df8ed9823d6c9100c042f7233803b4aa31179d03325cbb2
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Over 1600 players have set their sights on the Legacy Grand Prix trophy in foggy Seattle.
+
 [###### LIVE VIDEO COVERAGE
 
 Follow live streaming video coverage of the Grand Prix on twitch.tv/magic!](https://www.twitch.tv/magic "")

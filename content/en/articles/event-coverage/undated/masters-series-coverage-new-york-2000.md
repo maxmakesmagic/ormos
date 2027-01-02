@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2017-07-21 05:21:07+00'
   template: drupal
   sha256: b7d5d10573754c1eb29e2eb63d861e76cde579115817b2f2c420291551b4b56b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Masters Series Coverage: New York 2000
 

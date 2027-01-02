@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2016-07-19 05:03:29+00'
   template: drupal
   sha256: 0da1c112f80978ca3366c8d87749c3b33c7d980694d90eed357bb85edf1b4c0b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Centered around the Cabal's Dementia Summoners, Torment introduces new Madness and Nightmare mechanics designed to drive your opponents utterly insane. Wield such dark power as the Faceless Butcher and Sengir Vampire in this blackest of black sets.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/f1/73/f1736be45037d15383729570de9c0c5d1b10b5fd18b64dc5d85e90cf9d7b7cbb.png)

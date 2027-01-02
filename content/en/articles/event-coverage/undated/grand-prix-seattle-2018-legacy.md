@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-06-27 16:24:00+00'
   template: drupal
   sha256: 6d93cac4b66f4daa672f46228dfd1808de79f975b76480d721cb2be26c8ce2f0
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Hometown Hero Daniel Duterte Takes the Legacy Trophy
+
+In two games, Seattle player Daniel Duterte defeated pro player Jeremy Dezani to claim the first trophy of GP Seattle.
+
 [###### LIVE VIDEO COVERAGE
 
 Follow live streaming video coverage of the Grand Prix on twitch.tv/magic!](https://www.twitch.tv/magic "https://www.twitch.tv/magic")

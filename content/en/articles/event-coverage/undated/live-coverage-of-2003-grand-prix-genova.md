@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-04-14 14:21:04+00'
   template: drupal
   sha256: 5420b8e9e88c8f287fbe54a58759a08cbeeafd4f8ff474c1d9058cf2cdfb3afd
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 It was a tricky last game but Blech seemed in control the whole way. He survived a gruelling weekend, put an end to Stefano Fiore's rampage and smiled all the way through the finals. From one game down against Jan Doise to the final handshake.
 

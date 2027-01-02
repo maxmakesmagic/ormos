@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-07-16 11:07:41+00'
   template: drupal
   sha256: c89680e7f2088d82702d0de40a141d7e04c71ab380e107104ea93f1d3bfac956
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Shadows over Innistrad
 

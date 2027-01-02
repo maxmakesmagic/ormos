@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-08 11:02:29+00'
   template: drupal
   sha256: e306fb364498216dc1ea653ed62386e84d4d0c884bfc3cc524c6c01a9afe023b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Travel back in time to a war-torn Tarkir where five clans clash with the mighty dragons of the past. The choices made now will decide the fate of Tarkir.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/1b/75/1b75080041beed03473d5bffb7f4af7998e175d25c671733759202027dd8410c.png)

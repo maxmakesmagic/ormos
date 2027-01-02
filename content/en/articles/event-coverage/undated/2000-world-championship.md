@@ -43,7 +43,6 @@ render_recovery:
   - Jon Finkel Wins!
   - Team Results
   occurrences: 2
-- code: broad_content_selector
 ---
 <table><tbody><tr><td><a href="https://web.archive.org/web/20170903190550/http://archive.wizards.com/magic"><img alt="" src="https://i.ormos.uk/8a/2b/8a2bce3e9c4e6f5fe339c5b546be02a8fd61630c7503be6bd32ca2a7daea0f1c.jpg"></a></td>&#10;			<td><a href="https://www.yahoo.com/"><img alt="" src="https://i.ormos.uk/94/4b/944b97f6a5b1eeb7539b51a0c77d997060e23691da646acc646eaafbf0a4d678.jpg"></a></td>&#10;			<td><a href="http://games.yahoo.com/"><img alt="" src="https://i.ormos.uk/0f/9d/0f9d9dba32caf369368776eeb62602858e214155da05b737aff6411c8ae707d5.gif"></a></td>&#10;		</tr></tbody></table>
 

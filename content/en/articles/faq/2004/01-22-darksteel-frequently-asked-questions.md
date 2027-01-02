@@ -182,19 +182,19 @@ In addition to cards with affinity for artifacts, the *Darksteel* set includes a
  Affinity for Swamps (*This spell costs ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif) less to play for each Swamp you control.*)  
  Fear
 
-See the [Mirrodin FAQ](/en/articles/faq/2003/09-23-mirrodin-frequently-asked-questions-2) for information about the affinity ability.
+See the [Mirrodin FAQ](/en/articles/faq/2003/09-23-mirrodin-frequently-asked-questions) for information about the affinity ability.
 
 * * *
 
 ### Entwine
 
-See the [Mirrodin FAQ](/en/articles/faq/2003/09-23-mirrodin-frequently-asked-questions-2) for information about the entwine ability.
+See the [Mirrodin FAQ](/en/articles/faq/2003/09-23-mirrodin-frequently-asked-questions) for information about the entwine ability.
 
 * * *
 
 ### Equipment
 
-See the [Mirrodin FAQ](/en/articles/faq/2003/09-23-mirrodin-frequently-asked-questions-2) for information about Equipment and the equip ability.
+See the [Mirrodin FAQ](/en/articles/faq/2003/09-23-mirrodin-frequently-asked-questions) for information about Equipment and the equip ability.
 
 * * *
 

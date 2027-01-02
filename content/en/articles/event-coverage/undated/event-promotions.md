@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-02-02 17:39:42+00'
   template: drupal
   sha256: 0dc44e6c55827c6f1b0c5b75180e397e3dfccc0289c7442edb0cfd0362d2a5d1
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Here's the breakdown for *Zendikar Rising*:
 

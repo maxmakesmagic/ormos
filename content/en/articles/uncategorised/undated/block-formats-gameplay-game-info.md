@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-20 05:50:01+00'
   template: drupal
   sha256: c541f8309af21e13b3a4d4376555a942bf4454f8b0ce7445efa8bd20a235a318
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Block play requires a Constructed deck, which must contain a minimum of sixty cards. All cards in your deck must be from a single block of *Magic* releases. So if you’re playing a Theros block format game, all of your cards must come from Theros block. There is no maximum deck size. However, you must be able to shuffle your deck with no assistance. If you want to use a sideboard, too, it must have fifteen or fewer cards.
 

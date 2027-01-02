@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2021-10-21 18:11:58+00'
   template: drupal
   sha256: d8057400b09515a3197cb93718c5f7e967345f0daf2007821aeba5cc3db48f38
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## GRAND PRIX ORLANDO 2017
+
+**Official hashtag:** [#gporlando](http://twitter.com/hashtag/gporlando?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Orlando is presented by Star City Games and takes place place **March 24-26, 2017**. The format for the main event is**[*Kaladesh/Aether Revolt* Limited](https://web.archive.org/web/20211021181158/http://magic.wizards.com/en/game-info/gameplay/formats/sealed-deck)**.

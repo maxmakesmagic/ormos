@@ -30,8 +30,7 @@ archive_source:
   captured_at: '2022-05-21 13:08:45+00'
   template: drupal
   sha256: 59fa128004873165d008945a72e0f5a9adb7d748d17c2344cc81d169516a009c
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="autumn_burchetts_4-color_energy">
 <h2>Autumn Burchett's 4-Color Energy</h2>

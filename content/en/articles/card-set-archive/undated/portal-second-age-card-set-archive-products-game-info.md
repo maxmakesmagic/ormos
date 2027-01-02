@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-06-15 11:30:46+00'
   template: drupal
   sha256: 89191f7a905d5afd38595e0628341c38975fa0ee351a401f3770d1839bdfbae9
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Portal Second Age is the second of the game’s introductory-level sets, specifically created for new players. Later, Wizards began publishing these beginner-level packs as “Starter” sets.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/f2/da/f2da4c35a180aae260e57c8bc61b40649a57d67c1dc203960143f92b7d8c8a77.png)

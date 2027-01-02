@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-05-29 03:40:48+00'
   template: drupal
   sha256: 25791221ad2149cecb3292f6077b3b13d97980d6d994ff052bc3330877739927
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Freeman's Freebooters Take London
+
+Mexico's Marcelino Freeman placed first of 1,979 in *Rivals of Ixalan* Limited, using Pirates to outmaneuver (21) Steve Rubin's Raptors in the finals!
+
 [###### LIVE VIDEO COVERAGE
 
 Follow live streaming video coverage of the Grand Prix on twitch.tv/magic!](https://www.twitch.tv/magic "https://www.twitch.tv/magic")

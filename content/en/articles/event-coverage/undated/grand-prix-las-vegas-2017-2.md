@@ -47,8 +47,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Legacy Day 2 Begins!
+
+712 players have returned to the Las Vegas Convention Center for Day 2 of the Legacy Grand Prix, ready to fight for a spot in the Top 8 and for the first trophy of Grand Prix Vegas 2017.
+
 ![](https://i.ormos.uk/a5/c3/a5c3e9ed3fd37c115caebb04242335c81883b3b1bf9bf2c4078490349d95dd4d.png)
 
 [WATCH LIVE ON TWITCH!](http://www.twitch.tv/magic) 
@@ -200,5 +203,3 @@ Wednesday brought a preview of the fierce competition and wild variety to come i
 [Fact Sheet](https://web.archive.org/web/20170616223546/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-05-26) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20170616223546/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-05-26)
-
-show more articles

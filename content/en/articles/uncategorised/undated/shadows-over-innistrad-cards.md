@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2016-07-16 01:14:17+00'
   template: drupal
   sha256: e1b0f364fa52280772dc0353f9e379abec93d6b3b1f1cf1f7c1e225b655233a5
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Unravel the Madness
+
+Investigate the mystery. Uncover the clues. *Shadows over Innistrad* is now available at your local store!
+
  
 
 [WHITE](#) | [BLUE](#) | [BLACK](#) | [RED](#) | [GREEN](#)  

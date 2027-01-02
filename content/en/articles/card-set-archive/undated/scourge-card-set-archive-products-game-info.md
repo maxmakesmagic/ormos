@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 04:42:57+00'
   template: drupal
   sha256: 76c1ce227339454df342fa640f53040fc4dba8ae4765928f3d95f5ed820b6855
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Ancient, unseen forces have fused two immensely powerful archenemies into one: Karona, avatar of war. That’s why everything is on a grander scale in Scourge, with some of the biggest, jaw-dropping Creatures ever featured in one set.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/d7/f0/d7f001582ee04bc4bb843de2bccb80c37a0fc74d11e85148b2feea2230db79b2.png)

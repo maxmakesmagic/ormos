@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-09 20:46:31+00'
   template: drupal
   sha256: 26a19e87df07072fe08f48891b491b727f37c6759b92c1388fbead763a39a9f0
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+All powerful. All famous. All incredibly rare. These fifteen battle-tested artifacts are some of the mightiest weapons of the Planeswalkers, gathered from across the game’s history.
+
 ## PRODUCT INFORMATION
 
 ![](https://i.ormos.uk/76/9d/769d8cb0f968778001eda9ad485e35aca695c9bee3184dc85b934ca03e05ff34.png)

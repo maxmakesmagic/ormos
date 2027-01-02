@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-09-04 13:21:20+00'
   template: drupal
   sha256: 76c16255cc633a48c63282ae777e5efd2e8d1dcefd7342eb5b13b93340eb114e
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Magic Online Limited Events
 

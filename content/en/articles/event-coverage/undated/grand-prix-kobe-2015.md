@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Morofuji Burns Through Kobe
+
+Takuma Morofuji crushes 2571 other players in Kobe with his Atarka Red deck, claiming his first major victory since 2005.
+
 ## GRAND PRIX KOBE 2015
 
 TOP 8 COVERAGE
@@ -1261,5 +1264,3 @@ On Friday, many players played for byes for Grand Prix Kobe 2015. Fourteen Stand
 [Fact Sheet](https://web.archive.org/web/20160507111441/http://magic.wizards.com/en/events/coverage/gpkob15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20160507111441/http://magic.wizards.com/en/events/coverage/gpkob15/fact-sheet)
-
-show more articles

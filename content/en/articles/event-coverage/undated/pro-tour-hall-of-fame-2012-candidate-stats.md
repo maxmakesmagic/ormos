@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-23 00:18:47+00'
   template: drupal
   sha256: 38d8b580de4348d24ef3c9a7623df302960b343296fc34a2893ddb579fa37297
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2012 CANDIDATE STATS
 

@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2021-12-08 05:59:48+00'
   template: drupal
   sha256: 60d5ba413e435153e00aee4134fee07326f8507d4f5307a99f03883a497a4d36
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ![](https://i.ormos.uk/64/3e/643ed9a0df9cf029c9f9a88504538b2893a4c6ba03d295ab94eef7fe6227935e.jpg)**Mike Turian is the Grand Prix Columbus Champion!**
 

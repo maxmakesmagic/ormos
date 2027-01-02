@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-01-29 05:03:27+00'
   template: drupal
   sha256: a21816340525d8dd60174a501cf068e8e71885b4fb9f43c1f39055460a6ba14a
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Huey Goes Back-to-Back in Kyoto!
+
+In two consecutive Grands Prix, here and in Cleveland, Hall of Famer William Jensen skyrocketed himself to near Platinum status, netting two trophies in the process. He defeated Atsuki Kihara 2-0 in the finals of Kyoto in a stacked Top 8.
+
 [###### LIVE VIDEO COVERAGE
 
 Follow twitch.tv/magic for video coverage and archives of this event and many more!](https://www.twitch.tv/magic "https://www.twitch.tv/magic")

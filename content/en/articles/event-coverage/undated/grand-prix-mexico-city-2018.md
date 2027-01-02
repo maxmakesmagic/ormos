@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-10-05 22:23:33+00'
   template: drupal
   sha256: 2bbaf78b3ac8fc17be029038180213be28299325904a1995f3cc82c055bb8908
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Jacobson Massdrops the Competition
+
+Without dropping a game in the Top 8 here in Mexico City, Mark Jacobson launched a Disinformation Campaign against his opponents, and defeated Steve Rubin, Francisco Sifuentes, then Logan Nettles in the finals to become Grand Prix Champion!
+
 [The hashtag for Grand Prix Mexico City is #GPMex. Join the conversation.](https://twitter.com/search "https://twitter.com/search?q=%23GPMex&src=typd")
 
  

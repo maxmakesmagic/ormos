@@ -51,8 +51,11 @@ render_recovery:
   element: svg
   reason: The preview omitted the inline SVG graphic.
   occurrences: 18
-- code: broad_content_selector
 ---
+## Braham Thomas is the Steel City Champion
+
+A kicked Fight with Fire secures Braham Thomas, on Mono-Red Aggro, his first GP win!
+
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-placeholder-16x9.png)
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-placeholder-16x9.png)

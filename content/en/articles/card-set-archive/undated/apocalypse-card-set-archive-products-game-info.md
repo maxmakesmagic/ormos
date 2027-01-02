@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 04:42:48+00'
   template: drupal
   sha256: ad1bc102252f4083461ef16876f1e2fd0fb9640df64e19d3df1bba88d2b40613
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Enemy colors are banding together like never before. All creatures show signs of the Apocalypse, as new magical abilities threaten to unleash multicolored mayhem. If you’re wise and learn how to wield their fury, their cataclysmic power could be your own.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/be/06/be06f1e48b728581d6dbd63a9a406afe035b22469085ac62866af64111619477.png)

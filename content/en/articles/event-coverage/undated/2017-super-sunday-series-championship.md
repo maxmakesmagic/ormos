@@ -49,8 +49,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Shin’ya Saito, Sunday Champ!
+
+Shin’ya Saito conquered three different formats to become the Super Sunday Series champion, winning $6,000 and the title!
+
 ## 2017 Super Sunday Series Championship
 
 Top 8 Coverage
@@ -837,5 +840,3 @@ For those that were unable to make it through to Day Two of 2016's Grand Prix, p
 [Fact Sheet](https://web.archive.org/web/20170817193512/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-01-03) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20170817193512/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-01-03)
-
-show more articles

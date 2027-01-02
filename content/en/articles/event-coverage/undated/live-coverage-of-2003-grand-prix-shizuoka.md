@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-08-03 15:23:14+00'
   template: drupal
   sha256: 2ca9d832db53d6b34a3d3d3fa27e141d3f3b623f1d1da2c676df4794b1e79e9d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 After falling short of victory in Yokohama earlier this year, Kazuki Katou hoisted the trophy that eluded him then. His card advantage fueled victory over amateur Satoshi Harada owed as much to his Mask of Memory as his opponent's clumsy draws but he will take victory however it comes to him. Nobody was feeling bad for Satoshi Harada though. As the highest finishing amateur player his total payday was $3,200 when you include both prizes--Kazuki *only* won $2,400 for his efforts.
 

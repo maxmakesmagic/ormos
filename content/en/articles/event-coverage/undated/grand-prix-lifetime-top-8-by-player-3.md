@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-09-26 04:00:15+00'
   template: drupal
   sha256: 2043aa9ec841c235bce69f792594c0ac1701b653aaed9c88c6b26781bebb9b62
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Grand Prix Lifetime Top 8s By Player
 

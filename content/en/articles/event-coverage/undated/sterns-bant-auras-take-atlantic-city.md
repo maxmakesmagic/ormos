@@ -42,7 +42,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 18
-- code: broad_content_selector
 ---
 ## Grand Prix Atlantic City 2013
 

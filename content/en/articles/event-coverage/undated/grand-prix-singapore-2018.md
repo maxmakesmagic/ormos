@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2022-10-14 05:48:23+00'
   template: drupal
   sha256: 8ad65bbbce847c2ee828a34bb12a96640ff42e4a5ca0cea47d4388b8fbd30db4
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Ichikawa Charts A Course To Victory!
+
+Hearty congrats to Yuuki Ichikawa for winning Grand Prix Singapore 2018 - his fourth title - with White-Blue God-Pharaoh Gifts!
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX SINGAPORE IS #GPSING. JOIN THE CONVERSATION.](https://twitter.com/search "https://twitter.com/search?q=%23GPSing&src=typd")

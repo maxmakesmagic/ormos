@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Professor Brown Teaches History
+
+Abilene, Texas's Robert Brown—a professor by day—tried his hand at a Grand Prix, and is now 1-for-1 as he defeated Will Craddock 2-0 in the Finals with his Red-White Aggro deck headlined by History of Benalia.
+
 ## Pairings, Results, and Standings
 
 [FINAL STANDINGS](/en/events/2018/gpdfw18/final-standings)

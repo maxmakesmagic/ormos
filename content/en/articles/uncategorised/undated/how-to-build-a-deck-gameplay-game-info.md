@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-22 05:02:54+00'
   template: drupal
   sha256: a10110cc2ecd055e601d4ea62a8e364b561080d26c892dd2193a38621e5a029a
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## HOW TO BUILD A DECK
 

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-09-06 15:32:38+00'
   template: drupal
   sha256: a14c3d11e259e4cd85d67fdfaacbe154912c3df7204e3ad04aa78b2d566defca
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Pro Tour Hour of Devastation PPTQ Locations
 

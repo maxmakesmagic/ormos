@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 04:50:34+00'
   template: drupal
   sha256: ab5a0a128d0639ef9198f9711b2fd0fd0218c4b53443e51dc2780d116f03c16c
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/2a/e2/2ae21872296343c6ec68a20f013e65f07120935348fd843169aecb8976d4df88.jpg"></td>&#10;			<td>&#10;			<h2>2000 Super Series Championship Coverage</h2>&#10;			</td>&#10;		</tr></tbody></table>
 

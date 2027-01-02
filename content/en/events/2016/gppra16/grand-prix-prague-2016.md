@@ -52,9 +52,13 @@ archive_source:
   captured_at: '2021-11-27 09:38:58+00'
   template: drupal
   sha256: 970238c05201ef67e48696bfac15dd97f78ec308396ff8e6b7f13284a8bddee1
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**June 10 - 12 , 2016**\
+[Presented by TournamentCenter.EU](http://www.tournamentcenter.eu)
+
+**Official hashtag:** [#gpprague](http://twitter.com/hashtag/gpprague?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Prague takes place **June 10-12, 2016**. The format for the main event is[**Legacy Constructed**](https://web.archive.org/web/20211127093858/http://magic.wizards.com/en/gameinfo/gameplay/formats/legacy). The Grand Prix takes place at:
@@ -190,5 +194,3 @@ Some of the hottest and most famous artists in Magic will be joining us at Grand
 **Tournament Organizer:** [TournamentCenter.EU](http://tournamentcenter.eu/)  
 **Email:** <a href="mailto:" data-archived-email="info@tournamentcenter.eu">info@tournamentcenter.eu</a>​\
 **Phone:** +32 5339 8883
-
- 

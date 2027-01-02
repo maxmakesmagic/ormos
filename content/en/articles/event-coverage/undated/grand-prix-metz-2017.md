@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-05-29 03:25:00+00'
   template: drupal
   sha256: 5b28dd868f0b8a5c974c4af6788aabdf41a6d60edce76cc9758486acfcd0af31
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Hugony Dreamstealer in Metz
+
+Martin Jůza had lost the finals of two Limited GPs during the current block's run already. Finding himself on the receiving end of Dreamstealer, he lost yet again, this time to Francesco Hugony, champion of Grand Prix Metz 2017!
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX METZ IS #GPMETZ. JOIN THE CONVERSATION.](https://twitter.com/search "https://twitter.com/search?q=%23gpmetz&src=typd")

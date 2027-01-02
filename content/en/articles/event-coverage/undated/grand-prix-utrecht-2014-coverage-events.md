@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## POLAK-ROTTMANN CROWNED MASTER OF WAVES IN UTRECHT
+
+At Grand Prix Utrecht, Oliver Polak-Rottmann was crowned champion, and the Standard format saw a remarkable comeback by Mono-Blue Devotion—three made the Top 8 and two the finals.
+
 ## GRAND PRIX UTRECHT 2014
 
 TOP 8 COVERAGE
@@ -1322,5 +1325,3 @@ Filip Burburan is an artist from Croatia, mostly known for creating rich fairy-t
 [by Tobi Henke](/en/events/2014/gputr14/grand-prix-trial-winners)
 
 As usual, the Grand Prix weekend started one day before the actual Grand Prix. On Friday, players were able to take part in a number of side events, all fun, some serious. Among the more serious were the last-chance Grand Prix Trials, offering people their final chan...
-
-show more articles

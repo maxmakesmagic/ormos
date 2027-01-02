@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## SKARREN USURPS DUKE IN PHILADELPHIA
+
+Frank Skarren, long regarded as a limited specialist, lived up to his billing on the way to his second Grand Prix title after beating the number 2 ranked player Reid Duke in the finals.
+
 ## GRAND PRIX PHILADELPHIA 2014
 
 TOP 8 COVERAGE
@@ -1037,5 +1040,3 @@ First-seed Christian Calcano is a well-known veteran of the Grand Prix and Pro T
 [by Wizards of the Coast](/en/articles/uncategorised/2014/04-13-top-8-profiles)
 
 William Jensen Age: 31 Hometown: Las Vegas, Nevada Occupation: Pro Magic Player and content provider for Channelfireball.com break> Previous Magic Accomplishments: Inducted into the Magic Hall of Fame, 2013 Record on: Day 1: 7-2 Draft 1: 3-0 Draft 2: ...
-
-show more articles

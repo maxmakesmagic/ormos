@@ -50,7 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
 ## GRAND PRIX MILAN 2015
 
@@ -1336,5 +1335,3 @@ A public transport strike in Italy for December 12, 2014, has been announced, wh
 [FACT SHEET](https://web.archive.org/web/20150906111026/http://magic.wizards.com/en/events/coverage/gpmil15/fact-sheet-2014-12-11) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20150906111026/http://magic.wizards.com/en/events/coverage/gpmil15/fact-sheet-2014-12-11)
-
-show more articles

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-12-01 00:08:16+00'
   template: drupal
   sha256: e3061482874a5a3ce2b3f536970af78e1d5ac2f464de9fcd8fe9fddf2af567cb
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Individual Invitations
 

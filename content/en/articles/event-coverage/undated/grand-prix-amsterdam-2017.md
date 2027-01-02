@@ -57,8 +57,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Blohon Best in Amsterdam
+
+In a Top 8 with four B/G decks, Lukas Blohon’s Delirium/Constrictor variant took the trophy at Grand Prix Amsterdam 2017, using a Nissa ultimate in the finals!
+
 ## Grand Prix Amsterdam 2017
 
 Day 2 Coverage
@@ -1049,5 +1052,3 @@ Yesterday, Grand Prix Amsterdam competitors had one last chance to earn two byes
 [Fact Sheet](https://web.archive.org/web/20210502172427/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-05-18-1) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20210502172427/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-05-18-1)
-
-show more articles

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2018-08-17 11:22:20+00'
   template: drupal
   sha256: 4c5406e8167adca2e9223ea39ac2d8a167782f1f99f615b1e34bb3c853fd48bd
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 [###### LIVE VIDEO COVERAGE
 

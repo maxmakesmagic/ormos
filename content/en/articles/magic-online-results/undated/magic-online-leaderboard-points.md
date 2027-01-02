@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2019-03-05 13:07:24+00'
   template: drupal
   sha256: 39481b55f16456ea54d6ed40e9b51d156817a04797913e1b9d6b571288d6be1b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Magic Online Leaderboard Points
 

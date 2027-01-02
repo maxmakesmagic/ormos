@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-10-22 21:29:59+00'
   template: drupal
   sha256: 6746481cffcc8e6ea5496f5e8d2cc96743c3b9c28a8f0412221b6c418866f6f5
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ![](https://i.ormos.uk/04/2b/042b8f68828d1006c207518e7ae7758ca5ea979c5293483d7bc87345af5705ba.jpg) 2,400 US dollars. 1,352 registered opponents. 31 hours of regulation play. 6 pro points. 5 hours of sleep. 2 days. 1 undeniable champion. This weekend Kai Budde showed the talent that has put him at the top of the list of money earners in Pro Magic history. Finishing in 27th place yesterday, he annihilated all that would stand in his way and claimed the title of tournament Champion for himself.
 

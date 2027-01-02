@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 04:46:19+00'
   template: drupal
   sha256: a60520d5a82a14414601f60a3b55da49c41fcc9622225b54f242679a36f38cba
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+The metal plane of Mirrodin shines under the light of five suns. But it’s now tarnished by the deadly scourge known as Phyrexia, and dark conflict is brewing. Which side will you command?
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/33/4c/334c4ec2e7469c3db6cdccc7a61fad303122dde0d6e740c9ea8e102d45c5aaad.png)

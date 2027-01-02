@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 05:04:19+00'
   template: drupal
   sha256: 542e94af2318c0334d0ac4342c37635069ebff09aeaf5aa0f101e40c6a6e250c
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 Grand Prix Denver Coverage
 

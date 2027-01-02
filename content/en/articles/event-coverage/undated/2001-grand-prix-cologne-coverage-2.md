@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 04:24:26+00'
   template: drupal
   sha256: 5df40a2976f0442bf03c72a62d156b145941539a2191d3c487f4882da61851ac
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 Grand Prix Cologne Coverage
 

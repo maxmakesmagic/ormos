@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-09-30 19:28:39+00'
   template: drupal
   sha256: 4c7410f1b2c1763e85574363d539d46aa435724ac7641d0889692765a35a11af
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ![](https://i.ormos.uk/92/9f/929f6032bd724e57c2d75b47355a29a77155aab9f564364d3f5ad52f34fcde7e.jpg) The two long days of Grand Prix Krakow are over, and the trophy will cross the Atlantic! For the first time since Bob Maher in Copenhagen 2002, a North American player has taken a European GP trophy. Paul Cheon had made the trip to Krakow with his friend, teammate and playtesting partner Luis Scott-Vargas. Both needed nine points to reach level 6, and Paul Cheon has taken a gigantic leap, cashing in on 8 points here in Krakow. Cheon bested Amiel Tenenbaum from France in the finals, who had been playing on single elimination mode for nine rounds. Amiel showed determination and skill, and his finals appearance was well earned.
 

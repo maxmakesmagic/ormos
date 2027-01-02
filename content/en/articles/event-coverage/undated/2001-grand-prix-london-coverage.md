@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-19 03:35:04+00'
   template: drupal
   sha256: 7cc5981b326113758242bc81e4f47e44e48dfb0d5a559d0a0361ea82808ecd40
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/fd/df/fddfee672c07d16fbb35b69d1c892b2453f3a711d8f9fb6f318517601453edca.gif"></td>&#10;			<td>&#10;			<h2>2001 Grand Prix London Coverage</h2>&#10;			</td>&#10;			<td><img alt="" src="https://i.ormos.uk/99/f5/99f57407e9567024260f678c04df6bfa406fa153f1c68e1be1ed35ffc451f3cd.jpg"></td>&#10;		</tr></tbody></table>
 

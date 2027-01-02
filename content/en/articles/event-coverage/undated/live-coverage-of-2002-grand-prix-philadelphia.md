@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-10-28 00:01:20+00'
   template: drupal
   sha256: 0c77a4f7fc06bc8ba7943934d3c2bdf7e6f94261858591dc2f56be16deb30dca
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Jeff Cunningham is the Champion of Grand Prix Philadelphia! Using his green/black Beast and Zombies deck, he dispatched surprise finalist Shaun Doran in three close games.
 

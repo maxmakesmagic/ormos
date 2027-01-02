@@ -49,8 +49,9 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: broad_content_selector
 ---
+Vicious, territorial, and able to share abilities, this all-foil deck features sixty of the greatest Sliver cards throughout Magic history—including several never before released in foil!
+
 ## PRODUCT INFORMATION
 
 ![](https://i.ormos.uk/61/74/6174c4167cf3c4fad94ee953c6c06ef6ef5845c3894a224abf543f96f43a7dc4.png)

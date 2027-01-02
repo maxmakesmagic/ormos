@@ -41,9 +41,12 @@ archive_source:
   captured_at: '2016-07-18 09:45:31+00'
   template: drupal
   sha256: def8129964af8deb82d1c183440d0b3f7f47e0af87895fe585e63d682c3a571a
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## MAGIC 2012 CORE SET
+
+At the center of Magic: The Gathering is the Core Set, but even at its core, the game is always evolving. The 2012 Core Set introduces new Planeswalker cards for the first time in a core set and highlights creatures with the Bloodthirst ability.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/9a/ed/9aed272f5ecf59d9356034810dbf9b04f35f50658718a2b8f2404acc28eac037.png)

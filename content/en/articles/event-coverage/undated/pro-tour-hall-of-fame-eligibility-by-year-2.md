@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-05-12 22:30:06+00'
   template: drupal
   sha256: e8562362429ff580a7d3bdef0d52c494a9401a2521b2cd52ef95e614a6e41dbd
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## ELIGIBILITY BY YEAR
 

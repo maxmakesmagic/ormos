@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2022-09-20 02:28:06+00'
   template: drupal
   sha256: e844deba1faf8479f10c6db152d1b9e91e4cbf1bfa1292962039842c95216c8d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**August 5-7, 2016**
+
+**Official hashtag:** [#PTEMN](https://twitter.com/hashtag/ptemn?src=hash)
+
 [![](https://i.ormos.uk/ae/05/ae05f8473cdcaeac1e09d95780e35040f81e353267ef80dd717f3c468253a82f.png)Discover Innistrad's Fate](https://web.archive.org/web/20220920022806/http://magic.wizards.com/home/eldritchmoon) 
 
 ## Overview

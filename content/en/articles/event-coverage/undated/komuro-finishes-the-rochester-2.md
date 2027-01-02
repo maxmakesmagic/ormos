@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2022-10-04 23:27:16+00'
   template: drupal
   sha256: a3d797bd4bb16f16baf6cd40054152e5da612956b386ec91be4761ae5694f36e
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 [日本語の取材へ](/ja/articles/event-coverage/2005/01-27-komuro-finishes-the-rochester)
 

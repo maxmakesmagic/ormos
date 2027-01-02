@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-08-15 19:24:21+00'
   template: drupal
   sha256: 4f173f6ad200b7e0e3f672797d59ccdd0d52e65da0827ff5eb70608e0c6762e8
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Cuneo gets Back to Basics in Richmond
+
+Andrew Cuneo goes back to his roots with Back to Basics in his Grand Prix win.
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX RICHMOND IS #GPRICHMOND. JOIN THE CONVERSATION.](https://twitter.com/search "https://twitter.com/search?q=%23GPRichmond&src=typd")

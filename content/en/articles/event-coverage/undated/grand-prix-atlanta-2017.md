@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-09-27 20:42:08+00'
   template: drupal
   sha256: b894e399df84c2e7b53de4a097d7fa6350b3a3d3659585627878a9c19889fe9d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Lloyd Approaches Perfection in Atlanta
+
+New Hampshire standout Alex Lloyd takes his tweaked Approach of Second Sun build all the way, defeating Hall of Famer Ben Stark in the finals.
+
 [###### VIDEO COVERAGE
 
 Follow twitch.tv/magic for video coverage and archives of this event and many more!](http://www.twitch.tv/magic "http://www.twitch.tv/magic")

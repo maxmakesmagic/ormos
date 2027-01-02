@@ -44,7 +44,6 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 supplemental_sources:
 - url: https://magic.wizards.com/en/story/shandalar-plane
   wayback_url: https://web.archive.org/web/20230130124337id_/https://magic.wizards.com/en/story/shandalar-plane
@@ -208,8 +207,6 @@ Liliana Vess returns to Shandalar to confront the sinister power of the Chain Ve
 [by Ken Troop](/en/articles/magic-story/2014/08-20-monster)
 
 Garruk Wildspeaker faces a question that could determine his fate: Is he a monster?
-
-show more articles
 
 
 <section id="other-planes">

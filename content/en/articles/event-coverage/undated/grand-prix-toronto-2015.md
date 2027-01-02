@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## SIOW IS TORONTO'S DEN PROTECTOR
+
+Hometown hero Lucas Siow finally broke his also-ran curse in his fourth Grand Prix Top 8, defeating fellow Torontonian Edgar Magalhaes in the finals.
+
 ## GRAND PRIX TORONTO 2015
 
 TOP 8 COVERAGE
@@ -1238,5 +1241,3 @@ The night before a Grand Prix there is always a flurry of activity. Players clam
 [FACT SHEET](https://web.archive.org/web/20150908015943/http://magic.wizards.com/en//events/coverage/gptor15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20150908015943/http://magic.wizards.com/en//events/coverage/gptor15/fact-sheet)
-
-show more articles

@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Carter cruises in Brewers Country
+
+Steve Carter knocked off Brandon Fischer in a close three games to win Grand Prix Milwaukee!
+
 ## GRAND PRIX MILWAUKEE 2016
 
 TOP 8 COVERAGE
@@ -1210,5 +1213,3 @@ It's time to get crackin', folks—pack-crackin' that is. We've been learning a 
 [FACT SHEET](https://web.archive.org/web/20170817192359/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-12-08) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20170817192359/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-12-08)
-
-show more articles

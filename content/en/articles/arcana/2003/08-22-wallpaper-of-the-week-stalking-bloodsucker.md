@@ -57,7 +57,16 @@ sources:
   captured_at: '2008-06-16 12:16:45+00'
   capture_id: 1881736
   wayback_url: https://web.archive.org/web/20080616121645id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/402
-source_selection: The catalog's primary source rendered.
+- document_id: ee06d7c0
+  url: http://www.wizards.com/magic/aconly.asp?x=mtgcom/arcana/402,0
+  page_key: wizards.com/magic/aconly.asp?x=mtgcom/arcana/402,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-12-04 06:18:41+00'
+  capture_id: 3468312
+  wayback_url: https://web.archive.org/web/20051204061841id_/http://www.wizards.com/magic/aconly.asp?x=mtgcom/arcana/402,0
+  sha256: ac52a38bf4b98eaa1d9fa5be37a1e85c294c8137456e94fb33c1ef5a5bcbf76f
+source_selection: The article supplies the text. The Show Card Images page supplies the card list in its original order.
 archive_source:
   document_id: ap5k5bmz
   capture_id: 752237
@@ -82,3 +91,14 @@ This week's offering is the *Odyssey* Vampire Stalking Bloodsucker by Greg Stapl
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img alt="Stalking Bloodsucker" src="https://i.ormos.uk/2a/e4/2ae4399fe244b20964c8fd8e3d27116267a35e77a9533e233f924f67172f052c.jpg">&#10;    </td>&#10;    <td>&#10;      <a href="https://i.ormos.uk/eb/e0/ebe0490ccce133e1eb931e60c283a976f01d7e1359a4b393e90c26f94b314dd7.jpg">1024x768</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/44/b6/44b66584a3881c861640b2a49102a470a9b04214f6bd240daca3069536581e22.jpg">800x600</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 [See other Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)
+
+<details class="reveal">
+<summary>Show card images</summary>
+
+<div class="archive-image-links">
+
+![Stalking Bloodsucker](https://i.ormos.uk/c1/c7/c1c7141f625aeb7546ec54888fad23f2b25a551bc06a97bb27f3e5d503bea914.jpg)
+
+</div>
+
+</details>

@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Cochran shoots the moon in Montreal
+
+Hunter Cochran’s blue-green Emerge deck broke through in Montreal, taking down a talented Top 8 to claim victory!
+
 ## GRAND PRIX MONTREAL 2016
 
 TOP 8 COVERAGE
@@ -1318,5 +1321,3 @@ There is so much going on this weekend it can be hard to keep track of it all. T
 [FACT SHEET](https://web.archive.org/web/20161127063619/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-07-08) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161127063619/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-07-08)
-
-show more articles

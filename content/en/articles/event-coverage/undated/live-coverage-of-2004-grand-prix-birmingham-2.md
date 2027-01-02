@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2021-11-28 20:27:40+00'
   template: drupal
   sha256: 96ac106a86cebd3dd0bb5679ccf12a0f26985c3aaea633e97831d0936f3ac1cf
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ![](https://i.ormos.uk/2b/b0/2bb00a913a24bdff98c1b96217899ee1796e7c6f87a654376e7a2cb22237e85d.jpg)**Stefan Jedlicka is the champion of Grand Prix Birmingham!**
 

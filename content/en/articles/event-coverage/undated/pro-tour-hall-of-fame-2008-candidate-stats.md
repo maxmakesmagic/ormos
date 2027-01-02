@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-28 02:03:13+00'
   template: drupal
   sha256: f001fc047d60b763ace71ba1fac3ceccb0cb044d09cdb8e51220402a4201cef4
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2008 CANDIDATE STATS
 

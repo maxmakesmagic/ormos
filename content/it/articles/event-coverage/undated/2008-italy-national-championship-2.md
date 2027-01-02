@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-09-30 04:29:39+00'
   template: drupal
   sha256: 874217f7c3b8ac5fd2c915f48facec16e034e15ec87e8d646e2f4aeb49699695
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ![](https://i.ormos.uk/88/71/887124099dd7e8b96b5eacf3085607c3027bf03ca03684bbe405ea3e5a2f85fd.jpg) All'undicesimo tentativo William Cavaglieri riesce a laurearsi Campione Italiano di Magic the Gathering. Grazie al mazzo di sua concezione, un rosso nero con Torrent of Souls,è riuscito a vincere in finale sulle fate di Filippo Kratter per 3 a 1. Complimenti ad entrambi che assieme a Alvise Gorghetto e a Samuele Estratti rappresenteranno l'Italia ai campionati del mondo che si terranno a Memphis a fine anno. Grazie a tutti voi per averci pazientemente letto in questi frenetici giorni di coverage. Chiudiamo le trasmissioni porgendovi i nostri saluti. Grazie da Bruno, PK, Sergio e Vitello.
 

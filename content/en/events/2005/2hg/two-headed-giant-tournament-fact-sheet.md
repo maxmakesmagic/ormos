@@ -41,7 +41,16 @@ sources:
   captured_at: '2006-07-27 13:33:24+00'
   capture_id: 1345079
   wayback_url: https://web.archive.org/web/20060727133324id_/http://wizards.com/default.asp?x=mtgcom/events/2hg&amp;tablesort=4
-source_selection: The catalog's primary source rendered.
+- document_id: na8z30fn
+  url: http://wizards.com/magic/aconly.asp?x=mtgcom/events/2hg,0
+  page_key: wizards.com/magic/aconly.asp?x=mtgcom/events/2hg,0
+  lang: en
+  template: classic_asp
+  captured_at: '2006-07-19 22:28:36+00'
+  capture_id: 3468553
+  wayback_url: https://web.archive.org/web/20060719222836id_/http://wizards.com/magic/aconly.asp?x=mtgcom/events/2hg,0
+  sha256: 2832f6f47a061dc3e8153dac06e8d326107e91a47e845b109eafd7e4fb8e12bf
+source_selection: The Show Card Images page contains only a heading and byline. The matching page supplies the full content.
 archive_source:
   document_id: c8fstetx
   capture_id: 808058

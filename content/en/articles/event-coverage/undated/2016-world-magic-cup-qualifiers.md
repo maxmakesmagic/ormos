@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2022-10-07 12:38:56+00'
   template: drupal
   sha256: 96460cdcbb59ba0e47c17ea3cbc74286253a6ebfa0621a457fcb0c9c9a133aa6
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+The 2016 World *Magic* Cup Qualifiers (WMCQs) take place June 18-19, July 9-10, and September 17-18 in up to 73 countries. Win a WMCQ, and earn a spot on your country’s team in the 2016 World *Magic* Cup!
+
 ## OVERVIEW
 
 Your path to the global *Magic* stage—and your chance to play alongside your fellow countrymen for fame, fortune, and national pride—starts here with the 2016 World Magic Cup Qualifiers!

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-13 04:15:31+00'
   template: drupal
   sha256: c32fc145690d34d1835bdd285eab4f32d53169fbaa90c48b26006307f1b357d6
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Wizards Account FAQ
 

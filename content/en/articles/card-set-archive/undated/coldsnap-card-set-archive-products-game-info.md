@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-18 09:42:25+00'
   template: drupal
   sha256: e2f435e55e40a06379df94ff5195e67ac068ab6e60c53147c7a3f83eb2df2cc7
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+In this final set of the Ice Age block, the island continent of Terisiare is beginning to thaw, and a secretive society of mages vies for power. Will they succeed in shrouding the continent with their chilling magic?
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/aa/b6/aab6a1add3ca2d521c67e53f4dcc65b3f3b0a6871a657b24456260a17e32e0d8.png)

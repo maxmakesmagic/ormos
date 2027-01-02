@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2021-12-08 07:53:27+00'
   template: drupal
   sha256: c31b17a277472679fb71dd1d57b3856ba3232e269349f79cc72cf737c0794075
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Regional Pro Tour Qualifiers (RPTQs) for Pro Tour 25th Anniversary take place June 9-10, 2018 and June 23-24, 2018. The format for this round of RPTQs is Team Unified Standard.
+
 ## Overview
 
 Bring your top strategies with you and two friends to a Regional Pro Tour Qualifier, and your team may be one of the few to emerge from the event with an invitation and airfare to Pro Tour 25th Anniversary!

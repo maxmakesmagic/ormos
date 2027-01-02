@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-04 03:12:39+00'
   template: drupal
   sha256: a97843e25106e52685c261eeffe24a9db8b19c57ddf4f68736bf62beeabf19b4
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2006 PLAYER OF THE YEAR STANDINGS
 

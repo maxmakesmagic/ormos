@@ -34,9 +34,19 @@ archive_source:
   captured_at: '2016-06-13 22:28:44+00'
   template: drupal
   sha256: 0fac155955e9d8152ec727e17b613e3c7a230657bb348cbda2d14753b7d35ac5
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## 2016 SUPER SUNDAY SERIES CHAMPIONSHIP
+
+January 23-24, 2015
+
+Tournament Location\
+Wizards of the Coast Headquarters\
+1600 Lind Ave SW\
+Renton WA 98057
+
+Official hashtag: [#mtgsuper](https://twitter.com/hashtag/mtgsuper?src=hash)
+
 ## GENERAL INFORMATION
 
 Players from all over the world have been qualifying for this prestigious event throughout 2015's *Magic* Grand Prix circuit, and now, the time approaches to see who will be crowned the 2016 Super Sunday Series Champion in Seattle, Washington on January 23-24, 2016!

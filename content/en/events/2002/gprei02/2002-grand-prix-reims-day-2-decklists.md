@@ -41,7 +41,16 @@ sources:
   captured_at: '2005-12-04 05:22:44+00'
   capture_id: 2281974
   wayback_url: https://web.archive.org/web/20051204052244id_/http://www.wizards.com/default.asp?x=sideboard/gprei02/d2decks,,fr
-source_selection: An alternate source supplies a usable body or more table rows.
+- document_id: zry305tv
+  url: http://www.wizards.com/magic/aconly.asp?x=sideboard/gprei02/d2decks,0
+  page_key: wizards.com/magic/aconly.asp?x=sideboard/gprei02/d2decks,0
+  lang: de
+  template: classic_asp
+  captured_at: '2005-11-15 14:56:13+00'
+  capture_id: 3468908
+  wayback_url: https://web.archive.org/web/20051115145613id_/http://www.wizards.com/magic/aconly.asp?x=sideboard/gprei02/d2decks,0
+  sha256: 26697df1e2d13051f76a46b6c2f4a61c6014c48ec22936e3dacdf1e332c478d5
+source_selection: An alternate source supplies a usable body or more table rows. The Show Card Images page contains only a heading and byline. The matching page supplies the full content.
 archive_source:
   document_id: ycsrvm9e
   capture_id: 2281974

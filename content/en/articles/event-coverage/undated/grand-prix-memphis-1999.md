@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-10-22 21:01:25+00'
   template: drupal
   sha256: 0ccf89099f7151799d1dde7abd3df3f8b11f036c9c133f56c0ca5a323645743a
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Welcome to *Sideboard Online's* coverage of Grand Prix-Memphis. Congratulations to Michael Pustilnik, winner of Grand-Prix Memphis!
 

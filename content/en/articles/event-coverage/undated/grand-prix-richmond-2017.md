@@ -54,8 +54,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Baraniecki has a Fling in Richmond
+
+Michael Baraniecki turned his second 9-0 start into his first Grand Prix title, using Fling to stun Eli Kassis in a thrilling final.
+
 ## GRAND PRIX RICHMOND 2017
 
 Day 2 Coverage
@@ -435,5 +438,3 @@ Amonkhet is upon us! The suns are shining bright, so thank the Gods! And though 
 [FACT SHEET](https://web.archive.org/web/20171125192439/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-05-04-1) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20171125192439/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-05-04-1)
-
-show more articles

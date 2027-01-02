@@ -42,9 +42,10 @@ archive_source:
   captured_at: '2022-09-10 14:37:12+00'
   template: drupal
   sha256: 0e2d598e08b85b4ebdcb49fadb40f5629984972473953be9eb4fff81adca045d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Three days, $250,000 in prize money, and a whole lot of Standard and *Guilds of Ravnica* Booster Draft are what you'll get from Pro Tour *Guilds of Ravnica* in Atlanta, Georgia!
+
 ## Overview
 
 **Date:** November 9-11, 2018  

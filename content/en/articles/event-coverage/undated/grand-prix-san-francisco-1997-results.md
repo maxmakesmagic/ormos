@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-10-25 19:59:46+00'
   template: drupal
   sha256: 69e7b7d4e2e1c3304d80f7bc823ba90bcdc0edc5e7621f54d167232c4cc7284f
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 1) Robert Swarowski  
  2) Ryan Fuller  

@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2021-12-08 05:46:43+00'
   template: drupal
   sha256: 3e70124e1c83035454a387e6b7f52239838ca81ff157a341733eeda4efd4b7e3
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Preliminary Pro Tour Qualifiers (PPTQs) for Pro Tour *Guilds of Ravnica* take place from April 28, 2018 and July 1, 2018 in stores worldwide. The format for these PPTQs can be either Standard Constructed or Sealed Deck. Check with your local store for more details.
+
 ## Overview
 
 *   Preliminary Pro Tour Qualifiers for Pro Tour *Guilds of Ravnica* start April 28, 2018 and will run until July 1, 2018.

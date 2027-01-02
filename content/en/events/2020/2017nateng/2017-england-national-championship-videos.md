@@ -51,8 +51,11 @@ render_recovery:
   element: svg
   reason: The preview omitted the inline SVG graphic.
   occurrences: 14
-- code: broad_content_selector
 ---
+## Autumn Leaves Her Mark!
+
+Autumn Burchett left more than a mark on the English Nationals, she scorched away all opposition on the way to an unbeaten 14-0-1 record and the title of National Champion!
+
 [###### VIDEO COVERAGE
 
 Follow twitch.tv/magic for video coverage and archives of this event and many more!](http://www.twitch.tv/magic "http://www.twitch.tv/magic")

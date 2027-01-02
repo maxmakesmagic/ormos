@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2021-12-09 11:18:09+00'
   template: drupal
   sha256: 9828d6c07cb7dfdbfbc0303f290c8bd3560a63cf7684efcb7ec402eff69fe8d4
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**November 25-27 , 2016**\
+[Presented by Hareruya Inc.](http://www.hareruyamtg.com/gp/en.html)
+
+**Official hashtag:** [#gpchiba](http://twitter.com/hashtag/gpchiba?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Chiba takes place **November 25-27, 2016**. The format for the main event is [**Legacy**](https://web.archive.org/web/20211209111809/http://magic.wizards.com/en/gameinfo/gameplay/formats/legacy). The Grand Prix takes place at: 

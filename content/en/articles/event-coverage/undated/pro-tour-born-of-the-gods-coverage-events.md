@@ -50,7 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
 ## PRO TOUR BORN OF THE GODS
 
@@ -1728,5 +1727,3 @@ This is one of the best reasons to love European Pro Tours. Olle Rade, one of th
 [by Blake Rasmussen](/en/articles/feature/2014/02-21-know-their-roles)
 
 To most people, Hall of Famer Kai Budde is the German Juggernaut, a Sunday killer, and one of the best players of all time. To his fans, he's a legend, a Magic player whose legacy is secure, and one of the greatest minds the game has ever seen. To team CFB: The Pan...
-
-show more articles

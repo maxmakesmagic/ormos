@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2020-12-05 22:26:50+00'
   template: drupal
   sha256: 960e73c881b0b670e3661d781131d9c52827b28c13f830ace32ffee2521a0526
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Preliminary PTQs for Pro Tour Hour of Devastation
+
+Preliminary Pro Tour Qualifiers (PPTQs) for Pro Tour *Hour of Devastation* take place from January 21, 2017 until April 16, 2017 in stores worldwide. The format for these PPTQs can be either Standard Constructed or Sealed Deck. Check with your local store for more details.
+
 ## OVERVIEW
 
 *   Preliminary Pro Tour Qualifiers for Pro Tour *Hour of Devastation* start on January 21, 2017 and will run until April 16, 2017.

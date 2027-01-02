@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2020-08-03 15:46:53+00'
   template: drupal
   sha256: e6de719de003c5dff46a3d238b03272663409cd1ae7c96c3afcfc4a92b71ecc6
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 last updated Wednesday, June 2 - 4:00 pm PST
 

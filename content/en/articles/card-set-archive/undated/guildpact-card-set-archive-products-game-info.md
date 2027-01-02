@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-07 02:56:25+00'
   template: drupal
   sha256: b3d6282951b9de2a5a3f9e2edcf97ccf58b038d9c2f16c7ce79861ef67a20a47
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Guildpact continues the story of the sprawling megacity of Ravnica and introduces three more guilds. Add the mad scientists of Izzet, the banker priests of Orzhov, and the angry anarchists of Gruul to the mix, and things are about to get even more interesting. Which guild will you choose?
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/42/2a/422a4dd92e0321837c03cd7c3cad6617de8bbf46aff9395208dc104836f974f6.png)

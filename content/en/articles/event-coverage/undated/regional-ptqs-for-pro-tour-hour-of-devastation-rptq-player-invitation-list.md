@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-05-13 06:21:19+00'
   template: drupal
   sha256: 469a2253327fe91bdd8290824116929db43debf4b3c3f6a47a1598119735a0cd
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Invitations to the Regional Pro Tour Qualifiers for Pro Tour *Hour of Devastation* are awarded in the following manner:
 

@@ -52,9 +52,13 @@ archive_source:
   captured_at: '2022-01-28 09:53:03+00'
   template: drupal
   sha256: dca14fbef7ac5aa65754b1d88e59fdc87b51511002eb6b3f51a18388d87d9f03
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**March 18-20, 2016**\
+[Presented by ChannelFireball](http://www.gpparis.com/)
+
+**Official hashtag:** [#gpparis](http://twitter.com/hashtag/gpparis?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Paris takes place **March 18-20, 2016**. The format for the main event is [Standard Constructed](https://web.archive.org/web/20220128095303/http://magic.wizards.com/en/content/standard-formats-magic-gathering). The Grand Prix takes place at:

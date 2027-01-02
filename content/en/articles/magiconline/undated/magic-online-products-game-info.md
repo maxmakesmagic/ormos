@@ -42,7 +42,6 @@ render_recovery:
   labels:
   - See more results
   occurrences: 1
-- code: broad_content_selector
 ---
 ## GET MAGIC ONLINE!
 
@@ -113,9 +112,7 @@ In celebration of Eternal Masters, Magic Online is running the Legacy Gauntlet u
 
 [Consult Archives](/en/articles/magiconline/undated/resources-magic-online-products-game-info)
 
-See more results
-
-a:5:{s:5:"title";s:0:"";s:8:"headline";s:0:"";s:12:"link\_display";i:1;s:10:"link\_title";s:16:"Consult Archives";s:8:"link\_url";s:39:"http://magic.wizards.com/en/node/252271";} 
+[Consult Archives](/en/articles/magiconline/undated/resources-magic-online-products-game-info)
 
 ![](https://i.ormos.uk/c8/72/c872a1bd85f385d229e674d1edbc5ef3f96706e39bd18bc040722771251fc532.png)
 

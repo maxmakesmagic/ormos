@@ -34,9 +34,16 @@ archive_source:
   captured_at: '2022-05-22 10:32:27+00'
   template: drupal
   sha256: ef5caa2ac6bb6ff02fc5fd118caf0ea9834f5157d37d25912f38bf3336fdd670
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+January 7-8, 2017
+
+Wizards of the Coast Headquarters\
+1600 Lind Ave SW\
+Renton WA 98057
+
+Official hashtag: [#mtgsuper](https://twitter.com/hashtag/mtgsuper?src=hash)
+
 ## General Information
 
 Each Grand Prix hosts a Super Sunday Series event on Sunday, the final day of the GP weekend. The winner at the end of this big tournament receives a trip to Seattle, Washington where they will battle other Super Sunday Series winners for the title of champion and their share of a $20,000 prize pool! On top of that, competitors at the 2017 Super Sunday Series Championship will be treated to some enjoyable nights out, featuring activities such as dinner and drafting with *Magic* R&D!

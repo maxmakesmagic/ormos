@@ -42,24 +42,8 @@ render_recovery:
   labels:
   - See more results
   occurrences: 1
-- code: broad_content_selector
 ---
 ## Archive Command Tower
-
-Refine
-
-From
-
-To
-
-Sort by
-
-Relevance
-
-*   Newest
-*   Oldest
-
-Search
 
 [![Doubling Down](https://i.ormos.uk/bd/73/bd738c26c2d420125a7e5806cb9fc1dc7778fc11b8b888d6ea2107fa4f8dc922.jpg)](/en/articles/command-tower/2016/01-07-doubling-down) 
 

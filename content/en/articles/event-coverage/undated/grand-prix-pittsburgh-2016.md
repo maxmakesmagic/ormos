@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Petre Steals Steel City Gold
+
+New York native Evan Petre harnessed the power of Ashaya to defeat Pascal Maynard in the Grand Prix Pittsburgh finals, 2-1.
+
 ## GRAND PRIX PITTSBURGH 2016
 
 TOP 8 COVERAGE
@@ -1159,5 +1162,3 @@ As the Shadows Over Innistrad Standard season comes to a close and we move into 
 [Fact Sheet](https://web.archive.org/web/20161202135232/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-06-14) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161202135232/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-06-14)
-
-show more articles

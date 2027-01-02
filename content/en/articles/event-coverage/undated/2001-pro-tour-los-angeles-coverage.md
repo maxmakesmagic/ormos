@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-19 03:53:51+00'
   template: drupal
   sha256: b984eee29e6a7380b13444a4bacab241e86cacdd09de54ca65dafdd4f3ac51c4
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 Pro Tour Los Angeles
 

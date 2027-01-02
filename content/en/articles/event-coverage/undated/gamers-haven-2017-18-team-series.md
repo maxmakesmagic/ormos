@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-05-02 23:26:05+00'
   template: drupal
   sha256: c3e7759d8672f3147be41e211d7809717a998b20784af4f79991400ed37b0e12
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ![](http://media.wizards.com/2018/events/teamseries/xxxxxx.jpg)
 

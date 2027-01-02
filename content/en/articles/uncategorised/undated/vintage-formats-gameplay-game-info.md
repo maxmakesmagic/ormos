@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-12 17:00:55+00'
   template: drupal
   sha256: 736f75e1baeb899433eba8029ae868a383ce710c84b2b39a93820a84710dc2a5
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Vintage decks may consist of cards from all *Magic* card sets, plus the following cards: Sewers of Estark, Mana Crypt, Windseeker Centaur, and Nalathni Dragon.
 

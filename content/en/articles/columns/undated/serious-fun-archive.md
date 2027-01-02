@@ -42,24 +42,8 @@ render_recovery:
   labels:
   - See more results
   occurrences: 1
-- code: broad_content_selector
 ---
 ## Archive Serious Fun
-
-Refine
-
-From
-
-To
-
-Sort by
-
-Relevance
-
-*   Newest
-*   Oldest
-
-Search
 
 [![Hedron Alignment](https://i.ormos.uk/84/6f/846f16d4efe4cf6f0f6f5c3a5c643a2cd2e8eb5c9a90b8fd20d81d25448707de.jpg)](/en/articles/seriousfun/2016/01-05-hedron-alignment) 
 

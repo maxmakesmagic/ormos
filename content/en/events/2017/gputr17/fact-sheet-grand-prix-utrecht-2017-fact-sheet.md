@@ -42,9 +42,10 @@ archive_source:
   captured_at: '2021-10-22 03:51:19+00'
   template: drupal
   sha256: 820e6fc9a485fdd68df168890a092b85294441b0498347c04d2f2d3e8bc7c5eb
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**Official hashtag:** [#gputrecht](http://twitter.com/hashtag/gputrecht?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Utrecht is presented by Cascade Games and takes place **February 24–26, 2017**. The format for the main event is [**Standard Constructed**](https://web.archive.org/web/20211022035119/http://magic.wizards.com/en/content/standard-formats-magic-gathering).

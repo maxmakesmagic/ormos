@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-18 09:48:27+00'
   template: drupal
   sha256: 752e2309ac6b72263fd8bc3621c238e56ee682d6c8f93d8da7c81457e57e6e18
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+The time rifts that are tearing Dominaria apart have reached into the future, and what comes spilling out is wholly unexpected. Phyrexian horrors flood Dominaria through a rift in time. Planeswalker allies band together to help—some even sacrificing themselves. Meanwhile, a secret evil may destroy all their valiant efforts …
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/fd/6f/fd6f1ffcfd6a6f8c3a659cbf90a12be61392cfc206bade680a74c8a708680256.png)

@@ -37,8 +37,7 @@ archive_source:
   captured_at: '2016-07-11 20:54:37+00'
   template: drupal
   sha256: afa492c4127dec6bbbf996bd0649c2b80227c212ad6189c20303d50c2eeebd01
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 supplemental_sources:
 - url: https://magic.wizards.com/en/story/freyalise-planeswalker
   wayback_url: https://web.archive.org/web/20221205103148id_/https://magic.wizards.com/en/story/freyalise-planeswalker

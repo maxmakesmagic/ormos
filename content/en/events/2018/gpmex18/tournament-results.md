@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Jacobson Massdrops the Competition
+
+Without dropping a game in the Top 8 here in Mexico City, Mark Jacobson launched a Disinformation Campaign against his opponents, and defeated Steve Rubin, Francisco Sifuentes, then Logan Nettles in the finals to become Grand Prix Champion!
+
 ## Pairings, Results, and Standings
 
 [Final Standings](/en/events/2018/gpmex18/final-standings)

@@ -49,8 +49,9 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: broad_content_selector
 ---
+Fueled by rage and revenge, Ajani hunts for his brother’s killer. But the dragon Planeswalker Nicol Bolas is executing one of his greatest schemes yet, and not even an indomitable leonin bent on retribution will stand in his way. The fate of Alara is poised between their clashing wills.
+
 ## PRODUCT INFORMATION
 
 ![](https://i.ormos.uk/25/f3/25f3763bea09fce5f3ab009f96704c992cd1ee96b8cd75f4847fa482f36dd921.png)

@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - See more
   occurrences: 3
-- code: broad_content_selector
 ---
+## Darby Brings Glory Home
+
+Wyatt Darby of Iowa City is crowned Pro Tour *Dominaria* champion with a sterling draft record and a powerful Red Aggro deck, winning $50,000 and an invitation to the 2018 *Magic: The Gathering* World Championship.
+
 [###### Live Video Coverage
 
 Follow live streaming video coverage of the Pro Tour on twitch.tv/magic!](http://www.twitch.tv/magic "http://www.twitch.tv/magic")

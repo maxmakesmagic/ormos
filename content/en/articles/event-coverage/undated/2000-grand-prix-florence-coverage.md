@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-19 03:42:11+00'
   template: drupal
   sha256: 69ddab2c8fe47dbb15456e1ae8e4a32bed6d0138fef5b97292f2ec9da3564506
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/fd/df/fddfee672c07d16fbb35b69d1c892b2453f3a711d8f9fb6f318517601453edca.gif"></td>&#10;			<td>&#10;			<h2>2000 Grand Prix Florence Coverage</h2>&#10;			</td>&#10;			<td><img alt="" src="https://i.ormos.uk/e2/3c/e23cd1d9103998034f79e4116fe2116802d99698c463e4d6818e8925e3698099.jpg"></td>&#10;		</tr></tbody></table>
 

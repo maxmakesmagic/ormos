@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-23 00:57:33+00'
   template: drupal
   sha256: e4a2c1893ba1f5d199c7f12033663c0f7fa7548eaa7304ba8319f73a484528f5
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2007 Hall of Fame Event by Event Results
 

@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2017-08-03 04:51:18+00'
   template: drupal
   sha256: b3c7cd5f56ee3cb23b50d24d2f43b2d43d6551d972f6704cf82c81230a2cdfad
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 Grand Prix New Orleans Coverage
 

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 05:03:34+00'
   template: drupal
   sha256: 7ef81b3e8ae922d5e2c6367afb918e9ba3d3455eb15db6a425ff2495764db228
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/fd/df/fddfee672c07d16fbb35b69d1c892b2453f3a711d8f9fb6f318517601453edca.gif"></td>&#10;			<td>&#10;			<h2>2001 Grand Prix Atlanta Coverage</h2>&#10;			</td>&#10;			<td><img alt="" src="https://i.ormos.uk/44/e9/44e9c87c5a3da09a7200e306466c7aba14d4a3d53bd9d8bd5632a9ee68c4cf21.jpg"></td>&#10;		</tr></tbody></table>
 

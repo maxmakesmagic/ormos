@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-07-04 01:47:29+00'
   template: drupal
   sha256: 4a32614cfbf4aa7ee1189aa940e5617bc08210d639ce663c72f40e3a1fa376a7
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2015-16 Mid-Season Master Standings
 

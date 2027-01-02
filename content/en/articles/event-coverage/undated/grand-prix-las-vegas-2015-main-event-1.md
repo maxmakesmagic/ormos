@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Lewis stands last at Grand Prix Las Vegas!
+
+Aaron Lewis outlasted the competition in one of the two Grand Prix in Las Vegas over Modern Masters Weekend.
+
 ## GRAND PRIX LAS VEGAS 2015 (MAIN EVENT #1)
 
 TOP 8 COVERAGE
@@ -1458,5 +1461,3 @@ Modern Masters Weekend is set to be one of the most memorable Magic events to ta
 [FACT SHEET](https://web.archive.org/web/20161127131700/http://magic.wizards.com/en/events/coverage/gpveg15-1/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161127131700/http://magic.wizards.com/en/events/coverage/gpveg15-1/fact-sheet)
-
-show more articles

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-05-17 11:11:21+00'
   template: drupal
   sha256: 03b99f8e647310f5b98a4bc52de607ac8d2d86a522d867c46b3c5df5186779f3
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Language German 
 

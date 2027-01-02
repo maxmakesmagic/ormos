@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2022-09-30 01:22:31+00'
   template: drupal
   sha256: 7ff7ba9bbf430ece1fc3f80b48cd9ff6b0c9ae0f6757a2bbe14e5c9ea54dc2d9
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Mattia Oneto Rises Like a Phoenix
+
 [###### Live Video Coverage
 
 Follow twitch.tv/magic for video coverage and archives of this event and many more!](http://www.twitch.tv/magic "http://www.twitch.tv/magic")

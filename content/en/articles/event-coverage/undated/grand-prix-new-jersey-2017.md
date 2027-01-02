@@ -53,8 +53,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Baumeister's New Jersey Win Proves Herding Cats is Possible
+
+The Grand Prix regular met a longstanding goal of making Gold with today's win.
+
 ## GRAND PRIX NEW JERSEY 2017
 
 Top 8 Coverage
@@ -1006,5 +1009,3 @@ On Friday afternoon, eager players swarmed the convention hall at Grand Prix New
 [FACT SHEET](https://web.archive.org/web/20170811132315/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-03-07) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20170811132315/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-03-07)
-
-show more articles

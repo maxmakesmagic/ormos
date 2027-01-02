@@ -58,7 +58,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
 ## 2014 Community Cup
 
@@ -1675,5 +1674,3 @@ It's Team Wizards vs. Team Community! Get to know the competitors for both sides
 [by Wizards of the Coast](/en/articles/magiconline/2014/08-14-community-cup-formats-announced)
 
 The formats used in the 2014 Community Cup.
-
-show more articles

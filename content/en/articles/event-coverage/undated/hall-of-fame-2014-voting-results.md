@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-22 23:24:54+00'
   template: drupal
   sha256: fcf0dad0592f60ad0192bbd7f51f1d0fc3b55d958ba6dfe3fd0c2acf45a696c6
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## MAGIC PRO TOUR HALL OF FAME 2014VOTING RESULTS
 

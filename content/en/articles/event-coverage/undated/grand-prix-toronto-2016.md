@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Lombardi’s dragons dominate Toronto
+
+Lombardi’s trophy came to Canada when Robert Lombardi knocked off Jon Stern in three games to win Grand Prix Toronto.
+
 ## GRAND PRIX TORONTO 2016
 
 TOP 8 COVERAGE
@@ -1100,5 +1103,3 @@ At every Grand Prix, the competition begins long before the main event ever kick
 [Fact Sheet](https://web.archive.org/web/20161128053317/http://magic.wizards.com/en/events/coverage/gptor16/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161128053317/http://magic.wizards.com/en/events/coverage/gptor16/fact-sheet)
-
-show more articles

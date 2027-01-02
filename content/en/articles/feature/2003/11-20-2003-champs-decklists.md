@@ -6,10 +6,11 @@ title: 2003 Champs Decklists
 published: '2003-11-20'
 column_slug: feature
 column: Feature
-authors: []
+authors:
+- slug: magicthegathering-com-staff-e1e04d6d
+  name: magicthegathering.com Staff
+  byline: MagicTheGathering.com staff
 detected_lang: en
-unresolved_authors:
-- MagicTheGathering.com staff
 metadata_evidence:
   title:
     page_key: wizards.com/default.asp?page=31&x=mtgcom/feature/188
@@ -41,10 +42,7 @@ metadata_evidence:
     rule: classic.column_marker
     registry_match: registry.explicit
   duplicate_sources:
-  - 5xvbmnz5
-  - dc5rmec6
-  - ya8fte8d
-  - ypz8y0sf
+  - hvebrj0h
 sources:
 - document_id: 58rhjcrv
   url: http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=31
@@ -142,106 +140,97 @@ sources:
   captured_at: '2005-11-29 14:33:40+00'
   capture_id: 1340876
   wayback_url: https://web.archive.org/web/20051129143340id_/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=6
-- document_id: 5xvbmnz5
-  url: http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=44,,es
-  page_key: wizards.com/default.asp?page=44,,es&x=mtgcom/feature/188
+- document_id: hvebrj0h
+  url: https://magic.wizards.com/en/articles/archive/feature/2003-champs-decklists-2003-11-20
+  page_key: magic.wizards.com/en/articles/archive/feature/2003-champs-decklists-2003-11-20
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 00:36:00+00'
+  capture_id: 600386
+  wayback_url: https://web.archive.org/web/20210503003600id_/https://magic.wizards.com/en/articles/archive/feature/2003-champs-decklists-2003-11-20
+  sha256: bd69e54475b7334f6728adc442a1374d44deb54761ab20c4479a6ce39d58c9a1
+- document_id: 58rhjcrv
+  url: http://www.wizards.com/default.asp?x=mtgcom/feature/188,0
   lang: en
   template: classic_asp
-  captured_at: '2005-08-30 20:27:55+00'
-  capture_id: 1397331
-  wayback_url: https://web.archive.org/web/20050830202755id_/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=44,,es
-- document_id: 5xvbmnz5
-  url: http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=44,,de
-  page_key: wizards.com/default.asp?page=44,,de&x=mtgcom/feature/188
-  lang: en
-  template: classic_asp
-  captured_at: '2005-04-25 21:21:38+00'
-  capture_id: 1397327
-  wayback_url: https://web.archive.org/web/20050425212138id_/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=44,,de
-- document_id: 5xvbmnz5
-  url: http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=44,,en
-  page_key: wizards.com/default.asp?page=44,,en&x=mtgcom/feature/188
-  lang: en
-  template: classic_asp
-  captured_at: '2005-08-30 19:52:44+00'
-  capture_id: 1397329
-  wayback_url: https://web.archive.org/web/20050830195244id_/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=44,,en
-- document_id: 5xvbmnz5
-  url: http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=44,,fr
-  page_key: wizards.com/default.asp?page=44,,fr&x=mtgcom/feature/188
-  lang: en
-  template: classic_asp
-  captured_at: '2005-04-25 21:20:37+00'
-  capture_id: 1397332
-  wayback_url: https://web.archive.org/web/20050425212037id_/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=44,,fr
-- document_id: 5xvbmnz5
-  url: http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=44,,it
-  page_key: wizards.com/default.asp?page=44,,it&x=mtgcom/feature/188
-  lang: en
-  template: classic_asp
-  captured_at: '2005-08-28 22:30:07+00'
-  capture_id: 1397334
-  wayback_url: https://web.archive.org/web/20050828223007id_/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=44,,it
-- document_id: 5xvbmnz5
-  url: http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=44,,ja
-  page_key: wizards.com/default.asp?page=44,,ja&x=mtgcom/feature/188
-  lang: en
-  template: classic_asp
-  captured_at: '2005-04-25 21:22:03+00'
-  capture_id: 1397335
-  wayback_url: https://web.archive.org/web/20050425212203id_/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=44,,ja
-- document_id: 5xvbmnz5
-  url: http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=44,,pt
-  page_key: wizards.com/default.asp?page=44,,pt&x=mtgcom/feature/188
-  lang: en
-  template: classic_asp
-  captured_at: '2005-04-25 21:20:55+00'
-  capture_id: 1397336
-  wayback_url: https://web.archive.org/web/20050425212055id_/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=44,,pt
-- document_id: dc5rmec6
-  url: http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=35
-  page_key: wizards.com/default.asp?page=35&x=mtgcom/feature/188
-  lang: en
-  template: classic_asp
-  captured_at: '2004-09-10 09:08:48+00'
-  capture_id: 1396182
-  wayback_url: https://web.archive.org/web/20040910090848id_/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=35
-- document_id: ya8fte8d
-  url: http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=57
-  page_key: wizards.com/default.asp?page=57&x=mtgcom/feature/188
-  lang: en
-  template: classic_asp
-  captured_at: '2004-07-29 02:17:14+00'
-  capture_id: 1399192
-  wayback_url: https://web.archive.org/web/20040729021714id_/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=57
-- document_id: ypz8y0sf
-  url: http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=44
-  page_key: wizards.com/default.asp?page=44&x=mtgcom/feature/188
-  lang: en
-  template: classic_asp
-  captured_at: '2005-04-25 08:22:51+00'
-  capture_id: 1397321
-  wayback_url: https://web.archive.org/web/20050425082251id_/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=44
-source_selection: Kept this article's selected capture and recorded the matching captures.
+  captured_at: '2004-11-09 15:07:50+00'
+  capture_id: 2011676
+  wayback_url: https://web.archive.org/web/20041109150750id_/http://www.wizards.com/default.asp?x=mtgcom/feature/188,0
+  sha256: 9bceffae012d14ba92814f08ae1c756e503e439506896b42d5742888323e52d5
+source_selection: The print edition gives the index and all the regional results. The later introduction links Psychatog.
 archive_source:
   document_id: 58rhjcrv
-  capture_id: 1340631
-  url: http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=31
-  wayback_url: https://web.archive.org/web/20051205153929id_/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=31
-  captured_at: '2005-12-05 15:39:29+00'
+  capture_id: 2011676
+  url: http://www.wizards.com/default.asp?x=mtgcom/feature/188,0
+  wayback_url: https://web.archive.org/web/20041109150750id_/http://www.wizards.com/default.asp?x=mtgcom/feature/188,0
+  captured_at: '2004-11-09 15:07:50+00'
   template: classic_asp
-  sha256: d7b2978d6fe0383b085108187fef1f163ea3dce38d5c6ebb1e1896a008b85ee0
-render_recovery:
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Psychatog')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Psychatog
-  occurrences: 1
+  sha256: 9bceffae012d14ba92814f08ae1c756e503e439506896b42d5742888323e52d5
+associated_aliases:
+- /en/articles/feature/2003/11-20-2003-champs-decklists-alabama
+- /en/articles/feature/2003/11-20-2003-champs-decklists-alaska
+- /en/articles/feature/2003/11-20-2003-champs-decklists-arizona
+- /en/articles/feature/2003/11-20-2003-champs-decklists-arkansas
+- /en/articles/feature/2003/11-20-2003-champs-decklists-california
+- /en/articles/feature/2003/11-20-2003-champs-decklists-colorado
+- /en/articles/feature/2003/11-20-2003-champs-decklists-connecticut
+- /en/articles/feature/2003/11-20-2003-champs-decklists-delaware
+- /en/articles/feature/2003/11-20-2003-champs-decklists-florida
+- /en/articles/feature/2003/11-20-2003-champs-decklists-georgia
+- /en/articles/feature/2003/11-20-2003-champs-decklists-hawaii
+- /en/articles/feature/2003/11-20-2003-champs-decklists-idaho
+- /en/articles/feature/2003/11-20-2003-champs-decklists-illinois
+- /en/articles/feature/2003/11-20-2003-champs-decklists-indiana
+- /en/articles/feature/2003/11-20-2003-champs-decklists-iowa
+- /en/articles/feature/2003/11-20-2003-champs-decklists-kansas
+- /en/articles/feature/2003/11-20-2003-champs-decklists-kentucky
+- /en/articles/feature/2003/11-20-2003-champs-decklists-louisiana
+- /en/articles/feature/2003/11-20-2003-champs-decklists-maine
+- /en/articles/feature/2003/11-20-2003-champs-decklists-maryland
+- /en/articles/feature/2003/11-20-2003-champs-decklists-massachusetts
+- /en/articles/feature/2003/11-20-2003-champs-decklists-michigan
+- /en/articles/feature/2003/11-20-2003-champs-decklists-minnesota
+- /en/articles/feature/2003/11-20-2003-champs-decklists-mississippi
+- /en/articles/feature/2003/11-20-2003-champs-decklists-missouri
+- /en/articles/feature/2003/11-20-2003-champs-decklists-montana
+- /en/articles/feature/2003/11-20-2003-champs-decklists-nebraska
+- /en/articles/feature/2003/11-20-2003-champs-decklists-nevada
+- /en/articles/feature/2003/11-20-2003-champs-decklists-new-hampshire
+- /en/articles/feature/2003/11-20-2003-champs-decklists-new-jersey
+- /en/articles/feature/2003/11-20-2003-champs-decklists-new-mexico
+- /en/articles/feature/2003/11-20-2003-champs-decklists-new-york
+- /en/articles/feature/2003/11-20-2003-champs-decklists-north-carolina
+- /en/articles/feature/2003/11-20-2003-champs-decklists-north-dakota
+- /en/articles/feature/2003/11-20-2003-champs-decklists-ohio
+- /en/articles/feature/2003/11-20-2003-champs-decklists-oklahoma
+- /en/articles/feature/2003/11-20-2003-champs-decklists-oregon
+- /en/articles/feature/2003/11-20-2003-champs-decklists-pennsylvania
+- /en/articles/feature/2003/11-20-2003-champs-decklists-rhode-island
+- /en/articles/feature/2003/11-20-2003-champs-decklists-south-carolina
+- /en/articles/feature/2003/11-20-2003-champs-decklists-south-dakota
+- /en/articles/feature/2003/11-20-2003-champs-decklists-tennessee
+- /en/articles/feature/2003/11-20-2003-champs-decklists-texas
+- /en/articles/feature/2003/11-20-2003-champs-decklists-utah
+- /en/articles/feature/2003/11-20-2003-champs-decklists-vermont
+- /en/articles/feature/2003/11-20-2003-champs-decklists-virginia
+- /en/articles/feature/2003/11-20-2003-champs-decklists-washington
+- /en/articles/feature/2003/11-20-2003-champs-decklists-west-virginia
+- /en/articles/feature/2003/11-20-2003-champs-decklists-wisconsin
+- /en/articles/feature/2003/11-20-2003-champs-decklists-wyoming
+- /en/articles/feature/2003/11-20-2003-champs-decklists-puerto-rico
+- /en/articles/feature/2003/11-20-2003-champs-decklists-alberta
+- /en/articles/feature/2003/11-20-2003-champs-decklists-british-columbia
+- /en/articles/feature/2003/11-20-2003-champs-decklists-manitoba
+- /en/articles/feature/2003/11-20-2003-champs-decklists-new-brunswick
+- /en/articles/feature/2003/11-20-2003-champs-decklists-newfoundland
+- /en/articles/feature/2003/11-20-2003-champs-decklists-nova-scotia
+- /en/articles/feature/2003/11-20-2003-champs-decklists-ontario
+- /en/articles/feature/2003/11-20-2003-champs-decklists-prince-edward-island
+- /en/articles/feature/2003/11-20-2003-champs-decklists-quebec
+- /en/articles/feature/2003/11-20-2003-champs-decklists-saskatchewan
+render_recovery: []
 ---
-* * *
+### 450+ Standard decks at your fingertips
 
 <div class="drop-cap">
 
@@ -249,14 +238,74 @@ What's good in Standard?
 
 </div>
 
-When *Odyssey* Block rotated out, it took with it Psychatog and all the Madness and Threshold cards that have defined the format for almost two years. It can be tricky to calculate a metagame from scratch, but that's where States comes in. These 479 decks cover a number of different archetypes, but they all have one thing in common: they took someone to the Top 8 of a big tournament.
+When *Odyssey* Block rotated out, it took with it [Psychatog](https://web.archive.org/web/20031120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) and all the Madness and Threshold cards that have defined the format for almost two years. It can be tricky to calculate a metagame from scratch, but that's where States comes in. These 479 decks cover a number of different archetypes, but they all have one thing in common: they took someone to the Top 8 of a big tournament.
 
-This resource can be used in two ways. If you're not sure what to play, look through the decks until you see one that matches your play style. Or if you're already committed to a deck, you can use this as a prediction of the decks you might have to face. *(To navigate through the decks, use the state/province list on the [first page](/en/articles/feature/2003/11-20-2003-champs-decklists) or the page navigation at the bottom of every page.)*
+This resource can be used in two ways. If you're not sure what to play, look through the decks until you see one that matches your play style. Or if you're already committed to a deck, you can use this as a prediction of the decks you might have to face. *(To navigate through the decks, use the state/province list on the [first page](#champs) or the page navigation at the bottom of every page.)*
 
-<table><tbody><tr><td><a href="/en/articles/feature/2003/11-20-2003-champs-decklists"><b>State/Province</b></a></td>&#10;<td><a href="/en/articles/feature/2003/11-20-2003-champs-decklists"><b>Players</b></a></td>&#10;</tr>&#10;<tr><td><a href="/en/articles/feature/2003/11-20-2003-champs-decklists">Alabama</a></td>&#10;<td>41</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=3">Alaska</a></td>&#10;<td>33</td>&#10;</tr>&#10;<tr><td><a href="/en/articles/feature/2003/11-20-2003-champs-decklists">Arizona</a></td>&#10;<td>102</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=5">Arkansas</a></td>&#10;<td>80</td>&#10;</tr>&#10;<tr><td><a href="/en/articles/feature/2003/11-20-2003-champs-decklists">California</a></td>&#10;<td>171</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=7">Colorado</a></td>&#10;<td>106</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=8">Connecticut</a></td>&#10;<td>118</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=9">Delaware</a></td>&#10;<td>63</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=10">Florida</a></td>&#10;<td>282</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=11">Georgia</a></td>&#10;<td>163</td>&#10;</tr>&#10;<tr><td><a href="/en/articles/feature/2003/11-20-2003-champs-decklists">Hawaii</a></td>&#10;<td>57</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=13">Idaho</a></td>&#10;<td>79</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=14">Illinois</a></td>&#10;<td>176</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=15">Indiana</a></td>&#10;<td>185</td>&#10;</tr>&#10;<tr><td><a href="/en/articles/feature/2003/11-20-2003-champs-decklists">Iowa</a></td>&#10;<td>111</td>&#10;</tr>&#10;<tr><td><a href="/en/articles/feature/2003/11-20-2003-champs-decklists">Kansas</a></td>&#10;<td>58</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=18">Kentucky</a></td>&#10;<td>166</td>&#10;</tr>&#10;<tr><td><a href="/en/articles/feature/2003/11-20-2003-champs-decklists-5">Louisiana</a></td>&#10;<td>60</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=20">Maine</a></td>&#10;<td>144</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=21">Maryland</a></td>&#10;<td>155</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=22">Massachusetts</a></td>&#10;<td>165</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=23">Michigan</a></td>&#10;<td>267</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=24">Minnesota</a></td>&#10;<td>159</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=25">Mississippi</a></td>&#10;<td>40</td>&#10;</tr>&#10;<tr><td><a href="/en/articles/feature/2003/11-20-2003-champs-decklists">Missouri</a></td>&#10;<td>90</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=27">Montana</a></td>&#10;<td>85</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=28">Nebraska</a></td>&#10;<td>54</td>&#10;</tr>&#10;<tr><td><a href="/en/articles/feature/2003/11-20-2003-champs-decklists">Nevada</a></td>&#10;<td>65</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=30">New Hampshire</a></td>&#10;<td>74</td>&#10;</tr>&#10;<tr><td><a href="/en/articles/feature/2003/11-20-2003-champs-decklists">New Jersey</a></td>&#10;<td>197</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=32">New Mexico</a></td>&#10;<td>58</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=33">New York</a></td>&#10;<td>177</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=34">North Carolina</a></td>&#10;<td>164</td>&#10;</tr>&#10;<tr><td><a href="/en/articles/feature/2003/11-20-2003-champs-decklists">North Dakota</a></td>&#10;<td>60</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=36">Ohio</a></td>&#10;<td>329</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=37">Oklahoma</a></td>&#10;<td>103</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=38">Oregon</a></td>&#10;<td>137</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=39">Pennsylvania</a></td>&#10;<td>229</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=40">Rhode Island</a></td>&#10;<td>22</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=41">South Carolina</a></td>&#10;<td>112</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=42">South Dakota</a></td>&#10;<td>57</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=43">Tennessee</a></td>&#10;<td>152</td>&#10;</tr>&#10;<tr><td><a href="/en/articles/feature/2003/11-20-2003-champs-decklists">Texas</a></td>&#10;<td>128</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=45">Utah</a></td>&#10;<td>88</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=46">Vermont</a></td>&#10;<td>66</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=47">Virginia</a></td>&#10;<td>190</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=48">Washington</a></td>&#10;<td>184</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=49">West Virginia</a></td>&#10;<td>117</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=50">Wisconsin</a></td>&#10;<td>196</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=51">Wyoming</a></td>&#10;<td>41</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=52">Puerto Rico</a></td>&#10;<td>64</td>&#10;</tr>&#10;<tr><td><a href="/en/articles/feature/2003/11-20-2003-champs-decklists">Alberta</a></td>&#10;<td>67</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=54">British Columbia</a></td>&#10;<td>69</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=55">Manitoba</a></td>&#10;<td>30</td>&#10;</tr>&#10;<tr><td><a href="/en/articles/feature/2003/11-20-2003-champs-decklists">New Brunswick</a></td>&#10;<td>29</td>&#10;</tr>&#10;<tr><td><a href="/en/articles/feature/2003/11-20-2003-champs-decklists">Newfoundland</a></td>&#10;<td>78</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=58">Nova Scotia</a></td>&#10;<td>50</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=59">Ontario</a></td>&#10;<td>167</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=60">Prince Edward Island</a></td>&#10;<td>26</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=61">Quebec</a></td>&#10;<td>73</td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&amp;page=62">Saskatchewan</a></td>&#10;<td>31</td>&#10;</tr>&#10;</tbody></table>
+<div id="champs"></div>
 
-* * *
+| State/Province | Players |
+| --- | ---: |
+| [Alabama](/en/articles/feature/2003/11-20-2003-champs-decklists-alabama) | 41 |
+| [Alaska](/en/articles/feature/2003/11-20-2003-champs-decklists-alaska) | 33 |
+| [Arizona](/en/articles/feature/2003/11-20-2003-champs-decklists-arizona) | 102 |
+| [Arkansas](/en/articles/feature/2003/11-20-2003-champs-decklists-arkansas) | 80 |
+| [California](/en/articles/feature/2003/11-20-2003-champs-decklists-california) | 171 |
+| [Colorado](/en/articles/feature/2003/11-20-2003-champs-decklists-colorado) | 106 |
+| [Connecticut](/en/articles/feature/2003/11-20-2003-champs-decklists-connecticut) | 118 |
+| [Delaware](/en/articles/feature/2003/11-20-2003-champs-decklists-delaware) | 63 |
+| [Florida](/en/articles/feature/2003/11-20-2003-champs-decklists-florida) | 282 |
+| [Georgia](/en/articles/feature/2003/11-20-2003-champs-decklists-georgia) | 163 |
+| [Hawaii](/en/articles/feature/2003/11-20-2003-champs-decklists-hawaii) | 57 |
+| [Idaho](/en/articles/feature/2003/11-20-2003-champs-decklists-idaho) | 79 |
+| [Illinois](/en/articles/feature/2003/11-20-2003-champs-decklists-illinois) | 176 |
+| [Indiana](/en/articles/feature/2003/11-20-2003-champs-decklists-indiana) | 185 |
+| [Iowa](/en/articles/feature/2003/11-20-2003-champs-decklists-iowa) | 111 |
+| [Kansas](/en/articles/feature/2003/11-20-2003-champs-decklists-kansas) | 58 |
+| [Kentucky](/en/articles/feature/2003/11-20-2003-champs-decklists-kentucky) | 166 |
+| [Louisiana](/en/articles/feature/2003/11-20-2003-champs-decklists-louisiana) | 60 |
+| [Maine](/en/articles/feature/2003/11-20-2003-champs-decklists-maine) | 144 |
+| [Maryland](/en/articles/feature/2003/11-20-2003-champs-decklists-maryland) | 155 |
+| [Massachusetts](/en/articles/feature/2003/11-20-2003-champs-decklists-massachusetts) | 165 |
+| [Michigan](/en/articles/feature/2003/11-20-2003-champs-decklists-michigan) | 267 |
+| [Minnesota](/en/articles/feature/2003/11-20-2003-champs-decklists-minnesota) | 159 |
+| [Mississippi](/en/articles/feature/2003/11-20-2003-champs-decklists-mississippi) | 40 |
+| [Missouri](/en/articles/feature/2003/11-20-2003-champs-decklists-missouri) | 90 |
+| [Montana](/en/articles/feature/2003/11-20-2003-champs-decklists-montana) | 85 |
+| [Nebraska](/en/articles/feature/2003/11-20-2003-champs-decklists-nebraska) | 54 |
+| [Nevada](/en/articles/feature/2003/11-20-2003-champs-decklists-nevada) | 65 |
+| [New Hampshire](/en/articles/feature/2003/11-20-2003-champs-decklists-new-hampshire) | 74 |
+| [New Jersey](/en/articles/feature/2003/11-20-2003-champs-decklists-new-jersey) | 197 |
+| [New Mexico](/en/articles/feature/2003/11-20-2003-champs-decklists-new-mexico) | 58 |
+| [New York](/en/articles/feature/2003/11-20-2003-champs-decklists-new-york) | 177 |
+| [North Carolina](/en/articles/feature/2003/11-20-2003-champs-decklists-north-carolina) | 164 |
+| [North Dakota](/en/articles/feature/2003/11-20-2003-champs-decklists-north-dakota) | 60 |
+| [Ohio](/en/articles/feature/2003/11-20-2003-champs-decklists-ohio) | 329 |
+| [Oklahoma](/en/articles/feature/2003/11-20-2003-champs-decklists-oklahoma) | 103 |
+| [Oregon](/en/articles/feature/2003/11-20-2003-champs-decklists-oregon) | 137 |
+| [Pennsylvania](/en/articles/feature/2003/11-20-2003-champs-decklists-pennsylvania) | 229 |
+| [Rhode Island](/en/articles/feature/2003/11-20-2003-champs-decklists-rhode-island) | 22 |
+| [South Carolina](/en/articles/feature/2003/11-20-2003-champs-decklists-south-carolina) | 112 |
+| [South Dakota](/en/articles/feature/2003/11-20-2003-champs-decklists-south-dakota) | 57 |
+| [Tennessee](/en/articles/feature/2003/11-20-2003-champs-decklists-tennessee) | 152 |
+| [Texas](/en/articles/feature/2003/11-20-2003-champs-decklists-texas) | 128 |
+| [Utah](/en/articles/feature/2003/11-20-2003-champs-decklists-utah) | 88 |
+| [Vermont](/en/articles/feature/2003/11-20-2003-champs-decklists-vermont) | 66 |
+| [Virginia](/en/articles/feature/2003/11-20-2003-champs-decklists-virginia) | 190 |
+| [Washington](/en/articles/feature/2003/11-20-2003-champs-decklists-washington) | 184 |
+| [West Virginia](/en/articles/feature/2003/11-20-2003-champs-decklists-west-virginia) | 117 |
+| [Wisconsin](/en/articles/feature/2003/11-20-2003-champs-decklists-wisconsin) | 196 |
+| [Wyoming](/en/articles/feature/2003/11-20-2003-champs-decklists-wyoming) | 41 |
+| [Puerto Rico](/en/articles/feature/2003/11-20-2003-champs-decklists-puerto-rico) | 64 |
+| [Alberta](/en/articles/feature/2003/11-20-2003-champs-decklists-alberta) | 67 |
+| [British Columbia](/en/articles/feature/2003/11-20-2003-champs-decklists-british-columbia) | 69 |
+| [Manitoba](/en/articles/feature/2003/11-20-2003-champs-decklists-manitoba) | 30 |
+| [New Brunswick](/en/articles/feature/2003/11-20-2003-champs-decklists-new-brunswick) | 29 |
+| [Newfoundland](/en/articles/feature/2003/11-20-2003-champs-decklists-newfoundland) | 78 |
+| [Nova Scotia](/en/articles/feature/2003/11-20-2003-champs-decklists-nova-scotia) | 50 |
+| [Ontario](/en/articles/feature/2003/11-20-2003-champs-decklists-ontario) | 167 |
+| [Prince Edward Island](/en/articles/feature/2003/11-20-2003-champs-decklists-prince-edward-island) | 26 |
+| [Quebec](/en/articles/feature/2003/11-20-2003-champs-decklists-quebec) | 73 |
+| [Saskatchewan](/en/articles/feature/2003/11-20-2003-champs-decklists-saskatchewan) | 31 |
 
-\[1\] \[[2](/en/articles/feature/2003/11-20-2003-champs-decklists)\] \[[3](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=3)\] \[[4](/en/articles/feature/2003/11-20-2003-champs-decklists)\] \[[5](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=5)\] \[[6](/en/articles/feature/2003/11-20-2003-champs-decklists)\] \[[7](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=7)\] \[[8](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=8)\] \[[9](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=9)\] \[[10](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=10)\] \[[11](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=11)\] \[[12](/en/articles/feature/2003/11-20-2003-champs-decklists)\] \[[13](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=13)\] \[[14](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=14)\] \[[15](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=15)\] \[[16](/en/articles/feature/2003/11-20-2003-champs-decklists)\] \[[17](/en/articles/feature/2003/11-20-2003-champs-decklists)\] \[[18](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=18)\] \[[19](/en/articles/feature/2003/11-20-2003-champs-decklists-5)\] \[[20](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=20)\] \[[21](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=21)\] \[[22](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=22)\] \[[23](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=23)\] \[[24](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=24)\] \[[25](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=25)\] \[[26](/en/articles/feature/2003/11-20-2003-champs-decklists)\] \[[27](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=27)\] \[[28](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=28)\] \[[29](/en/articles/feature/2003/11-20-2003-champs-decklists)\] \[[30](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=30)\] \[[31](/en/articles/feature/2003/11-20-2003-champs-decklists)\] \[[32](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=32)\] \[[33](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=33)\] \[[34](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=34)\] \[[35](/en/articles/feature/2003/11-20-2003-champs-decklists)\] \[[36](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=36)\] \[[37](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=37)\] \[[38](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=38)\] \[[39](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=39)\] \[[40](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=40)\] \[[41](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=41)\] \[[42](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=42)\] \[[43](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=43)\] \[[44](/en/articles/feature/2003/11-20-2003-champs-decklists)\] \[[45](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=45)\] \[[46](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=46)\] \[[47](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=47)\] \[[48](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=48)\] \[[49](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=49)\] \[[50](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=50)\] \[[51](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=51)\] \[[52](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=52)\] \[[53](/en/articles/feature/2003/11-20-2003-champs-decklists)\] \[[54](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=54)\] \[[55](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=55)\] \[[56](/en/articles/feature/2003/11-20-2003-champs-decklists)\] \[[57](/en/articles/feature/2003/11-20-2003-champs-decklists)\] \[[58](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=58)\] \[[59](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=59)\] \[[60](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=60)\] \[[61](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=61)\] \[[62](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=62)\] \[[Next](/en/articles/feature/2003/11-20-2003-champs-decklists)\] 
-
-[Home](https://web.archive.org/web/20031120000000/http://www.wizards.com/default.asp?x=mtgcom/feature/188&page=1)
+[Next: Alabama](/en/articles/feature/2003/11-20-2003-champs-decklists-alabama)

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 05:16:14+00'
   template: drupal
   sha256: 77d72469bf93c30d2a6ed31d4ac84010ad72bfd859ee5ed8277c2a00da2889f7
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 Canadian National Championship Coverage
 

@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Alex Johnson Defends Home Turf at Grand Prix Minneapolis!
+
+Alex Johnson and his Green-White Tokens deck secured victory at Grand Prix Minneapolis! Johnson was the only Minnesota native in the Top 8 and he was able to defend his home turf and keep the trophy on Minnesotan soil.
+
 ## GRAND PRIX MINNEAPOLIS 2016
 
 TOP 8 COVERAGE
@@ -1131,5 +1134,3 @@ Hundreds of players attempted to earn byes in today’s main event via Trial tou
 [FACT SHEET](https://web.archive.org/web/20161111061127/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-05-20-0) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161111061127/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-05-20-0)
-
-show more articles

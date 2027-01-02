@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2021-12-06 09:28:27+00'
   template: drupal
   sha256: 92ea1d68afc1ede89a69ac0bd31a4015f14de3babe8993b008aa58dca4124924
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**June 10 - 12, 2016**\
+[Presented by Professional Event Services](http://www.professional-events.com/)
+
+**Official hashtag:** [#gpcol](https://twitter.com/hashtag/gpcol?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Columbus takes place **June 10 - 12, 2016**. The format for the main event is [**Legacy Constructed**](https://web.archive.org/web/20211206092827/http://magic.wizards.com/en/gameinfo/gameplay/formats/legacy). The Grand Prix takes place at:

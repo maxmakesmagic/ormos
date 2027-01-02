@@ -22,8 +22,7 @@ archive_source:
   captured_at: '2022-09-26 21:29:02+00'
   template: drupal
   sha256: 6743340977d26521cc8b159d6255c1e650a0e69fa4304e5e7e2dd0d05004560b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="aguzzi_evan_-_temur_reclamation">
 <h2>Aguzzi, Evan - Temur Reclamation</h2>

@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Reid Rallies in Oakland!
+
+After a marathon of a finals against Hall of Famer Ben Rubin, Reid Duke rallies the ancestors to win Grand Prix Oakland!
+
 ## GRAND PRIX OAKLAND 2016
 
 TOP 8 COVERAGE
@@ -1229,5 +1232,3 @@ Tournament days are long. But you can make them shorter by earning coveted by in
 [FACT SHEET](https://web.archive.org/web/20160530030832/http://magic.wizards.com/en/events/coverage/gpoak15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20160530030832/http://magic.wizards.com/en/events/coverage/gpoak15/fact-sheet)
-
-show more articles

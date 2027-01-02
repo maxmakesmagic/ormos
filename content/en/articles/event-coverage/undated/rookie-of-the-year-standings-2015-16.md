@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-03-07 22:57:16+00'
   template: drupal
   sha256: 24ca2d31381d9fd00fb5bf781ca441a5f3d8a759b67895c5e2748b816d654b66
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## ROOKIE OF THE YEAR STANDINGS: 2015-16
 

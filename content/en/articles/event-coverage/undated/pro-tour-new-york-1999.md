@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 05:21:43+00'
   template: drupal
   sha256: 01b44809367cbf00488ff4d23c15e3e19d812a6139033c66803d9343ff919dad
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Welcome to Sideboard Online's coverage of Pro Tour-New York 1999.
 

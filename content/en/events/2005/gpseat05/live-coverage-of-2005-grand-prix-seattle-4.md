@@ -139,7 +139,16 @@ sources:
   capture_id: 1342137
   wayback_url: https://web.archive.org/web/20051208034834id_/http://www.wizards.com/default.asp?x=mtgevent/gpseat05/res3,,fr,0&amp;tablesort=1
   sha256: e373a28274b5eb685889def8ff2fe4df0c285ebb403c2cd96d652a46ee12190a
-source_selection: The catalog's primary source rendered.
+- document_id: qgy4ywbc
+  url: http://www.wizards.com/magic/aconly.asp?x=mtgevent/gpseat05/res3,0
+  page_key: wizards.com/magic/aconly.asp?x=mtgevent/gpseat05/res3,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-12-06 10:22:05+00'
+  capture_id: 3468641
+  wayback_url: https://web.archive.org/web/20051206102205id_/http://www.wizards.com/magic/aconly.asp?x=mtgevent/gpseat05/res3,0
+  sha256: f0eff2c823c30efd32660e7aff3fca8fd0881182c8f45e545dcccbda5989cc97
+source_selection: The Show Card Images page contains only a heading and byline. The matching page supplies the full content.
 archive_source:
   document_id: 49r73sbg
   capture_id: 1354080

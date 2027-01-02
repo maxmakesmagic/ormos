@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-23 00:49:11+00'
   template: drupal
   sha256: 44413d2749d2511eb99e483901cecd63b1c4cd8a0c88ab26f6f9038ddcd180c0
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2008 HALL OF FAME EVENT BY EVENT RESULTS
 

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-09-18 21:23:53+00'
   template: drupal
   sha256: 4e86a4761113846076ce0a955e52bc02fda8de40aba9778804ba547d8a04beab
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Congratulations to Anton Jonsson, winner of 2003 Grand Prix Sevilla!
 

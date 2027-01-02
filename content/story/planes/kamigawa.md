@@ -37,8 +37,7 @@ archive_source:
   captured_at: '2016-07-11 20:05:32+00'
   template: drupal
   sha256: 48346bcd0032bccd00f1503c6975e350c8306dcbae56d9f7c649297653e49769
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 supplemental_sources:
 - url: https://magic.wizards.com/en/story/kamigawa-plane
   wayback_url: https://web.archive.org/web/20221205102427id_/https://magic.wizards.com/en/story/kamigawa-plane

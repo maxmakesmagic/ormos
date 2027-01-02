@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2021-12-06 18:42:23+00'
   template: drupal
   sha256: 19a316e745bb0ec1d1bf7383419dd134ab42114a0bc61ceee7de7751f0d64a34
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**July 29-31, 2016**\
+[Presented by ChainLinks](http://sydney.cleventsgp.com)
+
+**Official hashtag:** [#gpsydney](https://twitter.com/hashtag/gpsydney?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Sydney takes place **July 29-31, 2016**. The format for the main event **is *Shadows Over Innistrad/Eldritch Moon* Limited**. The Grand Prix takes place at:

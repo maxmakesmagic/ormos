@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-09-28 04:20:43+00'
   template: drupal
   sha256: e66a3d8a944075b7f22195501d7dcbaf73614fd0c5d783bb0ec4610e4e7cac8d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Pro Tour 25th Anniversary PPTQ Locations
 

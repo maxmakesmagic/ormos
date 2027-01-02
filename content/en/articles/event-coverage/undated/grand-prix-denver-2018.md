@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-06-27 14:21:38+00'
   template: drupal
   sha256: 765794ae87aabb66bae637906d2118764afcf184a259c5a990e1d7490b5d281f
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Baugh, Dobbin, and Tenjum Tower Over Denver
+
+A giant Moodmark Painter seals Grand Prix victory for the trio.
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX DENVER IS #GPDENVER. JOIN THE CONVERSATION.](https://twitter.com/search "https://twitter.com/search?q=%23GPDenver&src=typd")

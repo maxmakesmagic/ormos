@@ -22,8 +22,7 @@ archive_source:
   captured_at: '2017-08-20 18:37:30+00'
   template: drupal
   sha256: 03e846a94c56c8c07ce12af6a13780beddea679857d4289a960db15d18f5ffa8
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="william_jensen_-_grand_prix_kyoto_2017_-_top_8">
 <h2>William Jensen - Grand Prix Kyoto 2017 - Top 8</h2>

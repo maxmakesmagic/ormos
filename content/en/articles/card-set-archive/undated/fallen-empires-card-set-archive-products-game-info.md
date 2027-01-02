@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 05:10:03+00'
   template: drupal
   sha256: 1cc3eb8a46d619aff598aaa708acf8e90ed1dd98a32f17ce0072416885ace253
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Devastated by the Brothers' War, the southern continent of Sarpadia is getting colder. Alliances crumble and wars flare as factions compete for dwindling resources. The only goal left is survival.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/f2/a4/f2a4c89009e699f0e8f55c1da379d2361189b974cfa217f646bae96bd6652d9f.png)

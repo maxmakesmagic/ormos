@@ -42,9 +42,18 @@ archive_source:
   captured_at: '2022-08-11 16:52:14+00'
   template: drupal
   sha256: c672d7d921fa4916c36856d49a17dc9bdce9bd2c5c19b0fd958b26468175e2d2
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**August 26-28, 2016**\
+[Presented by Panda Events](http://www.pandaevents.cn/en/gp-guangzhou-2016)
+
+[Guangzhou Poly World Trade Center](http://www.pwtcexpo.com/EN/)\
+1000 Xingang E Rd,\
+Haizhu, Guangzhou, Guangdong\
+China
+
+**Official hashtag:** [#gpgz](https://twitter.com/hashtag/gpgz?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Guangzhou takes place **August 26-28 2016**. The format for the main event is **[Modern Constructed](https://web.archive.org/web/20220811165214/http://magic.wizards.com/en/gameinfo/gameplay/formats/modern)**. The Grand Prix takes place at:

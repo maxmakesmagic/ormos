@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-08-03 15:38:26+00'
   template: drupal
   sha256: 6f6b3b9d507b3055dd8dfbb3500b316ee04babfd18213cc75811d0d506f45ff9
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Shu Komuro is the Grand Prix - Yokohama Champion! Riding a tidal wave of red-white control, Komuro managed to survive countless mirror matches on his way to the Top 8. There, he met Yusuke Osaka and his Zombie-Bidding deck in the quarterfinals. The Biddings didn't come fast enough, and Komuro was clear to the semifinals. There he faced Masashiro Kuroda in the red-white mirror. Kuroda had already bested Kazuyuki Momose and his "Claw-style" red-white, and quickly took the first game from Komuro. However, Komuro was not easily defeated, and battled back to win the next two.
 

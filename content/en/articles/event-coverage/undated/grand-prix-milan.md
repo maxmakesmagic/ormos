@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-09-03 07:42:46+00'
   template: drupal
   sha256: 5c638bc2fd864fe735a15d3c551f3885a8c15ce6e4379695b830b8f9379a204e
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 This weekend Grand Prix Milan took place at the Hotel Executive in Milano, Italy with 466 competitors from eighteen countries.
 

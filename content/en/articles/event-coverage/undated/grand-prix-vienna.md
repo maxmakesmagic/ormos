@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-10-22 21:57:23+00'
   template: drupal
   sha256: 28b828131795fd81b18a4dd5e429c45b1e4d4bc3939c1b9ae40cfe363a192d80
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Grand Prix Vienna had arguably the most star-studded Top 8 of any Grand Prix. In a field of over 300, the cream rose to the top.
 

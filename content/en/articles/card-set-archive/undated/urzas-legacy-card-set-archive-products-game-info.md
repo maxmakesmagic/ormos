@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 05:03:34+00'
   template: drupal
   sha256: 07fe16b1e61ad5349d3d8cc3914681a6df987f86e3058e9dbbcf5a7d4babacd1
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Resistance against the Phyrexians is building. Planeswalker Urza continues his quest across Dominaria, gathering a new flying ship artifact, a silver golem ally, and the truth behind the Thran mana rig. But will it be enough to tip Urza’s legacy to victory?
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/86/5f/865f4216214670ac3787f25e78f9f27f3b24fa474afe751e6d585135f4c19d20.png)

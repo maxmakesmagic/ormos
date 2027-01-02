@@ -42,7 +42,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
 [日本語の取材へ](/ja/events/2006/gphiro06ja/live-coverage-of-2006-grand-prix-hiroshima)
 

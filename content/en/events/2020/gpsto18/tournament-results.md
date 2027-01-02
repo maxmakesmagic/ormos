@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Stráský's Spirits Stomp Stockholm
+
+Running his Bant Spirits to back-to-back Top 8s, Ondřej Stráský claimed Gold and the title of GP champion, defeating hometown hero Joel Larsson in the finals!
+
 ## Pairings, Results, and Standings
 
 [FINAL STANDINGS](/en/events/2020/gpsto18/final-standings)

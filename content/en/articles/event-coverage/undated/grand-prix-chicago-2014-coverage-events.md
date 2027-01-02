@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## BLUM'S BLACK IS BEST IN CHICAGO!
+
+Tyler Blum's devotion paid off, as Erebos appeared to personally deal the final blow to Jadine Klomparens in the final game of Grand Prix Chicago!
+
 ## GRAND PRIX CHICAGO 2014
 
 TOP 8 COVERAGE
@@ -1374,5 +1377,3 @@ Standard has been the most popular Constructed Magic format for a very long time
 [by Jacob Van Lunen](/en/articles/perilous-research/2014/06-19-grand-prix-chicago-primer)
 
 Welcome back to Perilous Research, DailyMTG.com's exclusive Magic Online column! This weekend, thousands of Magic players will be taking a break from cracking Moxes on Magic Online to compete with their Standard weapon of choice at Grand Prix Chicago. Today, we'll b...
-
-show more articles

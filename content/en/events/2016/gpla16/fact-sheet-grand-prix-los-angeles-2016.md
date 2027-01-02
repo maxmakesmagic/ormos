@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2022-11-09 20:04:15+00'
   template: drupal
   sha256: 742787f845eb4d1e0ab70e85359b8f327f3efcfc9e0450723971a5290d228629
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**May 20-22, 2016**\
+[Presented by ChannelFireball](http://www.gpla2016.com/)
+
+**Official hashtag:** [#gpla](https://twitter.com/hashtag/gpla?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Los Angeles takes place **May 20-22, 2016**. The format for the main event is [**Modern Constructed**](https://web.archive.org/web/20221109200415/http://magic.wizards.com/en/gameinfo/gameplay/formats/modern). The Grand Prix takes place at:

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 05:06:53+00'
   template: drupal
   sha256: 58437838d9015ed4e23a8eeb5be93f7e036e96e2a501e40638ec1d36ced93a28
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 Latin America Championship Coverage
 

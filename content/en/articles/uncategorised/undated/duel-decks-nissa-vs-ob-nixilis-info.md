@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-07-10 23:12:20+00'
   template: drupal
   sha256: 756cfde079317874a1177f0989812d9a2b480f16bcbc8cea3e71561dd592292e
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 **Planeswalker Nissa Revane gathers her forces to protect Zendikar from annihilation. Drawing on the power of the land itself, she summons mighty Elementals to overwhelm her foes.**
 

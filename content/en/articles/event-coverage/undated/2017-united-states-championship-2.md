@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2021-12-05 11:11:31+00'
   template: drupal
   sha256: ab04293e9d9c5015d6d4375a390d4c284cd6e39086c6cb13299d1933541e5029
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Tomajko Tops All in Richmond!
+
+17-year-old Oliver Tomajko is the new U.S. National Champion after besting a field of 600 in Richmond.
+
 [###### VIDEO COVERAGE
 
 Follow twitch.tv/magic for video coverage and archives of this event and many more!](https://go.twitch.tv/ "https://go.twitch.tv/")

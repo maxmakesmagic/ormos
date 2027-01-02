@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 04:26:58+00'
   template: drupal
   sha256: c7f9f9fce9177c9dece209b7b3b9754b113c26f74a44a7e37c0bb614caf2f152
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 Grand Prix Shizuoka Coverage
 

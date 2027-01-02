@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Del Moral León Forges Historic Victory
+
+Antonio Del Moral León makes *Magic* history as Spain's first Pro Tour champion.
+
 ## PRO TOUR FATE REFORGED
 
 SUNDAY COVERAGE
@@ -2256,5 +2259,3 @@ Who is Paul Cheon? For the many that joined the game in recent years, it's a nam
 [FACT SHEET](https://web.archive.org/web/20150630073159/http://magic.wizards.com/en//events/coverage/ptfrf/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20150630073159/http://magic.wizards.com/en//events/coverage/ptfrf/fact-sheet)
-
-show more articles

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-06-30 05:44:45+00'
   template: drupal
   sha256: 3bcb1744c51f61556a18f27cee6a24c7e324c3e936daad67e820d12545794981
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 [日本語の取材へ](https://web.archive.org/web/20220808074840/https://magic.wizards.com/en/articles/archive/event-coverage/worlds-2005-japans-crowning-achievement-2005-11-23)
 

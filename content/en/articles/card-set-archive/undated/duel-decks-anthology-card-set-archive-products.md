@@ -49,8 +49,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## DUEL DECK: DUEL DECKS ANTHOLOGY
+
+Never before have so many gathered in one place. These will be fights to remember.
+
 ## PRODUCT INFORMATION
 
 These eight, ready-to-play, 60-card *Magic* decks showcase our first four dueling match-ups. Rejoin the fray as the game’s most famous Planeswalkers go head to head. Relive the divine clashing with the Demonic, and Elves confronting Goblins. Replay the original duels, or mix and match the combatants to create new battles across the Multiverse.

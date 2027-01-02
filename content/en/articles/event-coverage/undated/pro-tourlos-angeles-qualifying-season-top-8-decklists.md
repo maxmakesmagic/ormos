@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-12-07 05:12:16+00'
   template: drupal
   sha256: 67b41dd140ffd9a8899bd25bddee3663583eddb7c189259aa2afe7a8a8200c95
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/protour/images/qt_lg.jpg)
 

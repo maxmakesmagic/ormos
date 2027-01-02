@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-12 17:40:12+00'
   template: drupal
   sha256: 6f3c61148d8d83b15cf564f29d4aefca50c7e9aa9ebea9a8470918213dd611ae
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Magic Duels
 

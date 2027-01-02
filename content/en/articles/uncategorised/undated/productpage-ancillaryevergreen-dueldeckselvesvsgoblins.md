@@ -42,8 +42,9 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: broad_content_selector
 ---
+Wage war between elves and goblins—the most popular tribes in Magic. This Duel Decks features popular cards selected from six years of Magic expansions, from the Apocalypse to Lorwyn sets.
+
 ## PRODUCT INFORMATION
 
 These two 60-card theme decks include eight rares (including two alternate art foil cards), a full-color insert with strategies for each deck, and three token cards. Each card in these two decks is black-bordered and tournament-legal. They were designed to be played right out of the box, with no deckbuilding required.

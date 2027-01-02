@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-08-03 02:51:14+00'
   template: drupal
   sha256: 6fb580913e4e456ca60703c56c41d3e49c8613dca819019b42dc26a7d99548b0
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 Amateur Championship Coverage
 

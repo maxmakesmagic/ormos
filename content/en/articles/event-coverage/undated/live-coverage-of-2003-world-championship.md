@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-11-10 11:33:46+00'
   template: drupal
   sha256: 46d838808f94ec8fc5fb3b1519d9d074b028785f8356c27c617b7c1d30508f02
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Daniel Zink is the 2003 World Champion!
 

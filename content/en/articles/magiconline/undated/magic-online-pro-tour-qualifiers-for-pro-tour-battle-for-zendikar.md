@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-10-03 18:14:32+00'
   template: drupal
   sha256: 9342892154cc91d5681e8b1905d5eefc2c8f25cc68bba493911cd325f86f394f
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## PRO TOUR QUALIFIERS
 

@@ -49,8 +49,9 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: broad_content_selector
 ---
+A hunter to the core and adept at summoning savage creatures, Garruk Wildspeaker pushes himself to be the ultimate predator. But now he faces his most dangerous prey yet: a fellow Planeswalker. Liliana Vess possesses charm and beauty that belie her crippling necromantic power. What will happen when a force of raw, untamed nature clashes against dark, demonic will?
+
 ## PRODUCT INFORMATION
 
 ![](https://i.ormos.uk/3f/1b/3f1bf0f4058948c2db3e6beac0f833b88b19d139ec7f2fce417fd015648fbbc5.png)

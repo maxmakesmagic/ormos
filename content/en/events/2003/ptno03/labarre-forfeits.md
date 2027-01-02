@@ -41,7 +41,16 @@ sources:
   captured_at: '2013-07-01 06:12:39+00'
   capture_id: 884594
   wayback_url: https://web.archive.org/web/20130701061239id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptno03/articleforfeit
-source_selection: The catalog's primary source rendered.
+- document_id: vqja3bnw
+  url: http://wizards.com/magic/aconly.asp?x=sideboard/ptno03/articleforfeit,0
+  page_key: wizards.com/magic/aconly.asp?x=sideboard/ptno03/articleforfeit,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-11-15 16:06:18+00'
+  capture_id: 3468992
+  wayback_url: https://web.archive.org/web/20051115160618id_/http://wizards.com/magic/aconly.asp?x=sideboard/ptno03/articleforfeit,0
+  sha256: 95b3240c0d1c9482ce381f17b1d5220786627eda739bd9ccabb6571f5e53bb88
+source_selection: The Show Card Images page contains only a heading and byline. The matching page supplies the full content.
 archive_source:
   document_id: 07arp9sy
   capture_id: 2376897

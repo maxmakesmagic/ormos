@@ -49,7 +49,6 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
 ## GRAND PRIX MEXICO CITY 2017
 
@@ -770,5 +769,3 @@ After navigating through fourteen Swiss rounds and getting past the semifinals, 
 [FACT SHEET](https://web.archive.org/web/20170827085930/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-04-02) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20170827085930/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-04-02)
-
-show more articles

@@ -42,8 +42,11 @@ render_recovery:
   labels:
   - See more
   occurrences: 3
-- code: broad_content_selector
 ---
+## Elenbogen Ascends
+
+Andrew Elenbogen of Cardboard Live ascends to Pro Tour champion, battling through a gauntlet of difficult competitors to make his first Pro Tour Top 8 one to remember!
+
 [###### Twitter
 
 The hashtag for Pro Tour Guilds of Ravnica is #PTGRN. Join the conversation.](https://twitter.com/search?q=%23PTGRN&src=typd "https://twitter.com/search?q=%23PTGRN&src=typd")

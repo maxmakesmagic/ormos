@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-09-18 21:14:48+00'
   template: drupal
   sha256: c59631c674dfda13b108dafea946e725623bfd3fb2dbb69fa2d1fb4dff050818
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td>&#10;			<h2>Magic: The Gathering Invitational 2000</h2>&#10;			</td>&#10;		</tr></tbody></table>
 

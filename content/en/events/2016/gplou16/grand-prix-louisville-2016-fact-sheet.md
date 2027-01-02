@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2021-12-05 19:53:32+00'
   template: drupal
   sha256: f40e3e4faacc988e7effa65e729c4448bf151cc042f268c466566fb2cda9c49d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**September 9 - September 11 , 2016**\
+Presented by [TJ Collectibles](http://www.gplouisville.com/)
+
+**Official hashtag:** [#gplouisville](http://twitter.com/hashtag/gplouisville?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Louisville takes place **September 9-11, 2016**. The format for the main event is[**Team Trios Sealed**.](https://web.archive.org/web/20211205195332/http://magic.wizards.com/en/gameinfo/gameplay/formats/teamsealeddeck) The Grand Prix takes place at:

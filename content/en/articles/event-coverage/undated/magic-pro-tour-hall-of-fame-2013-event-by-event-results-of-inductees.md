@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-23 00:56:12+00'
   template: drupal
   sha256: b798a34349b4a75c55e5ab516c3160cb304aaff3af6a53dd73ae23144d79d850
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2013 HALL OF FAME EVENT BY EVENT RESULTS
 

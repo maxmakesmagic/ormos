@@ -42,8 +42,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 11
-- code: broad_content_selector
 ---
+## McLaughlin, Harabas, and Siow Defend Hometown Toronto!
+
+The Canadian Day 1 undefeated team finished off the competition and claimed the GP Toronto trophies!
+
 ## Pairings, Results, and Standings
 
 [FINAL STANDINGS](/en/articles/event-coverage/2018/05-21-final-standings)

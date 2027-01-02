@@ -51,7 +51,7 @@ archive_source:
   sha256: c559f1e3bbd57ebb2d55de3203a414be92f43f7effed58a4a41198df7bf0bbf2
 render_recovery: []
 ---
-Welcome to Black Week! This is the fourth in a series of themes weeks dedicated to the five colors of **Magic**. The previous three were “[It’s Not Easy Being Green](/en/articles/makingmagic/2002/10-21-its-not-easy-being-green)”, “[The Geat White Way](/en/articles/makingmagic/2003/02-03-the-great-white-way-2)”, and “[True Blue](/en/articles/makingmagic/2003/08-11-true-blue)”). As this series is very structured, anyone who’s read any of the other three articles should have sense of how this is going to work.
+Welcome to Black Week! This is the fourth in a series of themes weeks dedicated to the five colors of **Magic**. The previous three were “[It’s Not Easy Being Green](/en/articles/makingmagic/2002/10-21-its-not-easy-being-green)”, “[The Geat White Way](/en/articles/makingmagic/2003/02-03-the-great-white-way)”, and “[True Blue](/en/articles/makingmagic/2003/08-11-true-blue)”). As this series is very structured, anyone who’s read any of the other three articles should have sense of how this is going to work.
 
 ### There’s Always Still Room For Pie
 

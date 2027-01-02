@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 12
-- code: broad_content_selector
 ---
+## Noorlander’s New Legacy
+
+Niels Noorlander showcased mastery across multiple formats to become the *Magic Online* Champion, winning $25,000 and earning a seat at this year’s *Magic: The Gathering* World Championship.
+
 ## 2015 MAGIC ONLINE CHAMPIONSHIP
 
 Top 4 Coverage
@@ -1481,5 +1484,3 @@ The Magic Online Championship is taking place May 13-15. Unfortunately, two play
 [by David Whitfield](/en/articles/magiconline/2016/03-31-introducing-the-magic-online-championship-field)
 
 Meet the competitors from around the world who will vie for the 2015 MOCS title!
-
-show more articles

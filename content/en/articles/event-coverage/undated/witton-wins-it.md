@@ -50,7 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 18
-- code: broad_content_selector
 ---
 ## 2010 Australia National Championship 
 

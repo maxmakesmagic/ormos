@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-06-27 15:38:28+00'
   template: drupal
   sha256: 1ad15ebdd95377feba982aa5f38797aea8a0a3eb695b8a56735c2434412a11c5
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 This page provides details on the types of events available to join in *Magic Online*.
 

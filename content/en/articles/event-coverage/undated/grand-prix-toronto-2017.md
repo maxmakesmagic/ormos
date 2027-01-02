@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-06-25 16:59:34+00'
   template: drupal
   sha256: d3cb79d969fd9263f2ea8be63a3d3469d3944a9c8056a6d03d89ff71c986d79b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## The North Remembers
+
+The Grand Prix trophy will be staying in Canada, as Montreal native Robert Anderson took on all comers to win Toronto.
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX TORONTO 2017 IS #GPTORONTO. JOIN THE CONVERSATION](https://twitter.com/hashtag/gptoronto "https://twitter.com/hashtag/gptoronto?src=hash")

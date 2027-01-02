@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-03-07 21:38:39+00'
   template: drupal
   sha256: e827e228f24727e84fcb35bcc5af2d4155ee99c853ec8afecb45650e23f5f902
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## PLAYER OF THE YEAR STANDINGS: 2015-16
 

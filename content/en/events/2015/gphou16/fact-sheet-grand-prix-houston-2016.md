@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2022-01-27 04:48:36+00'
   template: drupal
   sha256: cca2fd4731f00beb960a98ad74f04d61b46ab572a9351891bd6af544f249512f
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**February 26-28, 2016**\
+[Presented by ChannelFireball](http://www.gphouston.com/)
+
+**Official hashtag:** [#gphouston](http://twitter.com/hashtag/gphouston?f=realtime&src=hash)
+
 ## Overview
 
 Grand Prix Houston takes place **February 26-28, 2016**. The format for the main event is [Standard Constructed](https://web.archive.org/web/20220127044836/http://magic.wizards.com/en/content/standard-formats-magic-gathering). The Grand Prix takes place at:

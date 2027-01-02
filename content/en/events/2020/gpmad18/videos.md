@@ -51,8 +51,11 @@ render_recovery:
   element: svg
   reason: The preview omitted the inline SVG graphic.
   occurrences: 14
-- code: broad_content_selector
 ---
+## Green/Jones/Eliatamby Masters of Madrid
+
+In a star-studded Top 4, the relatively inexperienced British team of Christoph Green, Ben Jones, and Charles Eliatamby defeated all comers and became champions of Grand Prix Madrid 2018!
+
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-placeholder-16x9.png)
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-placeholder-16x9.png)

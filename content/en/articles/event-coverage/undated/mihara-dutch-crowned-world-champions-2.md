@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-08-16 06:31:43+00'
   template: drupal
   sha256: 88921ccebac60cb713b84e92cfcd5d0be63da9d4e84efa41e1ed0b289b66bf94
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 [日本語の取材へ](https://web.archive.org/web/20220129045724/https://magic.wizards.com/en/node/590566) | [Français](/fr/articles/event-coverage/2006/11-29-live-coverage-of-the-2006-magic-world-championships)
 

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-09-16 19:55:08+00'
   template: drupal
   sha256: 6e3c43282daf5795cb6a7082e5d54ab3278b0c6c23152601639ac7764ead2374
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ![Two-Headed Giant of Foriys](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Two-Headed+Giant+of+Foriys)
 

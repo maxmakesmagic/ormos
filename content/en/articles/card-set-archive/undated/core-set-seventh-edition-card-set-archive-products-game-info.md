@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-18 09:40:13+00'
   template: drupal
   sha256: 30648852f21aa38326689d155eee84107fd5d9611ad96bed9b3230a5ed942601
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Features black-bordered premium cards and mechanics from Alpha through Mercadian Masques, as well as old favorites like Serra Angel, Shivan Dragon, and Mahamoti Djinn.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/3e/9b/3e9b4727d2231097e42c25ca14f0c179b170741367cf7e8e8a617c0f154c322f.png)

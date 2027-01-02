@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Yu's Time to Shine
+
+Jarvis Yu finally breaks through, making the most of his first Grand Prix Top 8 by claiming the Grand Prix Seattle-Tacoma 2015 title!
+
 ## GRAND PRIX SEATTLE-TACOMA 2015
 
 TOP 8 COVERAGE
@@ -1271,5 +1274,3 @@ The following players earn themselves two byes for today's main event by winning
 [FACT SHEET](https://web.archive.org/web/20161127085330/http://magic.wizards.com/en/events/coverage/gpsea15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161127085330/http://magic.wizards.com/en/events/coverage/gpsea15/fact-sheet)
-
-show more articles

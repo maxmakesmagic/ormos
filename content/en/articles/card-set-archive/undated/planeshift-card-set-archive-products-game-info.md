@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 04:42:42+00'
   template: drupal
   sha256: bf2a4020726c97bc7489046121b2d7759b290a4580d643483a9334b7ff8d3e7a
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+The Planeshift has come, and the Phyrexians are taking no prisoners. Wield low-cost monstrosities that return an ally to your hand, creatures that reduce the costs of all your spells, tricolor mana Dragon Lairs, and double-Kicker Battlemages. Two worlds. Many ways to die. Will you survive?
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/d6/7c/d67cd1794f06259dcb567a130d44cb5ddee8c0216ebb7d604a518e391119ec04.png)

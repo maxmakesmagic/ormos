@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2018-09-15 12:25:34+00'
   template: drupal
   sha256: bc13ee024bccf0594a73b3cf9a9b770733ac3c62c0cec621efc84a8ce0043a00
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Five 8-0 Players at Hong Kong!
+
+Shota Takao, Richie Robert Ong, Takumi Utsunomiya Takumi, Yuya Hosokawa, and Sui Xin achieve the pristine 8-0 record!
+
 [The hashtag for Grand Prix Hong Kong is #GPHK. Join the conversation.](https://twitter.com/search?q=%23GPHK&src=typd "https://twitter.com/search?q=%23GPHK&src=typd")
 
  

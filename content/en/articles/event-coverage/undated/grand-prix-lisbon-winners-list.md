@@ -25,7 +25,16 @@ sources:
   captured_at: '2017-07-19 03:51:34+00'
   capture_id: 64803
   wayback_url: https://web.archive.org/web/20170719035134id_/http://magic.wizards.com/en/events/coverage/gplis98
-source_selection: The catalog's primary source rendered.
+- document_id: j7hvbe2y
+  url: https://magic.wizards.com/en/events/coverage/gplis98
+  page_key: magic.wizards.com/en/events/coverage/gplis98
+  lang: nob
+  template: drupal
+  captured_at: '2020-10-25 19:54:27+00'
+  capture_id: 64806
+  wayback_url: https://web.archive.org/web/20201025195427id_/https://magic.wizards.com/en/events/coverage/gplis98
+  sha256: e46576ca2fb84879cd2197682118e620e84edbe5313bd2f8bbd27752a3a1e345
+source_selection: Both captures contain the same results.
 archive_source:
   document_id: zjg3e3cd
   capture_id: 64803
@@ -34,8 +43,7 @@ archive_source:
   captured_at: '2017-07-19 03:51:34+00'
   template: drupal
   sha256: eef04de3d889a6d070b7c1c2cb689d274c1dea8d13852ed20c86100c12b4c490
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ###  
 

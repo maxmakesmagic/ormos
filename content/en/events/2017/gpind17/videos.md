@@ -48,8 +48,11 @@ render_recovery:
   target: https://player.twitch.tv/?channel=magic&autoplay=false&start_volume=25
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: broad_content_selector
 ---
+## Cuneo's Overwhelming Splendor in Indy
+
+With a deck headlined by the powerful eight-mana White enchantment, Overwhelming Splendor, Andrew Cuneo cruised though the Indy Top 8 and added some hardware to his mantel.
+
 [###### LIVE VIDEO COVERAGE
 
 Follow live streaming video coverage of the Grand Prix on twitch.tv/magic!](http://www.twitch.tv/magic "Twitch Coverage")

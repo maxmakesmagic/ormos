@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 05:03:19+00'
   template: drupal
   sha256: 84abdb8e2ca8a46c6972f2c33790ec3f0c2192c1fd88cd3e828d4ded4ead9bb1
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 Grand Prix Amsterdam Coverage
 

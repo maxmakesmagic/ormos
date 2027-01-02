@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2021-12-04 02:33:12+00'
   template: drupal
   sha256: 8cd111c2bc1a222748b094476e018c8c3ab9355caff200382479676c594e504c
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**August 12-14**\
+[Presented By Legacy Premier Events](http://www.gprimini.eu/)
+
+**Official hashtag:** [#gprimini](https://twitter.com/hashtag/gprimini?f=realtime&src=hash)
+
 ## Overview
 
 Grand Prix Rimini takes place **August 12-14**. The format for the main event is [**Standard Constructed**](https://web.archive.org/web/20211204023312/http://magic.wizards.com/en/content/standard-formats-magic-gathering). The Grand Prix takes place at:

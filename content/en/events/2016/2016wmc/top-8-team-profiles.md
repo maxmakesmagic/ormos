@@ -55,7 +55,7 @@ Below are the profiles from each of the eight countries represented in the 2016 
 
 * * *
 
-# Belgium
+<h2 id="belgium">Belgium</h2>
 
 ![](https://i.ormos.uk/67/2b/672be424e5d9beb0613e9325d87a6d30ff15357d23e46573949cdf47b1a482af.jpg)
 
@@ -173,7 +173,7 @@ To me, a lot, especially with my brother (and an amazing team)! The entire Belgi
 
 * * *
 
-# Finland
+<h2 id="finland">Finland</h2>
 
 ![](https://i.ormos.uk/30/8b/308b8b59f36f1652cae24f3dc4e12606b2818a697366baeaf8dc100c8335dd7e.jpg)
 
@@ -291,7 +291,7 @@ It would be nice.
 
 * * *
 
-# Greece
+<h2 id="greece">Greece</h2>
 
 ![](https://i.ormos.uk/cc/e8/cce8fd72967ff87091717e4af3b576d645791c1a216d2c6041774b2b19261508.jpg)
 
@@ -409,7 +409,7 @@ Fulfilling a goal that we so much wanted to achieve two years ago.
 
 * * *
 
-# Australia
+<h2 id="australia">Australia</h2>
 
 ![](https://i.ormos.uk/69/78/69787f33f2bf69599d897c2af37551325b3b2fbe53272edc3198e9ca0b11bc71.jpg)
 
@@ -527,7 +527,7 @@ It would be great for the country and help Australia get respect on the world st
 
 * * *
 
-# Italy
+<h2 id="italy">Italy</h2>
 
 ![](https://i.ormos.uk/68/1a/681a45925a11301890f74c8618a3147291e703ab05b495624edb2a19b1a3e447.jpg)
 
@@ -645,7 +645,7 @@ Top 8ing is already an insane result because I'll play in my first Pro Tour, but
 
 * * *
 
-# Ukraine
+<h2 id="ukraine">Ukraine</h2>
 
 ![](https://i.ormos.uk/11/7e/117e96ecca2293da888a5eb0ea62c75d0a28c5f42bdad4c0e232e936946e222d.jpg)
 
@@ -763,7 +763,7 @@ It means so much for us and even more for our country because Ukraine has never 
 
 * * *
 
-# Belarus
+<h2 id="belarus">Belarus</h2>
 
 ![](https://i.ormos.uk/0c/28/0c28987a4d6ef0ddbbf65846071df4c9d38bc6f28b5b4dfd451c5e00e6cdda62.jpg)
 
@@ -881,7 +881,7 @@ It would be the first victory for me and our country.
 
 * * *
 
-# Panama
+<h2 id="panama">Panama</h2>
 
 ![](https://i.ormos.uk/3b/13/3b13f7d0c807b9666cc3d2f61afd6befe228df38e963c09c0c8a748416c19d05.jpg)
 

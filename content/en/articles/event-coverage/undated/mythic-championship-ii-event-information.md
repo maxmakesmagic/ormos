@@ -42,9 +42,10 @@ archive_source:
   captured_at: '2022-08-20 00:34:04+00'
   template: drupal
   sha256: c5ad0bb014520e2a07119f040c3a56e0be9624037656648fa1b31727ccd127f6
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Three days, $500,000 in prize money, and a whole lot of Modern and *War of the Spark* Booster Draft are what you'll get from Mythic Championship II, part of MagicFest+ London!
+
 ## Overview
 
 **Date:** April 26-28, 2019  

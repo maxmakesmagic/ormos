@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-05-10 12:29:11+00'
   template: drupal
   sha256: af534d555bac2268210d7a5357ef0c6aa9d402ccdc10a7c25d765e24f8846d9b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## EVENT SCHEDULE
 

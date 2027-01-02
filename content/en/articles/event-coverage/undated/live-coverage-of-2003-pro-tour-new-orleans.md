@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-09-26 07:34:29+00'
   template: drupal
   sha256: 8b312170b87424a88a15662aac92fdeb6fb7f204a624c5a95b0053fa09cf143e
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Welcome To New Orleans
 

@@ -58,8 +58,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## DOLAR ROCK SOLID AT BOSTON-WORCESTER
+
+Slovenian Robin Dolar used his G/W/B Rock deck to acquire his first trophy at Grand Prix Boston-Worcester, tearing apart Andrew Boswell and 2,392 other players en route.
+
 ## GRAND PRIX BOSTON 2014
 
 TOP 8 COVERAGE
@@ -1383,5 +1386,3 @@ It's one week until Pro Tour Magic 2015, meaning that this is the penultimate we
 [by Wizards of the Coast](/en/articles/feature/2014/07-26-trial-winning-decklists)
 
 A total of 48 players won a two-round bye in a last chance Grand Prix Trial at Grand Prix Boston-Worcester. Here are the Modern decklists of those winning players: ...
-
-show more articles

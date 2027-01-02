@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-09-27 23:47:25+00'
   template: drupal
   sha256: 8b3fd4caf55c3745999bd4c16aca54946bf3c625f55a9fab0da3387f49f120e9
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Lim’s Landslide Victory
+
+Congratulations to reigning Singapore National Champion Lim Zhong Yi (Master Zhong) for winning Grand Prix Singapore 2017!
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX SINGAPORE IS #GPSING. JOIN THE CONVERSATION.](https://twitter.com/search "https://twitter.com/search?q=%23gpsing&src=typd")

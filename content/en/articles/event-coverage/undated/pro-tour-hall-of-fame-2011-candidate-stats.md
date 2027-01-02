@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-23 00:47:41+00'
   template: drupal
   sha256: 7b76f10c7aff27e6ddb7aa4382a4e1b825335c4e70b36672777b2da661ac0ec1
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2011 CANDIDATE STATS
 

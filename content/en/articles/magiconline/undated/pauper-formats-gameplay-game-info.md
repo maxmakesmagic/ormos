@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-20 16:58:56+00'
   template: drupal
   sha256: 720fbbd39a2bb459aef78b2e3bff2f03dc81429742a806aa06b5746a0314fc51
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 In this *Magic Online* format, all cards must have been printed at common rarity in a *Magic Online* set or product. Common promo cards are only legal if the card meets that qualification.
 

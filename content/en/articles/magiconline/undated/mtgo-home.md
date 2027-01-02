@@ -50,7 +50,6 @@ render_recovery:
   labels:
   - See more archives
   occurrences: 1
-- code: broad_content_selector
 ---
 ## More Cards. More formats. More *Magic*.
 
@@ -71,21 +70,6 @@ Collect cards, build decks, and duel other players on your schedule. With the wi
  
 
 ![](https://i.ormos.uk/17/8d/178d5a973813b89d72efa7be68e3968d0bc158924a887ea3976d6087865a46e8.png)
-
-Refine
-
-From
-
-To
-
-Sort by
-
-Relevance
-
-*   Newest
-*   Oldest
-
-Search
 
 [### Spotlight Cube Series – Proliferate Cube Returns
 

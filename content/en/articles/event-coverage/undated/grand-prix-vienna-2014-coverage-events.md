@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## ANIOL ALCARAZ WINS VIENNA
+
+All good things came in threes for Aniol Alcaraz, who finally claimed his first Grand Prix title in Vienna after coming close two times before!
+
 ## GRAND PRIX VIENNA 2014
 
 TOP 8 COVERAGE
@@ -1418,5 +1421,3 @@ Plenty of players showed up bright and early this morning to build their respect
 [by Oliver Gehrmann](https://web.archive.org/web/20150801083458/http://magic.wizards.com/en/articles/archive/deck-construction-daniel-grafensteiner-2014-08-21)
 
 Brothers Daniel and Tobias Gräfensteiner, who you should remember from their impressive victory at GP Barcelona (together with Christian Seibold), sat across each other during the Sealed Pool registration. When it was announced that they would have to swap their resp...
-
-show more articles

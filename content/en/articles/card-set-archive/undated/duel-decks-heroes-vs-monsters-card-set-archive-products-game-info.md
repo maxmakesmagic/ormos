@@ -49,8 +49,9 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: broad_content_selector
 ---
+Legendary monsters have always threatened the civilizations of the Multiverse—and inspired glory-seeking heroes, eager to stop them. Which will prevail?
+
 ## PRODUCT INFORMATION
 
 <img class="archive-float-left" src="https://i.ormos.uk/e2/09/e209b5a9e0edb8f71ac6997f016865ac1b4109f5b8fb728e30eb783db192be2b.png" width="47" height="28" alt="">*Duel Decks: Heroes vs. Monsters* introduces six cards from the Greek-myth-based *Theros* set, new *Theros*-based art, and two new game mechanics: heroic and monstrosity.

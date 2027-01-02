@@ -42,7 +42,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 32
-- code: broad_content_selector
 ---
 ## Magic Online Community Cup Challenge 2009
 

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-04-11 20:22:02+00'
   template: drupal
   sha256: e7ed1906dd77a8556bd91fa9fc3bccb9f90127b128594d8ad10964261be726fa
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2002 Grand Prix Houston Coverage
 

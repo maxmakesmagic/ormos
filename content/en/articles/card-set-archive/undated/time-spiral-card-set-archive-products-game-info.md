@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-09 21:30:06+00'
   template: drupal
   sha256: 4b2ba8dc59abd46213c889f9d8838302dfc01ad299284ba996974280cdce8cae
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Dominaria lies in ruins once again, but this time, the damage is more than skin deep. Strange storms bring flashes of an ancient past. Unlikely allies band together to heal the land—but what they discover will change all the planes forever …
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/91/19/911931a3d58ca822efc20d7133bcf0b2e6e02f72bb30cd25ff3ba29999306b9a.png)

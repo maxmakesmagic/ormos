@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2017-07-21 04:32:46+00'
   template: drupal
   sha256: 0435a2a10ae4da744f424e1b3cacd1fb3f919632aba619afd54ced49d300a56c
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 Grand Prix Singapore Coverage
 

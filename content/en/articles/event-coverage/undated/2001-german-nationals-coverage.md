@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 04:23:05+00'
   template: drupal
   sha256: 20c2d4ac871495b06dadb2eedebaab3ba329f0108279d87b82a5948a9e165f80
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/f4/ba/f4ba6aef94c7658baffbce5f5521932e3dca2d970aea04478ab45fa1b1c470e8.jpg"></td>&#10;			<td>&#10;			<h2>2001 German Nationals Coverage</h2>&#10;			</td>&#10;			<td><img alt="" src="https://i.ormos.uk/6b/d3/6bd3c186436ad0137784055b45ddaf3d4963deb71613715167f73dd460d4c7f0.jpg"></td>&#10;		</tr></tbody></table>
 

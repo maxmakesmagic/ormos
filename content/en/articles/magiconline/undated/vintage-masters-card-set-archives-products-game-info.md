@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2016-06-22 18:47:29+00'
   template: drupal
   sha256: bae92b4a1a61805306b71210715835a80f56e578f702b512541911de0c902eab
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+*Vintage Masters* features 325 cards in a **Magic Online**-only card set. *Vintage Masters* will give **Magic Online** players a chance to draft, own and enjoy many of the amazing cards in Magic, including the storied Power Nine. With *Vintage Masters*, **Magic Online** will make the Vintage constructed format available.
+
 ## PRODUCT INFORMATION
 
 <img class="archive-float-left" src="https://i.ormos.uk/1e/34/1e34a42bdb1e6cd6c4c36aba2698df7c793c4b4c741c8166676893345359f029.png" width="55" height="28" alt="">Each pack of *Vintage Masters* will contain:

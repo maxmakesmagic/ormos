@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2017-10-28 13:56:44+00'
   template: drupal
   sha256: 30f6436acfe8b024f3bdeae15470658cbdb0b285aeebea94dc899a4ae9d5bb29
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Welcome to Liverpool, England, where this weekend players from near and far gathered to test their mettle in *Ixalan* Limited!
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX LIVERPOOL IS #GPLIVERPOOL. JOIN THE CONVERSATION.](https://twitter.com/search?q=%23gpliverpool&src=typd "https://twitter.com/search?q=%23gpliverpool&src=typd")

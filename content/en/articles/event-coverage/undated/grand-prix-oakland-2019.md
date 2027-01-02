@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-05-23 16:11:03+00'
   template: drupal
   sha256: f8545e6a248836714895ad7e1aef2569517a99431736a24fe4079eca1994802d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Kassis Arclights the Way
+
+Soaring to victory on the back of Arclight Phoenix, Eli Kassis defeated Hunter Cochran to win Grand Prix Oakland!
+
 [###### Twitter
 
 The hashtag for Grand Prix Oakland Is #MTGOakland. Join the conversation.](https://twitter.com/search "https://twitter.com/search?q=%23MTGOakland&src=typd")

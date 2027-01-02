@@ -50,24 +50,8 @@ render_recovery:
   labels:
   - See more results
   occurrences: 1
-- code: broad_content_selector
 ---
 ## Archive Top Decks
-
-Refine
-
-From
-
-To
-
-Sort by
-
-Relevance
-
-*   Newest
-*   Oldest
-
-Search
 
 [![Lessons and Emrakuls](https://i.ormos.uk/07/49/0749c5f8d394168ede12286746dde618e196888770a65a21c66b72e9d246548c.jpg)](/en/articles/top-decks/2016/08-12-lessons-and-emrakuls) 
 

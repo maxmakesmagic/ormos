@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-23 00:49:45+00'
   template: drupal
   sha256: ec36f9403bd241b4989280aabb9ce87e15796244f5664bb8508d4b2e8b728327
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2005 CANDIDATE STATS
 

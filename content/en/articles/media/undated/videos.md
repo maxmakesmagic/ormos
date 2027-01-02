@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-08-16 17:47:58+00'
   template: drupal
   sha256: 055fe3faa405c1a8bafc332ed1f56ca34d102df1c7a35ec2281c7b1a8e2afe33
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## VIDEOS
 

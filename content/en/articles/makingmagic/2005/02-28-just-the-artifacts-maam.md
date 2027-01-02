@@ -96,7 +96,7 @@ render_recovery: []
 ---
 <div class="drop-cap">
 
-Welcome to Artifact Week! This week was envisioned by **magicthegathering.com** Content Manager Scott Johns as a capper to the mega Color Theme Weeks that ran over the last two years. For each of the color weeks, I wrote an article about the philosophy of the color. (green – “[It's Not Easy Being Green](/en/articles/makingmagic/2002/10-21-its-not-easy-being-green)”, white – “[The Great White Way](/en/articles/makingmagic/2003/02-03-the-great-white-way-2)”, blue – “[True Blue](/en/articles/makingmagic/2003/08-11-true-blue)”, black – “[In the Black](/en/articles/makingmagic/2004/02-02-in-the-black)”, red – “[Seeing Red](/en/articles/makingmagic/2004/07-19-seeing-red)”) So, it seems only fitting that I write an article about the philosophy of artifacts. There's just one small problem. They don't have one.
+Welcome to Artifact Week! This week was envisioned by **magicthegathering.com** Content Manager Scott Johns as a capper to the mega Color Theme Weeks that ran over the last two years. For each of the color weeks, I wrote an article about the philosophy of the color. (green – “[It's Not Easy Being Green](/en/articles/makingmagic/2002/10-21-its-not-easy-being-green)”, white – “[The Great White Way](/en/articles/makingmagic/2003/02-03-the-great-white-way)”, blue – “[True Blue](/en/articles/makingmagic/2003/08-11-true-blue)”, black – “[In the Black](/en/articles/makingmagic/2004/02-02-in-the-black)”, red – “[Seeing Red](/en/articles/makingmagic/2004/07-19-seeing-red)”) So, it seems only fitting that I write an article about the philosophy of artifacts. There's just one small problem. They don't have one.
 
 </div>
 

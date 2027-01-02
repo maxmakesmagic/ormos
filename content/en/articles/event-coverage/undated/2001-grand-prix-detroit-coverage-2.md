@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-08-14 02:55:17+00'
   template: drupal
   sha256: c2e4fcf9737121dd049c01e37d1fe4018eb359f69d87ba010769f5ebbf96627b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ![](https://i.ormos.uk/fd/df/fddfee672c07d16fbb35b69d1c892b2453f3a711d8f9fb6f318517601453edca.gif)
 

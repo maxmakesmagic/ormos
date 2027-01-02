@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-05-01 06:55:28+00'
   template: drupal
   sha256: 9d6132508656546491e8eab18f8f5166d3d6ded1cacf8a1b4f27d1d4dee574d9
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 There are countless different formats for playing Magic, all of which dictate what cards you can play in a given game. In Constructed Formats, for instance, you bring a deck made of carefully selected cards you already own. By contrast, limited formats require everyone to start out with a certain number of unopened packs from which they build their decks on the spot.
 

@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-06-18 04:55:56+00'
   template: drupal
   sha256: 8374ecb6facd910dbf2cb3bad426d730b6ae5816a38583a4a0b1f4aa4eb51751
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+First sold on September 7, 2009, Masters Edition III is a Magic Online-exclusive set composed entirely of cards originally printed in previous Magic: The Gathering sets, including Legends, Alliances, The Dark, and Portal: Three Kingdoms. All cards appear with their original artwork and original-style card frames.
+
 ## PRODUCT INFORMATION
 
 ![](https://i.ormos.uk/e9/e7/e9e728d5838e8532fda15cab8794d5736db45c3b9169544f7687eba8dbf3a8e3.png)

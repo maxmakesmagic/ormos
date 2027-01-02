@@ -14,6 +14,7 @@ sources:
   page_key: magic.wizards.com/en/events/coverage/2017WMC/tournament-results-and-decklists
   wayback_url: https://web.archive.org/web/20200805170746id_/https://magic.wizards.com/en/events/coverage/2017WMC/tournament-results-and-decklists
   source_sha256: d1a8acade00d689039af735d8bbe5f5efdcbf9482d66b4c0402eebe9ed341c6c
+source_selection: The saved page ends inside the last deck widget. The archive keeps the card rows available in that copy.
 archive_source:
   document_id: 2yzxb0dh
   capture_id: 11619
@@ -22,8 +23,7 @@ archive_source:
   captured_at: '2021-01-27 01:19:18+00'
   template: drupal
   sha256: 73f67a08220f854ad8e8c133ec83f6e88841a237fefb7faee198cddf7b9148da
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="kenta_harane_japanwhite-blue_gift">
 <h2>Kenta Harane: Japan—White-Blue Gift</h2>

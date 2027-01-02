@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 05:10:13+00'
   template: drupal
   sha256: 042a9d76a70c879d8968f08e5302dfd4576ef02f30a1b57f1da4543390c92d55
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+There's a sinister reason for Zendikar's dangers and rare mana. For millennia, this plane has served as a prison for the Eldrazi, mana-transcending monstrosities. And now they've escaped ...
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/ae/1b/ae1b6c2d0f19e15feb5e614f7fc886a9e04cd24f2020df95243fe730ab3d1bf8.png)

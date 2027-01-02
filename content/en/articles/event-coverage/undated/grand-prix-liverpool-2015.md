@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Dane Dang Delivers in Grand Prix Liverpool 2015!
+
+Martin Dang follows up online tournament success with a Grand Prix title by defeating Nikolas Labahn in the final of GP Liverpool 2015.
+
 ## GRAND PRIX LIVERPOOL 2015
 
 TOP 8 COVERAGE
@@ -1231,5 +1234,3 @@ As always, Friday saw a number of Grand Prix Trials being held. Those grueling 3
 [FACT SHEET](https://web.archive.org/web/20150916022340/http://magic.wizards.com/en/events/coverage/gpliv15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20150916022340/http://magic.wizards.com/en/events/coverage/gpliv15/fact-sheet)
-
-show more articles

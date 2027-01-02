@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-09-23 16:55:34+00'
   template: drupal
   sha256: f81b64dc8864e11706b2859e58f38460cbc0d9ddb926be8730ab59061a8b9ab7
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Preliminary PTQs for Pro Tour Sydney 2016 Schedule
 

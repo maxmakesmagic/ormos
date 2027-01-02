@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Control Master
+
+Pro Tour Hall of Famer Shota Yasooka cements himself as the undisputed master of blue control, winning $50,000 and his second Pro Tour title!
+
 ## Pro Tour Kaladesh
 
 Sunday Coverage
@@ -1982,5 +1985,3 @@ Rich has your first look at what awaits players at Pro Tour *Kaladesh* in Honolu
 [Fact Sheet](https://web.archive.org/web/20161122090806/http://magic.wizards.com/en/events/coverage/ptkld/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161122090806/http://magic.wizards.com/en/events/coverage/ptkld/fact-sheet)
-
-show more articles

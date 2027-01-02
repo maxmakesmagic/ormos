@@ -30,8 +30,7 @@ archive_source:
   captured_at: '2022-01-22 03:27:26+00'
   template: drupal
   sha256: f03ae782aaf952ca1c8191061449374d9a52fd9cc58ad99a3bf0f72ce7009940
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="axel_martinezs_white-black_vampires">
 <h2>Axel Martinez's White-Black Vampires</h2>

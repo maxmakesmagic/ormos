@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2022-09-27 08:46:09+00'
   template: drupal
   sha256: f020572b0c360875bf42eb1499ee33cd40ca23f81d1d4ca967fbe59724bc3597
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Duffee Dashes to his Trophy
+
+Daniel Duffee played a blistering deck to his first Grand Prix title.
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX PROVIDENCE IS #GPPVD. JOIN THE CONVERSATION.](https://twitter.com/search "https://twitter.com/search?q=%23GPPVD&src=typd")

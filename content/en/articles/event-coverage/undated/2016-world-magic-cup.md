@@ -55,7 +55,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 24
-- code: broad_content_selector
 ---
 ![](https://i.ormos.uk/a5/c3/a5c3e9ed3fd37c115caebb04242335c81883b3b1bf9bf2c4078490349d95dd4d.png)
 
@@ -2385,5 +2384,3 @@ With the World *Magic* Cup only two weeks away, it's time to get excited!
 [Fact Sheet](https://web.archive.org/web/20161120081732/http://magic.wizards.com/en/events/coverage/2016wmc/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161120081732/http://magic.wizards.com/en/events/coverage/2016wmc/fact-sheet)
-
-show more articles

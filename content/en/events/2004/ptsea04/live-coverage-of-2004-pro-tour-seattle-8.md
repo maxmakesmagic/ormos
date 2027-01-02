@@ -41,7 +41,16 @@ sources:
   captured_at: '2006-01-03 18:32:20+00'
   capture_id: 2109302
   wayback_url: https://web.archive.org/web/20060103183220id_/http://www.wizards.com/default.asp?x=mtgevent/ptsea04/feat5
-source_selection: The catalog's primary source rendered.
+- document_id: qpegk4xb
+  url: http://www.wizards.com/magic/aconly.asp?x=mtgevent/ptsea04/feat5,0
+  page_key: wizards.com/magic/aconly.asp?x=mtgevent/ptsea04/feat5,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-11-23 12:04:49+00'
+  capture_id: 3468805
+  wayback_url: https://web.archive.org/web/20051123120449id_/http://www.wizards.com/magic/aconly.asp?x=mtgevent/ptsea04/feat5,0
+  sha256: 542278d0f6f89ea2c0b778f99bd39f65e75679ae5335619293348a900a951512
+source_selection: The article supplies the text. The Show Card Images page supplies the card list in its original order.
 archive_source:
   document_id: 3ggfx568
   capture_id: 1120292
@@ -106,3 +115,14 @@ He said he finds it a little strange that people bring him large stacks of Alpha
 ![](https://i.ormos.uk/55/b0/55b00f272540bb4d8fc6f8dfa1590cabed05f2a9e1db90307edb03b710f7b842.jpg)
 
 rk post is actually a personal favorite of mine, and it was a pleasure to meet him. He currently resides in Tacoma, Wash., so it was a short trip for him to come up and attend the show. He's been working on Magic art since Exodus and is most famous for his artwork on cards like Morphling, and the awesome Avatar series from Prophecy. When asked what he particularly liked about working on Magic art, he stated that the immense fan base was a nice bonus for artists to have, since it gives their art widespread publicity. rk works on a variety of other gaming and movie projects outside of Magic the Gathering, but he confirmed that he too will have some new pieces on display in the upcoming Champions of Kamigawa block.
+
+<details class="reveal">
+<summary>Show card images</summary>
+
+<div class="archive-image-links">
+
+![Myr Matrix](https://i.ormos.uk/82/73/8273b4658e7741a0bedf1e3b9064ab707a8c6d47cf1e2b9d16b87af5c1240fa9.jpg)
+
+</div>
+
+</details>

@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 04:48:08+00'
   template: drupal
   sha256: 290c7415f6ac0b22bc0b57e557cb6977499939f0cb47d2cec0c87efadd4b62ac
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Take on the Cabal and a fearsome new master illusionist. In Onslaught, Creature Types—Clerics, Soldiers, Birds, Wizards, Zombies, Goblins, Beasts, Elves, and Illusions—define the world of Magic like never before.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/3a/e8/3ae81066f1d3cd88ca87e7d405d3ea3f888a2ad47871af64314f279e42b8036a.png)

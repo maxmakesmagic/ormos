@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-27 20:29:36+00'
   template: drupal
   sha256: 9073276d27ff254176aa682519ca0267e5657f03825cffdf4bcd3e9252ac971f
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 For all the known talents in the Top 8, the finals came down to a battle between longtime Ontario PTQ rivals Josh Rider and Nathon Braymore. Both of them narrowly escaped the quarterfinals, and then went on to demolish their way to face each other at the big table. In the glow of the trophies they would receive they were fighting for the big title. Neither of them could believe it.
 

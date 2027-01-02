@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2021-11-27 17:29:01+00'
   template: drupal
   sha256: af7b77a847076d3be1ad765d26aa65dfaf7d6c9f5b3e08cdf45f9ad110c66a5b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Dylan Brown Takes Control of Columbus
+
+Brown claims the title of US National Champion with Blue-Black Midrange, defeating Esper Control in the finals.
+
 [###### LIVE VIDEO COVERAGE
 
 Follow live streaming video coverage of the 2018 US Nationals on twitch.tv/magic!](https://www.twitch.tv/magic "https://www.twitch.tv/magic")

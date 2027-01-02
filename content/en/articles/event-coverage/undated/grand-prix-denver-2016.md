@@ -58,8 +58,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Denver Makes Three For Severa
+
+Earning his record-tying *third* Grand Prix trophy in 2016, Matt Severa takes down (6) Steve Rubin in the finals, ready for his hometown tournament next week.
+
 ## GRAND PRIX DENVER 2016
 
 TOP 8 COVERAGE
@@ -1155,5 +1158,3 @@ Standard players have had over two months to tinker with Kaladesh, and the forma
 [FACT SHEET](https://web.archive.org/web/20210502195312/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-11-29-0) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20210502195312/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-11-29-0)
-
-show more articles

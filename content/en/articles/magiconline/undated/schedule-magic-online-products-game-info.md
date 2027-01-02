@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-19 02:11:05+00'
   template: drupal
   sha256: 9d73d413539ba2604c85087670c634654e46d1f20a9d56a0c7426ac685fc8db2
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Month Schedule
 

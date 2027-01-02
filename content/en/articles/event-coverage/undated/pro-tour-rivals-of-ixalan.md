@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - See more
   occurrences: 3
-- code: broad_content_selector
 ---
+## Salvatto Lights the Way
+
+Luis Salvatto of Hareruya Latin lights his own path to victory in Bilbao with Lantern Control, earning $50,000 and the title of Pro Tour *Rivals of Ixalan C*hampion!
+
 [###### LIVE VIDEO COVERAGE
 
 Follow twitch.tv/magic for video coverage and archives of this event and many more!](http://www.twitch.tv/magic "http://www.twitch.tv/magic")

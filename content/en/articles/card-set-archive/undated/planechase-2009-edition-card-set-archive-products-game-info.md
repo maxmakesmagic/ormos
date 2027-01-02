@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-06-19 00:34:14+00'
   template: drupal
   sha256: 7d8ad7fba3805a9e4da23080bacf8e1bd42c69839b2f22ae2ada0b84f76160d5
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Planechase introduces a groundbreaking new way to play Magic. Two or more players battle each other across a variety of diverse worlds, each with its own unique effects. These thrilling new conditions add a whole new layer of chaos to the game.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/eb/c4/ebc4d4fa318714f0a34af613191e7a88f86fc52f9e6aa522c3991390c800cebf.png)

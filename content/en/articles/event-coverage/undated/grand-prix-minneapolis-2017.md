@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2017-08-27 04:39:34+00'
   template: drupal
   sha256: 704fe79532257a503e81a4ba41e3e0e4a2fb143f2e9576dd14473b16bcee0fa4
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Minnesota on Lockedown
+
+Steve Locke goes undefeated to take down Grand Prix Minneapolis
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX MINNEAPOLIS IS #GPMINN. JOIN THE CONVERSATION.](https://twitter.com/search?q=%23gpminn&src=typd "https://twitter.com/search?q=%23gpminn&src=typd")

@@ -42,7 +42,6 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
 **Take a step outside time with *Eternal Masters*. This exciting set lets you draw on some of the most sought-after cards from throughout the history of *Magic*—some with new artwork—to enhance your Cube or your favorite Commander, Vintage, and Legacy decks.**
 
@@ -166,5 +165,3 @@ Marshall has the archetypal info you need to be ready for *Eternal Masters* Limi
 [by Adam Styborski](/en/articles/uncategorised/2016/05-31-command-tower-eternal-masters)
 
 Stybs steps back into the Command Tower to see what *Eternal Masters* has to offer 100-card decks.
-
-show more articles

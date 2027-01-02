@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 05:03:24+00'
   template: drupal
   sha256: 9691c51a35390bd1879f358238fcb57c9c75f58b52f72a29960ef4dffbae5e2b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Welcome to Jamuraa, a land steeped in ancient, magical traditions. Adventure from the religious state of Femeref to the trading province of the Suq'Ata empire to the militaristic kingdom of the Zhalfirins. Strategize with Phasing and Flanking, which make their Magic set debut in this block.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/9c/f1/9cf165bfe1fdf0baf43589e3c8c58895fd5423dd1794066281c6860e58614e76.png)

@@ -42,9 +42,18 @@ archive_source:
   captured_at: '2022-10-05 23:05:48+00'
   template: drupal
   sha256: b9db16eaa76b6252f2b5699282a0f7c4ccf362956216f69f22269b14669e2cb5
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**October 28-30, 2016**\
+[Presented By ChannelFireball](http://www.gpwarsaw.com)
+
+[Expo XXI](http://www.expoxxi.pl/en/)\
+Prądzyńskiego 12/14\
+Warsaw 01-222\
+Poland
+
+**Official hashtag:** [#gpwarsaw](https://twitter.com/hashtag/gpwarsaw?f=realtime&src=hash)
+
 ## Overview
 
 Grand Prix Warsaw takes place **October 28-30**. The format for the main event is [**Standard Constructed**](https://web.archive.org/web/20221005230548/http://magic.wizards.com/en/content/standard-formats-magic-gathering). The Grand Prix takes place at:
