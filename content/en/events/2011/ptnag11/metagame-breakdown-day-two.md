@@ -40,6 +40,24 @@ sources:
   captured_at: '2013-07-01 05:18:42+00'
   capture_id: 537027
   wayback_url: https://web.archive.org/web/20130701051842id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/feature/metagame2
+  sha256: 922edf35cbbe59a4783feab4bc7cb457c046f0e9647f7eb9076a01b6132bda81
+- document_id: bkfj1bkf
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/metagame-breakdown-day-two-2011-06-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/metagame-breakdown-day-two-2011-06-11
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 02:22:36+00'
+  capture_id: 452964
+  wayback_url: https://web.archive.org/web/20220817022236id_/https://magic.wizards.com/en/articles/archive/event-coverage/metagame-breakdown-day-two-2011-06-11
+  sha256: 0cea78cf04762919f4b2cf353333dd85ae10cb38e2b05a242ea33cfc657d7719
+- document_id: bkfj1bkf
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/metagame-breakdown-day-two-2011-06-11-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/metagame-breakdown-day-two-2011-06-11-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-27 05:53:30+00'
+  capture_id: 452971
+  wayback_url: https://web.archive.org/web/20220527055330id_/https://magic.wizards.com/en/articles/archive/event-coverage/metagame-breakdown-day-two-2011-06-11-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vmxvr1db

@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-06 06:28:03+00'
   capture_id: 404569
   wayback_url: https://web.archive.org/web/20130706062803id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpbal12/stand10
+  sha256: 60e2b0ca41a51697a140498228606e4b93be82ba19ca034f7c6ddaf652b8aa3d
+- document_id: 9csqcqcf
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-baltimore-round-10-standings-2012-02-25
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-baltimore-round-10-standings-2012-02-25
+  lang: en
+  template: drupal
+  captured_at: '2021-10-25 07:33:01+00'
+  capture_id: 365401
+  wayback_url: https://web.archive.org/web/20211025073301id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-baltimore-round-10-standings-2012-02-25
+  sha256: fd553dc7fbc576ddb77b0c34b26babd0cfe918aa4be55d6164dee5e7d92b1d8c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bk2pbyqy

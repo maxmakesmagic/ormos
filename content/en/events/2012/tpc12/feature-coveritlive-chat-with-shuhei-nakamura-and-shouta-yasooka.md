@@ -40,6 +40,24 @@ sources:
   captured_at: '2014-03-07 21:45:55+00'
   capture_id: 549988
   wayback_url: https://web.archive.org/web/20140307214555id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/cilNY
+  sha256: aebbe1c74cc35e3c290fcb1ac255b9835f2e46e9e2bdfa0b37ddffed8f4840b9
+- document_id: r034n0a9
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-coveritlive-chat-shuhei-nakamura-and-shouta-yasooka-2012-08
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/feature-coveritlive-chat-shuhei-nakamura-and-shouta-yasooka-2012-08
+  lang: en
+  template: drupal
+  captured_at: '2022-08-07 18:36:16+00'
+  capture_id: 348984
+  wayback_url: https://web.archive.org/web/20220807183616id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-coveritlive-chat-shuhei-nakamura-and-shouta-yasooka-2012-08
+  sha256: 8903bb09d69630ac6ba31bdbea7ae5f5d05ffe893b68721c814ab44adce0453e
+- document_id: r034n0a9
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-coveritlive-chat-shuhei-nakamura-and-shouta-yasooka-2012-0-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/feature-coveritlive-chat-shuhei-nakamura-and-shouta-yasooka-2012-0-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-17 04:36:19+00'
+  capture_id: 348978
+  wayback_url: https://web.archive.org/web/20220517043619id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-coveritlive-chat-shuhei-nakamura-and-shouta-yasooka-2012-0-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: q0wzjkrh

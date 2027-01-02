@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-03-07 22:11:07+00'
   capture_id: 551675
   wayback_url: https://web.archive.org/web/20140307221107id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/tpc12/stand3
+  sha256: 797d147b2d467f4521a303d4702b9c119880f3c4d90135def1193c7af29e6cf4
+- document_id: c0sgjrkh
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-3-standings-2012-08-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-3-standings-2012-08-29
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 06:05:10+00'
+  capture_id: 451331
+  wayback_url: https://web.archive.org/web/20220523060510id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-3-standings-2012-08-29
+  sha256: e515d38c171c87533ce11fc53350d34f6f9ef41cc337dd69641d1321b8070309
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 44fmhhzz

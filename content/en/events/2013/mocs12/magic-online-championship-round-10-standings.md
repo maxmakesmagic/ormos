@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-30 19:13:36+00'
   capture_id: 499248
   wayback_url: https://web.archive.org/web/20130630191336id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mocs12/stand10
+  sha256: 02df45acb7c5d40adf6666e392c7bb3679631b5ed0494b2238a1ad5bf68bb603
+- document_id: xmnj9j9c
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-10-standings-2013-02-23
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-10-standings-2013-02-23
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 22:22:29+00'
+  capture_id: 451003
+  wayback_url: https://web.archive.org/web/20211201222229id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-10-standings-2013-02-23
+  sha256: 87fd85bac7b42a3433d971306c50f0d9ae8eb475887f2b7b0f1ed71c4a1dee47
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f36qv87t

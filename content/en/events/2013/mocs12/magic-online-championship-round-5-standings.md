@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-01 03:26:42+00'
   capture_id: 499305
   wayback_url: https://web.archive.org/web/20130701032642id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mocs12/stand5
+  sha256: e50ad366c060e4805562326282e006b8d2396000d7bdeeb9a1cda58f4dd285b1
+- document_id: qx8rqbpv
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-5-standings-2013-02-22
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-5-standings-2013-02-22
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 18:06:29+00'
+  capture_id: 451068
+  wayback_url: https://web.archive.org/web/20211201180629id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-5-standings-2013-02-22
+  sha256: 2ba82d0f169d1140eaec75592ef50dc4a4e5adda4138c9c3052bdc9f82619980
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8vt49cr5

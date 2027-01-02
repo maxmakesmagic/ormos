@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-06 22:10:32+00'
   capture_id: 395913
   wayback_url: https://web.archive.org/web/20130706221032id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/chnat11/playerlist
+  sha256: 470acefeff365858783c0add3e6bb0e4ca6542743aaaf4f8ca4d27ac897ccbad
+- document_id: 8qhfdp43
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/china-national-championship-player-list-2011-07-01
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/china-national-championship-player-list-2011-07-01
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 13:31:08+00'
+  capture_id: 335440
+  wayback_url: https://web.archive.org/web/20220519133108id_/https://magic.wizards.com/en/articles/archive/event-coverage/china-national-championship-player-list-2011-07-01
+  sha256: 6b5c46484037181a38da5ab7ede219b4f5cc31c1499c6f74dcc84676cbcc9eec
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: brv4pqbm

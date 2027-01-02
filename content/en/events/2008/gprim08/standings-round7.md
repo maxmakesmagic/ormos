@@ -2,7 +2,7 @@
 id: 5be5raay
 kind: event
 lang: en
-title: Standings Round7
+title: Standings Round 7
 published: '2008-09-13'
 column_slug: null
 column: null
@@ -11,12 +11,12 @@ event_code: gprim08
 detected_lang: it
 metadata_evidence:
   title:
-    page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gprim08/stand7
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/standings-round-7-2008-09-13-0
     lang_detected: it
-    capture_id: 461461
-    url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gprim08/stand7
-    captured_at: '2013-07-06 23:02:35+00'
-    rule: aspx.article_heading
+    capture_id: 587116
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/standings-round-7-2008-09-13-0
+    captured_at: '2022-10-07 06:19:48+00'
+    rule: meta.og_title
   published:
     page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gprim08/stand7
     lang_detected: it
@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-06 23:02:35+00'
   capture_id: 461461
   wayback_url: https://web.archive.org/web/20130706230235id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gprim08/stand7
+  sha256: 816a34d42d513dd46a9111a26fe6d715f2635485ba6f4b22c650f8e808104153
+- document_id: eqjbmrde
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/standings-round-7-2008-09-13-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/standings-round-7-2008-09-13-0
+  lang: it
+  template: drupal
+  captured_at: '2022-10-07 06:19:48+00'
+  capture_id: 587116
+  wayback_url: https://web.archive.org/web/20221007061948id_/https://magic.wizards.com/en/articles/archive/event-coverage/standings-round-7-2008-09-13-0
+  sha256: c31bcb2d56d8da25be67880ddfe4bda22f579ee7a881c21d8f55b20711ab4986
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5be5raay

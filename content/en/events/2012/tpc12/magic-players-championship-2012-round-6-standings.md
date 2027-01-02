@@ -40,6 +40,25 @@ sources:
   captured_at: '2014-03-07 22:11:46+00'
   capture_id: 551702
   wayback_url: https://web.archive.org/web/20140307221146id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/tpc12/stand6
+  sha256: dae3bed7e7e4b361e5b85750056b3cc4a005a0102d55540e3aedc36782dec095
+- document_id: gj8khxhz
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-6-standings-2012-08-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-6-standings-2012-08-29
+  lang: en
+  template: drupal
+  captured_at: '2022-05-27 13:52:10+00'
+  capture_id: 451371
+  wayback_url: https://web.archive.org/web/20220527135210id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-6-standings-2012-08-29
+  sha256: 7b0cb62366f6f0f9e22d9ef33e02fa94df36a46660e77fdea2fbe1aba1497bfd
+- document_id: xe8f5b44
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-6-standings-2012-08-29-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-6-standings-2012-08-29-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 04:37:24+00'
+  capture_id: 451372
+  wayback_url: https://web.archive.org/web/20220526043724id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-6-standings-2012-08-29-0
+  sha256: 4b844faa6bec410c2da84886e39683cfe8b80f401539fcd0bae8c5ef146a7afa
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pp442v11
