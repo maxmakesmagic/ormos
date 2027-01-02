@@ -3,7 +3,7 @@ id: n8xz4dc5
 kind: event
 lang: en
 title: Round 17 Pairings
-published: null
+published: '2007-12-31'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=mtgevent/worlds07/pair17,0
     captured_at: '2007-12-11 11:46:51+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-17-pairings-2007-07-28
+    lang_detected: lat
+    capture_id: 514780
+    url: http://magic.wizards.com/en/articles/archive/event-coverage/round-17-pairings-2007-07-28
+    captured_at: '2017-06-23 17:27:51+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: n8xz4dc5
   url: http://www.wizards.com/default.asp?x=mtgevent/worlds07/pair17,0
@@ -33,6 +40,42 @@ sources:
   captured_at: '2007-12-11 11:46:51+00'
   capture_id: 2125604
   wayback_url: https://web.archive.org/web/20071211114651id_/http://www.wizards.com/default.asp?x=mtgevent/worlds07/pair17,0
+  sha256: df3625a4d8bc1180ba3a507cc3711a21eb81f2afb53838858d43b44c052fbfcb
+- document_id: 4a3hgkqq
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/round-17-pairings-2007-07-28
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-17-pairings-2007-07-28
+  lang: lat
+  template: drupal
+  captured_at: '2017-06-23 17:27:51+00'
+  capture_id: 514780
+  wayback_url: https://web.archive.org/web/20170623172751id_/http://magic.wizards.com/en/articles/archive/event-coverage/round-17-pairings-2007-07-28
+  sha256: 9c47ab7676677b02125c8d3ac209f1641ab89e1450a1bf8c66062657eddec1b7
+- document_id: 0q8s1dne
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-17-pairings-2007-07-28
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-17-pairings-2007-07-28
+  lang: en
+  template: drupal
+  captured_at: '2021-12-07 07:14:44+00'
+  capture_id: 514781
+  wayback_url: https://web.archive.org/web/20211207071444id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-17-pairings-2007-07-28
+  sha256: 40bb9875d2940eda9738ba5809651cc46aa6ea18d5fc7c912c6235e309f735e2
+- document_id: 69azsaq5
+  url: https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/pair17
+  page_key: wizards.com/magic/magazine/events.aspx?x=mtgevent/worlds07/pair17
+  lang: lat
+  template: aspx
+  captured_at: '2013-06-28 15:44:43+00'
+  capture_id: 1149067
+  wayback_url: https://web.archive.org/web/20130628154443id_/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/pair17
+  sha256: 2850ba0c46601972e95c34fbe0996ab923059ff353da7510dd9fd86405cfea45
+- document_id: 69azsaq5
+  url: http://www.wizards.com/default.asp?x=mtgevent/worlds07/pair17
+  page_key: wizards.com/default.asp?x=mtgevent/worlds07/pair17
+  lang: lat
+  template: classic_asp
+  captured_at: '2008-06-17 02:09:43+00'
+  capture_id: 2125603
+  wayback_url: https://web.archive.org/web/20080617020943id_/http://www.wizards.com/default.asp?x=mtgevent/worlds07/pair17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: n8xz4dc5

@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-30 06:31:51+00'
   capture_id: 364646
   wayback_url: https://web.archive.org/web/20171030063151id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-atlanta-2011-round-11-results-2011-01-23
+  sha256: e0a77b18c51911f01bc8fa11b77871e72b8718289eab76fcdf08c041fc6d40f2
 - document_id: f7t7nty7
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpatl11/res11
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpatl11/res11
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-06 05:12:06+00'
   capture_id: 400579
   wayback_url: https://web.archive.org/web/20130706051206id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpatl11/res11
+- document_id: mr8qgqcq
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-atlanta-2011-round-11-results-2011-01-23
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-atlanta-2011-round-11-results-2011-01-23
+  lang: en
+  template: drupal
+  captured_at: '2022-09-29 04:03:36+00'
+  capture_id: 364648
+  wayback_url: https://web.archive.org/web/20220929040336id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-atlanta-2011-round-11-results-2011-01-23
+  sha256: 0bce0d71543cd75dfdd801c89c6ebf4f502773c40519d15ccc2902216dc8674e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f7t7nty7

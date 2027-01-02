@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-05-04 12:59:14+00'
   capture_id: 1449314
   wayback_url: https://web.archive.org/web/20160504125914id_/http://magic.wizards.com/en/events/coverage/ptbfz/current-pairings
+  sha256: dec5d097eb1a0f38e41918d1a85931d6bc70a97db50666347d8c4dd569ce8aeb
+- document_id: vep7z1y3
+  url: https://magic.wizards.com/en/events/coverage/ptbfz/current-pairings
+  page_key: magic.wizards.com/en/events/coverage/ptbfz/current-pairings
+  lang: nob
+  template: drupal
+  captured_at: '2022-06-26 05:43:52+00'
+  capture_id: 1449315
+  wayback_url: https://web.archive.org/web/20220626054352id_/https://magic.wizards.com/en/events/coverage/ptbfz/current-pairings
+  sha256: 657a9ef323f6fe9da4bddfc4731117489d2d954347322bcc86c083a77c2832c0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0fv65er3

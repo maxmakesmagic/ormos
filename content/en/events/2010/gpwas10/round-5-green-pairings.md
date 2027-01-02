@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-30 09:42:46+00'
   capture_id: 543257
   wayback_url: https://web.archive.org/web/20171030094246id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-green-pairings-2010-05-22
+  sha256: 88096cd280f0015c89532a3ffeae90282e772f7a2fd4d30860fa9e6107391f5f
 - document_id: p4xtjh6y
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpwas10/pair5g
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpwas10/pair5g
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-01 07:23:44+00'
   capture_id: 486135
   wayback_url: https://web.archive.org/web/20130701072344id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpwas10/pair5g
+- document_id: n6y6mkny
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-5-green-pairings-2010-05-22
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-5-green-pairings-2010-05-22
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 21:37:51+00'
+  capture_id: 543258
+  wayback_url: https://web.archive.org/web/20220128213751id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-green-pairings-2010-05-22
+  sha256: 12ff39ee85ec5bf3bec7ae00a38c7302fd0622e3bea16a1ca7ccb04bf78c9f07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: p4xtjh6y

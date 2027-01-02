@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-05-07 08:03:41+00'
   capture_id: 46527
   wayback_url: https://web.archive.org/web/20160507080341id_/http://magic.wizards.com/en/events/coverage/gpdet15/round-3-white-standings-2015-08-15
+  sha256: c0bb5e8b323ecfdeb4eda9e30854a46f4da41bfad95875040313da53f173aefc
+- document_id: yn577ff7
+  url: http://magic.wizards.com/en/events/coverage/gpdet15/round-3-white-standings-2015-08-15
+  page_key: magic.wizards.com/en/events/coverage/gpdet15/round-3-white-standings-2015-08-15
+  lang: de
+  template: drupal
+  captured_at: '2016-06-13 17:13:20+00'
+  capture_id: 46528
+  wayback_url: https://web.archive.org/web/20160613171320id_/http://magic.wizards.com/en/events/coverage/gpdet15/round-3-white-standings-2015-08-15
+  sha256: 797b286a62d0ff37c6f1300b492aa617189c5a9df883dbf0328b72a4460530d2
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: z1f430p8

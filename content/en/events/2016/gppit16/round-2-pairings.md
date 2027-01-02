@@ -40,6 +40,16 @@ sources:
   captured_at: '2021-12-08 00:36:31+00'
   capture_id: 101585
   wayback_url: https://web.archive.org/web/20211208003631id_/https://magic.wizards.com/en/events/coverage/gppit16/round-2-pairings-2016-06-25
+  sha256: e942cf2e450e26a07f708bbc535ad6322148284c5c4f40e49d30373762ebcb0b
+- document_id: qxs89ds2
+  url: http://magic.wizards.com/en/events/coverage/gppit16/round-2-pairings-2016-06-25
+  page_key: magic.wizards.com/en/events/coverage/gppit16/round-2-pairings-2016-06-25
+  lang: nl
+  template: drupal
+  captured_at: '2016-07-30 18:04:26+00'
+  capture_id: 101580
+  wayback_url: https://web.archive.org/web/20160730180426id_/http://magic.wizards.com/en/events/coverage/gppit16/round-2-pairings-2016-06-25
+  sha256: 02955350b338d729c8c5f4790aa29aaabc651e09d5b10d3949806e5b2a5e4cb6
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gxxn7d2m

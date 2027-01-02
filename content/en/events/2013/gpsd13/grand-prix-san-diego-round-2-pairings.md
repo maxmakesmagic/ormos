@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-30 12:05:42+00'
   capture_id: 426735
   wayback_url: https://web.archive.org/web/20171030120542id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-san-diego-round-2-pairings-2013-03-16
+  sha256: 3abe8d7ad7d86e1555edd0a0df05ef6504b9a2dcee4ff66f687c93df85044c03
 - document_id: y3996b5y
   url: https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsd13/pair2
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsd13/pair2
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-06-28 22:45:58+00'
   capture_id: 464500
   wayback_url: https://web.archive.org/web/20130628224558id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsd13/pair2
+- document_id: m0fz9qjn
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-san-diego-round-2-pairings-2013-03-16
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-san-diego-round-2-pairings-2013-03-16
+  lang: it
+  template: drupal
+  captured_at: '2022-07-02 21:59:28+00'
+  capture_id: 426740
+  wayback_url: https://web.archive.org/web/20220702215928id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-san-diego-round-2-pairings-2013-03-16
+  sha256: e6e25583d9a4c444629fde591ed4b7e584c283cf2316f1844887a72103280c04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: y3996b5y

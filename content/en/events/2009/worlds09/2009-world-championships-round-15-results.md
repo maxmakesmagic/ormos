@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-06-23 21:21:00+00'
   capture_id: 327227
   wayback_url: https://web.archive.org/web/20170623212100id_/http://magic.wizards.com/en/articles/archive/event-coverage/2009-world-championships-round-15-results-2009-11-21
+  sha256: b50d35809e110db71db5a535fee787bc523d1cecae89bd97b325d411a603c1de
 - document_id: sxf8nje0
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/res15
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds09/res15
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-02 11:30:44+00'
   capture_id: 566663
   wayback_url: https://web.archive.org/web/20130702113044id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/res15
+- document_id: eh8ngazd
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/2009-world-championships-round-15-results-2009-11-21
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2009-world-championships-round-15-results-2009-11-21
+  lang: it
+  template: drupal
+  captured_at: '2021-09-29 01:36:46+00'
+  capture_id: 327228
+  wayback_url: https://web.archive.org/web/20210929013646id_/https://magic.wizards.com/en/articles/archive/event-coverage/2009-world-championships-round-15-results-2009-11-21
+  sha256: f4243a3d155d34bb5fc75c6cc15e6b377fee043d5f528d5507151a01049a04b0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: sxf8nje0

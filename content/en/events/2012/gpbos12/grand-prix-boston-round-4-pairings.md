@@ -40,6 +40,7 @@ sources:
   captured_at: '2022-01-19 06:02:43+00'
   capture_id: 367022
   wayback_url: https://web.archive.org/web/20220119060243id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-boston-round-4-pairings-2012-08-25
+  sha256: f9f16b101a81a9ec95b802d93255b9eed45289a1a89e27f6321bbb3753c1e2d1
 - document_id: txs1ardr
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpbos12/pair4
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpbos12/pair4
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-05-18 21:22:50+00'
   capture_id: 410429
   wayback_url: https://web.archive.org/web/20130518212250id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpbos12/pair4
+- document_id: cnfwh026
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-boston-round-4-pairings-2012-08-25
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-boston-round-4-pairings-2012-08-25
+  lang: en
+  template: drupal
+  captured_at: '2017-10-29 09:53:14+00'
+  capture_id: 367020
+  wayback_url: https://web.archive.org/web/20171029095314id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-boston-round-4-pairings-2012-08-25
+  sha256: aebfc10f50695472a0f73ac74adddd152a066e39cd02b5de41b0adddea9991f3
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: txs1ardr

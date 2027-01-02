@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-10-01 05:02:35+00'
   capture_id: 32953
   wayback_url: https://web.archive.org/web/20221001050235id_/https://magic.wizards.com/en/events/coverage/gpcha15/round-3-dromoka-results-2015-06-13
+  sha256: fa0fd000e80adc473ba9592c1c3d591eac8cfa8eba7bde2dc1bb347832c5e7e0
+- document_id: f7xaekm2
+  url: http://magic.wizards.com/en/events/coverage/gpcha15/round-3-dromoka-results-2015-06-13
+  page_key: magic.wizards.com/en/events/coverage/gpcha15/round-3-dromoka-results-2015-06-13
+  lang: nl
+  template: drupal
+  captured_at: '2015-12-09 15:59:57+00'
+  capture_id: 32949
+  wayback_url: https://web.archive.org/web/20151209155957id_/http://magic.wizards.com/en/events/coverage/gpcha15/round-3-dromoka-results-2015-06-13
+  sha256: 69cd95f2690c5197bd4792ace8453b39ac96a084049bb4dcc8970d573cef4c86
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: w53c3gv5

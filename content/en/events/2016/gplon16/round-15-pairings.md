@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-09-26 13:19:35+00'
   capture_id: 67395
   wayback_url: https://web.archive.org/web/20220926131935id_/https://magic.wizards.com/en/events/coverage/gplon16/round-15-pairings-2016-10-09
+  sha256: a6bae928c82cab8b51115cf1ddefaabf2d9623df54c850a3129c928d25ff28e8
+- document_id: zhfdzxm3
+  url: https://magic.wizards.com/en/events/coverage/gplon16/round-15-pairings-2016-10-09
+  page_key: magic.wizards.com/en/events/coverage/gplon16/round-15-pairings-2016-10-09
+  lang: nob
+  template: drupal
+  captured_at: '2017-10-29 10:59:21+00'
+  capture_id: 67391
+  wayback_url: https://web.archive.org/web/20171029105921id_/https://magic.wizards.com/en/events/coverage/gplon16/round-15-pairings-2016-10-09
+  sha256: 6a31a7e5d81f24b8b9999b02a371c67113ff64faaa313e7cd105013888703253
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cmw2da7q

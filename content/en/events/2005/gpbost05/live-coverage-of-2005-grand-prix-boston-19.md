@@ -3,7 +3,7 @@ id: d9gbcvm8
 kind: event
 lang: en
 title: Live Coverage of 2005 Grand Prix Boston
-published: null
+published: '2005-02-05'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=mtgevent/gpbost05/res7,,en,0
     captured_at: '2005-12-04 12:55:26+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2005-grand-prix-boston-2005-02-05-17
+    lang_detected: nl
+    capture_id: 447871
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2005-grand-prix-boston-2005-02-05-17
+    captured_at: '2017-10-30 15:42:27+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: d9gbcvm8
   url: http://www.wizards.com/default.asp?x=mtgevent/gpbost05/res7,,en,0
@@ -33,6 +40,51 @@ sources:
   captured_at: '2005-12-04 12:55:26+00'
   capture_id: 2048683
   wayback_url: https://web.archive.org/web/20051204125526id_/http://www.wizards.com/default.asp?x=mtgevent/gpbost05/res7,,en,0
+  sha256: bb1c08d1bbe37520c8abcf85577691652f77ccffe68f1605741ff716df7a010f
+- document_id: 54c2xpzs
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2005-grand-prix-boston-2005-02-05-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2005-grand-prix-boston-2005-02-05-17
+  lang: nl
+  template: drupal
+  captured_at: '2017-10-30 15:42:27+00'
+  capture_id: 447871
+  wayback_url: https://web.archive.org/web/20171030154227id_/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2005-grand-prix-boston-2005-02-05-17
+  sha256: dfd43b95227be7ab43a6cf69649ce5ed6f1e3542d615fc2115e1152cf69b0cc3
+- document_id: 8by4ww97
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2005-grand-prix-boston-2005-02-05-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2005-grand-prix-boston-2005-02-05-17
+  lang: en
+  template: drupal
+  captured_at: '2022-08-12 14:29:53+00'
+  capture_id: 447874
+  wayback_url: https://web.archive.org/web/20220812142953id_/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2005-grand-prix-boston-2005-02-05-17
+  sha256: 693699d45ee86d82be572c2665049ec623e55f6c00d0c31c5449f339306ba68c
+- document_id: cfqve1xh
+  url: http://www.wizards.com/default.asp?x=mtgevent/gpbost05/res7,,it&amp;tablesort=1
+  page_key: wizards.com/default.asp?x=mtgevent/gpbost05/res7,,it
+  lang: nl
+  template: classic_asp
+  captured_at: '2005-11-27 18:12:18+00'
+  capture_id: 1342031
+  wayback_url: https://web.archive.org/web/20051127181218id_/http://www.wizards.com/default.asp?x=mtgevent/gpbost05/res7,,it&amp;tablesort=1
+  sha256: debb84cd9ab0c13c84048dfa9e32832833e0e19e3ff4bf35652249fc775291f2
+- document_id: rya0b97t
+  url: https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpbost05/res7
+  page_key: wizards.com/magic/magazine/events.aspx?x=mtgevent/gpbost05/res7
+  lang: nl
+  template: aspx
+  captured_at: '2013-07-02 14:27:59+00'
+  capture_id: 1023958
+  wayback_url: https://web.archive.org/web/20130702142759id_/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpbost05/res7
+  sha256: ef2f992f236a729de7e1ac9e912d5926aa566800cdcb757b4c6809caf6f9ef58
+- document_id: rya0b97t
+  url: http://www.wizards.com/default.asp?x=mtgevent/gpbost05/res7&amp;tablesort=4
+  page_key: wizards.com/default.asp?x=mtgevent/gpbost05/res7
+  lang: nl
+  template: classic_asp
+  captured_at: '2005-12-06 11:08:40+00'
+  capture_id: 1345153
+  wayback_url: https://web.archive.org/web/20051206110840id_/http://www.wizards.com/default.asp?x=mtgevent/gpbost05/res7&amp;tablesort=4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: d9gbcvm8

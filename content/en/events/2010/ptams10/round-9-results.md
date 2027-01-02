@@ -40,6 +40,25 @@ sources:
   captured_at: '2014-02-19 23:02:00+00'
   capture_id: 510973
   wayback_url: https://web.archive.org/web/20140219230200id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptams10/res9
+  sha256: 3cd782bedbd1813679ea182fd7156226c22d17850ee1b037bd61fdf7429703b2
+- document_id: 1byzer7j
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2010-09-04
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2010-09-04
+  lang: it
+  template: drupal
+  captured_at: '2021-12-08 19:20:06+00'
+  capture_id: 579060
+  wayback_url: https://web.archive.org/web/20211208192006id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2010-09-04
+  sha256: 2e49a88d8eb8c5b9b449237e1f9d4969aeb5f0cff9c6d36e0e8e1feb578f3f24
+- document_id: 9qrq3x9d
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2010-09-04
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2010-09-04
+  lang: en
+  template: drupal
+  captured_at: '2016-08-17 04:11:09+00'
+  capture_id: 579058
+  wayback_url: https://web.archive.org/web/20160817041109id_/http://magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2010-09-04
+  sha256: 0fe3212b8dfff9778944fc75b49cb74c6bf79d5bb11ea54cee7ebcb5ed8d559c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zpznx5xk

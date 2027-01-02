@@ -40,6 +40,7 @@ sources:
   captured_at: '2021-12-09 00:21:32+00'
   capture_id: 494148
   wayback_url: https://web.archive.org/web/20211209002132id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-pairings-2009-07-18-0
+  sha256: d618b4c5049f9c3351480e3f96ee3f87374d73f84d80b737d895a10600e7a8d2
 - document_id: 18q6j7qt
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/jpnat09/pair11
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/jpnat09/pair11
@@ -48,6 +49,15 @@ sources:
   captured_at: '2014-03-31 01:04:13+00'
   capture_id: 493713
   wayback_url: https://web.archive.org/web/20140331010413id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/jpnat09/pair11
+- document_id: 5kj3x12k
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-11-pairings-2009-07-18-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-11-pairings-2009-07-18-0
+  lang: sna
+  template: drupal
+  captured_at: '2017-10-30 07:15:56+00'
+  capture_id: 494147
+  wayback_url: https://web.archive.org/web/20171030071556id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-pairings-2009-07-18-0
+  sha256: c0221be3400039dbd6b63648704f503a52c9ddea085ad515405eac5c742ec4be
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 18q6j7qt

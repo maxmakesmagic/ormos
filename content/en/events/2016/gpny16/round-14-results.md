@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-10-04 16:59:56+00'
   capture_id: 92177
   wayback_url: https://web.archive.org/web/20221004165956id_/https://magic.wizards.com/en/events/coverage/gpny16/round-14-results-2016-05-08
+  sha256: 019d701ec8b3b6cbbae6934a7766fd2c40c72eae004a15947e9b22d7f3bf5d0e
+- document_id: 291701vp
+  url: http://magic.wizards.com/en/events/coverage/gpny16/round-14-results-2016-05-08
+  page_key: magic.wizards.com/en/events/coverage/gpny16/round-14-results-2016-05-08
+  lang: it
+  template: drupal
+  captured_at: '2017-04-15 14:13:31+00'
+  capture_id: 92172
+  wayback_url: https://web.archive.org/web/20170415141331id_/http://magic.wizards.com/en/events/coverage/gpny16/round-14-results-2016-05-08
+  sha256: 0c31337063a924bbacbb2de02e893d79495b5ec90afe8dc293d411b80afb055e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s0ed64ak

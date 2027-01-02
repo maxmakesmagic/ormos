@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-10-02 19:07:31+00'
   capture_id: 62048
   wayback_url: https://web.archive.org/web/20221002190731id_/https://magic.wizards.com/en/events/coverage/gpla16/final-standings-2016-05-22
+  sha256: 513b594f2048a1d771c51fa08e68c23772fa3c7e6bb2ef8e8c6c05a93ec8a64a
+- document_id: 7s7n1rzd
+  url: http://magic.wizards.com/en/events/coverage/gpla16/final-standings-2016-05-22
+  page_key: magic.wizards.com/en/events/coverage/gpla16/final-standings-2016-05-22
+  lang: it
+  template: drupal
+  captured_at: '2016-06-26 06:23:48+00'
+  capture_id: 62045
+  wayback_url: https://web.archive.org/web/20160626062348id_/http://magic.wizards.com/en/events/coverage/gpla16/final-standings-2016-05-22
+  sha256: 2e8556e4e297514116d80b3b971996cd926a30d4178356630b75e8a6c6460667
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cyrpfydw

@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-04-14 17:18:52+00'
   capture_id: 30584
   wayback_url: https://web.archive.org/web/20170414171852id_/http://magic.wizards.com/en/events/coverage/gpbri17/round-3-results-2017-02-18
+  sha256: 1ac4babd88abcffdd813a340241fe03ecb922ec05ff06d47685435a978931c94
+- document_id: tggx3vv2
+  url: https://magic.wizards.com/en/events/coverage/gpbri17/round-3-results-2017-02-18
+  page_key: magic.wizards.com/en/events/coverage/gpbri17/round-3-results-2017-02-18
+  lang: en
+  template: drupal
+  captured_at: '2022-01-22 10:52:36+00'
+  capture_id: 30588
+  wayback_url: https://web.archive.org/web/20220122105236id_/https://magic.wizards.com/en/events/coverage/gpbri17/round-3-results-2017-02-18
+  sha256: 618bb99cc2cec619feae098ab3e4e3cf5020378ecbf7b76fdc01d5b01d2bd400
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8apdhxm1

@@ -3,7 +3,7 @@ id: mgabw1mh
 kind: event
 lang: en
 title: Round 13 Results
-published: null
+published: '2008-03-16'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpvie08/res13
     captured_at: '2013-07-02 14:53:42+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-13-results-2008-03-16-0
+    lang_detected: en
+    capture_id: 504909
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-13-results-2008-03-16-0
+    captured_at: '2017-10-30 02:09:01+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: mgabw1mh
   url: https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpvie08/res13
@@ -33,6 +40,7 @@ sources:
   captured_at: '2013-07-02 14:53:42+00'
   capture_id: 1075546
   wayback_url: https://web.archive.org/web/20130702145342id_/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpvie08/res13
+  sha256: 06f933a6281b05034b3407b115616bf69688a683833d8713680f73f7fc40700d
 - document_id: mgabw1mh
   url: http://www.wizards.com/default.asp?x=mtgevent/gpvie08/res13
   page_key: wizards.com/default.asp?x=mtgevent/gpvie08/res13
@@ -41,6 +49,24 @@ sources:
   captured_at: '2008-05-19 09:57:33+00'
   capture_id: 2077169
   wayback_url: https://web.archive.org/web/20080519095733id_/http://www.wizards.com/default.asp?x=mtgevent/gpvie08/res13
+- document_id: xqrx15zb
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-13-results-2008-03-16-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-13-results-2008-03-16-0
+  lang: en
+  template: drupal
+  captured_at: '2017-10-30 02:09:01+00'
+  capture_id: 504909
+  wayback_url: https://web.archive.org/web/20171030020901id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-results-2008-03-16-0
+  sha256: 3abf3bbb64de62b1be60cca386d604d73a4499b3d6578abd58024c1785d867cd
+- document_id: bjhsz30f
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-13-results-2008-03-16-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-13-results-2008-03-16-0
+  lang: it
+  template: drupal
+  captured_at: '2022-09-30 22:47:41+00'
+  capture_id: 504910
+  wayback_url: https://web.archive.org/web/20220930224741id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-results-2008-03-16-0
+  sha256: 63120765a6f74223e46909997ecb4efbb96200ab03394ded8e6cc724e2a5d28d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mgabw1mh

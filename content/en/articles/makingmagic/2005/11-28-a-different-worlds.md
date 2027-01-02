@@ -825,7 +825,7 @@ Ah the early days. My column was accepted and printed before anyone bothered to 
 
 ![](https://i.ormos.uk/85/86/85864c38e92399e1633a0571810ddf849cbef8c99020fed701138a805311febc.jpg)
 
-Before I knew it, I had a puzzle column. And a pretty popular one at that. The type of people that are attracted to **Magic** also seem to really like puzzles. Go figure. And while I enjoyed writing the puzzle column (and the answer column which old Duelist fans might remember was a little twisted unto itself - hmm, maybe I'll let my evil twin write a column one of these days - and no, I haven't already - “[Elegance](/en/articles/makingmagic/2004/10-18-elegance-87)” is all mine) I was eager to get more involved in The Duelist. And so I came up with a plan. 
+Before I knew it, I had a puzzle column. And a pretty popular one at that. The type of people that are attracted to **Magic** also seem to really like puzzles. Go figure. And while I enjoyed writing the puzzle column (and the answer column which old Duelist fans might remember was a little twisted unto itself - hmm, maybe I'll let my evil twin write a column one of these days - and no, I haven't already - “[Elegance](/en/articles/makingmagic/2004/10-18-elegance)” is all mine) I was eager to get more involved in The Duelist. And so I came up with a plan.
 
 A little research had shown me that Wizards of the Coast went to GenCon. And by Wizards of the Coast, I mean Wizards of the Coast, every last one of them. Yes, back in the day, the joke goes Wizards of the Coast was good at two things: making **Magic** and spending money. GenCon was the premier gaming convention. How could the entire company not make an appearance? 
 

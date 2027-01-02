@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-03 07:47:04+00'
   capture_id: 544977
   wayback_url: https://web.archive.org/web/20130703074704id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/chat2
+  sha256: 349c2a12cc6840562f1f500bf77ea1cc0c9d8fd6f501cdd538b76ff895a7bc67
+- document_id: czq1rv5k
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/coveritlive-day-two-session-2012-10-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/coveritlive-day-two-session-2012-10-20
+  lang: en
+  template: drupal
+  captured_at: '2021-12-03 04:08:48+00'
+  capture_id: 337388
+  wayback_url: https://web.archive.org/web/20211203040848id_/https://magic.wizards.com/en/articles/archive/event-coverage/coveritlive-day-two-session-2012-10-20
+  sha256: a5c72a9461d3a547bef5890b757fb7a5c7e4e370c2ebad9ceeebfc89cca57780
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7bp28ry5

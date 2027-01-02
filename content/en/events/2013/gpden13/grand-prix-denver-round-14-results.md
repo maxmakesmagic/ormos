@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-30 23:12:04+00'
   capture_id: 370029
   wayback_url: https://web.archive.org/web/20171030231204id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-denver-round-14-results-2013-01-06
+  sha256: a202f1b41df23a0a9cb8593c5b93ab5bd485f260d660d601a0c9e40b4d7eaf2e
 - document_id: g8rr5dwh
   url: https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpden13/res14
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpden13/res14
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-06-29 05:38:50+00'
   capture_id: 419750
   wayback_url: https://web.archive.org/web/20130629053850id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpden13/res14
+- document_id: acs9e10h
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-denver-round-14-results-2013-01-06
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-denver-round-14-results-2013-01-06
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 12:51:09+00'
+  capture_id: 370031
+  wayback_url: https://web.archive.org/web/20220118125109id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-denver-round-14-results-2013-01-06
+  sha256: 2e9604613d7a7642ce0040a46495ec61640d80c2c65c1066035788e557b54547
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: g8rr5dwh

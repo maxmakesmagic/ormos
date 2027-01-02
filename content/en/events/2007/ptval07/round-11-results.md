@@ -3,7 +3,7 @@ id: jm285hcp
 kind: event
 lang: en
 title: Round 11 Results
-published: null
+published: '2007-10-14'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=mtgevent/ptval07/res11
     captured_at: '2007-12-16 00:53:50+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-11-results-2007-10-14
+    lang_detected: es
+    capture_id: 495032
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-11-results-2007-10-14
+    captured_at: '2017-10-29 09:06:11+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: jm285hcp
   url: http://www.wizards.com/default.asp?x=mtgevent/ptval07/res11
@@ -33,6 +40,34 @@ sources:
   captured_at: '2007-12-16 00:53:50+00'
   capture_id: 2112102
   wayback_url: https://web.archive.org/web/20071216005350id_/http://www.wizards.com/default.asp?x=mtgevent/ptval07/res11
+  sha256: 33b5a4184c337fb7e6d6a366852c2d4143ec4202366c2ceba5b075dcfedf15a8
+- document_id: q35f3c9a
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-11-results-2007-10-14
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-11-results-2007-10-14
+  lang: es
+  template: drupal
+  captured_at: '2017-10-29 09:06:11+00'
+  capture_id: 495032
+  wayback_url: https://web.archive.org/web/20171029090611id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-results-2007-10-14
+  sha256: 818b77a52bfe3a3273c5dcb5db494bae5485de249d57e85559cac8c31fac2948
+- document_id: k7q45bjh
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-11-results-2007-10-14
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-11-results-2007-10-14
+  lang: it
+  template: drupal
+  captured_at: '2021-10-28 21:10:04+00'
+  capture_id: 495033
+  wayback_url: https://web.archive.org/web/20211028211004id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-results-2007-10-14
+  sha256: cf752d66ec005ec34b21001a0dd3d6d49bf08e8b8572c8ede54720fd563e10f9
+- document_id: tqwsn7vn
+  url: https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/res11
+  page_key: wizards.com/magic/magazine/events.aspx?x=mtgevent/ptval07/res11
+  lang: es
+  template: aspx
+  captured_at: '2013-06-30 05:01:11+00'
+  capture_id: 1121089
+  wayback_url: https://web.archive.org/web/20130630050111id_/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/res11
+  sha256: 024d66679052f7a99ad882254acfbdf8a90baec197986dffd67e36ff7e6b3cad
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jm285hcp

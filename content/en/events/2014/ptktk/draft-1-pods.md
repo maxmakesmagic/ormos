@@ -40,6 +40,16 @@ sources:
   captured_at: '2021-05-02 09:30:15+00'
   capture_id: 1479611
   wayback_url: https://web.archive.org/web/20210502093015id_/https://magic.wizards.com/en/events/coverage/ptktk/draft-1-pods-2014-10-10
+  sha256: 22f5b702a8e88a5653bb6e28c173622f5477e4435d8771ba735087e3ab6ab5b7
+- document_id: 3xrvbdht
+  url: http://magic.wizards.com/en/events/coverage/ptktk/draft-1-pods-2014-10-10
+  page_key: magic.wizards.com/en/events/coverage/ptktk/draft-1-pods-2014-10-10
+  lang: it
+  template: drupal
+  captured_at: '2014-11-12 07:38:06+00'
+  capture_id: 1479749
+  wayback_url: https://web.archive.org/web/20141112073806id_/http://magic.wizards.com/en/events/coverage/ptktk/draft-1-pods-2014-10-10
+  sha256: ff61d127b46e38313940a1c4388c6b391c52221b742c59f324f42e0d6e3ebdd4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8p0jm3z9

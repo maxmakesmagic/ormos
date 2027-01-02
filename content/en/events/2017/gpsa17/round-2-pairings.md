@@ -40,6 +40,25 @@ sources:
   captured_at: '2017-04-13 10:02:57+00'
   capture_id: 1362153
   wayback_url: https://web.archive.org/web/20170413100257id_/http://magic.wizards.com/en/events/coverage/gpsa17/round-2-pairings-2017-04-01
+  sha256: 3dfd5279925616bc1a80c6e5735ac0fed0172c234fd7bc148a8c76d6b89afa05
+- document_id: n1e3pm11
+  url: https://magic.wizards.com/en/events/coverage/gpsa17/round-2-pairings-2017-04-01
+  page_key: magic.wizards.com/en/events/coverage/gpsa17/round-2-pairings-2017-04-01
+  lang: en
+  template: drupal
+  captured_at: '2021-12-02 01:35:49+00'
+  capture_id: 1362158
+  wayback_url: https://web.archive.org/web/20211202013549id_/https://magic.wizards.com/en/events/coverage/gpsa17/round-2-pairings-2017-04-01
+  sha256: 0099c3b41befcdca98fb56014db61cf1a5fc1f32b5178b699b9f75a3ff22183e
+- document_id: egqnxbzd
+  url: https://magic.wizards.com/en/events/coverage/gpsa17/round-2-pairings-2017-04-01
+  page_key: magic.wizards.com/en/events/coverage/gpsa17/round-2-pairings-2017-04-01
+  lang: nob
+  template: drupal
+  captured_at: '2017-10-30 22:48:23+00'
+  capture_id: 1362155
+  wayback_url: https://web.archive.org/web/20171030224823id_/https://magic.wizards.com/en/events/coverage/gpsa17/round-2-pairings-2017-04-01
+  sha256: c52204bd35fe6b2195dd4078aad0c3056da2a5f3577e2eac83cfe3c9660d4436
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 00gft6f6

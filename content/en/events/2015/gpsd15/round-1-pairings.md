@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-07-07 17:49:57+00'
   capture_id: 1376040
   wayback_url: https://web.archive.org/web/20220707174957id_/https://magic.wizards.com/en/events/coverage/gpsd15/round-1-pairings-2015-08-08
+  sha256: 5245051f237eaeefeaed1ece83c92141cf0b807a445a33e374f28493447cfac2
+- document_id: b1fxyn3b
+  url: http://magic.wizards.com/en/events/coverage/gpsd15/round-1-pairings-2015-08-08
+  page_key: magic.wizards.com/en/events/coverage/gpsd15/round-1-pairings-2015-08-08
+  lang: de
+  template: drupal
+  captured_at: '2015-10-31 02:18:23+00'
+  capture_id: 1376036
+  wayback_url: https://web.archive.org/web/20151031021823id_/http://magic.wizards.com/en/events/coverage/gpsd15/round-1-pairings-2015-08-08
+  sha256: c863938849299e80532b21891cc4aa3f7667954de3a522d107362e05fba0f2e4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dvd75z4x

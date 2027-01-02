@@ -40,6 +40,34 @@ sources:
   captured_at: '2022-05-19 03:19:59+00'
   capture_id: 1490249
   wayback_url: https://web.archive.org/web/20220519031959id_/https://magic.wizards.com/en/events/coverage/ptori/round-16-results-2015-08-01
+  sha256: f3423ff16dc692a367d85fee3aeaf2aa2c5a3a584b93aa310a74e80e05b4a85a
+- document_id: cgz7603e
+  url: http://magic.wizards.com/en/events/coverage/ptori/round-16-results-2015-08-01
+  page_key: magic.wizards.com/en/events/coverage/ptori/round-16-results-2015-08-01
+  lang: es
+  template: drupal
+  captured_at: '2016-05-03 20:53:24+00'
+  capture_id: 1490241
+  wayback_url: https://web.archive.org/web/20160503205324id_/http://magic.wizards.com/en/events/coverage/ptori/round-16-results-2015-08-01
+  sha256: f4abd9b98ecc4b9c72d29f2b7782e658cc766e8aaf344cb924c08dc8d5bee973
+- document_id: r1ejsn5v
+  url: http://magic.wizards.com/en/events/coverage/ptori/round-16-results-2015-08-01
+  page_key: magic.wizards.com/en/events/coverage/ptori/round-16-results-2015-08-01
+  lang: de
+  template: drupal
+  captured_at: '2017-01-31 06:47:25+00'
+  capture_id: 1490242
+  wayback_url: https://web.archive.org/web/20170131064725id_/http://magic.wizards.com/en/events/coverage/ptori/round-16-results-2015-08-01
+  sha256: 6e44129ccf10cefd459f9248d597ec1818cf81a876a9d86ba1736680b86352a8
+- document_id: rz3cjj1z
+  url: http://magic.wizards.com/en/events/coverage/ptori/current-results
+  page_key: magic.wizards.com/en/events/coverage/ptori/current-results
+  lang: es
+  template: drupal
+  captured_at: '2016-05-08 05:15:32+00'
+  capture_id: 1489292
+  wayback_url: https://web.archive.org/web/20160508051532id_/http://magic.wizards.com/en/events/coverage/ptori/current-results
+  sha256: b2888f8985e000753b8af1e9f44a8a3c0d062ace2340db2ef2a65e5bb296b90f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 91m61b2w

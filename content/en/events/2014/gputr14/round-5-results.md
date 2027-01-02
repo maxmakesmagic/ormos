@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-08-13 04:17:30+00'
   capture_id: 1416816
   wayback_url: https://web.archive.org/web/20140813041730id_/http://magic.wizards.com/en/events/coverage/gputr14/round-5-results-2014-08-09
+  sha256: a0b51e4a183a7b9984533003099706eaa42400abadc032bbe99f8656d7af646d
+- document_id: rxnm975m
+  url: https://magic.wizards.com/en/events/coverage/gputr14/round-5-results-2014-08-09
+  page_key: magic.wizards.com/en/events/coverage/gputr14/round-5-results-2014-08-09
+  lang: nl
+  template: drupal
+  captured_at: '2022-01-29 05:39:56+00'
+  capture_id: 1416818
+  wayback_url: https://web.archive.org/web/20220129053956id_/https://magic.wizards.com/en/events/coverage/gputr14/round-5-results-2014-08-09
+  sha256: 1a170e37661841a66edeef55535589643702b3ae3e208d9a8a58ef3f39c26a4a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s5abweb5

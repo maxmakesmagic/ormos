@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-29 11:11:30+00'
   capture_id: 465257
   wayback_url: https://web.archive.org/web/20171029111130id_/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93san-juan-round-8-results-2010-05-28
+  sha256: bb1aa00cf05093709f6634cb05a1316e3795df5bef859e4543a58edde8a66b6f
 - document_id: wnxd9haw
   url: https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptsj10/res8
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptsj10/res8
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-01 23:29:39+00'
   capture_id: 548128
   wayback_url: https://web.archive.org/web/20130701232939id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptsj10/res8
+- document_id: wc7yrnbt
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93san-juan-round-8-results-2010-05-28
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93san-juan-round-8-results-2010-05-28
+  lang: it
+  template: drupal
+  captured_at: '2022-01-28 03:05:26+00'
+  capture_id: 465261
+  wayback_url: https://web.archive.org/web/20220128030526id_/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93san-juan-round-8-results-2010-05-28
+  sha256: 89bd88eec9f6e0444d52d9ea6e43d88c246590c7a1ea4b6b116fc308667dccc3
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wnxd9haw

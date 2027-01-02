@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-30 11:59:47+00'
   capture_id: 371252
   wayback_url: https://web.archive.org/web/20171030115947id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-detroit-round-10-pairings-2013-09-15
+  sha256: 917b8a4fe01e96c94eef3c3e112c6c990319a3c68c1cbb513116f090bd1a6c6e
 - document_id: pzfk9g17
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpdet13/pair10
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpdet13/pair10
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-09-25 13:27:25+00'
   capture_id: 421864
   wayback_url: https://web.archive.org/web/20130925132725id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpdet13/pair10
+- document_id: ntcnx499
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-detroit-round-10-pairings-2013-09-15
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-detroit-round-10-pairings-2013-09-15
+  lang: en
+  template: drupal
+  captured_at: '2021-12-06 03:20:20+00'
+  capture_id: 371253
+  wayback_url: https://web.archive.org/web/20211206032020id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-detroit-round-10-pairings-2013-09-15
+  sha256: f87c60693c92674dbacc7eb6116a8a69323487955e6043f3eef649b7e95c569c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pzfk9g17

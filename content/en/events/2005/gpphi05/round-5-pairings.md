@@ -3,7 +3,7 @@ id: c5et2b39
 kind: event
 lang: en
 title: Round 5 Pairings
-published: null
+published: '2005-11-12'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpphi05/pair5
     captured_at: '2013-07-02 17:48:21+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-5-pairings-2005-11-12
+    lang_detected: nob
+    capture_id: 543791
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-5-pairings-2005-11-12
+    captured_at: '2017-11-01 00:54:56+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: c5et2b39
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpphi05/pair5
@@ -33,6 +40,25 @@ sources:
   captured_at: '2013-07-02 17:48:21+00'
   capture_id: 1058852
   wayback_url: https://web.archive.org/web/20130702174821id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpphi05/pair5
+  sha256: bedfaa87d1252d27bc333c88b3e1fd4f4e8b7789f9b03d3fb9db812b8b8d29a2
+- document_id: p7r15hg0
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-5-pairings-2005-11-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-5-pairings-2005-11-12
+  lang: nob
+  template: drupal
+  captured_at: '2017-11-01 00:54:56+00'
+  capture_id: 543791
+  wayback_url: https://web.archive.org/web/20171101005456id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-pairings-2005-11-12
+  sha256: 841a1215af4661787d563a3924cd1ea61bd088231883a79cdbeeb7a6bc3a484b
+- document_id: m9zew6vy
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-5-pairings-2005-11-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-5-pairings-2005-11-12
+  lang: it
+  template: drupal
+  captured_at: '2022-05-22 20:45:41+00'
+  capture_id: 543792
+  wayback_url: https://web.archive.org/web/20220522204541id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-pairings-2005-11-12
+  sha256: 3753b7542163d19c223c0408eddfc238977a4c69d51f32d6d1796a48a0adef89
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: c5et2b39

@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-06-30 04:05:49+00'
   capture_id: 486192
   wayback_url: https://web.archive.org/web/20130630040549id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpwas10/res14
+  sha256: 43e1700b4f030c3ac86ca60157c4806baf31543c907114636f1a149a0d46e937
+- document_id: 4gy8vsjq
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/round-14-results-2010-05-22
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-14-results-2010-05-22
+  lang: it
+  template: drupal
+  captured_at: '2017-06-24 03:59:41+00'
+  capture_id: 511553
+  wayback_url: https://web.archive.org/web/20170624035941id_/http://magic.wizards.com/en/articles/archive/event-coverage/round-14-results-2010-05-22
+  sha256: 61295e9dd039a94ac7d32276e971da51e18803e1e8357e52c737d8d838da218f
+- document_id: xgentpwy
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-14-results-2010-05-22
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-14-results-2010-05-22
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 00:07:34+00'
+  capture_id: 511555
+  wayback_url: https://web.archive.org/web/20220128000734id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-14-results-2010-05-22
+  sha256: e6261862c6da3dde4283f944a055b0e74f15b0f98d8bd2523c152ee11c5fb0d3
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qw57a745

@@ -32,6 +32,16 @@ sources:
   captured_at: '2022-09-25 20:35:11+00'
   capture_id: 401811
   wayback_url: https://web.archive.org/web/20220925203511id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-houston-round-7-standings-2013-06-15
+  sha256: 3d34caf6ac56e92a3d97a7a2821db18cdafcbef7dcaba8d5980f414d0699abcd
+- document_id: 5ssx73vr
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-houston-round-7-standings-2013-06-15
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-houston-round-7-standings-2013-06-15
+  lang: nl
+  template: drupal
+  captured_at: '2017-10-29 12:26:24+00'
+  capture_id: 401810
+  wayback_url: https://web.archive.org/web/20171029122624id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-houston-round-7-standings-2013-06-15
+  sha256: e911e0eb765aec5f529cf434e329a1dbbf82d78b10a18e2df184c985e57a462f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: df75tw3a

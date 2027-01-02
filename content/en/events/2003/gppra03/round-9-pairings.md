@@ -3,7 +3,7 @@ id: 66cxsckx
 kind: event
 lang: en
 title: Round 9 Pairings
-published: null
+published: '2003-04-12'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/gppra03/pair9
     captured_at: '2013-07-07 02:29:51+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-9-pairings-2003-04-12
+    lang_detected: nl
+    capture_id: 575778
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-9-pairings-2003-04-12
+    captured_at: '2017-10-30 21:21:16+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: 66cxsckx
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/gppra03/pair9
@@ -33,6 +40,7 @@ sources:
   captured_at: '2013-07-07 02:29:51+00'
   capture_id: 864895
   wayback_url: https://web.archive.org/web/20130707022951id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/gppra03/pair9
+  sha256: 97d53ff64e067c0fd745f236d9d1da184c9e9adf0552d37813126828cabcd323
 - document_id: 66cxsckx
   url: http://www.wizards.com/default.asp?x=sideboard/gppra03/pair9,,en&amp
   page_key: wizards.com/default.asp?x=sideboard/gppra03/pair9
@@ -41,6 +49,24 @@ sources:
   captured_at: '2005-01-21 11:44:33+00'
   capture_id: 1303822
   wayback_url: https://web.archive.org/web/20050121114433id_/http://www.wizards.com/default.asp?x=sideboard/gppra03/pair9,,en&amp
+- document_id: qt8egrsn
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-9-pairings-2003-04-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-9-pairings-2003-04-12
+  lang: nl
+  template: drupal
+  captured_at: '2017-10-30 21:21:16+00'
+  capture_id: 575778
+  wayback_url: https://web.archive.org/web/20171030212116id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-9-pairings-2003-04-12
+  sha256: fb561fe902172edea2b85dadd5f9bc441f501d53c8f24d3c93cacc72095c88af
+- document_id: kyr8yb38
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-9-pairings-2003-04-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-9-pairings-2003-04-12
+  lang: it
+  template: drupal
+  captured_at: '2022-08-07 22:33:40+00'
+  capture_id: 575780
+  wayback_url: https://web.archive.org/web/20220807223340id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-9-pairings-2003-04-12
+  sha256: db130e6158a78d1a92d0020c51f44766ac7d90bdb8d6145127becb18bd2f518d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 66cxsckx

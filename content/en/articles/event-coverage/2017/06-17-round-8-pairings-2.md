@@ -32,6 +32,16 @@ sources:
   captured_at: '2022-08-11 17:04:15+00'
   capture_id: 71106
   wayback_url: https://web.archive.org/web/20220811170415id_/https://magic.wizards.com/en/events/coverage/gplv17-modern/round-8-pairings-2017-06-17
+  sha256: 6d4c6e0dd799cfd3d26e573c2128330b67e7bedae34d322139131da0a3b3b516
+- document_id: v2mfxx3p
+  url: http://magic.wizards.com/en/events/coverage/gplv17-modern/round-8-pairings-2017-06-17
+  page_key: magic.wizards.com/en/events/coverage/gplv17-modern/round-8-pairings-2017-06-17
+  lang: nl
+  template: drupal
+  captured_at: '2017-06-21 10:56:51+00'
+  capture_id: 71102
+  wayback_url: https://web.archive.org/web/20170621105651id_/http://magic.wizards.com/en/events/coverage/gplv17-modern/round-8-pairings-2017-06-17
+  sha256: 132226ed0361aa30e89bfd6eff8ba7eff5838c33b7efb65d1448c08faa796d81
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: etmykd3m

@@ -3,7 +3,7 @@ id: rp7qnaay
 kind: event
 lang: en
 title: Round 7 Pairings (Blue Bracket)
-published: null
+published: '2005-11-19'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpbilb05/pair7b
     captured_at: '2013-07-02 20:40:58+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-blue-bracket-2005-11-19
+    lang_detected: es
+    capture_id: 560783
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-blue-bracket-2005-11-19
+    captured_at: '2017-10-30 09:27:40+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: rp7qnaay
   url: https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpbilb05/pair7b
@@ -33,6 +40,25 @@ sources:
   captured_at: '2013-07-02 20:40:58+00'
   capture_id: 1021473
   wayback_url: https://web.archive.org/web/20130702204058id_/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpbilb05/pair7b
+  sha256: 7a123c86cf91a4fbb6b2c6e1e394b5ca716ea39017957796dd036e254e444e2c
+- document_id: qrvwpzb7
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-blue-bracket-2005-11-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-blue-bracket-2005-11-19
+  lang: es
+  template: drupal
+  captured_at: '2017-10-30 09:27:40+00'
+  capture_id: 560783
+  wayback_url: https://web.archive.org/web/20171030092740id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-blue-bracket-2005-11-19
+  sha256: 9e038099a31fc1e2a9605b7c6a8a65e252f3059b4dcd3058d7df8c60990ccb1c
+- document_id: fnt1fyww
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-blue-bracket-2005-11-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-blue-bracket-2005-11-19
+  lang: it
+  template: drupal
+  captured_at: '2022-08-10 09:20:54+00'
+  capture_id: 560785
+  wayback_url: https://web.archive.org/web/20220810092054id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-blue-bracket-2005-11-19
+  sha256: afdc63e166dbbebb70db9befa295668c6b2d9860df31d8d0344c2aadccc3f32b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rp7qnaay

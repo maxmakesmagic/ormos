@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-30 01:45:27+00'
   capture_id: 417263
   wayback_url: https://web.archive.org/web/20171030014527id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-niigata-2009-round-14-results-2009-05-23
+  sha256: e6f7656585191667910f0bf6ce32a6e92752940a0236f37f77037ed34b5b516a
 - document_id: 9s7egzcd
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpnii09/res14
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpnii09/res14
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-04 04:44:21+00'
   capture_id: 451970
   wayback_url: https://web.archive.org/web/20130704044421id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpnii09/res14
+- document_id: 3pb4tggb
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-niigata-2009-round-14-results-2009-05-23
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-niigata-2009-round-14-results-2009-05-23
+  lang: tgl
+  template: drupal
+  captured_at: '2022-08-13 12:14:43+00'
+  capture_id: 417265
+  wayback_url: https://web.archive.org/web/20220813121443id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-niigata-2009-round-14-results-2009-05-23
+  sha256: 6fec65ecce6e8028621a9d6fe00287ea1e5bdcf4a19b5e58e3fa7709ab07fbdc
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9s7egzcd

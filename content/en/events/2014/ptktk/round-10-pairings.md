@@ -40,6 +40,16 @@ sources:
   captured_at: '2021-05-02 09:30:37+00'
   capture_id: 1480362
   wayback_url: https://web.archive.org/web/20210502093037id_/https://magic.wizards.com/en/events/coverage/ptktk/round-10-pairings-2014-10-11
+  sha256: 8b64d62210f910104a2248efdf5804c33bdc24620f4f9cd8b472b28f8d6870a3
+- document_id: 3nnjmr9f
+  url: http://magic.wizards.com/en/events/coverage/ptktk/round-10-pairings-2014-10-11
+  page_key: magic.wizards.com/en/events/coverage/ptktk/round-10-pairings-2014-10-11
+  lang: it
+  template: drupal
+  captured_at: '2014-11-13 15:27:26+00'
+  capture_id: 1480356
+  wayback_url: https://web.archive.org/web/20141113152726id_/http://magic.wizards.com/en/events/coverage/ptktk/round-10-pairings-2014-10-11
+  sha256: 70441b9267cea28584bdddf2db48d45343062ab3015fa68ded81f93173e27032
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6xjbkbvj

@@ -65,7 +65,7 @@ Two weeks ago I wrote [a column about T-shirts](/en/articles/makingmagic/2011/07
 
 </div>
 
-I don't mind writing divisive columns ([Elegance](/en/articles/makingmagic/2004/10-18-elegance-66) and [Playing with Memories](/en/articles/makingmagic/2010/08-09-playing-with-memories) being two of my most famous examples —make sure to read the follow-up to each of these articles if you've never read them before, [here](/en/articles/makingmagic/2004/11-01-an-elegant-response) and [here](/en/articles/makingmagic/2010/08-23-making-memories).) But usually when I write one, I know what I'm getting myself into. My T-shirt column was not intended to be a divisive column. As a designer (and a writer), it's very important to understand your audience's reactions to your work. When they react differently than you expect, there's a learning opportunity.
+I don't mind writing divisive columns ([Elegance](/en/articles/makingmagic/2004/10-18-elegance) and [Playing with Memories](/en/articles/makingmagic/2010/08-09-playing-with-memories) being two of my most famous examples —make sure to read the follow-up to each of these articles if you've never read them before, [here](/en/articles/makingmagic/2004/11-01-an-elegant-response) and [here](/en/articles/makingmagic/2010/08-23-making-memories).) But usually when I write one, I know what I'm getting myself into. My T-shirt column was not intended to be a divisive column. As a designer (and a writer), it's very important to understand your audience's reactions to your work. When they react differently than you expect, there's a learning opportunity.
 
 ![](https://i.ormos.uk/d6/e9/d6e9bdf08d504dc1e0b880c2ff586cd116975f8a3cda252852cd58a78de365af.jpg)  
 

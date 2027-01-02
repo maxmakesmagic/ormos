@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-05-03 05:08:42+00'
   capture_id: 1480326
   wayback_url: https://web.archive.org/web/20160503050842id_/http://magic.wizards.com/en/events/coverage/ptktk/round-1-results-2014-10-10
+  sha256: f5a06775926aedb5e876c7cc249dcb086d07e21f45a35be906dbd4c6c9a5ceaf
+- document_id: 07gqcyqk
+  url: http://magic.wizards.com/en/events/coverage/ptktk/round-1-results-2014-10-10
+  page_key: magic.wizards.com/en/events/coverage/ptktk/round-1-results-2014-10-10
+  lang: it
+  template: drupal
+  captured_at: '2014-11-12 07:21:32+00'
+  capture_id: 1480316
+  wayback_url: https://web.archive.org/web/20141112072132id_/http://magic.wizards.com/en/events/coverage/ptktk/round-1-results-2014-10-10
+  sha256: 52ca44ba48c37b2da7f30ad5296f027fd822ff87fc5f2eda5326126e25229ccc
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qygmx15e

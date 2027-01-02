@@ -32,6 +32,16 @@ sources:
   captured_at: '2022-06-29 10:46:25+00'
   capture_id: 430094
   wayback_url: https://web.archive.org/web/20220629104625id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shizuoka-2013-blue-round-7-pairings-2013-12-21
+  sha256: 32171930cd5e9219f34db01ed5773c689204202a644fce77c790317a9cfbfac9
+- document_id: 5hzvemyt
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shizuoka-2013-blue-round-7-pairings-2013-12-21
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shizuoka-2013-blue-round-7-pairings-2013-12-21
+  lang: tgl
+  template: drupal
+  captured_at: '2017-10-31 00:51:38+00'
+  capture_id: 430093
+  wayback_url: https://web.archive.org/web/20171031005138id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shizuoka-2013-blue-round-7-pairings-2013-12-21
+  sha256: bc306c104d6a8df462e0268251c340b5dbcaff780bbc91089c5229e940fe7228
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0kqqes9z

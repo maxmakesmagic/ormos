@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-01-27 05:53:16+00'
   capture_id: 66740
   wayback_url: https://web.archive.org/web/20220127055316id_/https://magic.wizards.com/en/events/coverage/gplon15/round-6-red-pairings-2015-08-15
+  sha256: 9652b350f8a3ca1c0a4152900a8f5e6f0ce2fe5f86b279eea0c50ae96c6da4c7
+- document_id: m2pbhy3e
+  url: http://magic.wizards.com/en/events/coverage/gplon15/round-6-red-pairings-2015-08-15
+  page_key: magic.wizards.com/en/events/coverage/gplon15/round-6-red-pairings-2015-08-15
+  lang: nob
+  template: drupal
+  captured_at: '2015-10-06 07:41:41+00'
+  capture_id: 66735
+  wayback_url: https://web.archive.org/web/20151006074141id_/http://magic.wizards.com/en/events/coverage/gplon15/round-6-red-pairings-2015-08-15
+  sha256: 96184e0a7991333042d7a9a1c66f3b71523c1d3e2f9e5318407d9355a10ed830
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ydyyqdaf

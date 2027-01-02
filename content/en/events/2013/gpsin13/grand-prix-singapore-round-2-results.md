@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-07-02 05:55:42+00'
   capture_id: 478227
   wayback_url: https://web.archive.org/web/20130702055542id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsin13/res2
+  sha256: 49307868242d6077c8d622308296e51f091fdbb9a5737236c16b12c021a9a4af
+- document_id: 12tmt6h2
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-singapore-round-2-results-2013-01-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-singapore-round-2-results-2013-01-12
+  lang: jav
+  template: drupal
+  captured_at: '2022-07-05 03:07:26+00'
+  capture_id: 430601
+  wayback_url: https://web.archive.org/web/20220705030726id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-singapore-round-2-results-2013-01-12
+  sha256: 43bdf0bf0651c658b53a28f4d9e5ea44cac918da72982555b1860b1bb3a20200
+- document_id: kf4rk4sf
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-singapore-round-2-results-2013-01-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-singapore-round-2-results-2013-01-12
+  lang: nl
+  template: drupal
+  captured_at: '2016-08-04 02:55:57+00'
+  capture_id: 430600
+  wayback_url: https://web.archive.org/web/20160804025557id_/http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-singapore-round-2-results-2013-01-12
+  sha256: dac93540d0763d5cb2ae248992ffda12f7f19dba07363354e51139a7aeb5b22e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: j2arn7dc

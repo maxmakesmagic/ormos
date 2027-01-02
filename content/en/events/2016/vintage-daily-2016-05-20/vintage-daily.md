@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-07-22 22:06:20+00'
   capture_id: 1077206
   wayback_url: https://web.archive.org/web/20160722220620id_/http://magic.wizards.com/en/articles/archive/mtgo-standings/vintage-daily-2016-05-20
+  sha256: f139a4d16765a6ce038aa456d96bc0d5babe8e4e187f2efe10c05a9d7fb2062a
+- document_id: 67nf4gms
+  url: http://magic.wizards.com/en/node/1024046
+  page_key: magic.wizards.com/en/node/1024046
+  lang: en
+  template: drupal
+  captured_at: '2016-06-05 12:53:47+00'
+  capture_id: 2477420
+  wayback_url: https://web.archive.org/web/20160605125347id_/http://magic.wizards.com/en/node/1024046
+  sha256: aefc7e3ce394f0ac602295889a7904d1680ce5883838d9b103416c351d700184
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5tktwrzr

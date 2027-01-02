@@ -3,7 +3,7 @@ id: am1t9q55
 kind: event
 lang: en
 title: 'Grand Prix Niigata 2009: Round 3 Results'
-published: null
+published: '2009-08-29'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpnii09/res3
     captured_at: '2013-07-02 02:39:37+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-niigata-2009-round-3-results-2009-08-29
+    lang_detected: sna
+    capture_id: 417293
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-niigata-2009-round-3-results-2009-08-29
+    captured_at: '2022-08-08 03:56:01+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: am1t9q55
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpnii09/res3
@@ -33,6 +40,25 @@ sources:
   captured_at: '2013-07-02 02:39:37+00'
   capture_id: 451982
   wayback_url: https://web.archive.org/web/20130702023937id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpnii09/res3
+  sha256: 63fad6fe77ab3123b19df2de0322f398be1a3ec01f3106a4fa070a532efc52f1
+- document_id: z18n3ne9
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-niigata-2009-round-3-results-2009-08-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-niigata-2009-round-3-results-2009-08-29
+  lang: sna
+  template: drupal
+  captured_at: '2022-08-08 03:56:01+00'
+  capture_id: 417293
+  wayback_url: https://web.archive.org/web/20220808035601id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-niigata-2009-round-3-results-2009-08-29
+  sha256: e5b3a4b4610c650993a77dd0390b29ba49c33e3e409d1182619e3c37b3d3e913
+- document_id: 94njpybe
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-niigata-2009-round-3-results-2009-08-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-niigata-2009-round-3-results-2009-08-29
+  lang: tgl
+  template: drupal
+  captured_at: '2017-10-29 15:25:10+00'
+  capture_id: 417291
+  wayback_url: https://web.archive.org/web/20171029152510id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-niigata-2009-round-3-results-2009-08-29
+  sha256: 4d7195fd624bd2e39698ce84e51c0fb8a1251cf0ad4cc3d736f7ae412200bcff
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: am1t9q55

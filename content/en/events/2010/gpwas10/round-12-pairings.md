@@ -40,6 +40,7 @@ sources:
   captured_at: '2022-01-20 21:30:30+00'
   capture_id: 498777
   wayback_url: https://web.archive.org/web/20220120213030id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2010-05-22
+  sha256: d3707dcfa19d342a07390f08fdd91d6cf6bb402d8896d0468680879f8a886a89
 - document_id: 416c0cjp
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpwas10/pair12
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpwas10/pair12
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-06-30 23:06:03+00'
   capture_id: 486108
   wayback_url: https://web.archive.org/web/20130630230603id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpwas10/pair12
+- document_id: 5br66sba
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2010-05-22
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2010-05-22
+  lang: en
+  template: drupal
+  captured_at: '2017-06-22 07:30:47+00'
+  capture_id: 498776
+  wayback_url: https://web.archive.org/web/20170622073047id_/http://magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2010-05-22
+  sha256: 626a8f2adbd6ea743a09bc9a6914458815445739de749b51ff2156a68995b11f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 416c0cjp

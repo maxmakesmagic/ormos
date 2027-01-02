@@ -48,6 +48,16 @@ sources:
   captured_at: '2024-05-18 01:46:40+00'
   capture_id: 143333
   wayback_url: https://web.archive.org/web/20240518014640id_/https://magic.wizards.com/en/news/announcements/statement-saiba-trespassers-cards-2022-02-09
+  sha256: d67d585a74fcab827bd5741a5a76376e076f131e43937a142150208ee3b26e24
+- document_id: q2fsfd63
+  url: https://magic.wizards.com/en/articles/archive/news/statement-saiba-trespassers-cards-2022-02-09
+  page_key: magic.wizards.com/en/articles/archive/news/statement-saiba-trespassers-cards-2022-02-09
+  lang: en
+  template: drupal
+  captured_at: '2022-08-21 18:31:28+00'
+  capture_id: 1119598
+  wayback_url: https://web.archive.org/web/20220821183128id_/https://magic.wizards.com/en/articles/archive/news/statement-saiba-trespassers-cards-2022-02-09
+  sha256: 7dd7ebec1c39ac21043df699e8823081cab103abd7606b47d483b29fe39dcbbb
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gc7qamxj

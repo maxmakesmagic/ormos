@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-30 14:28:57+00'
   capture_id: 421434
   wayback_url: https://web.archive.org/web/20171030142857id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-pittsburgh-2011-round-9-results-2011-08-27
+  sha256: a6cd1e84e56f5572c23a234f008b6dd9df9d0835f982a5d77f6e2e5d75b0e0b8
 - document_id: kfssc0rd
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppit11/res9
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppit11/res9
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-02 17:49:02+00'
   capture_id: 458100
   wayback_url: https://web.archive.org/web/20130702174902id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppit11/res9
+- document_id: 2bk9j35b
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-pittsburgh-2011-round-9-results-2011-08-27
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-pittsburgh-2011-round-9-results-2011-08-27
+  lang: en
+  template: drupal
+  captured_at: '2021-11-29 06:43:44+00'
+  capture_id: 421436
+  wayback_url: https://web.archive.org/web/20211129064344id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-pittsburgh-2011-round-9-results-2011-08-27
+  sha256: 88282a125dd9929b3c144cca137b57b5bdc3ddeb7a7473ee34cd3fb762ba4479
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kfssc0rd

@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-11-23 18:06:26+00'
   capture_id: 36459
   wayback_url: https://web.archive.org/web/20171123180626id_/https://magic.wizards.com/en/events/coverage/gpcle15/round-7-pairings-2015-03-14
+  sha256: a05b00ab940c8afe99eda676a7707766ad2c58a52ab79bdffded74b75ce7cdcd
+- document_id: q4bd9zha
+  url: https://magic.wizards.com/en/events/coverage/gpcle15/round-7-pairings-2015-03-14
+  page_key: magic.wizards.com/en/events/coverage/gpcle15/round-7-pairings-2015-03-14
+  lang: de
+  template: drupal
+  captured_at: '2021-10-21 08:13:37+00'
+  capture_id: 36461
+  wayback_url: https://web.archive.org/web/20211021081337id_/https://magic.wizards.com/en/events/coverage/gpcle15/round-7-pairings-2015-03-14
+  sha256: cf1bd2b7b6121395c6798b9b25f98c53da9e9b037303961a3eb73860067db9ee
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: anv7xw27

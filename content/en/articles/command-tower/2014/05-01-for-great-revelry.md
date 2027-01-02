@@ -1005,7 +1005,7 @@ Trying things off the wall is something Commander leaves plenty of room to do, b
 
   
 
-Of course, those of you lucky enough at a Prerelease may have found [an all-God pack of *Journey into Nyx*](/en/articles/arcana/2014/04-28-a-divine-gift-3). 
+Of course, those of you lucky enough at a Prerelease may have found [an all-God pack of *Journey into Nyx*](/en/articles/arcana/2014/04-28-a-divine-gift).
 
 > [](https://twitter.com/dude_1818/statuses/460837144068489216)
 > 

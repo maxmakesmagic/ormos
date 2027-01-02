@@ -40,6 +40,7 @@ sources:
   captured_at: '2016-08-09 15:17:15+00'
   capture_id: 432122
   wayback_url: https://web.archive.org/web/20160809151715id_/http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sydney-round-4-pairings-2013-01-19
+  sha256: 5bf27c3856efb08e1f3b5ba054e348f2e93a76bdffca0603a895d4dcd0a16106
 - document_id: rk5w5asm
   url: https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsyd13/pair4
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsyd13/pair4
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-06 10:36:31+00'
   capture_id: 481767
   wayback_url: https://web.archive.org/web/20130706103631id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsyd13/pair4
+- document_id: x1rfstvm
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sydney-round-4-pairings-2013-01-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sydney-round-4-pairings-2013-01-19
+  lang: nob
+  template: drupal
+  captured_at: '2022-07-04 05:32:36+00'
+  capture_id: 432123
+  wayback_url: https://web.archive.org/web/20220704053236id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sydney-round-4-pairings-2013-01-19
+  sha256: fca05edf71c7f61e45c8926c9c9b50ea0027a6b89eada0c969692f854101e15d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rk5w5asm

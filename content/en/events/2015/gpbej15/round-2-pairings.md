@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-05-10 21:14:34+00'
   capture_id: 26345
   wayback_url: https://web.archive.org/web/20160510211434id_/http://magic.wizards.com/en/events/coverage/gpbej15/round-2-pairings-2015-10-24
+  sha256: fae03aceddc575e5c19651c488f0f36a0bd04f8957e16c254b4b7375c99f15bf
+- document_id: 7gehe1k6
+  url: https://magic.wizards.com/en/events/coverage/gpbej15/round-2-pairings-2015-10-24
+  page_key: magic.wizards.com/en/events/coverage/gpbej15/round-2-pairings-2015-10-24
+  lang: jav
+  template: drupal
+  captured_at: '2022-09-29 09:27:11+00'
+  capture_id: 26349
+  wayback_url: https://web.archive.org/web/20220929092711id_/https://magic.wizards.com/en/events/coverage/gpbej15/round-2-pairings-2015-10-24
+  sha256: 4293fb142b5d068a638c9718e8c03dd04dbb984236754a80d48784fe9c17fab8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1dafg1km

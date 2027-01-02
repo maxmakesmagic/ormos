@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-07-03 09:52:47+00'
   capture_id: 464003
   wayback_url: https://web.archive.org/web/20130703095247id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpsd11/pairyellow1
+  sha256: 6a842809cdaecfd1311194143ddf2e5520a1525df0a905113e9955170d10bca6
+- document_id: w46z8w56
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/2011-grand-prix-san-diego-yellow-bracket-round-1-pairings-2011-11-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2011-grand-prix-san-diego-yellow-bracket-round-1-pairings-2011-11-12
+  lang: nl
+  template: drupal
+  captured_at: '2017-10-30 19:13:28+00'
+  capture_id: 329503
+  wayback_url: https://web.archive.org/web/20171030191328id_/https://magic.wizards.com/en/articles/archive/event-coverage/2011-grand-prix-san-diego-yellow-bracket-round-1-pairings-2011-11-12
+  sha256: 82066dcb70d5381659119fd7b711d9f8240c91f128ea762aec8aa19c53d4f8e6
+- document_id: 1x4qzprw
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/2011-grand-prix-san-diego-yellow-bracket-round-1-pairings-2011-11-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2011-grand-prix-san-diego-yellow-bracket-round-1-pairings-2011-11-12
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 08:23:18+00'
+  capture_id: 329506
+  wayback_url: https://web.archive.org/web/20220703082318id_/https://magic.wizards.com/en/articles/archive/event-coverage/2011-grand-prix-san-diego-yellow-bracket-round-1-pairings-2011-11-12
+  sha256: ef8b025dab6e72daf4b562a96fa239f3cbb4cae1da2e6d550e51e40b4ab37ede
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 94rpamz4

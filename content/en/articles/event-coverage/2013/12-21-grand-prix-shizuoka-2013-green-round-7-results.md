@@ -32,6 +32,16 @@ sources:
   captured_at: '2017-10-31 04:38:01+00'
   capture_id: 430175
   wayback_url: https://web.archive.org/web/20171031043801id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shizuoka-2013-green-round-7-results-2013-12-21
+  sha256: fbdbcf12b9cceb9eea63b330a1d23be9b6416c4431ccbbade10534207cb99b9a
+- document_id: p9js3p65
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shizuoka-2013-green-round-7-results-2013-12-21
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shizuoka-2013-green-round-7-results-2013-12-21
+  lang: sna
+  template: drupal
+  captured_at: '2022-07-06 04:57:11+00'
+  capture_id: 430176
+  wayback_url: https://web.archive.org/web/20220706045711id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shizuoka-2013-green-round-7-results-2013-12-21
+  sha256: 1808f7bd3751715caadc883d3ca9502a8ede88587247f6c253b5b4c73181aa2f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ezvwjdhc

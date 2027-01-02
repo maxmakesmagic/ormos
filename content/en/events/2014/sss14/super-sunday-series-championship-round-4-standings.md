@@ -6,7 +6,9 @@ title: Super Sunday Series Championship Round 4 Standings
 published: '2014-02-08'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: eventcoveragestaff
+  name: Event Coverage Staff
 event_code: sss14
 detected_lang: cat
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/sss14/stand4
     captured_at: '2014-03-04 23:33:08+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/championship-round-4-standings-2014-02-08
+    lang_detected: en
+    capture_id: 267344
+    url: https://magic.wizards.com/en/articles/archive/championship-round-4-standings-2014-02-08
+    captured_at: '2022-01-28 08:05:42+00'
+    rule: drupal.div_author
 sources:
 - document_id: 5rvghs86
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/sss14/stand4
@@ -40,6 +49,34 @@ sources:
   captured_at: '2014-03-04 23:33:08+00'
   capture_id: 549848
   wayback_url: https://web.archive.org/web/20140304233308id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/sss14/stand4
+  sha256: 3a8b9a11b0c52060d6431c35ddd5575852975dc40e7211d8929dd57f0bad6aee
+- document_id: btvh6xw6
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/super-sunday-series-championship-round-4-standings-2014-02-08
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/super-sunday-series-championship-round-4-standings-2014-02-08
+  lang: en
+  template: drupal
+  captured_at: '2021-10-17 04:56:44+00'
+  capture_id: 282593
+  wayback_url: https://web.archive.org/web/20211017045644id_/https://magic.wizards.com/en/articles/archive/daily-deck/super-sunday-series-championship-round-4-standings-2014-02-08
+  sha256: e0ef018767c2bb0400da0189c24d7832b3950da1e0ed1663e0f8a0ace1d30e0d
+- document_id: 1wb5pwsp
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/super-sunday-series-championship-round-4-standings-2014-02-08
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/super-sunday-series-championship-round-4-standings-2014-02-08
+  lang: en
+  template: drupal
+  captured_at: '2022-05-17 01:04:16+00'
+  capture_id: 587482
+  wayback_url: https://web.archive.org/web/20220517010416id_/https://magic.wizards.com/en/articles/archive/event-coverage/super-sunday-series-championship-round-4-standings-2014-02-08
+  sha256: 4bf1e32892030f4a051376927fac5ec1ff5505a49ee191a8f31baeeec81d0efb
+- document_id: xedqf9af
+  url: https://magic.wizards.com/en/articles/archive/championship-round-4-standings-2014-02-08
+  page_key: magic.wizards.com/en/articles/archive/championship-round-4-standings-2014-02-08
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 08:05:42+00'
+  capture_id: 267344
+  wayback_url: https://web.archive.org/web/20220128080542id_/https://magic.wizards.com/en/articles/archive/championship-round-4-standings-2014-02-08
+  sha256: 571a8d141ae3e59ec94594220df5d2a09d128d3fd5dd2229126984ea3264a032
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5rvghs86

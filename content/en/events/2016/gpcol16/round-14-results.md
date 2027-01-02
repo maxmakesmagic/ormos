@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-09-29 07:54:43+00'
   capture_id: 37564
   wayback_url: https://web.archive.org/web/20220929075443id_/https://magic.wizards.com/en/events/coverage/gpcol16/round-14-results-2016-06-12
+  sha256: ab0384c6a9c47c152bd818903e9b25d002ac13a045f067e6430dd3481bc43ed4
+- document_id: ebqg9tba
+  url: https://magic.wizards.com/en/events/coverage/gpcol16/round-14-results-2016-06-12
+  page_key: magic.wizards.com/en/events/coverage/gpcol16/round-14-results-2016-06-12
+  lang: de
+  template: drupal
+  captured_at: '2017-10-30 01:24:56+00'
+  capture_id: 37560
+  wayback_url: https://web.archive.org/web/20171030012456id_/https://magic.wizards.com/en/events/coverage/gpcol16/round-14-results-2016-06-12
+  sha256: f74c6ef4400dae2a625ebf52d71a0f1c24686e2c9b19fe131806985b718b7e86
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2egaad6y

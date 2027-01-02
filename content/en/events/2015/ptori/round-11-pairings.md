@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-05-16 11:01:05+00'
   capture_id: 1489987
   wayback_url: https://web.archive.org/web/20220516110105id_/https://magic.wizards.com/en/events/coverage/ptori/round-11-pairings-2015-08-01
+  sha256: 2950ebde858744148d36ae3097abe0513b2e48dd40a48d43792691e8c658d667
+- document_id: b1bjk9qf
+  url: http://magic.wizards.com/en/events/coverage/ptori/round-11-pairings-2015-08-01
+  page_key: magic.wizards.com/en/events/coverage/ptori/round-11-pairings-2015-08-01
+  lang: de
+  template: drupal
+  captured_at: '2016-06-15 09:08:32+00'
+  capture_id: 1489979
+  wayback_url: https://web.archive.org/web/20160615090832id_/http://magic.wizards.com/en/events/coverage/ptori/round-11-pairings-2015-08-01
+  sha256: 1301daa01bcdb2f783f95b431b8c40589bbac30e8b2aa795f99146b802220fa2
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tafvdbvj

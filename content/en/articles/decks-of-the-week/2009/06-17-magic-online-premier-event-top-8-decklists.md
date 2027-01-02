@@ -48,6 +48,16 @@ sources:
   captured_at: '2021-10-16 17:19:39+00'
   capture_id: 300072
   wayback_url: https://web.archive.org/web/20211016171939id_/https://magic.wizards.com/en/articles/archive/decks-week/magic-online-premier-event-top-8-decklists-2009-06-17
+  sha256: ba4242da611ee74c8225f7287248d88d24b7bd659a4c776254ccf1d9fd73316a
+- document_id: q721advp
+  url: https://magic.wizards.com/en/articles/archive/decks-week/magic-online-premier-event-top-8-decklists-2009-06-17-24
+  page_key: magic.wizards.com/en/articles/archive/decks-week/magic-online-premier-event-top-8-decklists-2009-06-17-24
+  lang: en
+  template: drupal
+  captured_at: '2022-01-21 20:31:19+00'
+  capture_id: 300090
+  wayback_url: https://web.archive.org/web/20220121203119id_/https://magic.wizards.com/en/articles/archive/decks-week/magic-online-premier-event-top-8-decklists-2009-06-17-24
+  sha256: 95d682b6669b1a0d1f73ee8d270531516a8eab5fff03a52d0826fdce64937b69
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 00q6v6p6

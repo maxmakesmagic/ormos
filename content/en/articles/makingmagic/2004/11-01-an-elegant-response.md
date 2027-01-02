@@ -126,7 +126,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><a href="/en/articles/makingmagic/2004/10-18-elegance-66"><img alt="Mark's 'Elegance' column" src="https://i.ormos.uk/14/c7/14c78e882d8b2ef76802108086c18a93bb21e7c27aa495b54103bca398eba52e.jpg"></a></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><a href="/en/articles/makingmagic/2004/10-18-elegance"><img alt="Mark's 'Elegance' column" src="https://i.ormos.uk/14/c7/14c78e882d8b2ef76802108086c18a93bb21e7c27aa495b54103bca398eba52e.jpg"></a></td>&#10;</tr>&#10;</tbody></table>
 
 > * * *
 > 
@@ -244,7 +244,7 @@ render_recovery:
 > 
 > * * *
 
-Two weeks ago, I printed an article titled “[Elegance](/en/articles/makingmagic/2004/10-18-elegance-66)”. I’d take a peek at it if you haven’t yet as today’s column will be much more interesting if you know what I’m talking about. 
+Two weeks ago, I printed an article titled “[Elegance](/en/articles/makingmagic/2004/10-18-elegance)”. I’d take a peek at it if you haven’t yet as today’s column will be much more interesting if you know what I’m talking about.
 
 The results of the article were interesting to say the least. The bulletin board thread had over three hundred posts (the average thread has less than fifty). It was about 9-1 against the article. I got about five hundred replies in my e-mail (the average column generates fifty to one hundred letters). It was about 7-3 in favor of the article. You need to understand that the thread traditionally skews negatively and my e-mail traditionally skews positively, but both pointed out two undeniable things. One, the column clearly evoked a strong reaction. And two, it was far from a unanimous one.
 

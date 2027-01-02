@@ -40,6 +40,7 @@ sources:
   captured_at: '2016-08-04 05:03:43+00'
   capture_id: 429858
   wayback_url: https://web.archive.org/web/20160804050343id_/http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shanghai-2011-round-3-pairings-2011-08-20
+  sha256: 8d15a4c059c4996618cc506fefa1cb1be5c14caabd23efc463f26f2e91675dd1
 - document_id: gv2ksqea
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpsha11/pair3
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsha11/pair3
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-06-28 18:17:46+00'
   capture_id: 475000
   wayback_url: https://web.archive.org/web/20130628181746id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpsha11/pair3
+- document_id: bfvfcww4
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shanghai-2011-round-3-pairings-2011-08-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shanghai-2011-round-3-pairings-2011-08-20
+  lang: jav
+  template: drupal
+  captured_at: '2022-01-23 06:09:35+00'
+  capture_id: 429859
+  wayback_url: https://web.archive.org/web/20220123060935id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shanghai-2011-round-3-pairings-2011-08-20
+  sha256: 9b39f4a42b8d8e485dbef4bed7188d50076e3953b376c62753d535914a6fa31e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gv2ksqea

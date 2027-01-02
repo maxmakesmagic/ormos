@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-10-29 06:20:28+00'
   capture_id: 63904
   wayback_url: https://web.archive.org/web/20171029062028id_/https://magic.wizards.com/en/events/coverage/gplil16/round-11-pairings-2016-08-28
+  sha256: ec2459931907007b9063569654def1f0480489fd55b39612aa377bc11fa5c6c9
+- document_id: h64xb049
+  url: https://magic.wizards.com/en/events/coverage/gplil16/round-11-pairings-2016-08-28
+  page_key: magic.wizards.com/en/events/coverage/gplil16/round-11-pairings-2016-08-28
+  lang: de
+  template: drupal
+  captured_at: '2022-09-30 03:53:05+00'
+  capture_id: 63911
+  wayback_url: https://web.archive.org/web/20220930035305id_/https://magic.wizards.com/en/events/coverage/gplil16/round-11-pairings-2016-08-28
+  sha256: 3e12426a6abe0d9e10572f5408fd7366b96cc88eb3c6c7cc7ea423bdebb9a6cd
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dd902f97

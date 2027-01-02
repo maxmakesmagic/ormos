@@ -49,6 +49,16 @@ sources:
   captured_at: '2022-08-08 14:39:41+00'
   capture_id: 170830
   wayback_url: https://web.archive.org/web/20220808143941id_/https://magic.wizards.com/en/articles/archive/arcana/holiday-spirit-2014-12-24
+  sha256: f8daa2e2c880447913ae4de738737aa22e414a4947e446aa90c30a79a7bc5c64
+- document_id: 2t3w4xs8
+  url: http://magic.wizards.com/en/articles/archive/feature/holiday-spirit-2014-12-24
+  page_key: magic.wizards.com/en/articles/archive/feature/holiday-spirit-2014-12-24
+  lang: en
+  template: drupal
+  captured_at: '2015-02-08 23:21:50+00'
+  capture_id: 633948
+  wayback_url: https://web.archive.org/web/20150208232150id_/http://magic.wizards.com/en/articles/archive/feature/holiday-spirit-2014-12-24
+  sha256: 3c1bcb60d41e6eea45543a4192347161f1cf9d094b13cd1325acbc4a67a91893
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xjsnv5y2

@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-04-15 09:53:58+00'
   capture_id: 1371005
   wayback_url: https://web.archive.org/web/20170415095358id_/http://magic.wizards.com/en/events/coverage/gpsao16/round-11-results-2016-07-03
+  sha256: 421c26afcc51cc3ad63d418ffe1aca1d8e34e690a6f4157b163c99c07ae68844
+- document_id: fn8dcqt2
+  url: https://magic.wizards.com/en/events/coverage/gpsao16/round-11-results-2016-07-03
+  page_key: magic.wizards.com/en/events/coverage/gpsao16/round-11-results-2016-07-03
+  lang: it
+  template: drupal
+  captured_at: '2021-12-05 17:55:16+00'
+  capture_id: 1371025
+  wayback_url: https://web.archive.org/web/20211205175516id_/https://magic.wizards.com/en/events/coverage/gpsao16/round-11-results-2016-07-03
+  sha256: 7019b627339c153f82080a07495e76bea696d8cdc8e827c958c6b6689f816be6
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2y3mtm3j

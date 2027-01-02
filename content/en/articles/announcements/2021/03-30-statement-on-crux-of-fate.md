@@ -48,6 +48,24 @@ sources:
   captured_at: '2024-05-18 02:08:10+00'
   capture_id: 143278
   wayback_url: https://web.archive.org/web/20240518020810id_/https://magic.wizards.com/en/news/announcements/statement-crux-fate-2021-03-30
+  sha256: 86eac46e5474a13cd6837f9b37506a3c96cf123c0ac093592c1f487672d025c6
+- document_id: j2n7rm3y
+  url: https://magic.wizards.com/en/articles/archive/news/statement-crux-fate-2021-03-30
+  page_key: magic.wizards.com/en/articles/archive/news/statement-crux-fate-2021-03-30
+  lang: en
+  template: drupal
+  captured_at: '2022-08-20 04:27:07+00'
+  capture_id: 1119395
+  wayback_url: https://web.archive.org/web/20220820042707id_/https://magic.wizards.com/en/articles/archive/news/statement-crux-fate-2021-03-30
+  sha256: cef5ef0182de7498dc81cc108a23bdf48a23776b03e82bc40f81e754bad515de
+- document_id: j2n7rm3y
+  url: https://magic.wizards.com//en/articles/archive/news/statement-crux-fate-2021-03-30
+  page_key: magic.wizards.com//en/articles/archive/news/statement-crux-fate-2021-03-30
+  lang: en
+  template: drupal
+  captured_at: '2021-03-30 09:35:26+00'
+  capture_id: 1119342
+  wayback_url: https://web.archive.org/web/20210330093526id_/https://magic.wizards.com//en/articles/archive/news/statement-crux-fate-2021-03-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kda66jd5

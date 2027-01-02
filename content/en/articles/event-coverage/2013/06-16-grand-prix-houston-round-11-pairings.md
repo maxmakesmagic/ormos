@@ -32,6 +32,16 @@ sources:
   captured_at: '2022-09-25 23:11:50+00'
   capture_id: 401689
   wayback_url: https://web.archive.org/web/20220925231150id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-houston-round-11-pairings-2013-06-16
+  sha256: 848df9b8f85a9e9d3b77f423ca19c7ccd7afdfddfd60793a7af799437ea1e7f7
+- document_id: eag607sm
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-houston-round-11-pairings-2013-06-16
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-houston-round-11-pairings-2013-06-16
+  lang: nob
+  template: drupal
+  captured_at: '2017-10-29 13:15:33+00'
+  capture_id: 401688
+  wayback_url: https://web.archive.org/web/20171029131533id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-houston-round-11-pairings-2013-06-16
+  sha256: 3683e95dce25b0eadcaa822f3a0e79ab1810780c63d452117b1990747d6ff1a3
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8654mm4f

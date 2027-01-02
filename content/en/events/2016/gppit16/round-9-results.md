@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-10-31 02:48:27+00'
   capture_id: 101750
   wayback_url: https://web.archive.org/web/20171031024827id_/https://magic.wizards.com/en/events/coverage/gppit16/round-9-results-2016-06-25
+  sha256: 9221069dbd665c76d9f24afa893fd2f4113ee37b3906295edc18079d3826df8e
+- document_id: t8kt48px
+  url: https://magic.wizards.com/en/events/coverage/gppit16/round-9-results-2016-06-25
+  page_key: magic.wizards.com/en/events/coverage/gppit16/round-9-results-2016-06-25
+  lang: en
+  template: drupal
+  captured_at: '2022-10-05 09:49:22+00'
+  capture_id: 101754
+  wayback_url: https://web.archive.org/web/20221005094922id_/https://magic.wizards.com/en/events/coverage/gppit16/round-9-results-2016-06-25
+  sha256: ca4b3e6a8f8b9d56cfa2389c50603ef9220b0449461e15f64d86bd89f26fb24d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ssjya43j

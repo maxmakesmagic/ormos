@@ -40,6 +40,7 @@ sources:
   captured_at: '2022-08-07 22:16:23+00'
   capture_id: 476292
   wayback_url: https://web.archive.org/web/20220807221623id_/https://magic.wizards.com/en/articles/archive/event-coverage/results-round-6-2008-10-18-0
+  sha256: a7549764fc63f637d6343745d63dc96045d98dce2b763bcd8a77981793f94e9e
 - document_id: 228mb5pt
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpkc08/res6
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpkc08/res6
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-03 00:12:02+00'
   capture_id: 430876
   wayback_url: https://web.archive.org/web/20130703001202id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpkc08/res6
+- document_id: 9va43sts
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/results-round-6-2008-10-18-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/results-round-6-2008-10-18-0
+  lang: en
+  template: drupal
+  captured_at: '2017-10-29 20:46:08+00'
+  capture_id: 476291
+  wayback_url: https://web.archive.org/web/20171029204608id_/https://magic.wizards.com/en/articles/archive/event-coverage/results-round-6-2008-10-18-0
+  sha256: e0157c9af7b8443abcb9be0725b60418fef944759e8b55321622c124c3fa3483
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 228mb5pt

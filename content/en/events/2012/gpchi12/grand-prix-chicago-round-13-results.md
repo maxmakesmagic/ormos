@@ -40,6 +40,7 @@ sources:
   captured_at: '2022-08-16 12:23:22+00'
   capture_id: 368050
   wayback_url: https://web.archive.org/web/20220816122322id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-chicago-round-13-results-2012-11-11
+  sha256: 8a63f9de800677aade726c57fe5a6481895a71ecb7fdb7f972b8806bf50d31bf
 - document_id: xrkn1wxn
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpchi12/res13
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpchi12/res13
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-05-18 23:40:35+00'
   capture_id: 416895
   wayback_url: https://web.archive.org/web/20130518234035id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpchi12/res13
+- document_id: vyf802vx
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-chicago-round-13-results-2012-11-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-chicago-round-13-results-2012-11-11
+  lang: en
+  template: drupal
+  captured_at: '2017-10-29 08:28:38+00'
+  capture_id: 368048
+  wayback_url: https://web.archive.org/web/20171029082838id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-chicago-round-13-results-2012-11-11
+  sha256: b015ac033cf5dfefca7e935852b3fc7d727d8a4c4580eebcb34eaf71b937511a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xrkn1wxn

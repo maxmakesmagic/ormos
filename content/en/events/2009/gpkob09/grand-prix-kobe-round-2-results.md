@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-30 16:44:15+00'
   capture_id: 405166
   wayback_url: https://web.archive.org/web/20171030164415id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-2-results-2008-10-18
+  sha256: 3aa8f94da85ff1d7e277662c54cc827febdad81f5606b31863420044ff858f7f
 - document_id: s50kr78p
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpkob09/res2
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpkob09/res2
@@ -56,6 +57,15 @@ sources:
   captured_at: '2009-06-04 15:20:50+00'
   capture_id: 724666
   wayback_url: https://web.archive.org/web/20090604152050id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg_daily_eventcoverage_gpkob09_res2
+- document_id: 37g8tpw4
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-2-results-2008-10-18
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-2-results-2008-10-18
+  lang: sna
+  template: drupal
+  captured_at: '2022-08-09 16:49:45+00'
+  capture_id: 405167
+  wayback_url: https://web.archive.org/web/20220809164945id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-2-results-2008-10-18
+  sha256: 89283d146bb858020fb9d1b2ba73763cc085a47ea38365ca6bb7643b4370e97b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s50kr78p

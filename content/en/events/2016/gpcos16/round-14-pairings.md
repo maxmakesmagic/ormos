@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-04-15 11:54:38+00'
   capture_id: 40433
   wayback_url: https://web.archive.org/web/20170415115438id_/http://magic.wizards.com/en/events/coverage/gpcos16/round-14-pairings-2016-06-05
+  sha256: f7b2bd504a6c9d0375863e71fc4551449d05258605b5ecaa5e655bf4bb42248a
+- document_id: dh1f0tgc
+  url: https://magic.wizards.com/en/events/coverage/gpcos16/round-14-pairings-2016-06-05
+  page_key: magic.wizards.com/en/events/coverage/gpcos16/round-14-pairings-2016-06-05
+  lang: es
+  template: drupal
+  captured_at: '2022-09-29 09:22:54+00'
+  capture_id: 40438
+  wayback_url: https://web.archive.org/web/20220929092254id_/https://magic.wizards.com/en/events/coverage/gpcos16/round-14-pairings-2016-06-05
+  sha256: be9fedf6e086b96f6bf45802570442e08e0b4bf5d0bfac59f3189981eab7d204
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xnjm8tj5

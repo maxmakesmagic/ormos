@@ -132,7 +132,7 @@ render_recovery:
 
 <div class="drop-cap">
 
-The topic of today's column? Fun. I spent some time thinking about how to talk about fun and realized I should do it in a fun manner. (My article [Elegance](/en/articles/makingmagic/2004/10-18-elegance-66) already tried being an article that wasn't what it was preaching—check out my column [An Elegant Response](/en/articles/makingmagic/2004/11-01-an-elegant-response) to see what I was up to.) As I've explained before (in An Elegant Response no less) I tend to write down ideas for columns and then wait for the right place to use them. The technique I'm going to demonstrate today was one of those things I wanted to show off but I didn't know the topic. When I was trying to think of something fun to do, this idea popped up.
+The topic of today's column? Fun. I spent some time thinking about how to talk about fun and realized I should do it in a fun manner. (My article [Elegance](/en/articles/makingmagic/2004/10-18-elegance) already tried being an article that wasn't what it was preaching—check out my column [An Elegant Response](/en/articles/makingmagic/2004/11-01-an-elegant-response) to see what I was up to.) As I've explained before (in An Elegant Response no less) I tend to write down ideas for columns and then wait for the right place to use them. The technique I'm going to demonstrate today was one of those things I wanted to show off but I didn't know the topic. When I was trying to think of something fun to do, this idea popped up.
 
 </div>
 

@@ -48,6 +48,24 @@ sources:
   captured_at: '2024-05-18 02:06:59+00'
   capture_id: 143296
   wayback_url: https://web.archive.org/web/20240518020659id_/https://magic.wizards.com/en/news/announcements/statement-mystical-archive-cards-ephemerate-and-memory-lapse-2021-04-01
+  sha256: c8d0698f14d45dea3e2e26e0b17a48e61ff34f262071ce100e4abad7be134775
+- document_id: tbz5h7xj
+  url: https://magic.wizards.com/en/articles/archive/news/statement-mystical-archive-cards-ephemerate-and-memory-lapse-2021-04-01
+  page_key: magic.wizards.com/en/articles/archive/news/statement-mystical-archive-cards-ephemerate-and-memory-lapse-2021-04-01
+  lang: en
+  template: drupal
+  captured_at: '2022-10-02 16:24:30+00'
+  capture_id: 1119524
+  wayback_url: https://web.archive.org/web/20221002162430id_/https://magic.wizards.com/en/articles/archive/news/statement-mystical-archive-cards-ephemerate-and-memory-lapse-2021-04-01
+  sha256: 2ba642a708d5326224579811484cbf90294dfb3021adfd0b1484dd61a1d73db5
+- document_id: tbz5h7xj
+  url: https://magic.wizards.com//en/articles/archive/news/statement-mystical-archive-cards-ephemerate-and-memory-lapse-2021-04-01
+  page_key: magic.wizards.com//en/articles/archive/news/statement-mystical-archive-cards-ephemerate-and-memory-lapse-2021-04-01
+  lang: en
+  template: drupal
+  captured_at: '2021-04-02 09:35:09+00'
+  capture_id: 1119499
+  wayback_url: https://web.archive.org/web/20210402093509id_/https://magic.wizards.com//en/articles/archive/news/statement-mystical-archive-cards-ephemerate-and-memory-lapse-2021-04-01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 684r83s2

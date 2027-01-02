@@ -3,7 +3,7 @@ id: zx3mavmc
 kind: event
 lang: en
 title: Round 13 Standings
-published: null
+published: '2006-08-20'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gphiro06/stand13
     captured_at: '2013-07-03 00:37:59+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-13-standings-2006-08-20
+    lang_detected: sna
+    capture_id: 505589
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-13-standings-2006-08-20
+    captured_at: '2017-10-30 08:26:41+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: zx3mavmc
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gphiro06/stand13
@@ -33,6 +40,25 @@ sources:
   captured_at: '2013-07-03 00:37:59+00'
   capture_id: 1041001
   wayback_url: https://web.archive.org/web/20130703003759id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gphiro06/stand13
+  sha256: 89d682b35fb670ad8d91f6fcac29ff8e9fd9b61b050bdadb9c532b6de414be3b
+- document_id: p0346c2g
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-13-standings-2006-08-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-13-standings-2006-08-20
+  lang: sna
+  template: drupal
+  captured_at: '2017-10-30 08:26:41+00'
+  capture_id: 505589
+  wayback_url: https://web.archive.org/web/20171030082641id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-standings-2006-08-20
+  sha256: d5d9d7b3da8fd2914858a43b3359081a8593b51ac094c565c1307b04c772075f
+- document_id: dfpvpf6r
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-13-standings-2006-08-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-13-standings-2006-08-20
+  lang: tgl
+  template: drupal
+  captured_at: '2021-10-25 19:40:08+00'
+  capture_id: 505590
+  wayback_url: https://web.archive.org/web/20211025194008id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-standings-2006-08-20
+  sha256: ea183a536be4fcfbed8550c22b435cd8deb059820e3bab79ded67382692f975b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zx3mavmc

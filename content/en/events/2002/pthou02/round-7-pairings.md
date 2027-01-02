@@ -3,7 +3,7 @@ id: hbh9wkwa
 kind: event
 lang: en
 title: Round 7 Pairings
-published: null
+published: '2002-11-08'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=sideboard/pthou02/pair7,0
     captured_at: '2005-12-06 15:03:48+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-2002-11-08
+    lang_detected: it
+    capture_id: 560233
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-2002-11-08
+    captured_at: '2017-10-29 06:53:16+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: hbh9wkwa
   url: http://www.wizards.com/default.asp?x=sideboard/pthou02/pair7,0
@@ -33,6 +40,42 @@ sources:
   captured_at: '2005-12-06 15:03:48+00'
   capture_id: 2367684
   wayback_url: https://web.archive.org/web/20051206150348id_/http://www.wizards.com/default.asp?x=sideboard/pthou02/pair7,0
+  sha256: 958150155a7e231c66ad55f8a0b5939b89be628c20c76ca4fbea8dc1e813b87f
+- document_id: yfdpr47w
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-2002-11-08
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-2002-11-08
+  lang: it
+  template: drupal
+  captured_at: '2017-10-29 06:53:16+00'
+  capture_id: 560233
+  wayback_url: https://web.archive.org/web/20171029065316id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-2002-11-08
+  sha256: 6bbf5502848e28e2c44e5849b81a48198f155e221efe210fe6851364319a5281
+- document_id: qh7djggp
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-2002-11-08
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-2002-11-08
+  lang: en
+  template: drupal
+  captured_at: '2016-03-30 22:36:21+00'
+  capture_id: 560231
+  wayback_url: https://web.archive.org/web/20160330223621id_/http://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-2002-11-08
+  sha256: 1ebc00dd2690aee524b897bcebd6bdacb02a1b87600e5d39162e483f9bc23c4c
+- document_id: q4d1efzz
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/pthou02/pair7
+  page_key: wizards.com/magic/magazine/article.aspx?x=sideboard/pthou02/pair7
+  lang: it
+  template: aspx
+  captured_at: '2013-07-07 10:55:56+00'
+  capture_id: 882523
+  wayback_url: https://web.archive.org/web/20130707105556id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/pthou02/pair7
+  sha256: 8f4bac2f008d06c74058a9eddbe72a415917e36fc3afe0297b3c375505af83fa
+- document_id: q4d1efzz
+  url: http://www.wizards.com/default.asp?x=sideboard/pthou02/pair7
+  page_key: wizards.com/default.asp?x=sideboard/pthou02/pair7
+  lang: it
+  template: classic_asp
+  captured_at: '2009-06-04 08:46:17+00'
+  capture_id: 2367656
+  wayback_url: https://web.archive.org/web/20090604084617id_/http://www.wizards.com/default.asp?x=sideboard/pthou02/pair7
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hbh9wkwa

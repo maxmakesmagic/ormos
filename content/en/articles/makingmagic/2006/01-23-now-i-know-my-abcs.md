@@ -253,7 +253,7 @@ Here's what happened (with my normal dramatic license):
 If you asked me what card I designed in *Guildpact* that I am proudest of, I would have to pick [Pillory of the Sleepless](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillory+of+the+Sleepless). Why? Let me count the ways.
 
 1.  **It's simple**. My favorite multicolor cards are ones that combines two abilities that blend together seamlessly and create something together greater than the sum of their parts.
-2.  **It's elegant**. (And you all know how much [I love elegance](/en/articles/makingmagic/2004/10-14-elegance).) The card has a simple but potent effect.
+2.  **It's elegant**. (And you all know how much [I love elegance](/en/articles/makingmagic/2004/10-18-elegance).) The card has a simple but potent effect.
 3.  **It's flavorful**. Often when two abilities are stuck on a card, they can fight for attention. But sometimes you get two abilities that just feel like they mean to be together. This is one such card.
 4.  **It fits Orzhov like a glove**. The goal of any designer is to create commons that embody the set. White/black works like a bleeder deck. It stalls you as it slowly kills you. [Pillory of the Sleepless](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillory+of+the+Sleepless) is that idea boiled down to a single card.
 5.  **It's good**. When you start drafting *Guildpact*, take the Pillories early. They are creature removal that comes with a way to kill the opponent, or least weaken him so something else can. The card definitely pulls you towards playing white/black.

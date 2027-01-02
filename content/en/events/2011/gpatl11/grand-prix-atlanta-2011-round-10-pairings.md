@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-30 10:21:14+00'
   capture_id: 364635
   wayback_url: https://web.archive.org/web/20171030102114id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-atlanta-2011-round-10-pairings-2011-01-23
+  sha256: 4a81953bc52f52498145717f8ae8ddc91964b8421d693acbf398a125bc094171
 - document_id: 915j5w9y
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpatl11/pair10
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpatl11/pair10
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-06 12:25:44+00'
   capture_id: 400441
   wayback_url: https://web.archive.org/web/20130706122544id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpatl11/pair10
+- document_id: yyxsr86a
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-atlanta-2011-round-10-pairings-2011-01-23
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-atlanta-2011-round-10-pairings-2011-01-23
+  lang: en
+  template: drupal
+  captured_at: '2022-10-07 19:23:21+00'
+  capture_id: 364636
+  wayback_url: https://web.archive.org/web/20221007192321id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-atlanta-2011-round-10-pairings-2011-01-23
+  sha256: d4a1f36e58fa3c10b5d735cab3a027e98e5d13c1480fc31c819b494fdb06fe68
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 915j5w9y

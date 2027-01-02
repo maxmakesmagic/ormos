@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-05-22 05:32:18+00'
   capture_id: 1391282
   wayback_url: https://web.archive.org/web/20220522053218id_/https://magic.wizards.com/en/events/coverage/gpsj17/final-standings-2017-01-29
+  sha256: bb0cc93c09ed925ee3e105f3ecc56a95154cc7f4eb6fc1f85861583ef1a71f1c
+- document_id: 2zmdb5fx
+  url: http://magic.wizards.com/en/events/coverage/gpsj17/final-standings-2017-01-29
+  page_key: magic.wizards.com/en/events/coverage/gpsj17/final-standings-2017-01-29
+  lang: nl
+  template: drupal
+  captured_at: '2017-04-14 17:55:21+00'
+  capture_id: 1391279
+  wayback_url: https://web.archive.org/web/20170414175521id_/http://magic.wizards.com/en/events/coverage/gpsj17/final-standings-2017-01-29
+  sha256: 1b7d3ff908a4f314064677f32bd7601f68967db583493c5775bf97fedce3c4b8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6dkx4zkm

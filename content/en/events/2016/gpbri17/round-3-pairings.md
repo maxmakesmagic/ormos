@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-01-28 22:49:10+00'
   capture_id: 30582
   wayback_url: https://web.archive.org/web/20220128224910id_/https://magic.wizards.com/en/events/coverage/gpbri17/round-3-pairings-2017-02-18
+  sha256: 09b919ea4b348903506d24d9ff309a89476524f2b6713311605a3661d4d81b93
+- document_id: jd06xgzd
+  url: https://magic.wizards.com/en/events/coverage/gpbri17/round-3-pairings-2017-02-18
+  page_key: magic.wizards.com/en/events/coverage/gpbri17/round-3-pairings-2017-02-18
+  lang: nl
+  template: drupal
+  captured_at: '2017-10-29 11:00:43+00'
+  capture_id: 30580
+  wayback_url: https://web.archive.org/web/20171029110043id_/https://magic.wizards.com/en/events/coverage/gpbri17/round-3-pairings-2017-02-18
+  sha256: 1977db10d2422d7b9640267d4a9e1b5d7f1bb29a9240ca61463cffaf14b0c588
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: aqbt3p0f

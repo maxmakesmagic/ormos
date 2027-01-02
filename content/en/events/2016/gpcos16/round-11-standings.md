@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-04-15 12:04:14+00'
   capture_id: 40392
   wayback_url: https://web.archive.org/web/20170415120414id_/http://magic.wizards.com/en/events/coverage/gpcos16/round-11-standings-2016-06-05
+  sha256: 915340e9269f5024654bebc78ce400420e19928048cc2ffd4e096339c82af0a6
+- document_id: ypq8qmbr
+  url: https://magic.wizards.com/en/events/coverage/gpcos16/round-11-standings-2016-06-05
+  page_key: magic.wizards.com/en/events/coverage/gpcos16/round-11-standings-2016-06-05
+  lang: es
+  template: drupal
+  captured_at: '2021-12-06 09:27:19+00'
+  capture_id: 40396
+  wayback_url: https://web.archive.org/web/20211206092719id_/https://magic.wizards.com/en/events/coverage/gpcos16/round-11-standings-2016-06-05
+  sha256: ef3bf5e24afc53ce457cced9592105eb204f20e422fe28029e4f8c775817d662
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: r5cnvr09

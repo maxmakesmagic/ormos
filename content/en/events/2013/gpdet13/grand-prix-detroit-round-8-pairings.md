@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-09-25 13:35:19+00'
   capture_id: 421809
   wayback_url: https://web.archive.org/web/20130925133519id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpdet13/pair8
+  sha256: d954f5407307f9c20d0c12aee194b4a5ebd141db563240d2c69bfc78e35ef332
+- document_id: cd5qqqj1
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-detroit-round-8-pairings-2013-09-14
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-detroit-round-8-pairings-2013-09-14
+  lang: it
+  template: drupal
+  captured_at: '2021-11-27 04:51:14+00'
+  capture_id: 371352
+  wayback_url: https://web.archive.org/web/20211127045114id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-detroit-round-8-pairings-2013-09-14
+  sha256: 4063794d2cb8047082fd799132ba57e08608b84d9d1e2b214b082eb1d37324b7
+- document_id: wp924wrd
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-detroit-round-8-pairings-2013-09-14
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-detroit-round-8-pairings-2013-09-14
+  lang: en
+  template: drupal
+  captured_at: '2017-10-30 15:44:02+00'
+  capture_id: 371351
+  wayback_url: https://web.archive.org/web/20171030154402id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-detroit-round-8-pairings-2013-09-14
+  sha256: 4c8864a4ac12d02179b6b386f0052be1d60679a074238ba4e2cb060b9b5c1659
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bmk8z1a9

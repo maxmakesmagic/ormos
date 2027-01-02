@@ -40,6 +40,16 @@ sources:
   captured_at: '2021-12-05 20:40:40+00'
   capture_id: 62148
   wayback_url: https://web.archive.org/web/20211205204040id_/https://magic.wizards.com/en/events/coverage/gpla16/round-10-standings-2016-05-22
+  sha256: d8691a1e00a38e222584436b086cc3750b1168403eb76d85c4af590d0e08809c
+- document_id: n3yfb5ag
+  url: http://magic.wizards.com/en/events/coverage/gpla16/round-10-standings-2016-05-22
+  page_key: magic.wizards.com/en/events/coverage/gpla16/round-10-standings-2016-05-22
+  lang: nl
+  template: drupal
+  captured_at: '2016-07-26 00:22:43+00'
+  capture_id: 62144
+  wayback_url: https://web.archive.org/web/20160726002243id_/http://magic.wizards.com/en/events/coverage/gpla16/round-10-standings-2016-05-22
+  sha256: 8abd817883bf821f759ff73c2530e7735cb3e941e06f15d3fad72171ce4acd8d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5kq8zj9t

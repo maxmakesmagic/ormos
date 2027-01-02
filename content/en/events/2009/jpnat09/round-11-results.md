@@ -40,6 +40,7 @@ sources:
   captured_at: '2021-12-09 11:32:59+00'
   capture_id: 495094
   wayback_url: https://web.archive.org/web/20211209113259id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-results-2009-07-17
+  sha256: 6fcb52f6f7dbb5aaedb3ce322affb173a1dedff4977fb80a0180cb203d39fe21
 - document_id: 3hkychc5
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/jpnat09/res11
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/jpnat09/res11
@@ -48,6 +49,15 @@ sources:
   captured_at: '2014-03-31 01:02:00+00'
   capture_id: 496826
   wayback_url: https://web.archive.org/web/20140331010200id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/jpnat09/res11
+- document_id: 0yx93b13
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-11-results-2009-07-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-11-results-2009-07-17
+  lang: sna
+  template: drupal
+  captured_at: '2017-10-30 08:19:30+00'
+  capture_id: 495093
+  wayback_url: https://web.archive.org/web/20171030081930id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-results-2009-07-17
+  sha256: 2da1c2c66102f7d89afcdcef45380198546fc9ae2d841b533461f8ab58886546
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3hkychc5

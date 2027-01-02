@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-11-24 01:57:13+00'
   capture_id: 34985
   wayback_url: https://web.archive.org/web/20171124015713id_/https://magic.wizards.com/en/events/coverage/gpchi15/round-13-standings-2015-05-31
+  sha256: 9b3e894a0a7c7194bd2376356d099c8b8bc861e18457c49c4654726989c45d23
+- document_id: nrwbrbfz
+  url: https://magic.wizards.com/en/events/coverage/gpchi15/round-13-standings-2015-05-31
+  page_key: magic.wizards.com/en/events/coverage/gpchi15/round-13-standings-2015-05-31
+  lang: sna
+  template: drupal
+  captured_at: '2022-10-03 19:11:00+00'
+  capture_id: 34987
+  wayback_url: https://web.archive.org/web/20221003191100id_/https://magic.wizards.com/en/events/coverage/gpchi15/round-13-standings-2015-05-31
+  sha256: 4cd3e91f8c74f325bc3d6d8f844a09fdd9b1c087020dabc554843e8be5948acb
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hm1w1xss

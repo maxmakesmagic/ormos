@@ -86,7 +86,7 @@ render_recovery: []
 ---
 <div class="drop-cap">
 
-Let me begin this week's column by quickly addressing last week's column. (I got a *little* bit of mail.) While I might be mad (as in crazy, not angry), there is a method to my madness. My follow-up to “[Elegance](/en/articles/makingmagic/2004/10-14-elegance)” will be next week. I think it will answer a number of questions that have popped up. I promise it will have less links and I might even mention the word “**Magic**” a few times. Until then, I ask you all to debate the following question: Is “Elegance” elegant?
+Let me begin this week's column by quickly addressing last week's column. (I got a *little* bit of mail.) While I might be mad (as in crazy, not angry), there is a method to my madness. My follow-up to “[Elegance](/en/articles/makingmagic/2004/10-18-elegance)” will be next week. I think it will answer a number of questions that have popped up. I promise it will have less links and I might even mention the word “**Magic**” a few times. Until then, I ask you all to debate the following question: Is “Elegance” elegant?
 
 </div>
 
@@ -166,7 +166,7 @@ Readers were very excited by the news of *Unhinged*. Very, very, *very* excited.
 **6) “[A Day in the Life](/en/articles/makingmagic/2003/12-29-a-day-in-the-life)”**  
 I think the Choose-Your-Own-Adventure is the most popular article I've done. The fact that it was so different I believe inspired a lot more people to write in about it.
 
-**5) “[Elegance](/en/articles/makingmagic/2004/10-14-elegance)”**  
+**5) “[Elegance](/en/articles/makingmagic/2004/10-18-elegance)”**\
 This one was a “love it or hate it” column. And when people love or hate something, they like to let you know about it. As I said above, check in next week for the follow-up to “Elegance”.
 
 **4) “[When Good Cards Go Bad](/en/articles/makingmagic/2002/01-28-when-cards-go-bad)”**  

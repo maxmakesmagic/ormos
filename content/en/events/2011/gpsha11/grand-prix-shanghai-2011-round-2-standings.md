@@ -40,6 +40,7 @@ sources:
   captured_at: '2016-08-04 03:44:15+00'
   capture_id: 429856
   wayback_url: https://web.archive.org/web/20160804034415id_/http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shanghai-2011-round-2-standings-2011-08-20
+  sha256: 1669d9271e88e8005afa661cbac891a51ee358dee1b0c65e2c10b039af49c3aa
 - document_id: pqxa9tr0
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpsha11/stand2
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsha11/stand2
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-01 10:40:20+00'
   capture_id: 475184
   wayback_url: https://web.archive.org/web/20130701104020id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpsha11/stand2
+- document_id: p9d43tz0
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shanghai-2011-round-2-standings-2011-08-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shanghai-2011-round-2-standings-2011-08-20
+  lang: jav
+  template: drupal
+  captured_at: '2022-01-23 19:24:52+00'
+  capture_id: 429857
+  wayback_url: https://web.archive.org/web/20220123192452id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shanghai-2011-round-2-standings-2011-08-20
+  sha256: e375d2ffd9cd82e6c073c3d6ed899de1335f6c8d696ed4e44436ae034d7bbb5e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pqxa9tr0

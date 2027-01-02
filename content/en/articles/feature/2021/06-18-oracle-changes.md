@@ -112,6 +112,6 @@ Whenever one or more cards are put into exile from your hand or a spell or abili
 
 * * *
 
-[Introduction](/en/articles/feature/2021/06-18-modern-horizons-2-update-bulletin)  
+[Introduction](/en/articles/announcements/2021/06-18-modern-horizons-2-update-bulletin)\
 [Comprehensive Rules Changes](/en/articles/feature/2021/06-18-comprehensive-rules-changes)  
 Oracle Changes

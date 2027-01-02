@@ -49,6 +49,7 @@ sources:
   captured_at: '2013-05-30 15:27:54+00'
   capture_id: 798105
   wayback_url: https://web.archive.org/web/20130530152754id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr146-14
+  sha256: 7c7fd6bc7bc7bac44c018163ca46ecfcfe558891eaebccc27dbc5ac010403625
 - document_id: yxpabrrg
   url: http://www.wizards.com/default.asp?x=mtgcom/daily/mr146-14,,es
   page_key: wizards.com/default.asp?x=mtgcom/daily/mr146-14
@@ -57,6 +58,15 @@ sources:
   captured_at: '2004-11-13 18:35:20+00'
   capture_id: 1971745
   wayback_url: https://web.archive.org/web/20041113183520id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr146-14,,es
+- document_id: 7zwp1ej3
+  url: https://magic.wizards.com/en/articles/archive/making-magic/elegance-2004-10-18-11
+  page_key: magic.wizards.com/en/articles/archive/making-magic/elegance-2004-10-18-11
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 17:29:49+00'
+  capture_id: 877661
+  wayback_url: https://web.archive.org/web/20220818172949id_/https://magic.wizards.com/en/articles/archive/making-magic/elegance-2004-10-18-11
+  sha256: f834e27f54187daaebe482635c9722d2b978ecb90d1f3a4f3d98739e29cd285d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yxpabrrg

@@ -40,6 +40,16 @@ sources:
   captured_at: '2021-10-25 15:12:27+00'
   capture_id: 95645
   wayback_url: https://web.archive.org/web/20211025151227id_/https://magic.wizards.com/en/events/coverage/gporl14/r12standings
+  sha256: 9b18a2057baa6a1a3979d800a959648ecb3fdc892e2e18e198b0d5da5b052089
+- document_id: 2b5vrsfs
+  url: http://magic.wizards.com/en/events/coverage/gporl14/r12standings
+  page_key: magic.wizards.com/en/events/coverage/gporl14/r12standings
+  lang: dan
+  template: drupal
+  captured_at: '2014-12-09 09:23:06+00'
+  capture_id: 95639
+  wayback_url: https://web.archive.org/web/20141209092306id_/http://magic.wizards.com/en/events/coverage/gporl14/r12standings
+  sha256: fe39fac4fbf468b066be98e752a0f8c04bc3abcf7e2348f2f523a8bf0b141348
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bvrsv4fn

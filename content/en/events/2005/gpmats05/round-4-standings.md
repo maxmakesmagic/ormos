@@ -3,7 +3,7 @@ id: pqcmc0xw
 kind: event
 lang: en
 title: Round 4 Standings
-published: null
+published: '2005-05-14'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/stand4
     captured_at: '2013-07-06 09:32:52+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-4-standings-2005-05-14
+    lang_detected: tgl
+    capture_id: 535855
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-4-standings-2005-05-14
+    captured_at: '2021-10-23 13:36:51+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: pqcmc0xw
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/stand4
@@ -33,6 +40,25 @@ sources:
   captured_at: '2013-07-06 09:32:52+00'
   capture_id: 1050271
   wayback_url: https://web.archive.org/web/20130706093252id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/stand4
+  sha256: 4e75eb85b207890a2e7b5d83667a3d5297589822c5aa7614c10063d93c7b064c
+- document_id: k2f91mh8
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-4-standings-2005-05-14
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-4-standings-2005-05-14
+  lang: tgl
+  template: drupal
+  captured_at: '2021-10-23 13:36:51+00'
+  capture_id: 535855
+  wayback_url: https://web.archive.org/web/20211023133651id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-standings-2005-05-14
+  sha256: 566dc1c46cb833facdc41c39af30da9d75f0546e280a1c4c61d0556b5d59a7fb
+- document_id: fb5p19m0
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-4-standings-2005-05-14
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-4-standings-2005-05-14
+  lang: sna
+  template: drupal
+  captured_at: '2017-10-30 22:43:11+00'
+  capture_id: 535854
+  wayback_url: https://web.archive.org/web/20171030224311id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-standings-2005-05-14
+  sha256: d4ae5512f2ff41085c2652e7a3f047c12a1c52bf4b34d676016b4dc3ff0a21ec
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pqcmc0xw

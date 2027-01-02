@@ -3,7 +3,7 @@ id: q5e2477k
 kind: event
 lang: en
 title: Round 9 Results
-published: null
+published: '2003-03-22'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptven03/res9
     captured_at: '2013-07-01 10:33:26+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2003-03-22
+    lang_detected: it
+    capture_id: 577539
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2003-03-22
+    captured_at: '2022-01-20 16:21:46+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: q5e2477k
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptven03/res9
@@ -33,6 +40,7 @@ sources:
   captured_at: '2013-07-01 10:33:26+00'
   capture_id: 886170
   wayback_url: https://web.archive.org/web/20130701103326id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptven03/res9
+  sha256: 62a76d633a80062b192816c4d9af01684f1b7657e17dc9ea206a471b08b97ee1
 - document_id: q5e2477k
   url: http://www.wizards.com/default.asp?x=sideboard/ptven03/res9
   page_key: wizards.com/default.asp?x=sideboard/ptven03/res9
@@ -41,6 +49,24 @@ sources:
   captured_at: '2009-06-04 08:35:32+00'
   capture_id: 2389346
   wayback_url: https://web.archive.org/web/20090604083532id_/http://www.wizards.com/default.asp?x=sideboard/ptven03/res9
+- document_id: k25cqg5z
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2003-03-22
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2003-03-22
+  lang: it
+  template: drupal
+  captured_at: '2022-01-20 16:21:46+00'
+  capture_id: 577539
+  wayback_url: https://web.archive.org/web/20220120162146id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2003-03-22
+  sha256: 7a5319df8e4152f410c747c78b0bf1bac1cab449a7633ab8eed0669471586198
+- document_id: ehxc2801
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2003-03-22
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2003-03-22
+  lang: en
+  template: drupal
+  captured_at: '2017-10-30 09:29:48+00'
+  capture_id: 577538
+  wayback_url: https://web.archive.org/web/20171030092948id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2003-03-22
+  sha256: 4dafe98eeaa9dff36d7b1fc8da65412a8f4c3a83c995c3570d0181eb2882ba66
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: q5e2477k

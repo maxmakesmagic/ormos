@@ -48,6 +48,24 @@ sources:
   captured_at: '2024-05-18 02:32:46+00'
   capture_id: 130595
   wayback_url: https://web.archive.org/web/20240518023246id_/https://magic.wizards.com/en/news/announcements/january-6-2020-pioneer-banned-announcement
+  sha256: 29213f6b631cc8000d4fae05997d2fed12e1568916479fa8725fb8c5843d1f5a
+- document_id: vtf31531
+  url: https://magic.wizards.com/en/articles/archive/news/january-6-2020-pioneer-banned-announcement?bfytyui
+  page_key: magic.wizards.com/en/articles/archive/news/january-6-2020-pioneer-banned-announcement?bfytyui
+  lang: en
+  template: drupal
+  captured_at: '2022-07-24 11:00:32+00'
+  capture_id: 1098618
+  wayback_url: https://web.archive.org/web/20220724110032id_/https://magic.wizards.com/en/articles/archive/news/january-6-2020-pioneer-banned-announcement?bfytyui
+  sha256: 48d3026b916d2569fa252a8f3c90a3b1a1f815385d7cc0f40efbf699d9e85743
+- document_id: vtf31531
+  url: https://magic.wizards.com/en/articles/archive/news/january-6-2020-pioneer-banned-announcement
+  page_key: magic.wizards.com/en/articles/archive/news/january-6-2020-pioneer-banned-announcement
+  lang: en
+  template: drupal
+  captured_at: '2022-07-21 22:30:37+00'
+  capture_id: 1098615
+  wayback_url: https://web.archive.org/web/20220721223037id_/https://magic.wizards.com/en/articles/archive/news/january-6-2020-pioneer-banned-announcement
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3x4f58hx

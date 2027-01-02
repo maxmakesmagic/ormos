@@ -49,6 +49,25 @@ sources:
   captured_at: '2022-08-17 18:49:56+00'
   capture_id: 901804
   wayback_url: https://web.archive.org/web/20220817184956id_/https://magic.wizards.com/en/articles/archive/making-magic/outwit-outplay-outlast-2005-07-25-2
+  sha256: 596927df895ee534ceb4fa9dc1c2ad133a4317a463e52c558dd472f03b311347
+- document_id: vh2aqk47
+  url: https://magic.wizards.com/en/news/making-magic/outwit-outplay-outlast-2005-07-25-2
+  page_key: magic.wizards.com/en/news/making-magic/outwit-outplay-outlast-2005-07-25-2
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:23:48+00'
+  capture_id: 228093
+  wayback_url: https://web.archive.org/web/20240518042348id_/https://magic.wizards.com/en/news/making-magic/outwit-outplay-outlast-2005-07-25-2
+  sha256: 24246c53465ecef6fce8cc95eb174e925adf888bf5fa71ec9dae3b34e7395fab
+- document_id: 9182zfgn
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr186c&print=true
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mr186c
+  lang: en
+  template: aspx
+  captured_at: '2009-06-04 15:07:08+00'
+  capture_id: 255548
+  wayback_url: https://web.archive.org/web/20090604150708id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr186c&print=true
+  sha256: 16aaafe40de2c1fce7faa3d6bed5aa49f209056739e8b00dfa523ee2af10c625
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bvncj0m8

@@ -40,6 +40,7 @@ sources:
   captured_at: '2021-12-05 01:40:54+00'
   capture_id: 436734
   wayback_url: https://web.archive.org/web/20211205014054id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-yokohama-round-17-results-2013-03-03
+  sha256: 1b09e9b17353f17221a756b471e9f53c4c558a4133efff20f6c11d77dd7d2f8f
 - document_id: ffdxvyah
   url: https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpyok13/res17
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpyok13/res17
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-01 07:59:26+00'
   capture_id: 488457
   wayback_url: https://web.archive.org/web/20130701075926id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpyok13/res17
+- document_id: bt39m8wb
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-yokohama-round-17-results-2013-03-03
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-yokohama-round-17-results-2013-03-03
+  lang: sna
+  template: drupal
+  captured_at: '2017-10-29 20:49:39+00'
+  capture_id: 436732
+  wayback_url: https://web.archive.org/web/20171029204939id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-yokohama-round-17-results-2013-03-03
+  sha256: 8139b1d2cc2b8b97e4ad98b5ecf8552f9131b7c64151f8b0e84ddd872763ade2
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ffdxvyah

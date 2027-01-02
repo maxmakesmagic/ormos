@@ -40,6 +40,16 @@ sources:
   captured_at: '2021-11-22 18:00:14+00'
   capture_id: 1000562
   wayback_url: https://web.archive.org/web/20211122180014id_/https://magic.wizards.com/en/articles/archive/mtgo-standings/legacy-premier-2021-11-22?xd2
+  sha256: 2a3dd943dafc579937dca4a9eea12d875b0f0631f2155311861cfc4d4b651601
+- document_id: vhq72kbb
+  url: https://magic.wizards.com/en/articles/archive/mtgo-standings/legacy-premier-2021-11-22
+  page_key: magic.wizards.com/en/articles/archive/mtgo-standings/legacy-premier-2021-11-22
+  lang: en
+  template: drupal
+  captured_at: '2022-09-27 22:56:03+00'
+  capture_id: 1000548
+  wayback_url: https://web.archive.org/web/20220927225603id_/https://magic.wizards.com/en/articles/archive/mtgo-standings/legacy-premier-2021-11-22
+  sha256: 35f38487393ab00368c6ed3d9e62265d3df7c4c2f78d00b1b78752cad30ea04a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: t41xxybn

@@ -3,7 +3,7 @@ id: vhprdzmp
 kind: event
 lang: en
 title: Round 12 Standings
-published: null
+published: '2006-08-20'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gphiro06/stand12
     captured_at: '2013-07-02 17:08:17+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2006-08-20-0
+    lang_detected: sna
+    capture_id: 501534
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2006-08-20-0
+    captured_at: '2017-10-30 06:30:05+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: vhprdzmp
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gphiro06/stand12
@@ -33,6 +40,25 @@ sources:
   captured_at: '2013-07-02 17:08:17+00'
   capture_id: 1040996
   wayback_url: https://web.archive.org/web/20130702170817id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gphiro06/stand12
+  sha256: 77aa787fbbf19d294b5c648861d6aeda5d140df4f7ca53251ebdfa564dae566f
+- document_id: fsnzw1pg
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2006-08-20-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2006-08-20-0
+  lang: sna
+  template: drupal
+  captured_at: '2017-10-30 06:30:05+00'
+  capture_id: 501534
+  wayback_url: https://web.archive.org/web/20171030063005id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2006-08-20-0
+  sha256: af1caa136a9f30bf3ce421ffa3f1813f98d124c03c0044e81a966d113e9ee2bd
+- document_id: s7bj2j5a
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2006-08-20-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2006-08-20-0
+  lang: tgl
+  template: drupal
+  captured_at: '2022-08-12 14:01:56+00'
+  capture_id: 501535
+  wayback_url: https://web.archive.org/web/20220812140156id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2006-08-20-0
+  sha256: 7c05ee368e5f81a1a71503206034843330a6b4845df614c52c9cbcf461ff2ca1
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vhprdzmp

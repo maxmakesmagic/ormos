@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-30 16:22:20+00'
   capture_id: 405193
   wayback_url: https://web.archive.org/web/20171030162220id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-3-results-2008-10-18
+  sha256: 3cd9ae83fa4b5e645e08a35e3a6eda518186a9019daffb37ee7d18052faded5a
 - document_id: fzqqbxva
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpkob09/res3
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpkob09/res3
@@ -56,6 +57,15 @@ sources:
   captured_at: '2009-06-04 15:21:11+00'
   capture_id: 724667
   wayback_url: https://web.archive.org/web/20090604152111id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg_daily_eventcoverage_gpkob09_res3
+- document_id: qchp4hfd
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-3-results-2008-10-18
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-3-results-2008-10-18
+  lang: sna
+  template: drupal
+  captured_at: '2022-09-28 16:38:52+00'
+  capture_id: 405195
+  wayback_url: https://web.archive.org/web/20220928163852id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-3-results-2008-10-18
+  sha256: 9d0edc54679c8f2dec4b17f0071b90b2338fa2ec779e87ea8f9172fabb9984b5
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fzqqbxva

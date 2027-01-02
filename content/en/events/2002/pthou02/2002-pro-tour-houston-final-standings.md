@@ -3,7 +3,7 @@ id: xjtb1d58
 kind: event
 lang: en
 title: 2002 Pro Tour Houston Final Standings
-published: null
+published: '2002-11-10'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/pthou02/finstand
     captured_at: '2013-07-03 03:46:55+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/2002-pro-tour-houston-final-standings-2002-11-10
+    lang_detected: it
+    capture_id: 312505
+    url: http://magic.wizards.com/en/articles/archive/event-coverage/2002-pro-tour-houston-final-standings-2002-11-10
+    captured_at: '2016-03-31 09:32:35+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: xjtb1d58
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/pthou02/finstand
@@ -33,6 +40,7 @@ sources:
   captured_at: '2013-07-03 03:46:55+00'
   capture_id: 882066
   wayback_url: https://web.archive.org/web/20130703034655id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/pthou02/finstand
+  sha256: 1606fa86c35a5347a79ba390aa4b8ccf2d0308e0065da54e998be0503d3e4e42
 - document_id: xjtb1d58
   url: http://www.wizards.com/default.asp?x=sideboard/pthou02/finstand
   page_key: wizards.com/default.asp?x=sideboard/pthou02/finstand
@@ -41,6 +49,24 @@ sources:
   captured_at: '2009-06-04 08:45:22+00'
   capture_id: 2365222
   wayback_url: https://web.archive.org/web/20090604084522id_/http://www.wizards.com/default.asp?x=sideboard/pthou02/finstand
+- document_id: nq78b2vb
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/2002-pro-tour-houston-final-standings-2002-11-10
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2002-pro-tour-houston-final-standings-2002-11-10
+  lang: it
+  template: drupal
+  captured_at: '2016-03-31 09:32:35+00'
+  capture_id: 312505
+  wayback_url: https://web.archive.org/web/20160331093235id_/http://magic.wizards.com/en/articles/archive/event-coverage/2002-pro-tour-houston-final-standings-2002-11-10
+  sha256: b0d999a98f778732749bd01a1af668ba219571f4696a546b05116ae2cb142a0a
+- document_id: y76w4x42
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/2002-pro-tour-houston-final-standings-2002-11-10
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2002-pro-tour-houston-final-standings-2002-11-10
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 12:40:10+00'
+  capture_id: 312507
+  wayback_url: https://web.archive.org/web/20211026124010id_/https://magic.wizards.com/en/articles/archive/event-coverage/2002-pro-tour-houston-final-standings-2002-11-10
+  sha256: f519592015061f3631199d1051a86906f0a52b283e980291097b66007803a8db
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xjtb1d58

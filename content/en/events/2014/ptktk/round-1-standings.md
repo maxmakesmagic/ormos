@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-05-04 16:40:59+00'
   capture_id: 1480342
   wayback_url: https://web.archive.org/web/20160504164059id_/http://magic.wizards.com/en/events/coverage/ptktk/round-1-standings-2014-10-10
+  sha256: 4c6c95cffd5ec154b168529f997a83544ef5264230adab5c5b41772cbb2e514b
+- document_id: fr3s6g1e
+  url: http://magic.wizards.com/en/events/coverage/ptktk/round-1-standings-2014-10-10
+  page_key: magic.wizards.com/en/events/coverage/ptktk/round-1-standings-2014-10-10
+  lang: it
+  template: drupal
+  captured_at: '2014-11-12 07:38:11+00'
+  capture_id: 1480331
+  wayback_url: https://web.archive.org/web/20141112073811id_/http://magic.wizards.com/en/events/coverage/ptktk/round-1-standings-2014-10-10
+  sha256: c429d2e2758c2be7f469d4cd4b7912937c6213fab1ec50b3d735a061a323edd0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: y1vq7j3m

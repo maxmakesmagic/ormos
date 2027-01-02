@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-08-02 09:39:39+00'
   capture_id: 411721
   wayback_url: https://web.archive.org/web/20130802093939id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpcal13/pair1
+  sha256: ec364ac5d6e2148136e6a0b78f239749da1f10f89b7a294dc3618f8d30029b4f
+- document_id: f2vpszy6
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-calgary-round-1-pairings-2013-07-27
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-calgary-round-1-pairings-2013-07-27
+  lang: dan
+  template: drupal
+  captured_at: '2022-08-11 17:12:45+00'
+  capture_id: 367415
+  wayback_url: https://web.archive.org/web/20220811171245id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-calgary-round-1-pairings-2013-07-27
+  sha256: 07dd04c9bb3d818956fd2a10dc89394e23f9c95b35c7ad94b965a4e3f33f4b5b
+- document_id: 3k86darz
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-calgary-round-1-pairings-2013-07-27
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-calgary-round-1-pairings-2013-07-27
+  lang: nob
+  template: drupal
+  captured_at: '2017-10-29 10:17:58+00'
+  capture_id: 367413
+  wayback_url: https://web.archive.org/web/20171029101758id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-calgary-round-1-pairings-2013-07-27
+  sha256: 47a8e6b236cc012a7ca62c9ea96bc232dd657576b29bdf76b1a176ab4f6c068c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: r6em1cr3

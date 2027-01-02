@@ -6,7 +6,9 @@ title: 'Feature: Disqualification in Round 6'
 published: '2012-10-19'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: trick-jarrett-3abcfd17
+  name: Trick Jarrett
 event_code: ptrtr12
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/DisqualificationinRound6
     captured_at: '2013-07-07 03:02:29+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/news-disqualification-round-6-2012-10-19
+    lang_detected: en
+    capture_id: 1082549
+    url: https://magic.wizards.com/en/articles/archive/news-disqualification-round-6-2012-10-19
+    captured_at: '2022-01-25 23:39:51+00'
+    rule: drupal.div_author
 sources:
 - document_id: svyavjvn
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/DisqualificationinRound6
@@ -40,6 +49,25 @@ sources:
   captured_at: '2013-07-07 03:02:29+00'
   capture_id: 545021
   wayback_url: https://web.archive.org/web/20130707030229id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/DisqualificationinRound6
+  sha256: ac6e1707daf8df0c84081e66d18cf7edfe31331f1a0c352f2a94f360fc45dcab
+- document_id: 37bkrcrn
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-disqualification-round-6-2012-10-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/feature-disqualification-round-6-2012-10-19
+  lang: en
+  template: drupal
+  captured_at: '2021-12-05 00:08:43+00'
+  capture_id: 349146
+  wayback_url: https://web.archive.org/web/20211205000843id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-disqualification-round-6-2012-10-19
+  sha256: dcc4a24b53afad34e9dff3f7f2e25f8085e080cb941790f32285d59be3c602f8
+- document_id: cjqjgah2
+  url: https://magic.wizards.com/en/articles/archive/news-disqualification-round-6-2012-10-19
+  page_key: magic.wizards.com/en/articles/archive/news-disqualification-round-6-2012-10-19
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 23:39:51+00'
+  capture_id: 1082549
+  wayback_url: https://web.archive.org/web/20220125233951id_/https://magic.wizards.com/en/articles/archive/news-disqualification-round-6-2012-10-19
+  sha256: 93e0474a7ee90a91c9399548564a43dd847f4fa7abcbe4448dca90be024aa194
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: svyavjvn

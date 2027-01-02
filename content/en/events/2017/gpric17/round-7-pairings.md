@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-08-09 11:30:42+00'
   capture_id: 1356720
   wayback_url: https://web.archive.org/web/20170809113042id_/http://magic.wizards.com/en/events/coverage/gpric17/round-7-pairings-2017-05-06
+  sha256: b76a1a3268d2bc2a8d375469b0fc905f5c03e2bbb2d81980504b8c22141b5186
+- document_id: vs253s81
+  url: https://magic.wizards.com/en/events/coverage/gpric17/round-7-pairings-2017-05-06
+  page_key: magic.wizards.com/en/events/coverage/gpric17/round-7-pairings-2017-05-06
+  lang: nl
+  template: drupal
+  captured_at: '2021-12-05 21:20:02+00'
+  capture_id: 1356723
+  wayback_url: https://web.archive.org/web/20211205212002id_/https://magic.wizards.com/en/events/coverage/gpric17/round-7-pairings-2017-05-06
+  sha256: 7961b941cea1a6c24e0fcee45fd8dca6f381fd69cd95e87cf01ebd562f42d264
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dnkyaat7

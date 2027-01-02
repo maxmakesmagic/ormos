@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-07-09 21:50:46+00'
   capture_id: 1490026
   wayback_url: https://web.archive.org/web/20160709215046id_/http://magic.wizards.com/en/events/coverage/ptori/round-12-christian-ahlstrom-vs-kyle-boggemes-feature-match--2015-08-01
+  sha256: bf8dbd5855b9b453225cc4d1ea0776cccfe9e990013a30573a3e4d91474d721e
+- document_id: em3bt4ys
+  url: https://magic.wizards.com/en/events/coverage/ptori/round-12-christian-ahlstrom-vs-kyle-boggemes-feature-match--2015-08-01
+  page_key: magic.wizards.com/en/events/coverage/ptori/round-12-christian-ahlstrom-vs-kyle-boggemes-feature-match--2015-08-01
+  lang: nob
+  template: drupal
+  captured_at: '2017-10-30 20:22:06+00'
+  capture_id: 1490029
+  wayback_url: https://web.archive.org/web/20171030202206id_/https://magic.wizards.com/en/events/coverage/ptori/round-12-christian-ahlstrom-vs-kyle-boggemes-feature-match--2015-08-01
+  sha256: c910fe76bf6ffccc9f698dbb7b23914b39696cc896146f61db3c1af0f7da0fca
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5eg4njvh

@@ -40,6 +40,16 @@ sources:
   captured_at: '2021-10-22 10:55:45+00'
   capture_id: 63261
   wayback_url: https://web.archive.org/web/20211022105545id_/https://magic.wizards.com/en/events/coverage/gplil15/round-15-pairings-2015-07-05
+  sha256: fb7e523f33d522dd5687704deb505958b0114db22e475f39ceb1d2c460a051fd
+- document_id: 6pgtqax0
+  url: http://magic.wizards.com/en/events/coverage/gplil15/round-15-pairings-2015-07-05
+  page_key: magic.wizards.com/en/events/coverage/gplil15/round-15-pairings-2015-07-05
+  lang: it
+  template: drupal
+  captured_at: '2015-11-03 07:35:28+00'
+  capture_id: 63258
+  wayback_url: https://web.archive.org/web/20151103073528id_/http://magic.wizards.com/en/events/coverage/gplil15/round-15-pairings-2015-07-05
+  sha256: ba16bbfc2ee3b7e370b5215e9cceec9eb09e2987ea101ae28758b73247ddab5e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8pxp53y6

@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-10-05 12:47:50+00'
   capture_id: 77218
   wayback_url: https://web.archive.org/web/20221005124750id_/https://magic.wizards.com/en/events/coverage/gpman16/round-10-results-2016-05-29
+  sha256: 62e5bb8800e1b4abd8b52778ecaebd5071ce52715b371309db3cf1cbbcfa02bd
+- document_id: jfyaj8a9
+  url: http://magic.wizards.com/en/events/coverage/gpman16/round-10-results-2016-05-29
+  page_key: magic.wizards.com/en/events/coverage/gpman16/round-10-results-2016-05-29
+  lang: nob
+  template: drupal
+  captured_at: '2016-07-04 00:56:56+00'
+  capture_id: 77211
+  wayback_url: https://web.archive.org/web/20160704005656id_/http://magic.wizards.com/en/events/coverage/gpman16/round-10-results-2016-05-29
+  sha256: 31f4646c7e15981e919af892b5ffcdd7a08b0d52b163f2da34d0babebee1c74c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s2sfgvt2

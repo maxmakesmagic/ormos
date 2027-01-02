@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-07-06 08:11:15+00'
   capture_id: 482832
   wayback_url: https://web.archive.org/web/20130706081115id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gptor10/resblue5
+  sha256: fdca8bc3a1c11667888c4d56be121ee2f80fbd6a401aa399b6ea5efe69843074
+- document_id: ww86n6an
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-5-blue-results-2010-10-23
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-5-blue-results-2010-10-23
+  lang: nob
+  template: drupal
+  captured_at: '2017-10-30 12:20:44+00'
+  capture_id: 541840
+  wayback_url: https://web.archive.org/web/20171030122044id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-blue-results-2010-10-23
+  sha256: 0cd15efad51573645999f1da10fb47ce98443200364088a0995d5a3aa636f542
+- document_id: 2y5d8qhx
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-5-blue-results-2010-10-23
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-5-blue-results-2010-10-23
+  lang: dan
+  template: drupal
+  captured_at: '2022-08-10 15:10:36+00'
+  capture_id: 541842
+  wayback_url: https://web.archive.org/web/20220810151036id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-blue-results-2010-10-23
+  sha256: 736e80d57900aa6dead020d1e6fd3fbaaad01bd84c46336179fe5bdfe3d23e11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: agcg0z6a

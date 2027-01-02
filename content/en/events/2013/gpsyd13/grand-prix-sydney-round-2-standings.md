@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-07-06 03:00:47+00'
   capture_id: 481871
   wayback_url: https://web.archive.org/web/20130706030047id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsyd13/stand2
+  sha256: e03d39a9422d491f6e6b0b5f6a759bde5b0826b8362cebf55ea85b2bc9921212
+- document_id: 01k7cafs
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sydney-round-2-standings-2013-01-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sydney-round-2-standings-2013-01-19
+  lang: nob
+  template: drupal
+  captured_at: '2022-08-14 03:54:25+00'
+  capture_id: 432094
+  wayback_url: https://web.archive.org/web/20220814035425id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sydney-round-2-standings-2013-01-19
+  sha256: aaa7bc3578a3240a6601239508f554608c71e40f48cf87b1e799d98213960bdd
+- document_id: 50r5q2mt
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sydney-round-2-standings-2013-01-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sydney-round-2-standings-2013-01-19
+  lang: swe
+  template: drupal
+  captured_at: '2016-08-09 13:46:43+00'
+  capture_id: 432092
+  wayback_url: https://web.archive.org/web/20160809134643id_/http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sydney-round-2-standings-2013-01-19
+  sha256: 1c8938c78ad375d9341e6b200ebab07f108e62464f22c91261868414de6982d5
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: z9rgdyyq

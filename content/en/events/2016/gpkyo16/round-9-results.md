@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-09-26 22:03:54+00'
   capture_id: 60412
   wayback_url: https://web.archive.org/web/20220926220354id_/https://magic.wizards.com/en/events/coverage/gpkyo16/round-9-results-2016-09-10
+  sha256: e7fb47f15697394f39a84c4f58b7b78c6f1898e10da6c772a0d4f0f9cc1db99f
+- document_id: 849j17mk
+  url: https://magic.wizards.com/en/events/coverage/gpkyo16/round-9-results-2016-09-10
+  page_key: magic.wizards.com/en/events/coverage/gpkyo16/round-9-results-2016-09-10
+  lang: tgl
+  template: drupal
+  captured_at: '2017-10-29 10:14:13+00'
+  capture_id: 60408
+  wayback_url: https://web.archive.org/web/20171029101413id_/https://magic.wizards.com/en/events/coverage/gpkyo16/round-9-results-2016-09-10
+  sha256: 43e98cf7d67b0cb3b2e9151fcbfd4138da37c7d41347f39ee4cb8bbd27cf86a8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3sbn1j5y

@@ -40,6 +40,16 @@ sources:
   captured_at: '2015-10-31 02:13:15+00'
   capture_id: 1490158
   wayback_url: https://web.archive.org/web/20151031021315id_/http://magic.wizards.com/en/events/coverage/ptori/round-15-pairings-2015-08-01
+  sha256: f30ebc56d93dde711f3212fb2d4126c10d46642d147589e62f1591fdf120111c
+- document_id: c2z53v7f
+  url: https://magic.wizards.com/en/events/coverage/ptori/round-15-pairings-2015-08-01
+  page_key: magic.wizards.com/en/events/coverage/ptori/round-15-pairings-2015-08-01
+  lang: de
+  template: drupal
+  captured_at: '2022-05-22 20:20:19+00'
+  capture_id: 1490165
+  wayback_url: https://web.archive.org/web/20220522202019id_/https://magic.wizards.com/en/events/coverage/ptori/round-15-pairings-2015-08-01
+  sha256: 363a1e59144cdb94db9531dee3b8174a6e6f15ccc8aec42a83eb25852a335a6e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: weh1wr88

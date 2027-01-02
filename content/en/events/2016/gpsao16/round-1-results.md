@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-04-15 09:50:25+00'
   capture_id: 1370927
   wayback_url: https://web.archive.org/web/20170415095025id_/http://magic.wizards.com/en/events/coverage/gpsao16/round-1-results-2016-07-01
+  sha256: c490d01d518ff68d7017c1a07960b98e185d5514e253228ebe453d1043dff853
+- document_id: qgs4pbqc
+  url: https://magic.wizards.com/en/events/coverage/gpsao16/round-1-results-2016-07-01
+  page_key: magic.wizards.com/en/events/coverage/gpsao16/round-1-results-2016-07-01
+  lang: it
+  template: drupal
+  captured_at: '2022-09-27 14:07:10+00'
+  capture_id: 1370933
+  wayback_url: https://web.archive.org/web/20220927140710id_/https://magic.wizards.com/en/events/coverage/gpsao16/round-1-results-2016-07-01
+  sha256: fc40804e1a18e0c5bb270129d9a8c68517bece756871888f74f5c6aa3ee2c4bd
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dxw3zb5f

@@ -40,6 +40,16 @@ sources:
   captured_at: '2021-12-04 21:00:08+00'
   capture_id: 1362167
   wayback_url: https://web.archive.org/web/20211204210008id_/https://magic.wizards.com/en/events/coverage/gpsa17/round-2-results-2017-04-01
+  sha256: aff0673a810fe880534dd8adf99d84b35045756777e42647fc1ef2653f43327f
+- document_id: sqyz61jm
+  url: https://magic.wizards.com/en/events/coverage/gpsa17/round-2-results-2017-04-01
+  page_key: magic.wizards.com/en/events/coverage/gpsa17/round-2-results-2017-04-01
+  lang: it
+  template: drupal
+  captured_at: '2017-10-31 02:14:08+00'
+  capture_id: 1362164
+  wayback_url: https://web.archive.org/web/20171031021408id_/https://magic.wizards.com/en/events/coverage/gpsa17/round-2-results-2017-04-01
+  sha256: 6f00bcfcccd1d534606a8fdaf6aafa818db9e75526c8c7e7ae7e1a741fe6b9c1
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: z2j9xtrn

@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-07-06 03:12:16+00'
   capture_id: 482753
   wayback_url: https://web.archive.org/web/20130706031216id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gptor10/pairwhite6
+  sha256: 86888d0935bea7547801dfc1a42fd96614a0019bdc4fbd466270a54e06d0c3e1
+- document_id: r71539d8
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-white-pairings-2010-10-23
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-6-white-pairings-2010-10-23
+  lang: nob
+  template: drupal
+  captured_at: '2017-10-30 15:40:05+00'
+  capture_id: 559371
+  wayback_url: https://web.archive.org/web/20171030154005id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-white-pairings-2010-10-23
+  sha256: 873ffec6248113ca9a8688d0fec5b9fd13c07b4a32c6dc9d97daec37ffcad44c
+- document_id: jdbs88q1
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-white-pairings-2010-10-23
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-6-white-pairings-2010-10-23
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 22:25:27+00'
+  capture_id: 559372
+  wayback_url: https://web.archive.org/web/20220629222527id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-white-pairings-2010-10-23
+  sha256: fa6885b57729f26dc1c3bec51abd882ed622d0b446cc5f82c6f370d916047fb8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: b0a3g6nt

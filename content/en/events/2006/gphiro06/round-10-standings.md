@@ -3,7 +3,7 @@ id: 7brsw3ca
 kind: event
 lang: en
 title: Round 10 Standings
-published: null
+published: '2006-08-19'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gphiro06/stand10
     captured_at: '2013-07-02 17:47:35+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2006-08-19
+    lang_detected: tgl
+    capture_id: 491246
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2006-08-19
+    captured_at: '2022-08-16 01:18:46+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: 7brsw3ca
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gphiro06/stand10
@@ -33,6 +40,25 @@ sources:
   captured_at: '2013-07-02 17:47:35+00'
   capture_id: 1040986
   wayback_url: https://web.archive.org/web/20130702174735id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gphiro06/stand10
+  sha256: 6dccdec1905ee3de201d4687a81c6b2a5a9d5cc6d22c6ef01e7a09493496cbd0
+- document_id: e3s01ve1
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2006-08-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2006-08-19
+  lang: tgl
+  template: drupal
+  captured_at: '2022-08-16 01:18:46+00'
+  capture_id: 491246
+  wayback_url: https://web.archive.org/web/20220816011846id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2006-08-19
+  sha256: c3e8b66216cd3094e6b4c33884bb805dea314eebc27de2bd0ca629bedc188903
+- document_id: 018qcg76
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2006-08-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2006-08-19
+  lang: sna
+  template: drupal
+  captured_at: '2017-10-29 20:54:43+00'
+  capture_id: 491245
+  wayback_url: https://web.archive.org/web/20171029205443id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2006-08-19
+  sha256: 24e121ca0ed233a96ac115d38c79cadddfc2bed2dca195999bf6ad997a2c4e86
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7brsw3ca

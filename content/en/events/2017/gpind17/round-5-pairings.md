@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-08-30 17:21:32+00'
   capture_id: 54879
   wayback_url: https://web.archive.org/web/20170830172132id_/http://magic.wizards.com/en/events/coverage/gpind17/round-5-pairings-2017-08-26
+  sha256: b63f63f93a74569723a28a6bc09feecb1c9943867381d1d4a6e1cf5499ea882c
+- document_id: pztgnr02
+  url: https://magic.wizards.com/en/events/coverage/gpind17/round-5-pairings-2017-08-26
+  page_key: magic.wizards.com/en/events/coverage/gpind17/round-5-pairings-2017-08-26
+  lang: de
+  template: drupal
+  captured_at: '2021-10-21 00:23:17+00'
+  capture_id: 54882
+  wayback_url: https://web.archive.org/web/20211021002317id_/https://magic.wizards.com/en/events/coverage/gpind17/round-5-pairings-2017-08-26
+  sha256: fb9f5f5e34066dadb4db8cf73e2c88210a81e99f4987702491320ea5f3d24874
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hzrrrt7k

@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-06-30 20:02:38+00'
   capture_id: 464091
   wayback_url: https://web.archive.org/web/20130630200238id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpsd11/reswhite3
+  sha256: de8fed69823a1bca55fabed47a52920ee453c2e2b4b914341e2e5aee36264a1a
+- document_id: 7gfw56ag
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/2011-grand-prix-san-diego-white-bracket-round-3-results-2011-11-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2011-grand-prix-san-diego-white-bracket-round-3-results-2011-11-12
+  lang: nl
+  template: drupal
+  captured_at: '2017-10-31 01:31:11+00'
+  capture_id: 329259
+  wayback_url: https://web.archive.org/web/20171031013111id_/https://magic.wizards.com/en/articles/archive/event-coverage/2011-grand-prix-san-diego-white-bracket-round-3-results-2011-11-12
+  sha256: 7d6d41e31f10258e226d2836223eec59688aa9c44f28eae0a13624b96795e255
+- document_id: 4wbc1x2q
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/2011-grand-prix-san-diego-white-bracket-round-3-results-2011-11-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2011-grand-prix-san-diego-white-bracket-round-3-results-2011-11-12
+  lang: en
+  template: drupal
+  captured_at: '2022-06-27 21:56:30+00'
+  capture_id: 329262
+  wayback_url: https://web.archive.org/web/20220627215630id_/https://magic.wizards.com/en/articles/archive/event-coverage/2011-grand-prix-san-diego-white-bracket-round-3-results-2011-11-12
+  sha256: b3f3cfd0236ab9044e9ba4ddb402b759fa35bb6c364e5f7a846eb7abe7482cbf
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: aa1v2e1e

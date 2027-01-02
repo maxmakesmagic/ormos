@@ -40,6 +40,7 @@ sources:
   captured_at: '2022-07-05 13:35:09+00'
   capture_id: 1496170
   wayback_url: https://web.archive.org/web/20220705133509id_/https://magic.wizards.com/en/events/coverage/ptthe/pods-draft-1-2013-10-12
+  sha256: a098000e7189513d56e2d1d9d46bad841b7052adcfb6f92b0a53967ceff12fbd
 - document_id: 3x7pa5x1
   url: https://magic.wizards.com/en/events/coverage/ptthe/pods-draft-1-2013-10-12-0
   page_key: magic.wizards.com/en/events/coverage/ptthe/pods-draft-1-2013-10-12-0
@@ -48,6 +49,15 @@ sources:
   captured_at: '2022-05-25 09:46:53+00'
   capture_id: 1496171
   wayback_url: https://web.archive.org/web/20220525094653id_/https://magic.wizards.com/en/events/coverage/ptthe/pods-draft-1-2013-10-12-0
+- document_id: ysy9yxqs
+  url: https://magic.wizards.com/en/events/coverage/ptthe/pods-draft-1-2013-10-12
+  page_key: magic.wizards.com/en/events/coverage/ptthe/pods-draft-1-2013-10-12
+  lang: nl
+  template: drupal
+  captured_at: '2017-10-29 06:49:58+00'
+  capture_id: 1496166
+  wayback_url: https://web.archive.org/web/20171029064958id_/https://magic.wizards.com/en/events/coverage/ptthe/pods-draft-1-2013-10-12
+  sha256: 3020f6ca7f7c173b8f4a73afb862101dec920ecddcc8bd8cd94c88bfe3ef75cc
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3x7pa5x1

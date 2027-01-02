@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-07-01 20:33:18+00'
   capture_id: 419678
   wayback_url: https://web.archive.org/web/20130701203318id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpden13/pair10
+  sha256: 2ecb1bd0256043858cb76de6c3f29bb8bfd4bffac38402e5238af6a2b91dabcc
+- document_id: v983tpbg
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-denver-round-10-pairings-2013-01-06
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-denver-round-10-pairings-2013-01-06
+  lang: nob
+  template: drupal
+  captured_at: '2017-10-31 19:39:01+00'
+  capture_id: 369965
+  wayback_url: https://web.archive.org/web/20171031193901id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-denver-round-10-pairings-2013-01-06
+  sha256: 390d48bf67447faa0f8dea4c5b44ef85570c4d616d89cf25c1de1c17c360813e
+- document_id: fk6s7sms
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-denver-round-10-pairings-2013-01-06
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-denver-round-10-pairings-2013-01-06
+  lang: en
+  template: drupal
+  captured_at: '2021-12-08 19:58:33+00'
+  capture_id: 369967
+  wayback_url: https://web.archive.org/web/20211208195833id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-denver-round-10-pairings-2013-01-06
+  sha256: 1d354a6e8c8e90ab76c9af98b0099f41fbedc5fc863b13cfc4a9557e04977de0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: k6v6vd27

@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-04-15 03:47:32+00'
   capture_id: 1514083
   wayback_url: https://web.archive.org/web/20170415034732id_/http://magic.wizards.com/en/events/coverage/vintagechamp15/round-5-pairings-2015-08-23
+  sha256: c4616435061e35058d3cc226b73e352a27d7d25e4b66c147ab8b4cd6493c9df0
+- document_id: p9n3d95g
+  url: https://magic.wizards.com/en/events/coverage/vintagechamp15/round-5-pairings-2015-08-23
+  page_key: magic.wizards.com/en/events/coverage/vintagechamp15/round-5-pairings-2015-08-23
+  lang: nl
+  template: drupal
+  captured_at: '2021-10-26 19:25:13+00'
+  capture_id: 1514086
+  wayback_url: https://web.archive.org/web/20211026192513id_/https://magic.wizards.com/en/events/coverage/vintagechamp15/round-5-pairings-2015-08-23
+  sha256: d8a3893405cdd383b1f6235221e71b8a01c25c84a7a55d6147f3ef9e49dc3e1c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 21y8dpyr

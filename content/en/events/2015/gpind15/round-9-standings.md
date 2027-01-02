@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-05-12 10:30:09+00'
   capture_id: 53515
   wayback_url: https://web.archive.org/web/20160512103009id_/http://magic.wizards.com/en/events/coverage/gpind15/round-9-standings-2015-10-31
+  sha256: dd098cce30e4d48e1fd6c9a69eeec1dd4dadfbd28c33365559eca3d1eb1a9c7b
+- document_id: gd77j75x
+  url: http://magic.wizards.com/en/events/coverage/gpind15/round-9-standings-2015-10-31
+  page_key: magic.wizards.com/en/events/coverage/gpind15/round-9-standings-2015-10-31
+  lang: de
+  template: drupal
+  captured_at: '2016-06-14 11:19:26+00'
+  capture_id: 53516
+  wayback_url: https://web.archive.org/web/20160614111926id_/http://magic.wizards.com/en/events/coverage/gpind15/round-9-standings-2015-10-31
+  sha256: c7255858c8518ea63fb3eb5f886f797a07218656a7b371554b478cf385f9ac4c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kyh4yg4d

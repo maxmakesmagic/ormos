@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-05-04 12:49:10+00'
   capture_id: 1490188
   wayback_url: https://web.archive.org/web/20160504124910id_/http://magic.wizards.com/en/events/coverage/ptori/round-15-results-2015-08-01
+  sha256: 1a7aea0a2d07143fa93303bbb01365e9a499d8220e6327bc680a82594bfb6565
+- document_id: vjw3p432
+  url: http://magic.wizards.com/en/events/coverage/ptori/round-15-results-2015-08-01
+  page_key: magic.wizards.com/en/events/coverage/ptori/round-15-results-2015-08-01
+  lang: de
+  template: drupal
+  captured_at: '2017-01-31 12:09:27+00'
+  capture_id: 1490189
+  wayback_url: https://web.archive.org/web/20170131120927id_/http://magic.wizards.com/en/events/coverage/ptori/round-15-results-2015-08-01
+  sha256: e446b285fcf8bda60446f44245931f87591e66bde20868f440a4d82d66c7d0cc
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fxk0y48v

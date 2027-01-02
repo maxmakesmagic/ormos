@@ -49,6 +49,16 @@ sources:
   captured_at: '2017-12-14 21:01:07+00'
   capture_id: 644666
   wayback_url: https://web.archive.org/web/20171214210107id_/https://magic.wizards.com/en/articles/archive/feature/masterpiece-series-hour-devastation-invocations-2017-06-19
+  sha256: e6b0ea25450138b5941e01d8caee059baa64b2ef45dbad2b44e3354aa6c9e7ea
+- document_id: ptd2ekj1
+  url: https://magic.wizards.com/en/news/feature/masterpiece-series-hour-devastation-invocations-2017-06-19
+  page_key: magic.wizards.com/en/news/feature/masterpiece-series-hour-devastation-invocations-2017-06-19
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:48:13+00'
+  capture_id: 187324
+  wayback_url: https://web.archive.org/web/20240518024813id_/https://magic.wizards.com/en/news/feature/masterpiece-series-hour-devastation-invocations-2017-06-19
+  sha256: 12869f34ede172085f4f197e191522832b313fd383e8003ef8deed442e29300c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 84yq65xy

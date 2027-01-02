@@ -40,6 +40,7 @@ sources:
   captured_at: '2021-12-09 05:05:54+00'
   capture_id: 511543
   wayback_url: https://web.archive.org/web/20211209050554id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-14-results-2009-07-17
+  sha256: 966db9ae5f7f4bc77cd6acfa435bdd863926e371c5f667c253bf99ce808e2d40
 - document_id: 4jjff62w
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/jpnat09/res14
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/jpnat09/res14
@@ -48,6 +49,15 @@ sources:
   captured_at: '2014-03-31 01:02:17+00'
   capture_id: 496844
   wayback_url: https://web.archive.org/web/20140331010217id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/jpnat09/res14
+- document_id: 1zqmp6fj
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-14-results-2009-07-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-14-results-2009-07-17
+  lang: sna
+  template: drupal
+  captured_at: '2017-10-30 05:00:29+00'
+  capture_id: 511542
+  wayback_url: https://web.archive.org/web/20171030050029id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-14-results-2009-07-17
+  sha256: 2fb96381fe9c71dc598f1a7ebd9e93ca8df294a442e4f7d332e6e27a9bd32a64
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4jjff62w

@@ -32,6 +32,16 @@ sources:
   captured_at: '2022-05-27 19:07:01+00'
   capture_id: 579100
   wayback_url: https://web.archive.org/web/20220527190701id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2015-10-24
+  sha256: f8383ec8bf7f48e3a50ab104aca502b1b35afbf64ef305b1dde7afcd788a4d83
+- document_id: setms12a
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2015-10-24
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2015-10-24
+  lang: dan
+  template: drupal
+  captured_at: '2016-05-06 00:24:46+00'
+  capture_id: 579096
+  wayback_url: https://web.archive.org/web/20160506002446id_/http://magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2015-10-24
+  sha256: 602aef8784111bb8e75a568b834189b4f05eb0ed7a7d80fbdc9edd74118dc98a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wsjsc989

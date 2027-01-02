@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-07-04 02:04:47+00'
   capture_id: 77005
   wayback_url: https://web.archive.org/web/20160704020447id_/http://magic.wizards.com/en/events/coverage/gpman16/deck-tech-sultai-control-lukas-blohon-2016-05-29
+  sha256: fb7e945412a8ce70708d1ebb64ca8f4b2975702300118d53cd75e0d3817f5f3d
+- document_id: 3qbvrjs5
+  url: https://magic.wizards.com/en/events/coverage/gpman16/deck-tech-sultai-control-lukas-blohon-2016-05-29
+  page_key: magic.wizards.com/en/events/coverage/gpman16/deck-tech-sultai-control-lukas-blohon-2016-05-29
+  lang: fr
+  template: drupal
+  captured_at: '2017-10-29 09:21:27+00'
+  capture_id: 77014
+  wayback_url: https://web.archive.org/web/20171029092127id_/https://magic.wizards.com/en/events/coverage/gpman16/deck-tech-sultai-control-lukas-blohon-2016-05-29
+  sha256: 5cda77ffe5766c88fc8d4f2eb39a4f6e96f2cd0569bf33f24cbc3476b215ba0a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m4fc9k8t

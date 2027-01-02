@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-09-28 12:33:31+00'
   capture_id: 1346687
   wayback_url: https://web.archive.org/web/20220928123331id_/https://magic.wizards.com/en/events/coverage/gppor14/r14results
+  sha256: 746c9939f3f622b33ac797b39bccd40c66b9071e99994772ea35d12ff57b20f5
+- document_id: cbgg7ff0
+  url: http://magic.wizards.com/en/events/coverage/gppor14/r14results
+  page_key: magic.wizards.com/en/events/coverage/gppor14/r14results
+  lang: swe
+  template: drupal
+  captured_at: '2014-12-05 05:58:55+00'
+  capture_id: 1346684
+  wayback_url: https://web.archive.org/web/20141205055855id_/http://magic.wizards.com/en/events/coverage/gppor14/r14results
+  sha256: 8c05864a829690261e5ce200edd810f6de2743fa23c22a897da66e6fbe92b1ed
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bfpm1a68

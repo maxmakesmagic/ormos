@@ -3,7 +3,7 @@ id: tex9v3zr
 kind: event
 lang: en
 title: ROUND 13 PAIRINGS
-published: '2015-11-09'
+published: '2015-11-08'
 column_slug: null
 column: null
 authors: []
@@ -19,10 +19,10 @@ metadata_evidence:
     rule: meta.og_title
   published:
     page_key: magic.wizards.com/en/events/coverage/gpsea15/round-13-pairings-2015-11-08
-    lang_detected: en
-    capture_id: 1377867
+    lang_detected: dan
+    capture_id: 1377866
     url: http://magic.wizards.com/en/events/coverage/gpsea15/round-13-pairings-2015-11-08
-    captured_at: '2016-06-14 12:59:43+00'
+    captured_at: '2016-05-07 10:10:31+00'
     rule: drupal.posted_in_date
   event_code:
     page_key: magic.wizards.com/en/events/coverage/gpsea15/round-13-pairings-2015-11-08
@@ -40,6 +40,25 @@ sources:
   captured_at: '2016-06-14 12:59:43+00'
   capture_id: 1377867
   wayback_url: https://web.archive.org/web/20160614125943id_/http://magic.wizards.com/en/events/coverage/gpsea15/round-13-pairings-2015-11-08
+  sha256: 6caacd329b0f56f9ff1ad18c56f5dc280b8ab4e869c2b34cf610dedab1206e38
+- document_id: ncna70wa
+  url: https://magic.wizards.com/en/events/coverage/gpsea15/round-13-pairings-2015-11-08
+  page_key: magic.wizards.com/en/events/coverage/gpsea15/round-13-pairings-2015-11-08
+  lang: nob
+  template: drupal
+  captured_at: '2022-05-23 21:16:07+00'
+  capture_id: 1377871
+  wayback_url: https://web.archive.org/web/20220523211607id_/https://magic.wizards.com/en/events/coverage/gpsea15/round-13-pairings-2015-11-08
+  sha256: 7768a840425c537edb6ba04a50fd46ab7bf7fb40c96eaecede683169b5ef7a21
+- document_id: gbvv0297
+  url: http://magic.wizards.com/en/events/coverage/gpsea15/round-13-pairings-2015-11-08
+  page_key: magic.wizards.com/en/events/coverage/gpsea15/round-13-pairings-2015-11-08
+  lang: dan
+  template: drupal
+  captured_at: '2016-05-07 10:10:31+00'
+  capture_id: 1377866
+  wayback_url: https://web.archive.org/web/20160507101031id_/http://magic.wizards.com/en/events/coverage/gpsea15/round-13-pairings-2015-11-08
+  sha256: b7883949d371ca045ce9ac31c2bce13319692b8dc1cff975cc65f7c72f91e681
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tex9v3zr

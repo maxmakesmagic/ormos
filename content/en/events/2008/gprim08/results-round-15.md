@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-07-07 06:27:36+00'
   capture_id: 461356
   wayback_url: https://web.archive.org/web/20130707062736id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gprim08/res15
+  sha256: 9bdc8048dff6060b1ef2575b4b50a1277db8251687c5a5fa406196ea14a61699
+- document_id: csbv2wbv
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/results-round-15-2008-09-13
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/results-round-15-2008-09-13
+  lang: it
+  template: drupal
+  captured_at: '2022-08-13 22:16:40+00'
+  capture_id: 476114
+  wayback_url: https://web.archive.org/web/20220813221640id_/https://magic.wizards.com/en/articles/archive/event-coverage/results-round-15-2008-09-13
+  sha256: 2a605c9042dc9943ca041db0edaa041317e5d2c5b0022d6ac9522bac09d27d4f
+- document_id: ygqy0pgy
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/results-round-15-2008-09-13
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/results-round-15-2008-09-13
+  lang: en
+  template: drupal
+  captured_at: '2016-08-04 01:54:54+00'
+  capture_id: 476113
+  wayback_url: https://web.archive.org/web/20160804015454id_/http://magic.wizards.com/en/articles/archive/event-coverage/results-round-15-2008-09-13
+  sha256: 686a3eaf1b13d00098efbad180a1b38383225be5b32213ed1527901cafd8038a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gbd5vwsa

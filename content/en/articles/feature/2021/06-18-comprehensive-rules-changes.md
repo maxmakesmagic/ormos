@@ -154,6 +154,6 @@ Learn entry updated to say that it is a keyword action.
 
 * * *
 
-[Introduction](/en/articles/feature/2021/06-18-modern-horizons-2-update-bulletin)  
+[Introduction](/en/articles/announcements/2021/06-18-modern-horizons-2-update-bulletin)\
  Comprehensive Rules Changes  
 [Oracle Changes](/en/articles/feature/2021/06-18-oracle-changes)

@@ -49,6 +49,7 @@ sources:
   captured_at: '2016-09-21 14:44:38+00'
   capture_id: 147804
   wayback_url: https://web.archive.org/web/20160921144438id_/http://magic.wizards.com/en/articles/archive/arcana/all-expeditions-2015-09-17
+  sha256: 3176db5aeb2ebbcc9643b682a151e0e11e7f76b2b960e4b965daae927b9eb957
 - document_id: jtc46yay
   url: http://magic.wizards.com/en/node/689971
   page_key: magic.wizards.com/en/node/689971
@@ -57,6 +58,15 @@ sources:
   captured_at: '2016-06-22 15:41:53+00'
   capture_id: 2525839
   wayback_url: https://web.archive.org/web/20160622154153id_/http://magic.wizards.com/en/node/689971
+- document_id: 13ec550r
+  url: https://magic.wizards.com/en/news/feature/all-expeditions-2015-09-17
+  page_key: magic.wizards.com/en/news/feature/all-expeditions-2015-09-17
+  lang: en
+  template: contentful
+  captured_at: '2024-06-24 11:47:53+00'
+  capture_id: 164486
+  wayback_url: https://web.archive.org/web/20240624114753id_/https://magic.wizards.com/en/news/feature/all-expeditions-2015-09-17
+  sha256: 8aa616d110e76d30f45b65e7264429d28aa0b23feded6140e2954765e0b071ee
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jtc46yay

@@ -40,6 +40,7 @@ sources:
   captured_at: '2016-08-09 15:17:55+00'
   capture_id: 432190
   wayback_url: https://web.archive.org/web/20160809151755id_/http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sydney-round-7-pairings-2013-01-19
+  sha256: 8e89ffc6792586b8c882e702c91dafb1386869bf9c7ebc2879ef36654b0871fc
 - document_id: vqmw9v8g
   url: https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsyd13/pair7
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsyd13/pair7
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-06 09:25:12+00'
   capture_id: 481779
   wayback_url: https://web.archive.org/web/20130706092512id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsyd13/pair7
+- document_id: xhybc1m2
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sydney-round-7-pairings-2013-01-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sydney-round-7-pairings-2013-01-19
+  lang: nob
+  template: drupal
+  captured_at: '2022-07-06 21:00:41+00'
+  capture_id: 432191
+  wayback_url: https://web.archive.org/web/20220706210041id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sydney-round-7-pairings-2013-01-19
+  sha256: c362d3a106f2b7a4ce13f606699afb8063a20ed52134199a7c51539bb09aba3f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vqmw9v8g

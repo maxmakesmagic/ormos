@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-01-25 02:09:11+00'
   capture_id: 1453428
   wayback_url: https://web.archive.org/web/20220125020911id_/https://magic.wizards.com/en/events/coverage/ptdom/top-standings-by-format
+  sha256: 935fc1630b4200b1931af3ccf72b4c411b44532e8f44f60b93aecb21fa4ea304
+- document_id: 3hzhnjfm
+  url: https://magic.wizards.com/en/events/coverage/ptdom/top-standings-by-format
+  page_key: magic.wizards.com/en/events/coverage/ptdom/top-standings-by-format
+  lang: it
+  template: drupal
+  captured_at: '2018-11-11 03:01:43+00'
+  capture_id: 1453421
+  wayback_url: https://web.archive.org/web/20181111030143id_/https://magic.wizards.com/en/events/coverage/ptdom/top-standings-by-format
+  sha256: 803acf7c8ac68da6f2babbe7b65f53ec58c60caae37ce1454d6cddff711d13fb
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yqj34wpe

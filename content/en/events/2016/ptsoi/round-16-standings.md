@@ -40,6 +40,34 @@ sources:
   captured_at: '2022-10-05 08:41:53+00'
   capture_id: 1494488
   wayback_url: https://web.archive.org/web/20221005084153id_/https://magic.wizards.com/en/events/coverage/ptsoi/round-16-standings-2016-04-23
+  sha256: 907475ecf1fb6f7ba0b14e99d66e1d308a655d4b28b9eda819a773a5a1c29d9a
+- document_id: mtsw1rzj
+  url: http://magic.wizards.com/en/events/coverage/ptsoi/current-standings
+  page_key: magic.wizards.com/en/events/coverage/ptsoi/current-standings
+  lang: swe
+  template: drupal
+  captured_at: '2016-08-16 16:25:44+00'
+  capture_id: 1493885
+  wayback_url: https://web.archive.org/web/20160816162544id_/http://magic.wizards.com/en/events/coverage/ptsoi/current-standings
+  sha256: f4c25ae2061fe00932db21fab310e74e37cced15bca1517c517e075e7325038e
+- document_id: 9nvswr3d
+  url: https://magic.wizards.com/en/events/coverage/ptsoi/current-standings
+  page_key: magic.wizards.com/en/events/coverage/ptsoi/current-standings
+  lang: de
+  template: drupal
+  captured_at: '2022-09-28 05:57:46+00'
+  capture_id: 1493754
+  wayback_url: https://web.archive.org/web/20220928055746id_/https://magic.wizards.com/en/events/coverage/ptsoi/current-standings
+  sha256: f7437bbf8fb43bc81a2821e66d9035f355c646b14ca73a6b429a309b985a2ea7
+- document_id: v4ypjyt9
+  url: http://magic.wizards.com/en/events/coverage/ptsoi/current-standings
+  page_key: magic.wizards.com/en/events/coverage/ptsoi/current-standings
+  lang: en
+  template: drupal
+  captured_at: '2016-09-16 23:12:18+00'
+  capture_id: 1493886
+  wayback_url: https://web.archive.org/web/20160916231218id_/http://magic.wizards.com/en/events/coverage/ptsoi/current-standings
+  sha256: ded313b5eaca72f2c2d85a30169fbea1743d7de18d95f154058a8231484b2053
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xpmxeymy

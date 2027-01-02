@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-29 12:15:33+00'
   capture_id: 403684
   wayback_url: https://web.archive.org/web/20171029121533id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kansas-city-round-9-results-2013-07-06
+  sha256: 57a2b73576cb8986a1e63c53757f46c2bd39e9497d620e9dfaac3ea05978da8e
 - document_id: j337d99j
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpkc13/res9
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpkc13/res9
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-11 05:57:49+00'
   capture_id: 431083
   wayback_url: https://web.archive.org/web/20130711055749id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpkc13/res9
+- document_id: tabmmg67
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kansas-city-round-9-results-2013-07-06
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kansas-city-round-9-results-2013-07-06
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 15:16:50+00'
+  capture_id: 403685
+  wayback_url: https://web.archive.org/web/20220815151650id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kansas-city-round-9-results-2013-07-06
+  sha256: d83697ab19c74bef68003363049f5ebb94aead7f04b0978353dcf67fdbb8fb6a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: j337d99j

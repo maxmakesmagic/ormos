@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-04-15 00:58:31+00'
   capture_id: 50177
   wayback_url: https://web.archive.org/web/20170415005831id_/http://magic.wizards.com/en/events/coverage/gpgua16/round-5-pairings-2016-08-26
+  sha256: df506aecde134f05fe5eadaeed1842cefabc9b4596ca9b856d39434d75e21d15
+- document_id: 9xq51hz2
+  url: https://magic.wizards.com/en/events/coverage/gpgua16/round-5-pairings-2016-08-26
+  page_key: magic.wizards.com/en/events/coverage/gpgua16/round-5-pairings-2016-08-26
+  lang: tgl
+  template: drupal
+  captured_at: '2021-12-05 08:43:34+00'
+  capture_id: 50182
+  wayback_url: https://web.archive.org/web/20211205084334id_/https://magic.wizards.com/en/events/coverage/gpgua16/round-5-pairings-2016-08-26
+  sha256: 1e55b4d15f9f56bba19f0b25c945001de1c2db35b215ef6753ad6fec7f0951a2
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6r0nxdew

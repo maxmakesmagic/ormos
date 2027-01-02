@@ -40,6 +40,7 @@ sources:
   captured_at: '2022-01-23 18:26:07+00'
   capture_id: 429855
   wayback_url: https://web.archive.org/web/20220123182607id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shanghai-2011-round-2-results-2011-08-20
+  sha256: c16caf220e32bc35ddcf4a4aa29b727595a8576a1527bfb69aadd6c393dd9626
 - document_id: gs9d4h6j
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpsha11/res2
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsha11/res2
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-01 16:30:00+00'
   capture_id: 475121
   wayback_url: https://web.archive.org/web/20130701163000id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpsha11/res2
+- document_id: asjrd5ft
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shanghai-2011-round-2-results-2011-08-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shanghai-2011-round-2-results-2011-08-20
+  lang: sna
+  template: drupal
+  captured_at: '2016-08-04 05:50:00+00'
+  capture_id: 429854
+  wayback_url: https://web.archive.org/web/20160804055000id_/http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shanghai-2011-round-2-results-2011-08-20
+  sha256: a93c69006270817f49baddc32b755761ec78e9631588286240aa03d667a7954e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gs9d4h6j

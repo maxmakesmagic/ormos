@@ -40,6 +40,33 @@ sources:
   captured_at: '2013-06-30 08:51:55+00'
   capture_id: 437849
   wayback_url: https://web.archive.org/web/20130630085155id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gplon11/pairgreen6
+  sha256: 95722d01dd66a187b39c20e782a2e22cef6ac907eac42d5b2a9a508fdf3a3351
+- document_id: 80mabast
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-london-round-6-green-pairings-2011-04-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-london-round-6-green-pairings-2011-04-29
+  lang: nl
+  template: drupal
+  captured_at: '2022-08-19 07:38:48+00'
+  capture_id: 409176
+  wayback_url: https://web.archive.org/web/20220819073848id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-london-round-6-green-pairings-2011-04-29
+  sha256: b363e44ca137f0f6bd06acd6a0697861939c78420820595609796a1e0800d3e0
+- document_id: 80mabast
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-london-round-6-green-pairings-2011-04-29-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-london-round-6-green-pairings-2011-04-29-0
+  lang: nl
+  template: drupal
+  captured_at: '2022-08-16 05:03:44+00'
+  capture_id: 409177
+  wayback_url: https://web.archive.org/web/20220816050344id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-london-round-6-green-pairings-2011-04-29-0
+- document_id: vfqkq1ee
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-london-round-6-green-pairings-2011-04-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-london-round-6-green-pairings-2011-04-29
+  lang: en
+  template: drupal
+  captured_at: '2016-09-12 23:17:36+00'
+  capture_id: 409172
+  wayback_url: https://web.archive.org/web/20160912231736id_/http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-london-round-6-green-pairings-2011-04-29
+  sha256: 6d3dd5824c068da2db64981bc8937e15c48d29f6964c6953fd206c55ed090e08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5nptz1pa

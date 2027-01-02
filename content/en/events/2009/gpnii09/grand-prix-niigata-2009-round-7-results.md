@@ -3,7 +3,7 @@ id: fdtk4e6h
 kind: event
 lang: en
 title: 'Grand Prix Niigata 2009: Round 7 Results'
-published: null
+published: '2009-08-29'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpnii09/res7
     captured_at: '2013-07-02 12:14:41+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-niigata-2009-round-7-results-2009-08-29
+    lang_detected: tgl
+    capture_id: 417327
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-niigata-2009-round-7-results-2009-08-29
+    captured_at: '2021-10-26 11:07:59+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: fdtk4e6h
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpnii09/res7
@@ -33,6 +40,25 @@ sources:
   captured_at: '2013-07-02 12:14:41+00'
   capture_id: 451998
   wayback_url: https://web.archive.org/web/20130702121441id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpnii09/res7
+  sha256: 8ab0d72c036890b8990a7023d43de6f500bc7bf9669e1546754f3c8fee1d584e
+- document_id: fvbwn970
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-niigata-2009-round-7-results-2009-08-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-niigata-2009-round-7-results-2009-08-29
+  lang: tgl
+  template: drupal
+  captured_at: '2021-10-26 11:07:59+00'
+  capture_id: 417327
+  wayback_url: https://web.archive.org/web/20211026110759id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-niigata-2009-round-7-results-2009-08-29
+  sha256: d843c1beedf6145c96c6e90d11c2bf09b7caca8091227842d8cb6a782d67dcbf
+- document_id: 72swncfk
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-niigata-2009-round-7-results-2009-08-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-niigata-2009-round-7-results-2009-08-29
+  lang: sna
+  template: drupal
+  captured_at: '2017-10-29 16:43:03+00'
+  capture_id: 417326
+  wayback_url: https://web.archive.org/web/20171029164303id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-niigata-2009-round-7-results-2009-08-29
+  sha256: eb5a9d00613867e97f881b26c351a5ee2110e7074024f3a3b2875f25b88ab559
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fdtk4e6h

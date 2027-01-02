@@ -40,6 +40,16 @@ sources:
   captured_at: '2021-10-17 03:50:17+00'
   capture_id: 1447660
   wayback_url: https://web.archive.org/web/20211017035017id_/https://magic.wizards.com/en/events/coverage/ptakh/round-14-results-2017-05-13
+  sha256: d018d3c51cde3f2ad71885a7a386aea6b09e5f6c828525189d73288015191fc5
+- document_id: rzvrgngr
+  url: https://magic.wizards.com/en/events/coverage/ptakh/round-14-results-2017-05-13
+  page_key: magic.wizards.com/en/events/coverage/ptakh/round-14-results-2017-05-13
+  lang: de
+  template: drupal
+  captured_at: '2017-10-30 12:41:18+00'
+  capture_id: 1447652
+  wayback_url: https://web.archive.org/web/20171030124118id_/https://magic.wizards.com/en/events/coverage/ptakh/round-14-results-2017-05-13
+  sha256: e581c855fa02f1bf36dc3673bace1910c53fbae3d55baf8da6a55bb10dc535e5
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tznydvab

@@ -40,6 +40,7 @@ sources:
   captured_at: '2016-08-04 01:07:39+00'
   capture_id: 430597
   wayback_url: https://web.archive.org/web/20160804010739id_/http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-singapore-round-2-pairings-2013-01-12
+  sha256: 5bd0087526f350a1630a22f1aba8b471ca1304e344e769ceb0f3b4c240f243e7
 - document_id: mxwmxcvk
   url: https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsin13/pair2
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsin13/pair2
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-02 07:16:47+00'
   capture_id: 478152
   wayback_url: https://web.archive.org/web/20130702071647id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsin13/pair2
+- document_id: vbh1793n
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-singapore-round-2-pairings-2013-01-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-singapore-round-2-pairings-2013-01-12
+  lang: jav
+  template: drupal
+  captured_at: '2022-06-25 22:36:56+00'
+  capture_id: 430598
+  wayback_url: https://web.archive.org/web/20220625223656id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-singapore-round-2-pairings-2013-01-12
+  sha256: 71a8005e60ac64379a3d13aec30117125a281b0613f5d78e3e1965e4cc45d790
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mxwmxcvk

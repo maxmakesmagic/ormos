@@ -40,6 +40,7 @@ sources:
   captured_at: '2021-10-25 07:29:04+00'
   capture_id: 426626
   wayback_url: https://web.archive.org/web/20211025072904id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-san-diego-round-10-standings-2013-03-17
+  sha256: 490f99705dcdcbd400447fd0c1f168e9f9268426c092759a80b7f7f3a107a0f0
 - document_id: y4p2z0qs
   url: https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsd13/stand10
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsd13/stand10
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-01 23:46:36+00'
   capture_id: 464596
   wayback_url: https://web.archive.org/web/20130701234636id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsd13/stand10
+- document_id: 32es0krc
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-san-diego-round-10-standings-2013-03-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-san-diego-round-10-standings-2013-03-17
+  lang: en
+  template: drupal
+  captured_at: '2017-10-30 10:20:05+00'
+  capture_id: 426620
+  wayback_url: https://web.archive.org/web/20171030102005id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-san-diego-round-10-standings-2013-03-17
+  sha256: 5b1aace1f239e2926278a2d0b3348f8da7b2cb392ab7d7cf6f5e7fb9b03cfb57
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: y4p2z0qs

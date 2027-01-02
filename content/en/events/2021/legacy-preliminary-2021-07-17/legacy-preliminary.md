@@ -40,6 +40,16 @@ sources:
   captured_at: '2021-07-18 10:46:22+00'
   capture_id: 1000155
   wayback_url: https://web.archive.org/web/20210718104622id_/https://magic.wizards.com/en/articles/archive/mtgo-standings/legacy-preliminary-2021-07-17?cachebuster804e5833
+  sha256: 8e286cce88b6fde9ba24059474f2453e05508fbca4dbbf64d89d1463c96c9092
+- document_id: drrp5nbk
+  url: https://magic.wizards.com/en/articles/archive/mtgo-standings/legacy-preliminary-2021-07-17
+  page_key: magic.wizards.com/en/articles/archive/mtgo-standings/legacy-preliminary-2021-07-17
+  lang: en
+  template: drupal
+  captured_at: '2022-07-07 13:48:09+00'
+  capture_id: 1000154
+  wayback_url: https://web.archive.org/web/20220707134809id_/https://magic.wizards.com/en/articles/archive/mtgo-standings/legacy-preliminary-2021-07-17
+  sha256: fa9649f8df8b2f49d4f3592c51061a44c99d0bf292086d4bf7bec76a7e53f4d4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7c8q0kr3

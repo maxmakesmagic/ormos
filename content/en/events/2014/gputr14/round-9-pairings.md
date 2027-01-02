@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-08-13 04:17:35+00'
   capture_id: 1416870
   wayback_url: https://web.archive.org/web/20140813041735id_/http://magic.wizards.com/en/events/coverage/gputr14/round-9-pairings-2014-08-09
+  sha256: 7faa3d31ef8768e25f141872e4e761ce20785cf9763b0e8b5ea76ff92f132420
+- document_id: k421hjk2
+  url: http://magic.wizards.com/en/events/coverage/gputr14/round-9-pairings-2014-08-09
+  page_key: magic.wizards.com/en/events/coverage/gputr14/round-9-pairings-2014-08-09
+  lang: nl
+  template: drupal
+  captured_at: '2016-04-11 23:44:17+00'
+  capture_id: 1416872
+  wayback_url: https://web.archive.org/web/20160411234417id_/http://magic.wizards.com/en/events/coverage/gputr14/round-9-pairings-2014-08-09
+  sha256: c89a68b7049ed7c44e07b3bcb6bebee5ecd1255cc41240e091b480dc2e72ccc4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ak54fxps

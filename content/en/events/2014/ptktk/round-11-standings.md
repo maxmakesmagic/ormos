@@ -40,6 +40,16 @@ sources:
   captured_at: '2021-05-02 09:27:10+00'
   capture_id: 1480425
   wayback_url: https://web.archive.org/web/20210502092710id_/https://magic.wizards.com/en/events/coverage/ptktk/round-11-standings-2014-10-11
+  sha256: 7915f5603beb6c24fcb04da5e44e615f9a4f28f8776a6ceadabd6962f154ccf4
+- document_id: sha6qkpn
+  url: http://magic.wizards.com/en/events/coverage/ptktk/round-11-standings-2014-10-11
+  page_key: magic.wizards.com/en/events/coverage/ptktk/round-11-standings-2014-10-11
+  lang: it
+  template: drupal
+  captured_at: '2014-11-13 15:45:15+00'
+  capture_id: 1480418
+  wayback_url: https://web.archive.org/web/20141113154515id_/http://magic.wizards.com/en/events/coverage/ptktk/round-11-standings-2014-10-11
+  sha256: 2bede7c365b947b599b14e9cb6cafb8675e3278d854446af444e8de002032e10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 22v0832s

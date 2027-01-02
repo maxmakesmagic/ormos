@@ -40,6 +40,7 @@ sources:
   captured_at: '2016-10-03 07:26:41+00'
   capture_id: 330576
   wayback_url: https://web.archive.org/web/20161003072641id_/http://magic.wizards.com/en/articles/archive/event-coverage/2011-us-national-championship-round-7-pairings-2011-08-05
+  sha256: 3425ad00d1bdac887aab9144004f8219098b4031eacb54a2ee01149e6090565a
 - document_id: grjdk3em
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/pair7
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/usnat11/pair7
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-07 01:56:22+00'
   capture_id: 554963
   wayback_url: https://web.archive.org/web/20130707015622id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/pair7
+- document_id: ymhkm59v
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/2011-us-national-championship-round-7-pairings-2011-08-05
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2011-us-national-championship-round-7-pairings-2011-08-05
+  lang: en
+  template: drupal
+  captured_at: '2022-05-27 13:56:33+00'
+  capture_id: 330579
+  wayback_url: https://web.archive.org/web/20220527135633id_/https://magic.wizards.com/en/articles/archive/event-coverage/2011-us-national-championship-round-7-pairings-2011-08-05
+  sha256: 3a0f22af69510440d07c17cdcb5cd86937aaf6ec416783ade64265e2d8ec57f3
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: grjdk3em

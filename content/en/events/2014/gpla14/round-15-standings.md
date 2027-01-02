@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-11-22 10:30:49+00'
   capture_id: 61526
   wayback_url: https://web.archive.org/web/20141122103049id_/http://magic.wizards.com/en/events/coverage/gpla14/r15standings
+  sha256: d56ce2442f8f0a24dbc81654075071d954e5e542d1266f8c2518144023c9f2aa
+- document_id: qf23aqws
+  url: https://magic.wizards.com/en/events/coverage/gpla14/r15standings
+  page_key: magic.wizards.com/en/events/coverage/gpla14/r15standings
+  lang: nl
+  template: drupal
+  captured_at: '2022-08-14 12:00:41+00'
+  capture_id: 61530
+  wayback_url: https://web.archive.org/web/20220814120041id_/https://magic.wizards.com/en/events/coverage/gpla14/r15standings
+  sha256: 6a8482c1d7ca830c69a26d998ce8a194db43062c911921acee17500d2eb702ea
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tvkfyv7r

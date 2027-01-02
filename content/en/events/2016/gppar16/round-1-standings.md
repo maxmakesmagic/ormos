@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-06-14 07:29:32+00'
   capture_id: 98493
   wayback_url: https://web.archive.org/web/20160614072932id_/http://magic.wizards.com/en/events/coverage/gppar16/round-1-standings-2016-03-19
+  sha256: 24cfb977b13d04d4f8b06b9d9877fb330e27907768ddee1b6311d308adc68001
+- document_id: tgvrgj76
+  url: https://magic.wizards.com/en/events/coverage/gppar16/round-1-standings-2016-03-19
+  page_key: magic.wizards.com/en/events/coverage/gppar16/round-1-standings-2016-03-19
+  lang: it
+  template: drupal
+  captured_at: '2022-06-26 05:46:41+00'
+  capture_id: 98498
+  wayback_url: https://web.archive.org/web/20220626054641id_/https://magic.wizards.com/en/events/coverage/gppar16/round-1-standings-2016-03-19
+  sha256: bcdf45035611fc68baeaea65daed6ec614b4ba4748102cd45328578a0285816a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: p7h47h50

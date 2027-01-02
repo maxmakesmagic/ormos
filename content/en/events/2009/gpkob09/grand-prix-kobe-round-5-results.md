@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-30 21:24:03+00'
   capture_id: 405249
   wayback_url: https://web.archive.org/web/20171030212403id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-5-results-2008-10-18
+  sha256: 2625df6dbb68699c8f5b6fbc2553278a1d1bfb70ebc4deeffa74649a473502f2
 - document_id: q766eabe
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpkob09/res5
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpkob09/res5
@@ -56,6 +57,15 @@ sources:
   captured_at: '2009-06-04 15:21:06+00'
   capture_id: 724669
   wayback_url: https://web.archive.org/web/20090604152106id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg_daily_eventcoverage_gpkob09_res5
+- document_id: vgpwrqp0
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-5-results-2008-10-18
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-5-results-2008-10-18
+  lang: sna
+  template: drupal
+  captured_at: '2022-09-27 16:55:45+00'
+  capture_id: 405251
+  wayback_url: https://web.archive.org/web/20220927165545id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-5-results-2008-10-18
+  sha256: 42ef5c57b364912e93c7c3e00cdad41829f1d55cec09372f8fbc134047fe5f4e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: q766eabe

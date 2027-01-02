@@ -32,6 +32,16 @@ sources:
   captured_at: '2017-10-31 04:32:06+00'
   capture_id: 430105
   wayback_url: https://web.archive.org/web/20171031043206id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shizuoka-2013-blue-round-8-results-2013-12-21
+  sha256: 8c4d87132c4b6deff1143978966d96e29b249b994781e98d6643c203e543c0f8
+- document_id: fpqjmae0
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shizuoka-2013-blue-round-8-results-2013-12-21
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shizuoka-2013-blue-round-8-results-2013-12-21
+  lang: sna
+  template: drupal
+  captured_at: '2021-10-16 05:12:39+00'
+  capture_id: 430106
+  wayback_url: https://web.archive.org/web/20211016051239id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shizuoka-2013-blue-round-8-results-2013-12-21
+  sha256: 7a62e02a5972819b3143a246fa02d9f3be5a19b02332d855345c06608b6d47e3
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4ksw9se6

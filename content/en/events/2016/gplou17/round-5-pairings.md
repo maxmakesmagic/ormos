@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-10-30 03:09:36+00'
   capture_id: 68715
   wayback_url: https://web.archive.org/web/20171030030936id_/https://magic.wizards.com/en/events/coverage/gplou17/round-5-pairings-2017-01-07
+  sha256: 697898ea96536a7415dd9004bd1840223e309f5898113be1423e8028c3a02021
+- document_id: 3g271jsw
+  url: https://magic.wizards.com/en/events/coverage/gplou17/round-5-pairings-2017-01-07
+  page_key: magic.wizards.com/en/events/coverage/gplou17/round-5-pairings-2017-01-07
+  lang: de
+  template: drupal
+  captured_at: '2022-05-18 10:32:10+00'
+  capture_id: 68718
+  wayback_url: https://web.archive.org/web/20220518103210id_/https://magic.wizards.com/en/events/coverage/gplou17/round-5-pairings-2017-01-07
+  sha256: d0893296e927115c25e83ff934352ffb1b6c716f431a85fba567001280a5cb3c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: g83qd09m

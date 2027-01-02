@@ -40,6 +40,25 @@ sources:
   captured_at: '2014-03-07 21:51:48+00'
   capture_id: 550169
   wayback_url: https://web.archive.org/web/20140307215148id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/day1chat
+  sha256: 815a8682ae269d336f062db7fb5ed53e473c61daee9464c0ca27e55b3efb70af
+- document_id: 9ymb779w
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/day-one-chat-archive-2012-08-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/day-one-chat-archive-2012-08-29
+  lang: en
+  template: drupal
+  captured_at: '2022-08-19 15:31:31+00'
+  capture_id: 341043
+  wayback_url: https://web.archive.org/web/20220819153131id_/https://magic.wizards.com/en/articles/archive/event-coverage/day-one-chat-archive-2012-08-29
+  sha256: ae4510096e222dcd424db982e60ba04253130cd0ee0499f88f1763e7d69c7136
+- document_id: p8fct1bb
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/day-one-chat-archive-2012-08-29-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/day-one-chat-archive-2012-08-29-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 21:15:36+00'
+  capture_id: 341044
+  wayback_url: https://web.archive.org/web/20220520211536id_/https://magic.wizards.com/en/articles/archive/event-coverage/day-one-chat-archive-2012-08-29-0
+  sha256: 861d27412cb1e4167456050d00f33bce59143236fdc8f1126ffc0cbff48dd6ce
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: w8a6t2pc

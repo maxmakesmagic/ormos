@@ -40,6 +40,7 @@ sources:
   captured_at: '2016-09-09 09:36:49+00'
   capture_id: 577974
   wayback_url: https://web.archive.org/web/20160909093649id_/http://magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2010-07-23-0
+  sha256: 1f1356b7b3c3aa92d0dfb57d55c88d37c55bbd58324ed76db8869ce29c359ba6
 - document_id: xcvdr677
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/frnat10/res9
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/frnat10/res9
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-06 04:17:46+00'
   capture_id: 396545
   wayback_url: https://web.archive.org/web/20130706041746id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/frnat10/res9
+- document_id: sxmqfv3v
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2010-07-23-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2010-07-23-0
+  lang: nl
+  template: drupal
+  captured_at: '2022-01-20 09:16:31+00'
+  capture_id: 579038
+  wayback_url: https://web.archive.org/web/20220120091631id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2010-07-23-0
+  sha256: 34ab467479eb5a1dd48d0df65f1e74f9e921ca73ad06038d2b0cfefcc3de9508
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xcvdr677

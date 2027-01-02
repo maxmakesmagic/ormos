@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-05-24 09:39:05+00'
   capture_id: 1376136
   wayback_url: https://web.archive.org/web/20220524093905id_/https://magic.wizards.com/en/events/coverage/gpsd15/round-15-standings-2015-08-09
+  sha256: cd23f64df5e9965296aae270ee2dcd86314b0a0e4644ee36616c129967c96cf3
+- document_id: 93bgk08h
+  url: http://magic.wizards.com/en/events/coverage/gpsd15/round-15-standings-2015-08-09
+  page_key: magic.wizards.com/en/events/coverage/gpsd15/round-15-standings-2015-08-09
+  lang: de
+  template: drupal
+  captured_at: '2016-05-02 23:00:51+00'
+  capture_id: 1376133
+  wayback_url: https://web.archive.org/web/20160502230051id_/http://magic.wizards.com/en/events/coverage/gpsd15/round-15-standings-2015-08-09
+  sha256: 94304305eaa54b30c3f2c221be501b42f49fb5736469fac538c3df62e5c31954
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xg48ew8j

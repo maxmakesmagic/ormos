@@ -32,6 +32,16 @@ sources:
   captured_at: '2017-10-29 02:17:14+00'
   capture_id: 553269
   wayback_url: https://web.archive.org/web/20171029021714id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-pairings-2002-05-31-1
+  sha256: 38414e7232998a5820e599da25f283008adc9143d6f4cbcc11ebe84cca732ec4
+- document_id: d1470xpd
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-pairings-2002-05-31-1
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-6-pairings-2002-05-31-1
+  lang: dan
+  template: drupal
+  captured_at: '2022-10-01 10:43:53+00'
+  capture_id: 553270
+  wayback_url: https://web.archive.org/web/20221001104353id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-pairings-2002-05-31-1
+  sha256: ceab6985470ae1a7fcbf8ebfa68b640e720c75e94b98a064724554494e013342
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 04t6mn54

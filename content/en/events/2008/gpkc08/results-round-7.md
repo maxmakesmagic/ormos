@@ -40,6 +40,7 @@ sources:
   captured_at: '2016-10-08 06:59:31+00'
   capture_id: 476316
   wayback_url: https://web.archive.org/web/20161008065931id_/http://magic.wizards.com/en/articles/archive/event-coverage/results-round-7-2008-10-18-0
+  sha256: 4e817021b803fd39f7e5e4421a690267a21f0e04530997b97473d8fffdaa74f1
 - document_id: ed4wsm9v
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpkc08/res7
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpkc08/res7
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-02 17:10:38+00'
   capture_id: 430882
   wayback_url: https://web.archive.org/web/20130702171038id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpkc08/res7
+- document_id: 4qqw0vqe
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/results-round-7-2008-10-18-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/results-round-7-2008-10-18-0
+  lang: en
+  template: drupal
+  captured_at: '2022-08-07 16:06:53+00'
+  capture_id: 476318
+  wayback_url: https://web.archive.org/web/20220807160653id_/https://magic.wizards.com/en/articles/archive/event-coverage/results-round-7-2008-10-18-0
+  sha256: ed6fd31e97afcc7bbb82682d8bca1c453a10175254c8f4f41aa6cc73bd28ea71
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ed4wsm9v

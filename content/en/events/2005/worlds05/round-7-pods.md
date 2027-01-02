@@ -3,7 +3,7 @@ id: y8pr3ksv
 kind: event
 lang: en
 title: Round 7 Pods
-published: null
+published: '2005-11-30'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=mtgevent/worlds05/pod7,0
     captured_at: '2006-06-27 00:21:40+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-7-pods-2005-11-30
+    lang_detected: es
+    capture_id: 561157
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pods-2005-11-30
+    captured_at: '2017-10-29 17:30:02+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: y8pr3ksv
   url: http://www.wizards.com/default.asp?x=mtgevent/worlds05/pod7,0
@@ -33,6 +40,42 @@ sources:
   captured_at: '2006-06-27 00:21:40+00'
   capture_id: 2123739
   wayback_url: https://web.archive.org/web/20060627002140id_/http://www.wizards.com/default.asp?x=mtgevent/worlds05/pod7,0
+  sha256: 2808d0c25c4e605378df337c2bd32d82f7e3c813282a0cbbee04ec2068161791
+- document_id: sykszfx6
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pods-2005-11-30
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-7-pods-2005-11-30
+  lang: es
+  template: drupal
+  captured_at: '2017-10-29 17:30:02+00'
+  capture_id: 561157
+  wayback_url: https://web.archive.org/web/20171029173002id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pods-2005-11-30
+  sha256: 77bfe2fb9d74833582eeb9985d68708ab5c3243283656abb409776f595418038
+- document_id: rkxb3nrq
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pods-2005-11-30
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-7-pods-2005-11-30
+  lang: it
+  template: drupal
+  captured_at: '2021-12-08 00:11:45+00'
+  capture_id: 561160
+  wayback_url: https://web.archive.org/web/20211208001145id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pods-2005-11-30
+  sha256: e594100cbf0154ae33233ea3411f40b7c269704f86ef5310203973a2992ccace
+- document_id: tjsm9ee4
+  url: https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds05/pod7
+  page_key: wizards.com/magic/magazine/events.aspx?x=mtgevent/worlds05/pod7
+  lang: es
+  template: aspx
+  captured_at: '2013-07-01 02:49:09+00'
+  capture_id: 1141986
+  wayback_url: https://web.archive.org/web/20130701024909id_/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds05/pod7
+  sha256: 6b586c47a98691dcafe125a472ce5de67616bdc8397dc3495a8b7f8e7a95075c
+- document_id: tjsm9ee4
+  url: http://www.wizards.com/default.asp?x=mtgevent/worlds05/pod7
+  page_key: wizards.com/default.asp?x=mtgevent/worlds05/pod7
+  lang: es
+  template: classic_asp
+  captured_at: '2007-12-08 14:36:59+00'
+  capture_id: 2123738
+  wayback_url: https://web.archive.org/web/20071208143659id_/http://www.wizards.com/default.asp?x=mtgevent/worlds05/pod7
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: y8pr3ksv

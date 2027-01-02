@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-30 08:59:07+00'
   capture_id: 413778
   wayback_url: https://web.archive.org/web/20171030085907id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-minneapolis-round-9-pairings-2012-05-19
+  sha256: 9dae19ca3764bb055a7cf72218f1799de360d5b848445b64dccd221048589181
 - document_id: 1wezvw8w
   url: https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpmin12/pair9
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpmin12/pair9
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-02 09:46:19+00'
   capture_id: 446700
   wayback_url: https://web.archive.org/web/20130702094619id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpmin12/pair9
+- document_id: vxtytfh4
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-minneapolis-round-9-pairings-2012-05-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-minneapolis-round-9-pairings-2012-05-19
+  lang: nl
+  template: drupal
+  captured_at: '2022-08-08 14:41:26+00'
+  capture_id: 413782
+  wayback_url: https://web.archive.org/web/20220808144126id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-minneapolis-round-9-pairings-2012-05-19
+  sha256: f6af78db47142b1cfc60cf0845083c15fb4ed2c5c948051565890f76b6bfcccc
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1wezvw8w

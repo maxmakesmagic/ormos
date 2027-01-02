@@ -40,6 +40,25 @@ sources:
   captured_at: '2014-03-31 01:02:45+00'
   capture_id: 493725
   wayback_url: https://web.archive.org/web/20140331010245id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/jpnat09/pair13
+  sha256: 48eab203a1e3f7d4915c08a8c6912088afa1d9c3ce697b2e3671be344e0677fe
+- document_id: d4q2jva1
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-13-pairings-2009-07-18
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-13-pairings-2009-07-18
+  lang: sna
+  template: drupal
+  captured_at: '2017-10-30 03:08:18+00'
+  capture_id: 504150
+  wayback_url: https://web.archive.org/web/20171030030818id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-pairings-2009-07-18
+  sha256: be863889177de070f4826bd4f74a54c6b94d7701a79e18edea49e0c29170716f
+- document_id: 5trpdn09
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-13-pairings-2009-07-18
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-13-pairings-2009-07-18
+  lang: tgl
+  template: drupal
+  captured_at: '2021-11-27 02:24:15+00'
+  capture_id: 504151
+  wayback_url: https://web.archive.org/web/20211127022415id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-pairings-2009-07-18
+  sha256: e3283d29d541ed345ae1f7aabf2232b1202072efe9054e3f9e1e80764efe8c54
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 43qf30s8

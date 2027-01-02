@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-04-15 13:13:35+00'
   capture_id: 62192
   wayback_url: https://web.archive.org/web/20170415131335id_/http://magic.wizards.com/en/events/coverage/gpla16/round-13-pairings-2016-05-22
+  sha256: d724d6384aa4b989e0e4c1e19070138bac15b8782ca7b00c001168b08d6f543c
+- document_id: a1jy4ff3
+  url: https://magic.wizards.com/en/events/coverage/gpla16/round-13-pairings-2016-05-22
+  page_key: magic.wizards.com/en/events/coverage/gpla16/round-13-pairings-2016-05-22
+  lang: it
+  template: drupal
+  captured_at: '2022-09-29 09:24:52+00'
+  capture_id: 62196
+  wayback_url: https://web.archive.org/web/20220929092452id_/https://magic.wizards.com/en/events/coverage/gpla16/round-13-pairings-2016-05-22
+  sha256: 9f09d5c0de89c59837775c715ba6102a89c7e284d75529b5826806bd4bcfaa2e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: n9f1rzca

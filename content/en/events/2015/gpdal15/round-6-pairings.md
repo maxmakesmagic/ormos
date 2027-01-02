@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-04-23 17:54:27+00'
   capture_id: 41218
   wayback_url: https://web.archive.org/web/20160423175427id_/http://magic.wizards.com/en/events/coverage/gpdal15/round-6-pairings-2015-07-25
+  sha256: a2fcb0d26dbbc5a7f8d91bd4f840d8c0f5f5f16c5b9c5658744592552726e342
+- document_id: 1jpk951f
+  url: https://magic.wizards.com/en/events/coverage/gpdal15/round-6-pairings-2015-07-25
+  page_key: magic.wizards.com/en/events/coverage/gpdal15/round-6-pairings-2015-07-25
+  lang: de
+  template: drupal
+  captured_at: '2022-06-30 14:59:59+00'
+  capture_id: 41222
+  wayback_url: https://web.archive.org/web/20220630145959id_/https://magic.wizards.com/en/events/coverage/gpdal15/round-6-pairings-2015-07-25
+  sha256: 53f40447defd291f420d17ff42f93bdc74c32288a546263a2dd7b58b3665da07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: w66hb5gw

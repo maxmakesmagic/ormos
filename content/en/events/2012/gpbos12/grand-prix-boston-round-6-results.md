@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-29 17:46:50+00'
   capture_id: 367053
   wayback_url: https://web.archive.org/web/20171029174650id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-boston-round-6-results-2012-08-25
+  sha256: b0db7baf67e9ee8d87d92f1cf3a12d68ab77d7102aaf81088fbb46add84c11ba
 - document_id: rrv8xfqd
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpbos12/res6
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpbos12/res6
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-05-18 21:08:42+00'
   capture_id: 410479
   wayback_url: https://web.archive.org/web/20130518210842id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpbos12/res6
+- document_id: yy8s7nak
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-boston-round-6-results-2012-08-25
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-boston-round-6-results-2012-08-25
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 12:25:33+00'
+  capture_id: 367055
+  wayback_url: https://web.archive.org/web/20220127122533id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-boston-round-6-results-2012-08-25
+  sha256: dbb5b094174606037c057eb09b05b345cb4ea38aaae617b407b2a51eba24f990
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rrv8xfqd

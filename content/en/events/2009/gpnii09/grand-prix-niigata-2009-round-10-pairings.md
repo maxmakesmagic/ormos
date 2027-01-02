@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-29 18:40:24+00'
   capture_id: 417221
   wayback_url: https://web.archive.org/web/20171029184024id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-niigata-2009-round-10-pairings-2009-05-23
+  sha256: a2037ac080574a74d7619ab3b5db66f940e28fca8f96f8e0e2127cae3f774e2f
 - document_id: 9b5bc401
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpnii09/pair10
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpnii09/pair10
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-02 01:38:20+00'
   capture_id: 451894
   wayback_url: https://web.archive.org/web/20130702013820id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpnii09/pair10
+- document_id: t0n8cqbx
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-niigata-2009-round-10-pairings-2009-05-23
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-niigata-2009-round-10-pairings-2009-05-23
+  lang: tgl
+  template: drupal
+  captured_at: '2022-07-01 02:04:53+00'
+  capture_id: 417222
+  wayback_url: https://web.archive.org/web/20220701020453id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-niigata-2009-round-10-pairings-2009-05-23
+  sha256: 6cef4555c9afd4cac9bc9d5da439fab741bdf7c601ff9ce8c77504adb860bda5
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9b5bc401

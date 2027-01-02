@@ -6,7 +6,9 @@ title: Super Sunday Series Championship Round 1 Standings
 published: '2014-02-08'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: eventcoveragestaff
+  name: Event Coverage Staff
 event_code: sss14
 detected_lang: cat
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/sss14/stand1
     captured_at: '2014-03-05 09:47:53+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/championship-round-1-standings-2014-02-08
+    lang_detected: en
+    capture_id: 267325
+    url: https://magic.wizards.com/en/articles/archive/championship-round-1-standings-2014-02-08
+    captured_at: '2022-01-19 10:41:23+00'
+    rule: drupal.div_author
 sources:
 - document_id: 2aj7n0fx
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/sss14/stand1
@@ -40,6 +49,34 @@ sources:
   captured_at: '2014-03-05 09:47:53+00'
   capture_id: 549845
   wayback_url: https://web.archive.org/web/20140305094753id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/sss14/stand1
+  sha256: caf15662adf55eeb3ecd825e5dfb233e9d0421e4197e8669c7d05a7dd477e487
+- document_id: s568g0fy
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/super-sunday-series-championship-round-1-standings-2014-02-08
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/super-sunday-series-championship-round-1-standings-2014-02-08
+  lang: en
+  template: drupal
+  captured_at: '2021-10-23 05:37:30+00'
+  capture_id: 282584
+  wayback_url: https://web.archive.org/web/20211023053730id_/https://magic.wizards.com/en/articles/archive/daily-deck/super-sunday-series-championship-round-1-standings-2014-02-08
+  sha256: cd432b860e85843bd9f2ea87f461410489c5516c3e4351f18928b530d7520417
+- document_id: h55w4d7r
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/super-sunday-series-championship-round-1-standings-2014-02-08
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/super-sunday-series-championship-round-1-standings-2014-02-08
+  lang: en
+  template: drupal
+  captured_at: '2022-05-18 06:19:56+00'
+  capture_id: 587473
+  wayback_url: https://web.archive.org/web/20220518061956id_/https://magic.wizards.com/en/articles/archive/event-coverage/super-sunday-series-championship-round-1-standings-2014-02-08
+  sha256: d8037c055543c1943f32201f5eec315e36305eb9d0e9fea2eee02118a1fe2083
+- document_id: g2czb8eb
+  url: https://magic.wizards.com/en/articles/archive/championship-round-1-standings-2014-02-08
+  page_key: magic.wizards.com/en/articles/archive/championship-round-1-standings-2014-02-08
+  lang: en
+  template: drupal
+  captured_at: '2022-01-19 10:41:23+00'
+  capture_id: 267325
+  wayback_url: https://web.archive.org/web/20220119104123id_/https://magic.wizards.com/en/articles/archive/championship-round-1-standings-2014-02-08
+  sha256: bd0b892e66602860599c2130ba800776c5c2074d3fad4327e0754039224b656b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2aj7n0fx

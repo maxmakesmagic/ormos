@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-06-30 09:08:31+00'
   capture_id: 418463
   wayback_url: https://web.archive.org/web/20130630090831id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpcol12/pair2
+  sha256: d1dba19605e2b1333b994df2edcde0ca5f88d7d0cfbe33e60c22f235e5de9b55
+- document_id: p0pdam6v
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-columbusround-2-pairings-2012-07-21
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-columbusround-2-pairings-2012-07-21
+  lang: nl
+  template: drupal
+  captured_at: '2017-10-30 10:34:33+00'
+  capture_id: 369232
+  wayback_url: https://web.archive.org/web/20171030103433id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-columbusround-2-pairings-2012-07-21
+  sha256: 3c1ca59a7b46cb7198a94e5175285dd3be5add66b834543886ecc0045bf5d538
+- document_id: w01aq1xt
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-columbusround-2-pairings-2012-07-21
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-columbusround-2-pairings-2012-07-21
+  lang: en
+  template: drupal
+  captured_at: '2022-08-12 03:49:29+00'
+  capture_id: 369234
+  wayback_url: https://web.archive.org/web/20220812034929id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-columbusround-2-pairings-2012-07-21
+  sha256: f2525f73dd50f4ffe773fd46c7ec8d81547d90b3478ca336fb98e1c95cff4c2f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: anz8ft81

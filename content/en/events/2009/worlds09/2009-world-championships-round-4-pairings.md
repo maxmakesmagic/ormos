@@ -40,6 +40,7 @@ sources:
   captured_at: '2021-09-29 02:23:13+00'
   capture_id: 327297
   wayback_url: https://web.archive.org/web/20210929022313id_/https://magic.wizards.com/en/articles/archive/event-coverage/2009-world-championships-round-4-pairings-2009-11-14
+  sha256: c63dbf685acca19eabac51567911c45b94dc38159443f110aefddcc9061773c2
 - document_id: eymyttf4
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/pair4
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds09/pair4
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-06 04:41:59+00'
   capture_id: 566511
   wayback_url: https://web.archive.org/web/20130706044159id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/pair4
+- document_id: wtget821
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/2009-world-championships-round-4-pairings-2009-11-14
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2009-world-championships-round-4-pairings-2009-11-14
+  lang: es
+  template: drupal
+  captured_at: '2017-06-23 21:44:20+00'
+  capture_id: 327296
+  wayback_url: https://web.archive.org/web/20170623214420id_/http://magic.wizards.com/en/articles/archive/event-coverage/2009-world-championships-round-4-pairings-2009-11-14
+  sha256: 85035e296d7da771ffc89c35d632aa1c89d32b1d02320951c808c1a4d06883f3
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: eymyttf4

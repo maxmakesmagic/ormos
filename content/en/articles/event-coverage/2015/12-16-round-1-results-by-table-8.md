@@ -32,6 +32,16 @@ sources:
   captured_at: '2022-09-25 23:07:32+00'
   capture_id: 484089
   wayback_url: https://web.archive.org/web/20220925230732id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-1-results-table-2015-12-16-7
+  sha256: 5f4ad09789f614fb104e40117896885c2bfde56c6b547a0e7dd3986b770c824f
+- document_id: qvjr1b0v
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-1-results-table-2015-12-16-7
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-1-results-table-2015-12-16-7
+  lang: sna
+  template: drupal
+  captured_at: '2017-10-31 04:33:46+00'
+  capture_id: 484088
+  wayback_url: https://web.archive.org/web/20171031043346id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-1-results-table-2015-12-16-7
+  sha256: de0a93d3cf9600b0adedb49b4dce00785b16230d51501b5a8b12710692153236
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hqf9xq28

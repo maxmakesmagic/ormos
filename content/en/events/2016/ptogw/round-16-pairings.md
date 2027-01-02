@@ -40,6 +40,16 @@ sources:
   captured_at: '2021-11-29 19:22:03+00'
   capture_id: 1486195
   wayback_url: https://web.archive.org/web/20211129192203id_/https://magic.wizards.com/en/events/coverage/ptogw/round-16-pairings-2016-02-06
+  sha256: 9eb9edbb00c899954ff7f6a4f0dab9f22234ebb687ebd526a636729e8e485481
+- document_id: t1ejfcj1
+  url: http://magic.wizards.com/en/events/coverage/ptogw/round-16-pairings-2016-02-06
+  page_key: magic.wizards.com/en/events/coverage/ptogw/round-16-pairings-2016-02-06
+  lang: de
+  template: drupal
+  captured_at: '2017-04-15 07:31:56+00'
+  capture_id: 1486189
+  wayback_url: https://web.archive.org/web/20170415073156id_/http://magic.wizards.com/en/events/coverage/ptogw/round-16-pairings-2016-02-06
+  sha256: 12159741fca737c2e25513652a2c1046c034b308c5156b7a54376cc800edee43
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8yer9dw3

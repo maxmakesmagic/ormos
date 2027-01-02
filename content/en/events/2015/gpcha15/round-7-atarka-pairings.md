@@ -40,6 +40,16 @@ sources:
   captured_at: '2015-11-23 12:30:09+00'
   capture_id: 33139
   wayback_url: https://web.archive.org/web/20151123123009id_/http://magic.wizards.com/en/events/coverage/gpcha15/round-7-atarka-pairings-2015-06-13
+  sha256: f9e6d39a9126926291e2eecc727f8c24b7ee0db42867c382ed13a2fb2a6d1a91
+- document_id: 7qvtmz6a
+  url: https://magic.wizards.com/en/events/coverage/gpcha15/round-7-atarka-pairings-2015-06-13
+  page_key: magic.wizards.com/en/events/coverage/gpcha15/round-7-atarka-pairings-2015-06-13
+  lang: nob
+  template: drupal
+  captured_at: '2022-10-02 14:03:57+00'
+  capture_id: 33144
+  wayback_url: https://web.archive.org/web/20221002140357id_/https://magic.wizards.com/en/events/coverage/gpcha15/round-7-atarka-pairings-2015-06-13
+  sha256: 516ee63e1e651b5b6927b0f244cbdf5fa4699168a25f694073ca77208cfa8b05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 62jbra21

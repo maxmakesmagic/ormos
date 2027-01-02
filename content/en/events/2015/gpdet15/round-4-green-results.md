@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-10-03 11:10:41+00'
   capture_id: 46538
   wayback_url: https://web.archive.org/web/20221003111041id_/https://magic.wizards.com/en/events/coverage/gpdet15/round-4-green-results-2015-08-15
+  sha256: d22ac227ce3aa9990b1ec598b94bacbf9fe77c523a6468a298f20597dea0be03
+- document_id: 573bae28
+  url: http://magic.wizards.com/en/events/coverage/gpdet15/round-4-green-results-2015-08-15
+  page_key: magic.wizards.com/en/events/coverage/gpdet15/round-4-green-results-2015-08-15
+  lang: nob
+  template: drupal
+  captured_at: '2015-10-20 02:44:18+00'
+  capture_id: 46534
+  wayback_url: https://web.archive.org/web/20151020024418id_/http://magic.wizards.com/en/events/coverage/gpdet15/round-4-green-results-2015-08-15
+  sha256: ed72e2193c0e1a44616977987777bd3f9bdc157b060addd0077f0959516271b2
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ph95r3nf

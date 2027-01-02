@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-09-16 16:35:01+00'
   capture_id: 68080
   wayback_url: https://web.archive.org/web/20160916163501id_/http://magic.wizards.com/en/events/coverage/gplou16/round-12-pairings-2016-09-11
+  sha256: cee0306cdee6cd2a3b7534a5c1adbcf2baef70f1494d9857082466724972c12b
+- document_id: wwrrzn8t
+  url: https://magic.wizards.com/en/events/coverage/gplou16/round-12-pairings-2016-09-11
+  page_key: magic.wizards.com/en/events/coverage/gplou16/round-12-pairings-2016-09-11
+  lang: de
+  template: drupal
+  captured_at: '2022-10-03 06:01:46+00'
+  capture_id: 68089
+  wayback_url: https://web.archive.org/web/20221003060146id_/https://magic.wizards.com/en/events/coverage/gplou16/round-12-pairings-2016-09-11
+  sha256: f16f6872feb591a9bb77afb05f884a9ad278d5f487dd1c773e11b1f1d38059fb
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8pke2j8s

@@ -40,6 +40,7 @@ sources:
   captured_at: '2021-10-19 23:58:58+00'
   capture_id: 401573
   wayback_url: https://web.archive.org/web/20211019235858id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-hong-kong-2013-round-13-results-2013-10-20-0
+  sha256: 453ed8aa3c58d14699a97cad0c1e42df5288c4ce9c26c747ec8c217d45219637
 - document_id: z3seg2jv
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gphk13/res13
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gphk13/res13
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-10-24 00:40:25+00'
   capture_id: 428483
   wayback_url: https://web.archive.org/web/20131024004025id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gphk13/res13
+- document_id: zkresw5f
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-hong-kong-2013-round-13-results-2013-10-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-hong-kong-2013-round-13-results-2013-10-20
+  lang: en
+  template: drupal
+  captured_at: '2017-10-30 05:19:56+00'
+  capture_id: 401572
+  wayback_url: https://web.archive.org/web/20171030051956id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-hong-kong-2013-round-13-results-2013-10-20
+  sha256: 7a2234a6d7bc2cf929d3abef1d258e9ca43ad31007bbfacf2f93b8dc1a2bf711
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: z3seg2jv

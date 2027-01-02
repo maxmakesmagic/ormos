@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-10-30 13:01:18+00'
   capture_id: 1349542
   wayback_url: https://web.archive.org/web/20171030130118id_/https://magic.wizards.com/en/events/coverage/gppra16/round-12-pairings-2016-06-12
+  sha256: c30125dedc3733d1859eab5df2be11bcbf562ce5c127e2c98de52ccdb4c9c880
+- document_id: k73zwgmy
+  url: https://magic.wizards.com/en/events/coverage/gppra16/round-12-pairings-2016-06-12
+  page_key: magic.wizards.com/en/events/coverage/gppra16/round-12-pairings-2016-06-12
+  lang: de
+  template: drupal
+  captured_at: '2021-12-06 02:31:44+00'
+  capture_id: 1349545
+  wayback_url: https://web.archive.org/web/20211206023144id_/https://magic.wizards.com/en/events/coverage/gppra16/round-12-pairings-2016-06-12
+  sha256: 90578e8c18abeb100c967579d2ed9cbe7ab0a5fd7c2f98fada584dc4257dfdfe
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0ght4ydz

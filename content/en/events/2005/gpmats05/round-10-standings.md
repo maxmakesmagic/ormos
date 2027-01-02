@@ -3,7 +3,7 @@ id: frnzsth6
 kind: event
 lang: en
 title: Round 10 Standings
-published: null
+published: '2005-05-14'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/stand10
     captured_at: '2013-07-06 01:24:09+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2005-05-14
+    lang_detected: sna
+    capture_id: 491107
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2005-05-14
+    captured_at: '2017-10-31 00:55:23+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: frnzsth6
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/stand10
@@ -33,6 +40,7 @@ sources:
   captured_at: '2013-07-06 01:24:09+00'
   capture_id: 1050236
   wayback_url: https://web.archive.org/web/20130706012409id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/stand10
+  sha256: ec6da8e831448848c16165d7ef3b3aea6a6ea7993c2dd65c57a1f4a91895c521
 - document_id: frnzsth6
   url: http://www.wizards.com/default.asp?x=mtgevent/gpmats05/stand10
   page_key: wizards.com/default.asp?x=mtgevent/gpmats05/stand10
@@ -41,6 +49,24 @@ sources:
   captured_at: '2005-05-29 06:21:07+00'
   capture_id: 2065572
   wayback_url: https://web.archive.org/web/20050529062107id_/http://www.wizards.com/default.asp?x=mtgevent/gpmats05/stand10
+- document_id: ha2c507p
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2005-05-14
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2005-05-14
+  lang: sna
+  template: drupal
+  captured_at: '2017-10-31 00:55:23+00'
+  capture_id: 491107
+  wayback_url: https://web.archive.org/web/20171031005523id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2005-05-14
+  sha256: a78aa29240042c860b3a31889f796e2c836a560cbc856dcd453e2b17c7d5738b
+- document_id: 0jyv6x6v
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2005-05-14
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2005-05-14
+  lang: tgl
+  template: drupal
+  captured_at: '2021-10-22 08:04:14+00'
+  capture_id: 491108
+  wayback_url: https://web.archive.org/web/20211022080414id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2005-05-14
+  sha256: af7986be1ceb8bcdef02643420e0986c03ebe4345fcb6c22f9f57a4d138cef07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: frnzsth6

@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-05-21 19:08:07+00'
   capture_id: 1350255
   wayback_url: https://web.archive.org/web/20220521190807id_/https://magic.wizards.com/en/events/coverage/gppra17/round-5-results-2017-01-28
+  sha256: 89e0e63fee1133f1946988a60a87d58556031734554ceec4e1e038dd9c3f12df
+- document_id: d9a9vsx6
+  url: https://magic.wizards.com/en/events/coverage/gppra17/round-5-results-2017-01-28
+  page_key: magic.wizards.com/en/events/coverage/gppra17/round-5-results-2017-01-28
+  lang: nob
+  template: drupal
+  captured_at: '2017-10-29 01:35:12+00'
+  capture_id: 1350252
+  wayback_url: https://web.archive.org/web/20171029013512id_/https://magic.wizards.com/en/events/coverage/gppra17/round-5-results-2017-01-28
+  sha256: 193124377ffedba591493ca5390bbba89cadaf8d80a2a658aae21d49ed23a8c8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a11npgzb

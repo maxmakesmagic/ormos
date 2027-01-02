@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-09-26 06:00:55+00'
   capture_id: 1458616
   wayback_url: https://web.archive.org/web/20220926060055id_/https://magic.wizards.com/en/events/coverage/ptemn/round-4-pairings-2016-08-05
+  sha256: d971b7c489c41b1b31d53cda55722e58f90c572d7657b9be44e5a08f694d95a0
+- document_id: kqyrhqdn
+  url: http://magic.wizards.com/en/events/coverage/ptemn/round-4-pairings-2016-08-05
+  page_key: magic.wizards.com/en/events/coverage/ptemn/round-4-pairings-2016-08-05
+  lang: de
+  template: drupal
+  captured_at: '2016-08-16 10:40:25+00'
+  capture_id: 1458602
+  wayback_url: https://web.archive.org/web/20160816104025id_/http://magic.wizards.com/en/events/coverage/ptemn/round-4-pairings-2016-08-05
+  sha256: 1bdde3f86c26f41508268b30425371edf3418809158d34f4110bacec491ee0d2
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3r8ag2f4

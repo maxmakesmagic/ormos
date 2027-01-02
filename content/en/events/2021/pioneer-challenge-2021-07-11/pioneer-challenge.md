@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-06-30 14:54:45+00'
   capture_id: 1046123
   wayback_url: https://web.archive.org/web/20220630145445id_/https://magic.wizards.com/en/articles/archive/mtgo-standings/pioneer-challenge-2021-07-11
+  sha256: c607650dc46c35b02764e13f434acf7cc7df4dcf3fb6c5d15bd6adcf5ed4e25c
+- document_id: vfx5b3fa
+  url: https://magic.wizards.com/en/articles/archive/mtgo-standings/pioneer-challenge-2021-07-11?xd2
+  page_key: magic.wizards.com/en/articles/archive/mtgo-standings/pioneer-challenge-2021-07-11?xd2
+  lang: en
+  template: drupal
+  captured_at: '2021-08-01 11:11:58+00'
+  capture_id: 1046125
+  wayback_url: https://web.archive.org/web/20210801111158id_/https://magic.wizards.com/en/articles/archive/mtgo-standings/pioneer-challenge-2021-07-11?xd2
+  sha256: 02434a1f890c0a121fcb4d72acbfa7444964816d2a3e74d22ce34759e6427c68
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: byk2r3jf
@@ -54,6 +64,11 @@ deck_sources:
   url: https://magic.wizards.com/en/articles/archive/mtgo-standings/pioneer-challenge-2021-07-11
   wayback_url: https://web.archive.org/web/20210712162648id_/https://magic.wizards.com/en/articles/archive/mtgo-standings/pioneer-challenge-2021-07-11
   captured_at: '2021-07-12 16:26:48+00'
+  sha256: 9744caf953ae6f6d92be2ff3f42f4815e3457d3dceeb79290eb5fb6897d87b56
+- capture_id: 1046124
+  url: https://magic.wizards.com/en/articles/archive/mtgo-standings/pioneer-challenge-2021-07-11?xd2
+  wayback_url: https://web.archive.org/web/20210712162300id_/https://magic.wizards.com/en/articles/archive/mtgo-standings/pioneer-challenge-2021-07-11?xd2
+  captured_at: '2021-07-12 16:23:00+00'
   sha256: 9744caf953ae6f6d92be2ff3f42f4815e3457d3dceeb79290eb5fb6897d87b56
 ---
 *   [Bracket](#bracket)

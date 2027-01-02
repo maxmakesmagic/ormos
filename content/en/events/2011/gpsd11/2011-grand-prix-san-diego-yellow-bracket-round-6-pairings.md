@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-30 17:02:22+00'
   capture_id: 329673
   wayback_url: https://web.archive.org/web/20171030170222id_/https://magic.wizards.com/en/articles/archive/event-coverage/2011-grand-prix-san-diego-yellow-bracket-round-6-pairings-2011-11-12
+  sha256: 603a17dec8a037323249846940abfba4c8aabcf7a0fafab9b29bc1737a7c4b8f
 - document_id: psw0k2h4
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpsd11/pairyellow6
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsd11/pairyellow6
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-03 10:43:00+00'
   capture_id: 464030
   wayback_url: https://web.archive.org/web/20130703104300id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpsd11/pairyellow6
+- document_id: 9g302924
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/2011-grand-prix-san-diego-yellow-bracket-round-6-pairings-2011-11-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2011-grand-prix-san-diego-yellow-bracket-round-6-pairings-2011-11-12
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 10:22:20+00'
+  capture_id: 329677
+  wayback_url: https://web.archive.org/web/20220629102220id_/https://magic.wizards.com/en/articles/archive/event-coverage/2011-grand-prix-san-diego-yellow-bracket-round-6-pairings-2011-11-12
+  sha256: e57cdcee1f9a9330ccc5239951029b3ebc1696ee11b4efb510dcdef0fd7c319b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: psw0k2h4

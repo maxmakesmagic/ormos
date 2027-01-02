@@ -3,7 +3,7 @@ id: t2jxvqk4
 kind: event
 lang: en
 title: Day 2 Player List
-published: null
+published: '2005-11-30'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=mtgevent/worlds05/player2,0
     captured_at: '2006-06-26 18:05:47+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/day-2-player-list-2005-11-30
+    lang_detected: es
+    capture_id: 340635
+    url: http://magic.wizards.com/en/articles/archive/event-coverage/day-2-player-list-2005-11-30
+    captured_at: '2016-10-08 07:10:32+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: t2jxvqk4
   url: http://www.wizards.com/default.asp?x=mtgevent/worlds05/player2,0
@@ -33,6 +40,42 @@ sources:
   captured_at: '2006-06-26 18:05:47+00'
   capture_id: 2123730
   wayback_url: https://web.archive.org/web/20060626180547id_/http://www.wizards.com/default.asp?x=mtgevent/worlds05/player2,0
+  sha256: 4d72ff087806b4d3f5037157d8f9b16cf0fb370136f8cdf2c7996dc9cd27c848
+- document_id: 6y0nhp98
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/day-2-player-list-2005-11-30
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/day-2-player-list-2005-11-30
+  lang: es
+  template: drupal
+  captured_at: '2016-10-08 07:10:32+00'
+  capture_id: 340635
+  wayback_url: https://web.archive.org/web/20161008071032id_/http://magic.wizards.com/en/articles/archive/event-coverage/day-2-player-list-2005-11-30
+  sha256: 67b11becfed3628c3df559da4aace7391815b98518e9cd8c8f38c137fd84078c
+- document_id: r193rg1m
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/day-2-player-list-2005-11-30
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/day-2-player-list-2005-11-30
+  lang: en
+  template: drupal
+  captured_at: '2021-11-28 23:58:45+00'
+  capture_id: 340639
+  wayback_url: https://web.archive.org/web/20211128235845id_/https://magic.wizards.com/en/articles/archive/event-coverage/day-2-player-list-2005-11-30
+  sha256: 9ebc4a9cc2ba383ebdd75cefb919497a2cc321658f65b4d2c02318ca55716c01
+- document_id: ar7f5bsa
+  url: https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds05/player2
+  page_key: wizards.com/magic/magazine/events.aspx?x=mtgevent/worlds05/player2
+  lang: jav
+  template: aspx
+  captured_at: '2013-07-01 00:10:47+00'
+  capture_id: 1141964
+  wayback_url: https://web.archive.org/web/20130701001047id_/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds05/player2
+  sha256: f362491d01495dd47fa5318f3377d6981624dc3508f9377c50d278e23a9c1089
+- document_id: ar7f5bsa
+  url: http://www.wizards.com/default.asp?x=mtgevent/worlds05/player2
+  page_key: wizards.com/default.asp?x=mtgevent/worlds05/player2
+  lang: jav
+  template: classic_asp
+  captured_at: '2007-12-08 14:36:44+00'
+  capture_id: 2123729
+  wayback_url: https://web.archive.org/web/20071208143644id_/http://www.wizards.com/default.asp?x=mtgevent/worlds05/player2
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: t2jxvqk4

@@ -294,7 +294,7 @@ This is one of my “poke the bear” columns (don't worry, I explain the term i
 
 It was Spirit Week so I talked about the design of a number of cards that happened to be spirits. This is one of my “talk about individual card design” columns that I do a couple times a year. Nothing ground-breaking but I've discovered that there's a section of readers that really likes these types of columns. If you're one of those people, this column is for you.
 
-### Week #147 (October 18, 2004) – “[Elegance](/en/articles/makingmagic/2004/10-14-elegance)” (\*\*\*\*\* or \*)
+### Week #147 (October 18, 2004) – “[Elegance](/en/articles/makingmagic/2004/10-18-elegance)” (\*\*\*\*\* or \*)
 
 Although I've written two hundred plus columns, I feel “Making **Magic**” has been defined by a handful of columns. This is one of the columns. I'm a very untraditional columnist. I like to experiment. This was one of my big experiments. And it was either one of my biggest successes or my greatest flop. It all depends on who you ask. No column I've written has ever polarized my audience more than this column. Readers seemed to love it or hate it. Check out the thread if you don't believe me (although be warned that the thread has more nay-sayers, sort of the way the threads work).
 
@@ -310,7 +310,7 @@ It was Top Ten week so I did a Top Ten list of Top Ten lists. (Anthony Alongi wo
 
 ### Week #149 (November 1, 2004) – “[An Elegant Response](/en/articles/makingmagic/2004/11-01-an-elegant-response)” (\*\*\*\*)
 
-This column explains what I was doing with “[Elegance](/en/articles/makingmagic/2004/10-14-elegance)”. Some people thought my little experiment was cool (many of which didn't like “[Elegance](/en/articles/makingmagic/2004/10-14-elegance)” itself) while others, well, wrote more angry letters. If you've read “[Elegance](/en/articles/makingmagic/2004/10-14-elegance)” you definitely have to give this a read.
+This column explains what I was doing with “[Elegance](/en/articles/makingmagic/2004/10-18-elegance)”. Some people thought my little experiment was cool (many of which didn't like “[Elegance](/en/articles/makingmagic/2004/10-18-elegance)” itself) while others, well, wrote more angry letters. If you've read “[Elegance](/en/articles/makingmagic/2004/10-18-elegance)” you definitely have to give this a read.
 
 ### Week #150 (November 8, 2004) – “[The *Un* Starts Now](/en/articles/makingmagic/2004/11-08-the-un-starts-now)” (\*\*\*)
 

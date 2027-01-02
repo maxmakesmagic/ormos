@@ -3,7 +3,7 @@ id: hnc6229j
 kind: event
 lang: en
 title: Round 7 Pairings
-published: null
+published: '2005-11-12'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpphi05/pair7
     captured_at: '2013-07-02 17:09:08+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-2005-11-12
+    lang_detected: it
+    capture_id: 560451
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-2005-11-12
+    captured_at: '2022-05-17 18:09:16+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: hnc6229j
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpphi05/pair7
@@ -33,6 +40,25 @@ sources:
   captured_at: '2013-07-02 17:09:08+00'
   capture_id: 1058863
   wayback_url: https://web.archive.org/web/20130702170908id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpphi05/pair7
+  sha256: f123bf9a2b7a1f3cf2c97e3867d2ecf262a5f2c0ef0056be9d9fd9171697674f
+- document_id: zet64b8h
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-2005-11-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-2005-11-12
+  lang: it
+  template: drupal
+  captured_at: '2022-05-17 18:09:16+00'
+  capture_id: 560451
+  wayback_url: https://web.archive.org/web/20220517180916id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-2005-11-12
+  sha256: b0ac60f9491daa559a90f4754ef95de14c11a374c40bb8e826d514bbe49db3c0
+- document_id: admxv4e2
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-2005-11-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-2005-11-12
+  lang: nob
+  template: drupal
+  captured_at: '2017-10-30 20:30:19+00'
+  capture_id: 560450
+  wayback_url: https://web.archive.org/web/20171030203019id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-2005-11-12
+  sha256: bce43907b7e62ee04f49c2bceea50d7c0151c493e78c47f63aaa6c954fce443d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hnc6229j

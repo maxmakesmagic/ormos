@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-04-19 23:52:46+00'
   capture_id: 29763
   wayback_url: https://web.archive.org/web/20160419235246id_/http://magic.wizards.com/en/events/coverage/gpbos14/r6pairingsb
+  sha256: 029514fab35b2a75c2a248a18061c362eb89416bfd6d1f18473805e23eabe65f
+- document_id: 98fw1mvj
+  url: https://magic.wizards.com/en/events/coverage/gpbos14/r6pairingsb
+  page_key: magic.wizards.com/en/events/coverage/gpbos14/r6pairingsb
+  lang: it
+  template: drupal
+  captured_at: '2022-10-05 19:17:57+00'
+  capture_id: 29768
+  wayback_url: https://web.archive.org/web/20221005191757id_/https://magic.wizards.com/en/events/coverage/gpbos14/r6pairingsb
+  sha256: 57299c0b7c4528e7d976ec72a890b29763d1ed4d35c5e29b8f7b1f25e2a73772
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3f4c2z43

@@ -196,7 +196,7 @@ With a Top 25 finish to start the season that guarantees him a trip to Valencia 
 
   
 
-There were a handful of different approaches to the Mono-Blue Devotion deck that included [the winning version from Team Revolution](/en/articles/daily-deck/2013/10-14-pro-tour-theros-winning-deck-2); *The Dark* Skies version played by the Swedish team; and, of course, the [Team StarCityGames](http://www.starcitygames.com/) version as played by Sam Black. Matej Zatlkaj played a fourth version dubbed the Blue Danube for his Team Danube. He came into the Tournament Center to do [a deck tech on their version](/en/events/2013/ptths13/video-deck-tech-danube-blue-with-matej-zatlkaj), which included some devious tech for the mirror match out of the sideboard. 
+There were a handful of different approaches to the Mono-Blue Devotion deck that included [the winning version from Team Revolution](/en/articles/daily-deck/2013/10-14-pro-tour-theros-winning-deck); *The Dark* Skies version played by the Swedish team; and, of course, the [Team StarCityGames](http://www.starcitygames.com/) version as played by Sam Black. Matej Zatlkaj played a fourth version dubbed the Blue Danube for his Team Danube. He came into the Tournament Center to do [a deck tech on their version](/en/events/2013/ptths13/video-deck-tech-danube-blue-with-matej-zatlkaj), which included some devious tech for the mirror match out of the sideboard.
 
 Zatlkaj had worked with The European Union for the last Pro Tour, which carried him into the Top 8 of [Pro Tour *Dragon's Maze*](/en/events/2013/ptdgm13/voice-raises-wescoe-above-all-at-pro-tour), but he lined up a new team for the start of the current PT season. 
 

@@ -92,9 +92,6 @@ associated_pages:
   - /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-26
 - path: /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-13
   label: 'Revised - Out: (33 cards)'
-  aliases:
-  - /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-12
-  - /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-27
 - path: /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-32
   label: 'Revised - Still In: (250 cards)'
   aliases:

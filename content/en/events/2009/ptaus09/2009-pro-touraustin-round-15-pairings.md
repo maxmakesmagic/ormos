@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-30 05:38:46+00'
   capture_id: 324595
   wayback_url: https://web.archive.org/web/20171030053846id_/https://magic.wizards.com/en/articles/archive/event-coverage/2009-pro-tour%E2%80%93austin-round-15-pairings-2009-10-17
+  sha256: 92afafc052b707bfb3081dc5aad83af08123a4e80dcca5224512bc24bfbeb277
 - document_id: k6351rh7
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptaus09/pair15
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptaus09/pair15
@@ -48,6 +49,15 @@ sources:
   captured_at: '2014-03-30 18:58:52+00'
   capture_id: 517824
   wayback_url: https://web.archive.org/web/20140330185852id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptaus09/pair15
+- document_id: gznz4zjz
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/2009-pro-tour%E2%80%93austin-round-15-pairings-2009-10-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2009-pro-tour%E2%80%93austin-round-15-pairings-2009-10-17
+  lang: en
+  template: drupal
+  captured_at: '2021-12-05 12:26:29+00'
+  capture_id: 324599
+  wayback_url: https://web.archive.org/web/20211205122629id_/https://magic.wizards.com/en/articles/archive/event-coverage/2009-pro-tour%E2%80%93austin-round-15-pairings-2009-10-17
+  sha256: 50a4f99b2926c85e6f73335f48eb21e04a137f7a48e70fa34f1fa6a529def784
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: k6351rh7

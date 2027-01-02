@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-31 19:08:37+00'
   capture_id: 421066
   wayback_url: https://web.archive.org/web/20171031190837id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-philadelphia-round-8-yellow-pairings-2012-10-27
+  sha256: 2ad8323bfa530a80e580ecfb2c875c1aafecd8afa1f3c4fb509e58ea7f862828
 - document_id: y5mxwvpn
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpphi12/yellowpair8
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpphi12/yellowpair8
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-05-20 11:16:33+00'
   capture_id: 457828
   wayback_url: https://web.archive.org/web/20130520111633id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpphi12/yellowpair8
+- document_id: r5fxes1d
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-philadelphia-round-8-yellow-pairings-2012-10-27
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-philadelphia-round-8-yellow-pairings-2012-10-27
+  lang: en
+  template: drupal
+  captured_at: '2022-07-05 09:59:48+00'
+  capture_id: 421067
+  wayback_url: https://web.archive.org/web/20220705095948id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-philadelphia-round-8-yellow-pairings-2012-10-27
+  sha256: 2890ae6d8e25e0350640bdc25c10d05de3ce66254f8ad1b26826485b78dab43f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: y5mxwvpn

@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-07-02 04:31:44+00'
   capture_id: 98506
   wayback_url: https://web.archive.org/web/20220702043144id_/https://magic.wizards.com/en/events/coverage/gppar16/round-10-results-2016-03-20
+  sha256: 539414752c2c81741f8e2c8eb4179fefbd66d11de3d3759c2fafe509b3fc04ee
+- document_id: bjayz83s
+  url: http://magic.wizards.com/en/events/coverage/gppar16/round-10-results-2016-03-20
+  page_key: magic.wizards.com/en/events/coverage/gppar16/round-10-results-2016-03-20
+  lang: nob
+  template: drupal
+  captured_at: '2017-04-15 16:50:55+00'
+  capture_id: 98502
+  wayback_url: https://web.archive.org/web/20170415165055id_/http://magic.wizards.com/en/events/coverage/gppar16/round-10-results-2016-03-20
+  sha256: 6489d5bc1770f4979f5ff5d970c421e76c16a430764f601c7a38ae85cf83adc5
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3epnykdk

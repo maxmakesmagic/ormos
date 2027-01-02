@@ -32,6 +32,16 @@ sources:
   captured_at: '2022-01-26 18:59:48+00'
   capture_id: 494375
   wayback_url: https://web.archive.org/web/20220126185948id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-pairings-player-2015-12-16-3
+  sha256: e5a0237af2f8c7197027edc1ac98857e70cdb6b80034a5b3cf6243b676ce2a3e
+- document_id: ceg90zf8
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-11-pairings-player-2015-12-16-3
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-11-pairings-player-2015-12-16-3
+  lang: de
+  template: drupal
+  captured_at: '2017-10-30 12:26:51+00'
+  capture_id: 494372
+  wayback_url: https://web.archive.org/web/20171030122651id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-pairings-player-2015-12-16-3
+  sha256: e8787d58f0f21bc31e8d70b710cfae5c51bd136c49db0aea42a8d2a721b6ec49
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: e1eqn57f

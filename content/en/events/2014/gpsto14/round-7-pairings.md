@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-11-12 22:49:02+00'
   capture_id: 1400729
   wayback_url: https://web.archive.org/web/20141112224902id_/http://magic.wizards.com/en/events/coverage/gpsto14/round-7-pairings-2014-10-25
+  sha256: b0719f53c454e36a9f74cd8652a3dfee4ff846bc7f9cbf76831b17f2c642518b
+- document_id: g7jvp2ah
+  url: https://magic.wizards.com/en/events/coverage/gpsto14/round-7-pairings-2014-10-25
+  page_key: magic.wizards.com/en/events/coverage/gpsto14/round-7-pairings-2014-10-25
+  lang: dan
+  template: drupal
+  captured_at: '2022-08-16 00:26:00+00'
+  capture_id: 1400731
+  wayback_url: https://web.archive.org/web/20220816002600id_/https://magic.wizards.com/en/events/coverage/gpsto14/round-7-pairings-2014-10-25
+  sha256: 4dabccbbfa504ecc2e852cd012d3d6720b329123c24c8d628a12b2c9eed3edb8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 10hggkzq

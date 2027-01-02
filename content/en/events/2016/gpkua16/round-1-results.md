@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-04-14 23:00:32+00'
   capture_id: 58653
   wayback_url: https://web.archive.org/web/20170414230032id_/http://magic.wizards.com/en/events/coverage/gpkua16/round-1-results-2016-10-22
+  sha256: bfb6492431cc7ed3baeee6285995c91ac788dcb63a07740bd03e96f0a9ad4e30
+- document_id: n6h6jw61
+  url: https://magic.wizards.com/en/events/coverage/gpkua16/round-1-results-2016-10-22
+  page_key: magic.wizards.com/en/events/coverage/gpkua16/round-1-results-2016-10-22
+  lang: jav
+  template: drupal
+  captured_at: '2022-08-13 22:42:05+00'
+  capture_id: 58658
+  wayback_url: https://web.archive.org/web/20220813224205id_/https://magic.wizards.com/en/events/coverage/gpkua16/round-1-results-2016-10-22
+  sha256: 93c3990e36686cf77879aaa67001e4a346179269fdb5eb88b2f34a0109908856
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2fdrgvk2

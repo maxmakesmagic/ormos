@@ -40,6 +40,16 @@ sources:
   captured_at: '2015-11-23 21:27:23+00'
   capture_id: 1349175
   wayback_url: https://web.archive.org/web/20151123212723id_/http://magic.wizards.com/en/events/coverage/gppra15/round-8-standings-2015-08-29
+  sha256: 96a65b6526ea82a2ee4cb74f9953720418ead71258ed071f0e8182a587679a85
+- document_id: gda9e9ed
+  url: https://magic.wizards.com/en/events/coverage/gppra15/round-8-standings-2015-08-29
+  page_key: magic.wizards.com/en/events/coverage/gppra15/round-8-standings-2015-08-29
+  lang: it
+  template: drupal
+  captured_at: '2022-01-19 11:43:57+00'
+  capture_id: 1349179
+  wayback_url: https://web.archive.org/web/20220119114357id_/https://magic.wizards.com/en/events/coverage/gppra15/round-8-standings-2015-08-29
+  sha256: ce9cb3edda738643f9903a2a467a3164ccc744ac502f3a0bc87a9cac5b3fa68a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: e56n1xy8

@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-07-04 01:06:50+00'
   capture_id: 77233
   wayback_url: https://web.archive.org/web/20160704010650id_/http://magic.wizards.com/en/events/coverage/gpman16/round-11-pairings-2016-05-29
+  sha256: 3fec67ec63b5a6e0a06de40cbefaa5e4fa54eb28d4608dac4a6141e07e03f773
+- document_id: xp5e1yw6
+  url: https://magic.wizards.com/en/events/coverage/gpman16/round-11-pairings-2016-05-29
+  page_key: magic.wizards.com/en/events/coverage/gpman16/round-11-pairings-2016-05-29
+  lang: en
+  template: drupal
+  captured_at: '2022-07-30 22:45:40+00'
+  capture_id: 77239
+  wayback_url: https://web.archive.org/web/20220730224540id_/https://magic.wizards.com/en/events/coverage/gpman16/round-11-pairings-2016-05-29
+  sha256: 6c404ca48a776473b66a25901f144a5a0f3373bfe040a1c697ad02beb89c1e4a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qm3cxb2r

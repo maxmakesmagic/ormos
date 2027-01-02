@@ -48,6 +48,25 @@ sources:
   captured_at: '2021-10-21 01:05:31+00'
   capture_id: 280474
   wayback_url: https://web.archive.org/web/20211021010531id_/https://magic.wizards.com/en/articles/archive/daily-deck/pro-tour-theros-winning-deck-2013-10-13
+  sha256: 91d76649e4a71bee85f0315c88567a04d95b4dc1f84ee2167701a6461e3751c0
+- document_id: dk3ygq2t
+  url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-theros-winning-deck-2013-10-14
+  page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-theros-winning-deck-2013-10-14
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 16:58:03+00'
+  capture_id: 659436
+  wayback_url: https://web.archive.org/web/20220808165803id_/https://magic.wizards.com/en/articles/archive/feature/pro-tour-theros-winning-deck-2013-10-14
+  sha256: ac3af8d96c8308c2d6337634a08c7e831eb7f2502e2cdaa354e555075317b437
+- document_id: nwt7hk2c
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1341
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/deck/1341
+  lang: en
+  template: aspx
+  captured_at: '2014-02-19 21:02:55+00'
+  capture_id: 386635
+  wayback_url: https://web.archive.org/web/20140219210255id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1341
+  sha256: bde9d3828f449505fb4e3a2e48259ae4ef56f7d0916b9a1ead2d16ee45f24936
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8pka5csb
@@ -57,14 +76,7 @@ archive_source:
   captured_at: '2021-10-21 01:05:31+00'
   template: drupal
   sha256: 91d76649e4a71bee85f0315c88567a04d95b4dc1f84ee2167701a6461e3751c0
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -77,6 +89,7 @@ Congratulations to Jeremy Dezani on winning Pro Tour *Theros*!
 
 <section class="archive-deck" data-deck id="jrmy_dezani_mono-blue_devotion">
 <h2>Jérémy Dezani Mono-blue Devotion</h2>
+<p class="archive-deck-subtitle">Standard – Top 8 Pro Tour Theros</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
 <h3>Main deck (60)</h3>
@@ -138,4 +151,5 @@ Congratulations to Jeremy Dezani on winning Pro Tour *Theros*!
 </div>
 </div>
 </div>
+<p><a href="http://www.wizards.com/magic/mtgdailydeck1341x1.dek?x=mtg/daily/deck/1341&amp;decknum=1">Download Magic Online deck</a></p>
 </section>

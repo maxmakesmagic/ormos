@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-05-23 06:04:16+00'
   capture_id: 1490694
   wayback_url: https://web.archive.org/web/20220523060416id_/https://magic.wizards.com/en/events/coverage/ptori/round-9-standings-2015-08-01
+  sha256: 25c17e91613a88e0460c57ef99dceff49d0540e057edac8e85bd241c7ae8a385
+- document_id: hf0vy1pt
+  url: http://magic.wizards.com/en/events/coverage/ptori/round-9-standings-2015-08-01
+  page_key: magic.wizards.com/en/events/coverage/ptori/round-9-standings-2015-08-01
+  lang: it
+  template: drupal
+  captured_at: '2016-05-05 05:45:13+00'
+  capture_id: 1490687
+  wayback_url: https://web.archive.org/web/20160505054513id_/http://magic.wizards.com/en/events/coverage/ptori/round-9-standings-2015-08-01
+  sha256: 906626e01cff9538b4e32474816b38547d1bccf8e19f6f87eeb6b6b80cbda5b1
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1cx5z0kd

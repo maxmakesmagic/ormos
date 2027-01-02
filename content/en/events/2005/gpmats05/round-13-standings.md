@@ -3,7 +3,7 @@ id: 6femnxed
 kind: event
 lang: en
 title: Round 13 Standings
-published: null
+published: '2005-05-15'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/stand13
     captured_at: '2013-07-03 06:39:51+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-13-standings-2005-05-15
+    lang_detected: tgl
+    capture_id: 505475
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-13-standings-2005-05-15
+    captured_at: '2022-06-27 12:17:41+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: 6femnxed
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/stand13
@@ -33,6 +40,7 @@ sources:
   captured_at: '2013-07-03 06:39:51+00'
   capture_id: 1050251
   wayback_url: https://web.archive.org/web/20130703063951id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/stand13
+  sha256: b7440d5fd754fbaebe39f18200da89b5079cfc88b6c50775d1a400c5ca8e7e29
 - document_id: 6femnxed
   url: http://www.wizards.com/default.asp?x=mtgevent/gpmats05/stand13
   page_key: wizards.com/default.asp?x=mtgevent/gpmats05/stand13
@@ -41,6 +49,24 @@ sources:
   captured_at: '2005-12-01 19:15:37+00'
   capture_id: 2065576
   wayback_url: https://web.archive.org/web/20051201191537id_/http://www.wizards.com/default.asp?x=mtgevent/gpmats05/stand13
+- document_id: aq9d2015
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-13-standings-2005-05-15
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-13-standings-2005-05-15
+  lang: tgl
+  template: drupal
+  captured_at: '2022-06-27 12:17:41+00'
+  capture_id: 505475
+  wayback_url: https://web.archive.org/web/20220627121741id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-standings-2005-05-15
+  sha256: 970057828f458b123ec7cfe4f0169647242d220a3864ea165c62f5dd99bd4ea1
+- document_id: 5jjvnv9t
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-13-standings-2005-05-15
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-13-standings-2005-05-15
+  lang: sna
+  template: drupal
+  captured_at: '2017-10-31 02:20:29+00'
+  capture_id: 505474
+  wayback_url: https://web.archive.org/web/20171031022029id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-standings-2005-05-15
+  sha256: 6a884e6c1f76580ae17eac58924093241d91656626d308f3eadd50f8eaaa1ba0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6femnxed

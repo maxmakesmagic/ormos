@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-29 21:03:51+00'
   capture_id: 424826
   wayback_url: https://web.archive.org/web/20171029210351id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-s%C3%A3o-paulo-round-11-pairings-2012-07-22
+  sha256: a8a0181beba48cd88e876b2bb2b39b27f8404f740458a2815199cc0aac456c01
 - document_id: twgrqhwv
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsp12/pair11
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsp12/pair11
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-09-04 04:26:35+00'
   capture_id: 479919
   wayback_url: https://web.archive.org/web/20130904042635id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsp12/pair11
+- document_id: mzdsar2q
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-s%C3%A3o-paulo-round-11-pairings-2012-07-22
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-s%C3%A3o-paulo-round-11-pairings-2012-07-22
+  lang: es
+  template: drupal
+  captured_at: '2022-08-08 03:32:32+00'
+  capture_id: 424829
+  wayback_url: https://web.archive.org/web/20220808033232id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-s%C3%A3o-paulo-round-11-pairings-2012-07-22
+  sha256: 9ab18da319e0418e280d18a83f0cc5031a7639a66688a17b42c43eb7e86148b5
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: twgrqhwv

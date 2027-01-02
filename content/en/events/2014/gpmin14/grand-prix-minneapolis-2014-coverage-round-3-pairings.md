@@ -40,6 +40,7 @@ sources:
   captured_at: '2016-09-14 18:16:30+00'
   capture_id: 413311
   wayback_url: https://web.archive.org/web/20160914181630id_/http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-minneapolis-2014-coverage-round-3-pairings-2014-05-10
+  sha256: f17e1b76716034259bebc749e52e337bf8ac8f153eab9799abfce2d9c788d1e7
 - document_id: 1we8cv1p
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpmin14/pair3
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpmin14/pair3
@@ -48,6 +49,15 @@ sources:
   captured_at: '2014-05-17 13:58:30+00'
   capture_id: 446922
   wayback_url: https://web.archive.org/web/20140517135830id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpmin14/pair3
+- document_id: 4gjqqpfz
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-minneapolis-2014-coverage-round-3-pairings-2014-05-10
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-minneapolis-2014-coverage-round-3-pairings-2014-05-10
+  lang: nob
+  template: drupal
+  captured_at: '2022-08-12 15:04:30+00'
+  capture_id: 413314
+  wayback_url: https://web.archive.org/web/20220812150430id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-minneapolis-2014-coverage-round-3-pairings-2014-05-10
+  sha256: f73e7729363666c13aee4fd7aa50f09f0b0cdb57c9a2acfbd35ac96ef4dfb8a9
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1we8cv1p

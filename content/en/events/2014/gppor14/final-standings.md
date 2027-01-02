@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-10-02 01:04:19+00'
   capture_id: 1346544
   wayback_url: https://web.archive.org/web/20221002010419id_/https://magic.wizards.com/en/events/coverage/gppor14/finalstandings
+  sha256: 134139f3cb746d68bb0f8bd597e49d86159b916be9279daf303189faf2edc4f6
+- document_id: hs7z6y78
+  url: http://magic.wizards.com/en/events/coverage/gppor14/finalstandings
+  page_key: magic.wizards.com/en/events/coverage/gppor14/finalstandings
+  lang: nob
+  template: drupal
+  captured_at: '2014-12-04 23:52:44+00'
+  capture_id: 1346541
+  wayback_url: https://web.archive.org/web/20141204235244id_/http://magic.wizards.com/en/events/coverage/gppor14/finalstandings
+  sha256: 164c99ba2beeca4ce69debd6dc599c8808cb9d7210a4239c377392ee8a9e13d7
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s4e3epnx

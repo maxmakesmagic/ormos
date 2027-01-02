@@ -601,7 +601,7 @@ This was another pick-up photo. CAPS (which stands for Creative And Production S
 
 ![](https://i.ormos.uk/7e/dc/7edc8e470bd7b53ded3bf63a5d13f5a006a890ea0af69d7bbc01b55147092843.jpg)
 
-I do so love referencing old columns. If I could have figured out how to put a link to [Elegance](/en/articles/makingmagic/2004/10-18-elegance-66) in the photo I would. The reason I link old columns so much, by the way, is that the majority of readers have not read all 350+ of my columns, and this is a way to expose readers to columns they might have missed. (Warning: Elegance is a love it or hate it type of column.)
+I do so love referencing old columns. If I could have figured out how to put a link to [Elegance](/en/articles/makingmagic/2004/10-18-elegance) in the photo I would. The reason I link old columns so much, by the way, is that the majority of readers have not read all 350+ of my columns, and this is a way to expose readers to columns they might have missed. (Warning: Elegance is a love it or hate it type of column.)
 
 ![](https://i.ormos.uk/e0/ae/e0aedf09ff4e456e9741edbf75e81dd6b493e03ebf62eafaf20fe2f0530547db.jpg)
 

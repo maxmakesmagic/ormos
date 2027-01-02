@@ -41,6 +41,16 @@ sources:
   captured_at: '2016-07-16 13:17:01+00'
   capture_id: 31485
   wayback_url: https://web.archive.org/web/20160716131701id_/http://magic.wizards.com/en/events/coverage/gpbru15/sideboard-plans-dark-jeskai-and-abzan-oliver-polak-rottmann-and-kenji-tsumura-2015
+  sha256: 48e60c1df7eae67234964b037f20bbce1d3160bef94ade612b59c4c323231763
+- document_id: 4ky9gegf
+  url: http://magic.wizards.com/en/events/coverage/gpbru15/sideboard-plans-dark-jeskai-and-abzan-oliver-polak-rottmann-and-kenji-tsumura-2015
+  page_key: magic.wizards.com/en/events/coverage/gpbru15/sideboard-plans-dark-jeskai-and-abzan-oliver-polak-rottmann-and-kenji-tsumura-2015
+  lang: dan
+  template: drupal
+  captured_at: '2017-07-11 14:51:58+00'
+  capture_id: 31489
+  wayback_url: https://web.archive.org/web/20170711145158id_/http://magic.wizards.com/en/events/coverage/gpbru15/sideboard-plans-dark-jeskai-and-abzan-oliver-polak-rottmann-and-kenji-tsumura-2015
+  sha256: 822163a2453760c7002250b45790935be31c9b1897db0822281a9edba108e37e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xxsccd8z

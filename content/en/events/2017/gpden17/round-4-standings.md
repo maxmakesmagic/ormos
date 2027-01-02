@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-08-24 00:53:11+00'
   capture_id: 45583
   wayback_url: https://web.archive.org/web/20170824005311id_/http://magic.wizards.com/en/events/coverage/gpden17/round-4-standings-2017-08-19
+  sha256: abbca69aedd91243c3caef1cb6208d25f49d88940ba221d08db3424963b2af7c
+- document_id: 4nk333w0
+  url: https://magic.wizards.com/en/events/coverage/gpden17/round-4-standings-2017-08-19
+  page_key: magic.wizards.com/en/events/coverage/gpden17/round-4-standings-2017-08-19
+  lang: swe
+  template: drupal
+  captured_at: '2020-05-27 22:23:50+00'
+  capture_id: 45610
+  wayback_url: https://web.archive.org/web/20200527222350id_/https://magic.wizards.com/en/events/coverage/gpden17/round-4-standings-2017-08-19
+  sha256: 2bcccea979601046736926eb6ac72ef695fab984ddef5090938f75df5ea4f4d2
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5d1s2yst

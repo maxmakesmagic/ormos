@@ -32,6 +32,16 @@ sources:
   captured_at: '2015-12-03 20:46:36+00'
   capture_id: 489518
   wayback_url: https://web.archive.org/web/20151203204636id_/http://magic.wizards.com/en/articles/archive/event-coverage/round-10-pairings-2015-09-13
+  sha256: 328eeedbdd2f6cefafb2e22aacbdc7537f7498a703f21775dba5f80fa7c768a4
+- document_id: cqt5r7k0
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-10-pairings-2015-09-13
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-10-pairings-2015-09-13
+  lang: it
+  template: drupal
+  captured_at: '2022-08-18 18:18:54+00'
+  capture_id: 489523
+  wayback_url: https://web.archive.org/web/20220818181854id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-10-pairings-2015-09-13
+  sha256: 7d03b57d9300c9ddf8c80104b568ac02942dd7a1178454b2293a2bdc955c8296
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zka0gfgq

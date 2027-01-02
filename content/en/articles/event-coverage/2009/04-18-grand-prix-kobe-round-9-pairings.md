@@ -32,6 +32,16 @@ sources:
   captured_at: '2022-01-21 07:23:41+00'
   capture_id: 405347
   wayback_url: https://web.archive.org/web/20220121072341id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-9-pairings-2009-04-18
+  sha256: d4a56fd4b46a30a23bafa94354c80a7a66d6d91bf981ad6c74cecb58f937418a
+- document_id: naypa04q
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-9-pairings-2009-04-18
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-9-pairings-2009-04-18
+  lang: sna
+  template: drupal
+  captured_at: '2017-10-30 21:40:39+00'
+  capture_id: 405346
+  wayback_url: https://web.archive.org/web/20171030214039id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-9-pairings-2009-04-18
+  sha256: 88a5ca19ee02d2f4bbeb7bf0e7ee22209e7ef89443123517c886a13fb69a11ab
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7f5kvhnx

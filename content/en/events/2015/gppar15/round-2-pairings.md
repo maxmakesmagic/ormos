@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-11-23 13:44:35+00'
   capture_id: 98012
   wayback_url: https://web.archive.org/web/20171123134435id_/https://magic.wizards.com/en/events/coverage/gppar15/round-2-parings-2015-05-09
+  sha256: eb2bc357856ef71f999203e4e66a70df2d2a689b29119476bbd212c9616630de
+- document_id: m0kkwv5t
+  url: https://magic.wizards.com/en/events/coverage/gppar15/round-2-parings-2015-05-09
+  page_key: magic.wizards.com/en/events/coverage/gppar15/round-2-parings-2015-05-09
+  lang: nl
+  template: drupal
+  captured_at: '2021-10-23 02:00:11+00'
+  capture_id: 98015
+  wayback_url: https://web.archive.org/web/20211023020011id_/https://magic.wizards.com/en/events/coverage/gppar15/round-2-parings-2015-05-09
+  sha256: dd8d9fc95d5aecb5fcd2df4379755dd32d6615c12e972afca0983fa2dbecbb92
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9j5r0ffs

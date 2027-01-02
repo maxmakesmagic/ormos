@@ -40,6 +40,16 @@ sources:
   captured_at: '2021-10-26 06:48:23+00'
   capture_id: 1397563
   wayback_url: https://web.archive.org/web/20211026064823id_/https://magic.wizards.com/en/events/coverage/gpslc14/r13standings
+  sha256: 7dff33ae11d8239f0d34f495a76452e986c033dc6e3eb72c60b85df021920870
+- document_id: 8fg27x0h
+  url: http://magic.wizards.com/en/events/coverage/gpslc14/r13standings
+  page_key: magic.wizards.com/en/events/coverage/gpslc14/r13standings
+  lang: de
+  template: drupal
+  captured_at: '2014-09-10 00:07:17+00'
+  capture_id: 1397558
+  wayback_url: https://web.archive.org/web/20140910000717id_/http://magic.wizards.com/en/events/coverage/gpslc14/r13standings
+  sha256: 5a6eafd385008b6f0a2c059a2ac3ae48dcaa89c10ab52cebdcdaf3ddb3ab3a22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nzp4jnjd

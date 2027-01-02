@@ -41,6 +41,16 @@ sources:
   captured_at: '2016-04-21 18:55:02+00'
   capture_id: 98678
   wayback_url: https://web.archive.org/web/20160421185502id_/http://magic.wizards.com/en/events/coverage/gppar16/round-6-feature-match-strasky-vs-thaler-2016-03-19
+  sha256: bdf98ff7882ca9a12b162e382150878d108441fdf1f87782471a4e278d0fb4da
+- document_id: 0qmntmf7
+  url: https://magic.wizards.com/en/events/coverage/gppar16/round-6-feature-match-strasky-vs-thaler-2016-03-19
+  page_key: magic.wizards.com/en/events/coverage/gppar16/round-6-feature-match-strasky-vs-thaler-2016-03-19
+  lang: dan
+  template: drupal
+  captured_at: '2017-10-31 07:30:12+00'
+  capture_id: 98681
+  wayback_url: https://web.archive.org/web/20171031073012id_/https://magic.wizards.com/en/events/coverage/gppar16/round-6-feature-match-strasky-vs-thaler-2016-03-19
+  sha256: 60b6ea1dc966c4cde93a1f50f8be1619825c4951a5b27f7deb98c5af208b398c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fx0mnwmk

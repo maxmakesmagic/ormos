@@ -40,6 +40,25 @@ sources:
   captured_at: '2014-03-07 18:41:29+00'
   capture_id: 522449
   wayback_url: https://web.archive.org/web/20140307184129id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/chat2
+  sha256: 4784a22e23b97700fe92a1388a940fd090849c7a3bb1acb512d32861449daa00
+- document_id: nd6g0gab
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/coveritlive-day-2-session-2012-05-12-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/coveritlive-day-2-session-2012-05-12-0
+  lang: en
+  template: drupal
+  captured_at: '2022-10-05 00:20:23+00'
+  capture_id: 336305
+  wayback_url: https://web.archive.org/web/20221005002023id_/https://magic.wizards.com/en/articles/archive/event-coverage/coveritlive-day-2-session-2012-05-12-0
+  sha256: 0c3066a42cb194432a4cccb87fa1c88151f51e7cb9f4d5131b6bf0a7464c1aa5
+- document_id: zndde6ad
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/coveritlive-day-2-session-2012-05-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/coveritlive-day-2-session-2012-05-12
+  lang: en
+  template: drupal
+  captured_at: '2022-08-20 06:34:59+00'
+  capture_id: 336298
+  wayback_url: https://web.archive.org/web/20220820063459id_/https://magic.wizards.com/en/articles/archive/event-coverage/coveritlive-day-2-session-2012-05-12
+  sha256: 0a5e0c1be347c141baf15ac3985c637410ddfa6b819aeabd1d9fd608824ad576
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mp9wfk8v

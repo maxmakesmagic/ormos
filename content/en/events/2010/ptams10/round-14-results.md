@@ -40,6 +40,25 @@ sources:
   captured_at: '2014-02-19 23:03:18+00'
   capture_id: 510231
   wayback_url: https://web.archive.org/web/20140219230318id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptams10/res14
+  sha256: a9aa6bef0f46d2b6289e4269c1a7bdda1b86d22398ad481c723d97c9aabea5ba
+- document_id: vnkb6kvc
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-14-results-2010-09-04
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-14-results-2010-09-04
+  lang: it
+  template: drupal
+  captured_at: '2021-12-07 06:50:44+00'
+  capture_id: 511579
+  wayback_url: https://web.archive.org/web/20211207065044id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-14-results-2010-09-04
+  sha256: 4580c07c9bbe2f8261f9d323fa2cac364154207c1f5e76a423fc8f5ef95a6e59
+- document_id: 73xgckyh
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/round-14-results-2010-09-04
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-14-results-2010-09-04
+  lang: en
+  template: drupal
+  captured_at: '2016-08-17 13:45:15+00'
+  capture_id: 511577
+  wayback_url: https://web.archive.org/web/20160817134515id_/http://magic.wizards.com/en/articles/archive/event-coverage/round-14-results-2010-09-04
+  sha256: a001d35a211e991b322612e60bc0ad0c986e3805011e061bbb8bc88c300fdb18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: aww8v0tc

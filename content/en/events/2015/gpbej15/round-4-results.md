@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-05-11 21:25:54+00'
   capture_id: 26377
   wayback_url: https://web.archive.org/web/20160511212554id_/http://magic.wizards.com/en/events/coverage/gpbej15/round-4-results-2015-10-24
+  sha256: edb4479806c267870763d967609e6cf360a2137cf26768aa2eea30030a777fb9
+- document_id: 82m2vpcr
+  url: https://magic.wizards.com/en/events/coverage/gpbej15/round-4-results-2015-10-24
+  page_key: magic.wizards.com/en/events/coverage/gpbej15/round-4-results-2015-10-24
+  lang: jav
+  template: drupal
+  captured_at: '2022-09-30 16:18:29+00'
+  capture_id: 26381
+  wayback_url: https://web.archive.org/web/20220930161829id_/https://magic.wizards.com/en/events/coverage/gpbej15/round-4-results-2015-10-24
+  sha256: 1cf979fa012e9736d9a794fe005106d02bfa6d88ac90a7107a686560f1809941
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6vhzbjk5

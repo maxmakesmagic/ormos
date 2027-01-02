@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-07-11 10:59:51+00'
   capture_id: 36920
   wayback_url: https://web.archive.org/web/20170711105951id_/http://magic.wizards.com/en/events/coverage/gpcle17/round-3-pairings-2017-06-24
+  sha256: bd0e298e8a7a230c95161f489300df46a01a809f253a1a434f1e8ab74839cffc
+- document_id: k53pbk8v
+  url: https://magic.wizards.com/en/events/coverage/gpcle17/round-3-pairings-2017-06-24
+  page_key: magic.wizards.com/en/events/coverage/gpcle17/round-3-pairings-2017-06-24
+  lang: de
+  template: drupal
+  captured_at: '2022-07-06 04:28:58+00'
+  capture_id: 36924
+  wayback_url: https://web.archive.org/web/20220706042858id_/https://magic.wizards.com/en/events/coverage/gpcle17/round-3-pairings-2017-06-24
+  sha256: 7e0b2f4094d5e6ec0e0746d50fd7bb7bcf3137eba669a1225fc96401c14fb27d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tm278q2r

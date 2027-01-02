@@ -32,6 +32,24 @@ sources:
   captured_at: '2022-05-28 10:42:48+00'
   capture_id: 460056
   wayback_url: https://web.archive.org/web/20220528104248id_/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93geneva-qualifying-season-top-8-decklists-2006-12-12-0
+  sha256: f8103c5e6dbca21293375e536717ec90849f9dd47c7f8d9d73778ce99afe2814
+- document_id: e6jb8dm9
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93geneva-qualifying-season-top-8-decklists-2006-12-12-5
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93geneva-qualifying-season-top-8-decklists-2006-12-12-5
+  lang: en
+  template: drupal
+  captured_at: '2021-10-25 23:10:54+00'
+  capture_id: 460064
+  wayback_url: https://web.archive.org/web/20211025231054id_/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93geneva-qualifying-season-top-8-decklists-2006-12-12-5
+  sha256: c31111fcf57bd60c43be2ebb6bf73d293b8ddb06320d2aa6a10c1bfe943b4620
+- document_id: e6jb8dm9
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93geneva-qualifying-season-top-8-decklists-2006-12-12-4
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93geneva-qualifying-season-top-8-decklists-2006-12-12-4
+  lang: en
+  template: drupal
+  captured_at: '2021-10-21 05:25:49+00'
+  capture_id: 460063
+  wayback_url: https://web.archive.org/web/20211021052549id_/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93geneva-qualifying-season-top-8-decklists-2006-12-12-4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ax97ccy3

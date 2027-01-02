@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-07-04 05:02:27+00'
   capture_id: 451910
   wayback_url: https://web.archive.org/web/20130704050227id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpnii09/pair14
+  sha256: 7084ba4aba635473fd92d6856a5f27a09ff92ccf8bf54fadd881f71cbc0e9410
+- document_id: z4vwxvdp
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-niigata-2009-round-14-pairings-2009-08-28
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-niigata-2009-round-14-pairings-2009-08-28
+  lang: sna
+  template: drupal
+  captured_at: '2017-10-29 18:57:15+00'
+  capture_id: 417260
+  wayback_url: https://web.archive.org/web/20171029185715id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-niigata-2009-round-14-pairings-2009-08-28
+  sha256: 865cfd11d7ea390d8a26d0b7d69a5161e7324a5f3dc533d4dee96be312797837
+- document_id: xbtmv4xk
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-niigata-2009-round-14-pairings-2009-08-28
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-niigata-2009-round-14-pairings-2009-08-28
+  lang: tgl
+  template: drupal
+  captured_at: '2022-07-01 17:08:36+00'
+  capture_id: 417261
+  wayback_url: https://web.archive.org/web/20220701170836id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-niigata-2009-round-14-pairings-2009-08-28
+  sha256: f7457fb528af57b3a66dd8ce8ad9de6c73d0d20cf0944796b4f554b330b29fdd
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: atv6xzsm

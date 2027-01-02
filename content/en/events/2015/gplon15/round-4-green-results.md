@@ -40,6 +40,16 @@ sources:
   captured_at: '2015-11-23 19:59:47+00'
   capture_id: 66656
   wayback_url: https://web.archive.org/web/20151123195947id_/http://magic.wizards.com/en/events/coverage/gplon15/round-4-green-results-2015-08-15
+  sha256: ae480b28f936faf019eb231c3e356de2e620aabf308efe682b95ccd5e2acbd22
+- document_id: 987k91cd
+  url: https://magic.wizards.com/en/events/coverage/gplon15/round-4-green-results-2015-08-15
+  page_key: magic.wizards.com/en/events/coverage/gplon15/round-4-green-results-2015-08-15
+  lang: nl
+  template: drupal
+  captured_at: '2022-01-25 21:13:25+00'
+  capture_id: 66661
+  wayback_url: https://web.archive.org/web/20220125211325id_/https://magic.wizards.com/en/events/coverage/gplon15/round-4-green-results-2015-08-15
+  sha256: 884f88737332b7cfba737895b49a7cf8ec6690e8960c09d16348e44e8f685883
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xbaez7dz

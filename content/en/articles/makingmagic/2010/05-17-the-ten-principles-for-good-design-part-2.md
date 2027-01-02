@@ -183,7 +183,7 @@ They say "no man is an island." (That's why whenever I would run Big **Magic**â€
 
 Yes.
 
-You have no idea how much willpower it took for me to not just make that last paragraph the entire comment on this point. (For those new readers joining us, I'm a [high concept](/en/articles/makingmagic/2004/10-14-elegance) kind of guy.) Like Point #8, this is a design area that I talk about a lot. If your game can exist without a component, then that component shouldn't be in the game. Anything that can be excised from your design should be.
+You have no idea how much willpower it took for me to not just make that last paragraph the entire comment on this point. (For those new readers joining us, I'm a [high concept](/en/articles/makingmagic/2004/10-18-elegance) kind of guy.) Like Point #8, this is a design area that I talk about a lot. If your game can exist without a component, then that component shouldn't be in the game. Anything that can be excised from your design should be.
 
 Why? Why is that so? The reasoning dovetails back into something I talked about in point #6. At its core, art is about communication. You, the artist, are trying to connect with your audience. The more you clutter your message the harder it is to deliver it. The same holds true for card design. If I want you to focus on a particular aspect of a card, every addition just dilutes my message.
 

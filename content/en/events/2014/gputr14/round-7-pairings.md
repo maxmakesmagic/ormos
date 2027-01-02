@@ -40,6 +40,16 @@ sources:
   captured_at: '2015-10-05 02:00:15+00'
   capture_id: 1416843
   wayback_url: https://web.archive.org/web/20151005020015id_/http://magic.wizards.com/en/events/coverage/gputr14/round-7-pairings-2014-08-09
+  sha256: a739b771364fe76732d84b4a4c60a17f67455749ac29c04d602057ba1a16f94c
+- document_id: 4c07htxh
+  url: https://magic.wizards.com/en/events/coverage/gputr14/round-7-pairings-2014-08-09
+  page_key: magic.wizards.com/en/events/coverage/gputr14/round-7-pairings-2014-08-09
+  lang: nl
+  template: drupal
+  captured_at: '2022-01-22 08:16:38+00'
+  capture_id: 1416844
+  wayback_url: https://web.archive.org/web/20220122081638id_/https://magic.wizards.com/en/events/coverage/gputr14/round-7-pairings-2014-08-09
+  sha256: 1a6890e4900b0d4e8da15d6716dd4fc30bc33aa97bf8e89a692f9008ce889d2f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8edzzktw

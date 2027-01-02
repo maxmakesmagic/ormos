@@ -40,6 +40,7 @@ sources:
   captured_at: '2022-09-27 05:34:43+00'
   capture_id: 401243
   wayback_url: https://web.archive.org/web/20220927053443id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-hanover-round-15-pairings-2009-02-21
+  sha256: 062bea4d4c68b105bb304baa1c7d912e86a1372d5c70e1f51351b2a96f7edda7
 - document_id: 205t0j0m
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gphan09/pair15
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gphan09/pair15
@@ -56,6 +57,15 @@ sources:
   captured_at: '2009-06-03 13:42:50+00'
   capture_id: 724575
   wayback_url: https://web.archive.org/web/20090603134250id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg_daily_eventcoverage_gphan09_pair15
+- document_id: d10ksgj3
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-hanover-round-15-pairings-2009-02-21
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-hanover-round-15-pairings-2009-02-21
+  lang: nob
+  template: drupal
+  captured_at: '2017-10-30 18:49:18+00'
+  capture_id: 401242
+  wayback_url: https://web.archive.org/web/20171030184918id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-hanover-round-15-pairings-2009-02-21
+  sha256: cee705b39a1ce096a22c9d7ba9fc38c1c29fb4627daec517b9ed1e22cb2ed624
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 205t0j0m

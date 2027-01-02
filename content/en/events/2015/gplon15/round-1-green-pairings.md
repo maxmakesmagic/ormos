@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-01-25 21:16:23+00'
   capture_id: 66413
   wayback_url: https://web.archive.org/web/20220125211623id_/https://magic.wizards.com/en/events/coverage/gplon15/round-1-green-pairings-2015-08-15
+  sha256: e253d3ee453ccb778ddf570c3f08c996a2abf961c102b425dbba3b0f75018a0f
+- document_id: 3ss32vdk
+  url: http://magic.wizards.com/en/events/coverage/gplon15/round-1-green-pairings-2015-08-15
+  page_key: magic.wizards.com/en/events/coverage/gplon15/round-1-green-pairings-2015-08-15
+  lang: nl
+  template: drupal
+  captured_at: '2015-10-06 07:37:50+00'
+  capture_id: 66409
+  wayback_url: https://web.archive.org/web/20151006073750id_/http://magic.wizards.com/en/events/coverage/gplon15/round-1-green-pairings-2015-08-15
+  sha256: 1ed0b5f1288047710c4c57381f064d1ad819769c6de68bbe8baaf700d76e454e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vpse5fb5

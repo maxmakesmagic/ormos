@@ -32,6 +32,16 @@ sources:
   captured_at: '2022-05-24 12:32:02+00'
   capture_id: 70755
   wayback_url: https://web.archive.org/web/20220524123202id_/https://magic.wizards.com/en/events/coverage/gplv17-modern/round-15-results-2017-06-18
+  sha256: 1b120674e573437e2ff067f2107e9960bcecfc12eb65c7dc13c721f516787bca
+- document_id: v9ad838m
+  url: http://magic.wizards.com/en/events/coverage/gplv17-modern/round-15-results-2017-06-18
+  page_key: magic.wizards.com/en/events/coverage/gplv17-modern/round-15-results-2017-06-18
+  lang: nob
+  template: drupal
+  captured_at: '2017-08-21 07:19:27+00'
+  capture_id: 70727
+  wayback_url: https://web.archive.org/web/20170821071927id_/http://magic.wizards.com/en/events/coverage/gplv17-modern/round-15-results-2017-06-18
+  sha256: d472b365c0eb21c2a1d407272f6936630bb4d5c9050ac75ceb4e5ff10f2177dd
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1dmged8z

@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-01-23 21:38:11+00'
   capture_id: 1346002
   wayback_url: https://web.archive.org/web/20220123213811id_/https://magic.wizards.com/en/events/coverage/gppoa17/round-1-standings-2017-03-18
+  sha256: fb02644fc59b5aa9582233f1e8bced7ba5b0630af5efb65624458bdcf40b21e0
+- document_id: wshkjcr5
+  url: https://magic.wizards.com/en/events/coverage/gppoa17/round-1-standings-2017-03-18
+  page_key: magic.wizards.com/en/events/coverage/gppoa17/round-1-standings-2017-03-18
+  lang: it
+  template: drupal
+  captured_at: '2017-10-29 12:08:32+00'
+  capture_id: 1345998
+  wayback_url: https://web.archive.org/web/20171029120832id_/https://magic.wizards.com/en/events/coverage/gppoa17/round-1-standings-2017-03-18
+  sha256: f147ffc50d11f5496c2aa2ee046f118b8d83aa40db2e9981e41510e9efe471c7
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1anhwyec

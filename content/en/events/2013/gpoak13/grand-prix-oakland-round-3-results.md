@@ -40,6 +40,7 @@ sources:
   captured_at: '2022-06-24 22:43:51+00'
   capture_id: 417485
   wayback_url: https://web.archive.org/web/20220624224351id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-oakland-round-3-results-2013-08-24
+  sha256: 01a0fdff657eedd3160110e7d92e1cbffe254922811dca1681af0e75100a0b78
 - document_id: p0k0fr28
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpoak13/res3
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpoak13/res3
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-08-30 15:21:50+00'
   capture_id: 452448
   wayback_url: https://web.archive.org/web/20130830152150id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpoak13/res3
+- document_id: q7adyy4p
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-oakland-round-3-results-2013-08-24
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-oakland-round-3-results-2013-08-24
+  lang: en
+  template: drupal
+  captured_at: '2017-10-29 04:00:53+00'
+  capture_id: 417482
+  wayback_url: https://web.archive.org/web/20171029040053id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-oakland-round-3-results-2013-08-24
+  sha256: 497a275643be356f144c8d727013544275b143121b55a336f59d64a315c50323
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: p0k0fr28

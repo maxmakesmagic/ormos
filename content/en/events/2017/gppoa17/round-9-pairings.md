@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-01-23 22:21:38+00'
   capture_id: 1346287
   wayback_url: https://web.archive.org/web/20220123222138id_/https://magic.wizards.com/en/events/coverage/gppoa17/round-9-pairings-2017-03-18
+  sha256: 18be05ffecac67365c947f5053bf596b973110a8e3372984cef3bf21a1fd43c9
+- document_id: z4chwfen
+  url: https://magic.wizards.com/en/events/coverage/gppoa17/round-9-pairings-2017-03-18
+  page_key: magic.wizards.com/en/events/coverage/gppoa17/round-9-pairings-2017-03-18
+  lang: es
+  template: drupal
+  captured_at: '2017-10-29 16:56:35+00'
+  capture_id: 1346283
+  wayback_url: https://web.archive.org/web/20171029165635id_/https://magic.wizards.com/en/events/coverage/gppoa17/round-9-pairings-2017-03-18
+  sha256: b7b7a54f4b051d5c39b4e3d80c934cbdca5a9b3fb8a413eb2c853fe314114374
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: y0595p1s

@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-06 04:17:58+00'
   capture_id: 565179
   wayback_url: https://web.archive.org/web/20130706041758id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/feature/roy
+  sha256: dcd7b17b758f80cd9660f71f3b96feaa1d954ed9b4a1a7c4545d595739e89ffa
+- document_id: pez2vb5g
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-2009-rookie-year-lino-burgold-2009-11-22
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/feature-2009-rookie-year-lino-burgold-2009-11-22
+  lang: en
+  template: drupal
+  captured_at: '2021-09-29 03:02:18+00'
+  capture_id: 348730
+  wayback_url: https://web.archive.org/web/20210929030218id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-2009-rookie-year-lino-burgold-2009-11-22
+  sha256: e92fd5e7d793b0f3221cbce9df7dfbdb5dc51b635039c3f878bd03abd3edccd7
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: c3ms9b6r

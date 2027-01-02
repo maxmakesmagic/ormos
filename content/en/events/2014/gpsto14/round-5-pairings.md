@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-11-12 22:48:31+00'
   capture_id: 1400690
   wayback_url: https://web.archive.org/web/20141112224831id_/http://magic.wizards.com/en/events/coverage/gpsto14/round-5-pairings-2014-10-25
+  sha256: 356eba2136ada6c904bc89b745f7c7f9a7f0deeebc4f2dd974b656897688b21b
+- document_id: 5myt1jsg
+  url: https://magic.wizards.com/en/events/coverage/gpsto14/round-5-pairings-2014-10-25
+  page_key: magic.wizards.com/en/events/coverage/gpsto14/round-5-pairings-2014-10-25
+  lang: de
+  template: drupal
+  captured_at: '2021-10-26 20:25:41+00'
+  capture_id: 1400692
+  wayback_url: https://web.archive.org/web/20211026202541id_/https://magic.wizards.com/en/events/coverage/gpsto14/round-5-pairings-2014-10-25
+  sha256: 8d4222a500322caa9afbd9a20190c322888f42e4fa3ee8b7c24a88fe93752716
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 289vnpcz

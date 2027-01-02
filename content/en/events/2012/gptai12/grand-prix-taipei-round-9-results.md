@@ -40,6 +40,7 @@ sources:
   captured_at: '2022-06-29 18:31:10+00'
   capture_id: 432616
   wayback_url: https://web.archive.org/web/20220629183110id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-taipei-round-9-results-2012-11-24
+  sha256: 038c08016106ee30d1046ba23653620f84cef2c1436d6a5d1ee71a706dbd8ed0
 - document_id: fb0cf3yx
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gptai12/res9
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gptai12/res9
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-05-20 10:24:18+00'
   capture_id: 482314
   wayback_url: https://web.archive.org/web/20130520102418id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gptai12/res9
+- document_id: 5tmyt6jh
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-taipei-round-9-results-2012-11-24
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-taipei-round-9-results-2012-11-24
+  lang: sna
+  template: drupal
+  captured_at: '2017-10-29 18:14:19+00'
+  capture_id: 432615
+  wayback_url: https://web.archive.org/web/20171029181419id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-taipei-round-9-results-2012-11-24
+  sha256: 9dd8a3bdd7fbebeb801be2aba3a05e48ec5b6d71f1159f6f6178f67b22663339
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fb0cf3yx

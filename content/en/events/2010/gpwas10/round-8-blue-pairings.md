@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-30 09:38:24+00'
   capture_id: 565411
   wayback_url: https://web.archive.org/web/20171030093824id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-blue-pairings-2010-05-22
+  sha256: c470f3886c4d26299492bbc159b5c6a4efd5b6ee4629de0df477843c0918bfc2
 - document_id: wp70bht5
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpwas10/pair8b
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpwas10/pair8b
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-01 05:24:23+00'
   capture_id: 486150
   wayback_url: https://web.archive.org/web/20130701052423id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpwas10/pair8b
+- document_id: 7xfewyx3
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-8-blue-pairings-2010-05-22
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-8-blue-pairings-2010-05-22
+  lang: en
+  template: drupal
+  captured_at: '2022-01-21 23:00:18+00'
+  capture_id: 565412
+  wayback_url: https://web.archive.org/web/20220121230018id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-blue-pairings-2010-05-22
+  sha256: d7518f5751f1317aeee26a9cb37f5d4878a6fd30624b4693a7133daeebf9ac1b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wp70bht5

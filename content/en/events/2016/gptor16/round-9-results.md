@@ -40,6 +40,25 @@ sources:
   captured_at: '2016-05-08 10:42:32+00'
   capture_id: 1411304
   wayback_url: https://web.archive.org/web/20160508104232id_/http://magic.wizards.com/en/events/coverage/gptor16/round-9-results-2016-04-30
+  sha256: fa74d3cf4c7e50c91a832f138c16133ae33ffc4a806a10dae37785bcc72fcaa5
+- document_id: 987pv32c
+  url: http://magic.wizards.com/en/events/coverage/gptor16/round-9-results-2016-04-30
+  page_key: magic.wizards.com/en/events/coverage/gptor16/round-9-results-2016-04-30
+  lang: it
+  template: drupal
+  captured_at: '2017-04-15 15:02:46+00'
+  capture_id: 1411306
+  wayback_url: https://web.archive.org/web/20170415150246id_/http://magic.wizards.com/en/events/coverage/gptor16/round-9-results-2016-04-30
+  sha256: e13660924335ef6ffaf7bf64f4ee2595c106178069c236fabb94558d91b3207f
+- document_id: 5qjsadbz
+  url: https://magic.wizards.com/en/events/coverage/gptor16/round-9-results-2016-04-30
+  page_key: magic.wizards.com/en/events/coverage/gptor16/round-9-results-2016-04-30
+  lang: de
+  template: drupal
+  captured_at: '2021-12-09 12:59:34+00'
+  capture_id: 1411310
+  wayback_url: https://web.archive.org/web/20211209125934id_/https://magic.wizards.com/en/events/coverage/gptor16/round-9-results-2016-04-30
+  sha256: 29569fdc9faa1ad237e37d1d9ad23bf17d5956dfa61d86375af0e9814d19c187
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4gg8yyk0

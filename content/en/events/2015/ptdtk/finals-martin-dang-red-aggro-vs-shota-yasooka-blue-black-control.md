@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-08-06 15:08:24+00'
   capture_id: 1453747
   wayback_url: https://web.archive.org/web/20160806150824id_/http://magic.wizards.com/en/events/coverage/ptdtk/finals-martin-dang-red-aggro-vs-shota-yasooka-black-blue-control-2015-04-12
+  sha256: 9490f5435557d22ba51f986443c2e1882a53432d528a7a68b4676fb68f851b23
+- document_id: va8e3q7e
+  url: http://magic.wizards.com/en/events/coverage/ptdtk/finals-martin-dang-red-aggro-vs-shota-yasooka-black-blue-control-2015-04-12
+  page_key: magic.wizards.com/en/events/coverage/ptdtk/finals-martin-dang-red-aggro-vs-shota-yasooka-black-blue-control-2015-04-12
+  lang: nob
+  template: drupal
+  captured_at: '2017-08-17 19:19:33+00'
+  capture_id: 1453755
+  wayback_url: https://web.archive.org/web/20170817191933id_/http://magic.wizards.com/en/events/coverage/ptdtk/finals-martin-dang-red-aggro-vs-shota-yasooka-black-blue-control-2015-04-12
+  sha256: 1786a373555e5b7ed9daf47072d27bec1c4f6efb441d2f97e997c0f82f84805b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kw1m4nxs

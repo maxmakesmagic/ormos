@@ -40,6 +40,7 @@ sources:
   captured_at: '2022-01-27 12:38:40+00'
   capture_id: 420685
   wayback_url: https://web.archive.org/web/20220127123840id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-paris-round-9-blue-pairings-2011-02-12
+  sha256: fa3d013d79129c0abcb4543997defc3c4bc0e55b75bc66e3ac985cfd1eaf9dde
 - document_id: da2xgws4
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppar11/pairblue9
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppar11/pairblue9
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-06-28 12:48:19+00'
   capture_id: 457035
   wayback_url: https://web.archive.org/web/20130628124819id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppar11/pairblue9
+- document_id: j20ae14h
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-paris-round-9-blue-pairings-2011-02-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-paris-round-9-blue-pairings-2011-02-12
+  lang: en
+  template: drupal
+  captured_at: '2017-10-30 04:08:10+00'
+  capture_id: 420683
+  wayback_url: https://web.archive.org/web/20171030040810id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-paris-round-9-blue-pairings-2011-02-12
+  sha256: 4c1cdb8188a5c658bac8be7f932a6936cf175997ab2d39ef8c82a5f6708f2bda
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: da2xgws4

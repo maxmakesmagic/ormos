@@ -40,6 +40,7 @@ sources:
   captured_at: '2022-01-27 12:57:12+00'
   capture_id: 420400
   wayback_url: https://web.archive.org/web/20220127125712id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-paris-round-12-standings-2011-02-13
+  sha256: 07f743a6bcf0b6ab72bdbc7ac224e5ae67f6c85e9ff2d37c6c0aa767e5c5afd9
 - document_id: hxfs6zy7
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppar11/stand12
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppar11/stand12
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-06-28 12:38:02+00'
   capture_id: 457289
   wayback_url: https://web.archive.org/web/20130628123802id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppar11/stand12
+- document_id: ynz3r59m
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-paris-round-12-standings-2011-02-13
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-paris-round-12-standings-2011-02-13
+  lang: en
+  template: drupal
+  captured_at: '2017-10-30 06:30:39+00'
+  capture_id: 420399
+  wayback_url: https://web.archive.org/web/20171030063039id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-paris-round-12-standings-2011-02-13
+  sha256: 9e93efb21ca659cd6de88a5cc85f8f320612de7112cef8b1eae3702a4f6b0979
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hxfs6zy7

@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-31 03:27:19+00'
   capture_id: 329360
   wayback_url: https://web.archive.org/web/20171031032719id_/https://magic.wizards.com/en/articles/archive/event-coverage/2011-grand-prix-san-diego-white-bracket-round-6-results-2011-11-12
+  sha256: 611fc34553ebc15c28957988a2b112ba4298c93c2e8e8378f479861976aed382
 - document_id: hgnfkeek
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpsd11/reswhite6
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsd11/reswhite6
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-07 01:59:16+00'
   capture_id: 464106
   wayback_url: https://web.archive.org/web/20130707015916id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpsd11/reswhite6
+- document_id: 2pzcvjnd
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/2011-grand-prix-san-diego-white-bracket-round-6-results-2011-11-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2011-grand-prix-san-diego-white-bracket-round-6-results-2011-11-12
+  lang: nl
+  template: drupal
+  captured_at: '2022-08-10 01:40:40+00'
+  capture_id: 329364
+  wayback_url: https://web.archive.org/web/20220810014040id_/https://magic.wizards.com/en/articles/archive/event-coverage/2011-grand-prix-san-diego-white-bracket-round-6-results-2011-11-12
+  sha256: a31b178cce5526d34e032e876d606577cc0ea4995d1178e149c729f20c077132
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hgnfkeek

@@ -40,6 +40,16 @@ sources:
   captured_at: '2021-10-22 07:57:36+00'
   capture_id: 1480416
   wayback_url: https://web.archive.org/web/20211022075736id_/https://magic.wizards.com/en/events/coverage/ptktk/round-11-results-2014-10-11
+  sha256: cd65bbb235ca7d95298cb7ebf06b5d4f52874c3c5cc682a176682aed8229b1e4
+- document_id: f13zq72p
+  url: http://magic.wizards.com/en/events/coverage/ptktk/round-11-results-2014-10-11
+  page_key: magic.wizards.com/en/events/coverage/ptktk/round-11-results-2014-10-11
+  lang: it
+  template: drupal
+  captured_at: '2014-11-15 13:44:19+00'
+  capture_id: 1480408
+  wayback_url: https://web.archive.org/web/20141115134419id_/http://magic.wizards.com/en/events/coverage/ptktk/round-11-results-2014-10-11
+  sha256: 623f00fa0c40bcb34579a47c6ae132065cf3c6bcb757090595f8f68980236b68
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mza3df3d

@@ -40,6 +40,7 @@ sources:
   captured_at: '2022-01-21 10:24:13+00'
   capture_id: 412312
   wayback_url: https://web.archive.org/web/20220121102413id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-manila-round-8-results-2010-06-12
+  sha256: 254105acd82a3e6384f95f5597adc26820e5ed124035459f64074623f65769d1
 - document_id: 0xkenv22
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpman10/res8
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpman10/res8
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-06-26 16:13:24+00'
   capture_id: 442377
   wayback_url: https://web.archive.org/web/20130626161324id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpman10/res8
+- document_id: s635r5fh
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-manila-round-8-results-2010-06-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-manila-round-8-results-2010-06-12
+  lang: it
+  template: drupal
+  captured_at: '2017-10-30 08:08:04+00'
+  capture_id: 412311
+  wayback_url: https://web.archive.org/web/20171030080804id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-manila-round-8-results-2010-06-12
+  sha256: 5fd1bca6bcff608bbd0d2ce2be21099df7895d57d1c91d44a1297ae29692e69c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0xkenv22

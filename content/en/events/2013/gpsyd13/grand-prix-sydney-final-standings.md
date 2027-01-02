@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-07-06 00:33:52+00'
   capture_id: 481903
   wayback_url: https://web.archive.org/web/20130706003352id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpsyd13/standfin
+  sha256: 7d9577a4b913eb96b344a5fef1cf6366387f77802a36a1fc5f154e5d9ce06668
+- document_id: kg01j3sf
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sydney-final-standings-2013-01-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sydney-final-standings-2013-01-20
+  lang: nob
+  template: drupal
+  captured_at: '2022-07-05 15:19:55+00'
+  capture_id: 430821
+  wayback_url: https://web.archive.org/web/20220705151955id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sydney-final-standings-2013-01-20
+  sha256: 7859b26b9b9307a1565893996387a1516b892e9c7e407580c2ec885c69a1bcad
+- document_id: 1tyd0had
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sydney-final-standings-2013-01-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sydney-final-standings-2013-01-20
+  lang: swe
+  template: drupal
+  captured_at: '2016-08-17 02:23:15+00'
+  capture_id: 430820
+  wayback_url: https://web.archive.org/web/20160817022315id_/http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sydney-final-standings-2013-01-20
+  sha256: 94ce8b932df9495a34f98167aefb86a2572797eec4d76a970d076fc40c448ffe
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qq6jjf62

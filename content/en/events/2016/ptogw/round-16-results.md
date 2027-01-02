@@ -40,6 +40,16 @@ sources:
   captured_at: '2021-12-07 23:29:09+00'
   capture_id: 1486205
   wayback_url: https://web.archive.org/web/20211207232909id_/https://magic.wizards.com/en/events/coverage/ptogw/round-16-results-2016-02-06
+  sha256: 00948fcbb0cdc840c155748a245db43532053aa2300ecea990b12935da114a75
+- document_id: gqvmh8kh
+  url: http://magic.wizards.com/en/events/coverage/ptogw/round-16-results-2016-02-06
+  page_key: magic.wizards.com/en/events/coverage/ptogw/round-16-results-2016-02-06
+  lang: de
+  template: drupal
+  captured_at: '2017-04-15 07:37:36+00'
+  capture_id: 1486200
+  wayback_url: https://web.archive.org/web/20170415073736id_/http://magic.wizards.com/en/events/coverage/ptogw/round-16-results-2016-02-06
+  sha256: dd6a49796a61e6d978b1e56ab6e996202639b52ca0b1707c0eafca8702b7feee
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7sj388n5

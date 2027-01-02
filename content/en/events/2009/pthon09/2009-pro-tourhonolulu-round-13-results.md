@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-07-02 20:34:00+00'
   capture_id: 533120
   wayback_url: https://web.archive.org/web/20130702203400id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/pthon09/res13
+  sha256: 7a3ed2ac1b4088020f6f630e90cb4253d62d30756c127b2b352aebcf9a4f9cf0
+- document_id: 5p0ympm4
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/2009-pro-tour%E2%80%93honolulu-round-13-results-2009-06-06
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2009-pro-tour%E2%80%93honolulu-round-13-results-2009-06-06
+  lang: it
+  template: drupal
+  captured_at: '2021-10-24 00:54:24+00'
+  capture_id: 324800
+  wayback_url: https://web.archive.org/web/20211024005424id_/https://magic.wizards.com/en/articles/archive/event-coverage/2009-pro-tour%E2%80%93honolulu-round-13-results-2009-06-06
+  sha256: 1123bd26784e2975f357cfa3e96361f952ff2a0bfe166d3b6f011a50ff905e05
+- document_id: n56y9w5q
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/2009-pro-tour%E2%80%93honolulu-round-13-results-2009-06-06
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2009-pro-tour%E2%80%93honolulu-round-13-results-2009-06-06
+  lang: en
+  template: drupal
+  captured_at: '2017-10-29 05:42:26+00'
+  capture_id: 324799
+  wayback_url: https://web.archive.org/web/20171029054226id_/https://magic.wizards.com/en/articles/archive/event-coverage/2009-pro-tour%E2%80%93honolulu-round-13-results-2009-06-06
+  sha256: 31d556b2d0dd6b8dc6d7cfcba75d2fab75611995d998dc529d2f0f58e4002149
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: z4bd11c5

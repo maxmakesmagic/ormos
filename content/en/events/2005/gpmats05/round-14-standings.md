@@ -3,7 +3,7 @@ id: fpsttjnv
 kind: event
 lang: en
 title: Round 14 Standings
-published: null
+published: '2005-05-15'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/stand14
     captured_at: '2013-07-06 12:18:03+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-14-standings-2005-05-15
+    lang_detected: sna
+    capture_id: 511871
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-14-standings-2005-05-15
+    captured_at: '2017-10-31 06:03:50+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: fpsttjnv
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/stand14
@@ -33,6 +40,7 @@ sources:
   captured_at: '2013-07-06 12:18:03+00'
   capture_id: 1050256
   wayback_url: https://web.archive.org/web/20130706121803id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/stand14
+  sha256: 77ed6746d8e0cee45b3d8c85cc0b773b3b671f18641949f115097d1dd9ff04d2
 - document_id: fpsttjnv
   url: http://www.wizards.com/default.asp?x=mtgevent/gpmats05/stand14
   page_key: wizards.com/default.asp?x=mtgevent/gpmats05/stand14
@@ -41,6 +49,24 @@ sources:
   captured_at: '2005-12-04 15:54:22+00'
   capture_id: 2065578
   wayback_url: https://web.archive.org/web/20051204155422id_/http://www.wizards.com/default.asp?x=mtgevent/gpmats05/stand14
+- document_id: e961qmb3
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-14-standings-2005-05-15
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-14-standings-2005-05-15
+  lang: sna
+  template: drupal
+  captured_at: '2017-10-31 06:03:50+00'
+  capture_id: 511871
+  wayback_url: https://web.archive.org/web/20171031060350id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-14-standings-2005-05-15
+  sha256: eea2fb9893f0557d1bb247b9e778d5682b565f27b715f1d3e019e2bbf68b9c80
+- document_id: d6e6s8jx
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-14-standings-2005-05-15
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-14-standings-2005-05-15
+  lang: tgl
+  template: drupal
+  captured_at: '2021-10-22 20:48:41+00'
+  capture_id: 511872
+  wayback_url: https://web.archive.org/web/20211022204841id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-14-standings-2005-05-15
+  sha256: 659f30b5018fa3808ebf87fcbaa422d5c27efa3aa7e4676ab0f24c95512d6175
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fpsttjnv

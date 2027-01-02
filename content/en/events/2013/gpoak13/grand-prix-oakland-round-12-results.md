@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-29 04:02:28+00'
   capture_id: 417406
   wayback_url: https://web.archive.org/web/20171029040228id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-oakland-round-12-results-2013-08-25
+  sha256: c550cbfae6fa2e1885d08002684a00bf5adb4833ab6ba4837ecbdf536527bd11
 - document_id: kejrkmyg
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpoak13/res12
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpoak13/res12
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-08-30 15:21:22+00'
   capture_id: 452443
   wayback_url: https://web.archive.org/web/20130830152122id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpoak13/res12
+- document_id: gtryag4a
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-oakland-round-12-results-2013-08-25
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-oakland-round-12-results-2013-08-25
+  lang: en
+  template: drupal
+  captured_at: '2022-06-24 21:49:18+00'
+  capture_id: 417408
+  wayback_url: https://web.archive.org/web/20220624214918id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-oakland-round-12-results-2013-08-25
+  sha256: 410e6b039697587e28e0535a9065e0a70d7f340097d7cde2251297e4cb3b1268
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kejrkmyg

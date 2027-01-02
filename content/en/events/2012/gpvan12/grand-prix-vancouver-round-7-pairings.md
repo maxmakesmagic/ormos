@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-07-01 04:16:05+00'
   capture_id: 485268
   wayback_url: https://web.archive.org/web/20130701041605id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpvan12/pair7
+  sha256: 311df521e8735ed800fcc16b5040f15dfb77aee0ae574372d4654a2e674825ce
+- document_id: 40f7f55s
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-vancouverround-7-pairings-2012-06-23
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-vancouverround-7-pairings-2012-06-23
+  lang: nl
+  template: drupal
+  captured_at: '2022-07-03 06:56:41+00'
+  capture_id: 434302
+  wayback_url: https://web.archive.org/web/20220703065641id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-vancouverround-7-pairings-2012-06-23
+  sha256: 69f6f26234a313100080a4b56a54837c332e1b11893e804c920c1039fe1afc4f
+- document_id: djexwj7v
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-vancouverround-7-pairings-2012-06-23
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-vancouverround-7-pairings-2012-06-23
+  lang: en
+  template: drupal
+  captured_at: '2017-10-29 10:05:01+00'
+  capture_id: 434301
+  wayback_url: https://web.archive.org/web/20171029100501id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-vancouverround-7-pairings-2012-06-23
+  sha256: ba0a78b72708f907ada73f2abfe69ae52be47166cdd0b04b9a6f06020b2cbfa4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: w70sm1dx

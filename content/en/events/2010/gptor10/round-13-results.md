@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-07-03 04:54:12+00'
   capture_id: 482784
   wayback_url: https://web.archive.org/web/20130703045412id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gptor10/res13
+  sha256: 988951d2ed65ae1a3ce2429322fc0ded2a47d137fa892ae87bc5aacc38e22050
+- document_id: gwnp7c6r
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-13-results-2010-10-23
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-13-results-2010-10-23
+  lang: nob
+  template: drupal
+  captured_at: '2017-10-30 11:57:39+00'
+  capture_id: 504996
+  wayback_url: https://web.archive.org/web/20171030115739id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-results-2010-10-23
+  sha256: 30df0dd94e98532f455f28fb2fd3377f404e18a6a9750bc0d5dd6bd1f427ece5
+- document_id: z1eevk0q
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-13-results-2010-10-23
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-13-results-2010-10-23
+  lang: en
+  template: drupal
+  captured_at: '2022-07-05 07:40:10+00'
+  capture_id: 504997
+  wayback_url: https://web.archive.org/web/20220705074010id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-results-2010-10-23
+  sha256: 0943b1ed276e4a119f5b7489d2eed13bef02e5a809dd09c1edfc737934f5718d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0555yq33

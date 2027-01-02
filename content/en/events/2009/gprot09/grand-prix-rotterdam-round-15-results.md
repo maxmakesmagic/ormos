@@ -40,6 +40,7 @@ sources:
   captured_at: '2022-08-15 07:14:26+00'
   capture_id: 424516
   wayback_url: https://web.archive.org/web/20220815071426id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-rotterdam-round-15-results-2009-02-21
+  sha256: fc7abc29a6eebff99c4836c5827883cc6ba41b71807784cfe38051d28aa04b14
 - document_id: vypbfp67
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gprot09/res15
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gprot09/res15
@@ -56,6 +57,15 @@ sources:
   captured_at: '2009-06-03 17:11:31+00'
   capture_id: 724781
   wayback_url: https://web.archive.org/web/20090603171131id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg_daily_eventcoverage_gprot09_res15
+- document_id: 4gcpwd5c
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-rotterdam-round-15-results-2009-02-21
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-rotterdam-round-15-results-2009-02-21
+  lang: en
+  template: drupal
+  captured_at: '2017-10-29 16:00:59+00'
+  capture_id: 424515
+  wayback_url: https://web.archive.org/web/20171029160059id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-rotterdam-round-15-results-2009-02-21
+  sha256: f8640a8e5b1abb720cc7ca9af471645ade96ed44dd2c2be2237fec908eb41970
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vypbfp67
