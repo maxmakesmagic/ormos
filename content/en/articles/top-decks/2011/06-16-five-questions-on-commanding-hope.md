@@ -506,7 +506,7 @@ Instead of going with the RUG shell, Bjorn played a [Fauna Shaman](https://web.a
 
 Neither [Fauna Shaman](https://web.archive.org/web/20110616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fauna+Shaman) nor [Lotus Cobra](https://web.archive.org/web/20110616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra) is *quite* a [Stoneforge Mystic](https://web.archive.org/web/20110616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) in the present format, but either one is a potential problem. Both of them offer explosive possibilities, from a raging stream of 4/3 Elementals to the threat of a third-turn [Frost Titan](https://web.archive.org/web/20110616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Titan).
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/td/td147_frostPromo.jpg)](/en/articles/arcana/2011/03-30-duels-of-the-planeswalkers-2012-promo-cards-2)  
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/td/td147_frostPromo.jpg)](/en/articles/arcana/2011/03-30-duels-of-the-planeswalkers-2012-promo-cards)
 
 At the same time, we have the possibility of a [Deceiver Exarch](https://web.archive.org/web/20110616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch)... out of nowhere. The notion of [Vengevine](https://web.archive.org/web/20110616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengevine)-into-[Vengevine](https://web.archive.org/web/20110616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengevine) setting up an infinite combo is simply delicious.
 

@@ -83,7 +83,7 @@ render_recovery:
 ---
 <div class="drop-cap">
 
-Every year, the [Vintage Championship](/en/articles/event-coverage/2011/06-02-2012-vintage-championship-event-information) is held at Gen Con. And since 2003, the winner has gotten an oversized alternate-art version of a well-known card. We've gone through Black Lotus, Timetwister, Ancestral Recall, and all five Moxen (which you can [see here](/en/articles/arcana/2010/05-10-alternate-moxen-2).
+Every year, the [Vintage Championship](/en/articles/event-coverage/2011/06-02-2012-vintage-championship-event-information) is held at Gen Con. And since 2003, the winner has gotten an oversized alternate-art version of a well-known card. We've gone through Black Lotus, Timetwister, Ancestral Recall, and all five Moxen (which you can [see here](/en/articles/arcana/2010/05-10-alternate-moxen).
 
 </div>
 

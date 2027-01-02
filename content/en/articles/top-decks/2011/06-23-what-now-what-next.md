@@ -87,7 +87,7 @@ render_recovery:
 ---
 <div class="drop-cap">
 
-The [Banned amp; Restricted List announcement](/en/articles/feature/2011/06-20-june-20-2011-dci-banned-restricted-list-announcement-2) earlier this week has put the nail in the coffin of Caw-Blade.
+The [Banned amp; Restricted List announcement](/en/articles/feature/2011/06-20-june-20-2011-dci-banned-restricted-list-announcement) earlier this week has put the nail in the coffin of Caw-Blade.
 
 </div>
 

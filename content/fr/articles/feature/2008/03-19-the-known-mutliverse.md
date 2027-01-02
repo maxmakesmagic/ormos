@@ -562,6 +562,6 @@ Ce plan de feu, de djinns et d'éfrits est lié à la fois à Rabiah l'Infinie e
 
 * * *
 
-Enfin, nous arrivons au bout de notre liste. J'espère que ce catalogue vous aura donné une connaissance plus précise du Multivers — et bien entendu, il y aura de nombreux autres plans à venir. Je me demande par exemple quel est cet [endroit appelé Alara](/en/articles/arcana/2008/03-18-announcing-shards-of-alara-2) dont on n'arrête pas de me parler ? Quand je le découvrirai, je vous donnerai tous les détails. (Un indice : Il n'*existe pas,* en fait.) 
+Enfin, nous arrivons au bout de notre liste. J'espère que ce catalogue vous aura donné une connaissance plus précise du Multivers — et bien entendu, il y aura de nombreux autres plans à venir. Je me demande par exemple quel est cet [endroit appelé Alara](/en/articles/arcana/2008/03-18-announcing-shards-of-alara) dont on n'arrête pas de me parler ? Quand je le découvrirai, je vous donnerai tous les détails. (Un indice : Il n'*existe pas,* en fait.)
 
 En attendant, bon transplanement.

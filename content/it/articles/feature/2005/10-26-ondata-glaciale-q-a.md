@@ -100,7 +100,7 @@ Il set è entrato nel suo ciclo di sviluppo per cui non siamo ancora pronti ad a
 **Q. Ci saranno tornei di prerelease?**  
 **A.** Si, i tornei di Prerelease si svolgeranno l’8 e 9 luglio 2006 mentre i tornei di Release il 22 e 23 luglio in contemporanea in tutto il mondo.
 
-**Q.** **E' questo il motivo per cui la data di release di[*Discordia*](/en/articles/arcana/2005/10-25-dissension-fact-sheet-2) sarà anticipata di un mese rispetto alla normale release?**  
+**Q.** **E' questo il motivo per cui la data di release di[*Discordia*](/en/articles/arcana/2005/10-25-dissension-fact-sheet) sarà anticipata di un mese rispetto alla normale release?**\
 **A.** Si.
 
 **Q. In quali lingue sarà disponibile?**  

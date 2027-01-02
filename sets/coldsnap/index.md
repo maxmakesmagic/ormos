@@ -73,7 +73,7 @@ The first book of the Ice Age cycle and one of the most popular **Magic** novels
 - [Coldsnap Announcement](/en/articles/arcana/2005/10-24-announcement-coldsnap)
 - [Coldsnap Q&A](/en/articles/feature/2005/10-26-coldsnap-q-a)
 - [Coldsnap Fact Sheet](/en/articles/arcana/2006/02-21-coldsnap-fact-sheet)
-- [Coldsnap Fat Pack Arcana](/en/articles/arcana/2006/05-22-coldsnap-fat-pack-2)
+- [Coldsnap Fat Pack Arcana](/en/articles/arcana/2006/05-22-coldsnap-fat-pack)
 
 **Card Preview Articles**
 

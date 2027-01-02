@@ -140,7 +140,7 @@ A set of desktop wallpapers featuring [Stalking Bloodsucker](/en/articles/arcana
 
 ### Product Previews
 
-Magic Arcana often serves as a showcase for upcoming **Magic** products. You've seen [set announcements](/en/articles/arcana/2005/10-24-announcement-coldsnap), [product shots](/en/articles/arcana/2005/04-20-saviors-of-kamigawa-product-shots), that [new fat pack](/en/articles/arcana/2005/07-27-a-fatter-fat-pack-2), previews of those [textless promo cards](/en/articles/arcana/2004/09-13-new-promo-terror), and holy crap the [Temple Garden thing](/en/articles/arcana/2005/08-18-a-special-ravnica-preview).
+Magic Arcana often serves as a showcase for upcoming **Magic** products. You've seen [set announcements](/en/articles/arcana/2005/10-24-announcement-coldsnap), [product shots](/en/articles/arcana/2005/04-20-saviors-of-kamigawa-product-shots), that [new fat pack](/en/articles/arcana/2005/07-27-a-fatter-fat-pack), previews of those [textless promo cards](/en/articles/arcana/2004/09-13-new-promo-terror), and holy crap the [Temple Garden thing](/en/articles/arcana/2005/08-18-a-special-ravnica-preview).
 
 ![Art and Flavor](https://i.ormos.uk/55/3d/553d4f563a047c34956833c2429628fcd7dc6f01a0bd61127635ecd85e7075dd.jpg "Art and Flavor")
 
@@ -158,7 +158,7 @@ The term "Arcana" surely fits when we reveal arcane snippets of **Magic**'s past
 
 ### Other Odds and Ends
 
-You've also come to know Magic Arcana as a source for that slightly less categorizable **Magic** content -- [birth announcements](/en/articles/arcana/2004/01-22-the-rosewaters-design-a-new-split-card), [job openings](/en/articles/arcana/2004/11-20-magic-assistant-brand-manager-position), [April Fools' jokes](/en/articles/arcana/2004/04-01-artist-easter-eggs), [guessing games](/en/articles/arcana/2005/03-01-whos-that-spirit), [whiteboards of wisdom](/en/articles/arcana/2005/04-25-r-d-whiteboard-of-wisdom), [neato web tools](/en/articles/arcana/2005/07-14-draft-viewer-pro-tour-london-top-8), and, uh, [*Tijuana Nights*](/en/articles/arcana/2004/11-17-tijuana-nights-2)...
+You've also come to know Magic Arcana as a source for that slightly less categorizable **Magic** content -- [birth announcements](/en/articles/arcana/2004/01-22-the-rosewaters-design-a-new-split-card), [job openings](/en/articles/arcana/2004/11-20-magic-assistant-brand-manager-position), [April Fools' jokes](/en/articles/arcana/2004/04-01-artist-easter-eggs), [guessing games](/en/articles/arcana/2005/03-01-whos-that-spirit), [whiteboards of wisdom](/en/articles/arcana/2005/04-25-r-d-whiteboard-of-wisdom), [neato web tools](/en/articles/arcana/2005/07-14-draft-viewer-pro-tour-london-top-8), and, uh, [*Tijuana Nights*](/en/articles/arcana/2004/11-17-tijuana-nights)...
 
 ### We Look Forward to #2000
 

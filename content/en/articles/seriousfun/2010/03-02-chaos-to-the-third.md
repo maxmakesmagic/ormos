@@ -613,7 +613,7 @@ I hope this trip into the mayhem that something highly structured can create was
 
   
 
-If you voted for the last choice, or have any general feedback at all, I do follow everyone's comments on the forums (the 'Discuss on the message boards' link below) as well as receive your direct messages ('Respond via email' link below) and tweets (I'm @[the\_stybs](http://twitter.com/the_stybs) if you [missed it earlier](/en/articles/seriousfun/2010/01-12-casualties-speaking-3)).
+If you voted for the last choice, or have any general feedback at all, I do follow everyone's comments on the forums (the 'Discuss on the message boards' link below) as well as receive your direct messages ('Respond via email' link below) and tweets (I'm @[the\_stybs](http://twitter.com/the_stybs) if you [missed it earlier](/en/articles/seriousfun/2010/01-12-casualties-speaking)).
 
 I hope to see you next week, when I have a very special adventure to share.
 

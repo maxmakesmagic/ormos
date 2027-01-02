@@ -72,7 +72,7 @@ Now his mind is clear, as are his options. A disaster grows under the city's cro
 - [Ulasht, the Hate Seed](/en/articles/makingmagic/2006/01-09-if-you-guild-it-they-will-come)
 - [Teysa, Orzhov Scion](/en/articles/feature/2006/01-09-signing-onto-the-guildpact)
 - [Guildpact Fact Sheet](/en/articles/arcana/2005/03-23-guildpact-fact-sheet)
-- [Guildpact Expansion Symbol and Logo](/en/articles/arcana/2005/10-25-dissension-fact-sheet-2)
+- [Guildpact Expansion Symbol and Logo](/en/articles/arcana/2005/10-25-dissension-fact-sheet)
 
 ## Theme Decks
 

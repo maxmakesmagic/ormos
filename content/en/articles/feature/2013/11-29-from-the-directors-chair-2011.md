@@ -83,7 +83,7 @@ We made the change to solve two problems. First, draft environments often got bo
 
 ### Revealing the New Old Villain
 
-The second set of 2012 was the culmination of the *Scars of Mirrodin* block and story arc, *New Phyrexia*. In order to keep the outcome of the Mirran-Phyrexian war in doubt in players' minds, we pulled a bit of a stunt by [keeping the name of the set secret](/en/articles/arcana/2010/12-09-announcing-action-2) until just weeks before the release date, going so far as to create fake logos and packaging for the decoy set *Mirrodin Pure*.
+The second set of 2012 was the culmination of the *Scars of Mirrodin* block and story arc, *New Phyrexia*. In order to keep the outcome of the Mirran-Phyrexian war in doubt in players' minds, we pulled a bit of a stunt by [keeping the name of the set secret](/en/articles/arcana/2010/12-09-announcing-action) until just weeks before the release date, going so far as to create fake logos and packaging for the decoy set *Mirrodin Pure*.
 
 ![](https://i.ormos.uk/ff/b9/ffb9f7470efb6cf0ee8e8c0dca47603e6eff0d74ab8d41d10d6254aeef276e49.jpg)![](https://i.ormos.uk/f6/7a/f67a7ada6d443d1ecf796885f25c11f90eff8dbb8b499b48d297da2e224507c0.jpg)
 

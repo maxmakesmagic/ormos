@@ -144,7 +144,7 @@ Takayuki Tagaki, 2-0
 
     *by Daisuke Kawasaki*
 
-*   [Info](/ja/articles/event-coverage/2008/08-03-day-2-metagame-breakdown-2): Day 2 Breakdown
+*   [Info](/ja/events/2008/gpkob08/day-2-metagame-breakdown): Day 2 Breakdown
 
     *by Jun’ya Takahashi*
 

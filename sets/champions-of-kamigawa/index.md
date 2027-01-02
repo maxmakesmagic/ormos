@@ -88,7 +88,7 @@ The **Magic** game has shown you a handful of other planes over the years, from 
 - [Creating the World of Kamigawa](/en/articles/feature/2004/09-06-behind-the-scenes-creating-the-world-of-kamigawa)
 - ["Rend" Renderings](/en/articles/arcana/2004/10-14-rend-renderings)
 - [Spirit Sketches](/en/articles/arcana/2004/10-12-spirit-sketches)
-- [Soratami in Art](/en/articles/arcana/2004/10-07-soratami-in-art-2)
+- [Soratami in Art](/en/articles/arcana/2004/10-07-soratami-in-art)
 - [More Spiritual Combos](/en/articles/arcana/2004/10-05-more-spiritual-combos)
 - [Building Heroes](/en/articles/arcana/2004/09-28-building-heroes)
 - [The Unspeakable Combo](/en/articles/arcana/2004/09-20-the-unspeakable-combo)
@@ -97,7 +97,7 @@ The **Magic** game has shown you a handful of other planes over the years, from 
 - [Orochi art previews](/en/articles/arcana/2004/09-09-orochi-art-previews)
 - [Kami "Energy Objects"](/en/articles/arcana/2004/09-07-kami-energy-objects)
 - [Sketches: Time Stop](/en/articles/arcana/2004/09-02-sketches-time-stop)
-- [The Araba: Kamigawa's Crater Plains](/en/articles/arcana/2004/08-31-the-araba-kamigawas-crater-plains-2)
+- [The Araba: Kamigawa's Crater Plains](/en/articles/arcana/2004/08-31-the-araba-kamigawas-crater-plains)
 - [Konda and Eiganjo Concept Art](/en/articles/arcana/2004/08-30-konda-and-eiganjo-concept-art)
 
 The metal plane of Mirrodin was the first in what we hope will be a long and vibrant series of new planes. Taken together, the cards of the *Mirrodin*, *Darksteel*, and *Fifth Dawn* sets describe one era of one world. The **Magic** novels tell the story of Glissa Sunseeker, but many other stories take shape within the space of hers. And still more are dreamed of by the cards.

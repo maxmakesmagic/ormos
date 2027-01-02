@@ -105,7 +105,7 @@ render_recovery:
 ---
 <div class="drop-cap">
 
-Remember [a couple of weeks ago](/en/articles/arcana/2010/07-28-dryads-favorite-guy-2) when we showed you that ***Magic** 2011*'s [Dryad's Favor](https://web.archive.org/web/20100809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dryad%27s+Favor) contained a reference to ***Magic** 2010*'s [Borderland Ranger](https://web.archive.org/web/20100809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Borderland+Ranger)? Well, today we've got another refugee from the previous core set.
+Remember [a couple of weeks ago](/en/articles/arcana/2010/07-28-dryads-favorite-guy) when we showed you that ***Magic** 2011*'s [Dryad's Favor](https://web.archive.org/web/20100809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dryad%27s+Favor) contained a reference to ***Magic** 2010*'s [Borderland Ranger](https://web.archive.org/web/20100809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Borderland+Ranger)? Well, today we've got another refugee from the previous core set.
 
 </div>
 

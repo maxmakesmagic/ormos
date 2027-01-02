@@ -107,7 +107,7 @@ A tournament-legal expansion designed to complete the Ice Age block, Coldsnap re
 *   [*Coldsnap* Announcement](https://web.archive.org/web/20080807000000/https://magic.wizards.com/en/node/598051)
 *   [*Coldsnap* Q&A](https://web.archive.org/web/20080807000000/https://magic.wizards.com/en/node/632201)
 *   [*Coldsnap* Fact Sheet](/en/articles/arcana/2006/02-21-fact-sheet)
-*   [*Coldsnap* Fat Pack Arcana](/en/articles/arcana/2006/05-22-coldsnap-fat-pack-2)
+*   [*Coldsnap* Fat Pack Arcana](/en/articles/arcana/2006/05-22-coldsnap-fat-pack)
 
 ### Card Preview Articles
 

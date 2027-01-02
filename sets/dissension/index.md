@@ -72,7 +72,7 @@ The final title in the exciting trilogy dealing with the new Magic: The Gatherin
 
 **Preview Articles**
 
-- [Dissension Fact Sheet](/en/articles/arcana/2005/10-25-dissension-fact-sheet-2)
+- [Dissension Fact Sheet](/en/articles/arcana/2005/10-25-dissension-fact-sheet)
 - [Crime and Punishment](/en/articles/arcana/2006/03-29-a-special-dissension-preview)
 - [Rakdos the Defiler](/en/articles/feature/2006/04-10-dissension-in-the-ranks)
 - [Experiment Kraj](/en/articles/makingmagic/2006/04-10-seeds-of-dissension)

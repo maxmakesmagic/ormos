@@ -159,7 +159,7 @@ Even if your group of six buddies will only buy, say, six packs each between now
     *   [DCI Document Center](/en/articles/event-coverage/undated/welcome-to-the-dci-document-center) (includes official format rules as well as the Two-Headed Giant FAQ)
     *   ["Emperor Imperatives"](/en/articles/seriousfun/2003/11-25-emperor-imperatives)
     *   ["Drafting Emperor-Style"](/en/articles/seriousfun/2004/02-10-drafting-emperor-style)
-    *   ["The Two-Headed Article"](/en/articles/feature/2005/08-15-the-two-headed-article-2)
+    *   ["The Two-Headed Article"](/en/articles/feature/2005/08-15-the-two-headed-article)
     Lots of groups vary from these rules and that's fine for casual play. Do what works for you. I'm still eager to hear from you if you have an interesting variant, of course.
 *   *Duels.* If you and your friends just can't bring yourself to try multiplayer formats, there's still nothing stopping you from busting the packs open at a slow enough pace to simulate sealed tournaments. Just do a round robin. If you don't have those big starter packs, five packs per player substitutes okay for simulating a sealed environment.
 

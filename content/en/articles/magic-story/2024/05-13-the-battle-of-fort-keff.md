@@ -215,7 +215,7 @@ A cheer rose up from inside the fort. A rope ladder was tossed from above, and t
 
 And then *it* appeared on the horizon.
 
-[![](https://i.ormos.uk/d0/94/d094a1988ab411f7b366ea4076953c5119693164a362f00df1cf7b70336119ad.jpg)](/en/articles/arcana/2010/03-30-rise-of-the-eldrazi-prerelease-card-2) 
+[![](https://i.ormos.uk/d0/94/d094a1988ab411f7b366ea4076953c5119693164a362f00df1cf7b70336119ad.jpg)](/en/articles/arcana/2010/03-30-rise-of-the-eldrazi-prerelease-card)
 
  
 

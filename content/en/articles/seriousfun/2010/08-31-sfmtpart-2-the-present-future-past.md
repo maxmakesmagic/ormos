@@ -151,7 +151,7 @@ This isn't an easy topic to address but it's one that needs to be brought up. **
 
 Nicole and the other women I've run into playing **Magic** have shared eerily familiar experiences. While I won't suggest that we're all at fault somehow, I do believe we can all endeavor to move forward both more conscious of how we're treating other players as well as encourage more potential players, of all types, to give **Magic** a whirl.
 
-Pro Tip: [*Scars of Mirrodin*](/en/articles/arcana/2010/03-18-announcing-scars-of-mirrodin-2) Prerelease events are a great way to introduce someone to the primal excitement of fresh, new **Magic**. There's something for everyone there!
+Pro Tip: [*Scars of Mirrodin*](/en/articles/arcana/2010/03-18-announcing-scars-of-mirrodin) Prerelease events are a great way to introduce someone to the primal excitement of fresh, new **Magic**. There's something for everyone there!
 
 Saturday, August 21: Plan Accordingly
 

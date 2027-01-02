@@ -17,10 +17,10 @@ Rollout Expansion Pages:
 - *[Scourge](/en/articles/eighthedition/2003/06-09-eighth-edition-rollout-scourge)*
 - *[Legions](/en/articles/eighthedition/2003/06-09-eighth-edition-rollout-legions)*
 - *[Onslaught](/en/articles/eighthedition/2003/06-10-eighth-edition-rollout-onslaught)*
-- *[Judgment](/en/articles/eighthedition/2003/06-10-eighth-edition-rollout-judgment-2)*
-- *[Torment](/en/articles/eighthedition/2003/06-11-eighth-edition-rollout-torment-2)*
+- *[Judgment](/en/articles/eighthedition/2003/06-10-eighth-edition-rollout-judgment)*
+- *[Torment](/en/articles/eighthedition/2003/06-11-eighth-edition-rollout-torment)*
 - *[Odyssey](/en/articles/eighthedition/2003/06-11-eighth-edition-rollout-odyssey)*
-- *[Apocalypse](/en/articles/eighthedition/2003/06-12-eighth-edition-rollout-apocalypse-2)*
+- *[Apocalypse](/en/articles/eighthedition/2003/06-12-eighth-edition-rollout-apocalypse)*
 - *[Planeshift](/en/articles/eighthedition/2003/06-12-eighth-edition-rollout-planeshift-2)*
 - *[Invasion](/en/articles/eighthedition/2003/06-13-eighth-edition-rollout-invasion-3)*
 - *[Prophecy](/en/articles/eighthedition/2003/06-13-eighth-edition-rollout-prophecy-2)*
@@ -30,7 +30,7 @@ Rollout Expansion Pages:
 - *[Urza's Destiny](/en/articles/eighthedition/2003/06-16-eighth-edition-rollout-urzas-destiny-2)*
 - [*Portal Three Kingdoms*](/en/articles/eighthedition/2003/06-17-eighth-edition-rollout-portal-three-kingdoms)
 - *[Urza's Legacy](/en/articles/eighthedition/2003/06-17-eighth-edition-rollout-urzas-legacy)*
-- [*Urza's Saga*](/en/articles/eighthedition/2003/06-18-eighth-edition-rollout-urzas-saga-3)
+- [*Urza's Saga*](/en/articles/eighthedition/2003/06-18-eighth-edition-rollout-urzas-saga)
 - *[Portal Second Age](/en/articles/eighthedition/2003/06-18-eighth-edition-rollout-portal-second-age-2)*
 - [*Exodus*](/en/articles/eighthedition/2003/06-19-eighth-edition-rollout-exodus-2)
 - *[Stronghold](/en/articles/eighthedition/2003/06-19-eighth-edition-rollout-stronghold)*
@@ -39,7 +39,7 @@ Rollout Expansion Pages:
 - [*Weatherlight*](/en/articles/eighthedition/2003/06-21-eighth-edition-rollout-weatherlight-2)
 - *[Visions](/en/articles/eighthedition/2003/06-21-eighth-edition-rollout-visions)*
 - [*Mirage*](/en/articles/eighthedition/2003/06-23-eighth-edition-rollout-mirage)
-- *[Alliances](/en/articles/eighthedition/2003/06-23-eighth-edition-rollout-alliances-2)*
+- *[Alliances](/en/articles/eighthedition/2003/06-23-eighth-edition-rollout-alliances)*
 - [*Homelands*](/en/articles/eighthedition/2003/06-24-eighth-edition-rollout-homelands)
 - *[Ice Age](/en/articles/eighthedition/2003/06-24-eighth-edition-rollout-ice-age-2)*
 - [*Fallen Empires*](/en/articles/eighthedition/2003/06-25-eighth-edition-rollout-fallen-empires)

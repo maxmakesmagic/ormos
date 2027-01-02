@@ -280,7 +280,7 @@ So how did you do? Out of these twelve *Mirrodin Besieged* terms, how many did y
 
 Letter of the Week
 
-Judging by my inbox, there's a whole lot of curiosity and speculation out there—you want to know who's winning this war between the Mirrans and the Phyrexians, how the internal organization of Phyrexia is structured, who the five central Praetors are, and what's up with Karn's fragmented, Phyrexia-influenced mind. *All* of those questions and more will be answered in good time. Many of them have to wait until the "Action" set is [announced once and for all](/en/articles/arcana/2010/12-09-announcing-action-2), as either *Mirrodin Pure* or *New Phyrexia*. But that is not known yet. For now I can tell you this: each of the five main Phyrexian Praetors is quoted in the flavor text of *Mirrodin Besieged*, but only four of them were quoted in *Scars of Mirrodin* flavor text.
+Judging by my inbox, there's a whole lot of curiosity and speculation out there—you want to know who's winning this war between the Mirrans and the Phyrexians, how the internal organization of Phyrexia is structured, who the five central Praetors are, and what's up with Karn's fragmented, Phyrexia-influenced mind. *All* of those questions and more will be answered in good time. Many of them have to wait until the "Action" set is [announced once and for all](/en/articles/arcana/2010/12-09-announcing-action), as either *Mirrodin Pure* or *New Phyrexia*. But that is not known yet. For now I can tell you this: each of the five main Phyrexian Praetors is quoted in the flavor text of *Mirrodin Besieged*, but only four of them were quoted in *Scars of Mirrodin* flavor text.
 
 Onward:
 

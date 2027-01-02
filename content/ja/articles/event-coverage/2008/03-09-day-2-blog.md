@@ -100,7 +100,7 @@ render_recovery:
 
     *By Event Coverage Staff*
 
-*   [Day 1 Blog](/ja/articles/event-coverage/2008/03-08-day-1-blog-2): Read all the day 1 coverage here!
+*   [Day 1 Blog](/ja/articles/event-coverage/2008/03-08-day-1-blog): Read all the day 1 coverage here!
 
     *by Event Coverage Staff*
 

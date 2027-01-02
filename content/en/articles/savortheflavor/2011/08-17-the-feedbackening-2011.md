@@ -140,7 +140,7 @@ Regime Change on Mirrodin
 > 
 > --vicent
 
-Right—good question. We as players know that Mirrodin is under new management, because we got to see the packaging and the big logo that says NEW PHYREXIA, GUYS, SERIOUSLY. We even got to see the [packaging](/en/articles/arcana/2011/03-15-action-packaging-2) for the alternative *would* have been, and [a whole Guide](/en/articles/feature/2011/04-05-a-planeswalkers-guide-to-new-phyrexia-introduction) that confirms for us that it's out with the old and in with the new. But what about the planeswalkers who don't get to fire up their web browsers? How do they work out what's happened?
+Right—good question. We as players know that Mirrodin is under new management, because we got to see the packaging and the big logo that says NEW PHYREXIA, GUYS, SERIOUSLY. We even got to see the [packaging](/en/articles/arcana/2011/03-15-action-packaging) for the alternative *would* have been, and [a whole Guide](/en/articles/feature/2011/04-05-a-planeswalkers-guide-to-new-phyrexia-introduction) that confirms for us that it's out with the old and in with the new. But what about the planeswalkers who don't get to fire up their web browsers? How do they work out what's happened?
 
 ![](https://i.ormos.uk/bf/07/bf07174db27ee19af6298cb121e2eb8efeaff18f7f18c88c28fc4318cdf4358d.png)  
 

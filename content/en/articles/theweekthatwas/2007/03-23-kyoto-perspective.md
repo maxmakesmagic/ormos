@@ -1693,7 +1693,7 @@ When Rob Dougherty was being discussed a potential inductee into the Pro Tour Ha
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/24/e2/24e24e2160d7240b13ec55dced0336825d1b19ad985586250154b26f034ec455.jpg"><br><i>Rob Dougherty, a Massachusetts Magic fixture.</i></td></tr></tbody></table>
 
-With the fifth [Massachusetts-based Grand Prix](/en/events/2007/massachusetts07/grand-prixmassachusetts-2) looming in little more than a week I caught up with Rob for five questions about the event, getting there from the airport, and the history of GPs in his hometown.
+With the fifth [Massachusetts-based Grand Prix](/en/events/2007/massachusetts07/grand-prixmassachusetts) looming in little more than a week I caught up with Rob for five questions about the event, getting there from the airport, and the history of GPs in his hometown.
 
 *1\. This is the fifth Grand Prix in Massachusetts. What do you remember most from GPs past?*
 

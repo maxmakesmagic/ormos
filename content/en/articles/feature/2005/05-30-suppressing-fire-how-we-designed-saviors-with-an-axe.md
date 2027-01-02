@@ -76,7 +76,7 @@ archive_source:
   sha256: b2d4cf361c465fa2b54ae3adf8ddfc236a8f79e7ad6c0f4b55d0bb922ff3921e
 render_recovery: []
 ---
-[![Saviors of Kamigawa](https://i.ormos.uk/78/b8/78b8ee7dd282cd02d726196a2f668e84a10b300e1b12b256ba1449646867baab.jpg)](/en/articles/feature/2005/05-23-saviors-of-kamigawa-sortable-spoiler-3)
+[![Saviors of Kamigawa](https://i.ormos.uk/78/b8/78b8ee7dd282cd02d726196a2f668e84a10b300e1b12b256ba1449646867baab.jpg)](/en/articles/feature/2005/05-23-saviors-of-kamigawa-sortable-spoiler)
 
 <div class="drop-cap">
 

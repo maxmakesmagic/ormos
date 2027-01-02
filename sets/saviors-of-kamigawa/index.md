@@ -52,7 +52,7 @@ The Kami War comes to a head with a bang: Wisdom, Channel, and Epic spells take 
 
 ### Cardlists
 
-- [Sortable Spoiler](/en/articles/feature/2005/05-23-saviors-of-kamigawa-sortable-spoiler-3)
+- [Sortable Spoiler](/en/articles/feature/2005/05-23-saviors-of-kamigawa-sortable-spoiler)
 - [Spoiler List (txt)](https://media.ormos.uk/73/47/734745f72cf1036eb2bc8c9078f295c8408b4e69a6591b046e66a763c227c452.txt)
 - [Checklist (txt)](https://media.ormos.uk/e2/3c/e23cbc6f6fe6c37aa9e2326b12fb76add6ff0bd949e2b53a1b1735993b94c571.txt)
 

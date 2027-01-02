@@ -153,7 +153,7 @@ Another shape we frequently embody is what I think of as the "medium-form" write
 
 **Player's Guide and Product Section Text**
 
-[![](https://i.ormos.uk/b3/e8/b3e87e69fc33f893c7dea260630b2983f2b7b2efca5536217bff9782a3ca5b4e.jpg)](/en/articles/arcana/2010/03-11-rise-of-the-eldrazi-fat-pack-2)
+[![](https://i.ormos.uk/b3/e8/b3e87e69fc33f893c7dea260630b2983f2b7b2efca5536217bff9782a3ca5b4e.jpg)](/en/articles/arcana/2010/03-11-rise-of-the-eldrazi-fat-pack)
 
 Each set's Fat Pack comes with a player's guide with lore about the set and a visual spoiler of all the cards in it. One of the first features inside that player's guide is a summary of the flavor and storyline of the set. It's almost like a little essay on the setting. Space is still limited, but there's enough room to bring up some specifics and delve into examples—that's where you can get into some meaty, juicy flavor. Shapeshifters in this form don't have to rush to the point quite as fast, which lets them lose the "movie announcer voice" that accompanies a lot of packaging text and craft some real fantasy writing. Once we write this part of the player's guide, we often repurpose some or all of that text in the set's [product section](https://web.archive.org/web/20100505000000/http://archive.wizards.com/Magic/TCG/Article.aspx?x=mtg/tcg/riseoftheeldrazi/flavor1) on the web—what serves as flavorful background in the player's guide becomes juicy preview content in the weeks leading up to a set's release. Note that the voice here is narrative and fully "in-setting": It relates a micro-tale about characters, locations, and events—not explanations of mechanics or lists of combos.
 

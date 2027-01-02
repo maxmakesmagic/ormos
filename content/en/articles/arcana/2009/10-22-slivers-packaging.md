@@ -73,7 +73,7 @@ render_recovery: []
 ---
 <div class="drop-cap">
 
-Let's talk about *Premium Deck Series: Slivers*. Remember [that time we announced it](/en/articles/arcana/2009/07-28-premium-deck-series-slivers-2)? Well, we thought it was time to give you a closer look. So here it is!
+Let's talk about *Premium Deck Series: Slivers*. Remember [that time we announced it](/en/articles/arcana/2009/07-28-premium-deck-series-slivers)? Well, we thought it was time to give you a closer look. So here it is!
 
 </div>
 

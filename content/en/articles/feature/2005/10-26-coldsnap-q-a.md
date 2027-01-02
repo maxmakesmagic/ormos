@@ -122,7 +122,7 @@ The set is now well into its development cycle so we're not only ready to [annou
 **Q.** **Will there be a prerelease?**  
 **A.** Yes -- the prerelease will be on July 8-9. In addition, there will also be release events held at stores all over the world on July 22-23.
 
-**Q.** **Is this why the [*Dissension* release date](/en/articles/arcana/2005/10-25-dissension-fact-sheet-2) is a month earlier than it "normally" would be?**  
+**Q.** **Is this why the [*Dissension* release date](/en/articles/arcana/2005/10-25-dissension-fact-sheet) is a month earlier than it "normally" would be?**\
 **A.** Yes.
 
 **Q. What languages will it be available in?**  
