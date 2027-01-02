@@ -218,7 +218,7 @@ Of course, whenever you need help you can always contact customer support. We ha
 
 Follow these **Magic Online** people:
 
-[![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/digital/magiconline/twitter_mike.png) Mike Turian, Digital Product Manager](/en/articles/event-coverage/2008/12-06-magic-the-gathering-2)
+[![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/digital/magiconline/twitter_mike.png) Mike Turian, Digital Product Manager](/en/articles/event-coverage/2008/12-06-mike-turian-magic-pro-tour-hall-of-fame)
 
 [![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/digital/magiconline/twitter_worth.png) Worth Wollpert, Director of Digital Product Management & Publishing](https://twitter.com/mtgworth)
 

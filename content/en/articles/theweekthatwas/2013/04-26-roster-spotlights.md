@@ -110,7 +110,7 @@ I caught up with a handful of the players to find out more about what they playe
 > 
 > ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw244_olle.jpg)
 > 
-> Sweden's **Olle Råde**, the [Pro Tour Hall of Famer](/en/articles/event-coverage/2005/11-22-magic-the-gathering) who has five Pro Tour Top 8s on his resume, which includes a win at Pro Tour Columbus in the very first season of the Pro Tour.
+> Sweden's **Olle Råde**, the [Pro Tour Hall of Famer](/en/articles/event-coverage/2005/11-22-olle-rade-magic-pro-tour-hall-of-fame) who has five Pro Tour Top 8s on his resume, which includes a win at Pro Tour Columbus in the very first season of the Pro Tour.
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw244_bdm.jpg)
 

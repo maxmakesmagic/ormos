@@ -115,6 +115,34 @@ def test_image_map_keeps_links_and_labels_without_archived_scripts() -> None:
     assert "image-map.js" not in ArticleSource(document, "Text only").render()
 
 
+def test_section_tabs_keep_links_and_bodies_without_javascript() -> None:
+    """Let readers follow the section links with or without the tab script."""
+    document = Document.read(
+        {
+            "id": "player",
+            "kind": "article",
+            "path": "/en/articles/player",
+            "title": "Player",
+        }
+    )
+    body = (
+        '<div class="archive-profile"><dl><dt>Class of</dt><dd>2005</dd></dl></div>\n\n'
+        '<div class="archive-tabs" onclick="discard()">\n'
+        '<a href="#profile">Profile</a>\n<a href="#statistics">Statistics</a>\n</div>\n\n'
+        '<section id="profile">\n\n## Profile\n\n**Biography**\n\n</section>\n\n'
+        '<section id="statistics" hidden>\n\n## Statistics\n\nResults\n\n</section>'
+    )
+    page = ArticleSource(document, body).render()
+    assert '<div class="archive-profile"><dl>' in page
+    assert '<div class="archive-tabs">' in page
+    assert '<a href="#statistics">Statistics</a>' in page
+    assert '<section id="profile">' in page and "<strong>Biography</strong>" in page
+    assert '<section id="statistics">' in page and "<p>Results</p>" in page
+    assert "discard()" not in page
+    assert '<script type="module" src="/assets/section-tabs.js"></script>' in page
+    assert "section-tabs.js" not in ArticleSource(document, "Text only").render()
+
+
 def test_reveal_keeps_the_answer_and_needs_no_script_for_a_summary() -> None:
     """Keep the answer inside a native disclosure that starts closed."""
     document = Document.read(

@@ -533,8 +533,8 @@ I'm going to spare you the lengthy introductions and simply direct you to the [H
 </div>
   
 
-*   [Alan Comer Hall of Fame page](/en/articles/event-coverage/undated/alan-comer-magic-pro-tour-hall-of-fame)
-*   [Darwin Kastle Hall of Fame page](/en/articles/event-coverage/undated/darwin-kastle-magic-pro-tour-hall-of-fame)
+*   [Alan Comer Hall of Fame page](/en/articles/event-coverage/2005/11-22-alan-comer-magic-pro-tour-hall-of-fame)
+*   [Darwin Kastle Hall of Fame page](/en/articles/event-coverage/2005/11-22-darwin-kastle-magic-pro-tour-hall-of-fame)
 
 As the competitors shuffled up, Darwin asked about Alan's first round. It was an unorthodox tale involving Early Harvest-fueled shenanigans culminating in a giant Maga, Traitor to Mortals that ended Alan's life in one fell swoop. At the end of the story, he shrugged. "The problem was I didn't know it was combo, so I tapped out," he added with a sheepish grin.
 

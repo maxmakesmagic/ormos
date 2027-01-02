@@ -148,7 +148,7 @@ The **Magic Online** team is excited for the return of leagues, and we hope you 
 
 ## That's a Wrap
 
-This is shaping up to be an incredibly busy year for **Magic Online**, with the release of *Vintage Masters*, the new client, and leagues back to back to back, not to mention *Khans of Tarkir* this fall. Tell us what you're most excited for by visiting the forums or hitting us up on Twitter ([@MagicOnline](/en/articles/event-coverage/undated/pro-tour-gatecrash-qualifier-season-top-8-standard-decklists-43) for the general **MTGO** Twitter, [@mturian](/en/articles/event-coverage/2008/12-06-magic-the-gathering-2) for Mike Turian, [@mtgworth](https://twitter.com/mtgworth) for Worth Wollpert, and [@ckiritz](https://twitter.com/CKiritz) for myself).
+This is shaping up to be an incredibly busy year for **Magic Online**, with the release of *Vintage Masters*, the new client, and leagues back to back to back, not to mention *Khans of Tarkir* this fall. Tell us what you're most excited for by visiting the forums or hitting us up on Twitter ([@MagicOnline](/en/articles/event-coverage/undated/pro-tour-gatecrash-qualifier-season-top-8-standard-decklists-43) for the general **MTGO** Twitter, [@mturian](/en/articles/event-coverage/2008/12-06-mike-turian-magic-pro-tour-hall-of-fame) for Mike Turian, [@mtgworth](https://twitter.com/mtgworth) for Worth Wollpert, and [@ckiritz](https://twitter.com/CKiritz) for myself).
 
 Have fun and happy gaming,
 

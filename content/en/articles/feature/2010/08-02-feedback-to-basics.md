@@ -184,7 +184,7 @@ This is Ken Nagle. Ken tends to talk about **Magic** design and things that bug 
 
 ![](https://i.ormos.uk/c7/d9/c7d99df4d3263db74c1649c62261b2dd5d36d4d50534e077ae51136a0d59f7b6.jpg)
 
-@[**mturian**](/en/articles/event-coverage/2008/12-06-magic-the-gathering-2)
+@[**mturian**](/en/articles/event-coverage/2008/12-06-mike-turian-magic-pro-tour-hall-of-fame)
 
 This is Mike Turian, long-time **Magic** developer. Beware, Mike is a little more mischievous than most of R&D.
 

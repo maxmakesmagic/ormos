@@ -160,7 +160,7 @@ render_recovery:
 
 <div class="drop-cap">
 
-It's Round 1 of the 2005 Magic World Championships, and fresh off the [Hall of Fame induction ceremony](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2), the air is heavy with tension and determination. Antonino De Rosa, this year's U.S. National Champion, found himself matched up against one of the five players just immortalized in this year's Hall of Fame, setting up a grudge match between Magic's past and present. [Olle Råde](/en/articles/event-coverage/undated/olle-rade-magic-pro-tour-hall-of-fame), welcome back to the Pro Tour.
+It's Round 1 of the 2005 Magic World Championships, and fresh off the [Hall of Fame induction ceremony](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2), the air is heavy with tension and determination. Antonino De Rosa, this year's U.S. National Champion, found himself matched up against one of the five players just immortalized in this year's Hall of Fame, setting up a grudge match between Magic's past and present. [Olle Råde](/en/articles/event-coverage/2005/11-22-olle-rade-magic-pro-tour-hall-of-fame), welcome back to the Pro Tour.
 
 </div>
 

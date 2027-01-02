@@ -59,6 +59,7 @@ def test_archive_build_links_to_card_previews(tmp_path: Path) -> None:
     )
     assert (output / "assets/image-map.js").is_file()
     assert (output / "assets/reveal.js").is_file()
+    assert (output / "assets/section-tabs.js").is_file()
     assert (
         'href="https://scryfall.com/search?q=%21%22Some+Unlisted+Card%22">Unknown'
         in html

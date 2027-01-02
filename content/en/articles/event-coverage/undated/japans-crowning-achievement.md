@@ -484,11 +484,11 @@ Team USA
     *by Brian David-Marshall*
 
 *   [Hall of Fame](https://web.archive.org/web/20220630054445/https://magic.wizards.com/en/node/574031): Index
-*   [Player Profile](/en/articles/event-coverage/2005/11-16-magic-the-gathering): Jon Finkel
+*   [Player Profile](/en/articles/event-coverage/2005/11-16-jon-finkel-magic-pro-tour-hall-of-fame): Jon Finkel
 *   [Player Profile](https://web.archive.org/web/20211208002400/https://magic.wizards.com/en/articles/archive/event-coverage/2005-11-22-3): Darwin Kastle
-*   [Player Profile](/en/articles/event-coverage/2005/11-22-magic-the-gathering-3): Tommi Hovi
-*   [Player Profile](/en/articles/event-coverage/2005/11-22-magic-the-gathering-2): Alan Comer
-*   [Player Profile](/en/articles/event-coverage/2005/11-22-magic-the-gathering): Olle Råde
+*   [Player Profile](/en/articles/event-coverage/2005/11-22-tommi-hovi-magic-pro-tour-hall-of-fame): Tommi Hovi
+*   [Player Profile](/en/articles/event-coverage/2005/11-22-alan-comer-magic-pro-tour-hall-of-fame): Alan Comer
+*   [Player Profile](/en/articles/event-coverage/2005/11-22-olle-rade-magic-pro-tour-hall-of-fame): Olle Råde
 *   [Info](/en/articles/arcana/2005/11-29-worlds-2005-podcast): Pro Tour Podcast
 
     *by Event Coverage Staff*

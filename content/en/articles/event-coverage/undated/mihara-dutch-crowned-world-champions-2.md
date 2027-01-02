@@ -422,23 +422,23 @@ Team Japan
 
     *by Hanno Terbuyken*
 
-*   [Hall of Fame Profile](/en/articles/event-coverage/2006/11-15-magic-the-gathering-2): Bob Maher
+*   [Hall of Fame Profile](/en/articles/event-coverage/2006/11-15-bob-maher-magic-pro-tour-hall-of-fame): Bob Maher
 
     *by Brian David-Marshall*
 
-*   [Hall of Fame Profile](/en/articles/event-coverage/2006/11-15-magic-the-gathering): Dave Humpherys
+*   [Hall of Fame Profile](/en/articles/event-coverage/2006/11-15-dave-humpherys-magic-pro-tour-hall-of-fame): Dave Humpherys
 
     *by Brian David-Marshall*
 
-*   [Hall of Fame Profile](/en/articles/event-coverage/2006/11-16-magic-the-gathering): Raphael Levy
+*   [Hall of Fame Profile](/en/articles/event-coverage/2006/11-16-raphael-levy-magic-pro-tour-hall-of-fame): Raphael Levy
 
     *by Brian David-Marshall*
 
-*   [Hall of Fame Profile](/en/articles/event-coverage/2006/11-13-magic-the-gathering): Gary Wise
+*   [Hall of Fame Profile](/en/articles/event-coverage/2006/11-13-gary-wise-magic-pro-tour-hall-of-fame): Gary Wise
 
     *by Brian David-Marshall*
 
-*   [Hall of Fame Profile](/en/articles/event-coverage/2006/11-16-magic-the-gathering-2): Rob Dougherty
+*   [Hall of Fame Profile](/en/articles/event-coverage/2006/11-16-rob-dougherty-magic-pro-tour-hall-of-fame): Rob Dougherty
 
     *by Brian David-Marshall*
 

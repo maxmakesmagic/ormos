@@ -1451,7 +1451,7 @@ For Grand Prix tournaments these days, we often don't cover feature matches till
 
 But we couldn't pass this one up.
 
-Paulo Vitor Damo da Rosa [needs no introduction](/en/articles/event-coverage/undated/paulo-vitor-damo-da-rosa-magic-pro-tour-hall-of-fame), especially in his home state of Brazil. Since we all know who he is already, I won't waste any words on how good the Hall of Famer is. 
+Paulo Vitor Damo da Rosa [needs no introduction](/en/articles/event-coverage/2012/10-10-paulo-vitor-damo-da-rosa-magic-pro-tour-hall-of-fame), especially in his home state of Brazil. Since we all know who he is already, I won't waste any words on how good the Hall of Famer is.
 
 Juan Veliz is quietly one of South America's best players. He was 2nd at Chilean Nationals in 2008 and played in Worlds that same year. Then, in 2009, all he did was Top 8 Grand Prix Sao Paolo—also a Standard tournament.
 

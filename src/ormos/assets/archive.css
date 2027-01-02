@@ -449,6 +449,65 @@ td .youtube-player { min-width: 15rem; }
 }
 
 /* Wizards' illustrated links use the left edge of each banner for the artwork. */
+.archive-portraits {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
+  gap: 1.25rem .75rem;
+  margin-block-end: 2rem;
+}
+.archive-portraits a { text-align: center; font: 600 .95rem/1.4 var(--sans); }
+.archive-portraits img { display: block; margin: 0 auto .5rem; }
+.archive-profile a { display: inline-block; margin-top: .7rem; font: .92rem/1.4 var(--sans); }
+.archive-profile {
+  display: grid;
+  grid-template-columns: min(28%, 10.625rem) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(.85rem, 4vw, 1.75rem);
+  margin-block: 1.75rem 1.25rem;
+}
+.archive-profile img { display: block; width: 100%; }
+.archive-profile dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: .4rem 1.25rem;
+  margin: 0;
+  font: 1rem/1.45 var(--sans);
+}
+.archive-profile dt { color: var(--muted); }
+.archive-profile dd { font-weight: 600; margin: 0; }
+@media (max-width: 36rem) {
+  .archive-profile dl { display: block; font-size: .92rem; }
+  .archive-profile dt { font-size: .83rem; }
+  .archive-profile dd + dt { margin-top: .4rem; }
+}
+.archive-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+  margin-block: 1.6rem;
+  font: 600 .95rem/1.4 var(--sans);
+}
+.archive-tabs a {
+  flex: 1 0 auto;
+  padding: .65rem .8rem;
+  border: 1px solid var(--line);
+  border-radius: .3rem;
+  text-align: center;
+  text-decoration: none;
+}
+.archive-tabs a:is(:hover, :focus-visible) { border-color: var(--accent); }
+.archive-tabs a[aria-selected="true"] { color: var(--paper); background: var(--accent); border-color: var(--accent); }
+.archive-tabs a:focus-visible { outline-color: var(--accent); }
+.archive-tabs ~ section:not([hidden]) { display: flow-root; scroll-margin-top: 8rem; }
+.archive-tabs ~ section figure { text-align: center; }
+.archive-tabs ~ section figcaption { color: var(--muted); font: .93rem/1.5 var(--sans); }
+@media screen {
+  .archive-tabs ~ [role="tabpanel"] > h2:first-child { display: none; }
+}
+@media print {
+  .archive-tabs { display: none; }
+  .archive-tabs ~ [role="tabpanel"][hidden] { display: block; content-visibility: visible; }
+}
 .archive-section-links {
   clear: both;
   margin-block: 1.875rem;

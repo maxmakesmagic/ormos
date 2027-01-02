@@ -59,7 +59,7 @@ render_recovery:
 
 **Professional Magic Accomplishments**:
 
-*   Member of the [**Magic** Pro Tour Hall of Fame](/en/articles/event-coverage/undated/jon-finkel-magic-pro-tour-hall-of-fame)
+*   Member of the [**Magic** Pro Tour Hall of Fame](/en/articles/event-coverage/2005/11-16-jon-finkel-magic-pro-tour-hall-of-fame)
 *   Pro Tour New York 1997-98 Champion
 *   2000 World Championships Individual Champion
 *   Pro Tour Kuala Lumpur 2008 Champion

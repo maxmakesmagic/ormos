@@ -2197,7 +2197,7 @@ Ped's creation didn't die with that tragic PTQ finish. Far from it. Bob Maher, w
 
 *Context:* By the win in Chicago, Oath was known. Moreover, it was known to be one of the best decks. Nevertheless, Maher navigated hostile tournaments on consecutive occasions to win in Chicago and Seattle; the latter being even more impressive due to the emergence of Pooh Burn (the anti-Oath red deck) and more importantly, the Your Move Games Hall of Fame duo of Dougherty and Kastle with Black-Blue Trix (both would make Top 16 in Seattle and Top 8 later in the season). 
 
-Maher's win in Chicago was just *magical* **Magic**. Maher v. Davis remains my favorite PT finals of all time, and I think that the color commentary by Brian Hacker is simply the best commentary ever, or at least until you get to BDM's bluff discussion in Karsten v. Soh. You should really just [go download it](/en/articles/event-coverage/undated/bob-maher-magic-pro-tour-hall-of-fame) now. It's awesome.
+Maher's win in Chicago was just *magical* **Magic**. Maher v. Davis remains my favorite PT finals of all time, and I think that the color commentary by Brian Hacker is simply the best commentary ever, or at least until you get to BDM's bluff discussion in Karsten v. Soh. You should really just [go download it](/en/articles/event-coverage/2006/11-15-bob-maher-magic-pro-tour-hall-of-fame) now. It's awesome.
 
 *Legacy:* Oath was an Extended monster for as long as R&D let us play it, probably the chief rival to *even more* broken strategies like Trix and Tinker at their heights. Justin Gary's PT win was behind an Oath deck in Houston, in a Top 8 that ironically featured Maher's comeback after his suspension, (that time with a combo reanimator deck).
 

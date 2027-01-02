@@ -81,7 +81,7 @@ Good luck this week, and know that these gentlemen have set you a fine suite of 
 
 The inaugural Pro Tour Hall of Fame Class of 2005!
 
-Our first inductee into the Pro Tour Hall of Fame is Sweden's [Olle Råde](/en/articles/event-coverage/2005/11-22-magic-the-gathering).
+Our first inductee into the Pro Tour Hall of Fame is Sweden's [Olle Råde](/en/articles/event-coverage/2005/11-22-olle-rade-magic-pro-tour-hall-of-fame).
 
 Olle is used to being first - he has been doing so for his entire career. Olle was the first European to win a Pro Tour - something he accomplished on his very first try at the tender age of 16 at Pro Tour Columbus. He went on to become the first winner of the Player of the Year title and also won the very first Magic Invitational which was commemorated with [Sylvan Safekeeper](https://web.archive.org/web/20051129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Safekeeper).
 
@@ -89,7 +89,7 @@ Most importantly Olle was the first player to reach the Top 8 of a Pro Tour 5 ti
 
 ![](https://i.ormos.uk/7b/b3/7bb3f032262c19a43c5af424f661394c5635ce8b1d7b04eed2b8bba49c48485f.jpg)*Tommi Hovi*
 
-Our second inductee is America's [Alan Comer](/en/articles/event-coverage/2005/11-22-magic-the-gathering-2).
+Our second inductee is America's [Alan Comer](/en/articles/event-coverage/2005/11-22-alan-comer-magic-pro-tour-hall-of-fame).
 
 Alan has accomplished a great many things in this game. After his first Pro Tour Top 8 at the second Pro Tour Los Angeles Alan went on to reach the Top 8 four more times - including two trips to the finals.
 
@@ -97,7 +97,7 @@ Over the course of his career he would come to be recognized as one of the game'
 
 The only thing that overshadows Alan's accomplishments is the sportsmanship he brought to the game and the obvious joy he took from it.
 
-Out third inductee into the Hall of Fame is Finland's [Tommi Hovi](/en/articles/event-coverage/2005/11-22-magic-the-gathering-3).
+Out third inductee into the Hall of Fame is Finland's [Tommi Hovi](/en/articles/event-coverage/2005/11-22-tommi-hovi-magic-pro-tour-hall-of-fame).
 
 In his opening remarks, Chris Galvin mentioned Richard Garfield's dream of having Magic be seen as an intellectual sport. Tommi was a key figure in realizing that dream when he became the first player to win two Pro Tours - the second Pro Tour-Los Angeles and Pro Tour-Rome.
 
@@ -113,7 +113,7 @@ Darwin is among a small group of player to have won a Grand Prix, Pro Tour, and 
 
 ![](https://i.ormos.uk/33/ad/33ada46e4643b931ec9a9c31bdbe3a6155f095221f9c9755f3d20702304ea324.jpg)*Jon Finkel*
 
-Our final inductee, America's [Jon Finkel](/en/articles/event-coverage/2005/11-16-magic-the-gathering) needs little introduction. Known simply as Jonny Magic, he is at once one of the most popular and most successful players in the history of the game.
+Our final inductee, America's [Jon Finkel](/en/articles/event-coverage/2005/11-16-jon-finkel-magic-pro-tour-hall-of-fame) needs little introduction. Known simply as Jonny Magic, he is at once one of the most popular and most successful players in the history of the game.
 
 His resume is staggering with eleven Pro Tour Top 8s not even taking into account his two Junior Pro Tour Top 8s during the first year of the Pro Tour. He finished ninth in his first grown up tournament the 1996 World Championships. He would go on to become the Player of the Year in 1998 when he made three of his Top 8s including his first victory at Pro Tour New York.
 
