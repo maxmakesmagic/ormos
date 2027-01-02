@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-04-15 09:35:41+00'
   capture_id: 1404997
   wayback_url: https://web.archive.org/web/20170415093541id_/http://magic.wizards.com/en/events/coverage/gpsyd16/round-12-standings-2016-07-31
+  sha256: 2535957f1b00ae38939d2ae13556f4b510c6f53f1c7dc6b9fb51f7af52f6176f
+- document_id: 4zzheeg3
+  url: https://magic.wizards.com/en/events/coverage/gpsyd16/round-12-standings-2016-07-31
+  page_key: magic.wizards.com/en/events/coverage/gpsyd16/round-12-standings-2016-07-31
+  lang: de
+  template: drupal
+  captured_at: '2022-10-05 16:07:39+00'
+  capture_id: 1405006
+  wayback_url: https://web.archive.org/web/20221005160739id_/https://magic.wizards.com/en/events/coverage/gpsyd16/round-12-standings-2016-07-31
+  sha256: b1c0041b5f63675062ab18681821622b3db00b74a13a392b45437bc733c034e6
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 38f7skk6

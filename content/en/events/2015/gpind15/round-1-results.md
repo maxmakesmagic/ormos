@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-05-12 15:45:27+00'
   capture_id: 53259
   wayback_url: https://web.archive.org/web/20160512154527id_/http://magic.wizards.com/en/events/coverage/gpind15/round-1-results-2015-10-31
+  sha256: 86a902e20cc1f69115c533bbd691712541779b6024aa98252f06e60b075399fd
+- document_id: v7agv4ev
+  url: http://magic.wizards.com/en/events/coverage/gpind15/round-1-results-2015-10-31
+  page_key: magic.wizards.com/en/events/coverage/gpind15/round-1-results-2015-10-31
+  lang: de
+  template: drupal
+  captured_at: '2016-06-14 10:38:52+00'
+  capture_id: 53260
+  wayback_url: https://web.archive.org/web/20160614103852id_/http://magic.wizards.com/en/events/coverage/gpind15/round-1-results-2015-10-31
+  sha256: c55d19eb04a8c14b74c6451969c641a5e5203732272cfdc3d719b2027f03ef17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qaa356h1

@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-31 19:13:03+00'
   capture_id: 421694
   wayback_url: https://web.archive.org/web/20171031191303id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-portland-round-7-pairings-2013-05-11
+  sha256: f24015ae9a7cf343b705462d108623267638b6970ead648604eac4b5dabb4323
 - document_id: 41y7qdj1
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppor13/pair7
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppor13/pair7
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-06-09 23:33:24+00'
   capture_id: 458551
   wayback_url: https://web.archive.org/web/20130609233324id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppor13/pair7
+- document_id: g89g4jqy
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-portland-round-7-pairings-2013-05-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-portland-round-7-pairings-2013-05-11
+  lang: en
+  template: drupal
+  captured_at: '2021-06-17 23:05:54+00'
+  capture_id: 421695
+  wayback_url: https://web.archive.org/web/20210617230554id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-portland-round-7-pairings-2013-05-11
+  sha256: 843a09d307b481840884cfe7022bd290b2265753a58da8efd0f9b3e2bbb5526a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 41y7qdj1

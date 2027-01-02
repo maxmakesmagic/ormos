@@ -40,6 +40,16 @@ sources:
   captured_at: '2015-10-06 01:19:41+00'
   capture_id: 1400714
   wayback_url: https://web.archive.org/web/20151006011941id_/http://magic.wizards.com/en/events/coverage/gpsto14/round-6-results-2014-10-25
+  sha256: 157007d3386fbf8de81125aac9191d5731b095740fd92280f11cc6ecbcc21804
+- document_id: p2wakqkf
+  url: https://magic.wizards.com/en/events/coverage/gpsto14/round-6-results-2014-10-25
+  page_key: magic.wizards.com/en/events/coverage/gpsto14/round-6-results-2014-10-25
+  lang: de
+  template: drupal
+  captured_at: '2022-08-11 14:22:07+00'
+  capture_id: 1400715
+  wayback_url: https://web.archive.org/web/20220811142207id_/https://magic.wizards.com/en/events/coverage/gpsto14/round-6-results-2014-10-25
+  sha256: 21e33ef6ee55610619b4813ee77c8d5963d17aef96425ae800a27aae8af93f0d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 29gfr301

@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-29 17:29:25+00'
   capture_id: 424869
   wayback_url: https://web.archive.org/web/20171029172925id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-s%C3%A3o-paulo-round-15-pairings-2012-07-22
+  sha256: f066937b4c323a44615e4371a77ff985bc3c6897fcfd763fa8d4e9b47ccefd18
 - document_id: dvad19jy
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsp12/pair15
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsp12/pair15
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-09-04 01:47:52+00'
   capture_id: 479939
   wayback_url: https://web.archive.org/web/20130904014752id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsp12/pair15
+- document_id: x12jyk64
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-s%C3%A3o-paulo-round-15-pairings-2012-07-22
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-s%C3%A3o-paulo-round-15-pairings-2012-07-22
+  lang: es
+  template: drupal
+  captured_at: '2022-07-07 07:54:58+00'
+  capture_id: 424871
+  wayback_url: https://web.archive.org/web/20220707075458id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-s%C3%A3o-paulo-round-15-pairings-2012-07-22
+  sha256: e33628318389d6ab692cfb8ec0cc672b1973ee16d4613d8897e6145833e83260
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dvad19jy

@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-09-28 03:48:13+00'
   capture_id: 1351899
   wayback_url: https://web.archive.org/web/20220928034813id_/https://magic.wizards.com/en/events/coverage/gppro15/round-6-results-2015-06-20
+  sha256: 4b4d29aec8e553cf1c237fe92e695b23685fb229a9d5a0965cd31ca3df5936fc
+- document_id: gjddq9e7
+  url: http://magic.wizards.com/en/events/coverage/gppro15/round-6-results-2015-06-20
+  page_key: magic.wizards.com/en/events/coverage/gppro15/round-6-results-2015-06-20
+  lang: nl
+  template: drupal
+  captured_at: '2016-04-29 00:04:19+00'
+  capture_id: 1351892
+  wayback_url: https://web.archive.org/web/20160429000419id_/http://magic.wizards.com/en/events/coverage/gppro15/round-6-results-2015-06-20
+  sha256: 3e37d9d2dda4b345bd4d2b1567c75b37073bd50aa884121a03bb2c531853e28b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: g2j6ztx6

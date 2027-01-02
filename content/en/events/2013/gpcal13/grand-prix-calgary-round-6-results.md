@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-08-02 09:51:12+00'
   capture_id: 411761
   wayback_url: https://web.archive.org/web/20130802095112id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpcal13/res6
+  sha256: 65cfe8cb6cf93e863d3a4d2616cfb3bcff6c22bac6b5ed59b0b112160bd16344
+- document_id: pga650rn
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-calgary-round-6-results-2013-07-27
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-calgary-round-6-results-2013-07-27
+  lang: nob
+  template: drupal
+  captured_at: '2016-10-02 03:30:43+00'
+  capture_id: 367542
+  wayback_url: https://web.archive.org/web/20161002033043id_/http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-calgary-round-6-results-2013-07-27
+  sha256: ec9532894722cceb33a5d9c84109ffc9471b9aaa47ffe7f64caecef428e68975
+- document_id: hakpf7hh
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-calgary-round-6-results-2013-07-27
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-calgary-round-6-results-2013-07-27
+  lang: en
+  template: drupal
+  captured_at: '2022-08-12 23:35:57+00'
+  capture_id: 367544
+  wayback_url: https://web.archive.org/web/20220812233557id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-calgary-round-6-results-2013-07-27
+  sha256: 7cf1a026de5f495911a133aa057e76a574ea9e645f8f9607ee8119ef78e041a5
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tvrwwk37

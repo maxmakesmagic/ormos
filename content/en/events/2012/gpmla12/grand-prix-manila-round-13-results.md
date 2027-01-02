@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-07-07 17:13:00+00'
   capture_id: 447159
   wayback_url: https://web.archive.org/web/20130707171300id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpmla12/res13
+  sha256: aa360b72114fcbff3f65d5ae822e38fa1ba21b08018f08bb8a4eb0d541a56650
+- document_id: xkw6akw9
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-manilaround-13-results-2012-06-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-manilaround-13-results-2012-06-17
+  lang: nob
+  template: drupal
+  captured_at: '2022-08-19 13:50:46+00'
+  capture_id: 412371
+  wayback_url: https://web.archive.org/web/20220819135046id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-manilaround-13-results-2012-06-17
+  sha256: 04ad0afc1ab71d1ff12c8400162b51256ce07d23140c00e73a2f8301554d1df1
+- document_id: 67a1bbfz
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-manilaround-13-results-2012-06-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-manilaround-13-results-2012-06-17
+  lang: en
+  template: drupal
+  captured_at: '2017-10-29 08:55:53+00'
+  capture_id: 412370
+  wayback_url: https://web.archive.org/web/20171029085553id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-manilaround-13-results-2012-06-17
+  sha256: a4bd369383e40e25093eee89c65651337f29d8b3a8d361121c8be68ac9fe493f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7pdggwr7

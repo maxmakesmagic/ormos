@@ -3,7 +3,7 @@ id: zx3mvkes
 kind: event
 lang: en
 title: Round 3 Pairings
-published: null
+published: '2005-05-13'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/pair3
     captured_at: '2013-07-03 05:51:58+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-2005-05-13
+    lang_detected: tgl
+    capture_id: 523879
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-2005-05-13
+    captured_at: '2022-06-30 22:37:49+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: zx3mvkes
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/pair3
@@ -33,6 +40,7 @@ sources:
   captured_at: '2013-07-03 05:51:58+00'
   capture_id: 1050101
   wayback_url: https://web.archive.org/web/20130703055158id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/pair3
+  sha256: d7d13f9401167e8c63fc62a535a5ca192ed0f1152b768ffa25d5b8556dc5ce6c
 - document_id: zx3mvkes
   url: http://www.wizards.com/default.asp?x=mtgevent/gpmats05/pair3
   page_key: wizards.com/default.asp?x=mtgevent/gpmats05/pair3
@@ -41,6 +49,24 @@ sources:
   captured_at: '2005-11-15 06:33:44+00'
   capture_id: 2065549
   wayback_url: https://web.archive.org/web/20051115063344id_/http://www.wizards.com/default.asp?x=mtgevent/gpmats05/pair3
+- document_id: xvexhena
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-2005-05-13
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-2005-05-13
+  lang: tgl
+  template: drupal
+  captured_at: '2022-06-30 22:37:49+00'
+  capture_id: 523879
+  wayback_url: https://web.archive.org/web/20220630223749id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-2005-05-13
+  sha256: f84c0d1faff43e23144174a4440b8f89c9db21e600be692ff4a3905ed3cbdce4
+- document_id: ngetkvxj
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-2005-05-13
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-2005-05-13
+  lang: sna
+  template: drupal
+  captured_at: '2017-11-01 02:14:11+00'
+  capture_id: 523878
+  wayback_url: https://web.archive.org/web/20171101021411id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-2005-05-13
+  sha256: 6d3e42f367c74a0ddddb9f586e7657e07e76986e15cb4af43e5a2bdc3b08338b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zx3mvkes

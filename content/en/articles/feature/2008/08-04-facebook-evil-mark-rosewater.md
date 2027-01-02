@@ -113,7 +113,7 @@ Huge selection of Goblin Nabob t-shirts. Free shipping to red-aligned customers!
 
 *   [Jace Beleren](https://web.archive.org/web/20080804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%2BBeleren)
 *   [Phage the Untouchable](https://web.archive.org/web/20080804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Phage%2Bthe%2BUntouchable)
-*   [E](/en/articles/makingmagic/2004/10-14-elegance)[l](/en/articles/makingmagic/2004/10-14-elegance)[E](/en/articles/makingmagic/2004/10-14-elegance)[g](/en/articles/makingmagic/2004/10-14-elegance)[a](/en/articles/makingmagic/2004/10-14-elegance)[n](/en/articles/makingmagic/2004/10-14-elegance)[c](/en/articles/makingmagic/2004/10-14-elegance)[E](/en/articles/makingmagic/2004/10-14-elegance)
+*   [E](/en/articles/makingmagic/2004/10-18-elegance)[l](/en/articles/makingmagic/2004/10-18-elegance)[E](/en/articles/makingmagic/2004/10-18-elegance)[g](/en/articles/makingmagic/2004/10-18-elegance)[a](/en/articles/makingmagic/2004/10-18-elegance)[n](/en/articles/makingmagic/2004/10-18-elegance)[c](/en/articles/makingmagic/2004/10-18-elegance)[E](/en/articles/makingmagic/2004/10-18-elegance)
 *   [Steamflogger Boss](https://web.archive.org/web/20080804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Steamflogger%2BBoss)
 *   [Squee, Goblin Nabob](https://web.archive.org/web/20080804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Squee%252C%2BGoblin%2BNabob)
 *   [Squirrel Nest](https://web.archive.org/web/20080804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Squirrel%2BNest)

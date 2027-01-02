@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-08-10 17:46:46+00'
   capture_id: 85255
   wayback_url: https://web.archive.org/web/20170810174646id_/http://magic.wizards.com/en/events/coverage/gpmin17/round-9-pairings-2017-08-05
+  sha256: 5db698abe7d34b92ceea9ce27d00a302d80124ab7284b12cf97397d88e6a4d2d
+- document_id: zd59vzf6
+  url: https://magic.wizards.com/en/events/coverage/gpmin17/round-9-pairings-2017-08-05
+  page_key: magic.wizards.com/en/events/coverage/gpmin17/round-9-pairings-2017-08-05
+  lang: en
+  template: drupal
+  captured_at: '2022-01-24 11:24:02+00'
+  capture_id: 85258
+  wayback_url: https://web.archive.org/web/20220124112402id_/https://magic.wizards.com/en/events/coverage/gpmin17/round-9-pairings-2017-08-05
+  sha256: 48487ceaaa4ec9efc26424535ebc7cc5b6a5434e02603c67024d35df23b3618b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 10zymyq5

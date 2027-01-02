@@ -51,6 +51,7 @@ sources:
   captured_at: '2022-10-27 08:53:52+00'
   capture_id: 929108
   wayback_url: https://web.archive.org/web/20221027085352id_/https://magic.wizards.com/en/articles/archive/making-magic/timmy-johnny-and-spike-revisited-2006-03-20-0
+  sha256: a419523bc3e9508709e7846753168f870691038dcccc8cf650320c07381cee50
 - document_id: tk24b8zd
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr220
   page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mr220
@@ -67,6 +68,15 @@ sources:
   captured_at: '2008-05-06 08:42:13+00'
   capture_id: 1974290
   wayback_url: https://web.archive.org/web/20080506084213id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr220
+- document_id: zcfaw03g
+  url: https://magic.wizards.com/en/news/making-magic/timmy-johnny-and-spike-revisited-2006-03-20-0
+  page_key: magic.wizards.com/en/news/making-magic/timmy-johnny-and-spike-revisited-2006-03-20-0
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:15:49+00'
+  capture_id: 231124
+  wayback_url: https://web.archive.org/web/20240518041549id_/https://magic.wizards.com/en/news/making-magic/timmy-johnny-and-spike-revisited-2006-03-20-0
+  sha256: 35d1f80cabd64f8a740f8656f05494581d862398929552150c5cd53ea04ebb81
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: kwea60tt
@@ -85,8 +95,6 @@ associated_pages:
   - /en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-6
 - path: /en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-4
   label: Skip the test and go on to the article
-associated_aliases:
-- /en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-7
 ---
 <div class="drop-cap">
 

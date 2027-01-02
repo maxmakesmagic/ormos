@@ -3,7 +3,7 @@ id: wyyxth6a
 kind: event
 lang: en
 title: Round 6 Results
-published: null
+published: '2005-05-14'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/res6
     captured_at: '2013-07-06 02:15:16+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2005-05-14
+    lang_detected: tgl
+    capture_id: 555503
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2005-05-14
+    captured_at: '2021-10-24 08:33:27+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: wyyxth6a
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/res6
@@ -33,6 +40,25 @@ sources:
   captured_at: '2013-07-06 02:15:16+00'
   capture_id: 1050209
   wayback_url: https://web.archive.org/web/20130706021516id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/res6
+  sha256: 6948b75ca0aa72f294ef58f3be75437c586ad37ec9fa2f84663e580b51308ec9
+- document_id: 3w8vyvpb
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2005-05-14
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2005-05-14
+  lang: tgl
+  template: drupal
+  captured_at: '2021-10-24 08:33:27+00'
+  capture_id: 555503
+  wayback_url: https://web.archive.org/web/20211024083327id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2005-05-14
+  sha256: 64d85c87ca28a074b6be78450c44f8e85c620072d901f1cbf7f8be5db68849ab
+- document_id: 11zpxrbd
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2005-05-14
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2005-05-14
+  lang: sna
+  template: drupal
+  captured_at: '2017-10-30 23:11:47+00'
+  capture_id: 555502
+  wayback_url: https://web.archive.org/web/20171030231147id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2005-05-14
+  sha256: 4b2630ede807e45f587ace139c31d221e0d934830346508235999968373b90c0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wyyxth6a

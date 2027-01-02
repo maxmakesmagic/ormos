@@ -32,6 +32,16 @@ sources:
   captured_at: '2016-09-23 04:01:32+00'
   capture_id: 366170
   wayback_url: https://web.archive.org/web/20160923040132id_/http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-beijing-2014-coverage-round-5-pairings-2014-03-29
+  sha256: 43f3fc7ae0c295dfd21c11387190455079a2167066c0651048fedc29fde833de
+- document_id: ke5rbyx1
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-beijing-2014-coverage-round-5-pairings-2014-03-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-beijing-2014-coverage-round-5-pairings-2014-03-29
+  lang: sna
+  template: drupal
+  captured_at: '2017-10-29 07:11:46+00'
+  capture_id: 366172
+  wayback_url: https://web.archive.org/web/20171029071146id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-beijing-2014-coverage-round-5-pairings-2014-03-29
+  sha256: e744664ef9530591c3b22dc974a0fd464d2d776d1ec79934a6e204185e1f6e72
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 89bvee2g

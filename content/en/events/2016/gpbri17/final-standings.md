@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-01-28 21:50:03+00'
   capture_id: 30274
   wayback_url: https://web.archive.org/web/20220128215003id_/https://magic.wizards.com/en/events/coverage/gpbri17/final-standings
+  sha256: 534c0064b27d73f08b5803a357c9bb3a2bd5433c2109cc3cd54aff91f07ffb90
+- document_id: n93se6sg
+  url: http://magic.wizards.com/en/events/coverage/gpbri17/final-standings
+  page_key: magic.wizards.com/en/events/coverage/gpbri17/final-standings
+  lang: nl
+  template: drupal
+  captured_at: '2017-07-15 20:29:12+00'
+  capture_id: 30272
+  wayback_url: https://web.archive.org/web/20170715202912id_/http://magic.wizards.com/en/events/coverage/gpbri17/final-standings
+  sha256: c2d5fc6749d23ab1a6b7bf65277be11537f5db2b62e0dfd2edc6b51cba8bdbad
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: k7r9bq78

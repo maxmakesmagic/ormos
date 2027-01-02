@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-01-19 06:07:40+00'
   capture_id: 89795
   wayback_url: https://web.archive.org/web/20220119060740id_/https://magic.wizards.com/en/events/coverage/gpnj14/r4sjeskai
+  sha256: 0a6c59a477f2e4372a2811433cb56b907e4ffa10ebb4069ba90f2cbb16f5d113
+- document_id: j36vsaeh
+  url: http://magic.wizards.com/en/events/coverage/gpnj14/r4sjeskai
+  page_key: magic.wizards.com/en/events/coverage/gpnj14/r4sjeskai
+  lang: nl
+  template: drupal
+  captured_at: '2015-10-06 02:08:36+00'
+  capture_id: 89793
+  wayback_url: https://web.archive.org/web/20151006020836id_/http://magic.wizards.com/en/events/coverage/gpnj14/r4sjeskai
+  sha256: b60a5dea18c20e3247bbd3a211c2bdb4543ad6ce67bdc57313c3766835c5f96f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 786cc6qs

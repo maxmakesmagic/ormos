@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-05-10 16:04:54+00'
   capture_id: 1464397
   wayback_url: https://web.archive.org/web/20160510160454id_/http://magic.wizards.com/en/events/coverage/ptfrf/standings-by-format
+  sha256: df37ab0948495f29558b464de57e6a573cedb8e8cad5ebb5430734572d7ef3a6
+- document_id: 2v1msyah
+  url: http://magic.wizards.com/en/events/coverage/ptfrf/standings-by-format
+  page_key: magic.wizards.com/en/events/coverage/ptfrf/standings-by-format
+  lang: it
+  template: drupal
+  captured_at: '2015-02-11 06:36:31+00'
+  capture_id: 1464511
+  wayback_url: https://web.archive.org/web/20150211063631id_/http://magic.wizards.com/en/events/coverage/ptfrf/standings-by-format
+  sha256: bbd0c68d191d4436b79540ad48125b8a34a0004f4a7b18eca6bd91ee729bc48d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yv8f8xn6

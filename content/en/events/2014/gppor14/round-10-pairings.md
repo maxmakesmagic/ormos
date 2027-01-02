@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-09-25 02:21:39+00'
   capture_id: 1346579
   wayback_url: https://web.archive.org/web/20220925022139id_/https://magic.wizards.com/en/events/coverage/gppor14/r10pairings
+  sha256: 3f150025e8393bb69753b3195e82428683d207988e398dc5ab18244ab1a94eb0
+- document_id: 10fx2fed
+  url: http://magic.wizards.com/en/events/coverage/gppor14/r10pairings
+  page_key: magic.wizards.com/en/events/coverage/gppor14/r10pairings
+  lang: es
+  template: drupal
+  captured_at: '2014-12-04 13:38:29+00'
+  capture_id: 1346576
+  wayback_url: https://web.archive.org/web/20141204133829id_/http://magic.wizards.com/en/events/coverage/gppor14/r10pairings
+  sha256: 11ba27d01df2146df17c09d36127d27e2788588f56d46a1084fc3a463d9b038c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bcn63byn

@@ -32,6 +32,16 @@ sources:
   captured_at: '2021-12-04 16:25:54+00'
   capture_id: 413938
   wayback_url: https://web.archive.org/web/20211204162554id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-montreal-coverage-round-7-results-2014-03-15
+  sha256: 1fd9368ade57ed5eea77ff0c5e8c37070872b0d959b485cdf75b4e4f93ebc7ff
+- document_id: cg1znp46
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-montreal-coverage-round-7-results-2014-03-15
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-montreal-coverage-round-7-results-2014-03-15
+  lang: dan
+  template: drupal
+  captured_at: '2017-10-29 09:19:11+00'
+  capture_id: 413937
+  wayback_url: https://web.archive.org/web/20171029091911id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-montreal-coverage-round-7-results-2014-03-15
+  sha256: 3c98ba2b7fd1316edc7f24b4d0164af7ceae13af77b9db3966a933862aedb698
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wz4gxxff

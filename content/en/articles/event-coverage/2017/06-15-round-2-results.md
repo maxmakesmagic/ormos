@@ -32,6 +32,16 @@ sources:
   captured_at: '2017-07-01 16:00:36+00'
   capture_id: 69298
   wayback_url: https://web.archive.org/web/20170701160036id_/http://magic.wizards.com/en/events/coverage/gplv17-legacy/round-2-results-2017-06-15
+  sha256: a8d86a8f0feb8fbbabec1b6466535109b1db67f69f73337d37d33b955d962d1f
+- document_id: zzbg9tsh
+  url: https://magic.wizards.com/en/events/coverage/gplv17-legacy/round-2-results-2017-06-15
+  page_key: magic.wizards.com/en/events/coverage/gplv17-legacy/round-2-results-2017-06-15
+  lang: de
+  template: drupal
+  captured_at: '2022-10-06 19:42:38+00'
+  capture_id: 69303
+  wayback_url: https://web.archive.org/web/20221006194238id_/https://magic.wizards.com/en/events/coverage/gplv17-legacy/round-2-results-2017-06-15
+  sha256: bee32363bccbd5acd5b89a511da24e1499f7d26f299a73c5419246c89b72781a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: b6a82rak

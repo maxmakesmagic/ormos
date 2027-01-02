@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-05-07 16:30:08+00'
   capture_id: 1430836
   wayback_url: https://web.archive.org/web/20160507163008id_/http://magic.wizards.com/en/events/coverage/gpwis15/round-12-pairings-2015-10-11
+  sha256: 74cb39e1228126c90a375cbd679e48f0e525d8a54d824614d62fb1e78e11ba02
+- document_id: 8mx1xrv6
+  url: https://magic.wizards.com/en/events/coverage/gpwis15/round-12-pairings-2015-10-11
+  page_key: magic.wizards.com/en/events/coverage/gpwis15/round-12-pairings-2015-10-11
+  lang: de
+  template: drupal
+  captured_at: '2020-05-28 01:27:49+00'
+  capture_id: 1430838
+  wayback_url: https://web.archive.org/web/20200528012749id_/https://magic.wizards.com/en/events/coverage/gpwis15/round-12-pairings-2015-10-11
+  sha256: 71ed216099f0b7b1a49fde456da04576c7525e1e43c9b514755a2c0d10cc90e7
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rm9cbj24

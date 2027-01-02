@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-09-29 09:16:22+00'
   capture_id: 67363
   wayback_url: https://web.archive.org/web/20220929091622id_/https://magic.wizards.com/en/events/coverage/gplon16/round-13-results-2016-10-09
+  sha256: 5ffae6072f69dd14f10a268b5ba84181d1f62f71c7e0291637047a970ce5b17f
+- document_id: q70zdt9y
+  url: https://magic.wizards.com/en/events/coverage/gplon16/round-13-results-2016-10-09
+  page_key: magic.wizards.com/en/events/coverage/gplon16/round-13-results-2016-10-09
+  lang: nob
+  template: drupal
+  captured_at: '2017-10-29 11:01:44+00'
+  capture_id: 67359
+  wayback_url: https://web.archive.org/web/20171029110144id_/https://magic.wizards.com/en/events/coverage/gplon16/round-13-results-2016-10-09
+  sha256: 6c9c2bd4ddc1bc50d736d0aed688a1b1e4558895121fbe0d2230cacd1d6b2b56
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jd4mh5h5

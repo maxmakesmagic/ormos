@@ -6,7 +6,9 @@ title: Super Sunday Series Championship Round 8 Standings
 published: '2014-02-09'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: eventcoveragestaff
+  name: Event Coverage Staff
 event_code: sss14
 detected_lang: cat
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/sss14/stand8
     captured_at: '2014-03-04 22:16:19+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/championship-round-8-standings-2014-02-09
+    lang_detected: en
+    capture_id: 267374
+    url: https://magic.wizards.com/en/articles/archive/championship-round-8-standings-2014-02-09
+    captured_at: '2022-01-19 10:12:24+00'
+    rule: drupal.div_author
 sources:
 - document_id: 3cn57vfg
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/sss14/stand8
@@ -40,6 +49,34 @@ sources:
   captured_at: '2014-03-04 22:16:19+00'
   capture_id: 549853
   wayback_url: https://web.archive.org/web/20140304221619id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/sss14/stand8
+  sha256: fb501b262d612082b1624c6f948e9429891810a0531e77d02a100aaca3f4941f
+- document_id: shxyxvzx
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/super-sunday-series-championship-round-8-standings-2014-02-09
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/super-sunday-series-championship-round-8-standings-2014-02-09
+  lang: en
+  template: drupal
+  captured_at: '2022-06-27 23:05:56+00'
+  capture_id: 282605
+  wayback_url: https://web.archive.org/web/20220627230556id_/https://magic.wizards.com/en/articles/archive/daily-deck/super-sunday-series-championship-round-8-standings-2014-02-09
+  sha256: 40afed9bd7417f482f511110cbaaa7043dfb45b626727ac9af97c2337fe04654
+- document_id: 6nfkq411
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/super-sunday-series-championship-round-8-standings-2014-02-09
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/super-sunday-series-championship-round-8-standings-2014-02-09
+  lang: en
+  template: drupal
+  captured_at: '2022-05-28 05:47:08+00'
+  capture_id: 587494
+  wayback_url: https://web.archive.org/web/20220528054708id_/https://magic.wizards.com/en/articles/archive/event-coverage/super-sunday-series-championship-round-8-standings-2014-02-09
+  sha256: 74c3a88cd1ad01369eb75e6da9049bcf929868c61684e795afbf0973318ab76f
+- document_id: tgj1fbs8
+  url: https://magic.wizards.com/en/articles/archive/championship-round-8-standings-2014-02-09
+  page_key: magic.wizards.com/en/articles/archive/championship-round-8-standings-2014-02-09
+  lang: en
+  template: drupal
+  captured_at: '2022-01-19 10:12:24+00'
+  capture_id: 267374
+  wayback_url: https://web.archive.org/web/20220119101224id_/https://magic.wizards.com/en/articles/archive/championship-round-8-standings-2014-02-09
+  sha256: 2e28d394d66bacd9b06b7b4c6b87cf5c0521e4f33fa6b6e4a818575839afcc96
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3cn57vfg

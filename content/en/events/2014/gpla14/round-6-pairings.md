@@ -3,7 +3,7 @@ id: es4f1q6r
 kind: event
 lang: en
 title: ROUND 6 PAIRINGS
-published: '2014-10-19'
+published: '2014-10-18'
 column_slug: null
 column: null
 authors: []
@@ -19,10 +19,10 @@ metadata_evidence:
     rule: meta.og_title
   published:
     page_key: magic.wizards.com/en/events/coverage/gpla14/r6pairings
-    lang_detected: en
-    capture_id: 61612
-    url: https://magic.wizards.com/en/events/coverage/gpla14/r6pairings
-    captured_at: '2021-10-27 22:06:54+00'
+    lang_detected: nl
+    capture_id: 61611
+    url: http://magic.wizards.com/en/events/coverage/gpla14/r6pairings
+    captured_at: '2015-10-06 01:13:35+00'
     rule: drupal.posted_in_date
   event_code:
     page_key: magic.wizards.com/en/events/coverage/gpla14/r6pairings
@@ -40,6 +40,25 @@ sources:
   captured_at: '2021-10-27 22:06:54+00'
   capture_id: 61612
   wayback_url: https://web.archive.org/web/20211027220654id_/https://magic.wizards.com/en/events/coverage/gpla14/r6pairings
+  sha256: 29d3b681143cb13d9ab1e490f99cfc2248d14fa524661d78408beea98b3fe4af
+- document_id: fkcnmc93
+  url: http://magic.wizards.com/en/events/coverage/gpla14/r6pairings
+  page_key: magic.wizards.com/en/events/coverage/gpla14/r6pairings
+  lang: nl
+  template: drupal
+  captured_at: '2015-10-06 01:13:35+00'
+  capture_id: 61611
+  wayback_url: https://web.archive.org/web/20151006011335id_/http://magic.wizards.com/en/events/coverage/gpla14/r6pairings
+  sha256: 2442297aed2afc4935ed9533c4d90913c8df8eda43edfca0c877e47a9647d83b
+- document_id: nz2z2kyx
+  url: http://magic.wizards.com/en/events/coverage/gpla14/r6pairings
+  page_key: magic.wizards.com/en/events/coverage/gpla14/r6pairings
+  lang: de
+  template: drupal
+  captured_at: '2014-10-28 07:42:31+00'
+  capture_id: 61610
+  wayback_url: https://web.archive.org/web/20141028074231id_/http://magic.wizards.com/en/events/coverage/gpla14/r6pairings
+  sha256: 2e895c2f8d09cf0f8504ce98364a5358967194387943b0a5640c19324d733172
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: es4f1q6r

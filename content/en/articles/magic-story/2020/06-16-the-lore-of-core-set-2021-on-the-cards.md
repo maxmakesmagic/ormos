@@ -48,6 +48,32 @@ sources:
   captured_at: '2024-05-18 02:25:00+00'
   capture_id: 206088
   wayback_url: https://web.archive.org/web/20240518022500id_/https://magic.wizards.com/en/news/magic-story/lore-core-set-2021-cards-2020-06-16
+  sha256: ce495fb919f20398344729494dddf219be13eecaf8f6989f38e2f8768bd67b89
+- document_id: pvhyecbc
+  url: https://magic.wizards.com/en/articles/archive/feature/lore-core-set-2021-cards-2020-06-16?src=M21_Product
+  page_key: magic.wizards.com/en/articles/archive/feature/lore-core-set-2021-cards-2020-06-16?src=M21_Product
+  lang: en
+  template: drupal
+  captured_at: '2022-06-27 02:22:55+00'
+  capture_id: 640967
+  wayback_url: https://web.archive.org/web/20220627022255id_/https://magic.wizards.com/en/articles/archive/feature/lore-core-set-2021-cards-2020-06-16?src=M21_Product
+  sha256: 1bff6dd38b20f1a633d31c4ec467d6c2478e734ee060d59d997d2293c360ec3f
+- document_id: pvhyecbc
+  url: https://magic.wizards.com/en/articles/archive/feature/lore-core-set-2021-cards-2020-06-09
+  page_key: magic.wizards.com/en/articles/archive/feature/lore-core-set-2021-cards-2020-06-09
+  lang: en
+  template: drupal
+  captured_at: '2020-06-09 18:05:03+00'
+  capture_id: 640937
+  wayback_url: https://web.archive.org/web/20200609180503id_/https://magic.wizards.com/en/articles/archive/feature/lore-core-set-2021-cards-2020-06-09
+- document_id: pvhyecbc
+  url: https://magic.wizards.com/en/articles/archive/feature/lore-core-set-2021-cards-2020-06-16
+  page_key: magic.wizards.com/en/articles/archive/feature/lore-core-set-2021-cards-2020-06-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-29 16:08:22+00'
+  capture_id: 640964
+  wayback_url: https://web.archive.org/web/20220529160822id_/https://magic.wizards.com/en/articles/archive/feature/lore-core-set-2021-cards-2020-06-16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bkwrv8t4

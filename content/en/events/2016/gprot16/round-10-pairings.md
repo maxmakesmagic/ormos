@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-10-29 07:02:58+00'
   capture_id: 1361406
   wayback_url: https://web.archive.org/web/20171029070258id_/https://magic.wizards.com/en/events/coverage/gprot16/round-10-pairings-2016-11-13
+  sha256: 96f29352c5eb6c2486819e100f2326dac1fe88cda554caeb89013d1ff17ce4a4
+- document_id: ybth8vwt
+  url: https://magic.wizards.com/en/events/coverage/gprot16/round-10-pairings-2016-11-13
+  page_key: magic.wizards.com/en/events/coverage/gprot16/round-10-pairings-2016-11-13
+  lang: de
+  template: drupal
+  captured_at: '2021-12-04 18:04:55+00'
+  capture_id: 1361409
+  wayback_url: https://web.archive.org/web/20211204180455id_/https://magic.wizards.com/en/events/coverage/gprot16/round-10-pairings-2016-11-13
+  sha256: 64a722164ade233d99eb804133ebd886d6b7987c0d4d473e5c31a19458c30012
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ks5e35g4

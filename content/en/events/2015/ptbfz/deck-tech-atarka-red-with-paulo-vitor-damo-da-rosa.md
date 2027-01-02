@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-01-20 07:54:24+00'
   capture_id: 1449234
   wayback_url: https://web.archive.org/web/20160120075424id_/http://magic.wizards.com/en/events/coverage/ptbfz/atarka-red-with-paulo-vitor-damo-da-rosa-2015-10-17
+  sha256: 056280560b83858b501b1e653e6187fefcd134c9c2aafd538d96ebfaf9d52469
+- document_id: m52rammp
+  url: https://magic.wizards.com/en/events/coverage/ptbfz/atarka-red-with-paulo-vitor-damo-da-rosa-2015-10-17
+  page_key: magic.wizards.com/en/events/coverage/ptbfz/atarka-red-with-paulo-vitor-damo-da-rosa-2015-10-17
+  lang: nob
+  template: drupal
+  captured_at: '2017-10-30 01:45:40+00'
+  capture_id: 1449249
+  wayback_url: https://web.archive.org/web/20171030014540id_/https://magic.wizards.com/en/events/coverage/ptbfz/atarka-red-with-paulo-vitor-damo-da-rosa-2015-10-17
+  sha256: 98c51ede4a6242d5decb2d7db612dd54b9a0c8e7a1d8084666cf122ccf076919
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5gdwdyqg

@@ -3,7 +3,7 @@ id: rr138j7a
 kind: event
 lang: en
 title: Round 4 Pairings
-published: null
+published: '2007-04-19'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=mtgevent/ptyok07/pair4
     captured_at: '2008-06-04 07:30:13+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2007-04-19
+    lang_detected: it
+    capture_id: 531935
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2007-04-19
+    captured_at: '2017-10-30 16:52:14+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: rr138j7a
   url: http://www.wizards.com/default.asp?x=mtgevent/ptyok07/pair4
@@ -33,6 +40,34 @@ sources:
   captured_at: '2008-06-04 07:30:13+00'
   capture_id: 2112479
   wayback_url: https://web.archive.org/web/20080604073013id_/http://www.wizards.com/default.asp?x=mtgevent/ptyok07/pair4
+  sha256: c08e22b9957d90b61954811c5c0bce42998be6f81da06614ddde1092cf35397c
+- document_id: mh7tjn0g
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2007-04-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2007-04-19
+  lang: it
+  template: drupal
+  captured_at: '2017-10-30 16:52:14+00'
+  capture_id: 531935
+  wayback_url: https://web.archive.org/web/20171030165214id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2007-04-19
+  sha256: 51fd6118e7580712ef0bf9dbe4f49d6b0f279ddec9ffd5dd8d5b447de0e38353
+- document_id: 1n8txt4t
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2007-04-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2007-04-19
+  lang: en
+  template: drupal
+  captured_at: '2022-05-16 13:33:33+00'
+  capture_id: 531939
+  wayback_url: https://web.archive.org/web/20220516133333id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2007-04-19
+  sha256: 3417eeb44e1fcbb7bd9a8763d794f29dc019e9fe9f18fbf72019c520c6c6af60
+- document_id: 53jt4jcp
+  url: https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/pair4
+  page_key: wizards.com/magic/magazine/events.aspx?x=mtgevent/ptyok07/pair4
+  lang: de
+  template: aspx
+  captured_at: '2013-06-30 17:58:52+00'
+  capture_id: 1124585
+  wayback_url: https://web.archive.org/web/20130630175852id_/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/pair4
+  sha256: e34db8dfae6a1d02e9f56120859aab854d5f17c56c132259756ae671f2278a27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rr138j7a

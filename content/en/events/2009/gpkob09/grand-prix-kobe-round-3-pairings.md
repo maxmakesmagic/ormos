@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-30 20:19:32+00'
   capture_id: 405185
   wayback_url: https://web.archive.org/web/20171030201932id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-3-pairings-2008-10-18
+  sha256: 4fd8bac53191a0582f6bf9b43f91d7292ec19449e9dc939127d2384328f982a7
 - document_id: 03yprn0d
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpkob09/pair3
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpkob09/pair3
@@ -56,6 +57,15 @@ sources:
   captured_at: '2009-06-04 15:21:27+00'
   capture_id: 724654
   wayback_url: https://web.archive.org/web/20090604152127id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg_daily_eventcoverage_gpkob09_pair3
+- document_id: 5y239e4j
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-3-pairings-2008-10-18
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-3-pairings-2008-10-18
+  lang: sna
+  template: drupal
+  captured_at: '2022-08-13 22:40:41+00'
+  capture_id: 405186
+  wayback_url: https://web.archive.org/web/20220813224041id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-3-pairings-2008-10-18
+  sha256: 2fce314c93980d4e6183ea02a53352580a6e34ee64380bf597ad22804d83d6e1
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 03yprn0d

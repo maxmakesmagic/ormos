@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-30 12:32:05+00'
   capture_id: 367160
   wayback_url: https://web.archive.org/web/20171030123205id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-brisbane-2011-round-3-pairings-2011-10-15
+  sha256: bd2ec967472b7d2203aa699cc92629b520ece75d5870060557ea432485a38fa1
 - document_id: 5sdsyegk
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpbri11/pair3
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpbri11/pair3
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-03 01:43:44+00'
   capture_id: 410809
   wayback_url: https://web.archive.org/web/20130703014344id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpbri11/pair3
+- document_id: snkydhgz
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-brisbane-2011-round-3-pairings-2011-10-15
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-brisbane-2011-round-3-pairings-2011-10-15
+  lang: en
+  template: drupal
+  captured_at: '2021-10-17 09:33:41+00'
+  capture_id: 367161
+  wayback_url: https://web.archive.org/web/20211017093341id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-brisbane-2011-round-3-pairings-2011-10-15
+  sha256: f90691d03f51db28090b75a3a4d4ae197db7bb9e3f0abe0a39295f36d730ea4a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5sdsyegk

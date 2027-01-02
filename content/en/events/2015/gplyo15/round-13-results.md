@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-05-24 12:39:06+00'
   capture_id: 72998
   wayback_url: https://web.archive.org/web/20220524123906id_/https://magic.wizards.com/en/events/coverage/gplyo15/round-13-results-2015-11-01
+  sha256: 3902e3d59ca4308369a23ab98ed73e93ffc9bd69ac74984c8279d44c87cbfee3
+- document_id: bxnk4p88
+  url: http://magic.wizards.com/en/events/coverage/gplyo15/round-13-results-2015-11-01
+  page_key: magic.wizards.com/en/events/coverage/gplyo15/round-13-results-2015-11-01
+  lang: it
+  template: drupal
+  captured_at: '2016-04-22 17:50:17+00'
+  capture_id: 72995
+  wayback_url: https://web.archive.org/web/20160422175017id_/http://magic.wizards.com/en/events/coverage/gplyo15/round-13-results-2015-11-01
+  sha256: 2bc96a6d496b94cf77caa45148a5cbc0a442d2453e3825b43cd2ddffaa00d9df
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6nt0awgx

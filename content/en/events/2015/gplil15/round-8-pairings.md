@@ -40,6 +40,16 @@ sources:
   captured_at: '2015-11-03 07:19:19+00'
   capture_id: 63347
   wayback_url: https://web.archive.org/web/20151103071919id_/http://magic.wizards.com/en/events/coverage/gplil15/round-8-pairings-2015-07-04
+  sha256: 93d7a05d0c48a9b35cb14443aabcb0cf4ee653e8002a03591bca86684843386b
+- document_id: 4fvek3a6
+  url: https://magic.wizards.com/en/events/coverage/gplil15/round-8-pairings-2015-07-04
+  page_key: magic.wizards.com/en/events/coverage/gplil15/round-8-pairings-2015-07-04
+  lang: nl
+  template: drupal
+  captured_at: '2021-10-28 09:38:27+00'
+  capture_id: 63350
+  wayback_url: https://web.archive.org/web/20211028093827id_/https://magic.wizards.com/en/events/coverage/gplil15/round-8-pairings-2015-07-04
+  sha256: b28a1a1f67e5ac3689078a23b28d4c7afe07f3edffe48988d3fc48228f1590c5
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m0d9mxmx

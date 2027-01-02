@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-10-29 06:59:20+00'
   capture_id: 102145
   wayback_url: https://web.archive.org/web/20171029065920id_/https://magic.wizards.com/en/events/coverage/gppit17/round-10-results-2017-02-12
+  sha256: abc9c3b18e5839549095c0fb4912e51bd35dd3a19302e778fe0573f690e5c0cb
+- document_id: vnsdrqgc
+  url: https://magic.wizards.com/en/events/coverage/gppit17/round-10-results-2017-02-12
+  page_key: magic.wizards.com/en/events/coverage/gppit17/round-10-results-2017-02-12
+  lang: en
+  template: drupal
+  captured_at: '2022-01-24 02:11:31+00'
+  capture_id: 102154
+  wayback_url: https://web.archive.org/web/20220124021131id_/https://magic.wizards.com/en/events/coverage/gppit17/round-10-results-2017-02-12
+  sha256: 96a0d4ea07352ad0b1026d698ee545e4530ff6d450319f8681a2372fa43478cf
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: be9rfyx9

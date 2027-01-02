@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-10-30 06:00:26+00'
   capture_id: 1418013
   wayback_url: https://web.archive.org/web/20171030060026id_/https://magic.wizards.com/en/events/coverage/gputr17/round-10-pairings-2017-02-26
+  sha256: 62a481728f918c095ee83760982b0b2837da42e2643990bd8d857bd44dd08741
+- document_id: zs732jc5
+  url: https://magic.wizards.com/en/events/coverage/gputr17/round-10-pairings-2017-02-26
+  page_key: magic.wizards.com/en/events/coverage/gputr17/round-10-pairings-2017-02-26
+  lang: de
+  template: drupal
+  captured_at: '2021-10-16 13:02:07+00'
+  capture_id: 1418016
+  wayback_url: https://web.archive.org/web/20211016130207id_/https://magic.wizards.com/en/events/coverage/gputr17/round-10-pairings-2017-02-26
+  sha256: 35f8d4c8d92c54966db0c82cf1e81c2b4f812b646a808dcc259cc93c233a9d1e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jf41wts4

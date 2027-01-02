@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-01-19 04:22:25+00'
   capture_id: 89714
   wayback_url: https://web.archive.org/web/20220119042225id_/https://magic.wizards.com/en/events/coverage/gpnj14/r2pjeskai
+  sha256: db2deaef7cf386b3065e462a26e6c5b51f64f7644d8a5fbbbc7fbcd979eeca4d
+- document_id: qyf9f326
+  url: http://magic.wizards.com/en/events/coverage/gpnj14/r2pjeskai
+  page_key: magic.wizards.com/en/events/coverage/gpnj14/r2pjeskai
+  lang: nl
+  template: drupal
+  captured_at: '2015-10-29 07:27:08+00'
+  capture_id: 89712
+  wayback_url: https://web.archive.org/web/20151029072708id_/http://magic.wizards.com/en/events/coverage/gpnj14/r2pjeskai
+  sha256: 665c2e263d9a9baf3a943599933dc8bccb545537d17cbd041132239b9b8f6504
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: djf95r6k

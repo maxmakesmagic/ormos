@@ -3,7 +3,7 @@ id: dgh4r0f1
 kind: event
 lang: en
 title: Round 8 Standings
-published: null
+published: '2005-05-14'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/stand8
     captured_at: '2013-07-03 04:38:13+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-8-standings-2005-05-14
+    lang_detected: tgl
+    capture_id: 569231
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-8-standings-2005-05-14
+    captured_at: '2022-06-29 23:09:07+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: dgh4r0f1
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/stand8
@@ -33,6 +40,25 @@ sources:
   captured_at: '2013-07-03 04:38:13+00'
   capture_id: 1050293
   wayback_url: https://web.archive.org/web/20130703043813id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/stand8
+  sha256: f54f91cd96984157ee18108365ed666d3849748b19a63aafac7fb6dedb3d2a1c
+- document_id: gcahesrp
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-8-standings-2005-05-14
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-8-standings-2005-05-14
+  lang: tgl
+  template: drupal
+  captured_at: '2022-06-29 23:09:07+00'
+  capture_id: 569231
+  wayback_url: https://web.archive.org/web/20220629230907id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-standings-2005-05-14
+  sha256: 36d9c8f3a3649d2818ba18dea9524190a640c8252ee4c8c19c3147d2833e2b2e
+- document_id: fchrka0z
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-8-standings-2005-05-14
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-8-standings-2005-05-14
+  lang: sna
+  template: drupal
+  captured_at: '2017-10-31 07:26:26+00'
+  capture_id: 569230
+  wayback_url: https://web.archive.org/web/20171031072626id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-standings-2005-05-14
+  sha256: 42cc921fb2f15b222750982a4a66ed437f4a80759d10a2abce75bf28563d91ff
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dgh4r0f1

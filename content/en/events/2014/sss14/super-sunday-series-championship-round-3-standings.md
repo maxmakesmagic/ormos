@@ -6,7 +6,9 @@ title: Super Sunday Series Championship Round 3 Standings
 published: '2014-02-08'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: eventcoveragestaff
+  name: Event Coverage Staff
 event_code: sss14
 detected_lang: cat
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/sss14/stand3
     captured_at: '2014-03-05 09:47:58+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/championship-round-3-standings-2014-02-08
+    lang_detected: en
+    capture_id: 267337
+    url: https://magic.wizards.com/en/articles/archive/championship-round-3-standings-2014-02-08
+    captured_at: '2022-01-23 04:02:59+00'
+    rule: drupal.div_author
 sources:
 - document_id: vtkh1a8m
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/sss14/stand3
@@ -40,6 +49,34 @@ sources:
   captured_at: '2014-03-05 09:47:58+00'
   capture_id: 549847
   wayback_url: https://web.archive.org/web/20140305094758id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/sss14/stand3
+  sha256: 3b45e83cac7583b6712c734bd68b6c26b2ba3ee756ddffcfb123a8aa0f3c8fcb
+- document_id: dn6mxs0b
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/super-sunday-series-championship-round-3-standings-2014-02-08
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/super-sunday-series-championship-round-3-standings-2014-02-08
+  lang: en
+  template: drupal
+  captured_at: '2022-07-01 11:29:57+00'
+  capture_id: 282590
+  wayback_url: https://web.archive.org/web/20220701112957id_/https://magic.wizards.com/en/articles/archive/daily-deck/super-sunday-series-championship-round-3-standings-2014-02-08
+  sha256: 5b43891f344924dc1ee7c9e312e3125dc1e656ec7bf56d540128052a58fa3d1b
+- document_id: wfhkv6cy
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/super-sunday-series-championship-round-3-standings-2014-02-08
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/super-sunday-series-championship-round-3-standings-2014-02-08
+  lang: en
+  template: drupal
+  captured_at: '2022-05-22 09:14:57+00'
+  capture_id: 587479
+  wayback_url: https://web.archive.org/web/20220522091457id_/https://magic.wizards.com/en/articles/archive/event-coverage/super-sunday-series-championship-round-3-standings-2014-02-08
+  sha256: 9d89cbee7dfcdfe1c21bf93a4756125aedb70a76317cc6eb967b7c6e54e61a72
+- document_id: 4w5pq87p
+  url: https://magic.wizards.com/en/articles/archive/championship-round-3-standings-2014-02-08
+  page_key: magic.wizards.com/en/articles/archive/championship-round-3-standings-2014-02-08
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 04:02:59+00'
+  capture_id: 267337
+  wayback_url: https://web.archive.org/web/20220123040259id_/https://magic.wizards.com/en/articles/archive/championship-round-3-standings-2014-02-08
+  sha256: 0bb91ecfc656feea6adb290ce21879703888ebd4039c2bc54e65f85fcfb7f60a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vtkh1a8m

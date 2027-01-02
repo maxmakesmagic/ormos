@@ -3,7 +3,7 @@ id: 6zaekn9x
 kind: event
 lang: en
 title: Round 3 Standings
-published: null
+published: '2005-05-13'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/stand3
     captured_at: '2013-07-06 03:00:30+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-3-standings-2005-05-13
+    lang_detected: sna
+    capture_id: 527967
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-3-standings-2005-05-13
+    captured_at: '2017-11-01 03:21:43+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: 6zaekn9x
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/stand3
@@ -33,6 +40,7 @@ sources:
   captured_at: '2013-07-06 03:00:30+00'
   capture_id: 1050266
   wayback_url: https://web.archive.org/web/20130706030030id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/stand3
+  sha256: fdbe7b2bda4b81ec3d3e91226493998005f80db37b9c8f3f281da88ff75f29a4
 - document_id: 6zaekn9x
   url: http://www.wizards.com/default.asp?x=mtgevent/gpmats05/stand3
   page_key: wizards.com/default.asp?x=mtgevent/gpmats05/stand3
@@ -41,6 +49,24 @@ sources:
   captured_at: '2005-05-29 04:35:50+00'
   capture_id: 2065580
   wayback_url: https://web.archive.org/web/20050529043550id_/http://www.wizards.com/default.asp?x=mtgevent/gpmats05/stand3
+- document_id: rbccqx11
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-3-standings-2005-05-13
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-3-standings-2005-05-13
+  lang: sna
+  template: drupal
+  captured_at: '2017-11-01 03:21:43+00'
+  capture_id: 527967
+  wayback_url: https://web.archive.org/web/20171101032143id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-standings-2005-05-13
+  sha256: f967935e5222113837dbc2418fa9b0f6e26d1929287e55e39c0a417042086790
+- document_id: dvzer8c0
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-3-standings-2005-05-13
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-3-standings-2005-05-13
+  lang: tgl
+  template: drupal
+  captured_at: '2021-10-16 12:59:03+00'
+  capture_id: 527968
+  wayback_url: https://web.archive.org/web/20211016125903id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-standings-2005-05-13
+  sha256: 4aae9b739d441b99bc978faa53fd996386ab5137ed89771f5126d2de0607605a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6zaekn9x

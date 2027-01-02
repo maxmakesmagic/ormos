@@ -32,6 +32,16 @@ sources:
   captured_at: '2017-10-31 02:38:36+00'
   capture_id: 535516
   wayback_url: https://web.archive.org/web/20171031023836id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-results-table-2015-12-16-7
+  sha256: fd45ed1f1770bad4bb4d50bdeb0e7e5e106a2373cb439e2f02fbbf1d770fba46
+- document_id: f9xfnghf
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-4-results-table-2015-12-16-7
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-4-results-table-2015-12-16-7
+  lang: jav
+  template: drupal
+  captured_at: '2022-09-25 09:06:16+00'
+  capture_id: 535517
+  wayback_url: https://web.archive.org/web/20220925090616id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-results-table-2015-12-16-7
+  sha256: eacecc564c1da3984f5757996e151a114c3518cfacfcee84e84d8ce824c4b4de
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8vz0nxne

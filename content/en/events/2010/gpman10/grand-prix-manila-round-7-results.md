@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-30 12:05:58+00'
   capture_id: 412303
   wayback_url: https://web.archive.org/web/20171030120558id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-manila-round-7-results-2010-06-12
+  sha256: 97dd17702b54d17f6a1db7997fca392d394341ad3fe0f91112e273a224f96069
 - document_id: b4jfy9qe
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpman10/res7
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpman10/res7
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-06-26 09:36:42+00'
   capture_id: 442372
   wayback_url: https://web.archive.org/web/20130626093642id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpman10/res7
+- document_id: 05xpdhwv
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-manila-round-7-results-2010-06-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-manila-round-7-results-2010-06-12
+  lang: it
+  template: drupal
+  captured_at: '2022-01-19 09:02:08+00'
+  capture_id: 412304
+  wayback_url: https://web.archive.org/web/20220119090208id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-manila-round-7-results-2010-06-12
+  sha256: 2e22bb22f6fc3fefe901d8de69aef780d933837915b4b6f736ef9c102497288a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: b4jfy9qe

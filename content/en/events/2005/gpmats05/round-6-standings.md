@@ -3,7 +3,7 @@ id: 98jqfrbj
 kind: event
 lang: en
 title: Round 6 Standings
-published: null
+published: '2005-05-14'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/stand6
     captured_at: '2013-07-03 04:58:12+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-6-standings-2005-05-14
+    lang_detected: tgl
+    capture_id: 557561
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-standings-2005-05-14
+    captured_at: '2022-06-29 03:25:52+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: 98jqfrbj
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/stand6
@@ -33,6 +40,7 @@ sources:
   captured_at: '2013-07-03 04:58:12+00'
   capture_id: 1050282
   wayback_url: https://web.archive.org/web/20130703045812id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/stand6
+  sha256: 6d3b47a2d94656e69cffb43d2df503736e7b4b17a8a5e9c8175788b0d3839254
 - document_id: 98jqfrbj
   url: http://www.wizards.com/default.asp?x=mtgevent/gpmats05/stand6
   page_key: wizards.com/default.asp?x=mtgevent/gpmats05/stand6
@@ -41,6 +49,24 @@ sources:
   captured_at: '2005-05-29 04:36:00+00'
   capture_id: 2065582
   wayback_url: https://web.archive.org/web/20050529043600id_/http://www.wizards.com/default.asp?x=mtgevent/gpmats05/stand6
+- document_id: sx67xvxw
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-standings-2005-05-14
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-6-standings-2005-05-14
+  lang: tgl
+  template: drupal
+  captured_at: '2022-06-29 03:25:52+00'
+  capture_id: 557561
+  wayback_url: https://web.archive.org/web/20220629032552id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-standings-2005-05-14
+  sha256: 31c1e6912975e30e35add679721102d30b3af80153c68e916c1af83d9ce17c09
+- document_id: ff0hzcjd
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-standings-2005-05-14
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-6-standings-2005-05-14
+  lang: sna
+  template: drupal
+  captured_at: '2017-10-30 21:23:04+00'
+  capture_id: 557560
+  wayback_url: https://web.archive.org/web/20171030212304id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-standings-2005-05-14
+  sha256: e623342f582f4331766fe5276e766052c916a0d7349f3f9097b077bbeec9c630
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 98jqfrbj

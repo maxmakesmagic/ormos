@@ -3,7 +3,7 @@ id: 13dw5vjr
 kind: event
 lang: en
 title: Live Coverage of 2004 Grand Prix Paris
-published: null
+published: '2004-11-28'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppari04/res10
     captured_at: '2013-07-03 06:09:56+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-paris-2004-11-28-10
+    lang_detected: it
+    capture_id: 444700
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-paris-2004-11-28-10
+    captured_at: '2022-07-03 15:39:07+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: 13dw5vjr
   url: https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppari04/res10
@@ -33,6 +40,7 @@ sources:
   captured_at: '2013-07-03 06:09:56+00'
   capture_id: 1058519
   wayback_url: https://web.archive.org/web/20130703060956id_/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppari04/res10
+  sha256: 625eb992ea25db58139c4a56bc58ba2a5e715f79a7bc06823a60a31443077d5e
 - document_id: 13dw5vjr
   url: http://www.wizards.com/default.asp?x=mtgevent/gppari04/res10&amp;tablesort=3
   page_key: wizards.com/default.asp?x=mtgevent/gppari04/res10
@@ -41,6 +49,24 @@ sources:
   captured_at: '2005-12-08 07:18:54+00'
   capture_id: 1344238
   wayback_url: https://web.archive.org/web/20051208071854id_/http://www.wizards.com/default.asp?x=mtgevent/gppari04/res10&amp;tablesort=3
+- document_id: g8sfnwst
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-paris-2004-11-28-10
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-paris-2004-11-28-10
+  lang: it
+  template: drupal
+  captured_at: '2022-07-03 15:39:07+00'
+  capture_id: 444700
+  wayback_url: https://web.archive.org/web/20220703153907id_/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-paris-2004-11-28-10
+  sha256: cf219e6d0181c2dc64d1fe86ac188ec155374221828f209a8cf964e3822e29e5
+- document_id: pe0fpnrz
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-paris-2004-11-28-10
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-paris-2004-11-28-10
+  lang: en
+  template: drupal
+  captured_at: '2016-09-23 03:34:29+00'
+  capture_id: 444698
+  wayback_url: https://web.archive.org/web/20160923033429id_/http://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-paris-2004-11-28-10
+  sha256: 3a8735728111865ff2f8a0da355a2ade36ac252595b866b303dde07039fe9e6a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 13dw5vjr

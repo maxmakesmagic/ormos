@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-05-28 22:19:42+00'
   capture_id: 1450879
   wayback_url: https://web.archive.org/web/20220528221942id_/https://magic.wizards.com/en/events/coverage/ptbfz/round-14-results-2015-10-17
+  sha256: 991a8dae12a302be55f8e627ea60d4557aba0b03bb555d3d632856d7fd0a5b57
+- document_id: hret8bmc
+  url: http://magic.wizards.com/en/events/coverage/ptbfz/round-14-results-2015-10-17
+  page_key: magic.wizards.com/en/events/coverage/ptbfz/round-14-results-2015-10-17
+  lang: it
+  template: drupal
+  captured_at: '2017-04-15 08:13:00+00'
+  capture_id: 1450874
+  wayback_url: https://web.archive.org/web/20170415081300id_/http://magic.wizards.com/en/events/coverage/ptbfz/round-14-results-2015-10-17
+  sha256: 6728c0b191c56b84f72233b4fdf7e2484506b3849030d81c760453701276773a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 936tj2zw

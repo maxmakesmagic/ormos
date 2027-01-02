@@ -3,7 +3,7 @@ id: 0qde411y
 kind: event
 lang: en
 title: Round 14 Standings
-published: null
+published: '2006-08-20'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gphiro06/stand14
     captured_at: '2013-07-06 05:39:27+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-14-standings-2006-08-20
+    lang_detected: sna
+    capture_id: 511960
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-14-standings-2006-08-20
+    captured_at: '2017-10-30 06:09:23+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: 0qde411y
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gphiro06/stand14
@@ -33,6 +40,25 @@ sources:
   captured_at: '2013-07-06 05:39:27+00'
   capture_id: 1041006
   wayback_url: https://web.archive.org/web/20130706053927id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gphiro06/stand14
+  sha256: 417715acbe83ea63d63293b117a8d8aeb66af77417110d569aaa650b53a5ca7b
+- document_id: msx0k6nr
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-14-standings-2006-08-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-14-standings-2006-08-20
+  lang: sna
+  template: drupal
+  captured_at: '2017-10-30 06:09:23+00'
+  capture_id: 511960
+  wayback_url: https://web.archive.org/web/20171030060923id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-14-standings-2006-08-20
+  sha256: 84a888475ea05ff19589ac63a336f4d1ff4d67af271fb46aa0518c992665f8ab
+- document_id: 7d6q3vyn
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-14-standings-2006-08-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-14-standings-2006-08-20
+  lang: tgl
+  template: drupal
+  captured_at: '2022-08-20 01:47:10+00'
+  capture_id: 511961
+  wayback_url: https://web.archive.org/web/20220820014710id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-14-standings-2006-08-20
+  sha256: f0a97b242ab454d36990b695e1d36d6fb06f6043c32b54b98b7cc4e9b5e7e2d1
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0qde411y

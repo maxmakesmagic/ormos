@@ -40,6 +40,7 @@ sources:
   captured_at: '2016-08-04 02:33:27+00'
   capture_id: 421089
   wayback_url: https://web.archive.org/web/20160804023327id_/http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-phoenix-2014-coverage-round-1-pairings-2014-04-05
+  sha256: 932985e34846849f7aed0d4de238594d6cb7464fa41acfe18136ab01d8d8f793
 - document_id: zy7s9bh5
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpphx14/pair1
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpphx14/pair1
@@ -48,6 +49,15 @@ sources:
   captured_at: '2014-04-11 02:59:02+00'
   capture_id: 457945
   wayback_url: https://web.archive.org/web/20140411025902id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpphx14/pair1
+- document_id: 1f11tdtr
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-phoenix-2014-coverage-round-1-pairings-2014-04-05
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-phoenix-2014-coverage-round-1-pairings-2014-04-05
+  lang: nl
+  template: drupal
+  captured_at: '2022-07-07 03:56:12+00'
+  capture_id: 421091
+  wayback_url: https://web.archive.org/web/20220707035612id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-phoenix-2014-coverage-round-1-pairings-2014-04-05
+  sha256: 4dd048c8a923d38a3a6f429d334853449ce8da3283f6720868f4e1f5c14f4c6c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zy7s9bh5

@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-11-24 03:59:09+00'
   capture_id: 47256
   wayback_url: https://web.archive.org/web/20171124035909id_/https://magic.wizards.com/en/events/coverage/gpdet16/round-6-results-2016-03-05
+  sha256: d04326863c9ffcbab1964bbaf51cb2bfccd50fdebc562afe3abe156f8bd6d71c
+- document_id: nvr0054v
+  url: https://magic.wizards.com/en/events/coverage/gpdet16/round-6-results-2016-03-05
+  page_key: magic.wizards.com/en/events/coverage/gpdet16/round-6-results-2016-03-05
+  lang: nl
+  template: drupal
+  captured_at: '2022-01-18 11:07:04+00'
+  capture_id: 47260
+  wayback_url: https://web.archive.org/web/20220118110704id_/https://magic.wizards.com/en/events/coverage/gpdet16/round-6-results-2016-03-05
+  sha256: 76cc9c8aaf75e342cab251a3f36a38e469e5e60ed0c3edcabc0b05f940799189
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6cyzv775

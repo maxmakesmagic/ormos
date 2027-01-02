@@ -32,6 +32,16 @@ sources:
   captured_at: '2017-10-30 14:20:53+00'
   capture_id: 483949
   wayback_url: https://web.archive.org/web/20171030142053id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-1-results-player-2015-12-16-5
+  sha256: d59067c2001b7dfe4f7ff7168d77e2904a4b50b0048a309b920eeed695ae672b
+- document_id: 38wv7cgg
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-1-results-player-2015-12-16-5
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-1-results-player-2015-12-16-5
+  lang: cym
+  template: drupal
+  captured_at: '2022-01-28 17:45:00+00'
+  capture_id: 483951
+  wayback_url: https://web.archive.org/web/20220128174500id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-1-results-player-2015-12-16-5
+  sha256: afc7a23fec0238e0fd1591ca65786d360e56caf85a89b6bcabc3cfd7c051f088
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 72rwe7a7

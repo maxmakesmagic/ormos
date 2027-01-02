@@ -3,7 +3,7 @@ id: kmpkytd5
 kind: event
 lang: en
 title: Draft 2 Pods
-published: null
+published: '2003-05-03'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/natfra03/pods2
     captured_at: '2013-06-29 15:56:30+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/draft-2-pods-2003-05-03
+    lang_detected: it
+    capture_id: 346268
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/draft-2-pods-2003-05-03
+    captured_at: '2017-10-29 00:51:44+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: kmpkytd5
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/natfra03/pods2
@@ -33,6 +40,7 @@ sources:
   captured_at: '2013-06-29 15:56:30+00'
   capture_id: 876343
   wayback_url: https://web.archive.org/web/20130629155630id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/natfra03/pods2
+  sha256: 5b274d152710a360f8203d4114e511e8efc4025251b58d7dafa2dea93b17c276
 - document_id: kmpkytd5
   url: http://www.wizards.com/default.asp?x=sideboard/natfra03/pods2
   page_key: wizards.com/default.asp?x=sideboard/natfra03/pods2
@@ -41,6 +49,24 @@ sources:
   captured_at: '2005-02-27 07:12:20+00'
   capture_id: 2342860
   wayback_url: https://web.archive.org/web/20050227071220id_/http://www.wizards.com/default.asp?x=sideboard/natfra03/pods2
+- document_id: qbmhd0f3
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/draft-2-pods-2003-05-03
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/draft-2-pods-2003-05-03
+  lang: it
+  template: drupal
+  captured_at: '2017-10-29 00:51:44+00'
+  capture_id: 346268
+  wayback_url: https://web.archive.org/web/20171029005144id_/https://magic.wizards.com/en/articles/archive/event-coverage/draft-2-pods-2003-05-03
+  sha256: 44ddea1e6136a244de55592647490aff970b9e02ab50137d09f8b76ae1db0b54
+- document_id: 76nmxx5h
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/draft-2-pods-2003-05-03
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/draft-2-pods-2003-05-03
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 02:11:19+00'
+  capture_id: 346269
+  wayback_url: https://web.archive.org/web/20211028021119id_/https://magic.wizards.com/en/articles/archive/event-coverage/draft-2-pods-2003-05-03
+  sha256: 777d8c6f1899e141224b4e7f54272d91ce9ec19967b90d25b2df8f6c05b61d70
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kmpkytd5

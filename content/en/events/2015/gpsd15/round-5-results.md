@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-05-24 08:15:12+00'
   capture_id: 1376185
   wayback_url: https://web.archive.org/web/20220524081512id_/https://magic.wizards.com/en/events/coverage/gpsd15/round-5-results-2015-08-08
+  sha256: 8c0f981d260554ff890514bf3f881c8cb054d03af8ac01d90f9a461a457fb72a
+- document_id: zdj5ezhy
+  url: http://magic.wizards.com/en/events/coverage/gpsd15/round-5-results-2015-08-08
+  page_key: magic.wizards.com/en/events/coverage/gpsd15/round-5-results-2015-08-08
+  lang: nl
+  template: drupal
+  captured_at: '2015-10-31 02:19:51+00'
+  capture_id: 1376182
+  wayback_url: https://web.archive.org/web/20151031021951id_/http://magic.wizards.com/en/events/coverage/gpsd15/round-5-results-2015-08-08
+  sha256: eb02b1e0ab7f03ab37f2db4bba19e9bae8ad2af294cfe934e1e680177f035d60
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fneswdmb

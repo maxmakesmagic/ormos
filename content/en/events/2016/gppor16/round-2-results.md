@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-08-19 17:38:07+00'
   capture_id: 1347460
   wayback_url: https://web.archive.org/web/20160819173807id_/http://magic.wizards.com/en/events/coverage/gppor16/round-2-results-2016-08-13
+  sha256: e00f89ea313851cf2d980a326283c80c8f5ba68338b12373c771b79ecd804f50
+- document_id: scwha2cs
+  url: https://magic.wizards.com/en/events/coverage/gppor16/round-2-results-2016-08-13
+  page_key: magic.wizards.com/en/events/coverage/gppor16/round-2-results-2016-08-13
+  lang: en
+  template: drupal
+  captured_at: '2022-09-27 15:25:56+00'
+  capture_id: 1347471
+  wayback_url: https://web.archive.org/web/20220927152556id_/https://magic.wizards.com/en/events/coverage/gppor16/round-2-results-2016-08-13
+  sha256: dc594c5779465066961b863d3f0cda8e888c3543152231cbb984d566dcfa112d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2ne05a4d

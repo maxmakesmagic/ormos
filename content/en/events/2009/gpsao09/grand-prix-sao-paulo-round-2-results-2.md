@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 11:33:36+00'
   capture_id: 463701
   wayback_url: https://web.archive.org/web/20130702113336id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpsao09/pair2
+  sha256: dde64a06c2989d985722f9c225be04eeb6a46014e2525bb89d4e88a51fc85fda
+- document_id: cq9hnfnt
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sao-paulo-round-2-results-2009-06-13
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sao-paulo-round-2-results-2009-06-13
+  lang: pt
+  template: drupal
+  captured_at: '2022-06-27 23:25:31+00'
+  capture_id: 427459
+  wayback_url: https://web.archive.org/web/20220627232531id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sao-paulo-round-2-results-2009-06-13
+  sha256: 82f20ed41349d780ae0d7555feb13affc25d549b6ab9a998c9fffec1f09aea89
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jyjcgpcv

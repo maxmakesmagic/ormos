@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-04-28 21:08:13+00'
   capture_id: 1389256
   wayback_url: https://web.archive.org/web/20160428210813id_/http://magic.wizards.com/en/events/coverage/gpsin15/round-9-results-2015-06-27
+  sha256: 04fab801da6a2d3812b43aadab6fcdc089ed26b071e6a068e3fcf2d4b6cd6dcf
+- document_id: 59gh3dmq
+  url: https://magic.wizards.com/en/events/coverage/gpsin15/round-9-results-2015-06-27
+  page_key: magic.wizards.com/en/events/coverage/gpsin15/round-9-results-2015-06-27
+  lang: jav
+  template: drupal
+  captured_at: '2021-09-17 12:43:25+00'
+  capture_id: 1389260
+  wayback_url: https://web.archive.org/web/20210917124325id_/https://magic.wizards.com/en/events/coverage/gpsin15/round-9-results-2015-06-27
+  sha256: 3ffcb16c75cd41fdeeffe817d34349b09ed10151e695f43f1aa48d9a50288b59
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7k57hppx

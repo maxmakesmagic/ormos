@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-04-15 12:25:12+00'
   capture_id: 84626
   wayback_url: https://web.archive.org/web/20170415122512id_/http://magic.wizards.com/en/events/coverage/gpmin16/round-11-results-2016-05-29
+  sha256: db0754ed9c236cd874c788a55eab4671612338880cb6585d45d3fe5641f5c727
+- document_id: 2tbzremx
+  url: https://magic.wizards.com/en/events/coverage/gpmin16/round-11-results-2016-05-29
+  page_key: magic.wizards.com/en/events/coverage/gpmin16/round-11-results-2016-05-29
+  lang: nob
+  template: drupal
+  captured_at: '2022-10-05 21:53:48+00'
+  capture_id: 84630
+  wayback_url: https://web.archive.org/web/20221005215348id_/https://magic.wizards.com/en/events/coverage/gpmin16/round-11-results-2016-05-29
+  sha256: 4504572d4c0bd2e8bd70c465e5d1a0d3962b3b6ed34edec06bd30b69613d258d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pssmfv2n

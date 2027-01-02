@@ -40,6 +40,16 @@ sources:
   captured_at: '2021-10-16 20:12:33+00'
   capture_id: 1386707
   wayback_url: https://web.archive.org/web/20211016201233id_/https://magic.wizards.com/en/events/coverage/gpshi15/round-11-standings-2015-01-10
+  sha256: 888a4bdad39ef88d80fa5e0351507d025b63f34932dde9e850165014c844660d
+- document_id: ddwmg7s2
+  url: https://magic.wizards.com/en/events/coverage/gpshi15/round-11-standings-2015-01-10
+  page_key: magic.wizards.com/en/events/coverage/gpshi15/round-11-standings-2015-01-10
+  lang: sna
+  template: drupal
+  captured_at: '2017-11-24 00:55:39+00'
+  capture_id: 1386705
+  wayback_url: https://web.archive.org/web/20171124005539id_/https://magic.wizards.com/en/events/coverage/gpshi15/round-11-standings-2015-01-10
+  sha256: 2df124279b3d73c8a0a0ba98ec11afcbba047bd8b26649968672d6aba72fbdb1
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ant5x15z

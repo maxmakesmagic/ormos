@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-07-03 00:33:13+00'
   capture_id: 566428
   wayback_url: https://web.archive.org/web/20130703003313id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/pair11
+  sha256: d0bdfabce39a0fbb6b1f5f8180d2826f7c546ea13c72f2553551569514d3e1e1
+- document_id: atfw50xg
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/2009-world-championships-round-11-pairings-2009-11-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2009-world-championships-round-11-pairings-2009-11-20
+  lang: es
+  template: drupal
+  captured_at: '2021-09-29 02:32:44+00'
+  capture_id: 327176
+  wayback_url: https://web.archive.org/web/20210929023244id_/https://magic.wizards.com/en/articles/archive/event-coverage/2009-world-championships-round-11-pairings-2009-11-20
+  sha256: 9aa62e61f766ee27cb5fbf355c41ca7903e1a653216895566d7c92487fc1a2bf
+- document_id: c14x33eq
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/2009-world-championships-round-11-pairings-2009-11-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2009-world-championships-round-11-pairings-2009-11-20
+  lang: en
+  template: drupal
+  captured_at: '2017-06-23 21:44:05+00'
+  capture_id: 327175
+  wayback_url: https://web.archive.org/web/20170623214405id_/http://magic.wizards.com/en/articles/archive/event-coverage/2009-world-championships-round-11-pairings-2009-11-20
+  sha256: 56c94351cb4442b8937f30ed83a3dd4b13a0d4e9ba08f917609592c9982b894c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 69kprh0j

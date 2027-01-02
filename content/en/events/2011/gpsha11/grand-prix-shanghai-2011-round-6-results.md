@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-06-28 15:20:19+00'
   capture_id: 475146
   wayback_url: https://web.archive.org/web/20130628152019id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpsha11/res6
+  sha256: c7d672f531ac64606b63127ed7fb02f4a34669e06780859c4087645d7f717806
+- document_id: 9e306h6f
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shanghai-2011-round-6-results-2011-08-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shanghai-2011-round-6-results-2011-08-20
+  lang: jav
+  template: drupal
+  captured_at: '2022-01-23 19:44:01+00'
+  capture_id: 429880
+  wayback_url: https://web.archive.org/web/20220123194401id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shanghai-2011-round-6-results-2011-08-20
+  sha256: 38d37d833694e460f24f898560502dc426d9e51756781cf8473d0fe147056786
+- document_id: azqppfdm
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shanghai-2011-round-6-results-2011-08-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shanghai-2011-round-6-results-2011-08-20
+  lang: sna
+  template: drupal
+  captured_at: '2016-08-04 05:04:32+00'
+  capture_id: 429879
+  wayback_url: https://web.archive.org/web/20160804050432id_/http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shanghai-2011-round-6-results-2011-08-20
+  sha256: c2fcfe42ac8bdc6249011306fe435c6e776c896b33c145797f75a2b3d38d386f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3avrk128

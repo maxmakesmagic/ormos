@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-05-20 09:45:46+00'
   capture_id: 457666
   wayback_url: https://web.archive.org/web/20130520094546id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpphi12/blueres1
+  sha256: 1f9e7d03755604eb7bc7a4c3835949940396378df03bed6ed5458b8c326693ef
+- document_id: 7vkfewbq
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-philadelphia-round-1-blue-results-2012-10-27
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-philadelphia-round-1-blue-results-2012-10-27
+  lang: dan
+  template: drupal
+  captured_at: '2021-10-18 11:21:13+00'
+  capture_id: 420883
+  wayback_url: https://web.archive.org/web/20211018112113id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-philadelphia-round-1-blue-results-2012-10-27
+  sha256: 6b8e8e05f370eda048c0576c02f81d9cd7a131136f779ee9dd291e3ddac2c431
+- document_id: 5dw4q0x6
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-philadelphia-round-1-blue-results-2012-10-27
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-philadelphia-round-1-blue-results-2012-10-27
+  lang: nob
+  template: drupal
+  captured_at: '2017-10-30 19:10:16+00'
+  capture_id: 420882
+  wayback_url: https://web.archive.org/web/20171030191016id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-philadelphia-round-1-blue-results-2012-10-27
+  sha256: 60644ab50ac778616a4cc7e1ab8ff14306386c1d850fc7f4d8d857d9edb28fe8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pxbv1t6b

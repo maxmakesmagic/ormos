@@ -3,7 +3,7 @@ id: cxv8gty1
 kind: event
 lang: en
 title: Player List
-published: null
+published: '2003-03-21'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptven03/playerlist
     captured_at: '2013-07-01 12:28:50+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/player-list-2003-03-21
+    lang_detected: it
+    capture_id: 413295
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/player-list-2003-03-21
+    captured_at: '2017-10-30 08:18:58+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: cxv8gty1
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptven03/playerlist
@@ -33,6 +40,7 @@ sources:
   captured_at: '2013-07-01 12:28:50+00'
   capture_id: 886050
   wayback_url: https://web.archive.org/web/20130701122850id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptven03/playerlist
+  sha256: dc76da5fbf27de16e08d725918c229141b6922757bb8f9b5425d02c066ddf6c8
 - document_id: cxv8gty1
   url: http://www.wizards.com/default.asp?x=sideboard/ptven03/playerlist
   page_key: wizards.com/default.asp?x=sideboard/ptven03/playerlist
@@ -41,6 +49,24 @@ sources:
   captured_at: '2009-06-04 08:35:55+00'
   capture_id: 2388570
   wayback_url: https://web.archive.org/web/20090604083555id_/http://www.wizards.com/default.asp?x=sideboard/ptven03/playerlist
+- document_id: kb7tnmjn
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/player-list-2003-03-21
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/player-list-2003-03-21
+  lang: it
+  template: drupal
+  captured_at: '2017-10-30 08:18:58+00'
+  capture_id: 413295
+  wayback_url: https://web.archive.org/web/20171030081858id_/https://magic.wizards.com/en/articles/archive/event-coverage/player-list-2003-03-21
+  sha256: 920f7833c581e1752a8bbf50928a243781535d353c5c61883079afff52509590
+- document_id: 9zdepksg
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/player-list-2003-03-21
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/player-list-2003-03-21
+  lang: swe
+  template: drupal
+  captured_at: '2022-01-20 18:13:40+00'
+  capture_id: 414012
+  wayback_url: https://web.archive.org/web/20220120181340id_/https://magic.wizards.com/en/articles/archive/event-coverage/player-list-2003-03-21
+  sha256: 52e0a87af981d0077ce4c250bb421c19d8e3983d40beef727bce1cba392d3c32
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cxv8gty1

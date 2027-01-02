@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-06-09 09:30:46+00'
   capture_id: 458552
   wayback_url: https://web.archive.org/web/20130609093046id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppor13/pair8
+  sha256: 3b7bbcdeb8088998fbe9931cce3281519d2c572fab11fe68eb41422fbb94a6fe
+- document_id: 5hpn68sj
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-portland-round-8-pairings-2013-05-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-portland-round-8-pairings-2013-05-11
+  lang: nob
+  template: drupal
+  captured_at: '2017-10-30 23:30:50+00'
+  capture_id: 421703
+  wayback_url: https://web.archive.org/web/20171030233050id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-portland-round-8-pairings-2013-05-11
+  sha256: 00f61cc411538fc5ef237ef23a92ba14023570f6d8050ee7f3b0d82d04c3f221
+- document_id: ht90pbbs
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-portland-round-8-pairings-2013-05-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-portland-round-8-pairings-2013-05-11
+  lang: en
+  template: drupal
+  captured_at: '2021-06-22 05:10:38+00'
+  capture_id: 421704
+  wayback_url: https://web.archive.org/web/20210622051038id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-portland-round-8-pairings-2013-05-11
+  sha256: d19a736d46727e456c323186b0eb50c26a72fcb26ad188a896002f7f9cf04630
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 51g0e27e

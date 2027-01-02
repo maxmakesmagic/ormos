@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-01-27 21:41:21+00'
   capture_id: 1073860
   wayback_url: https://web.archive.org/web/20220127214121id_/https://magic.wizards.com/en/articles/archive/mtgo-standings/vintage-challenge-2022-01-09?xd
+  sha256: 757c18fc3782b3a0d94936ef850ca4b3629b3d798fcdd6ee4f14fd3eec5cfde9
+- document_id: et99p48m
+  url: https://magic.wizards.com/en/articles/archive/mtgo-standings/vintage-challenge-2022-01-09
+  page_key: magic.wizards.com/en/articles/archive/mtgo-standings/vintage-challenge-2022-01-09
+  lang: en
+  template: drupal
+  captured_at: '2022-05-16 09:06:15+00'
+  capture_id: 1073859
+  wayback_url: https://web.archive.org/web/20220516090615id_/https://magic.wizards.com/en/articles/archive/mtgo-standings/vintage-challenge-2022-01-09
+  sha256: 3d2336a8f4f3b140583c201b17a1040fa2f78f742060a95aec2f7774d0447635
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2zjn3891

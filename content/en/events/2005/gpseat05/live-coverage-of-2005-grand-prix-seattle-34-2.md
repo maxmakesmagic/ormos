@@ -3,7 +3,7 @@ id: 9e6rz6vx
 kind: event
 lang: en
 title: Live Coverage of 2005 Grand Prix Seattle
-published: null
+published: '2005-03-05'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpseat05/pair3
     captured_at: '2013-07-06 05:15:46+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2005-grand-prix-seattle-2005-03-05-2
+    lang_detected: nob
+    capture_id: 448584
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2005-grand-prix-seattle-2005-03-05-2
+    captured_at: '2017-10-30 03:42:08+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: 9e6rz6vx
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpseat05/pair3
@@ -33,6 +40,7 @@ sources:
   captured_at: '2013-07-06 05:15:46+00'
   capture_id: 1064715
   wayback_url: https://web.archive.org/web/20130706051546id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpseat05/pair3
+  sha256: 2c2a159c9aa59febe37698c1d1eb63813360918b9ef65ffe06b45ce90e04f7ad
 - document_id: 9e6rz6vx
   url: http://www.wizards.com/default.asp?x=mtgevent/gpseat05/pair3
   page_key: wizards.com/default.asp?x=mtgevent/gpseat05/pair3
@@ -41,6 +49,24 @@ sources:
   captured_at: '2007-12-20 00:39:45+00'
   capture_id: 2071849
   wayback_url: https://web.archive.org/web/20071220003945id_/http://www.wizards.com/default.asp?x=mtgevent/gpseat05/pair3
+- document_id: 0jz5wy37
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2005-grand-prix-seattle-2005-03-05-2
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2005-grand-prix-seattle-2005-03-05-2
+  lang: nob
+  template: drupal
+  captured_at: '2017-10-30 03:42:08+00'
+  capture_id: 448584
+  wayback_url: https://web.archive.org/web/20171030034208id_/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2005-grand-prix-seattle-2005-03-05-2
+  sha256: 4ff33c99642451ca99e9b0fd1259be317d7bfb573492f518dbc2aaa8acf821e0
+- document_id: tjs1e8wv
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2005-grand-prix-seattle-2005-03-05-2
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2005-grand-prix-seattle-2005-03-05-2
+  lang: en
+  template: drupal
+  captured_at: '2021-10-22 20:41:29+00'
+  capture_id: 448587
+  wayback_url: https://web.archive.org/web/20211022204129id_/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2005-grand-prix-seattle-2005-03-05-2
+  sha256: 852e6dc9319ac4b3ea51dc750e3c7e188096a459fff3c92d0c9b476a86fb375a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9e6rz6vx

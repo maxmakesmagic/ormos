@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-08-31 16:10:28+00'
   capture_id: 54934
   wayback_url: https://web.archive.org/web/20170831161028id_/http://magic.wizards.com/en/events/coverage/gpind17/round-9-standings-2017-08-26
+  sha256: a07737812a51e3bba1cda3da663f4156325fbfd97447ba80d0bc94ac9514c6fa
+- document_id: rb1p69qa
+  url: https://magic.wizards.com/en/events/coverage/gpind17/round-9-standings-2017-08-26
+  page_key: magic.wizards.com/en/events/coverage/gpind17/round-9-standings-2017-08-26
+  lang: de
+  template: drupal
+  captured_at: '2021-10-15 23:20:38+00'
+  capture_id: 54938
+  wayback_url: https://web.archive.org/web/20211015232038id_/https://magic.wizards.com/en/events/coverage/gpind17/round-9-standings-2017-08-26
+  sha256: 6f8434885424b1d0a6f7cfbb97a7fc507c148820a2e58f7aba220329ad1a2633
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: b41n1sm8

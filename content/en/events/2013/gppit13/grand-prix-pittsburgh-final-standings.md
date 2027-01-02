@@ -40,6 +40,7 @@ sources:
   captured_at: '2021-10-26 02:51:56+00'
   capture_id: 421440
   wayback_url: https://web.archive.org/web/20211026025156id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-pittsburgh-final-standings-2013-03-24
+  sha256: dcbeb2748a2b2aa6c8d799b5f18840603aa904599959e1c76fcfa8ac9bdc7c95
 - document_id: 7sh2t3k5
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppit13/standfin
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppit13/standfin
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-06-30 07:06:40+00'
   capture_id: 458280
   wayback_url: https://web.archive.org/web/20130630070640id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppit13/standfin
+- document_id: 54a94rka
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-pittsburgh-final-standings-2013-03-24
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-pittsburgh-final-standings-2013-03-24
+  lang: en
+  template: drupal
+  captured_at: '2017-10-30 17:59:10+00'
+  capture_id: 421438
+  wayback_url: https://web.archive.org/web/20171030175910id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-pittsburgh-final-standings-2013-03-24
+  sha256: def5ec2a1479f7566a74334dbbad6f5ba929800bc2511da8d488a18d41e37739
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7sh2t3k5

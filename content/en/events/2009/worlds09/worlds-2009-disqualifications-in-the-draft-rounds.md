@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 18:07:15+00'
   capture_id: 565363
   wayback_url: https://web.archive.org/web/20130702180715id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/moredisqualifications
+  sha256: d23a2aa8c35420ced3bf2fb40faa30fa143a49337efce15aaf6fcdddbe13b07c
+- document_id: jpe54sw2
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/worlds-2009-disqualifications-draft-rounds-2009-11-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/worlds-2009-disqualifications-draft-rounds-2009-11-20
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 11:57:59+00'
+  capture_id: 598473
+  wayback_url: https://web.archive.org/web/20220520115759id_/https://magic.wizards.com/en/articles/archive/event-coverage/worlds-2009-disqualifications-draft-rounds-2009-11-20
+  sha256: f1d5edc176e33de791ad124d33dfaebb0ae713cf54b1f5ced2fd5975762d0e86
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5ses21dx

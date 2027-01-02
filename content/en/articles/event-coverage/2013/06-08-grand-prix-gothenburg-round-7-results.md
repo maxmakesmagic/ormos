@@ -32,6 +32,16 @@ sources:
   captured_at: '2021-10-28 06:25:33+00'
   capture_id: 401048
   wayback_url: https://web.archive.org/web/20211028062533id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-gothenburg-round-7-results-2013-06-08
+  sha256: 1d42b9870db046aa75f826bea994061e0840fd679b42daf3e0e73d86f7ebd369
+- document_id: v530xawd
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-gothenburg-round-7-results-2013-06-08
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-gothenburg-round-7-results-2013-06-08
+  lang: swe
+  template: drupal
+  captured_at: '2017-10-30 19:14:48+00'
+  capture_id: 401047
+  wayback_url: https://web.archive.org/web/20171030191448id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-gothenburg-round-7-results-2013-06-08
+  sha256: 4c18c6a8617732ded7ea740ad7b052b32dea8f024ea7c50887593e6b130888ca
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5g01ey6n

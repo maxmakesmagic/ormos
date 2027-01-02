@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-05-23 15:33:05+00'
   capture_id: 978936
   wayback_url: https://web.archive.org/web/20220523153305id_/https://magic.wizards.com/en/articles/archive/mtgo-standings/competitive-standard-constructed-league-2018-06-11
+  sha256: 539ae54ed756e175064a10b6a058a7434881bf56f27b1214915ddaa2adb2dd99
+- document_id: x4pjbz78
+  url: https://magic.wizards.com/en/articles/archive/mtgo-standings/competitive-standard-constructed-league-2018-06-11
+  page_key: magic.wizards.com/en/articles/archive/mtgo-standings/competitive-standard-constructed-league-2018-06-11
+  lang: dan
+  template: drupal
+  captured_at: '2021-09-17 23:43:58+00'
+  capture_id: 978935
+  wayback_url: https://web.archive.org/web/20210917234358id_/https://magic.wizards.com/en/articles/archive/mtgo-standings/competitive-standard-constructed-league-2018-06-11
+  sha256: 76704e6ee90990b18496b71b0ce5526502dc4fb626f5e677c7a1e5e586d9b587
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bkyvxy50

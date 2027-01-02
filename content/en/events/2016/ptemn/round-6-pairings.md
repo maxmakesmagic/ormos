@@ -40,6 +40,25 @@ sources:
   captured_at: '2022-09-27 01:22:17+00'
   capture_id: 1458732
   wayback_url: https://web.archive.org/web/20220927012217id_/https://magic.wizards.com/en/events/coverage/ptemn/round-6-pairings-2016-08-05
+  sha256: a8f20902a14f23d6aeea839058a6b379dd0138b4f16ec230ec912330709fa55c
+- document_id: je64davg
+  url: http://magic.wizards.com/en/events/coverage/ptemn/round-6-pairings-2016-08-05
+  page_key: magic.wizards.com/en/events/coverage/ptemn/round-6-pairings-2016-08-05
+  lang: it
+  template: drupal
+  captured_at: '2016-09-16 23:20:55+00'
+  capture_id: 1458720
+  wayback_url: https://web.archive.org/web/20160916232055id_/http://magic.wizards.com/en/events/coverage/ptemn/round-6-pairings-2016-08-05
+  sha256: ded7b6e8ed15172a647504a62aaa9e19172c1f2812864a6eda1b341a66bbfc48
+- document_id: yfd1cby8
+  url: http://magic.wizards.com/en/events/coverage/ptemn/round-6-pairings-2016-08-05
+  page_key: magic.wizards.com/en/events/coverage/ptemn/round-6-pairings-2016-08-05
+  lang: de
+  template: drupal
+  captured_at: '2016-08-16 10:45:54+00'
+  capture_id: 1458719
+  wayback_url: https://web.archive.org/web/20160816104554id_/http://magic.wizards.com/en/events/coverage/ptemn/round-6-pairings-2016-08-05
+  sha256: 853c552308d28d0d98210a4c40f6d4602a0f6b22dcf07f3dce32220c4aae23eb
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wwtmnmts

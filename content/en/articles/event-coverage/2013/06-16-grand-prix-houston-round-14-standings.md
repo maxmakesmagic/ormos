@@ -32,6 +32,16 @@ sources:
   captured_at: '2022-10-05 02:10:53+00'
   capture_id: 401733
   wayback_url: https://web.archive.org/web/20221005021053id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-houston-round-14-standings-2013-06-16
+  sha256: b989ea70fd96ea163da608ff4e570e9bac285e96f56c9347734d6d0fda984dc4
+- document_id: rcf94a5k
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-houston-round-14-standings-2013-06-16
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-houston-round-14-standings-2013-06-16
+  lang: nl
+  template: drupal
+  captured_at: '2017-10-30 01:01:06+00'
+  capture_id: 401731
+  wayback_url: https://web.archive.org/web/20171030010106id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-houston-round-14-standings-2013-06-16
+  sha256: 19f92fbae1ac8074db9ba43d6498b06ddb143e8013bfa4f78bacb1d5c9e1c6ba
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hfhmgj1y

@@ -48,6 +48,16 @@ sources:
   captured_at: '2024-05-18 02:41:47+00'
   capture_id: 143177
   wayback_url: https://web.archive.org/web/20240518024147id_/https://magic.wizards.com/en/news/announcements/signature-spellbook-jace-packaging-and-contents-2018-03-20
+  sha256: 458c68fb657c956bf4d066779771b1722f7c2b9bc9928aa11ff417c9f74ecd44
+- document_id: v3kdrjwg
+  url: https://magic.wizards.com/en/articles/archive/news/signature-spellbook-jace-packaging-and-contents-2018-03-20
+  page_key: magic.wizards.com/en/articles/archive/news/signature-spellbook-jace-packaging-and-contents-2018-03-20
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 11:11:09+00'
+  capture_id: 1107802
+  wayback_url: https://web.archive.org/web/20220524111109id_/https://magic.wizards.com/en/articles/archive/news/signature-spellbook-jace-packaging-and-contents-2018-03-20
+  sha256: 0b3897ad85694c07179fec16b667ecbca75e6c2b6b2adba13b4a122462fbdb5d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ew03f0m5

@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-06-24 19:27:21+00'
   capture_id: 33933
   wayback_url: https://web.archive.org/web/20160624192721id_/http://magic.wizards.com/en/events/coverage/gpcha16/round-1-results-2016-05-21
+  sha256: 0382dbdcfb340af47aa2dc5841fb3eb083d7ffba2bdab826133e5dc6bc934670
+- document_id: p6vhr3b9
+  url: https://magic.wizards.com/en/events/coverage/gpcha16/round-1-results-2016-05-21
+  page_key: magic.wizards.com/en/events/coverage/gpcha16/round-1-results-2016-05-21
+  lang: en
+  template: drupal
+  captured_at: '2021-12-09 07:07:11+00'
+  capture_id: 33938
+  wayback_url: https://web.archive.org/web/20211209070711id_/https://magic.wizards.com/en/events/coverage/gpcha16/round-1-results-2016-05-21
+  sha256: 26481e08a7ab3374aeb599bc11ae3e5b8b60647eae38b5056ff7789f9453a6ac
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: extcx01x

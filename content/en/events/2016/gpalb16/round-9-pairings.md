@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-10-01 22:13:22+00'
   capture_id: 17998
   wayback_url: https://web.archive.org/web/20221001221322id_/https://magic.wizards.com/en/events/coverage/gpalb16/round-9-pairings-2016-04-16
+  sha256: 6faa2262535f961502a8bada31af071098cec603a3a5379ba6d630aad29ef2a7
+- document_id: g0zzj4je
+  url: http://magic.wizards.com/en/events/coverage/gpalb16/round-9-pairings-2016-04-16
+  page_key: magic.wizards.com/en/events/coverage/gpalb16/round-9-pairings-2016-04-16
+  lang: nob
+  template: drupal
+  captured_at: '2017-04-15 16:17:05+00'
+  capture_id: 17993
+  wayback_url: https://web.archive.org/web/20170415161705id_/http://magic.wizards.com/en/events/coverage/gpalb16/round-9-pairings-2016-04-16
+  sha256: 5a9f005e64087c0de5f187464ae19bb1e34af4dc222d49d7fd3c52bc5021d56c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9fsqm82n

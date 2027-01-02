@@ -40,6 +40,16 @@ sources:
   captured_at: '2021-12-06 23:16:11+00'
   capture_id: 1438551
   wayback_url: https://web.archive.org/web/20211206231611id_/https://magic.wizards.com/en/events/coverage/mtgochamp15/standings-format
+  sha256: eb2fc458a109c903fa7d7b7c8516fa57b354c1ffeee0833b18ff401d332d8e8d
+- document_id: gsxhrs04
+  url: http://magic.wizards.com/en/events/coverage/mtgochamp15/standings-format
+  page_key: magic.wizards.com/en/events/coverage/mtgochamp15/standings-format
+  lang: dan
+  template: drupal
+  captured_at: '2017-04-15 02:40:52+00'
+  capture_id: 1438548
+  wayback_url: https://web.archive.org/web/20170415024052id_/http://magic.wizards.com/en/events/coverage/mtgochamp15/standings-format
+  sha256: 5f8a58d470de8bbbc3fdf9d424bcaf12d6338da3e06a31e7f60ae53ffaa17573
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: sa664v8y

@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-30 16:45:25+00'
   capture_id: 421331
   wayback_url: https://web.archive.org/web/20171030164525id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-pittsburgh-2011-round-15-results-2011-08-28
+  sha256: 697326672f7f7c9361aa9a7604fcd4be217d72bb59be5f23f9fef7d82e83787b
 - document_id: jb32pd23
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppit11/res15
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppit11/res15
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-02 20:38:37+00'
   capture_id: 458073
   wayback_url: https://web.archive.org/web/20130702203837id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppit11/res15
+- document_id: qejjz293
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-pittsburgh-2011-round-15-results-2011-08-28
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-pittsburgh-2011-round-15-results-2011-08-28
+  lang: en
+  template: drupal
+  captured_at: '2022-05-28 20:07:30+00'
+  capture_id: 421333
+  wayback_url: https://web.archive.org/web/20220528200730id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-pittsburgh-2011-round-15-results-2011-08-28
+  sha256: fa6b0727a38d08ba63548c7e16a65ff318f68e88893e05fcabb6d70dd656aa22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jb32pd23

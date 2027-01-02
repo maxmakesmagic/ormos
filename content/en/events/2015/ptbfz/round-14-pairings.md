@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-01-22 00:40:03+00'
   capture_id: 1450873
   wayback_url: https://web.archive.org/web/20220122004003id_/https://magic.wizards.com/en/events/coverage/ptbfz/round-14-pairings-2015-10-17
+  sha256: ebc5e5acfb23254974b6ad282d89b18b44c3a07161264b9940a39758620c71f5
+- document_id: p5bn3mwa
+  url: http://magic.wizards.com/en/events/coverage/ptbfz/round-14-pairings-2015-10-17
+  page_key: magic.wizards.com/en/events/coverage/ptbfz/round-14-pairings-2015-10-17
+  lang: it
+  template: drupal
+  captured_at: '2017-04-15 08:07:17+00'
+  capture_id: 1450867
+  wayback_url: https://web.archive.org/web/20170415080717id_/http://magic.wizards.com/en/events/coverage/ptbfz/round-14-pairings-2015-10-17
+  sha256: 2eaad5311fad294319d776ea322ce34ad7e4eeb222bce351e66e8086591a066b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wrve8xmw

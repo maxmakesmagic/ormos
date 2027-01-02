@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-31 02:30:10+00'
   capture_id: 421372
   wayback_url: https://web.archive.org/web/20171031023010id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-pittsburgh-2011-round-4-pairings-2011-08-27
+  sha256: f0d1e776fcc5b1a0617e31dff7d981e99498dfd4636a1b408de767df499283c3
 - document_id: tp8weq6n
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppit11/pair4
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppit11/pair4
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-03 00:12:24+00'
   capture_id: 458037
   wayback_url: https://web.archive.org/web/20130703001224id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppit11/pair4
+- document_id: vsw2wrwa
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-pittsburgh-2011-round-4-pairings-2011-08-27
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-pittsburgh-2011-round-4-pairings-2011-08-27
+  lang: nob
+  template: drupal
+  captured_at: '2021-12-08 09:22:55+00'
+  capture_id: 421374
+  wayback_url: https://web.archive.org/web/20211208092255id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-pittsburgh-2011-round-4-pairings-2011-08-27
+  sha256: 340d7a5552e98eea6feecc4d023da6aa754936866a0ee0bab89c95242475ce57
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tp8weq6n

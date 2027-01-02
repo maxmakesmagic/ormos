@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-04-15 04:07:20+00'
   capture_id: 1434155
   wayback_url: https://web.archive.org/web/20170415040720id_/http://magic.wizards.com/en/events/coverage/legacychamp15/round-5-results-2015-08-22
+  sha256: e02da2149c471315de5a76c027d8ea2d2bec8c696d6cc736a31c4b4b395794d7
+- document_id: 62f4z533
+  url: https://magic.wizards.com/en/events/coverage/legacychamp15/round-5-results-2015-08-22
+  page_key: magic.wizards.com/en/events/coverage/legacychamp15/round-5-results-2015-08-22
+  lang: nl
+  template: drupal
+  captured_at: '2022-08-12 17:44:23+00'
+  capture_id: 1434158
+  wayback_url: https://web.archive.org/web/20220812174423id_/https://magic.wizards.com/en/events/coverage/legacychamp15/round-5-results-2015-08-22
+  sha256: f2be11d7b424da8f4339452ffe4d20e5f48e02e94a42d3c9caebee33bb2ce518
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 45537yfj

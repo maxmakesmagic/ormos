@@ -40,6 +40,7 @@ sources:
   captured_at: '2022-08-09 04:31:25+00'
   capture_id: 367541
   wayback_url: https://web.archive.org/web/20220809043125id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-calgary-round-6-pairings-2013-07-27
+  sha256: 8da60aa2e931f5cc8f693749f9429d400346fdd9f2279aa0df2a0b1f1135ffb4
 - document_id: h3rrm35n
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpcal13/pair6
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpcal13/pair6
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-08-02 09:39:49+00'
   capture_id: 411737
   wayback_url: https://web.archive.org/web/20130802093949id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpcal13/pair6
+- document_id: pg2zrse2
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-calgary-round-6-pairings-2013-07-27
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-calgary-round-6-pairings-2013-07-27
+  lang: nob
+  template: drupal
+  captured_at: '2017-10-29 11:37:51+00'
+  capture_id: 367540
+  wayback_url: https://web.archive.org/web/20171029113751id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-calgary-round-6-pairings-2013-07-27
+  sha256: 8035589820d6dd2b60cbd293e9735d0b2ae2bdaa5ff826aa6ffec1a18a68c7ba
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: h3rrm35n

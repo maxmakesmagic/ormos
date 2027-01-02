@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-03-21 22:42:07+00'
   capture_id: 95436
   wayback_url: https://web.archive.org/web/20160321224207id_/http://magic.wizards.com/en/events/coverage/gporl14/lands
+  sha256: 52db95f69762feafe53f1a696e3ca6b19178d79e3399ea2cc53fcf23a7450b1b
+- document_id: eny7g8gg
+  url: https://magic.wizards.com/en/events/coverage/gporl14/lands
+  page_key: magic.wizards.com/en/events/coverage/gporl14/lands
+  lang: nob
+  template: drupal
+  captured_at: '2021-05-02 21:07:40+00'
+  capture_id: 95443
+  wayback_url: https://web.archive.org/web/20210502210740id_/https://magic.wizards.com/en/events/coverage/gporl14/lands
+  sha256: 55f60032a2711324394327d2f79a71e32bfe47c2599906a445bf0bf7f11cd969
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7j1ymesg

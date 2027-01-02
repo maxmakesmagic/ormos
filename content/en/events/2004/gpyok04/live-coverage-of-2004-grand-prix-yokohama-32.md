@@ -3,7 +3,7 @@ id: 4xfj36k3
 kind: event
 lang: en
 title: Live Coverage of 2004 Grand Prix Yokohama
-published: null
+published: '2004-11-20'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpyok04/res11
     captured_at: '2013-07-01 20:50:39+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-yokohama-2004-11-20-12
+    lang_detected: sna
+    capture_id: 445102
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-yokohama-2004-11-20-12
+    captured_at: '2017-10-29 00:43:03+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: 4xfj36k3
   url: https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpyok04/res11
@@ -33,6 +40,7 @@ sources:
   captured_at: '2013-07-01 20:50:39+00'
   capture_id: 1076244
   wayback_url: https://web.archive.org/web/20130701205039id_/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpyok04/res11
+  sha256: 536168a49713eed02c719eb44e4ccea449aca66eb02dd30e00960834e3339d5c
 - document_id: 4xfj36k3
   url: http://www.wizards.com/default.asp?x=mtgevent/gpyok04/res11
   page_key: wizards.com/default.asp?x=mtgevent/gpyok04/res11
@@ -41,6 +49,24 @@ sources:
   captured_at: '2005-02-25 06:40:32+00'
   capture_id: 2077424
   wayback_url: https://web.archive.org/web/20050225064032id_/http://www.wizards.com/default.asp?x=mtgevent/gpyok04/res11
+- document_id: tn79dcj4
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-yokohama-2004-11-20-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-yokohama-2004-11-20-12
+  lang: sna
+  template: drupal
+  captured_at: '2017-10-29 00:43:03+00'
+  capture_id: 445102
+  wayback_url: https://web.archive.org/web/20171029004303id_/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-yokohama-2004-11-20-12
+  sha256: fc15a738ee956fce1bcb5822b2712f4824ca47078d08edf0806a343af5e622e5
+- document_id: qrpdx0d1
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-yokohama-2004-11-20-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-yokohama-2004-11-20-12
+  lang: en
+  template: drupal
+  captured_at: '2022-09-25 03:03:29+00'
+  capture_id: 445103
+  wayback_url: https://web.archive.org/web/20220925030329id_/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-yokohama-2004-11-20-12
+  sha256: 258aca238f2a2062ec8d9d57ed9942efb9160634c8c5d2bd5a299763da5418d4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4xfj36k3

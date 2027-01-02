@@ -3,7 +3,7 @@ id: 7nw1bezx
 kind: event
 lang: en
 title: Round 6 Results
-published: null
+published: '2008-06-21'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpind08/res6
     captured_at: '2013-06-28 10:36:51+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2008-06-21
+    lang_detected: it
+    capture_id: 555763
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2008-06-21
+    captured_at: '2017-10-30 04:21:57+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: 7nw1bezx
   url: https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpind08/res6
@@ -33,6 +40,7 @@ sources:
   captured_at: '2013-06-28 10:36:51+00'
   capture_id: 1041627
   wayback_url: https://web.archive.org/web/20130628103651id_/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpind08/res6
+  sha256: 499c68c83788c18e45f8c56087632e3d8e79c6bddcfd9234ebb3ff317ad39d93
 - document_id: 7nw1bezx
   url: http://www.wizards.com/default.asp?x=mtgevent/gpind08/res6
   page_key: wizards.com/default.asp?x=mtgevent/gpind08/res6
@@ -41,6 +49,24 @@ sources:
   captured_at: '2008-07-04 11:49:55+00'
   capture_id: 2062240
   wayback_url: https://web.archive.org/web/20080704114955id_/http://www.wizards.com/default.asp?x=mtgevent/gpind08/res6
+- document_id: 1m8p6ney
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2008-06-21
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2008-06-21
+  lang: it
+  template: drupal
+  captured_at: '2017-10-30 04:21:57+00'
+  capture_id: 555763
+  wayback_url: https://web.archive.org/web/20171030042157id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2008-06-21
+  sha256: 0b0ec3d16f191b8112feb99370a47020e922af8eb1b2a70ca7bb6565e72f2d2e
+- document_id: gads0hka
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2008-06-21
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2008-06-21
+  lang: en
+  template: drupal
+  captured_at: '2021-10-18 00:16:39+00'
+  capture_id: 555764
+  wayback_url: https://web.archive.org/web/20211018001639id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2008-06-21
+  sha256: 0276987baaa88f087ec016911446ee722b381b8abf4359b274a3cbf6de674d4c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7nw1bezx

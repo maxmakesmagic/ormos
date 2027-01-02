@@ -40,6 +40,7 @@ sources:
   captured_at: '2022-07-01 23:44:06+00'
   capture_id: 430655
   wayback_url: https://web.archive.org/web/20220701234406id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-singapore-round-7-results-2013-01-12
+  sha256: 34495a6514cded9838e43aa94de133738f1546bf2e282728b56bb79decbc9278
 - document_id: fcjvpfg7
   url: https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsin13/res7
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsin13/res7
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-02 06:20:40+00'
   capture_id: 478252
   wayback_url: https://web.archive.org/web/20130702062040id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsin13/res7
+- document_id: sdj05z31
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-singapore-round-7-results-2013-01-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-singapore-round-7-results-2013-01-12
+  lang: nl
+  template: drupal
+  captured_at: '2016-08-04 02:26:09+00'
+  capture_id: 430654
+  wayback_url: https://web.archive.org/web/20160804022609id_/http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-singapore-round-7-results-2013-01-12
+  sha256: 52ae2444267f40d9e960a512468427002fbaaf1e42ba210f231cc87171cee612
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fcjvpfg7

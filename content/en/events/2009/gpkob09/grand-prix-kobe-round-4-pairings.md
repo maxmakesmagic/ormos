@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-30 13:20:39+00'
   capture_id: 405211
   wayback_url: https://web.archive.org/web/20171030132039id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-4-pairings-2008-10-18
+  sha256: 68964f7bd475150a836dd3e2e6457c1cc78e95f658b03f0a493036b51dc6b9d1
 - document_id: y4yajt6s
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpkob09/pair4
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpkob09/pair4
@@ -56,6 +57,15 @@ sources:
   captured_at: '2009-06-04 15:21:00+00'
   capture_id: 724655
   wayback_url: https://web.archive.org/web/20090604152100id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg_daily_eventcoverage_gpkob09_pair4
+- document_id: jn02mgwe
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-4-pairings-2008-10-18
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-4-pairings-2008-10-18
+  lang: sna
+  template: drupal
+  captured_at: '2022-10-02 12:18:57+00'
+  capture_id: 405213
+  wayback_url: https://web.archive.org/web/20221002121857id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-4-pairings-2008-10-18
+  sha256: 319fb9846e2da9580e4a155f275949715e00f018159468e5ff998efbb1552e08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: y4yajt6s

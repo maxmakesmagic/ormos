@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-07-06 02:10:58+00'
   capture_id: 481775
   wayback_url: https://web.archive.org/web/20130706021058id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsyd13/pair6
+  sha256: 70e1a8f68439fbfd178d87b4048f621f09f38585a076d84e27a694987281c2cb
+- document_id: c5h1dp65
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sydney-round-6-pairings-2013-01-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sydney-round-6-pairings-2013-01-19
+  lang: it
+  template: drupal
+  captured_at: '2022-08-07 22:51:22+00'
+  capture_id: 432178
+  wayback_url: https://web.archive.org/web/20220807225122id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sydney-round-6-pairings-2013-01-19
+  sha256: e74d8466feb3aaaa4cc3b367426dcb82656680070327e218cd6c295ee71c2a1f
+- document_id: dwd3fe45
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sydney-round-6-pairings-2013-01-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sydney-round-6-pairings-2013-01-19
+  lang: swe
+  template: drupal
+  captured_at: '2016-08-09 13:55:18+00'
+  capture_id: 432176
+  wayback_url: https://web.archive.org/web/20160809135518id_/http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sydney-round-6-pairings-2013-01-19
+  sha256: d686d3bda06462c84cb8b204c29e1f199b16e799fccf8167a82bb67c0a7f2296
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: g1rps2fs

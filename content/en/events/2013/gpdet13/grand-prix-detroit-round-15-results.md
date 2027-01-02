@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-09-25 13:35:39+00'
   capture_id: 421948
   wayback_url: https://web.archive.org/web/20130925133539id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpdet13/res15
+  sha256: a1ec457fee0ee78568a28cc15d042c1e2d6d745dc49da04aba8d080e38586607
+- document_id: ycfj2cse
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-detroit-round-15-results-2013-09-15
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-detroit-round-15-results-2013-09-15
+  lang: nob
+  template: drupal
+  captured_at: '2021-12-03 22:09:19+00'
+  capture_id: 371297
+  wayback_url: https://web.archive.org/web/20211203220919id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-detroit-round-15-results-2013-09-15
+  sha256: 7240ed82aa0598000de9c600b5ae86ddc2c39d4cf34b069337b191f0923e461b
+- document_id: 799qbscc
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-detroit-round-15-results-2013-09-15
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-detroit-round-15-results-2013-09-15
+  lang: en
+  template: drupal
+  captured_at: '2017-10-30 09:59:49+00'
+  capture_id: 371296
+  wayback_url: https://web.archive.org/web/20171030095949id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-detroit-round-15-results-2013-09-15
+  sha256: e28ee586411d214be5cd74b9a3068ab9952eb1d978c9f8f361577764c0ce17f0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cnn1nw2p

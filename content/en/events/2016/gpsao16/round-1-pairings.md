@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-08-06 06:37:37+00'
   capture_id: 1370905
   wayback_url: https://web.archive.org/web/20160806063737id_/http://magic.wizards.com/en/events/coverage/gpsao16/round-1-pairings-2016-07-02
+  sha256: 4943d23709bd558cc3158e66d141965cf86778b5d2a9e28862ce3e29fe9adc3e
+- document_id: 7yy5as4q
+  url: https://magic.wizards.com/en/events/coverage/gpsao16/round-1-pairings-2016-07-02
+  page_key: magic.wizards.com/en/events/coverage/gpsao16/round-1-pairings-2016-07-02
+  lang: it
+  template: drupal
+  captured_at: '2021-12-08 01:27:07+00'
+  capture_id: 1370926
+  wayback_url: https://web.archive.org/web/20211208012707id_/https://magic.wizards.com/en/events/coverage/gpsao16/round-1-pairings-2016-07-02
+  sha256: 0c5a23a04d756d88e991f2482f2edb312decedeaa034d97b0f775993351b6c06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jxsr8e15

@@ -40,6 +40,16 @@ sources:
   captured_at: '2015-10-06 06:58:48+00'
   capture_id: 63351
   wayback_url: https://web.archive.org/web/20151006065848id_/http://magic.wizards.com/en/events/coverage/gplil15/round-8-results-2015-07-04
+  sha256: e93df521f53788ffb1c10dace31b29494d23719b703270ec0b5d799e1e25686b
+- document_id: jpdt07jb
+  url: https://magic.wizards.com/en/events/coverage/gplil15/round-8-results-2015-07-04
+  page_key: magic.wizards.com/en/events/coverage/gplil15/round-8-results-2015-07-04
+  lang: nl
+  template: drupal
+  captured_at: '2020-05-28 01:54:20+00'
+  capture_id: 63353
+  wayback_url: https://web.archive.org/web/20200528015420id_/https://magic.wizards.com/en/events/coverage/gplil15/round-8-results-2015-07-04
+  sha256: 50ed018f9306f8a1774f45425e6184b95c33e1a0d9610c828092206f9ee1778c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ackxx71g

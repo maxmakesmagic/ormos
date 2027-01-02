@@ -40,6 +40,16 @@ sources:
   captured_at: '2020-05-27 22:28:45+00'
   capture_id: 85263
   wayback_url: https://web.archive.org/web/20200527222845id_/https://magic.wizards.com/en/events/coverage/gpmin17/round-9-results-2017-08-05
+  sha256: f860e03bf826c0fc280c70ca60693bcd0a5ce06acc6480090da2ce1d32bf0959
+- document_id: nc82ctrg
+  url: http://magic.wizards.com/en/events/coverage/gpmin17/round-9-results-2017-08-05
+  page_key: magic.wizards.com/en/events/coverage/gpmin17/round-9-results-2017-08-05
+  lang: nl
+  template: drupal
+  captured_at: '2017-08-10 12:02:22+00'
+  capture_id: 85260
+  wayback_url: https://web.archive.org/web/20170810120222id_/http://magic.wizards.com/en/events/coverage/gpmin17/round-9-results-2017-08-05
+  sha256: 1ae469d2eff7392502dc5943d5c46c3f22b7461dd52bf994ad6da17f7519c232
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mv8h5vjj

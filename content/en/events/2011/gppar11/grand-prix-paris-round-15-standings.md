@@ -40,6 +40,7 @@ sources:
   captured_at: '2021-10-24 23:16:22+00'
   capture_id: 420434
   wayback_url: https://web.archive.org/web/20211024231622id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-paris-round-15-standings-2011-02-13
+  sha256: dda13ce2d7156a743138c3fce022f543d2e9d396d4580d67fa45262ff59864ca
 - document_id: h5erjen1
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppar11/stand15
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppar11/stand15
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-06-30 10:15:46+00'
   capture_id: 457307
   wayback_url: https://web.archive.org/web/20130630101546id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppar11/stand15
+- document_id: vhx0p4vh
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-paris-round-15-standings-2011-02-13
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-paris-round-15-standings-2011-02-13
+  lang: en
+  template: drupal
+  captured_at: '2017-10-30 00:33:14+00'
+  capture_id: 420432
+  wayback_url: https://web.archive.org/web/20171030003314id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-paris-round-15-standings-2011-02-13
+  sha256: 7da39fe55ffac1099ced61f351f93ef036e78d48d34057d0aa6029a74818b32b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: h5erjen1

@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-09-24 23:01:46+00'
   capture_id: 1061444
   wayback_url: https://web.archive.org/web/20220924230146id_/https://magic.wizards.com/en/articles/archive/mtgo-standings/standard-champs-2016-09-05
+  sha256: 1cdff83f2f486349203681a2a78bd182126adb1de9ed3b34aec62777782c2f46
+- document_id: 2p7fzygs
+  url: https://magic.wizards.com/en/articles/archive/mtgo-standings/standard-champs-2016-09-05
+  page_key: magic.wizards.com/en/articles/archive/mtgo-standings/standard-champs-2016-09-05
+  lang: fr
+  template: drupal
+  captured_at: '2021-11-28 14:53:45+00'
+  capture_id: 1061443
+  wayback_url: https://web.archive.org/web/20211128145345id_/https://magic.wizards.com/en/articles/archive/mtgo-standings/standard-champs-2016-09-05
+  sha256: ec08f65481c06b68a8e0c69be85cf7cd47cf70556936642c0cdfe2977f0b19f5
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vyw9kma4

@@ -48,6 +48,24 @@ sources:
   captured_at: '2024-05-18 02:00:38+00'
   capture_id: 136214
   wayback_url: https://web.archive.org/web/20240518020038id_/https://magic.wizards.com/en/news/announcements/modern-horizons-2-update-bulletin-2021-06-18
+  sha256: 992ec302ce4873bd7b1f751e9fb38d62c6c17d1ebc7c56c0d3e9e5dce2d4a458
+- document_id: 9rvyejtr
+  url: https://magic.wizards.com/en/articles/archive/news/modern-horizons-2-update-bulletin-2021-06-18
+  page_key: magic.wizards.com/en/articles/archive/news/modern-horizons-2-update-bulletin-2021-06-18
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 20:56:13+00'
+  capture_id: 1103292
+  wayback_url: https://web.archive.org/web/20220125205613id_/https://magic.wizards.com/en/articles/archive/news/modern-horizons-2-update-bulletin-2021-06-18
+  sha256: beac5600eec972cf0b2261a3dcbfde2f756df7be236105ce6a7b31cfaec2a42b
+- document_id: 9rvyejtr
+  url: https://magic.wizards.com//en/articles/archive/news/modern-horizons-2-update-bulletin-2021-06-18
+  page_key: magic.wizards.com//en/articles/archive/news/modern-horizons-2-update-bulletin-2021-06-18
+  lang: en
+  template: drupal
+  captured_at: '2021-06-19 09:36:16+00'
+  capture_id: 1103290
+  wayback_url: https://web.archive.org/web/20210619093616id_/https://magic.wizards.com//en/articles/archive/news/modern-horizons-2-update-bulletin-2021-06-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: daq7y43m

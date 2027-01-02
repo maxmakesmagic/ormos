@@ -32,6 +32,16 @@ sources:
   captured_at: '2022-08-08 05:30:12+00'
   capture_id: 461884
   wayback_url: https://web.archive.org/web/20220808053012id_/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93los-angeles-qualifying-season-top-8-decklists-2005-08-29-0
+  sha256: 3bb088fdc4beef58d926f8f0f46147873f67f448e5f2f80d9bc61be93437149e
+- document_id: shpkpq5d
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93los-angeles-qualifying-season-top-8-decklists-2005-08-29-3
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93los-angeles-qualifying-season-top-8-decklists-2005-08-29-3
+  lang: en
+  template: drupal
+  captured_at: '2022-01-20 06:05:44+00'
+  capture_id: 461888
+  wayback_url: https://web.archive.org/web/20220120060544id_/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93los-angeles-qualifying-season-top-8-decklists-2005-08-29-3
+  sha256: 633248d67762af6e4c45aebf02aa4a730c51950077d8298528b9df161040602b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: efy9mt8p

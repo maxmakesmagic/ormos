@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-10-29 12:31:37+00'
   capture_id: 60107
   wayback_url: https://web.archive.org/web/20171029123137id_/https://magic.wizards.com/en/events/coverage/gpkyo16/final-standings-2016-09-11
+  sha256: a75eb13aed8e5575f1469649f4124f414cd11e323070bddb02518aced3656031
+- document_id: 88zftmn0
+  url: https://magic.wizards.com/en/events/coverage/gpkyo16/final-standings-2016-09-11
+  page_key: magic.wizards.com/en/events/coverage/gpkyo16/final-standings-2016-09-11
+  lang: tgl
+  template: drupal
+  captured_at: '2021-12-09 11:56:53+00'
+  capture_id: 60108
+  wayback_url: https://web.archive.org/web/20211209115653id_/https://magic.wizards.com/en/events/coverage/gpkyo16/final-standings-2016-09-11
+  sha256: 7394e4bc41ffbdec16875a83fedf847b3d003cbfe0124a0c40574f225eb5109a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3wgtatxv

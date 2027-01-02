@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 20:29:10+00'
   capture_id: 572838
   wayback_url: https://web.archive.org/web/20130702202910id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/chat3
+  sha256: 7096f6c7a250a762144552c565da5018d321098f2c18f8dacf9a477fce1622a5
+- document_id: sf142bzm
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/chat-recap-day-three-2011-11-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/chat-recap-day-three-2011-11-19
+  lang: en
+  template: drupal
+  captured_at: '2022-05-17 01:38:19+00'
+  capture_id: 335416
+  wayback_url: https://web.archive.org/web/20220517013819id_/https://magic.wizards.com/en/articles/archive/event-coverage/chat-recap-day-three-2011-11-19
+  sha256: daecc5a387938435f91416fbb7c3bb5310b50a79bcfb4c347a1313cd731a389d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4v4scja9

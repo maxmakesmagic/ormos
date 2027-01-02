@@ -32,6 +32,16 @@ sources:
   captured_at: '2017-10-30 16:58:27+00'
   capture_id: 405116
   wayback_url: https://web.archive.org/web/20171030165827id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-14-pairings-2009-04-19
+  sha256: 3dbefd4fa7dd100ab9fa31ff5e17111c1dcfe6ebd40f467a75afe467a18343ed
+- document_id: kxhqmcee
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-14-pairings-2009-04-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-14-pairings-2009-04-19
+  lang: tgl
+  template: drupal
+  captured_at: '2021-10-27 16:34:20+00'
+  capture_id: 405117
+  wayback_url: https://web.archive.org/web/20211027163420id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-14-pairings-2009-04-19
+  sha256: 7afaedacadd7c45d5ebe31badf26b89cbd63eb179ad9d3b81ac99da9e4c749cf
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5hjpqva0

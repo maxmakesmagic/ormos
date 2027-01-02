@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-10-02 06:17:58+00'
   capture_id: 68259
   wayback_url: https://web.archive.org/web/20221002061758id_/https://magic.wizards.com/en/events/coverage/gplou16/round-8-pairings-2016-09-10
+  sha256: 7f5e5af2d0b9324b7caa3c15eddedd357fd80e4ee09ad5755e6595dad8eeab9b
+- document_id: s7etn99a
+  url: http://magic.wizards.com/en/events/coverage/gplou16/round-8-pairings-2016-09-10
+  page_key: magic.wizards.com/en/events/coverage/gplou16/round-8-pairings-2016-09-10
+  lang: nob
+  template: drupal
+  captured_at: '2017-04-15 00:12:45+00'
+  capture_id: 68255
+  wayback_url: https://web.archive.org/web/20170415001245id_/http://magic.wizards.com/en/events/coverage/gplou16/round-8-pairings-2016-09-10
+  sha256: 35e3c3b4481e62edb0adb4100e56cde812c9b2e52d8fb503054a95d15fe03a39
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8pke8d3g

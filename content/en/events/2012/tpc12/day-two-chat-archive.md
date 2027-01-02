@@ -40,6 +40,25 @@ sources:
   captured_at: '2014-03-07 22:03:57+00'
   capture_id: 550177
   wayback_url: https://web.archive.org/web/20140307220357id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/day2chat
+  sha256: 7fcef49a534fca00028ed117095d545e6679c416b53c31cce0f35c78d8d9faa3
+- document_id: 3psq4wzd
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/day-two-chat-archive-2012-08-30
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/day-two-chat-archive-2012-08-30
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 06:55:48+00'
+  capture_id: 341359
+  wayback_url: https://web.archive.org/web/20220814065548id_/https://magic.wizards.com/en/articles/archive/event-coverage/day-two-chat-archive-2012-08-30
+  sha256: 8f82c017e1b4f4724c37d6aa02802e99197146e8e3b2ac416a162e0167bbb839
+- document_id: aw5d8m7v
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/day-two-chat-archive-2012-08-30-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/day-two-chat-archive-2012-08-30-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-17 04:22:25+00'
+  capture_id: 341360
+  wayback_url: https://web.archive.org/web/20220517042225id_/https://magic.wizards.com/en/articles/archive/event-coverage/day-two-chat-archive-2012-08-30-0
+  sha256: 730270fa36fedb7a0dcaeb778f5f33e73dcaa8627e668b3d8ef11d4d245fc147
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1a76473r

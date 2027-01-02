@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-12-03 21:46:29+00'
   capture_id: 530608
   wayback_url: https://web.archive.org/web/20131203214629id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/More_Features
+  sha256: f54ed7d74173b13c453d0af62757b6e1a5ad9a2cdaae1b345a70f4a782f777ce
+- document_id: g0e068pf
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/more-features-fewer-matches-2013-02-15-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/more-features-fewer-matches-2013-02-15-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 03:13:05+00'
+  capture_id: 453298
+  wayback_url: https://web.archive.org/web/20220125031305id_/https://magic.wizards.com/en/articles/archive/event-coverage/more-features-fewer-matches-2013-02-15-0
+  sha256: f3b19ed38a8b3a16689d2db704bfdf8bae7b9dfe55b0728078fc6f383770c9fe
+- document_id: pn0mfxm9
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/more-features-fewer-matches-2013-02-15
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/more-features-fewer-matches-2013-02-15
+  lang: en
+  template: drupal
+  captured_at: '2015-10-05 02:15:03+00'
+  capture_id: 453290
+  wayback_url: https://web.archive.org/web/20151005021503id_/http://magic.wizards.com/en/articles/archive/event-coverage/more-features-fewer-matches-2013-02-15
+  sha256: 02051eb115151eea90d63e0a541c7339dfc611eb9a0c12d277399720d0acdefd
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7jb623y6

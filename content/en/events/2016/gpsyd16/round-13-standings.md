@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-04-15 09:36:02+00'
   capture_id: 1405032
   wayback_url: https://web.archive.org/web/20170415093602id_/http://magic.wizards.com/en/events/coverage/gpsyd16/round-13-standings-2016-07-31
+  sha256: d14872b142f93f9ac3da44dc0b86d3f59c17b6bf9e720e96d9daa79f58b61b34
+- document_id: wse8xh1x
+  url: https://magic.wizards.com/en/events/coverage/gpsyd16/round-13-standings-2016-07-31
+  page_key: magic.wizards.com/en/events/coverage/gpsyd16/round-13-standings-2016-07-31
+  lang: de
+  template: drupal
+  captured_at: '2022-10-02 19:04:02+00'
+  capture_id: 1405042
+  wayback_url: https://web.archive.org/web/20221002190402id_/https://magic.wizards.com/en/events/coverage/gpsyd16/round-13-standings-2016-07-31
+  sha256: f6229a68333d70e59a2235a95bdf7aca3b63184df14ac9927c63219893ca324c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ntwngcsx

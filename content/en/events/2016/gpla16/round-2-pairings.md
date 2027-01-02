@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-07-27 00:00:36+00'
   capture_id: 62264
   wayback_url: https://web.archive.org/web/20160727000036id_/http://magic.wizards.com/en/events/coverage/gpla16/round-2-pairings-2016-05-21
+  sha256: 1321600944e4dc609a634c2042fdd42bbe228a91fae4d0f393c1beb4afb8c5ef
+- document_id: f367s41n
+  url: http://magic.wizards.com/en/events/coverage/gpla16/round-2-pairings-2016-05-21
+  page_key: magic.wizards.com/en/events/coverage/gpla16/round-2-pairings-2016-05-21
+  lang: nl
+  template: drupal
+  captured_at: '2016-08-26 18:13:16+00'
+  capture_id: 62265
+  wayback_url: https://web.archive.org/web/20160826181316id_/http://magic.wizards.com/en/events/coverage/gpla16/round-2-pairings-2016-05-21
+  sha256: b1e43306b76787018150f7b4cf290ce0db4d68c62fe185e1e86d2ec651214d03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bqg9fte2

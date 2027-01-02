@@ -40,6 +40,7 @@ sources:
   captured_at: '2016-04-16 18:02:09+00'
   capture_id: 329161
   wayback_url: https://web.archive.org/web/20160416180209id_/http://magic.wizards.com/en/articles/archive/event-coverage/2011-grand-prix-san-diego-round-15-standings-2011-11-13
+  sha256: 0b0e226089d37d3c497c84c7f6407421153611c249e20a1fdc6f266044666903
 - document_id: 6awrz2zr
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpsd11/stand15
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsd11/stand15
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-03 11:45:53+00'
   capture_id: 464197
   wayback_url: https://web.archive.org/web/20130703114553id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpsd11/stand15
+- document_id: gn5421s0
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/2011-grand-prix-san-diego-round-15-standings-2011-11-13
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2011-grand-prix-san-diego-round-15-standings-2011-11-13
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 02:06:00+00'
+  capture_id: 329167
+  wayback_url: https://web.archive.org/web/20220625020600id_/https://magic.wizards.com/en/articles/archive/event-coverage/2011-grand-prix-san-diego-round-15-standings-2011-11-13
+  sha256: 302dce32618ac9791f4051348e9ad93f8c6419308db08d899f2ffde54901c58a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6awrz2zr

@@ -238,7 +238,7 @@ I'm planning to do my second Topical Blend column sometime in late 2005. In addi
 
 The real lesson of this column was that most of my readers seem to like when I inject personal elements into my column. I have no plans to stop doing this.
 
-![](https://i.ormos.uk/14/c7/14c78e882d8b2ef76802108086c18a93bb21e7c27aa495b54103bca398eba52e.jpg) Next we get to my most divisive column ever. The readers who loved it, *loved* it. And the readers who hated it, *hated* it. Yes, I'm talking about “[Elegance](/en/articles/makingmagic/2004/10-14-elegance)”, my experimental column where I never mentioned the word **Magic** (in exactly 2550 words no less). If you haven't had the opportunity to give it a peek, I recommend you do. Unless, of course, you have a slow modem and then run Forrest, run!
+![](https://i.ormos.uk/14/c7/14c78e882d8b2ef76802108086c18a93bb21e7c27aa495b54103bca398eba52e.jpg) Next we get to my most divisive column ever. The readers who loved it, *loved* it. And the readers who hated it, *hated* it. Yes, I'm talking about “[Elegance](/en/articles/makingmagic/2004/10-18-elegance)”, my experimental column where I never mentioned the word **Magic** (in exactly 2550 words no less). If you haven't had the opportunity to give it a peek, I recommend you do. Unless, of course, you have a slow modem and then run Forrest, run!
 
 I would show you a whole bunch of letters about “Elegance” if I hadn't already dedicated a column to doing so (“[A Response to Elegance](/en/articles/makingmagic/2004/11-01-an-elegant-response)”). I thought it was important to bring up as I like letting you all in on what articles generate the most mail.
 

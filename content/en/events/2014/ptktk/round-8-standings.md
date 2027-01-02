@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-05-07 11:15:16+00'
   capture_id: 1480852
   wayback_url: https://web.archive.org/web/20160507111516id_/http://magic.wizards.com/en/events/coverage/ptktk/round-8-standings-2014-10-10
+  sha256: 337bbb29ce426fbc0ccb72903c1aa44064c4850c2850f7f7ff50b5bc72154d30
+- document_id: grpz7bfj
+  url: http://magic.wizards.com/en/events/coverage/ptktk/round-8-standings-2014-10-10
+  page_key: magic.wizards.com/en/events/coverage/ptktk/round-8-standings-2014-10-10
+  lang: it
+  template: drupal
+  captured_at: '2014-11-24 14:00:24+00'
+  capture_id: 1480840
+  wayback_url: https://web.archive.org/web/20141124140024id_/http://magic.wizards.com/en/events/coverage/ptktk/round-8-standings-2014-10-10
+  sha256: faf0bff8e9282a7b99cdd567d54e1255d383c1d565a6830c6f8f43088f5c751d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jeg8ktat

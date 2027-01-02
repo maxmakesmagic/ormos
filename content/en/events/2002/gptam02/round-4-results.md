@@ -3,7 +3,7 @@ id: bgkvn1wf
 kind: event
 lang: en
 title: Round 4 Results
-published: null
+published: '2002-02-23'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/gptam02/res4
     captured_at: '2013-07-01 09:57:37+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-4-results-2002-02-23
+    lang_detected: nl
+    capture_id: 534579
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-4-results-2002-02-23
+    captured_at: '2017-10-29 02:11:42+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: bgkvn1wf
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/gptam02/res4
@@ -33,6 +40,7 @@ sources:
   captured_at: '2013-07-01 09:57:37+00'
   capture_id: 869430
   wayback_url: https://web.archive.org/web/20130701095737id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/gptam02/res4
+  sha256: f279d3a52718aa6281ff2d49ef1c4f3ed843650591222a8351195bb9908631e8
 - document_id: bgkvn1wf
   url: http://www.wizards.com/default.asp?x=sideboard/gptam02/res4,0
   page_key: wizards.com/default.asp?x=sideboard/gptam02/res4
@@ -41,6 +49,24 @@ sources:
   captured_at: '2005-01-27 08:15:33+00'
   capture_id: 2301670
   wayback_url: https://web.archive.org/web/20050127081533id_/http://www.wizards.com/default.asp?x=sideboard/gptam02/res4,0
+- document_id: 13rjm4d5
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-4-results-2002-02-23
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-4-results-2002-02-23
+  lang: nl
+  template: drupal
+  captured_at: '2017-10-29 02:11:42+00'
+  capture_id: 534579
+  wayback_url: https://web.archive.org/web/20171029021142id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-results-2002-02-23
+  sha256: 405899b4e75361a4182cf8a763ce584502f99bbe10ecab436dc3c5346f1b6e11
+- document_id: 05cqjebq
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-4-results-2002-02-23
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-4-results-2002-02-23
+  lang: en
+  template: drupal
+  captured_at: '2022-01-20 05:09:18+00'
+  capture_id: 534580
+  wayback_url: https://web.archive.org/web/20220120050918id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-results-2002-02-23
+  sha256: 667ca7ad7de603b65272be7da0f3a6fdff76618945a00d966bd31de3fbd06454
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bgkvn1wf

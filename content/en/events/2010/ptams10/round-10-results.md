@@ -40,6 +40,25 @@ sources:
   captured_at: '2014-02-19 23:03:45+00'
   capture_id: 509935
   wayback_url: https://web.archive.org/web/20140219230345id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptams10/res10
+  sha256: 84a88556a659d069ad8303a93a036aeb80c0c084d88ed8b52f76618404fdd7e9
+- document_id: ack2b96z
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-10-results-2010-09-04
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-10-results-2010-09-04
+  lang: it
+  template: drupal
+  captured_at: '2021-12-07 10:05:54+00'
+  capture_id: 490476
+  wayback_url: https://web.archive.org/web/20211207100554id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-10-results-2010-09-04
+  sha256: d1c2b616f52a951820d589d8ba5919efc46c4041b479046602d57aefbb1706f0
+- document_id: sjxm8r0m
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/round-10-results-2010-09-04
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-10-results-2010-09-04
+  lang: en
+  template: drupal
+  captured_at: '2016-08-17 04:12:38+00'
+  capture_id: 490474
+  wayback_url: https://web.archive.org/web/20160817041238id_/http://magic.wizards.com/en/articles/archive/event-coverage/round-10-results-2010-09-04
+  sha256: eb06b36dc2c27db13cd6875e09f9a1f741571865bffbd834d067d513437cebe6
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a4xwpahr

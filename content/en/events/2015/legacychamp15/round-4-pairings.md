@@ -40,6 +40,16 @@ sources:
   captured_at: '2015-10-06 08:18:33+00'
   capture_id: 1434125
   wayback_url: https://web.archive.org/web/20151006081833id_/http://magic.wizards.com/en/events/coverage/legacychamp15/round-4-pairings-2015-08-22
+  sha256: f9c92d7207ba825e3ba142056bfcdf4bacb0d63098f31de6797e85eaf52edd74
+- document_id: zqbaqfp8
+  url: https://magic.wizards.com/en/events/coverage/legacychamp15/round-4-pairings-2015-08-22
+  page_key: magic.wizards.com/en/events/coverage/legacychamp15/round-4-pairings-2015-08-22
+  lang: de
+  template: drupal
+  captured_at: '2022-08-08 13:59:08+00'
+  capture_id: 1434130
+  wayback_url: https://web.archive.org/web/20220808135908id_/https://magic.wizards.com/en/events/coverage/legacychamp15/round-4-pairings-2015-08-22
+  sha256: fb009f684bb2362813c56461c37af8951f83f68fe3b3756327e4ffab3b92653e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gc5j6kjx

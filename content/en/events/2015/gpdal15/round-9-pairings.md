@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-04-23 11:11:55+00'
   capture_id: 41283
   wayback_url: https://web.archive.org/web/20160423111155id_/http://magic.wizards.com/en/events/coverage/gpdal15/round-9-pairings-2015-07-25
+  sha256: 79e77f8493c0f4a4be524fca6faeada0dc45d0f245f8b8604a9f6408eadd0eed
+- document_id: sw287wcq
+  url: https://magic.wizards.com/en/events/coverage/gpdal15/round-9-pairings-2015-07-25
+  page_key: magic.wizards.com/en/events/coverage/gpdal15/round-9-pairings-2015-07-25
+  lang: en
+  template: drupal
+  captured_at: '2022-07-06 17:24:31+00'
+  capture_id: 41288
+  wayback_url: https://web.archive.org/web/20220706172431id_/https://magic.wizards.com/en/events/coverage/gpdal15/round-9-pairings-2015-07-25
+  sha256: 1988a54ac2d8aa1389c4b0fc7ec3c10b631e80a65ad4053042e5ff3935eb2d05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7jbe02ke

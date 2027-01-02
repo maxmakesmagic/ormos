@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-01-03 16:46:14+00'
   capture_id: 1033177
   wayback_url: https://web.archive.org/web/20220103164614id_/https://magic.wizards.com/en/articles/archive/mtgo-standings/pauper-challenge-2022-01-03?j
+  sha256: 066625645467f96e2a0cc3f04de5789117335725ad80181a0241f37d07715dd9
+- document_id: s1twz84b
+  url: https://magic.wizards.com/en/articles/archive/mtgo-standings/pauper-challenge-2022-01-03
+  page_key: magic.wizards.com/en/articles/archive/mtgo-standings/pauper-challenge-2022-01-03
+  lang: en
+  template: drupal
+  captured_at: '2022-10-14 04:49:48+00'
+  capture_id: 1033176
+  wayback_url: https://web.archive.org/web/20221014044948id_/https://magic.wizards.com/en/articles/archive/mtgo-standings/pauper-challenge-2022-01-03
+  sha256: 2f6b4e1ce97eeff9116557049a96f71151c73b7df5ac7dc943445c2b0be64b93
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3xzzt5hx

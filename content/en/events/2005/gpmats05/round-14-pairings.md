@@ -3,7 +3,7 @@ id: vhrrq87h
 kind: event
 lang: en
 title: Round 14 Pairings
-published: null
+published: '2005-05-15'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/pair14
     captured_at: '2013-07-06 08:13:20+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-14-pairings-2005-05-15
+    lang_detected: sna
+    capture_id: 508739
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-14-pairings-2005-05-15
+    captured_at: '2017-10-30 17:07:33+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: vhrrq87h
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/pair14
@@ -33,6 +40,7 @@ sources:
   captured_at: '2013-07-06 08:13:20+00'
   capture_id: 1050090
   wayback_url: https://web.archive.org/web/20130706081320id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/pair14
+  sha256: d8b70dad1e2db50d13faf3001ffcc672518e2d414974495c5bd7f37a2cb75170
 - document_id: vhrrq87h
   url: http://www.wizards.com/default.asp?x=mtgevent/gpmats05/pair14
   page_key: wizards.com/default.asp?x=mtgevent/gpmats05/pair14
@@ -41,6 +49,24 @@ sources:
   captured_at: '2005-05-29 04:35:32+00'
   capture_id: 2065546
   wayback_url: https://web.archive.org/web/20050529043532id_/http://www.wizards.com/default.asp?x=mtgevent/gpmats05/pair14
+- document_id: mzap5x3c
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-14-pairings-2005-05-15
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-14-pairings-2005-05-15
+  lang: sna
+  template: drupal
+  captured_at: '2017-10-30 17:07:33+00'
+  capture_id: 508739
+  wayback_url: https://web.archive.org/web/20171030170733id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-14-pairings-2005-05-15
+  sha256: 3afe67c750906d5064eda11e04d9c53d466f3ec9ff4595b28b8b40e6fe530097
+- document_id: kx4aprna
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-14-pairings-2005-05-15
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-14-pairings-2005-05-15
+  lang: tgl
+  template: drupal
+  captured_at: '2022-07-07 13:13:43+00'
+  capture_id: 508740
+  wayback_url: https://web.archive.org/web/20220707131343id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-14-pairings-2005-05-15
+  sha256: c3a6e154dece875fc04e96a220eafb530a3bf1a880a1a331b4e2be80cbefa920
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vhrrq87h

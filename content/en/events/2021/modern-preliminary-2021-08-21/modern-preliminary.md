@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-06-28 14:46:16+00'
   capture_id: 1027157
   wayback_url: https://web.archive.org/web/20220628144616id_/https://magic.wizards.com/en/articles/archive/mtgo-standings/modern-preliminary-2021-08-21
+  sha256: 426a753b31cd83616100d9d4eaefcb1ff6049b784b0a992eb5a6318e078dcbed
+- document_id: m6ed9471
+  url: https://magic.wizards.com/en/articles/archive/mtgo-standings/modern-preliminary-2021-08-21?mtgo
+  page_key: magic.wizards.com/en/articles/archive/mtgo-standings/modern-preliminary-2021-08-21?mtgo
+  lang: en
+  template: drupal
+  captured_at: '2021-09-09 01:55:02+00'
+  capture_id: 1027158
+  wayback_url: https://web.archive.org/web/20210909015502id_/https://magic.wizards.com/en/articles/archive/mtgo-standings/modern-preliminary-2021-08-21?mtgo
+  sha256: b74f58fec1c18f38d853508501da4b004f7145abf00d609d6dfcdf94eb5931eb
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5kavg8wz

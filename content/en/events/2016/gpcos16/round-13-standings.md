@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-10-02 23:40:29+00'
   capture_id: 40432
   wayback_url: https://web.archive.org/web/20221002234029id_/https://magic.wizards.com/en/events/coverage/gpcos16/round-13-standings-2016-06-05
+  sha256: 810135368a912c0bade127bded7d8c3c7d19df315e359dece2f26f8665ed4406
+- document_id: d8nqxvq9
+  url: http://magic.wizards.com/en/events/coverage/gpcos16/round-13-standings-2016-06-05
+  page_key: magic.wizards.com/en/events/coverage/gpcos16/round-13-standings-2016-06-05
+  lang: it
+  template: drupal
+  captured_at: '2016-07-09 03:00:39+00'
+  capture_id: 40426
+  wayback_url: https://web.archive.org/web/20160709030039id_/http://magic.wizards.com/en/events/coverage/gpcos16/round-13-standings-2016-06-05
+  sha256: 205d962af27237545a6bf70b39209912cfc14ec4c2c03ba5b371720801b28d63
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 25svgevc

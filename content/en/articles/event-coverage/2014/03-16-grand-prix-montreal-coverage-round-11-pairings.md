@@ -6,7 +6,9 @@ title: Grand Prix Montreal Coverage Round 11 Pairings
 published: '2014-03-16'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -23,6 +25,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-montreal-coverage-round-11-pairings-2014-03-16
     captured_at: '2017-10-29 09:54:50+00'
     rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/grand-prix-montreal-2014-round-11-pairings-2014-03-16
+    lang_detected: en
+    capture_id: 701765
+    url: https://magic.wizards.com/en/articles/archive/grand-prix-montreal-2014-round-11-pairings-2014-03-16
+    captured_at: '2022-10-03 17:35:43+00'
+    rule: drupal.div_author
 sources:
 - document_id: mw711ayj
   url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-montreal-coverage-round-11-pairings-2014-03-16
@@ -32,6 +41,34 @@ sources:
   captured_at: '2017-10-29 09:54:50+00'
   capture_id: 413830
   wayback_url: https://web.archive.org/web/20171029095450id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-montreal-coverage-round-11-pairings-2014-03-16
+  sha256: a92265ebdbe43a2cdd5cfb800118b94e2350d97171fce00495fdde85b9c3a5dd
+- document_id: na4x9ed6
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-montreal-coverage-round-11-pairings-2014-03-16
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-montreal-coverage-round-11-pairings-2014-03-16
+  lang: nob
+  template: drupal
+  captured_at: '2021-12-06 02:14:53+00'
+  capture_id: 413831
+  wayback_url: https://web.archive.org/web/20211206021453id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-montreal-coverage-round-11-pairings-2014-03-16
+  sha256: 55dfef38371555b2c13c43c8ddbd18d19e0832652e2d81527ef89fe0d3783538
+- document_id: kyynp0qv
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/grand-prix-montreal-coverage-round-11-pairings-2014-03-16
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/grand-prix-montreal-coverage-round-11-pairings-2014-03-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 05:56:35+00'
+  capture_id: 276012
+  wayback_url: https://web.archive.org/web/20220524055635id_/https://magic.wizards.com/en/articles/archive/daily-deck/grand-prix-montreal-coverage-round-11-pairings-2014-03-16
+  sha256: 0dd5f3dda44cc4d56e863fb7fc7aab219ee84d2a6fe4017f03d030103f181b4d
+- document_id: ckxjpss4
+  url: https://magic.wizards.com/en/articles/archive/grand-prix-montreal-2014-round-11-pairings-2014-03-16
+  page_key: magic.wizards.com/en/articles/archive/grand-prix-montreal-2014-round-11-pairings-2014-03-16
+  lang: en
+  template: drupal
+  captured_at: '2022-10-03 17:35:43+00'
+  capture_id: 701765
+  wayback_url: https://web.archive.org/web/20221003173543id_/https://magic.wizards.com/en/articles/archive/grand-prix-montreal-2014-round-11-pairings-2014-03-16
+  sha256: 372faaf0e62b77cb1c1beb626ade7d3a027104da86873180830f2a7f1b4bf468
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mw711ayj

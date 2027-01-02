@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-07-10 23:35:10+00'
   capture_id: 38324
   wayback_url: https://web.archive.org/web/20170710233510id_/http://magic.wizards.com/en/events/coverage/gpcop/round-15-pairings-2017-05-28
+  sha256: 4b0929d1c976f897954e3b158913a3f322f57f15ac8cf0f6b70be4a5bbd26586
+- document_id: 4rehypjf
+  url: https://magic.wizards.com/en/events/coverage/gpcop/round-15-pairings-2017-05-28
+  page_key: magic.wizards.com/en/events/coverage/gpcop/round-15-pairings-2017-05-28
+  lang: swe
+  template: drupal
+  captured_at: '2022-08-10 15:28:59+00'
+  capture_id: 38328
+  wayback_url: https://web.archive.org/web/20220810152859id_/https://magic.wizards.com/en/events/coverage/gpcop/round-15-pairings-2017-05-28
+  sha256: c2b0342c68932ae23335099f5088808dafb9911c9d1bb0e084da7bf2c3061103
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zgp9c1vq

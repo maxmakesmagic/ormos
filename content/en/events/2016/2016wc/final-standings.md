@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-08-17 13:15:04+00'
   capture_id: 7613
   wayback_url: https://web.archive.org/web/20220817131504id_/https://magic.wizards.com/en/events/coverage/2016wc/final-standings-2016-09-04
+  sha256: 7b4ab4e745deb188bc97159450bf8bc836f6bb1434b42c70427c6aeed53e1e75
+- document_id: t44p44td
+  url: https://magic.wizards.com/en/events/coverage/2016wc/final-standings-2016-09-04
+  page_key: magic.wizards.com/en/events/coverage/2016wc/final-standings-2016-09-04
+  lang: cat
+  template: drupal
+  captured_at: '2017-10-30 20:01:35+00'
+  capture_id: 7605
+  wayback_url: https://web.archive.org/web/20171030200135id_/https://magic.wizards.com/en/events/coverage/2016wc/final-standings-2016-09-04
+  sha256: b85416f730dbff64f5dd891276877797bc70c9a3ce5e27758691d5667fab8a3a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: k9xgtv4x

@@ -32,6 +32,16 @@ sources:
   captured_at: '2017-07-17 11:41:59+00'
   capture_id: 69863
   wayback_url: https://web.archive.org/web/20170717114159id_/http://magic.wizards.com/en/events/coverage/gplv17-limited/round-3-results-2017-06-16
+  sha256: f4906bc49c6e1858694f317a92e8ea5e1cc8a9a501dd5874bc3ab99e4d0e4212
+- document_id: 3zykfmy6
+  url: https://magic.wizards.com/en/events/coverage/gplv17-limited/round-3-results-2017-06-16
+  page_key: magic.wizards.com/en/events/coverage/gplv17-limited/round-3-results-2017-06-16
+  lang: nob
+  template: drupal
+  captured_at: '2022-06-29 13:50:35+00'
+  capture_id: 69864
+  wayback_url: https://web.archive.org/web/20220629135035id_/https://magic.wizards.com/en/events/coverage/gplv17-limited/round-3-results-2017-06-16
+  sha256: 00e815ab89c2611039ba23c72535e66b842be5cdee29e710f70ca6d67759ab42
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 55jpwrmd

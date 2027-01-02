@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-09-29 18:40:07+00'
   capture_id: 29485
   wayback_url: https://web.archive.org/web/20220929184007id_/https://magic.wizards.com/en/events/coverage/gpbos14/r10standings
+  sha256: 8076ee0701821c2f804dd6d6cb823dd47e2c6746d8b5350508028a3ffbcf07e8
+- document_id: vn8kbn8m
+  url: http://magic.wizards.com/en/events/coverage/gpbos14/r10standings
+  page_key: magic.wizards.com/en/events/coverage/gpbos14/r10standings
+  lang: de
+  template: drupal
+  captured_at: '2014-09-07 08:32:17+00'
+  capture_id: 29479
+  wayback_url: https://web.archive.org/web/20140907083217id_/http://magic.wizards.com/en/events/coverage/gpbos14/r10standings
+  sha256: 80beabfeceffe3ba6d88faa7d985c8aee61c8756417d1f1a254d6377975cad01
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vph1rvgd

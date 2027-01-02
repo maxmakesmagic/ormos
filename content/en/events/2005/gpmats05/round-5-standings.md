@@ -3,7 +3,7 @@ id: bdh118at
 kind: event
 lang: en
 title: Round 5 Standings
-published: null
+published: '2005-05-14'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/stand5
     captured_at: '2013-07-06 02:07:12+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-5-standings-2005-05-14
+    lang_detected: tgl
+    capture_id: 550725
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-5-standings-2005-05-14
+    captured_at: '2022-07-07 04:55:51+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: bdh118at
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/stand5
@@ -33,6 +40,7 @@ sources:
   captured_at: '2013-07-06 02:07:12+00'
   capture_id: 1050277
   wayback_url: https://web.archive.org/web/20130706020712id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/stand5
+  sha256: 0993ecdee766dd064a6e83f6e6b00e241fe7894f108eb9d40d5940f72d994687
 - document_id: bdh118at
   url: http://www.wizards.com/default.asp?x=mtgevent/gpmats05/stand5
   page_key: wizards.com/default.asp?x=mtgevent/gpmats05/stand5
@@ -41,6 +49,24 @@ sources:
   captured_at: '2005-05-29 05:49:49+00'
   capture_id: 2065581
   wayback_url: https://web.archive.org/web/20050529054949id_/http://www.wizards.com/default.asp?x=mtgevent/gpmats05/stand5
+- document_id: r9w4agzc
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-5-standings-2005-05-14
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-5-standings-2005-05-14
+  lang: tgl
+  template: drupal
+  captured_at: '2022-07-07 04:55:51+00'
+  capture_id: 550725
+  wayback_url: https://web.archive.org/web/20220707045551id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-standings-2005-05-14
+  sha256: 5f625164648630a49f88cc62c772b044a7ca11acdb70d064e6e372f8e9b5d2d8
+- document_id: acj9gva7
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-5-standings-2005-05-14
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-5-standings-2005-05-14
+  lang: sna
+  template: drupal
+  captured_at: '2017-11-01 01:50:25+00'
+  capture_id: 550724
+  wayback_url: https://web.archive.org/web/20171101015025id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-standings-2005-05-14
+  sha256: c68dcc0d861a08c07b7ce35229067750db63d0c6d98b826b308343890c1f0f9f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bdh118at

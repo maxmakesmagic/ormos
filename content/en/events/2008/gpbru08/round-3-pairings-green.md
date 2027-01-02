@@ -3,7 +3,7 @@ id: 3h0d5e0f
 kind: event
 lang: en
 title: Round 3 Pairings (Green)
-published: null
+published: '2008-05-03'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpbru08/pair3g
     captured_at: '2013-07-06 07:46:12+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-green-2008-05-03
+    lang_detected: nl
+    capture_id: 525197
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-green-2008-05-03
+    captured_at: '2017-10-30 13:45:49+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: 3h0d5e0f
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpbru08/pair3g
@@ -33,6 +40,7 @@ sources:
   captured_at: '2013-07-06 07:46:12+00'
   capture_id: 1026129
   wayback_url: https://web.archive.org/web/20130706074612id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpbru08/pair3g
+  sha256: 30ed20766aa06e0b7d4339dd7c9fdf58bd0880124d5ffad4c6e71191ce3b31a1
 - document_id: 3h0d5e0f
   url: http://www.wizards.com/default.asp?x=mtgevent/gpbru08/pair3g
   page_key: wizards.com/default.asp?x=mtgevent/gpbru08/pair3g
@@ -41,6 +49,24 @@ sources:
   captured_at: '2008-05-06 13:21:21+00'
   capture_id: 2051316
   wayback_url: https://web.archive.org/web/20080506132121id_/http://www.wizards.com/default.asp?x=mtgevent/gpbru08/pair3g
+- document_id: 714gy0ew
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-green-2008-05-03
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-green-2008-05-03
+  lang: nl
+  template: drupal
+  captured_at: '2017-10-30 13:45:49+00'
+  capture_id: 525197
+  wayback_url: https://web.archive.org/web/20171030134549id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-green-2008-05-03
+  sha256: c57db7e6699014ab42e8ed8134bb1cbf14d284b3bc7242877a6a9d6f74c03751
+- document_id: 6ymwvv6j
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-green-2008-05-03
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-green-2008-05-03
+  lang: de
+  template: drupal
+  captured_at: '2022-06-27 10:45:53+00'
+  capture_id: 525198
+  wayback_url: https://web.archive.org/web/20220627104553id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-green-2008-05-03
+  sha256: 7e7c30265ea1488be078c0398811606d08d93e8e9acc08ca83e1c4915897a204
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3h0d5e0f

@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-07-02 11:05:49+00'
   capture_id: 395576
   wayback_url: https://web.archive.org/web/20130702110549id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/chnat10/pair12
+  sha256: 25e65f0e33d5f0830102d9b548f0d05d8b314711684b175f399d1e9b8e721561
+- document_id: p9pz31rg
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2010-08-16
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2010-08-16
+  lang: fr
+  template: drupal
+  captured_at: '2017-10-30 20:22:36+00'
+  capture_id: 498794
+  wayback_url: https://web.archive.org/web/20171030202236id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2010-08-16
+  sha256: 4ddd3a4a4729909963287cdde14064056cf11a5f2179d50eb3b2c20d8ecdb019
+- document_id: ty79zky3
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2010-08-16
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2010-08-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 09:41:13+00'
+  capture_id: 498795
+  wayback_url: https://web.archive.org/web/20220523094113id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2010-08-16
+  sha256: c82868f5700737e12f128aff714e33057fe040f1ac99b1ac6e44455d57c8c86e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: stnba94t

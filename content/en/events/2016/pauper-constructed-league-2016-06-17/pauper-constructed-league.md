@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-07-22 15:20:17+00'
   capture_id: 1036107
   wayback_url: https://web.archive.org/web/20160722152017id_/http://magic.wizards.com/en/articles/archive/mtgo-standings/pauper-constructed-league-2016-06-17
+  sha256: 09308f5fbef1283533b1825ec326653d01f988f921885bb2488d19263b5ab58c
+- document_id: 1fj7f8pt
+  url: http://magic.wizards.com/en/articles/archive/mtgo-standings/pauper-constructed-league-2016-06-17
+  page_key: magic.wizards.com/en/articles/archive/mtgo-standings/pauper-constructed-league-2016-06-17
+  lang: dan
+  template: drupal
+  captured_at: '2016-09-24 05:24:33+00'
+  capture_id: 1036110
+  wayback_url: https://web.archive.org/web/20160924052433id_/http://magic.wizards.com/en/articles/archive/mtgo-standings/pauper-constructed-league-2016-06-17
+  sha256: 1a2c278cef9bf5ffab9c09a2b56aaceece81dd0fc073de9bedf6472087bb23b3
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hys8rk8p

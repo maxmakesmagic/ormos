@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-08-13 04:17:50+00'
   capture_id: 1416766
   wayback_url: https://web.archive.org/web/20140813041750id_/http://magic.wizards.com/en/events/coverage/gputr14/round-14-standings-2014-08-10
+  sha256: 8a0d2251f4475612de63d5bfa111a3d15d139e1543c0d5aee72e3249930497ce
+- document_id: 28n142pn
+  url: https://magic.wizards.com/en/events/coverage/gputr14/round-14-standings-2014-08-10
+  page_key: magic.wizards.com/en/events/coverage/gputr14/round-14-standings-2014-08-10
+  lang: nl
+  template: drupal
+  captured_at: '2022-01-25 23:32:52+00'
+  capture_id: 1416768
+  wayback_url: https://web.archive.org/web/20220125233252id_/https://magic.wizards.com/en/events/coverage/gputr14/round-14-standings-2014-08-10
+  sha256: 71056ec1514807b1f19b572c37edb1e26abccce2456f52b9420f9e780c97672f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zsy4k6k4

@@ -40,6 +40,16 @@ sources:
   captured_at: '2015-11-23 05:45:32+00'
   capture_id: 1397669
   wayback_url: https://web.archive.org/web/20151123054532id_/http://magic.wizards.com/en/events/coverage/gpslc14/r6pairings
+  sha256: 1141f2ae817a3ca177d6b909bc2fc818f3cbbf0599aeb65833416bf98b77ecea
+- document_id: 7pe36qqz
+  url: https://magic.wizards.com/en/events/coverage/gpslc14/r6pairings
+  page_key: magic.wizards.com/en/events/coverage/gpslc14/r6pairings
+  lang: nob
+  template: drupal
+  captured_at: '2021-10-25 14:28:42+00'
+  capture_id: 1397672
+  wayback_url: https://web.archive.org/web/20211025142842id_/https://magic.wizards.com/en/events/coverage/gpslc14/r6pairings
+  sha256: d5c4c204ea2bbe01ed3e5164f4b7125c3c3473cf735144a9db51800a59878414
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cpnpszyf

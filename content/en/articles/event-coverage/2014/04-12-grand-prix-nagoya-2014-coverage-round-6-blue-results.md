@@ -32,6 +32,16 @@ sources:
   captured_at: '2017-10-30 17:57:13+00'
   capture_id: 415547
   wayback_url: https://web.archive.org/web/20171030175713id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-nagoya-2014-coverage-round-6-blue-results-2014-04-12
+  sha256: be2f01b7b82ce54768f2f85733cff3a25b6ccb685696f906e50f5a24ace505a9
+- document_id: rdcxaw6s
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-nagoya-2014-coverage-round-6-blue-results-2014-04-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-nagoya-2014-coverage-round-6-blue-results-2014-04-12
+  lang: sna
+  template: drupal
+  captured_at: '2022-07-04 20:55:48+00'
+  capture_id: 415548
+  wayback_url: https://web.archive.org/web/20220704205548id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-nagoya-2014-coverage-round-6-blue-results-2014-04-12
+  sha256: a0fa9a8300dd4bdb042acab7057282d1bef209ab13675ede0e7d189ac5b2676a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cs3m8zet

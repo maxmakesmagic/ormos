@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-10-02 19:30:50+00'
   capture_id: 101637
   wayback_url: https://web.archive.org/web/20221002193050id_/https://magic.wizards.com/en/events/coverage/gppit16/round-4-results-2016-06-25
+  sha256: 32e4cc85394c606f0b4bfaf21892c7f7f49587c71d30cc74954c14aa4d7ff4af
+- document_id: hzp7mdsf
+  url: https://magic.wizards.com/en/events/coverage/gppit16/round-4-results-2016-06-25
+  page_key: magic.wizards.com/en/events/coverage/gppit16/round-4-results-2016-06-25
+  lang: nl
+  template: drupal
+  captured_at: '2017-10-31 00:55:35+00'
+  capture_id: 101633
+  wayback_url: https://web.archive.org/web/20171031005535id_/https://magic.wizards.com/en/events/coverage/gppit16/round-4-results-2016-06-25
+  sha256: 26a8c859078aaac41fb75fc82eb60d2770deaf07c99466780a30825dd0de2664
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7d23nkjn

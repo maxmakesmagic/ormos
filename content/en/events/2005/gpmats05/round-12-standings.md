@@ -3,7 +3,7 @@ id: hdpcdvnh
 kind: event
 lang: en
 title: Round 12 Standings
-published: null
+published: '2005-05-15'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/stand12
     captured_at: '2013-07-06 11:28:49+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2005-05-15
+    lang_detected: tgl
+    capture_id: 501404
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2005-05-15
+    captured_at: '2022-06-28 03:48:35+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: hdpcdvnh
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/stand12
@@ -33,6 +40,7 @@ sources:
   captured_at: '2013-07-06 11:28:49+00'
   capture_id: 1050246
   wayback_url: https://web.archive.org/web/20130706112849id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/stand12
+  sha256: 0cb159bc252297702c60cd13df3d52a56f7ea859c715e5c8119c79dfe82dd675
 - document_id: hdpcdvnh
   url: http://www.wizards.com/default.asp?x=mtgevent/gpmats05/stand12
   page_key: wizards.com/default.asp?x=mtgevent/gpmats05/stand12
@@ -41,6 +49,24 @@ sources:
   captured_at: '2005-12-03 23:20:13+00'
   capture_id: 2065574
   wayback_url: https://web.archive.org/web/20051203232013id_/http://www.wizards.com/default.asp?x=mtgevent/gpmats05/stand12
+- document_id: yg7k7t8p
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2005-05-15
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2005-05-15
+  lang: tgl
+  template: drupal
+  captured_at: '2022-06-28 03:48:35+00'
+  capture_id: 501404
+  wayback_url: https://web.archive.org/web/20220628034835id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2005-05-15
+  sha256: 1062f967c518ebf87491613307d2762fa60fd330ff6faca9eddf03185aa35fb4
+- document_id: 2px5d1bg
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2005-05-15
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2005-05-15
+  lang: sna
+  template: drupal
+  captured_at: '2017-10-31 08:01:28+00'
+  capture_id: 501403
+  wayback_url: https://web.archive.org/web/20171031080128id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2005-05-15
+  sha256: cd1933ddb6c0b296edb17f3f0517098291ad6479fcb16d66c150bc789f05c25f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hdpcdvnh

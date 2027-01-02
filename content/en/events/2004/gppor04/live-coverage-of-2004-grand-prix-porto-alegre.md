@@ -3,7 +3,7 @@ id: 0rznx9nf
 kind: event
 lang: en
 title: Live Coverage of 2004 Grand Prix Porto Alegre
-published: null
+published: '2004-11-20'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=mtgevent/gppor04/res6
     captured_at: '2005-02-18 06:55:12+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-porto-alegre-2004-11-20-12
+    lang_detected: es
+    capture_id: 444791
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-porto-alegre-2004-11-20-12
+    captured_at: '2022-06-28 22:05:35+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: 0rznx9nf
   url: http://www.wizards.com/default.asp?x=mtgevent/gppor04/res6
@@ -33,6 +40,34 @@ sources:
   captured_at: '2005-02-18 06:55:12+00'
   capture_id: 2070956
   wayback_url: https://web.archive.org/web/20050218065512id_/http://www.wizards.com/default.asp?x=mtgevent/gppor04/res6
+  sha256: 9e773d936dc011a91c3eb7c0963754b8e27af88439a8a76737be52666b650c9b
+- document_id: d1nbnyw0
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-porto-alegre-2004-11-20-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-porto-alegre-2004-11-20-12
+  lang: es
+  template: drupal
+  captured_at: '2022-06-28 22:05:35+00'
+  capture_id: 444791
+  wayback_url: https://web.archive.org/web/20220628220535id_/https://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-porto-alegre-2004-11-20-12
+  sha256: a1341a5f083dced1b156cbc7acd23da2b767bf169f650e6f7cf48cfa405a1bf8
+- document_id: d17eb2m2
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-porto-alegre-2004-11-20-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-porto-alegre-2004-11-20-12
+  lang: pt
+  template: drupal
+  captured_at: '2016-08-18 15:09:21+00'
+  capture_id: 444790
+  wayback_url: https://web.archive.org/web/20160818150921id_/http://magic.wizards.com/en/articles/archive/event-coverage/live-coverage-2004-grand-prix-porto-alegre-2004-11-20-12
+  sha256: fc4ce5e276153d62bef11cb5196a2f244a53bdb6ee61f6fd46145c135fb90502
+- document_id: t0sr05fg
+  url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppor04/res6
+  page_key: wizards.com/magic/magazine/events.aspx?x=mtgevent/gppor04/res6
+  lang: es
+  template: aspx
+  captured_at: '2013-07-02 10:03:47+00'
+  capture_id: 1061830
+  wayback_url: https://web.archive.org/web/20130702100347id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gppor04/res6
+  sha256: 0f14b17c5523161faa02a777df17ee8221a07e1dfcf6362e8b0ffd4cb0915631
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0rznx9nf

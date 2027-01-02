@@ -40,6 +40,16 @@ sources:
   captured_at: '2015-10-06 06:33:38+00'
   capture_id: 39254
   wayback_url: https://web.archive.org/web/20151006063338id_/http://magic.wizards.com/en/events/coverage/gpcop15/round-4-pairings-2015-06-20
+  sha256: 05a166e5fa9e88765ac351b9848d96709a2b8103007a8e9774282067acece143
+- document_id: jbevakj0
+  url: https://magic.wizards.com/en/events/coverage/gpcop15/round-4-pairings-2015-06-20
+  page_key: magic.wizards.com/en/events/coverage/gpcop15/round-4-pairings-2015-06-20
+  lang: nob
+  template: drupal
+  captured_at: '2022-09-30 15:09:03+00'
+  capture_id: 39259
+  wayback_url: https://web.archive.org/web/20220930150903id_/https://magic.wizards.com/en/events/coverage/gpcop15/round-4-pairings-2015-06-20
+  sha256: 713cffff7676c89550f160769542ef676d345346de0f4de43a1d58a5c5870b07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: t1tcxszx

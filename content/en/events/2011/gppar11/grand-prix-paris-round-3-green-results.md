@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-06-30 00:05:37+00'
   capture_id: 457150
   wayback_url: https://web.archive.org/web/20130630000537id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppar11/res3green
+  sha256: 5df958d285351479b2b1dd2febd6f28477d9db08b27314038e2346396b40a129
+- document_id: cy5r31bn
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-paris-round-3-green-results-2011-02-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-paris-round-3-green-results-2011-02-12
+  lang: it
+  template: drupal
+  captured_at: '2022-08-10 22:59:33+00'
+  capture_id: 420512
+  wayback_url: https://web.archive.org/web/20220810225933id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-paris-round-3-green-results-2011-02-12
+  sha256: 40684f542c084204afb087357c0ab7976e4afae1a8c55073897977ccdf270d87
+- document_id: s1cfe0r5
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-paris-round-3-green-results-2011-02-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-paris-round-3-green-results-2011-02-12
+  lang: en
+  template: drupal
+  captured_at: '2017-10-30 06:35:31+00'
+  capture_id: 420509
+  wayback_url: https://web.archive.org/web/20171030063531id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-paris-round-3-green-results-2011-02-12
+  sha256: 592e369b4aa12a3bce4aa3c41175ea1fc6607ece40f4d270971695cde2d73019
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bxgtv3y9

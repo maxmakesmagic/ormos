@@ -40,6 +40,25 @@ sources:
   captured_at: '2016-05-11 02:31:20+00'
   capture_id: 31044
   wayback_url: https://web.archive.org/web/20160511023120id_/http://magic.wizards.com/en/events/coverage/gpbru15/evolution-standard-2015-11-14
+  sha256: c8015f8fb3fe33e770ff6af14a269fd13e6b5f90d454d7394edce66e8b2e880a
+- document_id: 64ghg5h0
+  url: http://magic.wizards.com/en/events/coverage/gpbru15/evolution-standard-2015-11-14
+  page_key: magic.wizards.com/en/events/coverage/gpbru15/evolution-standard-2015-11-14
+  lang: nob
+  template: drupal
+  captured_at: '2017-07-11 15:54:17+00'
+  capture_id: 31046
+  wayback_url: https://web.archive.org/web/20170711155417id_/http://magic.wizards.com/en/events/coverage/gpbru15/evolution-standard-2015-11-14
+  sha256: b12ff75f7bb6e3025b52771be751cc5565d111913627848f0f2f718a0ec65782
+- document_id: cr1anzbg
+  url: https://magic.wizards.com/en/events/coverage/gpbru15/evolution-standard-2015-11-14
+  page_key: magic.wizards.com/en/events/coverage/gpbru15/evolution-standard-2015-11-14
+  lang: dan
+  template: drupal
+  captured_at: '2017-10-29 10:16:28+00'
+  capture_id: 31048
+  wayback_url: https://web.archive.org/web/20171029101628id_/https://magic.wizards.com/en/events/coverage/gpbru15/evolution-standard-2015-11-14
+  sha256: e271276400757b98b71301d3cda5c55c4429d9e119c23501765b5393ec8f21aa
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: e2rt5feb

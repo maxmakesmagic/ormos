@@ -310,7 +310,7 @@ I firmly believe, as a result of those risks, I've managed to connect with a lot
 
 ### #10: Write A Concluding Paragraph
 
-You always want to start by explaining what you're going to say and always end by reminding them what you said. While the middle gets to wildly vary from article to article, your start and finish want to most often (there will be special reasons to break the structure—such as [this](/en/articles/makingmagic/2004/10-14-elegance) and [this](/en/articles/latestdevelopments/2013/11-22-a-day-in-the-life) and [this](/en/articles/makingmagic/2006/08-07-80-000-words-2)) be consistent and expected. Never underestimate the importance of a comforting structure.
+You always want to start by explaining what you're going to say and always end by reminding them what you said. While the middle gets to wildly vary from article to article, your start and finish want to most often (there will be special reasons to break the structure—such as [this](/en/articles/makingmagic/2004/10-18-elegance) and [this](/en/articles/latestdevelopments/2013/11-22-a-day-in-the-life) and [this](/en/articles/makingmagic/2006/08-07-80-000-words-2)) be consistent and expected. Never underestimate the importance of a comforting structure.
 
 For any writers reading today's article, hopefully, these ten lessons will have an impact on how you think about your writing and possibly give you a takeaway or two for the next time you pick up the pen (or more likely the keyboard). For the non-writers reading this, I hope today's article gave you a little better insight what I'm up to week to week.
 

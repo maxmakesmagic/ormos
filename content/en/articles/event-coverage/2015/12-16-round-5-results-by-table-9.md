@@ -32,6 +32,16 @@ sources:
   captured_at: '2022-10-04 00:33:16+00'
   capture_id: 550234
   wayback_url: https://web.archive.org/web/20221004003316id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-results-table-2015-12-16-7
+  sha256: 863417bd3f9bae49ba6da658b6bb3cd783505f8b709ff0f91657f0fbb393ab4c
+- document_id: newpbe6f
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-5-results-table-2015-12-16-7
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-5-results-table-2015-12-16-7
+  lang: sna
+  template: drupal
+  captured_at: '2017-10-31 05:28:15+00'
+  capture_id: 550233
+  wayback_url: https://web.archive.org/web/20171031052815id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-results-table-2015-12-16-7
+  sha256: 455b5a0e597f5d12db7987d17f9bc144cbac910c3969c1dda2c58723393e1377
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4vgmkdk3

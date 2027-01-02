@@ -40,6 +40,7 @@ sources:
   captured_at: '2021-10-16 15:37:16+00'
   capture_id: 412535
   wayback_url: https://web.archive.org/web/20211016153716id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-melbourne-round-3-pairings-2012-03-30
+  sha256: 529fa6086b4a254a9cfc82c3d25abe19fe801e04a7c0335fbb9b2637fbf3033e
 - document_id: ezznt1nq
   url: https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpmel12/pair3
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpmel12/pair3
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-06-30 21:29:58+00'
   capture_id: 443234
   wayback_url: https://web.archive.org/web/20130630212958id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpmel12/pair3
+- document_id: s5c0n1db
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-melbourne-round-3-pairings-2012-03-30
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-melbourne-round-3-pairings-2012-03-30
+  lang: de
+  template: drupal
+  captured_at: '2016-08-09 12:41:36+00'
+  capture_id: 412534
+  wayback_url: https://web.archive.org/web/20160809124136id_/http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-melbourne-round-3-pairings-2012-03-30
+  sha256: 5ed2e4a66d040455e605297d55dddd8a317b3471e3d378557d73622ad8e30e12
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ezznt1nq

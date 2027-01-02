@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-05-19 07:46:05+00'
   capture_id: 1376091
   wayback_url: https://web.archive.org/web/20220519074605id_/https://magic.wizards.com/en/events/coverage/gpsd15/round-12-standings-2015-08-09
+  sha256: 1844b7b69d4cf47c6a3179dc169faf0b00c73b3a01673d85759653b25e88620b
+- document_id: rev8a61y
+  url: http://magic.wizards.com/en/events/coverage/gpsd15/round-12-standings-2015-08-09
+  page_key: magic.wizards.com/en/events/coverage/gpsd15/round-12-standings-2015-08-09
+  lang: de
+  template: drupal
+  captured_at: '2016-05-03 02:05:46+00'
+  capture_id: 1376087
+  wayback_url: https://web.archive.org/web/20160503020546id_/http://magic.wizards.com/en/events/coverage/gpsd15/round-12-standings-2015-08-09
+  sha256: e6ea0f6289774b1438e4b77cbeff0653cec0fa9fa72862e7d59d1878f8bb5b11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yfbc0ds8

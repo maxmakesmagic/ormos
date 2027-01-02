@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-08-10 09:23:38+00'
   capture_id: 61463
   wayback_url: https://web.archive.org/web/20220810092338id_/https://magic.wizards.com/en/events/coverage/gpla14/r11pairings
+  sha256: 75ef504d6e9f333e27f9f947e08d92b3b807d221901eb285072a93869c3033f4
+- document_id: 2ewxj3ch
+  url: http://magic.wizards.com/en/events/coverage/gpla14/r11pairings
+  page_key: magic.wizards.com/en/events/coverage/gpla14/r11pairings
+  lang: it
+  template: drupal
+  captured_at: '2014-10-28 07:43:21+00'
+  capture_id: 61460
+  wayback_url: https://web.archive.org/web/20141028074321id_/http://magic.wizards.com/en/events/coverage/gpla14/r11pairings
+  sha256: aa5e8cf066567b2fbe74e227fe1fbe9dbbc5b6b2de4623991107fb08dff3eb3c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ddbtcxqr

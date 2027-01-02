@@ -48,6 +48,16 @@ sources:
   captured_at: '2017-11-25 23:18:00+00'
   capture_id: 259001
   wayback_url: https://web.archive.org/web/20171125231800id_/https://magic.wizards.com/en/articles/archive/card-preview/masterpiece-series-amonkhet-invocations-2017-03-29
+  sha256: 4d5f4abbe4cd4174306096c855f28af89871fcce1d13e0ad8d05f500efda96cc
+- document_id: m5vjher0
+  url: https://magic.wizards.com/en/news/card-preview/masterpiece-series-amonkhet-invocations-2017-03-29
+  page_key: magic.wizards.com/en/news/card-preview/masterpiece-series-amonkhet-invocations-2017-03-29
+  lang: en
+  template: contentful
+  captured_at: '2024-06-19 23:00:11+00'
+  capture_id: 163636
+  wayback_url: https://web.archive.org/web/20240619230011id_/https://magic.wizards.com/en/news/card-preview/masterpiece-series-amonkhet-invocations-2017-03-29
+  sha256: e7c737b3e6fee0346403ba88131986c16956fe46b1c948df40434bfe652165da
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hbye77rs

@@ -40,6 +40,16 @@ sources:
   captured_at: '2021-08-01 11:21:19+00'
   capture_id: 988231
   wayback_url: https://web.archive.org/web/20210801112119id_/https://magic.wizards.com/en/articles/archive/mtgo-standings/legacy-challenge-2021-07-12?xd2
+  sha256: b6dbfcf5bf401da2b9448b6966f5e0018e8e73d8662a01a9762f10ac8b55435c
+- document_id: 2vzn3j0n
+  url: https://magic.wizards.com/en/articles/archive/mtgo-standings/legacy-challenge-2021-07-12
+  page_key: magic.wizards.com/en/articles/archive/mtgo-standings/legacy-challenge-2021-07-12
+  lang: en
+  template: drupal
+  captured_at: '2022-06-28 10:41:05+00'
+  capture_id: 988230
+  wayback_url: https://web.archive.org/web/20220628104105id_/https://magic.wizards.com/en/articles/archive/mtgo-standings/legacy-challenge-2021-07-12
+  sha256: 19ea84a640b314d0381d1fd2699f7f4f0f99d766eef7225569c41926a8e6fc0a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0wwzm2f7

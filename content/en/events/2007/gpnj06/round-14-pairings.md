@@ -3,7 +3,7 @@ id: na5dfhzd
 kind: event
 lang: en
 title: Round 14 Pairings
-published: null
+published: '2006-11-12'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpnj06/pair14
     captured_at: '2013-07-01 15:55:52+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-14-pairings-2006-11-12
+    lang_detected: nob
+    capture_id: 508851
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-14-pairings-2006-11-12
+    captured_at: '2021-11-29 06:51:41+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: na5dfhzd
   url: https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpnj06/pair14
@@ -33,6 +40,25 @@ sources:
   captured_at: '2013-07-01 15:55:52+00'
   capture_id: 1054245
   wayback_url: https://web.archive.org/web/20130701155552id_/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpnj06/pair14
+  sha256: 7dab685998ae69a745903aad58b128e1614cac807184c2eb6d9b588e641de640
+- document_id: yc83wp55
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-14-pairings-2006-11-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-14-pairings-2006-11-12
+  lang: nob
+  template: drupal
+  captured_at: '2021-11-29 06:51:41+00'
+  capture_id: 508851
+  wayback_url: https://web.archive.org/web/20211129065141id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-14-pairings-2006-11-12
+  sha256: e73954936e23dbd2dee34891cee166091eab837095a18bee708e3f3a3d5c2908
+- document_id: kcxwb33m
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-14-pairings-2006-11-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-14-pairings-2006-11-12
+  lang: en
+  template: drupal
+  captured_at: '2017-10-29 21:24:44+00'
+  capture_id: 508848
+  wayback_url: https://web.archive.org/web/20171029212444id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-14-pairings-2006-11-12
+  sha256: 64a1f0b19550d65d5485f2b9d2908f03f58071ae8dbb7bca9c3857c55108e434
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: na5dfhzd

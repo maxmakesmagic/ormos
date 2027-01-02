@@ -40,6 +40,7 @@ sources:
   captured_at: '2021-06-18 00:34:32+00'
   capture_id: 421599
   wayback_url: https://web.archive.org/web/20210618003432id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-portland-round-10-standings-2013-05-12
+  sha256: 79311c05b9404ffb8f80f0bc9d7e7dc4fc7a4e7f5a7e91d407098ffc6846441d
 - document_id: ztvxanxz
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppor13/stand10
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppor13/stand10
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-06-09 23:33:50+00'
   capture_id: 458570
   wayback_url: https://web.archive.org/web/20130609233350id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppor13/stand10
+- document_id: n97rv6yf
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-portland-round-10-standings-2013-05-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-portland-round-10-standings-2013-05-12
+  lang: en
+  template: drupal
+  captured_at: '2017-10-31 02:07:37+00'
+  capture_id: 421598
+  wayback_url: https://web.archive.org/web/20171031020737id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-portland-round-10-standings-2013-05-12
+  sha256: 7bb4479c54fd155075d3c69a1ba70533a181efe9c6feffd5797a4d567d7fe43c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ztvxanxz

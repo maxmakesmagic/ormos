@@ -40,6 +40,7 @@ sources:
   captured_at: '2022-01-23 18:19:31+00'
   capture_id: 422812
   wayback_url: https://web.archive.org/web/20220123181931id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-prague-round-14-pairings-2013-09-01
+  sha256: f03d36cd5ee8e74dc4f70b185a73588ef3c300a6a4332286ca374f91462c4a86
 - document_id: 1exshc0t
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppra13/pair14
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppra13/pair14
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-09-05 06:59:32+00'
   capture_id: 459357
   wayback_url: https://web.archive.org/web/20130905065932id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppra13/pair14
+- document_id: 25ttvkh6
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-prague-round-14-pairings-2013-09-01
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-prague-round-14-pairings-2013-09-01
+  lang: en
+  template: drupal
+  captured_at: '2017-10-30 22:01:17+00'
+  capture_id: 422811
+  wayback_url: https://web.archive.org/web/20171030220117id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-prague-round-14-pairings-2013-09-01
+  sha256: e5524b485548777961644f7efb7de3f02e5e854e3487aa0b165712697163db26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1exshc0t

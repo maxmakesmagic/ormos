@@ -32,6 +32,16 @@ sources:
   captured_at: '2022-01-20 17:19:40+00'
   capture_id: 412781
   wayback_url: https://web.archive.org/web/20220120171940id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-miami-round-3-pairings-2013-06-29
+  sha256: 705eed17d447dc587e24224ca874719e6a73141f677b0486ef175ac5e3cfb465
+- document_id: 3zxytx79
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-miami-round-3-pairings-2013-06-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-miami-round-3-pairings-2013-06-29
+  lang: nob
+  template: drupal
+  captured_at: '2017-10-29 08:57:42+00'
+  capture_id: 412778
+  wayback_url: https://web.archive.org/web/20171029085742id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-miami-round-3-pairings-2013-06-29
+  sha256: f8299eeb8addc812ddfc18f5152cd2d955744a588b1904c845ca444693824681
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jxsk07qm

@@ -40,6 +40,16 @@ sources:
   captured_at: '2021-10-11 16:33:49+00'
   capture_id: 1003830
   wayback_url: https://web.archive.org/web/20211011163349id_/https://magic.wizards.com/en/articles/archive/mtgo-standings/modern-challenge-2021-10-11?xd3
+  sha256: a561320d43a43d026d27f424d43632bc0f3dd6f1e121f9527c827c79b2ac2c9f
+- document_id: p8jndsda
+  url: https://magic.wizards.com/en/articles/archive/mtgo-standings/modern-challenge-2021-10-11
+  page_key: magic.wizards.com/en/articles/archive/mtgo-standings/modern-challenge-2021-10-11
+  lang: en
+  template: drupal
+  captured_at: '2022-08-12 20:49:32+00'
+  capture_id: 1003801
+  wayback_url: https://web.archive.org/web/20220812204932id_/https://magic.wizards.com/en/articles/archive/mtgo-standings/modern-challenge-2021-10-11
+  sha256: 260df7c61eb8ea79f253050862e4756acde3e8658eb6fe2aa834a92f540b2e85
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m7hyxmv2

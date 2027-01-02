@@ -136,7 +136,7 @@ August 27: [Spokane, Washington](/en/articles/event-coverage/2005/08-30-pro-tour
  August 27: [Toronto, Ontario](/en/articles/event-coverage/2005/08-30-pro-tourlos-angeles-qualifying-season-top-8-decklists-7)  
  August 28: [Calgary, Alberta](/en/articles/event-coverage/2005/08-30-pro-tourlos-angeles-qualifying-season-top-8-decklists)  
  August 28: [Rochester, New York](/en/articles/event-coverage/2005/09-01-pro-tourlos-angeles-qualifying-season-top-8-decklists)  
-August 28: [Charleston, West Virginia](/en/articles/event-coverage/2005/08-29-pro-tourlos-angeles-qualifying-season-top-8-decklists-3)  
+August 28: [Charleston, West Virginia](/en/articles/event-coverage/2005/08-29-pro-tourlos-angeles-qualifying-season-top-8-decklists-2)
   
  September 4: [Osaka, Japan](/en/articles/event-coverage/2005/09-08-pro-tourlos-angeles-qualifying-season-top-8-decklists)  
   

@@ -40,6 +40,7 @@ sources:
   captured_at: '2022-03-16 08:01:36+00'
   capture_id: 1029364
   wayback_url: https://web.archive.org/web/20220316080136id_/https://magic.wizards.com/en/articles/archive/mtgo-standings/modern-super-qualifier-2022-02-28
+  sha256: 722f27d354321992fdcd6969fbb6b4685297a507d98bbe301570c2e8929483a9
 - document_id: p1vawp9g
   url: https://magic.wizards.com/en/articles/archive/mtgo-standings/modern-super-qualifier-2022-02-28?a
   page_key: magic.wizards.com/en/articles/archive/mtgo-standings/modern-super-qualifier-2022-02-28?a
@@ -48,6 +49,15 @@ sources:
   captured_at: '2022-02-28 16:45:30+00'
   capture_id: 1029367
   wayback_url: https://web.archive.org/web/20220228164530id_/https://magic.wizards.com/en/articles/archive/mtgo-standings/modern-super-qualifier-2022-02-28?a
+- document_id: zw3wr3h4
+  url: https://magic.wizards.com/en/articles/archive/mtgo-standings/modern-super-qualifier-2022-02-28?xd123
+  page_key: magic.wizards.com/en/articles/archive/mtgo-standings/modern-super-qualifier-2022-02-28?xd123
+  lang: en
+  template: drupal
+  captured_at: '2022-10-10 22:35:30+00'
+  capture_id: 1029385
+  wayback_url: https://web.archive.org/web/20221010223530id_/https://magic.wizards.com/en/articles/archive/mtgo-standings/modern-super-qualifier-2022-02-28?xd123
+  sha256: 2a583c47582e8156edf80e997555f3bbb64608adc70270f4fe324fd0bb38bdb2
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: p1vawp9g

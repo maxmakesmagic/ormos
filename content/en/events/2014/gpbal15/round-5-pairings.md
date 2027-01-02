@@ -40,6 +40,16 @@ sources:
   captured_at: '2015-09-13 13:17:43+00'
   capture_id: 22947
   wayback_url: https://web.archive.org/web/20150913131743id_/http://magic.wizards.com/en/events/coverage/gpbal15/r5pairings
+  sha256: 64b6ac01cd414e5eed38c28b3e1d8c85c300d6f4190fd6dbddda3b6ec8fd2a9e
+- document_id: jme1rgga
+  url: https://magic.wizards.com/en/events/coverage/gpbal15/r5pairings
+  page_key: magic.wizards.com/en/events/coverage/gpbal15/r5pairings
+  lang: de
+  template: drupal
+  captured_at: '2022-07-06 11:42:59+00'
+  capture_id: 22948
+  wayback_url: https://web.archive.org/web/20220706114259id_/https://magic.wizards.com/en/events/coverage/gpbal15/r5pairings
+  sha256: 3ec7351caecb72effdd35aea0f074a26d744b74635f2f35bac9c9b2e9b69510b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dsnbttj9

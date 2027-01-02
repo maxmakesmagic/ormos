@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-30 16:41:46+00'
   capture_id: 405243
   wayback_url: https://web.archive.org/web/20171030164146id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-5-pairings-2011-04-23
+  sha256: f5be66cfe33df043d7bc8ce6d6b7b4a2f0ae111b7d8594ec34100030d629fed6
 - document_id: x8k1gkaj
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpkob11/pair5
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpkob11/pair5
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-06-30 05:07:20+00'
   capture_id: 433113
   wayback_url: https://web.archive.org/web/20130630050720id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpkob11/pair5
+- document_id: cztmeaew
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-5-pairings-2011-04-23
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-5-pairings-2011-04-23
+  lang: sna
+  template: drupal
+  captured_at: '2022-08-16 03:46:19+00'
+  capture_id: 405244
+  wayback_url: https://web.archive.org/web/20220816034619id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kobe-round-5-pairings-2011-04-23
+  sha256: 27cb2769bf4bcc71cf08bcede64118557562e5fceabeac5fd7cf1a40bddc6f06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: x8k1gkaj

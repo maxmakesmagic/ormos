@@ -40,6 +40,7 @@ sources:
   captured_at: '2022-08-16 01:37:12+00'
   capture_id: 406691
   wayback_url: https://web.archive.org/web/20220816013712id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-lisbon-round-3-green-pairings-2012-12-01
+  sha256: 94b1d7394afc94642111623219c07a6e98608f50eb4c5f5709fed83af337d83d
 - document_id: 51f130tm
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gplis12/greenpair3
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gplis12/greenpair3
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-05-20 08:26:15+00'
   capture_id: 437428
   wayback_url: https://web.archive.org/web/20130520082615id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gplis12/greenpair3
+- document_id: etrn7mew
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-lisbon-round-3-green-pairings-2012-12-01
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-lisbon-round-3-green-pairings-2012-12-01
+  lang: it
+  template: drupal
+  captured_at: '2016-09-12 20:57:41+00'
+  capture_id: 406689
+  wayback_url: https://web.archive.org/web/20160912205741id_/http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-lisbon-round-3-green-pairings-2012-12-01
+  sha256: b7d89644fcbd87e821033ed79193201f909b71299fba71566888a680a9d1a5bd
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 51f130tm

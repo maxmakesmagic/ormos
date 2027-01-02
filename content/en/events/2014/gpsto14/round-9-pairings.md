@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-11-12 22:49:32+00'
   capture_id: 1400748
   wayback_url: https://web.archive.org/web/20141112224932id_/http://magic.wizards.com/en/events/coverage/gpsto14/round-9-pairings-2014-10-25
+  sha256: 485ab299715627197aea30730486f73cdd779258c028c249ba14efa9819b5023
+- document_id: 24vjkw7v
+  url: https://magic.wizards.com/en/events/coverage/gpsto14/round-9-pairings-2014-10-25
+  page_key: magic.wizards.com/en/events/coverage/gpsto14/round-9-pairings-2014-10-25
+  lang: nob
+  template: drupal
+  captured_at: '2021-10-26 05:02:10+00'
+  capture_id: 1400750
+  wayback_url: https://web.archive.org/web/20211026050210id_/https://magic.wizards.com/en/events/coverage/gpsto14/round-9-pairings-2014-10-25
+  sha256: 9a0048a2b65877ea0736bc4d4c71bdc3d09652608ddc46730060e2cdd0ea9a95
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5x0y4b89

@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-05-17 02:18:05+00'
   capture_id: 73111
   wayback_url: https://web.archive.org/web/20220517021805id_/https://magic.wizards.com/en/events/coverage/gplyo15/round-7-results-2015-10-31
+  sha256: 18cbd24b6e3ab72b2a3001df6cce54a8864b51760e0ca96f97cd2a63d4a0ac94
+- document_id: wbm44151
+  url: http://magic.wizards.com/en/events/coverage/gplyo15/round-7-results-2015-10-31
+  page_key: magic.wizards.com/en/events/coverage/gplyo15/round-7-results-2015-10-31
+  lang: de
+  template: drupal
+  captured_at: '2016-04-22 13:10:52+00'
+  capture_id: 73108
+  wayback_url: https://web.archive.org/web/20160422131052id_/http://magic.wizards.com/en/events/coverage/gplyo15/round-7-results-2015-10-31
+  sha256: 35e1e4b4a39ac9ed8d3052a9d09ffaad6370eedbbc85960b076501f07359c817
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bvt3cqt4

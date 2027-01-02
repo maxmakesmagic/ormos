@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-08-16 02:19:28+00'
   capture_id: 1400633
   wayback_url: https://web.archive.org/web/20220816021928id_/https://magic.wizards.com/en/events/coverage/gpsto14/round-14-pairings-2014-10-26
+  sha256: e5685a5fb4386656b5862e1944ad1b77ae1f3514e736cffe45603af174081dd5
+- document_id: hx5t83sp
+  url: http://magic.wizards.com/en/events/coverage/gpsto14/round-14-pairings-2014-10-26
+  page_key: magic.wizards.com/en/events/coverage/gpsto14/round-14-pairings-2014-10-26
+  lang: de
+  template: drupal
+  captured_at: '2014-11-12 23:13:13+00'
+  capture_id: 1400631
+  wayback_url: https://web.archive.org/web/20141112231313id_/http://magic.wizards.com/en/events/coverage/gpsto14/round-14-pairings-2014-10-26
+  sha256: 0218d20ece69fb312070acdd428945f567ff15fa19f09382dc99a930e9476806
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 035kr8wr

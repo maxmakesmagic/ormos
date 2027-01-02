@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-10-30 08:00:57+00'
   capture_id: 1448082
   wayback_url: https://web.archive.org/web/20171030080057id_/https://magic.wizards.com/en/events/coverage/ptakh/round-5-results-2017-05-12
+  sha256: e97a14d0005b2e2d8c453e50a812aea75c8bfb7a8b8da1fb6bf3055029159cf0
+- document_id: pyep2jdz
+  url: https://magic.wizards.com/en/events/coverage/ptakh/round-5-results-2017-05-12
+  page_key: magic.wizards.com/en/events/coverage/ptakh/round-5-results-2017-05-12
+  lang: it
+  template: drupal
+  captured_at: '2018-11-09 19:08:12+00'
+  capture_id: 1448097
+  wayback_url: https://web.archive.org/web/20181109190812id_/https://magic.wizards.com/en/events/coverage/ptakh/round-5-results-2017-05-12
+  sha256: 29189c3eb4e4a6ab4209f6e7b2e906146b2c7ee49cb2d157ace82e9ddd5f98fb
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5bj7sx13

@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-10-30 11:43:04+00'
   capture_id: 58800
   wayback_url: https://web.archive.org/web/20171030114304id_/https://magic.wizards.com/en/events/coverage/gpkua16/round-2-pairings-2016-10-22
+  sha256: d9cd11eae5e2632045afae581bb0772f9534ea71d46eecb10e80c44ef4ccefa0
+- document_id: qw9y33hm
+  url: https://magic.wizards.com/en/events/coverage/gpkua16/round-2-pairings-2016-10-22
+  page_key: magic.wizards.com/en/events/coverage/gpkua16/round-2-pairings-2016-10-22
+  lang: ind
+  template: drupal
+  captured_at: '2022-08-13 22:41:53+00'
+  capture_id: 58804
+  wayback_url: https://web.archive.org/web/20220813224153id_/https://magic.wizards.com/en/events/coverage/gpkua16/round-2-pairings-2016-10-22
+  sha256: 593528fa6ad41721ae97ba0aa3de928db7970f0e6a792a7e0fb871ce9ab4809c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qp819kj6

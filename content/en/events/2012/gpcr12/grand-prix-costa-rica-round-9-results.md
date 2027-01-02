@@ -40,6 +40,7 @@ sources:
   captured_at: '2016-08-09 15:22:16+00'
   capture_id: 369573
   wayback_url: https://web.archive.org/web/20160809152216id_/http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-costa-rica-round-9-results-2012-09-16
+  sha256: fedeb1b4196e65e39f6e95443ea7b303d7a4740bda0acd83a97ed5f9deebac50
 - document_id: 41v2esjf
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpcr12/res9
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpcr12/res9
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-05-20 10:44:46+00'
   capture_id: 418868
   wayback_url: https://web.archive.org/web/20130520104446id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpcr12/res9
+- document_id: 7hpkfqsx
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-costa-rica-round-9-results-2012-09-16
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-costa-rica-round-9-results-2012-09-16
+  lang: en
+  template: drupal
+  captured_at: '2021-11-30 16:17:06+00'
+  capture_id: 369576
+  wayback_url: https://web.archive.org/web/20211130161706id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-costa-rica-round-9-results-2012-09-16
+  sha256: dba12d152feb2fc34b8fc7ca1cce8cfe47428c824c0bce238804f865866b3a6e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 41v2esjf

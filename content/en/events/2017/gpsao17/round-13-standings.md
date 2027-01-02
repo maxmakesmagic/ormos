@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-08-16 07:45:50+00'
   capture_id: 1372947
   wayback_url: https://web.archive.org/web/20170816074550id_/http://magic.wizards.com/en/events/coverage/gpsao17/round-13-standings-2017-08-13
+  sha256: 1481715aa93c13fea757463533f818a09ba3557f9a46574446ea437dd892515a
+- document_id: ytwm30gw
+  url: https://magic.wizards.com/en/events/coverage/gpsao17/round-13-standings-2017-08-13
+  page_key: magic.wizards.com/en/events/coverage/gpsao17/round-13-standings-2017-08-13
+  lang: es
+  template: drupal
+  captured_at: '2021-10-16 06:18:59+00'
+  capture_id: 1372951
+  wayback_url: https://web.archive.org/web/20211016061859id_/https://magic.wizards.com/en/events/coverage/gpsao17/round-13-standings-2017-08-13
+  sha256: a8ae1d55c080989cfbc6eed3569cc2ac860cf33099d6dca7374c2eea89e3197e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kgntqxhr

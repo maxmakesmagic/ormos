@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-11-24 03:31:09+00'
   capture_id: 1349082
   wayback_url: https://web.archive.org/web/20171124033109id_/https://magic.wizards.com/en/events/coverage/gppra15/round-3-standings-2015-08-29
+  sha256: dfd3ea2daa9a985b3c2badffc4088792725870f982efef4f2eb8c4d57ffd2702
+- document_id: 9w582hcd
+  url: https://magic.wizards.com/en/events/coverage/gppra15/round-3-standings-2015-08-29
+  page_key: magic.wizards.com/en/events/coverage/gppra15/round-3-standings-2015-08-29
+  lang: it
+  template: drupal
+  captured_at: '2022-01-23 01:05:04+00'
+  capture_id: 1349086
+  wayback_url: https://web.archive.org/web/20220123010504id_/https://magic.wizards.com/en/events/coverage/gppra15/round-3-standings-2015-08-29
+  sha256: ce123ecf1ef53300b368d3fc51f29a73662d6575e4e9ed3845c480f2a1c0be81
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3h11jewq

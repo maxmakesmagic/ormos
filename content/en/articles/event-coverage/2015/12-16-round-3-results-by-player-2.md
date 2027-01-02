@@ -32,6 +32,16 @@ sources:
   captured_at: '2017-10-30 13:20:15+00'
   capture_id: 527462
   wayback_url: https://web.archive.org/web/20171030132015id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-results-player-2015-12-16-6
+  sha256: 3d072d6f73ddd04f9c23e58ebded30d9caca6de2ca5824499326a41adf6e87f9
+- document_id: 8th4d083
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-3-results-player-2015-12-16-6
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-3-results-player-2015-12-16-6
+  lang: cym
+  template: drupal
+  captured_at: '2022-01-16 23:30:53+00'
+  capture_id: 527477
+  wayback_url: https://web.archive.org/web/20220116233053id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-results-player-2015-12-16-6
+  sha256: b07c08fd841c1ae9a01e44d87c3624de44a693fa4e5b42b3c5908ded5e74c486
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: j849qga6

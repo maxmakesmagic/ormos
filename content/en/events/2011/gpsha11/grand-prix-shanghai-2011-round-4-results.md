@@ -40,6 +40,7 @@ sources:
   captured_at: '2016-08-04 03:15:23+00'
   capture_id: 429866
   wayback_url: https://web.archive.org/web/20160804031523id_/http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shanghai-2011-round-4-results-2011-08-20
+  sha256: 31311e7f0eb58224e0577d2bc628c7ed9834ba9d5622d43579cdcc68c9c3954e
 - document_id: v4yfeajq
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpsha11/res4
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsha11/res4
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-01 14:44:29+00'
   capture_id: 475127
   wayback_url: https://web.archive.org/web/20130701144429id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpsha11/res4
+- document_id: v08djnq3
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shanghai-2011-round-4-results-2011-08-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shanghai-2011-round-4-results-2011-08-20
+  lang: sna
+  template: drupal
+  captured_at: '2022-08-13 20:48:23+00'
+  capture_id: 429868
+  wayback_url: https://web.archive.org/web/20220813204823id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shanghai-2011-round-4-results-2011-08-20
+  sha256: b3eca9a5e4a61764b0bc583aab0cceefc8cd9fa7283319199c1922dff6b0199b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: v4yfeajq

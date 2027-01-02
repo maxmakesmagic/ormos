@@ -40,6 +40,7 @@ sources:
   captured_at: '2022-08-16 01:16:29+00'
   capture_id: 409166
   wayback_url: https://web.archive.org/web/20220816011629id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-london-round-6-blue-results-2011-04-29-0
+  sha256: 88d52fbef0a28b9418edc5ad16b2266607d57e21b5159100460b45375dde8156
 - document_id: f4e2h4qg
   url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-london-round-6-blue-results-2011-04-29
   page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-london-round-6-blue-results-2011-04-29
@@ -56,6 +57,15 @@ sources:
   captured_at: '2013-07-01 09:09:31+00'
   capture_id: 437985
   wayback_url: https://web.archive.org/web/20130701090931id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gplon11/resblue6
+- document_id: zczkyw1g
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-london-round-6-blue-results-2011-04-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-london-round-6-blue-results-2011-04-29
+  lang: en
+  template: drupal
+  captured_at: '2017-10-29 02:35:29+00'
+  capture_id: 409162
+  wayback_url: https://web.archive.org/web/20171029023529id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-london-round-6-blue-results-2011-04-29
+  sha256: d8e7a874e1f021886fbd14393b31a992efa241846bfb73b31ae2d63c7372af29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f4e2h4qg

@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-08-10 06:27:28+00'
   capture_id: 1458031
   wayback_url: https://web.archive.org/web/20160810062728id_/http://magic.wizards.com/en/events/coverage/ptemn/round-1-standings-2016-08-05
+  sha256: 01697ba8eaa974191c5cba33a6ef199814fd0c7afcdbdfd8ec0ca45b028cc4a2
+- document_id: tptvjy4b
+  url: https://magic.wizards.com/en/events/coverage/ptemn/round-1-standings-2016-08-05
+  page_key: magic.wizards.com/en/events/coverage/ptemn/round-1-standings-2016-08-05
+  lang: it
+  template: drupal
+  captured_at: '2022-10-07 06:28:14+00'
+  capture_id: 1458049
+  wayback_url: https://web.archive.org/web/20221007062814id_/https://magic.wizards.com/en/events/coverage/ptemn/round-1-standings-2016-08-05
+  sha256: e589a19732632646a8ac5ce8ecee9fc4113ed0d53caa26d9defd84841fe9e001
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: b1nxygf6

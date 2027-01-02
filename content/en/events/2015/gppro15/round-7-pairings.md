@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-10-02 02:39:13+00'
   capture_id: 1351917
   wayback_url: https://web.archive.org/web/20221002023913id_/https://magic.wizards.com/en/events/coverage/gppro15/round-7-pairings-2015-06-20
+  sha256: 30f8e8a6e726be3b149b34e4d47307cde1d84aaed6e5c9e9e2c00644b47d196f
+- document_id: kx43e29y
+  url: http://magic.wizards.com/en/events/coverage/gppro15/round-7-pairings-2015-06-20
+  page_key: magic.wizards.com/en/events/coverage/gppro15/round-7-pairings-2015-06-20
+  lang: nob
+  template: drupal
+  captured_at: '2016-04-22 06:20:51+00'
+  capture_id: 1351911
+  wayback_url: https://web.archive.org/web/20160422062051id_/http://magic.wizards.com/en/events/coverage/gppro15/round-7-pairings-2015-06-20
+  sha256: 81b132019f1a493cdc818d8f04e49bc88a33a4b09834b35477e10797a9ad3832
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8vjd628k

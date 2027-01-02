@@ -40,6 +40,16 @@ sources:
   captured_at: '2015-10-31 02:29:05+00'
   capture_id: 1514037
   wayback_url: https://web.archive.org/web/20151031022905id_/http://magic.wizards.com/en/events/coverage/vintagechamp15/round-2-results-2015-08-23
+  sha256: 6f039059e8b54a44c08c152d772f9276b325c038851820f11db2163f9852e936
+- document_id: b3mxevsj
+  url: https://magic.wizards.com/en/events/coverage/vintagechamp15/round-2-results-2015-08-23
+  page_key: magic.wizards.com/en/events/coverage/vintagechamp15/round-2-results-2015-08-23
+  lang: nob
+  template: drupal
+  captured_at: '2022-08-12 12:01:16+00'
+  capture_id: 1514041
+  wayback_url: https://web.archive.org/web/20220812120116id_/https://magic.wizards.com/en/events/coverage/vintagechamp15/round-2-results-2015-08-23
+  sha256: 4bda78b81d0cd24483642379958775a3e8bcffb0840d4401b9d41818227ffddf
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: x58wcd0n

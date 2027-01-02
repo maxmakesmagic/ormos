@@ -3,7 +3,7 @@ id: 3qyzve78
 kind: event
 lang: en
 title: Round 10 Pairings
-published: null
+published: '2005-11-30'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=mtgevent/worlds05/pair10,0
     captured_at: '2006-06-27 03:59:57+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-10-pairings-2005-11-30
+    lang_detected: es
+    capture_id: 489211
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-10-pairings-2005-11-30
+    captured_at: '2021-12-08 00:28:00+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: 3qyzve78
   url: http://www.wizards.com/default.asp?x=mtgevent/worlds05/pair10,0
@@ -33,6 +40,42 @@ sources:
   captured_at: '2006-06-27 03:59:57+00'
   capture_id: 2123660
   wayback_url: https://web.archive.org/web/20060627035957id_/http://www.wizards.com/default.asp?x=mtgevent/worlds05/pair10,0
+  sha256: c466e4c91a2cc3704cb92be16878f726db0654df100111ef2ec65618ace553dd
+- document_id: jj2w1247
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-10-pairings-2005-11-30
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-10-pairings-2005-11-30
+  lang: es
+  template: drupal
+  captured_at: '2021-12-08 00:28:00+00'
+  capture_id: 489211
+  wayback_url: https://web.archive.org/web/20211208002800id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-10-pairings-2005-11-30
+  sha256: 62f221fcd0831bbecb864ba8cea400e471995bff3dde5c0901c5c2113f692103
+- document_id: tzx3x4jv
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-10-pairings-2005-11-30
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-10-pairings-2005-11-30
+  lang: en
+  template: drupal
+  captured_at: '2017-10-29 16:40:36+00'
+  capture_id: 489208
+  wayback_url: https://web.archive.org/web/20171029164036id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-10-pairings-2005-11-30
+  sha256: 272c4b303217a52fb6a66b5f9fd1e6b9476e288c83854bc1e438c13b6c5dcfdb
+- document_id: wht2jxc7
+  url: https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds05/pair10
+  page_key: wizards.com/magic/magazine/events.aspx?x=mtgevent/worlds05/pair10
+  lang: jav
+  template: aspx
+  captured_at: '2013-07-01 05:18:16+00'
+  capture_id: 1141792
+  wayback_url: https://web.archive.org/web/20130701051816id_/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds05/pair10
+  sha256: 29b49f5ee94c1eebaebc577b11e49ecf47b19cb8d13e7e2c3c45a1cbc2597138
+- document_id: wht2jxc7
+  url: http://www.wizards.com/default.asp?x=mtgevent/worlds05/pair10
+  page_key: wizards.com/default.asp?x=mtgevent/worlds05/pair10
+  lang: jav
+  template: classic_asp
+  captured_at: '2007-12-08 14:34:48+00'
+  capture_id: 2123659
+  wayback_url: https://web.archive.org/web/20071208143448id_/http://www.wizards.com/default.asp?x=mtgevent/worlds05/pair10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3qyzve78

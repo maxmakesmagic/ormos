@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-05-24 02:56:02+00'
   capture_id: 1490387
   wayback_url: https://web.archive.org/web/20220524025602id_/https://magic.wizards.com/en/events/coverage/ptori/round-4-results-2015-07-31
+  sha256: db5d62eea3668658f68d9e823156de5c1756284005e9bb97b340fd5910ea4835
+- document_id: 7ys3xeva
+  url: http://magic.wizards.com/en/events/coverage/ptori/round-4-results-2015-07-31
+  page_key: magic.wizards.com/en/events/coverage/ptori/round-4-results-2015-07-31
+  lang: it
+  template: drupal
+  captured_at: '2017-01-31 00:37:16+00'
+  capture_id: 1490380
+  wayback_url: https://web.archive.org/web/20170131003716id_/http://magic.wizards.com/en/events/coverage/ptori/round-4-results-2015-07-31
+  sha256: 86348e502b75467a9be6a46980c2f5259ac184551c6c9b0f36ab4ebc4d66e422
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: p9a7pany

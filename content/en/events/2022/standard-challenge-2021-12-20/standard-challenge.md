@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-05-17 23:57:58+00'
   capture_id: 1060434
   wayback_url: https://web.archive.org/web/20220517235758id_/https://magic.wizards.com/en/articles/archive/mtgo-standings/standard-challenge-2021-12-20
+  sha256: 511a745d91cf0a0c4797b328adbadcc98e3f7d5e30ba1c8137e2fa6fd0127f22
+- document_id: 5b5xsehb
+  url: https://magic.wizards.com/en/articles/archive/mtgo-standings/standard-challenge-2021-12-20?s
+  page_key: magic.wizards.com/en/articles/archive/mtgo-standings/standard-challenge-2021-12-20?s
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 21:42:54+00'
+  capture_id: 1060435
+  wayback_url: https://web.archive.org/web/20220127214254id_/https://magic.wizards.com/en/articles/archive/mtgo-standings/standard-challenge-2021-12-20?s
+  sha256: 9801c7f33cb13dbf1a6e5d1f9f06e1d34686b077e2002a4521026ca5e28b283e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 59f8dahd

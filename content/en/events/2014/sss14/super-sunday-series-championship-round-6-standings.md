@@ -6,7 +6,9 @@ title: Super Sunday Series Championship Round 6 Standings
 published: '2014-02-08'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: eventcoveragestaff
+  name: Event Coverage Staff
 event_code: sss14
 detected_lang: cat
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/sss14/stand6
     captured_at: '2014-03-05 09:48:03+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/championship-round-6-standings-2014-02-08
+    lang_detected: en
+    capture_id: 267360
+    url: https://magic.wizards.com/en/articles/archive/championship-round-6-standings-2014-02-08
+    captured_at: '2022-01-23 04:00:18+00'
+    rule: drupal.div_author
 sources:
 - document_id: gazq1qap
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/sss14/stand6
@@ -40,6 +49,34 @@ sources:
   captured_at: '2014-03-05 09:48:03+00'
   capture_id: 549851
   wayback_url: https://web.archive.org/web/20140305094803id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/sss14/stand6
+  sha256: 1025dce648ff7bc2552e005013da4f6e91c12bd8c3334702f39b3e7f37df6b15
+- document_id: 0sqp47pw
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/super-sunday-series-championship-round-6-standings-2014-02-08
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/super-sunday-series-championship-round-6-standings-2014-02-08
+  lang: en
+  template: drupal
+  captured_at: '2021-10-16 18:33:42+00'
+  capture_id: 282599
+  wayback_url: https://web.archive.org/web/20211016183342id_/https://magic.wizards.com/en/articles/archive/daily-deck/super-sunday-series-championship-round-6-standings-2014-02-08
+  sha256: e7cf607452c18c280aa839fd389aad6437709e7c4cd51d2c3e486e938730ff23
+- document_id: 50t6wxa9
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/super-sunday-series-championship-round-6-standings-2014-02-08
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/super-sunday-series-championship-round-6-standings-2014-02-08
+  lang: en
+  template: drupal
+  captured_at: '2022-05-28 05:50:06+00'
+  capture_id: 587488
+  wayback_url: https://web.archive.org/web/20220528055006id_/https://magic.wizards.com/en/articles/archive/event-coverage/super-sunday-series-championship-round-6-standings-2014-02-08
+  sha256: a2d1bbfa8ac20baac544f2f4c7b3131a3becb80588b89c59f1221845bea1de4f
+- document_id: 0z646yrf
+  url: https://magic.wizards.com/en/articles/archive/championship-round-6-standings-2014-02-08
+  page_key: magic.wizards.com/en/articles/archive/championship-round-6-standings-2014-02-08
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 04:00:18+00'
+  capture_id: 267360
+  wayback_url: https://web.archive.org/web/20220123040018id_/https://magic.wizards.com/en/articles/archive/championship-round-6-standings-2014-02-08
+  sha256: 85826038c98e083e20138759c99f1fd3706ef1a1fb75990ccc7544241b68f798
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gazq1qap

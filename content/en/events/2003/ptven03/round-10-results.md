@@ -3,7 +3,7 @@ id: a1cvjs11
 kind: event
 lang: en
 title: Round 10 Results
-published: null
+published: '2003-03-22'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptven03/res10
     captured_at: '2013-07-01 11:01:56+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-10-results-2003-03-22
+    lang_detected: it
+    capture_id: 489994
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-10-results-2003-03-22
+    captured_at: '2022-01-20 17:06:24+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: a1cvjs11
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptven03/res10
@@ -33,6 +40,7 @@ sources:
   captured_at: '2013-07-01 11:01:56+00'
   capture_id: 886093
   wayback_url: https://web.archive.org/web/20130701110156id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptven03/res10
+  sha256: a146da612d81dc97e24b918e466278e16856a8daf546d41f8094bd282340619a
 - document_id: a1cvjs11
   url: http://www.wizards.com/default.asp?x=sideboard/ptven03/res10
   page_key: wizards.com/default.asp?x=sideboard/ptven03/res10
@@ -41,6 +49,24 @@ sources:
   captured_at: '2009-06-04 08:35:25+00'
   capture_id: 2388934
   wayback_url: https://web.archive.org/web/20090604083525id_/http://www.wizards.com/default.asp?x=sideboard/ptven03/res10
+- document_id: 9s06cwk2
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-10-results-2003-03-22
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-10-results-2003-03-22
+  lang: it
+  template: drupal
+  captured_at: '2022-01-20 17:06:24+00'
+  capture_id: 489994
+  wayback_url: https://web.archive.org/web/20220120170624id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-10-results-2003-03-22
+  sha256: be82b09878b579e967e4d076aaf61567c5f706e339a3b959ffb43c1501274bc6
+- document_id: pfkrpdhm
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-10-results-2003-03-22
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-10-results-2003-03-22
+  lang: en
+  template: drupal
+  captured_at: '2017-10-30 09:38:10+00'
+  capture_id: 489993
+  wayback_url: https://web.archive.org/web/20171030093810id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-10-results-2003-03-22
+  sha256: 8f48adc6970e3043a77bcacd8607b976712e0a158ff9a16dc43b6c9b635a81f2
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a1cvjs11

@@ -40,6 +40,7 @@ sources:
   captured_at: '2022-05-22 20:33:08+00'
   capture_id: 333187
   wayback_url: https://web.archive.org/web/20220522203308id_/https://magic.wizards.com/en/articles/archive/event-coverage/brazil-nationals-round-final-standings-2011-09-18-0
+  sha256: 1c389ba3085e3b21cc84ee4fa651b8e0e590dbe823e355063e2c83697f992f32
 - document_id: yn6m9ygt
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/branat11/standfin
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/branat11/standfin
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-07-02 04:29:58+00'
   capture_id: 394999
   wayback_url: https://web.archive.org/web/20130702042958id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/branat11/standfin
+- document_id: 89j3sx6f
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/brazil-nationals-round-final-standings-2011-09-18
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/brazil-nationals-round-final-standings-2011-09-18
+  lang: es
+  template: drupal
+  captured_at: '2022-01-25 04:47:39+00'
+  capture_id: 333183
+  wayback_url: https://web.archive.org/web/20220125044739id_/https://magic.wizards.com/en/articles/archive/event-coverage/brazil-nationals-round-final-standings-2011-09-18
+  sha256: c2a0a56d5dd7de9d820e076fda8fdaeb33c4584fc2194cbd29a893666d6826d8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yn6m9ygt

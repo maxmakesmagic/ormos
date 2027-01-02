@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-11-24 04:24:23+00'
   capture_id: 98515
   wayback_url: https://web.archive.org/web/20171124042423id_/https://magic.wizards.com/en/events/coverage/gppar16/round-11-pairings-2016-03-20
+  sha256: aefbbe0bea3c3c21aedeef0c20e29cdbf89c76898ec06fc72407f5f31515f220
+- document_id: yfap2t8k
+  url: https://magic.wizards.com/en/events/coverage/gppar16/round-11-pairings-2016-03-20
+  page_key: magic.wizards.com/en/events/coverage/gppar16/round-11-pairings-2016-03-20
+  lang: nob
+  template: drupal
+  captured_at: '2022-07-05 22:24:29+00'
+  capture_id: 98519
+  wayback_url: https://web.archive.org/web/20220705222429id_/https://magic.wizards.com/en/events/coverage/gppar16/round-11-pairings-2016-03-20
+  sha256: 4b30369b86c815c19b66d6313c4a1341e465768c6a445a686d43b88eb2c370ed
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4rnwdszx

@@ -3,7 +3,7 @@ id: 440ey0e6
 kind: event
 lang: en
 title: Round 8 Results (Green)
-published: null
+published: '2007-11-03'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpkra07/res8g
     captured_at: '2013-07-02 14:28:40+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-8-results-green-2007-11-03
+    lang_detected: nl
+    capture_id: 568620
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-8-results-green-2007-11-03
+    captured_at: '2021-10-24 02:19:41+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: 440ey0e6
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpkra07/res8g
@@ -33,6 +40,7 @@ sources:
   captured_at: '2013-07-02 14:28:40+00'
   capture_id: 1044685
   wayback_url: https://web.archive.org/web/20130702142840id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpkra07/res8g
+  sha256: dba540b79b6757c802109ba1a58abaa8f88137d534aaa60102b0f914c08f8107
 - document_id: 440ey0e6
   url: http://www.wizards.com/default.asp?x=mtgevent/gpkra07/res8g
   page_key: wizards.com/default.asp?x=mtgevent/gpkra07/res8g
@@ -41,6 +49,24 @@ sources:
   captured_at: '2008-01-08 14:18:11+00'
   capture_id: 2064561
   wayback_url: https://web.archive.org/web/20080108141811id_/http://www.wizards.com/default.asp?x=mtgevent/gpkra07/res8g
+- document_id: phjtwebt
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-8-results-green-2007-11-03
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-8-results-green-2007-11-03
+  lang: nl
+  template: drupal
+  captured_at: '2021-10-24 02:19:41+00'
+  capture_id: 568620
+  wayback_url: https://web.archive.org/web/20211024021941id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-results-green-2007-11-03
+  sha256: 50377e9764515c131416752660db6020c5bfdacd58bc926318bcac6bf7a7706d
+- document_id: gxphssgt
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-8-results-green-2007-11-03
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-8-results-green-2007-11-03
+  lang: en
+  template: drupal
+  captured_at: '2017-10-30 14:47:05+00'
+  capture_id: 568619
+  wayback_url: https://web.archive.org/web/20171030144705id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-results-green-2007-11-03
+  sha256: 0355af68807c454ab2a4dcfd39ca0c43dbf626c47f58002894f7e3d3dd4801f9
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 440ey0e6

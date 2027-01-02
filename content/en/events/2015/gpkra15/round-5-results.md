@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-05-11 00:28:37+00'
   capture_id: 58202
   wayback_url: https://web.archive.org/web/20160511002837id_/http://magic.wizards.com/en/events/coverage/gpkra15/round-5-results-2015-04-18
+  sha256: 513f69e624741000f2a05f626b90f56408b3a71f742d250d64aa9b4dafa439d1
+- document_id: swb09x30
+  url: http://magic.wizards.com/en/events/coverage/gpkra15/round-5-results-2015-04-18
+  page_key: magic.wizards.com/en/events/coverage/gpkra15/round-5-results-2015-04-18
+  lang: it
+  template: drupal
+  captured_at: '2015-04-22 02:35:40+00'
+  capture_id: 58193
+  wayback_url: https://web.archive.org/web/20150422023540id_/http://magic.wizards.com/en/events/coverage/gpkra15/round-5-results-2015-04-18
+  sha256: a9878bb4734441fc40a04ab49ccc61edccb79b9f3037eebd7d7c1840aa162823
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qncasj6h

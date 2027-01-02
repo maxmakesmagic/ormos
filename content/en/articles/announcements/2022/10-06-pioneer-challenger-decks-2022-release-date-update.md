@@ -48,6 +48,24 @@ sources:
   captured_at: '2024-05-21 00:12:12+00'
   capture_id: 142770
   wayback_url: https://web.archive.org/web/20240521001212id_/https://magic.wizards.com/en/news/announcements/pioneer-challenger-decks-2022-release-date-update-2022-10-06
+  sha256: 0bdd66b69b83a47a29d115dbc1e27e779d192a0e3cfff9c8e7662704eb24afd4
+- document_id: 7srjj86e
+  url: https://magic.wizards.com//en/articles/archive/news/pioneer-challenger-decks-2022-release-date-update-2022-10-06
+  page_key: magic.wizards.com//en/articles/archive/news/pioneer-challenger-decks-2022-release-date-update-2022-10-06
+  lang: en
+  template: drupal
+  captured_at: '2022-10-07 09:33:19+00'
+  capture_id: 1105977
+  wayback_url: https://web.archive.org/web/20221007093319id_/https://magic.wizards.com//en/articles/archive/news/pioneer-challenger-decks-2022-release-date-update-2022-10-06
+  sha256: e53b2a01150145d3bbc9075ad8aaf14d0b0454b71ec0c78acdbc4453da4f8be7
+- document_id: 7srjj86e
+  url: https://magic.wizards.com/en/articles/archive/news/pioneer-challenger-decks-2022-release-date-update-2022-10-06
+  page_key: magic.wizards.com/en/articles/archive/news/pioneer-challenger-decks-2022-release-date-update-2022-10-06
+  lang: en
+  template: drupal
+  captured_at: '2022-10-06 18:29:20+00'
+  capture_id: 1105976
+  wayback_url: https://web.archive.org/web/20221006182920id_/https://magic.wizards.com/en/articles/archive/news/pioneer-challenger-decks-2022-release-date-update-2022-10-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: n7kkr6ez

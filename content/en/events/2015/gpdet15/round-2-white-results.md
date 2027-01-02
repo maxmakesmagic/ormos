@@ -6,7 +6,9 @@ title: ROUND 2 WHITE RESULTS
 published: '2015-08-15'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gpdet15
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gpdet15/round-2-white-results-2015-08-15
     captured_at: '2016-05-11 21:26:37+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/508206
+    lang_detected: en
+    capture_id: 2518069
+    url: http://magic.wizards.com/en/node/508206
+    captured_at: '2016-06-04 14:51:44+00'
+    rule: drupal.div_author
 sources:
 - document_id: ke0928yb
   url: http://magic.wizards.com/en/events/coverage/gpdet15/round-2-white-results-2015-08-15
@@ -40,6 +49,25 @@ sources:
   captured_at: '2016-05-11 21:26:37+00'
   capture_id: 46491
   wayback_url: https://web.archive.org/web/20160511212637id_/http://magic.wizards.com/en/events/coverage/gpdet15/round-2-white-results-2015-08-15
+  sha256: c0aacfbadd80cbd4ef8775440bb906cf38087e73db710914b68cc15ba1bc53e4
+- document_id: 2w7qn0hp
+  url: https://magic.wizards.com/en/events/coverage/gpdet15/round-2-white-results-2015-08-15
+  page_key: magic.wizards.com/en/events/coverage/gpdet15/round-2-white-results-2015-08-15
+  lang: de
+  template: drupal
+  captured_at: '2022-01-27 12:49:54+00'
+  capture_id: 46493
+  wayback_url: https://web.archive.org/web/20220127124954id_/https://magic.wizards.com/en/events/coverage/gpdet15/round-2-white-results-2015-08-15
+  sha256: fe61c4f2636defac006786816fd4be418968343605019811815756247e03e9ad
+- document_id: b7k3yz6n
+  url: http://magic.wizards.com/en/node/508206
+  page_key: magic.wizards.com/en/node/508206
+  lang: en
+  template: drupal
+  captured_at: '2016-06-04 14:51:44+00'
+  capture_id: 2518069
+  wayback_url: https://web.archive.org/web/20160604145144id_/http://magic.wizards.com/en/node/508206
+  sha256: 1ca2680887c7d65844c7806ede586a19af0b222ee259071b630d3719563b027a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ke0928yb

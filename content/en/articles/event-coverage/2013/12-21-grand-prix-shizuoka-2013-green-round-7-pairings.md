@@ -32,6 +32,16 @@ sources:
   captured_at: '2021-10-27 19:59:00+00'
   capture_id: 430173
   wayback_url: https://web.archive.org/web/20211027195900id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shizuoka-2013-green-round-7-pairings-2013-12-21
+  sha256: 21a68715b984705ed2b43a89d1325d0f649441e970fce51f934f79f18a0ab377
+- document_id: kvjfx99s
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shizuoka-2013-green-round-7-pairings-2013-12-21
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shizuoka-2013-green-round-7-pairings-2013-12-21
+  lang: tgl
+  template: drupal
+  captured_at: '2017-10-31 05:24:33+00'
+  capture_id: 430172
+  wayback_url: https://web.archive.org/web/20171031052433id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-shizuoka-2013-green-round-7-pairings-2013-12-21
+  sha256: c301bdf977a4b6f691bcc2d0b02086871a9d6892af36c8bde6e71df72365c131
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2p2ymtfa

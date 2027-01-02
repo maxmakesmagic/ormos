@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-10-07 16:51:58+00'
   capture_id: 1482219
   wayback_url: https://web.archive.org/web/20221007165158id_/https://magic.wizards.com/en/events/coverage/ptm15/r12pairings
+  sha256: 5dbef472384e2f69f8c068cdb593133ddc3f379f2b2b09b8cbe61e05c1d33c86
+- document_id: a96shzvb
+  url: http://magic.wizards.com/en/events/coverage/ptm15/r12pairings
+  page_key: magic.wizards.com/en/events/coverage/ptm15/r12pairings
+  lang: it
+  template: drupal
+  captured_at: '2014-12-04 21:53:09+00'
+  capture_id: 1482214
+  wayback_url: https://web.archive.org/web/20141204215309id_/http://magic.wizards.com/en/events/coverage/ptm15/r12pairings
+  sha256: 09f3a533ebe188abe69bc1748676684461d7ad7d51e3a388fe2b1c91942bd0f8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cghyq73x

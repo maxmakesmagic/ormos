@@ -40,6 +40,33 @@ sources:
   captured_at: '2013-07-01 07:51:06+00'
   capture_id: 438070
   wayback_url: https://web.archive.org/web/20130701075106id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gplon11/resgreen6
+  sha256: 4bca178b29a37148327f1dc2958975d36dad846e1bcdfa3d7ddb0e4d320e34a8
+- document_id: nhar2zec
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-london-round-6-green-results-2011-04-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-london-round-6-green-results-2011-04-29
+  lang: nl
+  template: drupal
+  captured_at: '2017-10-29 03:52:35+00'
+  capture_id: 409180
+  wayback_url: https://web.archive.org/web/20171029035235id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-london-round-6-green-results-2011-04-29
+  sha256: dd6d365b91a04d379018d4919af02d695a58a5f075ad5815536e2172b3693410
+- document_id: 26fpd5mf
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-london-round-6-green-results-2011-04-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-london-round-6-green-results-2011-04-29
+  lang: en
+  template: drupal
+  captured_at: '2022-10-03 21:56:27+00'
+  capture_id: 409182
+  wayback_url: https://web.archive.org/web/20221003215627id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-london-round-6-green-results-2011-04-29
+  sha256: b1059c56068b391260c4037d595c19b47be5ec4a75fd819f2dc8036fee7602ca
+- document_id: 26fpd5mf
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-london-round-6-green-results-2011-04-29-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-london-round-6-green-results-2011-04-29-0
+  lang: en
+  template: drupal
+  captured_at: '2021-10-25 15:25:00+00'
+  capture_id: 409183
+  wayback_url: https://web.archive.org/web/20211025152500id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-london-round-6-green-results-2011-04-29-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fs0hqeh5

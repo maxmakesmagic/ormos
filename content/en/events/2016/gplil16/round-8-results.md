@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-09-30 04:19:08+00'
   capture_id: 64315
   wayback_url: https://web.archive.org/web/20220930041908id_/https://magic.wizards.com/en/events/coverage/gplil16/round-8-results-2016-08-27
+  sha256: 7710b39f726927a2e8d5da7bffe268c413ea8b0f342ce35029f99dd46fd77671
+- document_id: 55t0mtvh
+  url: https://magic.wizards.com/en/events/coverage/gplil16/round-8-results-2016-08-27
+  page_key: magic.wizards.com/en/events/coverage/gplil16/round-8-results-2016-08-27
+  lang: de
+  template: drupal
+  captured_at: '2017-10-29 08:54:02+00'
+  capture_id: 64308
+  wayback_url: https://web.archive.org/web/20171029085402id_/https://magic.wizards.com/en/events/coverage/gplil16/round-8-results-2016-08-27
+  sha256: d34fb3797da9754fba6f41c0dac3cab182ac97dceccac5cc72383a84edcf1239
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a01txva8

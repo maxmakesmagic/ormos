@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-09-25 14:35:07+00'
   capture_id: 1476095
   wayback_url: https://web.archive.org/web/20220925143507id_/https://magic.wizards.com/en/events/coverage/ptkld/round-12-results-2016-10-15
+  sha256: 861b3d4d0b15e7c182c5f89c69baae8649158f78433d60927bb7953d45956d10
+- document_id: b47afxxx
+  url: http://magic.wizards.com/en/events/coverage/ptkld/round-12-results-2016-10-15
+  page_key: magic.wizards.com/en/events/coverage/ptkld/round-12-results-2016-10-15
+  lang: de
+  template: drupal
+  captured_at: '2017-04-14 14:54:50+00'
+  capture_id: 1476086
+  wayback_url: https://web.archive.org/web/20170414145450id_/http://magic.wizards.com/en/events/coverage/ptkld/round-12-results-2016-10-15
+  sha256: 5c82bbb5065b153ef21a5ad1ca276062051b773cb7539ef4792e089092f941ca
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: sj8rv37w

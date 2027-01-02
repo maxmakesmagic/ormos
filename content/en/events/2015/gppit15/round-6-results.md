@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-01-31 14:03:39+00'
   capture_id: 100966
   wayback_url: https://web.archive.org/web/20170131140339id_/http://magic.wizards.com/en/events/coverage/gppit15/round-6-results-2015-11-21
+  sha256: 8a7d4782dd0c2cc8864e0983e95a476d82d36fc4634dac3cfa43b9158cf97467
+- document_id: 8v35cc5x
+  url: https://magic.wizards.com/en/events/coverage/gppit15/round-6-results-2015-11-21
+  page_key: magic.wizards.com/en/events/coverage/gppit15/round-6-results-2015-11-21
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 12:28:43+00'
+  capture_id: 100971
+  wayback_url: https://web.archive.org/web/20220814122843id_/https://magic.wizards.com/en/events/coverage/gppit15/round-6-results-2015-11-21
+  sha256: f99128aa2e74a22be912409752154958883ab917eb81720ad3f19c657679e72f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5mwmshw3

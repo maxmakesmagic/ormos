@@ -40,6 +40,7 @@ sources:
   captured_at: '2021-10-25 01:19:02+00'
   capture_id: 455067
   wayback_url: https://web.archive.org/web/20211025011902id_/https://magic.wizards.com/en/articles/archive/event-coverage/pairings-round-7-2008-11-21-0
+  sha256: cec19fc2b98b764996f0a7eca381be42b3edda8b1aefca47d9878756b84713ed
 - document_id: 8yhvwh13
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpoka08/pair7
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpoka08/pair7
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-06-30 09:23:46+00'
   capture_id: 452596
   wayback_url: https://web.archive.org/web/20130630092346id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpoka08/pair7
+- document_id: bwpr6wjm
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/pairings-round-7-2008-11-21-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/pairings-round-7-2008-11-21-0
+  lang: sna
+  template: drupal
+  captured_at: '2017-10-30 19:12:04+00'
+  capture_id: 455066
+  wayback_url: https://web.archive.org/web/20171030191204id_/https://magic.wizards.com/en/articles/archive/event-coverage/pairings-round-7-2008-11-21-0
+  sha256: a4f8c6ed589585c5b8bd1ee1fd851949b6224d1495e660807eac101ca1b78008
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8yhvwh13

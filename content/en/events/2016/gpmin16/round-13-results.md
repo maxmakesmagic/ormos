@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-09-24 23:20:07+00'
   capture_id: 84678
   wayback_url: https://web.archive.org/web/20220924232007id_/https://magic.wizards.com/en/events/coverage/gpmin16/round-13-results-2016-05-29
+  sha256: 968c539bbefe7ccde0631a50147a605b2a24eb8bb112bba68f8514eb83710a59
+- document_id: jjhwtbqd
+  url: http://magic.wizards.com/en/events/coverage/gpmin16/round-13-results-2016-05-29
+  page_key: magic.wizards.com/en/events/coverage/gpmin16/round-13-results-2016-05-29
+  lang: de
+  template: drupal
+  captured_at: '2017-04-15 12:25:54+00'
+  capture_id: 84674
+  wayback_url: https://web.archive.org/web/20170415122554id_/http://magic.wizards.com/en/events/coverage/gpmin16/round-13-results-2016-05-29
+  sha256: 966ff094039d8b30c207baf2b247776dacaccb4ba5964dbc70a27f59a17a1be8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: b1f09n54

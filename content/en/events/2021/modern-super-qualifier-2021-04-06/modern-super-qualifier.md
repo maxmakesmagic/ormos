@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-05-21 02:52:42+00'
   capture_id: 1029327
   wayback_url: https://web.archive.org/web/20220521025242id_/https://magic.wizards.com/en/articles/archive/mtgo-standings/modern-super-qualifier-2021-04-06?xd
+  sha256: 2336c53a817a407c898ed34e710435a86aaca3a887b0c5b12d57d80241fce1c4
+- document_id: frgc654t
+  url: https://magic.wizards.com/en/articles/archive/mtgo-standings/modern-super-qualifier-2021-04-06
+  page_key: magic.wizards.com/en/articles/archive/mtgo-standings/modern-super-qualifier-2021-04-06
+  lang: en
+  template: drupal
+  captured_at: '2021-12-07 04:26:39+00'
+  capture_id: 1029325
+  wayback_url: https://web.archive.org/web/20211207042639id_/https://magic.wizards.com/en/articles/archive/mtgo-standings/modern-super-qualifier-2021-04-06
+  sha256: 1f3d1d330022956c98616b335b5fc036950e6f23aeddb379c555c7393e6dfb19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dgvv8a0c

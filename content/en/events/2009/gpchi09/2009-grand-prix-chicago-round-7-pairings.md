@@ -40,6 +40,7 @@ sources:
   captured_at: '2022-01-19 11:19:48+00'
   capture_id: 324241
   wayback_url: https://web.archive.org/web/20220119111948id_/https://magic.wizards.com/en/articles/archive/event-coverage/2009-grand-prix-chicago-round-7-pairings-2009-03-07
+  sha256: 300df91d6c2c525c480889ecd6df62d3a3399b32e4d06401a2992e92eb4d3884
 - document_id: k7j8hhcc
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpchi09/pair7
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpchi09/pair7
@@ -56,6 +57,15 @@ sources:
   captured_at: '2009-06-04 14:23:49+00'
   capture_id: 724533
   wayback_url: https://web.archive.org/web/20090604142349id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg_daily_eventcoverage_gpchi09_pair7
+- document_id: kw6gxevx
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/2009-grand-prix-chicago-round-7-pairings-2009-03-07
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2009-grand-prix-chicago-round-7-pairings-2009-03-07
+  lang: nob
+  template: drupal
+  captured_at: '2017-10-30 04:50:06+00'
+  capture_id: 324240
+  wayback_url: https://web.archive.org/web/20171030045006id_/https://magic.wizards.com/en/articles/archive/event-coverage/2009-grand-prix-chicago-round-7-pairings-2009-03-07
+  sha256: 803d36051cd0fbe3b44fac6f917c148aee03282870ddaf3bbe374b7fd27a742f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: k7j8hhcc

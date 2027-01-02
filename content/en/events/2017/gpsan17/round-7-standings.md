@@ -40,6 +40,16 @@ sources:
   captured_at: '2020-09-21 10:06:42+00'
   capture_id: 1368845
   wayback_url: https://web.archive.org/web/20200921100642id_/https://magic.wizards.com/en/events/coverage/gpsan17/round-7-standings-2017-05-20
+  sha256: 6b6bbd0723d8ace7f938f5654c745b19f3aa763fcceb743dce990bc70056b335
+- document_id: y35j8pnh
+  url: https://magic.wizards.com/en/events/coverage/gpsan17/round-7-standings-2017-05-20
+  page_key: magic.wizards.com/en/events/coverage/gpsan17/round-7-standings-2017-05-20
+  lang: pt
+  template: drupal
+  captured_at: '2017-10-30 09:13:45+00'
+  capture_id: 1368841
+  wayback_url: https://web.archive.org/web/20171030091345id_/https://magic.wizards.com/en/events/coverage/gpsan17/round-7-standings-2017-05-20
+  sha256: 02169d7a993fd6b97547728c9311db107477947d881de5d3e848c793afab4c30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: g3ht9dm1

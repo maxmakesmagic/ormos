@@ -3,7 +3,7 @@ id: z0j6b9ag
 kind: event
 lang: en
 title: Final Standings
-published: null
+published: '2008-02-17'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=mtgevent/ptkl08/standfin,0
     captured_at: '2008-03-04 15:10:52+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/final-standings-2008-02-17
+    lang_detected: jav
+    capture_id: 354382
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/final-standings-2008-02-17
+    captured_at: '2022-09-27 05:17:04+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: z0j6b9ag
   url: http://www.wizards.com/default.asp?x=mtgevent/ptkl08/standfin,0
@@ -33,6 +40,42 @@ sources:
   captured_at: '2008-03-04 15:10:52+00'
   capture_id: 2095912
   wayback_url: https://web.archive.org/web/20080304151052id_/http://www.wizards.com/default.asp?x=mtgevent/ptkl08/standfin,0
+  sha256: 8cbd485f9ef4c27065089ff90c7202776b92bdb4940fc6b8f7a48017fbd6c63e
+- document_id: rzb3wy9v
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/final-standings-2008-02-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/final-standings-2008-02-17
+  lang: jav
+  template: drupal
+  captured_at: '2022-09-27 05:17:04+00'
+  capture_id: 354382
+  wayback_url: https://web.archive.org/web/20220927051704id_/https://magic.wizards.com/en/articles/archive/event-coverage/final-standings-2008-02-17
+  sha256: e0cc31ff60c48bd06d8b7e485b94b3eb5d7f27a895303c61b24feca965ee7e86
+- document_id: 3yherhbc
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/final-standings-2008-02-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/final-standings-2008-02-17
+  lang: it
+  template: drupal
+  captured_at: '2017-02-15 09:43:42+00'
+  capture_id: 354374
+  wayback_url: https://web.archive.org/web/20170215094342id_/http://magic.wizards.com/en/articles/archive/event-coverage/final-standings-2008-02-17
+  sha256: 4e47aa9fa9bd0344d60ad38b671efd0b3dfed4feacb14d4194528d9757a2445e
+- document_id: 110dpxyp
+  url: https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkl08/standfin
+  page_key: wizards.com/magic/magazine/events.aspx?x=mtgevent/ptkl08/standfin
+  lang: jav
+  template: aspx
+  captured_at: '2013-07-02 12:58:58+00'
+  capture_id: 1104813
+  wayback_url: https://web.archive.org/web/20130702125858id_/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkl08/standfin
+  sha256: 7559c56d30b5b43a1d13c4a42628b1f8ba700e4736bdbc97cce4c02ba27b26a5
+- document_id: 110dpxyp
+  url: http://www.wizards.com/default.asp?x=mtgevent/ptkl08/standfin
+  page_key: wizards.com/default.asp?x=mtgevent/ptkl08/standfin
+  lang: jav
+  template: classic_asp
+  captured_at: '2008-05-03 03:44:06+00'
+  capture_id: 2095909
+  wayback_url: https://web.archive.org/web/20080503034406id_/http://www.wizards.com/default.asp?x=mtgevent/ptkl08/standfin
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: z0j6b9ag

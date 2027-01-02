@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-07-06 03:11:48+00'
   capture_id: 400729
   wayback_url: https://web.archive.org/web/20130706031148id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpatl11/whitepair7
+  sha256: bdee61d0723afc9e40f7df94ab80a1e278bddd57afd8a85e55a54a2b6a1922a7
+- document_id: x63ecg28
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-atlanta-2011-white-round-7-pairings-2011-01-22
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-atlanta-2011-white-round-7-pairings-2011-01-22
+  lang: nl
+  template: drupal
+  captured_at: '2022-09-25 04:24:13+00'
+  capture_id: 364721
+  wayback_url: https://web.archive.org/web/20220925042413id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-atlanta-2011-white-round-7-pairings-2011-01-22
+  sha256: 899b4e0ec5b24924c0a81873ca3df1381a4ba2baf0319d7aea3b7be7ca377ef6
+- document_id: tea2apjw
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-atlanta-2011-white-round-7-pairings-2011-01-22
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-atlanta-2011-white-round-7-pairings-2011-01-22
+  lang: nob
+  template: drupal
+  captured_at: '2017-10-30 04:18:20+00'
+  capture_id: 364720
+  wayback_url: https://web.archive.org/web/20171030041820id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-atlanta-2011-white-round-7-pairings-2011-01-22
+  sha256: dac0213c8cdbcf4f8bb94b380898bd7ff17d2cd21e62eef45d87d5cc92146337
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4hqjye3h

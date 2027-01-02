@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-10-05 11:43:59+00'
   capture_id: 17785
   wayback_url: https://web.archive.org/web/20221005114359id_/https://magic.wizards.com/en/events/coverage/gpalb16/round-12-results-2016-04-17
+  sha256: b8e86e446390673122af3624d4344c549709aa7b5f048858379a652680038799
+- document_id: sj8tjjhz
+  url: http://magic.wizards.com/en/events/coverage/gpalb16/round-12-results-2016-04-17
+  page_key: magic.wizards.com/en/events/coverage/gpalb16/round-12-results-2016-04-17
+  lang: de
+  template: drupal
+  captured_at: '2017-04-15 16:23:33+00'
+  capture_id: 17780
+  wayback_url: https://web.archive.org/web/20170415162333id_/http://magic.wizards.com/en/events/coverage/gpalb16/round-12-results-2016-04-17
+  sha256: bccc03df6710889be05478a31e2a028791bb3e55c4db5dd7d96c7b7f0db79072
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a5szf23n

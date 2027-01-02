@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-05-11 15:39:44+00'
   capture_id: 46683
   wayback_url: https://web.archive.org/web/20160511153944id_/http://magic.wizards.com/en/events/coverage/gpdet15/round-8-white-standings-2015-08-15
+  sha256: 0920db07295af9416f6cab9bf4f126e10ac19a1e96c68f7e3bddac92cd82b5cc
+- document_id: jy1fdpsn
+  url: http://magic.wizards.com/en/events/coverage/gpdet15/round-8-white-standings-2015-08-15
+  page_key: magic.wizards.com/en/events/coverage/gpdet15/round-8-white-standings-2015-08-15
+  lang: de
+  template: drupal
+  captured_at: '2016-06-13 16:58:52+00'
+  capture_id: 46684
+  wayback_url: https://web.archive.org/web/20160613165852id_/http://magic.wizards.com/en/events/coverage/gpdet15/round-8-white-standings-2015-08-15
+  sha256: 68d8907d5411ac7141385c778adb1c34d20f035d40d2c03469d44c44487aac17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a9mnaktw

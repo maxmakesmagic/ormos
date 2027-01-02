@@ -40,6 +40,25 @@ sources:
   captured_at: '2014-02-19 23:03:32+00'
   capture_id: 507757
   wayback_url: https://web.archive.org/web/20140219230332id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptams10/pair15
+  sha256: 2ab3bd7caf5adc1bb81bc4b8859c50d891e23140e624b90f6bd6bed04d5eb682
+- document_id: h5bpz9kp
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-15-pairings-2010-09-04
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-15-pairings-2010-09-04
+  lang: it
+  template: drupal
+  captured_at: '2021-12-05 19:05:52+00'
+  capture_id: 512725
+  wayback_url: https://web.archive.org/web/20211205190552id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-15-pairings-2010-09-04
+  sha256: e6c31b7ff16085925ade7f67e0559fa7f9988dd53bee9887ca3c643aec83c65b
+- document_id: s4kvrd3k
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/round-15-pairings-2010-09-04
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-15-pairings-2010-09-04
+  lang: en
+  template: drupal
+  captured_at: '2016-08-17 04:32:24+00'
+  capture_id: 512723
+  wayback_url: https://web.archive.org/web/20160817043224id_/http://magic.wizards.com/en/articles/archive/event-coverage/round-15-pairings-2010-09-04
+  sha256: 39835a33bd82784d0c4b63c2c389de73c8ebf0d44ae759539c05ebd7d46d1e2a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: n9gxz8as

@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-10-29 02:35:03+00'
   capture_id: 1423895
   wayback_url: https://web.archive.org/web/20171029023503id_/https://magic.wizards.com/en/events/coverage/gpvan17/round-11-results-2017-02-19
+  sha256: 78c4aa4c22ef488741a4e49ae6b0062938fe33d0202fa7372464c196a1a41991
+- document_id: nee3qz5n
+  url: https://magic.wizards.com/en/events/coverage/gpvan17/round-11-results-2017-02-19
+  page_key: magic.wizards.com/en/events/coverage/gpvan17/round-11-results-2017-02-19
+  lang: en
+  template: drupal
+  captured_at: '2021-09-28 04:51:15+00'
+  capture_id: 1423901
+  wayback_url: https://web.archive.org/web/20210928045115id_/https://magic.wizards.com/en/events/coverage/gpvan17/round-11-results-2017-02-19
+  sha256: cc3a812dbf3f28d0c13ae4530664115576f4cfd821addd25bc9239b3c15fa9b1
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: b966xdb5

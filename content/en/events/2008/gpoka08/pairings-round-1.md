@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-30 16:11:56+00'
   capture_id: 454643
   wayback_url: https://web.archive.org/web/20171030161156id_/https://magic.wizards.com/en/articles/archive/event-coverage/pairings-round-1-2008-11-21-0
+  sha256: 372555d46f29aceb86a92f3c8f9c0b0e10b83e126b5c502c09a3682c67abd56c
 - document_id: rxhrvpe1
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpoka08/pair1
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpoka08/pair1
@@ -48,6 +49,24 @@ sources:
   captured_at: '2013-06-30 09:30:50+00'
   capture_id: 452530
   wayback_url: https://web.archive.org/web/20130630093050id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpoka08/pair1
+- document_id: jb5k1xxq
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/pairings-round-1-2008-11-21-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/pairings-round-1-2008-11-21-0
+  lang: sna
+  template: drupal
+  captured_at: '2021-10-28 05:56:09+00'
+  capture_id: 454644
+  wayback_url: https://web.archive.org/web/20211028055609id_/https://magic.wizards.com/en/articles/archive/event-coverage/pairings-round-1-2008-11-21-0
+  sha256: 152ae1b1de026736623b098afc5c63e3e34b688df3d9f3f18721cbc4b8248542
+- document_id: 3rm7mh9x
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/pairings-round-1-2008-11-27-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/pairings-round-1-2008-11-27-0
+  lang: sna
+  template: drupal
+  captured_at: '2022-08-14 16:49:23+00'
+  capture_id: 454649
+  wayback_url: https://web.archive.org/web/20220814164923id_/https://magic.wizards.com/en/articles/archive/event-coverage/pairings-round-1-2008-11-27-0
+  sha256: 4ac9c6b8392eea73fe32082b10b78e90144fba1b2ebd2c3e517104dc386b3374
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rxhrvpe1

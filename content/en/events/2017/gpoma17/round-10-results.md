@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-05-21 16:47:58+00'
   capture_id: 94862
   wayback_url: https://web.archive.org/web/20220521164758id_/https://magic.wizards.com/en/events/coverage/gpoma17/round-10-results-2017-06-04
+  sha256: 78b9282ebccef36d4c62cb8a10a1e96cc47f2c83ecdec2199ab8eb2e1cf8f30a
+- document_id: 1z9tbx37
+  url: http://magic.wizards.com/en/events/coverage/gpoma17/round-10-results-2017-06-04
+  page_key: magic.wizards.com/en/events/coverage/gpoma17/round-10-results-2017-06-04
+  lang: de
+  template: drupal
+  captured_at: '2017-07-09 13:39:42+00'
+  capture_id: 94859
+  wayback_url: https://web.archive.org/web/20170709133942id_/http://magic.wizards.com/en/events/coverage/gpoma17/round-10-results-2017-06-04
+  sha256: 5f96c558a90f5dc4fd328170fd1d7e5b3e33e2cafca4e19287aaef0f047c588b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jwy5qcm4

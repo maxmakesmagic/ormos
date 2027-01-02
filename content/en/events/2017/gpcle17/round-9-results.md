@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-08-29 04:01:20+00'
   capture_id: 37023
   wayback_url: https://web.archive.org/web/20170829040120id_/http://magic.wizards.com/en/events/coverage/gpcle17/round-9-results-2017-06-24
+  sha256: abd2a9d1834819ebc6102125f6230ca7a5f354088cfa98b228878c26d50d3e9c
+- document_id: a7afz0ve
+  url: https://magic.wizards.com/en/events/coverage/gpcle17/round-9-results-2017-06-24
+  page_key: magic.wizards.com/en/events/coverage/gpcle17/round-9-results-2017-06-24
+  lang: it
+  template: drupal
+  captured_at: '2022-08-07 22:34:35+00'
+  capture_id: 37027
+  wayback_url: https://web.archive.org/web/20220807223435id_/https://magic.wizards.com/en/events/coverage/gpcle17/round-9-results-2017-06-24
+  sha256: 4c2fb16ab32aee6c656adc07e9ddbc69870e0f757d72617b8a1af6f1d0604e3b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: phj1bz4b

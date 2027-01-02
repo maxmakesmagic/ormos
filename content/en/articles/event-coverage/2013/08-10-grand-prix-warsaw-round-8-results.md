@@ -32,6 +32,16 @@ sources:
   captured_at: '2022-01-18 22:23:26+00'
   capture_id: 436044
   wayback_url: https://web.archive.org/web/20220118222326id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-warsaw-round-8-results-2013-08-10
+  sha256: 75a2b1122d4ab8e5f6ee0f1669ab8498d16c52171ee2a840471849b020070e56
+- document_id: s0m7pg58
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-warsaw-round-8-results-2013-08-10
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-warsaw-round-8-results-2013-08-10
+  lang: it
+  template: drupal
+  captured_at: '2017-11-01 02:45:30+00'
+  capture_id: 436042
+  wayback_url: https://web.archive.org/web/20171101024530id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-warsaw-round-8-results-2013-08-10
+  sha256: dcc0e5655aa01a8d1de3a17a531d942d24697763e96788afe731fe64c9db305c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: v8csjjqp

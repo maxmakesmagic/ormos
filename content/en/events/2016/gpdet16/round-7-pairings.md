@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-01-17 11:26:31+00'
   capture_id: 47274
   wayback_url: https://web.archive.org/web/20220117112631id_/https://magic.wizards.com/en/events/coverage/gpdet16/round-7-pairings-2016-03-05
+  sha256: 9e2955d34eb3d06cd1c8254a219bb0b73fe61f0c5d9cf5df294ee70abc5fe462
+- document_id: p80h4pas
+  url: http://magic.wizards.com/en/events/coverage/gpdet16/round-7-pairings-2016-03-05
+  page_key: magic.wizards.com/en/events/coverage/gpdet16/round-7-pairings-2016-03-05
+  lang: en
+  template: drupal
+  captured_at: '2017-04-15 17:38:22+00'
+  capture_id: 47270
+  wayback_url: https://web.archive.org/web/20170415173822id_/http://magic.wizards.com/en/events/coverage/gpdet16/round-7-pairings-2016-03-05
+  sha256: 221d16c76d2148fb0423fe3a5861bd6ac1b16c81fc58950d1056828f8db883d1
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: naddwdmr

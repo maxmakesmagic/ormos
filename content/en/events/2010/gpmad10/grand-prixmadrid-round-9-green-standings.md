@@ -40,6 +40,7 @@ sources:
   captured_at: '2016-08-09 14:08:35+00'
   capture_id: 363730
   wayback_url: https://web.archive.org/web/20160809140835id_/http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix%E2%80%93madrid-round-9-green-standings-2010-02-27
+  sha256: 06abfc86acaf486f80c8e9fc151f1752574f159e4b51186244a3adfdfa2ed5d0
 - document_id: hs198y8d
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpmad10/stand9green
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpmad10/stand9green
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-06-28 10:49:58+00'
   capture_id: 439847
   wayback_url: https://web.archive.org/web/20130628104958id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpmad10/stand9green
+- document_id: 1t3w6zg9
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix%E2%80%93madrid-round-9-green-standings-2010-02-27
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix%E2%80%93madrid-round-9-green-standings-2010-02-27
+  lang: it
+  template: drupal
+  captured_at: '2021-10-18 08:54:02+00'
+  capture_id: 363732
+  wayback_url: https://web.archive.org/web/20211018085402id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix%E2%80%93madrid-round-9-green-standings-2010-02-27
+  sha256: b276cb7d5cfdf1e0ce7ddab7207bb75c758e0eb3576cc556efda848eaf05e366
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hs198y8d

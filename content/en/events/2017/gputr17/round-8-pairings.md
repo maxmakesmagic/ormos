@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-04-28 18:37:52+00'
   capture_id: 1418283
   wayback_url: https://web.archive.org/web/20170428183752id_/http://magic.wizards.com/en/events/coverage/gputr17/round-8-pairings-2017-02-25
+  sha256: c04bd8d8c664e190584ee501cf94ca46b4b7245e1002f7af034782d5668de1bf
+- document_id: kahbb620
+  url: https://magic.wizards.com/en/events/coverage/gputr17/round-8-pairings-2017-02-25
+  page_key: magic.wizards.com/en/events/coverage/gputr17/round-8-pairings-2017-02-25
+  lang: de
+  template: drupal
+  captured_at: '2017-10-30 08:21:19+00'
+  capture_id: 1418289
+  wayback_url: https://web.archive.org/web/20171030082119id_/https://magic.wizards.com/en/events/coverage/gputr17/round-8-pairings-2017-02-25
+  sha256: e715dc9d30257ead74e3c8ce29eed2b49f099e6a192a81be38febcf92e92d25e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2wr1q5yn

@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-08-18 21:59:12+00'
   capture_id: 962758
   wayback_url: https://web.archive.org/web/20160818215912id_/http://magic.wizards.com/en/articles/archive/mtgo-standings/competitive-modern-constructed-league-2016-06-15
+  sha256: cd7d338f96fd9d9d6d9bc08dd46586f383ad442ac27da6789b0e2da7838223fc
+- document_id: nztvnw19
+  url: http://magic.wizards.com/en/node/1029726
+  page_key: magic.wizards.com/en/node/1029726
+  lang: en
+  template: drupal
+  captured_at: '2016-07-04 15:21:22+00'
+  capture_id: 2478219
+  wayback_url: https://web.archive.org/web/20160704152122id_/http://magic.wizards.com/en/node/1029726
+  sha256: 96f43dd6eff5ae773134e585dfea5f17347eeff6bcce97b96f8105633afae194
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: p2cr1jbp

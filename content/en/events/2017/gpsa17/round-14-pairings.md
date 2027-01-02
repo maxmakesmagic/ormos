@@ -40,6 +40,16 @@ sources:
   captured_at: '2021-11-28 06:58:52+00'
   capture_id: 1362108
   wayback_url: https://web.archive.org/web/20211128065852id_/https://magic.wizards.com/en/events/coverage/gpsa17/round-14-pairings-2017-04-02
+  sha256: a47a6ec2eb3f64670faf26c949b79bf3fef87047a878f2cda3dde7ccfff811b7
+- document_id: vw9pjj9g
+  url: http://magic.wizards.com/en/events/coverage/gpsa17/round-14-pairings-2017-04-02
+  page_key: magic.wizards.com/en/events/coverage/gpsa17/round-14-pairings-2017-04-02
+  lang: de
+  template: drupal
+  captured_at: '2017-04-13 10:06:51+00'
+  capture_id: 1362101
+  wayback_url: https://web.archive.org/web/20170413100651id_/http://magic.wizards.com/en/events/coverage/gpsa17/round-14-pairings-2017-04-02
+  sha256: a6a52759ffe3df21c4ead12040f754d34c089b5117fb7e9ee41b23138f24a08c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f6qesssb

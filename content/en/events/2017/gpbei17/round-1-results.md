@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-10-30 10:19:03+00'
   capture_id: 25650
   wayback_url: https://web.archive.org/web/20171030101903id_/https://magic.wizards.com/en/events/coverage/gpbei17/round-1-results-2017-05-06
+  sha256: 312e5c544c9c0d145cc4b0ff395b0d2f78357c3fdcad7fb1efc096bbb2336ed1
+- document_id: pagz47yy
+  url: https://magic.wizards.com/en/events/coverage/gpbei17/round-1-results-2017-05-06
+  page_key: magic.wizards.com/en/events/coverage/gpbei17/round-1-results-2017-05-06
+  lang: jav
+  template: drupal
+  captured_at: '2021-11-29 09:12:28+00'
+  capture_id: 25653
+  wayback_url: https://web.archive.org/web/20211129091228id_/https://magic.wizards.com/en/events/coverage/gpbei17/round-1-results-2017-05-06
+  sha256: e197aa0ca391ec493b531986406c81359990f409d332d1ee698647e6f06a085a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: k81phwyf

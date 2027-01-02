@@ -40,6 +40,16 @@ sources:
   captured_at: '2015-09-18 22:10:06+00'
   capture_id: 63208
   wayback_url: https://web.archive.org/web/20150918221006id_/http://magic.wizards.com/en/events/coverage/gplil15/round-10-results-2015-07-05
+  sha256: 1959cc47154451c4fa1469d339e95b281054b30055ea8c2f5208ce65da33fb02
+- document_id: ed36ct6n
+  url: https://magic.wizards.com/en/events/coverage/gplil15/round-10-results-2015-07-05
+  page_key: magic.wizards.com/en/events/coverage/gplil15/round-10-results-2015-07-05
+  lang: nl
+  template: drupal
+  captured_at: '2020-05-28 01:53:25+00'
+  capture_id: 63210
+  wayback_url: https://web.archive.org/web/20200528015325id_/https://magic.wizards.com/en/events/coverage/gplil15/round-10-results-2015-07-05
+  sha256: 3c6661957fc0ce4a389e3f8a93ba563acf79c22925ff9d0d32a3c039bd9da9bc
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wqndr97x

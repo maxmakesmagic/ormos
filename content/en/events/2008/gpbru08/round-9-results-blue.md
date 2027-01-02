@@ -3,7 +3,7 @@ id: t4tpsnx5
 kind: event
 lang: en
 title: Round 9 Results (Blue)
-published: null
+published: '2008-05-03'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=mtgevent/gpbru08/res9b,0
     captured_at: '2008-05-08 20:00:21+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-9-results-blue-2008-05-03
+    lang_detected: de
+    capture_id: 579122
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-9-results-blue-2008-05-03
+    captured_at: '2017-10-30 22:33:04+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: t4tpsnx5
   url: http://www.wizards.com/default.asp?x=mtgevent/gpbru08/res9b,0
@@ -33,6 +40,42 @@ sources:
   captured_at: '2008-05-08 20:00:21+00'
   capture_id: 2051365
   wayback_url: https://web.archive.org/web/20080508200021id_/http://www.wizards.com/default.asp?x=mtgevent/gpbru08/res9b,0
+  sha256: 2b246b6c27c5e8df7c97ee98dcfa671da17459c4706df447690ff12c99143851
+- document_id: tzpkqv4r
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-9-results-blue-2008-05-03
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-9-results-blue-2008-05-03
+  lang: de
+  template: drupal
+  captured_at: '2017-10-30 22:33:04+00'
+  capture_id: 579122
+  wayback_url: https://web.archive.org/web/20171030223304id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-9-results-blue-2008-05-03
+  sha256: 95f86ea3ca41cd000829b56edcea7df76dfbf4868c0e3553875d5652463de0d6
+- document_id: 8326yq00
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-9-results-blue-2008-05-03
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-9-results-blue-2008-05-03
+  lang: nl
+  template: drupal
+  captured_at: '2022-07-06 06:34:23+00'
+  capture_id: 579123
+  wayback_url: https://web.archive.org/web/20220706063423id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-9-results-blue-2008-05-03
+  sha256: 5dae1cfbc887527dde496442063255e696b26bf9180d377b8e077c921ded21a6
+- document_id: cjb74t3z
+  url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpbru08/res9b
+  page_key: wizards.com/magic/magazine/events.aspx?x=mtgevent/gpbru08/res9b
+  lang: de
+  template: aspx
+  captured_at: '2013-07-06 14:56:01+00'
+  capture_id: 1026320
+  wayback_url: https://web.archive.org/web/20130706145601id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpbru08/res9b
+  sha256: 037e2fca7ab6588a87e1526ced11dfe8466ad482b1ca27dbeb0a29397731ec48
+- document_id: cjb74t3z
+  url: http://www.wizards.com/default.asp?x=mtgevent/gpbru08/res9b&tablesort=4
+  page_key: wizards.com/default.asp?x=mtgevent/gpbru08/res9b
+  lang: de
+  template: classic_asp
+  captured_at: '2008-05-08 20:00:11+00'
+  capture_id: 1549928
+  wayback_url: https://web.archive.org/web/20080508200011id_/http://www.wizards.com/default.asp?x=mtgevent/gpbru08/res9b&tablesort=4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: t4tpsnx5

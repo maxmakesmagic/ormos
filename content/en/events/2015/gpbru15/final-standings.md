@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-11-23 21:13:30+00'
   capture_id: 31056
   wayback_url: https://web.archive.org/web/20171123211330id_/https://magic.wizards.com/en/events/coverage/gpbru15/final-standings
+  sha256: 3efb0d4c5565f36f86a26f117214a03b9b94466d0f8c68b41d0e1d9ca6c74277
+- document_id: frh99fa5
+  url: https://magic.wizards.com/en/events/coverage/gpbru15/final-standings
+  page_key: magic.wizards.com/en/events/coverage/gpbru15/final-standings
+  lang: de
+  template: drupal
+  captured_at: '2022-05-18 06:07:26+00'
+  capture_id: 31057
+  wayback_url: https://web.archive.org/web/20220518060726id_/https://magic.wizards.com/en/events/coverage/gpbru15/final-standings
+  sha256: 26b3b17036bc74fb9cfc574e4749523aa7e3bdccb3ea5a813edd04de72a563e4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7bpnmtpk

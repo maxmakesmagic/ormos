@@ -32,6 +32,16 @@ sources:
   captured_at: '2021-12-05 19:51:23+00'
   capture_id: 413903
   wayback_url: https://web.archive.org/web/20211205195123id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-montreal-coverage-round-4-pairings-2014-03-15
+  sha256: 4c03358c6f0af9355d4eaa36eb712ed3c40e2fb4e8b51127a8e30913ebce1061
+- document_id: 8wa4anqr
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-montreal-coverage-round-4-pairings-2014-03-15
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-montreal-coverage-round-4-pairings-2014-03-15
+  lang: de
+  template: drupal
+  captured_at: '2017-10-29 13:53:14+00'
+  capture_id: 413902
+  wayback_url: https://web.archive.org/web/20171029135314id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-montreal-coverage-round-4-pairings-2014-03-15
+  sha256: 02ecccf32fd194d6759942d815628972d97b0a28e1b0a05e43f94e3d20534719
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kc0a03tm

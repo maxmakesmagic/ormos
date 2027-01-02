@@ -3,7 +3,7 @@ id: vx11757e
 kind: event
 lang: en
 title: Round 9 Pairings (Green)
-published: null
+published: '2008-05-03'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpbru08/pair9g
     captured_at: '2013-07-03 06:10:53+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-9-pairings-green-2008-05-03
+    lang_detected: de
+    capture_id: 577028
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-9-pairings-green-2008-05-03
+    captured_at: '2017-10-31 20:27:17+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: vx11757e
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpbru08/pair9g
@@ -33,6 +40,7 @@ sources:
   captured_at: '2013-07-03 06:10:53+00'
   capture_id: 1026189
   wayback_url: https://web.archive.org/web/20130703061053id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpbru08/pair9g
+  sha256: 82ea82d219fdf653f5969008a7d8b8063fb2a7259cc05edaf3d0ad458302619b
 - document_id: vx11757e
   url: http://www.wizards.com/default.asp?x=mtgevent/gpbru08/pair9g
   page_key: wizards.com/default.asp?x=mtgevent/gpbru08/pair9g
@@ -41,6 +49,24 @@ sources:
   captured_at: '2008-05-06 13:22:17+00'
   capture_id: 2051331
   wayback_url: https://web.archive.org/web/20080506132217id_/http://www.wizards.com/default.asp?x=mtgevent/gpbru08/pair9g
+- document_id: tx143tyw
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-9-pairings-green-2008-05-03
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-9-pairings-green-2008-05-03
+  lang: de
+  template: drupal
+  captured_at: '2017-10-31 20:27:17+00'
+  capture_id: 577028
+  wayback_url: https://web.archive.org/web/20171031202717id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-9-pairings-green-2008-05-03
+  sha256: 3e1e3535397577c5737a018a9e063301792365772b4ca1517a209bad951d2838
+- document_id: rrfnks6m
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-9-pairings-green-2008-05-03
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-9-pairings-green-2008-05-03
+  lang: it
+  template: drupal
+  captured_at: '2022-07-03 18:12:54+00'
+  capture_id: 577029
+  wayback_url: https://web.archive.org/web/20220703181254id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-9-pairings-green-2008-05-03
+  sha256: fd4b6ff7a5babe07068fca525a91c0217fec912b3d95291cbaa5b03f427223a9
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vx11757e

@@ -40,6 +40,34 @@ sources:
   captured_at: '2022-05-16 08:25:16+00'
   capture_id: 1490235
   wayback_url: https://web.archive.org/web/20220516082516id_/https://magic.wizards.com/en/events/coverage/ptori/round-16-pairings-2015-08-01
+  sha256: 80b5bf556aa18425353dfa00bb093a68b69bddb6ad7c13e944a7cb496af65e4d
+- document_id: nkh9abfk
+  url: https://magic.wizards.com/en/events/coverage/ptori/round-16-pairings-2015-08-01
+  page_key: magic.wizards.com/en/events/coverage/ptori/round-16-pairings-2015-08-01
+  lang: de
+  template: drupal
+  captured_at: '2017-11-24 03:22:34+00'
+  capture_id: 1490229
+  wayback_url: https://web.archive.org/web/20171124032234id_/https://magic.wizards.com/en/events/coverage/ptori/round-16-pairings-2015-08-01
+  sha256: 8b4f500413bf3e8241d728b62357e6e6e471aaaff85a7927d06bab3fd11ff18b
+- document_id: pxcv1r9e
+  url: https://magic.wizards.com/en/events/coverage/ptori/current-pairings
+  page_key: magic.wizards.com/en/events/coverage/ptori/current-pairings
+  lang: de
+  template: drupal
+  captured_at: '2022-01-24 04:43:40+00'
+  capture_id: 1489287
+  wayback_url: https://web.archive.org/web/20220124044340id_/https://magic.wizards.com/en/events/coverage/ptori/current-pairings
+  sha256: af584346f56addaa259cb3af94ed42c01c6ef1e950bf6550f97c93cbd9b9ca4d
+- document_id: wp3pvk8h
+  url: http://magic.wizards.com/en/events/coverage/ptori/current-pairings
+  page_key: magic.wizards.com/en/events/coverage/ptori/current-pairings
+  lang: en
+  template: drupal
+  captured_at: '2016-05-04 13:06:57+00'
+  capture_id: 1489286
+  wayback_url: https://web.archive.org/web/20160504130657id_/http://magic.wizards.com/en/events/coverage/ptori/current-pairings
+  sha256: 2685952a84f7a6e8d94bf090e043aa3cc42c3f8bb8e3bee1acc9e4501a0a87b8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nmz5hne3

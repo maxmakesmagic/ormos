@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-08-30 12:16:33+00'
   capture_id: 50255
   wayback_url: https://web.archive.org/web/20160830121633id_/http://magic.wizards.com/en/events/coverage/gpgua16/round-8-pairings-2016-08-26
+  sha256: fd6a827ebfab8c96e64969ddf55c7fc14e2d6f4e50b627c5673a11d44953add7
+- document_id: ff9kjwfy
+  url: https://magic.wizards.com/en/events/coverage/gpgua16/round-8-pairings-2016-08-26
+  page_key: magic.wizards.com/en/events/coverage/gpgua16/round-8-pairings-2016-08-26
+  lang: jav
+  template: drupal
+  captured_at: '2022-08-17 19:51:44+00'
+  capture_id: 50266
+  wayback_url: https://web.archive.org/web/20220817195144id_/https://magic.wizards.com/en/events/coverage/gpgua16/round-8-pairings-2016-08-26
+  sha256: 2299794146f0d7bf3f9007e4a9f87a7c9ad536698f95fdcadb6721ab5be643ca
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: y5g6f8xp

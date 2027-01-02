@@ -48,6 +48,24 @@ sources:
   captured_at: '2024-05-18 01:41:46+00'
   capture_id: 160197
   wayback_url: https://web.archive.org/web/20240518014146id_/https://magic.wizards.com/en/news/card-image-gallery/the-tokens-of-double-masters-2022
+  sha256: 5c236a6497e0b7f35e6610c5969a6e0128190f6d4275295e945a3c688bf37eed
+- document_id: 5gg0mxmy
+  url: https://magic.wizards.com/en/articles/archive/card-preview/tokens-double-masters-2022-2022-06-24
+  page_key: magic.wizards.com/en/articles/archive/card-preview/tokens-double-masters-2022-2022-06-24
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 09:04:46+00'
+  capture_id: 266117
+  wayback_url: https://web.archive.org/web/20220814090446id_/https://magic.wizards.com/en/articles/archive/card-preview/tokens-double-masters-2022-2022-06-24
+  sha256: 89cafc4f7c83b93bc23574a6a1188ccce43aa489375d7ac683a9a540d9cb1449
+- document_id: 5gg0mxmy
+  url: https://magic.wizards.com//en/articles/archive/card-preview/tokens-double-masters-2022-2022-06-24
+  page_key: magic.wizards.com//en/articles/archive/card-preview/tokens-double-masters-2022-2022-06-24
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 09:48:24+00'
+  capture_id: 266115
+  wayback_url: https://web.archive.org/web/20220625094824id_/https://magic.wizards.com//en/articles/archive/card-preview/tokens-double-masters-2022-2022-06-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: d0z9bzmf

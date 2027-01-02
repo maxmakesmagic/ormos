@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-10-30 10:02:34+00'
   capture_id: 50165
   wayback_url: https://web.archive.org/web/20171030100234id_/https://magic.wizards.com/en/events/coverage/gpgua16/round-4-results-2016-08-26
+  sha256: af243a02e89b733e7d92a28eb4bacf9b8dc34a1abae4915032156a94f8923b23
+- document_id: gj0z7gvk
+  url: https://magic.wizards.com/en/events/coverage/gpgua16/round-4-results-2016-08-26
+  page_key: magic.wizards.com/en/events/coverage/gpgua16/round-4-results-2016-08-26
+  lang: tgl
+  template: drupal
+  captured_at: '2022-08-08 12:48:41+00'
+  capture_id: 50169
+  wayback_url: https://web.archive.org/web/20220808124841id_/https://magic.wizards.com/en/events/coverage/gpgua16/round-4-results-2016-08-26
+  sha256: 9ae6c66d47e4a834fa8e9c6eb7fe05f90148be2bbc7bfb805b1732d0f265f767
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: exy6pwty

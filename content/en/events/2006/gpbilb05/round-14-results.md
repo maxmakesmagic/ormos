@@ -3,7 +3,7 @@ id: 32h0g35s
 kind: event
 lang: en
 title: Round 14 Results
-published: null
+published: '2005-11-20'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpbilb05/res14
     captured_at: '2013-07-02 19:38:10+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-14-results-2005-11-20
+    lang_detected: it
+    capture_id: 511359
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-14-results-2005-11-20
+    captured_at: '2022-05-19 19:21:35+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: 32h0g35s
   url: https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpbilb05/res14
@@ -33,6 +40,25 @@ sources:
   captured_at: '2013-07-02 19:38:10+00'
   capture_id: 1021597
   wayback_url: https://web.archive.org/web/20130702193810id_/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpbilb05/res14
+  sha256: 27f25f92a3833ece10ebe81b6859a5749eac66cad62bfd7d506b79d36baa03bc
+- document_id: dm40gpty
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-14-results-2005-11-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-14-results-2005-11-20
+  lang: it
+  template: drupal
+  captured_at: '2022-05-19 19:21:35+00'
+  capture_id: 511359
+  wayback_url: https://web.archive.org/web/20220519192135id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-14-results-2005-11-20
+  sha256: 9e12aee85cb5395e679a4fc9288493bddd3085527bebc4395a471b7e1e509208
+- document_id: b32fnsv4
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-14-results-2005-11-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-14-results-2005-11-20
+  lang: fr
+  template: drupal
+  captured_at: '2017-10-30 11:46:16+00'
+  capture_id: 511358
+  wayback_url: https://web.archive.org/web/20171030114616id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-14-results-2005-11-20
+  sha256: ae1f983ea469c0dbe4f205b81fc6d472b9d99688950b62d73f0d76ebbc5f5222
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 32h0g35s

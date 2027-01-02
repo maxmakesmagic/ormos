@@ -40,6 +40,16 @@ sources:
   captured_at: '2015-11-23 19:33:49+00'
   capture_id: 86044
   wayback_url: https://web.archive.org/web/20151123193349id_/http://magic.wizards.com/en/events/coverage/gpmon15/round-5-pairings-2015-07-04
+  sha256: 8cb61b0e889fb4128d7e4f591b72ac583524ce654410beedf8bbadc0e41f4ad2
+- document_id: hpcvnw1q
+  url: https://magic.wizards.com/en/events/coverage/gpmon15/round-5-pairings-2015-07-04
+  page_key: magic.wizards.com/en/events/coverage/gpmon15/round-5-pairings-2015-07-04
+  lang: it
+  template: drupal
+  captured_at: '2021-10-21 09:13:32+00'
+  capture_id: 86047
+  wayback_url: https://web.archive.org/web/20211021091332id_/https://magic.wizards.com/en/events/coverage/gpmon15/round-5-pairings-2015-07-04
+  sha256: 3e29f77f8a33864011af80dc36853018a2976efef2438e775baf1caee5880690
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: r1tvt8ex

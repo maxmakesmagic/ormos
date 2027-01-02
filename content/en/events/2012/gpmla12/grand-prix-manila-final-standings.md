@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-07-02 00:15:11+00'
   capture_id: 447315
   wayback_url: https://web.archive.org/web/20130702001511id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpmla12/standfin
+  sha256: 1aeda74817338be2abb4094ae0b78967970ee2179bb371567564607429160ace
+- document_id: n8x80bpr
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-manilafinal-standings-2012-06-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-manilafinal-standings-2012-06-17
+  lang: it
+  template: drupal
+  captured_at: '2017-10-29 11:11:14+00'
+  capture_id: 412129
+  wayback_url: https://web.archive.org/web/20171029111114id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-manilafinal-standings-2012-06-17
+  sha256: a03736fe3d695e37b0ad3192011a6dff51295f15a1140f4be4740ca169e94a93
+- document_id: kzpwwc2m
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-manilafinal-standings-2012-06-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-manilafinal-standings-2012-06-17
+  lang: es
+  template: drupal
+  captured_at: '2022-08-13 00:28:30+00'
+  capture_id: 412140
+  wayback_url: https://web.archive.org/web/20220813002830id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-manilafinal-standings-2012-06-17
+  sha256: b56d9d40a27f4cda8a10710887f60cae287603cdb871f4a78ae3ec5ecf1c1f0f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3smea76h

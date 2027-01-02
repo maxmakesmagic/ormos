@@ -3,7 +3,7 @@ id: j0t74cww
 kind: event
 lang: en
 title: Round 12 Pairings
-published: null
+published: '2005-05-14'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/pair12
     captured_at: '2013-07-06 03:14:52+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2005-05-14
+    lang_detected: sna
+    capture_id: 498464
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2005-05-14
+    captured_at: '2017-10-31 04:48:55+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: j0t74cww
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/pair12
@@ -33,6 +40,25 @@ sources:
   captured_at: '2013-07-06 03:14:52+00'
   capture_id: 1050079
   wayback_url: https://web.archive.org/web/20130706031452id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/pair12
+  sha256: a00d1f2302a009a8ffd429dd6545c84ccb1ffece3fbfcaabf29d9f136767c159
+- document_id: zd3gn9yc
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2005-05-14
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2005-05-14
+  lang: sna
+  template: drupal
+  captured_at: '2017-10-31 04:48:55+00'
+  capture_id: 498464
+  wayback_url: https://web.archive.org/web/20171031044855id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2005-05-14
+  sha256: 71c049c3ca8e06852da4c6245a11848e9cdacc53fa6930ac2f1c2d46775922c3
+- document_id: ys2nz8ve
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2005-05-14
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2005-05-14
+  lang: tgl
+  template: drupal
+  captured_at: '2022-07-04 02:52:55+00'
+  capture_id: 498465
+  wayback_url: https://web.archive.org/web/20220704025255id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2005-05-14
+  sha256: f815eb80c98d281f2436914c1d6124760198b6485c5e3ed04b648d4860636d5b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: j0t74cww

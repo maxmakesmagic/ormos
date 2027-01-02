@@ -40,6 +40,7 @@ sources:
   captured_at: '2016-09-27 03:58:13+00'
   capture_id: 479666
   wayback_url: https://web.archive.org/web/20160927035813id_/http://magic.wizards.com/en/articles/archive/event-coverage/round-1-pairings-2009-07-17
+  sha256: 6a4a71da136bb0bf5b9c2fd0914beceb42b007bf3959b1b459fc6a3b13187f59
 - document_id: bm30yw06
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/aunat09/pair1
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/aunat09/pair1
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-06-30 05:11:42+00'
   capture_id: 393847
   wayback_url: https://web.archive.org/web/20130630051142id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/aunat09/pair1
+- document_id: rkvpstkp
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-1-pairings-2009-07-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-1-pairings-2009-07-17
+  lang: en
+  template: drupal
+  captured_at: '2022-05-22 05:48:15+00'
+  capture_id: 479667
+  wayback_url: https://web.archive.org/web/20220522054815id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-1-pairings-2009-07-17
+  sha256: 9e1eb5fe92be0c365bc7f35ee4aa6336c1f0bd53c04be9cf4eb8571d9f30928e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bm30yw06

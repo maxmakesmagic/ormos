@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-10-29 06:06:13+00'
   capture_id: 1405134
   wayback_url: https://web.archive.org/web/20171029060613id_/https://magic.wizards.com/en/events/coverage/gpsyd16/round-2-results-2016-07-30
+  sha256: dcf25e0a8776a94c3b1b83466fed7e480d2e2b70732bc6559fe96941f07164bc
+- document_id: xahpe0rn
+  url: https://magic.wizards.com/en/events/coverage/gpsyd16/round-2-results-2016-07-30
+  page_key: magic.wizards.com/en/events/coverage/gpsyd16/round-2-results-2016-07-30
+  lang: swe
+  template: drupal
+  captured_at: '2021-12-08 18:57:24+00'
+  capture_id: 1405140
+  wayback_url: https://web.archive.org/web/20211208185724id_/https://magic.wizards.com/en/events/coverage/gpsyd16/round-2-results-2016-07-30
+  sha256: 5ce3229f24149e496ef8394284205a1c9ccc3aff47a2a6c65efbfbbca000f079
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: r5fvva6k

@@ -40,6 +40,16 @@ sources:
   captured_at: '2021-12-06 05:51:28+00'
   capture_id: 1349701
   wayback_url: https://web.archive.org/web/20211206055128id_/https://magic.wizards.com/en/events/coverage/gppra16/round-5-results-2016-06-11
+  sha256: f104c3247485355b0c04714f4b42404fa6b827dd1faa0c02c78b6feefd69c261
+- document_id: ygaj39mp
+  url: https://magic.wizards.com/en/events/coverage/gppra16/round-5-results-2016-06-11
+  page_key: magic.wizards.com/en/events/coverage/gppra16/round-5-results-2016-06-11
+  lang: de
+  template: drupal
+  captured_at: '2017-10-31 01:51:33+00'
+  capture_id: 1349698
+  wayback_url: https://web.archive.org/web/20171031015133id_/https://magic.wizards.com/en/events/coverage/gppra16/round-5-results-2016-06-11
+  sha256: f4dede9f2d4a1c30adb88ec2b36c8fb85607c2bffd8d2c3512b0da0ecae69699
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ephpze2f

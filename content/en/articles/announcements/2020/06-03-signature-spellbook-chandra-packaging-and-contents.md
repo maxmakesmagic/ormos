@@ -48,6 +48,24 @@ sources:
   captured_at: '2024-05-18 02:23:45+00'
   capture_id: 143171
   wayback_url: https://web.archive.org/web/20240518022345id_/https://magic.wizards.com/en/news/announcements/signature-spellbook-chandra-packaging-and-contents-2020-06-03
+  sha256: 737c1e11c82795807dfe8e11faab17cc2e9a6eeda5c2b4b80e41e617e97e54bd
+- document_id: qmrtgwm0
+  url: https://magic.wizards.com/en/articles/archive/news/signature-spellbook-chandra-packaging-and-contents-2020-06-03
+  page_key: magic.wizards.com/en/articles/archive/news/signature-spellbook-chandra-packaging-and-contents-2020-06-03
+  lang: en
+  template: drupal
+  captured_at: '2022-10-11 23:14:20+00'
+  capture_id: 1107773
+  wayback_url: https://web.archive.org/web/20221011231420id_/https://magic.wizards.com/en/articles/archive/news/signature-spellbook-chandra-packaging-and-contents-2020-06-03
+  sha256: 975a0b0c9ab0c8da5ebeef6692452e4faaf02e2e3e87f68298c2f7159b978c11
+- document_id: qmrtgwm0
+  url: https://magic.wizards.com//en/articles/archive/news/signature-spellbook-chandra-packaging-and-contents-2020-06-03
+  page_key: magic.wizards.com//en/articles/archive/news/signature-spellbook-chandra-packaging-and-contents-2020-06-03
+  lang: en
+  template: drupal
+  captured_at: '2020-06-21 14:38:35+00'
+  capture_id: 1107756
+  wayback_url: https://web.archive.org/web/20200621143835id_/https://magic.wizards.com//en/articles/archive/news/signature-spellbook-chandra-packaging-and-contents-2020-06-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3dnyp9be

@@ -3,7 +3,7 @@ id: 4fkhpmyh
 kind: event
 lang: en
 title: Round 6 Results
-published: null
+published: '2003-03-29'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/gpkyo03/res6
     captured_at: '2013-07-02 06:41:28+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2003-03-29
+    lang_detected: tgl
+    capture_id: 555369
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2003-03-29
+    captured_at: '2017-10-29 05:40:46+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: 4fkhpmyh
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/gpkyo03/res6
@@ -33,6 +40,7 @@ sources:
   captured_at: '2013-07-02 06:41:28+00'
   capture_id: 852129
   wayback_url: https://web.archive.org/web/20130702064128id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/gpkyo03/res6
+  sha256: 00687c2c0ddfb459299cd5c6cccb6d8b043f48a67c215e9d6bc6aa6bbb648283
 - document_id: 4fkhpmyh
   url: http://www.wizards.com/default.asp?x=sideboard/gpkyo03/res6,,es
   page_key: wizards.com/default.asp?x=sideboard/gpkyo03/res6
@@ -41,6 +49,24 @@ sources:
   captured_at: '2005-01-28 18:27:56+00'
   capture_id: 2239423
   wayback_url: https://web.archive.org/web/20050128182756id_/http://www.wizards.com/default.asp?x=sideboard/gpkyo03/res6,,es
+- document_id: 7smz6jdj
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2003-03-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2003-03-29
+  lang: tgl
+  template: drupal
+  captured_at: '2017-10-29 05:40:46+00'
+  capture_id: 555369
+  wayback_url: https://web.archive.org/web/20171029054046id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2003-03-29
+  sha256: e2827a8618bb8c248f57a5348bdd35b2034fec20a710b1aada4afee16092709d
+- document_id: m7aenr2t
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2003-03-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2003-03-29
+  lang: sna
+  template: drupal
+  captured_at: '2022-01-27 08:37:27+00'
+  capture_id: 555370
+  wayback_url: https://web.archive.org/web/20220127083727id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2003-03-29
+  sha256: 1bbb62a7ca41938cfe863ad66cffb0fc2064179570e3276c7ba82246d868e054
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4fkhpmyh

@@ -40,6 +40,16 @@ sources:
   captured_at: '2017-10-29 07:25:27+00'
   capture_id: 86691
   wayback_url: https://web.archive.org/web/20171029072527id_/https://magic.wizards.com/en/events/coverage/gpmon16/round-7-pairings-2016-07-30
+  sha256: 3f165d433e0a689ce7af2133fedc534cb3b88b8a6aba249c6af2f0d58bf1cae0
+- document_id: kmg002j4
+  url: https://magic.wizards.com/en/events/coverage/gpmon16/round-7-pairings-2016-07-30
+  page_key: magic.wizards.com/en/events/coverage/gpmon16/round-7-pairings-2016-07-30
+  lang: en
+  template: drupal
+  captured_at: '2022-09-27 02:27:31+00'
+  capture_id: 86696
+  wayback_url: https://web.archive.org/web/20220927022731id_/https://magic.wizards.com/en/events/coverage/gpmon16/round-7-pairings-2016-07-30
+  sha256: 92529e0589865164d53bb8083c17892aa2d3be9bc9e5e40e4f30197ab3cb3f3f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8hkkwtys

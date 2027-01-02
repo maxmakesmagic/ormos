@@ -3,7 +3,7 @@ id: p9f8dry0
 kind: event
 lang: en
 title: Day 1 Player List
-published: null
+published: '2006-11-11'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpnj06/player1
     captured_at: '2013-07-01 14:51:59+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/day-1-player-list-2006-11-11
+    lang_detected: it
+    capture_id: 339491
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/day-1-player-list-2006-11-11
+    captured_at: '2021-11-29 06:47:28+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: p9f8dry0
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpnj06/player1
@@ -33,6 +40,25 @@ sources:
   captured_at: '2013-07-01 14:51:59+00'
   capture_id: 1054296
   wayback_url: https://web.archive.org/web/20130701145159id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpnj06/player1
+  sha256: 30641732a84ea48df234487fa93445ac2b830570364eeae3ac969036634a9672
+- document_id: nkncxsjg
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/day-1-player-list-2006-11-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/day-1-player-list-2006-11-11
+  lang: it
+  template: drupal
+  captured_at: '2021-11-29 06:47:28+00'
+  capture_id: 339491
+  wayback_url: https://web.archive.org/web/20211129064728id_/https://magic.wizards.com/en/articles/archive/event-coverage/day-1-player-list-2006-11-11
+  sha256: 2324867f58d023100ab287ab00682415329d2413a3bc0b952dc6b509a41303a0
+- document_id: 74st72af
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/day-1-player-list-2006-11-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/day-1-player-list-2006-11-11
+  lang: de
+  template: drupal
+  captured_at: '2017-10-29 19:21:13+00'
+  capture_id: 339488
+  wayback_url: https://web.archive.org/web/20171029192113id_/https://magic.wizards.com/en/articles/archive/event-coverage/day-1-player-list-2006-11-11
+  sha256: c23ec5193d8470ab262dab8332a523e0fd1f14546ce0368494c16148e61124c5
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: p9f8dry0

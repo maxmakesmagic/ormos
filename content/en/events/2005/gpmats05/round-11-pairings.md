@@ -3,7 +3,7 @@ id: rbe0zscx
 kind: event
 lang: en
 title: Round 11 Pairings
-published: null
+published: '2005-05-14'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/pair11
     captured_at: '2013-07-06 11:09:30+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-11-pairings-2005-05-14
+    lang_detected: sna
+    capture_id: 493851
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-11-pairings-2005-05-14
+    captured_at: '2017-10-31 08:15:44+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: rbe0zscx
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/pair11
@@ -33,6 +40,25 @@ sources:
   captured_at: '2013-07-06 11:09:30+00'
   capture_id: 1050074
   wayback_url: https://web.archive.org/web/20130706110930id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/pair11
+  sha256: 4c75a6ccab144dbc1e232ac687676fa21c9519806cfa25881d36d24466743cb8
+- document_id: kncgc8yd
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-11-pairings-2005-05-14
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-11-pairings-2005-05-14
+  lang: sna
+  template: drupal
+  captured_at: '2017-10-31 08:15:44+00'
+  capture_id: 493851
+  wayback_url: https://web.archive.org/web/20171031081544id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-pairings-2005-05-14
+  sha256: c5d8260e33ebc777ed639d4405bcd80e22671d3b83fba278e272a159b1a0a677
+- document_id: 7qynzehf
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-11-pairings-2005-05-14
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-11-pairings-2005-05-14
+  lang: tgl
+  template: drupal
+  captured_at: '2021-10-17 06:21:50+00'
+  capture_id: 493852
+  wayback_url: https://web.archive.org/web/20211017062150id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-pairings-2005-05-14
+  sha256: 7894b727d9b7f37fe6ab1d32f938490a0aaa874ebf10fc6c16232f16224dedfa
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rbe0zscx

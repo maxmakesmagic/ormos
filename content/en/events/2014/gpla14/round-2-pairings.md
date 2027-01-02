@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-10-28 07:41:54+00'
   capture_id: 61548
   wayback_url: https://web.archive.org/web/20141028074154id_/http://magic.wizards.com/en/events/coverage/gpla14/r2pairings
+  sha256: 3c9d99cf51ebc66e785b6ca291c0267e391b803e8bd9814ec6751377c45526bf
+- document_id: hwrr4j9a
+  url: https://magic.wizards.com/en/events/coverage/gpla14/r2pairings
+  page_key: magic.wizards.com/en/events/coverage/gpla14/r2pairings
+  lang: nl
+  template: drupal
+  captured_at: '2022-08-12 00:19:01+00'
+  capture_id: 61551
+  wayback_url: https://web.archive.org/web/20220812001901id_/https://magic.wizards.com/en/events/coverage/gpla14/r2pairings
+  sha256: 3ec935d5ed73d7ea35318a10e51b204e89cf159e05acefdcc00ad6a647f47d57
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rq40hf6r

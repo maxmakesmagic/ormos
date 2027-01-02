@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-09-27 00:43:37+00'
   capture_id: 40464
   wayback_url: https://web.archive.org/web/20220927004337id_/https://magic.wizards.com/en/events/coverage/gpcos16/round-15-results-2016-06-05
+  sha256: a48f77407d9466f80385225187e4b064e541a8aae414b1a120a3f3fc9905d7cc
+- document_id: wmma29qj
+  url: http://magic.wizards.com/en/events/coverage/gpcos16/round-15-results-2016-06-05
+  page_key: magic.wizards.com/en/events/coverage/gpcos16/round-15-results-2016-06-05
+  lang: es
+  template: drupal
+  captured_at: '2017-04-15 12:00:19+00'
+  capture_id: 40459
+  wayback_url: https://web.archive.org/web/20170415120019id_/http://magic.wizards.com/en/events/coverage/gpcos16/round-15-results-2016-06-05
+  sha256: 7f62fc1776c20d7815240b5f12641b65d17d24bb609b34305c36c04a462ba4ad
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fak313v0

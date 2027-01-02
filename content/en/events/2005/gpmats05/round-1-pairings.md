@@ -3,7 +3,7 @@ id: 28ws61pg
 kind: event
 lang: en
 title: Round 1 Pairings
-published: null
+published: '2005-05-13'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=mtgevent/gpmats05/pair1
     captured_at: '2005-12-03 19:57:33+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-1-pairings-2005-05-13
+    lang_detected: sna
+    capture_id: 479400
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-1-pairings-2005-05-13
+    captured_at: '2017-10-31 03:41:37+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: 28ws61pg
   url: http://www.wizards.com/default.asp?x=mtgevent/gpmats05/pair1
@@ -33,6 +40,34 @@ sources:
   captured_at: '2005-12-03 19:57:33+00'
   capture_id: 2065542
   wayback_url: https://web.archive.org/web/20051203195733id_/http://www.wizards.com/default.asp?x=mtgevent/gpmats05/pair1
+  sha256: d4f2aeacc948f5e5c8955230e02a1463c6ec3bb878d5dbcfc408fbe9716b6ccc
+- document_id: q3nvmt79
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-1-pairings-2005-05-13
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-1-pairings-2005-05-13
+  lang: sna
+  template: drupal
+  captured_at: '2017-10-31 03:41:37+00'
+  capture_id: 479400
+  wayback_url: https://web.archive.org/web/20171031034137id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-1-pairings-2005-05-13
+  sha256: 8ac0601ace9741330a1fdfd437b3bcc4a7e1dc5370f785f653e6214dc37dd94e
+- document_id: bvps0rbe
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-1-pairings-2005-05-13
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-1-pairings-2005-05-13
+  lang: tgl
+  template: drupal
+  captured_at: '2021-10-21 10:33:43+00'
+  capture_id: 479401
+  wayback_url: https://web.archive.org/web/20211021103343id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-1-pairings-2005-05-13
+  sha256: 9b7a3a9218f60dd5d8bf1846f510fcbd71a2e852ba2f721f150a9ab711345a23
+- document_id: bjk5kkx7
+  url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/pair1
+  page_key: wizards.com/magic/magazine/events.aspx?x=mtgevent/gpmats05/pair1
+  lang: sna
+  template: aspx
+  captured_at: '2013-07-06 08:58:51+00'
+  capture_id: 1050063
+  wayback_url: https://web.archive.org/web/20130706085851id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/pair1
+  sha256: 060953621757e8fdb120378b5b57c585b03a63769889c697c8d7cbd370264553
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 28ws61pg

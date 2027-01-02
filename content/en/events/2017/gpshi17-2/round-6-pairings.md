@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-06-27 18:04:41+00'
   capture_id: 1387256
   wayback_url: https://web.archive.org/web/20220627180441id_/https://magic.wizards.com/en/events/coverage/gpshi17-2/round-6-pairings-2017-09-30
+  sha256: 671c8ec43d8a74812b8c1780145a26f510c27e9668e848485eb588129f5dfaf5
+- document_id: 6d3g111j
+  url: https://magic.wizards.com/en/events/coverage/gpshi17-2/round-6-pairings-2017-09-30
+  page_key: magic.wizards.com/en/events/coverage/gpshi17-2/round-6-pairings-2017-09-30
+  lang: sna
+  template: drupal
+  captured_at: '2017-10-03 13:11:49+00'
+  capture_id: 1387254
+  wayback_url: https://web.archive.org/web/20171003131149id_/https://magic.wizards.com/en/events/coverage/gpshi17-2/round-6-pairings-2017-09-30
+  sha256: 3f0131db5c1db19b311122f5809c1e81e6e9148599efa628b1bf1fe167112b02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2f16taf1

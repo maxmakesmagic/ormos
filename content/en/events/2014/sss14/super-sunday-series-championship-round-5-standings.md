@@ -6,7 +6,9 @@ title: Super Sunday Series Championship Round 5 Standings
 published: '2014-02-08'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: eventcoveragestaff
+  name: Event Coverage Staff
 event_code: sss14
 detected_lang: cat
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/sss14/stand5
     captured_at: '2014-03-04 23:33:13+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/championship-round-5-standings-2014-02-08
+    lang_detected: en
+    capture_id: 267354
+    url: https://magic.wizards.com/en/articles/archive/championship-round-5-standings-2014-02-08
+    captured_at: '2022-01-28 09:34:34+00'
+    rule: drupal.div_author
 sources:
 - document_id: kfsznfr5
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/sss14/stand5
@@ -40,6 +49,34 @@ sources:
   captured_at: '2014-03-04 23:33:13+00'
   capture_id: 549849
   wayback_url: https://web.archive.org/web/20140304233313id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/sss14/stand5
+  sha256: 3ab8d3502725dbe4de427e8e82b05fa9d146fea67d274b066efff6b2bdcd6b96
+- document_id: 70zthsyg
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/super-sunday-series-championship-round-5-standings-2014-02-08
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/super-sunday-series-championship-round-5-standings-2014-02-08
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 00:46:19+00'
+  capture_id: 282596
+  wayback_url: https://web.archive.org/web/20220630004619id_/https://magic.wizards.com/en/articles/archive/daily-deck/super-sunday-series-championship-round-5-standings-2014-02-08
+  sha256: de5e70d6ed5569afe782b907abe2b935036e4259b54ca6c8237deec0dfbe695e
+- document_id: 908374kc
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/super-sunday-series-championship-round-5-standings-2014-02-08
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/super-sunday-series-championship-round-5-standings-2014-02-08
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 19:47:29+00'
+  capture_id: 587485
+  wayback_url: https://web.archive.org/web/20220525194729id_/https://magic.wizards.com/en/articles/archive/event-coverage/super-sunday-series-championship-round-5-standings-2014-02-08
+  sha256: 44341a42522b3e0e8863c34d0eab7c22511e0e3ea9b4d9a7485f2757d26bb2f0
+- document_id: 3gt3f4k4
+  url: https://magic.wizards.com/en/articles/archive/championship-round-5-standings-2014-02-08
+  page_key: magic.wizards.com/en/articles/archive/championship-round-5-standings-2014-02-08
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 09:34:34+00'
+  capture_id: 267354
+  wayback_url: https://web.archive.org/web/20220128093434id_/https://magic.wizards.com/en/articles/archive/championship-round-5-standings-2014-02-08
+  sha256: 5a2f8fc99189fa68f782ec0549cbb7902bec6b41d86163a7fd6cfeec89d9e96b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kfsznfr5

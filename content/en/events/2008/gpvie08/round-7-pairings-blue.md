@@ -3,7 +3,7 @@ id: dqg20j9e
 kind: event
 lang: en
 title: Round 7 Pairings (Blue)
-published: null
+published: '2008-03-15'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpvie08/pair7b
     captured_at: '2013-07-02 11:50:05+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-blue-2008-03-15
+    lang_detected: nob
+    capture_id: 560777
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-blue-2008-03-15
+    captured_at: '2017-10-30 01:04:42+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: dqg20j9e
   url: https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpvie08/pair7b
@@ -33,6 +40,7 @@ sources:
   captured_at: '2013-07-02 11:50:05+00'
   capture_id: 1075483
   wayback_url: https://web.archive.org/web/20130702115005id_/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpvie08/pair7b
+  sha256: 412f3861ef304daaf58b2c5997a10b5e953e6fed8da105934a3ffc893355f677
 - document_id: dqg20j9e
   url: http://www.wizards.com/default.asp?x=mtgevent/gpvie08/pair7b
   page_key: wizards.com/default.asp?x=mtgevent/gpvie08/pair7b
@@ -41,6 +49,24 @@ sources:
   captured_at: '2008-05-19 09:56:53+00'
   capture_id: 2077137
   wayback_url: https://web.archive.org/web/20080519095653id_/http://www.wizards.com/default.asp?x=mtgevent/gpvie08/pair7b
+- document_id: q623g3bv
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-blue-2008-03-15
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-blue-2008-03-15
+  lang: nob
+  template: drupal
+  captured_at: '2017-10-30 01:04:42+00'
+  capture_id: 560777
+  wayback_url: https://web.archive.org/web/20171030010442id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-blue-2008-03-15
+  sha256: 1449eec5a84c7fa7e5a450117f50109955f01684e2dbd79bb7c30f7747aa396a
+- document_id: n1src5hw
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-blue-2008-03-15
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-blue-2008-03-15
+  lang: it
+  template: drupal
+  captured_at: '2022-09-30 23:29:55+00'
+  capture_id: 560778
+  wayback_url: https://web.archive.org/web/20220930232955id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-blue-2008-03-15
+  sha256: d85b4983ff429932ecae955f4edda91f6bb525895333fe407bb3680361985147
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dqg20j9e

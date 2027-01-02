@@ -40,6 +40,16 @@ sources:
   captured_at: '2021-10-20 18:52:38+00'
   capture_id: 1386682
   wayback_url: https://web.archive.org/web/20211020185238id_/https://magic.wizards.com/en/events/coverage/gpshi15/round-10-results-2015-01-10
+  sha256: 6b05cc0e79d5e7e07a310c49a50b2a19d287068356038d218da84dd2a954854a
+- document_id: gr25chwq
+  url: https://magic.wizards.com/en/events/coverage/gpshi15/round-10-results-2015-01-10
+  page_key: magic.wizards.com/en/events/coverage/gpshi15/round-10-results-2015-01-10
+  lang: sna
+  template: drupal
+  captured_at: '2017-11-23 23:22:00+00'
+  capture_id: 1386680
+  wayback_url: https://web.archive.org/web/20171123232200id_/https://magic.wizards.com/en/events/coverage/gpshi15/round-10-results-2015-01-10
+  sha256: c65ea009c4923d31f0f250f98e24b79c07a7d8c300586d0e0e2626bd5196c3c8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: efaqcjdz

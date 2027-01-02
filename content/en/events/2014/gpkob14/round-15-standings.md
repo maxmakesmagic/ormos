@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-08-28 12:38:46+00'
   capture_id: 56641
   wayback_url: https://web.archive.org/web/20140828123846id_/http://magic.wizards.com/en/events/coverage/gpkob14/round-15-standings-2014-08-24
+  sha256: 216aa2582b8e97316306d5b8a1152b9edbeceb0ac905b1e910bab15e9fcbfed7
+- document_id: rcze0bwv
+  url: http://magic.wizards.com/en/events/coverage/gpkob14/round-15-standings-2014-08-24
+  page_key: magic.wizards.com/en/events/coverage/gpkob14/round-15-standings-2014-08-24
+  lang: sna
+  template: drupal
+  captured_at: '2016-05-10 23:23:44+00'
+  capture_id: 56643
+  wayback_url: https://web.archive.org/web/20160510232344id_/http://magic.wizards.com/en/events/coverage/gpkob14/round-15-standings-2014-08-24
+  sha256: 222998f1f0f0b4d655d78aeb91405ac81d6729f632930afe0e98494ed4d26a6d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qp2698p4

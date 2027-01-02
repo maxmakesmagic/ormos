@@ -3,7 +3,7 @@ id: 3bezraa4
 kind: event
 lang: en
 title: Round 9 Standings
-published: null
+published: '2005-05-14'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/stand9
     captured_at: '2013-07-03 06:18:25+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-9-standings-2005-05-14
+    lang_detected: tgl
+    capture_id: 579720
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-9-standings-2005-05-14
+    captured_at: '2021-10-17 15:33:53+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: 3bezraa4
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/stand9
@@ -33,6 +40,7 @@ sources:
   captured_at: '2013-07-03 06:18:25+00'
   capture_id: 1050298
   wayback_url: https://web.archive.org/web/20130703061825id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpmats05/stand9
+  sha256: 24e85f5fc43b122ccd2aae7c3cc7d4b994f712d3bda9876b4c233cac8b499e24
 - document_id: 3bezraa4
   url: http://www.wizards.com/default.asp?x=mtgevent/gpmats05/stand9
   page_key: wizards.com/default.asp?x=mtgevent/gpmats05/stand9
@@ -41,6 +49,24 @@ sources:
   captured_at: '2005-05-29 05:55:50+00'
   capture_id: 2065584
   wayback_url: https://web.archive.org/web/20050529055550id_/http://www.wizards.com/default.asp?x=mtgevent/gpmats05/stand9
+- document_id: n19dptgd
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-9-standings-2005-05-14
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-9-standings-2005-05-14
+  lang: tgl
+  template: drupal
+  captured_at: '2021-10-17 15:33:53+00'
+  capture_id: 579720
+  wayback_url: https://web.archive.org/web/20211017153353id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-9-standings-2005-05-14
+  sha256: 67d14eac2b81a49a7ea716ca39117c0dd0cc77c8a8a062d2e15c7629d0d8c1dc
+- document_id: gtthx978
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-9-standings-2005-05-14
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-9-standings-2005-05-14
+  lang: sna
+  template: drupal
+  captured_at: '2017-11-01 03:28:43+00'
+  capture_id: 579719
+  wayback_url: https://web.archive.org/web/20171101032843id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-9-standings-2005-05-14
+  sha256: 29c53484fc4fadbba05ccb44713422d835f1f7de4d58691cea5d35c05e256ebf
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3bezraa4

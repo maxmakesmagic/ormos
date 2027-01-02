@@ -3,7 +3,7 @@ id: pep6exhk
 kind: event
 lang: en
 title: Round 6 Results
-published: null
+published: '2003-10-31'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptno03/res6
     captured_at: '2013-06-30 20:27:35+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2003-10-31
+    lang_detected: de
+    capture_id: 555439
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2003-10-31
+    captured_at: '2017-10-29 16:02:11+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: pep6exhk
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptno03/res6
@@ -33,6 +40,7 @@ sources:
   captured_at: '2013-06-30 20:27:35+00'
   capture_id: 885053
   wayback_url: https://web.archive.org/web/20130630202735id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptno03/res6
+  sha256: 81cf0f2372b881e6fafdd7453ccec6ca34b597f76f9b6a91439f26775b89ef58
 - document_id: pep6exhk
   url: http://www.wizards.com/default.asp?x=sideboard/ptno03/res6
   page_key: wizards.com/default.asp?x=sideboard/ptno03/res6
@@ -41,6 +49,33 @@ sources:
   captured_at: '2012-11-11 17:57:17+00'
   capture_id: 2380156
   wayback_url: https://web.archive.org/web/20121111175717id_/http://www.wizards.com/default.asp?x=sideboard/ptno03/res6
+- document_id: 35gfctnj
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2003-10-31
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2003-10-31
+  lang: de
+  template: drupal
+  captured_at: '2017-10-29 16:02:11+00'
+  capture_id: 555439
+  wayback_url: https://web.archive.org/web/20171029160211id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2003-10-31
+  sha256: 34944725cfadc58597c2445e472f7d27f2bb04b67e16074e0050c0ad570798a7
+- document_id: hj9y7qx4
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2003-10-31
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2003-10-31
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 20:14:52+00'
+  capture_id: 555440
+  wayback_url: https://web.archive.org/web/20211024201452id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2003-10-31
+  sha256: 72e3aeb5240e0482636ecff40d21033c7182677ff033212af454b9336ac1e5e5
+- document_id: yyy5jm66
+  url: http://www.wizards.com/default.asp?x=sideboard/ptno03/res6,,pt&amp;tablesort=5
+  page_key: wizards.com/default.asp?x=sideboard/ptno03/res6,,pt
+  lang: de
+  template: classic_asp
+  captured_at: '2005-11-23 13:58:36+00'
+  capture_id: 1355388
+  wayback_url: https://web.archive.org/web/20051123135836id_/http://www.wizards.com/default.asp?x=sideboard/ptno03/res6,,pt&amp;tablesort=5
+  sha256: 9de5da65460e9f6b581e401d0ae87a31954708c458c238f186e6897e596b0446
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pep6exhk

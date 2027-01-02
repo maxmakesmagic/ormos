@@ -32,6 +32,16 @@ sources:
   captured_at: '2017-10-30 07:24:43+00'
   capture_id: 561086
   wayback_url: https://web.archive.org/web/20171030072443id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-table-2015-12-16-3
+  sha256: 6b574a1705528cc856d2d862d114ea3be3a0804e49721fbdc45652f13266f5d4
+- document_id: g4p0pr4f
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-table-2015-12-16-3
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-table-2015-12-16-3
+  lang: nob
+  template: drupal
+  captured_at: '2022-01-26 17:18:32+00'
+  capture_id: 561089
+  wayback_url: https://web.archive.org/web/20220126171832id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-pairings-table-2015-12-16-3
+  sha256: ecd108a93fd47e996d8b5d1d6cf7614c52ed21218527bddcedb55678f5c68f82
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8x538k1z

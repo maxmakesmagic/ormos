@@ -40,6 +40,16 @@ sources:
   captured_at: '2016-05-11 15:41:41+00'
   capture_id: 46550
   wayback_url: https://web.archive.org/web/20160511154141id_/http://magic.wizards.com/en/events/coverage/gpdet15/round-4-white-results-2015-08-15
+  sha256: 8f2455bf560bee742c50cef70cd4c841f385c43135119197ea086e157fa4d47b
+- document_id: myvqcr7m
+  url: https://magic.wizards.com/en/events/coverage/gpdet15/round-4-white-results-2015-08-15
+  page_key: magic.wizards.com/en/events/coverage/gpdet15/round-4-white-results-2015-08-15
+  lang: de
+  template: drupal
+  captured_at: '2022-01-28 12:58:49+00'
+  capture_id: 46552
+  wayback_url: https://web.archive.org/web/20220128125849id_/https://magic.wizards.com/en/events/coverage/gpdet15/round-4-white-results-2015-08-15
+  sha256: e46555b3d600ac8eab58d7b0aa6807525c3091af48397ada006a735116ccfb81
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: k8ttze29

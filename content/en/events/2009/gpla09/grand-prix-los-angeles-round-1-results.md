@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-29 13:46:16+00'
   capture_id: 409325
   wayback_url: https://web.archive.org/web/20171029134616id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-los-angeles-round-1-results-2008-10-18
+  sha256: 5bda4fbe4c2b97fcc7472adca57f69908442d2f8273ce4c00ee9ab20a0924723
 - document_id: 0kv6rxgc
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpla09/res1
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpla09/res1
@@ -56,6 +57,15 @@ sources:
   captured_at: '2009-06-04 16:23:40+00'
   capture_id: 724708
   wayback_url: https://web.archive.org/web/20090604162340id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg_daily_eventcoverage_gpla09_res1
+- document_id: vef991az
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-los-angeles-round-1-results-2008-10-18
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-los-angeles-round-1-results-2008-10-18
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 18:27:52+00'
+  capture_id: 409328
+  wayback_url: https://web.archive.org/web/20220126182752id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-los-angeles-round-1-results-2008-10-18
+  sha256: f23b79f7799be7a8e9904c3a503bd0b34ca5249b027b7c2e08cd8beb5405ebe5
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0kv6rxgc

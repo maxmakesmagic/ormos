@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-06-26 00:09:45+00'
   capture_id: 98631
   wayback_url: https://web.archive.org/web/20220626000945id_/https://magic.wizards.com/en/events/coverage/gppar16/round-3-results-2016-03-19
+  sha256: 4939e35ad56f7e5b73804710661a4a73bcb0236edb71bbe224841915fa55c81b
+- document_id: c6s7sd1p
+  url: http://magic.wizards.com/en/events/coverage/gppar16/round-3-results-2016-03-19
+  page_key: magic.wizards.com/en/events/coverage/gppar16/round-3-results-2016-03-19
+  lang: de
+  template: drupal
+  captured_at: '2017-04-15 16:48:24+00'
+  capture_id: 98627
+  wayback_url: https://web.archive.org/web/20170415164824id_/http://magic.wizards.com/en/events/coverage/gppar16/round-3-results-2016-03-19
+  sha256: 4ab4f0099091923da441807aa158283230e8f64037fd6f7ded9d30b0bdf53e2c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mjmc4dzc

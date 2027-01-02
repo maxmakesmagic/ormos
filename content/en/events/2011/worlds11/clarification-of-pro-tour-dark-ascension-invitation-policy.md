@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-10-23 05:05:47+00'
   capture_id: 573460
   wayback_url: https://web.archive.org/web/20131023050547id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/pwpnews
+  sha256: 986710757f8a23df708ce5917784cc40e9b216b1f6bcdb447dd17af6bd061623
+- document_id: 8ht6qt9t
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/clarification-pro-tour-dark-ascension-invitation-policy-2011-11-18
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/clarification-pro-tour-dark-ascension-invitation-policy-2011-11-18
+  lang: en
+  template: drupal
+  captured_at: '2022-05-22 08:41:54+00'
+  capture_id: 335660
+  wayback_url: https://web.archive.org/web/20220522084154id_/https://magic.wizards.com/en/articles/archive/event-coverage/clarification-pro-tour-dark-ascension-invitation-policy-2011-11-18
+  sha256: 4c372fe065e5ef2e231c64b49e16d6666f599f8e90e865df830055cf0796fb0e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a4rtw5kq

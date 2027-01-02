@@ -40,6 +40,7 @@ sources:
   captured_at: '2017-10-30 20:15:37+00'
   capture_id: 454999
   wayback_url: https://web.archive.org/web/20171030201537id_/https://magic.wizards.com/en/articles/archive/event-coverage/pairings-round-5-2008-11-21-0
+  sha256: 5d7cd5b3b9ee7750a54616d93de5b0b665600e227da0f74bf198049434250e1c
 - document_id: z1kvfw9s
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpoka08/pair5
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpoka08/pair5
@@ -48,6 +49,15 @@ sources:
   captured_at: '2013-06-28 04:11:56+00'
   capture_id: 452584
   wayback_url: https://web.archive.org/web/20130628041156id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpoka08/pair5
+- document_id: rnray0af
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/pairings-round-5-2008-11-21-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/pairings-round-5-2008-11-21-0
+  lang: sna
+  template: drupal
+  captured_at: '2022-07-03 00:27:37+00'
+  capture_id: 455000
+  wayback_url: https://web.archive.org/web/20220703002737id_/https://magic.wizards.com/en/articles/archive/event-coverage/pairings-round-5-2008-11-21-0
+  sha256: 2cb972a9d8f1f9fb6f55a68fde3da787cbbce8b09792a3c439d467127bb426c7
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: z1kvfw9s
