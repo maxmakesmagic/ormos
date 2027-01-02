@@ -40,6 +40,7 @@ sources:
   captured_at: '2022-09-29 07:37:00+00'
   capture_id: 1363705
   wayback_url: https://web.archive.org/web/20220929073700id_/https://magic.wizards.com/en/events/coverage/gpsac14/grand-prix-sacramento-2014-round-3-standings-2014-01-18-0
+  sha256: 69838774d1ccf97eb484e95f22060cfc66590e255f63ca96e5fe818719113f2e
 - document_id: 2qtbmest
   url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sacramento-2014-round-3-standings-2014-01-18
   page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sacramento-2014-round-3-standings-2014-01-18
@@ -48,6 +49,15 @@ sources:
   captured_at: '2022-07-03 06:16:48+00'
   capture_id: 425996
   wayback_url: https://web.archive.org/web/20220703061648id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-sacramento-2014-round-3-standings-2014-01-18
+- document_id: m5yhxzst
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsac14/stand3b
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsac14/stand3b
+  lang: dan
+  template: aspx
+  captured_at: '2014-01-25 03:28:54+00'
+  capture_id: 463251
+  wayback_url: https://web.archive.org/web/20140125032854id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsac14/stand3b
+  sha256: 89a578a6632e7189de03289986011af625ee86fec0be5e1107f1a5a975773e0a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2qtbmest

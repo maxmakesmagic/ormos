@@ -40,6 +40,24 @@ sources:
   captured_at: '2013-07-07 03:47:38+00'
   capture_id: 546130
   wayback_url: https://web.archive.org/web/20130707034738id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptrtr12/standformat
+  sha256: c1bb3c740dddb1df531ee84deaf6abb9bc14a80e03b969e47f6d9f1b41c0c1e8
+- document_id: vnmbrh01
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-return-ravnica-standings-format-2012-10-21
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/pro-tour-return-ravnica-standings-format-2012-10-21
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 03:32:18+00'
+  capture_id: 470799
+  wayback_url: https://web.archive.org/web/20220630033218id_/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-return-ravnica-standings-format-2012-10-21
+  sha256: f78d69d7cee1cd360e7eced566864bc04b0eca0f6c48c822c63a0095f468a7de
+- document_id: vnmbrh01
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-return-ravnica-standings-format-2012-10-21-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/pro-tour-return-ravnica-standings-format-2012-10-21-0
+  lang: en
+  template: drupal
+  captured_at: '2021-12-03 03:42:26+00'
+  capture_id: 470804
+  wayback_url: https://web.archive.org/web/20211203034226id_/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-return-ravnica-standings-format-2012-10-21-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ejfksbpx

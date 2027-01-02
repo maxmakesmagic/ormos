@@ -40,6 +40,33 @@ sources:
   captured_at: '2013-07-03 16:23:30+00'
   capture_id: 537011
   wayback_url: https://web.archive.org/web/20130703162330id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/countries2
+  sha256: 22e33e8ede5714b450cb43b479b32a7d43a24609888029c6a0b9cf0fe0d2f1c3
+- document_id: hbgjg5k1
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-day-two-country-breakdown-2011-06-10
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-day-two-country-breakdown-2011-06-10
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 12:22:44+00'
+  capture_id: 468171
+  wayback_url: https://web.archive.org/web/20220128122244id_/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-day-two-country-breakdown-2011-06-10
+  sha256: 2eca4a57086e8ef52dd569a6d2d87f7fc51b88bbcef25f754a83098c5ef47b47
+- document_id: hbgjg5k1
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-day-two-country-breakdown-2011-06-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-day-two-country-breakdown-2011-06-11
+  lang: en
+  template: drupal
+  captured_at: '2015-09-11 21:07:02+00'
+  capture_id: 468172
+  wayback_url: https://web.archive.org/web/20150911210702id_/http://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-day-two-country-breakdown-2011-06-11
+- document_id: pafmds2s
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-day-two-country-breakdown-2011-06-11-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-day-two-country-breakdown-2011-06-11-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-28 23:24:08+00'
+  capture_id: 468179
+  wayback_url: https://web.archive.org/web/20220528232408id_/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-day-two-country-breakdown-2011-06-11-0
+  sha256: aa3ada9549e36beade4727a8d0a42f23b2d0117e9a26acc4f4ed2bfd0a209079
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: arwr3c3c

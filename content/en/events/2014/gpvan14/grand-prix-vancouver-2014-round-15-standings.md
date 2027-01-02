@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-07-04 11:51:24+00'
   capture_id: 1420609
   wayback_url: https://web.archive.org/web/20220704115124id_/https://magic.wizards.com/en/events/coverage/gpvan14/grand-prix-vancouver-2014-round-15-standings-2014-01-26
+  sha256: f48cef57e0d7b09fcb19f1e9c5baa8e0569c439faa44c6f23efa0fb198885e9d
+- document_id: 8cfyvgg9
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpvan14/stand15
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpvan14/stand15
+  lang: nl
+  template: aspx
+  captured_at: '2014-03-05 18:24:16+00'
+  capture_id: 485500
+  wayback_url: https://web.archive.org/web/20140305182416id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpvan14/stand15
+  sha256: ce58de98f4a14823399a9c42abb1580360ae148c975c368b7fc370e7c02465fa
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: djmq70qj

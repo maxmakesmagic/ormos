@@ -49,6 +49,7 @@ sources:
   captured_at: '2013-07-07 10:35:07+00'
   capture_id: 767690
   wayback_url: https://web.archive.org/web/20130707103507id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/933
+  sha256: 468a83a68594f664cba7c353bc8bd63a526eab2b230486650cb9f57fd44fb8cc
 - document_id: 8xjtp95h
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/933
   page_key: wizards.com/default.asp?x=mtgcom/arcana/933
@@ -57,6 +58,15 @@ sources:
   captured_at: '2008-06-22 02:27:29+00'
   capture_id: 1907854
   wayback_url: https://web.archive.org/web/20080622022729id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/933
+- document_id: zgs5hn6a
+  url: https://magic.wizards.com/en/articles/archive/feature/announcement-coldsnap-2005-10-24
+  page_key: magic.wizards.com/en/articles/archive/feature/announcement-coldsnap-2005-10-24
+  lang: en
+  template: drupal
+  captured_at: '2022-01-20 21:15:13+00'
+  capture_id: 604301
+  wayback_url: https://web.archive.org/web/20220120211513id_/https://magic.wizards.com/en/articles/archive/feature/announcement-coldsnap-2005-10-24
+  sha256: 3cfcc4e97fd6c4de249793595cf317bdca569eb4cc3cd6089acf38bbe2ea2236
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8xjtp95h

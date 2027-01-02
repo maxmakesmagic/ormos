@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-30 03:47:02+00'
   capture_id: 499315
   wayback_url: https://web.archive.org/web/20130630034702id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mocs12/stand7
+  sha256: 8fcf08551894a1bf39b195911fc5fba6eb5f56082223809f34fc1739a5868ae2
+- document_id: am2ge2z5
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-7-standings-2013-02-22
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-7-standings-2013-02-22
+  lang: en
+  template: drupal
+  captured_at: '2021-11-27 21:38:31+00'
+  capture_id: 451098
+  wayback_url: https://web.archive.org/web/20211127213831id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-7-standings-2013-02-22
+  sha256: b04ad4e7351277157baaf2065ee3ae72c16c0cbef009523827bd36395cae38da
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7qvp8scr

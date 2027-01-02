@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-30 02:15:20+00'
   capture_id: 499346
   wayback_url: https://web.archive.org/web/20130630021520id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mocs12/stand8
+  sha256: a2d6032de42d534357c8337e5ba4562517e6a817a7bf8a5c854ab9c178604d3a
+- document_id: 5n9g2r60
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-8-standings-2013-02-23
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-8-standings-2013-02-23
+  lang: en
+  template: drupal
+  captured_at: '2021-11-29 08:44:23+00'
+  capture_id: 451114
+  wayback_url: https://web.archive.org/web/20211129084423id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-8-standings-2013-02-23
+  sha256: 8fe22564355a9744a41987f04b1d7bb824bb75d079aa12ef772b04bd37e0a24d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 27sk1pgf

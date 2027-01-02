@@ -6,7 +6,9 @@ title: 'World Magic Cup 2012 Stage 2: Format by Players'
 published: '2012-08-18'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: eventcoveragestaff
+  name: Event Coverage Staff
 event_code: wmc12
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s2players
     captured_at: '2014-03-07 22:24:17+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/organized-play/world-magic-cup-2012-stage-2-format-players-2012-08-18
+    lang_detected: en
+    capture_id: 1128917
+    url: http://magic.wizards.com/en/articles/archive/organized-play/world-magic-cup-2012-stage-2-format-players-2012-08-18
+    captured_at: '2015-10-29 07:25:17+00'
+    rule: drupal.div_author
 sources:
 - document_id: w4spe5bg
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s2players
@@ -40,6 +49,25 @@ sources:
   captured_at: '2014-03-07 22:24:17+00'
   capture_id: 556885
   wayback_url: https://web.archive.org/web/20140307222417id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s2players
+  sha256: 82dfafe9ac506ddec18a46a8de0fb9749aef1f515e5ad3790a4a86bfb77c5cd0
+- document_id: ex5er5n1
+  url: http://magic.wizards.com/en/articles/archive/organized-play/world-magic-cup-2012-stage-2-format-players-2012-08-18
+  page_key: magic.wizards.com/en/articles/archive/organized-play/world-magic-cup-2012-stage-2-format-players-2012-08-18
+  lang: en
+  template: drupal
+  captured_at: '2015-10-29 07:25:17+00'
+  capture_id: 1128917
+  wayback_url: https://web.archive.org/web/20151029072517id_/http://magic.wizards.com/en/articles/archive/organized-play/world-magic-cup-2012-stage-2-format-players-2012-08-18
+  sha256: b21db1ced768e545a8da72fd463fb505c3148eebcfef45d515c26a147a449da0
+- document_id: dhvda4nk
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/world-magic-cup-2012stage-2-format-players-2012-08-18
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/world-magic-cup-2012stage-2-format-players-2012-08-18
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 19:57:16+00'
+  capture_id: 598021
+  wayback_url: https://web.archive.org/web/20220519195716id_/https://magic.wizards.com/en/articles/archive/event-coverage/world-magic-cup-2012stage-2-format-players-2012-08-18
+  sha256: 9351a8e585c972bce533e19e295567c9b1fb61bc980fb49d2c250b24deabc29c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: w4spe5bg

@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-09-29 07:25:21+00'
   capture_id: 1363622
   wayback_url: https://web.archive.org/web/20220929072521id_/https://magic.wizards.com/en/events/coverage/gpsac14/grand-prix-sacramento-2014-round-1-standings-2014-01-18
+  sha256: 0d9dced8f6f34cad4cfde77c34e96788735e9bb1216f8bfa5d371aff62153b21
+- document_id: n8b5gwhj
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsac14/stand1
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsac14/stand1
+  lang: dan
+  template: aspx
+  captured_at: '2014-01-25 03:28:29+00'
+  capture_id: 463243
+  wayback_url: https://web.archive.org/web/20140125032829id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsac14/stand1
+  sha256: 9a67bb00cdd5a95e1f83a439314079e9d554f9938d3db006fbab239465496caa
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s0rmqrs1

@@ -40,6 +40,33 @@ sources:
   captured_at: '2013-07-01 09:02:41+00'
   capture_id: 537002
   wayback_url: https://web.archive.org/web/20130701090241id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/countries
+  sha256: ff04dffbc646c70a6f65b0f364a09a1e46a6c229a4c45c2f424fceccacff9427
+- document_id: e9pwnb32
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-country-breakdown-2011-06-09
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-country-breakdown-2011-06-09
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 15:25:58+00'
+  capture_id: 468163
+  wayback_url: https://web.archive.org/web/20220815152558id_/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-country-breakdown-2011-06-09
+  sha256: a0fa8c5821e332d91b553a075b44ba758c036137f522bd698ef52541878acb23
+- document_id: e9pwnb32
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-country-breakdown-2011-06-10
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-country-breakdown-2011-06-10
+  lang: en
+  template: drupal
+  captured_at: '2015-09-21 21:05:00+00'
+  capture_id: 468164
+  wayback_url: https://web.archive.org/web/20150921210500id_/http://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-country-breakdown-2011-06-10
+- document_id: rxcw2cx2
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-country-breakdown-2011-06-10-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-country-breakdown-2011-06-10-0
+  lang: en
+  template: drupal
+  captured_at: '2021-10-23 21:53:16+00'
+  capture_id: 468170
+  wayback_url: https://web.archive.org/web/20211023215316id_/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-country-breakdown-2011-06-10-0
+  sha256: 34c7dba1480eee892b38fd57396b1f68df5f67d3d839a1eeb778c27c4fd75f5c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cp6rbjmz
