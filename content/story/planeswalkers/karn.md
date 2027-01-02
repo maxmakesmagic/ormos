@@ -368,13 +368,13 @@ Karn is a sentient, silver golem who has near-complete mastery over artifacts. H
 
     We often look to the past in order to predict the future. But sometimes, one has to glimpse what is to come in order to understand what went before. Karn's future, and the future of the plane now...
 
-*   [![The Long Life of Karn](https://i.ormos.uk/9d/8b/9d8bc561bec59e1f07f69ef0666435eebfef1b57ffbf1d924c2f3ae456864686.jpg)](/en/articles/arcana/2011/03-03-the-long-life-of-karn)
+*   [![The Long Life of Karn](https://i.ormos.uk/9d/8b/9d8bc561bec59e1f07f69ef0666435eebfef1b57ffbf1d924c2f3ae456864686.jpg)](/en/articles/arcana/2011/03-02-the-long-life-of-karn)
 
-    [article Magic Arcana](/en/articles/arcana/2011/03-03-the-long-life-of-karn)
+    [article Magic Arcana](/en/articles/arcana/2011/03-02-the-long-life-of-karn)
 
-    [The Long Life of Karn](/en/articles/arcana/2011/03-03-the-long-life-of-karn)
+    [The Long Life of Karn](/en/articles/arcana/2011/03-02-the-long-life-of-karn)
 
-    [by Monty Ashley](/en/articles/arcana/2011/03-03-the-long-life-of-karn)
+    [by Monty Ashley](/en/articles/arcana/2011/03-02-the-long-life-of-karn)
 
     If you've been following Magic for years and years, you know who this is: Corrupted Conscience | Art by Jason Chan That, of course, is Karn, who has appeared on cards in a wide variety...
 

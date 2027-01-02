@@ -196,7 +196,7 @@ But not even a Sword that grants protection from green and black can help you ag
 ![](https://i.ormos.uk/d5/d1/d5d1fed6d74222566ba54a3b46ba8b16805a49e597d32447dbff45d70114edad.jpg)\
 ![](https://i.ormos.uk/f6/dc/f6dc5f2df0683d40213cfc0b795188dd78c77f64b848d6983da417f9ea2f7a2b.jpg)
 
-What game-changing cards does the third set of *Scars of Mirrodin* block hold? I don't know! In the meantime, check out the [sweet packaging for the next set](/en/articles/arcana/2011/03-15-action-packaging-2) if you missed it earlier. I for one can't wait for the next set and, if you keep your eyes open, you'll catch a whole lot more in the coming weeks.
+What game-changing cards does the third set of *Scars of Mirrodin* block hold? I don't know! In the meantime, check out the [sweet packaging for the next set](/en/articles/arcana/2011/03-15-action-packaging) if you missed it earlier. I for one can't wait for the next set and, if you keep your eyes open, you'll catch a whole lot more in the coming weeks.
 
 ![](https://i.ormos.uk/d5/d1/d5d1fed6d74222566ba54a3b46ba8b16805a49e597d32447dbff45d70114edad.jpg)
 

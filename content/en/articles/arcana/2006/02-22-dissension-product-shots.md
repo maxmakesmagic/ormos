@@ -71,7 +71,7 @@ archive_source:
   sha256: 56a48a37c5f86db51a7c9e746d0df36f94c15de34f56cd110daefc16e8497bb8
 render_recovery: []
 ---
-[![Dissension](https://i.ormos.uk/4f/9d/4f9d131aa1980c635358cdd9128549ee3c22f40ba1e18cb33a45fbd774d35101.jpg "Dissension")](/en/articles/arcana/2005/10-25-dissension-fact-sheet-2)
+[![Dissension](https://i.ormos.uk/4f/9d/4f9d131aa1980c635358cdd9128549ee3c22f40ba1e18cb33a45fbd774d35101.jpg "Dissension")](/en/articles/arcana/2005/10-25-dissension-fact-sheet)
 
 <div class="drop-cap">
 
@@ -79,7 +79,7 @@ Everybody loves product shots!
 
 </div>
 
-*[Dissension](/en/articles/arcana/2005/10-25-dissension-fact-sheet-2)* releases May 5, 2006, with worldwide prerelease events starting on April 22.
+*[Dissension](/en/articles/arcana/2005/10-25-dissension-fact-sheet)* releases May 5, 2006, with worldwide prerelease events starting on April 22.
 
 To whet your appetite, here's a few shots of what *Dissension's* packaging will look like.
 

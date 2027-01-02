@@ -25,7 +25,35 @@ sources:
   captured_at: '2009-06-04 05:24:35+00'
   capture_id: 892803
   wayback_url: https://web.archive.org/web/20090604052435id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard_events_gpoka04
-source_selection: The catalog's primary source rendered.
+  sha256: ab1035122077ba67980cff108eea8c8e982fc2deab6924ac8f079139dd776f43
+- document_id: pvw91hbf
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/gpoka04&print=true
+  page_key: wizards.com/magic/magazine/article.aspx?x=sideboard/events/gpoka04
+  lang: en
+  template: aspx
+  captured_at: '2013-07-01 07:33:29+00'
+  capture_id: 261808
+  wayback_url: https://web.archive.org/web/20130701073329id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/gpoka04&print=true
+  sha256: 79f5057d4991599f584211e4263338ba9fa75550fcf76d9eda06f295f8aa629c
+- document_id: pvw91hbf
+  url: http://www.wizards.com/default.asp?x=sideboard/events/gpoka04
+  page_key: wizards.com/default.asp?x=sideboard/events/gpoka04
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-12 02:34:36+00'
+  capture_id: 2181130
+  wayback_url: https://web.archive.org/web/20080612023436id_/http://www.wizards.com/default.asp?x=sideboard/events/gpoka04
+- document_id: 6zwbf100
+  url: https://magic.wizards.com/en/events/coverage/gpokay04
+  page_key: magic.wizards.com/en/events/coverage/gpokay04
+  lang: en
+  template: drupal
+  captured_at: '2020-08-03 14:40:44+00'
+  capture_id: 93612
+  wayback_url: https://web.archive.org/web/20200803144044id_/https://magic.wizards.com/en/events/coverage/gpokay04
+  sha256: dc632ed0155f6daf7eea169936692bdaaff28794ab1acf7fba032c2f064f8046
+source_selection: The event index links to the full coverage. The later copy supplies the three
+  inline card links.
 archive_source:
   document_id: 6cchfmf2
   capture_id: 892803
@@ -34,41 +62,17 @@ archive_source:
   captured_at: '2009-06-04 05:24:35+00'
   template: aspx
   sha256: ab1035122077ba67980cff108eea8c8e982fc2deab6924ac8f079139dd776f43
-render_recovery:
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Phantom_Nishoba')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Phantom Nishoba
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Psychatog')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Psychatog
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Spellweaver_Helix')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Spellweaver Helix
-  occurrences: 1
+render_recovery: []
 ---
-[日本語の取材へ](/ja/articles/event-coverage/undated/live-coverage-of-2004-grand-prix-okayama-2) 
+[日本語の取材へ](/ja/articles/event-coverage/undated/live-coverage-of-2004-grand-prix-okayama)
 
-![](https://i.ormos.uk/33/2d/332dd358811a87ec209bd5d103af971cd8503e3569f2f13d4f72a593da0269c7.jpg) 401 Magic players came to Okayama this weekend, not quite sure what to expect from the new Extended environment. This was the first major tournament to feature the format after the new bannings went into effect, making the power level a little less steep. After two days of competition, it was Kazumasa Shiki who came out on top with Goblin Bidding, beating Itaru Ishida in an exciting final match where he managed to overcome a second turn Phantom Nishoba. Shiki has emerged as a major force as of late, coming in the Top 8 of Japanese Nationals, and missing Top 8 of Pro Tour New Orleans by one match. New Orleans was also an Extended event, so Shiki's talent in the format should be noted. Following New Orleans, he said that his aim was to win Rookie of the Year, and with the six Pro Tour Points that this championship has provided, he's well on his way to reaching his goal. If he's successful, he will follow in the footsteps of past Japanese rookie sensations Katsuhiro Mori and Masashi Oiso. 
+![](https://i.ormos.uk/33/2d/332dd358811a87ec209bd5d103af971cd8503e3569f2f13d4f72a593da0269c7.jpg) 401 Magic players came to Okayama this weekend, not quite sure what to expect from the new Extended environment. This was the first major tournament to feature the format after the new bannings went into effect, making the power level a little less steep. After two days of competition, it was Kazumasa Shiki who came out on top with Goblin Bidding, beating Itaru Ishida in an exciting final match where he managed to overcome a second turn [Phantom Nishoba](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Nishoba). Shiki has emerged as a major force as of late, coming in the Top 8 of Japanese Nationals, and missing Top 8 of Pro Tour New Orleans by one match. New Orleans was also an Extended event, so Shiki's talent in the format should be noted. Following New Orleans, he said that his aim was to win Rookie of the Year, and with the six Pro Tour Points that this championship has provided, he's well on his way to reaching his goal. If he's successful, he will follow in the footsteps of past Japanese rookie sensations Katsuhiro Mori and Masashi Oiso.
 
 Ishida's performance this weekend should not be overlooked, as he absolutely owned the tournament until the final match. He played his blue-black Reanimator deck to a perfect 8-0 record on day one, and cruised through Sunday before losing the third game in the finals. Despite not coming home with the championship trophy, Ishida has to be happy with yet another great performance that adds even more acclaim to his long, accomplished career. 
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <h3>Top 8 Final Standing</h3>&#10;      <table>&#10;        <tbody><tr>&#10;          <td> 1.  <b>Kazuya Shiki</b> (Japan)</td>&#10;          <td>$2,400</td>&#10;        </tr>&#10;        <tr>&#10;          <td> 2.  <b>Itaru Ishida</b> (Japan)</td>&#10;          <td>$1,700</td>&#10;        </tr>&#10;        <tr>&#10;          <td> 3.  <b>Akira Asahara</b> (Japan)</td>&#10;          <td>$1,200</td>&#10;        </tr>&#10;        <tr>&#10;          <td> 4.  <b>SangRyeol Lee</b> (South Korea)</td>&#10;          <td>$1,000</td>&#10;        </tr>&#10;        <tr>&#10;          <td> 5.  <b>Shinsuke Hayashi</b> (Japan)</td>&#10;          <td>$800</td>&#10;        </tr>&#10;        <tr>&#10;          <td> 6.  <b>Asuka Doi</b> (Japan)</td>&#10;          <td>$800</td>&#10;        </tr>&#10;        <tr>&#10;          <td> 7.  <b>Chikara Nakajima</b> (Japan)</td>&#10;          <td>$800</td>&#10;        </tr>&#10;        <tr>&#10;          <td> 8.  <b>Kazuya Hirabayashi</b> (Japan)</td>&#10;          <td>$800</td>&#10;        </tr>&#10;      </tbody></table>&#10;      <p>(Click <a href="/en/events/2004/gpoka04/final-standings">here</a> for complete final standings)</p>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
-So how did the Extended format shape up after the new bannings? There were a generous amount of complaints that the format was still too fast, but it was the control oriented Psychatog that placed more players into day two than any other deck. There was also plenty of room for the creativity we've come to expect from the Japanese in Constructed events. Satoshi Nakamura spent the weekend making tons of Wurm tokens off Spellweaver Helix, and Kiyoshi Sasanuma defied convention by playing White-Green beatdown. Yet, when it comes to creative decks at this tournament, the most attention has to be paid to Masami Ibamoto's Loop Junktion infinite life deck. Ibamoto's polished design that had power, consistency, resiliency and the right mix of silver bullets to shoot down opposing strategies placed three of its four players into day two, and went to the Semifinals in the capable hands of Akira Asahara. It remains to be seen if the archetype will become a mainstay now that the cat is out of the bag, but we'll find out when the next group of Extended tournaments comes around.
+So how did the Extended format shape up after the new bannings? There were a generous amount of complaints that the format was still too fast, but it was the control oriented [Psychatog](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) that placed more players into day two than any other deck. There was also plenty of room for the creativity we've come to expect from the Japanese in Constructed events. Satoshi Nakamura spent the weekend making tons of Wurm tokens off [Spellweaver Helix](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellweaver+Helix), and Kiyoshi Sasanuma defied convention by playing White-Green beatdown. Yet, when it comes to creative decks at this tournament, the most attention has to be paid to Masami Ibamoto's Loop Junktion infinite life deck. Ibamoto's polished design that had power, consistency, resiliency and the right mix of silver bullets to shoot down opposing strategies placed three of its four players into day two, and went to the Semifinals in the capable hands of Akira Asahara. It remains to be seen if the archetype will become a mainstay now that the cat is out of the bag, but we'll find out when the next group of Extended tournaments comes around.
 
 With another Japanese Grand Prix in the books, the focus now turns to Kobe, and next month's Pro Tour. This event has shown that the strength of Japanese Magic continues to grow, and it's only a matter of time before the country has its own Pro Tour victory. What better place to finally accomplish that than Kobe? As long as Japan keeps producing new, talented players like Kazumasa Shiki, it will happen sooner than later.
 

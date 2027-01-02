@@ -209,7 +209,7 @@ The [Green Sun's Zenith](https://web.archive.org/web/20110316000000/https://gath
 
   
 
-That does it for today's six secrets behind *Scars of Mirrodin* and *Mirrodin Besieged*. But obviously the block's not over—there are [a few secrets](/en/articles/arcana/2010/12-09-announcing-action-2) still to unveil.
+That does it for today's six secrets behind *Scars of Mirrodin* and *Mirrodin Besieged*. But obviously the block's not over—there are [a few secrets](/en/articles/arcana/2010/12-09-announcing-action) still to unveil.
 
 Letter of the Week
 

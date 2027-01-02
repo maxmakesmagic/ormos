@@ -93,7 +93,7 @@ render_recovery:
     [Round 8](#1): 中野 圭貴（大阪） vs. 高橋 優太（東京）
 *   *by Event Coverage Staff*
 
-    [Info](/ja/articles/event-coverage/2008/09-18-day-1-blog-archive-2): Day 1 Blog Archive
+    [Info](/ja/articles/event-coverage/2008/09-18-day-1-blog-archive): Day 1 Blog Archive
 
 ## Round 8 : 中野 圭貴（大阪） vs. 高橋 優太（東京）
 

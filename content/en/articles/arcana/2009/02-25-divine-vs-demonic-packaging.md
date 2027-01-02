@@ -74,7 +74,7 @@ We're only a couple of months away from the release of *Duel Decks: Divine vs. D
 
 </div>
 
-As you no doubt remember from [our announcement last December](/en/articles/arcana/2008/12-10-announcing-duel-decks-divine-vs-demonic-2), it's coming out on April 10. We didn't show you the box back then. That was so we could show it to you now!
+As you no doubt remember from [our announcement last December](/en/articles/arcana/2008/12-10-announcing-duel-decks-divine-vs-demonic), it's coming out on April 10. We didn't show you the box back then. That was so we could show it to you now!
 
 ![](https://i.ormos.uk/56/aa/56aaa7077927055f707e926dbb1a5e014c8371805faca43617e21933d4054fab.jpg) 
 

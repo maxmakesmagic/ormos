@@ -98,7 +98,7 @@ www.johnavon.com
 *   [Biography & Cards](https://web.archive.org/web/20130706022308/https://www.wizards.com/grandprix/artist_johnavon.asp)
 *   [Behind the Canvas: John Avon](/en/articles/behind-the-canvas/2002/07-19-behind-the-canvas-john-avon)
 *   [Sketches: Decree of Annihilation](/en/articles/arcana/2003/06-26-sketches-decree-of-annihilation)
-*   [Sketches: Insidious Dreams](/en/articles/arcana/2002/04-09-sketches-insidious-dreams-2)
+*   [Sketches: Insidious Dreams](/en/articles/arcana/2002/04-09-sketches-insidious-dreams)
 *   [Sketches: Quick Sliver](/en/articles/arcana/2003/01-22-sketches-quick-sliver)
 *   [Wallpaper of the Week: Centaur Garden](/en/articles/arcana/2004/01-09-wallpaper-of-the-week-centaur-garden)
 *   [Wallpaper of the Week: Hum of the Radix](/en/articles/arcana/2003/11-21-wallpaper-of-the-week-hum-of-the-radix)

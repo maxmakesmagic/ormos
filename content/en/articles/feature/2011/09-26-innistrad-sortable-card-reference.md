@@ -75,7 +75,7 @@ render_recovery: []
 
 <div class="drop-cap">
 
-As is our tradition for the Monday after a new set's Prerelease events, today we post the full card list for the latest set right here on the front page of **DailyMTG.com**. Here is the sortable Card Reference for *Innistrad* and the complete Card Image Gallery for the entire set, in each of the ten languages it's been printed in [so far](/en/articles/arcana/2011/08-23-magic-in-korean-2)! Enjoy! 
+As is our tradition for the Monday after a new set's Prerelease events, today we post the full card list for the latest set right here on the front page of **DailyMTG.com**. Here is the sortable Card Reference for *Innistrad* and the complete Card Image Gallery for the entire set, in each of the ten languages it's been printed in [so far](/en/articles/arcana/2011/08-23-magic-in-korean)! Enjoy!
 
 </div>
 

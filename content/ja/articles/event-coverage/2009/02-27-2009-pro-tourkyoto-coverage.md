@@ -128,11 +128,11 @@ Luis Scott-Vargas, 3-1
 
     *by Daisuke Kawasaki*
 
-*   [Semifinal](/ja/articles/event-coverage/2009/03-01-semifinal): Luis Scott-Vargas(アメリカ) vs. Brian Robinson(アメリカ)
+*   [Semifinal](/ja/events/2009/ptkyo09/semifinal-scott-vargas-vs-robinson): Luis Scott-Vargas(アメリカ) vs. Brian Robinson(アメリカ)
 
     *by Daisuke Kawasaki*
 
-*   [Semifinal](/ja/articles/event-coverage/2009/03-01-semifinal-2): 山本 明聖（和歌山） vs. Gabriel Nassif（フランス）
+*   [Semifinal](/ja/events/2009/ptkyo09/semifinal-yamamoto-vs-nassif): 山本 明聖（和歌山） vs. Gabriel Nassif（フランス）
 
     *by Yukio Kozakai*
 

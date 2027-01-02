@@ -526,4 +526,4 @@ Patriarch's Bidding wasn't solely responsible for such amazing effects, since I 
 
 All you Johnnies out there searching for new and more powerful combinations – this is your format. Spikes (tournament and non-tournament players alike) looking for an additional twist to strategy – synergy is the curveball. Timmies – having a bit of backup from a friend will help you get those titanic creatures out that you've so desired to play. Whatever comes of this format, it will be a new and exciting world to explore, especially with the help of another head. 
 
-*[![](https://i.ormos.uk/0f/94/0f94626170a7f4be8748cb6e47ed05e81ccbf2a0a33d8f0db320e4eae14a2edb.jpg)Head off to the other half of this article](/en/articles/feature/2005/08-15-the-two-headed-article-2)*
+*[![](https://i.ormos.uk/0f/94/0f94626170a7f4be8748cb6e47ed05e81ccbf2a0a33d8f0db320e4eae14a2edb.jpg)Head off to the other half of this article](/en/articles/feature/2005/08-15-the-two-headed-article)*

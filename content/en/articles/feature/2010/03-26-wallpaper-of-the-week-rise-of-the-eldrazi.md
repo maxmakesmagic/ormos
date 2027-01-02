@@ -62,7 +62,7 @@ render_recovery: []
 ---
 <div class="drop-cap">
 
-This week's desktop wallpaper features Michael Komarck's artwork from the [*Rise of the Eldrazi* Fat Pack](/en/articles/arcana/2010/03-11-rise-of-the-eldrazi-fat-pack-2). Enjoy.
+This week's desktop wallpaper features Michael Komarck's artwork from the [*Rise of the Eldrazi* Fat Pack](/en/articles/arcana/2010/03-11-rise-of-the-eldrazi-fat-pack). Enjoy.
 
 </div>
 

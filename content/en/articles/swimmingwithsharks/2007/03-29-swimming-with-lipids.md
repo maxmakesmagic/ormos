@@ -3422,7 +3422,7 @@ Well... This one is easy because Krosan Cloudscraper is the only one! That said,
 </div>
 </section>
 
-This weekend is the 2007 [Grand Prix – Massachusetts](/en/events/2007/massachusetts07/grand-prixmassachusetts-2). The above deck was Lucas Glavin's second place Extended monster from the last one, back in 2005. 
+This weekend is the 2007 [Grand Prix – Massachusetts](/en/events/2007/massachusetts07/grand-prixmassachusetts). The above deck was Lucas Glavin's second place Extended monster from the last one, back in 2005.
 
 Glavin's deck hybridized the Cephalid Breakfast and Loop Junktion ("Life") strategies... It turned out that Cephalid Breakfast, which repeatedly targeted Cephalid Illusionist with Nomads En-Kor to "Millstone" one's own deck, and Life, which repeatedly targeted Daru Spiritualist with Nomads en-Kor to make millions of toughness, had a fair bit of crossover. Lucas could therefore make big fatty toughness and sacrifice Daru Spiritualist to Starlit Sanctum to gain a game-winning amount of life *or*Millstone his whole deck to set up Reanimate or Exhume on Sutured Ghoul with enough fuel to make the Ghoul quickly lethal and hasty with Dragon Breath. Krosan Cloudscraper was an important element, even as a singleton, because when you cram two different combo decks into 60 cards, you sometimes have to force a little more oomph into individual cards (that you'll probably never actually hard cast).
 

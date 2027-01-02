@@ -101,7 +101,7 @@ Das Set befindet sich zur Zeit im Entwicklungszyklus, wir können Euch also nich
 **Q. Wird es Prereleases geben?**  
 **A.** Ja - die Prereleases werden am 8.-9. Juli 2006 stattfinden. Zusätzlich wird es weltweit weitere Release-Events geben, diese finden am 22. und 23. Juli 2006 statt. 
 
-**Q.** **Ist die [*Dissension* Veröffentlichung](/en/articles/arcana/2005/10-25-dissension-fact-sheet-2) deswegen einen Monat früher als „gewöhnlich“ angesetzt??**  
+**Q.** **Ist die [*Dissension* Veröffentlichung](/en/articles/arcana/2005/10-25-dissension-fact-sheet) deswegen einen Monat früher als „gewöhnlich“ angesetzt??**\
 **A.** Ja.
 
 **Q. In welchen Sprachen wird das Set erhältlich sein?**  

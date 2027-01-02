@@ -65,7 +65,7 @@ render_recovery: []
 ---
 <div class="drop-cap">
 
-This week's wallpaper is not from a **Magic** card. Instead, it's Aleksi Briclot's battle scene that was commissioned for the *Mirrodin Besieged* [display boxes](/en/articles/arcana/2011/01-11-mirrodin-besieged-boosters-2). Enjoy.
+This week's wallpaper is not from a **Magic** card. Instead, it's Aleksi Briclot's battle scene that was commissioned for the *Mirrodin Besieged* [display boxes](/en/articles/arcana/2011/01-11-mirrodin-besieged-boosters). Enjoy.
 
 </div>
 

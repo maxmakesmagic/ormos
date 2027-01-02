@@ -63,7 +63,7 @@ render_recovery:
 
 *by Keita Mori*
 
-160チームが7回戦のシールド戦を経て20チームに絞りこまれ、**Triple Mulligan**が首位に輝いた。これは[2004年のプロツアーシアトルでベスト4に輝いた**S.A.I**.](/ja/articles/event-coverage/2004/07-09-live-coverage-of-2004-pro-tour-seattle-22)の**有田 隆一**が率いるチームというわけだが、完全なるワントップのチームというわけではない。
+160チームが7回戦のシールド戦を経て20チームに絞りこまれ、**Triple Mulligan**が首位に輝いた。これは[2004年のプロツアーシアトルでベスト4に輝いた**S.A.I**.](/ja/articles/event-coverage/2004/07-09-live-coverage-of-2004-pro-tour-seattle)の**有田 隆一**が率いるチームというわけだが、完全なるワントップのチームというわけではない。
 
 ![](https://i.ormos.uk/4d/14/4d14e6649853e0e305564e205e599f7e22985a5b5da36acfc6cdf9e14fcf7b52.jpg)*初日全勝をおさめたチームTriple Mulligan。左から秋山 貴志（千葉）、有田 隆一（東京）、下地 愛（東京）。*
 

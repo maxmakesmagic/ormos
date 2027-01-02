@@ -78,7 +78,7 @@ render_recovery:
 ---
 <div class="drop-cap">
 
-S*aviors of Kamigawa* hits shelves in nine days, on June 3rd. But did you see this little number at the prerelease or in the [spoiler](/en/articles/feature/2005/05-23-saviors-of-kamigawa-sortable-spoiler-2)? 
+S*aviors of Kamigawa* hits shelves in nine days, on June 3rd. But did you see this little number at the prerelease or in the [spoiler](/en/articles/feature/2005/05-23-saviors-of-kamigawa-sortable-spoiler-announcement)?
 
 </div>
 

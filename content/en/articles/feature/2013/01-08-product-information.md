@@ -83,7 +83,7 @@ render_recovery: []
 
 **Further Information** 
 
-*   [Announcing *Dragon's Maze*](/en/articles/arcana/2012/11-12-announcing-dragons-maze-2)
+*   [Announcing *Dragon's Maze*](/en/articles/arcana/2012/11-12-announcing-dragons-maze)
 
 ![](https://i.ormos.uk/41/f9/41f916cfb795d50e67ff70a1b4fbb0893e14b2d80f6f1cf1ac3e9a8b6b97142b.jpg)
 

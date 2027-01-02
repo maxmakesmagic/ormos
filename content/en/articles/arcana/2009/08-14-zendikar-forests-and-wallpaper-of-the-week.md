@@ -77,7 +77,7 @@ render_recovery:
 ---
 <div class="drop-cap">
 
-If you're just getting here, you should know that we've been showing off some of the *Zendikar* basic lands this week. We showed [Plains](/en/articles/arcana/2009/08-10-zendikar-plains) on Monday, [Islands](/en/articles/arcana/2009/08-11-zendikar-islands) on Tuesday, [Swamps](/en/articles/arcana/2009/08-12-zendikar-swamps) on Wednesday, and [Mountains](/en/articles/arcana/2009/08-13-zendikar-mountains-2) on Thursday. Today, of course, is Forests.
+If you're just getting here, you should know that we've been showing off some of the *Zendikar* basic lands this week. We showed [Plains](/en/articles/arcana/2009/08-10-zendikar-plains) on Monday, [Islands](/en/articles/arcana/2009/08-11-zendikar-islands) on Tuesday, [Swamps](/en/articles/arcana/2009/08-12-zendikar-swamps) on Wednesday, and [Mountains](/en/articles/arcana/2009/08-13-zendikar-mountains) on Thursday. Today, of course, is Forests.
 
 </div>
 

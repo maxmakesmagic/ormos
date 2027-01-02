@@ -97,7 +97,7 @@ To learn more, go to [the Future Sight book product page](/sets/future-sight/boo
 - [Arcana announcing Future Sight](/en/articles/arcana/2006/06-12-announcing-future-sight)
 - [Arcana revealing Future Sight logo and symbol](/en/articles/arcana/2007/02-14-future-sight-logo-and-symbol)
 - [Arcana revealing Future Sight product shots](/en/articles/arcana/2007/02-27-future-sight-product-shots)
-- [Arcana revealing Future Sight theme decks](/en/articles/arcana/2007/04-02-future-sight-theme-decks-2)
+- [Arcana revealing Future Sight theme decks](/en/articles/arcana/2007/04-02-future-sight-theme-decks)
 - ["Back to the Future Sight" (previewing Venser, Shaper Savant)](/en/articles/feature/2007/04-09-back-to-the-future-sight)
 - ["The Future Is Now, Part 1" (previewing Fleshwrither)](/en/articles/makingmagic/2007/04-09-the-future-is-now-part-i)
 - ["Year of the Cat" (previewing Seht's Tiger)](/en/articles/seriousfun/2007/04-10-year-of-the-cat)

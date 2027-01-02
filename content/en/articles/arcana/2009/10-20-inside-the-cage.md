@@ -94,7 +94,7 @@ That was fun. Let's look even closer!
 
   
 
-Now, here's some trivia about this card. As we've [mentioned before](/en/articles/arcana/2008/11-05-alara-reborn-slideshow-2), **Magic** R&D looks at each set as a card-by-card slideshow when it's ready to be seen. When this card came up in the *Zendikar* slideshow, somebody asked how the art related to the mechanics of the card. Monty Ashley promptly drew this diagram (which we want to make absolutely clear is not an official Creative-approved explanation):
+Now, here's some trivia about this card. As we've [mentioned before](/en/articles/arcana/2008/11-05-alara-reborn-slideshow), **Magic** R&D looks at each set as a card-by-card slideshow when it's ready to be seen. When this card came up in the *Zendikar* slideshow, somebody asked how the art related to the mechanics of the card. Monty Ashley promptly drew this diagram (which we want to make absolutely clear is not an official Creative-approved explanation):
 
 ![](http://www.wizards.com/mtg/images/daily/arcana/302_diagram.jpg) 
 

@@ -117,7 +117,7 @@ Anyway, as these are my *absolute favorite kinds of articles to write*, lets get
 
  ![Erayo, Soratami Ascendant](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Erayo,%20Soratami%20Ascendant&options=) 
 
-The newest addition to the whole procedure is a section for [Two-Headed Giant Constructed](/en/articles/feature/2005/08-15-the-two-headed-article-2). Two-Headed Giant is a variant of play that can use any existing format, including sealed deck, Standard, Extended, and so on. Because of the quirky nature of this format, some cards prove overpowered in it when they wouldn't be in a duel (two-player game). Such cards will be banned as appropriate.
+The newest addition to the whole procedure is a section for [Two-Headed Giant Constructed](/en/articles/feature/2005/08-15-the-two-headed-article). Two-Headed Giant is a variant of play that can use any existing format, including sealed deck, Standard, Extended, and so on. Because of the quirky nature of this format, some cards prove overpowered in it when they wouldn't be in a duel (two-player game). Such cards will be banned as appropriate.
 
 Instead of trying to manage specific banned lists for each of the individual formats (like 2HG Standard, 2HG *Kamigawa* Block Constructed, etc.), we decided to have one banned list that would be applied to all Two-Headed Giant constructed formats in addition to the B&R lists for those particular formats. So if you are playing 2HG Standard, all the cards that are banned in Standard are illegal, as are all the cards banned in Two-Headed Giant constructed. Both lists apply.
 

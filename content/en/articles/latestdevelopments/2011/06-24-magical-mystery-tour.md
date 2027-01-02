@@ -231,7 +231,7 @@ It was surreal to have [Sands of Time](https://web.archive.org/web/2011062400000
 
 Nominally speaking, some part of my job is supposed to be research. We sometimes do targeted research like focus testing or surveys, but we also get a lot out of spellslinging at Pro Tours, going to random Friday Night **Magic** events, or just talking to players on Twitter. I learned a ton about **Magic** on my trip to Japan. We'll be back to your regularly scheduled development content next week.
 
-Before I go, I want to acknowledge this past Monday's [announcement](/en/articles/feature/2011/06-20-june-20-2011-dci-banned-restricted-list-announcement-2). I'm more than satisfied with [Aaron's explanation](/en/articles/feature/2011/06-20-standard-bannings-explained) of the reasoning behind it. If you want to know more, I suggest you read Aaron's article again. The article is dense enough with meaning that it rewards multiple readings.
+Before I go, I want to acknowledge this past Monday's [announcement](/en/articles/feature/2011/06-20-june-20-2011-dci-banned-restricted-list-announcement). I'm more than satisfied with [Aaron's explanation](/en/articles/feature/2011/06-20-standard-bannings-explained) of the reasoning behind it. If you want to know more, I suggest you read Aaron's article again. The article is dense enough with meaning that it rewards multiple readings.
 
 ### Previous Polls
 

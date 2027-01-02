@@ -77,7 +77,7 @@ archive_source:
 ---
 <div class="drop-cap">
 
-Traditionally the first non-theme week after previews, I write my "cards" article where I go through the latest set and tell a whole bunch of little stories about individual cards. Due to the [Great Designer Search 2](/en/articles/greatdesignersearch2/2010/11-17-gds2-episode-1-contestants-submissions-2), I haven't had the chance to write this article yet for *Scars of Mirrodin*. Today I will right that wrong (or is that write that wrong?).
+Traditionally the first non-theme week after previews, I write my "cards" article where I go through the latest set and tell a whole bunch of little stories about individual cards. Due to the [Great Designer Search 2](/en/articles/greatdesignersearch2/2010/11-17-gds2-episode-1-contestants-submissions), I haven't had the chance to write this article yet for *Scars of Mirrodin*. Today I will right that wrong (or is that write that wrong?).
 
 </div>
 

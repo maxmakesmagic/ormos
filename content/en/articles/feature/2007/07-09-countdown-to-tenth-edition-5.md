@@ -102,7 +102,7 @@ render_recovery:
 ---
 <div class="drop-cap">
 
-Welcome back to our series of feature articles previewing the amazing new art coming in *Tenth Edition* which, in the process, also lets you discover many of the cards in the set well before its release. First off, here are the answers from [last week's article](/en/articles/feature/2007/07-02-countdown-to-tenth-edition-4-2):
+Welcome back to our series of feature articles previewing the amazing new art coming in *Tenth Edition* which, in the process, also lets you discover many of the cards in the set well before its release. First off, here are the answers from [last week's article](/en/articles/feature/2007/07-02-countdown-to-tenth-edition-4):
 
 </div>
 

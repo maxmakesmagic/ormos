@@ -477,7 +477,7 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
 [Hong Kong, SAR](/en/events/2004/gphk04/live-coverage-of-2004-grand-prix-hong-kong) (Mar. 6-7, 2004) - Booster  
 [Madrid, Spain](/en/articles/event-coverage/2004/02-21-live-coverage-of-2004-grand-prix-madrid) (Feb. 21-22, 2004) - Booster  
 [Oakland, USA](/en/articles/event-coverage/2004/02-07-live-coverage-of-2004-grand-prix-oakland) (Feb. 7-8, 2004) - Booster  
-[Okayama, Japan](/en/articles/event-coverage/undated/live-coverage-of-2004-grand-prix-okayama-3) (Jan. 24-25, 2004) - Extended  
+[Okayama, Japan](/en/articles/event-coverage/undated/live-coverage-of-2004-grand-prix-okayama) (Jan. 24-25, 2004) - Extended\
 [Anaheim, USA](/en/articles/event-coverage/2003/12-12-live-coverage-of-2003-grand-prix-anaheim) (Dec. 13-14, 2003) - Extended  
 [Munich, Germany](/en/articles/event-coverage/2003/12-05-live-coverage-of-2003-grand-prix-munich) (Dec. 6-7, 2003) - Rochester  
 [Göteborg, Sweden](/en/articles/event-coverage/2003/11-22-live-coverage-of-2003-grand-prix-goteborg) (Nov. 22-23, 2003) - Rochester  

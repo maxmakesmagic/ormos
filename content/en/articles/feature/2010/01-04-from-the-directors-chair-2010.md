@@ -141,7 +141,7 @@ Here's a taste of what you can expect in 2010:
 > *   This year will feature a summer full of great multiplayer events and activities, headlined by a new format/product that rivals *Planechase* in sheer awesomeness.
 > *   The popular *From the Vault* series [continues this summer](/en/articles/arcana/2010/01-04-announcing-from-the-vault-relics-2), with an additional dose of shiny available in the form of the [*Shards of Alara* Block All-Foil Booster](/en/articles/arcana/2009/09-29-the-all-foil-booster) on shelves this Friday.
 > *   The Legacy format will debut on **Magic Onlin**e (albeit a few cards short, for the time being, of the paper format).
-> *   And we'll be making sets, too! [*Worldwake*](/en/articles/arcana/2009/08-03-announcing-worldwake), [*Rise of the Eldrazi*](/en/articles/arcana/2009/11-16-announcing-rise-of-the-eldrazi-2), the 2011 core set, *Masters Edition IV* (for **Magic Online**), and the large fall set codenamed "Lights" will build on all that is right with **Magic**.
+> *   And we'll be making sets, too! [*Worldwake*](/en/articles/arcana/2009/08-03-announcing-worldwake), [*Rise of the Eldrazi*](/en/articles/arcana/2009/11-16-announcing-rise-of-the-eldrazi), the 2011 core set, *Masters Edition IV* (for **Magic Online**), and the large fall set codenamed "Lights" will build on all that is right with **Magic**.
 > *   One of the rules changes we made for ***Magic** 2010* will be tweaked ever-so-slightly for the next core set.
 
 ![](https://i.ormos.uk/12/97/129711c385303fbc0792f42ecd473ee72dc29fefe2d6046ca534f09f56bfd0b5.jpg)

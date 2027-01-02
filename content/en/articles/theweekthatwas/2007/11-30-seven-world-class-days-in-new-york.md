@@ -137,7 +137,7 @@ Thanks to the Pro Tour, I have had the opportunity to eat sushi all over the wor
 
 ### Wednesday, December 5
 
-<table>&#10;  <tbody><tr>&#10;    <td colspan="2">&#10;      <b>NEW YORK EATERIES</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td> Nowhere else in the world can offer the range and quality of restaurants of New York . There are plenty of options for all budgets, but if you want a slice of what the folks at Top8Magic.com think are the don't-miss places, click <a href="/en/articles/theweekthatwas/2007/11-30-recommended-restaurants-in-new-york-2">here</a>.</td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td colspan="2">&#10;      <b>NEW YORK EATERIES</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td> Nowhere else in the world can offer the range and quality of restaurants of New York . There are plenty of options for all budgets, but if you want a slice of what the folks at Top8Magic.com think are the don't-miss places, click <a href="/en/articles/theweekthatwas/2007/11-30-recommended-restaurants-in-new-york">here</a>.</td>&#10;  </tr>&#10;</tbody></table>
 
 **Breakfast at the Chelsea Diner**  
  **23rd and 9th** 

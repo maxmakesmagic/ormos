@@ -556,7 +556,7 @@ And that's why I like writing a column that promotes creativity. (And working at
 
 ### Warning! Fun Overload
 
-[![](https://i.ormos.uk/78/b8/78b8ee7dd282cd02d726196a2f668e84a10b300e1b12b256ba1449646867baab.jpg)](/en/articles/feature/2005/05-23-saviors-of-kamigawa-sortable-spoiler-3)
+[![](https://i.ormos.uk/78/b8/78b8ee7dd282cd02d726196a2f668e84a10b300e1b12b256ba1449646867baab.jpg)](/en/articles/feature/2005/05-23-saviors-of-kamigawa-sortable-spoiler)
 
 Welcome, welcome *Saviors of Kamigawa*. This is a Johnny-centered set, so I'm jazzed about playing with all my new toys. There's one patently anti-Johnny card in the set (Pithing Needle), but with the new flippers, the epic spells, the Wildebeest cycle, the versatility of channel, the hand-size tricks, the Onnas, the Kirin, and all the goofy one-ofs scattered throughout, it is definitely time for some fun.
 

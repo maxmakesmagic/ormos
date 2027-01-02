@@ -101,7 +101,7 @@ Nekrataal
  (and Vanguard Classic)  
  Demonic Tutor is restricted\*
 
-\*Demonic Tutor is currently not available online. It will become available with the release of [*Duel Decks: Divine vs. Demonic*](/en/articles/arcana/2008/12-10-announcing-duel-decks-divine-vs-demonic-2)*.*
+\*Demonic Tutor is currently not available online. It will become available with the release of [*Duel Decks: Divine vs. Demonic*](/en/articles/arcana/2008/12-10-announcing-duel-decks-divine-vs-demonic)*.*
 
 **Commander**, **Freeform, Momir Basic, Pauper, Prismatic, Singleton 100**, **Tribal Wars Classic, Tribal Wars Standard**  
  No changes

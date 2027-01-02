@@ -215,7 +215,7 @@ You can read Doug Beyer's article about [Karn Liberated](https://web.archive.org
 
   
 
-It was a bit of a drawback that we couldn't use Karn effectively on the *New Phyrexia* packaging, as we often like to showcase the planeswalkers there. To make up for it, we use him extensively on the fake *Mirrodin Pure* packaging which you can see [here](/en/articles/arcana/2011/03-15-action-packaging-2).
+It was a bit of a drawback that we couldn't use Karn effectively on the *New Phyrexia* packaging, as we often like to showcase the planeswalkers there. To make up for it, we use him extensively on the fake *Mirrodin Pure* packaging which you can see [here](/en/articles/arcana/2011/03-15-action-packaging).
 
 **9\. Protect the "SimCity" cards like Flame Scroll that kids could build a deck around.**
 

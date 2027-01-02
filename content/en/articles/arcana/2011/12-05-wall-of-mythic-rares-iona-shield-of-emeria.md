@@ -88,7 +88,7 @@ It's time to take another look at the [Wall of Mythic Rares](/en/articles/arcana
 
   
 
-The idea was that the cards needed some extra eyes, so they were posted semi-publicly so people could comment on them. We've already dealt with [Fire Dog Dinosaur](/en/articles/arcana/2011/03-10-wall-of-mythic-rares) (Obsidian Fireheart) and [Loruthos the Deeplord](/en/articles/arcana/2011/04-13-wall-of-mythic-rares-lorthos-2) (Lorthos, the Tidemaker). Today, we'll look at DIala, Archangel Colossus!
+The idea was that the cards needed some extra eyes, so they were posted semi-publicly so people could comment on them. We've already dealt with [Fire Dog Dinosaur](/en/articles/arcana/2011/03-10-wall-of-mythic-rares) (Obsidian Fireheart) and [Loruthos the Deeplord](/en/articles/arcana/2011/04-13-wall-of-mythic-rares-lorthos) (Lorthos, the Tidemaker). Today, we'll look at DIala, Archangel Colossus!
 
 ![Diala, Archangel Colossus](https://i.ormos.uk/b6/96/b696f84d8ce8c9684c21a91c3ad23b7a6c3566601acc1e9d203465a08b178c7b.jpg "Diala, Archangel Colossus")
 

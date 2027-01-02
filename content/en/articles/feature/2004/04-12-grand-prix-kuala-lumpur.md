@@ -87,7 +87,7 @@ The **Magic: The Gathering** Grand Prix tournament series is an international ci
 *   [Biography & Cards](https://web.archive.org/web/20040412000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/Artist_JohnAvon.asp)
 *   [Behind the Canvas: John Avon](/en/articles/behind-the-canvas/2002/07-19-behind-the-canvas-john-avon)
 *   [Sketches: Decree of Annihilation](/en/articles/arcana/2003/06-26-sketches-decree-of-annihilation)
-*   [Sketches: Insidious Dreams](/en/articles/arcana/2002/04-09-sketches-insidious-dreams-2)
+*   [Sketches: Insidious Dreams](/en/articles/arcana/2002/04-09-sketches-insidious-dreams)
 *   [Sketches: Quick Sliver](/en/articles/arcana/2003/01-22-sketches-quick-sliver)
 *   [Wallpaper of the Week: Centaur Garden](/en/articles/feature/2004/01-09-wallpaper-of-the-week-centaur-garden)
 *   [Wallpaper of the Week: Hum of the Radix](/en/articles/feature/2003/11-21-wallpaper-of-the-week-hum-of-the-radix)
