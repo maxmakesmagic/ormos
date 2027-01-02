@@ -81,7 +81,7 @@ layout:
     top: 429
     width: 190
     height: 58
-  - href: https://web.archive.org/web/20080222102519/http://www.wizards.com/magic/orbofinsight_guildpact_1386465.asp
+  - href: /orb-of-insight#gpt
     label: Orb of Insight
     left: 681
     top: 427
@@ -99,5 +99,5 @@ layout:
 - [The Izzet](/sets/guildpact/minisite/izzet)
 - [The Orzhov](/sets/guildpact/minisite/orzhov)
 - [Prerelease events](/en/articles/feature/2005/12-06-worldwide-prerelease-fact-sheet)
-- [Orb of Insight](https://web.archive.org/web/20080222102519/http://www.wizards.com/magic/orbofinsight_guildpact_1386465.asp)
+- [Orb of Insight](/orb-of-insight#gpt)
 - [Guildpact mobile wallpapers](https://web.archive.org/web/20080222102519/http://magic.ecms.proteus.com/)

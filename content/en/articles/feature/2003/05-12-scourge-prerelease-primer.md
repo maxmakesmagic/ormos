@@ -88,14 +88,7 @@ archive_source:
   captured_at: '2023-01-30 02:17:07+00'
   template: contentful
   sha256: a36711ed6964815368128a6d47aea0a5a7bfc36a77615d6a528d5b780c95d43a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Orb of Insight
-  occurrences: 1
+render_recovery: []
 ---
 [](https://web.archive.org/web/20030511000000/http://archive.wizards.com/default.asp?x=magic/products/scourgePrerelease)
 
@@ -123,7 +116,7 @@ A couple of days after the *Legions* Prerelease I received an email from a Canad
 
 John's letter really made my day, and I knew that I would use it to try to inspire some of you potential tournament goers out there to give the *Scourge* Prerelease a try. Prereleases remain a singular tournament experience unlike any other tournament you will encounter. I think it has something to do with the laid-back atmosphere. Most players in attendance are there to get their mitts on the new cards before anyone else, and many don't attend any other tournaments all year.
 
-There is a great deal of excitement when the cards are given out and players open their boosters for the first time. There is much oohing and ahhing and showing off of cards. Despite an abundance of previews on both **[Sideboard.com](https://web.archive.org/web/20030511000000/https://magic.wizards.com/en/articles/archive/event-coverage/3rd4th-place-playoff-rob-nadebaum-vs-daniel-clifton-2015-07-22)** and this site, the majority of the set remains (theoretically) unknown. We can tell from seeing the card in its preview that Dragonstorm can't possibly account for all of the instances of storm in *Scourge* as per the Orb of Insight.
+There is a great deal of excitement when the cards are given out and players open their boosters for the first time. There is much oohing and ahhing and showing off of cards. Despite an abundance of previews on both **[Sideboard.com](https://web.archive.org/web/20030511000000/https://magic.wizards.com/en/articles/archive/event-coverage/3rd4th-place-playoff-rob-nadebaum-vs-daniel-clifton-2015-07-22)** and this site, the majority of the set remains (theoretically) unknown. We can tell from seeing the card in its preview that Dragonstorm can't possibly account for all of the instances of storm in *Scourge* as per the [Orb of Insight](/orb-of-insight#scg).
 
 ### The Prerelease Experience
 

@@ -76,14 +76,7 @@ archive_source:
   captured_at: '2014-05-24 15:50:47+00'
   template: aspx
   sha256: 147f9ee43a9027687d51bbfc591dfe641734c9102be7f3f9dcf9cae6bb7d0d3f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:makeWinXY(
-  reason: The archived link runs JavaScript. The preview kept its text.
-  labels:
-  - Orb of Insight
-  occurrences: 2
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -93,7 +86,7 @@ Last April 1st, I let you all in on the news that *Unhinged* was coming out. Man
 
 The good news is that we’re finally close enough to the release that **magicthegathering.com** can start talking about it. And not just super-oblique hints - actual information (okay, and some more teasing too). For example, we are previewing a card every day from now until the set’s release (well, except Sunday). And today in [my column](/en/articles/makingmagic/2004/11-08-the-un-starts-now) I even outline the basics of what the set will contain. 
 
-But probably the coolest thing is the return of the **Orb of Insight**. For those that have never had the pleasure of experiencing the Orb, here’s how it works. You tell the Orb a word (or number) and it tells you how many times that word shows up in *Unhinged* (with the one exception of the flavor text - we don’t want to mislead you on what some cards might do). The Orb covers card titles, mana cost (using letters for mana cost; counterspell would be UU, for example), card types, rules text, reminder text, artist credits and power/toughness.
+[<img class="archive-float-right" src="https://i.ormos.uk/c5/bc/c5bce3724041230cb456ed2f852edf6052b984bfe610439c019467d07c9792bc.jpg" width="300" height="374" alt="Click to launch the Unhinged Orb of Insight">](/orb-of-insight#unh) But probably the coolest thing is the return of the **[Orb of Insight](/orb-of-insight#unh)**. For those that have never had the pleasure of experiencing the Orb, here’s how it works. You tell the Orb a word (or number) and it tells you how many times that word shows up in *Unhinged* (with the one exception of the flavor text - we don’t want to mislead you on what some cards might do). The Orb covers card titles, mana cost (using letters for mana cost; counterspell would be UU, for example), card types, rules text, reminder text, artist credits and power/toughness.
 
 With infinite monkeys and infinite time, the Orb would tell you the entire *Unhinged* set (well, except the flavor text and this is one set that you wouldn’t want to miss the flavor text). We like to think of the Orb as a little game for the readers to see how much all of you can figure out about the set. Just remember that *Unhinged* is no ordinary set. (Check out my [preview card](/en/articles/makingmagic/2004/11-08-the-un-starts-now) today if you don’t believe me.) 
 

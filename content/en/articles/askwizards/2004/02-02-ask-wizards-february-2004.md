@@ -69,27 +69,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:makeWinXY('/magic/orbofhints.asp', 415, 405)
-  reason: The archived link runs JavaScript. The preview kept its text.
-  labels:
-  - Torment
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:makeWinXY('/magic/orbofinsight_onslaught.asp', 415, 405)
-  reason: The archived link runs JavaScript. The preview kept its text.
-  labels:
-  - Onslaught
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:makeWinXY('/magic/orbofinsight_scourge.asp', 415, 405)
-  reason: The archived link runs JavaScript. The preview kept its text.
-  labels:
-  - Scourge
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -156,7 +135,7 @@ render_recovery:
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>February 26, 2004</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/f0/9f/f09f4d2a172231ed02bcfadb60e0264389ebd0a5d2bbaaf40ad6a927154a8f0e.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>&#10;                    <b>Q:</b> &quot;Is there any plan to bring back the Orb of Insight or some equivalent?&quot; -- Aryeh Gregor</p>&#10;                  <p>&#10;                    <b>A:</b> From <b>Doug Beyer</b>, <b>Magic</b> web developer:<br> &quot;Flavorful answer: The Orb of Insight is a rare and powerful artifact that only visits a particular plane when the plane's mana matrices align correctly, and when a dramatic summoning ceremony -- involving master mages from all five mystic paths -- is performed. I've recently been told by Vedalken sages that the early stages of such a ceremony is currently underway on Mirrodin, and the matrices are ripe for alignment....</p>&#10;                  <p>&quot;Slightly less flavorful answer: First, for new readers, let me explain what Aryeh is asking about. The Orb of Insight is a cool web goody that previews the contents of an upcoming <b>Magic</b> set, one search term at a time. For each single search term you enter, the Orb tells you how many times that term appears in the text of the cards of that set. We've done it three times before: for <i><a>Torment</a></i>, for <i><a>Onslaught</a></i> and for <i><a>Scourge</a></i> (click those links to see how it works -- but you won't learn much since those sets are obviously out already).</p>&#10;                  <p>&quot;Aryeh, we're planning to revisit the Orb of Insight for <i>Fifth Dawn</i>, the last set in the <i>Mirrodin</i> block. Look for it on <b>magicthegathering.com</b> a couple weeks before the <i>Fifth Dawn</i> prerelease.&quot;</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>February 26, 2004</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/f0/9f/f09f4d2a172231ed02bcfadb60e0264389ebd0a5d2bbaaf40ad6a927154a8f0e.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>&#10;                    <b>Q:</b> &quot;Is there any plan to bring back the Orb of Insight or some equivalent?&quot; -- Aryeh Gregor</p>&#10;                  <p>&#10;                    <b>A:</b> From <b>Doug Beyer</b>, <b>Magic</b> web developer:<br> &quot;Flavorful answer: The Orb of Insight is a rare and powerful artifact that only visits a particular plane when the plane's mana matrices align correctly, and when a dramatic summoning ceremony -- involving master mages from all five mystic paths -- is performed. I've recently been told by Vedalken sages that the early stages of such a ceremony is currently underway on Mirrodin, and the matrices are ripe for alignment....</p>&#10;                  <p>&quot;Slightly less flavorful answer: First, for new readers, let me explain what Aryeh is asking about. The Orb of Insight is a cool web goody that previews the contents of an upcoming <b>Magic</b> set, one search term at a time. For each single search term you enter, the Orb tells you how many times that term appears in the text of the cards of that set. We've done it three times before: for <i><a href="/orb-of-insight#tor">Torment</a></i>, for <i><a href="/orb-of-insight#ons">Onslaught</a></i> and for <i><a href="/orb-of-insight#scg">Scourge</a></i> (click those links to see how it works -- but you won't learn much since those sets are obviously out already).</p>&#10;                  <p>&quot;Aryeh, we're planning to revisit the Orb of Insight for <i>Fifth Dawn</i>, the last set in the <i>Mirrodin</i> block. Look for it on <b>magicthegathering.com</b> a couple weeks before the <i>Fifth Dawn</i> prerelease.&quot;</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 

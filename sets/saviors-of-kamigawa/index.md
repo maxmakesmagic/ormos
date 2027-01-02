@@ -95,7 +95,7 @@ The end of the Kami War is at hand, and the barrier between the material and spi
 
 For the next five weeks, we'll spotlight five of the set's Legends and provide an invaluable look at their motivations, their histories, and their stories.
 
-[<img class="archive-float-right" src="https://i.ormos.uk/64/0b/640b02a532273f6c687e66b0477504ee6bf0a1da7192517b709c827f32841b6c.jpg" width="205" height="100" alt="Orb of Insight - Saviors of Kamigawa">](https://web.archive.org/web/20071122194053/http://www.wizards.com/magic/orbofinsight_saviors.asp) And not only that, but the **[Orb of Insight](https://web.archive.org/web/20071122194053/http://www.wizards.com/magic/orbofinsight_saviors.asp)** is back, giving a look into the future and showing off the secrets of *Saviors of Kamigawa*!
+[<img class="archive-float-right" src="https://i.ormos.uk/64/0b/640b02a532273f6c687e66b0477504ee6bf0a1da7192517b709c827f32841b6c.jpg" width="205" height="100" alt="Orb of Insight - Saviors of Kamigawa">](/orb-of-insight#sok) And not only that, but the **[Orb of Insight](/orb-of-insight#sok)** is back, giving a look into the future and showing off the secrets of *Saviors of Kamigawa*!
 
 And be sure to attend the [Release Tournaments](https://web.archive.org/web/20071122194053/http://www.wizards.com/default.asp?x=events/magic/release) on June 3, 4, or 5 (check [the schedule](https://web.archive.org/web/20071122194053/http://www.wizards.com/default.asp?x=events/magic/release) to see when the one closest to you is)!
 
