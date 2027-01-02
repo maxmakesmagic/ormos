@@ -45,14 +45,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: file:///C:/Users/toleb/AppData/Local/Microsoft/Windows/Temporary%20Internet%20Files/Content.Outlook/ZKSN5Y60/twitch.tv/scglive
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - twitch.tv/scglive
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void(0);
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -232,7 +224,7 @@ Seven players sit atop the heap at 9-0: Davis Merced, Jordan Berkowitz, Minh Die
 
 *Battle for Zendikar* Sealed has proved a sticky wicket. The power is there; the synergy is there; but getting both in the correct dosages can be tricky. There’s more potential for things to go right in draft tomorrow, but also more potential for things to go very wrong.
 
-Will the undefeated players keep afloat in a sea of Day 2 sharks? Tune in tomorrow at 9 am EST on twitch.tv/scglive to find out. From Atlanta, see you tomorrow!
+Will the undefeated players keep afloat in a sea of Day 2 sharks? Tune in tomorrow at 9 am EST on [twitch.tv/scglive](https://www.twitch.tv/scglive) to find out. From Atlanta, see you tomorrow!
 
 [Article](/en/events/2015/gpatl15/day-1-bubble-roundup)
 

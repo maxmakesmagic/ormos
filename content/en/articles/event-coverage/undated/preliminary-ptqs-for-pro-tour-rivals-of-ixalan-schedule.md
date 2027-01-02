@@ -35,14 +35,6 @@ archive_source:
   template: drupal
   sha256: bf8c1e66f6b486e1ef9535e44b856cce959c505ea744511e798c6fbf71e3d3b7
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: file:///C:/Users/toleb/AppData/Local/Microsoft/Windows/Temporary%20Internet%20Files/Content.Outlook/71ZFFH4T/locator.wizards.com
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - locator.wizards.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## Pro Tour Rivals of Ixalan PPTQ Locations
@@ -53,7 +45,7 @@ The schedule is sorted by date, and then by country. Scroll down to find your co
 
 For specific information on PPTQs near you, such as start times and entry fee cost, contact the organizer of the event that you wish to attend.
 
-You can learn more about what events are taking place at your local stores by visiting locator.wizards.com.
+You can learn more about what events are taking place at your local stores by visiting [locator.wizards.com](https://locator.wizards.com/).
 
 *Note: the schedule is subject to change. Please contact the store running the event for the most up-to-date information.*
 

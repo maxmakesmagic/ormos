@@ -58,15 +58,7 @@ archive_source:
   captured_at: '2016-05-03 05:15:03+00'
   template: drupal
   sha256: 77c5c5c5937f233947bee12d6c4106c7704d71512a97265772f27be25564bb0d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: http://vintagesuperleague.com%20
-  reason: The archived link could not be resolved as a web address. The preview kept
-    its text.
-  labels:
-  - here
-  occurrences: 1
+render_recovery: []
 ---
 The big news this week is that new decks will be featured on tonight’s Vintage Super League show on [twitch.tv/magic](http://www.twitch.tv/magic). Our ten hand-picked *Magic* celebrities are allowed to change decks every three weeks, and everyone is eager to see what everyone else is going to play (especially since these are the first new decks since *Fate Reforged* became legal on *Magic Online*!). All the decklists will be published after the show and you can tune in to [MTGO.com](https://web.archive.org/web/20150224000000/http://magic.wizards.com/en/game-info/products/magic-online) to see exactly what folks brought into battle for their next three games.
 
@@ -74,7 +66,7 @@ The big news this week is that new decks will be featured on tonight’s Vintage
 
 Watch archives of previous Vintage Super League shows [here](https://www.youtube.com/user/wizardsmtg/playlists).
 
-Read more about Vintage Super League here.
+Read more about Vintage Super League [here](https://web.archive.org/web/20150227070011/http://vintagesuperleague.com/).
 
 View Vintage Super League decklists [here](/en/articles/magiconline/2015/02-25-vintage-super-league-season-2-decklists).
 

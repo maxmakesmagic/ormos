@@ -58,15 +58,7 @@ archive_source:
   captured_at: '2022-08-14 04:01:08+00'
   template: drupal
   sha256: adb4c75baca0e50d832299276d051c3dceb1be265f8ea8e2970c5d9a89a662b3
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: http://www.GrayMatterConventions.com%20
-  reason: The archived link could not be resolved as a web address. The preview kept
-    its text.
-  labels:
-  - www.GrayMatterConventions.com
-  occurrences: 1
+render_recovery: []
 ---
 The Magic: The Gathering Grand Prix tournament series is an international circuit of large-scale Qualifier tournaments featuring cash prizes and multiple invitations to Pro Tour events.
 
@@ -154,7 +146,7 @@ Other Grand Prix–Philadelphia Trials will be run throughout North America in t
  Location: Radisson Valley Forge Hotel & Convention Center, Montgomery & Lancaster Rooms, 1160 First Avenue, King of Prussia Prizes: Winner get invitation to Pro Tour-Chicago, $250.00. Product Prizes for top finishers
 
 **ARTISTS**  
- There will be artists on site for free Magic card signings. Announcements of artists and signing schedules will be made on October 15, 2002 at www.GrayMatterConventions.com
+ There will be artists on site for free Magic card signings. Announcements of artists and signing schedules will be made on October 15, 2002 at [www.GrayMatterConventions.com](https://web.archive.org/web/20020802044004/http://www.graymatterconventions.com/)
 
 **SIDE EVENTS**  
  A complete Grand Prix-Philadelphia side event schedule can be found at [http://www.GrayMatterConventions.com](http://www.graymatterconventions.com/)

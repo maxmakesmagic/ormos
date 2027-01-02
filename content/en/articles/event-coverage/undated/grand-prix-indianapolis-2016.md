@@ -43,14 +43,6 @@ render_recovery:
   - See more
   - show more articles
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: file:///C:/Users/kennoyh/AppData/Local/Microsoft/Windows/Temporary%20Internet%20Files/Content.Outlook/D2NH6N3O/twitch.tv/channelfireball
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - twitch.tv/channelfireball
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -149,7 +141,7 @@ Three competitors at next week’s *Magic* World Championships are currently 8-1
 
 It’s Modern. It’s the only format where the deck archetype breakdown will show 43% “Other.” We’ll see a lot of crazy decks throughout the day, and surely into the Top 8. So many, in fact, we’ll be giving you not just the Top 32 decklists, but the Top 64!
 
-Come join us through the Modern odyssey. Watch the action all day at twitch.tv/channelfireball!
+Come join us through the Modern odyssey. Watch the action all day at [twitch.tv/channelfireball](https://www.twitch.tv/channelfireball)!
 
 [Article](/en/events/2016/gpind16/mono-blue-delver-snapdelverthing-with-arthur-fusco)
 

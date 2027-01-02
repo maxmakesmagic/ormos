@@ -59,15 +59,7 @@ archive_source:
   captured_at: '2004-12-29 15:46:38+00'
   template: classic_asp
   sha256: 6cf2826024a95f6b48fa5e02613555796961ad712ebb52dc38c256effe4c888f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: 'http:// www.magicplayerrewardsjapan.com '
-  reason: The archived link could not be resolved as a web address. The preview kept
-    its text.
-  labels:
-  - マジック•プレイヤー報奨プログラムホームページ
-  occurrences: 1
+render_recovery: []
 ---
 ### Ｑ＆Ａ　よくある質問
 
@@ -85,7 +77,7 @@ render_recovery:
 *   他では入手できないトークンカードとプレミアムカードが直接郵送されます
 *   DCI 番号付きのプラスチック製のマジック•プレイヤー報奨プログラム会員証がもらえます
 
-マジック•プレイヤー報奨プログラムホームページにて、今後追加されるいろいろな特典について調べることができます。また報奨プログラムの会員には、そのお知らせが電子メールで送られます。しかも、どのようにトークンカードやプレミアムカードを入手できるかを詳しく調べることもできます。
+[マジック•プレイヤー報奨プログラムホームページ](https://web.archive.org/web/20041207161443/http://www.wizards.com/default.asp?x=magic/rewards/welcome,,ja)にて、今後追加されるいろいろな特典について調べることができます。また報奨プログラムの会員には、そのお知らせが電子メールで送られます。しかも、どのようにトークンカードやプレミアムカードを入手できるかを詳しく調べることもできます。
 
 **Ｑ　だれがマジック•プレイヤー報奨プログラムに参加できるのですか？ 有料なのですか？**
 
@@ -99,7 +91,7 @@ render_recovery:
 
 **Ｑ　マジック•プレイヤー報奨プログラムには、どのようにして登録するのですか？**
 
-**Ａ**　弊社のウェブページ [www.magicplayerrewardsjapan.com](http://www.magicplayerrewardsjapan.com/) で、プログラムの入会手続きができます。
+**Ａ**　弊社のウェブページ [www.magicplayerrewardsjapan.com](https://web.archive.org/web/20041207161443/http://www.wizards.com/default.asp?x=magic/rewards/welcome,,ja) で、プログラムの入会手続きができます。
 
 **Ｑ　なぜ電子メールアドレスが必要なのですか？**
 

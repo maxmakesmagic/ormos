@@ -58,15 +58,7 @@ archive_source:
   captured_at: '2022-05-21 16:57:58+00'
   template: drupal
   sha256: 6e294f46985fa07ee82c5a3f6489efcc3993fb5f4a1b1313aa8addb399225e65
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: http://www.telstarhostels.com.br%20
-  reason: The archived link could not be resolved as a web address. The preview kept
-    its text.
-  labels:
-  - Telstar Hostels
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/82/85/8285abafa88020a38da719c67465d31875938adfd64438f2336f91d7490456a9.jpg)**Information**
 
@@ -218,7 +210,7 @@ Here is a list of nearby hotels.
  - Rua Pedro Toledo, 338 - São Paulo  
  +55 11 5084-5990 
 
-Telstar Hostels  
+[Telstar Hostels](https://web.archive.org/web/20120622054814/http://www.telstarhostels.com.br/)\
  Rua Capitão Cavalcânti, 177 - Vila Mariana – São Paulo  
  +55 11 2389-6383 
 

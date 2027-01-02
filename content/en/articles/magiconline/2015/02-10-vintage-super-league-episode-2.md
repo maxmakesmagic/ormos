@@ -58,15 +58,7 @@ archive_source:
   captured_at: '2016-05-01 10:34:53+00'
   template: drupal
   sha256: 531324709af4acb7edfb5792f2dee5d86992cb98ba8046d7a4436233aa1a3352
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: http://vintagesuperleague.com%20
-  reason: The archived link could not be resolved as a web address. The preview kept
-    its text.
-  labels:
-  - here
-  occurrences: 1
+render_recovery: []
 ---
 Vintage Super League returns tonight with week 2 action. Vintage Super League is a collection of ten *Magic* celebrities who love the Vintage format and get together every Tuesday night to battle. There’s a foil set of *Vintage Masters* on the line for the winner (along with a heaping helping of pride), while last place won’t be invited back to play season 3. Tune in to twitch.tv/magic at 6:00 p.m. Pacific Time (UTC-8) for five live matches, all played on *Magic Online* and streamed for your viewing pleasure.
 
@@ -74,7 +66,7 @@ Vintage Super League returns tonight with week 2 action. Vintage Super League is
 
 You can watch archives of previous Vintage Super League shows [here](https://www.youtube.com/user/randybuehler/playlists).
 
-You can read more about VSL here.
+You can read more about VSL [here](https://web.archive.org/web/20150206234142/http://vintagesuperleague.com/).
 
 You can view Vintage Super League decklists [here](/en/articles/magiconline/2015/02-25-vintage-super-league-season-2-decklists).
 

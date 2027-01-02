@@ -74,15 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:41:42+00'
   template: contentful
   sha256: ade8ef692376e8efb71488c54ea8ef1a9bf21c7d98112fea82459deadbdfc117
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: hhttps://www.youtube.com/shorts/ajn-pkYF-ww
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - PowrDragn
-  occurrences: 1
+render_recovery: []
 ---
 *Alchemy Horizons: Baldur's Gate* is coming to *MTG Arena*! For our readers and preview seekers, we've created this handy guide to preview season. We even kicked things off today in our weekly [*MTG Arena* Announcements](/en/articles/mtg-arena/2022/06-22-mtg-arena-announcements-june-22-2022), before *Alchemy Horizons: Baldur's Gate* arrives on *MTG Arena* July 7.
 
@@ -158,4 +150,4 @@ For the most up-to-date listings, bookmark this page and check back regularly fo
 *   [*Magic: The Gathering* Discord Alchemy Channel](https://discord.com/invite/wZEDMaJwMY)
 *   [Max Mick](https://twitter.com/max_mick/status/1541828776950018048)
 *   [Nizzahon](https://www.youtube.com/watch?v=En0CERSwuBQ)
-*   PowrDragn
+*   [PowrDragn](https://www.youtube.com/shorts/ajn-pkYF-ww)

@@ -57,14 +57,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: file:///C:/Users/toleb/AppData/Local/Microsoft/Windows/AppData/Local/Microsoft/Windows/Temporary%20Internet%20Files/Content.Outlook/BNVZR496/(https:/clips.twitch.tv/UgliestAuspiciousEndiveCmonBruh
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - Owen Turtenwald
-  occurrences: 1
 ---
 With 24 of the 2016–17 season's very best *Magic* players, a $100,000 prize for the newly crowned World Champion, and the conclusion of the inaugural Pro Tour Team Series, we saw the pinnacle of competitive *Magic* this weekend. The following ones are our picks for the things to remember from the 2017 World Championship.
 
@@ -248,7 +240,7 @@ When you put 24 of the 2016–17 season's very best Magic players in one room, y
 *   [![Abrade](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abrade)](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrade)
 *   [![Vampire's Zeal](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vampire%27s+Zeal)](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire%27s+Zeal)
 
-[Reid Duke](https://clips.twitch.tv/embed?clip=GenerousNurturingGullPupper&autoplay=false) cast [Confiscation Coup](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confiscation+Coup) on his own [Bristling Hydra](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bristling+Hydra); Owen Turtenwald and William Jensen both pointed [Harnessed Lightning](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harnessed+Lightning) at their own creatures; [Eric Froehlich](https://clips.twitch.tv/embed?clip=ThankfulGenerousSandwichHassaanChop&autoplay=false) and Javier Dominguez Abraded their own creature; and [Kelvin Chew](https://clips.twitch.tv/VastSpikyCamelMau5) played [Vampire's Zeal](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire%27s+Zeal) on his opponent's creature.
+[Reid Duke](https://clips.twitch.tv/embed?clip=GenerousNurturingGullPupper&autoplay=false) cast [Confiscation Coup](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confiscation+Coup) on his own [Bristling Hydra](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bristling+Hydra); [Owen Turtenwald](https://clips.twitch.tv/UgliestAuspiciousEndiveCmonBruh) and William Jensen both pointed [Harnessed Lightning](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harnessed+Lightning) at their own creatures; [Eric Froehlich](https://clips.twitch.tv/embed?clip=ThankfulGenerousSandwichHassaanChop&autoplay=false) and Javier Dominguez Abraded their own creature; and [Kelvin Chew](https://clips.twitch.tv/VastSpikyCamelMau5) played [Vampire's Zeal](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire%27s+Zeal) on his opponent's creature.
 
 And these were just a selection of things we witnessed on camera!
 

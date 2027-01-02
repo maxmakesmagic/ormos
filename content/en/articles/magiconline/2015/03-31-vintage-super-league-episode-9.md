@@ -58,15 +58,7 @@ archive_source:
   captured_at: '2016-05-06 03:36:06+00'
   template: drupal
   sha256: e14d2ebf4a72c658ed2596a5d2c79c275cc7d3db10406b0d3b40049e9bc624f8
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: http://vintagesuperleague.com%20
-  reason: The archived link could not be resolved as a web address. The preview kept
-    its text.
-  labels:
-  - here
-  occurrences: 1
+render_recovery: []
 ---
 The is one primary question that everyone is thinking about going into the final week of the Vintage Super League regular season: Can David Williams escape last? Sure, the seedings for the Top 4 playoff are also on the line, but we already know which four players will be playing so that doesn’t feel nearly as dramatic. What feels dramatic is that if David loses, he is out of season 3. If David wins then there will be a tie for last involving somewhere between 2 and 6 players. If you watched last season you know what ties mean: more *Magic*!
 
@@ -74,7 +66,7 @@ The is one primary question that everyone is thinking about going into the final
 
 Watch archives of previous Vintage Super League shows [here](https://www.youtube.com/user/wizardsmtg/playlists).
 
-Read more about Vintage Super League here.
+Read more about Vintage Super League [here](https://web.archive.org/web/20150404035814/http://vintagesuperleague.com/).
 
 View Vintage Super League decklists [here](/en/articles/magiconline/2015/03-18-vintage-super-league-season-2-decklists).
 

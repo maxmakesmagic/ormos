@@ -58,15 +58,7 @@ archive_source:
   captured_at: '2016-05-01 06:33:55+00'
   template: drupal
   sha256: d88aabcd7952cc326242e0a6313013af59c1a9f09c2e81593b826e87add16093
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: http://vintagesuperleague.com%20
-  reason: The archived link could not be resolved as a web address. The preview kept
-    its text.
-  labels:
-  - here
-  occurrences: 1
+render_recovery: []
 ---
 It is playoff time in the Vintage Super League! This week’s show features just two players, Randy Buehler and Eric Froehlich, but it could feature as many as five matches as the two of them battle for the right to face Luis Scott-Vargas in the semi-finals.
 
@@ -74,7 +66,7 @@ It is playoff time in the Vintage Super League! This week’s show features just
 
 Watch archives of previous Vintage Super League shows [here](https://www.youtube.com/user/wizardsmtg/playlists).
 
-Read more about Vintage Super League here.
+Read more about Vintage Super League [here](https://web.archive.org/web/20150419053018/http://vintagesuperleague.com/).
 
 View Vintage Super League decklists [here](/en/articles/magiconline/2015/03-18-vintage-super-league-season-2-decklists).
 

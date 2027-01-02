@@ -58,15 +58,7 @@ archive_source:
   captured_at: '2016-05-03 00:03:43+00'
   template: drupal
   sha256: 37712d59f4a4c7b470c6839bfde7e8e65704f812bf6d378c8a1be5153bd5ec5d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: http://vintagesuperleague.com%20
-  reason: The archived link could not be resolved as a web address. The preview kept
-    its text.
-  labels:
-  - here
-  occurrences: 1
+render_recovery: []
 ---
 It all comes down to this one last week of Vintage Super League action! The semifinals are Tuesday at 6:00 p.m. Pacific Time (UTC-7) and then the finals are on Sunday at the hopefully more euro-friendly time of 2:00 p.m. We’ll also have a special extended pregame show, starting an hour before the finals begin.
 
@@ -74,7 +66,7 @@ It all comes down to this one last week of Vintage Super League action! The semi
 
 Watch archives of previous Vintage Super League shows [here](https://www.youtube.com/user/wizardsmtg/playlists).
 
-Read more about Vintage Super League here.
+Read more about Vintage Super League [here](https://web.archive.org/web/20150419053018/http://vintagesuperleague.com/).
 
 View Vintage Super League decklists [here](/en/articles/magiconline/2015/04-15-vintage-super-league-season-2-quarterfinal-decklists).
 

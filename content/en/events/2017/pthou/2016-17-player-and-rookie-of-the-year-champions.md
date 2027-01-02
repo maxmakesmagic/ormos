@@ -49,15 +49,7 @@ archive_source:
   captured_at: '2017-08-27 09:10:13+00'
   template: drupal
   sha256: 24c77f4e4ece99cd738accbddc1a0e874697bfa893954fca48f1f96ee98fa36d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: file:///C:/Users/toleb/AppData/Local/Microsoft/Windows/Temporary%20Internet%20Files/Content.Outlook/71ZFFH4T/twitch.tv/magic
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - twitch.tv/magic
-  occurrences: 1
+render_recovery: []
 ---
 The 2016-17 annual season for professional *Magic* featured some big twists, turns, and one heck of a finish.
 
@@ -120,7 +112,7 @@ Those two races weren't even close to the only *Magic* storylines that wrapped u
 
 # The 2017 World Championship Player List
 
-The final 2016-2017 Pro Tour may be over, but all roads lead to Boston for the World Championship. Make sure to catch it on twitch.tv/magic October 6-8 to see which one of these amazing players can become World Champion. This looks like an amazing list of some of the game's best players, and that's good, because it is.
+The final 2016-2017 Pro Tour may be over, but all roads lead to Boston for the World Championship. Make sure to catch it on [twitch.tv/magic](https://www.twitch.tv/magic) October 6-8 to see which one of these amazing players can become World Champion. This looks like an amazing list of some of the game's best players, and that's good, because it is.
 
 Márcio Carvalho
 

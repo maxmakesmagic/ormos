@@ -58,15 +58,7 @@ archive_source:
   captured_at: '2016-05-06 07:03:05+00'
   template: drupal
   sha256: 5bd9bccf64fd2c536a97e09883b058d5ae2e47517732361587acdddc67cbe1a0
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: http://vintagesuperleague.com%20
-  reason: The archived link could not be resolved as a web address. The preview kept
-    its text.
-  labels:
-  - here
-  occurrences: 1
+render_recovery: []
 ---
 Tonight it is time for Week 3 of Vintage Super League. Tune in to [twitch.tv/magic](http://www.twitch.tv/magic) to see ten hand-picked *Magic* celebrities do battle in the game's oldest and most powerful format.
 
@@ -74,7 +66,7 @@ Tonight it is time for Week 3 of Vintage Super League. Tune in to [twitch.tv/mag
 
 You can watch archives of previous Vintage Super League shows [here](https://www.youtube.com/user/randybuehler/playlists).
 
-You can read more about Vintage Super League here.
+You can read more about Vintage Super League [here](https://web.archive.org/web/20150218125352/http://vintagesuperleague.com/).
 
 You can view Vintage Super League decklists [here](/en/articles/magiconline/2015/02-25-vintage-super-league-season-2-decklists).
 

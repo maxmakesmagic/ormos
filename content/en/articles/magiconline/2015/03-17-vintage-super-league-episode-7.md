@@ -58,15 +58,7 @@ archive_source:
   captured_at: '2015-05-23 00:57:37+00'
   template: drupal
   sha256: 633de4ca8eb94699dbbc2be59f98ada4a04aca0dfba2e60e01d566050f07b567
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: http://vintagesuperleague.com%20
-  reason: The archived link could not be resolved as a web address. The preview kept
-    its text.
-  labels:
-  - here
-  occurrences: 1
+render_recovery: []
 ---
 Every three weeks Vintage Super League members all get the chance to switch decks and the resulting show feels a little bit like Christmas morning as we all get to see what new toys we’ll be playing with and against for the next “trimester.” This week is one of those weeks, and a quite impactful one as the decks chosen now will be the ones that determine everyone’s final regular season finish.
 
@@ -74,7 +66,7 @@ Every three weeks Vintage Super League members all get the chance to switch deck
 
 Watch archives of previous Vintage Super League shows [here](https://www.youtube.com/user/wizardsmtg/playlists).
 
-Read more about Vintage Super League here.
+Read more about Vintage Super League [here](https://web.archive.org/web/20150316062319/http://vintagesuperleague.com/).
 
 View Vintage Super League decklists [here](/en/articles/magiconline/2015/02-25-vintage-super-league-season-2-decklists).
 

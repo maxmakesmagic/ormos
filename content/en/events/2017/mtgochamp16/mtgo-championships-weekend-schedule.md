@@ -49,15 +49,7 @@ archive_source:
   captured_at: '2017-10-29 02:41:45+00'
   template: drupal
   sha256: c8b375073ca93175582fb5ee4997fd012034655bd5762b1855e4883ff8307611
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: file:///C:/Users/toleb/AppData/Local/Microsoft/Windows/Temporary%20Internet%20Files/Content.Outlook/71ZFFH4T/twitch.tv/magic
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - twitch.tv/magic
-  occurrences: 1
+render_recovery: []
 ---
 Looking for a quick overview of the *Magic Online* Championship this weekend? Here's the basics, and what you can expect. 
 
@@ -87,4 +79,4 @@ If you're interested in hearing commentary from a caster, you can see the full s
 
 <table><tbody><tr><td>&#10;        <strong>Round</strong>&#10;      </td>&#10;      <td>&#10;        <strong>Play-by-Play</strong>&#10;      </td>&#10;      <td>&#10;        <strong>Color</strong>&#10;      </td>&#10;    </tr><tr><td>Semifinals 1</td>&#10;      <td>David Williams</td>&#10;      <td>Reid Duke</td>&#10;    </tr><tr><td>Semifinals 2</td>&#10;      <td>Reid Duke</td>&#10;      <td>Patrick Sullivan</td>&#10;    </tr><tr><td>Finals</td>&#10;      <td>Marshall Sutcliffe</td>&#10;      <td>Patrick Sullivan</td>&#10;    </tr></tbody></table>
 
-Be sure to tune in to twitch.tv/magic starting at 10 a.m. PT/1 p.m. ET/6 p.m. UTC to catch all the action!
+Be sure to tune in to [twitch.tv/magic](https://www.twitch.tv/magic) starting at 10 a.m. PT/1 p.m. ET/6 p.m. UTC to catch all the action!

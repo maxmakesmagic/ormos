@@ -35,14 +35,6 @@ archive_source:
   template: drupal
   sha256: ba70eb181f9cce1c1689306024e23f9a80705973f098050ba242791cbe095137
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: file:///C:/Users/toleb/AppData/Local/Microsoft/Windows/Temporary%20Internet%20Files/Content.Outlook/71ZFFH4T/twitch.tv/magic
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - twitch.tv/magic
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -131,7 +123,7 @@ Day 1 Coverage
 
 This is the way Day 1 of Grand Prix Vancouver ended – not with a Bolt, but a Scapeshift. Gabe Carleton-Barnes clutched a Lightning Bolt, trying to fend off Eric Severson’s army of tiny creatures, when a Scapeshift appeared just in time. “You’re at fifteen?” he confirmed before sacrificing more than enough lands to get the job done.
 
-Carleton-Barnes joins longtime Jund players Neil Henly and Arian Moshrefi and recent Death’s Shadow converts Gerry Thompson and Sam Black in the 9-0 bracket. Close behind them are players wielding everything from Ad Nauseam to Amulet Titan, so there should be no shortage of exciting match-ups to come. Join us tomorrow morning at 9 AM PT as we continue our broadcast at twitch.tv/magic.
+Carleton-Barnes joins longtime Jund players Neil Henly and Arian Moshrefi and recent Death’s Shadow converts Gerry Thompson and Sam Black in the 9-0 bracket. Close behind them are players wielding everything from Ad Nauseam to Amulet Titan, so there should be no shortage of exciting match-ups to come. Join us tomorrow morning at 9 AM PT as we continue our broadcast at [twitch.tv/magic](https://www.twitch.tv/magic).
 
 [Article](/en/events/2016/gpvan17/grand-prix-vancouver-day-1-highlights)
 

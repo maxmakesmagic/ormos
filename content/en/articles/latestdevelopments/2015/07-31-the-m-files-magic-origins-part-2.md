@@ -58,15 +58,7 @@ archive_source:
   captured_at: '2016-04-25 23:13:49+00'
   template: drupal
   sha256: 70fb3f704ccebf805f7a8f5e57add49faa4605895b58758a31ba6099dfd68064
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: file:///E:/WotC%20Work%20Files/!%20WIP/magic.wizards.com/content/magic-duels
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - 'Magic Duels: Origins'
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/92/5a/925a436a3c4ff3b9c0bcbbc9dd3e76efc6b8f3e59a02c65d1e6138b8c316ba86.jpg)
 
@@ -304,7 +296,7 @@ In our FFL, blue-black control decks were very strong, and Gaea's Revenge gave a
 
 SPS 2/14: Instant Prey Upon instead of old Prey Upon.
 
-KEN 3/12/2014: For *Magic Duels: Origins*, this would be nice if Nissa could cast it. Prey Upon feels very Garruk. Garruk has black spells now for killing things.
+KEN 3/12/2014: For [*Magic Duels: Origins*](https://web.archive.org/web/20150731060445/http://magic.wizards.com/en/content/magic-duels), this would be nice if Nissa could cast it. Prey Upon feels very Garruk. Garruk has black spells now for killing things.
 
 SPS 3/25: Now a sorcery but adds +2/+2.
 

@@ -69,14 +69,6 @@ archive_source:
   template: classic_asp
   sha256: c35e4eac7c42fdeebc313217b28f81dafe1ae06f54e8b06ee9d748718c6f7318
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: C:\Program Files\Wizards of the Coast\Magic%20Online\webhelp\multiplayer_formats.htm
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - here
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Hunted_Wumpus')
@@ -1862,7 +1854,7 @@ The people have spoken. Emperor online... here I (gulp) come. Put on your Crazy 
 
 There are a few things you need to know in order to fully grasp today's article. First, you should probably know what Emperor is and the basics of play. Thankfully, Anthony Alongi did a great job providing an overview [here](/en/articles/seriousfun/2003/11-25-emperor-imperatives) and [here](/en/articles/seriousfun/2003/12-02-bands-with-lieutenants). If you're new to the format, these two articles will give you a nice foundation
 
-The second thing to note is how Emperor specifically works in ***Magic** Online*. You can read the official ***Magic** Online* help file concerning all multiplayer formats here (if you have MTGO installed, that is), but I'll tell you what I consider to be the three biggest considerations for online play: 
+The second thing to note is how Emperor specifically works in ***Magic** Online*. You can read the official ***Magic** Online* help file concerning all multiplayer formats [here](#mtgo-multiplayer-formats) (if you have MTGO installed, that is), but I'll tell you what I consider to be the three biggest considerations for online play:
 
 1) Unlike "classic" Emperor in which spells have a two-player range and global spells are truly global, in online Emperor spells only have a one-player range. 
 
@@ -2147,3 +2139,53 @@ Post on the Boards. Have fun.
 In preparation for my Prismatic adventure, here is a fairly random question that will help me focus my deck choices...
 
 <table><tbody><tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td> Pick a <i>Fifth Dawn</i> rare. Jay will build his deck with four copies of the rare. Promise.</td>&#10;<td> </td>&#10;<td><img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td colspan="3">&#10;<table>&#10;<tbody><tr>&#10;<td><a>Acquire</a><br><a>All Suns' Dawn</a><br><a>Artificer's Intuition</a><br><a>Auriok Champion</a><br><a>Auriok Windwalker</a><br><a>Beacon of Creation</a><br><a>Beacon of Destruction</a><br><a>Beacon of Immortality</a><br><a>Beacon of Tomorrows</a><br><a>Beacon of Unrest</a><br><a>Blinkmoth Infusion</a><br><a>Bringer of the Black Dawn</a><br><a>Bringer of the Blue Dawn</a><br><a>Bringer of the Green Dawn</a><br><a>Bringer of the Red Dawn</a><br><a>Bringer of the White Dawn</a><br><a>Clearwater Goblet</a><br><a>Cosmic Larva</a><br><a>Crucible of Worlds</a><br><a>Desecration Elemental</a><br><a>Door to Nothingness</a><br><a>Doubling Cube</a><br><a>Endless Whispers</a><br><a>Engineered Explosives</a><br><a>Eon Hub</a><br><a>Fist of Suns</a><br><a>Granulate</a><br><a>Helm of Kaldra</a><br><a>Hoverguard Sweepers</a><br><a>Ion Storm</a><br><a>Joiner Adept</a><br><a>Magma Giant</a><br><a>Mephidross Vampire</a><br><a>Moriok Rigger</a><br><a>Mycosynth Golem</a><br><a>Plunge into Darkness</a><br><a>Possessed Portal</a><br><a>Raksha Golden Cub</a><br><a>Razormane Masticore</a><br><a>Retaliate</a><br><a>Reversal of Fortune</a><br><a>Rite of Passage</a><br><a>Roar of Reclamation</a><br><a>Rude Awakening</a><br><a>Salvaging Station</a><br><a>Silent Arbiter</a><br><a>Solarion</a><br><a>Spectral Shift</a><br><a>Staff of Domination</a><br><a>Summoner's Egg</a><br><a>Summoning Station</a><br><a>Suncrusher</a><br><a>Tornado Elemental</a><br><a>Vedalken Orrery</a><br><a>Vedalken Shackles</a><br><div></div>&#10;&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
+
+<div class="archive-note">
+
+The original link opened `multiplayer_formats.htm` on the reader’s computer. We recovered the text from the [2005 Magic Online disc](https://archive.org/details/Magic_The_Gathering_Core_Game_Magic_the_Gathering_Online_Wizards_of_the_Coast_20).
+
+<details>
+<summary>Read the help file</summary>
+<div id="mtgo-multiplayer-formats">
+<h3>Multiplayer Formats</h3>
+<p>Multiplayer formats have special rules that allow more than two players to participate in the same <b>Magic </b>game. In <i><b>Magic</b> Online,</i> all multiplayer games are played in the <b>Multiplayer Games</b> room. Unlike other rooms, the <b>Multiplayer Games</b> room allows both Constructed and Limited format games.&nbsp;</p>
+<p>Multiplayer games don't affect your <i><b>Magic</b> Online</i> ratings.</p>
+<h4 id="mtgo-starting-a-multiplayer-game">Starting a Multiplayer Game</h4>
+<p>To start a multiplayer game, go to the <b>Multiplayer Games</b> room in the <b>Casual Play</b> area. Click the <b>New Game</b> table in the upper left corner of the screen (in graphic view), or click <b>New Game</b> in the lower right corner. The <b>New Game Options</b> window will appear so you can make your selections for the game. Once you've set up the new game, you'll go to the <b>Waiting for Players</b> window until you have enough players to begin the game. Since, you created the game, you have the ability to click and drag players (including yourself) from the seat they occupy to another seat. Your mouse pointer will turn into cross hairs to signify that you can move a player.</p>
+<h4 id="mtgo-joining-a-multiplayer-game">Joining a Multiplayer Game</h4>
+<p>To join a multiplayer game, go to the <b>Multiplayer Games</b> room in the <b>Casual Play</b> area. In graphics view, you'll see tables with empty chairs at them. If you point your mouse at a table, a message window will appear with information about that game. To join the game, click on any empty chair at that table.</p>
+<p>In spreadsheet view, you'll see games with the status "Waiting for players." Select a game you want to join and click <b>Join Game</b>.&nbsp;</p>
+<h4 id="mtgo-ejecting-a-player">Ejecting a Player</h4>
+<p>Players can vote to eject any other player from a <b>Multiplayer Game</b> by typing /<b>eject</b> <i>name</i> in the game's chat area.&nbsp; If the player's name has a space in it, put quotation marks around it, /<b>eject</b> "<i>player name</i>." All players, except the player being ejected, must agree in order for the player to be ejected from the game.</p>
+<p>Example:&nbsp; If player John votes to <b>eject</b> player Roger from the game, the following message will appear in the game's chat area:<br><i>John has voted to eject Roger.</i><br><i>X more votes are required for ejection.</i> (X = the number of additional players that must also vote to eject Roger.)</p>
+<p>When the required number of players vote to <b>eject</b> Roger from the game, the following messages will appear.<br><i>Roger has been forced to concede by the majority of the remaining players.</i><br><i>Roger has conceded from the game.</i><br><i>Roger is now a watcher.</i></p>
+<h4 id="mtgo-format-list">Multiplayer Formats</h4>
+<p>There are four multiplayer formats you can play in <i><b>Magic</b> Online:</i></p>
+<p><a href="#mtgo-multiplayer-game">Multiplayer</a><br>A free-for-all where the last player left in the game wins.</p>
+<p><a href="#mtgo-teams">Teams (2 vs. 2) or (3 vs. 3)</a><br>Each team tries to eliminate all players on the other team.</p>
+<p><a href="#mtgo-two-headed-giant">Two- or Three-Headed Giant</a><br>A team wins by reducing the other team's shared life total to 0.</p>
+<p><a href="#mtgo-emperor">Emperor</a><br>Two teams of three players try to eliminate the opposing team's Emperor.</p>
+<h4 id="mtgo-multiplayer-game">Multiplayer</h4>
+<p><i><b>Number of players:</b> </i>3 to 6<br><b><i>Teams:</i></b> No<br><b><i>Life totals: </i></b>Each player begins with 20 life.<br><b><i>Win condition:</i></b> Be the last player in the game.</p>
+<p>In the basic multiplayer format (sometimes called "Battle Circle"), players try to eliminate other players while staying in the game. During the game, you can only use creatures to attack the player to your immediate left. However, your spells and abilities can target any player in the game. Spells and abilities that affect "all" of something also affect all players in the game.</p>
+<p>You can change the default settings by clicking on the <b>Options</b> button in the <b>New Game Options</b> window when you're setting up a game.<br><i>See <b>New Game Options</b> for more information.</i></p>
+<h4 id="mtgo-teams">Teams (2 vs. 2) or (3 vs. 3)</h4>
+<p><i><b>Number of players:</b> </i>4 or 6<br><b><i>Teams:</i></b> Two 2- or 3-player teams.<br><b><i>Life totals: </i></b>Each player begins with 20 life.<br><b><i>Win condition:</i></b> Defeat all players on the opposing team.</p>
+<p>In team multiplayer games, each player is across from a player on the opposing team. Each player can attack the player across from him or her. When the player across from you is defeated, you can attack the next closest opposing team member (going clockwise around the table). Like <a href="#mtgo-multiplayer-game">basic multiplayer</a>, your spells and abilities can affect any player in the game.</p>
+<p>One team wins when all members of the opposing team have been defeated.</p>
+<h4 id="mtgo-two-headed-giant">Two- and&nbsp;Three-Headed Giant</h4>
+<p><i><b>Number of players:</b> </i>4 or 6<br><b><i>Teams:</i></b> Two 2- or 3-player teams.<br><b><i>Life totals: </i></b>Each team shares a life total. (40 for Two-Headed and 60 for Three-Headed.)<br><b><i>Win condition:</i></b> Reduce the opposing team's life total to 0.</p>
+<p>In Two- and Three-Headed Giant games, each player is across from a player on the opposing team. Each player can attack the player across from him or her. Like <a href="#mtgo-multiplayer-game">basic multiplayer</a>, your spells and abilities can affect any player in the game.</p>
+<p>One team wins when the opposing team's life total reaches 0.</p>
+<h4 id="mtgo-emperor">Emperor (6 players)</h4>
+<p><b><i>Number of players:</i></b> 6<br><b><i>Teams:</i></b> Two 3-player teams.<br><b><i>Life totals: </i></b>Each player begins with 20 life.<br><b><i>Win condition:</i></b> Defeat the opposing team's Emperor.</p>
+<p>Each team in an Emperor game consists of one Emperor in the middle and two Flankers, one on each side. Flankers can attack the opposing team's Flanker sitting across from him or her. Emperors can't attack anyone unless they lose one of their Flankers.</p>
+<p>In Emperor, there's a one-player spell radius. This means a player's spells and abilities can only target players and permanents one seat to the right or left. So, at the beginning of an Emperor game, Emperors can only target their Flankers and their Flankers' permanents. Flankers can only target the Flanker across from them and their own team's Emperor (and those players' permanents).</p>
+<p>Any spells or abilities that affect "all" of something affect all players in the game.</p>
+<p>Once a Flanker eliminates the opposing Flanker, he or she can attack and target the opposing team's Emperor. That Emperor can also attack and target the opposing Flanker.</p>
+<p>One team wins when the opposing team's Emperor is defeated.</p>
+<p>™ &amp; © 2002 Wizards of the Coast, Inc.</p>
+</div>
+</details>
+
+</div>

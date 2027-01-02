@@ -104,14 +104,6 @@ render_recovery:
   - Survival of the Fittest
   - Mulldrifter
   occurrences: 34
-- code: unsupported_link
-  element: a
-  target: httpshttps://twitter.com/FFTR_Keya
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - Follow @FFTR_Keya
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -530,7 +522,7 @@ Thanks for watching; I'll be streaming Monday with Standard and Modern!
 
   
 
-Follow @FFTR\_Keya 
+[Follow @FFTR\_Keya](https://twitter.com/FFTR_Keya)
 
 [![](https://i.ormos.uk/71/67/7167d8e1acfba2e04acf72760ca82b496f82a819273e2a82985a75f63cae8b66.png)](http://twitch.tv/gamemaster32) 
 

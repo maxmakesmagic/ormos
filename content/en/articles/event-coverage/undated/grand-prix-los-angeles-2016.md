@@ -43,14 +43,6 @@ render_recovery:
   - See more
   - show more articles
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: file:///C:/Users/toleb/AppData/Local/Microsoft/Windows/Temporary%20Internet%20Files/Content.Outlook/OFDKGO1N/twitch.tv/channelfireball
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - twitch.tv/channelfireball
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -216,7 +208,7 @@ Goodness gracious, Modern is awesome. It’s diverse, it’s powerful, and it’
 
 Simon Slutsky, Wesley Higbee, Toshiya Kanegawa, Dan Goetschel, Gal Schlesinger and Bryan De La Torre are currently at 9-0. And for Schlesinger, it’s his first-ever Grand Prix! They’ve cut through the chaff to get to the wheat on the first day, and are hoping keep slicing through to the Top 8 tomorrow.
 
-We’ll be streaming the whole megillah tomorrow starting at 9am Pacific time. Find it all here and at twitch.tv/channelfireball!
+We’ll be streaming the whole megillah tomorrow starting at 9am Pacific time. Find it all here and at [twitch.tv/channelfireball](https://www.twitch.tv/channelfireball)!
 
 See you tomorrow!
 

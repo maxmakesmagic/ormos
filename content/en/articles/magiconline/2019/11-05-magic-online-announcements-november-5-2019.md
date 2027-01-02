@@ -58,15 +58,7 @@ archive_source:
   captured_at: '2022-07-02 13:47:47+00'
   template: drupal
   sha256: de9c6b4acae6895e9278e0c6483327c34baa2d294894e505cc20a42c55daf02f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: file:///C:/Users/pepplek/Documents/2019/Week%2045/MTGO/twitch.tv/itsJulian
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - twitch.tv/itsJulian
-  occurrences: 1
+render_recovery: []
 ---
 ***Magic Online*** **Announcements, November 5, 2019**
 
@@ -140,7 +132,7 @@ For the *Throne of Eldraine* Alternative Play season, we're trying something new
 
 ## Legacy Premier League
 
-[Legacy Premier League](https://itsjulian.com/tag/legacy-premier-league/), Legacy's popular community league, makes its return on twitch.tv/itsJulian. Don't miss Week Two of playoffs on Wednesday at 6 p.m. ET (3 p.m. PT). Head over to the [Legacy Premier League](https://itsjulian.com/tag/legacy-premier-league/) page to check out previous results, past videos, decklists, and more.
+[Legacy Premier League](https://itsjulian.com/tag/legacy-premier-league/), Legacy's popular community league, makes its return on [twitch.tv/itsJulian](https://www.twitch.tv/itsJulian). Don't miss Week Two of playoffs on Wednesday at 6 p.m. ET (3 p.m. PT). Head over to the [Legacy Premier League](https://itsjulian.com/tag/legacy-premier-league/) page to check out previous results, past videos, decklists, and more.
 
 * * *
 

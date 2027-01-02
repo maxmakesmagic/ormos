@@ -76,23 +76,7 @@ archive_source:
   captured_at: '2024-05-18 01:48:43+00'
   template: contentful
   sha256: f808761fb69912d5c04077d0d2bd4bacfb8b568602e4d6076e055e4a10d5c49e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: hhttps://www.youtube.com/watch?v=FysTmzTSX9Y
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - Good Luck High Five
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: hhttps://www.facebook.com/NxGallery/photos/a.130796990399539/2680729332072946/
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - NX Gallery
-  occurrences: 1
+render_recovery: []
 ---
 It's time for [*Kamigawa: Neon Dynasty*](https://web.archive.org/web/20220124000000/https://magic.wizards.com/en/products/crimson-vow) previews! To help our readers and preview seekers, we've created this handy guide to preview season.
 
@@ -214,7 +198,7 @@ For the most up-to-date listings, bookmark this page and check back regularly fo
 *   [Formato For Fun](https://twitter.com/FormatoForFun/status/1488701078606692353)
 *   [Gaak](https://gaak.fr/magic-the-gathering-senrichit-de-lextension-kamigawa/)
 *   [Gametraders Seaford](https://www.facebook.com/gtseaford/photos/pcb.4824343297654376/4824343244321048/)
-*   Good Luck High Five
+*   [Good Luck High Five](https://www.youtube.com/watch?v=FysTmzTSX9Y)
 *   [HappyMag](https://happymag.tv/mtg-kamigawa-storyweave-preview/)
 *   [IGN AU](https://www.ign.com/articles/magic-the-gathering-kamigawa-neon-dynasty-card-reveal-nashi)
 *   [IGN FR](https://fr.ign.com/magic-the-gathering-arena/58098/news/magic-the-gathering-decouvrez-des-cartes-inedites-du-kamigawa-dynastie-neon)
@@ -251,7 +235,7 @@ For the most up-to-date listings, bookmark this page and check back regularly fo
 *   [Makorito](https://twitter.com/Makorito1/status/1488958297264824320)
 *   [Maple Cafe](https://www.instagram.com/p/CZdMSjmBAaN/)
 *   [*MTG Arena* - China](https://mp.weixin.qq.com/s/2T_xeKqfRi15mRjPFz0B0g)
-*   NX Gallery
+*   [NX Gallery](https://www.facebook.com/NxGallery/photos/a.130796990399539/2680729332072946/)
 *   [PlayEDH Discord](https://discord.com/invite/playedh)
 *   [Cristobal Matteucci](https://twitter.com/RakunMatteucci/status/1488909156039860225)
 *   [TCGplayer](https://infinite.tcgplayer.com/article/EXCLUSIVE-Kamigawa-Neon-Dynasty-MTG-Preview-Card/98df47c9-4019-4fe2-a70c-084a763909e8?src=wizards)

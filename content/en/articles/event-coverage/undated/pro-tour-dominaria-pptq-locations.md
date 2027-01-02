@@ -35,14 +35,6 @@ archive_source:
   template: drupal
   sha256: 7f63f3f99ce7840bd8cf58085aceda68248c295b79d14921450ca4f1149e9461
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: file:///C:/Users/toleb/Downloads/locator.wizards.com
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - locator.wizards.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## Pro Tour Dominaria PPTQ Locations
@@ -53,7 +45,7 @@ The schedule is sorted by date, and then by country. Scroll down to find your co
 
 For specific information on PPTQs near you, such as start times and entry fee cost, contact the organizer of the event that you wish to attend.
 
-You can learn more about what events are taking place at your local stores by visiting locator.wizards.com.
+You can learn more about what events are taking place at your local stores by visiting [locator.wizards.com](https://locator.wizards.com/).
 
 *Note: the schedule is subject to change. Please contact the store running the event for the most up-to-date information.*
 

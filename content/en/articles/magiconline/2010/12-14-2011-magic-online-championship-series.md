@@ -66,15 +66,7 @@ archive_source:
   captured_at: '2022-05-28 23:51:51+00'
   template: drupal
   sha256: eb6a1829a679c29f5edfae2072ef03ce56a938eae81867690c3db8bb7042c639
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: ttp://www.wizards.com/magic/magazine/%20%20%20%20%20%20%20%20%20%20%20%20mailto:Vincent.Price@wizards.com
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - Vincent.Price@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/f3/22/f322b3dd8d47dee3a5e29a6360c069251a5c1a9a84d0d52f5f14d3f7acddc5a1.jpg)
 
@@ -181,7 +173,7 @@ In the event that a season winner is determined to be ineligible to participate 
 
 The winner of each end-of-season championship will be contacted by email within one (1) week in order to verify their personal information.
 
-If you win an end-of-season championship and have not heard from Wizards of the Coast after one week has passed, please email Vincent.Price@wizards.com so that we can send you details about the 2011 **Magic Online** Championship and verify your personal information.
+If you win an end-of-season championship and have not heard from Wizards of the Coast after one week has passed, please email <a href="mailto:" data-archived-email="Vincent.Price@wizards.com">Vincent.Price@wizards.com</a> so that we can send you details about the 2011 **Magic Online** Championship and verify your personal information.
 
 **MAGIC ONLINE CHAMPIONSHIP SERIES PLAYER OF THE YEAR CHAMPIONSHIP DETAILS**  
 *START TIME:* Saturday, October 1 at 11:00 AM PDT (18:00 UTC).  

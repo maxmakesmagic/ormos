@@ -69,14 +69,6 @@ archive_source:
   template: drupal
   sha256: 05c5d8510c0961d61c12519ad8110e1c1599796d31aab290b6ed31e2be9b924a
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: href://www.brainburst.com
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - Brainburst.com
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -97,7 +89,7 @@ The way things normally work is that you the readers write in and ask me questio
 
 [Two weeks ago](/en/articles/learningcurve/2003/06-04-name-that-combo) I wrote about an Extended deck that used [Intruder Alarm](https://web.archive.org/web/20030618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intruder+Alarm) and a Block deck that used the [Wirewood Channeler](https://web.archive.org/web/20030618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Channeler) - [Pemmin's Aura](https://web.archive.org/web/20030618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pemmin%27s+Aura) combo. In the article I mentioned that both decks were in need of decent names and I looked to the MagicTheGathering.com readership to help out.
 
-Jonathan Sheets did not offer any suggestions but did send in a Standard version of the deck that he found on a message board at Brainburst.com. He preferred this version because…:
+Jonathan Sheets did not offer any suggestions but did send in a Standard version of the deck that he found on a message board at [Brainburst.com](https://web.archive.org/web/20030618110116/http://brainburst.com/). He preferred this version because…:
 
 > "This seems more combo to me. It has multiple ways to win + the inclusion of actual disruption. The whole idea is to have infinite mana, and go... 'Cunning Wish for Cunning Wish.' About fifty billion times. And then play Brain Freeze. And then giggle like a school girl. Not really, but if you want to, then hey, that's your deal.
 > 

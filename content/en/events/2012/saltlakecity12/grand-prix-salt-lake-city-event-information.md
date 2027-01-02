@@ -45,14 +45,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: matil:eventstaffing@starcitygames.com
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - eventstaffing@starcitygames.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -143,7 +135,7 @@ Players must have a signed publicity release form to be included in Wizards of t
 *   Players must bring pen, paper, card sleeves and appropriate counters.
 
 **Judges and Admin Staff**  
- Applications to Judge at Grand Prix Salt Lake City will be accepted on [DCIFamily.org](http://dcifamily.org/). If you have questions about judging, please contact eventstaffing@starcitygames.com. 
+ Applications to Judge at Grand Prix Salt Lake City will be accepted on [DCIFamily.org](http://dcifamily.org/). If you have questions about judging, please contact <a href="mailto:" data-archived-email="eventstaffing@starcitygames.com">eventstaffing@starcitygames.com</a>.
 
 * * *
 
