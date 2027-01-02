@@ -66,11 +66,6 @@ archive_source:
   template: drupal
   sha256: c7369d7800af3ffaeb5d41c3c5c60cae00de4ba27d54002181c50309b13df803
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/BsFYXiYitgA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -133,6 +128,8 @@ All bets are off as the Commander VS crew ditches the themes and play decks that
 1.  [Road to the 2016 Players' Championship—Season 1 Recap \[*Magic: the Gathering*\]](https://www.youtube.com/watch?v=BsFYXiYitgA) | StarCityGames.com
 
 This was a cool one. Check out a quick recap of Season 1 of the StarCityGames.com Open Series.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=BsFYXiYitgA">Road to the 2016 Players' Championship - Season 1 Recap [Magic: the Gathering]</a>
 
 # Top 25
 

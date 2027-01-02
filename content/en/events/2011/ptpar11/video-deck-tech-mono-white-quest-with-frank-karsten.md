@@ -57,10 +57,7 @@ render_recovery:
   labels:
   - Argentum Armor
   occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/zDTX2xoZ77E&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 Magic Pro Tour Hall of Famer Frank Karsten shares his Mono-White Quest Standard deck from Pro Tour Paris that is all about getting Argentum Armor onto a cheap creature. A deck list will be posted later this weekend.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=zDTX2xoZ77E">Pro Tour Paris 2011 Deck Tech: Mono-white Quest with Frank Karsten</a>

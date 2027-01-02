@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: d77669de26cf03f17633e34362e80a092845a0f8a274c3168ca2ec466816fb65
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/96euQ1U6ll4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -109,6 +104,8 @@ Fans of Mike and Patrick had to know this would be the topic this week. How coul
 1.  [MTG—The Worst *Magic: The Gathering* Cards Ever Printed—Episode 9!](https://www.youtube.com/watch?v=96euQ1U6ll4) | The Mana Source | Wedge
 
 Wedge spends five minutes making [Fugitive Wizard](https://web.archive.org/web/20160304000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fugitive+Wizard) and some of his best friends feel bad.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=96euQ1U6ll4">MTG – The Worst Magic: The Gathering Cards Ever Printed – Episode 9!</a>
 
 1.  [How We Started an Inclusive MTG Playgroup and Rocked It](http://www.mtgdiversity.org/rocking-a-p4d-lps-chapter/) | Planeswalkers for Diversity | Leigh Fryling
 

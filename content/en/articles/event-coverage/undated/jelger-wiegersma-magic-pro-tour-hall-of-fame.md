@@ -187,11 +187,6 @@ render_recovery:
   - Peace of Mind
   - Pithing Needle
   occurrences: 132
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/LnbkXyGouOQ&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;    <tbody><tr>&#10;      <td rowspan="7">&#10;        <img src="https://i.ormos.uk/8c/85/8c8581e41881b33f4497dcd940bfb2d3d23769bb79fa2543c72b4bbbae6e17f2.jpg">&#10;      </td>&#10;      <td>&#10;        <b>Jelger Wiegersma </b>&#10;      </td>&#10;      <td rowspan="7">The first player from The Netherlands inducted into the Hall of Fame ... Won Pro Tour-Seattle along with Kamiel Cornelissen and Jeroen Remie as the powerhouse team Von Dutch ... His two Grand Prix titles came five years apart, the latest in 2008 ... The model of consitency, rarely finishing out of the money at a Pro Tour ... Shaped metagames with his ahead-of-the-curve deckbuilding.</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Class of: <b>2008</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Hometown: <b>Eindhoven, Netherlands</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Debut: <b>Pro Tour-New York 1999-00</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Lifetime Pro Points: <b>319</b></td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -574,6 +569,8 @@ Listed below are notable decklists from Jelger Wiegersma's Pro Tour career.
  
 
 ### Video
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LnbkXyGouOQ">2008 Magic Pro Tour Hall of Fame: Jelger Wiegersma</a>
 
 *   [Pro Tour–Seattle 2004 Finals Draft:](https://media.ormos.uk/01/fc/01fc6f87c0bf452e5a4440e446e76c76600b43f2ff22b007c531a465b27f699f.mp4) Von Dutch vs. www.shop-fireBall.com2 (42 MB WMP)
 *   [Pro Tour–Seattle 2004 Finals, Part 1:](https://media.ormos.uk/a9/aa/a9aab842c2889147cff22399c904e5605d0bb0211c26fa4f4170e898bd8978b8.mp4) Von Dutch vs. www.shop-fireBall.com2 (88 MB WMP)

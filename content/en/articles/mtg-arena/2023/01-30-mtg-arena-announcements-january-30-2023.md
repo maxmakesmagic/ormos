@@ -58,13 +58,6 @@ archive_source:
   template: contentful
   sha256: 322c05d636e9d5767f49feeed07d55913222dd448b68c8c6ce6e358c189be096
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/dBVE2UyC0gY
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:MTGAEarlyAccess@Wizards.com
@@ -142,6 +135,8 @@ $14.99/€14.99
  
 
 ## Tune in for *Phyrexia: All Will Be One* Early Access February 2–3!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=dBVE2UyC0gY">Phyrexia Early Access Hype | All Will Be One | MTG Arena</a>
 
 Your first look at live gameplay for the latest set, *Phyrexia: All Will Be One*, begins Thursday, February 2, at 10 a.m. PT and continues until Friday, February 3, at 10 a.m. PT (UTC-08:00). Join your favorite *Magic* streamers and content creators as they challenge one another in matches of Standard, Sealed, Draft, and other formats on Twitch and YouTube!
 

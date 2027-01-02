@@ -60,11 +60,8 @@ archive_source:
   captured_at: '2016-01-02 20:21:56+00'
   template: drupal
   sha256: 39f34a33973791906e22262f773954c66dafae13aeceea6a586b3045bed4f3e3
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/f9U9GG4KzFw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 What is your greatest dream related to *Magic*? To collect every card from every set? To teach all your friends how to play? Or maybe you'd like to win a tournament. Perhaps even the World Championship! Today, we tell the story of Worlds Week 2014, a magical event showcasing the best *Magic* talent in the world. For those involved, it's a fairy tale come to life.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=f9U9GG4KzFw">Walking the Planes, Episode 30 at Worlds Week 2014: "Called Shot"</a>

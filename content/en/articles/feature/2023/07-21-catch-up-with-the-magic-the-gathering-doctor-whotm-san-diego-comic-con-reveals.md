@@ -59,14 +59,11 @@ archive_source:
   captured_at: '2023-08-03 04:22:28+00'
   template: contentful
   sha256: 95f7643d1d59264c6218639125cf2d447a727be84a8cc0a25214dcd21dc0e72c
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Vbu8f6Mb9Jg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 During San Diego Comic-Con 2023, *Magic* Designer Gavin Verhey previewed more artwork, cards, and mechanics arriving with *Magic: The Gathering® – Doctor Who™* in a collection of four Commander decks with new-to-*Magic* cards that capture the stories and adventures of *Doctor Who™*. There are Time Lords, companions, alien worlds, and more to explore. If you missed all the reveals from Gavin, no worries: it's all right here for you. Allons-y!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Vbu8f6Mb9Jg">The BIG Doctor Who Commander Reveal! New Cards, Art, Deck Themes, &amp; More! | Magic: the Gathering MTG</a>
 
 ## The TARDIS
 

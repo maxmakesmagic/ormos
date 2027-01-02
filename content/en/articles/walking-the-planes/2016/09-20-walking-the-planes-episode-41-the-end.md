@@ -60,12 +60,7 @@ archive_source:
   captured_at: '2022-09-27 20:56:21+00'
   template: drupal
   sha256: bc07093ab253a4d18eb8434b7437dc2ddfbf8e84dd300e77cc739b3cbc15c4ed
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Sw8s0tzJmAQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Five years ago, Shawn Kornhauser and I showed up to Pro Tour Philadelphia on a whim. We made a silly video. For me, it was a fanboy's love letter to the *Magic* community. We were urged to make more. We Kickstarter'd our way to the World Championship a few months later. By then, we were hooked. Greg Collins of Wizards of the Coast gave us a great opportunity to produce a hybrid sketch comedy / documentary web series. Basically a dream come true.
 
@@ -82,3 +77,5 @@ Nathan Holt
 When we expanded video coverage for premier-play events back in 2012, part of that was looking at more ways to tell the stories of our players and tournaments outside of the live video stream. Nate and Shawn put together a creative vision for a web series that was unlike anything the *Magic* community had seen before, and we're all better off for it. Their love, respect, and admiration for the game was always present...along with a healthy dose of not taking ourselves too seriously. While seeing the curtain close on "Walking the Planes" is a bittersweet moment, I am excited to set off on a new storytelling journey with Nate and Shawn in the coming months.
 
 \- Greg Collins
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Sw8s0tzJmAQ">Walking the Planes at the World Championship, Episode 41: "The End"</a>

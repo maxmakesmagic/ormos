@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2022-06-29 15:59:55+00'
   template: drupal
   sha256: b9ae334470019ab98a1ac51eed30a222e63a3d43c988757245b2bb6430ab50f8
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/AmM5ICKPKM4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshall recap the amazing Player of the Year Showdown between Brad Nelson and Guillaume Matignon, bringing in Nelson just minutes after the match to discuss his victory.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=AmM5ICKPKM4">Pro Tour Paris 2011: Player of the Year Wrap-up</a>

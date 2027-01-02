@@ -34,42 +34,30 @@ archive_source:
   captured_at: '2009-06-03 18:58:34+00'
   template: aspx
   sha256: 24210752567d255e20e803564c78cb4411bb955ebe404570bce9d1b2dc7c2081
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Ye27zYKkxZ0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/-ZjWv0X_-8E
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Rix9ElVz82A
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/EH-E21L5T-g
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Technical difficulties meant that the Top 8 quarterfinals couldn't be included in the Top 8 webcast. But Brian David-Marshall, Randy Buehler, Rich Hagon, Ben Coleman, and Evan Erwin sprang into action to bring you the sights and sounds from the start of Sunday.
 
 ### Quarterfinal Recap: Nassif vs. van Heeswijk
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Ye27zYKkxZ0">Worlds 2007 Quarterfinal: Nassif vs. van Heeswijk</a>
+
 Gabriel Nassif dispatched Roel van Heeswijk in the quarterfinals of the 2007 World Championships. Ben Coleman and Evan Erwin bring you a recap of the match and a post-game interview with the winner.
 
 ### Quarterfinal Recap: Mori vs. Peleg
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=-ZjWv0X_-8E">2007 Worlds Quarterfinal: Mori vs. Peleg</a>
 
 Uri Peleg defeated 2005 World Champ Katsuhiro Mori in the quarterfinals of the 2007 World Championships. Randy Buehler and Evan Erwin bring you a recap of the match and a post-game interview with the winner.
 
 ### Quarterfinal Recap: Chapin vs. Nakano
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Rix9ElVz82A">2007 Worlds Quarterfinals: Chapin vs. Nakano</a>
+
 Patrick Chapin emerged victorious over Yoshitaka Nakano in the quarterfinals of the 2007 World Championships. Brian David-Marshall and Evan Erwin bring you a recap of the match and a post-game interview with the winner.
 
 ### Quarterfinal Recap: Huber vs. Otsuka
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=EH-E21L5T-g">2007 Worlds Quarterfinals: Huber vs. Otsuka</a>
 
 Kotaro Otsuka defeated Christoph Huber in the quarterfinals of the 2007 World Championships. Rich Hagon and Evan Erwin bring you a recap of the match and a post-game interview with the winner.

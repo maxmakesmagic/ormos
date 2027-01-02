@@ -80,11 +80,8 @@ archive_source:
   captured_at: '2022-09-25 08:09:00+00'
   template: drupal
   sha256: 85af34877e404f3ffd6f69d2f21b7e2284480cb78ae8bee7cd7509d5542995e8
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/ghEc4T9tHQo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Do you enjoy playing *Magic* with an audience? When people stand around your table at your local game store, do you get nervous? Or does it ignite your spark? At the Pro Tour, top players from around the world gather to play in the ultimate spotlight for thousands of viewers. With success comes attention. If you're like *Magic* mega-star Brian Kibler, you live for these moments. Whether it's in your living room or at a large tournament, how do you feel when all eyes are on you?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ghEc4T9tHQo">Walking the Planes, Episode 26 at Pro Tour Magic 2015: "The Spotlight"</a>

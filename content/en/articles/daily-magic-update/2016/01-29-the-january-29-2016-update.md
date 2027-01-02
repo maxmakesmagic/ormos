@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: de74f1dda82770e2884afce62148736210923f5a74687f74c04c559194c50d47
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/FtCRNvS6j4k
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/y798QyJGRXo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -92,6 +82,8 @@ Look, real talk, I'm not a cosplayer. I'm not that creative, crafty, or artistic
 
 Reuben discusses his (and AJ Sacher's) wild ride to cover the [Super Sunday Series](/en/articles/event-coverage/undated/2016-super-sunday-series-championship). It's of particular interest to readers of this feature, as it's very community-centric.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=FtCRNvS6j4k">Leaving Las Vegas - Reuben &amp; AJ's Excellent Adventure &amp; More!</a>
+
 1.  [Top 5 Best *Magic: The Gathering* Lands that could have been *Zendikar Expeditions*!](https://www.youtube.com/watch?v=j58E1uOJMug) | The Mana Source | Wedge
 
 I lobbied hard for an Island Expedition, but everyone was all "Aren't those basically just foil, full-art basics?" Whatever.
@@ -109,6 +101,8 @@ The crew Kamehamehaaaaaaaas for like an hour, then spends five minutes on Standa
 1.  [*Oath of the Gatewatch*—Pauper Picks](https://www.youtube.com/watch?v=y798QyJGRXo) | Pauperganda
 
 With *Oath of the Gatewatch* now on *Magic Online*, many players are turning toward Pauper options, especially after the format was shaken up with the banning of [Cloud of Faeries](https://web.archive.org/web/20160129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloud+of+Faeries). Here, Pauperganda picks through the options to keep an eye on in *Oath of the Gatewatch*. Still no love for [Loam Larva](https://web.archive.org/web/20160129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loam+Larva).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=y798QyJGRXo">OATH OF GATEWATCH - PAUPER PICKS</a>
 
 # What People Are Talking About
 

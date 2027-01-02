@@ -66,12 +66,7 @@ archive_source:
   captured_at: '2024-05-18 01:44:26+00'
   template: contentful
   sha256: 1d45f7560e9f327b63531b3bf59afbe4fdfda1ae84a2f2eee6a6a9a1751755cf
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/WRPjFkOjmIA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 She was someone who fit right in but could be spotted instantly. Brown hair and piercing eyes, each of her steps resounded with confidence and focus: there was no mistaking that she was exactly who you were told to follow without being followed.
 
@@ -139,7 +134,7 @@ On March 31 our friends at the [Command Zone](https://www.youtube.com/c/TheComma
 
 *Streets of New Capenna* offers the glitz of a city filled with power—and the grime of corruption that power brings with it. If you missed the first look at the gold and glam ahead, [Weekly MTG](/podcasts/79cdea2f3df1851a01b1a025e3d92ad3494deb903fd8d4ff512e31aa571b3824) has you covered:
 
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=WRPjFkOjmIA">Weekly MTG | Streets of New Capenna Prebeat</a>
 
 Too hard-boiled for the video version? You can take a first look at some of the cards arriving with *Streets of New Capenna* now!
 

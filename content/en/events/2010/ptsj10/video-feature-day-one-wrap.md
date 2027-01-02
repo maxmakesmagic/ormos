@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-06-28 22:26:58+00'
   template: aspx
   sha256: f07f8479bfda3836c77785134c7be33ff2889348895596a53a7e9d3154848320
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/RgiApMF2K0c&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshall recap the first eight rounds from Pro Tour-San Juan. Undefeateds Guillaume Matignon and Dominik Konieczny head into Day Two hoping to make Top 8, but there are still eight rounds to play.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=RgiApMF2K0c">Pro Tour-San Juan: Day One Wrap</a>

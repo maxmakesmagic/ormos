@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 6a63c00e2fce8cdb5ccc20e68b9a1478cdb798f937af6c008936621d8a418c78
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/cf1ESNK5ckI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -84,6 +79,8 @@ Now that the [full *Ixalan* set has been revealed](/en/articles/card-image-galle
 1.  [*Ixalan* Pre-Prerelease](https://www.youtube.com/watch?v=cf1ESNK5ckI) | LoadingReadyRun
 
 If you missed it this past weekend, check out the *Ixalan* Pre-Prerelease and start forming your strategies for Prerelease this upcoming weekend. Watch some of your favorite *Magic* artists, streamers, and creators throw down with what is easily my favorite set we've ever printed.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=cf1ESNK5ckI">Magic: The Gathering – Ixalan Pre PreRelease</a>
 
 1.  [New Standard, New Decks](http://www.starcitygames.com/article/35842_New-Standard-New-Decks.html) | StarCityGames.com | Peter Ingram
 

@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 37479191e0d8930dad7676a2f9f0d1dbfd4ad586d522fff110778cce82169132
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Sv4uSQc9FSo&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -90,7 +85,7 @@ render_recovery:
 ---
 Eric Froehlich shares the deck he's playing as part of the ChannelFireball mega-team.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Sv4uSQc9FSo">Pro Tour Dark Ascension Deck Tech: Wolf-Run Ramp with Eric Froehlich</a>
 
 <section class="archive-deck" data-deck>
 <h2>Eric Froehlich</h2>

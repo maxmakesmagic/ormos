@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: b0ba5cc031a820ddd822c58ec4698fec3201c4fc9d407fae647150b8add2f57a
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/L3nTGs69TEA&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -107,7 +102,7 @@ render_recovery:
   - Kitchen Finks
   occurrences: 70
 ---
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=L3nTGs69TEA">2012 Players Championship Deck Tech: Zoo with Paulo Vitor Damo da Rosa</a>
 
 ### Inside the Zoo Deck
 

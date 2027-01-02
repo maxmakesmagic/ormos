@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: d14a091b8f6339adf26deddc6bf9ec997b7fb6e8c4260637a44507fa91e89fdd
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/hZ5TqRoSQyA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -84,6 +79,8 @@ This video is something out of the History Channel meets *Magic*, and it's amazi
 1.  [Biggest Charity Event of My Life!](https://www.youtube.com/watch?v=hZ5TqRoSQyA) | boogie2988
 
 Boogie2988, a popular gaming YouTuber, held a *Magic* charity tournament benefitting St. Jude Children's Research Hospital. He was joined by fellow YouTuber The Professor. This video features footage from the event and a challenge to people at home to help out.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=hZ5TqRoSQyA">BIGGEST CHARITY EVENT OF MY LIFE!!!!</a>
 
 1.  [Five More Winners and Losers from Standard GP Weekend](http://www.channelfireball.com/articles/5-more-winners-and-losers-from-standard-gp-weekend/) | ChannelFireball | Paulo Vitor Damo da Rosa
 

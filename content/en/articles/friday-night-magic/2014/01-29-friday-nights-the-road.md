@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2022-06-28 09:55:10+00'
   template: drupal
   sha256: 5f494cbea5d8c11ce86bb3d185646876516afb30df8ecfd22a59b12132b81c3e
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/uwxwDYsqc10
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -74,7 +69,7 @@ Kathleen and the LoadingReadyRun crew prepare for the *Born of the Gods* Prerele
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23fridaynightsmtg) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun)
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=uwxwDYsqc10">Friday Nights - The Road</a>
 
 Watch all the previous episodes on our [Friday Nights](http://www.youtube.com/watch?v=aWq6TUeAPjMamp;list=PL3rP64NRtmbjJFGumln1bvmYHaqhxYvlt) YouTube Playlist! 
 

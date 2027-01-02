@@ -50,11 +50,6 @@ archive_source:
   template: drupal
   sha256: dd2c351a44bdb495826a2afd54607c6056bb0aa3876ed68845e407cab84a19e3
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/T03KtCYb2BY?feature=player_embedded
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -64,6 +59,8 @@ render_recovery:
   occurrences: 1
 ---
 2010 *Magic* World Champion Guillaume Matignon discusses his red-blue-black control deck featuring [Tezzeret, Agent of Bolas](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tezzeret%2C+Agent+of+Bolas). This is the deck Matignon will use to battle Brad Nelson in the 2010 Player of the Year Showdown on Saturday.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=T03KtCYb2BY">Pro Tour Paris 2011 Deck Tech: Tezzeret with Guillaume Matignon</a>
 
 <section class="archive-deck" data-deck id="guillaume_matignon">
 <h2>Guillaume Matignon</h2>

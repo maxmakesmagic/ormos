@@ -60,12 +60,7 @@ archive_source:
   captured_at: '2021-10-24 02:30:23+00'
   template: drupal
   sha256: d9113e94d46e2210af53795bd7a3472d48d5f1123b576cd18fe213fa78fc61c6
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/y0TP7vmMnK0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -73,7 +68,7 @@ Oops, looks like some Friday Nights spilled into this episode of Walking the Pla
 
 </div>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=y0TP7vmMnK0">Walking the Planes, Episode 21 at Vancouver, B.C.: "Standing Out"</a>
 
 [![](https://i.ormos.uk/16/2d/162d96148bf35a8c9b90868040395f19da6d6efc26d5921f0be7155f654da104.png)](https://web.archive.org/web/20140207000000/http://archive.wizards.com/Promo/HerosPath/Default.aspx)[![](https://i.ormos.uk/d9/e7/d9e79b7e2ab7efabd46a18707863be60e71b21dea495c0e58471451a7d784845.png)](https://web.archive.org/web/20140207000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)
 

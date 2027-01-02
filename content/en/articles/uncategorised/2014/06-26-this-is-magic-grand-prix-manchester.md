@@ -41,11 +41,8 @@ archive_source:
   captured_at: '2014-09-06 23:03:11+00'
   template: drupal
   sha256: a17369a94523f3f568ecab40d32bc3334158ade2bf592191f1e9a67e6a01e383
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/ITVzQ6FpIBM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 "This is *Magic*" takes a look at the people and stories behind the cards and the plays. At [Grand Prix Manchester](/en/events/2014/gpman14/anteri-strikes-gold-in-manchester), players old and new experience a live *Conspiracy* draft, meet a globetrotting rapper and judge program expert, find out about the world of live streams and *Duels of the Planeswalkers*, and explain what they love about the *Magic* community.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ITVzQ6FpIBM">This is Magic: Grand Prix Manchester</a>

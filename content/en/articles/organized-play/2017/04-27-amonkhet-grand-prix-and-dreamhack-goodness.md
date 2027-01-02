@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2017-08-08 06:49:18+00'
   template: drupal
   sha256: 381ebae6bd3f89345b8f344296e870a6b8dff9d4de150b055ed66c0b61184715
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/hS4kkjBq8AQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Last week, I provided a brief look at some of the playmats you can look forward to getting at some of May's Grand Prix. Today, I'll be showing off more of the playmats players can get at upcoming GPs all the way through June, as well as this season's Grand Prix prize wall T-shirt, themed to *Amonkhet*.
 
@@ -145,6 +140,8 @@ Dreamhack attendees can also pick up an event-exclusive playmat at the event's p
 ![](https://i.ormos.uk/ba/4c/ba4c240e0a893417d4e45840237de1efc8b4d1a2e044fb70e739d95b00c4807f.png)
 
 Speaking of playmats, have you ever wondered how they're made? Dreamhack—with host Cedric Phillips—took a tour through Ultra PRO headquarters to see what the process looks like as Dreamhack's playmats were being produced. You can check out that video below.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=hS4kkjBq8AQ">How Magic the Gathering Playmats are Made</a>
 
 For more information on the full weekend schedule of *Magic* events, head over to the [Dreamhack Austin website](https://austin.dreamhack.com/17/magic-tournament/).
 

@@ -41,11 +41,8 @@ archive_source:
   captured_at: '2015-10-29 07:37:27+00'
   template: drupal
   sha256: a5fd8f79aa91e02b699104da6a1ea13c079c2e9a503ddab1fef7cb06cd91c7e7
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/QNLuXLsh850
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Luis Scott-Vargas talks through his deck choice for this Block Constructed Pro Tour: [Tempered Steel](https://web.archive.org/web/20110611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel). Projected to be the boogeyman of the format, the deck uses cheap artifacts to race out to explosive starts.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=QNLuXLsh850">Pro Tour Nagoya Deck Tech: Tempered Steel with Luis Scott-Vargas</a>

@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-03 16:18:49+00'
   template: aspx
   sha256: c68e79c4ea15657add56a5575464af89767797092bab9b31b7ec72ec8914b3c5
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/3dmbKdsXfNE&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and David Caplan walk through the undefeated player's Standard deck from Day One of the World Championships.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=3dmbKdsXfNE">2011 Worlds Deck Tech: Mono-Red with David Caplan (Standard)</a>

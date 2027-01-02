@@ -68,22 +68,7 @@ archive_source:
   captured_at: '2013-07-06 12:09:35+00'
   template: aspx
   sha256: 66c3c6cc4a5f4831384e78cd07b7e9e4d40ceced348539eb92d34514aaf51ff9
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/QD4W1GxlE9w&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/IN3TiCBgDMM&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/r16zg1nFnu8&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -111,8 +96,7 @@ Once inside, **Magic** fans were greeted by the sight of the Showbox theater tra
 
 Let's take a tour!
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=QD4W1GxlE9w">Magic at Pax 2011: Ascend into Darkness</a>
 
 You could get your battle on in the **Duels of the Planeswalkers** area with exclusive previews of the fall expansion...
 
@@ -134,8 +118,7 @@ Read the cryptic warnings of the Lunarch...
 
 Or perhaps you'd rather peruse the preview cards?
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=IN3TiCBgDMM">Magic at PAX 2011: Innistrad Preview Cards</a>
 
 You could strike a pose in front of the green screen and get your face printed on a Wolf, Vampire, Zombie, Demon, or Angel token for you to take home.
 
@@ -177,8 +160,7 @@ At last, the moment arrived. The music faded, and brand manager Paul Levy took t
 
 Check it out in this video, as well as some in-depth interviews with R&D about how double-faced cards were made:
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=r16zg1nFnu8">Magic at Pax 2011: Double-Faced Cards</a>
 
 ![](https://i.ormos.uk/c0/97/c097e6fd73643c3e078f036ce81432985686cddaf03aa22d5350a51637979b56.jpg)
 

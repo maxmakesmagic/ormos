@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: e0fd3f43dc17970384f36926279a21c391e23fc7578b5c0ff88e37aa017cb8d7
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/nqz-MyUAdV8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -104,6 +99,8 @@ While *Shadows over Innistrad* was the focus of the weekend, StarCityGames.com a
 1.  [The *Magic* Art of Wayne Reynolds](https://www.youtube.com/watch?v=nqz-MyUAdV8) | TheMagicManSam
 
 The Magic Man Sam only does videos every once in a while, but when he does, they're certainly worth watching. In this one, Sam teaches the finer points of Wayne Reynolds, complete with quizzes to hone your Reynolds-spotting abilities. Slick, clean, and always on point, videos from The Magic Man Sam are some of the best the internet has to offer.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=nqz-MyUAdV8">The Magic Art of Wayne Reynolds</a>
 
 # After Those, Read Watch, or Listen to These
 

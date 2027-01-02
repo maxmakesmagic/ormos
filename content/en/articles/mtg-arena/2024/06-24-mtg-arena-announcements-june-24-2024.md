@@ -59,14 +59,7 @@ archive_source:
   captured_at: '2024-06-25 03:24:02+00'
   template: contentful
   sha256: 8283f4f4f953bcbe21bbc97c67850889c754451a126502fa4874e533f2b8dba4
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/U4hWd55XwTY?si=AFa7io6gevHdkRcu
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
+render_recovery: []
 ---
 **In this edition:**
 
@@ -142,6 +135,8 @@ The began on June 14 and only runs until July 14, so you still have a few more w
 ## *Modern Horizons 3* Deck Tech and Format Tips on YouTube
 
 Keep up with cutting edge deck tech for *Modern Horizons 3* in Timeless, Historic, and Brawl formats. Tune in to the *MTG Arena* YouTube channel for a wealth of [*Modern Horizons 3* advice from *Magic* experts](https://www.youtube.com/watch?v=gMB3wghXLgQ&list=PL3TPfukKj8aanyN8jb3wRGvkY0wCfeXxX&index=1).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=U4hWd55XwTY">Modern Horizons III - Char the Land | Historic Deck Tech with LegenVD | #MTGMH3 | MTG Arena</a>
 
 * * *
 

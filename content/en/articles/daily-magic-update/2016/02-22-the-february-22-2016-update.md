@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: ddb1184c8a8ea8c9ed16d7f28c7bdf1b84b0748facd84d4556268761e5fe730a
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/9cVdDhWZwHs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -86,6 +81,8 @@ Want more on the Eldrazi, Modern, and Efro's wedding plans? Eric and Marshall re
 1.  [MTG—Top 10 Best Rares to Reprint in *Eternal Masters*—Part 2!](https://www.youtube.com/watch?v=9cVdDhWZwHs) | The Mana Source | Wedge
 
 Inside, Wedge threatens physical violence. He also talks about cards that "objectively" should be printed in *Eternal Masters*. Spoiler alert: Wedge still has great facial hair. For any more information, you'll have to watch.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=9cVdDhWZwHs">MTG - Top 10 Best Rares to Reprint in Eternal Masters - Part 2!</a>
 
 # After Those, Read, Watch, or Listen to These
 

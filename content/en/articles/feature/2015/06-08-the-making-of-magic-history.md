@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2016-05-03 17:33:48+00'
   template: drupal
   sha256: d1c5095c23c688bdc51cee00680a268548d5768caed64e171d508995fad389dc
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/MTAMNml5tDk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 A little over one week ago, Modern Masters Weekend spanned across three different continents, each running a special Grand Prix format, but each also containing displays of passion and community that united *Magic* players worldwide.
 
@@ -74,6 +69,8 @@ As there were a lot of stories to come out of Modern Masters Weekend, I wanted t
 ![](https://i.ormos.uk/29/3d/293d18c802fd4727c5e88caa46cbc5e020c2ca5ccd1e486c597ef6b0d09f47a2.png)
 
 Grand Prix Chiba featured a variety of Asia's most passionate in the *Magic* community, many of whom were featured in the [Around the Multiverse](/en/events/2015/gpchi15/around-the-multiverse-grand-prix-chiba-edition) album. One of those players was former player of the year Shota Yasooka, who not only played in an epic match against other former player of the year Kenji Tsumura…
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=MTAMNml5tDk">Modern Masters Weekend: Grand Prix Chiba Round 6</a>
 
 …but he also participated in a draft of a different kind on Sunday. [Sushi draft, anyone?](/en/events/2015/gpchi15/draft-report-with-shota-yasooka-sushi-time)
 

@@ -66,12 +66,7 @@ archive_source:
   captured_at: '2022-01-20 20:39:38+00'
   template: drupal
   sha256: b546c2b3e9942958853452db50804a3b6353b83cda9162f014e06c02e86ec678
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/r09m5S8Jwms
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -84,6 +79,8 @@ The fact that the Pro Tour is returning to Atlanta is a bit more exciting for me
 If you're within driving (or even flying) distance you should come out and watch the event! There will be lots of awesome **Magic** being played alongside other sweet hall activities.
 
 Check out this awesome video from our friends Nate Holt & Shawn Kornhauser:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=r09m5S8Jwms">Pro Tour Journey into Nyx Trailer</a>
 
 The live video webcast for Pro Tour *Journey into Nyx* begins Friday morning and runs all three days. The live video stream can be found at [wizards.com/webcast](https://web.archive.org/web/20140507000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/webcast/home) and [twitch.tv/magic](http://www.twitch.tv/magic), with a full replay of each day starting approximately one hour after the end of the day. Check out the schedule below to find the start time in your area (start times approximate):
 

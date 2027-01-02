@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2022-08-20 03:02:10+00'
   template: drupal
   sha256: f73ef9942f92350e2fb82408788c115639b2cc296de24833390d4a75d6289b88
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/yDUdR7DXvt4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshall recap all the exciting storylines from Pro Tour *Avacyn Restored*'s opening day in Barcelona.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=yDUdR7DXvt4">Pro Tour Avacyn Restored Day One Wrap-up</a>

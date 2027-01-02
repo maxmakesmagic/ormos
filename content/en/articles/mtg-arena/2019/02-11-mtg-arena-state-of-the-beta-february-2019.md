@@ -65,13 +65,10 @@ archive_source:
   captured_at: '2022-01-18 17:56:28+00'
   template: drupal
   sha256: 7f44b38eeca37993a06b8a7958ed43013abe128e5c43fa45de48f72b8b42b44e
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/n848sztfDXQ?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=n848sztfDXQ">MTG Arena Developer Update: Discord &amp; Deckbuilder</a>
+
 Happy Monday, *MTG Arena* Fans!
 
 We hope you'll find a lot of love in the February update, which includes some much-requested features for Direct Challenge, improvements to our deck builder, and other quality-of-life improvements. Maintenance is currently scheduled for February 14, 2019, at 6 a.m. PT (14:00 UTC) and will last approximately 2 hours. Be sure to keep an eye on the [*Magic: The Gathering Arena* status page](https://magicthegatheringarena.statuspage.io/) for any updates or changes.

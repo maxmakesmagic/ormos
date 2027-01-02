@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2017-04-14 14:34:26+00'
   template: drupal
   sha256: ad4e172d249f4dcf52f0fb26e02fe27e097703bee58414722d6d0842d593ca4e
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/9DDyJRetX_0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Ever Nahiri out a Torrential Gearhulk? Zac Elsik has, and he's here to show you how to do it with Jeskai Control at Pro Tour *Kaladesh*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=9DDyJRetX_0">Pro Tour Kaladesh Deck Tech with Zac Elsik: Jeskai Control</a>

@@ -59,11 +59,6 @@ archive_source:
   sha256: e6a0ea100cc996e8b5795c57d913b3becd93028a616dfedfb8ea20649e50fb82
 render_recovery:
 - code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/bPoMyX9ANzs&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
   element: iframe
   target: http://www.coveritlive.com/index2.php/option=com_altcaster/task=viewaltcast/altcast_code=e6ed34fe5e/height=550/width=610
   reason: The preview omitted the iframe that loads this separate page.
@@ -77,7 +72,7 @@ render_recovery:
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>VIDEO ARCHIVES</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      &#10;      <ul>&#10;        <li>&#10;          <a href="http://www.youtube.com/watch?v=2dgyHsW9LtM">Final: Duke vs. Shenhar</a>&#10;        </li>&#10;        <li>&#10;          <a href="http://www.youtube.com/watch?v=yWI4mjUlnVM">Semifinal: Duke vs. Utter-Leyton</a>&#10;        </li>&#10;        <li>&#10;          <a href="http://www.youtube.com/watch?v=ZCmJY5AlBEY">Semifinal: Stark vs. Shenhar</a>&#10;        </li>&#10;      </ul>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>VIDEO ARCHIVES</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=bPoMyX9ANzs">Worlds Week 2013 Recap</a>      &#10;      <ul>&#10;        <li>&#10;          <a href="http://www.youtube.com/watch?v=2dgyHsW9LtM">Final: Duke vs. Shenhar</a>&#10;        </li>&#10;        <li>&#10;          <a href="http://www.youtube.com/watch?v=yWI4mjUlnVM">Semifinal: Duke vs. Utter-Leyton</a>&#10;        </li>&#10;        <li>&#10;          <a href="http://www.youtube.com/watch?v=ZCmJY5AlBEY">Semifinal: Stark vs. Shenhar</a>&#10;        </li>&#10;      </ul>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 <div class="drop-cap">
 

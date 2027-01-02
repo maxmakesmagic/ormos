@@ -188,16 +188,6 @@ render_recovery:
   - Shivan Wurm
   - Thunderscape Battlemage
   occurrences: 143
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/k6Gg_NS_kXE?fs=1&amp;hl=en_US&amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/xJLz1rkmjDw?fs=1&amp;hl=en_US
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;    <tbody><tr>&#10;      <td rowspan="7">&#10;        <img src="https://i.ormos.uk/0c/bc/0cbcf88b72f976588614dea429fa49cff6f99527ea7333551201f8c6f180efc7.jpg">&#10;      </td>&#10;      <td>&#10;        <b>Steven O'Mahoney-Schwartz</b>&#10;      </td>&#10;      <td rowspan="7">Three Pro Tour Top 8s, highlighted by a win at Pro Tour Los Angeles 1998-99 over Jon Finkel ... Ten Grand Prix Top 8 finishes, with four wins ... The original Road Warrior ... Played with his brother Dan and Jon Finkel on Team Antarctica, one of the most accomplished <b>Magic</b> teams of all time ... A cornerstone of the New York <b>Magic </b> community since the early days of the game.</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Class of: <b>2011</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Hometown: <b>Brooklyn, New York</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Debut: <b>Pro Tour Columbus 1996</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Lifetime Pro Points: <b>240</b></td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -649,12 +639,11 @@ Listed below are notable decklists from Steven O'Mahoney-Schwartz's Pro Tour car
 
 ### Hall of Fame Profile
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=k6Gg_NS_kXE">Pro Tour Hall of Fame 2011: Steven O'Mahoney-Schwartz</a>
 
 ### Catching up with Steve OMS, Worlds 2007
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=xJLz1rkmjDw">2007 Worlds 11: Old-time New York Magic</a>
 
 *   [Pro Tour-Mainz Finals Game 1: Steven O’Mahoney-Schwartz vs. Matt Place](https://media.ormos.uk/07/9f/079fab8344dc4ff22e120d8da7d3a17ab3fa04f1e427e7b3100e3acc0ae78f73.mp4) (29 MB zip)
 *   [Pro Tour-Mainz Finals Game 2: Steven O’Mahoney-Schwartz vs. Matt Place](https://media.ormos.uk/cc/c4/ccc4e83df494bcf8557d958317d5b6fa51155534f2cfe9fafd726c965debb606.mp4) (18 MB zip)

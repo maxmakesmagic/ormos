@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2022-08-18 23:33:25+00'
   template: drupal
   sha256: aeb6d535c80f497fd97e2add663c23f22fdd0780a39df190238bca290ac5b982
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/YH1K8b3uRGA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall and Rich Hagon take a look at the top national teams here at the first World *Magic* Cup.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=YH1K8b3uRGA">World Magic Cup 2012 Preview: Players to Watch</a>

@@ -74,12 +74,7 @@ archive_source:
   captured_at: '2017-04-14 08:18:47+00'
   template: drupal
   sha256: 4f1ab9bf835045d0c42d4c939d0bf93f45053e4e9e5b4cde27315e54462d1f54
-render_recovery:
-- code: unsupported_embedded_media
-  element: embed
-  target: http://www.youtube.com/v/sn-mZusg9tA?version=3amp;amp;hl=en_US
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -97,7 +92,7 @@ But the prodigal vampire returns to witness his blood-feeding kin killing humans
 
 Centuries ago, Innistrad faced a similar crisis. With a single act of magic, Sorin created a safeguard, a rallying symbol that would struggle to govern the balance between Innistrad's monstrous forces and its humans. He made sure that most humans would have a weapon against the werewolf's curse and wards against the hauntings of geists. His safeguard would ensure the undead ghouls and skaabs would not overwhelm the world. He even betrayed his own vampire brethren to make sure the blood-feeders would never hunt humans to extinction and the demon lords would never triumph over the plane.
 
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=sn-mZusg9tA">Magic: The Gathering Dark Ascension Trailer</a>
 
 This paragon of protection would be Sorin's weapon against an undying darkness, an eternal judge who would fight for the meek and work to sustain life on Innistrad. Click to reveal.
 

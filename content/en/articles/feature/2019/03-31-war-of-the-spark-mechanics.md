@@ -66,31 +66,15 @@ archive_source:
   captured_at: '2024-05-18 02:32:35+00'
   template: contentful
   sha256: 693337bc361f6f74ad9d64a80602758fe57c1fecb7f692a4e5fef902b0d8b7e9
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/b5W9t62t10I
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/QrjQSycSnSw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/LrGYT3dQL3U
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/m3CDm68r4U4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=b5W9t62t10I">War of the Spark Official Trailer – Magic: The Gathering</a>
+
 Not great news, Planeswalker. It was always kind of easy to not take Nicol Bolas too seriously. I mean, he popped up on seemingly random worlds doing seemingly random things. An army of dead worshippers? That sun thing? A bridge? But the endgame is here, and the War of the Spark is upon us. This may be the end for Ravnica and much more. But we're not going out without some great cards and mechanics. Let's review what's to come.
 
 # Planeswalkers
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=QrjQSycSnSw">War of the Spark - Mechanic Spotlight: Planeswalkers | Magic</a>
 
 Although not a named mechanic, per se, Planeswalkers are clearly the stars of this show. There are an unprecedented number of planeswalkers in *War of the Spark*, and players will undoubtedly encounter them in more Booster Draft and Sealed Deck games than ever before. In recent history, planeswalkers have only appeared at mythic rare, so even if you're a seasoned veteran, you might have run into them only sparingly.
 
@@ -107,6 +91,8 @@ It could also be a triggered ability. These abilities trigger whenever their con
 The rules governing planeswalkers haven't changed in this set. If you can get an opposing planeswalker to 0 loyalty, it will be put into its owner's graveyard. Damage dealt to planeswalkers causes them to lose loyalty. You can attack them with your creatures. If you do, your opponents can block as normal. Some spells that deal damage may be able to target or otherwise hit planeswalkers. If a spell or ability says "any target," it can target a creature, player, or planeswalker.
 
 # Amass
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LrGYT3dQL3U">War of the Spark - Mechanic Spotlight: Amass | Magic</a>
 
 There's one new keyword in *War of the Spark*, and it's on the side of evil: amass. Remember Bolas's little operation on Amonkhet? It was all designed to create an army of undead elite the likes of which Ravnica had never seen before. Known as the Dreadhorde, this army is now amassing on the streets of our fair city. Uh-oh.
 
@@ -125,6 +111,8 @@ Amass was designed so you'd control one Army at most at any given time. But ther
 Even though the +1/+1 counters represent the growing numbers of Eternals joining your ranks, the Zombie Army creature token is still a single creature. It has two creature types: Zombie and Army. There are some great bonuses for Zombie tokens lurking in this set, including on Dreadhorde Invasion. Remember, they work with any Zombie token, not just ones created by amass.
 
 # Proliferate
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=m3CDm68r4U4">War of the Spark - Mechanic Spotlight: Proliferate | Magic</a>
 
 *War of the Spark* features one prominent returning keyword: proliferate. Some fans may recall proliferate as a tool that spread destruction and decay. It was a Phyrexian innovation, after all. With all the planeswalkers and +1/+1 counters bouncing around, proliferate stands ready to serve a slightly different role in this war.
 

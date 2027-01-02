@@ -241,11 +241,6 @@ render_recovery:
   - Starstorm
   - Viridian Shaman
   occurrences: 210
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Z5YEmJvCruU
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;    <tbody><tr>&#10;      <td rowspan="7">&#10;        <img src="https://i.ormos.uk/3a/c5/3ac5cbfe6c981cc5560723cb573fbd415f6aa1233f9116b54f126aab02b6f615.jpg">&#10;      </td>&#10;      <td>&#10;        <b>Tsuyoshi Fujita</b>&#10;      </td>&#10;      <td rowspan="7">The first Magic superstar from Japan ... First Japanese player to make a Pro Tour Top 8, blazing a trail for many more to come ... One of the game's most influential deck designers ... Made the finals in two Pro Tours (one Block Constructed, one Limited) ... 2004 Japan National Champion ... Twelve Grand Prix Top 8, including two wins.</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Class of: <b>2007</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Hometown: <b>Osaka, Japan</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Debut: <b>1998 World Championships</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Career winnings: <b>$172,245</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Lifetime Pro Points: <b>277</b></td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -858,6 +853,8 @@ Listed below are notable decklists from Tsuyoshi Fujita's Pro Tour career.
  
 
 ### Hall of Fame: Tsuyoshi Fujita
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Z5YEmJvCruU">Hall of Fame Class of 2007: Tsuyoshi Fujita</a>
 
 Members of the **Magic** community share their memories of Tsuyoshi Fujita on his induction into the Pro Tour Hall of Fame.
 

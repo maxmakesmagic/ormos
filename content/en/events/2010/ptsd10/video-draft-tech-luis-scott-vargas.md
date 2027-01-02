@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-01 22:00:02+00'
   template: aspx
   sha256: eaf66e0ecacec0130bc98b30c333645d0d3b2e45734ef4660f87400e67a920a4
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Iydi5MmbwOs&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 San Diego Top 8 member Luis Scott-Vargas talks about his draft strategies that led him to an undefeated 6-0 record across two Booster Drafts.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Iydi5MmbwOs">Pro Tour-San Diego 2010: Draft Tech with Luis Scott-Vargas</a>

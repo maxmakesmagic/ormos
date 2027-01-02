@@ -69,12 +69,7 @@ archive_source:
   captured_at: '2014-06-04 01:29:12+00'
   template: aspx
   sha256: 80a761a4dff46eb65e7b953535aa04119c5b77dd19fcd07af4ee6a813e92ada7
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/6-H-52bYpKc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -86,7 +81,7 @@ Kathleen, Graham, and Cameron team up to face Xenagos in the epic conclusion to 
 
 Talk about this series on Twitter with the [#FridayNightsMTG](#) hashtag and be sure to follow [@loadingreadyrun!](#)
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=6-H-52bYpKc">Friday Nights: Hero's Path - The Mastery</a>
 
 Watch all the previous episodes on our [Friday Nights](#) YouTube Playlist! 
 

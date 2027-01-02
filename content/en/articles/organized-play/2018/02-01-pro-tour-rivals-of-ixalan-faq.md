@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2022-07-04 21:13:02+00'
   template: drupal
   sha256: fcaba4f039c50325abf68699ba185517f67b9941ddcafe3566b400289de87858
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/qUFMt8A8O7I?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 It's Modern's time to shine.
 
@@ -134,5 +129,7 @@ With now *43* teams, hundreds of players, and hundreds of thousands of dollars u
 # AND IF YOU WANT MORE MODERN . . .
 
 Be sure to tune in Tuesday, February 6, for the premiere of the Team Modern Super League, brought to you by Randy Buehler and Athena Froehlich!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qUFMt8A8O7I">Team Modern Super League Teaser Trailer</a>
 
 For a little more on what the Team Modern Super League is about, [check out the Super League website](https://vintagesuperleague.com/tmsl-info/).

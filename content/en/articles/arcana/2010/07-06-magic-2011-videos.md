@@ -58,32 +58,7 @@ archive_source:
   captured_at: '2012-02-29 10:08:49+00'
   template: aspx
   sha256: 9aeb35a41ac47e34214d9386bdf51fbcd153921c7a86eefd853dc523fc1c542e
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/qSIaYi4DMEM&amp;hl=en_US&amp;fs=1?rel=0&amp;hd=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/kN63r7-TiMo&amp;hl=en_US&amp;fs=1?rel=0&amp;hd=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/gflyxWotfHI&amp;hl=en_US&amp;fs=1?rel=0&amp;hd=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/RomAvGIDExY&amp;hl=en_US&amp;fs=1?rel=0&amp;hd=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/QoONZJoPamk&amp;hl=en_US&amp;fs=1?rel=0&amp;hd=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -93,18 +68,20 @@ For every set, we put together videos to explain keywords and mechanics. For cor
 
 ### A Planeswalker's Primer for Magic 2011: New Card Cycles
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qSIaYi4DMEM">A Planeswalker's Primer for Magic 2011: New Card Cycles</a>
 
 ### A Planeswalker's Primer for Magic 2011: Scry
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=kN63r7-TiMo">A Planeswalker's Primer for Magic 2011: Scry</a>
 
 ### A Planeswalker's Primer for Magic 2011: Deathtouch
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=gflyxWotfHI">A Planeswalker's Primer for Magic 2011: Deathtouch</a>
 
 ### A Planeswalker's Primer for Magic 2011: Protection
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=RomAvGIDExY">A Planeswalker's Primer for Magic 2011: Protection</a>
 
 ### A Planeswalker's Primer for Magic 2011: Shroud
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=QoONZJoPamk">A Planeswalker's Primer for Magic 2011: Shroud</a>

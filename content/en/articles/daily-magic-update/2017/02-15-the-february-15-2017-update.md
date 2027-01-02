@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: b53666d66617ee406d3cd162817d0041870ebce0e283c55800785973d432c94d
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/VuOj5_s1t40
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -94,6 +89,8 @@ There have been a recent influx of Commander pieces talking about staying away f
 1.  [More Ways to Play *Magic: The Gathering* In-Store](https://www.youtube.com/watch?v=VuOj5_s1t40) | MTG: Young Mage
 
 Sure, other YouTubers might talk about [Elaine Chase's recent article on new ways to play in local game stores](/en/articles/feature/2017/02-13-whats-in-store-for-in-store-play), but none of them will be nearly as adorable while doing so. Sorry, Evan Erwin.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=VuOj5_s1t40">More Ways to Play Magic the Gathering In Store</a>
 
 # Community Spotlight
 

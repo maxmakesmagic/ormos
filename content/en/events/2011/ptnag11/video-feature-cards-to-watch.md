@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-03 18:54:26+00'
   template: aspx
   sha256: 63eadf2e1754386d56b6be41cf6cb64a530446cfcf7d7214ada41d4b8ab10dbd
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/V-tBpc-RN9Y&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall and Rich Hagon preview the cards they expect to make waves here at Pro Tour Nagoya.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=V-tBpc-RN9Y">Pro Tour Nagoya: Cards to Watch</a>

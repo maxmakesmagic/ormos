@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: c0d25292b130ea96da4be2c0b9f0e5460ad12cba229d0bb69ed659e0a8ed4d48
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/c_uwwE2bdks
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:BeyondBasicsMagic@gmail.com
@@ -114,6 +109,8 @@ Game. Set. Match.
 But here's the thing: Terry knew he was at 8 life. He made it seem like he made a mistake on purpose to push Karsten toward using the Moth.
 
 And it worked.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=c_uwwE2bdks">Great Moments: "9 Life?"</a>
 
 Now, you can debate the merits of the bluff or double bluff. You could argue that the play would have ended up the same either way if Karsten had just kept thinking. And if you want to delve deep into the thinking behind the exact play, [Terry Soh wrote a great article](http://www.starcitygames.com/magic/misc/9075_The_Anatomy_of_The_Bluff.html) detailing the entire setup to it, wherein you can get the full *Champions of Kamigawa* Draft common memory recall game experience.
 

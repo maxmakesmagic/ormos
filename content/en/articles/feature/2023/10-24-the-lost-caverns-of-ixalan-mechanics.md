@@ -58,31 +58,13 @@ archive_source:
   captured_at: '2024-05-20 06:02:39+00'
   template: contentful
   sha256: 813f8f3c7c4d9209ae8214f4bc7bc5e058d93ef29f8e59652cc926688144bb2f
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/S0LBiQcLACQ?start=82
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/S0LBiQcLACQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/S0LBiQcLACQ?start=62
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/S0LBiQcLACQ?start=98
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Once you've been to the golden city of Orazca, there really is nowhere to go but down. So, down it is. Deep below the surface of Ixalan lies an ancient network of caves. At its center, Chimil, the life-giving god-star, but don't underestimate the dangers and wonders along the way. This article reviews the new and returning mechanics you'll encounter in [*The Lost Caverns of Ixalan*](https://web.archive.org/web/20231024000000/https://magic.wizards.com/en/products/the-lost-caverns-of-ixalan). Let's get spelunking!
 
 ## Craft
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=S0LBiQcLACQ&amp;t=82">Mechanics Spotlight | The Lost Caverns of Ixalan</a>
 
 The new ability craft focuses on two of the better parts of exploration: finding cool stuff and then building better stuff from the cool stuff you found. Each card with craft is a transforming double-faced card.
 
@@ -140,6 +122,8 @@ If a transforming double-faced card isn't on the battlefield, it has only the ch
 
 ## Descended
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=S0LBiQcLACQ">Mechanics Spotlight | The Lost Caverns of Ixalan</a>
+
 Onward toward Chimil we go! Several cards in this set have abilities that check if you've descended this turn. You've descended if a permanent card has been put into your graveyard from anywhere.
 
 ![Broodrage Mycoid](https://media.wizards.com/2023/lci/en_f8d26476cc.png)
@@ -174,6 +158,8 @@ Fathomless descent abilities are very similar, but rather than specifying a requ
 
 ## Discover
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=S0LBiQcLACQ&amp;t=62">Mechanics Spotlight | The Lost Caverns of Ixalan</a>
+
 The new keyword action discover lets you delve (not *that* delve) deep into your library and explore (not *that* explore) for a spell unknown! You never know what you'll unearth (not *that* unearth)!
 
 ![Geological Appraiser](https://media.wizards.com/2023/lci/en_067d4a35b9.png)
@@ -185,6 +171,8 @@ Discover always comes with a number, and that number tells you the mana value yo
 In some less common cases, the spell you may want to cast because of discover may have a different mana value than the card you exiled. Remember that the spell must also have a mana value equal to or less than the discover number. For example, say you discover 3 and exile Picnic Ruiner (a *Wilds of Eldraine* card with mana cost {1}{R} that has an Adventure named Stolen Goodies with mana cost {3}{G}). Picnic Ruiner has mana value 2, so you stop exiling cards. You would be allowed to cast the Adventure if its mana value were 3 or less, but at 4, it's too much, so your choices are cast Picnic Ruiner or put the card into your hand.
 
 ## Explore (Yes, *That* Explore) and Map Tokens
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=S0LBiQcLACQ&amp;t=98">Mechanics Spotlight | The Lost Caverns of Ixalan</a>
 
 There are beautiful new lands to seek out and hardy creatures raring to go, so let's look at the returning mechanic explore.
 

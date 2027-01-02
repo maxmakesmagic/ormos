@@ -42,28 +42,7 @@ archive_source:
   captured_at: '2022-10-28 03:55:55+00'
   template: contentful
   sha256: b692a116f25b7a82ea6a091e92dfdbb1a3541884ef62adbf6c1bf6baa0d843b3
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Bt04GEKgH0w
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - The Brothers' War Mechanics | Prototype
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/JuGkm0VnqXE
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - The Brothers' War Mechanics | Powerstones
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/7oXswRNIgkE
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - The Brothers' War Mechanics | Unearth and Meld
-  occurrences: 2
+render_recovery: []
 ---
 [News](https://web.archive.org/web/20221028152424/https://magic.wizards.com/en/articles) / Feature 
 
@@ -76,6 +55,8 @@ Feature Oct 27, 2022
 It is the defining conflict of the Multiverse, touching thousands of worlds neither side had even heard of at the time. Two brothers locked in a struggle for power. A simple formula, but nonetheless devastating. [*The Brothers' War*](https://web.archive.org/web/20221028035555/https://magic.wizards.com/en/products/the-brothers-war) returns us to the origin of Urza and Mishra's fracture, an ancient war seen through modern eyes. What new mechanics await us? Which ones from the past have we dug up for another moment in the sun? Let's take a look.
 
 ## Prototype
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Bt04GEKgH0w">The Brothers' War – Mechanics Spotlight: Prototype</a>
 
 Prototype is a new ability found on several artifact creature cards representing the machines of war in two very different stages of development.
 
@@ -99,6 +80,8 @@ However, if you cast a prototype spell using the prototype ability, it keeps tho
 
 ## Powerstones
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=JuGkm0VnqXE">The Brothers' War – Mechanics Spotlight: Powerstones</a>
+
 So, what are we all fighting over, anyway? Well, Powerstones, for the most part. Powerstones are a new kind of predefined token type, joining such favorites as Treasure, Food, and Clue. Powerstones offer you more mana, which is great for just about every deck there ever was.
 
 ![Splitting the Powerstone](https://media.wizards.com/2022/bro/en_HYIuR6POZz.png)
@@ -107,6 +90,8 @@ A Powerstone is a colorless artifact that can be tapped for one colorless mana. 
 
 ## Unearth
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7oXswRNIgkE">The Brothers' War – Mechanics Spotlight: Unearth &amp; Meld</a>
+
 Speaking of digging up older mechanics, unearth is back! Unearth is an activated ability that previously allowed creatures one more go on the battlefield. It still does that, but now noncreature artifacts are getting in on the fun, too. However, most of the cards in the set that have unearth are artifact creatures such as Ashnod's Harvester.
 
 ![Ashnod's Harvester](https://media.wizards.com/2022/bro/en_HVpCWMJxfc.png)
@@ -114,6 +99,8 @@ Speaking of digging up older mechanics, unearth is back! Unearth is an activated
 Unearth can be activated only while the card that has it is in the graveyard, and only as a sorcery. The unearthed permanent gains haste. In a lot of cases, you'll be unearthing creatures to get in one more attack. At the beginning of the next end step, exile the unearthed permanent. If it would leave the battlefield before then, it's exiled instead. As they say, all good things . . .
 
 ## Meld
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7oXswRNIgkE">The Brothers' War – Mechanics Spotlight: Unearth &amp; Meld</a>
 
 Meld returns in *The Brothers' War*, just as weird and wonderful as it was the first time. Meld allows specific pairs of cards, called meld pairs, to combine into a single giant permanent. There are three meld pairs in *The Brothers' War*, forming Urza, Mishra, and Titania. Let's take a closer look at how the cards combine to form Urza.
 

@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: a30d5fb9db2b363b29fdbf479e697c1eddbcd527be426c3b37c0bd1689c48d32
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/2CFc6M68QE4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -102,6 +97,8 @@ Big creature is big and smashy and cares about Deserts. Seems solid. You can [fi
 1.  [*Hour of Devastation* Exclusive Spoiler | Fraying Sanity—Sanidade Corroída #MTGHOU](https://www.youtube.com/watch?v=2CFc6M68QE4&feature=youtu.be&a) | Diário Planinauta
 
 Another stellar entry into the world of painful-looking heads with hands reaching for them to calm whatever is driving them mad. The video has English subtitles, so you can watch it without much difficulty, but there's also an [easy internet translation here](https://www.reddit.com/r/magicTCG/comments/6iel7k/hou_fraying_sanity_diario_planinauta_spoiler/dj5knll/). Thanks, internet stranger!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=2CFc6M68QE4">Hour of Devastation Exclusive Spoiler | Fraying Sanity - Sanidade Corroída #MTGHOU</a>
 
 1.  [The Return of Hate and Hosers (HOU Exclusive Previews)](https://www.mtggoldfish.com/articles/the-return-of-hate-and-hosers-hou-exclusive-previews?src=wizards) | MTGGoldfish | SaffronOlive
 

@@ -58,18 +58,15 @@ archive_source:
   captured_at: '2022-10-04 21:32:11+00'
   template: drupal
   sha256: 856ec9957ce0dbd74d65b1455948b16cc788abf02211467e3b8ba63a21be9b2e
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/J05d3zNkb3k
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Melancholy music fills the speakers as the video begins. A faceless, exhausted knight in a dreary land trudges forward, every step in the snow a struggle. As you watch, a voice joins in over the music and explains the struggle of the knight and the child who rescues him. It's a gripping intro, and before you know it you learn why you're watching—it set a mood. Maybe not a mood you'd expect from a *Magic* video on YouTube, but it evokes a fundamental feeling all the same.
 
 The sounds, the production, the narration—it hooks you, and 15 minutes later you know all you need to know about the works of prolific *Magic* artist Seb McKinnon and his unique style. A huge portion of the audience has never played *Magic* at all, and yet they were hooked by the video essay all the same.
 
 That would be [Rhystic Studies](https://www.youtube.com/channel/UC8e0Sg8TmRRFJytjEGhmVTg). By day, he's a doctorate student at the University of Texas. By night or odd times between classes (post-graduate work doesn't leave a ton of free time) he's one of the most popular content creators in the game, and one with a focus radically different from most of his peers.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=J05d3zNkb3k">The Magic Art of Seb McKinnon</a>
 
 Everyone knows *Magic* cards have art on them. Most people know of many of the artists who create the beautiful landscapes and riveting battle scenes we're all used to seeing in miniature. Far fewer know how much work goes into that art, both from the artist's side as well as the Creative team that makes each plane of the Multiverse feel unique.
 

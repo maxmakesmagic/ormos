@@ -69,12 +69,7 @@ archive_source:
   captured_at: '2014-06-13 04:25:26+00'
   template: aspx
   sha256: aa581cd27328417d0251c3a5404e618491bd89bc070dac4dafa0301f61dab325
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/ojrVOgTDUxQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -84,7 +79,7 @@ Jer discovers the perils of his "Take Another Turn" deck while Alex plays his mo
 
 Talk about this series on Twitter with the [#FridayNightsMTG](#) hashtag and be sure to follow [@loadingreadyrun!](#)
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ojrVOgTDUxQ">Friday Nights: Time Walking</a>
 
 Watch all the previous episodes on our [Friday Nights](#) YouTube Playlist! 
 

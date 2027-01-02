@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 19f1946817dc5ed3ccb8bcb9c32c236ed7a0cf45c3a5f3eb80367d8447a8b38e
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/nTfC8mKTfM4&&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -88,8 +83,7 @@ render_recovery:
 ---
 Zac Hill talks to Matej Zatlkaj about his Return to Ravnica Block Constructed Esper Control deck.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=nTfC8mKTfM4">Pro Tour Dragon's Maze Deck Tech: Esper Control with Matej Zatlkaj</a>
 
 <section class="archive-deck" data-deck>
 <h2>Esper Control</h2>

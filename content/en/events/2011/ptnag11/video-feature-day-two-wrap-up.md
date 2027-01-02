@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 00:40:46+00'
   template: aspx
   sha256: f67297f306f9ff8a0bed3ad149546c830bf97ee6c1d4749e4570f6740e6fafa4
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/BpgCJwpqZAY&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall and Rich Hagon bring you the full rundown on Day Two here at Pro Tour Nagoya, headlined by a Top 8 featuring Tsuyoshi Fujita and Luis Scott-Vargas.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=BpgCJwpqZAY">Pro Tour Nagoya: Day Two Wrap-up</a>

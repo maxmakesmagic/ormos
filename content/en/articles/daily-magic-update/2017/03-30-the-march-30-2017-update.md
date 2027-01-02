@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: b9a618082f48d01900db94ff08156ec381cdfba265910cc8c1451b6a421be91b
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/PNsB1PTPKVI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -110,6 +105,8 @@ For another, they might have preview cards. It's a rumor I heard, but I do know 
 1.  [*Amonkhet* Daily Spoilers—March 29, 2017 | AKH *Masterpieces*/*Invocations*](https://www.youtube.com/watch?v=PNsB1PTPKVI) | MTGGoldfish | SaffronOlive
 
 Add SaffronOlive (less widely known as Seth) to the list of people who like the look of *Amonkhet Invocations*, and add a bunch more comments to the fray in the comments section of this video that, once again, was pretty split in opinion on them.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=PNsB1PTPKVI">Amonkhet Daily Spoilers - March 29, 2017 | AKH Masterpieces/Invocations</a>
 
 Wedge over at the Mana Source [also took a look at them on his channel](https://www.youtube.com/watch?v=vAw1kmIJnAk).
 

@@ -65,11 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/o5tXoeR7m68
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 The Daily *Magic* Update is a roundup of everything *Magic* you should know on February 8, 2016. Today's Update is brought to you by the Gatewatch. They clearly have some work to do.
 
@@ -160,6 +155,8 @@ What else other than the Pro Tour winning deck? And what a deck it was. Featurin
 1.  [MTG—The Worst *Magic: The Gathering* Cards Ever Printed—Episode 8!](https://www.youtube.com/watch?v=o5tXoeR7m68&feature=youtu.be&a) | The Mana Source | Wedge
 
 Did you get tired of seeing too many powerful cards at the Pro Tour over the weekend? Wedge has the perfect antidote to the high-powered taste of Modern with the worst cards ever printed. Hey, they can't all be [Thought-Knot Seer](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=o5tXoeR7m68">MTG – The Worst Magic: The Gathering Cards Ever Printed – Episode 8!</a>
 
 1.  [TeamCFB Deck Tech: Modern Eldrazi](http://www.channelfireball.com/articles/teamcfb-deck-tech-modern-eldrazi/) | ChannelFireball | Luis Scott-Vargas
 

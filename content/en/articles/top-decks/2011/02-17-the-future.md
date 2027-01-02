@@ -209,21 +209,6 @@ render_recovery:
   - Valakut
   - Primeval Titan
   occurrences: 390
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/T03KtCYb2BY?fs=1&amp;hl=en_US&amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/i8Pde6UeQ7I?fs=1&amp;hl=en_US&amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/oNW8BMRqubM?fs=1&amp;hl=en_US&amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -376,8 +361,7 @@ There are beautiful quirks and synergies to this deck: One Treasure Mage and one
 
 Chapin's Tezzeret deck was played by Player of the Year hopeful Guillaume Matignon. He has more to say about the—ahem—innovative build in this video:
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=T03KtCYb2BY">Pro Tour Paris 2011 Deck Tech: Tezzeret with Guillaume Matignon</a>
 
 Though he didn't make Top 8, PT superstar Martin Juza also played an inventive Tezzeret deck, opening with a perfect 5-0 record to start the tournament:
 
@@ -464,8 +448,7 @@ In addition to attacking large itself, Myr Battlesphere is an ample source of Ku
 
 Juza explains more here:
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=i8Pde6UeQ7I">Pro Tour Paris 2011 Deck Tech: Kuldotha Forgemaster with Martin Juza</a>
 
 Despite our detour to Tezzeret-land (and some deck lists and features with some of the best players in the game) the real story of the tournament was Caw-Go, or CawBlade as it is now being called. The reason I was initially reminded of the Great One, Bob Maher was Top 8 competitor Naoki Nakada's look:
 
@@ -748,8 +731,7 @@ Over the course of the Top 8 commentary, there was some debate over whether the 
 
 Brad Nelson secured his Player of the Year title with CawBlade. More on this:
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=oNW8BMRqubM">Pro Tour Paris 2011 Deck Tech: Caw-Go with Brad Nelson</a>
 
 Amazingly, the Paris Top 8 dealt a *third* version of CawBlade!
 

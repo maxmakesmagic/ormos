@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 18:05:59+00'
   template: aspx
   sha256: a564d3e91fb214620da07a4756e0ba44f420038ed436bdaa63cf986e3915a789
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/OaOD90zjMQU&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Evan Erwin takes you around Rome the day before the 2009 World Championships began, showing off some of the city's most impressive sites. He also checks in with a few players at the registration party with the help of Gerard Fabiano, sharing stories that could only come from the floor of the Pro Tour.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=OaOD90zjMQU">2009 Worlds: Wednesday at Worlds</a>

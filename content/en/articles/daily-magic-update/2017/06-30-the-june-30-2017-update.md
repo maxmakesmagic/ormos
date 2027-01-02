@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: e8ab128f68fc36cc500b6e6172df1afe71bb5ab225539081760f988d191da4f0
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/QK0YDiq6NWo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -106,6 +101,8 @@ McNamara thinks he's identified the best eight cards from *Hour of Devastation* 
 1.  [Comment Responses: How is *Magic: The Gathering* Like Jazz?](https://www.youtube.com/watch?v=QK0YDiq6NWo) | PBS Idea Channel
 
 The PBS Idea Channel revisits its video comparing *Magic* to jazz by looking at the comments. Wait, they read the YouTube comments?! And they got helpful ones? Did no one ask him about his mother? Or tell him to do something untoward with one of the books in the background? Huh, that's neat. Way to go, commenters.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=QK0YDiq6NWo">Comment Responses: How is Magic the Gathering Like Jazz?</a>
 
 1.  [How to Stream *Magic Online*](http://www.numotgaming.com/how-to-stream-magic-online/) | Numot Gaming | Cameron Aldous
 

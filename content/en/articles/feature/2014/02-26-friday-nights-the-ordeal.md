@@ -49,15 +49,12 @@ archive_source:
   captured_at: '2021-10-20 14:47:08+00'
   template: drupal
   sha256: 447c2288782d29d6523355bcea216dfee6e42ab98507b426911b96034af30ad6
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/z88azRu-7vU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The LoadingReadyRun crew gets ready for Game Day and the Battle the Horde Challenge Deck. Alex and Cam work out the ultimate tribute card, then join Graham to battle the minotaur horde. Kathleen takes her mono-black deck to face the horde alone.
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23fridaynightsmtg) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun)
 
 Watch all the previous episodes on our [Friday Nights](http://www.youtube.com/watch?v=aWq6TUeAPjM&list=PL3rP64NRtmbjJFGumln1bvmYHaqhxYvlt) YouTube Playlist!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=z88azRu-7vU">Friday Nights - The Ordeal</a>

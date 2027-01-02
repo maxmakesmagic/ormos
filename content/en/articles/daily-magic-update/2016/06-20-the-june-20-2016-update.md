@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 2da17677a730ef955d01af9a21530603f233e7aa535acf317c76553c7f6aa669
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/7TN0b8ik0B8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/prMnEKC1XNE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -83,6 +73,8 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on J
 1.  [Access Magic: *Eldritch Moon*, Episode 1](https://www.youtube.com/watch?v=7TN0b8ik0B8) | YouTube
 
 Jimmy Wong and Mark Rosewater sat down for a chat recently, and they revealed something kind of important about what's going down on Innistrad. [Today's *Magic* Story](/en/articles/magic-story/2016/06-22-emrakul-rises) offers more details about the horrifying revelation. Are you ready to see if your predictions were right?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7TN0b8ik0B8">Access Magic: Eldritch Moon, Episode 1</a>
 
 # After That, Read, Watch, or Listen to These
 
@@ -108,6 +100,8 @@ In further "who's on what team" news, Jacob Wilson demolished a World *Magic* Cu
 1.  [Is *Eternal Masters* a Success? An Analysis of this New/Important *Magic: The Gathering* Set!](https://www.youtube.com/watch?v=prMnEKC1XNE) | The Mana Source | Wedge
 
 Now that *Eternal Masters* is finally in our hands, we look to Wedge to answer the question of whether it is successful. By what metric, you ask? You'll just have to watch and find out.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=prMnEKC1XNE">MTG - Is Eternal Masters a Success? An Analysis of this New/Important Magic: The Gathering Set!</a>
 
 1.  ["When you go to Universal Studios but all you want to do is play *Magic*"](https://www.instagram.com/p/BG0TIsah3Jt/) | themmcast | Instagram
 

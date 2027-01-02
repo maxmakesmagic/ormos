@@ -54,11 +54,6 @@ render_recovery:
   - Europe
   - Asia Pacific/Australia/New Zealand
   occurrences: 4
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/lO-DBKJMeA4
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 4
 ---
 * * *
 
@@ -66,6 +61,8 @@ render_recovery:
   
 
 ![](http://www.wizards.com/magic/images/tournamentcenter/2007/10E_SP.jpg)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lO-DBKJMeA4">Magic Game Day: July 14, 2007</a>
 
 *   ### ¡Juega con las cartas de *Décima Edición* nada más estén disponibles!
 
@@ -113,6 +110,8 @@ Participa en el juego de búsqueda en el **Magic** Game Day de Norteamérica par
 
 ![](http://www.wizards.com/magic/images/tournamentcenter/2007/10E_SP.jpg)
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lO-DBKJMeA4">Magic Game Day: July 14, 2007</a>
+
 *   ### ¡Juega con las cartas de *Décima Edición* nada más estén disponibles!
 
 *   ### ¡Llévate a casa una carta promocional exclusiva!
@@ -150,6 +149,8 @@ Los participantes recibirán una carta conmemorativa especial brillante de Reya 
   
 
 ![](http://www.wizards.com/magic/images/tournamentcenter/2007/10E_SP.jpg)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lO-DBKJMeA4">Magic Game Day: July 14, 2007</a>
 
 *   ### ¡Juega con las cartas de *Décima edición* nada más estén disponibles!
 
@@ -196,6 +197,8 @@ Empezando el día del **Magic** Game Day, cada jugador recibirá una tarjeta de 
   
 
 ![](http://www.wizards.com/magic/images/tournamentcenter/2007/10E_SP.jpg)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lO-DBKJMeA4">Magic Game Day: July 14, 2007</a>
 
 *   ### ¡Juega con las cartas de *Décima Edición* nada más estén disponibles!
 

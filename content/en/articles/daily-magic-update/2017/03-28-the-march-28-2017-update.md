@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: a0eee4b2b42e343c1e0587b54bef789a7790d7f0aeeb0690517e1cbbbaa5525c
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/LIbEm5qSXQc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -113,6 +108,8 @@ We'll show off the (nearly) full set of *Masterpieces* tomorrow, but checking ou
 1.  [*Amonkhet* Spoilers: Archfiend of Ifnir, Oracle's Vault, Glorybringer, New Mechanics, and more](https://www.youtube.com/watch?v=LIbEm5qSXQc) | The Mana Source | Wedge
 
 We dropped a bunch of news yesterday—you might even say, we dropped [so much news](/en/articles/feature/2017/03-27-so-much-amonkhet-news)—that, of course, several YouTubers jumped on it. Wedge was just one of a few. [Dev at StrictlyBetterMTG also covered the news](https://www.youtube.com/watch?v=HSJcxtGk1P4), as did [MTGGoldfish](https://www.youtube.com/watch?v=dbFhz9cRhJg), for example. In fact, [MTGGoldfish's entry](https://www.youtube.com/watch?v=dbFhz9cRhJg) is apparently the first of a new series of preview card reaction videos they'll be doing going forward. So if you're looking for all of yesterday's news in video form, check out the video below and the others linked above.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LIbEm5qSXQc">Amonkhet Spoilers: Archfiend of Ifnir, Oracle’s Vault, Glorybringer, New Mechanics, and more – MTG!</a>
 
 1.  [From Laying Bricks to the Hall of Fame](http://manadeprived.com/first-strike-19-laying-bricks-hall-fame/) | First Strike | Kar Yung Tom, Robert Lombardi, Bryan Gottlieb, and Vince D'Agnostino
 

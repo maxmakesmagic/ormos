@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 2fbdbf54175890d25b06345436fd035635bb345f2727428baf1b2eb4bee2142f
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/b8rxSXfCwMw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -84,6 +79,8 @@ If you want to get better, check out these Level-Up segments from Limited Resour
 1.  [Top 10 Best Cards We Need Printed in *Eldritch Moon* for *Magic: The Gathering*!](https://www.youtube.com/watch?v=b8rxSXfCwMw) | The Mana Source | Wedge
 
 Well, it's a good thing we're getting—hold on. Wait a moment. You almost had me there. Nice try, Wedge. I'll never give away the contents of *Eldritch Moon*! Well, at least not until next week.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=b8rxSXfCwMw">MTG – Top 10 Best Cards We Need Printed in Eldritch Moon for Magic: The Gathering!</a>
 
 1.  [Let's Ban Blood Moon!](https://rocketjump.com/listen/lets-ban-blood-moon) | The Masters of Modern | Alex Kessler and Ben Bateman
 

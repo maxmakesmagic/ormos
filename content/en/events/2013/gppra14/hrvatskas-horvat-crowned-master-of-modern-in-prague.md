@@ -259,21 +259,6 @@ render_recovery:
   - Through the Breach
   - Steppe Lynx
   occurrences: 678
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/ZHaaF08TxUY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/a7tPeWgesqU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/h-Phgd5gmWU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/24/41/24415d8161ebd664e64f1da94a3da978fb7c8943e95cc2200ef552fa3119ecee.jpg) 
 
@@ -318,13 +303,11 @@ Until next time, we take off our Modern Hats, fill them with moth-balls and say.
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div><div><img alt="What's being said about us..." src="http://luna/mtg/images/widgets/twitter/header.png"></div><div><a href="https://twitter.com/search?q=#gpprague">Tweets about #gpprague</a></div><div><a href="http://twitter.com/#search?q=%23gpprague"><img alt="Join the Conversation" src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png" title="Join the Conversation"></a></div></div><div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ZHaaF08TxUY">Grand Prix Prague 2014 Finals: Marcel Kachapow vs. Vjeran Horvat (Modern)</a>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=a7tPeWgesqU">Grand Prix Prague 2014 Semifinals (Modern)</a>
 
-  
-
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=h-Phgd5gmWU">Grand Prix Prague 2014 Quarterfinals (Modern)</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png">&#10;      </div>&#10;    </td>&#10;    <td> </td>&#10;    <td> Streaming video coverage of Grand Prix Prague provided by Marijn Lybaert, Pro Tour Hall of Famer Frank Karsten, Simon Görtzen, Rich Hagon, and Steven Leeming.</td>&#10;  </tr>&#10;</tbody></table>
 

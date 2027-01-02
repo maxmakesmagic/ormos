@@ -50,11 +50,8 @@ archive_source:
   captured_at: '2022-08-18 00:54:31+00'
   template: drupal
   sha256: 9a070d14c00940a2626bd0a0274d8d955ca9ee90912440ac5c1c814b12f271ac
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/TYdKMzXiiAg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 LoadingReadyRun is on the case when Cam’s Jeskai deck goes missing. Meanwhile, Graham has morphs on the mind—and on everyone he sees.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=TYdKMzXiiAg">Friday Nights: Jeskai Mysteries</a>

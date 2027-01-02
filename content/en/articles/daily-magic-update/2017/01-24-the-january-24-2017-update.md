@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 58d74e8e2e2f857270c5d4c036ff89359c5b92664e5b8525e44930c98de2502b
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ntmvV0n7Iyg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/LUY-d8hpPY4?list=PLueBhKI4SFfl71xucBN1CiKqFdU2OP4nw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -100,6 +90,8 @@ A treat for flavor aficionados everywhere. Where else will you get lines of text
 
 Intended for newer players—it says so right in the title—this video is a pretty good primer on what you should be looking for when trying to get better at drafting. So if your response to reading this item is either "Drafting is fun, but I'm not very good" or "What is this drafting thing you're talking about," then this video is certainly for you.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ntmvV0n7Iyg">Magic The Gathering Lessons for New Players: Learn How to Draft Better! | Drafting for N00bs</a>
+
 1.  [From the New Metagame to Commons for Limited](http://manadeprived.com/first-strike-10-new-metagame-commons-limited/) | First Strike | Kar Yung Tom, Robert Lombardi, and Vince D'Agostino
 
 First Strike, the most prolific of *Magic*'s two sports-debate style podcasts, returns with its tenth episode, covering everything from the Standard results from the past weekend to the best Limited commons in *Aether Revolt* to the power of Prereleases to where to get the best donut in Seattle. Well, maybe not that last one. But someone should. I need to know.
@@ -121,6 +113,8 @@ But if hot, hot Vintage action is more your speed, the final week of the play-in
 1.  [We Are Gamers](https://www.youtube.com/channel/UCzhGh6sW0g9zbLwFiEfcTZQ)
 
 Billing itself as gamers at heart who love to have fun, We Are Gamers is a relatively new yet well-produced channel that produces videos on board games and video games, yes, but mostly they make videos about *Magic*. They cover a wide variety of topics—everything from Commander to preview cards to how to art and back to Commander. They cover quite a bit of Commander. Their latest video is a [Yidris, Maelstrom Wielder](https://web.archive.org/web/20170124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yidris%2C+Maelstrom+Wielder) [deck tech](https://www.youtube.com/watch?v=_bdrCcX1wQI&t=5s&list=PLueBhKI4SFfl71xucBN1CiKqFdU2OP4nw&index=1)—which was preceded by an [anti-Yidris deck tech.](https://www.youtube.com/watch?v=0y1RUWaE6dU&t=1s&list=PLueBhKI4SFfl71xucBN1CiKqFdU2OP4nw&index=2) The video you can watch below is their *Aether Revolt* Top 5 cards (which are mostly Commander cards). The videos are good-natured, emphasize fun, and are easy on the eyes. They're certainly worth taking a look.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LUY-d8hpPY4&amp;list=PLueBhKI4SFfl71xucBN1CiKqFdU2OP4nw">Aether Revolt - Our Top 5 Cards (Commander...mostly)</a>
 
 # What People Are Talking About
 

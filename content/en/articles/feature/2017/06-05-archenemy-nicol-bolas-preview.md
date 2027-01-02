@@ -59,18 +59,17 @@ archive_source:
   template: contentful
   sha256: 836e30239ae37be3bd19dd66c8394f0977e3ae2af5994847db8d2449661b19d5
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/NgvKLZPDIIE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: deck-list
   reason: The archived deck widget has no visible card rows. The source capture may
     contain data to recover it.
   occurrences: 4
 ---
-**Stop right there! Don't read any further! At least not until you've [watched this episode](https://www.youtube.com/watch?v=NgvKLZPDIIE) of Game Knights featuring *Archenemey*! Seriously. Do that. Then read all of these words.** The Archenemy format first made a big splash on the *Magic* scene seven years ago with a set appropriately titled *Archenemy*. Since then, the waters have remained quite still . . . until last August, when rumblings of *Archenemy: Nicol Bolas* stirred things up once again. Now, the release of *Archenemy: Nicol Bolas* looms mere weeks away, and soon you and your friends will be able to act out the desperate battle between Nicol Bolas and the Gatewatch (in this set represented by Gideon, Chandra, and Nissa), though we can't guarantee that your results will match those soon to be seen in *Hour of Devastation*. For those unfamiliar with Archenemy, it is a format in which three players join forces and face off against a fourth, who takes the role of a "final boss" type figure for the other players to attempt to defeat. To help the player assume the role of a boss, the player starts with 40 life (this is why you will find a special, 100-point life counter in the box) and has a deck of "scheme" cards that enable powerful, free effects for the villain each turn that can dramatically turn the course of the game. At the beginning of the archenemy's first main phase each turn, they reveal the top card of the scheme deck and carry out its effect. These schemes have a wide range of effects, from taking another turn to giving your creatures +2/+2 and trample until one of them dies. Archenemy games progress in this with manner, with turns alternating between a shared ally turn and an archenemy turn, until either all the allies or the archenemy has been defeated. With *Archenemy: Nicol Bolas*, a few changes are coming. ![](https://i.ormos.uk/d0/ce/d0ce5541764708369cf2e0fdda5b6333742f749be851e74a25cf1301f42480ab.png)
+**Stop right there! Don't read any further! At least not until you've [watched this episode](https://www.youtube.com/watch?v=NgvKLZPDIIE) of Game Knights featuring *Archenemey*! Seriously. Do that. Then read all of these words.**
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NgvKLZPDIIE">Archenemy: Nicol Bolas with Gavin Verhey | Game Knights 7 | Magic the Gathering Gameplay</a>
+
+The Archenemy format first made a big splash on the *Magic* scene seven years ago with a set appropriately titled *Archenemy*. Since then, the waters have remained quite still . . . until last August, when rumblings of *Archenemy: Nicol Bolas* stirred things up once again. Now, the release of *Archenemy: Nicol Bolas* looms mere weeks away, and soon you and your friends will be able to act out the desperate battle between Nicol Bolas and the Gatewatch (in this set represented by Gideon, Chandra, and Nissa), though we can't guarantee that your results will match those soon to be seen in *Hour of Devastation*. For those unfamiliar with Archenemy, it is a format in which three players join forces and face off against a fourth, who takes the role of a "final boss" type figure for the other players to attempt to defeat. To help the player assume the role of a boss, the player starts with 40 life (this is why you will find a special, 100-point life counter in the box) and has a deck of "scheme" cards that enable powerful, free effects for the villain each turn that can dramatically turn the course of the game. At the beginning of the archenemy's first main phase each turn, they reveal the top card of the scheme deck and carry out its effect. These schemes have a wide range of effects, from taking another turn to giving your creatures +2/+2 and trample until one of them dies. Archenemy games progress in this with manner, with turns alternating between a shared ally turn and an archenemy turn, until either all the allies or the archenemy has been defeated. With *Archenemy: Nicol Bolas*, a few changes are coming. ![](https://i.ormos.uk/d0/ce/d0ce5541764708369cf2e0fdda5b6333742f749be851e74a25cf1301f42480ab.png)
 
 # A New Direction for Archenemy
 

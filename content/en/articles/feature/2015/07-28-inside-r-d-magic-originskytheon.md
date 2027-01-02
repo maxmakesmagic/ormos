@@ -58,18 +58,15 @@ archive_source:
   captured_at: '2016-09-15 06:06:22+00'
   template: drupal
   sha256: e618c10e7a5d5352579efd2f50055eae8f8cdc89e18344cf92c089ad1f07d747
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/5TzbP1qO0ww
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Five Planeswalkers, five origin stories. *Magic Origins* chronicles the growth of five iconic Planeswalkers through the cards, and this edition of Inside R&D dives into the stories of the set, the Planeswalkers, and designing the cards that tell their tales.
 
 * * *
 
 Today, we take a look at young Kytheon Jura's story, his origins on Theros, and his transformation into Gideon, the steadfast knight.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5TzbP1qO0ww">Magic: The Gathering - Inside R&amp;D Magic Origins: Gideon</a>
 
 * * *
 

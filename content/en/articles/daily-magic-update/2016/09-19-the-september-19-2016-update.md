@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: ceb0cdd537820cb418821b3bca2b2a9109e67cef38ea1dec100ddbae4d449962
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/yK_faP1aOsM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/csgQQnMFoVc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -92,9 +82,13 @@ Bradley Carpenter took down [the Modern Open](http://sales.starcitygames.com/dec
 
 Over the weekend, The Professor took a look at the five best cards for Modern. It's pretty self-explanatory from the title. At any rate, check it out now that you've had time to both watch some Modern from StarCityGames and have had a bit more time to study the full [Card Image Gallery](/en/articles/card-image-gallery/2016/09-16-kaladesh).
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=yK_faP1aOsM">MTG - Top 5 Kaladesh Cards for Modern from Kaladesh for Magic: The Gathering</a>
+
 1.  [Story Spotlight: *Kaladesh*](https://www.youtube.com/watch?v=csgQQnMFoVc) | Seibenlore
 
 This one hit on Friday after that Update, but it's definitely worth watching if you missed it. Here Seiben goes over the five story spotlight cards, plus a few other story-relevant cards, and talks about what they mean for *Kaladesh* and the Gatewatch.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=csgQQnMFoVc">Story Spotlight: Kaladesh</a>
 
 # Today's Must
 

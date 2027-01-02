@@ -35,16 +35,6 @@ archive_source:
   template: drupal
   sha256: 459145febc946bc779a5c2f202b241b855027968c0526c513a0886dcacfab8c9
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/uCD1a8EpmtQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/k1QCUtBcWUg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## Eldritch Moon
@@ -65,7 +55,11 @@ The last protections over Innistrad have faded. Ancient powers reach forth to co
 
 **Explore** *Magic*'s all-new Story content, where you walk in the footsteps of iconic Planeswalkers.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=uCD1a8EpmtQ">Magic Duels - Gameplay Trailer</a>
+
 ## Developer Insights
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=k1QCUtBcWUg">Magic Duels Developer Insights: Eldritch Moon</a>
 
 [![](http://magic.wizards.com/sites/mtg/files/images/featured/EN_SOIDuels_Story_Gallery.jpg)](http://magic.wizards.com/sites/mtg/files/images/featured/EN_SOIDuels_Story_Gallery.jpg "") 
 

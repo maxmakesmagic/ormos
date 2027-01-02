@@ -60,17 +60,7 @@ archive_source:
 render_recovery:
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/usg5PRywSxQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fpastimes%2Fposts%2F10155816487286477%3A0&width=500
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/x_rAx1IN894
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
@@ -95,6 +85,8 @@ The StarCityGames.com Open moves on to Modern, as we check in on a format we hav
 1.  [New *Ixalan* Legends l Game Knights #11 l *Magic: The Gathering* Gameplay Commander/EDH](https://www.youtube.com/watch?v=usg5PRywSxQ) | The Command Zone | Jimmy Wong and Josh Lee Kwai
 
 These are the best-looking Commander gameplay videos on the web—plus they're just fun. Cosplayers Ashlen Rose and Christine Sprankle join Jimmy and Josh as all four of them play new *Ixalan* legends *while in costume*. Suffice to say, Ashlen and Christine's costume's are a step or five above Jimmy and Josh.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=usg5PRywSxQ">New Ixalan Legends | Game Knights 11 | Magic the Gathering gameplay Commander EDH</a>
 
 # After Those, Read, Watch, or Listen to These
 
@@ -137,3 +129,5 @@ Thankfully, no one was hurt. Pastimes has even been in good humor about the whol
 Craig Wescoe went exploring with one of *Ixalan*'s new mechanics and found something special. Did [Merfolk Branchwalker](https://web.archive.org/web/20171013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Branchwalker) and [Winding Constrictor](https://web.archive.org/web/20171013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winding+Constrictor) just become best friends?
 
 Find out by checking out the first video from their playlist below.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=x_rAx1IN894">[MTG] Black-Green Explore | Deck Tech</a>

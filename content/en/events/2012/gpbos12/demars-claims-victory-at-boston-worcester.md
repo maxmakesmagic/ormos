@@ -240,11 +240,6 @@ render_recovery:
   - Sentinel
   occurrences: 585
 - code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/npN04Gv9iKU&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
   element: embed
   target: http://twitter.com/flash/twitter_badge.swf
   reason: The preview omitted this legacy embedded object.
@@ -268,7 +263,7 @@ But for now the day belongs to Demars. Congratulations to Brian Demars, Grand Pr
 
 * * *
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=npN04Gv9iKU">Grand Prix Boston-Worcester Finals: Robert Victory vs. Brian Demars (M13 Draft)</a>
 
 * * *
 

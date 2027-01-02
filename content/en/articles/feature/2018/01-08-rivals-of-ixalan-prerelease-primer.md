@@ -66,12 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:43:41+00'
   template: contentful
   sha256: 7efbea117c4aba84dcf5917543dc9a83c03444afcbc8e90bd32841505f61cb1b
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/etceBu2cfEA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Have you seen it? That shine?
 
@@ -88,6 +83,8 @@ The many paths across Ixalan have all led here. Vampires. Merfolk. Pirates. The 
 What for? Well, the wonders that no doubt lie inside.
 
 And you can go get your hands on these prizes before anybody else gets there at your *Rivals of Ixalan* Prerelease!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=etceBu2cfEA">How to Play at a Magic Prerelease</a>
 
 So where exactly can you find a Prerelease, and what exactly should you be expecting at one? Read on!
 

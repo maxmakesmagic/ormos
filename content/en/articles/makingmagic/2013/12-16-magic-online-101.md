@@ -90,26 +90,6 @@ render_recovery:
   target: http://www.youtube.com/embed/3rmeb2uIesU
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/DSoSUgMzZw4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/v9SJyUPh3-s
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/P6S8DSi4z44
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/JaQUITDH8YM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -136,28 +116,36 @@ Learn the layout of the user interface in **Magic Online**, how to adjust game s
   
   
 
-**Find a Game (5:53)** 
+**Find a Game (5:53)**
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=DSoSUgMzZw4">Magic Online: Find a Game</a>
 
 This video gives you the basics of the Play Lobby, where all the gaming action happens. Learn how to find games and tournaments you can join that match your skill level, and how to join a game or start one of your own. You can even play a solitaire game to get comfortable with **Magic Online** interface and test a deck before playing against other people. 
 
   
   
 
-**Collection and Deck Building (7:00)** 
+**Collection and Deck Building (7:00)**
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=v9SJyUPh3-s">Magic Online: Collection and Deck Building</a>
 
 This video will show you how to open your New Account Kit to start your card collection, how to sort it, how to find specific cards in your collection, and how build decks. 
 
   
   
 
-**Tournaments (7:06)** 
+**Tournaments (7:06)**
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=P6S8DSi4z44">Magic Online: Tournaments</a>
 
 Now you're getting serious and are ready to compete against other players for prizes. This video will help you find the tournament and format that is right for you, the difference between queues and scheduled events, what Daily and Premier Events are, how to get specific event details, how to get Event Tickets and products, and more. 
 
   
   
 
-**Trading (7:05)** 
+**Trading (7:05)**
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=JaQUITDH8YM">Magic Online: Trading</a>
 
 Learn to manage your trade binders, wishlist, and how to trade cards and other tradable in-game objects with other players. 
 

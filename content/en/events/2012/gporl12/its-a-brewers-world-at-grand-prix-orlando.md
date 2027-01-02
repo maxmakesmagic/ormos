@@ -187,11 +187,6 @@ render_recovery:
   - Marrow Shards
   occurrences: 546
 - code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/3t42xq-pnpU&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
   element: embed
   target: http://twitter.com/flash/twitter_badge.swf
   reason: The preview omitted this legacy embedded object.
@@ -211,7 +206,7 @@ The weekend will also be remembered for the first time rising star Ben Friedman 
 
 But in the end it was Conley Woods who won the weekend with his innovative Black/Green Ramp deck proving that rogue can definitely be the way to go.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=3t42xq-pnpU">GP Orlando FINALS WOODS V CHAPIN</a>
 
 *   [**Video Archive of Grand Prix Orlando Matches**](http://www.youtube.com/playlist?list=PLEE9A1659EEFAE6B3)
 

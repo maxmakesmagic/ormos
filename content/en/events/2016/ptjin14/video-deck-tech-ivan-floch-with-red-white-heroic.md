@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: f01770558470ce47a8a3fd0bcb20bcf7506fbaa5d5755e2da01db5ea10432973
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/om2iaSmOG2Y
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -72,6 +67,8 @@ render_recovery:
   occurrences: 1
 ---
 Ivan Floch and Zac Hill discuss his RW Heroic Block deck for Pro Tour Journey into Nyx.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=om2iaSmOG2Y">Pro Tour Journey into Nyx Deck Tech - Ivan Floch with RW Heroic</a>
 
 <section class="archive-deck" data-deck id="ivan_floch_-_rw_heroic">
 <h2>Ivan Floch - R/W Heroic</h2>

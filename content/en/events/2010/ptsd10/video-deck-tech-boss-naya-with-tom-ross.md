@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 419c5d7a09a4456ee82092688df0784870285434502c25c55e3c169b7a819713
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/fn0sCCx5BeM&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -92,10 +87,9 @@ render_recovery:
   - Qasali Pridemage
   occurrences: 34
 ---
-Tom Ross shows off his updated Naya build being run by much of the ChannelFireball.com squad, many of whom were off to strong starts through four rounds. 
+Tom Ross shows off his updated Naya build being run by much of the ChannelFireball.com squad, many of whom were off to strong starts through four rounds.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=fn0sCCx5BeM">Pro Tour-San Diego 2010 Deck Tech: Boss Naya with Tom Ross</a>
 
 <section class="archive-deck" data-deck>
 <h2>Tom Ross</h2>

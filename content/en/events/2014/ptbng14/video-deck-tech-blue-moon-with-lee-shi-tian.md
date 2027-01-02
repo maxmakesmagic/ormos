@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: f0fbc4a053be854f71c4a288b524e14ddb84d6c1164bd1aae040f81a50c84304
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/bOrY3tT-1fU?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -91,7 +86,7 @@ render_recovery:
 ---
 Lee Tian Shi shares the MTG Mint Card deck "Blue Moon" in a deck tech with Brian David-Marshall.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=bOrY3tT-1fU">Pro Tour Born of the Gods Modern Deck Tech: Blue Moon with Lee Shi Tian</a>
 
 <section class="archive-deck" data-deck>
 <h2>Lee Shi Tian</h2>

@@ -58,21 +58,6 @@ archive_source:
   template: drupal
   sha256: 8a9719c0e4ad46c1e3b66bc26cfd9e633d2fe4ab90932a625f8eb8d4f0d64b39
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/tJE0fQqo4lY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/YRG0x9Eoafg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/_RbALXzJFaI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -110,9 +95,15 @@ Ever wanted to punish your opponent just for the act of shuffling? And then want
 
 Well that was fast. Yesterday, we revealed [a werewolf Planeswalker, Arlinn Kord](https://web.archive.org/web/20160303000000/http://magic.wizards.com/en/story/planeswalkers/arlinn-kord). Today, Seibenlore has a video up about it. That's quite the turnaround.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=tJE0fQqo4lY">Werewolf Planeswalker: Arlinn Kord</a>
+
 1.  Top 10 Best Commons/Uncommons to Reprint in *Eternal Masters*—[Part 1](https://www.youtube.com/watch?v=YRG0x9Eoafg) and [Part 2](https://www.youtube.com/watch?v=_RbALXzJFaI) | The Mana Source | Wedge
 
 Let the speculation continue!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=YRG0x9Eoafg">MTG - Top 10 Best Commons/Uncommons to Reprint in Eternal Masters - Part 1!</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=_RbALXzJFaI">MTG - Top 10 Best Commons/Uncommons to Reprint in Eternal Masters - Part 2!</a>
 
 # What People Are Talking About
 

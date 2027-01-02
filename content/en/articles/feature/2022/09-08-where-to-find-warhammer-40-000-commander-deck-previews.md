@@ -76,21 +76,15 @@ archive_source:
   captured_at: '2022-09-27 08:13:12+00'
   template: drupal
   sha256: a473d985feef8b7a08cd3df822a70cdf41234ce7bd4a9c19444c77bd8663f8c5
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/xGiG9CCXHJc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/XeUpKfICoAY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 It's time for [*Warhammer 40,000* Commander deck](https://web.archive.org/web/20220908000000/https://magic.wizards.com/en/products/warhammer-40000-commander) previews! To help our readers and preview seekers, we've created this handy guide to preview season.
 
 Be sure to tune in to [the official *Magic: The Gathering* YouTube channel](https://www.youtube.com/channel/UC8ZGymAvfP97qJabgqUkz4A) or [twitch.tv/magic](https://www.twitch.tv/magic) to get your first deep dive into the cards, mechanics, and big reveals for the *Warhammer 40,000* Commander decks ahead of the global release October 7!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=xGiG9CCXHJc">Bridging Worlds: Magic: The Gathering x Warhammer 40,000</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=XeUpKfICoAY">Weekly MTG | Magic x Warhammer 40,000 First Look</a>
 
 Then we'll show you even more to come right here on DailyMTG—and beyond—with new cards being shared across the *Magic* world.
 

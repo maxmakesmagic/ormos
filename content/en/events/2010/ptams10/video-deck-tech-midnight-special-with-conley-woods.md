@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-02-19 23:03:07+00'
   template: aspx
   sha256: f43c2a8f93437ca913bc419e1833b9ca1d27a48bb6e898098e6e958a9e399a0e
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/My30W71CX0w&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rogue deckbuilder Conley Woods hatches another one of his special creations for the Extended portion of Amsterdam, a Bant deck he crafted late Thursday night. A deck list will be posted after the event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=My30W71CX0w">Pro Tour-Amsterdam Deck Tech: Midnight Special with Conley Woods</a>

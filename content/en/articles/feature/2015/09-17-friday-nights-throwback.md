@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2016-05-04 12:41:42+00'
   template: drupal
   sha256: dfa899ddb0015d932b3d14b7725622a3ad6c1f81596a061f6f5e187f4ca2f548
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/DAQgdPnXdrY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The crew hosts a throwback draft of the original *Zendikar* while reminiscing about their favorite decks from way back when. You know, all the best strategies: Kobolds, [Homarid](https://web.archive.org/web/20150917000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Homarid)s, and turn-one [Gray Ogre](https://web.archive.org/web/20150917000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Ogre)s.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=DAQgdPnXdrY">Friday Nights: Throwback</a>

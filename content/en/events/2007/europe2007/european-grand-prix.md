@@ -50,17 +50,7 @@ archive_source:
   captured_at: '2012-04-19 18:59:35+00'
   template: aspx
   sha256: b18711411d1de85acbebcab502615aa54323c749b5db475c17ee74cb022d41bf
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: ' http://www.youtube.com/v/7kJjAfMF32g'
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: ' http://www.youtube.com/v/w-phyAwFkPE'
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Grand Prix are high-energy celebrations of **Magic**. Open to **everybody**, they attract a large number of players from everywhere, from amateurs to pro players. One thing is certain: a Grand Prix is surefire great time!  
   
@@ -70,9 +60,9 @@ Grand Prix are high-energy celebrations of **Magic**. Open to **everybody**, the
 
 *   [Grand Prix Season 2008](/en/events/2007/europe2008/european-grand-prix-2008-season)
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <b>Magic Impressions</b>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;        &#10;        <li>&#10;          <a href="http://www.wizards.com/magic/images/ads/magicimpressions.zip">Download now!</a> (13.5 MB zip WMP)</li>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <b>Magic Impressions</b>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=7kJjAfMF32g">Grand Prix-Amsterdam Impressions</a>        &#10;        <li>&#10;          <a href="http://www.wizards.com/magic/images/ads/magicimpressions.zip">Download now!</a> (13.5 MB zip WMP)</li>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <b>Magic Impressions</b>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;        &#10;        <li>&#10;          <a href="https://media.ormos.uk/6e/48/6e48dcc06f8e8fc347fbdce8edef85d6cccaea34c0ac03dcd79d4fc36299d231.mp4">Download now!</a> (26.1 MB zip WMP)</li>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <b>Magic Impressions</b>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=w-phyAwFkPE">Meet the Magic Community</a>        &#10;        <li>&#10;          <a href="https://media.ormos.uk/6e/48/6e48dcc06f8e8fc347fbdce8edef85d6cccaea34c0ac03dcd79d4fc36299d231.mp4">Download now!</a> (26.1 MB zip WMP)</li>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
   

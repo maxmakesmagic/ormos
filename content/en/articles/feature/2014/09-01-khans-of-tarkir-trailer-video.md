@@ -58,16 +58,13 @@ archive_source:
   captured_at: '2022-10-15 20:40:35+00'
   template: drupal
   sha256: 952fc0c045549d75c50e7b2cbbf7cb46f80124c3a996d835569bb14d29ba89aa
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/BIC1M_eKagk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Today we kick off previews for *Magic*'s next big set, *Khans of Tarkir*. And while we know previews tend to get everyone excited, we think we can take that excitement to 11. The *Khans of Tarkir* trailer is sure to get your heart racing and your fingers itching to visit Tarkir.
 
 Embedded below is the English version, but after that you will find links to the localized versions of the video.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=BIC1M_eKagk">Khans of Tarkir English Trailer</a>
 
 [Les Khans de Tarkir](http://youtu.be/LHEfp8OHj0c) (Français)
 

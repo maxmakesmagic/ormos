@@ -58,14 +58,9 @@ archive_source:
   captured_at: '2014-06-15 22:58:30+00'
   template: aspx
   sha256: 578647d98b4a8b5680ea20f95c6e985dd582342963108da5f39b11a695d63d63
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/W9rYa_UdJMs&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      &#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;        <b>Pro Tour <i>Gatecrash</i> Finals</b>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=W9rYa_UdJMs">Pro Tour Gatecrash Finals: Tom Martell vs. Joel Larsson</a>      &#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;        <b>Pro Tour <i>Gatecrash</i> Finals</b>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 For additional videos, check out [**Magic: The Gathering** on Youtube.com](http://www.youtube.com/magicprotour).
 

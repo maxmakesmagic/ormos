@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 612c05a3253bd567daff646d4c638be9ed12ae96d0800fc273abeb797a1e739c
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/videoseries?list=PL3rP64NRtmbij-J8lvM1G4C7zSiy5D4fI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/videoseries?list=PL3rP64NRtmbjTACtgKZzq7WyFJ8PRrmYp
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -88,6 +78,8 @@ The Community Super League debuted last night, and it was everything you could h
 
 If you missed it last night, you can check out all of the videos right here:
 
+<a class="youtube-video" href="https://www.youtube.com/playlist?list=PL3rP64NRtmbij-J8lvM1G4C7zSiy5D4fI">Community Super League</a>
+
 # We're Not Done with The Pro Tour Yet
 
 1.  [Single Card Spotlight](https://www.youtube.com/playlist?list=PL3rP64NRtmbjTACtgKZzq7WyFJ8PRrmYp)
@@ -95,6 +87,8 @@ If you missed it last night, you can check out all of the videos right here:
 We've still got content coming out of Pro Tour *Shadows over Innistrad* (Hey, a lot happened. Look for even more next week!). The latest batch is something new we're trying called Single Card Spotlight, where we highlight specific cards that made the weekend—both in Standard and Draft (and, yes, Luis Scott-Vargas talks about [Fevered Visions—in *Draft*](https://www.youtube.com/watch?v=u_OMzKeJ-7k&list=PL3rP64NRtmbjTACtgKZzq7WyFJ8PRrmYp&index=4)).
 
 Check out the full playlist below.
+
+<a class="youtube-video" href="https://www.youtube.com/playlist?list=PL3rP64NRtmbjTACtgKZzq7WyFJ8PRrmYp">Single Card Spotlight: Shadows over Innistrad</a>
 
 # After Those, Read, Watch, or Listen to These
 

@@ -83,41 +83,6 @@ archive_source:
   template: contentful
   sha256: bbffc8622b43e83abfa30f574d9aeaff25291dd9594d047f7a1735c833bde94e
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/neNW2bPVVcY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/TSNodOCBXXs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Nj6Ri3B2D2E
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/hAJqT5w8mOc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/XtaS04PQYgc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/aImDmgRZPt4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/MtmosRxeyuU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:BeyondBasicsMagic@gmail.com
@@ -135,6 +100,8 @@ And if you do. . .well, then you're going to want to hit up a Prerelease!
 But what is a Prerelease? What can you expect? How do you build a sealed deck?
 
 If you'd prefer to watch some of this information in video format, you can check out my episode of Good Morning *Magic* here:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=neNW2bPVVcY">How To Make Your Innistrad: Crimson Vow Sealed Deck! | Magic: the Gathering Prerelease Pack Opening</a>
 
 Otherwise, if you want to read all about it, let's continue onward!
 
@@ -222,6 +189,8 @@ If you want to learn more about mana curves, you can also check out my article o
 
 Color pairings are another thing to keep in mind. Every two-color pair in the set has a subtheme. You can go check out my video to hear all about them and what to expect.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=TSNodOCBXXs">All 10 Crimson Vow Archetypes! And 12 PREVIEW CARDS | Innistrad | Magic: the Gathering Booster Draft</a>
+
 Interested in more tips? Here are a few more things to keep in mind for deck building:
 
 *   You can play more than 40 cards, but you really should stick to 40 if possible. Every card you play past 40 just means it's that much less likely you're going to draw that awesome rare you put in your deck!
@@ -235,6 +204,8 @@ Interested in more tips? Here are a few more things to keep in mind for deck bui
 What would a wedding be without some gorgeous looks? And that's no exception here in *Innistrad: Crimson Vow*, as there are plenty of gorgeous card styles to look at!
 
 To see them in video form, check out my episode of Good Morning *Magic* where I cover all of them:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Nj6Ri3B2D2E">CRIMSON VOW PREVIEW CARDS: Dracula, Booster Fun, &amp; More! | Magic: The Gathering | Sorin | Innistrad</a>
 
 Or if you'd rather read about them, let's dig in here.
 
@@ -282,6 +253,8 @@ Some stores will even be offering remote Prerelease play opportunities using Spe
 
 For more information on using SpellTable, check out my video here:
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=hAJqT5w8mOc">Let's Play Spelltable! How I've Been Playing Paper Commander From Home! | Good Morning Magic</a>
+
 # Wedding Favors
 
 While you're at your store to pick up Prerelease Packs, you can also buy other things, like booster boxes of Set and Collector Boosters! Be sure to call ahead to preorder one, and while supplies last, you should be able to pick one up.
@@ -293,6 +266,12 @@ When you grab a box from your local game store, you can also grab one of these (
 # Set Mechanics
 
 Blood? Cleave? Training? All are keywords that show up here, so come learn how the mechanics of the set work through these great videos:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=XtaS04PQYgc">Training | First Look: Innistrad: Crimson Vow | Magic: The Gathering</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=aImDmgRZPt4">Cleave | First Look: Innistrad: Crimson Vow | Magic: The Gathering</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=MtmosRxeyuU">Blood | First Look: Innistrad: Crimson Vow | Magic: The Gathering</a>
 
 # Have a Ball!
 

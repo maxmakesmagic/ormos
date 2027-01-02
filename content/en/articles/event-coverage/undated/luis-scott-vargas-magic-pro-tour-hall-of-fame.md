@@ -236,11 +236,6 @@ render_recovery:
   - Seal of Primordium
   - Torpor Orb
   occurrences: 208
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/EcF551Yg59Q=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;    <tbody><tr>&#10;      <td rowspan="7">&#10;        <img src="http://www.wizards.com/mtg/images/magazine/events/halloffame/2013/lsv.jpg">&#10;      </td>&#10;      <td>&#10;        <b>Luis Scott-Vargas</b>&#10;      </td>&#10;      <td rowspan="7">Five Pro Tour Top 8s, including a win at Pro Tour Berlin 2008 … Changed the landscape of competitive Magic as founder of Team ChannelFireball … 10 Grand Prix Top 8s, with four wins ... Rattled off an unprecedented 16-0 Swiss record at Pro Tour San Diego 2010 … Beloved for his writing and videos featuring his unique pun-ishing style.</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Class of: <b>2013</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Hometown: <b>Oakland, California</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Debut: <b>Pro Tour San Diego 2004</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Lifetime Pro Points: <b>356</b></td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -814,7 +809,7 @@ Listed below are notable decklists from Luis Scott-Vargas's Pro Tour career.
 
 ### Hall of Fame Profile
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=EcF551Yg59Q">Hall of Fame: Luis Scott-Vargas</a>
 
 *   [Grand Prix San Jose Team Spotlight: LSV, PVDDR, Cheon](http://www.youtube.com/watch?v=nHsIJx7fomk)
 *   [World Magic Cup 2012 Deck Tech: Wolf-Run Ramp](http://www.youtube.com/watch?v=Kc6s9aUjqqY)

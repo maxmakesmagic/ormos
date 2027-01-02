@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2014-02-18 22:58:11+00'
   template: aspx
   sha256: 9b04f1fb05aedd12439fb4b4c7dcdead96d8fc0c46a138711c8d80984409a9d4
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/mftNFz9eRAo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -73,7 +68,7 @@ The Friday Nights crew make their resolutions for the new year, ready to tackle 
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23fridaynightsmtg) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun)
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=mftNFz9eRAo">Friday Nights: It Resolves</a>
 
 Watch all the previous episodes on our [Friday Nights](http://www.youtube.com/watch?v=aWq6TUeAPjM&list=PL3rP64NRtmbjJFGumln1bvmYHaqhxYvlt) YouTube Playlist! 
 

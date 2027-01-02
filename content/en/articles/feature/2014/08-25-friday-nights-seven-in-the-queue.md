@@ -57,11 +57,8 @@ archive_source:
   captured_at: '2021-10-18 14:57:01+00'
   template: drupal
   sha256: 042468665f53f7d46c9d00c83f1f608717997a78826b292b66137eecbee06f8a
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/KwqZbPWUGec
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 In this episode, the LoadingReadyRun crew discovers how difficult it can be to fire an eight-person draft sometimes.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=KwqZbPWUGec">Friday Nights - Seven in the Queue</a>

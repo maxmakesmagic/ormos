@@ -58,13 +58,6 @@ archive_source:
   template: contentful
   sha256: 02825398caa2fb4ebf0f12101516f9050e42bf33c25567ffde33086ef3c3a9f4
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/dBVE2UyC0gY
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:MTGAEarlyAccess@Wizards.com
@@ -134,6 +127,8 @@ $14.99/€14.99
 *   Elesh Norn, Mother of Machines depth art card style
 
 ## Tune in for *Phyrexia: All Will Be One* Early Access February 2–3!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=dBVE2UyC0gY">Phyrexia Early Access Hype | All Will Be One | MTG Arena</a>
 
 Get a taste of gameplay in the latest set, *Phyrexia: All Will Be One*, from Thursday, February 2, beginning at 10 a.m. PT until Friday, February 3, ending at 10 a.m. PT (UTC-08:00) by tuning into your favorite *Magic* streamers and content creators!
 

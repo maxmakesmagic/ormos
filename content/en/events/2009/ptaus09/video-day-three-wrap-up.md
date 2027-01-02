@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-03-30 19:46:53+00'
   template: aspx
   sha256: c545a7aca9e9a24af15261f51008131a53fa6cafa9fdf3597489223f584494ec
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/5c_96eCRgQU&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Congratulations to Brian Kibler, the Pro Tour-Ausitn champion. Pro Tour Hall of Famer Randy Buehler and Pro Tour Historian Brian David-Marshall recap Kibler's victory over Tsuyoshi Ikeda and interview the Dragonmaster moments after his victory.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5c_96eCRgQU">Pro Tour-Austin: Day Three Wrap-up</a>

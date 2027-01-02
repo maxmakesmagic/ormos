@@ -49,13 +49,10 @@ archive_source:
   captured_at: '2021-11-30 03:43:31+00'
   template: drupal
   sha256: 1d51d278f83c95bd1191b7e89bead300b42168af73a44270616287d616ba9a38
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/WznM3r2SsXQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshall recap Day 2 of the 2010 World Championships in Chiba, where Mateusz Kopec leads the field after 12 rounds. After that, there's lots of uncertainty as players hold out hope for making the Top 8.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=WznM3r2SsXQ">Worlds 2010: Day 2 Wrap-up</a>
 
 *   [Complete coverage of the 2010 World Championships](https://web.archive.org/web/20101209000000/https://magic.wizards.com/node/340296)

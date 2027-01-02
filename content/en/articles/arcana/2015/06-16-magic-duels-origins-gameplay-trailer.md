@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2016-05-08 09:05:27+00'
   template: drupal
   sha256: d96c78792a1720c528ba9e8bd504fd173c9ff7d45938f370bee2d89ee4858c88
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Jlm-Nby8uIA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 IGN debuted the gameplay trailer for *Magic Duels: Origins* yesterday. Today, you can see it here.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Jlm-Nby8uIA">Magic Duels: Origins—US Gameplay Trailer</a>

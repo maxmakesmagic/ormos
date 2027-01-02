@@ -74,38 +74,15 @@ archive_source:
   captured_at: '2024-05-18 01:52:09+00'
   template: contentful
   sha256: b118705bd75d12aca35f9215cda990bcf8d4ded82d579d5af4fecea4e8144e55
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/8WJB2TFytss
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/3xsb9htbe6k
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/NdCSSSgR1OU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/LDlt8AW8nNQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Sti6NDC4ZtE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Five families. Five opportunities to make it in this town. The right connections—and knowing the rules—are everything in [*Streets of New Capenna*](https://web.archive.org/web/20220407000000/https://magic.wizards.com/en/products/streets-of-new-capenna).
 
 Loyalty to one is war with four, so choose carefully. Maybe you need to know a little more before you decide? Smart kid. Each family has its methods. If someone's lucky, they go their whole life in peace and never see those methods. You? You get to see them all in one go. What a day.
 
 # Connive
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8WJB2TFytss">Streets of New Capenna - Obscura's Connive Mechanic</a>
 
 The Obscura are the white-blue-black family, and their signature mechanic is connive. The Obscura use magic to manipulate and distract, always looking for a more advantageous position. Connive can put you in a more advantageous position, both in terms of creature strength and hand quality.
 
@@ -117,6 +94,8 @@ A creature can connive even if it's not still on the battlefield. So, if Ledger 
 
 # Casualty
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=3xsb9htbe6k">Streets of New Capenna - Maestro's Casualty Mechanic</a>
+
 The Maestros are the blue-black-red family, and their signature mechanic is casualty. The members of this elite society appreciate no finer art than the art of the kill. Casualty is an optional additional cost that appears on spells like A Little Chat.
 
 ![A Little Chat](https://media.wizards.com/2022/snc/en_IMCzSk2qib.png)
@@ -126,6 +105,8 @@ As an additional cost to cast a spell with casualty, you may sacrifice an underl
 Bloodthirsty though you may be, you may sacrifice only one creature to any one casualty ability. If a spell has casualty 2, for example, you can't sacrifice two 1/1 creatures, although I appreciate your spirit.
 
 # Blitz
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NdCSSSgR1OU">Streets of New Capenna - Riveteers' Blitz Mechanic</a>
 
 The Riveteers are the black-red-green family, and their signature mechanic is blitz. Industrious and tough as nails, the Riveteers never shy away from a fight, and blitz gets you into the action without delay.
 
@@ -139,6 +120,8 @@ The triggered ability that has you draw a card will trigger no matter how or whe
 
 # Alliance
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LDlt8AW8nNQ">Streets of New Capenna - Cabaretti's Alliance Mechanic</a>
+
 The Cabaretti are the red-green-white family, and their signature mechanic is alliance. Stylish and hedonistic, the Cabaretti are all about their connections. Alliance is an ability word that highlights triggered abilities that trigger whenever another creature enters the battlefield under your control.
 
 ![Devilish Valet](https://media.wizards.com/2022/snc/en_RF37XJNYX8.png)![Extended-art Devilish Valet](https://media.wizards.com/2022/snc/en_QQWkQ3h9DG.png)
@@ -150,6 +133,8 @@ Nothing complicated here—you want more creatures and plenty of them. If you co
 If the entering creature itself has an enters-the-battlefield triggered ability, like Chrome Cat does, that ability gets thrown in the mix with all the alliance abilities. And don't forget tokens! They enter the battlefield just like nontoken creatures do, and they're great for enabling alliance abilities.
 
 # Shield Counters
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Sti6NDC4ZtE">Streets of New Capenna - Brokers' Shield Counters Mechanic</a>
 
 The Brokers are the green-white-blue family, and their signature mechanic is shield counters. So, you think you're untouchable? Shield counters make your creatures (and occasionally, other types of permanents) harder for your opponents to remove.
 

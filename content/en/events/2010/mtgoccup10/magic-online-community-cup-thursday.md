@@ -50,16 +50,6 @@ archive_source:
   template: aspx
   sha256: 81376be9f36a944ea5c3ab4e9e1c28a50775a38e4b6a8dcbe9c14b4523435bee
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Gc0a6zqeJBo&hl=en_US&fs=1&
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/O696Olz4mUo&hl=en_US&fs=1&
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Kozilek,_Butcher_of_Truth')
@@ -246,37 +236,7 @@ render_recovery:
   occurrences: 1
 - code: unsupported_embedded_media
   element: object
-  target: http://www.youtube.com/v/iSUnzVelsuY&hl=en_US&fs=1&
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/cs6Z9NKHau8&hl=en_US&fs=1&
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
   target: http://www.youtube.com/p/3D9F4AFB69C1C7C3&amp;hl=en_US&amp;fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/lae9gzBKcZY&hl=en_US&fs=1&
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/rVNQwg4lOdM&hl=en_US&fs=1&
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/8QWvoclcMSo&hl=en_US&fs=1&
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ZIvStg-3Mvo&hl=en_US&fs=1&
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 - code: legacy_card_link
@@ -344,9 +304,11 @@ Thursday morning saw a bit of a format shuffle from Commander to four-pack Seale
 
 ### Community Team Preps for Eldrazi Sealed
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Gc0a6zqeJBo">Magic Online Community Cup: Community Team Preps for Eldrazi Sealed</a>
 
 ### Eldrazi Planning with Wizards Team
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=O696Olz4mUo">Magic Online Community Cup: Eldrazi Planning with Wizards Team</a>
 
 * * *
 
@@ -415,9 +377,11 @@ With two formats in the books, the Community team is sitting pretty. But what do
 
 ### Community Commanders
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=iSUnzVelsuY">Magic Online Community Cup: Community Commanders</a>
 
 ### Wizards Takes Command
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=cs6Z9NKHau8">Magic Online Community Cup: Wizards Takes Command</a>
 
 * * *
 
@@ -445,11 +409,19 @@ In between Commander rounds, I caught up with the Community members to hear thei
 
 ### Brad Nelson and Marin Baraba
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lae9gzBKcZY">Magic Online Community Cup: Brad Nelson and Marin Baraba</a>
+
 ### Gavin Verhey and Evan Erwin
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=rVNQwg4lOdM">Magic Online Community Cup: Evan Erwin and Gavin Verhey</a>
 
 ### Victor Bloodgood, Callum Milne, and Joseph Hill
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8QWvoclcMSo">Magic Online Community Cup: Victor Bloodgood, Callum Milne, Joseph Hill</a>
+
 ### Bill Stark and Ed Grabianowski
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ZIvStg-3Mvo">Magic Online Community Cup: Bill Stark and Ed Grabianowski</a>
 
 * * *
 

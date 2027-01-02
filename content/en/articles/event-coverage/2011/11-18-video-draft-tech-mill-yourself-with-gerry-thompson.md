@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2022-08-16 07:25:37+00'
   template: drupal
   sha256: 003e57602d0df0e22b2170bde665fed4d90bfecd03bc7dacb53846a5943325d8
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/TZxXBfisgj8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Gerry Thompson shows off how to use your graveyard for maximum advantage with a blue-green Mill Yourself archetype in *Innistrad* Booster Draft.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=TZxXBfisgj8">2011 Worlds Draft Tech: Mill Yourself with Gerry Thompson</a>

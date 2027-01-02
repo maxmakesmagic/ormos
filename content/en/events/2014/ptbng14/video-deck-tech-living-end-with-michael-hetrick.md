@@ -82,15 +82,10 @@ render_recovery:
   - Leyline of the Void
   - Sin Collector
   occurrences: 28
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/1gsMJC-BOp8?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 Michael Hetrick finished Day 1 undefeated. He discusses his Living End Modern deck with Brian David-Marshall.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=1gsMJC-BOp8">Pro Tour Born of the Gods Modern Deck Tech: Living End with Michael Hetrick</a>
 
 <section class="archive-deck" data-deck>
 <h2>Michael Hetrick</h2>

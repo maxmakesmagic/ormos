@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-06-09 09:06:19+00'
   template: aspx
   sha256: d6a323d07417d162ad020001e66d02621509899b8529f3342f813723846616b8
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/y6hnX6PbAiI&&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Zac Hill looks at the importance of bringing the right deck to your tournaments.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=y6hnX6PbAiI">Pro Tour Dragon's Maze - Game Time with Zac Hill</a>

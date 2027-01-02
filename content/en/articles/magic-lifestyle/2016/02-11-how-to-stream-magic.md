@@ -57,17 +57,7 @@ archive_source:
   captured_at: '2016-09-19 06:14:16+00'
   template: drupal
   sha256: 6293ed2a663e185b591d9688806f094df447c3bb77af7081edaa9345ab8473da
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/r37N0la4p-c
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/MOE8N7AKbCE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 *In her debut video for DailyMTG, Gaby Spartz teaches you—yes, YOU—how you can start streaming* Magic. *Part 1 covers the basics of setting up your stream, and Part 2 teaches you how to optimize the stream.*
 
@@ -90,3 +80,7 @@ People can reach me at:
 *   [http://www.twitter/gabyspartz](http://www.twitter/gabyspartz)—Twitter
 
 Embed videos:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=r37N0la4p-c">How to Stream Magic Online with Gaby Spartz - Part 1</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=MOE8N7AKbCE">How to Stream Magic Online with Gaby Spartz - Part 2</a>

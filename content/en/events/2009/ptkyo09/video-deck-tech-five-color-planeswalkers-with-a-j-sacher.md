@@ -57,11 +57,8 @@ archive_source:
   captured_at: '2013-07-06 11:12:37+00'
   template: aspx
   sha256: 732f80679624e4a9c6cd1051e448e3c379fd866c3694a726daf15c8328ff620c
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/SpDAHCn0CVw&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Who needs creatures? A.J. Sacher's pick for the Standard rounds in Kyoto is a Five-Color deck featuring 14 Planeswalkers.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SpDAHCn0CVw">Pro Tour-Kyoto Deck Tech: Five-Color Planeswalkers</a>

@@ -82,16 +82,6 @@ render_recovery:
   - John F. Rizzo 9.79%
   - Kyle Sanchez 4.12%
   occurrences: 10
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/SVpRUm8jyDg
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/5WtqcZv0GUg
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Lightning_Helix')
@@ -200,11 +190,6 @@ render_recovery:
   target: http://www.jumpcut.com/media/flash/jump.swf?id=1C61F1563BD511DCBD0C000423CF0184&asset_type=movie&asset_id=1C61F1563BD511DCBD0C000423CF0184&eb=1
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/pEiLdDGM5bM
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 [![](https://i.ormos.uk/7b/85/7b85e37d2f11f22edc8f193e70ddccc4133ae8070004601188bf4203f28e82b2.jpg)](/en/events/2007/mi07/2007-magic-invitational-voting) 
 
@@ -244,9 +229,13 @@ Jeff Cunningham
 
 ### Evan Erwin
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SVpRUm8jyDg">Magic Show Invitational Bid Video</a>
+
 [**Click here**](http://forums.gleemax.com/showthread.php?t=903223) to vote!
 
 ### Gerard Fabiano
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5WtqcZv0GUg">Magic the Gathering Gerard</a>
 
 [**Click here**](http://forums.gleemax.com/showthread.php?t=903223) to vote!
 
@@ -544,5 +533,7 @@ Jeroen.
 [**Click here**](http://forums.gleemax.com/showthread.php?t=903223) to vote!
 
 ### Kyle Sanchez
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=pEiLdDGM5bM">Storytime With Sanchez</a>
 
 [**Click here**](http://forums.gleemax.com/showthread.php?t=903223) to vote!

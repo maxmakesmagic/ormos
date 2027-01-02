@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 02:42:28+00'
   template: aspx
   sha256: 3d870b82a6393181634b60ea7c155f501a5b87923fe3e773d251f4e244aec66c
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Ryz9IHtwjP8&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
  ***Magic: The Gathering** Commander* lead designer Ken Nagle walks Rich Hagon through the new "Political Puppets" deck, one of five 100-card Commander decks going on sale June 17. The deck is built on the idea of giving your permanents to your opponents to your advantage, taking them back at just the right time to deliver the finishing blow.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Ryz9IHtwjP8">Pro Tour Nagoya Dech Tech: Commander with Ken Nagle</a>

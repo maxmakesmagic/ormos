@@ -69,12 +69,7 @@ archive_source:
   captured_at: '2014-05-03 19:40:58+00'
   template: aspx
   sha256: 2bd3058dce9554897c48c641517d96e640e36713ffc8f3cdf479d772481739f1
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/QKGOhbbUsEE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -86,7 +81,7 @@ Alex attempts the eighth Hero Path challenge in isolation. Sort of. Meanwhile, t
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23fridaynightsmtg) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun)
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=QKGOhbbUsEE">Friday Nights: Hero's Path - The Refusal</a>
 
 Watch all the previous episodes on our [Friday Nights](http://www.youtube.com/watch?v=aWq6TUeAPjM&list=PL3rP64NRtmbjJFGumln1bvmYHaqhxYvlt) YouTube Playlist! 
 

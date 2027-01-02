@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 987edecf4c9ec4a49b6186f529c057ad5c8b4e6c6ebb446b38f62f84a91ff982
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/MbND_MIpDS8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:premierplay@hasbro.be
@@ -95,6 +90,8 @@ Shane digs up some interesting decks from *Magic Online*, including a Standard b
 1.  [MTG - *Shadows over Innistrad* Art and Story: *Magic: The Gathering* Lore - Part 1!](https://www.youtube.com/watch?v=MbND_MIpDS8) | The Mana Source | Wedge
 
 Wedge is here with the tl;dr version of the *Shadows over Innistrad* story so far—and also his crazy sick voice.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=MbND_MIpDS8">MTG - Shadows Over Innistrad Art and Story: Magic: The Gathering Lore - Part 1!</a>
 
 1.  [MtA Episode 171: Moon Archeologist](https://www.patreon.com/posts/mta-episode-171-5389712)| Magic the Amateuring | Meghan Wolff and Maria Bartholdi
 

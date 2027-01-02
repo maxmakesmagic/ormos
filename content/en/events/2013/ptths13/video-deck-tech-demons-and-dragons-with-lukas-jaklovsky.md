@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 73ad82da222ee0db90e9551f7b153ad90579c5f728d822c888383941e16572d8
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/GY6DgUUKL7Y&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -86,9 +81,7 @@ render_recovery:
 ---
 Lukas Jaklovsky talks with Brian David-Marshall about his Standard deck for Pro Tour *Theros*.
 
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=GY6DgUUKL7Y">Pro Tour Theros - Deck Tech Demons and Dragons with Lukas Jaklovsky</a>
 
 <section class="archive-deck" data-deck>
 <h2>Lukas Jaklovsky</h2>

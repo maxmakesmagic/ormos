@@ -42,16 +42,6 @@ archive_source:
   template: drupal
   sha256: ae6e753fa249c7ae30e6a166ed7b1a90b402251fdea2f703dc8899324cdb6ff0
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/mlgenDjeTKI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/avhr0X1T1CQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -584,8 +574,7 @@ Sebastian Thaler 1, Wu Tong 1
 
     *by Bill Stark*
 
-   
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=mlgenDjeTKI">Grand Prix Washington D.C. - Quick Hits "Best Deck in Standard"</a>
 
 *   **Saturday, 6:45 p.m. – Photo Essay: I Went to a Magic Tournament and a Fashion Show Broke Out**
 
@@ -681,8 +670,7 @@ It's 2-0 Conley Woods.
 
     *by Bill Stark*
 
-   
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=avhr0X1T1CQ">Grand Prix-Washington D.C. - Brilliant Ultimatum</a>
 
 *   **Feature Match: Round 8 – Brad Nelson VS Gabriel Nassif**
 

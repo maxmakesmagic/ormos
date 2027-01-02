@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 1b6a8f8788dfd5d950104a0851177c1c06413607050a8c93090cc06fb4d61316
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/NmiybB0kLsE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/o_2cC1fFUM0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -104,6 +94,8 @@ Speaking of intriguing questions, Brian DeMars asks one of his own—though this
 
 The Professor runs through every way we sell *Magic*—and he doesn't pull any punches. He goes through the entire lineup and gives everything a grade, as well as whether or not it's worth it for players based on their experience and place in the game. The grades run the gamut from F all the way up to A+, and whether or not you agree with his assessments, it's an informative video with an overview of the various ways to get *Magic* cards from the store into your game experience.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NmiybB0kLsE">MTG - A Buyer's Guide To Magic: The Gathering Products</a>
+
 1.  [Podcast 067: *Magic* E-sports](http://www.mtggoldfish.com/articles/podcast-067-magic-e-sports) | MTGGoldfish | Saffron Olive, Chaz V, Richard
 
 The MTGGoldfish crew gets together to discuss the future of *Magic* as an e-sport, what that means for the game, and what it can do to compete.
@@ -113,6 +105,8 @@ The MTGGoldfish crew gets together to discuss the future of *Magic* as an e-spor
 Evan Erwin—he of [Gathering *Magic*](http://www.gatheringmagic.com/) and [*Magic* Mics](https://www.twitch.tv/magicmics)—is striving to create a series of *Magic* history videos. This one, on *Urza's Destiny*, is the first one in a while, so treasure it. TREASURE IT!
 
 But, seriously, enjoy it, because *Magic* has a rich history, and *Urza's Destiny* did a lot to build it—and to harm it.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=o_2cC1fFUM0">Forgotten Lore: Urza's Destiny (Part 2: Impact)</a>
 
 # What People Are Talking About
 

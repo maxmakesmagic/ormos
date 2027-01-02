@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-06-30 00:57:05+00'
   template: aspx
   sha256: cb60f0816c16e58f6705bf302a22fb067adb8694265d2a6230c27c3ede8238d5
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/pn1_C8ak6uI&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshall take a look at some of the key cards expected to make an impact in Block Constructed and Booster Draft decks this weekend.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=pn1_C8ak6uI">Pro Tour-San Juan: Cards to Watch</a>

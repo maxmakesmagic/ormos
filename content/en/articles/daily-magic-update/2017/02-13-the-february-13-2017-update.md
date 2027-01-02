@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 1d813b1f88e1338f892ec202520fc95c33c5cb842cbc3fe8982f8a09f0ee0a68
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/cpGSpX9IDG8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -82,6 +77,8 @@ If you have a ton of free time, you could check out the entire coverage of [Gran
 1.  [The *Magic* Art of Karl Kopinski](https://www.youtube.com/watch?v=cpGSpX9IDG8&feature=youtu.be) | The Magic Man Sam
 
 Sam's back with another "Art of" video, and it's just as engaging and engrossing as the previous ones. This time he tackles [Karl Kopinski](https://web.archive.org/web/20170213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karl+Kopinski%22%5d), a self-taught artist with a unique, distinguished style. It's basically candy for art lovers.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=cpGSpX9IDG8">The Magic Art of Karl Kopinski</a>
 
 1.  [A Guide to Alesha, Who Smiles at Death Commander / EDH for *Magic: The Gathering*](https://www.youtube.com/watch?v=7pbdXRfwcvk) | Tolarian Community College | The Professor
 

@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2022-10-06 20:32:08+00'
   template: drupal
   sha256: a6151fe4b59e30c384fcb9bff31f24fa8f28388ba7fc0034e3a94373973d2294
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/fdGfpa-sZcw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Chris Botelho, purveyor of the Cat Pact deck, shows off his innovative take on Jeskai Control with Fevered Visions and Dynavolt Tower at Pro Tour *Kaladesh*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=fdGfpa-sZcw">Pro Tour Kaladesh Deck Tech with Chris Botelho: Jeskai Control</a>

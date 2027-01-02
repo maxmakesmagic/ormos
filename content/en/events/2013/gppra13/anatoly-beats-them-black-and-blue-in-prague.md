@@ -211,21 +211,6 @@ render_recovery:
   - Fleshpulper Giant
   - Ogre Battledriver
   occurrences: 440
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/5H6LpDPKG60&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/jRL0sYRCaNE&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/YggEgLFdA6M&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/d6/98/d698eb155991dc5f7b0abb641e1471d3b88958956ba1055a2db536e46aeb1567.jpg) 
 
@@ -266,12 +251,11 @@ Congratulations to Anatoly Chuhwichov, champion of Grand Prix Prague!
 
 * * *
 
-  
-  
-  
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5H6LpDPKG60">Grand Prix Prague Finals: Marco Cammilluzzi vs. Anatoly Chuhwichov (Magic 2014 Booster Draft)</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=jRL0sYRCaNE">Grand Prix Prague Semifinals (Magic 2014 Booster Draft)</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=YggEgLFdA6M">Grand Prix Prague Quarterfinals (Magic 2014 Booster Draft)</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="http://www.twitch.tv/magic/">&#10;        <div>&#10;          <img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td> </td>&#10;    <td> Streaming video coverage of Grand Prix Prague provided by Tim Willoughby, Marijn Lybaert, Rich Hagon, and Steven Leeming at <a href="http://www.twitch.tv/magic/">twitch.tv/magic</a>. </td>&#10;  </tr>&#10;</tbody></table>
 

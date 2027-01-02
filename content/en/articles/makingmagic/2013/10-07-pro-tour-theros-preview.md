@@ -93,11 +93,6 @@ render_recovery:
   - Thoughtseize
   - Yoked Ox
   occurrences: 20
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/gdJbrz1Zjew
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -301,7 +296,7 @@ You.
 
 See you all later this week, either on the webcast, or live in the hall. And, as ever, thanks for being part of this amazing game. I'm your host, Richard Hagon, saying bye!
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=gdJbrz1Zjew">Pro Tour Theros Trailer</a>
 
 [![](https://i.ormos.uk/a2/62/a262cbd00ba6b4b1110837c9ce311f8c8ee2076427edd36e13a124c251c3b534.png)](/en/events/2013/theros13/pro-tour-theros-event-information)
 

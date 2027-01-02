@@ -58,31 +58,11 @@ archive_source:
   template: contentful
   sha256: 2c0c578ead0f1da8752563121394c766a0c5374c257da5d7a3980ee1f98cdf39
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/MHeLpN0k7WQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: deck-list
   reason: The archived deck widget has no visible card rows. The source capture may
     contain data to recover it.
   occurrences: 4
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/WARcYHfIbeg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Vda64y6nj2U
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/LyQ-JPT3XEk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 [*Commander Masters*](https://web.archive.org/web/20230718000000/https://magic.wizards.com/en/products/commander-masters) hits stores worldwide on August 4, 2023. With it, we'll be releasing four new Commander decks, each one packed with brand-new cards, exciting reprints, and ten double-faced tokens to help you prepare for your next Commander game.
 
@@ -109,6 +89,8 @@ You can preorder *Commander Masters*, all these decks, and more from [your local
 ***(Editor's Note: The decklists below pull the newest printing of each card automatically from our card database, including printings which are not in this product. Decklists are not card-for-card product displays but rather interactive lists of the cards included in each deck.)***
 
 ## Eldrazi Unbound
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=MHeLpN0k7WQ">Official Commander Masters Deck Reveal – Eldrazi Unbound</a>
 
 ![Zhulodok, Void Gorger](https://media.wizards.com/2023/images/daily/en_mzbxM3h1c1w5.png)
 
@@ -274,6 +256,8 @@ Zhulodok, Void Gorger and Omarthis, Ghostfire Initiate are traditional foil card
 * * *
 
 ## Enduring Enchantments
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=WARcYHfIbeg">Commander Masters “Enduring Enchantments” Full Precon Reveal | The Command Zone 547 | MTG EDH Magic</a>
 
 ![Anikthea, Hand of Erebos](https://media.wizards.com/2023/images/daily/en_wNygfFtpMNFr.png)
 
@@ -459,6 +443,8 @@ Anikthea, Hand of Erebos and Narci, Fable Singer are traditional foil cards. The
 
 ## Planeswalker Party
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Vda64y6nj2U">WeeklyMTG | Commander Masters Planeswalker Party! deck</a>
+
 ![Commodore Guff](https://media.wizards.com/2023/images/daily/en_g4O4Yc1O8D4i.png)
 
 **Commodore Guff**
@@ -643,6 +629,8 @@ Commodore Guff and Leori, Sparktouched Hunter are traditional foil cards. The Co
 * * *
 
 ## Sliver Swarm
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LyQ-JPT3XEk">SLIVER SWARM! Commander Masters Precon Deck Reveal</a>
 
 ![Sliver Gravemother](https://media.wizards.com/2023/images/daily/en_rI05n6S9I44N.png)
 

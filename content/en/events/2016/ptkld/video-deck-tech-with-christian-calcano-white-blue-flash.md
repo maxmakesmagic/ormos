@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2022-08-10 03:16:02+00'
   template: drupal
   sha256: 689ce3667d141aa0bf93fd7915845d30f5ecbb1e831c77cae039008ad19caa89
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ZoHUZZmzyG4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Christian Calcano details his White-Blue Flash deck, a list specifically created to battle the Aetherworks Marvel deck at Pro Tour *Kaladesh*!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ZoHUZZmzyG4">Pro Tour Kaladesh Deck Tech with Christian Calcano: White-Blue Flash</a>

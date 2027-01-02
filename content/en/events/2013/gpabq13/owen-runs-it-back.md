@@ -58,11 +58,6 @@ archive_source:
   template: aspx
   sha256: 04a5c5b51a535357fee8f317e3b6bf389c396042e31106395a23cd8ba822fc93
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/6skzj_TxX1I
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -197,16 +192,6 @@ render_recovery:
   - Aetherling
   - Birthing Pod
   occurrences: 632
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/8XnXwKH4_fM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/1PJHLZ5UnRk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/20/f7/20f7e31ce2f69f38fd784f0cfb31a1031e497b850400b36f1c998d338963acd7.jpg) 
 
@@ -250,8 +235,7 @@ The last spell has been cast, the last attack declared, and history has been mad
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div><div><img alt="What's being said about us..." src="http://luna/mtg/images/widgets/twitter/header.png"></div><div><a href="https://twitter.com/search?q=#gpabq">Tweets about #gpabq</a></div><div><a href="http://twitter.com/#search?q=%23gpabq"><img alt="Join the Conversation" src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png" title="Join the Conversation"></a></div></div><div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=6skzj_TxX1I">Grand Prix Albuquerque Finals: Owen Turtenwald vs. Sam Pardee (Standard)</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/3e/4d/3e4d9da9252ab3532757213da560e59aab9ae549969ace9e4f1a078d196e9224.png">&#10;      </div>&#10;    </td>&#10;    <td> </td>&#10;    <td> Sreaming video coverage of Grand Prix Albuquerque provided by <a href="http://www.ggslive.com/">ggslive.com</a> with Rashad Miller, Marshall Sutcliffe, Brian David-Marshall, and Pro Tour Hall of Famer Randy Buehler. See full video archives at <a href="http://www.youtube.com/playlist?list=PLXvWVmmqyaqjl5sLiLEElCyEnxl_bS81Y">ggslive's YouTube channel</a>. </td>&#10;  </tr>&#10;</tbody></table>
 
@@ -1690,11 +1674,9 @@ When a Swamp was waiting on top, a low chance to win became zero chance to win.
 
 Pardee 2 – Rietzl 1 
 
-You can check out this match in its entirety below. 
+You can check out this match in its entirety below.
 
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8XnXwKH4_fM">Grand Prix Albuquerque Top 8 Quarterfinals: Paul Rietzl vs. Samuel Pardee (Standard)</a>
 
 * * *
 
@@ -1815,8 +1797,7 @@ Owen Turtenwald defeats Valentin Mackl in three games to advance to the finals!
 
 View Owen and Valentin's match in its entirety below
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=1PJHLZ5UnRk">Grand Prix Albuquerque Semifinals: Owen Turtenwald vs. Valentin Mackl (Standard)</a>
 
 ### Anderson vs. Pardee
 

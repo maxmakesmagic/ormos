@@ -42,11 +42,6 @@ archive_source:
   template: drupal
   sha256: 0d4555a939ccae6ee61b00b9113ca6c1ea0075aed226e4bb02c930346f909a62
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/LhkS7JiQGUI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -56,6 +51,8 @@ render_recovery:
   occurrences: 1
 ---
 Playing in his first Pro Tour, Jasper Johnson-Epstein shows off his Mono-Black Zombies and Demons deck from Standard.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LhkS7JiQGUI">Pro Tour Dark Ascension Deck Tech: Mono-Black with Jasper Johnson-Epstein</a>
 
 <section class="archive-deck" data-deck id="jasper_johnson-epstein">
 <h2>Jasper Johnson-Epstein</h2>

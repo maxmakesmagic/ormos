@@ -71,11 +71,6 @@ render_recovery:
   target: https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FMagicTheGathering.ct%2Fposts%2F1922512951308598%3A0&width=500
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/videoseries?list=PL3rP64NRtmbij-J8lvM1G4C7zSiy5D4fI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 The Daily *Magic* Update is a roundup of everything *Magic* you should know on July 1, 2016. Today's Update is brought to you by freedom. Also the Fourth of July, which is a holiday in the United States. As such, there will be no Daily Update on Monday, but there will be plenty of previews. We'll publish the rest of our articles—including the next episode of Access *Magic*—slightly later here on DailyMTG (8:30 a.m. PST, about 45 minutes later than our content normally shows up) while we enjoy our three-day weekend.
 
@@ -128,6 +123,8 @@ The culmination of the Magic Madhouse Pro Series takes place this weekend, and t
     > — Kenji Egashira (@NumotTheNummy) [July 1, 2016](https://twitter.com/NumotTheNummy/status/748723132924436480)
 
 A big win for everyone, but mostly for Kenji Egashira, who won the Community Super League last night. [Everyone](https://twitter.com/TheManaSource/status/748720997096882176) [who](https://twitter.com/HAUMPH/status/748720783392854016) [participated](https://twitter.com/TheGFBracket/status/748719854925017088) [loved](https://twitter.com/James_LRR/status/748723623293165569) the experience. Thanks for tuning in, and you can check out the whole season on this [playlist for Community Super League on YouTube](https://www.youtube.com/playlist?list=PL3rP64NRtmbij-J8lvM1G4C7zSiy5D4fI).
+
+<a class="youtube-video" href="https://www.youtube.com/playlist?list=PL3rP64NRtmbij-J8lvM1G4C7zSiy5D4fI">Community Super League</a>
 
 # Decks of the Day
 

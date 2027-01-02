@@ -81,15 +81,10 @@ render_recovery:
   - Ray of Revelation
   - Thrun, the Last Troll
   occurrences: 29
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/7w-dbXMu9q8&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
-Magic Pro Tour Hall of Famer Raphael Levy shows off his Standard deck that he worked on with Emmanuel Vernay, a five-color Re-animator deck that culminates with Elesh Norn, Grand Cenobite, Inferno Titan, and Wurmcoil Engine. 
+Magic Pro Tour Hall of Famer Raphael Levy shows off his Standard deck that he worked on with Emmanuel Vernay, a five-color Re-animator deck that culminates with Elesh Norn, Grand Cenobite, Inferno Titan, and Wurmcoil Engine.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7w-dbXMu9q8">Pro Tour Dark Ascension Deck Tech: Frites with Raphael Levy</a>
 
 <section class="archive-deck" data-deck>
 <h2>Raphael Levy</h2>

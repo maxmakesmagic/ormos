@@ -58,10 +58,7 @@ render_recovery:
   - Snapcaster Mage
   - Geist of Saint Traft
   occurrences: 2
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/CDK2C0m_ow0&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 Conley Woods finsihes the trifecta of formats at Worlds with his Modern Zoo deck that maximizes the wide mana base in the format while adding key Innistrad cards Snapcaster Mage and Geist of Saint Traft. A deck list will be posted after the event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CDK2C0m_ow0">2011 Worlds Deck Tech: CounterCat with Conley Woods (Modern)</a>

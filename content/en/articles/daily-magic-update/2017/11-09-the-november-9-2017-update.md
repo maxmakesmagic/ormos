@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 062b09d542b7fa660edb04e8f0ca06398fb0a72f21fd424f6a245aa319eb5dca
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/WiYO78ZfK5I
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/rmENtj8svik
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -108,11 +98,15 @@ The answer is to just never bluff and always have it. Simple.
 
 These new-player guides to MTGO pop up now and then, but this is certainly one of the better ones. Sit someone down who's interesting in MTGO but hasn't made the move yet, and this will give them everything they need to decide whether or not to get started.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=WiYO78ZfK5I">How to Play Magic Online (MTGO): A Guide for New Magic the Gathering Players | MtG</a>
+
 # Community Spotlight
 
 6\. [Voidmage Gamer](https://www.youtube.com/channel/UCOlNM7gIVyg5WhonuTbF99g/featured)
 
 Voidmage Gamer is a YouTube channel mostly dedicated to Commander that publishes frequent, quality videos. In fact, in the past week they've published seven videos, including the one shown below on the Top 10 Selesnya cards in Commander. They're fond of Top 10 lists and deck techs, so if those things tickle your fancy, check them out.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=rmENtj8svik">Top Ten MTG: Best Selesnya Cards in Commander</a>
 
 1.  [Brian Weissman](https://www.youtube.com/user/bekele2617/videos)
 

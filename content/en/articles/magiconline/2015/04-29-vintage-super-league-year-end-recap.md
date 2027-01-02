@@ -58,42 +58,7 @@ archive_source:
   captured_at: '2016-03-23 23:38:39+00'
   template: drupal
   sha256: 6516994530569f5d895f3ca0bf0fc85706baef3b7bcaac0a175d27b3deaed436
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/2AlvMfksj9c?start=1191
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/suPaEZ-ax3w?start=564
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/7qBo_rA5PWY?start=1891
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/LpIFpRMjkUI?start=1529
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/qyA5OGAPNeo?start=495
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/LExDBu99EEY?start=1514
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/4YwzDyTGjnU?start=967
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Vintage Super League Season 2 came to a thrilling end on Sunday with Eric Froehlich fending off a valiant charge by Chris Pikula. Chris almost clawed all the way back from an 0-2 hole when he switched to his Delver deck, but Eric won the mirror match in game 3 of match number 5 and the No. 1-ranked player in the world claimed his first Vintage Super League title. With VSL headed into the off-season for the next few months (and Standard Super League taking over the “[Super Tuesdays](/en/articles/magiconline/2015/04-20-super-tuesdays-an-interview-with-randy-buehler)” timeslot on [twitch.tv/magic](http://www.twitch.tv/magic)), now seems like the perfect time to look back on the VSL season that was.
 
@@ -105,11 +70,15 @@ First, for the uninitiated, Vintage Super League is a weekly competition between
 
 The big story of Week 1 was definitely the Blue Belcher deck piloted by Chris Pikula and Randy Buehler. Unlike previous Belcher decks, which tended to be red-green and use [Land Grant](https://web.archive.org/web/20150429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Land+Grant), this one has [Tolarian Academy](https://web.archive.org/web/20150429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolarian+Academy) as its only land (with 4 [Expedition Map](https://web.archive.org/web/20150429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Expedition+Map)s to go get it) and every possible [Mox](https://web.archive.org/web/20150429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&name=+%5BMox%5D+!%5BJack%5D) (including the unrestricted [Opal](https://web.archive.org/web/20150429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=208248) and [Chrome](https://web.archive.org/web/20150429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=47446) varieties). This is probably the best example of VSL driving the real-world metagame as the deck was essentially invisible before but is now a thing that shows up regularly (though only when there aren’t a lot of Workshop decks around as that matchup destroys it). The deck won 3 of the 5 games played in week 1 as Randy played twice to make up for Kai Budde missing his first match due to internet issues. In his match against fellow *Magic* Hall of Fame member Luis Scott-Vargas, Randy actually pulled off the first turn one kill in league history.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=2AlvMfksj9c&amp;t=1191">VSL S2 W1 Buehler v Scott-Vargas</a>
+
 * * *
 
 # Week 2
 
 It only took one week before we had our second turn 1 kill, although this time Luis was on the winning side with his Doomsday deck.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=suPaEZ-ax3w&amp;t=564">VSL S2 W2 Scott-Vargas v Martell</a>
 
 While the possibility of turn 1 kills is definitely part of the allure and mystique of Vintage, these remain the only two in the now 200+ game history of the Vintage Super League. It turns out that all the free countermagic that’s omnipresent in the format (especially [Force of Will](https://web.archive.org/web/20150429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) and [Mental Misstep](https://web.archive.org/web/20150429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mental+Misstep)) keeps the combo decks more or less in check and the games are rarely decided on turn 1.
 
@@ -121,6 +90,8 @@ While the possibility of turn 1 kills is definitely part of the allure and mysti
 
 The rematch of the Season 1 finals between Luis and Steve happened in Week 4 and it lived up to all the hype and all the history. In other words, just like last year Steve accumulated a hand full of so much permission he had to start discarding it and Luis just waited for a better moment and managed to win what looked like an unwinnable game.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7qBo_rA5PWY&amp;t=1891">VSL S2 W4 Scott-Vargas v Menendian</a>
+
 Steve had sideboarded out all his copies of [Swords to Plowshares](https://web.archive.org/web/20150429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares) so there was no permutation of cards that would allow him to recover from [Elesh Norn](https://web.archive.org/web/20150429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=214352) hitting the table.
 
 * * *
@@ -128,6 +99,8 @@ Steve had sideboarded out all his copies of [Swords to Plowshares](https://web.a
 # Week 5
 
 Kai lost his first nine games and found himself 0-4 and down a game against David Williams when Williams gambled on a high-risk, high-reward opening hand:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LpIFpRMjkUI&amp;t=1529">VSL S2 W5 Budde v Williams</a>
 
 Kai went on to win game 3 and three of his last four matches to finish at 4-5 and safely into Season 3. David wound up 2-7 and all alone in last place. Change this one result, though, and we could have had a three-way tie for last between David, Steve, and Kai.
 
@@ -151,9 +124,13 @@ The standings separated into “haves” and “have nots” about halfway throu
 
 David Williams was the man on that hot seat and things were not looking good when he was down a game in Week 8 and his opponent resolved a turn 1 [Griselbrand](https://web.archive.org/web/20150429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand). But … well, just watch:
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qyA5OGAPNeo&amp;t=495">VSL S2 W8 Shay v Williams</a>
+
 David went on to win that match but, unfortunately for him, he lost in week 9 and found himself alone in last place when all the dust from the regular season settled.
 
 The other crazy storyline down the stretch was the Curse of the Dredge deck. Despite being a fixture in Vintage tournaments, no one could seem to win even a single match with Dredge in VSL. The deck went 0-6 in the first trimester and then went 0-3 in the last trimester despite being piloted into some extremely favorable situations by Eric Froehlich. Here’s one example of the savage top-decks that were required to keep Dredge winless:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LExDBu99EEY&amp;t=1514">VSL S2 W8 Froehlich v Maher</a>
 
 ![](https://i.ormos.uk/1a/69/1a69c258faa1607f023940cb83631a3b7693cd2fff4f973ba9830787f9911e31.jpg)
 
@@ -162,6 +139,8 @@ The other crazy storyline down the stretch was the Curse of the Dredge deck. Des
 ![](https://i.ormos.uk/95/56/9556e1e6f3d1227dfc835f7904bf5e5e80c8abf6e13fde658544800bd2f73968.jpg)
 
 Eric demonstrated that he doesn’t actually believe in curses as he ran back Dredge for the tiebreaker match versus Luis (required to determine which of them would get the second seed). However, all three of LSV’s trademarks of Luck, Skill, and Victory were on display in game 3:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4YwzDyTGjnU&amp;t=967">VSL S2 W9.5 Froehlich v Scott-Vargas</a>
 
 By the end of the game, Luis also drew all four of his sideboard cards against Dredge and won himself the bye into the semifinals.
 

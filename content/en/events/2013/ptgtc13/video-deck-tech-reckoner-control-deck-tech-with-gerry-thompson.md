@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 113e8f93d480357ebdd8be52fa5955b26021942501c7d801ba1efb3e728743b8
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/TZYGFtky-2E&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -95,7 +90,7 @@ render_recovery:
 ---
 Brian David-Marshall gets the lowdown from Gerry Thompson on the Standard deck he used to make his first Pro Tour Top 8.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=TZYGFtky-2E">Pro Tour Gatecrash Deck Tech: Reckoner Control with Gerry Thompson</a>
 
 <section class="archive-deck" data-deck>
 <h2>Gerry Thompson</h2>

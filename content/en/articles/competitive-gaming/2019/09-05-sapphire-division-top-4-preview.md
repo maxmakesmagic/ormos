@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 9d0c384b9a8e84e29e9169d661a25d73e54e9c3f49148066d19b93bf305f71bc
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/HuLIJmbuY9I
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/UqBHVnJn5lk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -82,7 +72,7 @@ The MPL is back in business this week, and there's a ton to get through. Congrat
 
 Nass had a tough Spark Split, finishing 1-6, then started his Core Split in an 0-2 hole with losses to Shenhar's Mono-Blue Tempo and the Kethis Combo mirror against Dominguez. But he turned things around winning against Braun-Duin, then playing a brilliant set against Yukuhiro. It's definitely worth your time to watch that one from start to finish.
 
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=HuLIJmbuY9I">Nass vs Yukuhiro</a>
 
 The wins kept coming as he defeated Lee (Kethis Combo) and Savjz (Orzhov Vampires). At 4-2 even a loss might have sufficed, but Nass left nothing to chance by completing the five-match run with victory over Rolf, securing the No. 1 seed.
 
@@ -90,7 +80,7 @@ The wins kept coming as he defeated Lee (Kethis Combo) and Savjz (Orzhov Vampire
 
 Like everyone in the Top 4, Lee played Kethis Combo, but it looked a poor choice after his 1-2 start. He turned things around in his fourth match against Shenhar. With the games tied at 1-1, Lee was under pressure facing lethal attacks over and over, each time staying alive for one more turn. Lee kept going long enough to get there, and that narrow win stabilized him at 2-2. His following three wins against Rolf, Savjz, and Dominguez secured his No. 2 seed for the weekend.
 
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=UqBHVnJn5lk">Lee vs Shenhar</a>
 
 **Ken Yukuhiro – Japan (4-3)**
 

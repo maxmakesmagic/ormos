@@ -134,11 +134,6 @@ render_recovery:
   - Ravenous Baloth
   - Stupefying Touch
   occurrences: 92
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/IgNJUZEiMII
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;    <tbody><tr>&#10;      <td rowspan="7">&#10;        <img src="https://i.ormos.uk/1c/63/1c633487bd6ee694927ad366b68bd4938b07b4f6ce477e7bdc2ca5e206e257ce.jpg">&#10;      </td>&#10;      <td>&#10;        <b>Nicolai Herzog</b>&#10;      </td>&#10;      <td rowspan="7">Won two Pro Tours in the same season, a feat matched only by Kai Budde ... Four Pro Tour Top 8s ... Finished second at Pro Tour-Chicago 2003, arguably the greatest Top 8 ever ... Two-time winner of the prestigious European Championships ... Norway National Champion in 1999 and 2001 ... Runner-up in 2004 Player of the Year race ... Top 10 in all-time winnings.</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Class of: <b>2007</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Hometown: <b>Oslo, Norway</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Debut: <b>1998 World Championships</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Career winnings: <b>$187,895 </b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Lifetime Pro Points: <b>240</b></td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -447,6 +442,8 @@ Listed below are notable decklists from Nicolai Herzog's Pro Tour career.
  
 
 ### Hall of Fame: Nicolai Herzog
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=IgNJUZEiMII">Hall of Fame Class of 2007: Nicolai Herzog</a>
 
 Members of the **Magic** community share their memories of Nicolai Herzog on his induction into the Pro Tour Hall of Fame.
 

@@ -68,17 +68,7 @@ archive_source:
   captured_at: '2012-08-28 04:27:43+00'
   template: aspx
   sha256: e277b55f1fc29753659fa3466cbd12a8ca1212f10b9347ffb2059b5191395622
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/ixF8JzHEnnI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/B-W90NcV44s
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -90,12 +80,12 @@ First up, we've got a new video feature called "The Final Match." Jacob Maynard 
 
 ### The Final Match: Grand Prix Columbus (Modern)
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ixF8JzHEnnI">The Final Match: Grand Prix Columbus with Jacob Maynard</a>
 
 Next, we've got a recap of Season 7 of the **Magic Online** Championship Series. This video spotlights the Top 8 players, the Sealed Deck and Booster Draft decks they played, and match recaps from the Top 8.
 
 ### Magic Online Championship Series Recap: Season 7 (AVR Limited)
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=B-W90NcV44s">Magic Online Championship Series Recap: Season 7 (AVR Limited)</a>
 
 We plan on continuing these types of video features for future MOCS season finals and in-person events that have live match coverage, so we're curious what you think of them. Sound off in the forums or in the comments section on each YouTube page and help us deliver the type of video content you need!

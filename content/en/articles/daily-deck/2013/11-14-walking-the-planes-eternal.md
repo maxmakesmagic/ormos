@@ -60,12 +60,7 @@ archive_source:
   captured_at: '2015-01-02 11:17:42+00'
   template: drupal
   sha256: 52355ac0dfd7e3c5517aa769ec1c9a927fcdf301e608c44ff64d54f64be3d175
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/nyuFu6PKp8I
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -73,7 +68,7 @@ When Richard Garfield created **Magic: The Gathering**, he made a few mistakes. 
 
 </div>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=nyuFu6PKp8I">Walking the Planes, Episode 19 at Eternal Weekend: "Vintage"</a>
 
 * * *
 

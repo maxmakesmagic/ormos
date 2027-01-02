@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-06-29 09:51:11+00'
   template: aspx
   sha256: 0fe18129563ca6dab8c065a6fd3a0a99865d24f82a318a209dc0ef5c14292dcc
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/1DOI6h-ygUc&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Conley Woods may have done it again...his Extended build at Worlds features Necrotic Ooze and how it combos with Devoted Druid, Quillspike, and Grim Poppet. A deck list will be posted after the event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=1DOI6h-ygUc">Worlds 2010 Deck Tech: Ooze and Oz with Conley Woods</a>

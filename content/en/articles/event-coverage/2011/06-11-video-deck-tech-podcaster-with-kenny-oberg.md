@@ -41,11 +41,8 @@ archive_source:
   captured_at: '2022-08-10 22:33:39+00'
   template: drupal
   sha256: 408f7ed2b36442910693f9cca2885d6ddcd4121062e58b3e35fe352486e19fde
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/YubY-IMgkvg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Kenny Öberg shows off his innovative Birthing Pod deck in *Scars of Mirrodin* Block Constructed. A combination of a [Grand Architect](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Architect) deck and a [Birthing Pod](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod+) deck, it's capable of explosive starts.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=YubY-IMgkvg">Pro Tour Nagoya Deck Tech: Podcaster with Kenny Öberg</a>

@@ -58,16 +58,10 @@ archive_source:
   captured_at: '2016-05-03 19:48:27+00'
   template: drupal
   sha256: 5a0d1c2b3262409a7f3192607c2b797d7153d542484c6c98512fc1fd6ea52d96
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/dWcjA75v43o
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Sq8sYTd1WxI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Go inside R&D and explore the newest set, *Battle for Zendikar*. In the second and third episodes of this three-part miniseries, we explore the Eldrazi and the inhabitants—as well as the landscape—of Zendikar, what both sides are about, and how they are involved in the story of this set.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=dWcjA75v43o">Magic: The Gathering - Inside R&amp;D: Eldrazi</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Sq8sYTd1WxI">Magic: The Gathering - Inside R&amp;D: Zendikar</a>

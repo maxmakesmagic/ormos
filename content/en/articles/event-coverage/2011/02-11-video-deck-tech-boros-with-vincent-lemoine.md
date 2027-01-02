@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2022-07-03 11:29:24+00'
   template: drupal
   sha256: 0f6a153d43cbc145bcb0cb27ec6f5d57fb34c8044c858182bc86b723a5c65d86
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/OCnrwuB0Z9E
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Belgium's Vincent Lemione shows off his Boros deck that has him in contention for Top 8, featuring key Mirrodin Besieged cards [Mirran Crusader](https://web.archive.org/web/20110211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirran+Crusader), [Bonehoard](https://web.archive.org/web/20110211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonehoard), and [Sword of Feast and Famine](https://web.archive.org/web/20110211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Feast+and+Famine). A deck list will be provided later this weekend.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=OCnrwuB0Z9E">Pro Tour Paris 2011 Deck Tech: Boros with Vincent Lemoine</a>

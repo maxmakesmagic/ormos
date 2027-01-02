@@ -48,12 +48,7 @@ archive_source:
   captured_at: '2014-12-09 07:04:20+00'
   template: drupal
   sha256: 42a7ccf9fefc1376ebdac8d412e65405580cd4272f3c18ea41caf0933eeea663
-render_recovery:
-- code: unsupported_embedded_media
-  element: embed
-  target: "http://www.youtube.com/v/4-Kg9dtDRXM\x1Aamp;hl=en_US"
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -63,7 +58,7 @@ The [LoadingReadyRun](http://loadingreadyrun.com/) crew brings us their latest e
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23FridayNightsMTG) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun)
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4-Kg9dtDRXM">Friday Nights - GP Bound</a>
 
 Watch all the previous episodes on our [Friday Nights](http://www.youtube.com/watch?v=aWq6TUeAPjM%1Aamp;list=PL3rP64NRtmbjJFGumln1bvmYHaqhxYvlt) YouTube Playlist! 
 

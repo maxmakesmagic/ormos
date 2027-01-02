@@ -67,13 +67,6 @@ archive_source:
   template: contentful
   sha256: c7b778e812942ba1809e6a34f97b0617897d491921be4d933b325b30968b8509
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/CLj_lBbdr4E
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - WeeklyMTG | Monthly Announcement Day Featuring Secret Lair x Extra Life
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:BeyondBasicsMagic@gmail.com
@@ -97,6 +90,8 @@ Additionally, if you're looking for a store to play in, I always recommend our h
 Once you've found a spot, be sure to contact them about preregistering. Prereleases are popular events, and you'll want to make sure you have a seat at the table.
 
 If you prefer to get this information in a visual format, I have a companion video to this article you can check out over on Good Morning *Magic*:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CLj_lBbdr4E">Brothers' War Prerelease Primer: What Archetype Should you Play? | Magic: The Gathering Sealed Draft</a>
 
 But what makes a Prerelease so awesome? Why should you trek out to one? Let's dig in a bit!
 

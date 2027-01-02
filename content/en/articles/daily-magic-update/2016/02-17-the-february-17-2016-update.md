@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: aa95cfaa2d094364bc26aadc7e3d318a6ccc1b4b1ab2decc35897c15c799e939
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/KeG6KcBNl30
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -78,6 +73,8 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on F
 1.  [MTG Discussion: Card Leaks](https://www.youtube.com/watch?v=KeG6KcBNl30) | Seibenlore
 
 Seibenlore takes a break from talking about lore to discuss leaks, and asks the obvious question: are they good or bad? (Hint: As the person in charge of the preview plan for each set, I vote bad. I actually do not like having hours and weeks of planning go down the drain. But I'm biased.) Seibenlore has an opinion, so I'll let him share it with you in his deep, lovely voice.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=KeG6KcBNl30">MTG Discussion: Card Leaks</a>
 
 # After That, Read, Watch, or Listen to These
 

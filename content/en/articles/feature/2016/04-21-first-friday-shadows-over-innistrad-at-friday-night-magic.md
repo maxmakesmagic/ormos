@@ -69,13 +69,10 @@ archive_source:
   captured_at: '2016-09-19 21:54:10+00'
   template: drupal
   sha256: 20b5d4dc47c5fc7cb074a7973b055be08e72035d43ccc7287bea818dc7853b8b
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/k7TVh3Fdris
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The Walking the Planes crew visits a local store to find out what players brought to battle with at the first Friday Night *Magic* after the rotation and release of *Shadows over Innistrad*. What new brews emerged? What cool combos were set in motion?
 
 Zombies, monsters, enchantments, and Octopi are everywhere on the first Friday of the new Standard.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=k7TVh3Fdris">First Friday: Shadows over Innistrad at Friday Night Magic</a>

@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2024-06-22 01:32:01+00'
   template: contentful
   sha256: a94d5f899ad17f2c2d630b1729900e4b1dbcad814c215074a2b59a3cd3a8a28d
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/gtvDLtKeDbA?si=wmbWvIuo-Ul5VLd0
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
+render_recovery: []
 ---
 ![Secret Lair Summer Superdrop 2024](https://i.ormos.uk/e4/d3/e4d3184caa2a5805d6b5f712767f16320182e66b5d32e2bb99e31b98f7904758.webp)
 
@@ -123,6 +116,8 @@ The world-famous virtual diva has returned for her second stop on her *Secret La
 *Secret Lair x Hatsune Miku: Digital Sensation* is also available in Japanese.
 
 Learn more about Hatsune Miku's *Secret Lair* tour here:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=gtvDLtKeDbA">Announcing the Next Hatsune Miku Secret Lair - Digital Sensation</a>
 
 Art by Narendra Bintara Adi, Billy Christian, 加藤綾華 Aya Kato, Kekai Kotaki, п猫Ｒ PE-nekoR, and Leonardo Santanna
 

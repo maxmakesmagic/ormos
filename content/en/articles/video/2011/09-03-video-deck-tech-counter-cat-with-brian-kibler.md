@@ -57,14 +57,11 @@ archive_source:
   captured_at: '2021-05-03 18:14:25+00'
   template: drupal
   sha256: 826a7645873aaab6e35f5268946808e1de4ba09c5381e4b9267ec5b41db25d59
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/BNrztw3Vt8E
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Pro Tour Hall of Famer Brian Kibler shows off his Zoo deck for the Modern format that tries to attack the potentially fragile nature of many combo decks that populated the metagame at Pro Tour Philadelphia.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=BNrztw3Vt8E">Pro Tour Philadelphia Deck Tech: Counter-Cat with Brian Kibler</a>
 
 <section class="archive-deck" data-deck id="brian_kibler">
 <h2>Brian Kibler</h2>

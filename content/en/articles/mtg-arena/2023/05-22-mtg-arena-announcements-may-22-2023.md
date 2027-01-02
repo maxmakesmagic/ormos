@@ -60,13 +60,6 @@ archive_source:
 render_recovery:
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/BQAEEzWOqPI
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: https://store.steampowered.com/widget/2141910/?t=Get%20MTG%20Arena%20on%20Steam%20and%20start%20playing%20on%20May%2023%2C%202023!
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
@@ -80,6 +73,8 @@ render_recovery:
 * * *
 
 ## Arena Championship 3 This Weekend!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=BQAEEzWOqPI">Arena Championship 3 - Live May 27-28 | MTG Arena</a>
 
 The time has come! Top players from *MTG Arena* have qualified and are gearing up to face each other in the $200,000 [Arena Championship 3 this weekend](https://www.magic.gg/events/arena-championship-3), May 27–28! We'll have coverage of the tournament, and you can tune in both days to watch a live stream of the event on twitch.tv/magic.
 

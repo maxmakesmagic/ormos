@@ -65,12 +65,7 @@ archive_source:
   captured_at: '2024-05-29 13:23:03+00'
   template: contentful
   sha256: 2e238b9c204d0d50646f4c1746ad7cbdd25ad82bb33eac08dfb8a4e89eaa2420
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/doXCope_hOg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 **Announcement Date**: December 4, 2023
 
@@ -121,6 +116,8 @@ We have a lot to discuss today, but before diving into each of the formats, we'd
 So we have a window following each main set release. It is still our goal that most and/or all changes to Standard happen once per year during the fall banned and restricted window that's associated with the new three-year Standard rotation. Changes to Pioneer, Modern, Legacy, and Vintage can happen during any main set release window. The next such window in 2024 will be around March 11 following the release of *Murders at Karlov Manor*.
 
 If you missed it last week, we talked about our overall philosophy for our banned and restricted announcements, the timing, and much more. You can check out that video here:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=doXCope_hOg">WeeklyMTG | Banned and Restricted Conversation</a>
 
 ## Standard
 

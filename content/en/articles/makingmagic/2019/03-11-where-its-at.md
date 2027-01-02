@@ -67,11 +67,6 @@ archive_source:
   template: contentful
   sha256: 63cefe502f75a33a5827c69414d19a241011a3bc3765a2ad561dd30ff754985a
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Zn_0ZjpjntE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:making.magic@hotmail.com
@@ -107,6 +102,8 @@ Last week, I finally got to answer the "Who" questions, and today, I finish up t
 ![](https://i.ormos.uk/1b/95/1b95d432132254d9e72adcecdec173317048acddeb2a9f24d222a73467930f37.jpg)
 
 The answer to all of these questions is the same. Tibalt, Samut, Nissa, Nahiri, Ashiok, Narset, and Arlinn Kord will all be appearing on planeswalker cards in *War of the Spark*. In fact, watch this teaser if you haven't already:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Zn_0ZjpjntE">Magic: The Gathering – War of the Spark Official Teaser</a>
 
 Every planeswalker in the teaser that shows up in a [stained-glass window](/en/articles/feature/2019/03-08-a-closer-look-at-the-stained-glass-planeswalkers) (all 36 of them!) appears on their own unique planeswalker card in *War of the Spark*. You heard me correctly, all 36! I've been talking on social media about how *War of the Spark* is a very different set. This should start giving you a clue that I wasn't kidding.
 

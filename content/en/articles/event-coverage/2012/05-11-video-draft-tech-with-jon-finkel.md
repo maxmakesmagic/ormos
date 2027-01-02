@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2022-08-16 01:44:05+00'
   template: drupal
   sha256: 299ab1e28cc3b0c5335002278ba8fe7e832608fb6ef67de9e405df583c7bdc62
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/hwY66Pchkmk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Marshall Sutcliffe welcomes Pro Tour Hall of Famer Jon Finkel into the Tournament Center for a walkthrough of his key picks in the first *Avacyn Restored* Booster Draft at Pro Tour *Avacyn Restored*. How does one of the greatest drafters of all time evaluate the new set in a Limited environment? Find out here.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=hwY66Pchkmk">Pro Tour Avacyn Restored Draft Tech with Jon Finkel</a>

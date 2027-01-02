@@ -83,11 +83,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/J-Iz0aXamwg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -399,7 +394,7 @@ I was too worried about not waking up on time, on top of being nervous and excit
 
 If you missed all the action, here are some enduring images from the Pro Tour taken by Pro Tour photographer Craig Gibson:
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=J-Iz0aXamwg">Pro Tour Theros: Looking Back</a>
 
 ![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 

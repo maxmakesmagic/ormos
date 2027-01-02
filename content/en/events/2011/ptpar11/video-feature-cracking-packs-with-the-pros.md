@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-02-19 15:23:28+00'
   template: aspx
   sha256: 65407a95be32ba2d333373a0c487c5402a9132b51865589d43eb2c64bea3f7c7
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/4KXS77804Po&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Luis Scott-Vargas, Paulo Vitor Damo da Rosa, Brian Kibler, and Eric Froehlich walk through *Mirrodin Besieged* booster packs and review what their first picks would be.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4KXS77804Po">Pro Tour Paris 2011: Cracking Packs with the Pros</a>

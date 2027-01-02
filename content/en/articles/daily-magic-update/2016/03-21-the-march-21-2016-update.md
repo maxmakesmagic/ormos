@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 59e8981c0383027c43e7eee2e9121df4c426ae5a3a028b5d86b95faeeab1f91d
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/4kJKWrgb32I
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -120,6 +115,8 @@ Owen Turtenwald, the world's No. 1-ranked player by a country mile, made the Top
 1.  [YouTube Update March 2016—MTG Pre-Prerelease, Merch, Sidewalk Slam](https://www.youtube.com/watch?v=4kJKWrgb32I) | LoadingReadRun
 
 This is mostly here because Graham talks a bit more in detail about the *Shadows over Innistrad* Pre-Prerelease happening March 26 (you can go straight to the 2:30 mark for that). Yes, that's a week before the normal Prerelease. What's that entail? Watch below to get the details.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4kJKWrgb32I">YouTube Update March 2016 - MTG Pre-Prerelease, Merch, Sidewalk Slam</a>
 
 # After Those, Read, Watch, or Listen to These
 

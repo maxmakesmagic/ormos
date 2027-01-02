@@ -74,15 +74,10 @@ render_recovery:
   - Revoke Existence
   - White Sun's Zenith
   occurrences: 22
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/M31nB3EwadM&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
-Fresh off his victory at the Star City Games Invitational, Pat Cox shares his deck choice for Pro Tour Nagoya: White Weenie featuring Puresteel Paladin. Designed by PT champion Mark Herberholz, Cox aims to equip a Sword of War and Peace as soon as possible. 
+Fresh off his victory at the Star City Games Invitational, Pat Cox shares his deck choice for Pro Tour Nagoya: White Weenie featuring Puresteel Paladin. Designed by PT champion Mark Herberholz, Cox aims to equip a Sword of War and Peace as soon as possible.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=M31nB3EwadM">Pro Tour Nagoya Deck Tech: White Weenie with Pat Cox</a>
 
 <section class="archive-deck" data-deck>
 <h2>Pat Cox - 25 points</h2>

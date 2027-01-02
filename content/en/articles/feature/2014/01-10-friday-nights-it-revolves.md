@@ -49,18 +49,13 @@ archive_source:
   captured_at: '2021-10-18 23:38:08+00'
   template: drupal
   sha256: 980cccfd4fdb950f8d8237513d9241b29d42ed18c855796116183f88d51ba7de
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/mftNFz9eRAo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The Friday Nights crew make their resolutions for the new year, ready to tackle them in all their Magic glory. But who will stay strong in the face of doubt?
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23fridaynightsmtg) hashtag and be sure to follow[@loadingreadyrun!](https://twitter.com/loadingreadyrun)
 
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=mftNFz9eRAo">Friday Nights: It Resolves</a>
 
 Watch all the previous episodes on our [Friday Nights](http://www.youtube.com/watch?v=aWq6TUeAPjM&list=PL3rP64NRtmbjJFGumln1bvmYHaqhxYvlt) YouTube Playlist!
 

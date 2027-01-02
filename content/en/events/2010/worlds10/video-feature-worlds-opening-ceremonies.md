@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-06-28 03:01:56+00'
   template: aspx
   sha256: b5fc553f8819f0e6a926aa885c4d3e563a1c4569bbcc4b6dec544326bc838ff8
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/TcGth5-DSa8&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Richard Hagon and Koichiro Maki host the Opening Ceremonies for the 2010 Magic World Championships, featuring the Parade of Nations and the induction of the Pro Tour Hall of Fame Class of 2010: Gabriel Nassif, Brian Kibler, and Bram Snepvangers.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=TcGth5-DSa8">2010 Worlds: Opening Ceremony</a>

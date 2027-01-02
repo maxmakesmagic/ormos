@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-02-19 23:03:30+00'
   template: aspx
   sha256: 5f8946a67a2b14fd3979f72669c83527855502f30d55207303304915f02577a7
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/4q5Jv8DEn7c&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Shaheen Soorani shares his "Fixis" deck for the Extended rounds, a Grixis Control deck that "splashes" for Kitchen Finks. A deck list will be posted after the event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4q5Jv8DEn7c">Pro Tour-Amsterdam Deck Tech: Fixis with Shaheen Soorani</a>

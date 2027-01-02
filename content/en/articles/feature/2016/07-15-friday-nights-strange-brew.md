@@ -66,13 +66,10 @@ archive_source:
   captured_at: '2022-09-29 08:54:46+00'
   template: drupal
   sha256: bd921cc3f4d410fb7a2ddae55f57e5917e1dd651b5bfac3464cfb691529cd6a4
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ewmGGRCRKlE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Alex solves the already-solved mystery, Kathleen tries to prep the team for the Prerelease, and Paul creates a, well, strange brew.
 
 Plus, a seriously serious (not really) movie reference right after the credits. If you don't get the reference, ask someone over 30.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ewmGGRCRKlE">Friday Nights: Strange Brew</a>

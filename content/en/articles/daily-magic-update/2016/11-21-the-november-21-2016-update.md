@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 0e48529eb45bde8dbc84b33a9b3b5a880f3b7fa0317ed67ee6a59b2641f001db
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/7gun9MM1LxU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -92,6 +87,8 @@ Oh, and you can also check out the replay of the event in the SCGLive [Twitch ar
 1.  [In Response: New EDH Cards, Esport Potential, and the Reserved List - A Magic The Gathering Debate](https://www.youtube.com/watch?v=7gun9MM1LxU) | Tolarian Community College | The Professor and Josh Lee Kwai
 
 This is something new and definitely different. As a fan of *SportsCenter* shows like *Pardon the Interruption* and *Around the Horn*, *In Response* appeals to me on a number of different levels. In this first episode, The Professor and Josh Lee Kwai discuss a number of *Magic* issues in a fast-paced, unique format that calls to mind some pretty great TV. Give the first episode a shot and we'll see where it goes from there.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7gun9MM1LxU">In Response: New EDH Cards, Esport Potential, and the Reserved List - A Magic The Gathering Debate</a>
 
 # The Wizards of the Coast Holiday Card
 

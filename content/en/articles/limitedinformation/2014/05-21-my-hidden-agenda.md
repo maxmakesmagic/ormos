@@ -74,12 +74,7 @@ archive_source:
   captured_at: '2014-05-25 03:08:22+00'
   template: aspx
   sha256: a271cde9af71735fcf0c71a9bfad98403aef5b54025c9464789a9a9ec99808fb
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/U09xnozP3gQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -89,10 +84,9 @@ I was asked to take part in a secret and ominous **Magic** tournament at the Wiz
 
 This differs very little from my other personal rule of saying yes anytime anyone asks me to draft.
 
-If you've had the chance to watch the video that was produced from that visit, you'll know that I was playing an early *Conspiracy* draft. 
+If you've had the chance to watch the video that was produced from that visit, you'll know that I was playing an early *Conspiracy* draft.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=U09xnozP3gQ">A Video Conspiracy</a>
 
 A simple idea: make a set focused both on the draft and the multiplayer experiences. It seems fairly obvious now, but working through all the details on this set had to be quite a challenge for the developers in Wizards R&D. Thankfully for us, we don't have to turn any of those knobs; we just get the shiny finished product.
 

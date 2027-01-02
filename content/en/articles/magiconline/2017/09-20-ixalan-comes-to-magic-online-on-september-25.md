@@ -58,14 +58,11 @@ archive_source:
   captured_at: '2022-09-30 14:18:20+00'
   template: drupal
   sha256: a874b62208e0bb84599af13316df4675133793f556253792f5aa31451b5104dd
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/cf1ESNK5ckI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Pirates! Dinosaurs! Vampires! Merfolk! Explore *Ixalan* with events beginning at 10am Pacific Time on *Magic Online* Monday, September 25, the day after prerelease events in your [local game store](https://web.archive.org/web/20170920000000/http://locator.wizards.com/). If you want to see the set in action already, I joined several other fine humans in the LoadingReadyRun Pre PreRelease where we gave *Ixalan* its first public look:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=cf1ESNK5ckI">Magic: The Gathering – Ixalan Pre PreRelease</a>
 
 No matter if you prefer friendly, intermediate, or competitive structures—or whether you want to play Constructed, Draft, or Sealed—*Magic Online* has a variety of ways for you to enjoy the new set! Our structures will follow the same pattern as other recent sets, but you can see the bottom of this article for full details on all structures.
 

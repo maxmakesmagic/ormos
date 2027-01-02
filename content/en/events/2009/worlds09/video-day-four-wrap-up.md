@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 06:47:37+00'
   template: aspx
   sha256: eed1c86ac7e9dd27fed80f3dfb8cd2d3e2c6d0561ac2e7bd6765fb024bf30592
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/WxtO-QGXdM8&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 **Magic** Pro Tour Hall of Famer Randy Buehler and Pro Tour Historian Brian David-Marshall conclude the 2009 season with a recap from the **Magic** World Championships in Rome. Congratulations to all the winners and we'll see you again from Pro Tour-San Diego in February for the start of the 2010 season.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=WxtO-QGXdM8">Worlds 2009: Day Four Wrap-up</a>

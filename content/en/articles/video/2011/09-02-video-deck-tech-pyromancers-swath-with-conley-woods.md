@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 72548899da305f4b47ee2d62aaff898a197b237c2d02a5b11dc248930b70c6ff
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/ABC6JeFcIK4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -72,6 +67,8 @@ render_recovery:
   occurrences: 1
 ---
 Noted deck designer Conley Woods shares his Modern deck creation with Rich Hagon. He started the Pro Tour at 5-0 with his Pyromancer's Swath deck that builds up crazy Storm counts.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ABC6JeFcIK4">Pro Tour Philadelphia Deck Tech: Pyromancer's Swath with Conley Woods</a>
 
 <section class="archive-deck" data-deck id="conley_woods">
 <h2>Conley Woods</h2>

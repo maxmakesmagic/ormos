@@ -42,11 +42,6 @@ archive_source:
   template: drupal
   sha256: 138879eb939eb42faa1d7ccc3a8fb6c94d4282b6e9414916a38bb48b744c4288
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/e8UvZBfa0JM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void(0);
@@ -128,6 +123,8 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 [See Card In Gatherer](https://web.archive.org/web/20160716130343/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=394633) 
 
 ## TRAILER
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=e8UvZBfa0JM">Dragons of Tarkir Trailer</a>
 
 <div class="archive-section-links">
 

@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 0c9058a0a8b95e807ddc372d34910b7dc2023af1b9fd64a9ddc4505a89641a4d
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/760qz18pFv8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -104,6 +99,8 @@ Want more hype? It's the first weekend of a whole new Standard. *Aether Revolt* 
 1.  [Inventor Societies of Kaladesh—Glint-Sleeves, Lifecrafters, and MORE!](https://www.youtube.com/watch?v=760qz18pFv8) | SeibenLore
 
 Seiben goes deep into Kaladesh, exploring the various inventor societies of the plane. These are the names like Glint-Sleeve and LIfecrafter that you see every which way. Get your Vorthosian fix with a seriously detailed look at Kaladesh.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=760qz18pFv8">Inventor Societies of Kaladesh - Glint-Sleeves, Lifecrafters and MORE!</a>
 
 1.  [All the Ways to Play Saheeli Rai](http://www.toplevelpodcast.com/saheeli-rai/) | Top Level Podcast | Patrick Chapin and Mike Flores
 

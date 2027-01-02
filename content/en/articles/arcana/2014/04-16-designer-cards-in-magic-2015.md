@@ -68,12 +68,7 @@ archive_source:
   captured_at: '2014-04-20 11:28:54+00'
   template: aspx
   sha256: 0577c80f535b2f566458efad2d320c4d2b4d5011f6392e7e96a9a04b42b05be1
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/CR7Di7p1YYE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -81,7 +76,7 @@ In our PAX East panel one of the things we announced was the designer cards that
 
 </div>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CR7Di7p1YYE">George Fan Announces Magic 2015 Designer Cards</a>
 
 Here's a better look at his card:
 

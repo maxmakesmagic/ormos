@@ -77,15 +77,10 @@ render_recovery:
   - Island
   - Jund Charm
   occurrences: 25
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Z8mOZJeQ-yA&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
-Deck Tech regular Conley Woods shows off his Lotus Cobra-powered Standard deck that lives the dream of a turn-four Violent Ultimatum, along with a heavy dose of land destruction. 
+Deck Tech regular Conley Woods shows off his Lotus Cobra-powered Standard deck that lives the dream of a turn-four Violent Ultimatum, along with a heavy dose of land destruction.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Z8mOZJeQ-yA">Worlds 2009 Deck Tech: Magical Christmasland with Conley Woods (Standard)</a>
 
 <section class="archive-deck" data-deck>
 <h2>Conley Woods</h2>

@@ -97,11 +97,6 @@ render_recovery:
   - Tree of Redemption
   - Zealous Conscripts
   occurrences: 37
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/6fvn6hcHL0U
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 The resourceful players of team StarCityGames Blue put forth a gigantic effort for [Pro Tour *Avacyn Restored*](/en/events/2012/ptavr12/angels-carry-hayne-to-miraculous-victory). The team was full of many up-and-comers trying to prove their worth, including Joshua Cho. Despite it being his first Pro Tour, Cho remained unrattled and made it all the way to the Top 8 with the team's exciting Naya deck!
 
@@ -111,7 +106,9 @@ One of the most-played cards this past weekend was Avacyn's Pilgrim, allowing pl
 
 This deck's success at the Pro Tour might make it a great deck to port over to Standard. How would you adopt this deck to Standard for Friday Night **Magic** tonight?
 
-Look over the decklist below, and also make sure to watch Joshua Cho's deck tech as he goes over the deck in detail. And if you want to see what it can do, go back and read over the [Pro Tour *Avacyn Restored* coverage](/en/events/2012/ptavr12/angels-carry-hayne-to-miraculous-victory) to view this deck in action! 
+Look over the decklist below, and also make sure to watch Joshua Cho's deck tech as he goes over the deck in detail. And if you want to see what it can do, go back and read over the [Pro Tour *Avacyn Restored* coverage](/en/events/2012/ptavr12/angels-carry-hayne-to-miraculous-victory) to view this deck in action!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=6fvn6hcHL0U">Pro Tour Avacyn Restored Deck Tech: Naya with Joshua Cho</a>
 
 <section class="archive-deck" data-deck>
 <a id="joshua_chos_block_naya"></a><h2>Joshua Cho's Block Naya</h2>

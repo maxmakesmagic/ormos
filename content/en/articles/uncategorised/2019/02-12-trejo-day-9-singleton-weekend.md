@@ -57,13 +57,10 @@ archive_source:
   captured_at: '2022-09-26 00:48:45+00'
   template: drupal
   sha256: 89126bc3fdf6646a7a71e1f6f99b46397da49f57428e7ab2f38f98261f69a7c7
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/-G6NMEB5uQU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=-G6NMEB5uQU">MTG Arena: Singleton Weekend Trailer (Official)</a>
+
 Join Danny Trejo and Day\[9\] for an unforgettable weekend event—with no entry fee!
 
 Trejo & Day\[9\] Singleton Weekend starts with the *Magic: The Gathering Arena* 0.12 Release on February 14 and continues until February 18 at 8 a.m. PT (4 p.m. UTC).

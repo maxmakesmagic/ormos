@@ -57,11 +57,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/aBmP8BRIE6o
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 Coming into Pro Tour *Magic 2015*, the big question was which cards from the new set would have a big effect on the format. [Goblin Rabblemaster](https://web.archive.org/web/20140803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster) has made quite the splash this weekend, but Tzu-Ching Kuo showed up with an exciting version of Green Devotion that features two of the most powerful cards from *Magic 2015*: [Genesis Hydra](https://web.archive.org/web/20140803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Hydra) and [Nissa, Worldwaker](https://web.archive.org/web/20140803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Worldwaker). Let's have a look at Kuo's take on the Green Devotion strategy.
 
@@ -177,5 +172,7 @@ The deck needs mana acceleration if it wants to do all of these powerful things.
 I wouldn't be surprised if Tzu-Ching Kuo's Hail Hydra deck became a real contender for upcoming Standard events. There's a tremendous amount of power here and the interactions available are far more impressive than anything else that's being attempted at this Pro Tour.
 
 See Brian David-Marshall's Deck Tech on Hail Hydra below:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=aBmP8BRIE6o">Pro Tour Magic 2015: Deck Tech with Lee Shi Tian - "Hail Hydra"</a>
 
 *   [Return to Pro Tour *Magic 2015* Coverage](/en/articles/event-coverage/undated/pro-tour-magic-2015-coverage-events)

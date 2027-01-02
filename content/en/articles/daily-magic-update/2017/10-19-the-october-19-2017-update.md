@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 4ae750a770de446f63dbb2f8b12c3bd68b6511472a6b0419c194afb9bbc98035
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/kPRLN-VG19Q
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/mlEwLkQ3taw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -100,6 +90,8 @@ William Jensen, everyone: a deserving Champion and way better at *Magic* than yo
 
 I really enjoy the format of these deck techs from Jumbo Commander. They're clear, easy to understand, and thorough. This particular deck tech is also pretty cool, as Jumbo (May I call you Jumbo? Or do you prefer Mr. Commander?) is inspired by [Revel in Riches](https://web.archive.org/web/20171019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revel+in+Riches) to build an artifact token–based Commander deck. The result is pretty cool. Not as cool as Tasos Lazarides (I'm not sure anything is), but pretty cool, nonetheless.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=kPRLN-VG19Q">Artifact Token Themed Commander Deck Tech</a>
+
 # After Those, Read, Watch, or Listen to These
 
 1.  [*Magic: The Gathering Arena* Trump Stream Shows a Promising Game](http://toucharcade.com/2017/10/18/magic-the-gathering-arena-trump-stream-shows-a-promising-game/) | Touch Arcade | Tasos Lazarides
@@ -121,6 +113,8 @@ That may be a bit wordy. I bet Tasos Lazarides could come up with something bett
 1.  [Riley Knight – Breaking Mirrors in Standard](https://www.youtube.com/watch?v=mlEwLkQ3taw) | TCGplayer | Riley Knight
 
 Knight discusses ways to get a leg up in Standard mirror matches, but, really, you're watching this video for the clever clips paired with Riley's voice-over. It's basically a video that speaks in gifs—the language of the internet—so I know we're all fluent.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=mlEwLkQ3taw">[MTG] Breaking Mirrors in Standard | Riley Knight</a>
 
 1.  [Oppressive Wills, Part II](https://www.hipstersofthecoast.com/2017/10/oppressive-wills-part-ii-mtg-edh-commander-history/) | Hipsters of the Coast | Ryan Sainio
 

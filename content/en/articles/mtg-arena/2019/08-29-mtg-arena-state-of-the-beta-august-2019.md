@@ -57,14 +57,11 @@ archive_source:
   captured_at: '2022-11-09 15:09:07+00'
   template: drupal
   sha256: faadd4b4a18c626d8acdad75701f8bc772c07135a72286e04101339d95934b33
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/9MdXwdXq25U
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The release of *Throne of Eldraine* on September 26 heralds a new start for Standard with the yearly rotation. It's a great time to be on—or jump back on—*MTG Arena*. Updates to [Standard](#Standard), [Renewal Rewards and special events](#Renewal) throughout the month of September, as well as updates to [Historic](#Historic) will make rotation a can't-miss event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=9MdXwdXq25U">MTG Arena | Developer Update: Rotation &amp; Renewal</a>
 
 # Rotation
 

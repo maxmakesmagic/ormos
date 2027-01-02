@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-07 02:54:21+00'
   template: aspx
   sha256: 50b9565a32e11a454fc71cc2d888c46c8f0d75c388b07e76127c069bac739a85
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/JlXFSp5wDgE&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Zac Hill interviews Shahar Shenhar on his Blue-white-red Delver deck that he's playing in the Modern portion of Pro Tour Return to Ravnica. A full decklist will be posted at the end of the event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=JlXFSp5wDgE">Pro Tour Return to Ravnica Deck Tech: UWR Delver with Shahar Shenhar</a>

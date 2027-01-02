@@ -57,13 +57,10 @@ archive_source:
   captured_at: '2024-05-18 01:13:38+00'
   template: contentful
   sha256: 070ccd4d395f786ceed8fc1a8223beb9d2a52d976896ec02e56b60c0c108e130
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/N9h1OaY1o_w
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=N9h1OaY1o_w">#MTGEldraine Story - Broken Oaths</a>
+
 * * *
 
 Child Kellan to the castle ruins comes. Though his and Ruby's deeds have merited them the recent gift of ponies, he does not feel heroic astride his new steed. Far from it. As he surveys the once-proud hills and valleys around Castle Ardenvale, all he feels is resignation.

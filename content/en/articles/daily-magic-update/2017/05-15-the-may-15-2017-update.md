@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 7f59a77eaa533287eed54dc77298f38b6e8d6f0bb715e1a94815d9cb22f722e8
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/J_P5tY4-27I
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/d6m1PB0TLms
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -111,6 +101,8 @@ Now for something totally unrelated to the Pro Tour. Well, mostly unrelated—th
 
 PVDDR reflects on his team’s testing process and what went wrong for Channel Fireball Ice. They put Eric Froehlich into the Top 8, but the rest of the team floundered. Hear Paulo’s take on why.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=J_P5tY4-27I">What We Did Wrong at Pro Tour Amonkhet</a>
+
 1.  [Pro Tour *Amonkhet*: By the Numbers](https://www.mtggoldfish.com/articles/pro-tour-amonkhet-by-the-numbers?src=wizards) | MTGGoldfish | SaffronOlive
 
 This is the earliest, most comprehensive analysis you’ll find online of how various archetypes performed at the Pro Tour. It’s a Spike’s dream, basically.
@@ -118,6 +110,8 @@ This is the earliest, most comprehensive analysis you’ll find online of how va
 1.  [*Magic: The Gathering* - Everybody Makes Mistakes](https://www.youtube.com/watch?v=d6m1PB0TLms) | Elantris
 
 This is great. A bevy of Pros and Pro-adjacent players talk about their worst plays on camera. Gerry Thompson [Grasp of Darknessing](https://web.archive.org/web/20170515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=407595) a 4/5 for no effect not included. He won, so we can joke about it.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=d6m1PB0TLms">Magic: The Gathering - Everybody Makes Mistakes</a>
 
 # What People Are Talking About (Mostly Gerry Thompson)
 

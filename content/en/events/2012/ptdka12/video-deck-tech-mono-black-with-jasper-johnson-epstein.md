@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 5536f57f198b3087662ecee6a314a4d939fcd0335d8c6fea496f8e754c547f06
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/LhkS7JiQGUI&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -82,9 +77,9 @@ render_recovery:
   - Sword of War and Peace
   occurrences: 20
 ---
-Playing in his first Pro Tour, Jasper Johnson-Epstein shows off his Mono-Black Zombies and Demons deck from Standard. 
+Playing in his first Pro Tour, Jasper Johnson-Epstein shows off his Mono-Black Zombies and Demons deck from Standard.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LhkS7JiQGUI">Pro Tour Dark Ascension Deck Tech: Mono-Black with Jasper Johnson-Epstein</a>
 
 <section class="archive-deck" data-deck>
 <h2>Jasper Johnson-Epstein</h2>

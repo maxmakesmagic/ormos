@@ -60,16 +60,6 @@ archive_source:
 render_recovery:
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/4rQMN1azybg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ihnzE-gcriU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: https://www.youtube.com/embed/J0mQxidle4M
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
@@ -93,9 +83,13 @@ Lilian's third Demon may already be dead [as far as *Magic* Story goes](/en/arti
 
 I'm not sure what's better: the adorable little Bird in the art here or the safari-themed video that reveals it. I'm gonna go with both. They're both better.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4rQMN1azybg">River Hoopoe Hour of Devastation</a>
+
 1.  [Uncage the Menagerie](https://www.youtube.com/watch?v=ihnzE-gcriU)| LoadingReadyRun | Friday Nights
 
 This is what happens when [Menagerie Liberator](https://web.archive.org/web/20170622000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Menagerie+Liberator) overpowers [Vizier of the Menagerie](https://web.archive.org/web/20170622000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vizier+of+the+Menagerie).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ihnzE-gcriU">Friday Nights: Spoils of War</a>
 
 1.  [Djeru, With Eyes Open](http://de.ign.com/magic-the-gathering/123554/news/magic-the-gathering-wir-zeigen-euch-die-neue-karte-djeru-der) | IGN Germany | Sebastian Ossowski
 

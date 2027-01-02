@@ -67,11 +67,6 @@ archive_source:
   template: contentful
   sha256: 31ae62721551d2aa4be3c2c57a35172bc794043eafce672d34ef2d8e26903670
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/CmB0nlpz_2Y
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:making.magic@hotmail.com
@@ -95,6 +90,8 @@ It's very easy to look at what I laid out last week and conclude that players wh
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ignite+Memories)](https://web.archive.org/web/20200303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ignite+Memories)
 
 Chapin was up 2–1 (in a Best-of-Five match). Winning meant he would go to the finals. Chapin cast the card [Ignite Memories](https://web.archive.org/web/20200303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ignite+Memories) and used storm to make five copies. Nassif was at 9 life and had three cards in his hand—a card with a converted mana cost of 5 (his own copy of [Ignite Memories](https://web.archive.org/web/20200303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ignite+Memories)), one of 2 ([Grapeshot](https://web.archive.org/web/20200303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grapeshot)), and one of 1 ([Rite of Flame](https://web.archive.org/web/20200303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Flame)). If Chapin ever drew the CMC 5 card, Nassif would instantly lose. Here's what happened:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CmB0nlpz_2Y">Instant Classic: Nassif vs. Chapin</a>
 
 It was a dramatic, exciting and memorable moment because of the high variance. I bring this up because it's important to understand that at all levels, variance adds excitement to the game.
 

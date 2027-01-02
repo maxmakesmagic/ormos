@@ -66,26 +66,13 @@ archive_source:
   captured_at: '2024-05-18 02:27:35+00'
   template: contentful
   sha256: edcae1f5bbcc11c7b9972cd399aaf8f46cbb452993866e56b545749ba37edcc6
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/jJKNyijZdDQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/f1TXa9Uh-vw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/CvBHwZlx1_A
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Every fairy tale eventually comes to an end, and so our adventures move on to the next world. It's a familiar world, an enchanting starscape under the watchful eyes of an inscrutable pantheon. Buckle up, everyone. We're headed back to Theros. Let's look at the new and returning mechanics that await us.
 
 # Escape
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=jJKNyijZdDQ">Mechanic Spotlight: Escape | Theros Beyond Death</a>
 
 Up until now, there's been a pretty reliable barrier between the world and the underworld. Beings that died tended to stay dead. But the set is called *Theros Beyond Death* after all, and that barrier ain't what it used to be. This new porous afterlife sets the stage nicely for *escape*, a new keyword that gives the dead another chance at life.
 
@@ -100,6 +87,8 @@ When an instant or sorcery spell with escape resolves (or is countered or otherw
 A few creature cards (like that good boy Underworld Rage-Hound) have abilities that say they escape with a number of +1/+1 counters. This just means that if you cast them from your graveyard using the escape ability, they'll enter the battlefield with that many +1/+1 counters.
 
 # Devotion
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=f1TXa9Uh-vw">Mechanic Spotlight: Devotion | Theros Beyond Death</a>
 
 The gods of Theros, much like gods on countless other worlds, enjoy the simple things in life. All they really want is to be adored, loved, worshipped, respected, feared, adulated, revered, hallowed, and generally thought of nicely by the populace. They're all about *devotion*, which makes the devotion mechanic a natural fit for a return in *Theros Beyond Death*.
 
@@ -116,6 +105,8 @@ Daxos's toughness is constantly updated as your devotion to white changes. But i
 The bonus is calculated as Klothys's Design resolves. This means that anything that happens in response could cause you to get a different bonus than you were expecting. Once the spell resolves, it won't matter if your devotion to green changes. The bonus won't change.
 
 # Constellation
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CvBHwZlx1_A">Mechanic Spotlight: Enchantments | Theros Beyond Death</a>
 
 Our first foray to Theros a few years ago revealed much about Nyx, the starry realm of the gods. The pantheon is connected to enchantments, and the returning ability word *constellation* rewards you for making enchantments the stars of your deck.
 

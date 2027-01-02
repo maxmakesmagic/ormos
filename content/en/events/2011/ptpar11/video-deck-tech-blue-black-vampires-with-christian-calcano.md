@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-02-19 00:54:34+00'
   template: aspx
   sha256: c52f331ce692b879f15dc2322121a4da194527c68ef7ffec583e49f842ef2c50
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/yB6dD_Vjx2c&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Christian Calcano talks about a Vampires deck that led him to a 7-3 finish in Pro Tour Paris that features blue instead of the normal red seen around the Standard metagame. A deck list will be provided later this weekend.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=yB6dD_Vjx2c">Pro Tour Paris 2011 Deck Tech: Blue-black Vampires with Christian Calcano</a>

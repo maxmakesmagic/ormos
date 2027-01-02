@@ -205,21 +205,6 @@ render_recovery:
   - Ephemeron
   - Riftwing Cloudskate
   occurrences: 437
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/RcjDIwTyuOU&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/6ZmOYq1w5X8&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/SbVKWbLocNw&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/cc/86/cc86b71c9e63832138da3bba319710c52a97f7c09d51ad2c6d1f1d3f32d37154.jpg) 
 
@@ -249,10 +234,11 @@ Congratulations to Neal Oliver, Champion of Grand Prix Las Vegas, the largest **
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;    </td><td>Quarterfinals </td>&#10;    <td> </td>&#10;    <td>Semifinals </td>&#10;    <td> </td>&#10;    <td>Finals </td>&#10;    <td> </td>&#10;    <td>Champion </td>&#10;  </tr>&#10;  <tr>&#10;    <td>1</td>&#10;    <td>&#10;      Dustin Ochoa&#10;    </td>&#10;    <td rowspan="2"> </td>&#10;    <td rowspan="2">&#10;      Dustin Ochoa, 2-1&#10;    </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td rowspan="3"> </td>&#10;    <td rowspan="3"> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>8</td>&#10;    <td>&#10;      Jeff Psyhos&#10;    </td>&#10;    <td rowspan="3"> </td>&#10;    <td rowspan="3">&#10;      Neal Oliver, 2-1&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>4</td>&#10;    <td>&#10;      Steve Cahill&#10;    </td>&#10;    <td rowspan="2"> </td>&#10;    <td rowspan="2">&#10;      Neal Oliver, 2-1&#10;    </td>&#10;    <td rowspan="5"> </td>&#10;    <td rowspan="5">&#10;      Neal Oliver, 2-0&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>5</td>&#10;    <td>&#10;      Neal Oliver&#10;    </td>&#10;    <td rowspan="3"> </td>&#10;    <td rowspan="3"> </td>&#10;  </tr>&#10;  <tr>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2</td>&#10;    <td>&#10;      Sean Collins&#10;    </td>&#10;    <td rowspan="2"> </td>&#10;    <td rowspan="2">&#10;      Madison Jonas, 2-0&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>7</td>&#10;    <td>&#10;      Madison Jonas&#10;    </td>&#10;    <td rowspan="3"> </td>&#10;    <td rowspan="3">&#10;      Madison Jonas, 2-1&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>3</td>&#10;    <td>&#10;      Lance Hartbarger&#10;    </td>&#10;    <td rowspan="2"> </td>&#10;    <td rowspan="2">&#10;      Lance Hartbarger, 2-1&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>6</td>&#10;    <td>&#10;      Justin Nguyen&#10;    </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;</tbody></table>
 
-  
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=RcjDIwTyuOU">Grand Prix Las Vegas Quarterfinals (Modern Masters Booster Draft)</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=6ZmOYq1w5X8">Grand Las Vegas Semifinals (Modern Masters Booster Draft)</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SbVKWbLocNw">Grand Prix Las Vegas Finals: Neal Oliver vs. Madison Jonas (Modern Masters)</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="http://www.ggslive.com/">&#10;        <div>&#10;          <img src="https://i.ormos.uk/3e/4d/3e4d9da9252ab3532757213da560e59aab9ae549969ace9e4f1a078d196e9224.png">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td> </td>&#10;    <td> Streaming video coverage of Grand Prix Las Vegas provided by <a href="http://www.ggslive.com/">ggslive.com</a> with Rashad Miller, Marshall Sutcliffe, Sheldon Menery, Gavin Verhey, and Ben Swartz. See full video archives at <a href="http://www.youtube.com/playlist?list=PLXvWVmmqyaqhEtMeXX61lWuoVmV9OIxgy">ggslive's YouTube channel</a>. </td>&#10;  </tr>&#10;</tbody></table>
 

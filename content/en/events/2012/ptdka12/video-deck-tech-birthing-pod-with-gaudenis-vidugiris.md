@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 874e27cb0e1067c1e9fe54b870e8b73c9e7b5a3204d15fd690371e64416d8b2e
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/CDzmSSz8yOs&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -97,9 +92,9 @@ render_recovery:
   - Timely Reinforcements
   occurrences: 38
 ---
-Gaudenis Vidugiris shares his Standard deck from Pro Tour Dark Ascension, a Birthing Pod deck that took him to a 4-1 record in Friday's five Constructed rounds. 
+Gaudenis Vidugiris shares his Standard deck from Pro Tour Dark Ascension, a Birthing Pod deck that took him to a 4-1 record in Friday's five Constructed rounds.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CDzmSSz8yOs">Pro Tour Dark Ascension Deck Tech: Birthing Pod with Gaudenis Vidugiris</a>
 
 <section class="archive-deck" data-deck>
 <h2>Gaudenis Vidugiris</h2>

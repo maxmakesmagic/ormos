@@ -60,17 +60,7 @@ archive_source:
 render_recovery:
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/7sV8F1qaFNc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: https://www.youtube.com/embed/FGYnJ4twNpA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/NzH2wzz_nmk
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 - code: deck_widget_requires_review
@@ -98,6 +88,8 @@ The art of the mulligan is one of the least understood and most difficult to mas
 1.  [How to Buy, Sell, and Trade Cards on *Magic: The Gathering Online*](https://www.youtube.com/watch?v=7sV8F1qaFNc) | Tolarian Community College | The Professor
 
 This is the third in a series from The Professor on how to use *Magic Online*. In it, he discusses how to go about acquiring cards and trading cards away. The series (which starts with the basics of the system, then goes into building decks and gameplay) is an excellent resource for new *Magic Online* players or anyone interested in starting.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7sV8F1qaFNc">MTG - How To Buy, Sell, and Trade Cards on Magic: The Gathering Online</a>
 
 1.  [*Eternal Masters* Removal](http://www.mtggoldfish.com/articles/eternal-masters-removal) | MTGGoldfish | Sameer Merchant
 
@@ -140,6 +132,8 @@ If you're not aware, *Eternal Masters* (which isn't even out yet, people!) conta
 Tonight's format is Ironroot Chef, in which our community competitors have selected a card with which to cook up a deck. Tonight's ingredients are [Wandering Ones](https://web.archive.org/web/20160609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wandering+Ones), [Conflux](https://web.archive.org/web/20160609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conflux), [Inspiration](https://web.archive.org/web/20160609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inspiration), [Satyr Hedonist](https://web.archive.org/web/20160609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Hedonist), and [Lich's Mirror](https://web.archive.org/web/20160609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lich%27s+Mirror). CSL starts tonight at 5 p.m. PT/8 p.m. ET on [twitch.tv/magic](https://www.twitch.tv/magic).
 
 Oh yeah, and there's a sweet video to tell you all of this in a far more interesting, creative way.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NzH2wzz_nmk">CSL Week 7 Intro - Ironroot Chef</a>
 
 # Deck of the Day
 

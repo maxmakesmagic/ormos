@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 246c40d61d371d379d0e56163967fbf14b7b806606640f47b526782686672415
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/BVEHspU2iLE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -72,6 +67,8 @@ render_recovery:
   occurrences: 1
 ---
 Pro Tour Hall of Famer Jon Finkel added a 13th Pro Tour Top 8 to his amazing resume at Pro Tour Dark Ascension, helped greatly by his Blue-white Standard deck featuring [Delver of Secrets](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets+) and a heavy dose of spirits that came from the deckbuilding mind of Sam Black.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=BVEHspU2iLE">Pro Tour Dark Ascension Deck Tech: Spirit Delver with Jon Finkel</a>
 
 <section class="archive-deck" data-deck id="jon_finkel">
 <h2>Jon Finkel</h2>

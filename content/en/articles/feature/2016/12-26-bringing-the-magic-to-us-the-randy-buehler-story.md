@@ -58,17 +58,7 @@ archive_source:
   captured_at: '2021-12-07 00:17:41+00'
   template: drupal
   sha256: 20b29371c6664815f546cbf8e14af98d2f1b9e827e03f322c28adfe698da16be
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/4t0pzLnSWw0?t=2m8s
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/DMei_cxSC0c
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 It's one of the most-viewed *Magic* clips in history—nearly a million views—and likely the most-loved. It was the match of the year, the topdeck of the century, and *Magic*'s most famous call.
 
@@ -77,6 +67,8 @@ The scene is Pro Tour Honolulu 2006. Craig Jones squaring off against Olivier Ru
 "[Char](https://web.archive.org/web/20161226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Char) you," Jones says confidently.
 
 What follows is the moment that made the Pro Tour, and the call that made a career.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4t0pzLnSWw0&amp;t=128">Topdeck of the Century</a>
 
 Ten years later, the Pro Tour is returning to Honolulu for [Pro Tour *Kaladesh*](/en/articles/event-coverage/undated/pro-tour-kaladesh-event-information)*,* an event sure to excite millions watching around the world, even in the shadow of that historic moment.
 
@@ -137,6 +129,8 @@ It was just one of the many strides coverage took under Buehler's direction afte
 "His biggest contribution was being someone who was legitimately great at *Magic* but who also understood the entertainment component of talking about *Magic.* Talking about making the statistically correct play and drawing to your outs is a lot less exciting than jumping out of your chair screaming, but Randy inherently understood that it's a bunch of pieces of cardboard on the table, and he created that excitement about what the next card would be. He templated making *Magic* coverage exciting, and you can hear an echo of him in the booth in every single person who does coverage."
 
 Nothing better illustrates that skill than the finals of Pro Tour Chicago in 1999. As Bob Maher met Brian Davis in an epic five-game final, the games grew complicated and difficult to follow. At least, they would have if not for Buehler's steadied commentary guiding the audience along as "the Great One" took down the title in a match that both Rosewater and David-Marshall point to as a defining, formative moment for the best way to cover *Magic.*
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=DMei_cxSC0c">Pro Tour Chicago 1999 Final - Brian Davis vs Bob Maher</a>
 
 * * *
 

@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 702e2506df86cb2b42c9873fbd657609b64cb398d8323ed7c7d9ab4c00bf6859
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/pf5qbG38mB8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -84,6 +79,8 @@ This is a touching piece about what it's like to depict the idea of love on a *M
 1.  [Standard Showdown Booster Opening](https://www.youtube.com/watch?v=pf5qbG38mB8) | MTGGoldfish | SaffronOlive
 
 SaffronOlive cracks some [Standard Showdown](https://web.archive.org/web/20161201000000/http://magic.wizards.com/en/content/standard-showdown) prize packs to see what the experience is like. Hint: watch till the very end.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=pf5qbG38mB8">Standard Showdown Booster Opening</a>
 
 1.  Standard Testing Videos
 

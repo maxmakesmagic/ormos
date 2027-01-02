@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2016-10-27 02:02:47+00'
   template: drupal
   sha256: e1cff5474b1af79168d5ffc0c91c6d2ef41204197d36b7674fb06a1f6b861ccf
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/R14-LWBRo_I<http://www.youtube.com/embed/R14-LWBRo_I>
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 [Twitch.TV/*Magic*](http://www.twitch.tv/Magic)  
 **Friday-Sunday, September 12-14**  
@@ -101,6 +96,8 @@ Be sure to tune in Sunday at 10 a.m. PT/5 p.m. GMT as well to get a first glimps
 *Spellslingers*—Episode 5 with Joshua Ovenshire
 
 Professional gamer and 2014 *Magic Online* Community Cup competitor Sean "Day\[9\]" Plott is back with the fifth episode of *Spellslingers* Season 2! This week, he squares off against Joshua Ovenshire, host and producer of [Smosh Games](https://www.youtube.com/user/SmoshGames)!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=R14-LWBRo_I">Day[9] vs. Joshua Ovenshire in Magic: The Gathering: Spellslingers Season 2 Ep 5</a>
 
 Will Sean be able to overcome Ovenshire in this week's duel? Find out today!
 

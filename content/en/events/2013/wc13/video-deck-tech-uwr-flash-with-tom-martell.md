@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: b79a7f85085c03a4fbb7a2c82f2693e53face8ad3d96b90de038e27ad7deffc1
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/tcRwcCuQdqw&&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -92,8 +87,7 @@ render_recovery:
 ---
 Tom Martell talks with Zac Hill about his deck for the Standard rounds of the 2013 World Championship.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=tcRwcCuQdqw">2013 World Championship Deck Tech: UWR Flash with Tom Martell (Standard)</a>
 
 <section class="archive-deck" data-deck>
 <h2>Tom Martell's UWR Flash</h2>

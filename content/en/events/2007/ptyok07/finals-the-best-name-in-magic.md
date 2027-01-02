@@ -78,26 +78,6 @@ render_recovery:
   - Cancel
   - Howling Mine
   occurrences: 54
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ubrXIsWqsts
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/dfPlGMJE4m8
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/JnYHoXE7Avs
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/kLVDjNiNBZc
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -123,6 +103,8 @@ Wafo-Tapa 1, Mitamura 0
 
 ### Game 1 Highlights
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ubrXIsWqsts">Pro Tour-Yokohama Finals: Game 1</a>
+
 ### Game 2
 
 Guillaume's opening hand in Game 2 looked like something you would want against a Mono-Red or White Weenie deck: two Tendrils of Corruption, two Damnation, and Sudden Death, plus a couple of lands. Clearly there was no way he was letting Mitamura's creature package live long enough to disrupt his funk style. Of course, that left him open to nasty spells that Mitamura might pack, assuming he could find any. As it happened, the early game went much like the first, with Mitamura tossing creatures on the board, and Wafo-Tapa getting a pair of two-for-ones via Damnations. Sudden Death and a Tendrils were also called on to stave off any beats at all, while Wafo-Tapa enjoyed plenty of card advantage from a suspended Chronicler. Guillaume's final Tendrils killed Willbender, finally opening the door for Mitamura to lock him down via Brine Elemental, but the full lock would never be applied, because Extirpate removed the last of Mitamura's Shapeshifters from his deck. A pair of beats from the Elemental dropped the Frenchman all the way down to… 21.
@@ -132,6 +114,8 @@ At this point, Wafo's card advantage was once again winning the day-his hand was
 Wafo-Tapa 2, Mitamura 0
 
 ### Game 2 Highlights
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=dfPlGMJE4m8">Pro Tour-Yokohama Finals: Game 2</a>
 
 ### Game 3
 
@@ -147,6 +131,8 @@ Wafo-Tapa 2, Mitamura 1
 
 ### Game 3 Highlights
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=JnYHoXE7Avs">Pro Tour-Yokohama Finals: Game 3</a>
+
 ### Game 4
 
 Both players kept their seven cards for game 4, with Cancel… erm, cancelling Shadowmage Infiltrator the first play of note in this game. A second Infiltrator on turn 4 gave Wafo pause, but just like all the other times, it died to Damnation before getting to attack. Wafo-Tapa's hand was sick again this game, and this time around he had mana and card drawing to go along with it. Suspended Aeon Chronicler gave him three turns of private Howling Mine action, and a bevy of removal kept the morph brigade off his back.  
@@ -161,3 +147,5 @@ Guillaume Wafo-Tapa is the Pro Tour-Yokohama champion!
 ![](https://i.ormos.uk/96/d0/96d04d96da5ce7649279d4d3865d7d30bd07941e9eda6b7515ea66dd872a26c0.jpg) 
 
 ### Game 4 Highlights
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=kLVDjNiNBZc">Pro Tour-Yokohama Finals: Game 4 and Awards Ceremony</a>

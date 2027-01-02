@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2018-12-30 06:09:22+00'
   template: drupal
   sha256: 624b12d2e776f6c40acbd3509c0f3513f8adfa278d9d658f7ecd1bf990a73451
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/rAwFX76WOCg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 *Dominaria* is the gift that keeps on giving, and the next particular gift it's going to give is *Heroes of Dominaria*, a tabletop strategy game designed by Wizards of the Coast and published by WizKids set in the world of Dominaria. It releases in July, but there are some opportunities coming up to try it out before then!
 
@@ -80,6 +75,8 @@ What will you be trying out? Glad you asked, because I had all these bullet poin
 So, basically, you get to travel around Dominaria (awesome), take on the role of Jhoira, Karn, Teferi, or Chandra (I call Teferi forever), and go on a quest to defeat the Cabal (basically all I want to do with my life). Definitely take advantage of those sneak peeks if you can.
 
 Want more? Check out this video from BoardGameGeekTV where they give a preview of the game for your viewing pleasure.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=rAwFX76WOCg">Magic: The Gathering – Heroes of Dominaria Board Game — game preview at GAMA 2018</a>
 
 Still not enough? You want some never-before-seen images of the game? Well aren't we demanding. And in luck! Check these out these images below of the board and renders of the minis available with the premium version of the game. Then check out *Heroes of Dominaria* at UK Games Expo June 1–3 or Origins Game Fair June 13–17.
 

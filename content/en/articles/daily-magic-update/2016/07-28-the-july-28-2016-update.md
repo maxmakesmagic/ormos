@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2022-09-28 22:49:55+00'
   template: drupal
   sha256: 3d59e6f0b785a0ebf54a5b019c4944b0249491cb91353ecfd10ec5d657750d03
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/uJGcHi6xGvg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The Daily *Magic* Update is a roundup of everything *Magic* you should know on July 28, 2016. Today's Update is brought to you by Emrakul. They're all her updates. They always were.
 
@@ -77,6 +72,8 @@ I swear I didn't include this article simply because the headline talks about ho
 1.  [Are you interested in *Magic: The Gathering*? Find out today! (150k Celebration)](https://www.youtube.com/watch?v=uJGcHi6xGvg) | Tolarian Community College | The Professor
 
 Part joke advertisement, part rehashing of some of the channels greatest hits, part celebration for being the first *Magic*-focused YouTube channel to hit 150,000 subscribers. Congratulations to The Professor, and here's to three more years. And then three more years after that. Then—well, then we'll see.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=uJGcHi6xGvg">MTG - Are you interested in Magic: The Gathering? Find out today! (3 Year Anniversary)</a>
 
 1.  [Cosplay: Ms. Chandra Goes to Innistrad](http://www.gatheringmagic.com/mjscott-07282016-cosplay-ms-chandra-goes-to-innistrad/) | MJ Scott | Gathering Magic
 

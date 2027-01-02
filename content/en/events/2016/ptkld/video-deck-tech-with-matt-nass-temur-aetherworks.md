@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2022-09-25 13:46:15+00'
   template: drupal
   sha256: 8c19152e55706e6a253e4a9533804e60eeda983938937367e4edf6fcf671da73
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/S90b91htuyQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Matt Nass made the Top 8 of Pro Tour *Kaladesh* with this Aetherworks Marvel deck. See how he did it as he walks you through the deck, his card choices, and why he thinks the deck is powerful.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=S90b91htuyQ">Pro Tour Kaladesh Deck Tech with Matt Nass: Temur Aetherworks *Top 8*</a>

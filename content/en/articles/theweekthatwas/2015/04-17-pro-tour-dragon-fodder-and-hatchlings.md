@@ -66,11 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 7
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/IstDn0kCmxA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 **[Dragon Fodder Takes down Dragons](#champ)**
 
@@ -720,3 +715,5 @@ When the World Championship rolls around, you'll see all the Pro Tour Championsâ
 [Back to Top](#top)
 
 # Looking Back at Pro Tour *Dragons of Tarkir*
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=IstDn0kCmxA">Pro Tour Dragons of Tarkir: Looking Back</a>

@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2017-08-10 04:18:51+00'
   template: drupal
   sha256: 93cb001c1e8e267dcda0272825327d1b3e955c69f2ef92e91f837887b33a79bc
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/98xKUXep7GQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Since the inception of the game, *Magic* art has continually enraptured fans (and even non-fans) of the game. Not that I have to convince you, though. I'm sure that it doesn't take much pressure to get any of you to start gushing about your favorite card art. And honestly, it's no different among us at Wizards. I even know of at least one employee who tries to build her Limited decks around her favorite art pieces.
 
@@ -112,6 +107,8 @@ NB: Dawn is my personal favorite. I know it's nothing overly original, but I'm a
 [Dawn](https://web.archive.org/web/20170606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=426912) | Art by [Noah Bradley](https://web.archive.org/web/20170606000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Noah+Bradley%22%5d)
 
 I actually put together a whole video on the [Dusk // Dawn](https://web.archive.org/web/20170606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dusk+%2F%2F+Dawn) process.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=98xKUXep7GQ">Dusk to Dawn - How I Create Art for Magic: The Gathering - by Noah Bradley</a>
 
 **NW: Beyond *Amonkhet* (or maybe not), what is your favorite *Magic* card that happens to feature your art?**
 

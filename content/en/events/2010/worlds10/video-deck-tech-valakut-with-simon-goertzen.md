@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-06-30 02:17:52+00'
   template: aspx
   sha256: 6bda3bab9d21faa754d8fed757e032b52bc6e2ca921b26ed8e774e16692514a6
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/qaCD0QWBAV8&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Pro Tour-San Diego champion Simon Goertzen talks about the slight changes he made to the traditional Valakut Standard build that has him at 5-1 on Day 1 of Worlds. A deck list will be posted later in the weekend.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qaCD0QWBAV8">Worlds 2010 Deck Tech: Valakut with Simon Goertzen</a>

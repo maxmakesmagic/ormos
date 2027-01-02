@@ -74,11 +74,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/4t0pzLnSWw0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -420,7 +415,9 @@ That is invaluable at this level. At this level *everyone* is good. Everyone has
 
 **Me: Any other misconceptions or modifications in mindset that you think it is important for readers to learn about?** 
 
-**Tom Martell:** People want to see the $16,000 [Lightning Helix](https://web.archive.org/web/20131213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix). That is what they want to see. Often, even the good commentators miss the really genius play. 
+**Tom Martell:** People want to see the $16,000 [Lightning Helix](https://web.archive.org/web/20131213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix). That is what they want to see. Often, even the good commentators miss the really genius play.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4t0pzLnSWw0">Topdeck of the Century</a>
 
 People don't see the really genius plays because they're so subtle.
 

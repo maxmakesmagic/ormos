@@ -42,13 +42,10 @@ archive_source:
   captured_at: '2022-06-30 22:36:27+00'
   template: drupal
   sha256: a95bb9ff9eb3870ddfac0a618907808ceb4c43d104389465467ee2a962b5c563
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/s5rPg9uVh-0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 William Jensen has earned himself back-to-back Grand Prix Top 4 finishes this weekend, and the Hall of Famer stands poised to be in a great spot to win with Azorius Contro. His opponent, Carlos Becerra Reyes of Queretaro, Mexico, looked to stop that run and improve on what has already been an impeccable performance for his second ever Grand Prix.
 
 Would rookie Reyes keep the dream alive of winning the second Grand Prix he's ever played at, or would Jensen secure himself a chance at winning his second Grand Prix trophy of the year? Find out below!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=s5rPg9uVh-0">GP DFW Standard SF</a>

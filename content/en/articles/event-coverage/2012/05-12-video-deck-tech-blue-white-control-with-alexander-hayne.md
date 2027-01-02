@@ -42,11 +42,6 @@ archive_source:
   template: drupal
   sha256: 4e8beafbbcd40ffaf20f46b0a29961bc48a150cbe663f787591da7ed45797744
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/rrhrqoaCU1w
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -56,6 +51,8 @@ render_recovery:
   occurrences: 1
 ---
 Brian David-Marshall walks through a Blue-white Control deck played by Alexander Hayne here at the Block Constructed rounds of Pro Tour *Avacyn Restored*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=rrhrqoaCU1w">Pro Tour Avacyn Restored Deck Tech: Blue-white Control with Alexander Hayne</a>
 
 <section class="archive-deck" data-deck id="alexander_hayne_-_blue-white_control">
 <h2>Alexander Hayne - Blue-white Control</h2>

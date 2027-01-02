@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-06 19:18:01+00'
   template: aspx
   sha256: ef290a9e3978be6e3ca6a2eaa4688ffff0d7255050c67a58672622f589e26160
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/SScm_BHE0ng&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Stanislav Cifka shares his combo deck that powered him to a near-perfect record in the Swiss rounds of Pro Tour *Return to Ravnica*. A complete decklist will be posted at the end of the event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SScm_BHE0ng">Pro Tour Return to Ravnica Deck Tech: Second Breakfast with Stanislav Cifka</a>

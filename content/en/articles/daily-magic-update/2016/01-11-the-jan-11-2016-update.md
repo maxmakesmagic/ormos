@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 04144d763f58be888b11f506c9de9e82cad0847bd40c6ea50bd576bba94512b1
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/czkYqzv_ftg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -78,6 +73,8 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know for 
 1.  [SCGCharlotte](http://www.starcitygames.com/events/090116_charlotte.html) | The Charlotte Open | StarCityGames.com
 
 While no one in the Top 8 was playing 64 cards, there was plenty of Modern action ahead of Pro Tour *Oath of the Gatewatch* at the Charlotte Open. Brian Huffman won with Jund, but the Heartless Eldrazi deck shown in this video deck tech was certainly the talk of the tournament.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=czkYqzv_ftg">SCGCHAR - Heartless Eldrazi Deck Tech with Jacob Baugh</a>
 
 # After That, Read, Watch, or Listen to These
 

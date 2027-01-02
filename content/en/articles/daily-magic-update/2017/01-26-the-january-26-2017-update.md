@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 5d2dd2957e6cd75978436feee9f06d7c2df9472cbe02f48151a85aec70ffb615
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/kIm4lUPIyW0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/AnQjQV-2XZM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -94,6 +84,8 @@ It's Rishkar's world. We're all just living in it. More accurately, Luis is writ
 
 Yesterday [we announced Friday Night *Magic* promos](/en/articles/feature/2017/01-25-february-through-june-fnm-promo-update) up through June, and the response to the new ones—mostly [Aether Hub](https://web.archive.org/web/20170126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Hub)—was very positive. Here, Wedge unpacks the news and (rightfully) gushes over that gorgeous-looking [Aether Hub](https://web.archive.org/web/20170126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Hub).
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=kIm4lUPIyW0">HUGE MTG NEWS: The Best FNM Promos for Magic: The Gathering in a Long Time COMING SOON!</a>
+
 1.  [Everybody Get Up, It's Time to Sram Now](http://www.gatheringmagic.com/jasonalt-01262017-everybody-get-up-its-time-to-sram-now/) | Gathering Magic | Jason Alt
 
 A lot of people are brewing [Sram, Senior Edificer](https://web.archive.org/web/20170126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sram%2C+Senior+Edificer) Commander decks—myself included—and Alt has his own list and strategy to share.
@@ -109,6 +101,8 @@ It's rare during this time for pros to share learnings about the new set, what w
 1.  [Where Intellect, Philosophy, And Soul Transect—The *Magic The Gathering* Content of TheMagicManSam](https://www.youtube.com/watch?v=AnQjQV-2XZM&t=111s) | Tolarian Community College | The Professor
 
 A tribute from one content creator to another, The Professor highlights the work of TheMagicManSam, whose works have appeared here before. If you haven't seen one of Sam's videos, maybe The Professor can convince you that you're missing out.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=AnQjQV-2XZM">Where Intellect, Philosophy, And Soul Transect - The Magic The Gathering Content of TheMagicManSam</a>
 
 # What to Watch Today
 

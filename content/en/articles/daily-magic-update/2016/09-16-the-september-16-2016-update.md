@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 660a242a2f4055cd764866611a03166eca975531932359ec21449f67389fd71c
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/wZFS1f2M5uQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -108,6 +103,8 @@ Mr. IslandSwamp reviews *Kaladesh* for Vintage playables—and finds a few that 
 1.  [Thoughtseize in Retrospect](https://www.youtube.com/watch?v=wZFS1f2M5uQ) | The Magic Man Sam
 
 The Magic Man Sam only comes out of hiding every once in a while to make awesome videos (his last one was 4 months ago). But when he does, he knocks them out of the park. This is another gem, as Sam takes a look at [Thoughtseize](https://web.archive.org/web/20160916000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) over the years. His video production skills are on point, and this video is worth watching for that alone. But also because "Turn 1, [Thoughtseize](https://web.archive.org/web/20160916000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) you" is truly one of the most terrifying phrases in the game.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wZFS1f2M5uQ">Thoughtseize in Retrospect</a>
 
 # What People are Talking About
 

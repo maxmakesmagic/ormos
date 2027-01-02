@@ -65,11 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 4
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/fBChU1uVkhM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 [Pro Tour *Shadows over Innistrad*](/en/articles/event-coverage/undated/pro-tour-shadows-over-innistrad) is in the books Journals, and it had one of the most exciting Top 8s in recent memory. Coming into Sunday, all but one player had won a trophy, from [Luis Salvatto's Super Sunday Series Championship win](/en/articles/event-coverage/undated/super-sunday-series-championship-2015) to any of Jon Finkel's three Pro Tour wins. There were multiple Players of the Year in the Top 8, between Finkel, Shota Yasooka, and Brad Nelson. There were multiple World Champions in Finkel and [Seth Manfield](/en/articles/event-coverage/undated/2015-world-championship). Only Steve Rubin, coming off a quiet but very successful Platinum season, had a bare mantel. His Green-White Tokens deck tore through a murderer's row of Jon Finkel in the quarterfinals, Shota Yasooka in the semis, and [World *Magic* Cup Champion Andrea Mengucci](/en/articles/event-coverage/undated/2015-world-magic-cup) in the finals.
 
@@ -247,6 +242,8 @@ Imagine playing on the Pro Tour and finishing with just two losses in Limited an
 I had the opportunity to spend some time prior to the Pro Tour with Joel Larsson and the rest of Team EUreka. Their Goggles Ramp deck is the first deck to repeat in the standings—it was also played by quarterfinalist Brad Nelson—and Larsson was one of many players on the team to do well with the deck in Standard. Designed by teammate Pierre Dagen to defeat Bant Company, Goggles Ramp saw Nelson and Aleksa Telarov go 8-2 in Standard while Larsson, Fabrizio Anteri, Thomas Hendriks, and Magnus Lantto all went 7-3.
 
 The [Pro Tour *Magic Origins*](/en/articles/event-coverage/undated/pro-tour-magic-origins) Champion's fourth loss came in Round 13 against fellow virtual Top 8er Kowalksi, but he finished strong, beating Lauri Pispa, Matt Sperling, and Kyle Boggemes. While another Top 8 would have obviously been amazing for Larsson's résumé, his goal coming into the tournament was to clinch Platinum—which this result accomplished for him. When we talked to the members of the house about the transformational moments in their careers, Larsson mentioned his win in Vancouver that allowed him to play the game full-time, and ultimately he gets to continue playing at the highest level again next season.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=fBChU1uVkhM">Pro Tour Shadows over Innistrad Open House: Transformational Moments</a>
 
 We go three for three on repeat archetypes with [Pro Tour Geneva Champion](/en/articles/event-coverage/undated/hrons-victory-years-in-the-making) Mike Hron playing Bant Company to a 7-3 finish in Standard with a 5-1 record in Limited. You may recall Mike Hron recently winning a Team Limited Grand Prix alongside his Team Ultra PRO teammates Rich Hoaen and Justin Cohen, but he does not pursue *Magic* full-time, which may explain why he chose to run the more established Bant archetype over the Black-Green Aristocrats deck that landed in the Top 8 in the hands of Luis Scott-Vargas.
 

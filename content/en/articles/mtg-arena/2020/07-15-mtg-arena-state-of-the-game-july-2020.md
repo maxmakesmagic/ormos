@@ -89,14 +89,11 @@ archive_source:
   captured_at: '2022-11-09 06:04:54+00'
   template: drupal
   sha256: a8420e40eb91b80d58a1236c5b91e4866fc7812f558085443b8ebbb1e2631416
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/H-lmGhH-6hE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 # Ready, Set, *Jumpstart*
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=H-lmGhH-6hE">Play Jumpstart | Magic: The Gathering Arena</a>
 
 *Jumpstart*, *Magic*'s easy-to-learn, wildly fun format, will be arriving *tomorrow* on *MTG Arena*! Are you ready to mix, match, and cause mayhem across the 46 different themes and 121 possible 20-card lists that include hundreds (*literally* hundreds) of cards that are available for the first time in *MTG Arena*?
 

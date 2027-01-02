@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: bbdc567a9a1e839e1d98a4bb5d9d1f61df672cf161f7b4c228bd314af32a5584
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ZzNMLZ0QswU
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -182,7 +177,7 @@ render_recovery:
   
   
 
-<table><tbody><tr><td>&#10;			&#10;<div><b>TOURNAMENT CENTER</b></div>&#10;&#10;		</td></tr><tr><td>&#10;			&#10;<div>&#10;&#10;&#10;</div>&#10;&#10;		</td></tr><tr><td>&#10;			&#10;<div><b>Worlds 2008 Preview</b></div>&#10;What do the 2008 Magic World Championships have in store? Hall of Famer Randy Buehler and Pro Tour Historian Brian David-Marshall preview the big event.&#10;<ul><li><a href="http://www.youtube.com/profile?user=wizardsmtg">Magic Pro Tour on YouTube.com</a></li>&#10;	</ul></td></tr></tbody></table>
+<table><tbody><tr><td>&#10;			&#10;<div><b>TOURNAMENT CENTER</b></div>&#10;&#10;		</td></tr><tr><td>&#10;			&#10;<div>&#10;&#10;&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=ZzNMLZ0QswU">2008 World Championships: Preview</a></div>&#10;&#10;		</td></tr><tr><td>&#10;			&#10;<div><b>Worlds 2008 Preview</b></div>&#10;What do the 2008 Magic World Championships have in store? Hall of Famer Randy Buehler and Pro Tour Historian Brian David-Marshall preview the big event.&#10;<ul><li><a href="http://www.youtube.com/profile?user=wizardsmtg">Magic Pro Tour on YouTube.com</a></li>&#10;	</ul></td></tr></tbody></table>
 
 初日全勝プレイヤーに日本人の名がふたつ。
 

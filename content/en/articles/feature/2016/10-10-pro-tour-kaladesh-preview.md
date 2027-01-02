@@ -58,16 +58,13 @@ archive_source:
   captured_at: '2022-10-06 19:29:51+00'
   template: drupal
   sha256: 605ae718bfa242bc7e8cfdd5b562ba7dc3e6fb1dabc6123da447b3a3375e5472
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ZpIch9eftR8?start=1523
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 And so our journey through 2016 continues. If we look in our rearview mirrors, we can dimly glimpse the end of the 2015–16 season—a season that came to a head in Sydney, Australia, with the crowning of Lukas Blohon. That event set all the Platinum and Gold pros for the 2016–17 season, together with the participants in the 2016 World Championship at PAX West...
 
 Which, if we look again in our rearview mirror, is front and center. If you have 67 minutes to spare, I recommend going and watching Game 3 of the finals between Brian Braun-Duin and Márcio Carvalho. That's if you've already seen it. If you haven't, I positively *demand* that you go watch it. What an exclamation point on an extraordinary week.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ZpIch9eftR8&amp;t=1523">2016 Magic World Championship Finals (Standard): Brian Braun-Duin vs. Márcio Carvalho</a>
 
 If we look up ahead the road a ways, we can start to see the Dutch city of Rotterdam coming onto the horizon, with a Team Limited Grand Prix as the warmup act for one of the greatest weeks of the premier play calendar, the World *Magic* Cup. More than 70 nations, incredible drama, camaraderie, and fantastic outfits.
 

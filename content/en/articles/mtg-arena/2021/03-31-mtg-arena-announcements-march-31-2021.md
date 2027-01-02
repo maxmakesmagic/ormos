@@ -89,12 +89,7 @@ archive_source:
   captured_at: '2024-05-18 02:08:24+00'
   template: contentful
   sha256: 37c9cb48cb181018dbd6878a8e78d22cdee8470a8100028a5a82b1a41ba90a66
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/zmRpwWio_XE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to another awesome week of *MTG Arena* updates! A lot has happened in the past week.
 
@@ -109,6 +104,8 @@ And have you seen the new video?
 > Android: [https://t.co/MKxmSiU3uM](https://t.co/MKxmSiU3uM) [pic.twitter.com/QZD7iJkYNO](https://t.co/QZD7iJkYNO)
 > 
 > — MTG Arena (@MTG\_Arena) [March 25, 2021](https://twitter.com/MTG_Arena/status/1375138254664527875?ref_src=twsrc%5Etfw)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=zmRpwWio_XE">Escape Your Roommates — MTG Arena on Mobile</a>
 
 We also revealed more about *Strixhaven: School of Mages* coming to *MTG Arena*, and you can [jump in right now with the Kasmina and Professor Onyx preorder packs](/en/articles/mtg-arena/2021/03-24-mtg-arena-announcements-march-24-2021). Each pack features its own content, including some new sleeves and the newest pet, Codie! Check it out:
 

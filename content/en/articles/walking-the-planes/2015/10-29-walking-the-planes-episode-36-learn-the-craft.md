@@ -60,11 +60,8 @@ archive_source:
   captured_at: '2016-05-03 17:11:02+00'
   template: drupal
   sha256: 90d217c152789b962c9a6ff0b79fbde6dd3fee34db168ecaffceeb6f5824e4ca
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/8cWjIh5vCOA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 This week's Walking the Planes features the acting chops of the last two Pro Tour winners: Joel Larsson and Martin Dang. If that doesn't excite you, there's also a dramatic moment at the annual Hall of Fame dinner, the brave story of Pro Tour player Brandon Burton, and the wise teachings of "Coach Luis." And whatever you do, keep watching to the end of the credits!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8cWjIh5vCOA">Walking the Planes at Pro Tour Battle for Zendikar, Episode 36: "Learn the Craft"</a>

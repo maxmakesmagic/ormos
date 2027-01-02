@@ -57,11 +57,8 @@ archive_source:
   captured_at: '2021-12-07 04:37:16+00'
   template: drupal
   sha256: 437aea26f096b757439dc8e16158b4cd168f1f46b08cce71adcc327fbaecabe9
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/7YrnMYZsnBA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Over the weekend, we held a Worldbuilding Panel at PAX featuring members of the *Khans of Tarkir* creative team. The panel itself was standing room only, but that doesn't mean you can't get a front-row seat for the presentation, previewed artwork, and question-and-answer session. You can view the entire hour-long session below.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7YrnMYZsnBA">Khans of Tarkir Worldbuilding Panel</a>

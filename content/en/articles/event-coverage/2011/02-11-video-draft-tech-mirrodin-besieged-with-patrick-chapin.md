@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2022-07-05 19:45:29+00'
   template: drupal
   sha256: 5c9c0422d5dedcff9a8de1d6be71e0435467fcf0027ad1cfb2f68c8a5f322e25
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/c8g23u_T3Qw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Patrick Chapin shares his unique approach to the new Mirrodin Besieged draft format, including a first-pick valuation of Ichor Wellspring. You can see his full draft in the [Draft Viewer](https://web.archive.org/web/20110211000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=2_11_2011_1).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=c8g23u_T3Qw">Pro Tour Paris 2011 Draft Tech: Mirrodin Besieged with Patrick Chapin</a>

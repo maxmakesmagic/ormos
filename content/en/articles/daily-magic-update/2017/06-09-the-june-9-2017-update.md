@@ -60,11 +60,6 @@ archive_source:
 render_recovery:
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/kmxGIz9C8CY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: https://clips.twitch.tv/embed?clip=AltruisticDependableWaspWoofer&autoplay=false
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
@@ -95,6 +90,8 @@ Next Level Games is a store in Tennessee that will be streaming both its Last Ch
 I didn't learn much about *Magic* from this video, but I suddenly completely understand Jazz.
 
 You know one of the writers or producers for this video—which is super interesting and very slickly produced—is definitely a *Magic* player because there's an "assemble a contraption" joke in there.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=kmxGIz9C8CY">How is Magic the Gathering Like Jazz?</a>
 
 1.  [The Art of the *Magic* Trailer](http://www.hipstersofthecoast.com/2017/06/art-magic-trailer/) | Hipsters of the Coast | Beck Holden
 

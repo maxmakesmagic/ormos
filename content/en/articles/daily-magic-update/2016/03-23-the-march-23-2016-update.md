@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 83159a6aee732364cfbf887d82a65300169f12f6e89841375b19b060e314985f
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/vbZUVL4wXeM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -80,6 +75,8 @@ Every day during preview season, you can look to this section for any previews y
 1.  [Prized Amalgam](https://www.youtube.com/watch?v=vbZUVL4wXeM)
 
 Tolarian Community College has some of the best preview videos on the web. This is great, and so is Prized Amalgam.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=vbZUVL4wXeM">MTG - Ludevic Laboratories Incorporated (Magic: The Gathering SOI Preview Card)</a>
 
 1.  [Scourge Wolf](http://www.mtggoldfish.com/articles/exclusive-spoiler-seven-questions-with-scourge-wolf)
 

@@ -227,21 +227,6 @@ render_recovery:
   - Shapeshifter
   - Unburial Rites
   occurrences: 613
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/sa_rtgEH6ak&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/uUDLCFr4jTI&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/BrUsStHY84A&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/72/c8/72c8e175000ff582ff98331c9eaaa1873665a74610c2f8d5e81c99eacb3bdd88.jpg) 
 
@@ -283,13 +268,11 @@ Congratulations to Wenzel Krautmann, champion of Grand Prix Warsaw 2013!
 
 * * *
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=sa_rtgEH6ak">Grand Prix Warsaw Finals: Wenzel Krautmann vs. Felipe Tapia Becerra (Standard)</a>
 
-  
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=uUDLCFr4jTI">Grand Prix Warsaw Semifinals (Standard)</a>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=BrUsStHY84A">Grand Prix Warsaw Quarterfinals (Standard)</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="http://www.twitch.tv/magic/">&#10;        <div>&#10;          <img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td> </td>&#10;    <td> Streaming video coverage of Grand Prix Warsaw provided Marijn Lybaert, Raphael Levy, Rich Hagon, and Steven Leeming at <a href="http://www.twitch.tv/magic/">twitch.tv/magic</a>. </td>&#10;  </tr>&#10;</tbody></table>
 

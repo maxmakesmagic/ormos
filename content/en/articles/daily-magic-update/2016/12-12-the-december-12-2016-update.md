@@ -60,11 +60,6 @@ archive_source:
 render_recovery:
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/gsyvIhTjQ-w
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2FMagicTheGathering.fr%2Fvideos%2F1249688718425214%2F&show_text=0&width=560
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
@@ -91,6 +86,8 @@ The second episode of this debate-style *Magic* talk show aired on Friday, but i
 1.  [MTG – Top 10 Best Standard Cards of 2016 for Magic: The Gathering!](https://www.youtube.com/watch?v=gsyvIhTjQ-w) | The Mana Source | Wedge
 
 The year is nearing its conclusion, and Wedge takes the opportunity to count down the 10 best cards of 2016. However, Neither [Cloudblazer](https://web.archive.org/web/20161212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudblazer) nor [Panharmonicon](https://web.archive.org/web/20161212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Panharmonicon) made the list, so I'm not sure how seriously I should take it. But go ahead and watch it anyway, because it's kind of great regardless.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=gsyvIhTjQ-w">MTG – Top 10 Best Standard Cards of 2016 for Magic: The Gathering!</a>
 
 # After Those, Read, Watch, or Listen to These
 

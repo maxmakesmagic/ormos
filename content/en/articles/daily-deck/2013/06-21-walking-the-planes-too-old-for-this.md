@@ -68,12 +68,7 @@ archive_source:
   captured_at: '2014-02-18 19:34:35+00'
   template: aspx
   sha256: fac100f40ff4ef2f452e0bba6dc357691ceaf1c5c56c01b753110ead29268254
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/g8yvaUxgH-o?version=3&amp;hl=en_US&amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -81,9 +76,9 @@ In the all-for-one, one-for-all world of Team Limited **Magic** tournaments, you
 
 </div>
 
-Follow Walking the Planes on Twitter ([@WalkThePlanes](https://twitter.com/walktheplanes)). 
+Follow Walking the Planes on Twitter ([@WalkThePlanes](https://twitter.com/walktheplanes)).
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=g8yvaUxgH-o">Walking the Planes, Episode 14: "Too Old For This"</a>
 
 * * *
 

@@ -57,42 +57,7 @@ archive_source:
   captured_at: '2022-10-07 13:29:14+00'
   template: drupal
   sha256: c463b09879174c3ae67ae9c58bf9e3eb80a0446fc845351a6876112902d19695
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/1wyncg5Xhmg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/mks4PaVFM_4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ntmvV0n7Iyg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/wx8ucqZFhZY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/HAta2ODSULQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/lfzVsXwcmH0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/yJ6m_3J1hjI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 *Magic: The Gathering* is approaching its 25th anniversary. Over two decades of great games have been decided, but that's not the success story of players the world over. Every few months we get an *Amonkhet*—a new set—released, and the game is refreshed all over again.
 
@@ -111,6 +76,8 @@ While it's possible to leap into the game with almost any format, history has sh
 
 **Sealed**: Opening six booster packs, building a deck of at least 40 cards (including basic lands) and facing off against another Sealed deck.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=1wyncg5Xhmg">MTG - Introduction to Sealed Deck Construction 101 - For Magic: The Gathering Prerelease and Launch</a>
+
 The Professor, arguably *Magic*'s most famous YouTuber, explored just what Sealed Deck entails. In just 10 minutes, The Professor provides an entertaining and informative breakdown of the honest issues with Sealed Deck construction:
 
 *   Building from random cards can be daunting.
@@ -127,16 +94,21 @@ Sealed is just the tip of the Limited iceberg, and as popular as Prereleases and
 
 **Draft**: Opening three booster packs, one at a time, to choose one card and pass the rest and be passed another (slightly smaller) pack to choose another card from—all repeating until everyone's booster packs are empty—then finishing with 40-card decks (including basic lands).
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=mks4PaVFM_4">How to Draft - Literally!</a>
+
 GG Degree's video is titled literally: If you've never tried or been to a booster draft, his walkthrough describes the process clearly. Draft is often a level up from Sealed, as you get fewer cards and must choose them as you go.
 
 Covering some of the details to keep in mind when drafting, [Reid Duke's Level One look at the basic of Draft](/en/articles/feature/2014/11-03-the-basics-of-booster-draft) is a text-driven complement to GG Degree's video. Draft's additional complexities—timing, other players' decisions, and rapid card evaluation—can make it even more daunting than Sealed. Duke's look at synergy, identifying archetypes, and basics of signals should be the first step to getting into it.
 
-  
- If another video is up your alley, Maria Bartholdi of Magic the Amateuring focused on the ten best tips to put your drafts on the right path. She reiterated some of what Duke shared—signals, looking into archetypes—but goes into a little more detail and covers even more, like keeping track of previous picks going into future ones and using technology—streamers, *Magic Online*—to gain awareness beyond game-store adventures.
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ntmvV0n7Iyg">Magic The Gathering Lessons for New Players: Learn How to Draft Better! | Drafting for N00bs</a>
+
+If another video is up your alley, Maria Bartholdi of Magic the Amateuring focused on the ten best tips to put your drafts on the right path. She reiterated some of what Duke shared—signals, looking into archetypes—but goes into a little more detail and covers even more, like keeping track of previous picks going into future ones and using technology—streamers, *Magic Online*—to gain awareness beyond game-store adventures.
 
 # Technology Aside
 
 A quick aside here about *Magic Online*: It's great and something you can use to understand these new ways to play and get practice in—make mistakes—without the pressure of friends all around.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wx8ucqZFhZY">Introduction to Magic Online with Gaby Spartz</a>
 
 Gaby Spartz, a popular *Magic Online* streamer, covered the basics of playing digitally. If *Magic* is new to you, then it's logical *Magic Online* is as well. With so many resources pointing to digital play as a great way to get going, taking the time to get familiar with it will be to your benefit. And for even more digital know-how, [MTGO Academy's lengthy list of](http://www.mtgoacademy.com/tutorials/) [*Magic Online*](http://www.mtgoacademy.com/tutorials/) [lessons and tutorials](http://www.mtgoacademy.com/tutorials/) covers just about every topic you might want to learn more about, and for a text-driven version that goes into more details than Spartz's video, [the breakdown on Cardhoader](https://www.cardhoarder.com/mtgo-beginner-guide#resourcesandfaq) is as pithy as it is helpful—just the facts, ma'am.
 
@@ -149,6 +121,8 @@ Draft and Sealed are obvious jumping-off points since you just need booster pack
 And the most popular Constructed format is Standard.
 
 **Standard**: Building and battling 60-card decks with a 15-card "sideboard" (all including basic lands) from just the most recent *Magic* sets.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=HAta2ODSULQ">MTG - Magic Defined - Standard: What is a Standard Deck in Magic: The Gathering format?</a>
 
 Standard underwent changes over the past couple of years, though it has remained remarkably consistent to its original vision. While The Professor's outline above points to upcoming changes (that occurred in today's past), the ability to play recent cards that are easier to find holds true.
 
@@ -176,9 +150,13 @@ All the sources of Standard format information apply too, but there's some addit
 
 Commander is even bigger than Modern—at least in terms of cards you can potentially pick to play—but it's decidedly in a different direction. If hanging with friends and making magical moment happen is your things, Commander might be for you.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lfzVsXwcmH0">How to Play Commander - Judge's Corner #36</a>
+
 There isn't a better way to introduce the extra rules of Commander than to revisit judge David Greene's classic breakdown. Commander spread through the *Magic* world thanks to globe-trotting judges, but don't let all the extra rules hold you back (especially since they change occasionally). [I've had the opportunity to introduce Commander as well](/en/articles/feature/2016/10-28-an-introduction-to-commander), sharing the rules, tips, and principles that set you up to jump in.
 
 And it's worth noting Commander is a player-run format, driven by some of the original judges that helped the format some to life. [The latest Commander info is always over at MTGCommander.net](http://www.mtgcommander.net/rules.php).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=yJ6m_3J1hjI">The Commander Deck Building Template | The Command Zone 151 | Magic: the Gathering Podcast</a>
 
 With a big deck comes bigger building challenges. Jimmy and Josh from the Command Zone podcast laid out an incredible guide to getting started, showing you how the mana curve and rules covered by other deck-building guides scale up to the 100-card world. [Their entire YouTube channel is dedicated to Commander](https://www.youtube.com/channel/UCLsiaNUb42gRAP7ewbJ0ecQ) and is a great resource if everything Commander is anything you want.
 

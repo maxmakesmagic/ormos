@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2022-08-14 21:57:49+00'
   template: drupal
   sha256: 039fe0407fc8ecd32eab922a241624f0b8e4b560bb04d68f65fdebc468148bdd
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/IgJI9PND7W4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The Daily *Magic* Update is a roundup of everything *Magic* you should know on November 17, 2017. Today's Update is brought to you by slightly cryptic commands. Partially cryptic commands?
 
@@ -87,6 +82,8 @@ Oh, hey, that's me! Well, I guess I know what I'm doing this afternoon. Join Tri
 1.  [*Iconic Masters* with Wedge and The Professor | Game Knights #12 l *Magic: The Gathering* Gameplay](https://www.youtube.com/watch?v=IgJI9PND7W4) | The Command Zone | Jimmy Wong, Josh Lee Kwai, The Professor, and Wedge
 
 To celebrate *Iconic Masters* (and we do mean celebrate), Jimmy and Josh brought The Professor and Wedge to Game Knights to play with the iconic set.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=IgJI9PND7W4">Iconic Masters with Wedge and The Professor | Game Knights 12 l Magic the Gathering Gameplay</a>
 
 # Today's Previews
 

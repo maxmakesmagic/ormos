@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 20:45:33+00'
   template: aspx
   sha256: 7934542951c9beebf3e0d05b4bd95d75dfe53da57a8ec91bc504d9345d86b63c
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/uvnVwlEZH8Q&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Evan Erwin's daily series continues with a look at the Opening Ceremonies and Hall of Fame Induction, plus a startling observation by Tom LaPille.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=uvnVwlEZH8Q">2009 Worlds: Thursday at Worlds</a>

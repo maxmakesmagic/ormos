@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2022-01-22 00:01:56+00'
   template: drupal
   sha256: a77f43fb7d14561349f20f2f6e42715a21ed039f81152d9c0ad349937e08bd12
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ovekpAj1YLQamp;hl=en_US
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -72,7 +67,7 @@ The Loading Ready Run crew prepare for the coming rotation of Standard, as well 
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23FridayNightsMTG) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun)
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ovekpAj1YLQ">Friday Nights - Rotation</a>
 
 Watch all the previous episodes on our [Friday Nights](http://www.youtube.com/watch?v=aWq6TUeAPjMamp;list=PL3rP64NRtmbjJFGumln1bvmYHaqhxYvlt) YouTube Playlist! 
 

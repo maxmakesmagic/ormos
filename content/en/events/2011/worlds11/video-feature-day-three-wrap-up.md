@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 06:30:55+00'
   template: aspx
   sha256: 5d7be6445e50c2f0815ad37898de7f74541291696115f7cb996ee996a6ecf293
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/-2KAhVIBQm0&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshall go deep inside the massive conclusion to the 2011 Magic World Championships. A star-studded Top 8 dominated by Team Channel Fireball, plus multiple permutations on the Player of the Year race and a nail-biting Rookie of the Year finish await on Sunday.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=-2KAhVIBQm0">2011 Worlds: Day Three Wrap-up</a>

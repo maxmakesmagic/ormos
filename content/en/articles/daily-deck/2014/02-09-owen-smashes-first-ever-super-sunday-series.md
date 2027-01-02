@@ -49,21 +49,6 @@ archive_source:
   template: drupal
   sha256: e140908b7c4c125ae149f9bb096f694519fc1385046fbfaff1d9bc28f1f3cc1a
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/cBLYWjPmDAo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/7zjD1BYxqds
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/nxJ-1Ve_l6o
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -112,13 +97,11 @@ Good night from a snowy Renton, Washington!
 
 <table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png"></td></tr></tbody></table>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=cBLYWjPmDAo">Super Sunday Series Championship Finals: Owen Turtenwald vs. Makihito Mihara</a>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7zjD1BYxqds">Super Sunday Series Championship Semifinals: Modern Masters Draft</a>
 
-  
-
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=nxJ-1Ve_l6o">Super Sunday Series Championship Quarterfinals: Modern Masters Draft</a>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png"></td><td></td><td> Streaming video coverage of the Super Sunday Series provided by Marshall Sutcliffe, Pro Tour Hall of Famer Randy Buehler, Rashad Miller, and Garth Avery. For a complete playlist of all the matches, visit <a href="https://www.youtube.com/playlist?list=PLXvWVmmqyaqjXj_C0cDsqMoB-xavDKi1t">ggslive's YouTube page</a>. </td></tr></tbody></table>
 

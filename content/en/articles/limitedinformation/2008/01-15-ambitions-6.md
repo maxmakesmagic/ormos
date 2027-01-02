@@ -59,11 +59,6 @@ archive_source:
   template: classic_asp
   sha256: f68db931fa55b3e8b08dc6d2290ad50a9745cf25ec8df90fb5abb09a8b482ab0
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/BjYl8_fZquA
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Ashling_the_Pilgrim')
@@ -80,14 +75,13 @@ render_recovery:
   labels:
   - Benthicore
   occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/lE7SmnUxnBk
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 * * *
 
-One of the tightest games of the tournament. There were probably some errors made on both sides, but trading the Ashling against Benthicore was key. It was a fun game, though; each turn was pretty critical to stem the rush. Again, at some point the deck *must* turn aggressive; the life totals are always fairly low, and we really don't want them to find burn or a dragon or whatever. It's hard to quantify precisely when the tipping point exists, but ideally there was enough information provided to see why and when going aggro was best. 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=BjYl8_fZquA">Limited Information: Lorwyn Draft Round 2, Game 1</a>
+
+One of the tightest games of the tournament. There were probably some errors made on both sides, but trading the Ashling against Benthicore was key. It was a fun game, though; each turn was pretty critical to stem the rush. Again, at some point the deck *must* turn aggressive; the life totals are always fairly low, and we really don't want them to find burn or a dragon or whatever. It's hard to quantify precisely when the tipping point exists, but ideally there was enough information provided to see why and when going aggro was best.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lE7SmnUxnBk">Limited Information: Lorwyn Draft Round 2, Game 2</a>
 
 Looking back at this one, I think the final few turns were played a little too defensively/card advantage oriented. I also think Necrotower did himself a disservice by drying up the Vivid land, preventing a triple Ashling turn. It was getting to a point where he needed that option to dig himself out of the hole. But again the card advantage and tempo came through, along with that critical clash win on the third turn. [On to the finals](/en/articles/limitedinformation/2008/01-15-ambitions-5)!

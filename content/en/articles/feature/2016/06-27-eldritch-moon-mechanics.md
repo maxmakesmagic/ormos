@@ -74,26 +74,13 @@ archive_source:
   captured_at: '2024-05-18 03:00:22+00'
   template: contentful
   sha256: 3064ad8086eb31052ded74d955bdbc30358ce8c533cbd4ba99d87e02553ee262
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/h59AWdzMznc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/31H-eWpGzCE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Tcg3XwPNJ7c
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Innistrad is a world unprotected at the worst possible time. A world plunging into chaos. A world beset by the unknowable. The Eldrazi are familiar adversaries, but on a world of horrors, they are uniquely horrifying. *Eldritch Moon* features new gameplay elements on both sides of this grisly conflict. Let's take a look at the new mechanics that await you.
 
 # Meld
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=h59AWdzMznc">Eldritch Moon - Meld</a>
 
 Meld cards are a twisted departure from the double-faced cards you know, love, and fear. Two cards melding together into one big monster. (Fur levels vary.) Here are Hanweir Battlements and Hanweir Garrison:
 
@@ -127,6 +114,8 @@ They're puzzle pieces. Do the thing. Kick butt.
 
 # Emerge
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=31H-eWpGzCE">Eldritch Moon - Emerge</a>
+
 Oh, did I mention Eldrazi popping up everywhere? Let's put it this way: don't be shocked if tentacles sprout from your best friend's face. Emerge is a new ability found on some powerful late-game Eldrazi that lets them hit the battlefield ahead of schedule...not that the Eldrazi know what a schedule is.
 
 ![](http://media.wizards.com/2016/ouhtebrpjwxcnw5_EMN/en_QDAyzUCz4P.png)
@@ -140,6 +129,8 @@ Let's walk through casting a spell with emerge. As an additional cost to cast Wr
 Using emerge doesn't change when you can cast the spell—during your main phase when the stack is empty, unless the spell has flash...somehow. It also doesn't change that the spell was actually cast. Wretched Gryff's card-drawing ability works either way.
 
 # Escalate
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Tcg3XwPNJ7c">Eldritch Moon - Escalate</a>
 
 The fight on Innistrad is intensifying, and the people are scrambling to bring every weapon possible to bear on friend, foe, and former friend with tentacles coming out of face. To encapsulate this, we have escalate, an ability that lets you get the most out of some modal spells. What's a modal spell? It's an instant or sorcery that offers you a bulleted list of different effects. Like this one:
 

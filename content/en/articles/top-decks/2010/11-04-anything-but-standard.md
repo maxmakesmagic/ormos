@@ -76,11 +76,6 @@ archive_source:
   template: drupal
   sha256: 9df03f2d2922f0b6b477e0b629cfb69ba8ba9436be59bc7462309e89ed78853f
 render_recovery:
-- code: unsupported_embedded_media
-  element: embed
-  target: http://www.youtube.com/v/Qh8lS9AI-Lg?fs=1amp;amp;hl=en_US
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -101,7 +96,8 @@ Just after the States / Provincials we got our first look at one of the rising s
 
 In case you missed it last time, here is the short video I did with Nick at New York States:
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Qh8lS9AI-Lg">Deck Tech - B/U Control With Nick Spagnolo</a>
+
 ![](https://i.ormos.uk/01/d1/01d1c45d8e9d80ec268a89100af3c2f0ddae564149969e809d7ccf3790144c4a.jpg)
 
 Now, at the time I interviewed Nick, I didn't know that he was going to go on the meteoric run that he is right now riding. He was just a player who had beaten me fair and square in the Swiss and made the Top 8.

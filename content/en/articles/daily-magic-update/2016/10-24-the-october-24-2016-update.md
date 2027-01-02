@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 3f70cd470a2a1c705fdb11b54ddcb2270ef24bcfa639aba4ad0d94170ca8e66c
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/7btJBHWOzLA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -106,6 +101,8 @@ Stranjak, who you might know from the YouTube channel [Windmill Slam](https://ww
 1.  [My Top 100 Cards of All Time! #50–41](https://www.youtube.com/watch?v=7btJBHWOzLA) | The Magic Show | Evan Erwin
 
 If your favorite part of The Magic Show is watching Evan Erwin gush over cards, look no further! Also suitable for anyone who likes lists, Erwin's countdown of his Top 100 cards of all time has been in progress for a while now, but we're nearing the home stretch. Jump in, tell him how wrong he is on the internet ("Nobel Hierarch is way better than #46!"), and enjoy.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7btJBHWOzLA">My Top 100 Cards of All Time! #50 - #41</a>
 
 # What People Are Talking About
 

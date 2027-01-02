@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 18:25:44+00'
   template: aspx
   sha256: e6a25c61c07122ab671af93e6899562d309a868e8984de772f2d6e76c5c65e56
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/j-8-CqQmYO4&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Craig Wescoe shows off his Standard deck that took him to 6-0 on Day One of Worlds.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=j-8-CqQmYO4">2011 Worlds Deck Tech: Geist Aggro with Craig Wescoe (Standard)</a>

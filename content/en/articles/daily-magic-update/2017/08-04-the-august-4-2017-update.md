@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: a12166e9242908631d3d22386d11e4cd0dd111552ee7500f5ba062c402967d82
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/4s6lwSz5ngg?list=PLnECGpr5DfBsPn9R_92h5nwyy_5vUk5Fy
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -106,6 +101,8 @@ Anyway, Aintrazi looks at a bunch of ways to beat Ramunap Red. None of them invo
 1.  [Reaching for Black Lotus – *Magic*: *Shandalar* #10](https://www.youtube.com/watch?v=4s6lwSz5ngg) │ ProJared Plays! | ProJared
 
 Yes, #10. ProJared has been cruising through the classic PC *Magic* game *Shandalar*, and there are ten videos totaling a bit over 5 hours' worth of gameplay. So what are you doing with your afternoon?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4s6lwSz5ngg&amp;list=PLnECGpr5DfBsPn9R_92h5nwyy_5vUk5Fy">Reaching for Black Lotus │ Magic: Shandalar #10 │ ProJared Plays!</a>
 
 1.  [How 'Bout Them Ramunap Ruins?](http://www.toplevelpodcast.com/ramunap-ruins/) | Top Level Podcast | Mike Flores and Patrick Chapin
 

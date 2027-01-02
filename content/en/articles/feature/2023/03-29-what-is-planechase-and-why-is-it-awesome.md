@@ -59,11 +59,6 @@ archive_source:
   template: contentful
   sha256: 9bfe295c4257ef20548ff98e3117e262425d6f09830e00550721d4cfe8916895
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/RBvvO77XSiI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:BeyondBasicsMagic@gmail.com
@@ -85,6 +80,8 @@ Original *Planechase* was released back in 2009. We had another release in 2012,
 Also, given it *has* been eleven years since the last time we rolled this one out . . . a lot of you probably aren't familiar with the glory that is Planechase. So, today, I want to tell you what it is, how to play it, and a bit of what you can expect in the *March of the Machine* Commander decks.
 
 Now, if you'd like to see this in video form, I made a companion Good Morning *Magic* video to this article you can watch here:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=RBvvO77XSiI">What to Expect with Planechase in March of the Machine Commander! | Magic: The Gathering MTG Rules</a>
 
 All that said . . . let's get started!
 

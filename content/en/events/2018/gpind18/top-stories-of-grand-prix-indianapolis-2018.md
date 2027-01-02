@@ -49,12 +49,7 @@ archive_source:
   captured_at: '2021-10-28 18:00:45+00'
   template: drupal
   sha256: dcce56c33c58de2828bccd97be97da9f2345f641dc063073e9777956870b2e90
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/A96tafT7rQY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 It had been a full weekend of *Magic* here at Grand Prix Indianapolis, and team events are always fun to attend. 1542 players turned up to compete in the all-new *Ixalan* / *Rivals of Ixalan* Team Limited and here are the highlights that stood out to us this weekend!
 
@@ -132,6 +127,8 @@ So, Professor? What commons from *Rivals of Ixalan* should we be looking out for
 *   [![Gruesome Fate](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gruesome+Fate)](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gruesome+Fate)
 
 "My top five picks for *Rivals of Ixalan* would be [Snubhorn Sentry](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snubhorn+Sentry), [Dusk Legion Zealot](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dusk+Legion+Zealot), [Martyr of Dusk](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyr+of+Dusk), [Frilled Deathspitter](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frilled+Deathspitter), [Gruesome Fate](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gruesome+Fate). They have roles in certain existing decks, and I expect some of these cards to see play." Personally, I was also glad to witness [Fanatical Firebrand](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fanatical+Firebrand) making it to Mono-Red Aggro decks.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=A96tafT7rQY">MTG - Top 5 Best Cards From Rivals of Ixalan for Pauper Magic: The Gathering</a>
 
 As Lewis announced in the above video, there was going to be a Pauper tournament held during every Grand Prix in the first quarters of 2018. They take place on Sunday and always begin at noon. "So far the results have been encouraging. There were almost 200 players in the Pauper Tournament held during Grand Prix Santa Clara, and there were over 200 players today. I look forward to having Pauper Grand Prix someday!"
 

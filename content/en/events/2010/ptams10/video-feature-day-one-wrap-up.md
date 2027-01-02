@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-02-19 23:04:46+00'
   template: aspx
   sha256: deb6f055349136c8d61a6f5d09f19ffac85c4e33c282bf0b42348bcd9d15cf0d
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/VSDGzqEQSsU&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshall recap how the 457 players fared in Day One of Amsterdam. U.S. powerhouses Brad Nelson and Conley Woods are 8-0, and who's that back at 6-2 but none other than PT legend Kai Budde.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=VSDGzqEQSsU">Pro Tour-Amsterdam: Day One Wrap-up</a>

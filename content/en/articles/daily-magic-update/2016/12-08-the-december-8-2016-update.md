@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 214cb4ea6b4b67d2fd96973c029a87cf8c21138dab2599f7ac3f8a71e7f228cc
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/TYoslHW3RdM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -98,6 +93,8 @@ The crew talks Standard, Standard, Standard after all of the action last weekend
 1.  [Top 5 Coolest/Weirdest *Magic: The Gathering* Products and Items!](https://www.youtube.com/watch?v=TYoslHW3RdM) | The Mana Source | Wedge
 
 *Magic* statutes? A Chandra skateboard? We've had some off-the-wall products over the years, and Wedge collects his Top 5 for your viewing pleasure.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=TYoslHW3RdM">MTG – Top 5 Coolest/Weirdest Magic: The Gathering Products &amp; Items!</a>
 
 1.  [5 Decks You'll Play This Weekend](http://www.gatheringmagic.com/brandonisleib-12082016-5-decks-youll-play-this-weekend/) | Gathering Magic | Brandon Isleib
 

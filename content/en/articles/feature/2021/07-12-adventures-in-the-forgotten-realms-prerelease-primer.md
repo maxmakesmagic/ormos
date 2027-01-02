@@ -75,31 +75,6 @@ archive_source:
   template: contentful
   sha256: 0e5425f9e0a5a99bef07adef7d485d747dc522bfa87d266306621b71d64bcc4f
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/c5r3pS48aak
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/hAJqT5w8mOc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/rc76FBnD-6A
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ji0yvuchkKw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/tC7LzzXDtQc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:BeyondBasicsMagic@gmail.com
@@ -119,6 +94,8 @@ So, whether you're a *Magic* veteran or coming in for the first time: welcome! A
 But what is a Prerelease? How do you build a sealed deck?
 
 If you'd prefer to watch this in video format, you can check it out here:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=c5r3pS48aak">What's In a Forgotten Realms Prerelease Pack? How to Build your Deck! | Good Morning Magic | D&amp;D AFR</a>
 
 Otherwise, to read all about it, continue onward!
 
@@ -244,6 +221,8 @@ There are regular games and all kinds of other fun stuff going on—read more on
 
 For more information on using SpellTable, you can also check out my video here:
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=hAJqT5w8mOc">Let's Play Spelltable! How I've Been Playing Paper Commander From Home! | Good Morning Magic</a>
+
 # Treasure Troves
 
 While you're at your store to pick up a Prerelease Pack, you can also buy other things, like booster boxes of Set and Collector Boosters! Be sure to call ahead to preorder one, and while supplies last, you should be able to pick one up.
@@ -255,6 +234,12 @@ When you grab a box from your local game store, you can also grab one of these (
 # Set Mechanics
 
 Dungeons? Dice rolling? What's going on here?! Learn how the mechanics of the set work through these great videos:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=rc76FBnD-6A">Venture Into The Dungeon | First Look: Adventures In The Forgotten Realms | Magic: The Gathering</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ji0yvuchkKw">Dice: Roll a D20 | First Look: Adventures In The Forgotten Realms | Magic: The Gathering</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=tC7LzzXDtQc">Class Enchantments | First Look: Adventures In The Forgotten Realms | Magic: The Gathering</a>
 
 # Into the Forgotten Realms
 

@@ -64,31 +64,6 @@ render_recovery:
   target: /magic/mp3player/magicpodcast_ptkyo09.asp
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/FEMtfFEYMFU&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/EKXQ3Jj8_fo&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/l44Rq10Qkqg&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/DpaK8g7GmSc&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/b5iDUpA4ZE0&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -106,18 +81,20 @@ And if you missed the Top 8 webcast, Evan Erwin has edited the finals down to hi
 
 ### Game 1
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=FEMtfFEYMFU">Pro Tour-Kyoto Finals Highlights: Game 1</a>
 
 ### Game 2
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=EKXQ3Jj8_fo">Pro Tour-Kyoto Finals Highlights: Game 2</a>
 
 ### Game 3
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=l44Rq10Qkqg">Pro Tour-Kyoto Finals Highlights: Game 3</a>
 
 ### Game 4
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=DpaK8g7GmSc">Pro Tour-Kyoto Finals Highlights: Game 4</a>
 
 ### Game 5 and Awards Ceremony
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=b5iDUpA4ZE0">Pro Tour-Kyoto Finals Highlights: Game 5 and Awards Ceremony</a>

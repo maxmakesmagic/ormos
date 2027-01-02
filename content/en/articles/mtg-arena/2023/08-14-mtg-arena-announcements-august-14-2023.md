@@ -58,11 +58,6 @@ archive_source:
   template: contentful
   sha256: e3a1ecf6792be64df12a498b32de6b274ae4ab731835812769c5d041b0ba9acc
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/IVjQF0jsPnE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:MTGAEarlyAccess@Wizards.com
@@ -70,13 +65,6 @@ render_recovery:
   labels:
   - MTGAEarlyAccess@Wizards.com
   occurrences: 2
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/KQbiIeqqeoc
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
 ---
 **In this edition:**
 
@@ -156,6 +144,8 @@ $14.99/€16.49
 
 ## *Wilds of Eldraine* Debut and Previews Tomorrow!
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=IVjQF0jsPnE">Fairy Tales With a Twist | Wilds of Eldraine Debut | Magic: The Gathering</a>
+
 Debut for *Wilds of Eldraine* is tomorrow, August 15, when you'll get a deeper look at the set, including some of its cards, artwork, mechanics and more. This kicks off the *Wilds of Eldraine* preview season when you'll get more reveals from across our partners and channels.
 
 Tune in to the [official *Magic: The Gathering* YouTube channel](https://www.youtube.com/channel/UC8ZGymAvfP97qJabgqUkz4A) or [twitch.tv/Magic](https://www.twitch.tv/magic) to watch the official debut of *Wilds of Eldraine* and visit the [Where to Find *Wilds of Eldraine* Previews](/en/articles/feature/2023/08-11-where-to-find-wilds-of-eldraine-previews) article for a complete calendar of when and where you'll find more previews!
@@ -183,6 +173,8 @@ If you're a *Magic* content creator interested in the Streamer Event, you may be
 ## Making The Goose Mother Companion
 
 The *MTG Arena* devs take us backstage for the development of the *Wilds of Eldraine* companion, The Goose Mother. From modeling, to animation, to VFX, watch the evolution from concept to completion!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=KQbiIeqqeoc">Dev Diary: The Goose Mother | Companions with Arena Art Team | MTG Arena</a>
 
 You can get The Goose Mother companion starting tomorrow as part of the preorder Hylda Play Bundle, and it will be available upon purchase!
 

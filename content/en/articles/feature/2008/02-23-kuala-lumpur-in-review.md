@@ -90,26 +90,6 @@ render_recovery:
   target: /magic/mp3player/magicpodcast_klreview.asp
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ZPmRFlqF16U
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/QaZwMBTWENU
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/XhTsrXm7zV4
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/cwaOnCUANY0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -129,7 +109,7 @@ Getting from almost 350 players down to eight is never easy. Find out how the fi
 
 A mammoth Top 8 ensured drama, but KL provided more than expected. With two Hall of Famers, four Pro Tour champions, and the air thick with storylines, listen in as Jon Finkel added another chapter to his Pro Tour legend.
 
-<table>&#10;  <tbody><tr>&#10;    <td colspan="2">&#10;      <div>&#10;        <h3>PRO TOUR–KUALA LUMPUR HIGHLIGHT VIDEOS</h3>&#10;      </div>&#10;      <p>In case you missed the historic finals between Jon Finkel and Mario Pascoli, check out the game-by-game highlights below. Text by Nate Price, narration and video editing by Evan Erwin.</p>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;        &#10;      </div>&#10;      <br>&#10;      <div>&#10;        <b>Finals Game 1: Jon Finkel vs. Mario Pascoli</b>&#10;      </div>&#10;      <br>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        &#10;      </div>&#10;      <br>&#10;      <div>&#10;        <b>Finals Game 2: Jon Finkel vs. Mario Pascoli</b>&#10;      </div>&#10;      <br>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="2">&#10;      <hr>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;        &#10;      </div>&#10;      <br>&#10;      <div>&#10;        <b>Finals Game 3: Jon Finkel vs. Mario Pascoli</b>&#10;      </div>&#10;      <br>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        &#10;      </div>&#10;      <br>&#10;      <div>&#10;        <b>Finals Game 4: Jon Finkel vs. Mario Pascoli</b>&#10;      </div>&#10;      <br>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td colspan="2">&#10;      <div>&#10;        <h3>PRO TOUR–KUALA LUMPUR HIGHLIGHT VIDEOS</h3>&#10;      </div>&#10;      <p>In case you missed the historic finals between Jon Finkel and Mario Pascoli, check out the game-by-game highlights below. Text by Nate Price, narration and video editing by Evan Erwin.</p>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=ZPmRFlqF16U">Pro Tour-Kuala Lumpur Finals: Game 1</a>        &#10;      </div>&#10;      <br>&#10;      <div>&#10;        <b>Finals Game 1: Jon Finkel vs. Mario Pascoli</b>&#10;      </div>&#10;      <br>&#10;    </td>&#10;    <td>&#10;      <div>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=QaZwMBTWENU">Pro Tour-Kuala Lumpur Finals: Game 2</a>        &#10;      </div>&#10;      <br>&#10;      <div>&#10;        <b>Finals Game 2: Jon Finkel vs. Mario Pascoli</b>&#10;      </div>&#10;      <br>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="2">&#10;      <hr>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=XhTsrXm7zV4">Pro Tour-Kuala Lumpur Finals: Game 3</a>        &#10;      </div>&#10;      <br>&#10;      <div>&#10;        <b>Finals Game 3: Jon Finkel vs. Mario Pascoli</b>&#10;      </div>&#10;      <br>&#10;    </td>&#10;    <td>&#10;      <div>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=cwaOnCUANY0">Pro Tour-Kuala Lumpur Finals: Game 4 and Awards Ceremony</a>        &#10;      </div>&#10;      <br>&#10;      <div>&#10;        <b>Finals Game 4: Jon Finkel vs. Mario Pascoli</b>&#10;      </div>&#10;      <br>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 

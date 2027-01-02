@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 6384c17d5bd4937462cca8ecadada1eb7bccd4a3b361baeb74eef025809d0970
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/juvTmteF-1g
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ocJt8k470zs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -94,6 +84,8 @@ Ben Stark and Reid Duke join the coverage team as Denver looks to Standard to en
 
 2 hours of worth of *Commander (2017 Edition)* reviewing is a lot, but there's a lot to go over. So listen to it while you train for a marathon. Or maybe while cleaning an entire house. Or while walking home from work because your car wouldn't start and no one could pick you up. Or just because you love Commander and Canadians.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=juvTmteF-1g">E108 - C17 Set Review | Commander's Brew | Magic the Gathering</a>
+
 1.  [This Week in Legacy: *Commander 2017* Spoilers](https://www.mtggoldfish.com/articles/this-week-in-legacy-commander-2017-spoilers?src=wizards) | MTGGoldfish | Sean Brown
 
 Legacy (and to a lesser extent Vintage) is actually able to play *Commander* cards (that's how we got [True-Name Nemesis](https://web.archive.org/web/20170818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=True-Name+Nemesis), for example) and, as such, gets to look at the set through a different lens. Brown looks at a bunch of different options, but ultimately settles on one gem he thinks will see Legacy play.
@@ -109,6 +101,8 @@ Friend-of-the-show Ben Stark steps in this week to talk about, um, *Magic: The G
 1.  [Betrayal of Angels](https://www.youtube.com/watch?v=ocJt8k470zs) │ Magic: Shandalar #16 │ ProJared Plays!
 
 I'll keep checking in on ProJared's Shandalar progress as long as he keeps playing. Now on the sixteenth video, these bite-sized (30-ish minutes) play videos are a vivid reminder of my childhood and a warm blanket of nostalgia.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ocJt8k470zs">Betrayal of Angels │ Magic: Shandalar #16 │ ProJared Plays!</a>
 
 1.  [The Power of *Magic* Content with Kar Yung Tom](http://www.constructedcriticism.com/podcasts/constructed-criticism-198-the-power-of-magic-content-with-kar-yung-tom/) | Constructed Criticism | Spencer Howland, Michael Hinderaker, and Kar Yung Tom
 

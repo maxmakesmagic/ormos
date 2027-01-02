@@ -191,16 +191,6 @@ render_recovery:
   - Chameleon Colossus
   - Jund Charm
   occurrences: 329
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Ec2rOMDJNUA&hl=en&fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/vg5zAcxQ3fw&hl=en&fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -744,6 +734,8 @@ The first Murderous Redcap has already left the deck; Osyp advocates taking out 
 
 After chatting with Brian and Osyp about this deck, I had the chance to make another video on the Vengeant Reveillark:
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Ec2rOMDJNUA">Five With Flores - Vengeant Reveillark</a>
+
 ### Five-Color Control
 
 <section class="archive-deck" data-deck>
@@ -851,3 +843,5 @@ The mana base is very stable with two filters of each. The only way—if you hav
 Thanks, Mike!
 
 I made a pretty interesting video about this deck that I think you'll enjoy:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=vg5zAcxQ3fw">Reflecting Pool Control</a>

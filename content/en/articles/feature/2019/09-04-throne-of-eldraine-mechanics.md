@@ -66,31 +66,15 @@ archive_source:
   captured_at: '2024-05-18 02:28:50+00'
   template: contentful
   sha256: d138316efb6d5c123b835024b4bc50d015cc5337d67082f9cb6fc482f841b134
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/mzBrfW7Ipzg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/uCEMZQezC_Q
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/FB8MRoIpKPQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/fAl_60UpFdY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=mzBrfW7Ipzg">Throne of Eldraine Official Trailer – Magic: The Gathering</a>
+
 Once upon a time, on a world not too unlike our own, there lived Knights, Faeries, Giants, Witches, animated . . . gingerbread cookies? Okay, perhaps Eldraine is a bit different, but at the same time, it's hauntingly familiar. Inspired by the fanciful tales of our childhoods, *Throne of Eldraine* is almost here, so let's see what new mechanics are in store. After all, your tale is just getting started.
 
 # Adventures
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=uCEMZQezC_Q">Throne of Eldraine - Mechanic Spotlight: Adventures | Magic</a>
 
 From seeking out missing kings to scaling beanstalks and seeing the sights, everyone on Eldraine seems to have an adventure waiting for them. Adventures are the hot new thing on Eldraine, and they're not that hard to spot. Here's Beanstalk Giant in the stylish new Adventure frame.
 
@@ -109,6 +93,8 @@ While Beanstalk Giant is on the battlefield, just ignore the Adventure and all i
 Come, friends. Adventure awaits.
 
 # Adamant
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=FB8MRoIpKPQ">Throne of Eldraine - Mechanic Spotlight: Adamant | Magic</a>
 
 There are five courts on Eldraine that constitute "the realm." Each color-aligned court is dedicated to a particular virtue (loyalty, knowledge, persistence, courage, and strength), and each handsomely rewards those who demonstrate dedication to that virtue. To wit, new adamant cards include bonuses if you spend at least three of a particular color of mana to cast them.
 
@@ -129,6 +115,8 @@ Adamant abilities will look at all the mana spent to cast the spell in question,
 If your word is true and you show fierce dedication to one of the courts, the entire realm will be your oyster. Oh, speaking of food . . .
 
 # Food
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=fAl_60UpFdY">Throne of Eldraine - Mechanic Spotlight: Food | Magic</a>
 
 Gingerbread. Porridge. Magic beans. Picnic baskets full of goodies. Even the occasional pie. Fairy tales are replete with references to food. We'd be remiss if food didn't figure into our tales at least a little.
 

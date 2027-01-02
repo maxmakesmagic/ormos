@@ -66,11 +66,6 @@ archive_source:
   template: drupal
   sha256: 552f355fef7931c1dcf96881ff9fe9d612b519e3f4f5b8250214fb034f0813a0
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/-d8w--gGJdc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -92,6 +87,8 @@ I'm pretty sure this is the apotheosis of drafting, and we should all be glad to
 1.  [How to Play a *Magic* Prerelease: *Eldritch Moon* Edition](https://www.youtube.com/watch?v=-d8w--gGJdc) | Wizards of the Coast
 
 Curious what a Prerelease is and how to do it? Or just wondering whether to be concerned about hordes of Zombies showing up? We've got you covered with this handy video! Yichao breaks down what to expect and how to maximize your fun.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=-d8w--gGJdc">How to Play a Magic Prerelease: Eldritch Moon Edition</a>
 
 1.  > I made a thing :D pretty happy with how this Garruk helmet turned out. [#mtg](https://twitter.com/hashtag/mtg?src=hash) [pic.twitter.com/4QXk5m4kdF](https://t.co/4QXk5m4kdF)
     >

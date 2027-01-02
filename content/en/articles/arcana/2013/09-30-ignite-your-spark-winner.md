@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2014-05-10 05:37:37+00'
   template: aspx
   sha256: a0d422f72343c4f12fa30b267082bb60e745b244b3e38c2f1aca8902e8f41cd7
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/N-S_xwfqxIA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -83,7 +78,7 @@ The fan favorite proved to Christine S., with her beautiful Elspeth cosplay. Chr
 
 And now... here's Felicia Day to announce the winner:
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=N-S_xwfqxIA">Ignite Your Spark: Winners Announcement - US</a>
 
 **Other regions:** 
 

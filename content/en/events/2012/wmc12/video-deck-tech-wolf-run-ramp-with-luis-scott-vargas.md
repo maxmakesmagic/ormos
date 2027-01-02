@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: e323d9bf832a56f7ee99c579131f63602005b1e4f0bddf4907820aab9815e845
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Kc6s9aUjqqY&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -89,9 +84,9 @@ render_recovery:
   - Zealous Conscripts
   occurrences: 28
 ---
-Luis Scott-Vargas discusses his Standard deck choice with Zac Hill. LSV and U.S. teammate Alex Binek switched into the Wolf Run Ramp deck as an answer to Delver and Birthing Pod decks. 
+Luis Scott-Vargas discusses his Standard deck choice with Zac Hill. LSV and U.S. teammate Alex Binek switched into the Wolf Run Ramp deck as an answer to Delver and Birthing Pod decks.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Kc6s9aUjqqY">World Magic Cup 2012 Deck Tech: Wolf Run Ramp with Luis Scott-Vargas</a>
 
 <section class="archive-deck" data-deck>
 <h2>Luis Scott-vargas</h2>

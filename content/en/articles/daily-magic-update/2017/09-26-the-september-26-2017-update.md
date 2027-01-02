@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 7131b968637122fc5d4a9d477c1a48442cd29a0c0b04412d2b67e4d96284e27d
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/29nq6EJDJNM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -92,6 +87,8 @@ The second half of that question is easy—you buy a box (at participating retai
 1.  [*Ixalan* Draft Guide: Best Commons and Uncommons in Each Color for *Magic: The Gathering*!](https://www.youtube.com/watch?v=29nq6EJDJNM) | The Mana Source | Wedge
 
 *Ixalan* releases this weekend, and with that release comes Draft Weekend. Or, if you're the impatient type, *Magic Online* already has *Ixalan* drafts. Either way, this video will help clue you in on some of the best cards in each color.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=29nq6EJDJNM">MTG – lxalan Draft Guide: Best Commons and Uncommons in Each Color for Magic: The Gathering!</a>
 
 1.  [Commander Ban List Update: No Changes](http://mtgcommander.net/Forum/viewtopic.php?f=1&t=18712) | MTG: Commander
 

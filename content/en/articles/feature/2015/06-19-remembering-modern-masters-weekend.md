@@ -58,18 +58,15 @@ archive_source:
   captured_at: '2016-05-03 17:43:34+00'
   template: drupal
   sha256: 17d8aa43d65896ce3ff07e75234e4477daa565a9775396fe97f5680372e7289d
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/7QFZHqbsZTY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Before we turn toward *Magic Origins* when previews start next week, we wanted to take one last look back at Modern Masters Weekend—the biggest celebration of *Magic* ever, held around the world.
 
 From Chiba to Las Vegas to Utrecht, the weekend produced memorable stories, fun moments, exciting games and drafts, and memories that more than 15,000 players will take with them for a long time.
 
 Let's start by taking a short look back at the weekend as a whole.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7QFZHqbsZTY">Modern Masters Weekend Highlights</a>
 
 But the weekend produced so many great moments, they couldn't all be contained in just one video. To relive every *Magic* moment we recorded, head on over to [our playlist for Modern Masters Weekend 2015](https://www.youtube.com/playlist?list=PL3rP64NRtmbgZZeOEk9sFW0Jr0aYUZ39k). There, among others, you'll find:
 

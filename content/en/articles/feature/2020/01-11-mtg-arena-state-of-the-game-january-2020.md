@@ -66,14 +66,11 @@ archive_source:
   captured_at: '2024-05-18 02:27:02+00'
   template: contentful
   sha256: b1ef8ca8092200a62e762f0c24a36ce13a904fe587dfc11b062c61a31c61fa05
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/N6bcEtNwHWg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 It's going to be an epic year for *Magic: The Gathering Arena*, and it all begins next week with our January game update. We're bringing you a new card set, new features, a new way for you to download and play.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=N6bcEtNwHWg">MTG Arena | Theros Beyond Death State of The Game</a>
 
 # *Theros Beyond Death*
 

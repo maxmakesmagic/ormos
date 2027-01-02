@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2022-10-03 13:40:14+00'
   template: drupal
   sha256: da6a944091c73ce1bf33ef806297179660746504f86e957edb500181b2e1c5a8
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/RTKjXzJpnIc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 ***Magic Online*** **Announcements, September 8, 2020**
 
@@ -118,6 +113,8 @@ PAX Online starts soon! Join us from September 12–20 and check out all the thi
 ## In Case You Missed It . . .
 
 In case you missed yesterday's episode of Good Morning *Magic*, check it out below to hear us talk more about MTGO:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=RTKjXzJpnIc">Commander Legends &amp; Mystery Booster on MTGO?? Plus: PAX Online! w/ Chris Kiritz | Good Morning Magic</a>
 
 * * *
 

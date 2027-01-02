@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2024-05-18 01:07:28+00'
   template: contentful
   sha256: 91a779d4d7f4c8ed93ac383f0fed6c05fe6a2da34fb2bf9d1e53e12fb52db849
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/6CUbMJgtAKA?si=3xbTu-mNjvUfTs-q
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
+render_recovery: []
 ---
 **In this edition:**
 
@@ -99,6 +92,8 @@ The new set release brings new mechanics like craft, descend, and discover, but 
 ## Dev Diaries: Exquisite Sleeves
 
 Sleeves in *MTG Arena* come in three varieties: basic, bordered, and exquisite. In the latest of our Dev Diaries series, Senior Art Director Adam Chandler and Senior Technical Artist Joseph Danaher show what goes into creating the amazing exquisite sleeves that truly bring your decks to life.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=6CUbMJgtAKA">Dev Diary - Exquisite Sleeves</a>
 
 * * *
 

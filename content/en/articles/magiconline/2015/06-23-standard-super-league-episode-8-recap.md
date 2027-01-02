@@ -58,14 +58,11 @@ archive_source:
   captured_at: '2022-09-28 23:12:48+00'
   template: drupal
   sha256: e49d41b83034d4a9e2d484c6e54d54b43f3e29436d2ca78d99ea8e8d62623427
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/9NB1c7C2RXI?list=PL3rP64NRtmbjGeDEeZqk1Z-gOwLt2k0RE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The regular season ended in spectacular fashion! Not only did it work out that the final spot in the playoff would go to whoever won the Week 8 finals, but we also got treated to one of the finest matches of *Magic* I have ever had the pleasure of watching.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=9NB1c7C2RXI&amp;list=PL3rP64NRtmbjGeDEeZqk1Z-gOwLt2k0RE">SSL W8 Finals</a>
 
 Ultimately, it was Josh Utter-Leyton who emerged victorious over Brad Nelson to claim 3rd place in the final regular season standings, thanks to the one copy of [Ugin, the Spirit Dragon](https://web.archive.org/web/20150623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon) in his Esper Dragons list. That sets up a date with Tom Ross in this week’s semifinals.
 

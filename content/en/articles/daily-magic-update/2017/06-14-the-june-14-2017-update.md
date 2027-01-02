@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: e07387cbfcc6cac7bf60da852af723412e10ef216dbb7c616b895e0413d96f27
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/videoseries?list=PL3rP64NRtmbgkZwPfUX1SvU_pjt5n265W
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/BJ-GCl0Ta-g
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -94,6 +84,8 @@ For The Professor, it's Merfolk. Because obviously. Check out what everyone else
 
 LoadingReadyRun and Jimmy Wong teamed up to help us make these Learn to Play *Magic* videos to, um, help people learn to play *Magic*. You can see them on our [New to *Magic*](https://web.archive.org/web/20170614000000/http://magic.wizards.com/en/new-to-magic) page or right, about, here:
 
+<a class="youtube-video" href="https://www.youtube.com/playlist?list=PL3rP64NRtmbgkZwPfUX1SvU_pjt5n265W">How to Play Magic</a>
+
 # Today's Community Spotlight Must
 
 1.  [Multiverse in Review](http://multiverseinreview.blogspot.nl/) | Berend Boer
@@ -107,6 +99,8 @@ With the news that we're traveling back to Dominaria, might it be time to review
 This week's pattern is big news one day in the What People Are Talking About section, then reactions for those the next day. So tomorrow expect a bunch of reactions to all the products we announced today.
 
 But for today, that means B&R reactions. Below you can get Dev's take on the Marvel ban as well as the article announcing said ban. Both [The Mana Source](https://www.youtube.com/watch?v=uxnpgI05M4Y) and [Split Second](https://www.youtube.com/watch?v=3j6D_U6Hb30) had their own takes on the news as well.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=BJ-GCl0Ta-g">Mtg: HUGE News! Aetherworks Marvel BANNED IN STANDARD!</a>
 
 1.  [Every Draft Format Will Be a Single-Set Environment. That's Great News.](https://www.channelfireball.com/articles/every-draft-format-will-be-a-single-set-environment-thats-great-news/) | Channel Fireball | Neal Oliver
 

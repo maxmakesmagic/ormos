@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-06-30 05:14:53+00'
   template: aspx
   sha256: 3d92d98e0106900ef75a3a7b7cba923fd8f2ccec1f1eabbf0bf9db5ce30e6098
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/t3nun68Oge4&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall and Rich Hagon wrap their heads around the amazing storylines still to be determined at the 2010 Magic World Championships. We have a Top 8 and Top 2 National Teams decided, but Player of the Year and Rookie of the Year are still to be decided come Sunday.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=t3nun68Oge4">Worlds 2010: Day 3 Wrap-up</a>

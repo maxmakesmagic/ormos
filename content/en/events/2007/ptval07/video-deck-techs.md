@@ -50,31 +50,16 @@ archive_source:
   captured_at: '2013-06-30 06:26:57+00'
   template: aspx
   sha256: f9c94460eef2e06a179cf083e11ef553d27131c3fdd7b3716ecfefd17fa9e9c5
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/sOfqmPhmHkA
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/DrD_VFFn8vA
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/7z3CxB3DPAM
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 ### Enduring Ideal with Andre Mueller
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=sOfqmPhmHkA">Valencia Deck Tech: Enduring Ideal</a>
 
 ### Cephalid Life with Thomas Refsdal
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=DrD_VFFn8vA">Valencia Deck Tech: Cephalid Life</a>
 
 ### Rock and Nail with Zac Hill
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7z3CxB3DPAM">Valencia Deck Tech: Rock and Nail</a>

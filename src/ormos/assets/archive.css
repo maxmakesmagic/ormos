@@ -285,6 +285,37 @@ h3 { font-size: 1.33rem; }
 .article-body :where(audio, figure, img, video) { max-width: 100%; }
 .article-body img { height: auto; }
 
+.youtube-player {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .6rem 1rem;
+  margin-block: 1rem;
+  padding: .85rem;
+  background: #f3eee4;
+  border: 1px solid var(--line);
+  font: 1rem/1.45 var(--sans);
+}
+.youtube-player button {
+  background: var(--accent);
+  color: white;
+  border: 0;
+  padding: .65rem .9rem;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.youtube-player button::before { content: "▶"; margin-inline-end: .5rem; font-size: .8em; }
+.youtube-player button:hover { background: var(--header); }
+.youtube-player a { flex: 1 1 10rem; }
+.youtube-player iframe { width: 100%; min-height: 200px; aspect-ratio: 16 / 9; border: 0; }
+td .youtube-player { min-width: 15rem; }
+@media (max-width: 42rem) {
+  .article-body :is(table, tbody, tr):has(.youtube-player),
+  .article-body tr:has(.youtube-player) > td { display: block; }
+  .article-body td:has(.youtube-player) { padding-inline: 0; }
+}
+
 /* Keep the opening word intact when the original used a picture for its first letter. */
 .article-body :is(p.drop-cap, div.drop-cap > :first-child) {
   display: flow-root;

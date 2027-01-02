@@ -57,22 +57,7 @@ archive_source:
   captured_at: '2021-12-09 11:28:30+00'
   template: drupal
   sha256: 5b5dafd2027cb490b156c5ba0c3fb938c04a40599a7b8eae3ed2c18f65bc3a62
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/n2vla4I0jCc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/KpzdCfJ3d_s
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/9ykfhOhp4JQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The Daily *Magic* Update is a roundup of everything *Magic* you should know on August 11, 2017. Today's Update is brought to you by the full [*Commander (2017 Edition)* Card Image Gallery](/en/articles/card-image-gallery/2017/08-11-commander-2017-edition)!
 
@@ -83,6 +68,8 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on A
 That's right—the day the full set is revealed, you can watch all four decks in action on one of the best-produced video series in all of *Magic-*dom. And who better to take them through the gameplay than Mel Li and Shawn Main, two former Wizards of the Coast employees who had strong hands in creating *Commander* *(2017 Edition)*.
 
 I'm still in the building and I haven't even played with the decks yet. To say I'm jealous would be an understatement.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=n2vla4I0jCc">Commander 2017! Ur-Dragon, Edgar Markov, Arahbo, and Inalla | Game Knights 9 Magic the Gathering</a>
 
 # What to Watch This Weekend
 
@@ -108,6 +95,8 @@ Flores and Chapin cover all the ways in which players are combating—successful
 
 I feel like I shouldn't have to introduce these at this point. TheMagicManSam does amazing art videos. Steven Belledin does amazing art. Here they are combined. Enjoy.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=KpzdCfJ3d_s">The Magic Art of Steven Belledin</a>
+
 1.  [Commander: Mirri, Weatherlight Duelist](https://www.channelfireball.com/articles/commander-mirri-weatherlight-duelist/) | ChannelFireball | Eric Levine
 
 Why wait? Eric Levine has already concocted a Mirri, Weatherlight Duelist deck ready to battle. And, yes, there are Cats in the deck.
@@ -115,6 +104,8 @@ Why wait? Eric Levine has already concocted a Mirri, Weatherlight Duelist deck r
 1.  [Top 8 #MTGHOU Flavor Text](https://www.youtube.com/watch?v=9ykfhOhp4JQ&feature=youtu.be) | MTG: Young Mage
 
 It's not often you get to hear a kid reading out "The desert is a voracious beast, devouring flesh and stone," followed by "Love this!" But this video has that, and seven more flavor tidbits to devour.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=9ykfhOhp4JQ">Top 8 #MTGHOU Flavor Text</a>
 
 # What People Are Talking About
 

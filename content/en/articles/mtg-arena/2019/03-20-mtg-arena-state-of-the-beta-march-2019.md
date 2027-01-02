@@ -65,16 +65,13 @@ archive_source:
   captured_at: '2024-05-18 02:32:46+00'
   template: contentful
   sha256: 7bd937cea003fd8a9b617157d6319cdc41f5454a576358027e85c78217862621
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/_PGRFBcmUFg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 # In Like a Leonin
 
 There's a reason why we brought in our art director for the March Developer Update. And that reason is, *MTG Arena* is about to get some good lookin' features in the March update!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=_PGRFBcmUFg">MTG Arena | Developer Update: Cosmetics &amp; Practice Matches</a>
 
 # Playing with Style
 

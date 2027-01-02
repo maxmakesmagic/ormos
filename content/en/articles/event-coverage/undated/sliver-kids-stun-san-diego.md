@@ -35,11 +35,6 @@ archive_source:
   template: aspx
   sha256: c738bf6a13e4730e70060e342285979944b9e0c595792c2201da6c2eb85cdf53
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/H8JXYYO3i8k
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Virulent_Slivers')
@@ -53,7 +48,7 @@ render_recovery:
 
 ![](https://i.ormos.uk/1c/ee/1cee4c959f62fbdaa1e7f2fbf2b63c8fbc717840e0988b30d538249edb200b78.jpg)
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <b>VIDEO: TOURNAMENT CENTER</b>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;        &#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Slivers everywhere! Randy and BDM wrap up an unforgettable Pro Tour-San Diego.<br><li><a href="/en/events/2007/ptsdg07/pro-tour-san-diego-video">San Diego Video Archive</a></li><li><a href="http://www.youtube.com/profile?user=wizardsmtg">Magic: The Gathering on YouTube</a></li><hr><div><b>TOP 4 VIDEO DOWNLOADS</b></div><li><a href="https://media.ormos.uk/d3/60/d36044a256d361de361a69516db60c3745d8d585133fb2b70970faaf85e84d91.mp4">Draft</a> (39 MB)</li><li><a href="https://media.ormos.uk/2b/96/2b96563ea42ec1d47a4aea7bfb9846b94bc05aa3ab7515e103f6e670aeb37a06.mp4">Semifinals</a> (22 MB)</li><li><a href="https://media.ormos.uk/83/2f/832f4fc7f3d7bc125858a69ce02224c65e437aa13ab28476d95a398ac61df734.mp4">Finals</a> (67 MB)</li></td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <b>VIDEO: TOURNAMENT CENTER</b>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=H8JXYYO3i8k">Pro Tour-San Diego 16: Day Three Wrap</a>        &#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Slivers everywhere! Randy and BDM wrap up an unforgettable Pro Tour-San Diego.<br><li><a href="/en/events/2007/ptsdg07/pro-tour-san-diego-video">San Diego Video Archive</a></li><li><a href="http://www.youtube.com/profile?user=wizardsmtg">Magic: The Gathering on YouTube</a></li><hr><div><b>TOP 4 VIDEO DOWNLOADS</b></div><li><a href="https://media.ormos.uk/d3/60/d36044a256d361de361a69516db60c3745d8d585133fb2b70970faaf85e84d91.mp4">Draft</a> (39 MB)</li><li><a href="https://media.ormos.uk/2b/96/2b96563ea42ec1d47a4aea7bfb9846b94bc05aa3ab7515e103f6e670aeb37a06.mp4">Semifinals</a> (22 MB)</li><li><a href="https://media.ormos.uk/83/2f/832f4fc7f3d7bc125858a69ce02224c65e437aa13ab28476d95a398ac61df734.mp4">Finals</a> (67 MB)</li></td>&#10;  </tr>&#10;</tbody></table>
 
   
   

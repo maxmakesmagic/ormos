@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-02-19 23:01:33+00'
   template: aspx
   sha256: b08d1d9c2065a44a32654fd133ae11dada17963f12d98aa29817ffeee65925ff
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/WXHbgFlZRu8&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 On the eve of Pro Tour-Amsterdam and the debut of the new Extended, Brian David-Marshall sat down with Hall of Famer Frank Karsten, rogue deckbuilder Conley Woods, and R&D developer Zac Hill to dive deep into the format. If you want a leg up on the format or just tips on deckbuilding in general, tune in for exceptional insights from some of Magic's brightest minds.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=WXHbgFlZRu8">Pro Tour-Amsterdam: An Extended Roundtable</a>

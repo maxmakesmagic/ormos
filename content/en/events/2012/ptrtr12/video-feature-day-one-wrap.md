@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-03 10:14:58+00'
   template: aspx
   sha256: b6fe03aa82f8341fc9f6c44feb1f4e6e3d0b1c9871c6903c3bc2d16640619784
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Ce0OsAZZMzo&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall and Rich Hagon recap the action from Day One at Pro Tour Return to Ravnica in Seattle, which featured the induction of the 2012 Pro Tour Hall of Fame Class
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Ce0OsAZZMzo">Pro Tour Return to Ravnica: Day One Wrap</a>

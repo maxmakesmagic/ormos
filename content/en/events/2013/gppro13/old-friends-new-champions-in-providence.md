@@ -438,16 +438,6 @@ render_recovery:
   - Beck
   - Hill Giant
   occurrences: 862
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/5xziA8EAfn4&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/XksOaAzopkM&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/93/7a/937aaaca5098d3247772fa043160a4c6b36151b2c65579134f2e085a1bd02907.jpg) 
 
@@ -470,9 +460,9 @@ This weekend was a veritable who's who of the past and present of East Coast **M
 
 * * *
 
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5xziA8EAfn4">Grand Prix Providence Finals</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=XksOaAzopkM">Grand Prix Providence Top 4 Semifinals</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="http://www.ggslive.com/">&#10;        <div>&#10;          <img src="https://i.ormos.uk/3e/4d/3e4d9da9252ab3532757213da560e59aab9ae549969ace9e4f1a078d196e9224.png">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td> </td>&#10;    <td> Streaming video coverage of Grand Prix Providence provided by <a href="http://www.ggslive.com/">ggslive.com</a> with Rashad Miller, Marshall Sutcliffe, Jacob van Lunen, and Rusty Kubis. See full video archives at <a href="http://www.youtube.com/playlist?list=PLXvWVmmqyaqgMzIbU7ZOw10d5c7OXaEg_">ggslive's YouTube channel</a>.</td>&#10;  </tr>&#10;</tbody></table>
 

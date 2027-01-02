@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 7e1b6369f9ab179e3ba5d1c4b52b1b11ead3597125da05111ca9b9b5de1579b2
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/cIweq8VddLo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -98,6 +93,8 @@ I love semi-arbitrary ratings of things. The best burger. The top blood and sand
 1.  [Drafting with Numot—*Modern Masters 2017* #1](https://www.youtube.com/watch?v=cIweq8VddLo) | Kenji Egashira
 
 There's a lot of excitement in the streaming community over *Modern Masters* right now, so don't be shocked to see a lot of these types of videos coming from consistent streamers like Kenji Egashira.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=cIweq8VddLo">MTG | Drafting with Numot - Modern Masters 2017 #1</a>
 
 1.  [The Top 15 Modern Decks](https://soundcloud.com/user-121566285/gam-e27-the-top-15-modern-decks) | GAM Podcast | Gerry Thompson and Michael Majors
 

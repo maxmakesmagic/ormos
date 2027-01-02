@@ -66,16 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 10
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/OmYVlfb7xJE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ju_LZGBN5qU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 Tribal decks have been a popular part of *Magic* dating all the way back to *Alpha* with its [Lord of Atlantis](https://web.archive.org/web/20170816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis) and [Goblin King](https://web.archive.org/web/20170816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+King). \[Editor's note: And the eminently forgettable [Zombie Master](https://web.archive.org/web/20170816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Master).\] *Onslaught* successfully expanded this theme in the early 2000s, but it was only really the Goblin tribe that made it into Constructed during that era of Standard. *Lorwyn* broke the floodgates open in 2007, making creature swarms play a big part in defining Standard for the next two years.
 
@@ -596,6 +586,8 @@ No trip through the iconic tribes of *Lorwyn* would be complete without Kithkin.
 
 Also appearing in that Pro Tour Kyoto Top 8 was a scorching-hot Luis Scott-Vargas (LSV). Fresh off winning Pro Tour Berlin with Elves in Extended, he took 11th at Worlds, which was basically a Pro Tour back then. Then, LSV damn-near won another while piloting this Black-White Tokens deck. The final match was recently revisited by Marshall Sutcliffe and Luis himself in a YouTube feature that I for one really wish there was more of.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=OmYVlfb7xJE">LR Lookback - PT Kyoto 2009 - Finals - Luis Scott-Vargas vs. Gabriel Nassif</a>
+
 <section class="archive-deck" data-deck id="black-white_tokens">
 <h2>Black-White Tokens</h2>
 <div class="archive-deck-lists">
@@ -672,6 +664,8 @@ Also appearing in that Pro Tour Kyoto Top 8 was a scorching-hot Luis Scott-Varga
 # Cruel Control
 
 This tournament was probably the peak of Gabriel Nassif's amazing career. Not only did he beat LSV in the finals, not only did he help design the most powerful and famous control deck of his era (too much power to fit into 60 cards!), but he also gave us one of the most iconic moments in Pro Tour Sunday history by calling his shot in the quarterfinals. Faced with one crucial draw step before succumbing to Matteo Orsini-Jones, Gabe drew his card face down, slow-rolling all of us (himself included), and arranged his lands into the form of the card he wanted to draw: [Cruel Ultimatum](https://web.archive.org/web/20170816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Ultimatum). There may never have been a better named card or a better named deck.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ju_LZGBN5qU">Gabriel Nassif's Called Shot</a>
 
 <section class="archive-deck" data-deck id="cruel_control">
 <h2>Cruel Control</h2>

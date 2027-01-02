@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2014-05-08 18:42:32+00'
   template: aspx
   sha256: 5b2f489ed1e21e4fed2d7fa5dfe5d1a6828536de9b8014913fdbd12ecf4664b8
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/RUayK_Hu3W0?hl=en_US&amp;version=3&amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -73,7 +68,7 @@ The [LoadingReadyRun](http://loadingreadyrun.com/) crew brings us their latest e
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23fridaynightsmtg) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun)
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=RUayK_Hu3W0">Friday Nights - The Masters</a>
 
 Watch all the previous episodes on our [Friday Nights](http://www.youtube.com/watch?v=aWq6TUeAPjM&list=PL3rP64NRtmbjJFGumln1bvmYHaqhxYvlt) YouTube Playlist!
 

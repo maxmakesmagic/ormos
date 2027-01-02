@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 6ffc1f4e096192792a06630750ae91c24e4f2405624f82b98a9072171944546c
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/vxtEQgE2u-U
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -92,6 +87,8 @@ I love flash. Disrupting your opponents' plans with a cleverly concealed card is
 1.  [Drafting Blue-Black Control in *Kaladesh*](http://magic.tcgplayer.com/db/article.asp?ID=13554&writer=Seth+Manfield&articledate=10-10-2016) | TCG Player | Seth Manfield
 
 Seth walks through a *Kaladesh* draft and breaks down the thought processes that ultimately led to him playing a Blue-Black Control deck he could be proud of.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=vxtEQgE2u-U">[MTG] Kaladesh Draft | The Draft</a>
 
 1.  [Mean Machines](http://www.gatheringmagic.com/thegirlfriendbracket-10082016-the-girlfriend-bracket-74-mean-machines/) | The Girlfriend Bracket | Erin Campbell, Hallie Santo, Katie Neal, and Kriz Schultz
 

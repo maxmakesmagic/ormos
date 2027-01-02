@@ -58,21 +58,12 @@ archive_source:
   captured_at: '2016-05-03 05:22:31+00'
   template: drupal
   sha256: 109c5590fff5f88f91b67d136857549e69e18a035f459f305fde094b26159b95
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/HWHMJ8YZ6cc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/p_-tlK_hEo4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/FMu6LM9raL0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 If you missed these videos shown during Pro Tour *Dragons of Tarkir*, then you missed one of the most interesting looks inside the minds of how R&D thinks. This three-part series takes you through the making of *Dragons of Tarkir*. Enjoy!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=HWHMJ8YZ6cc">Inside R&amp;D Dragons of Tarkir - Part One</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=p_-tlK_hEo4">Inside R&amp;D Dragons of Tarkir - Part Two</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=FMu6LM9raL0">Inside R&amp;D Dragons of Tarkir - Part Three</a>

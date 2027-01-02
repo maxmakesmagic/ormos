@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-01 16:25:13+00'
   template: aspx
   sha256: 6c1ca8864c80d9a58b30c5e86048acc717daa0a7e741a9f9f03583e3a3407d67
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/BSO_2UKuhOI&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon talks with Tom LaPille of Wizards of the Coast's R&D team about the Future Future League, the behind-the-scenes playgroup that playtests sets across formats well in advance of when the cards go on sale.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=BSO_2UKuhOI">Pro Tour Nagoya: Inside the Future Future League</a>

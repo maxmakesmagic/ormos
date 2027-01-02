@@ -314,21 +314,6 @@ render_recovery:
   target: javascript:togglepage('multimedia')
   reason: The archived link runs JavaScript. The preview kept its text.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/TyLlpLcgchI?fs=1&amp;hl=en_US&amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/CmB0nlpz_2Y?fs=1&amp;hl=en_US
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ju_LZGBN5qU?fs=1&amp;hl=en_US
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;    <tbody><tr>&#10;      <td rowspan="7">&#10;        <img src="https://i.ormos.uk/3d/ae/3daec904b3b9b7bde1afaed6d41076d78a0c87b89fd6fe7d341cd47b1bdfb543.jpg">&#10;      </td>&#10;      <td>&#10;        <b>Gabriel Nassif</b>&#10;      </td>&#10;      <td rowspan="7">Nine Pro Tour Top 8 finishes highlighted by a pair of wins: Atlanta 2005 and Kyoto 2009 ... Won 2004 Pro Tour Player of the Year ... At time of induction, one of five players with more than 400 lifetime Pro Points ... Memorably &quot;called his shot&quot; to draw a <a>Cruel Ultimatum </a> en route to winning his title in Kyoto ... Known affectionately as Yellowhat for his trademark floppy headgear.</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Class of: <b>2010</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Hometown: <b>Paris, France</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Debut: <b>Pro Tour–Chicago 2000-01</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Lifetime Pro Points: <b>408</b></td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -1166,11 +1151,15 @@ Listed below are notable decklists from Gabriel Nassif's Pro Tour career.
 
 ### Hall of Fame Profile
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=TyLlpLcgchI">Hall of Fame Profile: Gabriel Nassif</a>
+
 ### Nassif vs. Chapin, 2007 Worlds
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CmB0nlpz_2Y">Instant Classic: Nassif vs. Chapin</a>
 
 ### Nassif's Called Shot, Pro Tour-Kyoto 2009
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ju_LZGBN5qU">Gabriel Nassif's Called Shot</a>
 
 *   [Pro Tour–Kyoto 2009 Finals](https://media.ormos.uk/e6/6d/e66d50c92fbadacb4f2d85ada28ba1d9d4e7d4fdf7125d31b756bcacf7eeff22.mp4): Gabriel Nassif vs. Luis Scott-Vargas (104 MB)
 *   [Pro Tour–Kyoto 2009 Semifinals](https://media.ormos.uk/2f/df/2fdf0a64db5401bdf345189e5ced06200c47807c6ba4e0042524ce510c56d0a8.mp4) (128 MB)

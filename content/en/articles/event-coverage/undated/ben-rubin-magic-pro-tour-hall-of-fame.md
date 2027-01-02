@@ -210,11 +210,6 @@ render_recovery:
   - Dread of Night
   - Rats of Rath
   occurrences: 178
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/CTQQcRHmDkA&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;    <tbody><tr>&#10;      <td rowspan="7">&#10;        <img src="https://i.ormos.uk/e3/28/e328aeadfeb48b4734106dfaae650709bc102a588233b60b485584818814644b.jpg">&#10;      </td>&#10;      <td>&#10;        <b>Ben Rubin</b>&#10;      </td>&#10;      <td rowspan="7">Stunned the Magic world with his Pro Tour debut as a 15-year-old, finishing second to Dave Price... One of the most intense thinkers ever to play the game ... Two-time Masters Series winner ... Four Pro Tour Top 8s ... Pulled of one of the most famous bluffs in <b>Magic </b> history against Randy Buehler to make Top 8 in his first Pro Tour.</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Class of: <b>2008</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Hometown: <b>San Diego, California</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Debut: <b>Pro Tour-Los Angeles 1998-99</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Lifetime Pro Points: <b>279</b></td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -726,6 +721,8 @@ Listed below are notable decklists from Ben Rubin's Pro Tour career.
  
 
 ### Video
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CTQQcRHmDkA">2008 Pro Tour Hall of Fame: Ben Rubin</a>
 
 ### Photo Gallery
 

@@ -88,11 +88,6 @@ render_recovery:
   - Vulshok Refugee
   - Tempered Steel
   occurrences: 28
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/e1p5ZgdqCxc?version=3&amp;hl=en_US
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <section class="archive-deck" data-deck>
 <h2>Christian Valenti's Freshmaker</h2>
@@ -159,3 +154,5 @@ render_recovery:
   
 
 For Christian Valenti, Pro Tour Nagoya marked a move from the ranks of the StarCityGames.com Open Series to the grand stage of the Pro Tour. His red-green deck drew the notice of the coverage team and stood out against a field of White Weenie Tempered Steel decks. Rather than try to out-aggro his opponents, however, Christian wanted to control the pace of the game while building his mana base until powerful elbow-drops like Karn Liberated or Red Sun's Zenith could take over. Check out a deck tech with him about the deck:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=e1p5ZgdqCxc">Pro Tour Nagoya Deck Tech: Red-green Fresher-maker with Christian Valenti</a>

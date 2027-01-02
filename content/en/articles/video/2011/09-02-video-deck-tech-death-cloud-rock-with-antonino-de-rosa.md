@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 28d3b3e742c650025d5b29e51c99a26ea2ecac367f21da486d6277fa2d9c030d
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/OvM6_GIDxDs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -72,6 +67,8 @@ render_recovery:
   occurrences: 1
 ---
 Is the old adage "nothing beats Rock" good enough for the new Modern format? Antonino De Rosa and his 5-0 Constructed record sure thinks so.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=OvM6_GIDxDs">Pro Tour Philadelphia Deck Tech: Death Cloud Rock with Antonino De Rosa</a>
 
 <section class="archive-deck" data-deck id="antonino_de_rosa">
 <h2>Antonino De Rosa</h2>

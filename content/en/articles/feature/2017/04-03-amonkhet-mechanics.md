@@ -66,36 +66,15 @@ archive_source:
   captured_at: '2024-05-18 02:49:29+00'
   template: contentful
   sha256: ac718df02f1a53f552946977b9c75a2aba95930c90d37429337dc186311d107c
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/z-hVm9_O6BI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/0TbCT7RJbRY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ZzAKPq9qDic#t=01s
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/hYxTUWkRR18#t=01s
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/0ApHYdksDek
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=z-hVm9_O6BI">Amonkhet Trailer</a>
+
 The new *Amonkhet* set welcomes us to the opulent world of the same name. The might and majesty of the God-Pharaoh is all around. Most residents of Amonkhet have one mission in life: prepare for a glorious afterlife. Death is all the rage here, and the new abilities in this set put the graveyard in the spotlight. To undergo the five trials of the Gods and become worthy, an initiate must hone body and mind. The demands on you are a bit lighter: sit back, relax, and enjoy what *Magic* experiences await. Welcome to *Amonkhet*.
 
 # Embalm
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=0TbCT7RJbRY">Amonkhet Spotlight: Embalm</a>
 
 The dead are so useful here! They cook. They clean. They write preview articles for strategy card games. Mummies are at the very heart of life in the city of Naktamun. The new *embalm* mechanic breathes unlife into some creatures after they die. I won't keep this new ability under wraps any longer. Here's Anointer Priest.
 
@@ -113,6 +92,8 @@ You don't have to use the token if you don't have one or just don't want to. But
 
 # Exert
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ZzAKPq9qDic&amp;t=1">Amonkhet Spotlight: Exert</a>
+
 Now that we've taken a glimpse into what the dead are up to on Amonkhet, let's check in on the living. They're training. Obsessively. To capture this extreme worth ethic, we have the new *exert* ability. Exert allows creatures to give a little more effort to produce unusually good results.
 
 ![](http://media.wizards.com/2017/dw466ytu5_akh/en_LCFSvwxjR9.png)
@@ -122,6 +103,8 @@ You make the decision whether to exert a creature as you declare it as an attack
 You don't have to exert the creature as it attacks. If you don't, no ability will trigger, and it will untap normal during your next turn. Note that as you declare attackers is the only time you can have a creature exert. You can't wait until later in the turn and then exert it. When your next untap step rolls around, if the creature you exerted is untapped, nothing happens and the exertion cost you nothing. Maybe you found a different way to untap it, or maybe you gave it vigilance. You are clever! The God-Pharaoh would be pleased. (Or maybe you didn't think of that but now you'll totally do it. You have listened! The God-Pharaoh would be pleased.)
 
 # Aftermath
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=hYxTUWkRR18&amp;t=1">Amonkhet Spotlight: Aftermath</a>
 
 We've hit up the living and the dead. Let's see how amorphous manifestations of mana are doing! The new *aftermath* ability lets instants and sorceries in on the graveyard party with a new twist on split cards.
 
@@ -134,6 +117,8 @@ We'll call Destined the "top half" for our little chat today. You cast Destined 
 You can cast both halves of an aftermath card in the same turn, or you can space it out and have the card sit in your graveyard for a few turns. The innovative orientation helps here. If a card with aftermath is hanging out in your graveyard, you can rotate it counterclockwise 90 degrees, and the castable half will now be staring at you. From the grave. With cold, piercing eyes. Okay, moving on!
 
 # Cycling
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=0ApHYdksDek">Amonkhet Spotlight: Cycling</a>
 
 The popular *cycling* ability returns in this set because nothing is more important than finding the right card for the situation and oh, by the way, filling up that graveyard.
 

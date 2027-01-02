@@ -87,11 +87,6 @@ render_recovery:
   - Tectonic Edge
   - Wurmcoil Engine
   occurrences: 26
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/yB6dD_Vjx2c?fs=1&amp;hl=en_US&amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <section class="archive-deck" data-deck>
 <h2>Christian Calcano's Blue-Black Vampires</h2>
@@ -157,3 +152,5 @@ render_recovery:
   
 
 Mono-black and black-red have been popular color combinations for Vampire decks over the past few years in Standard. For American Christian Calcano, working with a group of European players to come up with something a bit more unique led to the addition of the color blue. With this new take on the deck, Calcano and company can rely on Unified Will to counter spells while Creeping Tar Pit attacks unblocked. For more information on Pro Tour Paris, where Calcano debuted this version of the deck, visit [here](/en/events/2011/ptpar11/stark-flies-high-with-planeswalkers-in-paris).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=yB6dD_Vjx2c">Pro Tour Paris 2011 Deck Tech: Blue-black Vampires with Christian Calcano</a>

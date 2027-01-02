@@ -91,11 +91,6 @@ render_recovery:
   - Negate
   - Surgical Extraction
   occurrences: 43
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/BVEHspU2iLE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 Pro Tour *Dark Ascension* played host to several of **Magic**'s greatest players last weekend, and none of them greater than legendary player Jon Finkel. Renowned for his natural talent at the game, the Hall of Famer has been able to succeed across the span of **Magic**'s history. Pro Tour *Dark Ascension* was no exception, and the weekend marked his whopping thirteenth Pro Tour Top 8!
 
@@ -105,7 +100,7 @@ Featuring a full set of Drogskol Captain backed up by spirits like Lingering Sou
 
 But you don't need to take my word for it! In between crushing opponents, Finkel took the time to [talk to us about his deck](http://www.youtube.com/watch?v=BVEHspU2iLE). Check it out!
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=BVEHspU2iLE">Pro Tour Dark Ascension Deck Tech: Spirit Delver with Jon Finkel</a>
 
 <section class="archive-deck" data-deck>
 <h2>Jon Finkel's Spirit Delver</h2>

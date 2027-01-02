@@ -57,22 +57,7 @@ archive_source:
   captured_at: '2022-06-26 14:14:35+00'
   template: drupal
   sha256: 5150b25b4bfda1f845e20f262c5b639f8f80928cbd182c552d8d540a2a2f9d92
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ztZUqS7KLTA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/JwH1reOFzvk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/jUVUyUKDE3U
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The Daily *Magic* Update is a roundup of everything *Magic* you should know on October 11, 2017. Today's Update is brought to you by all the *Magic* streaming content you can handle. Maybe even more than that. I don't know your life.
 
@@ -81,6 +66,8 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on O
 1.  *Ixalan* Standard Scuffle | LoadingReadyRun | [twitch.tv/loadingreadyrun](https://go.twitch.tv/loadingreadyrun) | 4 p.m. PT/7 p.m. ET/11 p.m. UTC
 
 I could try to write something clever and funny here. Or I could just let actual professional funny people tell you about it. So watch this video instead.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ztZUqS7KLTA">The Ixalan Standard Scuffle Teaser</a>
 
 1.  *Magic: The Gathering Arena* Dev Stream | [twitch.tv/magic](https://go.twitch.tv/magic) | 1 p.m. PT/4 p.m. ET/8 p.m. UTC
 
@@ -118,6 +105,8 @@ The crew takes some of the commanders from *Commander (2017 Edition)* who weren'
 
 There's a theory floating around the interwebs that Ugin is behind the magic preventing Planewalkers from leaving Ixalan. I honest-to-goodness have no idea if that theory is true or not, but Seiben puts the theory in video form.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=JwH1reOFzvk">Binding of Ugin?? - Ixalan Lore and Theory</a>
+
 # What People Are Talking About
 
 1.  [\[Tournament Report\] Worlds – Top 23](https://www.reddit.com/r/spikes/comments/75cr6t/tournament_report_worlds_top23/) | Lucas Esper Berthoud
@@ -135,3 +124,5 @@ Basically all of Reddit this morning is card images from *Explorers of Ixalan*. 
 There were whispers of this deck prior to the World Championship last weekend, but no one ended up pulling the trigger—and some players regretted not giving it as stronger look.
 
 Seth Manfield took up the mantle today on TCGplayer and posted four videos showing off the deck and running through three matches. I could explain things to you, but how about I let someone who actually plays *Magic* for a living (instead of making pithy jokes about it) talk about it.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=jUVUyUKDE3U">[MTG] Abzan Tokens | Deck Tech</a>

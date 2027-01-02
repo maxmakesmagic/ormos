@@ -74,26 +74,13 @@ archive_source:
   captured_at: '2024-07-18 02:05:43+00'
   template: contentful
   sha256: 3d77a0116a4a8511d437502c1f9da690e90f1a316a5db4e01f59ecc945ff775c
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/8T8hrORB1ws
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/QtYWZ6yxJeo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/SZp1orxuWfk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 As you prepare to explore Strixhaven University on the world of Arcavios, you'll probably have some questions. Perhaps the same questions college students here on our world ask every semester: What am I going to major in? Can I get away with scheduling no classes before two in the afternoon? What new tools are there so I can quickly dispose of my enemies? And while I can't really help with the first two, the last one is right up my alley. Take your seats. *Strixhaven* Mechanics 101 is in session.
 
 # Lessons Learned
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8T8hrORB1ws">Strixhaven First Look: Learn and Lesson</a>
 
 It's not all flirting, fighting with classmates, Mage Tower practices, and complaining about your overbearing resident advisor here at Strixhaven. A few hours each week are devoted to actual education, and so is the new keyword action *learn*.
 
@@ -110,6 +97,8 @@ There is a wide variety of Lesson cards to represent a wide variety of areas of 
 The third choice you have when learning is to simply do nothing. Everything's optional. I don't imagine you'll be doing this very often, but maybe you're out of Lessons, so you planned to discard, but some things happened in response, and one thing led to another, and now it's time to learn, but you have an empty hand, and this is all very embarrassing, and let's just not speak of it again, okay?
 
 # Magecraft
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=QtYWZ6yxJeo">Strixhaven First Look: Magecraft</a>
 
 Lessons are only some of the many spells you'll be casting and copying during your time at Strixhaven. And while these spells have impressive effects on their own, new *magecraft* abilities will reward you even further. Here's Eager First-Year.
 
@@ -134,6 +123,8 @@ While I know you'll take my word for it, [I'm leaving it to other folks to expla
 Ward is a triggered ability. Whenever a permanent with ward becomes the target of a spell or ability an opponent controls, counter that spell or ability unless that opponent pays whatever cost is after the word "ward." That cost can be mana, life, or pretty much anything else that can be a cost. It's important to note that any spell or ability controlled by an opponent can be affected by ward. This includes Aura spells, triggered abilities, and anything else that targets a permanent with ward. Spells and abilities that don't target won't cause ward to trigger, though.
 
 # Modal Double-Faced Cards
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SZp1orxuWfk">Strixhaven First Look: Modal Double-Faced Cards</a>
 
 I'm not sure we remember how to make *Magic* sets without modal double-faced cards, but they've proven to be fun, so why not do it again? They're a really-not-new-at-this-point-but-maybe-new-to-you twist on double-faced cards—rather than transform, these cards let you play either of their two faces.
 

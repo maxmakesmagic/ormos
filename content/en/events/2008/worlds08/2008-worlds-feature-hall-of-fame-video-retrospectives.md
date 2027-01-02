@@ -42,49 +42,26 @@ archive_source:
   captured_at: '2013-07-24 04:20:13+00'
   template: aspx
   sha256: 8e459e44189a4ccc6cff7e43bb026346661fdc21ef393ad87114679066f42fea
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/IqgZOdgZv1w&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Ho3VzrExcgY&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/LnbkXyGouOQ&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/yP-luOO5fLY&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/CTQQcRHmDkA&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 The 2008 **Magic** World Championships opened Thursday with the induction of this year's Pro Tour Hall of Fame class. Dirk Baberowski, Mike Turian, Jelger Wiegersma, Olivier Ruel, and Ben Rubin were honored with video retrospectives during the opening ceremonies, and then Pro Tour Historian Brian David-Marshall caught up with each to ask them about their first impressions as new Hall of Famers.
 
 ### Dirk Baberowski
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=IqgZOdgZv1w">2008 Pro Tour Hall of Fame: Dirk Baberowski</a>
 
 ### Mike Turian
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Ho3VzrExcgY">2008 Magic Pro Tour Hall of Fame: Mike Turian</a>
 
 ### Jelger Wiegersma
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LnbkXyGouOQ">2008 Magic Pro Tour Hall of Fame: Jelger Wiegersma</a>
 
 ### Olivier Ruel
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=yP-luOO5fLY">2008 Magic Pro Tour Hall of Fame: Olivier Ruel</a>
 
 ### Ben Rubin
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CTQQcRHmDkA">2008 Pro Tour Hall of Fame: Ben Rubin</a>

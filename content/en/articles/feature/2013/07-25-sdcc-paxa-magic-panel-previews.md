@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2014-02-17 23:27:49+00'
   template: aspx
   sha256: 8d0d5476221baaa83fd075412d91e90612e6e9b7358eb090cd0f64f434ea226b
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/P-arkkPQDLM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -71,8 +66,7 @@ Last weekend, Mark Rosewater, Mark Purvis, Jenna Helland, and Dave Guskin presen
 
 </div>
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=P-arkkPQDLM">2013 San Diego ComicCon Magic Panel</a>
 
 The rest of this article is full of images of cards. Enjoy!
 

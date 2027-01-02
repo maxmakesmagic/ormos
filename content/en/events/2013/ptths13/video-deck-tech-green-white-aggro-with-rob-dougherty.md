@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 28f4752bec8de2856c8f803d0105ba242e5b89e029a5570b56d8281b95120abb
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/96Z2LZ4zBHw&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -88,9 +83,7 @@ render_recovery:
 ---
 Rob Dougherty talks with Zac Hill about his Green / White Aggro deck for the Standard rounds of the Pro Tour *Theros*.
 
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=96Z2LZ4zBHw">Pro Tour Theros - Deck Tech Green / White Aggro with Rob Dougherty</a>
 
 <section class="archive-deck" data-deck>
 <h2>Robert Dougherty</h2>

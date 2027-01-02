@@ -60,11 +60,8 @@ archive_source:
   captured_at: '2015-01-25 21:30:49+00'
   template: drupal
   sha256: 03fdca5d87078634eaecdd984ac22fafe6d5bd572bbfce599c3f35632a67eeec
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/K8DsaDZuB3Q
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshall recap the major developments from [Pro Tour *Khans of Tarkir*](/en/articles/event-coverage/undated/pro-tour-khans-of-tarkir-coverage-events), starting with the shake-up to the Standard format. With *Return to Ravnica* block rotating out, the pros showed off a variety of new deck strategies, from aggro to control to combo. Rich and BDM also explore drafting *Khans of Tarkir* and how it pays to stay open on your colors. They conclude by honoring Makihito Mihara, Paul Rietzl, and Guillaume Wafo-Tapa, the newest inductees to the [*Magic* Pro Tour Hall of Fame](https://web.archive.org/web/20141022000000/http://magic.wizards.com/en/content/hall-fame-top-players-coverage-events).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=K8DsaDZuB3Q">Friday Night Countdown: Pro Tour Khans of Tarkir</a>

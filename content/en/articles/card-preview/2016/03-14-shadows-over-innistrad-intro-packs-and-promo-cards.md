@@ -65,12 +65,7 @@ archive_source:
   captured_at: '2016-09-16 22:57:00+00'
   template: drupal
   sha256: ce2442c37979e9a977cc7f4572fe2c2af027bf2d0f3957f4542e619e8275e31d
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/QhwXh4srQ8w
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 It's officially official preview time! We've been trickling out previews since those awesome kickoff events at [Grand Prix Detroit](https://web.archive.org/web/20160314000000/http://magic.wizards.com/en/premierplay/grandprix/fact-sheet-gpdet16), [Melbourne](https://web.archive.org/web/20160314000000/http://magic.wizards.com/en/premierplay/grandprix/fact-sheet-gpmel16), and [Bologna](/en/events/2016/gpbol16/grand-prix-bologna-2016-fact-sheet), but today we're going to hit you with a bunch of them, and we plan to keep it going over the next two weeks here and with various other content creators around the web.
 
@@ -127,6 +122,8 @@ And if you're able to finish in the Top 8 of your Game Day, you'll receive this 
 ![](http://media.wizards.com/2016/images/daily/QaE7OpMBPZ.png)
 
 For a bit more treatment on Anguished Unmaking from TCGPlayer, check out this video they put together.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=QhwXh4srQ8w">[MTG] Shadows over Innistrad Preview | Anguished Unmaking</a>
 
 Additionally, the winner of *Shadows over Innistrad* Game Day at each store will receive an exclusive playmat that looks a little something like this:
 

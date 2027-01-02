@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2017-04-14 14:33:22+00'
   template: drupal
   sha256: e2d6e11aa09d0d6959fd6f6f61adc3ab227a4b5bffeccb21a6dfd53b243b4fc9
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/KbshABI7eAM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Come for the hat, stay for the expert analysis of the Mardu Vehicles deck that has been driving all over the top of the standings at Pro Tour *Kaladesh*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=KbshABI7eAM">Pro Tour Kaladesh Deck Tech with Frank Karsten: Mardu Vehicles</a>

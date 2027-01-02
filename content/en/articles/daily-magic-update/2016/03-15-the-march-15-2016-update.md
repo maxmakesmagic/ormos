@@ -60,17 +60,7 @@ archive_source:
 render_recovery:
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/n3A7_CwKoX8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: https://www.youtube.com/embed/Lo99pSjCStQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ifig4xSp0kA
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 - code: deck_widget_requires_review
@@ -94,6 +84,8 @@ We've been basically counting down to Arlinn since [her story a few weeks back](
 1.  [Sage of Ancient Lore/Werewolf of Ancient Hunger](https://www.youtube.com/watch?v=n3A7_CwKoX8&feature=youtu.be) | The Mana Source | Wedge
 
 Wedge is hungry like the wolf, and this particular Werewolf is getting its [Maro](https://web.archive.org/web/20160315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maro) on.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=n3A7_CwKoX8">Exclusive Shadows Over Innistrad Spoiler – Sage of Ancient Lore/Werewolf of Ancient Hunger!</a>
 
 1.  [Falkenrath Gorger](http://mtg-jp.com/reading/special/0016611/) | mtg-jp.com | Masashi Koyama
 
@@ -122,6 +114,8 @@ And while you're over at Rocket Jump, you might as well check out The Command Zo
 1.  [MTG—How to Build a 3 Color EDH/Commander Mana Base for *Magic: The Gathering*](https://www.youtube.com/watch?v=ifig4xSp0kA&feature=youtu.be) | Tolarian Community College | The Professor
 
 The Professor gets on his teaching stool and breaks out the slide rule to discuss building three-color mana bases in Commander. Since a lot of Commander players love going three colors, and since nearly as many have trouble getting the mana right (I'll throw myself in that camp), this ends up being a very useful, informative video all about that mana.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ifig4xSp0kA">MTG - How To Build a 3 Color EDH / Commander Mana Base for Magic: The Gathering</a>
 
 # What People Are Talking About
 

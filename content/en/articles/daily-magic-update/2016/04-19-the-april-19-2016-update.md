@@ -66,11 +66,6 @@ archive_source:
   template: drupal
   sha256: 4b52b583ee2455afbbd3c0bc7e6f1a352775528e575a955544309b88042333f3
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/zJmK7gquFhg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -110,6 +105,8 @@ If you're not familiar with [Jake's work](http://www.mtggoldfish.com/articles/se
 1.  [Annoying Mono-White Hate Bears/Death and Taxes Modern Deck Tech for *Magic: The Gathering*!](https://www.youtube.com/watch?v=zJmK7gquFhg) | The Mana Source | Wedge
 
 Wedge discusses "the trolliest deck in the format"—Mono-White Hate Bears. The quintessential disruptive white attacking deck—also known as Death and Taxes (because it taxes your resources and kills you)—Hate Bears is the perfect deck for players who want their opponent to look at their hand, look at the board, look at their hand, slump in their chair, and pass the turn having done nothing.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=zJmK7gquFhg">MTG - Annoying Mono White Hate Bears/Death and Taxes Modern Deck Tech for Magic: The Gathering!</a>
 
 1.  [Drawing Live—The New Spider Spawning](http://www.hipstersofthecoast.com/2016/04/drawing-live-the-new-spider-spawning/) | Hipsters of the Coast | Zach Barash
 

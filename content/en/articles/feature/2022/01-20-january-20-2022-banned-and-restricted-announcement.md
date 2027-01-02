@@ -98,12 +98,7 @@ archive_source:
   captured_at: '2023-11-28 23:13:08+00'
   template: contentful
   sha256: 3289bab0a132e42f93e2be699299d030901ddea18bc33d4acaf05ce04c7f60a3
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Gjwh1vIWgt8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 **Announcement Date**: January 20, 2022
 
@@ -128,6 +123,8 @@ Last week, I announced the [Pauper Format Panel](/en/articles/feature/2022/01-10
 I'm proud to share that the group has had a lot of great discussions, insights, and analyses since it was formed just a short bit ago. Last week, we reached our recommendation, and after some additional vetting, we now feel confident in enacting it. All seven of us have *unanimously* agreed on this round of bans.
 
 If you would like to see me break this down in a video, you can check it out here:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Gjwh1vIWgt8">BANNED! Three Cards we're Banning In Pauper... And Why! | Magic: the Gathering | B&amp;R Atog Tron | PFP</a>
 
 Otherwise, let me walk you through our reasoning.
 

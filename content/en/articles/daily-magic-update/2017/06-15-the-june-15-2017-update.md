@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 068666349b3a872aa092adc1ba53d8493f8828477344a1f1b511296c9c5fdc58
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/CK8_3ae4Qr0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -88,6 +83,8 @@ Emma believes that you can't thrive in Modern without finding creative ways to g
 1.  [MTG Top 10: Horrors](https://www.youtube.com/watch?v=CK8_3ae4Qr0) | Aether Hub | Nizzahon
 
 Horrors are one of my favorite creature types in *Magic* based solely on their art, but they always seem very underappreciated. However, Nizzahon is doing his best to bring them the appreciation they have earned over the years. And he's doing it purely through data, which is fantastic.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CK8_3ae4Qr0">MTG Top 10: Horrors</a>
 
 1.  [The Game Before the Game](http://www.hipstersofthecoast.com/2017/06/the-game-before-the-game/) | Hipsters of the Coast | Chantelle Campbell
 

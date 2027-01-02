@@ -41,12 +41,7 @@ archive_source:
   captured_at: '2014-08-22 07:09:43+00'
   template: drupal
   sha256: 0a910a57ad32030e0ce472e12a261a8d34e7b4ad3ee76999cde96ad850103969
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/6KegNvU3f6I
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Want to earn a one-round bye at your [World **Magic** Cup Qualifier](https://web.archive.org/web/20140610000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/worldmagiccup/qualifiers)? Win a World **Magic** Cup Qualifier Trial and you'll be one win closer to representing your country at the World **Magic** Cup!
 
@@ -69,3 +64,5 @@ The winner of each WMCQ will receive an invitation and airfare to compete on his
 ![](https://i.ormos.uk/63/28/63282cc88adc43f560987a67e0360dcecaeb73906eea85b1b938291978b9a00f.jpg)
 
 The World **Magic** Cup is held December 5–7, 2014 in Nice, France. To expand the connection between top World **Magic** Cup finishing teams and the Pro Tour, the Top 8 teams from the World **Magic** Cup will now earn invitations to Pro Tour "Dewey" in early 2015.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=6KegNvU3f6I">2014 World Magic Cup Qualifiers</a>

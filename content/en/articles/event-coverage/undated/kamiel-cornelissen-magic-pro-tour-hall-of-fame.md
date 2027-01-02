@@ -238,11 +238,6 @@ render_recovery:
   - Thoughts of Ruin
   - Threads of Disloyalty
   occurrences: 240
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Rs0vCgZcKUw&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;    <tbody><tr>&#10;      <td rowspan="7">&#10;        <img src="https://i.ormos.uk/90/53/905322e9714b7596a33a888b5227d21eb6e03527c05c90762bc6ae7372a4b7d2.jpg">&#10;      </td>&#10;      <td>&#10;        <b>Kamiel Cornelissen</b>&#10;      </td>&#10;      <td rowspan="7">Played on Sunday five times, culminating in a win as a member of Von Dutch at Pro Tour–Seattle 2004 with fellow Hall of Famer Jelger Wiegersma and Jeroen Remie ... Made back-to-back finals in his first two Pro Tour Top 8s ... In the top 10 for lifetime Pro Points ... Notoriously quiet player who let his results speak for themselves ... Member of the 2006 World Champion Dutch National team.</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Class of: <b>2009</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Hometown: <b>Enschede, Netherlands</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Debut: <b>Pro Tour–New York 2000</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Lifetime Pro Points: <b>306</b></td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -856,7 +851,8 @@ Listed below are notable decklists from Kamiel Cornelissen's Pro Tour career.
 
 ### Video
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Rs0vCgZcKUw">2009 Worlds: Hall of Fame Profile of Kamiel Cornelissen</a>
+
  [Pro Tour-Amsterdam 2004 Quarterfinals](https://media.ormos.uk/60/46/60460740b54f62ed983c15b8571981c680cc1e12a0a9f8e7ae36eb512df76945.mp4): Kamiel Cornelissen vs. Tsuyoshi Fujita (12.7 MB zip)  
 [Pro Tour–Seattle 2004 Finals Draft:](https://media.ormos.uk/01/fc/01fc6f87c0bf452e5a4440e446e76c76600b43f2ff22b007c531a465b27f699f.mp4) Von Dutch vs. www.shop-fireBall.com2 (42 MB WMP)  
 [Pro Tour–Seattle 2004 Finals, Part 1:](https://media.ormos.uk/a9/aa/a9aab842c2889147cff22399c904e5605d0bb0211c26fa4f4170e898bd8978b8.mp4) Von Dutch vs. www.shop-fireBall.com2 (88 MB WMP)  

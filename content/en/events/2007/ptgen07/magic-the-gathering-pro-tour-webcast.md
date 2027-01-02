@@ -42,14 +42,9 @@ archive_source:
   captured_at: '2013-06-28 15:18:42+00'
   template: aspx
   sha256: 90f542e01363a5d766aac6b683b446fdcc3c304e66154a461ac49c37725d47b2
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/dFXg3K2VWlM
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <b>TOURNAMENT CENTER</b>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;        &#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Randy Buehler and Brian David-Marshall close out Pro Tour-Geneva. <br><li><a href="/en/events/2007/ptgen07/pro-tour-geneva-video">Geneva Tournament Center Video Archive</a></li><li><a href="http://www.youtube.com/profile?user=wizardsmtg">Wizards of the Coast on YouTube.com</a></li></td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <b>TOURNAMENT CENTER</b>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=dFXg3K2VWlM">Pro Tour-Geneva: Day Three Wrap</a>        &#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Randy Buehler and Brian David-Marshall close out Pro Tour-Geneva. <br><li><a href="/en/events/2007/ptgen07/pro-tour-geneva-video">Geneva Tournament Center Video Archive</a></li><li><a href="http://www.youtube.com/profile?user=wizardsmtg">Wizards of the Coast on YouTube.com</a></li></td>&#10;  </tr>&#10;</tbody></table>
 
 Congratulations to Mike Hron, the [Pro Tour-Geneva](/en/events/2007/ptgen07/hrons-victory-years-in-the-making) champion! Watch all the Top 8 action by downloading the video archives.
 

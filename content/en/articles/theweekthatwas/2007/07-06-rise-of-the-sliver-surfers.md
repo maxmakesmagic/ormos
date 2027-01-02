@@ -74,17 +74,7 @@ archive_source:
   captured_at: '2022-10-06 10:59:32+00'
   template: drupal
   sha256: 3b6da4a6a5d5152dd181c4f0de20ebc34027b9175df09e14910f04c27cd71a82
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/YAjJlYlq2I8
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/IIjnecxi-P8
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -92,7 +82,7 @@ Just after the start of Round 3 of [Pro Tour–San Diego](/en/articles/event-cov
 
 </div>
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<h3>Semifinals</h3>&#10;			</div>&#10;			&#10;&#10;			<div><a href="https://media.ormos.uk/10/12/1012796a480d32314ff0c455c51de19c870bcf87496833ab7540ec234b4bc222.mp4">Download (31.7 MB zip)</a></div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<h3>Finals and Awards Ceremony</h3>&#10;			</div>&#10;			&#10;&#10;			<div><a href="https://media.ormos.uk/aa/3b/aa3bb7b0d4cf20459da9a94ffcab6e1e4729e728388e704e35a4faebf0bcfbb4.mp4">Download (26.9 MB zip)</a></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<h3>Semifinals</h3>&#10;			</div>&#10;			<a class="youtube-video" href="https://www.youtube.com/watch?v=YAjJlYlq2I8">Pro Tour-San Diego Semifinals</a>&#10;&#10;			<div><a href="https://media.ormos.uk/10/12/1012796a480d32314ff0c455c51de19c870bcf87496833ab7540ec234b4bc222.mp4">Download (31.7 MB zip)</a></div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<h3>Finals and Awards Ceremony</h3>&#10;			</div>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=IIjnecxi-P8">Pro Tour-San Diego Finals and Awards Ceremony</a>			&#10;&#10;			<div><a href="https://media.ormos.uk/aa/3b/aa3bb7b0d4cf20459da9a94ffcab6e1e4729e728388e704e35a4faebf0bcfbb4.mp4">Download (26.9 MB zip)</a></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 "We already won this round," beamed Jacob as he fanned a sextuplet of [Virulent Sliver](https://web.archive.org/web/20070706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Virulent+Sliver) before what he knew would be an appreciative audience. "We poisoned Eugene Harvey on turn three."
 

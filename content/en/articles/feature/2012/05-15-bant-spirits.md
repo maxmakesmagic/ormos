@@ -66,11 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/LPSBGhalqug
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 Pro Tour *Avacyn Restored* happened last weekend, bringing several of **Magic**'s best players out of the woodwork to compete. Team StarCityGames Black put a lot of effort into the format—and was rewarded with one of the best-performing decks at the tournament. Renowned deck builder Sam Black hit a home run yet again, as his Bant Spirits deck pushed professional player Gaudenis Vidugiris and legendary Pro Tour Hall of Fame member Jon Finkel into the Top 8 in Barcelona.
 
@@ -139,3 +134,5 @@ But you don't need to take my word for it—you can listen to Sam Black talk abo
 </div>
 </div>
 </section>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LPSBGhalqug">Pro Tour Avacyn Restored Deck Tech: Spirits with Sam Black</a>

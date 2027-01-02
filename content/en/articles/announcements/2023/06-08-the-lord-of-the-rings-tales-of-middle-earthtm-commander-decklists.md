@@ -58,41 +58,11 @@ archive_source:
   template: contentful
   sha256: cab597d3d16da787d98b13abd49b07119971e478ba248fffce73df6cea06529f
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/bDmPfEeo69o
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - LOTR “Riders of Rohan” Full Precon Reveal | The Command Zone 536 | Magic The Gathering
-    Commander EDH
-  occurrences: 1
 - code: deck_widget_requires_review
   element: deck-list
   reason: The archived deck widget has no visible card rows. The source capture may
     contain data to recover it.
   occurrences: 4
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/juroblGa080
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - 'Food and Fellowship Full Deck Reveal! | The Lord of The Rings: Tales of Middle-earth'
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/jkDOvJyusTc
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - Lord of the Rings Elven Council Commander Deck Reveal!
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/TCWc4R3-xUo
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - 'The Hosts of Mordor Magic: The Gathering x The Lord of the Rings: Tales of Middle-Earth
-    Deck Reveal!'
-  occurrences: 1
 ---
 [*The Lord of the Rings: Tales of Middle-earth™*](https://web.archive.org/web/20230608000000/https://magic.wizards.com/en/products/the-lord-of-the-rings-tales-of-middle-earth) hits stores worldwide on June 23, and for Commander fans, we have four new Commander decks, each with awesome legends, reprints, and 10 double-faced tokens.
 
@@ -127,6 +97,8 @@ Look for *The Lord of the Rings: Tales of Middle-earth* Commander decks at [your
 * * *
 
 ## Riders of Rohan
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=bDmPfEeo69o">LOTR “Riders of Rohan” Full Precon Reveal | The Command Zone 536 | Magic The Gathering Commander EDH</a>
 
 ![Traditional Foil Éowyn, Shieldmaiden](https://media.wizards.com/2023/ltr/en_2e74fd14f5.png)
 
@@ -283,6 +255,8 @@ Look for *The Lord of the Rings: Tales of Middle-earth* Commander decks at [your
 * * *
 
 ## Food and Fellowship
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=juroblGa080">Food and Fellowship Full Deck Reveal! | The Lord of The Rings: Tales of Middle-earth</a>
 
 ![Traditional Foil Frodo, Adventurous Hobbit](https://media.wizards.com/2023/ltr/en_b78871fbf1.png)
 
@@ -443,6 +417,8 @@ Frodo, Adventurous Hobbit and Sam, Loyal Attendant are traditional foil cards. T
 
 ## Elven Council
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=jkDOvJyusTc">Lord of the Rings Elven Council Commander Deck Reveal!</a>
+
 ![Traditional Foil Galadriel, Elven-Queen](https://media.wizards.com/2023/ltr/en_1a4f60b5e9.png)
 
 **Traditional Foil Galadriel, Elven-Queen**
@@ -583,6 +559,8 @@ Galadriel, Elven-Queen and Gandalf, Westward Voyager are traditional foil cards.
 * * *
 
 ## The Hosts of Mordor
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=TCWc4R3-xUo">The Hosts of Mordor Magic: The Gathering x The Lord of the Rings: Tales of Middle-Earth Deck Reveal!</a>
 
 ![Traditional Foil Sauron, Lord of the Rings](https://media.wizards.com/2023/ltr/en_2b2160e239.png)
 

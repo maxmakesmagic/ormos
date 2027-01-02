@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-08-10 01:07:18+00'
   template: aspx
   sha256: 494f7d1bedd5180a49a9cfa8310a3ae2874f660313d583aa03bb0d62db5218be
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/l4f-pSiiKrI&&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Zac Hill and Richard Hagon bring you the 'Inside the Maze' segment for Day 1 at Pro Tour *Dragon's Maze*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=l4f-pSiiKrI">Pro Tour Dragon's Maze - Inside the Maze with Zac Hill</a>

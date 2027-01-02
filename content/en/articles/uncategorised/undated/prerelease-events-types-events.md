@@ -35,11 +35,6 @@ archive_source:
   template: drupal
   sha256: 4d7182af090647c301fe997ecc882018089610b1d4ac8949cfe790afa54c1ced
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/TW-Npd-bjMo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: broad_content_selector
 ---
 Prereleases are your first chance to crack open packs and play with the newest cards in *Magic*. The fun takes place at your local game store, emphasizing social gameplay over competition**.**
@@ -51,6 +46,8 @@ Locate a participating store near you and contact them to secure your spot! Spac
 [FIND A PRERELEASE](https://web.archive.org/web/20160605162956/http://locator.wizards.com/)
 
 ## WHAT HAPPENS AT A PRERELEASE?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=TW-Npd-bjMo">How to Play at a Magic Prerelease</a>
 
 You'll experience the thrill of opening *Shadows over Innistrad* cards for the first time with other *Magic* players who enjoy the game just as much as you. Everything you'll need to play is provided as part of your entry fee—you simply show up and play!
 

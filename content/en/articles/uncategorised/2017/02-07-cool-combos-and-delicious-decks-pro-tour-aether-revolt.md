@@ -57,27 +57,7 @@ archive_source:
   captured_at: '2017-08-17 14:24:24+00'
   template: drupal
   sha256: 3f5814050912339f5049266a3e55cd76ee7ceaedae1c35fee539442ac00b9c28
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/TXivgTJEbj8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/WLoNbRVyGg0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/vuaZgpuRkFU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/X2eSDjnWSz0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Another Pro Tour has come and gone, this time with the wonderful set of *Aether Revolt*, and so it's time to take another gander at some of the awesome decks to come from that event. [Pro Tour *Aether Revolt*](/en/articles/event-coverage/undated/pro-tour-aether-revolt) was supposed to be all about the devastating "Copycat" deck, one that used the combination of [Saheeli Rai](https://web.archive.org/web/20170207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saheeli+Rai) and [Felidar Guardian](https://web.archive.org/web/20170207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Felidar+Guardian) to create an exorbitant number of hasty Cat Beast creatures to deal lethal damage in one turn. While that deck turned up in droves, it certainly was not the only great deck to make an appearance.
 
@@ -85,11 +65,19 @@ As with every recent Pro Tour, I've compiled gameplay videos of some of the deck
 
 Now that I've gone and mentioned [Aetherflux Reservoir](https://web.archive.org/web/20170207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherflux+Reservoir), why don't we start things off with that? Below you'll find video of me playing the deck. You can find the decklist in this [article](/en/events/2017/ptaer/round-14-white-blue-aetherflux-reservoir) by my buddy Meghan Wolff. Enjoy!
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=TXivgTJEbj8">Cool Combos and Delicious Decks: White-Blue Paradoxical Outcome</a>
+
 Next up we have a deck that proved to be the real contender of Pro Tour *Aether Revolt*, Mardu Vehicles. With a staggering six Mardu Vehicles lists in the Top 8, many of the pros seemed to have opted to try and go faster and underneath the combo decks by defeating them before they could assemble any shenanigans. I've opted to showcase Paulo Vitor Damo da Rosa's deck, which you can find on the Top 8 decklists page [here](https://web.archive.org/web/20170818215339/http://magic.wizards.com/en/events/coverage/ptaer/top-8-decklists-2017-02-04).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=WLoNbRVyGg0">Cool Combos and Delicious Decks: Paul Vitor Damo da Rosa's Mardu Vehicles</a>
 
 A similarly aggressive deck, though of different colors, Martin Jůza's Jund Energy Aggro deck was another exciting take on how to punish slow decks. This was probably my favorite deck to try from the Pro Tour, one that manages to function off of only 20 lands! You can find the decklist once again on [this](https://web.archive.org/web/20170818215339/http://magic.wizards.com/en/events/coverage/ptaer/top-8-decklists-2017-02-04) page.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=vuaZgpuRkFU">Cool Combos and Delicious Decks: Martin Juza's Jund Energy</a>
+
 The last deck I've decided to showcase is Ken Yukuhiro's Black-Green Constrictor. With an astounding record of 9-1 in Constructed, this deck seems to be the real deal and one that has powerful synergies. You can find Yukuhiro's decklist, as well as all the other decks that went 9-1 or better, [here](https://web.archive.org/web/20170716054345/http://magic.wizards.com/en/events/coverage/ptaer/27-30-point-standard-decklists-2017-02-04).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=X2eSDjnWSz0">Cool Combos and Delicious Decks: Ken Yukuhiro's Black-Green Constrictor</a>
 
 This Pro Tour taught us that even if there is a known enemy (Copycat), there is still plenty of innovation and play to be had. In spite of the recent bannings of [Smuggler's Copter](https://web.archive.org/web/20170207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smuggler%27s+Copter) and [Emrakul, the Promised End](https://web.archive.org/web/20170207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End), solidified strategies have continued to show their respective power. Whether you enjoy Vehicles speeding off to victory, Snakes powering up robotic creatures, or endless Cats being used to destroy the opponent with cuteness, this Standard format has plenty to offer everyone.
 

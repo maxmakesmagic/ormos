@@ -74,27 +74,7 @@ archive_source:
   captured_at: '2024-05-18 03:06:39+00'
   template: contentful
   sha256: 5f64ad434032beeb159514feb05ebafeb72c08b5b7b4df9cffd5789db34cacac
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/MGztP07Qmcs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/RBMqIx9b1cU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/awa7BIEefeY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/vFHWiiIrOgA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Zendikar is in trouble.
 
@@ -253,6 +233,14 @@ As mentioned earlier, this insert will be there to help you during deck building
 # The Many Mechanics of the Gatewatch
 
 *Oath of the Gatewatch* is chock-full of mechanics! You should really check out the [Mechanics article from Matt Tabak](/en/articles/feature/2015/12-28-oath-of-the-gatewatch-mechanics) to get a full sense of everything that's going on. You might even print it out and take it with you!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=MGztP07Qmcs">Oath of the Gatewatch - How Does Surge Work?</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=RBMqIx9b1cU">Oath of the Gatewatch - How Does Support Work?</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=awa7BIEefeY">Oath of the Gatewatch - What's Up With the Colorless Mana Symbol?</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=vFHWiiIrOgA">Oath of the Gatewatch - How Does Cohort Work?</a>
 
 # Retake the World
 

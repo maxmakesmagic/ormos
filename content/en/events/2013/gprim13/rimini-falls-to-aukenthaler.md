@@ -193,21 +193,6 @@ render_recovery:
   - Overwhelming Stampede
   - Mind Control
   occurrences: 371
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/sqlweCpFp9g&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/92owl9fNOq0&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/IN-zS3DRc5E&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/ac/dc/acdccd71415965c44bb2ef6e2ebf3970a2ebc7ae8c9c5a2ea8f387d1d85523f4.jpg) 
 
@@ -246,13 +231,11 @@ The forthcoming World **Magic** Cup and PTQ season will surely see players unloc
 
 * * *
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=sqlweCpFp9g">Grand Prix Rimini Finals: Christoph Aukenthaler vs. Rasmus Björklund (Magic 2014 Draft)</a>
 
-  
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=92owl9fNOq0">Grand Prix Rimini Semifinals (Magic 2014 Draft)</a>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=IN-zS3DRc5E">Grand Prix Rimini Quarterfinals (Magic 2014 Draft)</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="http://www.twitch.tv/magic/">&#10;        <div>&#10;          <img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td> </td>&#10;    <td> Streaming video coverage of Grand Prix Rimini provided Matej Zatlkaj, Simon Görtzen, Rich Hagon, and Steven Leeming at <a href="http://www.twitch.tv/magic/">twitch.tv/magic</a>. </td>&#10;  </tr>&#10;</tbody></table>
 

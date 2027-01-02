@@ -81,16 +81,10 @@ render_recovery:
   - Mind Control
   - Negate
   occurrences: 31
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/DWc_H_9ynB4&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
-Pro Tour Hall of Famer and master deck designer Zvi Mowshowitz shows off his creation, a Finest Hour/Rafiq of the Many/Knight of the Reliquary build with tons of mana acceleration topping out with Baneslayer Angels, Rampaging Baloths, and a Thornling. 
+Pro Tour Hall of Famer and master deck designer Zvi Mowshowitz shows off his creation, a Finest Hour/Rafiq of the Many/Knight of the Reliquary build with tons of mana acceleration topping out with Baneslayer Angels, Rampaging Baloths, and a Thornling.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=DWc_H_9ynB4">Pro Tour-San Diego 2010 Deck Tech: Mythic with Zvi Mowshowitz</a>
 
 <section class="archive-deck" data-deck>
 <h2>Zvi Mowshowitz</h2>

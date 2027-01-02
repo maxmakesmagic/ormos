@@ -66,21 +66,6 @@ archive_source:
   template: drupal
   sha256: 3f0d263b92a1b48c4bfaca828ea8bbb25c53829bbcbbd1ce48fbfd085a360266
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/sQXzPdSO5NQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/OQ7w2U_B0YE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/7LDjK3zPGNg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -105,6 +90,8 @@ Let's start with the one everyone will be talking about. I won't spoil it, but i
 
 Joined by some talented players and some just as talented costumes, Tolarian Community College revealed a wacky piece of Equipment that will have [Grizzly Bears at the gate claiming they're Marchesa](https://twitter.com/shawnmain/status/765936607488651265).
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=sQXzPdSO5NQ">MTG - "The Commander Conspiracy" (spoiler / preview for Magic: The Gathering)</a>
+
 1.  [*Conspiracy: Take the Crown* Preview—Sanctum Prelate](http://www.channelfireball.com/articles/conspiracy-take-the-crown-preview-sanctum-prelate/) | ChannelFireball | Luis Scott-Vargas
 
 This card is good. Like, real good.
@@ -118,6 +105,8 @@ I love this, even though I have no idea what's happening. Reddit, that internati
 1.  [Exclusive *Conspiracy: Take the Crown* Preview—Exotic Orchard!](https://www.youtube.com/watch?v=OQ7w2U_B0YE) | The Mana Source | Wedge
 
 Last *Conspiracy*, we had [Reflecting Pool](https://web.archive.org/web/20160817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflecting+Pool). It only makes sense, then, that this time we'd get the outward-facing [Exotic Orchard](https://web.archive.org/web/20160817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exotic+Orchard) which, in multiplayer, is probably better than [Reflecting Pool](https://web.archive.org/web/20160817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflecting+Pool) anyway! Let's let Wedge tell you all about it. Wedge?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=OQ7w2U_B0YE">Exclusive Conspiracy: Take the Crown Preview – Exotic Orchard!</a>
 
 1.  > I was lucky earlier, now I have a preview of [@Wizards\_MagicEU](https://twitter.com/Wizards_MagicEU) card: Keeper of Keys! Hail to the King, baby! [pic.twitter.com/n78vJsYQJg](https://t.co/n78vJsYQJg)
     >
@@ -164,6 +153,8 @@ Besides Rietzl, there wasn't a ton of movement. Steve Rubin slid up two spots, a
 1.  [Wizards Are sending me to PAX!](https://www.youtube.com/watch?v=7LDjK3zPGNg&feature=youtu.be) | Windmill Slam | Denis Stranjak
 
 We've invited a number of community members to PAX to help share the experience with you at home. Denis Stranjak, he of Windmill Slam, is one of people we invited—and, to let you all know about it, he made this funny video. I'm sure he's very excited for the opportunity. Once he stops throwing up.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7LDjK3zPGNg">Wizards are sending me to PAX!</a>
 
 1.  [Third Time's the Charm](http://www.channelfireball.com/articles/third-times-the-charm-2/) | ChannelFireball | Luis Scott-Vargas
 

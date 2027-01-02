@@ -49,13 +49,10 @@ archive_source:
   captured_at: '2021-11-29 13:19:31+00'
   template: drupal
   sha256: 86981db382044757ce1dbf144f392948830ad3088ca5714630c13b5445b94d83
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/7ctnm_bGz-U
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 New Hall of Fame inductee Brian Kibler shows off the blue-white control deck he played in Day 1 of Worlds to a 6-0 record. A deck list will be posted later in the weekend.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7ctnm_bGz-U">Worlds 2010 Deck Tech: Caw-Go with Brian Kibler</a>
 
 *   [Complete coverage of the 2010 World Championships](https://web.archive.org/web/20101209000000/https://magic.wizards.com/node/340296)

@@ -58,14 +58,11 @@ archive_source:
   captured_at: '2022-06-30 07:49:36+00'
   template: drupal
   sha256: 9d2fd17b734357e2e830e3f6e2d3e91368e1e84e335506267a02945cc4754134
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/CR7Di7p1YYE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 In our PAX East panel one of the things we announced was the designer cards that will appear in ***Magic** 2015*. We did it with the help of our friend George Fan, a game designer behind *Plants vs. Zombies*!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CR7Di7p1YYE">George Fan Announces Magic 2015 Designer Cards</a>
 
 Here's a better look at his card:
 

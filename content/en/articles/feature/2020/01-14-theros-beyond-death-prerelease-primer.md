@@ -59,26 +59,6 @@ archive_source:
   template: drupal
   sha256: 7de9b8a251813d395bcbbead616e73fa40584490f8744c63568110251ee976a7
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/OOzNb5Bqzwg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/jJKNyijZdDQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/f1TXa9Uh-vw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/CvBHwZlx1_A
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:BeyondBasicsMagic@gmail.com
@@ -90,6 +70,8 @@ render_recovery:
 Gods. Heroes. Monsters. And now . . . the Underworld. That can only mean one thing when it comes to *Magic* planes: we're on Theros!
 
 And it's going to be epic. You may have caught a glimpse of this floating around the internet . . . or in the trailer! And if you haven't seen the trailer for *Theros Beyond Death* yet, check it out:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=OOzNb5Bqzwg">Theros Beyond Death Official Trailer - Magic: The Gathering</a>
 
 I was here at Wizards when we worked on the first Theros set that came out 7 years ago—and so it's really meaningful to me to get to show off another! But you don't have to be a longtime player to enjoy it: whether you played Theros before or are coming to this world inspired by Greek myths for the first time, there's plenty here for you.
 
@@ -268,6 +250,12 @@ Similarly, you can buy Planeswalker decks on Prerelease day as well! Open duelin
 # The Mechanics of Theros
 
 *Theros Beyond Death* has a few new mechanics to cover. I've mentioned Devotion already, but for a more in-depth look, check out these mechanic videos (or the [faq](/en/articles/feature/2019/12-12-theros-beyond-death-mechanics)) which will hopefully answer all the questions you have:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=jJKNyijZdDQ">Mechanic Spotlight: Escape | Theros Beyond Death</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=f1TXa9Uh-vw">Mechanic Spotlight: Devotion | Theros Beyond Death</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CvBHwZlx1_A">Mechanic Spotlight: Enchantments | Theros Beyond Death</a>
 
 # A Land of Enchantment
 

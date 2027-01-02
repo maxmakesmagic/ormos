@@ -63,11 +63,6 @@ render_recovery:
   target: https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FMagicTheGathering.apac%2Fposts%2F1452259094842947%3A0&width=500
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Uuahc-l-q6Y
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -113,6 +108,8 @@ Goad is still my very favorite sounding keyword. I mean, it's fun to play, too. 
 Okay, so I missed International Cat Day *and* I missed on the flavor of previewing Vampires at night. Hey, it's night somewhere!
 
 But, also, these cards are really cool.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Uuahc-l-q6Y">Commander VS: Exclusive Commander 2017 Card Preview!</a>
 
 1.  [Exclusive Spoiler: *Commander 2017*](http://eternalmagic.com.br/en/2017/08/exclusive-spoiler-commander-2017/) | Eternal Magic | Mateus Nogueira
 

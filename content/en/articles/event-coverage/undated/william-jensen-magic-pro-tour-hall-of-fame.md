@@ -234,11 +234,6 @@ render_recovery:
   - Volcanic Geyser
   - Wild Guess
   occurrences: 184
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/dyNZU7_VWQQ=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;    <tbody><tr>&#10;      <td rowspan="7">&#10;        <img src="http://www.wizards.com/mtg/images/magazine/events/halloffame/2013/jensen.jpg">&#10;      </td>&#10;      <td>&#10;        <b>William Jensen</b>&#10;      </td>&#10;      <td rowspan="7">Four Pro Tour Top 8 appearances, culminating in his team win at Pro Tour Boston 2003 … Earned the nickname &quot;Baby Huey&quot; early in his playing career … Won the first Masters Series event at Pro Tour New York 2000 … Nine Grand Prix Top 8s including three wins … Member of an elite class with wins in Masters, Pro Tour, and Grand Prix events … One of the greatest Team Limited minds in the game's history.</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Class of: <b>2013</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Hometown: <b>Silver Spring, Maryland</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Debut: <b>Pro Tour Rome 1999</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Lifetime Pro Points: <b>231</b></td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -729,7 +724,7 @@ Listed below are notable decklists from William Jensen's Pro Tour career.
 
 ### Hall of Fame Profile
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=dyNZU7_VWQQ">Hall of Fame: William Jensen</a>
 
 ### Photo Gallery
 

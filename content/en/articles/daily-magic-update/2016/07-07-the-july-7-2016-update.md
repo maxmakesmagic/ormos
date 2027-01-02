@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2022-10-02 07:05:34+00'
   template: drupal
   sha256: fa43c1e0fb394e8a66b0cf68fe515ca2d3c0ebcc59f5e26e6bb325b43e1867da
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/RLi_j0zgVK0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The Daily *Magic* Update is a roundup of everything *Magic* you should know on July 7, 2016. Today's Update is brought to you by the final day before the full [Card Image Gallery](/en/articles/card-image-gallery/2016/07-08-eldritch-moon) goes up. Enjoy the tension for one more day.
 
@@ -107,6 +102,8 @@ This weekend, countries around the world will host their World *Magic* Cup Quali
 1.  [On *Magic: The Gathering* and E. E. Cummings](https://www.youtube.com/watch?v=RLi_j0zgVK0) | Tolarian Community College | The Professor
 
 The Prof goes around the long way to talk about his love of *Magic*, how it gives us control over our lives, and how he gets to play in the LoadingReadyRun pre-Prerelease this weekend on [twitch.tv/loadingreadyrun](https://www.twitch.tv/loadingreadyrun).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=RLi_j0zgVK0">MTG - On Magic: The Gathering and e e cummings</a>
 
 # What People Are Talking About
 

@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 2500ba02b62fa495622848ecda9244ec0969d75d7512368ef6f835e02abdfc44
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/CCWN6IgPj94
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -102,6 +97,8 @@ Ultimately, it was won by Jim Davis and his Bant Company deck, proving that [Col
 1.  [*Magic: The Gathering* Office Hours—Jace Beleren](https://www.youtube.com/watch?v=CCWN6IgPj94) | Tolarian Community College | The Professor and Jimmy Wong
 
 Another in the series of Office Hours videos from The Professor where he talks to one of *Magic*'s main Planeswalkers, but this one features The Command Zone's Jimmy Wong as Jace! It's like one of those [crossover TV episodes](https://www.youtube.com/watch?v=sJzaNzPJqWI), like when the Ninja Turtles and Power Rangers inexplicably got together. Like no one would have ever off-handedly mentioned that they lived in a world where giant robots occasionally fight giant monsters before the crossover episode.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CCWN6IgPj94">Magic: The Gathering Office Hours - Jace Beleren</a>
 
 # What People Are Talking About
 

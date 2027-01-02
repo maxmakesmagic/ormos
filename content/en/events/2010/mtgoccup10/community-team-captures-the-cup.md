@@ -50,16 +50,6 @@ archive_source:
   template: aspx
   sha256: 165a2d3f821223ddb78b5de30d57b535e860990294ddc0e7e13a9fd77ed7766f
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/JgQW3pVpheU&hl=en_US&fs=1&
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/vt8fmxofuoY&hl=en_US&fs=1&
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -134,9 +124,11 @@ It's all down to this...eight players per team, three rounds, and a 10-point dif
 
 ### Community Team
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=JgQW3pVpheU">Magic Online Community Cup: Standard Sets the Scene</a>
 
 ### Wizards Team
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=vt8fmxofuoY">Magic Online Community Cup: The Final Showdown</a>
 
 * * *
 

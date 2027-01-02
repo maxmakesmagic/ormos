@@ -58,36 +58,11 @@ archive_source:
   template: contentful
   sha256: 9d2bb068c8f7ec9c0cf4f73f1ba226a1e5c4f3f0633976e7a14d40ce27b8e277
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/1b333PG4_KQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: deck-list
   reason: The archived deck widget has no visible card rows. The source capture may
     contain data to recover it.
   occurrences: 5
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Yi62YnjwtDs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ztAt03EG140
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/wiIDbPfQRfc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/fZGPMcWJQVc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 [*March of the Machine*](https://web.archive.org/web/20230404000000/https://magic.wizards.com/products/march-of-the-machine) hits stores worldwide on April 21, and for Commander fans, we have five new Commander decks, each with awesome legends, reprints, 10 different Planechase cards, 10 double-faced tokens, and a unique planar die.
 
@@ -146,6 +121,8 @@ Look for *March of the Machine* Commander decks at [your local game store](https
 * * *
 
 ## GROWING THREAT
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=1b333PG4_KQ">Growing Threat Precon Reveal — March of the Machine MTG | Commander Clash Podcast #89</a>
 
 ![Brimaz, Blight of Oreskos](https://media.wizards.com/2023/mom/en_c151e742eb.png)
 
@@ -352,6 +329,8 @@ Brimaz, Blight of Oreskos and Moira and Teshar are traditional foil cards. The B
 
 ## CAVALRY CHARGE
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Yi62YnjwtDs">Cavalry Charge Full Deck Reveal! March of the Machine Commander</a>
+
 ![Sidar Jabari of Zhalfir](https://media.wizards.com/2023/mom/en_bcd52352a5.png)
 
 **Sidar Jabari of Zhalfir**
@@ -556,6 +535,8 @@ Sidar Jabari of Zhalfir and Elenda and Azor are traditional foil cards. The Sida
 * * *
 
 ## DIVINE CONVOCATION
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ztAt03EG140">“Divine Convocation” Precon Reveal - March of the Machine | The Command Zone 522 | MTG Commander EDH</a>
 
 ![Kasla, the Broken Halo](https://media.wizards.com/2023/mom/en_29b3729f4b.png)
 
@@ -785,6 +766,8 @@ Kasla, the Broken Halo and Saint Traft and Rem Karolus are traditional foil card
 
 ## CALL FOR BACKUP
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wiIDbPfQRfc">Call For Backup Full Deck Reveal! | March of the Machine Commander Deck</a>
+
 ![Bright-Palm, Soul Awakener](https://media.wizards.com/2023/mom/en_14aaffb634.png)
 
 **Bright-Palm, Soul Awakener**
@@ -981,6 +964,8 @@ Bright-Palm, Soul Awakener and Shalai and Hallar are traditional foil cards. The
 * * *
 
 ## TINKER TIME
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=fZGPMcWJQVc">Tinker Time Deck Reveal! | March of the Machine Preconstructed Commander Deck</a>
 
 ![Gimbal, Gremlin Prodigy](https://media.wizards.com/2023/mom/en_bba8d55b86.png)
 

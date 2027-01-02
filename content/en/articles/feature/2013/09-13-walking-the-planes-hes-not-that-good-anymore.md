@@ -61,17 +61,7 @@ archive_source:
   captured_at: '2014-02-15 00:25:38+00'
   template: aspx
   sha256: 390f3da583bd0f6f14f626baa68d664814a0478d276c66071c485e020628944a
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/TglIDt6R2RE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/UiyMsFcCbTk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -79,12 +69,11 @@ After a crushing loss at the hands of Wizards of the Coast in last year's Commun
 
 </div>
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=TglIDt6R2RE">Walking the Planes, Episode 17: "He's Not That Good Anymore"</a>
 
-In case you missed the live coverage of the Community Cup, take a look at the three judges' complete review of each teams' offerings in the Ironroot Chef format. 
+In case you missed the live coverage of the Community Cup, take a look at the three judges' complete review of each teams' offerings in the Ironroot Chef format.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=UiyMsFcCbTk">Magic Online Community Cup 2013: Ironroot Chef Judgment</a>
 
 * * *
 

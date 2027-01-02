@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 406f9e3eebfef0bddde79887cab9d0f3615e09fc53ab43967bde3ed8a10553c3
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/FXXtbS573oI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/-mVjMnAShv4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -86,6 +76,8 @@ It feels a bit cheaty to post a video here from Wizards of the Coast, because th
 
 I mean besides the Prereleases going on around the world starting tonight/now (hi, Japan!). And then all of the time once the set releases on January 22. But still, check it out. Also, Paul.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=FXXtbS573oI">Oath of the Gatewatch World Premiere</a>
+
 # Prerelease blowout!
 
 1.  [Limited Resources 319 – *Oath of the Gatewatch* Set Review: Commons and Uncommons](http://lrcast.com/limited-resources-319-oath-of-the-gatewatch-set-review-commons-and-uncommons/) | Limited Resources | Marshall Sutcliffe and Luis Scott-Vargas
@@ -97,6 +89,8 @@ If your appetite for podcasts is less voracious, [Brainstorm Brewery did their o
 1.  [*Oath of the Gatewatch* Prerelease Guide: Everything You Need to Know – MTG!](https://www.youtube.com/watch?v=-mVjMnAShv4) | The Mana Source | Wedge
 
 Wedge caps off his marathon series of *Oath of the Gatewatch* videos with a Prerelease primer of sorts useful for players new to the Prerelease scene. Coming in at a brisk nine minutes, I suggest you watch it during one of your many breaks from listening to the marathon podcast from Marshall and Luis. Take a break. Stretch your legs. Stay hydrated. Learn about Prereleases.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=-mVjMnAShv4">Oath of the Gatewatch Prerelease Guide: Everything You Need to Know – MTG!</a>
 
 1.  [*Oath of the Gatewatch* Prerelease Primer](http://www.channelfireball.com/articles/oath-of-the-gatewatch-prerelease-primer/) | ChannelFireball | Paulo Vitor Damo Da Rosa
 

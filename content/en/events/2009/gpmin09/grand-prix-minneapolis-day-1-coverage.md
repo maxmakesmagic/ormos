@@ -172,21 +172,6 @@ render_recovery:
   - Kazuul Warlord
   - Bold Defense
   occurrences: 370
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/1kx5TldyCIE&hl=en_US&fs=1&hd=1&color1=0x3a3a3a&color2=0x999999
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/VKruOWfrX9k&hl=en_US&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/hSt1rkRgYvY&hl=en&fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/3a/89/3a89374f4fe28ba0638fbcd116a34a63ccdad0f3cb9566c2b99ca8ea0382a20f.jpg) 
 
@@ -268,8 +253,7 @@ To find out more information on playing PTQs on **Magic Online**, visit [http://
 
     *by Bill Stark*
 
-   
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=1kx5TldyCIE">Blog Quick Hits 1</a>
 
 *   **Feature Match Round 3 – Adrian Sullivan vs. Alexander West**
 
@@ -484,8 +468,7 @@ Olivier Ruel 2, Seth Manfield 0
 
     *by Bill Stark*
 
-   
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=VKruOWfrX9k">Quick Hits 2</a>
 
 *   **Saturday, 7:49 p.m. - The Family That Plays Together**
 
@@ -740,8 +723,7 @@ Free for all participants.
 
     *by Bill Stark*
 
-   
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=hSt1rkRgYvY">Quick Hits 3: Ask a Magic Player</a>
 
 *   **Feature Match Round 9 – Owen Turtenwald vs. Philip Yam**
 

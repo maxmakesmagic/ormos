@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 87db2e8238d7e2de0a620a6144096fdd57a1466b9528cbd93b5c2edea4ee1e9f
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/otQWE3DXURs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -86,6 +81,8 @@ Tom Ross took down another Open (Standard, this time, with Red-White Humans), Ge
 1.  [*Magic: The Gathering* Office Hours: Olivia Voldaren](https://www.youtube.com/watch?v=otQWE3DXURs) | Tolarian Community College | The Professor
 
 Christine Sprankle, or in this case Olivia Voldaren, stops by office hours to give The Professor notice. And maybe get some Five Guys.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=otQWE3DXURs">Magic: The Gathering Office Hours: Olivia Voldaren</a>
 
 1.  [Top 8 Cards *Not* Seeing Play in Modern](http://www.channelfireball.com/videos/top-8-cards-not-seeing-play-in-modern/) | ChannelFireball | Mashi Scanlan
 

@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: c2688690be58a529eceb0451da7a8f8dd24a3dfbe4843ebe6a63f81259e581ab
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/jzDIYlcsoRA&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -87,9 +82,9 @@ render_recovery:
   - Tree of Redemption
   occurrences: 28
 ---
-Brian David-Marshall sits down with Pat Cox to get the inside story on his reanimator deck focused on using Unburial Rites to bring Griselbrand and Gisela, Blade of Goldnight back from the graveyard. 
+Brian David-Marshall sits down with Pat Cox to get the inside story on his reanimator deck focused on using Unburial Rites to bring Griselbrand and Gisela, Blade of Goldnight back from the graveyard.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=jzDIYlcsoRA">Pro Tour Avacyn Restored Deck Tech: Raisin' Brand with Pat Cox</a>
 
 <section class="archive-deck" data-deck>
 <h2>Pat Cox</h2>

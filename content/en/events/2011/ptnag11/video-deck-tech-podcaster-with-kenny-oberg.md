@@ -80,15 +80,10 @@ render_recovery:
   - Neurok Commando
   - Stoic Rebuttal
   occurrences: 26
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/YubY-IMgkvg&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
-Kenny Öberg shows off his innovative Birthing Pod deck in *Scars of Mirrodin* Block Constructed. A combination of a Grand Architect deck and a Birthing Pod deck, it's capable of explosive starts. 
+Kenny Öberg shows off his innovative Birthing Pod deck in *Scars of Mirrodin* Block Constructed. A combination of a Grand Architect deck and a Birthing Pod deck, it's capable of explosive starts.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=YubY-IMgkvg">Pro Tour Nagoya Deck Tech: Podcaster with Kenny Öberg</a>
 
 <section class="archive-deck" data-deck>
 <h2>Kenny Oberg - 21 points</h2>

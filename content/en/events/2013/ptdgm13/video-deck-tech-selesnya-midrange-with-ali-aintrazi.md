@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: fb67ac2418f7b383b8c1f67f7976ad3b76548b00b563648958ea21f35accd955
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ErS_mwtMWbk&&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -84,8 +79,7 @@ render_recovery:
 ---
 Zac Hill chats with Ali Aintrazi looking at his Selesnya Midrange deck at Pro Tour *Dragon's Maze*.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ErS_mwtMWbk">Pro Tour Dragon's Maze Deck Tech: Selesnya Midrange with Ali Aintrazi</a>
 
 <section class="archive-deck" data-deck>
 <h2>Selesnya Midrange</h2>

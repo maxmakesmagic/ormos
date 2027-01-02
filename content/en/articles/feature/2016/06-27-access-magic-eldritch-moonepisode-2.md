@@ -66,11 +66,8 @@ archive_source:
   captured_at: '2016-08-19 20:38:26+00'
   template: drupal
   sha256: 9090174ec9954b59e95c24195bf795b923a3349f47c1e4c5862945367463b8cd
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://youtube.com/embed/yrDbp30NeZk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=yrDbp30NeZk">Access Magic: Eldritch Moon, Episode 2</a>
+
 For a closer look at Emrakul’s corruption at work, explore the interactive [*Eldritch Moon* page](https://web.archive.org/web/20160627000000/http://magic.wizards.com/en/home/eldritchmoon) to see the creatures of Innistrad undergoing dark transformations.

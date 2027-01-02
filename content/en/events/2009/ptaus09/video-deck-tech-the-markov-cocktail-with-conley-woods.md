@@ -80,15 +80,10 @@ render_recovery:
   - Kami of False Hope
   - Sacred Mesa
   occurrences: 29
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Q09GjBj2XCM&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
-Pro Tour-Honolulu Top 8er Conley Woods shows off his Extended deck that features Martyr of Sands recursion with Emeria, the Sky Ruin along with Sorin Markov. 
+Pro Tour-Honolulu Top 8er Conley Woods shows off his Extended deck that features Martyr of Sands recursion with Emeria, the Sky Ruin along with Sorin Markov.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Q09GjBj2XCM">Pro Tour-Austin Deck Tech: The Markov Cocktail with Conley Woods</a>
 
 <section class="archive-deck" data-deck>
 <h2>Conley Woods</h2>

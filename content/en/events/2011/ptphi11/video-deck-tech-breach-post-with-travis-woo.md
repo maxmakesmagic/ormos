@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 29b67b669ced7ffbcfdd4169c255f72c836811ea78495056ac9b0104ea2ed3cb
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/gir2XLsuZO8&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -91,10 +86,9 @@ render_recovery:
   - Seal of Primordium
   occurrences: 29
 ---
-Brian David-Marshal talks with Travis Woo on his creative Twelvepost deck for the new Modern format that features Through the Breach trying to get a third-turn Emrakul, the Aeons Torn. 
+Brian David-Marshal talks with Travis Woo on his creative Twelvepost deck for the new Modern format that features Through the Breach trying to get a third-turn Emrakul, the Aeons Torn.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=gir2XLsuZO8">Pro Tour Philadelphia Deck Tech: Breach-Post with Travis Woo</a>
 
 <section class="archive-deck" data-deck>
 <h2>Travis Woo</h2>

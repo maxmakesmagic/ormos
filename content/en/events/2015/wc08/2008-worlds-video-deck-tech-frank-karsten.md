@@ -50,11 +50,6 @@ archive_source:
   template: drupal
   sha256: 3cd76dadceeeb75dac1475eac67570c84a6f87723f191a4083f250ac47e8497d
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/g00hsPe8Fwg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -64,6 +59,8 @@ render_recovery:
   occurrences: 1
 ---
 Frank Karsten shares his draft strategy that focuses on Jund which helped him to a 5-1 record during the Booster Draft rounds on Friday.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=g00hsPe8Fwg">2008 Worlds Draft Tech: Frank Karsten</a>
 
 <section class="archive-deck" data-deck id="frank_karsten_-__worlds_shards_of_alara_draft_">
 <h2>Frank Karsten - 2008 Worlds, Shards of Alara Draft 2</h2>

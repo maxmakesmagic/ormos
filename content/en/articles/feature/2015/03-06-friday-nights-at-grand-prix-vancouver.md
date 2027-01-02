@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2016-05-07 06:57:42+00'
   template: drupal
   sha256: 6b0881d05467df05a1910f9de2116dcd281ceacb9a377ba8a21f79e0a30c6ca5
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/AS1xU7s75vM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 LoadingReadyRun takes on [Grand Prix Vancouver](/en/articles/event-coverage/undated/grand-prix-vancouver-2015), including Draft Town, Commander Village, and the Tin Man All-Star Band.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=AS1xU7s75vM">Friday Nights: Mono-Decent</a>

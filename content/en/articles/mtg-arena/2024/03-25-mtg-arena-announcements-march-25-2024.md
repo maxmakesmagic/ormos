@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2024-05-18 01:08:56+00'
   template: contentful
   sha256: 90d2ae949ac452ed8ea6dd86016f92e281c46c416f5d4cdb48b8ede3cb136d50
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/XklXwyyLEeo?si=Aoqj2UaFrnYqDC2O
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
+render_recovery: []
 ---
 **In this edition:**
 
@@ -192,6 +185,8 @@ Exciting changes to Premier Play are coming with the May Qualifier Weekend event
 For example, beginning with May's Qualifier Weekend, to move from Day One to Day Two of the two-day event, you will still need seven wins, but it will take three losses before you're eliminated. Make it into Day Two, and instead of needing seven wins to earn an invitation to the Arena Championship, you'll need only six.
 
 And there's a lot more, so catch up on all the updates in the [*MTG Arena* Premier Play in 2024 article](/en/articles/mtg-arena/2024/03-19-mtg-arena-premier-play-in-2024), and check out WeeklyMTG with Kyle Knudson and Billy Jensen as they talk with host Blake Rasmussen about the changes:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=XklXwyyLEeo">WeeklyMTG | Premier Play Update</a>
 
 * * *
 

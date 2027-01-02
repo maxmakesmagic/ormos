@@ -59,32 +59,7 @@ archive_source:
   captured_at: '2010-01-13 11:37:29+00'
   template: aspx
   sha256: 397e06d0433cc77533ced3641ca9114625a149c56559453a17a14f5cae28c48e
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/J329mRkB3Ig&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/h9htOsN1aIs&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/fNuSlgNMkSk&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/mDy2t9VUyXg&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ZJ9Df8UwhJA&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 [![](https://i.ormos.uk/a7/30/a73034315d35d3a27dd1b414b7b2ea14250d83b623ce2e124d79721c4c057074.jpg)](/en/events/2009/worlds09/all-roads-lead-to-victory-for-coimbra-china)
 
@@ -109,20 +84,22 @@ And if you missed the Top 8 webcast, Evan Erwin has edited the individual and te
 
 ### Individual Game 1: David Reitbauer vs. Andre Coimbra
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=J329mRkB3Ig">Worlds 2009 Finals: Game 1 Highlights</a>
 
 ### Individual Game 2: David Reitbauer vs. Andre Coimbra
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=h9htOsN1aIs">Worlds 2009 Finals: Game 2 Highlights</a>
 
 ### Individual Game 3: David Reitbauer vs. Andre Coimbra
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=fNuSlgNMkSk">Worlds 2009 Finals: Game 3 Highlights</a>
 
 ### Team Finals: China vs. Austria
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=mDy2t9VUyXg">Worlds 2009 Team Final: China vs. Austria Highlights</a>
 
 ### Opening Ceremonies
 
 As an added bonus, here are the Opening Ceremonies featuring the Parade of Nations and the 2009 Hall of Fame Induction Ceremony.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ZJ9Df8UwhJA">2009 World Championships Opening Ceremony</a>

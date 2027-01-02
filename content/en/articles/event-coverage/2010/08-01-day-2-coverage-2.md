@@ -49,41 +49,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 6
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/-S0QFF_m03k
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/Vdd4bY8cbyg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/WakfXWvcWn8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/59alg4y5EzA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/ekylBN29TQ0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/mcG_AxYT10s
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/0TNK1Jb5r9E
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 *   *by Nate Price*
 
@@ -663,6 +628,8 @@ Ari Lax 1 – Matt Sperling 2
 
     *by Nate Price*
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=-S0QFF_m03k">Legacy Deck Tech: UG Madness with Caleb Durward</a>
+
 * * *
 
  
@@ -747,7 +714,7 @@ Caleb Durward – 2 Tom Ross – 0
 
     *by Nate Price*
 
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Vdd4bY8cbyg">Legacy Deck Tech: Hypergenesis with Chris McDaniel</a>
 
 * * *
 
@@ -793,7 +760,7 @@ Caleb Durward – 2 Tom Ross – 0
 
     *by Nate Price*
 
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=WakfXWvcWn8">Legacy Deck Tech: Land with Eli Kassis</a>
 
 * * *
 
@@ -841,7 +808,7 @@ Carl Dillahay 1 – Chris Gosselin 2
 
     *by Nate Price*
 
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=59alg4y5EzA">Legacy Deck Tech: Aluren with Gerry Thompson and Cedric Phillips</a>
 
 * * *
 
@@ -913,7 +880,7 @@ Philip Yam 2 – Eli Kassis 0
 
     *by Nate Price*
 
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ekylBN29TQ0">Legacy Deck Tech: Goblins with Steve Sadin</a>
 
 * * *
 
@@ -965,7 +932,7 @@ Wescoe, meanwhile, managed to rid himself of the [Null Rod](https://web.archive.
 
     *by Nate Price*
 
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=mcG_AxYT10s">Legacy Deck Tech: Survival with Patrick Chapin</a>
 
 * * *
 
@@ -1055,7 +1022,7 @@ The 5/6 [Tarmogoyf](https://web.archive.org/web/20100801000000/https://gatherer.
 
     *by Nate Price*
 
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=0TNK1Jb5r9E">Legacy Deck Tech: Doomsday with Chris Gosselin</a>
 
 * * *
 

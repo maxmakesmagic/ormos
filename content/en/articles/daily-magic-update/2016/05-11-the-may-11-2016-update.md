@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 71744ea7e120c4650cf4a8c2971904e8692033efad79d23e5e29d8d82bd9159e
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/UNj1w6aaenw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Nu2Ga7ywPZU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -114,9 +104,13 @@ And now he's dead. That's what happens when you try to look too closely into Mar
 
 Sold! Apparently this deck has done well on *Magic Online*. And it mills. I know that piques your interest.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=UNj1w6aaenw">MTG – U/B Mill Alternate Win Condition Modern Deck Tech for Magic: The Gathering!</a>
+
 1.  [GP Toronto 2016—Event Vlog—What to do at a *Magic* Grand Prix?](https://www.youtube.com/watch?v=Nu2Ga7ywPZU&feature=youtu.be) | Milo: The Gathering
 
 I missed this a few days ago, but with Grand Prix coming up in the next few weekends, it's a good video to check out if you're thinking about attending [Grand Prix Los Angeles](/en/events/2016/gpla16/fact-sheet-grand-prix-los-angeles-2016), [GP Charlotte](/en/events/2016/gpcha16/grand-prix-charlotte-2016), or any other upcoming weekend festivals of *Magic*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Nu2Ga7ywPZU">GP Toronto 2016 - Event Vlog - What to do at a Magic Grand Prix?</a>
 
 # Top 25
 

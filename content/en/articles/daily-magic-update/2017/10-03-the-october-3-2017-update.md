@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 39e17908880b92c65d7113e0441e25b69d36e6679657516df217d60785790194
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/gGvwrLgwMJc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -106,6 +101,8 @@ It was only a matter of time until Sheldon broke out a new Dinosaur Commander de
 Campea, who runs a mid-size YouTube channel dedicated to movies and television, dips his toes into the *Magic* world by looking at what happened to the rumored *Magic* movie. Head to about the 5-minute mark to hear the discussion on the *Magic* movie.
 
 There's also some nonsense about Ben Affleck being the best Batman. Dude, Michael Keaton is still alive. Don't say that stuff out loud.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=gGvwrLgwMJc">Why Ben Affleck Is The Best Batman, Magic The Gathering Movie - The John Campea Show</a>
 
 # What to Watch Tonight
 

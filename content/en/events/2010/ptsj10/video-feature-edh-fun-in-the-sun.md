@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 06:31:48+00'
   template: aspx
   sha256: 08d5da54e1a5cd2ba4ed2f7c47f872e2c5e1b25119dc7c25a4b9103c5ec2fdd8
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/399XR1cGZ8g&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 The Summer of Multiplayer kicked off in San Juan with a little EDH between friends. Sheldon Menery, Scott Larabee, Brian David-Marshall, and Rashad Miller battled the day before the Pro Tour while basking in the Puerto Rico sun.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=399XR1cGZ8g">Pro Tour-San Juan: EDH Fun in the Sun</a>

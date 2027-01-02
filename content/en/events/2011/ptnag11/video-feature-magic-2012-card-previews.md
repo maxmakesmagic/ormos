@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-01 05:17:18+00'
   template: aspx
   sha256: 5bc4fea1066bd522f97574719305c548fb360e46a68b6b32b3ce241b08496cc2
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/vZQmFVzC6cE&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshall show off a few new cards making their debut this summer in Magic 2012. Look for these cards both in **Duels of the Planeswalkers 2012** and the ***Magic** 2012* Core Set.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=vZQmFVzC6cE">Pro Tour Nagoya: Magic 2012 Card Previews</a>

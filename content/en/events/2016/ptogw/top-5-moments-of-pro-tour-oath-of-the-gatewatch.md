@@ -49,12 +49,7 @@ archive_source:
   captured_at: '2016-04-16 16:39:05+00'
   template: drupal
   sha256: 57fc834cb5334a80f22143e3bdc17467658d50ae7c9cc22acfce75cc4b62fc07
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/oJEc2zTzI1Q
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 With three days of tournament action, intense plays, big swings, and momentous celebrations, Pro Tours create a number of thrilling moments that etch out a place in our memories. This weekend, we've compiled our top five moments that made Pro Tour *Oath of the Gatewatch* a show to remember. 
 
@@ -113,6 +108,8 @@ It was literal. It was metaphorical. Scott-Vargas [Gut Shot](https://web.archive
 But in that moment, it was the [Gut Shot](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gut+Shot) heard 'round the, well, at least around Twitch and Reddit.
 
 The whole game, by the way, is one of the highlights of Day Two. You can find the round in its entirety below.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=oJEc2zTzI1Q">Pro Tour Oath of the Gatewatch Round 14 (Modern): Frank Lepore vs. Luis Scott-Vargas</a>
 
 * * *
 

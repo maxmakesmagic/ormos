@@ -43,11 +43,6 @@ archive_source:
   template: aspx
   sha256: d2469e11e8d5cb47ff584fe1429742e45488210525e823428ba534672ac9fd14
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/K3DVLZuMzvo&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -82,11 +77,7 @@ render_recovery:
 ---
 Looking for a different sort of Faeries deck in Extended? Jacob Van Lunen puts his Monoblue Control deck on display, fresh from the mind of Gabriel Nassif.
 
-  
- 
-
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=K3DVLZuMzvo">2008 Worlds Deck Tech: Monoblue Control in Extended</a>
 
 <section class="archive-deck" data-deck>
 <h2>Jacob Van Lunen</h2>

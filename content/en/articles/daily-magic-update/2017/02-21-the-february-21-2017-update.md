@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 22166e9fa45c5316fa41f452cf733317fe95259c750b9e2d696697cacdfbd72e
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/GG7CGu3iGXE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/MzBYTobRTz4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -94,6 +84,8 @@ Besides having the most casual title ever, this is also a cool feature you shoul
 
 Wedge covers every inch of yesterday's news, from packaging to art and everything in between. It's a good source for the summary.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=GG7CGu3iGXE">Modern Masters 2017 &amp; Amonkhet Spoilers: Full Art Basic Lands, Griselbrand, God Art, and more!</a>
+
 1.  [Drapht Around the World: The Czech Republic](http://magic.tcgplayer.com/db/article.asp?ID=13817&writer=Raphael+Levy&articledate=2-21-2017) | TCGPlayer | Raphaël Lévy
 
 Hall of Fame pro and name-pun enthusiast Raphaël Lévy continues his series showing off communities all around the world—by drafting with them. The video is fun, slick, and does a good job of showing off *Magic* as a common language no matter where you are.
@@ -101,6 +93,8 @@ Hall of Fame pro and name-pun enthusiast Raphaël Lévy continues his series sho
 1.  [*Amonkhet*—Trial of the Five Gods](https://www.youtube.com/watch?v=MzBYTobRTz4&feature=youtu.be&a) | Aether Hub | SeibenLore
 
 SeibenLore looks to wrap up what we know so far about *Amonkhet*. There's very little about [fruit zombies](#9), however.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=MzBYTobRTz4">Amonkhet - Trial of the 5 Gods</a>
 
 1.  [Demon Midrange](http://articles.mtgcardmarket.com/demon-midrange/) | MTG Card Market | Justin Robb
 

@@ -34,6 +34,32 @@ def test_article_audio_player() -> None:
     assert "media-src" not in ArticleSource(document, "Text only").render()
 
 
+def test_youtube_player_keeps_a_link_and_discards_archived_frames() -> None:
+    """Offer playback only for marked links. Keep ordinary links and pages unchanged."""
+    document = Document.read(
+        {
+            "id": "trailer",
+            "kind": "article",
+            "path": "/en/articles/arcana/2012/trailer",
+            "title": "Trailer",
+        }
+    )
+    url = "https://www.youtube.com/watch?v=NiaDSWzY9HM&amp;t=42"
+    link = f'<a class="youtube-video" href="{url}">Return to Ravnica</a>'
+    frame = '<iframe src="https://www.youtube.com/embed/NiaDSWzY9HM"></iframe>'
+    page = ArticleSource(document, link + frame).render()
+
+    assert link in page
+    assert 'src="/assets/youtube.js"' in page
+    assert "frame-src https://www.youtube-nocookie.com" in page
+    assert "<iframe" not in page
+    for body in (frame, f"[Trailer]({url})", "Text only"):
+        ordinary = ArticleSource(document, body).render()
+        assert "frame-src" not in ordinary
+        assert "youtube.js" not in ordinary
+        assert "<iframe" not in ordinary
+
+
 def test_image_map_keeps_links_and_labels_without_archived_scripts() -> None:
     """Keep the map usable as a list of links before the artwork loads."""
     document = Document.read(

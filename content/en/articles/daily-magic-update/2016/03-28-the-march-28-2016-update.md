@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 07b59d34f7ed33cd4072c90afd11663aba218c197909c2e7d53b5c00c62595df
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/RVn_GC8XUQE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/M7uk5Pl-8sQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -102,6 +92,8 @@ Melissa walks through, step-by-step, the process of building a delirium deck. St
 
 LoadingReadyRun gathered a bunch of community members together this past weekend for a pre-Prerelease of *Shadows over Innistrad* and filmed the whole thing. With nearly 6 and a half hours of content, you'll almost never run out of video to watch between your boss's infrequent visits to your desk. Not that we would condone watching hours of Prerelease footage at work. But you could.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=RVn_GC8XUQE">Magic: The Gathering – Shadows Over Innistrad Pre-Prerelease</a>
+
 1.  [Eric of Many Shadows](http://themanapool.com/podcast/episode-412/) | The Mana Pool | Chewie and the Dorks
 
 The Dorks are joined by a special guest (I'll let them explain it) this week as they explore the *Shadows over Innistrad* set. It's a fun set review podcast worth your time if you're looking for an informative laugh.
@@ -109,6 +101,8 @@ The Dorks are joined by a special guest (I'll let them explain it) this week as 
 1.  [MTG Lore: Unwelcome](https://www.youtube.com/watch?v=M7uk5Pl-8sQ) | Seibenlore
 
 Seibenlore's Friday Night Lore video from this past week covers [Unwelcome](/en/articles/magic-story/2016/03-16-unwelcome), the recent *Magic* Story featuring both Jace Beleren and Liliana Vess. So if you're behind on the story or just love Seibenlore's lore voice, watch away.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=M7uk5Pl-8sQ">MTG Lore: Unwelcome</a>
 
 1.  [Building Blocks: Combo Decks](http://www.crcast.com/podcasts/limited-resources-44-building-blocks-combo-decks/) | Constructed Resources | Marshall Sutcliffe and Eric Froehlich
 

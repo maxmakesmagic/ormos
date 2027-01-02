@@ -84,21 +84,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 9
-- code: unsupported_embedded_media
-  element: embed
-  target: http://www.youtube.com/v/wQHWKXYu3RYamp;hl=enamp;fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: embed
-  target: http://www.youtube.com/v/6SKKAUaMVWoamp;hl=enamp;fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: embed
-  target: http://www.youtube.com/v/GR2TBa2L2LMamp;hl=enamp;fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 [![](https://i.ormos.uk/a7/8c/a78c87a271e1495cc050e5d0c1b9dd3b16ae64d47ee79adbc5bc631d4336abdc.jpg)](https://web.archive.org/web/20081030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape)
 
@@ -473,6 +458,8 @@ The most "out there" Affinity builds might play around [Salvage Titan](https://w
 
 I have been playing around with video recently, and decided to showcase some of the predicted decks for Pro Tour–Berlin visually. This video is a short walk-through going over some of the things we've discussed already, plus a little game play at the end.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wQHWKXYu3RY">Five With Flores: PT Berlin Preview - Extended Affinity</a>
+
 *Aside:*
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Worker)](https://web.archive.org/web/20081030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Worker)
@@ -564,6 +551,8 @@ I took out the rotating cards and added [Wild Nacatl](https://web.archive.org/we
 
 This video walks us through the transition from my friend Daniel O'Mahoney-Schwartz's undefeated Zoo deck from Day One of Grand Prix–Philadelphia to the above. After a little history, strategy, and discussion, Zoo battles Affinity!
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=6SKKAUaMVWo">Five With Flores: PT Berlin Preview - Domain Zoo</a>
+
 All-In Red
 
 I didn't originally have plans to include All-In Red to this article because I think of it as an "out there" rogue strategy, but in my exploration of the format (largely on **Magic Online**), All-In Red was *by far* the most popular deck that other people were playing.
@@ -636,6 +625,8 @@ Early tournament players often loaded their decks with [Dark Ritual](https://web
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20081030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Flame"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Rite+of+Flame"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20081030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon"><img alt="" src="https://i.ormos.uk/66/4a/664a341ab4fb1c6b5a1df1820c0a74d4fd27e04ddc22d5a8333bf1c36ad4edf4.jpg"></a></div></div></td></tr></tbody></table>
 
 Many a black mage has used [Vampiric Tutor](https://web.archive.org/web/20081030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Tutor) and [Entomb](https://web.archive.org/web/20081030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomb) to set up the perfect fat creature to [Reanimate](https://web.archive.org/web/20081030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reanimate) into play... All-In Red does something similar, pushing all its resources into a single threat on the first or second turn; the only difference is that you don't bring a creature back from the graveyard, rather playing it directly from your grip after using mana acceleration to pay for it. A first-turn [Deus of Calamity](https://web.archive.org/web/20081030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deus+of+Calamity) is nothing that can be ignored.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=GR2TBa2L2LM">Five With Flores: PT Berlin Preview - All-in Red</a>
 
 All-In Red seems to be one of the most fun decks in the format, mixing potentially devastating offensive capabilities with speed and surprise... but it has its holes as well.
 

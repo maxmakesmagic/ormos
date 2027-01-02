@@ -65,11 +65,6 @@ render_recovery:
   labels:
   - standardshowdown@wizards.com
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/5Ec5LhYKfrk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -107,6 +102,8 @@ This is another sweet brew I haven't seen much of in submitted Standard Showdown
 1.  [Is it worth it to buy a *Kaladesh* Gift Box for *Magic: The Gathering*?](https://www.youtube.com/watch?v=5Ec5LhYKfrk&feature=youtu.be) | Tolarian Community College | The Professor
 
 The Professor checks in on the latest iteration of the Gift Box to see if the quality is there to make it a worthy, well, gift.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5Ec5LhYKfrk">MTG - Is it worth it to buy a Kaladesh Gift Box for Magic: The Gathering?</a>
 
 1.  [The Super Staples of Commander](http://magic.tcgplayer.com/db/article.asp?ID=13662&writer=Bruce+Richard&articledate=12-6-2016) | TCGPlayer | Bruce Richard
 

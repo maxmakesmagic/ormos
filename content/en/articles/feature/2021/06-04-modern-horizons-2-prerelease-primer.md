@@ -75,16 +75,6 @@ archive_source:
   template: contentful
   sha256: 608b8cbbebe0b7dcdd30ccce2308d9f06dab6fb5980c2cd56d48bc0bd786a528
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/meMP8fxrs8k
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/hAJqT5w8mOc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:BeyondBasicsMagic@gmail.com
@@ -102,6 +92,8 @@ After the smash success of *Modern Horizons* in 2019, we knew it would be someth
 But how and where can you play it? And how should you build your sealed deck when you do?
 
 If you'd prefer to watch this in video format, you can check it out here:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=meMP8fxrs8k">What Should You Play In MH2? Color Pairs &amp; Prerelease Primer! | Good Morning Magic | Modern Horizons</a>
 
 Otherwise, if you'd like to read all about it, continue onward!
 
@@ -220,6 +212,8 @@ Some stores will even be offering remote Prerelease play opportunities using Spe
 One such great opportunity is [the *Modern Horizons 2* Prerelease Event through SpellTable beta, June 11–13](/en/articles/feature/2021/05-27-join-the-modern-horizons-2-prerelease-event-on-spelltable). Pick up a Prerelease Pack at your local store, bring it home, and jump onto the Discord server for deck-building help, trivia, and to get matched into a webcam game quickly. It's all for fun, so feel free to try out whatever wild combinations you'd like!
 
 For more information on using SpellTable, you can also check out my video here:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=hAJqT5w8mOc">Let's Play Spelltable! How I've Been Playing Paper Commander From Home! | Good Morning Magic</a>
 
 # Boxed *Horizons*
 

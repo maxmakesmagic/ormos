@@ -49,21 +49,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 3
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/Bii9WpwUSbk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/qoPlMLB8EzU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/AoYl9wJxo88
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 *   *by Bill Stark*
 
@@ -590,8 +575,7 @@ Again in a hole, Fabiano tried to dig his way out, looking for a solution to the
 
 Gabe Carleton-Barnes 2, Gerard Fabiano 0
 
-   
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Bii9WpwUSbk">Grand Prix-Washington D.C. - Deck Tech with Conley Woods</a>
 
 *   **Video: Deck Tech with Conley Woods**
 
@@ -799,8 +783,7 @@ Kyle Boggemes 2 0 Gaudenis Vidugiris.
 
     *by Bill Stark*
 
-   
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qoPlMLB8EzU">Grand Prix-Washington D.C. - Next Level Bant with Brian Kibler</a>
 
 *   **Feature Match: Round 16 – Andrew Noworaj VS Joshua Wagoner**
 
@@ -967,3 +950,5 @@ That makes sense. So what would his number one piece of advice be to players jus
 *   **Video: Deck Tech with Billy Moreno**
 
     *by Bill Stark*
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=AoYl9wJxo88">Grand Prix-Washington D.C. - Deck Tech with Billy Moreno</a>

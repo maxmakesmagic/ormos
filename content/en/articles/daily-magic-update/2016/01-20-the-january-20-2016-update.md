@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 30ef5fe4ada199d858244e4a558211d8ea9a0218f5491c9a09c88a0a8280f9f9
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/t8TdkaF1qTQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/qElhy9kShpM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -83,6 +73,8 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know for 
 1.  [MTG Lore: Nissa's Fate](https://www.youtube.com/watch?v=t8TdkaF1qTQ) | SeibenMTG
 
 Behind on the *Battle for Zendikar* and *Oath of the Gatewatch* story? SeibenMTG catches you up on Nissa's story so far as told in [Official *Magic* Fiction](/en/articles/columns/undated/magic-story-archive). Not behind on the story? Still worth it for the recap and his storytelling voice.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=t8TdkaF1qTQ">MTG Lore: Nissa's Fate</a>
 
 # After That, Read, Watch, or Listen to These
 
@@ -129,6 +121,8 @@ Unspoken Realms is a fan-made site that takes the stories from Official *Magic* 
 One of the cool things about doing the Daily *Magic* Update is stuff like this. Did I miss calling out Josh in yesterday's Update? I sure did. Do I (and by extension now, you!) know how awesome and important he is to cool *Magic* content? I/we do! I'm working hard to show off as much of our community as I can, but [I always want to hear from you](https://twitter.com/blakepr) about people and items I might have missed or that you think we should highlight!
 
 Josh, [your videos](https://www.youtube.com/channel/UCLsiaNUb42gRAP7ewbJ0ecQ/videos) are awesome and you're awesome. Here's an example from a few days ago!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qElhy9kShpM">Kitchen Table Fables - "The Flicker" (A Magic: The Gathering Tale)</a>
 
 1.  > PT matches being Bo5 is a good change I think, makes for better viewing experience and more hype. [https://t.co/ZEhmHXYSTk](https://t.co/ZEhmHXYSTk)
     >

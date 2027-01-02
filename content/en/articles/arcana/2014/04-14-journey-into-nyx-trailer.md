@@ -66,12 +66,7 @@ archive_source:
   captured_at: '2022-07-06 17:16:08+00'
   template: drupal
   sha256: 75400dacefb482ba0ce7882fe3ae76c09de2273449aceaebeb1e6bba88f86f08
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/gTGm-o3OXcA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -80,3 +75,5 @@ This past weekend, we debuted the *Journey into Nyx* trailer at our PAX East pan
 </div>
 
 **Warning:** This video is AWESOME.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=gTGm-o3OXcA">Magic: The Gathering - Journey into Nyx Trailer</a>

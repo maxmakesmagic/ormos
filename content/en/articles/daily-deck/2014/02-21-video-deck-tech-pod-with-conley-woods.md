@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 82091fae6c83ea32270331d53d594feff3c77eb7473774e7565ad699306360f0
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/0_gcqp8feis?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -73,7 +68,7 @@ render_recovery:
 ---
 Conley Woods talks to Zac Hill about his POD deck for the event.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=0_gcqp8feis">Pro Tour Born of the Gods Modern Deck Tech: POD with Conley Woods</a>
 
 <section class="archive-deck" data-deck id="conley_woods_-_knight_pod">
 <h2>Conley Woods - Knight Pod</h2>

@@ -48,13 +48,10 @@ archive_source:
   captured_at: '2014-12-01 07:27:42+00'
   template: drupal
   sha256: 1304a9880520ebb1a887320ada1cf54be7f6f6c11cb7149e3b05543f2981e6be
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/JLvifin0xPU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Who's better at *Magic*? Wizards of the Coast or the *Magic* community? The people who make the game or the game's biggest fans? Let it be decided at the annual *Magic Online* Community Cup! With a variety of off-the-wall formats, including the infamous Ironroot Chef Challenge, the community and Wizards of the Coast duke it out for the most important trophy in the history of humankind. It's an event so fun, even evil babies love it!
 
 Follow Walking the Planes on Twitter! - [@WalkThePlanes](http://www.twitter.com/walktheplanes)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=JLvifin0xPU">Walking the Planes, Episode 27 at the Community Cup: "Community Uprising"</a>

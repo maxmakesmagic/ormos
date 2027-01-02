@@ -207,11 +207,6 @@ render_recovery:
   - Murderous Redcap
   - Peppersmoke
   occurrences: 311
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ju_LZGBN5qU&amp;hl=en&amp;fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 [![](https://i.ormos.uk/44/37/4437799b50577e7100a8fbc2a8c23043eb3538a3b306967642bcf7df74b62216.jpg)](/en/events/2009/kyoto09/pro-tourkyoto-event-information)
 
@@ -254,6 +249,8 @@ It all happened.
 Nassif avoiding quarterfinal elimination in *just* the way that would allow BDM to proclaim "Holy Honolulu, Batman!" in a redux of the Craig Jones Lightning Helix conversation.
 
 *This* is supposed to be real?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ju_LZGBN5qU">Gabriel Nassif's Called Shot</a>
 
 Like they say ... Stranger than fiction.
 

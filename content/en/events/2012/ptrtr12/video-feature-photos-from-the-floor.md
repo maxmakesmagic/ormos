@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-03 10:23:46+00'
   template: aspx
   sha256: 79fa32a9754d89beaffec61a0e8d9e2a55101644f45801fe875822383ba12f3e
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/VBA_42Opjj0&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall runs through some of the top photos from Pro Tour Return to Ravnica, courtesy of staff photographer Craig Gibson.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=VBA_42Opjj0">Pro Tour Return to Ravnica: Photos from the Floor</a>

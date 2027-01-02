@@ -63,126 +63,6 @@ render_recovery:
   target: javascript:void(0)
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 24
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Sdjbmf_8Og8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/gmaLQOcIsxg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/9Z3sjNbpvII
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/yV3uVpEWnlY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/XX_a5RTAa7M
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/_8OXMrUmavw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/JFj4TPV-AGI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Ug-WC07nhCM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/hYKbuh0LM8M
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/oTlfHuWjbfY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/9GTRupUJF-Y
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/wWZw15ktlAc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/wbxU5R10bzI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Tc7bmfCdmgE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/wo6zQz8Lzz0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/nC0HNsfIA38
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/GzoAx2DxztI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/06JrQ92_Cf4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/8TlsKjVFsDY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/q9CdfVrbH9o
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ucv5VrN7MKA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/eor19BOHDL4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ruzMvPlIYd4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Z4LgmZMFQjQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## 2016 World Championship
@@ -1523,7 +1403,9 @@ See the 2016 *Magic* World Championship as it unfolds on the *Magic: The Gatheri
 
     Czech pro Lukas Blohon has emerged as one of Europe's top-ranked players, sporting a season with multiple top finishes at the Pro Tour, all culminating with a win at Pro Tour *Eldritch Moon*.
 
-    [Watch Video](https://www.youtube.com/embed/Sdjbmf_8Og8)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Sdjbmf_8Og8">2016 World Championship Profiles: Lukas Blohon</a>
+
+[Watch Video](https://www.youtube.com/embed/Sdjbmf_8Og8)
 
 *   ![Brian Braun-Duin](https://i.ormos.uk/37/4f/374f1f8260d54d30324faa7bd7eecf59cf254956bcb534de0f851353e1ac0a1f.jpg)
 
@@ -1533,7 +1415,9 @@ See the 2016 *Magic* World Championship as it unfolds on the *Magic: The Gatheri
 
     Unrelenting Grand Prix grinder Brian Braun-Duin traveled the world in an effort to become Grand Prix Master in his race against rival Tomoharu Saito. When the dust settled, it was Braun-Duin who found himself invited to the World Championship.
 
-    [Watch Video](https://www.youtube.com/embed/gmaLQOcIsxg)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=gmaLQOcIsxg">2016 World Championship Profiles: Brian Braun-Duin</a>
+
+[Watch Video](https://www.youtube.com/embed/gmaLQOcIsxg)
 
 *   ![Marcio Carvalho](https://i.ormos.uk/d8/ef/d8efa205a69ba3ac84bd40d6bc8fc40afc1a807aa5e6f72e26ec7909b4b49543.jpg)
 
@@ -1543,7 +1427,9 @@ See the 2016 *Magic* World Championship as it unfolds on the *Magic: The Gatheri
 
     Portuguese pro Marcio Carvalho finished each Pro Tour's Booster Draft rounds with records rivaled only by a handful of players, including Jon Finkel. His unwavering mastery of Booster Draft earned his way to the World Championship.
 
-    [Watch Video](https://www.youtube.com/embed/9Z3sjNbpvII)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=9Z3sjNbpvII">2016 World Championship Profiles: Marcio Carvalho</a>
+
+[Watch Video](https://www.youtube.com/embed/9Z3sjNbpvII)
 
 *   ![Paulo Vitor Damo da Rosa](https://i.ormos.uk/05/d6/05d6393bbf0480e749f4fa539cc33183e1a79db674b276e793b5a6f0cd80af87.jpg)
 
@@ -1553,7 +1439,9 @@ See the 2016 *Magic* World Championship as it unfolds on the *Magic: The Gatheri
 
     Pro Tour Hall of Famer Paulo Vitor Damo da Rosa started off the season with a Top 8 at Pro Tour *Battle for Zendikar*. He did not slow down from there, amassing Pro Points through solid play to become Latin America's top Pro Points earner.
 
-    [Watch Video](https://www.youtube.com/embed/yV3uVpEWnlY)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=yV3uVpEWnlY">2016 World Championship Profiles: Paulo Vitor Damo da Rosa</a>
+
+[Watch Video](https://www.youtube.com/embed/yV3uVpEWnlY)
 
 *   ![Reid Duke](https://i.ormos.uk/ff/86/ff86b10a7dabf9dbed1f8df86859d864224ec2e15c74f09faadd7269ecfe0b60.jpg)
 
@@ -1563,7 +1451,9 @@ See the 2016 *Magic* World Championship as it unfolds on the *Magic: The Gatheri
 
     After sitting out for a year, USA all-star Reid Duke returns to the World Championship in an effort to improve upon his 2nd-place finish back in 2013 as one of North America's top pros. Will he succeed, or will he fall short once again?
 
-    [Watch Video](https://www.youtube.com/embed/XX_a5RTAa7M)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=XX_a5RTAa7M">2016 World Championship Profiles: Reid Duke</a>
+
+[Watch Video](https://www.youtube.com/embed/XX_a5RTAa7M)
 
 *   ![Joel Larsson](https://i.ormos.uk/0c/51/0c51095f6cddec24b5345b83383e55ef5f1d94272390de8ef33ca5c69c6e4295.jpg)
 
@@ -1573,7 +1463,9 @@ See the 2016 *Magic* World Championship as it unfolds on the *Magic: The Gatheri
 
     Sweden's Joel Larsson followed up his Pro Tour *Magic Origins* victory with a stellar 2015-16 season alongside Team EUreka, earning multiple Top 16 Pro Tour finishes this season to represent Europe's top-ranked players in the World Championship.
 
-    [Watch Video](https://www.youtube.com/embed/_8OXMrUmavw)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=_8OXMrUmavw">2016 World Championship Profiles: Joel Larsson</a>
+
+[Watch Video](https://www.youtube.com/embed/_8OXMrUmavw)
 
 *   ![Seth Manfield](https://i.ormos.uk/1f/0c/1f0c658c74f92b3b079a74a81349232d8d6c0786efe9b396e30b5ca87df5e396.jpg)
 
@@ -1583,7 +1475,9 @@ See the 2016 *Magic* World Championship as it unfolds on the *Magic: The Gatheri
 
     Born into a family with professional bridge experience, Seth Manfield found success in his own card game of choice, *Magic*, when he won the 2015 World Championship title. Now, he returns in an attempt to go back-to-back.
 
-    [Watch Video](https://www.youtube.com/embed/JFj4TPV-AGI)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=JFj4TPV-AGI">2016 World Championship Profiles: Seth Manfield</a>
+
+[Watch Video](https://www.youtube.com/embed/JFj4TPV-AGI)
 
 *   ![Andrea Mengucci](https://i.ormos.uk/f8/e1/f8e1b454a1c0924ebecd58dfe1261d7f6992f18b0bfb64389341d69751c46c9b.jpg)
 
@@ -1593,7 +1487,9 @@ See the 2016 *Magic* World Championship as it unfolds on the *Magic: The Gatheri
 
     Andrea Mengucci followed up his win with Team Italy at the 2015 World *Magic* Cup with a finals appearance at Pro Tour *Shadows over Innistrad*, propelling him into his first Platinum season and his first World Championship.
 
-    [Watch Video](https://www.youtube.com/embed/Ug-WC07nhCM)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Ug-WC07nhCM">2016 World Championship Profiles: Andrea Mengucci</a>
+
+[Watch Video](https://www.youtube.com/embed/Ug-WC07nhCM)
 
 *   ![Martin Müller](https://i.ormos.uk/a0/a8/a0a853f615b5456914dd04357541de24d4bcb2944882ee168715e4abcf919850.jpg)
 
@@ -1603,7 +1499,9 @@ See the 2016 *Magic* World Championship as it unfolds on the *Magic: The Gatheri
 
     Falling just short of his goals last year, eighteen-year-old Martin Müller returned to the 2015-16 season with a vengeance, making the Top 8 of Pro Tour *Battle for Zendikar* and never looking back as one of Europe's Pro Points leaders.
 
-    [Watch Video](https://www.youtube.com/embed/hYKbuh0LM8M)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=hYKbuh0LM8M">2016 World Championship Profiles: Martin Müller</a>
+
+[Watch Video](https://www.youtube.com/embed/hYKbuh0LM8M)
 
 *   ![Brad Nelson](https://i.ormos.uk/14/a4/14a4db6cf1d42af1adceab4fe3cc8900bc0d09c263aee7e1b7e44f79c734b659.jpg)
 
@@ -1613,7 +1511,9 @@ See the 2016 *Magic* World Championship as it unfolds on the *Magic: The Gatheri
 
     Former Player of the Year Brad Nelson has had a roller coaster of a few years, returning to the top of the Pro Tour in the last two seasons. His Pro Tour *Shadows over Innistrad* Top 8 helped him on his way to this year's World Championship.
 
-    [Watch Video](https://www.youtube.com/embed/oTlfHuWjbfY)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=oTlfHuWjbfY">2016 World Championship Profiles: Brad Nelson</a>
+
+[Watch Video](https://www.youtube.com/embed/oTlfHuWjbfY)
 
 *   ![Niels Noorlander](https://i.ormos.uk/c9/ac/c9acb737119c92354c75917369265bfe69b6f0eb6ed8e12cd76d2db0432d8a04.jpg)
 
@@ -1625,7 +1525,9 @@ See the 2016 *Magic* World Championship as it unfolds on the *Magic: The Gatheri
 
     [What Would Winning Mean to Niels?](https://youtu.be/9GTRupUJF-Y)
 
-    [Watch Video](https://www.youtube.com/embed/9GTRupUJF-Y)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=9GTRupUJF-Y">2016 World Championship Profiles: Niels Noorlander</a>
+
+[Watch Video](https://www.youtube.com/embed/9GTRupUJF-Y)
 
 *   ![Samuel Pardee](https://i.ormos.uk/24/94/2494697f349f2b27e692d224451e3ca3d550e6cfa74f1e5cacf76f86aa50e375.jpg)
 
@@ -1635,7 +1537,9 @@ See the 2016 *Magic* World Championship as it unfolds on the *Magic: The Gatheri
 
     Known by many in the United States as a Modern master, Samuel Pardee finally proved himself on the Pro Tour Sunday stage at Pro Tour *Eldritch Moon*, earning his first Pro Tour Top 8 after a solid season to earn his spot at the World Championship.
 
-    [Watch Video](https://www.youtube.com/embed/wWZw15ktlAc)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wWZw15ktlAc">2016 World Championship Profiles: Samuel Pardee</a>
+
+[Watch Video](https://www.youtube.com/embed/wWZw15ktlAc)
 
 *   ![Steve Rubin](https://i.ormos.uk/e7/a7/e7a707f99a709da217deba040e36a37107ca21cc35f20a75aca192aa752621b2.jpg)
 
@@ -1645,7 +1549,9 @@ See the 2016 *Magic* World Championship as it unfolds on the *Magic: The Gatheri
 
     After a consistent year of finishes, Steve Rubin finally broke through to the Sunday stage in a big way by winning Pro Tour *Shadows over Innistrad*. He is returning to the World Championship for the second year in a row, cementing himself among the very best.
 
-    [Watch Video](https://www.youtube.com/embed/wbxU5R10bzI)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wbxU5R10bzI">2016 World Championship Profiles: Steve Rubin</a>
+
+[Watch Video](https://www.youtube.com/embed/wbxU5R10bzI)
 
 *   ![Thiago Saporito](https://i.ormos.uk/18/a8/18a8f9e3785c13e407c2c13699790a6c9ae476132f6b8815eee4340c2cc8cc63.jpg)
 
@@ -1655,7 +1561,9 @@ See the 2016 *Magic* World Championship as it unfolds on the *Magic: The Gatheri
 
     After rocketing to the top of Latin America's Pro Tour presence last season, Thiago Saporito has not slowed down, earning multiple great Pro Tour finishes to represent the Latin American region in this year's World Championship.
 
-    [Watch Video](https://www.youtube.com/embed/Tc7bmfCdmgE)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Tc7bmfCdmgE">2016 World Championship Profiles: Thiago Saporito</a>
+
+[Watch Video](https://www.youtube.com/embed/Tc7bmfCdmgE)
 
 *   ![Luis Scott-Vargas](https://i.ormos.uk/40/01/40017f67a25186f204cd2d8e31ff84924079aede05dd36d5fae5eb6be53c6f42.jpg)
 
@@ -1665,7 +1573,9 @@ See the 2016 *Magic* World Championship as it unfolds on the *Magic: The Gatheri
 
     Pro Tour Hall of Famer, commentator, Twitch streamer, and beloved community treasure Luis Scott-Vargas returns to the World Championship for the first time in four years after a phenomenal 2015-16 season highlighted by three Pro Tour Top 8s.
 
-    [Watch Video](https://www.youtube.com/embed/wo6zQz8Lzz0)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wo6zQz8Lzz0">2016 World Championship Profiles: Luis Scott-Vargas</a>
+
+[Watch Video](https://www.youtube.com/embed/wo6zQz8Lzz0)
 
 *   ![Mike Sigrist](https://i.ormos.uk/0a/53/0a53f9ad90153f2aebea5a4d934637524d962ebb3923e0b633787e27322f09b7.jpg)
 
@@ -1675,7 +1585,9 @@ See the 2016 *Magic* World Championship as it unfolds on the *Magic: The Gatheri
 
     Former Player of the Year Mike Sigrist has continued to perform as a powerhouse on Team Face to Face Games, and his relentless pursuit of Pro Points has earned him a trip to the World Championship for the second year in a row.
 
-    [Watch Video](https://www.youtube.com/embed/nC0HNsfIA38)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=nC0HNsfIA38">2016 World Championship Profiles: Mike Sigrist</a>
+
+[Watch Video](https://www.youtube.com/embed/nC0HNsfIA38)
 
 *   ![Ondřej Stráský](https://i.ormos.uk/b6/40/b64049db3889f3044f1f933212464e6cc8903be624f980b6c6bd3eaee0941904.jpg)
 
@@ -1685,7 +1597,9 @@ See the 2016 *Magic* World Championship as it unfolds on the *Magic: The Gatheri
 
     Czech pro Ondřej Stráský made a name for himself last season with two Pro Tour Top 8 finishes, and he has continued in his impressive performance this season with enough top finishes to represent Europe's finest in the World Championship.
 
-    [Watch Video](https://www.youtube.com/embed/GzoAx2DxztI)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=GzoAx2DxztI">2016 World Championship Profiles: Ondřej Stráský</a>
+
+[Watch Video](https://www.youtube.com/embed/GzoAx2DxztI)
 
 *   ![Kazuyuki Takimura](https://i.ormos.uk/97/c2/97c2da1db2a4c64d5c821eba97a7add018bedfc64ffd9dbb80fa79ec5e0795c9.jpg)
 
@@ -1695,7 +1609,9 @@ See the 2016 *Magic* World Championship as it unfolds on the *Magic: The Gatheri
 
     In October 2015, Kazuyuki Takimura returned to Tokyo and presented his wife a Pro Tour trophy as he promised to one day do. He continues to have his sights set on a bright future with his wife, and a new title to bring home to his family.
 
-    [Watch Video](https://www.youtube.com/embed/06JrQ92_Cf4)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=06JrQ92_Cf4">2016 World Championship Profiles: Kazuyuki Takimura</a>
+
+[Watch Video](https://www.youtube.com/embed/06JrQ92_Cf4)
 
 *   ![Ryoichi Tamada](https://i.ormos.uk/90/ea/90eaaa4ad90bb5cd572132b9e3e3a54e92d599e2b0b821204937c0469c0db694.jpg)
 
@@ -1705,7 +1621,9 @@ See the 2016 *Magic* World Championship as it unfolds on the *Magic: The Gatheri
 
     Ryoichi Tamada has long been known as an innovative, potent player in the Japanese *Magic* community, but he finally proved that on the international stage this season, highlighted by his finalist finish at Pro Tour *Battle for Zendikar*.
 
-    [Watch Video](https://www.youtube.com/embed/8TlsKjVFsDY)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8TlsKjVFsDY">2016 World Championship Profiles: Ryoichi Tamada</a>
+
+[Watch Video](https://www.youtube.com/embed/8TlsKjVFsDY)
 
 *   ![Jiachen Tao](https://i.ormos.uk/88/2c/882c99ade84f8699a0b9a936347d6de14c4cbfc371ee254b51ffe6568d952706.jpg)
 
@@ -1715,7 +1633,9 @@ See the 2016 *Magic* World Championship as it unfolds on the *Magic: The Gatheri
 
     Jiachen "JC" Tao cemented his name among Pro Tour greats at Pro Tour *Oath of the Gatewatch* when he and his team, the East West Bowl, bested a field of giants with their Blue-Red Eldrazi creation. Will he repeat at the World Championship?
 
-    [Watch Video](https://www.youtube.com/embed/q9CdfVrbH9o)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=q9CdfVrbH9o">2016 World Championship Profiles: Jiachen Tao</a>
+
+[Watch Video](https://www.youtube.com/embed/q9CdfVrbH9o)
 
 *   ![Oliver Tiu](https://i.ormos.uk/2f/4d/2f4d695bb148df74e154262102b641acbfd162fb6e66b9d081fee45019fa44e8.jpg)
 
@@ -1725,7 +1645,9 @@ See the 2016 *Magic* World Championship as it unfolds on the *Magic: The Gatheri
 
     Rookie of the Year Oliver Tiu has had an astounding debut on the Pro Tour, with multiple Top 16 finishes all while finishing high school, earning of the 2015-16 Constructed Master title that earned the young pro his seat to the World Championship.
 
-    [Watch Video](https://www.youtube.com/embed/ucv5VrN7MKA)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ucv5VrN7MKA">2016 World Championship Profiles: Oliver Tiu</a>
+
+[Watch Video](https://www.youtube.com/embed/ucv5VrN7MKA)
 
 *   ![Owen Turtenwald](https://i.ormos.uk/e2/5a/e25acbd48aba6c5e007080b39f9f76729d23b522a41b0ba655a226ed5d499238.jpg)
 
@@ -1735,7 +1657,9 @@ See the 2016 *Magic* World Championship as it unfolds on the *Magic: The Gatheri
 
     Pro Tour Hall of Fame-elect Owen Turtenwald fell short of a World Championship title last year by one match. Turtenwald will return this year as the 2015-16 Mid-Season Master and Player of the Year, and he’ll settle for nothing short of victory.
 
-    [Watch Video](https://www.youtube.com/embed/eor19BOHDL4)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=eor19BOHDL4">2016 World Championship Profiles: Owen Turtenwald</a>
+
+[Watch Video](https://www.youtube.com/embed/eor19BOHDL4)
 
 *   ![Yuuya Watanabe](https://i.ormos.uk/5c/36/5c365a7110771fbbd155036967c431220ff86ac253db79559d3a398478b48760.jpg)
 
@@ -1745,7 +1669,9 @@ See the 2016 *Magic* World Championship as it unfolds on the *Magic: The Gatheri
 
     Pro Tour Hall of Fame-elect and legendary Japanese pro Yuuya Watanabe returns to the World Championship for an unprecedented *fifth* year in a row—the only player so far to accomplish this feat—as one of Asia's top Pro Point earners of the season.
 
-    [Watch Video](https://www.youtube.com/embed/ruzMvPlIYd4)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ruzMvPlIYd4">2016 World Championship Profiles: Yuuya Watanabe</a>
+
+[Watch Video](https://www.youtube.com/embed/ruzMvPlIYd4)
 
 *   ![Shota Yasooka](https://i.ormos.uk/f2/a2/f2a2c0c5835a0aead2e158eb5c6f50895e2eb0b19a8cf4e0582ac5cbe6f4d153.jpg)
 
@@ -1755,7 +1681,9 @@ See the 2016 *Magic* World Championship as it unfolds on the *Magic: The Gatheri
 
     Japanese Pro Tour Hall of Famer Shota Yasooka shaped his reputation as an ingenious inventor of blue control decks for years. He returns to the World Championship thanks to his 2015-16 seasonal consistency, including a Pro Tour semifinals finish.
 
-    [Watch Video](https://www.youtube.com/embed/Z4LgmZMFQjQ)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Z4LgmZMFQjQ">2016 World Championship Profiles: Shota Yasooka</a>
+
+[Watch Video](https://www.youtube.com/embed/Z4LgmZMFQjQ)
 
 *   ### MORE TO COME!
 

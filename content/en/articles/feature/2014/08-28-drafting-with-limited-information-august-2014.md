@@ -49,13 +49,10 @@ archive_source:
   captured_at: '2014-08-31 01:17:52+00'
   template: drupal
   sha256: 5c12973be2a252f6a3c735a3720b54c0211756b54d5db45b48160c4a1fe0e194
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: '//www.youtube.com/embed/Tpk9o6Zpcnc '
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Marshall's burning anger (and [Burning Anger](https://web.archive.org/web/20140828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Anger)) and swarms of Hornets look to take down another draft. But can he emerge from the tank when facing down the [Juggernaut](https://web.archive.org/web/20140828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut) and a pair of angry, animated scissors? Follow along as Marshall breaks down the draft and analyzes how the cards he passed influence later plays.
 
 Like Marshall's picks? Disagree? Think you saw a play he missed? Sound off on Twitter at [@Marshall\_LR](https://twitter.com/@Marshall_LR).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Tpk9o6Zpcnc">Drafting with Limited Information: Magic 2015</a>

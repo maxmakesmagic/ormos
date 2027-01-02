@@ -58,41 +58,6 @@ archive_source:
   template: drupal
   sha256: 6a83e8adebd193b8bdb0a7a0dec5a429bdad60cd4193996784ab696488ccaa16
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/nucpKrN_Egg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/FeNbwi7-lT0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/2_oXt0MUcXg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/LxxK0atUW6U
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/AuIA8fgKT8E
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/eDC_IYHYjxM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/P1ddPeJqtOg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -119,17 +84,31 @@ Kenji Egashira and Garth Avery put together a great series of recap videos of th
 
 The quarterfinals saw Simon Korzunov's (twop) Four-Color Rally deck take down Marcio Carvalho's (kbol\_) traditional Jeskai deck in two games.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=nucpKrN_Egg">Magic Online Championship Series 2016 February Playoff Quarterfinal 4</a>
+
 Former Player of the Year Yuuya Watanabe's (Beena) Four-Color Midrange deck forced Lee Shi Tian's (leearson) Bant Company strategy to three games, but Lee, with multiple Pro Tour Top 8s to his own name, overcame the modern-era great one to secure a spot in the semifinals.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=FeNbwi7-lT0">Magic Online Championship Series 2016 February Playoff Quarterfinal 3</a>
 
 Simon Nielsen's (TombSimon) Eldrazi deck struck some good luck as former Player of the Year Brad Nelson's (FFreak) Bant Company deck managed to whiff on at least half of its multiple copies of [Collected Company](https://web.archive.org/web/20160218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) in the first game. Nielsen's deck operated on all cylinders in the second game, and Nelson never stood a chance.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=2_oXt0MUcXg">Magic Online Championship Series 2016 February Playoff Quarterfinal 2</a>
+
 Tijs de Kler's (osiwm) Four-Color Rally deck managed to defeat Mykola Chepkyi's (chepa) Four-Color Midrange deck in three games. [Rally the Ancestors](https://web.archive.org/web/20160218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Ancestors) has the ability to overcome a lot of card disadvantage, especially when the titular card comes off the top of the deck!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LxxK0atUW6U">Magic Online Championship Series 2016 February Playoff Quarterfinal 1</a>
 
 In the semifinals, Lee's (leearson) Bant Company deck eventually fell to Korzunov's (twop) Four-Color Rally deck in three games. Bant Company has more powerful creatures and post-sideboard ways to overcome [Rally the Ancestors](https://web.archive.org/web/20160218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Ancestors), but [Zulaport Cutthroat](https://web.archive.org/web/20160218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zulaport+Cutthroat) gives the Four-Color Rally deck an edge in long and drawn-out games, which tend to be common in the matchup.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=AuIA8fgKT8E">Magic Online Championship Series 2016 February Playoff Semifinal 2</a>
+
 Nielsen's (TombSimon) Eldrazi deck continued to dominate opponents as he took care of de Kler's (osiwm) Four-Color Rally deck in just two games. The Eldrazi Ramp strategy is quickly proving itself to have enough sheer power to be a major contender in the new Standard.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=eDC_IYHYjxM">Magic Online Championship Series 2016 February Playoff Semifinal 1</a>
+
 The finals featured a battle of the two Simons. Simon Nielsen's Eldrazi Ramp deck had taken him all the way to the finals of the MOCS, where he got to play against Simon Korzunov's Four-Color Rally Deck. Nielsen had just won the very same matchup in two games the round before. Korzunov overcame the Eldrazi menace, though, and was able to take down the Championship in only two games!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=P1ddPeJqtOg">Magic Online Championship Series 2016 February Playoff Finals</a>
 
 # Enough already! Where are the decks?
 

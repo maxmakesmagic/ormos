@@ -74,12 +74,7 @@ archive_source:
   captured_at: '2022-10-26 21:55:47+00'
   template: drupal
   sha256: bc55f7540dfbf717696eb4cb941002c99118244126c469d16947002d5dae66ab
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/EgGvjdvImSE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 **Announcement Date**: September 19, 2022
 
@@ -104,3 +99,5 @@ View the [list of all banned and restricted cards by format](https://web.archive
 # Pauper Changes
 
 Gavin Verhey discusses the Pauper format and the banning of these cards on Good Morning *Magic*:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=EgGvjdvImSE">BANNED! Explaining the Pauper B&amp;R: Initiative, Affinity, Rituals, &amp; More | Magic: The Gathering</a>

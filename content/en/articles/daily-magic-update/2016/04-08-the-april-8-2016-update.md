@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: f334c0da171fd27693b839cc827ff9e3d23c105eb0cda649f5d202e522f8ab69
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/4XSTfO5uyIA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -88,6 +83,8 @@ On the other, we have a ramp strategy—possibly the default deck for the weeken
      
 
 *Magic Duels* recently released its *Shadows over Innistrad* update (and, um, *Oath of the Gatewatch*), and Ryan Gomez and Jon Corpora were on set to review the new release. If you haven't downloaded it yet, but are curious whether you should, click that little play button below.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4XSTfO5uyIA">[MTG] Magic Duels | Shadows over Innistrad Update</a>
 
 1.  [*Shadows over Innistrad* Set Review: Rare and Mythic Rare](http://lrcast.com/limited-resources-331-shadows-over-innistrad-set-review-rare-and-mythic-rare/) | Limited Resources | Marshall Sutcliffe and Luis Scott-Vargas
 

@@ -58,18 +58,13 @@ archive_source:
   captured_at: '2014-02-26 00:40:30+00'
   template: aspx
   sha256: 2a0a17a91b2785eac99b1b6130f1705d6b3f19280acea5abc3f8d045eda18ebf
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/1Bk7h4z6FK4?version=3&amp;hl=en_US&amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 The [LoadingReadyRun](http://www.loadingreadyrun.com/) crew brings us their latest episode of Friday Nights! In this episode, the crew holds an unsanctioned draft with guild teams, but not all is what it seems.
 
 Talk about this series on Twitter with the [#FridayNights](https://twitter.com/search?q=%23FridayNights) hashtag and be sure to follow [@loadingreadyrun](http://www.twitter.com/loadingreadyrun)!
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=1Bk7h4z6FK4">Friday Nights - Guild Fight</a>
 
 Watch all the previous episodes on our [Friday Nights](http://www.youtube.com/watch?v=aWq6TUeAPjM&list=PL3rP64NRtmbjJFGumln1bvmYHaqhxYvlt) YouTube Playlist!
 

@@ -79,17 +79,7 @@ archive_source:
 render_recovery:
 - code: unsupported_embedded_media
   element: object
-  target: http://www.youtube.com/v/Rb5fGlhh_gA
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
   target: http://www.youtube.com/v/Bb7EJ7k8hts
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ezpEz1rC0-g
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
@@ -187,13 +177,15 @@ If you are looking for a better understanding of how the top decks work, [YouTub
 
 ### Deck Tutorial: Ritual Desire
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Rb5fGlhh_gA">Magic Deck Tech: Ritual Desire</a>
 
 ### Deck Tutorial: Dirty Kitty
 
   
 
 ### Deck Tutorial: Sunnyside Up
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ezpEz1rC0-g">Magic Deck Tech: Sunny Side Up</a>
 
 Several thousand viewers have sat down for a table side demonstration of how to play Desire taught by none other than Pro Tour–Honolulu winner Mark Herberholz. Said one viewer, “I am glad I saw this movie!! Because I saw the decklist before, but didn't know how to play it.. It's actually quite amazing!! =D”
 

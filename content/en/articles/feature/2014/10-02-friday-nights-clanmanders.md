@@ -69,16 +69,13 @@ archive_source:
   captured_at: '2022-08-19 01:22:15+00'
   template: drupal
   sha256: 8512c7d19b76f5fa828f49489a45ec19931c44e06441de3e689229e000ea07e2
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/NlmEflWgBuw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 [Orcish Farmer](https://web.archive.org/web/20141002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orcish+Farmer), get your pig ready! Twelve-year-old James's dreams come true as he finishes his Orcs deck. Meanwhile, Alex holds debates with the khans themselves—and himselves—to pick one for his newest Commander deck.
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/hashtag/fridaynightsmtg) hashtag and be sure to follow [@loadingreadyrun](https://twitter.com/loadingreadyrun)!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NlmEflWgBuw">Friday Nights: Clanmanders</a>
 
 Watch all the previous episodes on our [Friday Nights YouTube Playlist!](https://www.youtube.com/watch?v=aWq6TUeAPjM&amp;list=PL3rP64NRtmbjJFGumln1bvmYHaqhxYvlt)
 

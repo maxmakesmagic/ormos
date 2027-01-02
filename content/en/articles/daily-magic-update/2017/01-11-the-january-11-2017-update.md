@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 5a191225a6753cb404371c8986ce827e3c4fa733752c9e87e8d1b27b284351fe
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/68uJYjm8Z-o
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -96,6 +91,8 @@ LSV's much-beloved set review series continues with black in Limited. Pun topics
 1.  [What decks will be good after the bannings? (*Aether Revolt* Standard Discussion)](https://www.youtube.com/watch?v=68uJYjm8Z-o) | Strictly Better MTG | Dev
 
 What's up, his Wizards? Dev looks past the bannings to try and figure out what decks and strategies will emerge in the new Standard.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=68uJYjm8Z-o">Mtg: What decks will be good after the bannings? (Aether Revolt Standard Discussion)</a>
 
 1.  [*Aether Revolt* review: *Magic*'s new set is powerful—if you can crack its puzzles](http://arstechnica.co.uk/gaming/2017/01/aether-revolt-review/) | Ars Technica UK | Kyle Chapman
 

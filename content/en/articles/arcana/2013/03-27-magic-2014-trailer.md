@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2014-02-16 14:12:46+00'
   template: aspx
   sha256: c48afa6e160bcaea96897a82fca70b2f3c894b036bd656cf495e5549e48c65c2
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/m-jg2GE3uOY?version=3&amp;hl=en_US&amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -71,8 +66,7 @@ The trailer video for [**Magic 2014—Duels of the Planeswalkers**](/en/articles
 
 </div>
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=m-jg2GE3uOY">Magic 2014—Duels of the Planeswalkers Trailer</a>
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 

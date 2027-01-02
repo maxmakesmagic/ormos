@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-06-29 18:01:44+00'
   template: aspx
   sha256: 6355a8192349a03913fc7328517ca3bc8266289690535ad7e815827507a841c1
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/JY99l50w028&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Playing in his first Pro Tour, Jonathan Smithers of Canada shows off his Extended deck for Day 3 of Worlds featuring Tempered Steel. A deck list will be posted after the event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=JY99l50w028">Worlds 2010 Deck Tech: Steel Artifact with Jonathan Smithers</a>

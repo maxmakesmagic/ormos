@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-06 05:26:25+00'
   template: aspx
   sha256: 3229cb869e867241f54c1f058494e7b84c23b70963ea612bb0df37d43f0e3f3f
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/P7DV47ahK8U&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 With two days in the books, Rich Hagon and Brian David-Marshall bring you up to speed on the key storylines from Worlds. Most notably, noted deckbuilder Conley Woods showed off his drafting skills by going 6-0, putting him at 12-0 on the tournament.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=P7DV47ahK8U">2011 Worlds: Day Two Wrap-up</a>

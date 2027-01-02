@@ -59,11 +59,6 @@ archive_source:
   template: drupal
   sha256: 6ad671c1b5a6863f5252cc61461ccee049d76882b3357eb259145eccbe8329f6
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/NgvKLZPDIIE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -73,6 +68,8 @@ render_recovery:
   occurrences: 4
 ---
 **Stop right there! Don't read any further! At least not until you've [watched this episode](https://www.youtube.com/watch?v=NgvKLZPDIIE) of Game Knights featuring *Archenemey*! Seriously. Do that. Then read all of these words.**
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NgvKLZPDIIE">Archenemy: Nicol Bolas with Gavin Verhey | Game Knights 7 | Magic the Gathering Gameplay</a>
 
 The Archenemy format first made a big splash on the *Magic* scene seven years ago with a set appropriately titled *Archenemy*. Since then, the waters have remained quite still . . . until last August, when rumblings of *Archenemy: Nicol Bolas* stirred things up once again. Now, the release of *Archenemy: Nicol Bolas* looms mere weeks away, and soon you and your friends will be able to act out the desperate battle between Nicol Bolas and the Gatewatch (in this set represented by Gideon, Chandra, and Nissa), though we can't guarantee that your results will match those soon to be seen in *Hour of Devastation*.
 

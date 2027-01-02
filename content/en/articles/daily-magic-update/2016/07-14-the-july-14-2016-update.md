@@ -65,12 +65,7 @@ archive_source:
   captured_at: '2016-08-19 00:46:14+00'
   template: drupal
   sha256: 4ca215ff5c241abc46dfcc6cff7e96f49e5491902b72705d1460e95610184a67
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/24bAMq72Gi0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The Daily *Magic* Update is a roundup of everything *Magic* you should know on July 14, 2016. Today's Update is brought to you by the *Magic: The Gathering* Hall of Fame. [It's voting season](#item2), so get ready to see nothing but tweets about who people are voting for, what criteria is best/stupid, and how some people are trying to game the system.
 
@@ -115,6 +110,8 @@ Speaking of Prereleases, the JudgeCast crew got together and recorded a podcast 
 As The Professor's intro says, Pauper is so hot right now. I'm paraphrasing. At any rate, he covers the Top 5 Pauper cards and seems genuinely excited about them.
 
 And while you're on his channel, you might as well also check out the [Magic the Amateuring video podcast](https://www.youtube.com/watch?v=jqfAvh8Pbnc) on new mechanics and interactions featuring Judge Rob.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=24bAMq72Gi0">MTG - Top 5 Eldritch Moon Pauper Cards for Magic: The Gathering</a>
 
 1.  [Innistrad Art Book: A Review and Interview](http://www.gatheringmagic.com/mikelinnemann-07142016-innistrad-art-book-a-review-and-interview/) | Gathering Magic | Mike Linnemann
 

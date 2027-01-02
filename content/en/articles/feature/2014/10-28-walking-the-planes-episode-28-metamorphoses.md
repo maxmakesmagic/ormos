@@ -60,11 +60,8 @@ archive_source:
   captured_at: '2022-08-17 03:45:10+00'
   template: drupal
   sha256: f83ee436ea3a225d768dd8d7d36029a45e693aec722ee4441783fd06ecefea9c
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/nnFxUms-fPo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Did you play with morph cards the last time they appeared in *Magic*? If so, you know how powerful it is to transform something harmless into something terrifying. You’ve made the combat phase a riddle, and you know the look on your opponent’s face as he or she goes mad trying to guess the answer. Maybe we’re also morphs, going about our normal lives in one way, and becoming someone else when we game. How can the gamer inside us evolve into something greater?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=nnFxUms-fPo">Walking the Planes, Episode 28 at Pro Tour Khans of Tarkir: "Metamorphoses"</a>

@@ -58,31 +58,16 @@ archive_source:
   captured_at: '2016-05-07 06:57:37+00'
   template: drupal
   sha256: 3fd5607a37cec1f708a2c78f28c123b5b7d624c3555f147759d4f7a54074c25c
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/NZFkgTfR44M
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/l5SZQPECZm8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/BQkVgQ5Wse0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/FayY4x4KV6M
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/1zdKceNf8Oo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 For those with more artistic interests, there were dozens of artists present on-site during Modern Masters Weekend. Meet a few of them below:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NZFkgTfR44M">Modern Masters Weekend: Meet Mark Tedin</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=l5SZQPECZm8">Modern Masters Weekend: Vintage Artist Constructed</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=BQkVgQ5Wse0">Modern Masters Weekend: Meet Jeff Miracola</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=FayY4x4KV6M">Modern Masters Weekend: Meet Zack Stella</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=1zdKceNf8Oo">Modern Masters Weekend: A Rob Alexander Original</a>

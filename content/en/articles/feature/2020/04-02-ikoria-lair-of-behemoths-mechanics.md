@@ -82,12 +82,7 @@ archive_source:
   captured_at: '2024-05-18 02:23:34+00'
   template: contentful
   sha256: 7d8c70cb6ee2166e4b637dc88250e3c4ff388223f88dc2f812f5cfdb65280a68
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/wl5nAVW3dGg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The new set *Ikoria: Lair of Behemoths* brings us to Ikoria, a breathtaking world where an enterprising Planeswalker such as yourself can find sights unlike any other. Massive crystal formations, unfathomable caverns, towering spires, and more await you. But we didn't name the set *Ikoria: Lair of Annoying Tourists* for a reason. There are those behemoths, after all. Are you friend or food? Your mastery of the new abilities here may make the difference.
 
@@ -116,6 +111,8 @@ For your convenience, we've made punch-out counters to easily track which creatu
 For this group of counters, having more than one of the same counter provides no additional benefit. Note that if one of these counters ends up on a noncreature permanent, it won't necessarily apply right away, but it will if the permanent becomes a creature. Hexproof counters will be effective even if on a noncreature permanent, as will deathtouch and lifelink counters, provided that noncreature permanent can deal damage somehow.
 
 # Mutate
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wl5nAVW3dGg">Mechanic Spotlight: Mutate | Ikoria: Lair of Behemoths</a>
 
 Mutate is a new keyword that lets you combine creatures in a new way to build better monsters. You know, for fun and smashing.
 

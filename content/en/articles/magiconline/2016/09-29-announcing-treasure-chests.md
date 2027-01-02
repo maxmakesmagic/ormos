@@ -57,14 +57,11 @@ archive_source:
   captured_at: '2022-06-30 14:27:46+00'
   template: drupal
   sha256: b6d7b5720629c89f28c749752e11192c6edb4f8dd2071d1279699812c0b7c84a
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/XAVwgm7H7P0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 *Magic Online* Treasure Chests are a new type of prize coming to *Magic Online*! I explain them in the video below, and you can read more detailed information in this article. Also, if you haven't read [Worth's article on *Kaladesh* changes](/en/articles/magiconline/2016/09-29-magic-online-economy-changes) or [my article detailing the new Limited event structures](/en/articles/magiconline/2016/09-29-magic-online-kaladesh-event-changes), you should read those as well.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=XAVwgm7H7P0">Introducing Magic Online Treasure Chests</a>
 
 # What is a Treasure Chest?
 

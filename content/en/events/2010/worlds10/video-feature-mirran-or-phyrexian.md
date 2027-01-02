@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-06-30 06:09:18+00'
   template: aspx
   sha256: 04e419375cee854619c415756ce876f46277820970c2d99ed9689d5715ee07de
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/6QAABbzKXTY&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 As the war between the factions heats up, we ask the question to our Worlds participants...are you Mirran or Phyrexian? Not only that, but this video features two preview cards from *Mirrodin Besieged*!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=6QAABbzKXTY">Worlds 2010: Mirran or Phyrexian?</a>

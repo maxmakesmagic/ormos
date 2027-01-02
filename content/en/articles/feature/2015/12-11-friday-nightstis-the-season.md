@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2016-04-16 19:21:18+00'
   template: drupal
   sha256: 530562b0ece3cd109eca9e93eea9071749c2d84167c0575e0392e09365e30eb4
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/sHm3FXV_4BE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Luck comes Alex's way as Magic Christmas Land is upon us.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=sHm3FXV_4BE">Friday Nights - 'Tis the Season</a>

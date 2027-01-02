@@ -52,11 +52,6 @@ render_recovery:
   - Latin America
   - Europe
   occurrences: 2
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/lO-DBKJMeA4
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 2
 ---
 * * *
 
@@ -64,6 +59,8 @@ render_recovery:
   
 
 ![](https://i.ormos.uk/9a/77/9a77bdaa1b07eea01de9ac3ec0615d1f253815c4c0e31314a0c68305b0d94d42.jpg)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lO-DBKJMeA4">Magic Game Day: July 14, 2007</a>
 
 *   ### Joga com cartas de *Décima Edição* logo que estejam disponíveis!
 
@@ -100,6 +97,8 @@ Os participantes receberão uma carta foil comemorativa especial de Reya Dawnbri
   
 
 ![](https://i.ormos.uk/9a/77/9a77bdaa1b07eea01de9ac3ec0615d1f253815c4c0e31314a0c68305b0d94d42.jpg)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lO-DBKJMeA4">Magic Game Day: July 14, 2007</a>
 
 *   ### Joga com cartas de *Décima Edição* logo que estejam disponíveis!
 

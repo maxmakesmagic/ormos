@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: cf90baeacfdaee93f329747c09980e2d004ebcd9d6530f279c0e55e8ffc727a1
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Fncqw1OSd1o
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/p3HXcSQGqbQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -110,11 +100,15 @@ Adam joins the prediction party with eight new decks that he thinks may still ha
 
 Relax, Vorthoses! SeibenLore isn't *really* ending; it's expanding! The channel will now be functioning as Aether Hub, with a focus that expands beyond (but still includes) *Magic* lore videos.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Fncqw1OSd1o">End of SeibenLore - Start of Something New!</a>
+
 # What People Are Talking About
 
 1.  Card Kingdom tells all
 
 Popular Seattle and online *Magic* retailer Card Kingdom was the focus of some suspicion from seller and YouTuber Alpha Investments after he noticed the store buying his sealed *Commander* products on eBay. In response, Card Kingdom made the following behind-the-scenes exposé into their business practices, which will absolutely *shock* . . . no one, probably. Turns out they just needed more singles.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=p3HXcSQGqbQ">THE TRUTH BEHIND THE SECRET - ALPHA INVESTMENTS RESPONSE</a>
 
 # Deck of the Day
 

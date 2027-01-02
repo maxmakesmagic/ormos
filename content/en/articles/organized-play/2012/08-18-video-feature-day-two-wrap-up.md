@@ -60,11 +60,8 @@ archive_source:
   captured_at: '2021-10-25 15:29:46+00'
   template: drupal
   sha256: 130d1ea85eec350f269b3ca901b427b44a7acfb9c09a7c664686fceb68541d0c
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/SWkkph32-lM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshall run through the tumultuous Day Two at the World Magic Cup, which featured three rounds of Team Sealed Deck and three rounds of Team Constructed. Which teams survived to advance on to the Top 8? Watch now to find out.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SWkkph32-lM">World Magic Cup 2012: Day Two Wrap-up</a>

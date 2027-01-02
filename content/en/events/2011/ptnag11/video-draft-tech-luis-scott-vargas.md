@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-01 06:37:03+00'
   template: aspx
   sha256: aef622ffdf732689ffc735d1668edef3050313aa5f65ab1340f2a28dc91ab2bb
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/KOyJftbgRqY&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 The one and only LSV heads to the big board to show off his strategy drafting New Phyrexia-Mirrodin Besieged-Scars of Mirrodin here at Pro Tour Nagoya. You can see all his picks in the [Draft Viewer](https://web.archive.org/web/20110610000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=6_10_2011_1).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=KOyJftbgRqY">Pro Tour Nagoya Draft Tech: Luis Scott-Vargas</a>

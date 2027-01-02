@@ -98,11 +98,6 @@ render_recovery:
   - Ray of Revelation
   - Thrun, the Last Troll
   occurrences: 33
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/7w-dbXMu9q8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 Several players at Pro Tour *Dark Ascension* opted for more traditional strategies, but **Magic** Hall of Famer Raphael Levy brought a crazy concoction to the table: Five-Color Reanimator! Dedicated reanimator isn't a deck we have seen do well in Standard for a while, let alone one sporting all five colors! After his Top 50 performance this weekend, though, it looks like Levy has changed all that.
 
@@ -112,7 +107,7 @@ Of course, if that plan doesn't work out, this deck *also* has a robust Plan B! 
 
 Could this deck play a major role in Standard going forward? It certainly has all of the right tools! Check out [what Raphael Levy himself had to say on the deck](http://www.youtube.com/watch?v=7w-dbXMu9q8) at the event and see what you think.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7w-dbXMu9q8">Pro Tour Dark Ascension Deck Tech: Frites with Raphael Levy</a>
 
 <section class="archive-deck" data-deck>
 <a id="raphael_levys_frites"></a><h2>Raphael Levy's Frites</h2>

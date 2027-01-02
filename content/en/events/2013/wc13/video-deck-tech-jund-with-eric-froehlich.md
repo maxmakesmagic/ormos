@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 6b9951a16a46481b15438a1dec86a4859d0348df8c2cb3808d864e90a1e2c69f
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/T_B2Z_EoxGM&&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -93,8 +88,7 @@ render_recovery:
 ---
 Eric Froehlich talks with Brian David-Marshall about his deck for the Standard rounds of the 2013 World Championship.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=T_B2Z_EoxGM">2013 World Championship Deck Tech: Jund with Eric Froehlich (Standard)</a>
 
 <section class="archive-deck" data-deck>
 <h2>Eric Froehlich's Jund</h2>

@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2016-05-07 09:23:46+00'
   template: drupal
   sha256: 65d2103e1efc059e1f1d0512533669f240705228efb690f64b63afd52cbecbf3
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/XFIAn0fa4Pc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 It's a spooky Halloween murder mystery for the LoadingReadyRun crew, as they try to unmask the real killer! Also, they search for themed snacks.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=XFIAn0fa4Pc">Friday Nights: Zendikar Murder Mystery</a>

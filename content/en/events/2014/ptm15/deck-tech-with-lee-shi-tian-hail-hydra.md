@@ -49,14 +49,11 @@ archive_source:
   captured_at: '2022-10-03 11:37:59+00'
   template: drupal
   sha256: 40c67a1f3bb46dcf6950421c584f4fcb014d8b7673c205bc0fe245d0bae269d1
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/aBmP8BRIE6o
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Follow along as Lee Shi Tian breaks down his standard constructed deck, "Hail Hydra".
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=aBmP8BRIE6o">Pro Tour Magic 2015: Deck Tech with Lee Shi Tian - "Hail Hydra"</a>
 
 *   [Read more about Hail Hydra in Jacob Van Lunen's article.](/en/events/2014/ptm15/hail-hydra)
 *   [Return to Pro Tour *Magic 2015* Coverage](/en/articles/event-coverage/undated/pro-tour-magic-2015-coverage-events)

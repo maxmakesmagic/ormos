@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-07 02:55:24+00'
   template: aspx
   sha256: d43fb78812f1992c1550f5349e8d9784a0f9d7f83aaf1e2bdea4dfd4be775dec
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/f1Ktm3EHGB0&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshall take you through the names and decks who will be showing up Sunday to battle in the Modern Top 8 of Pro Tour Philadelphia.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=f1Ktm3EHGB0">Pro Tour Philadelphia: Day Two Wrap-up</a>

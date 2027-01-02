@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: ee970050ad506424196a73ac70b4a175d130698d7790010d0e85b8fd903d348e
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/0ncZetD91P8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -84,6 +79,8 @@ One of the best players to ever play the game won the Pro Tour with the most dom
 1.  [BFFs – Paul Cheon and Luis Scott-Vargas](https://www.youtube.com/watch?v=0ncZetD91P8&feature=youtu.be) | Wizards of the Coast
 
 Just watch this. If you've ever trusted me to suggest content for you, then trust me now. No description necessary, just click play below. You're welcome.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=0ncZetD91P8">BFFs - Paul Cheon and Luis Scott-Vargas</a>
 
 1.  [Commander VS: Legends Without Power or Toughness?!](http://www.starcitygames.com/article/35569_Commander-VS-Legends-Without-Power-Or-Toughness.html) | StarCityGames.com | Justin Parnell and Stephen Green
 

@@ -66,11 +66,6 @@ archive_source:
   template: drupal
   sha256: 2488b888e22fe95b3f08099d8dc0334a6696fe9caf8a22ffbdbd21e7beef56c7
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/vjnMHI-7900
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -104,6 +99,8 @@ Hipsters of the Coast, if you're not familiar, does more commentary on social is
 1.  [*Conspiracy: Take the Crown* Spoilers - Kaya, Ghost Assassin – New Planeswalker Revealed – MTG!](https://www.youtube.com/watch?v=vjnMHI-7900) | The Mana Source | Wedge
 
 You could tell Wedge was just a touch excited about his sneaky preview card yesterday, and more so when that card was the awesome Kaya, Ghost Assassin. Watch him break down the latest to join the Planeswalker pantheon in this seven-minute video.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=vjnMHI-7900">Conspiracy: Take the Crown Spoilers - Kaya, Ghost Assassin – New Planeswalker Revealed – MTG!</a>
 
 1.  [Against the Odds: Harmless Pact (Standard)](https://www.mtggoldfish.com/articles/against-the-odds-harmless-pact-standard) | MTGGoldfish | SaffronOlive
 

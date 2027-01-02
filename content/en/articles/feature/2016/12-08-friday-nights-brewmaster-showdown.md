@@ -61,11 +61,6 @@ archive_source:
 render_recovery:
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/SMO8gCWlnPE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: https://www.google.com/maps/d/u/0/embed?mid=1TpLSCpEuCAo2aCbeZ07s2_GZOxA
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
@@ -78,6 +73,8 @@ render_recovery:
   occurrences: 1
 ---
 Come on down to Cam's U-Brew Standard Warehouse as the gang shows up for the Standard Showdown. Just don't try to give them any holiday gifts.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SMO8gCWlnPE">Friday Nights - "Brewmaster Showdown"</a>
 
 * * *
 

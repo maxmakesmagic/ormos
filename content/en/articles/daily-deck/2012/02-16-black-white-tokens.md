@@ -88,11 +88,6 @@ render_recovery:
   - Surgical Extraction
   - Timely Reinforcements
   occurrences: 32
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/8mnb7MAjU9c
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 **Magic** Hall of Fame member Rob Dougherty has innovated white-based beatdown strategies in the past, and he used his know-how to create an exciting new deck at Pro Tour *Dark Ascension* this past weekend. Black-White Tokens had generated a lot of buzz before the event, but few players chose to actually play the archetype. Dougherty proved the deck has plenty of power, finishing in the Top 40 at the tournament.
 
@@ -102,7 +97,7 @@ Perhaps the best way for this deck to break through, thogh, is the new land, Vau
 
 If you've been working on a deck like this yourself, Dougherty's build is a great place to look for ideas! Check out [what he has to say](http://www.youtube.com/watch?v=8mnb7MAjU9c) on the deck below.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8mnb7MAjU9c">Pro Tour Dark Ascension Deck Tech: Black-white Tokens with Rob Dougherty</a>
 
 <section class="archive-deck" data-deck>
 <h2>Rob Dougherty's Black-White Tokens</h2>

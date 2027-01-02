@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 699fb3d6e04d22c5258f33785304b0b4d2953d2f65b8f98d387d362e7e59b491
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/0q5oXj4lebU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/4kxA1OpNzfs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: file:///C:/Users/rosenbm/Documents/The%20Beleran%20Files/DAILYMTG/2017%20OP/op_20170810/twitch.tv/magic
@@ -102,6 +92,8 @@ My favorite part of this video *might* have been the fact that the French word f
 
 At any rate, if you speak French, enjoy this video. It looks informative. Probably. But if not, you can check out a [translated image here](http://imgur.com/a/BidOt). And, yes, Galecaster Colossus is the correct English name.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=0q5oXj4lebU">VISION DE L'AVENIR #1 - Carte Exclusive Commander 2017 - Colosse Lancebourrasque</a>
+
 1.  [Превью новой карты *Magic: The Gathering*. Commander](https://www.mirf.ru/art/magic-the-gathering-commander-2017-zombie-wizard-reveal) | mirf.ru
 
 The article is Russian, but the card image is in English. There's a political joke in there (I even wrote one), but I'm going to just move on.
@@ -115,6 +107,8 @@ Kindred Dominance is the name, and killing many things is its game. It's basical
 1.  [Everybody's Indestructible!? 統率者2017年先行プレビュー KaiGuyMTG](https://www.youtube.com/watch?v=4kxA1OpNzfs&feature=share) | TokyoMTG.com
 
 It's got English subtitles! And it's just generally an awesome video. I highly recommend watching it, and not just for the card.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4kxA1OpNzfs">Everybody's Indestructible!? 統率者2017年先行プレビュー KaiGuyMTG</a>
 
 1.  > Bow down to Marchesa, the Black Rose! (and also [@cspranklerun](https://twitter.com/cspranklerun)) [#MTGC17](https://twitter.com/hashtag/MTGC17?src=hash) [#Wotcstaff](https://twitter.com/hashtag/Wotcstaff?src=hash) [pic.twitter.com/kT77NDMHsx](https://t.co/kT77NDMHsx)
     >

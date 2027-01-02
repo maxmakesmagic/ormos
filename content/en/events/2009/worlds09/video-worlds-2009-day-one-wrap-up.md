@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-03 02:18:18+00'
   template: aspx
   sha256: 29c28ba4531ff0824effc538f4bc143d2e2de56ef9027f9ae75a53b2a5a4f7a4
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/bc3knmui40Y&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Randy Buehler and Brian David-Marshall recap the first day of the 2009 Magic World Championships, which featured six rounds of Standard and two National Team rounds. Which players are on the move? What decks went undefeated? Tune in and find out!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=bc3knmui40Y">2009 Worlds: Day One Wrap-up</a>

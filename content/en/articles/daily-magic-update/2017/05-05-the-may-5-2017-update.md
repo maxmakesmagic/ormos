@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 5364f3bee98f9db9128f35ad23cc987e95448ec6c6ff05cdc38c49d92f8b0435
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ckWeGmJkIiE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -103,6 +98,8 @@ Sure, the podcast is about an aggressive red-white deck featuring [Glory-Bound 
 1.  [MTG Top 10: Snakes](https://www.youtube.com/watch?v=ckWeGmJkIiE&feature=youtu.be&a) | Aether Hub | Nizzahon
 
 I really enjoy these Top 10 videos from Nizzahon that look back at the most successful cards of a particular creature type in pro play. It's a really weird mix of flavor, nostalgia, and Spikiness that somehow works. Like, spoiler alert, unassuming [River Boa](https://web.archive.org/web/20170505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=River+Boa) being No. 2 on the list or, still a spoiler alert, [Ophidian](https://web.archive.org/web/20170505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ophidian) clocking in at No. 9. There are more recent cards on this list (in fact, they make up the bulk of the list), but if I keep just listing off fun ones, that sort of defeats the point of watching the video. So do that instead of reading my words.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ckWeGmJkIiE">MTG Top 10: Snakes</a>
 
 1.  [Commander Ban List Updates with Sheldon Menery](http://www.commanderinmtg.com/2017/05/05/e092-commander-ban-list-updates-with-sheldon-menery.html) | Commanderin' | Phil DeLuca and Sean Whatson
 

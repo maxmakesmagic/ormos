@@ -48,12 +48,7 @@ archive_source:
   captured_at: '2014-10-09 18:25:00+00'
   template: drupal
   sha256: 126e2b13e2abb4a06564cd6f93d15958363d96eb08718a08f5fa3b55b5b99491
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/OJd5eiDH9uo?list=PL7atuZxmT956nQczILviEFDLAp9ycXk8R
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 [*Spellslingers*—Episode 6 with Michelle "Esper" Roberson](https://www.youtube.com/watch?v=OJd5eiDH9uo)
 
@@ -76,6 +71,8 @@ Before we get to that...
 In this week's episode of Spellslingers, Sean "Day\[9\]" Plott battles with Michelle "Esper" Roberson of Frag Dolls fame. Will Michelle's previous *Magic* experience give her the upper hand against Sean even with a deck out of her comfort zone, or will Sean be able to overcome her flurry of fast spells?
 
 You can watch the episode in its entirety below!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=OJd5eiDH9uo&amp;list=PL7atuZxmT956nQczILviEFDLAp9ycXk8R">Day[9] vs. Michelle "Esper" Roberson in Magic: The Gathering: Spellslingers Season 2 Ep 6</a>
 
 ![](https://i.ormos.uk/91/f7/91f77850920a4c102b05f5386b690f9a141da5eee4ba67932ac92627fd349e26.jpg)
 

@@ -59,32 +59,7 @@ archive_source:
   captured_at: '2010-05-30 13:26:05+00'
   template: aspx
   sha256: 08519f39a6c7dab06f2983828ca6a21273aa94824a406f9e767465d67ee2b1b1
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/P1nndkdhru8&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ijvgHNO9RW4&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/CiWj8sL-7mI&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/jOghFeovUEY&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ezUAPHLSQu4&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -109,18 +84,20 @@ And if you missed the Top 8 webcast, Evan Erwin has edited the finals down to hi
 
 ### Game 1: Simon Görtzen vs. Kyle Boggemes
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=P1nndkdhru8">Pro Tour-San Diego Finals: Game 1 Highlights</a>
 
 ### Game 2: Simon Görtzen vs. Kyle Boggemes
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ijvgHNO9RW4">Pro Tour-San Diego Finals: Game 2 Highlights</a>
 
 ### Game 3: Simon Görtzen vs. Kyle Boggemes
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CiWj8sL-7mI">Pro Tour-San Diego Finals: Game 3 Highlights</a>
 
 ### Game 4: Simon Görtzen vs. Kyle Boggemes
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=jOghFeovUEY">Pro Tour-San Diego Finals: Game 4 Highlights</a>
 
 ### Game 5: Simon Görtzen vs. Kyle Boggemes
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ezUAPHLSQu4">Pro Tour-San Diego Finals: Game 5 Highlights and Awards Ceremony</a>

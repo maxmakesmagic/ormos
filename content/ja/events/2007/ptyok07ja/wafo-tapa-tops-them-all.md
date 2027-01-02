@@ -51,11 +51,6 @@ archive_source:
   template: aspx
   sha256: e6505b4e84638055070cea545ee8ea1c26881c896b3777d326cdc048d1463125
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/KVbPX77lv_s
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -66,7 +61,7 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/9b/f8/9bf84da7fc6db938f66a32d9cdde43e6240f7bfa6757a3ad47c3a46fa1ba178d.jpg)
 
-<table><tbody><tr><td>&#10;<div><b>VIDEO: TOURNAMENT CENTER</b></div></td></tr><tr><td><div>&#10;&#10;</div></td></tr><tr><td><li><a href="/en/events/2007/ptyok07/pro-tour-yokohama-video">Yokohama Video Archive</a></li>&#10;<li><a href="http://www.youtube.com/profile?user=wizardsmtg">Wizards of the Coast on YouTube.com</a></li>&#10;&#10;&#10;<div><b>TOP 8 DOWNLOADS</b></div>&#10;<li><a href="http://webcast2.wizards.com/07yokohama/sunday/Japanese/ptyokohama_f_jpn.wmv.zip">Finals</a> (94.9 MB zip)</li>&#10;&#10;&#10;<li><a href="http://webcast2.wizards.com/07yokohama/sunday/Japanese/ptyokohama_sf_jpn.wmv.zip">Semifinals</a> 150 MB zip)</li>&#10;&#10;<li><a href="http://webcast2.wizards.com/07yokohama/sunday/Japanese/ptyokohama_qf_jpn.wmv.zip">Quarterfinals</a> (131 MB zip)</li>&#10;&#10;&#10;</td></tr></tbody></table>
+<table><tbody><tr><td>&#10;<div><b>VIDEO: TOURNAMENT CENTER</b></div></td></tr><tr><td><div>&#10;&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=KVbPX77lv_s">Pro Tour-Yokohama: Day Three Wrap</a></div></td></tr><tr><td><li><a href="/en/events/2007/ptyok07/pro-tour-yokohama-video">Yokohama Video Archive</a></li>&#10;<li><a href="http://www.youtube.com/profile?user=wizardsmtg">Wizards of the Coast on YouTube.com</a></li>&#10;&#10;&#10;<div><b>TOP 8 DOWNLOADS</b></div>&#10;<li><a href="http://webcast2.wizards.com/07yokohama/sunday/Japanese/ptyokohama_f_jpn.wmv.zip">Finals</a> (94.9 MB zip)</li>&#10;&#10;&#10;<li><a href="http://webcast2.wizards.com/07yokohama/sunday/Japanese/ptyokohama_sf_jpn.wmv.zip">Semifinals</a> 150 MB zip)</li>&#10;&#10;<li><a href="http://webcast2.wizards.com/07yokohama/sunday/Japanese/ptyokohama_qf_jpn.wmv.zip">Quarterfinals</a> (131 MB zip)</li>&#10;&#10;&#10;</td></tr></tbody></table>
 
   
   

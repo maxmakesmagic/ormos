@@ -60,16 +60,6 @@ archive_source:
 render_recovery:
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/H8d41ryJByc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/5qqn5Pbpg84?list=PL3rP64NRtmbgdTWV_8CpHATpQZogd_mYe
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FBoutiqueGeekFactory%2Fposts%2F1049454035153879&width=500
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
@@ -89,6 +79,8 @@ And double credit has to also be given to Monique Garraud at Hipsters of the Coa
 1.  [Ajani on Kaladesh](https://www.youtube.com/watch?v=H8d41ryJByc&feature=youtu.be&a) | Seibenlore
 
 Why in the world is Ajani hanging out on Kaladesh? What is his connection to Tezzeret and the Gatewatch? Who does his mane? Some of these questions, and more, are explored by Seibenlore in this video.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=H8d41ryJByc">Ajani on Kaladesh</a>
 
 1.  [Against the Odds: Anniversary Special](https://www.mtggoldfish.com/articles/against-the-odds-anniversary-special) | MTGGoldfish | SaffronOlive
 
@@ -111,6 +103,8 @@ When the godfather of Commander reviews, people listen. Get the low-down on whic
 1.  [Extra Life Features Now on YouTube](https://www.youtube.com/playlist?list=PL3rP64NRtmbgdTWV_8CpHATpQZogd_mYe)
 
 If you missed the Extra Life stream from this past weekend, fret not! You can still enjoy all of the programming, as it's now on YouTube. You can check out [the entire playlist here](https://www.youtube.com/playlist?list=PL3rP64NRtmbgdTWV_8CpHATpQZogd_mYe), or start watching below.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5qqn5Pbpg84&amp;list=PL3rP64NRtmbgdTWV_8CpHATpQZogd_mYe">Magic Extra Life - Conspiracy Draft</a>
 
 # What People Are Talking About
 

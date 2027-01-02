@@ -75,26 +75,6 @@ archive_source:
   template: contentful
   sha256: f5f4ae7ead783f78f383163c3bad5a2f400aa57667bf48007fa03cf64bcc7aec
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/_2hTC6MgK_s
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/-S3q0KtnBEA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/hhPjubmoUb8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/4AOvU1GINDg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:BeyondBasicsMagic@gmail.com
@@ -112,6 +92,8 @@ There are all kinds of cool new cards to get your hands on. But where can you ge
 Prerelease weekend is the first time you can get your hands on the brand-new cards. What can you expect? And how can you participate? Let me walk you through it today!
 
 If you prefer watching to reading, you can find me walking through a lot of this on my YouTube channel, Good Morning *Magic*, here:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=_2hTC6MgK_s">What's In a Kaldheim Prerelease Pack? How Should You Build Your Sealed Deck? | Good Morning Magic</a>
 
 Otherwise, keep on reading. Let's do this!
 
@@ -285,6 +267,12 @@ While you're at your local store to pick up your Prerelease pack, you can also b
 # The Mechanics of *Kaldheim*
 
 *Kaldheim* has plenty of mechanics, from modal double-faced cards all the way to brand-new ones like boast and foretell. How do they work? Check out these mechanics videos created by Matt Tabak!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=-S3q0KtnBEA">Kaldheim First Look: Foretell</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=hhPjubmoUb8">Kaldheim First Look: Boast</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4AOvU1GINDg">Kaldheim First Look: Modal Double-Faced Cards</a>
 
 # Prepare for Battle!
 

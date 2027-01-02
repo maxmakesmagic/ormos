@@ -77,31 +77,11 @@ archive_source:
   template: contentful
   sha256: 6abec90e7df88d932e3b44198d309bcc75240e9958f5cace8bdce0e056404d56
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/VOpMpgS097Q
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: deck-list
   reason: The archived deck widget has no visible card rows. The source capture may
     contain data to recover it.
   occurrences: 4
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/qNBua-q1IS4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/yLN_gcr9x20
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/pgvR_RlGmNQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 [*Commander Legends: Battle for Baldur's Gate*](https://web.archive.org/web/20220530000000/https://magic.wizards.com/en/products/commander-legends-battle-baldurs-gate) arrives on June 10, and with it comes a whole city full of awesome goodies. If you haven't checked out the set, you should head over to the [*Commander Legends: Battle for Baldur's Gate* Card Image Gallery](/en/articles/card-image-gallery/2022/03-25-commander-legends-battle-for-baldurs-gate-card-image-gallery) to see the cards. You can also read the [product overview](/en/articles/feature/2022/05-17-commander-legends-battle-for-baldurs-gate-product-overview) and [Collecting *Commander Legends: Battle for Baldur's Gate*](/en/articles/feature/2022/05-17-collecting-commander-legends-battle-for-baldurs-gate) articles for a complete look at what's new!
 
@@ -135,6 +115,8 @@ Here are the full decklists for the four new Commander decks.
 # Draconic Dissent
 
 ![Firkraag, Cunning Instigator](https://media.wizards.com/2022/clb/en_FoWrGEgTZh.png)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=VOpMpgS097Q">"Draconic Dissent" Full Deck Reveal | Battle For Baldur's Gate | Magic The Gathering Commander</a>
 
 <section class="archive-deck" data-deck>
 <h2>Draconic Dissent</h2>
@@ -234,6 +216,8 @@ Here are the full decklists for the four new Commander decks.
 
 ![Faldorn, Dread Wolf Herald](https://media.wizards.com/2022/clb/en_WbdkAC6H4R.png)
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qNBua-q1IS4">Commander Legends: Battle For Baldur’s Gate Commander Deck: Exit From Exile</a>
+
 <section class="archive-deck" data-deck>
 <h2>Exit From Exile</h2>
 <p class="archive-deck-subtitle">Commander</p>
@@ -332,6 +316,8 @@ Here are the full decklists for the four new Commander decks.
 # Mind Flayarrrs
 
 ![Captain N'ghathrod](https://media.wizards.com/2022/clb/en_qU7xPQZ4Z2.png)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=yLN_gcr9x20">HORROR TRIBAL "Mind Flayarrrs" Full Deck Reveal | Magic: The Gathering Commander</a>
 
 <section class="archive-deck" data-deck>
 <h2>Mind Flayarrrs</h2>
@@ -434,6 +420,8 @@ Here are the full decklists for the four new Commander decks.
 # Party Time
 
 ![Nalia de'Arnise](https://media.wizards.com/2022/clb/en_QXhDr8s6QK.png)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=pgvR_RlGmNQ">“Party Time” Full Deck Reveal - Baldur's Gate | The Command Zone 467 | Magic Gathering Commander</a>
 
 <section class="archive-deck" data-deck>
 <h2>Party Time</h2>

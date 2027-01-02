@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2021-10-27 20:56:52+00'
   template: drupal
   sha256: 193323a32979047b3f0018c1ae4ce52df17b910a02b07ae619de6e4a6af01f72
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/NuUxNLqWOm8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall talks to Gaudenis Vidugiris about his draft during Day 1 of Pro Tour Gatecrash.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NuUxNLqWOm8">Pro Tour Gatecrash - Draft Tech with Gaudenis Vidugiris</a>

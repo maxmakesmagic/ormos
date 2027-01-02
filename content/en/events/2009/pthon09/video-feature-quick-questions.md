@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-03 01:03:46+00'
   template: aspx
   sha256: da1719d0d330cc339688c3813fe0b72b6230b498f9a7652d80fbd72b9b568050
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/2HOAp9RYOf8&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall wandered the hall picking the brains of the top pros on favorite Constructed cards, draft strategies, and more (featuring Luis Scott-Vargas, Gabriel Nassif, Patrick Chapin, Brad Nelson, and Nicolay Potovin).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=2HOAp9RYOf8">Pro Tour-Honolulu: Quick Questions</a>

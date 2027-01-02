@@ -75,11 +75,6 @@ archive_source:
   template: contentful
   sha256: 527ce82c979e2a59cae03777fc9675e5ca8a8e2863c33ce17cb8b4ae9e6f16e9
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Fn2BMbg5yLo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:making.magic@hotmail.com
@@ -164,6 +159,8 @@ Looking back, I do realize we designed the card, but it really felt like it desi
 Vizzerdrix
 
 Back in the late '90s (I think it was 1998, but I could be off by a year or two), we made a series of *Magic* commercials set in an R&D lab. The premise was that R&D was a giant science department testing all the things that would end up on cards. One of the commercials was called "Fluffy Bunny." You can see it below.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Fn2BMbg5yLo">Magic: The Gathering: Fluffy Bunny</a>
 
 In the commercial, R&D combines a professional wrestler with a rabbit to make Kezzerdrix, a card from *Tempest*.
 

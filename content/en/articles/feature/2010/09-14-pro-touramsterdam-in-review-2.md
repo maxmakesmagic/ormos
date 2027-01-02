@@ -76,21 +76,6 @@ render_recovery:
   labels:
   - Sword of the Meek
   occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/L6W5H_uk8Yw?fs=1&amp;hl=en_US
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Shikj5aQQAM?fs=1&amp;hl=en_US
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/JgXCDicWVNk?fs=1&amp;hl=en_US
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -117,10 +102,12 @@ And if you missed the Top 8 webcast, Evan Erwin has edited the finals down to hi
 
 ### Game 1 Highlights
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=L6W5H_uk8Yw">Pro Tour Amsterdam Finals: Game 1 Highlights</a>
 
 ### Game 2 Highlights
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Shikj5aQQAM">Pro Tour Amsterdam Finals: Game 2 Highlights</a>
 
 ### Game 3 Highlights
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=JgXCDicWVNk">Pro Tour Amsterdam Finals: Game 3 Highlights</a>

@@ -67,11 +67,6 @@ archive_source:
   template: contentful
   sha256: ff26aeb9bd94877349c416f934cb2449d1389f96916f304fbe9a8657d25d7bef
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/xBjcQjvv3D4?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:making.magic@hotmail.com
@@ -109,7 +104,11 @@ The problem from a card perspective was this happened late in set design. (The i
 
 And that is why Ugin, who seems like such a perfect fit for the set, doesn't have a card.
 
-If you'd like to learn more about this from the Narrative team's perspective, be sure to watch the episode of Weekly MTG featuring Principle Entertainment Designer Nic Kelman and Senior Franchise Art Director Daniel Ketchum. [Listen to the episode and read the transcript](/podcasts/c6d01b331ddc56e7b2b708507c57a7596a2c19b183491e0a25617685d16d6dde).
+If you'd like to learn more about this from the Narrative team's perspective, be sure to watch the episode of Weekly MTG featuring Principle Entertainment Designer Nic Kelman and Senior Franchise Art Director Daniel Ketchum.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=xBjcQjvv3D4">WeeklyMTG - The Future of Magic's Story</a>
+
+[Listen to the episode and read the transcript](/podcasts/c6d01b331ddc56e7b2b708507c57a7596a2c19b183491e0a25617685d16d6dde).
 
 * * *
 

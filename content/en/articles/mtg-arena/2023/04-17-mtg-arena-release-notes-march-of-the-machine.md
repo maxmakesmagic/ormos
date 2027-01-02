@@ -57,28 +57,7 @@ archive_source:
   captured_at: '2024-05-18 01:19:27+00'
   template: contentful
   sha256: 779305f88f4dcb5b7fa1c5acba12b3885442865fd8d6596a0eb81d125fff93e4
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/8u6DPmfceMQ
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/gRtLSlCl4W4
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/aFNtSCpXiSQ
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
+render_recovery: []
 ---
 *In that moment, the fate of countless worlds rested with one dryad and a handful of the bravest Mirrodin had to offer.*
 
@@ -95,6 +74,8 @@ If we're going to fight back against the Phyrexians, we'll need to collect all o
 For more information, check out the [*March of the Machine* Mechanics article](/en/articles/feature/2023/03-29-march-of-the-machine-mechanics).
 
 ### Battles
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8u6DPmfceMQ">Battle – Force your opponents to defend your Battle cards &amp; transform them upon defeat back to you.</a>
 
 Battles are a new-to-*Magic* card type. Battles can be cast during your main phase if the stack is empty (like creatures, sorceries, and other non-instant spells). Battles enter the battlefield horizontally on target opponent's side of the battlefield with a number of defense counters equal to its defense value.
 
@@ -120,6 +101,8 @@ As a refresher, TDFCs have only the characteristics of their front faces while n
 
 ### Backup
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=gRtLSlCl4W4">Backup – Backup allows creatures to help a friend or themselves in a pinch.</a>
+
 Another new mechanic to *Magic*, backup allows cards to . . . well, back up their teammates!
 
 ![Boon-Bringer Valkyrie with backup and number 1 highlighted](https://i.ormos.uk/92/b2/92b23c08fd35f07ab1644323e14b5ad584135ce028f3e818525598e4c60bc46a.png)
@@ -141,6 +124,8 @@ The instruction to incubate will include a number that indicates how many +1/+1 
 ![Traumatic Revelation card with incubate 3 highlighted](https://i.ormos.uk/fc/fa/fcfac89b89e8d1e76222b465a380f6ffffbbd263f15ffd1172b605c9c918cf91.png)
 
 ## *March of the Machine* Multiverse Legends on *MTG Arena*
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=aFNtSCpXiSQ">Multiverse Legends Are Back In #MTGMachine | MTG Arena</a>
 
 For the full list of Multiverse Legends cards, check out the [*March of the Machine* Multiverse Legends Card Image Gallery](/en/articles/card-image-gallery/2023/03-29-march-of-the-machine-multiverse-legends-card-image-gallery).
 

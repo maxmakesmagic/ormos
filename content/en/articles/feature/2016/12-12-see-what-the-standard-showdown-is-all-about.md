@@ -61,11 +61,6 @@ archive_source:
 render_recovery:
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/jGqT5enH6oQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: https://www.google.com/maps/d/u/0/embed?mid=1TpLSCpEuCAo2aCbeZ07s2_GZOxA
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
@@ -77,6 +72,8 @@ render_recovery:
   - standardshowdown@wizards.com
   occurrences: 1
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=jGqT5enH6oQ">See What the Standard Showdown is All About</a>
+
 * * *
 
 Standard Showdown is four-week event celebrating all that is Standard, with local tournaments, cool prizes, and opportunities for bragging rights and brewing.

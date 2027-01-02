@@ -68,32 +68,7 @@ archive_source:
   captured_at: '2010-01-18 00:16:51+00'
   template: aspx
   sha256: 25d36092ff14ac3902c9a991261011edab40ab547db7e686f7a7e2c3ed48d563
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/YCHWXufvMHg&hl=en&fs=1&border=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/fikR9oy2lPQ&hl=en&fs=1&border=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/tYBJiJ8CDeo&hl=en&fs=1&border=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/LG6P1EvISPs&hl=en&fs=1&border=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ghYcG0M79fs&hl=en&fs=1&border=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -113,22 +88,20 @@ And if you missed the Top 8 webcast, Evan Erwin has edited the finals down to hi
 
 ### Game 1
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=YCHWXufvMHg">Pro Tour-Honolulu Finals Highlights: Game 1</a>
 
 ### Game 2
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=fikR9oy2lPQ">Pro Tour-Honolulu Finals Highlights: Game 2</a>
 
 ### Game 3
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=tYBJiJ8CDeo">Pro Tour-Honolulu Finals Highlights: Game 3</a>
 
 ### Game 4
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LG6P1EvISPs">Pro Tour-Honolulu Finals Highlights: Game 4</a>
 
 ### Game 5 and Awards Ceremony
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ghYcG0M79fs">Pro Tour-Honolulu Finals Highlights: Game 5</a>

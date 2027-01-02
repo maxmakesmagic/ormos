@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 285aa06ecc512f31097cee6dc09b1126448c3d3666b000fafdc24e63958ab502
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/kAJjpXygJR8&&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -100,8 +95,7 @@ render_recovery:
 ---
 Rob Castellon, who led the field for most of Pro Tour *Dragon's Maze*, talks with Brian David-Marshall about his unique Block Constructed deck.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=kAJjpXygJR8">Pro Tour Dragon's Maze Deck Tech: Four-Color Chant with Rob Castellon</a>
 
 <section class="archive-deck" data-deck>
 <h2>Four-Color Chant</h2>

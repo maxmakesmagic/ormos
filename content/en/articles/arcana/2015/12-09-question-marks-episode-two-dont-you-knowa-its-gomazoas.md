@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2022-11-09 18:19:47+00'
   template: drupal
   sha256: a7c1453d63cf3b14c25847737d9cfd32ed924dc616670e3c95a4ce5fccf06afd
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/do0SSzir9Io
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=do0SSzir9Io">Question Marks, Episode 2: Don't You Knowa, It's Gomazoas!</a>
+
 You can watch Episode One [here](https://www.youtube.com/watch?v=74p3OsyjLC8)!

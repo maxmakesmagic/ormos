@@ -82,14 +82,11 @@ archive_source:
   captured_at: '2024-07-13 00:17:17+00'
   template: contentful
   sha256: 9d8cc800c428017e64938c044e069988a23a5530f8a88a29a484bd7efab6d6aa
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/DPrq5jk5J04
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Are you excited for *Magic*'s biggest year ever? With Kamigawa and Dominaria on the horizon, Store Championships, *Universes Beyond*, and a new *Secret Lair* superdrop that dropped today, *Magic* Showcase 2021 was packed with incredible reveals, exclusive interviews, and first looks at the next year of *Magic: The Gathering*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=DPrq5jk5J04">Magic Showcase 2021</a>
 
 If you're just catching up—or want to skip to read about your favorite part—here's a rundown of the biggest moments from *Magic* Showcase 2021:
 

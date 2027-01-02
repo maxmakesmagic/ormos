@@ -84,11 +84,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 9
-- code: unsupported_embedded_media
-  element: embed
-  target: http://www.youtube.com/v/SD9wwPAkOdAamp;hl=enamp;fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -879,6 +874,8 @@ Now, as Brett fought successfully through three Faeries mirrors in the Pennsylva
 4\. Should you find yourself up against a [Bitterblossom](https://web.archive.org/web/20081113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) with none of your own, the 2008 Pennsylvania State Champion suggests using [Agony Warp](https://web.archive.org/web/20081113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agony+Warp) to set up a two-for-one in the hopes of putting the opponent behind on the board. Yes. Winning from this position will be just as difficult as it sounds.
 
 If you want to hear it all from the Champ himself, following is a brief interview with Brett Blackman:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SD9wwPAkOdA">Five With Flores - The Faeries Mirror with Brett Blackman</a>
 
 So we've spent a fair amount of time the past couple of weeks focusing on Standard specifically in preparation for last weekend's State Championships (great job to the TOs, by the way); the bummer from my perspective has been that Standard will take a back seat, with few big tournaments to run all these new decks we have been discussing.
 

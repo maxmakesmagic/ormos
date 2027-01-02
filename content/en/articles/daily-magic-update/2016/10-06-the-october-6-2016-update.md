@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 3ee3f41bd53fb78008891030be340aed45862d162dbe9ba1d2412d61a6e2484e
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/a4TwcbYv6e4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -108,6 +103,8 @@ Scott interviews cosplayer Dani Hartel about her Ajani cosplay (which she showed
 1.  [NEW Black-Red Aggro Standard Deck Tech for *Magic: The Gathering*—*Kaladesh*!](https://www.youtube.com/watch?v=a4TwcbYv6e4) | The Mana Source | Wedge
 
 Another day, another look at a new deck coming out of *Kaladesh*. Here, [Unlicensed Disintegration](https://web.archive.org/web/20161006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unlicensed+Disintegration) takes center stage with an aggressive black-red artifact-based deck that can win explosively fast.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=a4TwcbYv6e4">MTG – NEW R/B Aggro Standard Deck Tech for Magic: The Gathering – Kaladesh!</a>
 
 1.  [September/October Deck Doctors](https://rocketjump.com/listen/septemberoctober-deck-doctors) | Masters of Modern | Ben Bateman
 

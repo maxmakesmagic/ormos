@@ -57,16 +57,13 @@ archive_source:
   captured_at: '2016-09-15 05:54:35+00'
   template: drupal
   sha256: 49e92507bac156463c669bad46f8c5a64c59d86a89d5187934fe02ae327dad92
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/iiDrcUSoEAM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 "[*Enter the Battlefield*](https://web.archive.org/web/20160425000000/http://magic.wizards.com/en/content/enter-the-battlefield) isn't about us. It's about Reid, Melissa, Chris, Owen, Huey, Shahar, and Patrick."
 
 Nate Holt and Shawn Kornhauser started making *Magic* films for fun. The part-reverent, part-parody beginning of their rise to community fame—"[*Magic the Gathering*: A Professional Tournament](https://www.youtube.com/watch?v=zHJgjz5_DIs)"—was a labor of love that blossomed into [Walking the Planes](https://www.youtube.com/playlist?list=PL3rP64NRtmbg0g-A_fwwpfaTpkmmwcwYl). While the quiet cameraman (Kornhauser) and over-the-top host (Holt) made Walking the Planes something that reflected their own brand of *Magic*, mayhem, and budding friendship with the game's elite, *Enter the Battlefield* is something entirely different.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=iiDrcUSoEAM">Enter the Battlefield Trailer</a>
 
 "Greg Collins, executive producer of *Enter the Battlefield*, had an idea for a project of a larger scale than Walking the Planes," Kornhauser said. "It was originally meant to be the story of one Pro Tour season, but it just kind of kept growing. Before long we realized we wanted to do something more involved. We always try to tell personal stories on Walking the Planes, but it can be tough to do something too involved in such a short amount of time."
 

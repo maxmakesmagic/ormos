@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 0d3f234c436ae3324999a69f25ff9f94288533617d7c6fa0128f199b48913871
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/7FLrsRGemoA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -90,6 +85,8 @@ But the winner was [Peter Ingram with Jeskai Control](http://sales.starcitygames
 What did [Takeno's Cavalry](https://web.archive.org/web/20160516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Takeno%27s+Cavalry) ever do to you, Wedge? What?!
 
 Then again, what did it ever do *for* you either? Nothing. That makes sense. Carry on.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7FLrsRGemoA">MTG – The Worst Magic: The Gathering Cards Ever Printed – Episode 11!</a>
 
 1.  [Free for everyone! EVERY *Magic: The Gathering* product and accessory GRADE EVER!](https://www.youtube.com/watch?v=cGc_vU9VGiU) | Tolarian Community College | The Professor
 

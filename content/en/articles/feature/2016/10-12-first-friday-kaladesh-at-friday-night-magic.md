@@ -61,13 +61,10 @@ archive_source:
   captured_at: '2016-12-14 02:45:58+00'
   template: drupal
   sha256: a39c7413340e3e67fb81a871d55c476291d24d265edba4d3b67396bfde90c499
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/CY7wSRubt_M
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The Walking the Planes crew visits a local store to find out what players brought to battle with at the first post-rotation Friday Night *Magic* after the release of *Kaladesh*. Gearhulks smashed, Vehicles were crewed, and inventions were forged as players got creative with *Kaladesh*.
 
 What will you create at your next Friday Night *Magic*?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CY7wSRubt_M">First Friday: Kaladesh at Friday Night Magic</a>

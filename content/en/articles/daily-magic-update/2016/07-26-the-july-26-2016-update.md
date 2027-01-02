@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: ac892c270c566ef6092798daaae471287c0d664311b07870ffff54997ef1f445
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/rHcCrqP4z1g
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -106,6 +101,8 @@ If you're wondering "What's the point of a review of a product I can't get anymo
 1.  [*Eldritch Moon* EDH/Commander Deck Tech Spotlight for *Magic: The Gathering*!](https://www.youtube.com/watch?v=rHcCrqP4z1g&feature=youtu.be&a) | The Mana Source | Wedge
 
 Wedge tackles the legends of *Eldritch Moon* that might make an impact on Commander, which, as it turns out, is pretty much all of them.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=rHcCrqP4z1g">MTG – Eldritch Moon EDH/Commander Deck Tech Spotlight for Magic: The Gathering!</a>
 
 1.  [Taking Tamiyo to Legacy](http://www.hipstersofthecoast.com/2016/07/legacy-bant-control-ft-tamiyo-field-researcher/) | Hipsters of the Coast | Aaron Gazzaniga
 

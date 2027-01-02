@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 2412edf4ff39c38bc11fa0e23660585e3e71cf1f38bd0a224491ea407951fdfe
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Y9_bVZk7XnY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Yh0hfaZ7Z5E
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -104,6 +94,8 @@ That said, it's not *entirely* about [River's Rebuke](https://web.archive.org/we
 
 It's like Wedge is using his return to revisit all the greatest hits. Worst cards first, and now, color pie study. See what makes Simic tick like a fish-dog grafted onto a clock.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Y9_bVZk7XnY">MTG – U/G Simic Philosophy, Strengths, and Weaknesses: A Magic: The Gathering Color Pie Study!</a>
+
 1.  [Burning Questions for *Rivals of Ixalan*](https://www.hipstersofthecoast.com/2017/11/burning-questions-rivals-ixalan/) | Hipsters of the Coast | Beck Holden
 
 Holden raises questions he hopes will be answered in *Rivals of Ixalan*. I think it was a miss not to include "What is Angrath going to bring his children if he finally does escape the plane?"
@@ -111,6 +103,8 @@ Holden raises questions he hopes will be answered in *Rivals of Ixalan*. I think
 1.  [Drafting *Iconic Masters*: The Best Commons and Uncommons](https://www.youtube.com/watch?v=Yh0hfaZ7Z5E) | Nizzahon Magic
 
 Did you know that *Iconic Masters* comes out *next week*?! It seems like so long ago that it debuted at HASCON, but it's really almost here. Nizzahon goes over what cards you should be drafting if you get a chance to crack some of these beautiful boosters.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Yh0hfaZ7Z5E">Drafting Iconic Masters: The Best Commons &amp; Uncommons</a>
 
 1.  [The GAM Podcast: Episode 52 – Pro Tour *Ixalan* and Six Undervalued Standard Decks!](http://www.starcitygames.com/article/36156_The-GAM-Podcast-Episode-52-Pro-Tour-Ixalan-And-Six-Undervalued-Standard-Decks.html) | StarCityGames.com | Brian Gottlieb and Gerry Thompson
 

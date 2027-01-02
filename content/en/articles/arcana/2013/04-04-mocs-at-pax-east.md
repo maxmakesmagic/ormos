@@ -59,11 +59,6 @@ archive_source:
   template: aspx
   sha256: 01389ef7126aa88c83745b3497e6b562acd0baf7d83c33bbe1ab1f846eeb5f63
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/fO-qGbXW22Q?hl=en_US&amp;version=3&amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -111,7 +106,7 @@ We held the **Magic Online** Championship at PAX East this year and the finals f
 
 </div>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=fO-qGbXW22Q">Magic Online Championship Finals: "Butakov" vs. "Malteko"</a>
 
 <section class="archive-deck" data-deck>
 <h2>Butakov_MOCS</h2>

@@ -57,13 +57,10 @@ archive_source:
   captured_at: '2022-01-23 22:46:30+00'
   template: drupal
   sha256: 817ed304caf6ddcbe1604f68a6e1be5d3fa6c8ac58bd6487a56b6576f22d0765
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/NAc7Z3u78L8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NAc7Z3u78L8">MTG Arena Developer Update: Ravnica Allegiance</a>
+
 # Duplicate Protection
 
 Let's start the New Year off with a bang, shall we?

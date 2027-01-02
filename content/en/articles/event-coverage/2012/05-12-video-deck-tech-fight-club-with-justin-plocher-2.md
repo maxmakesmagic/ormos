@@ -42,11 +42,6 @@ archive_source:
   template: drupal
   sha256: 920fc6f92bf152e9f1161cb681f7db6205e5c2ceaa14785c82981a7fea10f4c9
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/rQno7L4osjU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -56,6 +51,8 @@ render_recovery:
   occurrences: 1
 ---
 Brian David-Marshall reviews the Mono-green Aggro deck played by Justin Plocher in the Block Constructed rounds at Pro Tour *Avacyn Restored*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=rQno7L4osjU">Pro Tour Avacyn Restored Deck Tech: Fight Club with Justin Plocher</a>
 
 <section class="archive-deck" data-deck id="justin_plocher_-_fight_club">
 <h2>Justin Plocher - Fight Club</h2>

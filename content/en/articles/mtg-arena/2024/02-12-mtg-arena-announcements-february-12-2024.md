@@ -57,35 +57,7 @@ archive_source:
   captured_at: '2024-05-18 01:03:01+00'
   template: contentful
   sha256: bf43436f1084401ef2ea988102232950f159c4dde2a1eb418d6fa7e17a3db82a
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/u_aAhKzaoWg?si=TDD6esuTFjHFv3Vx
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/BI8rCRA97bM?si=JjFqqOSlgbdtIheQ
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/_14vPFMO_XY?si=oxW6y14NdAdInqf3
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/gDWWS77JNXw?si=RgjzBRGDXjpjabg_
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
+render_recovery: []
 ---
 **In this edition:**
 
@@ -104,6 +76,8 @@ The latest set is officially out worldwide—have you been helping to [solve the
 
 Ian Adams, design manager on *MTG Arena* talks about bringing *Murders at Karlov Manor* to *MTG Arena*, mechanics, cool card combos, the hardest thing to implement from the new set, and more in a new video:
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=u_aAhKzaoWg">Behind the Set | Ian Adams on #MTGKarlov | MTGArena</a>
+
 ### New Set Events!
 
 Don't miss the new events for *Murders at Karlov Manor*! Premier Draft: *Murders at Karlov Manor* is open now, and you can play *Murders at Karlov Manor* Sealed events, too. Then, this Friday, look for Quick Draft events as well!
@@ -113,6 +87,8 @@ Check the [*MTG Arena* Event Calendar](https://web.archive.org/web/2024021200000
 * * *
 
 ## Qualify for Arena Championship 6 This Weekend
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=BI8rCRA97bM">#MTGKarlov Premier Play - Bo3 Play-In</a>
 
 This weekend is your second chance to qualify for Arena Championship 6! ([See who's qualified so far](https://magic.gg/standings).)
 
@@ -131,6 +107,10 @@ Do it again on Day Two—earn seven wins in Best-of-Three *Murders at Karlov Man
 ## Solving the Standard Metagame
 
 Get ahead on your Standard deckbuilding: watch deck techs CovertGoBlue and Ashlizzlle on YouTube for an analysis and tips for the Standard metagame following the release of *Murders at Karlov Manor*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=_14vPFMO_XY">#MTGKarlov - Detect This!!!! | Standard Deck with CovertGoBlue | MTG Arena</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=gDWWS77JNXw">#MTGKarlov - Infini-Fishes | Standard Deck Tech with Ashlizzlle | MTG Arena</a>
 
 * * *
 

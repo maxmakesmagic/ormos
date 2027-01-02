@@ -66,12 +66,7 @@ archive_source:
   captured_at: '2013-07-01 21:17:44+00'
   template: aspx
   sha256: 9e7e97b7cf5914291832c013d2707fa9de308662bb5ad44f52ea8a28af268812
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/AhZQrqUAsbY?hl=en_US&amp;version=3
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -86,6 +81,8 @@ Our friends at [Penny Arcade](http://www.penny-arcade.com/) have a new Internet 
 So when they approached us about being involved in this project, of course we said yes! We love working with them, from creating the [PAX coloring book](/en/articles/arcana/2012/10-18-the-magic-the-gathering-coloring-book), to the [Pinny Arcade](http://penny-arcade.com/pinny-arcade) that debuted at PAX East this year. This time we had an opportunity to be part of their web series. Awesome! So Elaine Chase (**Magic**'s Brand Director) and Mike Gills (**Magic**'s Marketing Promotions Manager) went down to pose a challenge to the contestants. If you haven't been watching Strip Search, you should definitely [check it out from the start](https://www.youtube.com/watch?v=zUScIuxZE90&list=SPjZRIC6PMEFmsifnzKPim7L1weoKpDkiD). If you want to see what **Magic** did on the show, check this out!
 
 **Note:** The video does contain adult language, possibly not suitable for small ears.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=AhZQrqUAsbY">Ignite Your Spark - Strip Search</a>
 
 As if showing you the episode wasn't cool enough, here's a little behind-the-scenes info about the Strip Search experience from Robert Khoo, Penny Arcade's CEO:
 

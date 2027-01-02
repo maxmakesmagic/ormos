@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 6e6c91d67f25501bf71bffd5784f89c7ce8234ed6cfe87315deaaceca5fe14e6
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/j7TxJpsOc9A&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -85,7 +80,7 @@ render_recovery:
 ---
 Zac Hill talks to Pro player Conley Woods about his rogue deck choice of a mono-black deck in Gatecrash Standard.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=j7TxJpsOc9A">Pro Tour Gatecrash Deck Tech - Mono-Black with Conley Woods</a>
 
 <section class="archive-deck" data-deck>
 <h2>Conley Woods</h2>

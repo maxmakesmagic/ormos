@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 5d8887bc1ec70ab8ab9bf182b44aa417dc47cf34327b9d30bce18731c433706c
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Ynv1jPJjgnk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -92,6 +87,8 @@ Need to flicker something? My boy here has got you. Need to [Oblivion Ring](http
 1.  [Unesh, Criosphinx Sovereign](https://youtu.be/Ynv1jPJjgnk) | The Command Zone | Jimmy Wong and Josh Lee Kwai
 
 Finally, a Sphinx tribal commander. And not only that, but four-fifths of [Fact or Fiction](https://web.archive.org/web/20170621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) every time a Sphinx (including Unesh) enters the battlefield!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Ynv1jPJjgnk">UNESH, CRIOSPHINX SOVEREIGN - Hour of Devastation Preview | The Command Zone 163 | Magic Podcast</a>
 
 1.  [Reason // Believe](http://mtg.bigmagic.net/article/2017/06/article/preview/HOU.html) | bigmagic.net
 

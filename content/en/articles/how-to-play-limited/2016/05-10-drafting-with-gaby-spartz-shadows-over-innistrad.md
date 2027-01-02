@@ -57,32 +57,20 @@ archive_source:
   captured_at: '2016-09-14 14:01:40+00'
   template: drupal
   sha256: f3b110c19be17d0c97d0bb42bf7c18c64fae764b76e90472b13dfa56bd858db6
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/P1OqBDvDeww
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/U5NKbzjkBRo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/WaUV15y2Xp4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/1z0qHJ4tueU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 # The Draft
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=P1OqBDvDeww">Drafting with Gaby Spartz: Shadows over Innistrad (The Draft)</a>
+
 # Round 1
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=U5NKbzjkBRo">Drafting with Gaby Spartz: Shadows over Innistrad (Round 1)</a>
 
 # Round 2
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=WaUV15y2Xp4">Drafting with Gaby Spartz: Shadows over Innistrad (Round 2)</a>
+
 # Round 3
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=1z0qHJ4tueU">Drafting with Gaby Spartz: Shadows over Innistrad (Round 4)</a>

@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2022-01-27 20:25:57+00'
   template: drupal
   sha256: bec6b313139f278ab0c288b58434d5c5479956205e80bedfa7eb4fd58e24c870
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/y64ejBhDmpU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Going into Round 12, the final round of the first Booster Draft for today, there are a few facts to keep in mind:
 
@@ -120,3 +115,5 @@ Hmm...I seem to be forgetting two big matches.
 Oh right! These two matches.
 
 While No. 4 Ranked Player Owen Turtenwald keeps his Top 8 hopes alive against teammate No. 10 Ranked Player Ben Stark, No. 21 Ranked Player Jacob Wilson has kept his Platinum dreams alive after dispatching Pro Tour *Theros* Finalist Pierre Dagen. You can catch some of these matches in the video below.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=y64ejBhDmpU">GP Atlanta Round 12</a>

@@ -57,32 +57,7 @@ archive_source:
   captured_at: '2022-10-05 15:38:57+00'
   template: drupal
   sha256: 9d207f9735525a499fd245c35c7a6669c71e5fa34efb42055f60832f30b7186d
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/MRMWnwyf2rE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/u7i70OaChZE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/5XGOzitYq9E?%20https://youtu.be/5XGOzitYq9E?t=1h4m
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/wDZmjXKjNIo?t=51m5s
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/gaH0TI3J6Yw?t=53m7s
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The month of November means something different for everyone. For some, it's a questionable excuse to not shave for an entire month. For others, it's a month with a lot more holiday time than your typical month in a year. And for many, it's a time to root for your country in this year's World *Magic* Cup.
 
@@ -92,9 +67,13 @@ In about two weeks, representatives from 73 countries will get their game faces 
 
 The World *Magic* Cup has a tradition of bringing out the most electric emotions from both competitors and fans. Here are a couple of highlights from the last few years:
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=MRMWnwyf2rE">Great Moments: TapDeck</a>
+
 The World *Magic* Cup meme that will live on forever. Fun fact, the cameraman for this shot is Shawn Kornhauser of *Walking the Planes* and *Enter the Battlefield* fame. This is one of the moments he is proudest to have captured on film, as the varied display of emotion across all the faces captured in this big moment—Team USA losing to a topdecked [Bonfire of the Damned](https://web.archive.org/web/20161103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonfire+of+the+Damned), and the advancement of eventual World *Magic* Cup winners Team Chinese Taipei—makes this a clip you can watch over and over and still find things you didn't notice from a prior viewing.
 
 Funny enough, this particular clip took on a life of its own and has been turned into gifs and loops on a variety of channels (much to the chagrin of the Team USA competitors of that year, who get to live this moment again and again every time it's mentioned. I'm probably not helping with that either, so sorry!).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=u7i70OaChZE">Great Moments: The Return of the Topdeck</a>
 
 Another instant classic came from 2013, as the finals of that year came down to one match, one game, and one big draw step. Personally, this is one of my favorite clips to feature Rich Hagon in the commentator booth.
 
@@ -102,11 +81,17 @@ Timothée Simonot, the French competitor in that match, has also made the rounds
 
 Raphaël Lévy, the winning-team captain from 2013, will return this year as France's national champion.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5XGOzitYq9E&amp;t=3840">World Magic Cup 2014 Finals (Unified Standard): Denmark vs. Greece</a>
+
 The win, which put Denmark on the map and started two Danish players on their path deeper into the Pro Tour, came from a series of comeback plays—including the now famous "Daneblast"—in 2014's World *Magic* Cup.
 
 We will see both Martin Müller and Simon Nielson, two of 2014's World *Magic* Cup–winning team members, representing Denmark again in 2016.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wDZmjXKjNIo&amp;t=3065">2015 World Magic Cup Stage 2, Round 3 (Unified Standard): Scotland vs. Greece</a>
+
 A fun moment from second-time Top 8 country Scotland last year was one of 2015's World *Magic* Cup highlights. Scotland knew they were playing for a chance at the Top 8, but only found out that they had made the cut once their match was completed. The reaction, as you see, involves team members Martin Clement and Stephen Murray tackling coverage floor reporter Tim Willoughby in excitement upon hearing that they were through.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=gaH0TI3J6Yw&amp;t=3187">2015 World Magic Cup Finals: Thailand vs. Italy</a>
 
 And of course, it's hard to forget about Team Italy's win in 2015. This event was also the launch of Andrea Mengucci to the top of the standings, as only a few months later he earned his second Pro Tour Top 8 with a second-place finish at [Pro Tour *Shadows over Innistrad*](/en/articles/event-coverage/undated/pro-tour-shadows-over-innistrad).
 

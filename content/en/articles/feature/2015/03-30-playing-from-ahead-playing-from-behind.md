@@ -66,12 +66,7 @@ archive_source:
   captured_at: '2024-07-05 05:03:46+00'
   template: contentful
   sha256: 50e5eb5f3cb43665a205f9399f4150e909097fc925425e5d276c88adb8e02598
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/4t0pzLnSWw0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Most people play their best in close games. I see it in myself; I see it in other people; I see it in *Magic;* I see it in virtually every aspect of life. Fierce competition and a hard fight bring out the best in us. It's part of what's allowed our species to survive on Earth for so long! It's a heart-warming testament to the human spirit! Right?
 
@@ -92,6 +87,8 @@ If you can come back to win one out of a hundred games that look hopeless, you'l
 # Playing From Behind
 
 I'd like to share with you one of the most exciting moments in the history of the *Magic* Pro Tour:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4t0pzLnSWw0">Topdeck of the Century</a>
 
 Craig Jones, playing an aggressive deck with burn, finds himself in a losing position against Olivier Ruel, with the game slipping away from him with each passing turn. Listen to what the commentators say when Craig draws [Char](https://web.archive.org/web/20150330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Char). One of the commentators wants Craig to make the obvious play of taking out his opponent's best creature. The other, however, advocates the bold play of firing [Char](https://web.archive.org/web/20150330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Char) directly at Ruel. Mr. Jones decides on the latter, and the rest is history.
 

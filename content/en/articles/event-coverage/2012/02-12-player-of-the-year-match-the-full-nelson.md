@@ -41,37 +41,7 @@ archive_source:
   captured_at: '2022-06-25 07:09:23+00'
   template: drupal
   sha256: 733d075770b95e15b70a61ffbb297f20b5d024237636666927cf3adb15b8692a
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/M6qiezIHRgA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/oxs0VWOt-5s
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/4oih_h4iYso
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/Ue2beT7mUGM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/UJksWRvJMVw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/1CjNcA1eFDE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 ### Guillaume Matignon vs. Brad Nelson
 
@@ -103,9 +73,7 @@ Nelson was short on options. He hit Tezzeret for one in the air, then played a s
 
 Matignon 1, Nelson 0
 
- 
-
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=M6qiezIHRgA">Pro Tour Paris 2011: Player of the Year Showdown, Game 1</a>
 
 Matignon happily flashed the thumbs up to his family seated behind him. They seemed caught offguard that he had won so quickly, but they were all smiles. Nelson's cheering section, now including Eric Froehlich and Paul Rietzl, made their presence known, calling for a rally from Nelson.
 
@@ -137,9 +105,7 @@ At first, Nelson was using an empty sleeve for his token. Suddenly Brian Kibler,
 
 Matignon 1, Nelson 1
 
- 
-
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=oxs0VWOt-5s">Pro Tour Paris 2011: Player of the Year Showdown, Game 2</a>
 
 <table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/4a/8c/4a8c1daef925d79162d18ecaaa124792bc80a6bfe82f80d316813fd6588a26d9.jpg"></div>&#10;&#10;			<div><i>Brad Wolf tokens.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
@@ -187,9 +153,7 @@ Nelson Proliferated, then untapped and recurred again. Matignon finally hit a se
 
 Nelson 2, Matignon 1
 
- 
-
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4oih_h4iYso">Pro Tour Paris 2011: Player of the Year Showdown, Game 3</a>
 
 As the scoreboard changed, Nelson turned back and asked his family, "You guys having fun?"
 
@@ -211,7 +175,7 @@ Matignon took to the air, first with [Argent Sphinx](https://web.archive.org/web
 
 Nelson 3, Matignon 1
 
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Ue2beT7mUGM">Pro Tour Paris 2011: Player of the Year Showdown, Game 4</a>
 
 True to his word, Matignon said, "Alright, I'll play the fun one." He drew up his opening hand and grinned. "Perfect." Not so much for Nelson, who quickly went down to six cards. He kept his six.
 
@@ -223,7 +187,7 @@ Nelson drew, then cast [Spread the Sickness](https://web.archive.org/web/2012021
 
 Nelson 3, Matignon 2
 
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=UJksWRvJMVw">Pro Tour Paris 2011: Player of the Year Showdown, Game 5</a>
 
 By now, those in the Grand Prix were finished with deck registration, so the audience quickly grew to capacity.
 
@@ -283,8 +247,6 @@ Immediately the crowd roared with applause. Corey Baumeister jumped up and ran t
 
 Brad Nelson defeats Guillaume Matignon 4-2, and is the 2010 Player of the Year!
 
- 
-
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=1CjNcA1eFDE">Pro Tour Paris 2011: Player of the Year Showdown, Game 6</a>
 
 ![](https://i.ormos.uk/dc/b2/dcb2262863be982c9be6d0b9537d4d0e1b07b93cef9017dcef42ad4ce356a30b.jpg)

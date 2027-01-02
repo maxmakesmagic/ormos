@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2022-08-13 05:42:45+00'
   template: drupal
   sha256: 1eee14ea37959269e600f4fb96373c71e0ad6ad86609e763e8c5a346161525b5
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/qUFMt8A8O7I
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Every Tuesday, we round up all of the biggest *Magic Online* news for the Weekly Announcements Blog.
 
@@ -98,6 +93,8 @@ If you liked Vintage Super League, you'll definitely like Team Modern Super Leag
 Learn more about the Team Modern Super League [here](https://vintagesuperleague.com/tmsl-info/).
 
 (Wait, you need *more* reason to get excited? We've got you covered. Watch this video!)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qUFMt8A8O7I">Team Modern Super League Teaser Trailer</a>
 
 * * *
 

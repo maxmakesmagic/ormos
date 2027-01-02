@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2016-11-02 20:32:40+00'
   template: drupal
   sha256: c4d77a6ae11460f42d393c74314bbe529a1939344f201c640aa88f529c957f30
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/uVeGy8JuQ7U
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The Daily *Magic* Update is a roundup of everything *Magic* you should know on September 28, 2016. Today's Update is brought to you by decklists. Decklists everywhere!
 
@@ -90,6 +85,8 @@ But if that's not enough podcast set reviews for you, [Constructed Criticism](ht
 1.  [My Top 100 Cards of All Time! #70–61](https://www.youtube.com/watch?v=uVeGy8JuQ7U) | The Magic Show | Evan Erwin
 
 Evan Erwin has been counting down the Top 100 cards ever printed, and has made it all the way down to 61—which is all information you could have gotten from the title. Some days, I'm only so useful.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=uVeGy8JuQ7U">My Top 100 Cards of All Time! #70 - #61</a>
 
 1.  [E065—*Kaladesh*](https://www.patreon.com/posts/e065-kaladesh-6869660) | Commanderin' | Phil DeLuca, Nate Burgess, and Sean Whatson
 

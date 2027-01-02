@@ -66,22 +66,7 @@ archive_source:
   captured_at: '2024-05-20 07:18:16+00'
   template: contentful
   sha256: 5fe1ae356b61381230d397a971eea9f7cca105f11ca69c930a83a58cac586f08
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/iSt9a7ZMIdQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/hNLBorG4cJU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ZzAKPq9qDic
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The time has come. The Second Sun has aligned. Nicol Bolas is here.
 
@@ -235,6 +220,12 @@ Ask your local store about Open Dueling at the Prerelease, and prepare to battle
 # *Hour of Devastation* Mechanics
 
 *Hour of Devastation* is full of ways to crush your opponents! Or as we call them in R&D, new mechanics. You should definitely check out the [mechanics article](/en/articles/feature/2017/06-17-hour-of-devastation-mechanics) to get a full sense of what's going on—or, for shorter bite-size versions, check out these videos that cover the mechanics in depth:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=iSt9a7ZMIdQ">Hour of Devastation Spotlight: Eternalize</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=hNLBorG4cJU">Hour of Devastation Spotlight: Afflict</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ZzAKPq9qDic">Amonkhet Spotlight: Exert</a>
 
 # The Hour Is Now
 

@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 05:06:10+00'
   template: aspx
   sha256: 8d42b56068535b3a9a057cc3da6e6b54d9b15503bb0e48a9bf6935b50535224b
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/cbZNVpz14po&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 This weekend in San Juan, everyone was invited to take a three-question judging test based on the rules and rulings of Magic. Answer questions correctly and you're rewarded with foil cards!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=cbZNVpz14po">Pro Tour-San Juan: You Make the Ruling!</a>

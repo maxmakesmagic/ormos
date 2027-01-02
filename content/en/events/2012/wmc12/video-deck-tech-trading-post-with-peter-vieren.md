@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 4340adc8228372671ce9c9f153996abb977cf66b9441780acc444c1be56964da
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/i9WBIL4Rz0M&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -89,9 +84,9 @@ render_recovery:
   - Zealous Conscripts
   occurrences: 33
 ---
-Belgium National Team member Peter Vieren discusses his innovative Standard deck featuring Trading Post with Zac Hill. 
+Belgium National Team member Peter Vieren discusses his innovative Standard deck featuring Trading Post with Zac Hill.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=i9WBIL4Rz0M">World Magic Cup 2012 Deck Tech: Trading Post with Peter Vieren</a>
 
 <section class="archive-deck" data-deck>
 <h2>Peter Vieren</h2>

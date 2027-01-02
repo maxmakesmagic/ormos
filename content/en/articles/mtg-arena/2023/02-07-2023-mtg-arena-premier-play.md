@@ -65,16 +65,11 @@ archive_source:
   captured_at: '2024-05-18 01:27:09+00'
   template: contentful
   sha256: 5fb4bb0b0bb506068d369336cc77028622b58f2cd42bedfa32d3274764f077d0
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/yW-ZL2rQAZI
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
+render_recovery: []
 ---
 2023 is the first full year of our updated *MTG Arena* Premier Play in action. When we set out with our updated Premier Play system last year, our hopes were to give all *Magic* players an opportunity to play *Magic* at the highest level and to give *MTG Arena* players a spotlight on the biggest stages of *Magic*. So far, we have been excited and inspired by *MTG Arena* Premier Play. We will continue to work toward these goals as we grow our competitive paths.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=yW-ZL2rQAZI">Premier Play Explained with MTGNerdGirl | MTG Arena</a>
 
 ## Recap of *MTG Arena* Premier Play in 2022
 

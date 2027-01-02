@@ -59,10 +59,7 @@ render_recovery:
   - Bonehoard
   - Sword of Feast and Famine
   occurrences: 3
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/OCnrwuB0Z9E&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 Belgium's Vincent Lemione shows off his Boros deck that has him in contention for Top 8, featuring key Mirrodin Besieged cards Mirran Crusader, Bonehoard, and Sword of Feast and Famine. A deck list will be provided later this weekend.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=OCnrwuB0Z9E">Pro Tour Paris 2011 Deck Tech: Boros with Vincent Lemoine</a>

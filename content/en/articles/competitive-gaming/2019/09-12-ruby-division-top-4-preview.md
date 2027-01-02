@@ -58,21 +58,6 @@ archive_source:
   template: drupal
   sha256: 9b59f906f490e1fc1adec33d66c2f39d5f9b50083ec8f29a47501b3edf909d35
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/WgDPe5au8sM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/c-5CijG7NGM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Pph16TOAQa4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -91,15 +76,21 @@ When you're labeled "The Best Limited Player in the World" the add-on "One of th
 
 The Mythic Invitational winner got off to a tremendous start with his Esper Control deck, reaching 3-0 at the expense of Berthoud, Duke, and Sato. That match against Sato is well worth a look, especially Game 2 where as the internet says "You won't believe your eyes!"
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=WgDPe5au8sM">Mengucci vs Sato</a>
+
 Mengucci stumbled when [Veil of Summer](https://web.archive.org/web/20190912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veil+of+Summer) got the job done for William Jensen, but the Italian was soon back on the winning path against Izzet Phoenix from Jean-Emmanuel Depraz. After Stark demolished him handily and speedily, Mengucci faced Sigrist in the deciding match, which was an Esper Control mirror. It wasn't close – [Search for Azcanta](https://web.archive.org/web/20190912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Azcanta) can do that – and Mengucci advanced as the No. 2 seed.
 
 **Reid Duke – USA (4-3)**
 
 While much of the metagame chose between "zig" and "zag," Duke (and Mythic Championship Team Series teammate Jensen) went for neither maintaining the presence of Kethis Combo for another week. Duke has many strengths as a player, but his ability to compartmentalize each defeat and efficiently move forward mentally is a key component of his success. Here, in a very tough split, he was never ahead of the curve until the end. Losses against Mengucci, Stark, and Berthoud meant 0-1, 1-2, and 2-3 records along the way, while the Kethis Combo mirror match win over Jensen meant his last match against Mike Sigrist was live for Top 4. That's another one worthy of your inspection, with plenty of neat things going on throughout a match that ultimately saw Reid through as the No. 3 seed.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=c-5CijG7NGM">Mengucci vs Berthoud</a>
+
 **Rei Sato – Japan (4-3)**
 
 The man from Japan is our lone Top 4 competitor who already knows the success of a Day Two Mythic Championship bye, having cleaned up in the Sapphire division last time around. Playing Grixis Control, he opened 1-1 against the two other control decks, losing to Mengucci and defeating Sigrist, both of whose control strategy was the Esper flavor. Candidate for "Disgusting Moment of the Week" goes to Sato using [Unmoored Ego](https://web.archive.org/web/20190912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unmoored+Ego) against Jean-Emmanuel Depraz, sending *all four copies of* [Arclight Phoenix](https://web.archive.org/web/20190912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arclight+Phoenix) to exile. Can you say value?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Pph16TOAQa4">Sato vs Depraz</a>
 
 At 4-2, even a final round loss to Reid Duke couldn't prevent Sato reaching the top 4, and now his quest for a second successive Day Two bye continues.
 

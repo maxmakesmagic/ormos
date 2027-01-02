@@ -65,11 +65,6 @@ render_recovery:
   labels:
   - StandardShowdown@wizards.com
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/z8_nvZPcGtc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:standardshowdown@wizards.com
@@ -100,6 +95,8 @@ Speaking of Grand Prix Chiba, you can check out [full event coverage here](/en/a
 1.  [Blue-Red Izzet Philosophy, Strengths, and Weaknesses: A *Magic: The Gathering* Color Pie Study!](https://www.youtube.com/watch?v=z8_nvZPcGtc&feature=youtu.be&a) | The Mana Source | Wedge
 
 Wedge is looking at color pair philosophies, and starts with Niv Mizzet's favorite color pair. He's a Dragon, and a Wedge, after my own heart.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=z8_nvZPcGtc">MTG – U/R Izzet Philosophy, Strengths, and Weaknesses: A Magic: The Gathering Color Pie Study!</a>
 
 # After Those, Read, Watch, or Listen to These
 

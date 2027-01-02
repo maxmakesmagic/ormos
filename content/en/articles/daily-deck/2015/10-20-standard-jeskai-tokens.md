@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 6e234acd2c1e635f8c4c269e79fde4e5e0ebae95755dcd4b5b6181244f3be96d
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/d5xZp3GB5T4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -73,7 +68,7 @@ render_recovery:
 ---
 This week, we are looking at some of the deck techs shown over the weekend during Pro Tour *Battle for Zendikar*. I could tell you all about these decks, how sweet they are, and how they work, but it's probably best you hear it from the experts—the pros who designed and played these exciting decks. First up, the revival of Jeskai Tokens from Team Eureka and Matej Zatlkaj.
 
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=d5xZp3GB5T4">Pro Tour Battle for Zendikar Deck Tech: Jeskai Tokens with Matej Zatlkaj</a>
 
 <section class="archive-deck" data-deck id="matej_zatlkajs_jeskai_tokens">
 <h2>Matej Zatlkaj's Jeskai Tokens</h2>

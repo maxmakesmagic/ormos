@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 7a9d31c28ecd85daa951f2bf1c85f31df9d61c1467b27508f2f6b9f4781c20b3
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/VwPRfXnu2EE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -110,6 +105,8 @@ If you want more on building Zur, or building any Commander deck, [EDHREC](https
 1.  [Laboratory Maniacs](https://www.youtube.com/channel/UCo41YdkXVTp4dTXvhduaeYw/feed)
 
 Let's stick with Commander. Laboratory Maniacs is a relatively new YouTube channel (about three months old) focused on multiplayer competitive Commander. These are the Spikiest of Spikey Commander decks, and they're quite impressive in that regard. The channel is mostly gameplay videos that pretty sharply and cleanly show the action of a four-player game, which can be difficult to pull off. Beyond that, they also have deck techs like the one shown below that are interspersed with funny video bits kind of playing in the background. Even if you prefer your Commander social and casual, these videos are fascinating to watch.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=VwPRfXnu2EE">cEDH Deck Tech: Seasons Past Tasigur</a>
 
 # What People Are Talking About
 

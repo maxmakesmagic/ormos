@@ -60,11 +60,6 @@ archive_source:
 render_recovery:
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/Myi-jxhxOnM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: https://www.youtube.com/embed/f0nWAPitTpQ
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
@@ -111,6 +106,8 @@ It's a spooky episode of Commander VS, with the scariest lineup of all—every d
 1.  [The Boogeyman](https://www.youtube.com/watch?v=Myi-jxhxOnM&feature=youtu.be) | TheMagicManSam
 
 So good, it's terrifying. And I could be talking about both the video and [Jace, the Mind Sculptor](https://web.archive.org/web/20171031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Myi-jxhxOnM">The Boogeyman | A History of Jace, the Mind Sculptor</a>
 
 1.  [MTG Breakdown Rewind – Kenji Egashira at GP Montreal 2014](https://www.youtube.com/watch?v=f0nWAPitTpQ) | MTG Breakdown | Marshall Sutcliffe
 

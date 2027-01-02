@@ -57,14 +57,11 @@ archive_source:
   captured_at: '2016-05-11 00:49:45+00'
   template: drupal
   sha256: db5421e734c3b1e51f1401d8617702f2295a4cda8e9ba6adce9beb6865035139
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/kfym0LH1R7c
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 There is one *Magic* tournament that is like no other, and it is right around the corner. Of course I am talking about the World *Magic* Cup, which will feature national teams from more than 70 different *Magic*-playing nations competing for more than "just" the cash prizes and Pro Points that come with success at the highest levels of *Magic*. Players are competing for all the *Magic* players back at home hoping to add a World *Magic* Cup title to their nation's trophy case.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=kfym0LH1R7c">2015 World Magic Cup Trailer</a>
 
 Teams of four players have qualified. The player in each country with the highest Pro Point total was crowned the National Champion. The next three spots were handed out via World *Magic* Cup Qualifiers in each country. With rosters set, the teams were then left to their own devices to playtest and figure out the two formats: *Battle for Zendikar* Team Sealed and Unified Standard. Each format involves building three decks, and one of the challenges teams will face is figuring out which player sits out each leg of the tournament to act as team coach.
 

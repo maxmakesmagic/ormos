@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2017-01-03 17:33:11+00'
   template: drupal
   sha256: 538d03490c867f791d9f404c3921d8632dd868541fe6082b35af9cd296836a40
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/yGqoJCi8GmI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The Daily *Magic* Update is a roundup of everything *Magic* you should know on September 27, 2016. Today's Update is brought to you by voting. The Daily *Magic* Update holds no political views except that you should vote. Though the first candidate to come out in favor of reprinting [Mulldrifter](https://web.archive.org/web/20160927000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) might get our endorsement.
 
@@ -81,6 +76,8 @@ The highlander route works for set reviews too. After a week of pun-filled Limit
 1.  [Phrexians in *Aether Revolt*?](https://www.youtube.com/watch?v=yGqoJCi8GmI) | Seibenlore
 
 Ah, yes, the "It's the Phyrexians" theory given video form. Players have been guessing this since we started previews. The theory goes portals + artifacts + Tezzeret = Phyrexians. This one seems like a stretch to me, but, then again, I keep watching [*Armageddon*](http://www.imdb.com/title/tt0120591/?ref_=nv_sr_1) hoping Bruce Willis doesn't have to say goodbye to Liv Tyler. So what do I know about plot?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=yGqoJCi8GmI">Phrexians in Aether Revolt?</a>
 
 1.  [Top 10 Ways to Madcap For Fun and Profit](http://www.gatheringmagic.com/abesargent-09272016-top-ten-ways-to-madcap-for-fun-and-profit/) | Gathering Magic | Abe Sargent
 

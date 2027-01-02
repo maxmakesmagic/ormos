@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2014-02-19 07:16:40+00'
   template: aspx
   sha256: 2de97fba8f2fd6cf551aa8b47ef4d24e82dc10e4f97966a14dc320ce07c46de4
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/GG80UXnD5ho?hl=en_US&amp;version=3&amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -73,7 +68,7 @@ The [LoadingReadyRun](http://loadingreadyrun.com/) crew brings us their latest e
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23fridaynightsmtg) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun)
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=GG80UXnD5ho">Friday Nights - Prereleasing</a>
 
 Watch all the previous episodes on our [Friday Nights](http://www.youtube.com/watch?v=aWq6TUeAPjM&list=PL3rP64NRtmbjJFGumln1bvmYHaqhxYvlt) YouTube Playlist! 
 

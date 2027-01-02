@@ -59,22 +59,7 @@ archive_source:
   captured_at: '2012-11-05 13:47:09+00'
   template: aspx
   sha256: 24aee90d503b585ddcf6af7c0ed4d330eb1587ca6ad570cd1134ef6abdbdc94f
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/D38JZrbayTo&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ZDMF2d42hjg&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/RGC9EkZ-ils&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -97,10 +82,12 @@ And if you missed the Top 8 webcast, Evan Erwin has edited the finals down to hi
 
 ### Game 1
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=D38JZrbayTo">Pro Tour-Austin Highlights: Finals, Game 1</a>
 
 ### Game 2
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ZDMF2d42hjg">Pro Tour-Austin Highlights: Finals, Game 2</a>
 
 ### Game 3
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=RGC9EkZ-ils">Pro Tour-Austin Highlights: Finals, Game 3</a>

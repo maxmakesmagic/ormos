@@ -59,21 +59,11 @@ archive_source:
   template: aspx
   sha256: a658edab487a6cbc10c7d29c0e5ec8f4aaeecfa4bd7af29cc023e387b9eb0508
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/fmAswIfObwc&hl=en&fs=1&rel=0&border=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 2
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ajf5miaWO3A&hl=en&fs=1&rel=0&border=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -83,10 +73,14 @@ Ever wonder how Steve Argyle creates his cards? Us too! So it's lucky for all of
 
 ### Yoked Plowbeast
 
- ![Yoked Plowbeast](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Yoked%20Plowbeast&options=) 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=fmAswIfObwc">Plowbeast Timelapse</a>
+
+![Yoked Plowbeast](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Yoked%20Plowbeast&options=)
 
   
 
 ### Naya Battlemage
 
- ![Naya Battlemage](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Naya%20Battlemage&options=)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ajf5miaWO3A">Naya Battlemage timelapse painting</a>
+
+![Naya Battlemage](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Naya%20Battlemage&options=)

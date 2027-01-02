@@ -42,11 +42,6 @@ archive_source:
   template: drupal
   sha256: 1b6c2ef49c7095e621afb49ea2791f93399436ad9fc8587de2e584826cb83980
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/oNW8BMRqubM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -56,6 +51,8 @@ render_recovery:
   occurrences: 1
 ---
 Player of the Year contender Brad Nelson talks about his Blue-white Control Standard deck that he's playing in Pro Tour Paris and in the POY showdown with Guillaume Matignon.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=oNW8BMRqubM">Pro Tour Paris 2011 Deck Tech: Caw-Go with Brad Nelson</a>
 
 <section class="archive-deck" data-deck id="brad_nelson">
 <h2>Brad Nelson</h2>

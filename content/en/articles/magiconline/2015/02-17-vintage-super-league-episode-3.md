@@ -67,11 +67,6 @@ render_recovery:
   labels:
   - here
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/suPaEZ-ax3w?list=PLQQ8jPMFzt7lhyv1SuXj76gQgrQCWvEFV
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 Tonight it is time for Week 3 of Vintage Super League. Tune in to [twitch.tv/magic](http://www.twitch.tv/magic) to see ten hand-picked *Magic* celebrities do battle in the game's oldest and most powerful format.
 
@@ -96,6 +91,8 @@ We went an entire season without a first-turn kill last year, but in Week 2 Luis
 [![](http://media.wizards.com/2015/mtgo/card_image_doomsday.png)](https://web.archive.org/web/20150217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=4454)
 
 Luis actually only needed three turns to win his entire match last week. Here, watch!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=suPaEZ-ax3w&amp;list=PLQQ8jPMFzt7lhyv1SuXj76gQgrQCWvEFV">VSL S2 W2 Scott-Vargas v Martell</a>
 
 LSV vs. Kai is not the only big match this week. Two of our remaining three undefeated players happen to be paired this week as defending champion Stephen Menendian takes on red-hot Eric Froehlich in a Delver mirror match. The other undefeated player, Chris Pikula, takes on another old school pro as David Williams tries his best to get into the win column for the first time with his Dredge deck. Dredge is actually 0-4 on the season so far as Tom Martell has also opened with a pair of losses. Martell will try to right the ship against Bob Maher while Rich Shay tries to right his own ship in our second Kai Budde match of the week (as he makes up for missing Week 1). No matter how good those matches are, though, it’s hard to compete with the star power of our headliners. Just look at these numbers!
 

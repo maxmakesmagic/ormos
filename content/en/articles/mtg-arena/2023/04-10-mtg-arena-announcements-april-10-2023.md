@@ -57,28 +57,7 @@ archive_source:
   captured_at: '2024-05-18 01:20:33+00'
   template: contentful
   sha256: 761de60ffcc7999e69d6138a387c3ed219bff06bc387d7d730600104fb03c01e
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ILWbFFu72lk
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/8u6DPmfceMQ
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/gRtLSlCl4W4
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
+render_recovery: []
 ---
 **In this edition:**
 
@@ -99,9 +78,15 @@ You can also read up on the [mechanics in *March of the Machine*](/en/articles/f
 
 There's the new incubate keyword action.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ILWbFFu72lk">Incubate – Spread Elesh Norn's perfection by creating Incubator tokens.</a>
+
 The new battle card type that you play, but your opponent defends. Once it’s defeated, it transforms back to your side!
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8u6DPmfceMQ">Battle – Force your opponents to defend your Battle cards &amp; transform them upon defeat back to you.</a>
+
 And there's the new triggered ability, backup, that allows creatures to help a friend or themselves in a pinch.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=gRtLSlCl4W4">Backup – Backup allows creatures to help a friend or themselves in a pinch.</a>
 
 ## Watch *March of the Machine* Action During Early Access
 

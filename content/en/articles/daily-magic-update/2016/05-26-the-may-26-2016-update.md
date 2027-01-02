@@ -58,21 +58,6 @@ archive_source:
   template: drupal
   sha256: 0d45c2e0a01a61b3acda01d71355b5ad69af6bebd766bccfd3bb92382bdc83fa
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/sqUkNNJj0mQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/j4acqXA6iWU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/rGJquu9NVJg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -97,6 +82,8 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on M
 *   WEEEEEEEE...ahem, sorry, I mean: *Magic: The Gathering*—[*Eternal Masters* Preview Cards](https://www.pastemagazine.com/articles/2016/05/magic-the-gatheringeternal-masters-preview-cards.html) | Paste | Cameron Kunzelman
 
 Plus, LoadingReadyRun had a nauseatingly bad preview card.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=sqUkNNJj0mQ">Official Eternal Masters Spoiler Card - It's Sick!</a>
 
 Additionally, watch as the day goes on for previews from [Aaron Forsythe](https://twitter.com/mtgaaron) and the [Community Super League](https://communitysuperleague.com/). Plus, we might just have a preview bonanza on [@Wizards\_Magic](https://twitter.com/wizards_magic). If you're lucky.
 
@@ -134,6 +121,8 @@ All you have to do is amass a YouTube following of like 100,000 or so subscriber
 
 Also, if you're looking for more introductions to *Magic Online*, check out [Gaby Spartz's introductory video as well](https://www.youtube.com/watch?v=wx8ucqZFhZY).
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=j4acqXA6iWU">How To Start Playing On Magic: The Gathering Online - The MTGO Guide Part 1</a>
+
 1.  [Gamers Helping Gamers with Jon Finkel](https://pucatrade.com/blog/2016/GHGFinkel) | PucaTrade | Vincenzo Balistreri
 
 Possibly the greatest player of all time talks Gamers Helping Gamers, a charity that helps *Magic* players go to college. Finkel is deeply involved in the charity, and this article gives a decent overview of what that entails.
@@ -147,6 +136,8 @@ Previews don't stop until after the Community Super League has its say! The CSL 
 Some hot, hot Momir Basic action.
 
 Not sure what Momir Basic is? Watch the video below!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=rGJquu9NVJg">CSL Week 5 Intro - Momir Basic</a>
 
 # What People Are Talking About
 

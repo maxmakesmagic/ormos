@@ -77,11 +77,6 @@ archive_source:
   template: contentful
   sha256: f808761fb69912d5c04077d0d2bd4bacfb8b568602e4d6076e055e4a10d5c49e
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/LL7joWS8YsM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: hhttps://www.youtube.com/watch?v=FysTmzTSX9Y
@@ -102,6 +97,8 @@ render_recovery:
 It's time for [*Kamigawa: Neon Dynasty*](https://web.archive.org/web/20220124000000/https://magic.wizards.com/en/products/crimson-vow) previews! To help our readers and preview seekers, we've created this handy guide to preview season.
 
 January 27 at 9 AM PST is when everything begins. Be sure to tune in to [the official *Magic: The Gathering* YouTube channel](https://www.youtube.com/channel/UC8ZGymAvfP97qJabgqUkz4A) or [twitch.tv/magic](https://www.twitch.tv/magic) to get your first deep dive into the cards, mechanics, and big reveals of *Kamigawa: Neon Dynasty* ahead of the global release February 18!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LL7joWS8YsM">Light It Up with Kamigawa Neon Dynasty - Magic: The Gathering</a>
 
 Then we'll show you even more to come right here on DailyMTG—and beyond with new cards being shared across the *Magic* world.
 

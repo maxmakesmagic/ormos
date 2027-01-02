@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2017-08-17 17:04:08+00'
   template: drupal
   sha256: a9b06ba6817598b477283fa4917ad096fe53ed5bab5a33a958a88d78dd4eacef
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/mrdDFHQo2TA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 **What Is the *Magic Online* Weekly Announcements Blog?**
 
@@ -95,6 +90,8 @@ Check in weekly for the latest updates!
 **The *Magic Online* Championship starts next Friday, March 3!**
 
 It's time to start getting hyped! From March 3 through 5, the *Magic Online* Championship will be streaming live from Wizards HQ. Watch 16 of the world's top *Magic* players battle it out for online supremacy. [Find out more details here](/en/articles/magiconline/2017/02-07-the-magic-online-championship-approaches)!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=mrdDFHQo2TA">Magic Online Championship - March 3-5, 2017 on twitch.tv/magic!</a>
 
 [Top](#top)
 

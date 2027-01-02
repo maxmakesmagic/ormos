@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 2caa9999a8724bb530dc71e10b778201ded7007fc5ed079f6e997bc9055558d5
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/AmibxfBXtr8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -94,6 +89,8 @@ Jamil looks at Cube updates from both the latest set and the very next one, sinc
 1.  [First Banned Cards in MTG History (1994) – Banned and Restricted](https://www.youtube.com/watch?v=AmibxfBXtr8) | Aether Hub | Nizzahon Magic
 
 We've got a scheduled B&R announcement coming up on Monday, which means we're going to start seeing some reflections on historical B&R announcements and theories on what will happen with this announcement. This is the former.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=AmibxfBXtr8">First Banned Cards in MTG History (1994) - Banned and Restricted</a>
 
 1.  [Cohesive Deck Building](http://www.starcitygames.com/article/35695_Cohesive-Deckbuilding.html) | StarCityGames.com | Emma Handy
 

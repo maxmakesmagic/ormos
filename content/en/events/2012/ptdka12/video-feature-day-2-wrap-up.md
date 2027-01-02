@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-01 02:16:31+00'
   template: aspx
   sha256: 90e4f1055860ce2fbf8cb92e294b9d6de1bdab0d550c8731fb01e35d3a3f339e
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/isGXHtcbA6A&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall and Rich Hagon recap a thrilling Saturday in Honolulu which saw Jon Finkel, Brian Kibler, and Jelger Wiegersma -- three Hall of Famers --- plus Brazilian superstar Paulo Vitor Damo da Rosa make the Top 8.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=isGXHtcbA6A">Pro Tour Dark Ascension: Day 2 Wrap-up</a>

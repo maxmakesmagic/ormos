@@ -49,13 +49,10 @@ archive_source:
   captured_at: '2022-01-26 06:31:37+00'
   template: drupal
   sha256: 4e4230dabf643735d5c4287ff9718b5cdc17bb2d2e5342774abb6baeafd45d3c
-render_recovery:
-- code: unsupported_embedded_media
-  element: embed
-  target: http://www.youtube.com/v/P9f04sdNOWs
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=P9f04sdNOWs">An Introduction to Magic Grand Prix</a>
+
 **Introduction to Magic Grand Prix**
 
 Major **Magic: The Gathering** events are held around the world every year. Find a location near you and see how you stack up against the best players in the world! Pro Tour Qualifiers and Grand Prix are open to the public. Pro Tours, World **Magic** Cup Qualifiers, the World **Magic** Cup, and the **Magic** World Championship are invitation-only events. 

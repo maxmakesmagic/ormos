@@ -75,43 +75,6 @@ archive_source:
   template: contentful
   sha256: 5e77816b770627d91a21b9a4d03b9e6d1bdf0a4c0370b8b726c82443a912c4e9
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/-dWju7NT4qY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/X_iQbVsvcNE
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/hAJqT5w8mOc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/w4vK5zlXEn8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/MWGPPnleOeo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/cJaTHpEpioM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/dI_9kpDVzKc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:BeyondBasicsMagic@gmail.com
@@ -129,6 +92,8 @@ And this time around, you can toss a bunch of technology in there. . .and it's g
 To get your hands on the cards before anybody else, you should head to a Prerelease! But what is a Prerelease? What can you expect? How do you build a sealed deck?
 
 If you'd prefer to watch some of this information in video format, you can check out my episode of Good Morning *Magic* here:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=-dWju7NT4qY">What's Inside a Kamigawa: Neon Dynasty Prerelease Pack? Let's Build One! | Magic: the Gathering</a>
 
 Otherwise, if you want to read all about it, let's continue onward!
 
@@ -232,6 +197,8 @@ In the plane of *Kamigawa: Neon Dynasty*, people have some fancy technology, and
 
 To see all of them in a video, check out my episode of Good Morning *Magic* where I cover all of them:
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=X_iQbVsvcNE">Kamigawa SNEAK PEEK: The Booster Fun of Neon Dynasty! | Magic: the Gathering | Ninja Samurai Tamiyo</a>
+
 Or if you'd rather read about them, let's dig in here!
 
 There are a bunch of awesome frames! Like the Ninja frame, found on Ninjas (and Kaito!), each one with its own new art piece:
@@ -288,6 +255,8 @@ Some stores will even be offering remote Prerelease play opportunities using Spe
 
 And for more information on using SpellTable, you can also check out my video here:
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=hAJqT5w8mOc">Let's Play Spelltable! How I've Been Playing Paper Commander From Home! | Good Morning Magic</a>
+
 # Full-Stack Technology
 
 While you're at your store to pick up Prerelease packs, you can also buy other things, like booster boxes of Set and Collector Boosters! Be sure to call ahead to preorder one, and while supplies last, you should be able to pick one up.
@@ -299,6 +268,14 @@ When you grab a box from your local game store, you can also grab one of these (
 # Set Mechanics
 
 Channel? Ninjutsu? Reconfigure? All keywords that show up here, so come learn how the mechanics of the set work through these great videos:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=w4vK5zlXEn8">Kamigawa: Neon Dynasty First Look: Reconfigure</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=MWGPPnleOeo">Kamigawa: Neon Dynasty First Look: Modified</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=cJaTHpEpioM">Kamigawa: Neon Dynasty First Look: Sagas</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=dI_9kpDVzKc">Kamigawa: Neon Dynasty First Look: Channel &amp; Ninjutsu</a>
 
 # Seeing Neon
 

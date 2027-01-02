@@ -66,11 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 9
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/4t0pzLnSWw0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 In October 2005, the chaos from *Mirrodin* block finally rotated out of Standard, replaced by the colorful world of *Ravnica*. The two years of this Gauntlet are *Kamigawa*–*Ravnica* Standard (2005–2006) and *Ravnica*–*Time* *Spiral* Standard (2006–2007). In both environments, decks tended to play lots of colors, as the power level of multicolor lands finally caught up with designer intent.
 
@@ -263,6 +258,8 @@ Frank Karsten took second at 2005 Worlds with a pretty crazy brew. At first glan
 # Zoo
 
 Yes, I know Mark Herberholz was the one who actually won 2006's Pro Tour Honolulu, but his "Heezy Street" deck, brilliant metagame call that it was, just wasn't as influential as the three-color Zoo deck that Craig Jones used to finish second. Besides, you know you all want the opportunity to burn your opponent's face, knock the top of your deck, and windmill slam a [Lightning Helix](https://web.archive.org/web/20170810000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) for the win!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4t0pzLnSWw0">Topdeck of the Century</a>
 
 <section class="archive-deck" data-deck id="zoo">
 <h2>Zoo</h2>

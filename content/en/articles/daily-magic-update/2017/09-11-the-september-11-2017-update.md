@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: c5a6d17bd7f484dd35101de00bc9833cee36828aa39a8a78ba1fae90fa43275a
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/WQJWx2VpT5w
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -92,6 +87,8 @@ When Pirates do their version of [Mana Drain](https://web.archive.org/web/201709
 1.  [Snapping Sailback](https://www.youtube.com/watch?v=WQJWx2VpT5w) | MTG: Young Mage | The Rhino
 
 Another day, another awesome Dinosaur prone to anger! But this time, it comes with a great video to go along with it.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=WQJWx2VpT5w">Snapping Sailback Ixalan Preview Card</a>
 
 1.  [Trove of Temptation](http://www.commanderinmtg.com/2017/09/11/e109-ixalan-preview-card-trove-of-temptation.html) | Commanderin' | Phil DeLuca, Sean Watson, and Shivam Bhatt
 

@@ -65,16 +65,6 @@ render_recovery:
   labels:
   - standardshowdown@wizards.com
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/BntkbdwB_bI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/E9M2RK6W6BU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -101,6 +91,8 @@ By the time you read this, this is already underway. Seriously, it's probably st
 
 The TCGPlayer crew tries something a little different as they crack two Standard Showdown boosters and then force Gomez and Corpora to build Standard decks out of those three cards. Dance for our entertainment! Dance!
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=BntkbdwB_bI">[MTG] Standard Showdown Showdown | Ryan vs Jon</a>
+
 1.  [Following Designer Intent](http://www.channelfireball.com/articles/following-designer-intent/) | ChannelFireball | Neal Oliver
 
 Oliver provides some strong advice for improving at drafting that is surprisingly talked about very little—designer intent. Here he teaches you to look for the intelligence in the design and see what R&D *wanted* you to see in a Draft set, how to identify those markers, and what to do with them when you finally sit down to draft.
@@ -112,6 +104,8 @@ Speaking of a new array of Standard decks (well, I was way back up in item 1. St
 1.  [My Top 100 Cards of All Time! #10–1](https://www.youtube.com/watch?v=E9M2RK6W6BU) | The Magic Show | Evan Erwin
 
 Erwin finishes his countdown of his top cards of all time—finally. This has been a long time in the making, and there are a few surprises left. No. 5 will shock and amaze you! Or maybe just make you shake your head and giggle a bit.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=E9M2RK6W6BU">My Top 100 Cards of All Time! #10 - #1</a>
 
 1.  [Masters of Modern Founder Alex Kessler Talks Content Creation and Mana Management](http://www.mtgprotutor.com/alexkessler/) | MTG Pro Tutor | Shaun Penrod
 

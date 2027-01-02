@@ -72,16 +72,6 @@ render_recovery:
   target: https://www.youtube.com/embed/hhj7mx1wfGM
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/wl5nAVW3dGg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/pCzJjon6a1g
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:BeyondBasicsMagic@gmail.com
@@ -257,6 +247,10 @@ If you're interested in more on the format or these decks, you can read more abo
 # The Mechanics of *Ikoria*
 
 As I mentioned at the beginning, *Ikoria* is an absolutely wild set. From mutate and companion to keyword counters and more, there's tons of stuff you should take a look at. For a more in-depth look, check out these mechanic videos ([or the faq](/en/articles/feature/2020/04-02-ikoria-lair-of-behemoths-mechanics)) which will hopefully answer all the questions you have:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wl5nAVW3dGg">Mechanic Spotlight: Mutate | Ikoria: Lair of Behemoths</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=pCzJjon6a1g">Mechanic Spotlight: Companion | Ikoria: Lair of Behemoths</a>
 
 # The Monster Mash
 

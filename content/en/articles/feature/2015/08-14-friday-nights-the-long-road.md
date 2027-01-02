@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2016-05-01 10:41:17+00'
   template: drupal
   sha256: b6e731c86445705bc024d210bf1492140b7192074248a2306b7223bb84d59a83
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/S1cc--B34z4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Paul's journey has been building up to this: Pro Tour *Magic Origins*!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=S1cc--B34z4">Friday Nights: The Long Road</a>

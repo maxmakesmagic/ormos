@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 105169e513c1d3e2273d782efb835efe8ccd8d28400fdee0f050c70a36459892
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Hx2J77HNRfM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -102,6 +97,8 @@ This is the most complete look at the Pro Tour team rosters I've seen so far, an
 1.  [Inventor Societies of Kaladesh—League of Aeronauts and MORE!](https://www.youtube.com/watch?v=Hx2J77HNRfM) | SeibenLore
 
 If you liked [Part 1](https://www.youtube.com/watch?v=760qz18pFv8&t=29s) of SeibenLore's look at the inventor societies of Kaladesh, well, then chances are pretty good you'll like Part 2. If you're into lore and you missed Part 1, well, now seems like a good time to go back and check that out. Sometimes, it really is that simple.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Hx2J77HNRfM">Inventor Societies of Kaladesh - League of Aeronauts and MORE!</a>
 
 1.  [*Aether Revolt* Cubing](http://www.gatheringmagic.com/abesargent-01302017-aether-revolt-cubing/) | Gathering Magic | Abe Sargent
 

@@ -73,14 +73,11 @@ archive_source:
   captured_at: '2024-05-18 02:22:05+00'
   template: contentful
   sha256: 106772497379e0535e0166c0a63bc630c7ed3d5e10163febb27e15da078fd31d
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/aP7hipBND6c
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Big monsters. Big features. Big plans for the year ahead. It's almost time to step into the lair of behemoths, and now is definitely the moment to talk more about our vision. In this month's game update, we'll share our plan to provide more ways to play, compete, and connect in *Magic: The Gathering Arena*. Play safe, play at home, play with friends, play now.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=aP7hipBND6c">MTG Arena | Ikoria State of The Game</a>
 
 # *Ikoria: Lair of Behemoths*
 

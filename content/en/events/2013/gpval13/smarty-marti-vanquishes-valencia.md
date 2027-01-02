@@ -194,21 +194,6 @@ render_recovery:
   - Mogis's Marauder
   - Murder
   occurrences: 381
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/_AaAGxSny40&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/KeVdt_m9TKo&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/2DEnH-y9qNI&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/1c/7e/1c7ee5d0d01cbc0479658b6c28231c6e2c5e26437ea3785005b2b4414c2b6790.jpg) 
 
@@ -252,12 +237,11 @@ Marti had read the signs and was deservedly crowned champion of Grand Prix Valen
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div><div><img alt="What's being said about us..." src="http://luna/mtg/images/widgets/twitter/header.png"></div><div><a href="https://twitter.com/search?q=#mtggpval">Tweets about #mtggpval</a></div><div><a href="http://twitter.com/#search?q=%23mtggpval"><img alt="Join the Conversation" src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png" title="Join the Conversation"></a></div></div><div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 
-  
-  
-  
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=_AaAGxSny40">Grand Prix Valencia 2013 Finals: Samuel Marti vs. Andrii Gusiev (Theros Draft)</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=KeVdt_m9TKo">Grand Prix Valencia 2013 Semifinals (Theros Draft)</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=2DEnH-y9qNI">Grand Prix Valencia 2013 Quarterfinals (Theros Booster Draft)</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="http://www.twitch.tv/magic/">&#10;        <div>&#10;          <img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td> </td>&#10;    <td> Streaming video coverage of Grand Prix Valencia provided Matej Matej Zatlkaj, Simon Görtzen, Rich Hagon, and Steven Leeming at <a href="http://www.twitch.tv/magic/">twitch.tv/magic</a>. </td>&#10;  </tr>&#10;</tbody></table>
 

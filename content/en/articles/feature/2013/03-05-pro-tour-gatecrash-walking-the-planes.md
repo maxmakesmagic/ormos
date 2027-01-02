@@ -61,18 +61,15 @@ archive_source:
   captured_at: '2013-06-30 11:54:11+00'
   template: aspx
   sha256: ef5c3a0e9cc35fa22608f3088e26ccd027ab5d402cff01fc5f8d76d57ebf318a
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/YRoFaL1mDC8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
 Gerry Thompson needs help to improve his performance at the Pro Tour. Who should he turn to? New teammates? Or something more mysterious? Watch as he and veteran pro Ben Stark go on a mission to win [Pro Tour *Gatecrash*](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour) in Montreal. Along the way, we meet a merry band of Canadian hosts; a first-time Pro Tour competitor; a well-scarfed aristocrat; and Melissa DeTora, who made history on this unforgettable weekend. It's Walking the Planes: Episode 11! 
 
 </div>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=YRoFaL1mDC8">Walking the Planes, Episode 11: Pro Tour Gatecrash</a>
 
 ![](https://i.ormos.uk/ae/c0/aec0e7691a77d43b24d9d7b3d09e4801440738bc4e4b6c6bf72bf0cb7f24962c.jpg) 
 

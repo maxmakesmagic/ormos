@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: ea6a80f0abed60d80e332e81692ff2e43b5398d56babd3cd3878339f729318e3
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/DWcStI4Li98
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -94,6 +89,8 @@ Did you miss Grand Prix Las Vegas? Heck, did you go to or watch it all? You stil
 1.  [*Hour of Devastation* Weekend Spoilers (*Invocations*, Dreamstealer, Sunset Pyramid, and More!)](https://www.youtube.com/watch?v=DWcStI4Li98) | Strictly Better MTG | Dev
 
 Dev runs, not walks, through as many weekend previews as he possibly can, including *Invocations*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=DWcStI4Li98">Mtg: Hour of Devastation Weekend Spoilers (Invocations, Dreamstealer, Sunset Pyramid and More!)</a>
 
 1.  [Announcement Week and Weekend Recap](/en/articles/feature/2017/06-19-announcement-week-and-weekend-recap) | Wizards of the Coast | Blake Rasmussen
 

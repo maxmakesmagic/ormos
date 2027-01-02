@@ -58,10 +58,7 @@ render_recovery:
   - Polymorph
   - Emrakul, the Aeons Torn
   occurrences: 2
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Y6-t7uQPe6k&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 A.J. Sacher shares his Extended build of Polymorph that turns faerie and plant tokens into Emrakul, the Aeons Torn. Nice upgrade! A deck list will be provided after the event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Y6-t7uQPe6k">Worlds 2010 Deck Tech: Polymorph with A.J. Sacher</a>

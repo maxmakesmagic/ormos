@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2022-01-19 10:50:12+00'
   template: drupal
   sha256: aa57e2aabd707f9fa683dec53678a3dcd2b70628800409bca89736e6ac31f714
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/1jxPY9VdbHQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 "Limited Resources" podcaster Marshall Sutcliffe takes you through the "Vanilla Test", a tool used to evaluate creatures in Limited formats.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=1jxPY9VdbHQ">Pro Tour Return to Ravnica: The Vanilla Test with Marshall Sutcliffe</a>

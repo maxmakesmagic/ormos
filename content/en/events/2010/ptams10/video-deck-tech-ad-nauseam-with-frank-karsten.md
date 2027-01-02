@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-02-19 23:01:19+00'
   template: aspx
   sha256: 47fcf38ef912fa2b69f1c7738473a92479d605c10527929638f08f44cbfc6390
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/K3EOhF9NpaU&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Hall of Famer and legendary deck builder Frank Karsten shares his deck choice of Ad Nauseam for the Extended portion of the Pro Tour. A deck list will be posted after the event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=K3EOhF9NpaU">Pro Tour-Amsterdam Deck Tech: Ad Nauseam with Frank Karsten</a>

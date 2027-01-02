@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2022-08-14 19:52:48+00'
   template: drupal
   sha256: b35b2a5a926128773c1bd19d3d154a9f9bd3574d405650f93d5beac76a4a73c3
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/qUFMt8A8O7I
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 **What Is the *Magic Online* Weekly Announcements Blog?**
 
@@ -137,7 +132,7 @@ The Team Modern Super League fun continues tonight. We're deep into the season n
 
 TMSL airs Tuesdays (like this one!) at 5 p.m. on [twitch.tv/magic](https://www.twitch.tv/magic). Learn more about Team Modern Super League [here](https://vintagesuperleague.com/tmsl-info/), or check out the video below.
 
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qUFMt8A8O7I">Team Modern Super League Teaser Trailer</a>
 
 ## *Magic Online* Format Challenges Every Weekend
 

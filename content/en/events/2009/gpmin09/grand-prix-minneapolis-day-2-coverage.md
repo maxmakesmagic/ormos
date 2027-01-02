@@ -215,16 +215,6 @@ render_recovery:
   - Explorer’s Scope
   - Nimbus Wings
   occurrences: 582
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/vXq2LNcg_FY&hl=en_US&fs=1&hd=1&color1=0x3a3a3a&color2=0x999999
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/UjRpHGjDipU&hl=en&fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/02/9f/029f0e21f770aca7299e87fdcabf55e6c669e579a4c335526279bec0c2bb498f.jpg)  
 
@@ -360,8 +350,7 @@ Matt Sperling 2, Olivier Ruel 1
 
     *by Bill Stark*
 
-   
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=vXq2LNcg_FY">Quick Hits 4: Nighthawk or Machete</a>
 
 *   **Feature Match: Round 11 – Owen Turtenwald vs Zohar Bhagat**
 
@@ -839,8 +828,7 @@ Between the main event, amazing Public Events, artist signings and making friend
 
     *by Bill Stark*
 
-   
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=UjRpHGjDipU">Quick Hits 5: Ask Ken</a>
 
 *   **Feature Match: Round 15 – Tomoharu Saito vs. David Ochoa**
 

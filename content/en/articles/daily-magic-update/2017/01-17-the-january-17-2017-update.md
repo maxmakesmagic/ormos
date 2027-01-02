@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: dbbed6c87d14cccabe8074b969cb2d3400e2e1e80e275111591d0bad64be5c36
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/gPaDoe29SDw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/yt4Iq1LGum8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -90,6 +80,8 @@ The Prerelease is over, which can only mean one thing—well, okay, scratch that
 
 Seiben catches you up on the [*Aether Revolt* story](/en/articles/columns/undated/magic-story-archive) thus far.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=gPaDoe29SDw">Aether Revolt - Revolution Begins</a>
+
 1.  [Top Ten Cards from *Aether Revolt*](http://www.gatheringmagic.com/abesargent-01172017-top-ten-cards-from-aether-revolt/) | Gathering Magic | Abe Sargent
 
 If you don't already know about Abe Sargent, then know that when Abe says "Top Ten cards," he's talking about casual play—anything from Commander to Cube to the kitchen table. These are cards that are cool, sometimes powerful, but always, always a blast.
@@ -105,6 +97,8 @@ Let's give Modern a little love, if for no other reason than we've finally got G
 1.  [The BEST Modern Cards from *Aether Revolt* for *Magic: The Gathering*](https://www.youtube.com/watch?v=yt4Iq1LGum8) | Tolarian Community College | The Professor
 
 Okay, here's a little more Modern love. Prof looks at [Fatal Push](https://web.archive.org/web/20170117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatal+Push), plus four other cards that will be the best cards from *Aether Revolt* for Modern. Don't worry, that's not really a spoiler.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=yt4Iq1LGum8">The BEST Modern Cards from Aether Revolt for Magic: The Gathering</a>
 
 # What to Watch Tonight
 

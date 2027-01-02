@@ -83,11 +83,6 @@ archive_source:
   template: contentful
   sha256: 98fc7360a96c7641353f225e0039a91091a1cd9b783f22cb72ef4da237259130
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/PG3p0xlcQJU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:BeyondBasicsMagic@gmail.com
@@ -271,6 +266,8 @@ Combining those together, the set has over 100 possible legends you can open! Th
 Now, this foil-etched treatment, as you might imagine, has something to do with foiling. These cards use a brand-new foiling process that looks different from our current foils. The frame was made especially with it in mind.
 
 Trying to explain it in words is difficult. . .so instead, I have a video to show you! Below is a hot-off-the-presses video of Prossh, taken directly from the factory currently printing *Commander Legends*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=PG3p0xlcQJU">Commander Legends PREVIEW: Foil Etched Prossh, Skyraider of Kher!</a>
 
 Simply gorgeous!
 

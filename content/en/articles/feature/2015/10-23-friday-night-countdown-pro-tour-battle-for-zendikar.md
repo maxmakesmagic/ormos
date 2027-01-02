@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2016-05-04 10:48:18+00'
   template: drupal
   sha256: 44ef75b438822f04470cbc5c0a51ce5855fce4b3700aa613ea96e1b50051a48b
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/k-xWXXnjNg4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshall bring you this Eldrazi-sized edition of Friday Night Countdown from Pro Tour *Battle for Zendikar*. Not only can you get fresh advice from top pros on what to play in your next Standard or Draft event, but this episode also features two exclusives not seen during Pro Tour coverage: a deck tech from all-time great Jon Finkel on Dark Jeskai, and *Battle for Zendikar* Draft pick order analysis from reigning World Champion Seth Manfield.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=k-xWXXnjNg4">Friday Night Countdown: Pro Tour Battle for Zendikar</a>

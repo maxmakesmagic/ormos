@@ -66,11 +66,6 @@ render_recovery:
   labels:
   - AskWizards@wizards.com
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/P8ZXLIN32XQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 *We are remembering Mike McArtor by taking a look at some of the best articles he produced while working a job he clearly loved. This is only a glimpse into Mike’s world, but as we all reflect on this loss, we wanted to highlight some of the joy he brought to us through his own words.*
 
@@ -85,6 +80,8 @@ Ask Wizards is a weekly feature that allows you to ask us questions! If you'd li
 **A: Mike McArtor, copy editor of DailyMTG.com:**
 
 It depends on what you mean by "first."
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=P8ZXLIN32XQ">Sally sings the "Good Morning Song"</a>
 
 The first card with [Egg in the name](https://web.archive.org/web/20150326000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&name=+%5Begg%5D) is [Dingus Egg](https://web.archive.org/web/20150326000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=12), from Alpha. The first card with [Chicken in the name](https://web.archive.org/web/20150326000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&name=+%5Bchicken%5D) appeared in *Unglued*.
 

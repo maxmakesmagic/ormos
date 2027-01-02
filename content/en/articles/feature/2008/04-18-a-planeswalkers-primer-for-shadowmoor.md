@@ -78,32 +78,7 @@ archive_source:
   captured_at: '2011-09-12 00:00:36+00'
   template: aspx
   sha256: 68c1942dd7a902192c706b98adb13ce7488e5e9a7129484460cf7dac856bf7d5
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/5avcCAVJ1SA
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/OukKHUXAmvA
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/g3fEQy-YCC8
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/WD_yR4ND9NA
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/HOmJnEQqi4g
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -113,27 +88,23 @@ render_recovery:
 
 ### Hybrid
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5avcCAVJ1SA">A Planeswalker's Primer for Shadowmoor 1: Hybrid</a>
 
 ### Wither
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=OukKHUXAmvA">A Planeswalker's Primer for Shadowmoor 2: Wither</a>
 
 ### Persist
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=g3fEQy-YCC8">A Planeswalker's Primer for Shadowmoor 3: Persist</a>
 
 ### Conspire
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=WD_yR4ND9NA">A Planeswalker's Primer for Shadowmoor 4: Conspire</a>
 
 ### Untap
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=HOmJnEQqi4g">A Planeswalker's Primer for Shadowmoor 5: Untap</a>
 
 **All videos TM&© Wizards of the Coast, Inc.** 
 

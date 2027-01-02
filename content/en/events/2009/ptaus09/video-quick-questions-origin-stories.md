@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-03-30 19:18:33+00'
   template: aspx
   sha256: d5996822daac79bff06fd5038c7d14dfcec6a3a03fc2b56297d7a9973ab67a3f
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/I_LxbAYhzkA&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall prowled the hall in Austin to get insights from some of the game's top players about the biggest influences in their **Magic** careers, the first decks they built, and when they felt like they had the "stuff" to compete on the Pro Tour. Included in the segment are Hall of Famer Raphael Levy, Player of the Year hopeful Martin Juza, Rookie of the Year frontrunner Brian Robinson, Matej Zatlkaj, and Zack Hall.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=I_LxbAYhzkA">Pro Tour-Austin: Origin Stories</a>

@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 6e6dc5f858c406ceceb2b6635962b5635590ec9ed189faa3a606217467290507
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/G88KPuSxnVk&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -92,7 +87,7 @@ render_recovery:
 ---
 Melissa DeTora ended Day 1 of Pro Tour Gatecrash at 8-0, the lone undefeated competitor in the field. Zac Hill talked with her about her deck and how it took her to 5-0 in Constructed on Day 1.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=G88KPuSxnVk">Pro Tour Gatecrash Deck Tech - Bant Control with Melissa DeTora</a>
 
 <section class="archive-deck" data-deck>
 <h2>Melissa DeTora</h2>

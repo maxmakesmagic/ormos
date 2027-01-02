@@ -66,12 +66,7 @@ archive_source:
   captured_at: '2022-09-27 13:39:57+00'
   template: drupal
   sha256: 1572ece6fbfee67e2a1a0a4983840be5049f120b77d4424477226d1cd598063c
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Ygs0kHhczXo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Happy Announcement Day!
 
@@ -80,6 +75,8 @@ We have a big year planned to celebrate *Magic*'s 25th anniversary. From new in-
 You can watch the full announcement below, but this article is meant to show off the products coming to you during our 25th anniversary celebration. As these sets don't release until later in the year—or even next year!—expect some of the information (primarily images, logos, and the like) to be filled in in the coming months.
 
 Now the exciting part—what's coming up as part of our celebration of 25 years of *Magic: The Gathering*! Watch the video below for more information!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Ygs0kHhczXo">Magic: The Gathering Announcements - June 2017</a>
 
 *   Brave the Unknown as you venture to the new world of [*Ixalan*](https://web.archive.org/web/20170614000000/http://magic.wizards.com/products/ixalan), where all we know so far is that Pirate Vraska battles Dinosaurs. But do you need anything more? Find out when *Ixalan* releases September 29.
 *   Stake Your Claim on January 19, 2018, as the second set in *Ixalan* block releases with [*Rivals of Ixalan*](https://web.archive.org/web/20170614000000/http://magic.wizards.com/products/rivals-ixalan).

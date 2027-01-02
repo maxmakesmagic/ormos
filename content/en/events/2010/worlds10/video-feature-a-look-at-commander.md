@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-06-30 09:43:59+00'
   template: aspx
   sha256: ba0e077e6c650cb514dcd67443916f8fc4a91fca27b5b80b69da4392cde25c41
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/q05yJAtNL_g&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall tours the floor at Worlds getting the lowdown from players and judges on Commander (previously called EDH), the new [100-card deck product](/en/articles/arcana/2010/12-02-announcing-magic-the-gathering-commander) that will be on sale in June 2011.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=q05yJAtNL_g">Worlds 2010: A Look at Commander</a>

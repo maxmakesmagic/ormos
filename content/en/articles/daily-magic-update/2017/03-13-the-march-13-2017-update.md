@@ -63,11 +63,6 @@ render_recovery:
   target: https://www.youtube.com/embed/PEvbq1HMYoE
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/wecKfapLgno
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -118,6 +113,8 @@ TheMagicManSam typically focuses on art, but he's added Commander deck techs to 
 1.  [A Guide to Gisa and Geralf Zombie Tribal EDH / Commander for *Magic: The Gathering*](https://www.youtube.com/watch?v=wecKfapLgno) | Tolarian Community College | The Professor
 
 A high-quality, fun, and entertaining video, to be sure, but I'm also including this so we can congratulate the Professor on 200,000 YouTube subscribers. So—congratulations!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wecKfapLgno">MTG - A Guide To Gisa and Geralf Zombie Tribal EDH / Commander for Magic: The Gathering</a>
 
 # After Those, Read, Watch, or Listen to These
 

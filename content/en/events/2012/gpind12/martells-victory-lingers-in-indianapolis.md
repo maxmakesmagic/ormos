@@ -223,11 +223,6 @@ render_recovery:
   - Mental Note
   occurrences: 723
 - code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/o3ODcKedPHM&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
   element: embed
   target: http://twitter.com/flash/twitter_badge.swf
   reason: The preview omitted this legacy embedded object.
@@ -239,14 +234,9 @@ render_recovery:
 
 Tom Martell is the Grand Prix Indianapolis 2012 Champion! Finally breaking through after placing incredibly well at the last two Legacy Grand Prix, Martell finally found his way to the Legacy title. Piloting an exceptionally well-placed Esper Stone Blade deck featuring the innocuously powerful Lingering Souls, Martell defeated a large cross-section of the Legacy field on his way to a very skilled Top 8, featuring players like Grand Prix Champion Adam Yurchick, former Canadian National Champion Pascal Maynard, Legacy stud Caleb Durward, and his eventual Finals opponent Kenny Castor. 
 
-In the Finals, Martell and Castor played out one of the marquee matchups of the weekend: Stone Blade against Delver. Castor took Martell to three games, and had him on the brink of death, but an exciting turnaround snatched Martell victory from the Jaws of defeat. Legacy has always been the format where anything can happen, and it certainly lived up to its reputation in this one. Congratulations to Tom Martell, Grand Prix Indianapolis 2012 Champion! 
+In the Finals, Martell and Castor played out one of the marquee matchups of the weekend: Stone Blade against Delver. Castor took Martell to three games, and had him on the brink of death, but an exciting turnaround snatched Martell victory from the Jaws of defeat. Legacy has always been the format where anything can happen, and it certainly lived up to its reputation in this one. Congratulations to Tom Martell, Grand Prix Indianapolis 2012 Champion!
 
-  
-  
-  
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=o3ODcKedPHM">Grand Prix Indianapolis Finals: Tom Martell vs. Kenny Castor</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;    </td><td>Quarterfinals </td>&#10;    <td> </td>&#10;    <td>Semifinals </td>&#10;    <td> </td>&#10;    <td>Finals </td>&#10;    <td> </td>&#10;    <td>Champion </td>&#10;  </tr>&#10;  <tr>&#10;    <td>1</td>&#10;    <td>&#10;      Jordan, Dan &#10;    </td>&#10;    <td rowspan="2"> </td>&#10;    <td rowspan="2">&#10;      Jordan, Dan 2-1&#10;    </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td rowspan="3"> </td>&#10;    <td rowspan="3"> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>8</td>&#10;    <td>&#10;      Yurchick, Adam M&#10;    </td>&#10;    <td rowspan="3"> </td>&#10;    <td rowspan="3">&#10;      Martell, Tom 2-1&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>4</td>&#10;    <td>&#10;      Maynard, Pascal &#10;    </td>&#10;    <td rowspan="2"> </td>&#10;    <td rowspan="2">&#10;      Martell, Tom 2-1&#10;    </td>&#10;    <td rowspan="5"> </td>&#10;    <td rowspan="5">&#10;      Martell, Tom 2-1&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>5</td>&#10;    <td>&#10;      Martell, Tom &#10;    </td>&#10;    <td rowspan="3"> </td>&#10;    <td rowspan="3"> </td>&#10;  </tr>&#10;  <tr>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2</td>&#10;    <td>&#10;      Ferguson, Ando W&#10;    </td>&#10;    <td rowspan="2"> </td>&#10;    <td rowspan="2">&#10;      Chilbert, Colin C 2-0&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>7</td>&#10;    <td>&#10;      Chilbert, Colin C&#10;    </td>&#10;    <td rowspan="3"> </td>&#10;    <td rowspan="3">&#10;      Castor, Kenny B 2-1&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>3</td>&#10;    <td>&#10;      Durward, Caleb S &#10;    </td>&#10;    <td rowspan="2"> </td>&#10;    <td rowspan="2">&#10;      Castor, Kenny B 2-0&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>6</td>&#10;    <td>&#10;      Castor, Kenny B&#10;    </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;</tbody></table>
 

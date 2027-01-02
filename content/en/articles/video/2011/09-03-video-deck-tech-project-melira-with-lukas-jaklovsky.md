@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 68fd2c6a45a42bdd31a3b32298c462253813dafc75ee38508af1a51be35b9456
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/stbmiNbyPU8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -72,6 +67,8 @@ render_recovery:
   occurrences: 1
 ---
 Lukas Jaklovsky shows off his combo deck anchored by Melira, Sylvok Outcast that allows a player to gain infinite life or deal infinite damage thanks to recurring Persist creatures.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=stbmiNbyPU8">Pro Tour Philadelphia Deck Tech: Project Melira with Lukas Jaklovsky</a>
 
 <section class="archive-deck" data-deck id="lukas_jaklovsky">
 <h2>Lukas Jaklovsky</h2>

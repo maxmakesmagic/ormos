@@ -60,11 +60,6 @@ archive_source:
 render_recovery:
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/mpD6R9VyD9M
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: https://www.youtube.com/embed/tYQMUmoAVWg
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
@@ -99,6 +94,8 @@ Green-White Tokens is probably the best deck in Standard, even if it's far from 
 1.  [A Guide to Building Deck and Gameplay on *Magic: The Gathering Online*](https://www.youtube.com/watch?v=mpD6R9VyD9M) | Tolarian Community College | The Professor
 
 In the second video in the series, The Professor tackles teaching *Magic Online*. It's a solid tool for anyone who has dabbled or thought about dabbling in online play. There's even minimal snark! Which is either a feature or a bug in this video, depending on what kind of Tolarian Community College videos you enjoy.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=mpD6R9VyD9M">MTG - A Guide To Building Decks And Gameplay On Magic: The Gathering Online</a>
 
 1.  [Hey Bro, Let's Kick It! "The Day 2 Crew" *Magic: The Gathering* Video Podcast](https://www.youtube.com/watch?v=tYQMUmoAVWg) | Magic the Amateuring | Meghan Wolff and Maria Bartholdi
 

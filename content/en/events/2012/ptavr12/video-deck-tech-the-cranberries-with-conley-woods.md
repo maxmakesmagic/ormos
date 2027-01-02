@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 753c852d8feb5485e97519dc3a871dbe7f3a54924c233b979f8a2ed138344b7c
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/9IDBkB0yOCw&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -84,7 +79,7 @@ render_recovery:
 ---
 Brian David-Marshall welcomes Conley Woods into the Tournament Center to discuss his mono-Black Zombies-based deck for the Block Constructed rounds at Pro Tour *Avacyn Restored*.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=9IDBkB0yOCw">Pro Tour Avacyn Restored Deck Tech: The Cranberries with Conley Woods</a>
 
 <section class="archive-deck" data-deck>
 <h2>Conley Woods</h2>

@@ -77,11 +77,6 @@ archive_source:
   template: drupal
   sha256: c9f5314c7085ec59fc5fa0cf227c8b64a4a115711a85ae6595509b1a99bc2685
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/66nbL00FcAQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: hhttps://www.youtube.com/shorts/DsjFPSaRQvE
@@ -94,6 +89,8 @@ render_recovery:
 [*Double Masters 2022*](https://web.archive.org/web/20220613000000/https://magic.wizards.com/en/products/double-masters-2022) is coming! For our readers and preview seekers, we've created this handy guide to preview season.
 
 We'll get the party started with the Weekly MTG stream on June 16 at 9:00 a.m. PT. Be sure to tune in to the [official *Magic: The Gathering* YouTube channel](https://www.youtube.com/c/Magicthegathering) or [twitch.tv/magic](https://www.twitch.tv/magic) and get your first deep dive into the cards returning when *Double Masters 2022* arrives July 8.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=66nbL00FcAQ">Weekly MTG | Double Masters 2022</a>
 
 Then we'll show you even more to come right here on DailyMTG—and beyond—with previews being shared across the *Magic* world.
 

@@ -66,17 +66,7 @@ archive_source:
   captured_at: '2022-05-28 16:51:09+00'
   template: drupal
   sha256: 9a3b250eba35b5e66bd4cbc0fbf77a5936d6b7ae7c48c08174333187f0d64f33
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/w9vC1GnW7Lo?list=PL3rP64NRtmbjqnpr7YBEotpzk8hTIC0Fh
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/2CipFsc3JeU?list=PL3rP64NRtmbjqnpr7YBEotpzk8hTIC0Fh
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -173,6 +163,10 @@ Fitzgerald talked about the team's modest goals for the event—he wanted to do 
 "We all knew we were capable players who could easily do well but the fact that Ireland has not had much success as a team in Worlds, coupled with the fact that our entire team was made up of people with full-time jobs, meant we didn't feel as confident or prepared as we should have. Our expectation on Day 0 was 'Let's have fun; if we make Day Two, lovely; if not, what harm? Let's just try not to embarrass ourselves.' The Thursday evening Dave did point out however, 'There are seventy-one teams; I don't really think thirty-one are better than us,' so there was some signs of confidence all right. Finishing 1st after Day One and 3rd in the standings at the end of Day Two was completely out of the realm of our imaginations, though."
 
 While many players will shy away from the spotlight, for the Irish team getting to win two feature matches on camera was something they expect to remember for a very long time.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=w9vC1GnW7Lo&amp;list=PL3rP64NRtmbjqnpr7YBEotpzk8hTIC0Fh">2013 World Magic Cup - Unified Standard - Round 5 - Ireland vs. Mexico</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=2CipFsc3JeU&amp;list=PL3rP64NRtmbjqnpr7YBEotpzk8hTIC0Fh">2013 World Magic Cup - Day 2, Stage 2, Round 2 - Ireland vs. Belarus</a>
 
 "Obviously, winning is great, but to do so on camera when you know the world is watching, and more importantly your whole county is watching and analyzing every move you make, gives an incredible feeling that is hard to describe. I know it meant a lot to the people at home to see us win like that and for us as a team it was even cooler still that after each match we got to have a chat with you and express ourselves on air. To get that much positive attention for doing something you love is just... awesome! In the truest sense of the word."
 

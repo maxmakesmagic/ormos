@@ -67,12 +67,7 @@ archive_source:
   captured_at: '2022-08-04 02:02:57+00'
   template: drupal
   sha256: 25ddb643c5893df2d341409b847d45d7bcd88ad515c773b88829eb5430dc5eed
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/beIoWu418rk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 There are some cards you play no matter where you go—cards you shoehorn into decks even if they don't fit, or the metagame has passed them by. Cards you just can't let go. I have a few of those, but the one I will never abandon if I'm playing Grixis colors is, well, the ultimate thing to do with seven mana.
 
@@ -81,6 +76,8 @@ There are some cards you play no matter where you go—cards you shoehorn into d
 Two red. Three black. Two blue. Good game.
 
 The original Ultimatum cycle had some powerful effects, but it was [Cruel Ultimatum](https://web.archive.org/web/20200408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Ultimatum) that left a lasting impression—on the game, on my opponents, even on professional *Magic*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=beIoWu418rk">Great Moments: Nassif's Called Shot</a>
 
 Of the five original Ultimatums, [Violent Ultimatum](https://web.archive.org/web/20200408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Violent+Ultimatum) saw a little play, and [Titanic Ultimatum](https://web.archive.org/web/20200408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titanic+Ultimatum) won many, many games of Limited, but Clarion and [Brilliant Ultimatum](https://web.archive.org/web/20200408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brilliant+Ultimatum) ultimately didn't shine. The new ultimatums are far more on the Cruel and Violent end of the spectrum than the Clarion and Brilliant end, and the one I'm going to show you today is sure to end a lot of games the same way Cruel and Violent did—with your opponent totally devastated.
 

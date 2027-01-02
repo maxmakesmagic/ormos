@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: ac9e4d3f146ace6b1ab81a221b0e49708972a5e72c1d38ab2d5222e657982463
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/pfn4bp8Ei9Y
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -92,6 +87,8 @@ Alex Kessler is the special guest on this episode that tackles building with [Me
 1.  [Crapshots Ep319—The Coverage](https://www.youtube.com/watch?v=pfn4bp8Ei9Y) | LoadingReadyRun
 
 It's not every day our coverage folk do guest voice appearances on LoadingReadyRun videos, so for a quick, amusing bit (which is what their Crapshots series is all about) featuring the soothing voices of Marshall Sutcliffe and Rich Hagon, click below.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=pfn4bp8Ei9Y">Crapshots Ep319 - The Coverage</a>
 
 # What People Are Talking About
 

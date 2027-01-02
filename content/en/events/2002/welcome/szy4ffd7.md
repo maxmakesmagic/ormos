@@ -42,18 +42,13 @@ archive_source:
   captured_at: '2013-06-15 23:02:45+00'
   template: aspx
   sha256: eb6800d82752e37718f3b394cd4ef76c100b22defcccb600d773937ba4c45ce6
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/fiakR7NgtF0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img alt="Magic: the Gathering Grand Prix" src="https://i.ormos.uk/e2/4c/e24cab023c05a052d3b67bf67feea617c4039f3ad957f7c7d398020efa97229d.jpg" title="Magic: the Gathering Grand Prix">&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 * * *
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      &#10;      <div>&#10;        <b>Introduction to Magic Grand Prix</b>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=fiakR7NgtF0">An Introduction to Magic Grand Prix</a>      &#10;      <div>&#10;        <b>Introduction to Magic Grand Prix</b>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Grand Prix are the biggest open events run around the world, attracting hundreds of **Magic** players to battle for prizes and glory in a festival atmosphere. They're high-energy and often feature the best players in the world. But you don't have to be a pro to play—Grand Prix are open to players of all ages and no invitation is necessary. Playing a good game is all that matters, and with high Planeswalker Points multipliers on the main event and cash prizes all the way down to 64th place, one thing is certain: a Grand Prix is sure-fire great time. 
 

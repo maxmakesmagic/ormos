@@ -65,12 +65,7 @@ archive_source:
   captured_at: '2022-08-14 21:23:22+00'
   template: drupal
   sha256: 8b2ede9c31bfdfd2c6bff0eefc278388222adc2301f6b8706a77ebe3cf4dd31d
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/8BamPPO_lW0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 When the Players Championship roster was finalized at Pro Tour *Avacyn Restored*, there were a lot of questions buzzing about how the sixteen qualified players would prepare for the event.
 
@@ -93,3 +88,5 @@ When Kibler confirmed that he did indeed want to work with Finkel, the two immed
 **Kibler**: "I mean, this didn't come out of nowhere. We're good friends, we're both old men, and we've both known each other forever. So when my regular testing group decided to split up, it felt pretty natural for me to test with Jon."
 
 If you want to learn more about the White-Blue Aggro deck that Finkel and Kibler played in the Modern portion of the Players Championship then make sure to watch their deck tech.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8BamPPO_lW0">2012 Players Championship Deck Tech: Blue-White Aggro with Jon Finkel and Brian Kibler</a>

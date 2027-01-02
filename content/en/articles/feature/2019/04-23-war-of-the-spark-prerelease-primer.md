@@ -67,26 +67,6 @@ archive_source:
   template: contentful
   sha256: 42873e53c535f65378438e6c7ea8300eb527cda5581bccd78e805e5c3fb737a1
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/b5W9t62t10I?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/QrjQSycSnSw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/LrGYT3dQL3U
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/m3CDm68r4U4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:BeyondBasicsMagic@gmail.com
@@ -100,6 +80,8 @@ Planeswalkers. Planeswalkers, *everywhere*!
 *War of the Spark* is truly a *Magic* set like none other. If you've been paying attention to the story, it's a huge deal: everything has converged at this one place, at this one time. The crafty dragon Nicol Bolas and all his carefully laid schemes have all built up to this one, climactic set.
 
 There's a ton to dig into there. The entire set is oozing with flavor and story. If you've been following along with our heroes, there's a ton to notice.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=b5W9t62t10I">War of the Spark Official Trailer – Magic: The Gathering</a>
 
 But if you haven't been following along, that's totally okay. Not only is it a great time to learn more about it, but the set is filled to the brim with exciting and wild new cards—most notably, tons and tons of planeswalkers. There should be a planeswalker in Every. Single. Booster.
 
@@ -253,6 +235,12 @@ Similarly, you can also buy Planeswalker Decks on Prerelease day as well. Open D
 There are some new and returning mechanics in *War of the Spark*—plus tons of planeswalkers!
 
 If you're curious about how any of these work, check out the [mechanics overview](/en/articles/feature/2019/03-31-war-of-the-spark-mechanics)—or watch these videos:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=QrjQSycSnSw">War of the Spark - Mechanic Spotlight: Planeswalkers | Magic</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LrGYT3dQL3U">War of the Spark - Mechanic Spotlight: Amass | Magic</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=m3CDm68r4U4">War of the Spark - Mechanic Spotlight: Proliferate | Magic</a>
 
 # What War Is Good For
 

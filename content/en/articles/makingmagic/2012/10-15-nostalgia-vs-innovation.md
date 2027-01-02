@@ -95,11 +95,6 @@ render_recovery:
   - Fists of Ironwood
   - Clear
   occurrences: 18
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/v1iUrzcu9FA#t=56m30s
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -173,7 +168,7 @@ What you are about to see is a video of us announcing the name of *Return to Rav
 
 The slide shows the name of the fall set and one picture of Jace and Niv-Mizzet. That's it. That's what generates the reaction in the video you are about to see.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=v1iUrzcu9FA&amp;t=3390">Avacyn Restored Panel at PAX East</a>
 
 Suffice to say nostalgia is a powerful tool. The original Ravnica block was much beloved and all it took was the knowledge that we were returning to this plane to set off a very strong reaction in our fans. This says that we are playing, both in the game and in R&D, in very sacred space. If we're going to go back to the plane of Ravnica, we have some big shoes to fill. 
 

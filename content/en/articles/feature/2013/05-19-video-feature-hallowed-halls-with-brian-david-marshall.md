@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2022-08-20 06:21:26+00'
   template: drupal
   sha256: 0c92128509a2eefb6c887e8dc47efa26c594438b9a63884c21d4e8b720840556
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/SHHJSHunn7s
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall looks over the journey some of *Magic*'s top players took to get to the Pro Tour Hall of Fame.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SHHJSHunn7s">Pro Tour Dragon's Maze - Hallowed Halls with Brian David-Marshall</a>

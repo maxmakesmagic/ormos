@@ -72,15 +72,12 @@ archive_source:
   captured_at: '2013-06-29 15:01:35+00'
   template: aspx
   sha256: 89d289cbfbf805b389b4a6c5fed61b2fb8d000276ed2559a0ab844bbd4123905
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/xFCtZn7ZKaI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
 There's a lot of information that comes out of a Pro Tour weekend. Rich Hagon and Brian David-Marshall watched all three days of [Pro Tour *Gatecrash*](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour) unfold from the best seats in the house and now they bring you the key points from the new Standard metagame, tips for drafting each guild, and some of the milestone moments from a Pro Tour full of firsts. If you're looking to arm yourself with the hottest decks and draft strategies for your next Friday Night **Magic**, sit back and soak in the knowledge.
 
 </div>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=xFCtZn7ZKaI">Friday Night Countdown from Pro Tour Gatecrash</a>

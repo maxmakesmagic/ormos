@@ -59,11 +59,6 @@ archive_source:
   template: classic_asp
   sha256: cb0538905c2c05e52cd7e40f40076a0954947c91de4e0a6eee5ad7c7aeefe6ce
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/kjPwNTj0fJw
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Broken_Ambitions')
@@ -79,11 +74,6 @@ render_recovery:
     card text.
   labels:
   - Sygg
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Bt8r8mpgnyc
-  reason: The preview omitted this legacy embedded object.
   occurrences: 1
 - code: legacy_card_link
   element: a
@@ -109,9 +99,13 @@ render_recovery:
 ---
 * * *
 
-Unfortunately, this is where the errors really started catching up. It was starting to get late, and shockingly, narrating every turn of every game was an extra toll I didn't precisely account for when the process started. Nevertheless, there were some good plays and interesting interactions throughout this very tight first game. 
+Unfortunately, this is where the errors really started catching up. It was starting to get late, and shockingly, narrating every turn of every game was an extra toll I didn't precisely account for when the process started. Nevertheless, there were some good plays and interesting interactions throughout this very tight first game.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=kjPwNTj0fJw">Limited Information: Lorwyn Draft Round 3, Game 1</a>
 
 Oh, that Broken Ambitions makes me cringe. Believe it or not, I've been doing this long enough that misclicks are fairly rare. Yet we recover well enough, despite the insane tossed Ambitions and Sygg play. Errors *do* happen, but the real test is what you do after. I've played against people who screw up, and basically concede the game out of shame, when they were still definitely in it. In this one, things got tight but we stayed the course as best as possible and managed to pull it out. Is it okay to be proud and embarrassed at the same time?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Bt8r8mpgnyc">Limited Information: Lorwyn Draft Round 3, Game 2</a>
 
 Somewhat less rousing; I've yet to be impressed generally with Militia's Pride. I'm certain more mistakes were made, but hopefully less spectacular than the game previous. And again, Wrath effects do good things against aggressive decks. 
 

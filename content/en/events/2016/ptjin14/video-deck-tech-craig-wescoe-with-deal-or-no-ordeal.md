@@ -50,11 +50,6 @@ archive_source:
   template: drupal
   sha256: 1f19cc0bfe4a2d5004a88a730499fb0780a8073098df07282110927ceac0b7be
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/igOXZjqYSNM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -64,6 +59,8 @@ render_recovery:
   occurrences: 1
 ---
 Craig Wescoe talks to Brian David-Marshall about his White-Blue Heroic deck for Pro Tour Journey into Nyx Block Constructed.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=igOXZjqYSNM">Pro Tour Journey into Nyx Deck Tech - Craig Wescoe with Deal or No Ordeal</a>
 
 <section class="archive-deck" data-deck id="craig_wescoe_-_deal_or_no_ordeal">
 <h2>Craig Wescoe - Deal or No Ordeal</h2>

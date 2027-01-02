@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 5106b5993824ec006ce5037b10f427b926a6a6b7a0b9bf861f203c6ec96f7982
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/y9K18CGEeiI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ZZ5LpwO-An4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -104,6 +94,8 @@ This epic multi-day podcast spans all of the cards currently legal in Standard. 
 
 In some of The Professor's best work, he offers a full review of the latest set—from flavor to story to gameplay to Limited. This video sums it up nicely.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=y9K18CGEeiI">DOG</a>
+
 1.  [The Problem with Pauper](https://www.youtube.com/watch?v=HY9qS-qaako) | MTGGoldfish | Saffron Olive
 
 Pauper has been gaining in popularity lately, but Saffron Olive worries for its future. Why?
@@ -115,6 +107,8 @@ Why indeed.
 1.  Nothing. Go Play in a Prerelease.
 
 Prereleases are great. You should play in them. Watching things online is for people who can't go to a Prerelease. And if you can't go to a Prerelease, then I guess [you should watch this](https://www.youtube.com/watch?v=ZZ5LpwO-An4).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ZZ5LpwO-An4">HEYYEYAAEYAAAEYAEYAA</a>
 
 # What People Are Talking About
 

@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 2c59b14eb9952b884c8ef54cfef1bdd12907334212ab48bfbc1c9d7aa6419824
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/JKgBKggsN20&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -87,7 +82,7 @@ render_recovery:
 ---
 Brian David-Marshall talks with two-time Pro Tour Top 8 competitor Denniz Rachid about his White-blue Weenie deck he played at Pro Tour Gatecrash.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=JKgBKggsN20">Pro Tour Gatecrash Deck Tech: I've Got a Feeling with Denniz Rachid</a>
 
 <section class="archive-deck" data-deck>
 <h2>Denniz Rachid</h2>

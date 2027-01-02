@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 16:03:32+00'
   template: aspx
   sha256: 8a4be495b5e449ce9ba9f0b11fe53cb072f3b9739d258986af50c1333efce76b
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/0mtVsE8uVho&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 One of two undefeated players at the end of Day 1, Zac Hill shares his thoughts on Shards of Alara Booster Draft.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=0mtVsE8uVho">Pro Tour-Honolulu Draft Tech: Five-Color with Zac Hill</a>

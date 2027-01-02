@@ -185,31 +185,6 @@ render_recovery:
   - Thieving Magpie
   - Disrupt
   occurrences: 625
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/FM3JsorP540&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/F5mXT_IjVN8&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/d5xHXZLoypk&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/KGD4fqAm44o
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/rUSKzo9Vn50
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/bd/4b/bd4b56fcbb212a0d81dfdf5d2d36cac2d1870478d6067bff5f71121758f64b2a.jpg) 
 
@@ -246,9 +221,11 @@ With the results of Pro Tour *Theros* played out here at Grand Prix Louisville, 
 
 * * *
 
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=FM3JsorP540">Grand Prix Louisville Finals: Jon Stern vs. Brian Braun-Duin (Standard)</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=F5mXT_IjVN8">Grand Prix Louisville Semifinals (Standard)</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=d5xHXZLoypk">Grand Prix Louisville Quarterfinals (Standard)</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="http://www.twitch.tv/magic/">&#10;        <div>&#10;          <img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td> </td>&#10;    <td> Streaming video coverage of Grand Prix Louisville provided by <a href="http://www.ggslive.com/">ggslive.com</a> with Rashad Miller, Rich Hagon, Marshall Sutcliffe, and Jacob Van Lunen. See full video archives at <a href="http://www.youtube.com/playlist?list=PLXvWVmmqyaqiEqpacpTfnd-6T0qIkbb2u">ggslive's YouTube channel</a>.</td>&#10;  </tr>&#10;</tbody></table>
 
@@ -1603,9 +1580,7 @@ Just one week after being inducted into the Hall of Fame, William Jensen is prov
 
 To see the match in its entirety, check out the video here!
 
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=KGD4fqAm44o">GP Louisville QF Stern v Jensen</a>
 
 * * *
 
@@ -1792,9 +1767,7 @@ Alex Sittner managed to defeat 13th ranked Sam Black and his Monoblue Devotion d
 
 For all of the action of this thrilling semifinal match, check out the video here:
 
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=rUSKzo9Vn50">GP Louisville Semifinals</a>
 
 * * *
 

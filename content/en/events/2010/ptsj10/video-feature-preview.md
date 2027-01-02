@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-01 23:38:45+00'
   template: aspx
   sha256: 982b6433e9fc27e3fcaef043a8af02ecbda998af015afd1e652cb9edf27c9c4d
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/DQsLgL3PGl4&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 The second Pro Tour of the 2010 season kicks off Friday in San Juan, Puerto Rico. Pro Tour Historian Brian David-Marshall and Statistician Rich Hagon set the scene for the Block Constructed/Booster Draft three-day event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=DQsLgL3PGl4">Pro Tour-San Juan Preview</a>

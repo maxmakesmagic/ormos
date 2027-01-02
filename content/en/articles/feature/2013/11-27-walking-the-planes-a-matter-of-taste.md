@@ -61,12 +61,7 @@ archive_source:
   captured_at: '2013-12-06 06:24:42+00'
   template: aspx
   sha256: 5ff31efd79f474a9d87ca0a61d984f2864764c04c75be1c0b23ab061bf14a235
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/qHQ6eVaqQc4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -74,7 +69,7 @@ What kind of **Magic** player are you? What’s your style? Whether you’re dev
 
 </div>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qHQ6eVaqQc4">Walking the Planes, Episode 20 at Grand Prix D.C.: "A Matter of Taste"</a>
 
 * * *
 

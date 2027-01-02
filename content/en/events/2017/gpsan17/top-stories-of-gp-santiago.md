@@ -57,16 +57,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/1RdFTwhMyvQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/HcWDvYOSk18
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 There were plenty of great moments, decks, players, cards, and stories over the course of the weekend here in Santiago. The following are my top picks for things to remember from this Grand Prix.
 
@@ -200,6 +190,10 @@ While she went to visit the city with some newly made friends from the Grand Pri
 # **A Three-Day Celebration of the Game**
 
 Grand Prix events offer something for everyone. In the [Day 1 Highlights](/en/events/2017/gpsan17/gp-santiago-2017-day-1-highlights), we already put a spotlight on some of the international travelers, cosplayers, and artists that attended the event, but thanks to videographer Jonathan Barría Arjel, you can also get a feel for the event in video form. Take a look!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=1RdFTwhMyvQ">[Grand Prix Santiago 2017] - Viernes 19 de Mayo</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=HcWDvYOSk18">[Grand Prix Santiago 2017] - Sábado 20 de Mayo</a>
 
 (A Sunday summary video will be posted on Monday.)  
   

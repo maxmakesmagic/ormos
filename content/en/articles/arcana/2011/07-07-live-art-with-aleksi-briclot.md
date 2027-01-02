@@ -68,12 +68,7 @@ archive_source:
   captured_at: '2011-08-10 15:47:43+00'
   template: aspx
   sha256: f58386516f829f2561a44d76bed3e170450ad07e7aa135558291a8a5143127db
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/HZx44aAQVvQ?version=3&amp;hl=en_US
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -91,7 +86,7 @@ Armed with that art description and a hell of a lot of talent, Aleksi let the wh
 
 But what if you weren't there? And you don't have a couple hours to kill? We've got you covered with this time-lapse video, which covers all of Aleksi's work at the GP in just nine minutes.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=HZx44aAQVvQ">Live Art with Aleksi Briclot: Chandra's Phoenix</a>
 
 At the very end of the video you can see the final art, which you might notice is very different from what Aleksi finished at the GP. At the time, Aleksi estimated that he had eight to ten hours more work to do to get this looking how he wanted it, and those hours of work clearly paid off!
 

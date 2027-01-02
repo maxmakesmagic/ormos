@@ -51,11 +51,6 @@ archive_source:
   sha256: a34c9162ce32ed5f926f098d4a843b4d4cd9bfe4353abb99dc145aea9916b8e4
 render_recovery:
 - code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/EJ52J0i1zp0&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
   element: iframe
   target: http://www.coveritlive.com/index2.php/option=com_altcaster/task=viewaltcast/altcast_code=5b576aad78/height=550/width=610
   reason: The preview omitted the iframe that loads this separate page.
@@ -74,3 +69,5 @@ The panel features:
 *   Art director [Matt Cavotta](https://web.archive.org/web/20130620141256/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Matt%20Cavotta)
 *   Organized Play program manager Scott Larabee
 *   Brand manager [Mark Purvis](https://web.archive.org/web/20130701024606/https://www.wizards.com/Magic/Magazine/Archive.aspx?author=Mark%20Purvis)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=EJ52J0i1zp0">San Diego Comic-Con Panel 2012</a>

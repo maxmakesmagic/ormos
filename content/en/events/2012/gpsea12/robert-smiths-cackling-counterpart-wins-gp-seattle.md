@@ -234,11 +234,6 @@ render_recovery:
   - Nekrataal
   occurrences: 460
 - code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/u6RvBiBjYU8&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
   element: embed
   target: http://twitter.com/flash/twitter_badge.swf
   reason: The preview omitted this legacy embedded object.
@@ -254,10 +249,7 @@ Meanwhile in the other bracket, Californian semi-pro Iain Bartolomei was locked 
 
 Congratulations to Robert Smith, Grand Prix Seattle Champion!
 
-  
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=u6RvBiBjYU8">Grand Prix Seattle-Tacoma Finals: Robert Smith vs. Iain Bartolomei</a>
 
 * * *
 

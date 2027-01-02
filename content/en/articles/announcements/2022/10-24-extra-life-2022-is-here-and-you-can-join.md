@@ -65,14 +65,7 @@ archive_source:
   captured_at: '2024-05-18 01:41:50+00'
   template: contentful
   sha256: a49eb20d2da91922f7542ce6937a851ca1a3e2f2a44bcf3b9fcc9d408bf0ffda
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/N4yjPeweNJo
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - WeeklyMTG | Monthly Announcement Day Featuring Secret Lair x Extra Life
-  occurrences: 1
+render_recovery: []
 ---
 Our proud partnership with Extra Life continues in 2022. [With your support](https://www.extra-life.org/index.cfm?fuseaction=donorDrive.team&teamID=60878), we've donated over $4 million since the partnership began in 2013, and we'd love to see that number grow higher and higher!
 
@@ -85,6 +78,8 @@ Each year, the *Magic* community comes together for an annual *Magic* Extra Life
 In order to reach our goal, we need your help. Below you can find out how to support this year's fundraising efforts. With a *Secret Lair* drop, *MTG Arena* cosmetics, unique Extra Life merch, and a live charity stream—there are more ways than ever to support kids in need!
 
 ## *Secret Lair: Extra Life 2022*
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=N4yjPeweNJo">WeeklyMTG | Monthly Announcement Day Featuring Secret Lair x Extra Life</a>
 
 We teamed up with some mega-talented kids to illustrate their creative visions of well-known *Magic* creatures like Birds of Paradise and Sliver Legion. Each of these masterworks was then placed in the capable hands of art superstars Tyler Jacobson, Andrea Radeck, and Steve Prescott for their own layer of creative interpretation! Everyone's results are stunning, which is why it's great that you're getting two copies of each card in the drop—one with the kids' art and another with the professional piece. One of our favorite parts has to be the flavor text, which arose from our conversations with the children.
 

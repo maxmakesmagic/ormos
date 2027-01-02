@@ -58,21 +58,6 @@ archive_source:
   template: drupal
   sha256: 2452e5679a580fed4040bd9772fa2e9a454b4e607c215986bb5e326aae107daa
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/s8z8o8bOvZ0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/EFRgtBgqCGQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Mb422CHUqPw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -107,7 +92,11 @@ That means four players drop out: Gerry Thompson, Donald Smith, Ken Yukuhiro, an
 
 With all of the Pro Tour videos going up on YouTube today, I know a number of you will be exploring the tournament’s videos for the first time. Might I make a recommendation? We have two lovely vintages for you, both from *Enter the Battlefield*. The first is on our new World Champion, William Jensen, and is simply titled “Huey." It’s sweet, it's touching, and it goes down smiling.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=s8z8o8bOvZ0">Enter the Battlefield: Huey</a>
+
 The second is a newer vintage, highlighting the Team World Championship won by Musashi. It’s robust and full-bodied, with an international flavor.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=EFRgtBgqCGQ">Enter the Battlefield: Six vs. Six</a>
 
 # Also, Read, Watch, or Listen to These
 
@@ -166,6 +155,8 @@ At its core, the deck is a tokens deck, but unlike the [Anointed Procession](htt
 This deck is unique in that it’s probably the most *Ixalan*-based deck in the format, which means it’s likely to only get better when *Rivals of Ixalan* adds even more Vampires to the format.
 
 You can also check out the Pro Tour deck tech with Phillip Braverman (same deck) right here:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Mb422CHUqPw">Pro Tour Ixalan Deck Tech: Mono-White Vampires with Phillip Braverman</a>
 
 <section class="archive-deck" data-deck id="wilson_hunters_mono-white_vampires">
 <h2>Wilson Hunter’s Mono-White Vampires</h2>

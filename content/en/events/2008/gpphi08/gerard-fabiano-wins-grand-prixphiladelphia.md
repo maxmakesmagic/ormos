@@ -162,16 +162,6 @@ render_recovery:
   - Exalted Angel
   - Cranial Extraction
   occurrences: 393
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/aFRZKsSePLU
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/nxeVlod3GXI
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/1e/21/1e218dc93aef3e090d0992495cea46c7c5d977807649e4b17555163a9cafca4b.jpg) "YES!" shouted an exultant Gerard Fabiano as Adam Yurchick extended his hand in the face of a lethal attack in the finals of Grand Prix-Philadelphia. "I have never actually won anything before!"
 
@@ -383,15 +373,14 @@ Congratulations to Gerard Fabiano the 2008 Grand Prix-Philadelphia champion!
 
     *By Evan Erwin*
 
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=aFRZKsSePLU">Grand Prix: Philadelphia Deck Tech w/ Tom Lapille</a>
+
 *   **March 15th – Patrick Chapin's Vendilion Counterbalance**
 
     *By Evan Erwin*
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=nxeVlod3GXI">Grand Prix: Philadelphia Deck Tech w/ Patrick Chapin</a>
+
 *   **Quarterfinals: Rocking the Wisp**
 
     *Gerard Fabiano vs. Matt Hansen*

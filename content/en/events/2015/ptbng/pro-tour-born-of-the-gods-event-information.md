@@ -50,11 +50,6 @@ archive_source:
   template: drupal
   sha256: f7b439986edb00cedb4b26d6bf8b59e54d485fe7ae3999847b4717dd0dd3ffc5
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/m1giqW5ZL-o
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:press@wizards.com
@@ -127,7 +122,7 @@ The Sunday schedule will now show every Top 8 match in its entirety! You'll see 
 
 The official Twitter hashtag for Pro Tour *Born of the Gods* is [#ptbng](http://twitter.com/#!/search/realtime/%23ptbng).
 
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=m1giqW5ZL-o">Pro Tour Born of the Gods Trailer</a>
 
 **Attending Pro Tour *Born of the Gods* as a Spectator**
 

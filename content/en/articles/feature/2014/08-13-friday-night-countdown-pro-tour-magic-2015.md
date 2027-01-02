@@ -64,11 +64,8 @@ archive_source:
   captured_at: '2022-10-05 22:08:25+00'
   template: drupal
   sha256: 1150bda93b444d5467cf2b5fd03c3a7f32bba30fb53b03ff5db2b46cb5f2c861
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/BQ203LjYAY0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Coming to you from Guardian Games in Portland, Oregon, Rich Hagon and Brian David-Marshall recap the big plays, key Standard decks, and milestone moments from [Pro Tour *Magic 2015*](/en/articles/event-coverage/undated/pro-tour-magic-2015-coverage-events) and the conclusion of the 2013–14 pro season.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=BQ203LjYAY0">Friday Night Countdown: Pro Tour Magic 2015</a>

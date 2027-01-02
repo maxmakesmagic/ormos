@@ -58,16 +58,13 @@ archive_source:
   captured_at: '2024-05-18 01:21:54+00'
   template: contentful
   sha256: 9f584d962df78f4b9773c8993cf6ff4b2af8a350b934aa7cceca583dff1bdd61
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/16RtLoUZgIY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The glory of Phyrexia is marching to your town! You may have mixed feelings about this, and that's understandable. But no matter where you stand on the "please compleat me" to "free will is kind of cool" spectrum, [*March of the Machine*](https://web.archive.org/web/20230329000000/https://magic.wizards.com/products/march-of-the-machine) has plenty of awesome new cards featuring several awesome new mechanics, so let's take a look.
 
 For a visual overview of all the mechanics, check out the video below:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=16RtLoUZgIY">Battle Mechanic Spotlight | March of the Machine</a>
 
 ## Battles
 

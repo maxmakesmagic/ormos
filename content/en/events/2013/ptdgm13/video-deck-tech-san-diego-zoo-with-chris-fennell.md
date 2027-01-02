@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: cce59c5b69b71c7469820d4cb47270ce992cbca826fddc57b65deab2988ff883
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/zKbZA_WKwO0&&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -88,8 +83,7 @@ render_recovery:
 ---
 From San Diego, Brian David-Marshall talks to Floridian Chris Fennell about his choice of decks for Pro Tour *Dragon's Maze.*.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=zKbZA_WKwO0">Pro Tour Dragon's Maze Deck Tech: San Diego Zoo with Chris Fennell</a>
 
 <section class="archive-deck" data-deck>
 <h2>San Diego Zoo</h2>

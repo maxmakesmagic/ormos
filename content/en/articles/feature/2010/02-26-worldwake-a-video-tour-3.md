@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2022-08-18 15:22:54+00'
   template: drupal
   sha256: 7c59f0ce920444533c5e746aaf6d692f0b778f52e8a93c8c83e9b02d9af568f9
-render_recovery:
-- code: unsupported_embedded_media
-  element: embed
-  target: http://www.youtube.com/v/gWseMK9MWXA&hl=en_US&fs=1&
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 *Lead designer Ken Nagle takes you on a video tour of* Worldwake*, discussing how the new set ties in with* Zendikar*'s themes while exploring new territory.*
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=gWseMK9MWXA">Worldwake: A Video Tour</a>

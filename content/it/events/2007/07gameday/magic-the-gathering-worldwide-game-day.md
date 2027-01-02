@@ -43,16 +43,13 @@ archive_source:
   captured_at: '2008-04-28 23:41:12+00'
   template: classic_asp
   sha256: 4a00294daa09cbe662c29f63b33499c60db4221565af06b43453b174317708f5
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/lO-DBKJMeA4
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 * * *
 
 ![](http://www.wizards.com/magic/images/tournamentcenter/2007/10E_IT.jpg)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lO-DBKJMeA4">Magic Game Day: July 14, 2007</a>
 
 *   ### Gioca con le carte di *Decima Edizione* appena queste sono disponibili!
 

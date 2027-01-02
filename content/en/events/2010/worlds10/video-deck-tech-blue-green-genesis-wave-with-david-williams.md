@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-06-30 09:36:51+00'
   template: aspx
   sha256: 83b5b7b491c301fe97e1322a0ebd8391fdf65b799c6f1cd39ec867c738d5ac2b
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/1fB3aWKu5Qs&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 David Williams shares the deck that got him to 4-2 in the Standard rounds of Day 1 at the World Championships. With mana acceleration early, Williams aims for an early Genesis Wave to put multiple permanents into play. A deck list will be posted later in the weekend.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=1fB3aWKu5Qs">Worlds 2010 Deck Tech: Blue-green Genesis Wave with David Williams</a>

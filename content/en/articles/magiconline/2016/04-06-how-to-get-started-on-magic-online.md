@@ -65,12 +65,7 @@ archive_source:
   captured_at: '2021-12-04 10:17:03+00'
   template: drupal
   sha256: aafe1260af214af031b000bbde880e4c6289e4069a65ff384d8f93ddbfad3a7f
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/wx8ucqZFhZY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 This video is intended for *Magic* players who have never tried *Magic Online* or who have not played for a long time. *Magic Online* has undergone a lot of changes recently—most notably the reintroduction of Leagues that allow you to play on your schedule—making this as good a time as any to jump in.
 
@@ -91,3 +86,5 @@ Enjoy!
 Twitter: [@gabyspartz](https://twitter.com/gabyspartz)
 
 Twitch: [twitch.tv/gabyspartz](https://www.twitch.tv/gabyspartz)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wx8ucqZFhZY">Introduction to Magic Online with Gaby Spartz</a>

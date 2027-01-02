@@ -58,10 +58,7 @@ render_recovery:
   - Dark Depths
   - Vampire Hexmage
   occurrences: 2
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/MPmDUYqS0m8&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 Reigning Extended Pro Tour champion Luis Scott-Vargas shows off his concoction for Extended this time around: Dark Depths plus Vampire Hexmage.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=MPmDUYqS0m8">Pro Tour-Austin Deck Tech: Dark Depths with Luis Scott-Vargas</a>

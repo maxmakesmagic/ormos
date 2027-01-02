@@ -81,14 +81,7 @@ archive_source:
   captured_at: '2024-05-18 01:52:48+00'
   template: contentful
   sha256: ba59ca575649973ee68284640a2b4268b8753957081298f96277953bc9c64745
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/8CXkWISrWAY
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
+render_recovery: []
 ---
 ***(Editor's note: the start date for the Decathlon 3* Innistrad: Crimson Vow *Traditional Phantom Draft event has been delayed by one day. It will now begin on December 22. This does not affect the New Player Decks event.)***
 
@@ -131,6 +124,8 @@ Plus, everyone who enters a Decathlon event will receive a special Arena Decathl
 ![Decathlete sleeve with armored gladiator leaping into a fight](https://i.ormos.uk/20/29/2029faf700785ed141792f477d411a4987c652514f4a41959cb497508a9cb5c9.png)
 
 All the details on the Arena Decathlon events, the Finals, and rewards are below, but for a comprehensive discussion of Arena Decathlon check out Gavin Verhey and Andy Clautice in Good Morning *Magic*!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8CXkWISrWAY">A Brand New MTG Arena Event! What Is the Arena Decathlon??? w/ Andy Clautice | Magic: the Gathering</a>
 
 ## Arena Decathlon Event Details
 

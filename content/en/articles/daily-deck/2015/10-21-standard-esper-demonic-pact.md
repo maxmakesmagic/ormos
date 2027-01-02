@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: de115575504adcc203324e4bfd353003eca1a140d94de27b221b663d43c45458
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/h0cEXWg7D4k
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -72,6 +67,8 @@ render_recovery:
   occurrences: 1
 ---
 This week, we are looking at some of the deck techs shown over the weekend during Pro Tour *Battle for Zendikar*. I could tell you all about these decks, how sweet they are, and how they work, but it's probably best you hear it from the experts—the pros who designed and played these exciting decks. Today we have an interesting [Demonic Pact](https://web.archive.org/web/20151021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Pact) deck from Adrian Sullivan.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=h0cEXWg7D4k">Pro Tour Battle for Zendikar Deck Tech: Esper Demonic Pact with Adrian Sullivan</a>
 
 <section class="archive-deck" data-deck id="adrian_sullivans_esper_demonic_pact">
 <h2>Adrian Sullivan's Esper Demonic Pact</h2>

@@ -58,15 +58,12 @@ archive_source:
   captured_at: '2010-01-21 05:46:54+00'
   template: aspx
   sha256: 8d2d70a4c2a5e1fb9f064d0a0d9a60ada90c26676ba2655a169261bfa535310d
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/cA7aMcUdBVM&hl=en&fs=1&
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
 Wizards of the Coast is having a video contest for people going to Pro Tour–Austin! You can read the rules [here](/en/events/2009/austin09-videocontest/magic-the-gathering-pro-touraustin-video-contest-official-rules), but wouldn't you rather watch Kelly Digges tell you about the contest personally? Of course you would. Take it away, Kelly!
 
 </div>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=cA7aMcUdBVM">Pro Tour Austin Video Contest</a>

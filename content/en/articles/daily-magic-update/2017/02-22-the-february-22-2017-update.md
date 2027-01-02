@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 2ae886110e433e2b5ee6b44ceb84137dbdc2fabe5e5441a966c9ae080df0a05d
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/wFvSf7zYQPQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -94,6 +89,8 @@ And while we're Corbining about Corbin here (I'm pretty certain that doesn't mak
 1.  [Red-Black Rakdos Philosophy, Strengths, and Weaknesses: A *Magic: The Gathering* Color Pie Study!](https://www.youtube.com/watch?v=wFvSf7zYQPQ) | The Mana Source | Wedge
 
 Some people just want to watch the world burn—and those people probably play Rakdos. Wedge delves into what makes Rakdos tick, what makes them tock, and what makes them go boom.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wFvSf7zYQPQ">MTG – R/B Rakdos Philosophy, Strengths, and Weaknesses: A Magic: The Gathering Color Pie Study!</a>
 
 1.  [Counter Hype](http://manadeprived.com/hypeclub-7-counter-hype/) | Mana Deprived | Anthony Cameron and MattyStudios
 

@@ -57,14 +57,11 @@ archive_source:
   captured_at: '2022-11-06 07:43:01+00'
   template: drupal
   sha256: af9e1eb13ec6902f48dc6b2fd5f02b6b7bfcfd2fd2903dd1d793f8d91bcefffc
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/SMQDxBuBfoE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Oh, hey—looks like we forgot to mention something last week . . .
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SMQDxBuBfoE">MTG Arena | Developer Update: Totally Lost Edition</a>
 
 # Courtside Action
 

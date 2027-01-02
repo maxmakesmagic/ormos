@@ -58,17 +58,7 @@ archive_source:
   captured_at: '2016-08-29 07:49:33+00'
   template: drupal
   sha256: 2667ce8085a41cb8ed7309d6044f9f58ee1b2bf763e4a108d068422f9850796a
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/7hwHWea_p1c?list=PL3rP64NRtmbjUuj8PGzvY5LtPhMPWIJNG
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/JyaGmEevZZk?list=PL3rP64NRtmbg8I8HNdyTiVFH_2nENhbTg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The biggest and (arguably) best Super League is heading toward its climactic championship series, and you can help pick the last few players who get to participate.
 
@@ -96,9 +86,7 @@ The winner of the VSL mini-season that fed into the SLC was, well, me. I played 
 
 You can catch up on all the matches [on YouTube](https://www.youtube.com/playlist?list=PL3rP64NRtmbjUuj8PGzvY5LtPhMPWIJNG), but here's one to get you started (and give you a chance to see [Pulverize](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulverize) in action):
 
- 
-
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7hwHWea_p1c&amp;list=PL3rP64NRtmbjUuj8PGzvY5LtPhMPWIJNG">Magic: The Gathering - VSL S3 W2 Match 4</a>
 
 Several interesting things have happened to Vintage since then. One thing directly relevant to my deck is that [Hangarback Walker](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) has been widely enough adopted by [Mishra's Workshop](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Workshop) decks that [Pulverize](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulverize) is no longer a great sideboard plan. (Oh well, it was fun while it lasted.) More importantly, [Dig Through Time](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) and [Chalice of the Void](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) just got restricted while [Thirst for Knowledge](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst+for+Knowledge) got un-restricted. Personally, I love what (I think) this does to the format: Workshop decks were a bit too good but should be weaker now, and Thirst just isn't nearly as strong as Dig, so that swap makes a lot of sense. I don't know if the Control-Slaver decks of yore can make a comeback now that they can play four Thirsts again, but it should be fun to see them try. I'm quite interested to see what happens when VSL returns on November 24!
 
@@ -110,9 +98,7 @@ The only player who went undefeated in the Group Stage was Gaby Spartz, who crus
 
 Once again, you can catch up on all the matches on YouTube ([here is the playlist](https://www.youtube.com/playlist?list=PL3rP64NRtmbg8I8HNdyTiVFH_2nENhbTg)). If you only want to watch one match, however, I would direct you to one in particular. The video below shows two of the best players in the game right now playing *Magic* at an absurdly high level:
 
- 
-
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=JyaGmEevZZk&amp;list=PL3rP64NRtmbg8I8HNdyTiVFH_2nENhbTg">SSL S2 W4 Turtenwald v Utter-Leyton</a>
 
 Standard will also be the format used for the LCQ and the SLC itself. However, Standard is totally changing as I type this, of course, with *Battle for Zendikar* upending everything we thought we knew. Super League players will actually get three shots at building decks for this new Standard: First in the LCQ that takes place two days after the Pro Tour, then new decks will be used for the Group Stage that begins a week later, and finally a third set of decks will be in play for the final playoff show on November 17.
 

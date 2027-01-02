@@ -51,11 +51,6 @@ archive_source:
   template: aspx
   sha256: 5dad6967afeb57f5ab09a13dfb0e4c1d8e1b32f7101e80dde80bb574dc8d6748
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/d1CXgvMN3e0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -67,7 +62,7 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/57/3b/573b96174e807fc4ee2f963fb13aaf013449cb62b69835266695a5ab0eb4fcaa.jpg)
 
-<table><tbody><tr><td>&#10;<div><b>VIDEO: TOURNAMENT CENTER</b></div></td></tr><tr><td><div>&#10;&#10;</div></td></tr><tr><td><div>&#10;<b>Day Four Wrap-up</b></div><b>Sunday Video:</b>&#10;<li><a href="https://media.ormos.uk/a3/b4/a3b44629a7a78034125cae04013c593ee1131cd192b1c1ba51eedcec2ec2446c.mp4">Finals</a> (179 MB zip)</li>&#10;<li><a href="https://media.ormos.uk/34/73/34730e396ff3eeaf371f29e02eaba3bc1a7b1b6e2a4d010c1a76e8177d2c11cd.mp4">Semifinals</a> (150 MB zip)</li>&#10;&#10;<li><a href="https://media.ormos.uk/ac/08/ac0866c73de5499da62b43a578de5dba3d95c8c544e214b9d06c945b72f6f2f5.mp4">Team Finals</a> (86.7 MB zip)</li>&#10;<li><a href="https://media.ormos.uk/88/99/8899821abe81fe3ab59291ff988261fbffac4fff926c4de41a2e90655873900d.mp4">Awards Ceremony</a> (9 MB zip)</li>&#10;<li><a href="/en/events/2007/worlds07/video-feature-quarterfinal-recaps">Quarterfinal Recaps</a></li>&#10;<br>&#10;<li><a href="/en/events/2007/worlds07/2007-world-championships-video">Worlds 2007 Video Archive</a></li>&#10;<li><a href="http://www.youtube.com/profile?user=wizardsmtg">Magic: The Gathering on YouTube</a></li>&#10;&#10;&#10;&#10;&#10;</td></tr></tbody></table>
+<table><tbody><tr><td>&#10;<div><b>VIDEO: TOURNAMENT CENTER</b></div></td></tr><tr><td><div>&#10;&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=d1CXgvMN3e0">2007 Worlds: Day Four Wrap-up</a></div></td></tr><tr><td><div>&#10;<b>Day Four Wrap-up</b></div><b>Sunday Video:</b>&#10;<li><a href="https://media.ormos.uk/a3/b4/a3b44629a7a78034125cae04013c593ee1131cd192b1c1ba51eedcec2ec2446c.mp4">Finals</a> (179 MB zip)</li>&#10;<li><a href="https://media.ormos.uk/34/73/34730e396ff3eeaf371f29e02eaba3bc1a7b1b6e2a4d010c1a76e8177d2c11cd.mp4">Semifinals</a> (150 MB zip)</li>&#10;&#10;<li><a href="https://media.ormos.uk/ac/08/ac0866c73de5499da62b43a578de5dba3d95c8c544e214b9d06c945b72f6f2f5.mp4">Team Finals</a> (86.7 MB zip)</li>&#10;<li><a href="https://media.ormos.uk/88/99/8899821abe81fe3ab59291ff988261fbffac4fff926c4de41a2e90655873900d.mp4">Awards Ceremony</a> (9 MB zip)</li>&#10;<li><a href="/en/events/2007/worlds07/video-feature-quarterfinal-recaps">Quarterfinal Recaps</a></li>&#10;<br>&#10;<li><a href="/en/events/2007/worlds07/2007-world-championships-video">Worlds 2007 Video Archive</a></li>&#10;<li><a href="http://www.youtube.com/profile?user=wizardsmtg">Magic: The Gathering on YouTube</a></li>&#10;&#10;&#10;&#10;&#10;</td></tr></tbody></table>
 
   
   

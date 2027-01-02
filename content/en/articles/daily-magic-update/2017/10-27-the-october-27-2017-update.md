@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 61dd2ecf5ad7f3880b55d9ed1dc82c97eb8b3e853994f02b59bd0e8153c92598
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/47CtBhZASDQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -92,6 +87,8 @@ Emma discusses the power of practice and the benefits of choosing a deck you're 
 1.  [MTG Top 10: *Innistrad*](https://www.youtube.com/watch?v=47CtBhZASDQ) | YouTube | Nizzahon Magic
 
 In honor of the original *Innistrad* flashback drafts available (right! now!) on *Magic Online*, Nizzahon Magic has created a pretty definitive list of the top ten cards from the block. These aren't your average opinion-based rankings, though—Nizzahon painstakingly scoured years of decklists and tournament results to generate a data-based numerical score for each card. Can you guess what's number one? (Yes. Yes, you probably can.)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=47CtBhZASDQ">MTG Top 10: Innistrad | Magic: the Gathering | Episode 75</a>
 
 1.  [Mad Prophecies for *Rivals of Ixalan*](https://www.hipstersofthecoast.com/2017/10/mad-prophecies-rivals-ixalan/) | Hipsters of the Coast | Beck Holden
 

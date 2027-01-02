@@ -57,16 +57,13 @@ archive_source:
   captured_at: '2022-08-29 18:01:36+00'
   template: drupal
   sha256: e56a9a4c4730525f8fdf5c179e7622993783924d877e58f360fda90d3ef45d1d
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/kkM07R1UPuI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 # Once Upon a Time…
 
 . . . There was a game director by the name of Jay Parker. And Jay Parker lived for adventures. He loved them so much, he was adamant about sharing these adventures with fellow players. And there's a food joke in here somewhere.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=kkM07R1UPuI">MTG Arena | Eldraine State of Game</a>
 
 Jay Parker has many tales to share with his fellow adventurers. Some tales known, some unexpected. Perhaps you've heard of some of them:
 

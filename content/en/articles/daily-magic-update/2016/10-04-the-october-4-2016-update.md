@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 2eefcde1a4de9f3f54fb65fe300ccee4a7f90afd5c9b04d3f71f63a43c6cdc3a
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/k7GhLoTfva4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/jECT0q0FgCg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -94,6 +84,8 @@ Cardhoarder breaks down many of the community's larger issues with the recent [*
 
 The Professor's "Is it worth it" series looks at who a product is best for, who would do better buying other products instead, and how well the product does its job, how well it's made, and whether it will bake you cookies. (Hint: It will not—also, he doesn't actually talk about that. We long ago instituted a policy against cookie-baking card products.)
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=k7GhLoTfva4">MTG - Is it worth it to buy a Kaladesh Bundle for Magic: The Gathering?</a>
+
 1.  [Option Two](http://www.gatheringmagic.com/alexullman-10042016-option-two/) | Gathering Magic | Alex Ullman
 
 Ullman is still a bit shell-shocked that [Peregrine Drake](https://web.archive.org/web/20161004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peregrine+Drake) was not banned in Pauper, but that doesn't mean he's not ready to attack a Drake-aligned format. Plus, he gives love to [Mulldrifter](https://web.archive.org/web/20161004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter), so of course he caught my attention.
@@ -107,6 +99,8 @@ Yeah, I'm way over my limit on [Mulldrifter](https://web.archive.org/web/2016100
 1.  [Smuggler's Copter OP?!](https://www.youtube.com/watch?v=jECT0q0FgCg&feature=youtu.be&a) | The Magic Show | Evan Erwin
 
 We'll probably be getting a lot of these types of reactions to seeing [Smuggler's Copter](https://web.archive.org/web/20161004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smuggler%27s+Copter) be so omnipresent at the StarCityGames.com Open this past weekend—Erwin is just first on the board, and ready with the hyperbole. I'm just going to put [this here](https://www.mtggoldfish.com/articles/do-week-one-results-actually-matter).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=jECT0q0FgCg">Smuggler's Copter OP?!</a>
 
 1.  [Deck Overview—Izzet Thermo-Alchemist](http://www.quietspeculation.com/2016/10/deck-overview-izzet-thermo-alchemist/) | Quiet Speculation | Ryan Overturf
 

@@ -66,16 +66,13 @@ archive_source:
   captured_at: '2022-05-21 08:46:54+00'
   template: drupal
   sha256: af802a8ca6d6d0c177e4d0b796b53adcc6721660dced9465cc70c0d608921197
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/C80w_qip5VU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Last week was something of a week of mourning here on DailyMTG.com, as we took a look at the life and, sadly, death, of Elspeth on Theros. You can read a summary of the whole story in last week's "[Journey's End](/en/articles/makingmagic/2014/05-26-journeys-end)" feature.
 
 Well, not the whole story...
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=C80w_qip5VU">Theros Block Reels (English)</a>
 
 If you want to read the novel and get all the details in narrative form, that's great. Here are the links:
 

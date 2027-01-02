@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 0e4da588b13149d897f6d3820a77729a460730b5d7228fa1f6ee26124f839612
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/OrxXoANpgYk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -102,6 +97,8 @@ This guy gets us. He might be in the minority, but he gets us.
 Wedge combed through a ton of decklists to compile a list of the most played *Hour of Devastation* cards. Number 1 will surprise you!
 
 Actually, it probably won't. It makes a ton of sense.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=OrxXoANpgYk">MTG – Top 10 Best/Most Played Hour of Devastation Cards in Standard for Magic: The Gathering!</a>
 
 1.  [*Magic: The Gathering* – Story Break Podcast #14](https://www.youtube.com/watch?v=jrYaOtMIqlY) | RocketJump | Will Campos, Matt Arnold, and Freddie Wong
 

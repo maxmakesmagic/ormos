@@ -70,11 +70,6 @@ archive_source:
   template: classic_asp
   sha256: 32582f59ec6dfa5bbc489630214b5943edcfd01df4d5102651e5c8c26e38596d
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/HDpDHUNnmvM
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Deathrender')
@@ -82,11 +77,6 @@ render_recovery:
     card text.
   labels:
   - Deathrender
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/IS4uvxs-YW8
-  reason: The preview omitted this legacy embedded object.
   occurrences: 1
 - code: legacy_card_link
   element: a
@@ -96,11 +86,6 @@ render_recovery:
   labels:
   - Facevaulter
   occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/knE32T5w43E
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Kinsbaile_Balloonist')
@@ -109,11 +94,6 @@ render_recovery:
   labels:
   - Kinsbaile Balloonist
   occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/toq8c5EMRkM
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Merrow_Commerce')
@@ -121,11 +101,6 @@ render_recovery:
     card text.
   labels:
   - Merrow Commerce
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/JQ_22RKhmLc
-  reason: The preview omitted this legacy embedded object.
   occurrences: 1
 - code: legacy_card_link
   element: a
@@ -146,17 +121,22 @@ Here's the final batch of quick TV spots leading up to the [*Lorwyn* release eve
 
 </div>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=HDpDHUNnmvM">Lorwyn: Deathrender</a>
+
 *[Deathrender](https://web.archive.org/web/20071010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrender)*
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=IS4uvxs-YW8">Lorwyn: Facevaulter</a>
+
 *[Facevaulter](https://web.archive.org/web/20071010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Facevaulter)*
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=knE32T5w43E">Lorwyn: Kinsbaile Balloonist</a>
+
 *[Kinsbaile Balloonist](https://web.archive.org/web/20071010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kinsbaile+Balloonist)*
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=toq8c5EMRkM">Lorwyn: Merrow Commerce</a>
+
 *[Merrow Commerce](https://web.archive.org/web/20071010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merrow+Commerce)*
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=JQ_22RKhmLc">Lorwyn: Springjack Knight</a>
+
 *[Springjack Knight](https://web.archive.org/web/20071010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springjack+Knight)*

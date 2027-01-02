@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 584365f941be1e5f4fe9940ece9da1197424c68f4e81ea47f382da3ad862a536
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/U7qBBRwOV_M&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -87,10 +82,9 @@ render_recovery:
   - Zur's Weirding
   occurrences: 26
 ---
-Gerald Camangon of the Philippines shows off his Faeries deck for the Modern format, focusing on blue-green instead of the traditional blue-black. 
+Gerald Camangon of the Philippines shows off his Faeries deck for the Modern format, focusing on blue-green instead of the traditional blue-black.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=U7qBBRwOV_M">Pro Tour Philadelphia Deck Tech: Fair-fight Faeries with Gerald Camangon</a>
 
 <section class="archive-deck" data-deck>
 <h2>Gerald Camangon</h2>

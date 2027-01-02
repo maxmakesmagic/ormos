@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2022-07-04 05:39:03+00'
   template: drupal
   sha256: 66ef8df646c552bd3b7989258f1995b5fc4725e91eac8d91e86b8a6959c4c595
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/qUFMt8A8O7I
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 **What Is the *Magic Online* Weekly Announcements Blog?**
 
@@ -101,7 +96,7 @@ The Team Modern Super League fun continues tonight, with Team Play Design facing
 
 TMSL airs Tuesdays (like this one!) at 5 p.m. on [twitch.tv/magic](https://www.twitch.tv/magic). Learn more about Team Modern Super League [here](https://vintagesuperleague.com/tmsl-info/), or check out the video below.
 
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qUFMt8A8O7I">Team Modern Super League Teaser Trailer</a>
 
 ## Two PTQs This Weekend
 

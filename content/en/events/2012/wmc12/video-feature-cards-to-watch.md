@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-03-07 21:54:12+00'
   template: aspx
   sha256: 1c41e306637da87bc14a95ec545abf86197846803d42f842602b74af36e7d7ff
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/bjFftI15WQU&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshall discuss the formats that will be used at the inaugural World Magic Cup, highlighting key cards in each format. This three-day event features national teams from more than 65 countries battling across Standard, Modern, *Innistrad/Avacyn* Restored Block Constructed, ***Magic** 2013* Booster Draft, and M13 Team Sealed Deck.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=bjFftI15WQU">World Magic Cup 2012 Preview: Cards to Watch</a>

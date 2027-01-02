@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-06 02:35:13+00'
   template: aspx
   sha256: 07ccae34f5580707eb7113b3bf1cef0854e0152289979ee6314893ff85c1ee59
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ZFe_fWJiUXI&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 The 2011 Magic World Championships opened on Thursday, November 17 with the parade of nations and the Hall of Fame inductions for Steven O'Mahoney-Schwartz, Anton Jonsson, and Shuhei Nakamura.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ZFe_fWJiUXI">2011 Worlds: Opening Ceremony</a>

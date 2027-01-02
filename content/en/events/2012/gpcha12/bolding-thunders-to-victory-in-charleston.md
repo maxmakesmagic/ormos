@@ -230,11 +230,6 @@ render_recovery:
   - Wrath of God
   occurrences: 770
 - code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/_3DRFOrxScs&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
   element: embed
   target: http://twitter.com/flash/twitter_badge.swf
   reason: The preview omitted this legacy embedded object.
@@ -258,9 +253,7 @@ This is Jon Bolding's first major finish and it qualifies him for his first Pro 
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;    </td><td>Quarterfinals </td>&#10;    <td> </td>&#10;    <td>Semifinals </td>&#10;    <td> </td>&#10;    <td>Finals </td>&#10;    <td> </td>&#10;    <td>Champion </td>&#10;  </tr>&#10;  <tr>&#10;    <td>1</td>&#10;    <td>&#10;      Reid Duke&#10;    </td>&#10;    <td rowspan="2"> </td>&#10;    <td rowspan="2">&#10;       Peter Kelly <br> 2-1 &#10;    </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td rowspan="3"> </td>&#10;    <td rowspan="3"> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>8</td>&#10;    <td>&#10;      Peter Kelly&#10;    </td>&#10;    <td rowspan="3"> </td>&#10;    <td rowspan="3">&#10;       Brian Eason <br> 2-1 &#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>4</td>&#10;    <td>&#10;      Patrick Cox&#10;    </td>&#10;    <td rowspan="2"> </td>&#10;    <td rowspan="2">&#10;       Brian Eason <br> 2-1 &#10;    </td>&#10;    <td rowspan="5"> </td>&#10;    <td rowspan="5">&#10;       Jon Bolding <br> 2-0 &#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>5</td>&#10;    <td>&#10;      Brian Eason&#10;    </td>&#10;    <td rowspan="3"> </td>&#10;    <td rowspan="3"> </td>&#10;  </tr>&#10;  <tr>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2</td>&#10;    <td>&#10;      Matt Keene&#10;    </td>&#10;    <td rowspan="2"> </td>&#10;    <td rowspan="2">&#10;       Matt Keene <br> 2-0 &#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>7</td>&#10;    <td>&#10;      Gerry Thompson&#10;    </td>&#10;    <td rowspan="3"> </td>&#10;    <td rowspan="3">&#10;       Jon Bolding <br> 2-1 &#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>3</td>&#10;    <td>&#10;      Jon Bolding&#10;    </td>&#10;    <td rowspan="2"> </td>&#10;    <td rowspan="2">&#10;       Jon Bolding <br> 2-1 &#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>6</td>&#10;    <td>&#10;      Morgan Chang&#10;    </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;</tbody></table>
 
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=_3DRFOrxScs">Grand Prix Charleston Finals: Jon Bolding vs. Brian Eason (Standard)</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="http://www.ggslive.com/">&#10;        <div>&#10;          <img src="https://i.ormos.uk/3e/4d/3e4d9da9252ab3532757213da560e59aab9ae549969ace9e4f1a078d196e9224.png">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td> </td>&#10;    <td> Streaming video coverage of Grand Prix Charleston provided by <a href="http://www.ggslive.com/">ggslive.com</a> with Rashad Miller, Marshall Sutcliffe, Ben Swartz, and Ray Punzalan. See full video archives at <a href="http://www.youtube.com/playlist?list=PLXvWVmmqyaqisYEbn4KKJ4EYAQ4RmET5I">ggslive's YouTube channel</a>. </td>&#10;  </tr>&#10;</tbody></table>
 

@@ -66,12 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:53:46+00'
   template: contentful
   sha256: 3cb288ab0634941add9e0f0164a72e0149cc003618cdbbd257dfbecb084d4ff1
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/gZf08OBag4o
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 2
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -79,8 +74,9 @@ Coming soon to a friendly local game store [near you](https://web.archive.org/we
 
 </div>
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=gZf08OBag4o">Dragon's Maze Trailer - English</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=gZf08OBag4o">Dragon's Maze Trailer - English</a>
 
 Step one: preregister. It's easy to shrug off this suggestion but I really do mean it. Prereleases keep selling out, so you need to get your name in now. [Here's the store locator link for you (again).](https://web.archive.org/web/20130422000000/http://locator.wizards.com/)
 

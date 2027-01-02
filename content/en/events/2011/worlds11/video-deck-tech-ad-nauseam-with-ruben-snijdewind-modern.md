@@ -57,10 +57,7 @@ render_recovery:
   labels:
   - Ad Nauseam
   occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/sSpTlyylP7A&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 Rich Hagon catches up with Ruben Snijdewind, the Dutch National Champion, on Day Three at the World Championships. Snijdewind's Ad Nauseam deck has him on the cusp of the Top 8 and a spot for his team in the National Team final. A deck list will be posted after the event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=sSpTlyylP7A">2011 Worlds Deck Tech: Ad Nauseam with Ruben Snijdewind (Modern)</a>

@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: b08b60c71347912bfde381cf5fd003ac1d1ede90b38b8e088a18e9a14b5fd557
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ESSjTjah3uU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -126,6 +121,8 @@ All right, you've had more than a week to check out the Card Image Gallery and y
 1.  [Relatable MTG Player Gets Schooled! *Magic: The Gathering* Prank gone EDUCATIONAL!](https://www.youtube.com/watch?v=ESSjTjah3uU) | Tolarian Community College | The Professor Kid Young
 
 This was posted on Friday, but it seemed appropriate to bring it back here in case you missed the lesson from one of your "peers" who also likes to skateboard and play with whatever cards he wants. Ban lists are bad! Or are they?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ESSjTjah3uU">Relatable MTG Player Gets Schooled! Magic: The Gathering Prank gone EDUCATIONAL!</a>
 
 1.  [Hit or Myth: *Shadows over Innistrad* Edition](http://www.channelfireball.com/videos/hit-or-myth-shadows-over-innistrad-edition/) | ChannelFireball | Andy Cooperfauss and Paul Cheon
 

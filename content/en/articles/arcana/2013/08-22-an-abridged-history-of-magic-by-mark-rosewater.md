@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2014-04-09 02:01:25+00'
   template: aspx
   sha256: 9b11d106194888ff7157be1f9f54129aaf4e4fbfc29b169026160bc4f70a2a91
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/1ADEnV_XCcA&hl=en_US
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -73,8 +68,9 @@ Mark Rosewater talked with Pro Tour commentator and Limited Information author M
 
 Enjoy this fast-moving history for our favorite game:
 
-  
- ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=1ADEnV_XCcA">Mark Rosewater - 20 years in 20 minutes</a>
+
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

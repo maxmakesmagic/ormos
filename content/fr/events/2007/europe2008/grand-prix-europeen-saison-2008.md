@@ -42,17 +42,7 @@ archive_source:
   captured_at: '2008-05-06 01:33:45+00'
   template: classic_asp
   sha256: 1d99a24145f62600896762a736c3167124137fe1c9d7106b010a60aae8482784
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/7kJjAfMF32g
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: ' http://www.youtube.com/v/w-phyAwFkPE'
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
   
   
@@ -70,9 +60,9 @@ Regroupant de nombreux formats et se déroulant dans de nombreux pays en Europe,
   
  Le résumé de la saison 2007 est [ici](/en/events/2007/europe2007/european-grand-prix). 
 
-<table><tbody><tr><td><b>Magic Impressions</b></td>&#10;</tr>&#10;<tr><td><li><a href="https://media.ormos.uk/94/96/94964529138f2ed8731ae80548821afcd2a9ae1778aa4ac3655d4529fb2ab64c.mp4">Téléchargez la !</a> (13.5 MB zip WMP)</li>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><b>Magic Impressions</b></td>&#10;</tr>&#10;<tr><td><a class="youtube-video" href="https://www.youtube.com/watch?v=7kJjAfMF32g">Grand Prix-Amsterdam Impressions</a><li><a href="https://media.ormos.uk/94/96/94964529138f2ed8731ae80548821afcd2a9ae1778aa4ac3655d4529fb2ab64c.mp4">Téléchargez la !</a> (13.5 MB zip WMP)</li>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
-<table><tbody><tr><td><b>Magic Impressions</b></td>&#10;</tr>&#10;<tr><td><li><a href="https://media.ormos.uk/6e/48/6e48dcc06f8e8fc347fbdce8edef85d6cccaea34c0ac03dcd79d4fc36299d231.mp4">Téléchargez la !</a> (26.1 MB zip WMP)</li>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><b>Magic Impressions</b></td>&#10;</tr>&#10;<tr><td><a class="youtube-video" href="https://www.youtube.com/watch?v=w-phyAwFkPE">Meet the Magic Community</a><li><a href="https://media.ormos.uk/6e/48/6e48dcc06f8e8fc347fbdce8edef85d6cccaea34c0ac03dcd79d4fc36299d231.mp4">Téléchargez la !</a> (26.1 MB zip WMP)</li>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
   
   

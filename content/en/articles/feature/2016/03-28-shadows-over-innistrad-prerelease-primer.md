@@ -74,42 +74,7 @@ archive_source:
   captured_at: '2024-05-18 03:04:00+00'
   template: contentful
   sha256: d253b991fb6bd3a950cb22117ac300a7a1d233a17b204e2f4099af84e7a86511
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/GopkHUg2XCY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/TW-Npd-bjMo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/SDOJ0uekBsc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/vYC3wEGkbFs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/-BobZXaaK_o
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/QScwt74oE6o
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/XWNaAfbv0Bc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Innistrad's not *quite* like how we last saw it.
 
@@ -117,11 +82,15 @@ Angels gone mad. Planeswalkers gone rogue. A trail of clues, leading to some muc
 
 I think you had better take a look:
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=GopkHUg2XCY">Shadows over Innistrad Trailer</a>
+
 It's not all unicorns and rainbows—in fact, it's *exactly* not unicorns and rainbows—for the good guys. But Innistrad is far from a lost cause. If you can help solve the mystery of Innistrad, there may still be time to stop this madness yet.
 
 There's only one way to research the depths of Innistrad's insanity—and that's to explore it! And what better way than by playing in a Prerelease? You'll get the cards before anybody else, meet several other investigators like yourself, and even stumble upon an exclusive Prerelease puzzle!
 
 But I'm getting ahead of myself. What all should you expect? Read on.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=TW-Npd-bjMo">How to Play at a Magic Prerelease</a>
 
 # Unravel the Mystery
 
@@ -232,6 +201,16 @@ In this side event, you get a ready-to-play 60-card Intro Pack and use it to do 
 # Solving Mechanical Mysteries
 
 From creatures that have abilities on both sides of the card to instants that create Clue tokens, *Shadows over Innistrad* has a bunch of wild mechanics running around! You should definitely check out [the mechanics article](/en/articles/feature/2016/03-07-shadows-over-innistrad-mechanics) to get a full sense of what's going on—or, for a shorter, bite-sized version, check out these videos that cover them in depth:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SDOJ0uekBsc">Shadows Over Innistrad - Double-Faced Cards</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=vYC3wEGkbFs">Shadows Over Innistrad - Delirium</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=-BobZXaaK_o">Shadows Over Innistrad - Investigate</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=QScwt74oE6o">Shadows Over Innistrad - Madness</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=XWNaAfbv0Bc">Shadows Over Innistrad - Skulk</a>
 
 # The End of the Trail
 

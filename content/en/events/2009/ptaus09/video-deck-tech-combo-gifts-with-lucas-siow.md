@@ -93,15 +93,10 @@ render_recovery:
   - Spell Snare
   - Tarmogoyf
   occurrences: 44
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/CyV-MqmXahc&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
-Among 10 5-0 players in the Extended rounds at Pro Tour-Austin, Lucas Siow discusses his Gifts Ungiven combo deck featuring Thopter Foundry/Sword of the Meek plus Dark Depths/Vampire Hexmage. 
+Among 10 5-0 players in the Extended rounds at Pro Tour-Austin, Lucas Siow discusses his Gifts Ungiven combo deck featuring Thopter Foundry/Sword of the Meek plus Dark Depths/Vampire Hexmage.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CyV-MqmXahc">Pro Tour-Austin Deck Tech: Combo Gifts with Lucas Siow</a>
 
 <section class="archive-deck" data-deck>
 <h2>Lucas Siow - Combo Gifts</h2>

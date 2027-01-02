@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 6ede54afe49658e0368b2e3bab6e9af697ede885e07c1f1990a7426f951bd9c1
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/3g1YqvmCq5o
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -74,6 +69,8 @@ render_recovery:
 For our final Pro Tour *Battle for Zendikar* deck this week, we've got a pretty sweet brew that kept Christian Calcano in contention deep into Day Two—Blue-Black Aristocrats.
 
 Named after an old sacrifice-based deck that utilized creatures with the title "Aristocrat" in their card names, this deck borrows both the sacrificing theme and the name. Check out the video where Calcano and Oliver Tomajko discuss this very tricky deck.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=3g1YqvmCq5o">Pro Tour Battle for Zendikar Deck Tech: Blue-Black Aristocrats</a>
 
 <section class="archive-deck" data-deck id="christian_calcanos_blue-black_aristocrats">
 <h2>Christian Calcano's Blue-Black Aristocrats</h2>

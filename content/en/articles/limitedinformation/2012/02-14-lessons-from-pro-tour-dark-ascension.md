@@ -77,11 +77,6 @@ archive_source:
   template: aspx
   sha256: e911a34aef353ac8c134820a7edbefcd61f53668f78820169e0336e1477b8627
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/jedseuxEvxk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -167,8 +162,7 @@ I might be a bit biased because I got to watch the match unfold from the best se
 
 Seriously. [Watch the video](http://www.youtube.com/watch?v=jedseuxEvxk).
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=jedseuxEvxk">Pro Tour Dark Ascension: Top 8 Semifinals</a>
 
 ### Speculating on Emerging Limited Archetypes
 

@@ -66,12 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:25:10+00'
   template: contentful
   sha256: 2a125c65036ce45e4af61265665fee6efa3c194681106fe2e1d0df41be372c9b
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/1DTOBIGYV-Y
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The first thing I see is a very old man staring at me. "You need to keep lying down for a little while longer."
 
@@ -422,6 +417,8 @@ This is part one of a five-part series on the design of *Fate Reforged*.
 **Work for Wizards of the Coast**
 
 From time to time, I use my column to let you all know about job opportunities here at Wizards to work on Magic. Today's job is connected to those cool trailers videos we make for upcoming sets. Below you can see the latest one from *Battle for Zendikar*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=1DTOBIGYV-Y">Battle for Zendikar Trailer</a>
 
 Are you interested in helping us make cool things like the video above? If so, you might be in luck. We are currently looking for a new Art Director. Check out the link below to see if you might be a good fit.
 

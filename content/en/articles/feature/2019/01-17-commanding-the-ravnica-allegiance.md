@@ -66,27 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:34:31+00'
   template: contentful
   sha256: 21b8f4b803eeb9f69c17b0ec19c56ed5d723d2f5ae95d61c800532253f466bef
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/3qu5Emx3TSI?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/fUP4xZbQZrk?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/2xwfJ0fY0pg?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/-ckWaYugej0?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Ravnica is home to ten guilds—one for every pair of colors—but *Ravnica Allegiance* hosts just half of them. [Like *Guilds of Ravnica*'s quintet of guilds packing power for Commander](/en/articles/feature/2018/10-18-commanding-the-guilds-of-ravnica), *Ravnica Allegiance* brings its own powerful plans for the other five. From the lawmaking Azorius to the sublimely reckless Gruul, each guild has a new wrinkle on getting into Commander action.
 
@@ -243,5 +223,13 @@ Losing focus and setting up too many experiments has been many a scientist's dow
 [New guild kits](/en/articles/feature/2019/01-15-ravnica-allegiance-guild-kits) specifically for the five "new" guilds hit stores in a few more weeks, just in time to add another wave of classic commanders and powerful cards to use.
 
 And, of course, the community is already hard at work breaking down the latest cards and building up the newest commanders from *Ravnica Allegiance*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=3qu5Emx3TSI">Nikya of the Old Ways Commander Deck Tech</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=fUP4xZbQZrk">Ravnica Allegiance Exclusive Preview Card</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=2xwfJ0fY0pg">Judith – Game Knights Deck Tech l The Command Zone 251 l Magic: the Gathering EDH</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=-ckWaYugej0">MTG - Prime Speaker Vannifar EDH/Commander Deck Tech for Magic: The Gathering!</a>
 
 May your guild *still* always prevail!

@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2022-05-27 15:15:17+00'
   template: drupal
   sha256: e34e24ff031f392e04a086f5e49702e504f052c6aefe84e3abc7c5b774282236
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/8Io0Dq8Kong?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Jason Ellis and Randy Buehler discuss his build of the Block Mono-Black Aggro deck.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8Io0Dq8Kong">Pro Tour Journey into Nyx Deck Tech - Jason Ellis with Mono-Black Aggro</a>

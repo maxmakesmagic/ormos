@@ -63,11 +63,6 @@ render_recovery:
   target: https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FMagicTheGathering.kr%2Fposts%2F1537893246268456&width=500
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/G1-jfFrte58
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -99,6 +94,8 @@ I find it fascinating that Korean preview cards always go unnoticed for quite a 
 1.  [Overflowing Insight](https://www.youtube.com/watch?v=G1-jfFrte58&feature=youtu.be) | Magic The Amateuring | Meghan Wolff and Maria Bartholdi
 
 It says "Draw seven cards." That's good enough for me.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=G1-jfFrte58">Magic the Amateuring OFFICIAL IXALAN PREVIEW CARD! Overflowing Insight! | Magic the Gathering, MtG</a>
 
 1.  [Sanctum Seeker](http://www.hareruyamtg.com/article/en/category/detail/173) | Harerya English | Hiroshi Okubo
 

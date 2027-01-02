@@ -73,14 +73,11 @@ archive_source:
   captured_at: '2024-05-18 02:25:02+00'
   template: contentful
   sha256: ab21aced7d70add6c8986680de5237815d5fd9c5f675c4f24bf659fd405b3895
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/xbdT9BcB67I
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Interested in participating in our next Arena Open? Keep reading for all the important dates and details between them and the opportunity to win monetary rewards from the convenience of home—no ladder climb or Mythic Rank required!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=xbdT9BcB67I">Clash, Cash and Glory! The Arena Open</a>
 
 ## The Arena Open Fine Print
 

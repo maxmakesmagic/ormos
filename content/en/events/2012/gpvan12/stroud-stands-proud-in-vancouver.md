@@ -229,11 +229,6 @@ render_recovery:
   - Explore
   occurrences: 519
 - code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/YDsZ7vn79FE&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
   element: embed
   target: http://twitter.com/flash/twitter_badge.swf
   reason: The preview omitted this legacy embedded object.
@@ -247,10 +242,7 @@ So now it's time to depart Vancouver and depart from the restored world of Angel
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;    </td><td>Quarterfinals</td>&#10;    <td>&#10;    </td><td>Semifinals</td>&#10;    <td>&#10;    </td><td>Finals</td>&#10;    <td>&#10;    </td><td>Champion</td>&#10;  </tr>&#10;  <tr>&#10;    <td>5</td>&#10;    <td>Marcin Sciesinski</td>&#10;    <td rowspan="2">&#10;    </td><td rowspan="2">Marcin Sciesinski <br> 2-1</td>&#10;    <td>&#10;    </td><td>&#10;    </td><td rowspan="3">&#10;    </td><td rowspan="3">&#10;  </td></tr>&#10;  <tr>&#10;    <td>7</td>&#10;    <td>Sean Peterson</td>&#10;    <td rowspan="3">&#10;    </td><td rowspan="3">Jeremey Schofield <br> 2-1</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>1</td>&#10;    <td>Jeremey Schofield</td>&#10;    <td rowspan="2">&#10;    </td><td rowspan="2">Jeremey Schofield <br> 2-0</td>&#10;    <td rowspan="5">&#10;    </td><td rowspan="5">David Stroud <br> 2-0</td>&#10;  </tr>&#10;  <tr>&#10;    <td>4</td>&#10;    <td>Brian Wong</td>&#10;    <td rowspan="3">&#10;    </td><td rowspan="3">&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>8</td>&#10;    <td>Morgan Chang</td>&#10;    <td rowspan="2">&#10;    </td><td rowspan="2">Steven Riecken <br> 2-0</td>&#10;  </tr>&#10;  <tr>&#10;    <td>3</td>&#10;    <td>Steven Riecken</td>&#10;    <td rowspan="3">&#10;    </td><td rowspan="3">David Stroud <br> 2-0</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>6</td>&#10;    <td>David Stroud</td>&#10;    <td rowspan="2">&#10;    </td><td rowspan="2">David Stroud <br> 2-1</td>&#10;  </tr>&#10;  <tr>&#10;    <td>2</td>&#10;    <td>Colin Miller</td>&#10;    <td>&#10;    </td><td>&#10;  </td></tr>&#10;</tbody></table>
 
-  
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=YDsZ7vn79FE">Grand Prix Vancouver Finals: Jeremey Schofield vs. David Stroud</a>
 
 [![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)  
  Day 2 Coverage](http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpvan12/day2) 

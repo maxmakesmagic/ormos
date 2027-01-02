@@ -203,11 +203,6 @@ render_recovery:
   - Borderland Ranger
   occurrences: 659
 - code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/9Gv9F7G8ZSA&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
   element: embed
   target: http://twitter.com/flash/twitter_badge.swf
   reason: The preview omitted this legacy embedded object.
@@ -240,11 +235,9 @@ Good night from all of us here in Verona, Italy, and congratulations to Mike Kra
  Day 2 Coverage](https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpver13/day2) 
 
  [![](https://i.ormos.uk/d9/60/d9606ba50e9b07eef0a03d5c3b64e117e18e2fc2bab6e9d77870866a7b71f92b.png)  
- Day 1 Coverage](https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpver13/day1) 
+ Day 1 Coverage](https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpver13/day1)
 
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=9Gv9F7G8ZSA">Grand Prix Verona 2013 Finals: Andreas Nilsson vs. Mike Krasnitski (Standard)</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="http://www.twitch.tv/magicprotour/">&#10;        <div>&#10;          <img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td> </td>&#10;    <td> Streaming video coverage of Grand Prix Verona provided Matej Zatklaj, Marijn Lybaert, Rich Hagon, and Steven Leeming at <a href="http://www.twitch.tv/magicprotour/">twitch.tv/magicprotour</a>. </td>&#10;  </tr>&#10;</tbody></table>
 

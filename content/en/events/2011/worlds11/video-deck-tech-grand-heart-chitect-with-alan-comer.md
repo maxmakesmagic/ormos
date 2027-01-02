@@ -58,10 +58,7 @@ render_recovery:
   - Heartless Summoning
   - Myr Superion
   occurrences: 2
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/OMSKJansKcI&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 Magic Pro Tour Hall of Famer and noted deck designer Alan Comer shows off his fun creation for the Standard portion that hinges on Heartless Summoning powering out Myr Superions. A decklist will be posted at the end of the tournament.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=OMSKJansKcI">Worlds 2011 Deck Tech: Grand Heart-chitect with Alan Comer (Standard)</a>

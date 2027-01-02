@@ -78,12 +78,7 @@ archive_source:
   captured_at: '2024-05-18 02:03:24+00'
   template: contentful
   sha256: 1a8f3d51f388cec4d6b0eebabada3668b66b28a863444b0898fd4d91fabb2c12
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/hAJqT5w8mOc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The air crackles with powerful *Magic* cards as the *Modern Horizons 2* Prerelease event approaches. For three days, June 11–13, you can jump in SpellTable Prerelease matches and in-store events to celebrate that latest card to join Modern!
 
@@ -200,6 +195,8 @@ To get ready for the *Modern Horizons 2* Prerelease event, follow these steps:
 First, take a look at the videos here from The Professor and our very own Gavin Verhey. Some of the specifics on joining the play queue will be a little different for the *Modern Horizons 2* Prerelease event, but the tips will work to get your webcam ready.
 
 On Good Morning *Magic,* Gavin shows viewers how he's been playing Commander through SpellTable during the pandemic:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=hAJqT5w8mOc">Let's Play Spelltable! How I've Been Playing Paper Commander From Home! | Good Morning Magic</a>
 
 # How to Use Your Mobile Device Camera for SpellTable Beta
 

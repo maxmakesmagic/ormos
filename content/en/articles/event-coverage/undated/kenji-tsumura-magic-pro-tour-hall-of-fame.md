@@ -310,11 +310,6 @@ render_recovery:
   - Seething Song
   - Somber Hoverguard
   occurrences: 344
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/aDHkSBgnYrk
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;    <tbody><tr>&#10;      <td rowspan="7">&#10;        <img src="https://i.ormos.uk/32/a3/32a3d1c02bd7d3776275a5a2de47b0c049cc5976281ca566de24561e98d62bfd.jpg">&#10;      </td>&#10;      <td>&#10;        <b>Kenji Tsumura</b>&#10;      </td>&#10;      <td rowspan="7">Six Pro Tour Top 8 appearances ... Twelve Grand Prix Top 8 finishes, with two wins ... Won the Player of the Year in 2005, the first time a Japanese player won the honor ... Dedicated himself to mastering Limited after winning Player of the Year and subsequently won two Limited Grand Prix ... Known for his tremendous sportsmanship and good humor.</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Class of: <b>2012</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Hometown: <b>Hiroshima, Japan</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Debut: <b>Pro Tour Chicago 2002-03</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Lifetime Pro Points: <b>250</b></td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -1159,7 +1154,7 @@ Listed below are notable decklists from Kenji Tsumura's Pro Tour career.
 
 ### Hall of Fame Profile
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=aDHkSBgnYrk">Pro Tour Hall of Fame 2012: Kenji Tsumura</a>
 
 *   [2008 World Championship Quarterfinals: Kenji Tsumura vs. Hannes Kerem](https://media.ormos.uk/d1/b6/d1b6f9cc0869c11fdc1de2db1b558f55e90f2ed299945e44950c6cb130639eea.mp4) (117 MB zip)
 *   [Pro Tour Geneva 2007 Semifinals: Kenji Tsumura vs. Mike Hron](https://media.ormos.uk/bf/af/bfaf8bf41d77a107cc09f9242cecd0f9bf00dec8a5f9a5fb4b13a861b26e4cae.mp4) (76 MB zip)

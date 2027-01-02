@@ -66,12 +66,7 @@ archive_source:
   captured_at: '2022-10-07 10:37:34+00'
   template: drupal
   sha256: 1812dd567e638f269082c5691ee5e80f074160455ed13c90ff87ae086a093ddf
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/h3EYtRgvDnE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 *It's Memorial Day here in the good old US of A, and that means that Wizards of the Coast offices are closed in observance of the holiday. We'll be back with new articles beginning on Tuesday, 5/31. In the meantime, here's last week's feature article, in which—courtesy of a jam-packed June—that jaunty rogue **MagicTheGathering.com** Staff brings you the scoop on hexproof, "dies," bloodthirst, and one of the planeswalkers of the **Magic** 2012 Core Set.*
 
@@ -182,3 +177,5 @@ The cost to activate a loyalty ability is to add or remove a certain number of l
 Planeswalkers can be attacked. When you declare attacking creatures, you choose whether each one is attacking your opponent or a planeswalker that opponent controls. Your opponent can block as normal, regardless of what each creature is attacking. If a creature deals combat damage to a planeswalker, that many loyalty counters are removed from it.
 
 Other sources can deal damage to planeswalkers. If a spell or ability you control would deal damage to an opponent, you may have it deal that damage to a planeswalker that opponent controls instead. So while you can't target a planeswalker with a [Shock](https://web.archive.org/web/20110530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock), you can have a [Shock](https://web.archive.org/web/20110530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) that targets your opponent deal 2 damage to one of his or her planeswalkers instead of to the player. You can't split the damage from one source between a player and a planeswalker. Damage dealt to a planeswalker results in that many loyalty counters being removed from it.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=h3EYtRgvDnE">Gather Your Allies for Magic: The Gathering 2012</a>

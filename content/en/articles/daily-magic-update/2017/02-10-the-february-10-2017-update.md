@@ -58,26 +58,6 @@ archive_source:
   template: drupal
   sha256: 84a1aaa8bb325bec3dd5605d18234f57da6dea6b6853f0eae74d36d7bbb45894
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/K-UpQJ1vgZo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/NT9-z8T89W8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/w_TMbBNgghI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/2vuPxFvJYa8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -99,6 +79,14 @@ The first Grand Prix since the Pro Tour, Pittsburgh welcomes Standard players fr
 1.  *Aether Revolt* Single Card Spotlights
 
 There were a number of key cards that helped define Pro Tour *Aether Revolt*, and the enterprising coverage team highlighted four of them for your viewing pleasure. Published just in time for Grand Prix Pittsburgh, these are four defining cards for Standard, so pay attention.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=K-UpQJ1vgZo">Aether Revolt Single Card Spotlight: Fatal Push</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NT9-z8T89W8">Aether Revolt Single Card Spotlight: Greenbelt Rampager</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=w_TMbBNgghI">Aether Revolt Single Card Spotlight: Heart of Kiran</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=2vuPxFvJYa8">Aether Revolt Single Card Spotlight: Rishkar, Peema Renegade</a>
 
 # Today's Must
 

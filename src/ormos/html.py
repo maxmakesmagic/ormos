@@ -68,6 +68,7 @@ def render_page(
     lang: str = "en",
     script: str = "",
     media_player: bool = False,
+    youtube_player: bool = False,
     flash_player: bool = False,
     flash_puzzle: bool = False,
     **context: object,
@@ -86,6 +87,8 @@ def render_page(
         )
     if media_player or path.startswith((f"{VIDEO_ROUTE}/", f"{PODCAST_ROUTE}/")):
         policy += f"; media-src 'self' {MEDIA_ORIGIN}"
+    if youtube_player:
+        policy += "; frame-src https://www.youtube-nocookie.com"
     if flash_player:
         # Ruffle fetches movies and injects its own shadow styles and icons.
         origins = f"{MEDIA_ORIGIN} {IMAGE_ORIGIN}" if flash_puzzle else MEDIA_ORIGIN
@@ -118,6 +121,7 @@ def render_page(
         lang=lang,
         policy=attribute_value,
         script=script,
+        youtube_player=youtube_player,
         flash_script=f"/assets/{FLASH_SCRIPT}" if flash_player else "",
         report_url=_report_url(path),
         **context,

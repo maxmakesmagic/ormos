@@ -61,11 +61,8 @@ archive_source:
   captured_at: '2022-01-26 00:21:41+00'
   template: drupal
   sha256: ee081b6d5658bc02ea3ed0e8366a35b7a97e60dda84e9cb8e8f8866491a31b5f
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/0sqxp8E8054
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Rich and Brian examine key cards at each of the 10 roster slots for the Fantasy Pro Tour.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=0sqxp8E8054">Pro Tour Return to Ravnica Preview: Fantasy Pro Tour</a>

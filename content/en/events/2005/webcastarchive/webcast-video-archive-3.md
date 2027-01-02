@@ -42,16 +42,11 @@ archive_source:
   captured_at: '2007-10-23 17:25:27+00'
   template: classic_asp
   sha256: e46c5de292498b4873ce47dd362ce1f5954de6cfd77fc7c640b9395e5924430c
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/IIjnecxi-P8
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 * * *
 
-<table><tbody><tr><td></td>&#10;</tr>&#10;<tr><td><div><b>Pro Tour-San Diego: Finals</b></div>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><a class="youtube-video" href="https://www.youtube.com/watch?v=IIjnecxi-P8">Pro Tour-San Diego Finals and Awards Ceremony</a></td>&#10;</tr>&#10;<tr><td><div><b>Pro Tour-San Diego: Finals</b></div>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 For additional videos, check out [**Magic: The Gathering** on Youtube.com](http://www.youtube.com/magicprotour).
 

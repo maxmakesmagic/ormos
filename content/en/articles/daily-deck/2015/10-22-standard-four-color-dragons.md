@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 75709fee470c5518a9f3895b280e62ae24ab8453e55096f73c332fe8e9deeb60
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/rmvDJ1Q4EuA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -72,6 +67,8 @@ render_recovery:
   occurrences: 1
 ---
 This week, we are looking at some of the deck techs shown over the weekend during Pro Tour *Battle for Zendikar*. I could tell you all about these decks, how sweet they are, and how they work, but it's probably best you hear it from the experts—the pros who designed and played these exciting decks. Today we have Four-Color Dragons with Dan Ward.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=rmvDJ1Q4EuA">Pro Tour Battle for Zendikar Deck Tech: Four-Color Dragons with Dan Ward</a>
 
 <section class="archive-deck" data-deck id="dan_wards_four-color_dragons">
 <h2>Dan Ward's Four-Color Dragons</h2>

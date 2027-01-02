@@ -59,11 +59,6 @@ archive_source:
   sha256: 873a0ddcfb9cddb65433712823ca6650ee0e9f2bb4f55843fa862a46df8eba82
 render_recovery:
 - code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/LCuz8hQLKX8&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
   element: embed
   target: http://twitter.com/flash/twitter_badge.swf
   reason: The preview omitted this legacy embedded object.
@@ -236,11 +231,9 @@ And Kyle Babin, Lissa Jensen, and Robbie Cordell each made their Grand Prix Top 
 
 Outside of the Top 8, Jon Finkel and Owen Turtenwald each finished in the Top 64, earning the 1 Pro Point that they needed to guarantee that they would reach Platinum level in the Pro Players Club just by showing up at Pro Tour Avacyn Restored. 
 
-Be sure to join us next weekend as we bring you live coverage from Grand Prix Mexico City and Grand Prix Kuala Lumpur! 
+Be sure to join us next weekend as we bring you live coverage from Grand Prix Mexico City and Grand Prix Kuala Lumpur!
 
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LCuz8hQLKX8">Grand Prix Nashville Finals: Reid Duke vs. Todd Anderson</a>
 
 * * *
 

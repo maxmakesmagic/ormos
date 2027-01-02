@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: e96bab4edbd89e7ddb5954153c2c45745f44dbeee7b6055ca5b745dfe4aea443
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/Kc6s9aUjqqY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -72,6 +67,8 @@ render_recovery:
   occurrences: 1
 ---
 Luis Scott-Vargas discusses his Standard deck choice with Zac Hill. LSV and U.S. teammate Alex Binek switched into the Wolf Run Ramp deck as an answer to Delver and Birthing Pod decks.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Kc6s9aUjqqY">World Magic Cup 2012 Deck Tech: Wolf Run Ramp with Luis Scott-Vargas</a>
 
 <section class="archive-deck" data-deck id="luis_scott-vargas">
 <h2>Luis Scott-vargas</h2>

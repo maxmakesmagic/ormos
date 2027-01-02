@@ -43,11 +43,6 @@ archive_source:
   template: aspx
   sha256: 175d1a346497e42950e68f3302ffa44b53241ac0c299bbd9ae7258398414d8d8
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/R-JDcEDqexo&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -79,6 +74,8 @@ render_recovery:
   occurrences: 23
 ---
 Martin Juza of the Czech Republic shares his Black-white Tokens Standard deck, which was a popular choice among many of the top pros here at Worlds. Juza finished 4-2 in Thursday's six rounds of Standard.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=R-JDcEDqexo">Worlds 2008 Deck Tech: Black-white Tokens</a>
 
 <section class="archive-deck" data-deck>
 <h2>Martin Juza</h2>

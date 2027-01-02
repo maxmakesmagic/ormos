@@ -58,21 +58,6 @@ archive_source:
   template: aspx
   sha256: 518b65ac8787168b06017522a9d0f3da7ff9dacddac1c91f8b3d7ec3c7721c8a
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/rI31VjACcpk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/AL5qKwCv0Pk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/iaibMkWknms
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -230,13 +215,11 @@ Congratulations to Alexander Hayne, Grand Prix Vancouver Champion!
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div><div><img alt="What's being said about us..." src="http://luna/mtg/images/widgets/twitter/header.png"></div><div><a href="https://twitter.com/search?q=#gpvan">Tweets about #gpvan</a></div><div><a href="http://twitter.com/#search?q=%23gpvan"><img alt="Join the Conversation" src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png" title="Join the Conversation"></a></div></div><div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=rI31VjACcpk">Grand Prix Vancouver 2014 Finals: Alexander Hayne vs. Peter Sundholm (Standard)</a>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=AL5qKwCv0Pk">Grand Prix Vancouver 2014 Semifinals (Standard)</a>
 
-  
-
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=iaibMkWknms">Grand Prix Vancouver 2014 Quarterfinals (Standard)</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png">&#10;      </div>&#10;    </td>&#10;    <td> </td>&#10;    <td> Streaming video coverage of Grand Prix Vancouver provided by Marshall Sutcliffe, Pro Tour Hall of Famer Randy Buehler, Brian David-Marshall, Rashad Miller, and Garth Avery. For a complete playlist of all the matches, visit <a href="https://www.youtube.com/playlist?list=PLXvWVmmqyaqi3tJmo_IvhYTnhbPrz79_8">ggslive's YouTube page</a>.</td>&#10;  </tr>&#10;</tbody></table>
 

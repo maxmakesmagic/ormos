@@ -66,12 +66,7 @@ archive_source:
   captured_at: '2021-10-17 14:14:48+00'
   template: drupal
   sha256: fcc59a4bb6e0528fdd4551adc69d47a459a27ba017de45e52f1d1a2fd0a7542d
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/wvT4VzOzbs4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 It's not every day you get another shot at something big.
 
@@ -84,6 +79,8 @@ In 2018, we unveiled [*Core Set Cube* on *Magic Online*](/en/articles/magiconlin
 However, it was clearly time for a change. It felt like it didn't live up to its full potential. It's been about a year since the last time we've seen *Core Set Cube*, and since then, it's gotten some big upgrades, new perspectives, and a name change.
 
 Hi, I'm Harper O'Neill, designer of ***Alpha Core Set Cube***. I'm the senior retail development specialist for the Wizards Play Network at Wizards of the Coast, and I work closely with your local game stores to bring out their best. I've also organized cube nights at Wizards for almost nine years, and this cube has withstood the test of time. You can find me at [@imharperoneill](https://twitter.com/imharperoneill?lang=en) on Twitter. It's wonderful that I get to reintroduce myself to you with my favorite cube.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wvT4VzOzbs4">Introducing: the Alpha Core Set Cube! What's Your Draft Pick? w/ Harper O'Neill | Good Morning Magic</a>
 
 ***Alpha Core Set Cube*** **comes to *Magic Online* on September 29 and will run for a week!**
 

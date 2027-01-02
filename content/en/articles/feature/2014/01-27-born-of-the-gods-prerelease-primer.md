@@ -83,11 +83,6 @@ archive_source:
   template: aspx
   sha256: f9f086a328add17c66ffb164ee1917bb8ad091db49257c8e881c2076002a29a9
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/SfHuYo9Hw1Q
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -104,9 +99,9 @@ Elspeth Tirel, knight errant, did not come to Theros to become the Sun's champio
 
   
 
-Unfortunately for her, there is no rest for Elspeth on Theros! 
+Unfortunately for her, there is no rest for Elspeth on Theros!
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SfHuYo9Hw1Q">Born of the Gods English Trailer</a>
 
 Yeah, thanks Xenagos. Jerk! On the plus side, though, Elspeth does not face her destiny alone. She has you, brave heroes, to aid her! Let's look at how.
 

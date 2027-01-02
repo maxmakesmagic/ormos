@@ -58,21 +58,6 @@ archive_source:
   template: drupal
   sha256: eb2cb88ac045dd280f82ba2a91c96ebab60cc792e1d84910eafd82c3d70b1715
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/PesnGXZbybM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/KClAvIC_Z5Q
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/uy4BESjEMX8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -111,6 +96,8 @@ That means we also lost four from our previous Top 25. Petr Sochůrek, Ivan Floc
 
 So, the Pro Tour happened. What now?
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=PesnGXZbybM">The State of Standard</a>
+
 # After That, Read, Watch, or Listen to These
 
 1.  [Interview with JC Frenette, designer of *Magic: The Gathering Puzzle Quest*](http://nerdreactor.com/2017/05/15/jc-frenette-designer-magic-gathering/) | Nerd Reactor | Brian Chu
@@ -121,6 +108,8 @@ So, the Pro Tour happened. What now?
 
 Oh, so this explains why I played against this deck like five times yesterday evening. There were so very many cats in this one. And cat puns.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=KClAvIC_Z5Q">Budget Magic: Aristocats vs GB Delirium (Match 1)</a>
+
 1.  [The Dangers of A Bigger Ban List](http://www.starcitygames.com/article/35110_The-Dangers-Of-A-Bigger-Ban-List.html) | StarCityGames.com | Sheldon Menery
 
 This one might just generate a bit of discussion, and Menery walks through the dangers of expanding the ban list and making their banning philosophy less conservative.
@@ -128,6 +117,8 @@ This one might just generate a bit of discussion, and Menery walks through the d
 1.  [Tolarian Winds: "Pro Tour Ad Nausea" - A *Magic: The Gathering* Vlog](https://www.youtube.com/watch?v=uy4BESjEMX8) | Tolarian Community College | The Professor
 
 Prof thinks the Pro Tour *Amonkhet* broadcast was a significant success, but he has some advice for, well, us on a few improvements that could be made.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=uy4BESjEMX8">Tolarian Winds: "Pro Tour Ad Nausea" - A Magic: The Gathering Vlog</a>
 
 # What to Watch Tonight
 

@@ -58,18 +58,15 @@ archive_source:
   captured_at: '2016-04-28 14:56:25+00'
   template: drupal
   sha256: cb41ae16ab570a3130f958b697594bbdd6b53fd94e64ff7d909d0756dcf21058
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/CsDHkTWf4Vw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Five Planeswalkers, five origin stories. *Magic Origins* chronicles the growth of five iconic Planeswalkers through the cards, and this edition of Inside R&D dives into the stories of the set, the Planeswalkers, and designing the cards that tell their tales.
 
 * * *
 
 Today, we explore the mysterious origins of Liliana Vess, the healer-turned-necromancer whose origins are tied to Dominaria—but whose ascension to powerful master of the undead took place on Innistrad.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CsDHkTWf4Vw">Magic: The Gathering - Inside R&amp;D Magic Origins: Liliana</a>
 
 * * *
 

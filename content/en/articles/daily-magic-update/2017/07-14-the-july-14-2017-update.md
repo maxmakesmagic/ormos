@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 4c4326a007a9a38789ad367151ea833ef43a3c71a06c566735ad43c896a274f9
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/iUg1qz0Kxb8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -120,6 +115,8 @@ Are you a dog or a cat person? Doesn't matter, because Flores and Chapin are bot
 "But Blake," you say to your computer screen for some reason, "I mostly play Commander, and most of this content is Standard!"
 
 I hear you, random internet person, I hear you.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=iUg1qz0Kxb8">Top Commander Cards in Hour of Devastation | MTG</a>
 
 1.  [Modern Revolution: *Hour of Devastation*](http://www.mtgmintcard.com/articles/writers/lee-shi-tian/modern-revolution-hour-of-devastation) | MTG Mint Card | Lee Shi Tian
 

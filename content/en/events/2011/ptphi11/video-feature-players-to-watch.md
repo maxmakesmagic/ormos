@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-06 18:03:32+00'
   template: aspx
   sha256: 026aa343538457f7758b35dd64a860820f15f77d020ed52f92ef4fcd2f4e888c
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/pLwMBMCyw90&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 With more than half the 2011 season in the books and players prepared for the big points available at the Pro Tour, Rich Hagon and Brian David-Marshall run through the top names to follow this weekend in Philadelphia.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=pLwMBMCyw90">Pro Tour Philadelphia 2011: Players to Watch</a>

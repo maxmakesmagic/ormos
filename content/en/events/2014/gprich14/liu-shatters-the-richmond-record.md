@@ -50,26 +50,6 @@ archive_source:
   template: aspx
   sha256: e31232dfc5b2ea965b8610d5790b7a4249419ae755a642dc6b6ac1015175b1d4
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/zoQIFwXosGM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/k1pXtPBkfgk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/Vgk2JGmvLXQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/8WWZD28_NFA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -303,15 +283,13 @@ Have a great evening from Richmond, Virginia—the new home of the largest Const
 
 * * *
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=zoQIFwXosGM">Grand Prix Richmond 2014 Finals: Brian Liu vs. Vipin Chackonal (Modern)</a>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=k1pXtPBkfgk">Grand Prix Richmond 2014 Semifinals (Modern)</a>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Vgk2JGmvLXQ">Grand Prix Richmond 2014 Quarterfinals (Modern)</a>
 
-  
-
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8WWZD28_NFA">Grand Prix Richmond 2014 Quarterfinals 2 (Modern)</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png">&#10;      </div>&#10;    </td>&#10;    <td> </td>&#10;    <td> Streaming video coverage of Grand Prix Richmond provided by SCGLive's Cedric Phillips, Pro Tour Hall of Famer Patrick Chapin, and Matthias Hunt. </td>&#10;  </tr>&#10;</tbody></table>
 

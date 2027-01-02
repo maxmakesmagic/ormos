@@ -41,11 +41,8 @@ archive_source:
   captured_at: '2022-08-11 14:14:49+00'
   template: drupal
   sha256: dfc8c9d7093f73ea038a925e98b4a49d04e5106ff112abe539a3d22dc0c39393
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/e1p5ZgdqCxc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Calling back to the original *Mirrodin* block, Christian Valenti discusses his deck choice with Brian David-Marshall that for the *Scars of Mirrodin* Block Constructed rounds at Pro Tour Nagoya.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=e1p5ZgdqCxc">Pro Tour Nagoya Deck Tech: Red-green Fresher-maker with Christian Valenti</a>

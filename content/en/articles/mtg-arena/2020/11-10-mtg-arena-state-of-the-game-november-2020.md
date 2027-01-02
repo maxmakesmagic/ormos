@@ -97,16 +97,13 @@ archive_source:
   captured_at: '2024-05-20 05:21:35+00'
   template: contentful
   sha256: 891b67c464d1a901709f7da70fa5c5d331019f81b082f53ac27dd025b724b526
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/8XrL0iavmSY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 # *Kaladesh Remastered*
 
 Gather your crew, inspect your Aether, and, for your safety, please remain seated inside your Vehicles until scheduled maintenance has come to a complete stop. It's almost time for *Kaladesh* and *Aether Revolt* to return to *MTG Arena* in *Kaladesh Remastered*, which means it's time for the November State of the Game!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8XrL0iavmSY">Kaladesh Remastered comes to Magic: The Gathering Arena!</a>
 
 ## Era of Innovation
 

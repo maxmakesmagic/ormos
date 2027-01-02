@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: f1ed6ab175c39bbfcb71e75c0c1078def818728aa837e79748d61a4df1eb1652
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/oWHy3_-RIfc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -106,6 +101,8 @@ Dive deep into the work behind [Spire of Industry](https://web.archive.org/web/2
 *Aether Revolt* lead developer Ben Hayes stops by to talk to the Commanderin' crew about, well, *Aether Revolt* and Commander. Learn about legends, tune in for the top effects, and stay for the epic sorceries.
 
 And if that's your cup of tea, also check out the [Mana Source's *Aether Revolt* Commander spotlight](https://www.youtube.com/watch?v=oWHy3_-RIfc) right about here:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=oWHy3_-RIfc">MTG – Aether Revolt EDH/Commander Deck Tech Spotlight for Magic: The Gathering!</a>
 
 1.  [Back to Back](http://articles.mtgcardmarket.com/back-to-back/) | MTG Card Market | Brennan DeCandio
 

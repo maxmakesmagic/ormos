@@ -172,28 +172,15 @@ archive_source:
   captured_at: '2022-05-24 03:36:25+00'
   template: drupal
   sha256: b97fe9bc7bc0626ef6bb7cf7eeb982931da638dadadce5ec8f7faa38291bad3a
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/rc76FBnD-6A
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ji0yvuchkKw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/tC7LzzXDtQc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The camaraderie. The storytelling. The action. *Dungeons & Dragons* has been the standard in fantasy roleplaying since a year that begins with a 1. That's right, the ancient times. And now *Magic* is getting in on the fun with *Dungeons & Dragons: Adventures in the Forgotten Realms*, the first D&D-themed *Magic* set. Let's take a look at the new mechanics that await you in your adventures.
 
 ![Circle of Dreams Druid](https://media.wizards.com/2021/afr/en_PXGSZcaUuS.png)![Variant Circle of Dreams Druid](https://media.wizards.com/2021/afr/en_Ms5NG9iZzI.png)
 
 # Dungeons
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=rc76FBnD-6A">Venture Into The Dungeon | First Look: Adventures In The Forgotten Realms | Magic: The Gathering</a>
 
 Dungeons are a major part of the D&D experience, and they're a big part of the *Adventures in the Forgotten Realms* experience as well. Dungeon is a brand-new card type. There are three dungeons in this set, including Dungeon of the Mad Mage. The three may be familiar to long-time D&D adventurers.
 
@@ -241,6 +228,8 @@ Flavor words look just like ability words, which is cool because neither has any
 
 # Roll a d20
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ji0yvuchkKw">Dice: Roll a D20 | First Look: Adventures In The Forgotten Realms | Magic: The Gathering</a>
+
 Little is guaranteed while on an adventure. Sometimes you just have to see where fate takes you. No D&D-themed set would be complete without some d20s flying across the table. While some silver-clad adventurers are familiar with dice from previous unbelievable adventures, this marks the first time these particular elements of chance will be used in realms with borders cloaked in black. Let the good times roll.
 
 Some effects in this set instruct you to roll a d20. A d20 is, of course, a 20-sided die. The other dice traditionally used in a game of D&D (d4, d6, d8, d10, d12, and percentile dice) don't show up in the main set. Some of them may show up elsewhere. It's hard to say; they're unpredictable.
@@ -252,6 +241,8 @@ Each card in the main set that asks you to roll a d20 will have a *results table
 It'll pick up deathtouch for any result. Anything from 10 to 19 will also give it a small power bump, and a 20 will pack on the bonuses, making it a nightmare for your opponent to block.
 
 # Class
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=tC7LzzXDtQc">Class Enchantments | First Look: Adventures In The Forgotten Realms | Magic: The Gathering</a>
 
 Are you the brave fighter who leads the charge? The studious cleric who keeps everyone alive? The charismatic bard who inevitably ends up on TikTok? New Class enchantments let you and your deck express your chosen vocation and demonstrate exactly what you bring to the party.
 

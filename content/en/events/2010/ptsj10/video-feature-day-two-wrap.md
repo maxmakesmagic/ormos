@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 11:00:09+00'
   template: aspx
   sha256: 7536d056b667bdd2d0099d901116691e0be21d78e247ea18bceee142ff195477
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/vYG3nxIXfxk&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 The 16 rounds of Swiss are complete, and we're left with a robust Top 8 ready to return Sunday for the *Rise of the Eldrazi* Booster Draft. Rich Hagon and Brian David-Marshall run down the big names and stories to watch as we move closer to crowning the second Pro Tour champion of the 2010 season.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=vYG3nxIXfxk">Pro Tour-San Juan: Day Two Wrap</a>

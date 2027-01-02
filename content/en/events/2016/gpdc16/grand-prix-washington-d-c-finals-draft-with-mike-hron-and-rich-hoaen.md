@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2017-04-15 17:02:16+00'
   template: drupal
   sha256: 14234511c14a09ab06d9d9ef95f9e71dc67b888aea166a26002e3b4c1ab308fb
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/p7Xmmfrw4QA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Team Booster Draft is a unique beast that both Mike Hron and Rich Hoaen have a history of succeeding in. Follow the drafts of Mike Hron and Rich Hoaen from the finals of Grand Prix Washington, D.C. to see how they approach the format.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=p7Xmmfrw4QA">Grand Prix Washington D.C. Finals Draft: Hron and Hoaen</a>

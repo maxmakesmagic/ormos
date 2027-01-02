@@ -57,31 +57,19 @@ archive_source:
   captured_at: '2017-11-24 04:26:21+00'
   template: drupal
   sha256: 00bedfdbde3d57124beab2f247287eef958dacadeba30eb3308bb6095f97286f
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/XG3muAsD50Y
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/bHIjn3bEUkc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/7tSd51hz5pw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/2tu-L841V00
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Pro Tour *Amonkhet* has come and gone, and wow was it spectacular! A few old favorites (Marvel) and a bunch of new strategies came to the forefront as players edged their way to a hopeful Top 8 slot. As custom with any Pro Tour, I've ran a series of matches with some of the best and sweetest decks to come from the tournament. What was the story of Pro Tour *Amonkhet*? Eldrazi versus Zombies. Fitting to the storyline *Eldritch Moon*, Zombies were able to overcome the monstrous Eldrazi in spectacular fashion.
 
 So, what decks did I choose for this version of Running the Gauntlet? Enjoy the videos below to find out!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=XG3muAsD50Y">Cool Combos and Delicious Decks: White-Black Zombies</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=bHIjn3bEUkc">Cool Combos and Delicious Decks: Temur Marvel</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7tSd51hz5pw">Cool Combos and Delicious Decks: Mono Black Zombies</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=2tu-L841V00">Cool Combos and Delicious Decks: New Perspectives</a>
 
 For those who watched, you may have noticed I added an extra match in there, one that I believe to have definitely been worth it. You get your Zombies, your Eldrazi, and maybe even a sun; what more could you want?
 

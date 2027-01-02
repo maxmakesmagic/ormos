@@ -136,16 +136,6 @@ render_recovery:
   - Volition Reins
   - Genesis Wave
   occurrences: 145
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/7-cgkPpcNRc?fs=1&amp;hl=en_US
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/VL7zRK6YV9A?fs=1&amp;hl=en_US
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 *Wizards of the Coast offices are closed for the Thanksgiving holiday. Last week's article is below in case you missed it, and we'll be back with new articles on Monday, November 29!*
 
@@ -466,9 +456,13 @@ Here are a couple of **Magic Online** matches where I tried my hand at the Proli
 
 Enjoy!
 
-Versus Blue-Black Conley Woods-style  
+Versus Blue-Black Conley Woods-style
 
-Versus Three-Color Genesis Wave  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7-cgkPpcNRc">Standard Battle! U/W Proliferate v. B/U Conley-style</a>
+
+Versus Three-Color Genesis Wave
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=VL7zRK6YV9A">Standard Battle! U/W Proliferate v. Genesis Wave</a>
 
 * * *
 

@@ -59,14 +59,7 @@ archive_source:
   captured_at: '2023-08-15 20:35:57+00'
   template: contentful
   sha256: 1478e3f9535b707af18d6cdc36eceb9688e26e9e692f97698d6b24704c4fd16f
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/5wlBofOnmg4
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
+render_recovery: []
 ---
 **In this edition:**
 
@@ -112,6 +105,8 @@ As more sets and cards are released in *MTG Arena*, some players are bound to ge
 ### Gen Con-clusion
 
 As *Magic* grows, we're always excited to give you a look ahead. For those who couldn't make it to Gen Con, don't despair! You can watch the presentation from the *Magic* at 30 panel discussion below!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5wlBofOnmg4">Magic: The Gathering 30th Anniversary Panel at GenCon – A Recap of MTG's Past, Present &amp; Future</a>
 
 ## Renewal and Rotation Coming September 5
 

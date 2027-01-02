@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: c3995e51e3b39558bce24e0ea0d4968ebf984d95f958495fd009294a1520f6d4
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/TwdCEw8ySCU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -92,6 +87,8 @@ Okay, it's not really ever. But Sara and Will held a wedding with a *Magic* them
 1.  [MTG - What *Magic: The Gathering* Does Better Than Other Games](https://www.youtube.com/watch?v=TwdCEw8ySCU) | Tolarian Community College | The Professor
 
 The Professor discusses the fostering of community and how *Magic* is conducive to a social experience unlike any other.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=TwdCEw8ySCU">What Magic: The Gathering Does Better Than Other Games</a>
 
 1.  [Everything's Going Rite: Top 8 at Pro Tour *Shadows over Innistrad*](http://www.channelfireball.com/articles/everythings-going-rite-top-8-at-pro-tour-shadows-over-innistrad/) | ChannelFireball | Luis Scott-Vargas
 

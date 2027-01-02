@@ -278,11 +278,6 @@ render_recovery:
   - Mystical Tutor
   - Shadow Rift
   occurrences: 255
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/d0pCt6BHTdM?fs=1&amp;hl=en_US&amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;    <tbody><tr>&#10;      <td rowspan="7">&#10;        <img src="https://i.ormos.uk/c0/ee/c0eebecdb096e47e7c250f14f0e8df789ca916aae92b96db98a6f91afae6e277.jpg">&#10;      </td>&#10;      <td>&#10;        <b>Anton Jonsson</b>&#10;      </td>&#10;      <td rowspan="7">Five Pro Tour Top 8 appearances ... Made back-to-back Top 8s at Limited Pro Tours in 2004 ... Nine Grand Prix Top 8 finishes, with a victory at Seville 2003 ... One of the game's most accomplished and feared Limited players ... Key figure in the rise of European <b>Magic </b> in the early 2000s ... Shares his drafting knowledge and expertise with the community through popular columns and videos.</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Class of: <b>2011</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Hometown: <b>Umeå, Sweden</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Debut: <b>Pro Tour Tokyo 2000-01</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Lifetime Pro Points: <b>206</b></td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -971,6 +966,8 @@ Listed below are notable decklists from Anton Jonsson's Pro Tour career.
 ### Video
 
 ### Hall of Fame Profile
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=d0pCt6BHTdM">Pro Tour Hall of Fame 2011: Anton Jonsson</a>
 
 *   [Pro Tour Nagoya 2005 Finals: Anton Jonsson vs. Shu Komuro](https://media.ormos.uk/51/e4/51e4f535151f23279587df1afccd36005508172d97d5830a09ec1f8d203351d2.mp4) (57 MB WMP)
 *   [Pro Tour Nagoya 2005 Semifinals, Part I: Anton Jonsson vs. Terry Soh](https://media.ormos.uk/89/bc/89bc36029e62e34854f67f43b88798b32fbcbf76cfc48e73ca242c595e8a6a1c.mp4) (45 MB WMP)

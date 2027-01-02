@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2024-05-18 01:15:39+00'
   template: contentful
   sha256: e314147b31c89b09fa6cc373660fa645d981757d0eac6e8d15b4082e26e7834d
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/16RtLoUZgIY
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
+render_recovery: []
 ---
 **In this edition:**
 
@@ -101,6 +94,8 @@ You'll have another option to reach for the big events on Friday, June 9, with t
 Then, with invitation in hand, you'll be ready for the [Qualifier Weekend event, June 10–11](https://magic.gg/events/qualifier-weekend). The format is Traditional Historic (Best-of-Three), so start planning and practicing now!
 
 ## Ian Adams Talks about Battles in *MTG Arena*
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=16RtLoUZgIY">Battle Mechanic Spotlight | March of the Machine</a>
 
 ***Join Ian tomorrow for a Q&A session on* [*the Magic Discord channel*](https://discord.gg/wizards-magic) *Tuesday, May 30, from 1 p.m to 2 p.m. PT!***
 

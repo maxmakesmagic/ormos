@@ -57,20 +57,15 @@ archive_source:
   captured_at: '2024-05-18 01:17:45+00'
   template: contentful
   sha256: e4fb88002b4fbe92241fcf21f41f647523488d657164f3d44949af94e83a7ec1
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Do5zy7oqetU
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - '"Home is behind, the world ahead, and there are many paths to tread." #MTGxLOTR'
-  occurrences: 1
+render_recovery: []
 ---
 *The Lord of the Rings: Tales of Middle-earth™* brings new cards and new treatments to collect in MTG Arena. Here's a rundown of what you'll find in the set when it launches on Tuesday, June 20!
 
 ## Full-art Map Basic Lands
 
 If the old paths seemed too well trodden, the full-art map basic lands may leave you wondering what lay beyond their edges . . .
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Do5zy7oqetU">"Home is behind, the world ahead, and there are many paths to tread." #MTGxLOTR</a>
 
 You'll be able to collect all ten versions of these cards by purchasing the full-art map lands bundle in the *MTG Arena* Store.
 

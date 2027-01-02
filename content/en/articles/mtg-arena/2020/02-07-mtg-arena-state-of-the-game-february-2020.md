@@ -65,18 +65,15 @@ archive_source:
   captured_at: '2024-05-18 02:26:32+00'
   template: contentful
   sha256: 6aba0bc8c83499f0add0304d04ac5c76a47c280287d3467c3a1dc9befe05e925
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/EDr4kj-flTo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 As we celebrate the release of *Theros Beyond Death* and the upcoming *Magic* World Championship, the February game update brings a variety of ways for you to experience *Magic: The Gathering Arena*.
 
 # *Magic* World Championship XXVI
 
 Sixteen players. $1,000,000 in prizes. In a little over a week's time, the best *Magic* players in the world will travel to Honolulu, Hawaii to compete for the title of *Magic* World Champion. And, this year, they'll be competing on *MTG Arena*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=EDr4kj-flTo">Magic: The Gathering World Championship XXVI Teaser</a>
 
 To support the Draft portion of the event, we've added the option for players to Direct Challenge each other in a Limited Tournament Match that will follow the same rules as other Best-of-Three Draft formats in *MTG Arena.* Players also have the option to choose a 40-card deck as one of the options for other Direct Challenge matches, where you can play around with options like timers and who goes first.
 

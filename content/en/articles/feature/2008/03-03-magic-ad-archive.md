@@ -76,16 +76,6 @@ archive_source:
   template: aspx
   sha256: 55c25306867615e50c7f558eebf87c8229926e121f265b742ffefd14ec46078e
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/l0UeBx8lGlY
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/LdY21dW_5KY
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Rhox')
@@ -110,26 +100,6 @@ render_recovery:
   labels:
   - Kezzerdrix
   occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Fn2BMbg5yLo
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/iTKSLWHYXVo
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/KbnyMWqLI60
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/SgPEhrB7ebc
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -143,17 +113,29 @@ To accompany the release of *Portal* in 1997, Wizards produced a series of "life
 
 ### Entertainment
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=l0UeBx8lGlY">Magic: The Gathering: Entertainment</a>
+
 ### Competition
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LdY21dW_5KY">Magic: The Gathering: Competition</a>
 
 In 1998 came a new series of ads that was less concerned with broad appeal than with making **Magic** look like fun, particularly for established gamers. It was our ad agency at the time that suggested framing these ads as "behind the scenes" looks at an over-the-top, fantasy version of **Magic** R&D. The ad agency had free reign to select the cards that would be featured in the ads based on their visual appeal, but they did choose cards—such as Rhox, Orgg, and Kezzerdrix—that have at least niche popularity with established **Magic** players. Once again, these ads feature the current **Magic** starter product at the time they were made—in this case, *Portal Second Age*.
 
 ### Fluffy Bunny
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Fn2BMbg5yLo">Magic: The Gathering: Fluffy Bunny</a>
+
 ### The Mailbag
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=iTKSLWHYXVo">Magic: The Gathering: The Mailbag</a>
 
 ### The Demo Game
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=KbnyMWqLI60">Magic: The Gathering: The Demo Game</a>
+
 ### Bob from Accounting
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SgPEhrB7ebc">Magic: The Gathering: Bob from Accounting</a>
 
 Fun fact: In the "Bob from Accounting" ad—previously featured [here](/en/articles/arcana/2004/12-02-orgg-vs-bob-from-accounting) as a slightly less convenient 6.7 MB zipped file—the player on the right in the test game is played by Brian Selden, the 1998 **Magic** World Champion.
 

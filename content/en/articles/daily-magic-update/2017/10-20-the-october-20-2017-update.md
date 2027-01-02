@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2022-06-30 15:56:50+00'
   template: drupal
   sha256: c326a239f5187587fc02497aa122e1e0824a68adf0cab06ebb8674eaab3bb570
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/4LBPeVBjtro
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The Daily *Magic* Update is a roundup of everything *Magic* you should know on October 20, 2017. Today's Update is brought to you by the weekend. Just like every other Friday ever.
 
@@ -123,3 +118,5 @@ SaffronOlive is knocking some decks out of the park this week, and [this clip](h
 Those are some dirty words strung together—and it's an experience that only kind of resembles the *Magic* you're most likely used to playing. I mean, any deck that makes [Hollow One](https://web.archive.org/web/20171020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hollow+One) and [Dragonlord Kolaghan](https://web.archive.org/web/20171020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Kolaghan) all-stars at the same time has got to be doing some weird stuff.
 
 But, hey, it's Eternal Weekend, so let's break out a little bit of weird and take a look at a deck that's going to lead to confusing board states on stream all weekend long.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4LBPeVBjtro">[MTG] Vintage Dredge | Deck Tech</a>

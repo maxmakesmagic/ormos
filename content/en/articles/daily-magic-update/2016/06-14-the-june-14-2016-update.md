@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 5b75bd3d3bc0ec25b797ceab4e50c278e2c23d0f73cdd4a59b9fa87176af7606
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/3QIZqX-bk3w
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/qomn2vnlv6M
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -102,6 +92,8 @@ Ant Tessitore and Mike Linnemann are all geared up to talk flavor in *Eternal Ma
 
 For something so important to the overarching story of *Magic*, The Mending is little-understood among people who aren't on top of every single bit of flavor. Seiben has you covered, explaining this pivotal event in detail and giving you the scoop as to why things are the way they are.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=3QIZqX-bk3w">MTG Lore: The Mending</a>
+
 1.  [Pauper Resources](http://www.gatheringmagic.com/alexullman-06142016-pauper-resources/) | Gathering Magic | Alex Ullman
 
 It's aggregation-ception as I point you to an article that points you to other articles that have actual Pauper content. At least I assume they do. I refuse to go that deep. Never again.
@@ -109,6 +101,8 @@ It's aggregation-ception as I point you to an article that points you to other a
 1.  [Dies to Removal—MTG Video Podcast with Tolarian Community College—Special Charity Edition!](https://www.youtube.com/watch?v=qomn2vnlv6M) | The Mana Source | Wedge and The Professor
 
 Wedge and The Professor team up for a charity podcast. They talk about this and that and charity, but you're watching because it teams up two of *Magic*'s top YouTube personalities. Also, for Wedge's sleek new silky look and The Professor's dapper clothes.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qomn2vnlv6M">Dies to Removal – MTG Video Podcast with Tolarian Community College – Special Charity Edition!</a>
 
 1.  [Fortune Telling](http://cardboard-crack.com/post/145715291886/fortune-teller) | Cardboard Crack
 

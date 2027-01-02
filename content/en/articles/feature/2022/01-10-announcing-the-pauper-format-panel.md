@@ -83,11 +83,6 @@ archive_source:
   template: contentful
   sha256: f239a69cdbfd35521ef67ccd46f78afeec8551e3884e33ce2e6e33c2be2ae1d3
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/0AZyncays2w
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:BeyondBasicsMagic@gmail.com
@@ -103,6 +98,8 @@ Around 15 years ago, I remember starting to play the format on *Magic Online*, b
 The format has come a long way since then! For one, I can no longer cast Empty the Warrens (which is for the better). It's also grown a lot thanks to events on *Magic Online* and massive support from the community.
 
 Today, I want to announce something big for Pauper, a change that helps the format's health and ties right into the community. In fact, if you want to watch it (which I do recommend you do, as you'll get even more than you do in this article), it's today's episode of Good Morning *Magic*:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=0AZyncays2w">HUGE News for Pauper! Announcing: The Pauper Format Panel | Magic: the Gathering Design | PFP</a>
 
 But this was a big enough deal that I wanted to make sure there was a text version, too. So, dear reader, here we are! Let me give you the rundown.
 

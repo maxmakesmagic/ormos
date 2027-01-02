@@ -75,16 +75,13 @@ render_recovery:
   occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/iFNGZJW28-w
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: https://share.transistor.fm/e/1131bc17?color=FFFFFF&background=30343C
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
 *On Vryn*
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=iFNGZJW28-w">Epilogue 2: Bring the End, Part 2 | Outlaws of Thunder Junction</a>
 
 Jace blinks sweat and oil from his eyes and shivers from fever. The small room smells equal parts haunting and nostalgic, like he's a ghost come to call long past his exit. The light from a nearby lamp glares and reveals; it makes the few cables he has left wince. He feels embarrassed for his homecoming to be in such an unnatural state. Jace marvels as his mother leaps into action; she engages without pause or question.
 

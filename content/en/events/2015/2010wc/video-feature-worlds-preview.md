@@ -49,13 +49,10 @@ archive_source:
   captured_at: '2021-12-05 15:44:43+00'
   template: drupal
   sha256: ba3d40ee996e7aaabf736e1451bae0d7fb72c3f32e58d96d0f1416ac571b818d
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ixLU6J7B5vA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Pro Tour Historian Brian David-Marshall and Pro Tour Statistician Rich Hagon set the stage at the 2010 World Championships, spotlighting the top storylines to follow here in Chiba.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ixLU6J7B5vA">2010 Worlds: Preview</a>
 
 *   [Complete coverage of the 2010 World Championships](https://web.archive.org/web/20101209000000/https://magic.wizards.com/node/340296)

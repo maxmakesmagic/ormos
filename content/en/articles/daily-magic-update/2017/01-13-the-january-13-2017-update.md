@@ -58,21 +58,6 @@ archive_source:
   template: drupal
   sha256: de1505f6406b3914b92423f6ecb38dc2e76337598c397360b8174909051e9d42
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/NwmZvj5n05U
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/RUwBMO_dJmM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/CoC67_jq1PA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -97,15 +82,21 @@ But if your mood is less "corporate communications" and more "OH YES! [THE *AETH
 
 Oh, and if you're looking for more prep for the Prerelease, check out [The Mana Source's Prerelease Guide](https://www.youtube.com/watch?v=NwmZvj5n05U) or [this report from Soh Weng Heng](http://www.mtgmintcard.com/articles/writers/soh-weng-heng/aether-revolt-prerelease-at-the-sss), who played *Aether Revolt* at the Super Sunday Series, *or* this [visual set review from Limited Resources](https://www.youtube.com/watch?v=0uBVhuMVbPU).
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NwmZvj5n05U">MTG – Aether Revolt Prerelease Guide: Everything You Need to Know!</a>
+
 # After Those, Read, Watch, or Listen to These
 
 1.  [Exclusive *Aether Revolt* Pre-Prerelease](https://www.youtube.com/watch?v=RUwBMO_dJmM) | Windmill Slam | Denis and Oisin
 
 Or maybe your mood is more "My Prerelease doesn't start till tomorrow, I need my fix now!" In that case, gorge yourself on Pre-Prereleases! There is, of course, the [LoadingReadyRun Pre-Prerelease](https://www.youtube.com/watch?v=roGdg3WrzdQ&t=47s), but now there's also the Windmill Slam Pre-Prerelease on a slightly smaller scale, but with way more Irish accents.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=RUwBMO_dJmM">Exclusive Aether Revolt Pre-Prerelease</a>
+
 1.  [Top 10 *Aether Revolt* Rares/Mythic Rares (+ Top 5 Uncommons!)](https://www.youtube.com/watch?v=CoC67_jq1PA) | Strictly Better MTG | Dev
 
 Okay, now you're all set for the Prerelease. You're rested, you've got a plan, you know what to expect. But what do you do when after you've gorged yourself on prize packs and people want to trade? What cards should you be trying to collect? Dev's here to help his wizards, just like always, offering up the best cards in the set, uncommon and up.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CoC67_jq1PA">Mtg: Top 10 Aether Revolt Rares/Mythics (+ Top 5 Uncommons!)</a>
 
 1.  [Control Is Back!](http://www.starcitygames.com/article/34373_Control-Is-Back.html) | StarCityGames.com | Shaheen Soorani
 

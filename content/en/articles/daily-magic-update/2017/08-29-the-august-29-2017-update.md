@@ -63,11 +63,6 @@ render_recovery:
   target: https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fstaynerd%2Fposts%2F1101046686696468&width=500
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/rTRRweNR2tQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -132,6 +127,8 @@ It's Dem Boyz (Mike Sigrist, Alexander Hayne, and Steve Rubin) versus the Peach 
 [SO MANY *Ixalan* Previews/Spoilers!!!](https://www.youtube.com/watch?v=u7oB2RRQfdA) | Strictly Better MTG | Dev
 
 [*Ixalan* Spoilers: Jace, Cunning Castaway; Kopala, Warden of Waves; Goring Ceratops; and more!](https://www.youtube.com/watch?v=rTRRweNR2tQ) | The Mana Source | Wedge
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=rTRRweNR2tQ">Ixalan Spoilers: Jace, Cunning Castaway, Kopala, Warden of Waves, Goring Ceratops, and more – MTG!</a>
 
 # Top 25
 

@@ -59,11 +59,6 @@ archive_source:
   template: drupal
   sha256: d97db9c8967ee052d510d18be29ca512fb3945146ff6c7b5aa29dd977db15845
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/P9f04sdNOWs
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: http://www.exporeforma.com.mx%20
@@ -75,7 +70,7 @@ render_recovery:
 ---
 <table><tbody><tr><td><img alt="Magic: the Gathering Grand Prix" src="https://i.ormos.uk/e2/4c/e24cab023c05a052d3b67bf67feea617c4039f3ad957f7c7d398020efa97229d.jpg"></td>&#10;		</tr></tbody></table>
 
-<table><tbody><tr><td>&#10;&#10;			<h2>Introduction to Magic Grand Prix</h2>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><a class="youtube-video" href="https://www.youtube.com/watch?v=P9f04sdNOWs">An Introduction to Magic Grand Prix</a>&#10;&#10;			<h2>Introduction to Magic Grand Prix</h2>&#10;			</td>&#10;		</tr></tbody></table>
 
 Grand Prix are the biggest open events run around the world, attracting hundreds of **Magic** players to battle for prizes and glory in a festival atmosphere. They're high-energy and often feature the best players in the world. But you don't have to be a pro to play—Grand Prix are open to players of all ages and no invitation is necessary. Playing a good game is all that matters, and with high Planeswalker Points multipliers on the main event and cash prizes all the way down to at least 64th place, one thing is certain: a Grand Prix is sure-fire great time.
 

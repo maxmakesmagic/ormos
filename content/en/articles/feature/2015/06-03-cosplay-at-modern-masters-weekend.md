@@ -58,21 +58,12 @@ archive_source:
   captured_at: '2016-05-03 04:58:33+00'
   template: drupal
   sha256: 99a501e985b0c2e3579786fa98c4574db478938887569fbddea0e1ac7739b7b0
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/-zFkrI17OL0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Z-rMeEvgWtM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ZKAXLuNC91M
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 There was more to *Modern Masters* Weekend than some (historic) Grand Prix. Many fans came out to cosplay in Las Vegas!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=-zFkrI17OL0">Modern Masters Weekend: Cosplay at Grand Prix Las Vegas</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Z-rMeEvgWtM">Modern Masters Weekend: Chiba Cosplayer Draft</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ZKAXLuNC91M">Modern Masters Weekend: Cosplay by Nina Van Rompaey</a>

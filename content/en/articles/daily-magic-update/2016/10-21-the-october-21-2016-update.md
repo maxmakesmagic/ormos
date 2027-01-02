@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 8f832a97f729927f8913baeb3f880fd002a67197083fd5a0e4fa2098e02a5c65
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Tt1kcNONOM8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -83,6 +78,8 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on O
 *   [Electrostatic Pummeler](https://web.archive.org/web/20161021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Pummeler): [https://www.youtube.com/watch?v=Yic95JBS6fI](https://www.youtube.com/watch?v=Yic95JBS6fI)
 *   [Dynavolt Tower](https://web.archive.org/web/20161021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dynavolt+Tower): [https://www.youtube.com/watch?v=faKO4bL2ENo](https://www.youtube.com/watch?v=faKO4bL2ENo)
 *   [Torrential Gearhulk](https://web.archive.org/web/20161021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk): [https://www.youtube.com/watch?v=2Fkf3vnGjJU](https://www.youtube.com/watch?v=2Fkf3vnGjJU)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Tt1kcNONOM8">Kaladesh Single Card Spotlight: Aetherworks Marvel</a>
 
 # Today's Must
 

@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2022-08-13 22:36:40+00'
   template: drupal
   sha256: 338f3e27aec0f3b032f7458768e76489a84b2527a0c682a32c5023db6b5f6d02
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/qUFMt8A8O7I
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 **What Is the *Magic Online* Weekly Announcements Blog?**
 
@@ -111,7 +106,7 @@ If you haven't already been watching Team Modern Super League, you're missing ou
 
 TMSL airs Tuesdays (like this one!) at 5 p.m. on [twitch.tv/magic](https://www.twitch.tv/magic). Learn more about Team Modern Super League [here](https://vintagesuperleague.com/tmsl-info/), or check out the video below.
 
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qUFMt8A8O7I">Team Modern Super League Teaser Trailer</a>
 
 ## RPTQ Event Saturday, April 7
 

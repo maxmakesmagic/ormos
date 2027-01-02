@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: b40f0d54654bed865992ba6c1736dff0382498872a26fea82c59418858af958a
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/cyTvxbD1Yo0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/IEq8fcukh-U
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -120,6 +110,8 @@ We shine the spotlight on Avacyn, who lately has been acting a little more...pun
 
 Voiced by Matt Tabak and laced with his sense of humor, this is the tl;dr version of Avacyn and Innistrad. It's a 2-minute summary to catch you up with the story so far up to *Shadows over Innistrad*.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=cyTvxbD1Yo0">Shadows Over Innistrad Character Spotlight: Avacyn</a>
+
 1.  [*Shadows Over Innistrad* Mechanics and When to Use Removal](http://lrcast.com/limited-resources-329-shadows-over-innistrad-mechanics-and-when-to-use-removal/) | Limited Resources | Marshall Sutcliffe and Luis Scott-Vargas
 
 Marshall and Luis get a bit of a jump on *Shadows over Innistrad*—by a few hours—and start talking mechanics of the new set.
@@ -139,6 +131,8 @@ The Girlfriend Bracket tackles a number of topics, but the foremost among them i
 1.  [Crapshots Ep332—The Rhino](https://www.youtube.com/watch?v=IEq8fcukh-U) | LoadingReadyRun
 
 It's sad to see an animal forced out of its natural habitat. Let's all shed a single tear for [Siege Rhino](https://web.archive.org/web/20160325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=IEq8fcukh-U">Crapshots Ep332 - The Rhino</a>
 
 # What People Are Talking About
 

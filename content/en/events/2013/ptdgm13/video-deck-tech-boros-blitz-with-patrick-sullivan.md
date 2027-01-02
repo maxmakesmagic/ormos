@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: b2db4ca379e94b0554793113ca8cf1caf67b8166bb42de4297eb38a159ad3d2c
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/UznsU34LfiE&&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -84,8 +79,7 @@ render_recovery:
 ---
 Zac Hill talks to Patrick Sullivan about his Boros Blitz deck at Pro Tour *Dragon's Maze*.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=UznsU34LfiE">Pro Tour Dragon's Maze Deck Tech: Boros Blitz with Patrick Sullivan</a>
 
 <section class="archive-deck" data-deck>
 <h2>Boros Blitz</h2>

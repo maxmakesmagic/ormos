@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 08:37:38+00'
   template: aspx
   sha256: 6a74f4ebdfbe213a790e8f323749119d5352f0c90cba1250bda4e748f954eb8c
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/_EEsdLKBElI&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Top 8 member Tom Ross shows off his Block Constructed plan that went with the tried-and-true Naya build that had been successful prior to *Alara Reborn*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=_EEsdLKBElI">Pro Tour-Honolulu Deck Tech: Naya Aggro with Tom Ross</a>

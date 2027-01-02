@@ -49,13 +49,10 @@ archive_source:
   captured_at: '2016-04-28 14:51:36+00'
   template: drupal
   sha256: 01c9186e43ffcc3695ca4ce67ea238db4dda98196439db00f733f8bcb7e56a47
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/h-nqmOaW6x0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
-Follow along as Patrick Cox breaks down his standard constructed deck, "Naya Aggro" 
+Follow along as Patrick Cox breaks down his standard constructed deck, "Naya Aggro"
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=h-nqmOaW6x0">Pro Tour Magic 2015: Deck Tech with Pat Cox - "Naya Aggro"</a>
 
 *   [Return to Pro Tour *Magic 2015* Coverage](/en/articles/event-coverage/undated/pro-tour-magic-2015-coverage-events)

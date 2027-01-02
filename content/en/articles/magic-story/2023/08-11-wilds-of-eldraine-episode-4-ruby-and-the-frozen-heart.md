@@ -57,13 +57,10 @@ archive_source:
   captured_at: '2024-05-18 01:12:34+00'
   template: contentful
   sha256: b72f79794718d771337cc160cf8019487df0a1ab3e604e4f1b0b79c5f4091eff
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/1_pD3hZpMk0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=1_pD3hZpMk0">#MTGEldraine Story - Ruby and The Frozen Heart</a>
+
 * * *
 
 The day is brisk and bright when Kellan and Ruby return to Edgewall. After the rough living of Dunbarrow and the wonder of the giants' home, this place seems both a paradise and a hovel. That is what Kellan likes most about it. If he were to return home to Orrinshire, he knows precisely what he would see: his mother at the loom, his stepfather tending sheep, the villagers going about their day in perfect harmony. There are no traces of the Wicked Slumber in Orrinshire, nor any surprises.

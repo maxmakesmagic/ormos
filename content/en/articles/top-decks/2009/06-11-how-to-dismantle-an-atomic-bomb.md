@@ -172,11 +172,6 @@ render_recovery:
   - Dodecapod
   - Fireball
   occurrences: 266
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/bl6Bx2CgDzE&hl=en&fs=1&
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -722,5 +717,7 @@ Additionally ....
 *3 + 1 Chameleon Colossus* – This may be the most important card, and numbers on a card, to look at and think about for the upcoming week. Chameleon Colossus is a breaker in the Elves mirror. It is an extremely difficult threat for Jund Mana Ramp to try to deal with. It is superb against Faeries, almost guaranteeing damage early, and almost can't be killed by Five-Color Blood. My argument? Maybe the deck should run all four copies! Or, maybe other decks should expand (or "regress" in the case of the Five-Color family) to playing four copies of this best of Elves. We have seen sharp metagame turns from Black-White Tokens to Cascade Swans to Faeries and now to Elves, with one or two strategies completely dominating in the short term, constantly swerving the field at sharp, sometimes unexpected, angles. For the current version of the Standard metagame, Chameleon Colossus looks superb.
 
 I put together a short video featuring specifically Gabe Carleton-Barnes's version of Elves. In addition to some basic discussion, you can see some game play against Jund Mana Ramp and the kind of domination (and respect) that we suggested in the Chameleon Colossus section just above.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=bl6Bx2CgDzE">Five With Flores - Standard Elves</a>
 
 Hopefully this quick primer on Elves will be helpful to you the day-after-tomorrow. The metagame (this year) is a swiftly changing animal. We have gone from clear "best deck" to "clear" best deck, week after week. But hopefully—especially if you take our advice on Chameleon Colossus (or at least preparing for it)—you might have a slight edge over most everybody else in the room as you storm for the Blue Envelope!

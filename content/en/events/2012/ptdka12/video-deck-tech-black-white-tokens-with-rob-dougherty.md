@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: b8f125ec6f76703357370bbee8e8420f40a74f7c97e86c0cffbe1aebebe4ef0c
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/8mnb7MAjU9c&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -86,9 +81,9 @@ render_recovery:
   - Timely Reinforcements
   occurrences: 24
 ---
-Magic Pro Tour Hall of Famer Rob Dougherty discusses his Standard deck featuring Sorin, Lord of Innistrad. 
+Magic Pro Tour Hall of Famer Rob Dougherty discusses his Standard deck featuring Sorin, Lord of Innistrad.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8mnb7MAjU9c">Pro Tour Dark Ascension Deck Tech: Black-white Tokens with Rob Dougherty</a>
 
 <section class="archive-deck" data-deck>
 <h2>Rob Dougherty</h2>

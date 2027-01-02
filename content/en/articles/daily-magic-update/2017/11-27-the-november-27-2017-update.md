@@ -58,21 +58,6 @@ archive_source:
   template: drupal
   sha256: 76b365f0b55bf5e58aa77a3135d507f4613d1c70b9d38c2149155dc0822e3ea2
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Y5I8y5AxhMQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/K4DqI3iuExI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/6c0OSoop8OQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -89,6 +74,8 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on N
 
 Maria and Meghan made another video! It went smoothly! After a brief digression (containing the quote "I'm a rock inside a balloon. I'm full of magma."), they reprise their "For the n00bs" section to answer fan questions about the stack—which, let's be real, we could all probably stand to know more about. They also talk about *Unstable*, *Iconic Masters*, and Portland. It's extremely educational.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Y5I8y5AxhMQ">What's the Stack? NEW Unstable Previews, Iconic Masters Review + More | Magic the Gathering (Mtg)</a>
+
 # After That, Read, Watch, or Listen to These
 
 1.  [*Unstable* in Commander](http://www.gatheringmagic.com/abesargent-11272017-unstable-in-commander/) | Gathering Magic | Abe Sargent
@@ -100,6 +87,8 @@ Technically, cards from *Unstable* aren't legal in Commander—but there's nothi
 You might be thinking to yourself, "Boy howdy, am I ever sick of energy decks!" (I assume this is how your inner monologue sounds.) And you wouldn't be alone. But have you considered that you might, in fact, just be sick of *one kind* of energy deck in its various permutations? Eric Froehlich takes an in-depth look at a list that recently went 5-0 on *Magic Online* by exploiting the interactions between [Animation Module](https://web.archive.org/web/20171127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animation+Module), [Fabrication Module](https://web.archive.org/web/20171127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fabrication+Module), and [Decoction Module](https://web.archive.org/web/20171127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decoction+Module), and I've got to admit, it's got me more excited about energy than I've been for a while.
 
 1.  [Thank You](https://www.youtube.com/watch?v=K4DqI3iuExI) | The Mana Source | Wedge
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=K4DqI3iuExI">Thank You</a>
 
 Wedge has been dealing with some real difficulty in his health and personal life that has affected his output in recent months, and he made this Thanksgiving video to apologize and thank all his viewers for their support. While the apology isn't necessary, we love you, Wedge, and hope you keep doing better and taking care of yourself.
 
@@ -118,6 +107,8 @@ Yes, that's right: no LSV this week, but Marshall got Kenji instead to talk *Ico
 1.  [Epilepsy Foundation Fundraiser and Giveaway Winners](https://www.youtube.com/watch?v=6c0OSoop8OQ) | Young Mage | Rhino
 
 In case you didn't already love Rhino enough, over the weekend he did a fundraising stream to fight epilepsy. This video is his chance to award prizes to some lucky sponsors, as well as thank everyone who donated and participated. Thank *you*, Rhino, for using your *Magic* skills to help so many people!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=6c0OSoop8OQ">Epilepsy Foundation Fundraiser and Giveaway Winners</a>
 
 # Deck of the Day
 

@@ -50,18 +50,13 @@ archive_source:
   captured_at: '2013-12-05 02:57:39+00'
   template: aspx
   sha256: 3bbfb6030dec927990090a2c127c8c3b2b87898f11ef3d4b91b81a48716e9243
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/MeEIeSIeLwQ
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 [En Español](/es/events/2007/ptval07/welcome-to-2007-pro-tourvalencia) 
 
 ![](https://i.ormos.uk/b6/a3/b6a32690f525d44a02acf545b6f826bb9a62b46a944be2ef393906ad898383ba.jpg)
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <b>VIDEO: TOURNAMENT CENTER</b>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;        &#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <li>&#10;        <a href="/en/events/2007/ptval07/pro-tour-valencia-video">Valencia Video Archive</a>&#10;      </li>&#10;      <li>&#10;        <a href="http://www.youtube.com/profile?user=wizardsmtg">Magic: The Gathering on YouTube</a>&#10;      </li>&#10;      <hr>&#10;      <div>&#10;        <b>TOP 8 DOWNLOADS</b>&#10;      </div>&#10;      <li>&#10;        <a href="https://media.ormos.uk/77/8b/778b29b95f5a6fb99497e04cac00c216d8594d136495b171995f8a0790a017ae.mp4">Finals</a> (59 MB zip)</li>&#10;      <li>&#10;        <a href="https://media.ormos.uk/46/01/460151b42a36a039f23742a4f015cf748d0148ce090acb0b495430abf0599089.mp4">Semifinals</a> (101 MB zip)</li>&#10;      <li>&#10;        <a href="https://media.ormos.uk/3a/a2/3aa2ec2f503a098bedba98053b220acd136800f4b30ffa9ffe07d105c6e125c1.mp4">Quarterfinals</a> (134 MB zip)</li>&#10;      <li>&#10;        <a href="https://media.ormos.uk/be/48/be486b45aee8cc1a754224a93ce7d6c2ba76dde46120c9f3ee691d9164bddc53.mp4">Prelude to the Top 8</a> (24 MB zip)</li>&#10;      <div>&#10;        <b>En Español</b>&#10;      </div>&#10;      <li>&#10;        <a href="https://media.ormos.uk/86/5e/865e5fdd9f44652dacff2b478d9f1f8f1640b9d2a84ecc4fb478cbe09353c210.mp4">Final</a> (107 MB zip)</li>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <b>VIDEO: TOURNAMENT CENTER</b>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=MeEIeSIeLwQ">Pro Tour-Valencia: Final Wrap-up</a>        &#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <li>&#10;        <a href="/en/events/2007/ptval07/pro-tour-valencia-video">Valencia Video Archive</a>&#10;      </li>&#10;      <li>&#10;        <a href="http://www.youtube.com/profile?user=wizardsmtg">Magic: The Gathering on YouTube</a>&#10;      </li>&#10;      <hr>&#10;      <div>&#10;        <b>TOP 8 DOWNLOADS</b>&#10;      </div>&#10;      <li>&#10;        <a href="https://media.ormos.uk/77/8b/778b29b95f5a6fb99497e04cac00c216d8594d136495b171995f8a0790a017ae.mp4">Finals</a> (59 MB zip)</li>&#10;      <li>&#10;        <a href="https://media.ormos.uk/46/01/460151b42a36a039f23742a4f015cf748d0148ce090acb0b495430abf0599089.mp4">Semifinals</a> (101 MB zip)</li>&#10;      <li>&#10;        <a href="https://media.ormos.uk/3a/a2/3aa2ec2f503a098bedba98053b220acd136800f4b30ffa9ffe07d105c6e125c1.mp4">Quarterfinals</a> (134 MB zip)</li>&#10;      <li>&#10;        <a href="https://media.ormos.uk/be/48/be486b45aee8cc1a754224a93ce7d6c2ba76dde46120c9f3ee691d9164bddc53.mp4">Prelude to the Top 8</a> (24 MB zip)</li>&#10;      <div>&#10;        <b>En Español</b>&#10;      </div>&#10;      <li>&#10;        <a href="https://media.ormos.uk/86/5e/865e5fdd9f44652dacff2b478d9f1f8f1640b9d2a84ecc4fb478cbe09353c210.mp4">Final</a> (107 MB zip)</li>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
   

@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2021-12-06 13:56:06+00'
   template: drupal
   sha256: dc921e6ad6699c4662501e18ecdb8c51ec2e73e13af44e7e2799d88a77792e9e
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ZsVgDbfDc9Y
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 **What Is the *Magic Online* Weekly Announcements Blog?**
 
@@ -93,6 +88,8 @@ Check in weekly for the latest updates!
 **Vintage Super League premiers tonight!**
 
 Vintage Super League (VSL) premiers tonight at 5 p.m. PT on [Twitch](https://www.twitch.tv/magic)! VSL is a series of competitive *Magic Online* matches between *Magic*'s most well known players. Matches will be available every Tuesday night at 5 p.m. PT, beginning tonight!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ZsVgDbfDc9Y">VSL Season 7 HYPE</a>
 
 [Top](#top)
 

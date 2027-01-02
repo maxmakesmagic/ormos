@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-02-19 23:02:47+00'
   template: aspx
   sha256: d31745dc3e7a02906a3f1f450e357fe670e3883b45aadebc902dddb27d299cbc
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/N3bE-ZzmBVo&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Can you believe this Top 8? BDM and Rich run down the players coming back on Sunday, which includes Hall of Famer Kai Budde, Brian Kibler, Guillaume Wafo-Tapa, Brad Nelson, Michael Jacob, Paul Rietzl, Marijn Lybaert, and Thomas Ma.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=N3bE-ZzmBVo">Pro Tour-Amsterdam: Day Two Wrap-up</a>

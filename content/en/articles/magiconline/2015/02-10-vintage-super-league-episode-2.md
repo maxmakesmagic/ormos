@@ -67,11 +67,6 @@ render_recovery:
   labels:
   - here
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/2AlvMfksj9c?list=PLQQ8jPMFzt7mK5VpGKGjgjtc0XKjRFSVc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 Vintage Super League returns tonight with week 2 action. Vintage Super League is a collection of ten *Magic* celebrities who love the Vintage format and get together every Tuesday night to battle. There’s a foil set of *Vintage Masters* on the line for the winner (along with a heaping helping of pride), while last place won’t be invited back to play season 3. Tune in to twitch.tv/magic at 6:00 p.m. Pacific Time (UTC-8) for five live matches, all played on *Magic Online* and streamed for your viewing pleasure.
 
@@ -90,6 +85,8 @@ Kai Budde’s internet problems may have prevented him from making his debut in 
 Meanwhile, the big storyline coming out of week 1 was the Blue Belcher deck being played by Chris Pikula and I that managed to win three of the five matches which have been played so far. (When Kai couldn’t make it to his match against Luis Scott-Vargas, we swapped LSV’s week 3 match against me into the week 1 schedule. Kai will now play twice in week 3, and I’ll have that week off.)
 
 You can see the Blue Belcher decklist [here](/en/articles/magiconline/2015/02-25-vintage-super-league-season-2-decklists#Buehler), along with everything else that’s been played so far this season. I ran an earlier version of the Belcher list in the recent Holiday Festival Vintage Championship tournament where I took 2nd, losing to LSV in the finals after beating EFro in the semis. Congrats to those guys on winning [Grand Prix San Jose](/en/articles/event-coverage/undated/grand-prix-san-jose-2015) too! It’s been a good year for VSL players so far.) I wasn’t initially planning to run Belcher (since I feared I would be expected to and metagamed against), but Chris upgraded the list by adding [Diminishing Returns](https://web.archive.org/web/20150210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diminishing+Returns) and [Candelabra of Tawnos](https://web.archive.org/web/20150210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Candelabra+of+Tawnos) so after helping him test the deck I opted back in. One result was the first turn-one-kill in league history!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=2AlvMfksj9c&amp;list=PLQQ8jPMFzt7mK5VpGKGjgjtc0XKjRFSVc">VSL S2 W1 Buehler v Scott-Vargas</a>
 
 We’ve played over 50 matches of *Magic*, but that was the first turn-one-kill. (The previous best turn one was using Tinker to put [Blightsteel Colossus](https://web.archive.org/web/20150210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightsteel+Colossus) into play. [Force of Will](https://web.archive.org/web/20150210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) back-up meant that was pretty close to a first turn kill, but my rule is that if you say “go” it’s not a first turn kill.) I know lots of people may think Vintage is all about turn-one-kills, but all the free counterspells and disruption available mean they’re actually fairly rare.
 

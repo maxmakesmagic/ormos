@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2024-05-18 22:34:23+00'
   template: contentful
   sha256: 340984d250e9302fac401c6ff96f92230c1d4197584970158fd1621ba1bfddab
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/EQqyXovpBxg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 If you missed [our Extra Life 2023 announcement](/en/articles/announcements/2023/09-18-join-wizards-and-support-extra-life-2023), don't sweat it: it's finally that time of year where we raise money for Seattle Children's Hospital! Mark your calendars, because we have streaming events you won't want to miss the week of Halloween, October 30–November 4.
 
@@ -152,5 +147,7 @@ Then on Saturday, November 4, we will be streaming from 12–8 p.m. PT for our G
 * * *
 
 On top of all these streaming events, there's still time to contribute to Extra Life 2023 through our [Extra Life *Secret Lair*](https://web.archive.org/web/20231027000000/https://secretlair.wizards.com/?utm_source=daily_mtg&utm_medium=article_announcement&utm_campaign=extra-life2023#ponies-the-galloping-2-extra-life-202), [MTG Pro Shop](https://mtgproshop.com/extra-life-shop/) merchandise, *MTG Arena* events, and joining the Wizards of the Coast Extra Life team!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=EQqyXovpBxg">WeeklyMTG | Magic Extra Life 2023</a>
 
 Check out [our full announcement for details](/en/articles/announcements/2023/09-18-join-wizards-and-support-extra-life-2023), and we'll see you October 30–November 4 at [twitch.tv/magic](https://www.twitch.tv/magic) for all the streaming fun!

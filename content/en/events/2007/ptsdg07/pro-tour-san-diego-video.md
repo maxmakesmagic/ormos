@@ -49,102 +49,7 @@ archive_source:
   captured_at: '2013-06-28 23:00:54+00'
   template: aspx
   sha256: f105e38f38ad2629e6c3a1c1578d276605e987d55910567bfb738e049bfb1efe
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/YAjJlYlq2I8
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/IIjnecxi-P8
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/KWJqY0UryBc
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/RNf9wyOU37M
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/YlZRjZF90HQ
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/6o_h1evMTf8
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/xNFe1P0mxzU
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/BnyDVO9KkXQ
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/_jMfbWogSWw
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/GkF6wj2FBfY
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/qy-zKOcOreo
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/_tKlj9MfLR4
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/JKoMJfTrrd4
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/uOA1FT0mhHw
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/LGT_IzphXEo
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ho2bbWqsymc
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/CNuovDgAlew
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/2s6aM7n4QlI
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/H8JXYYO3i8k
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Experience Pro Tour-San Diego as if you were here by watching all the Tournament Center video clips. New clips will be posted throughout the day, roughly corresponding with each new round.
 
@@ -156,104 +61,82 @@ Experience Pro Tour-San Diego as if you were here by watching all the Tournament
 
 ### Semifinals
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=YAjJlYlq2I8">Pro Tour-San Diego Semifinals</a>
 
 ### Finals and Awards Ceremony
 
-  
- 
-
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=IIjnecxi-P8">Pro Tour-San Diego Finals and Awards Ceremony</a>
 
 ### Friday
 
 ### Episode 1: Preview
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=KWJqY0UryBc">Pro Tour-San Diego 1: Preview</a>
 
 ### Episode 2: How to Play Two-Headed Giant
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=RNf9wyOU37M">Pro Tour-San Diego 2: 2HG Primer</a>
 
 ### Episode 3: A Loaded Field
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=YlZRjZF90HQ">Pro Tour-San Diego 3: A Loaded Field</a>
 
 ### Episode 4: Two-Headed Giant Card Valuations
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=6o_h1evMTf8">Pro Tour-San Diego 4: Card Controversies</a>
 
 ### Episode 5: Tenth Edition Preview
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=xNFe1P0mxzU">Pro Tour-San Diego 5: Tenth Edition Preview</a>
 
 ### Episode 6: Magical Beginnings
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=BnyDVO9KkXQ">Pro Tour-San Diego 6: Magical Beginnings</a>
 
 ### Episode 7: Strategies Surfacing
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=_jMfbWogSWw">Pro Tour-San Diego 7: Strategies Surfacing</a>
 
 ### Episode 8: Who Got Your Vote?
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=GkF6wj2FBfY">Pro Tour-San Diego 8: Who Got Your Vote?</a>
 
 ### Episode 9: Day One Wrap
 
-  
- 
-
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qy-zKOcOreo">Pro Tour-San Diego 9: Day One Wrap</a>
 
 ### Saturday
 
 ### Episode 10: Passion for Poison
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=_tKlj9MfLR4">Pro Tour-San Diego 10: Passion for Poison</a>
 
 ### Episode 11: Star Showdown
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=JKoMJfTrrd4">Pro Tour-San Diego 11: Star Showdown</a>
 
 ### Episode 12: PTQ Advice
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=uOA1FT0mhHw">Pro Tour-San Diego 12: PTQ Advice</a>
 
 ### Episode 13: Predicting the Cut
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LGT_IzphXEo">Pro Tour-San Diego 13: Predicting the Cut</a>
 
 ### Episode 14: Day Two Wrap
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ho2bbWqsymc">Pro Tour-San Diego 14: Day Two Wrap</a>
 
 ### The Complete Pro Tour Scene
 
-  
- 
-
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CNuovDgAlew">The Complete Pro Tour Scene</a>
 
 ### Sunday
 
 ### Episode 15: Cut to the Top 4
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=2s6aM7n4QlI">Pro Tour-San Diego 15: Cut to the Top 4</a>
 
 ### Episode 16: Day Three Wrap
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=H8JXYYO3i8k">Pro Tour-San Diego 16: Day Three Wrap</a>

@@ -76,16 +76,13 @@ archive_source:
   captured_at: '2021-10-27 19:00:23+00'
   template: drupal
   sha256: 1fa26e201f159067a14b7d900dfc0204500938ffc5dbec9d87ef3e9ba0a03654
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/SS995oQnQAM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 It's time for [*Innistrad: Crimson Vow*](https://web.archive.org/web/20211025000000/https://magic.wizards.com/en/products/crimson-vow) previews! To help our readers, wedding attendees and preview seekers, we've created this handy guide to preview season.
 
 October 28 is when the ceremony begins. We'll sink our teeth into pre-wedding festivities with a debut broadcast featuring Deborah Ann Woll, Becca Scott, and special guests from Wizards of the Coast—beginning at 9 a.m. PT on [twitch.tv/magic](https://www.twitch.tv/magic) and [the official *Magic: The Gathering* YouTube channel](https://www.youtube.com/c/Magicthegathering) here:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SS995oQnQAM">You're Invited to Innistrad: Crimson Vow – Magic: The Gathering</a>
 
 Then we'll show you even more to come right here on DailyMTG and beyond with new cards being shared across the *Magic* world.
 

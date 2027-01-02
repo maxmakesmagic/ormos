@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 19:28:56+00'
   template: aspx
   sha256: efaad1806fd2cb72ffd2ab374ced6a47f3f24b97de80971c192c46731e78010b
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/5Dp-PpcZ4Sw&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 First-time Top 8er Conley Woods walks you through his Five-Color Aggro build in Shards of Alara Block Constructed.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5Dp-PpcZ4Sw">Pro Tour-Honolulu Deck Tech: Five-Color Aggro with Conley Woods</a>

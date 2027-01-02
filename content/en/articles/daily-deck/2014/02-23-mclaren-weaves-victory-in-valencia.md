@@ -50,16 +50,6 @@ archive_source:
   sha256: 57895397ee907643b33a7688e71f0c56c2bc6de51779ee2fec24a0237e93c534
 render_recovery:
 - code: unsupported_embedded_media
-  element: embed
-  target: http://www.youtube.com/v/ZTkR8mrw40kamp;hl=enamp;fs=1amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/Fz9OiX052RQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
   element: iframe
   target: http://www.coveritlive.com/index2.php/option=com_altcaster/task=viewaltcast/altcast_code=311f6de8d5/width=610/height=350/entryLoc=bottom/titlePage=off
   reason: The preview omitted the iframe that loads this separate page.
@@ -77,12 +67,13 @@ render_recovery:
 ---
 [日本語の記事へ](https://web.archive.org/web/20140223000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14jp/welcome) 
 
-![](https://i.ormos.uk/66/75/6675563c2e08dea9a2ef17e5b7be9cd1f37e37c964ba7ea104ffc7f0211886f5.jpg)  
-amp;hl=enamp;fs=1amp;rel=0">  
-  
- -->
+![](https://i.ormos.uk/66/75/6675563c2e08dea9a2ef17e5b7be9cd1f37e37c964ba7ea104ffc7f0211886f5.jpg)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ZTkR8mrw40k">Pro Tour Born of the Gods Day Two Wrap-up</a>
 
 **SUNDAY VIDEO ARCHIVES**
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Fz9OiX052RQ">Pro Tour Born of the Gods Day Three Wrap-up</a>
 
 **Finals:**  
 

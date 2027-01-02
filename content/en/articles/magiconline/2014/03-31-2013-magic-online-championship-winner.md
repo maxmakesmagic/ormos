@@ -103,11 +103,6 @@ render_recovery:
   - Pithing Needle
   - Slaughter Games
   occurrences: 32
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/TvN9D_-lzBQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 Lars Dam 
 
@@ -125,9 +120,9 @@ Congratulations once again to Lars Dam, **Magic Online** Champion!
 
  
 
-2013 Magic Online Championship Final: Lars Dam vs. Cory Lack 
+2013 Magic Online Championship Final: Lars Dam vs. Cory Lack
 
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=TvN9D_-lzBQ">2013 Magic Online Championship Final: Lars Dam vs. Cory Lack (Standard)</a>
 
 <section class="archive-deck" data-deck>
 <a id="lars_dam__magic_online_champion_winning_standard_deck"></a>

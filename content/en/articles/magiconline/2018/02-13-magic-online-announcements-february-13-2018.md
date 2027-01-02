@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2018-12-25 23:14:08+00'
   template: drupal
   sha256: 21d915e2cff4c7826419b5ff13a660a272ab75eafd7a5f1f06496baeced27b11
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/qUFMt8A8O7I
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Every Tuesday, we round up all of the biggest *Magic Online* news for the Weekly Announcements Blog.
 
@@ -100,6 +95,8 @@ Throwback Standard Gauntlets can be found in the Limited Leagues area of the *Ma
 It's Modern! It's super! It has teams! It's exactly what you think it is! If this is the first you're hearing of Team Modern Super League, that will make no sense. But that's okay! Briefly, it's a fun, entertaining series that pits three-person teams of beloved *Magic* personalities against each other in a complex Modern tournament structure that ensures a variety of decks and players wind up in the spotlight. TMSL airs Tuesdays (like this one!) at 5 p.m. on [twitch.tv/magic](https://www.twitch.tv/magic).
 
 Learn more about Team Modern Super League [here](https://vintagesuperleague.com/tmsl-info/), or check out the video below!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qUFMt8A8O7I">Team Modern Super League Teaser Trailer</a>
 
 * * *
 

@@ -49,18 +49,15 @@ archive_source:
   captured_at: '2017-04-15 17:09:14+00'
   template: drupal
   sha256: 62e9445624e55364e346d256685b5785f9df9aab12dc555a9496fe772b5221e9
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/71p7eEHzSEk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Team Limited events always make for a party of a weekend. There are tons of fun, but something is slightly different from normal Grand Prix, especially on Friday. There are no byes handed out for Team Sealed Grand Prix which means there are no Grand Prix Trials to play in on Friday before the event. However, that does not mean there is nothing to do.
 
 Friday was the kickoff for the Infinite Challenge, which allows players to buy a single entry into as many Constructed (and a handful of Limited) events throughout the weekend. Along with my cameraman David T. Wright, I went out on the floor Friday to talk to the winners of some of these challenges and find out what cards were their MVPs.
 
 Players included Infinite Challengers, competitors in the main event looking for some Friday action, and one player who came in just to play some Vintage. For some older students of the game, the name Sean O’Brien may sound familiar. He was featured in one of the very first strategic looks at the game when “The O’Brien School” was included in the original Schools of Magic by Rob Hahn.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=71p7eEHzSEk">Spotlight on Side Events at Grand Prix D.C.</a>
 
 Thanks to Sean and all the players who took the time to talk to us:
 

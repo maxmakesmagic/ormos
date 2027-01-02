@@ -60,11 +60,8 @@ archive_source:
   captured_at: '2016-05-07 08:37:32+00'
   template: drupal
   sha256: bea88232209af997aeccaf6f8b7fed00a9df9dd6534993999a334a35c5b00ba0
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/watch?v=o2g3NVcKQ58
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 How much do you know about the best *Magic* players in the world? Have you watched them play? Have you learned from their mastery of the game we love? There's something amazing about their performance under pressure. In the newest episode of Walking the Planes, we see the champions of the game stand out, even amid the buzz and excitement of PAX Prime. And because they are quite versatile mages, they show off a little acting and singing as well!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=o2g3NVcKQ58">Walking the Planes Episode 35 at the Magic Community Cup: "The Takeover"</a>

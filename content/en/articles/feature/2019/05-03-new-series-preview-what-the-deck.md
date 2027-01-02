@@ -58,13 +58,10 @@ archive_source:
   captured_at: '2022-10-10 17:16:07+00'
   template: drupal
   sha256: 8cd1a1fe69d982ae46c5930e87c908b5ef907588321ccf2ba989ce6c37f1be7c
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/7qCz4Y6G59k
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7qCz4Y6G59k">What the Deck Promo Trailer - Starts Monday May 6th at 12pm PT / 3pm ET</a>
+
 How far can we take the art of crafting decks? That's what Sean "Day\[9\]" Plott hopes to answer in his brand-new *Magic: The Gathering Arena* Twitch series, What the Deck, debuting on **Monday, May 6** (12 p.m. PT/3 p.m. ET) at [twitch.tv/day9tv](https://www.twitch.tv/day9tv).
 
 On What the Deck, Day9 and a guest will battle each other in a no-stakes match using user-submitted decks. These decks are built around themes that aren't often seen in competitive play—alternate-win conditions, unusually expensive spells, oddly specific legendaries, and more. The guest roster will include the likes of Brian "Brian Kibler" Kibler and ProfessorNox.

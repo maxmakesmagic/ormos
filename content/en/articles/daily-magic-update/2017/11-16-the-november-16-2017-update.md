@@ -60,11 +60,6 @@ archive_source:
 render_recovery:
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/nRDXvAaYM7c
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: https://www.youtube.com/embed/FMovj7Q1Aqo
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
@@ -84,6 +79,8 @@ Every day I'll highlight the day's previews found elsewhere on the interwebs (re
 1.  [Spoiler *Unstable* @MagicLleida](https://www.youtube.com/watch?v=nRDXvAaYM7c&feature=youtu.be) | MagicLleida
 
 The video is in Spanish, but the card has already trampled its way into our hearts.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=nRDXvAaYM7c">Spoiler UNSTABLE @MagicLleida</a>
 
 1.  [Druid of the Sacred Beaker](http://www.hareruyamtg.com/article/category/detail/4693) | Hareruya | Atsushi Ito
 

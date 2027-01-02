@@ -63,11 +63,6 @@ render_recovery:
   target: https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FMagicTheGathering.kr%2Fposts%2F1190157424375375%3A0&width=500
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/V2cPJo55bxo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -97,6 +92,8 @@ The article is in Japanese, but the abilities are simple and powerful, but they 
 1.  [Exclusive Kaladesh Preview – Insidious Will!](https://www.youtube.com/watch?v=V2cPJo55bxo&feature=youtu.be) | The Mana Source | Wedge
 
 My favorite comment I found on players discussing this card was this: [Choose zero, one, or two. There are now that many of target spell.](https://www.reddit.com/r/magicTCG/comments/52uh2q/the_mana_source_exclusive_kld_preview_insidious/d7ni67u)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=V2cPJo55bxo">Exclusive Kaladesh Preview – Insidious Will!</a>
 
 1.  Also coming today
 

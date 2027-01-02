@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-02-19 23:01:24+00'
   template: aspx
   sha256: 088c4a7b088b50721a76db10a7e9259eb3b16aa657bcd21e6b56f4f3b75357a9
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/UhnuMriE6ic&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Pro Tour-Austin champion Brian Kibler proves he has the knack for the Extended format after making the Top 8 here in Amsterdam with a Doran deck. A deck list will be posted after the event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=UhnuMriE6ic">Pro Tour-Amsterdam Deck Tech: Treehouse with Brian Kibler</a>

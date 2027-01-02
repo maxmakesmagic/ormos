@@ -61,11 +61,8 @@ archive_source:
   captured_at: '2016-04-22 10:18:26+00'
   template: drupal
   sha256: c081881fb0cb1ea2e325f22db4650713fa6b868d39b25f3f70c6ce6795661a74
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/OaOUFaMvPqQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Do you play Modern? How would you describe your deck? Competitive? Fun? Weird? Hilariously horrible combos but who cares I love it? At Pro Tour *Oath of the Gatewatch*, Walking the Planes put their creativity on display. Throw in a Back Alley Brawl, a trip down memory lane with "Jonny Magic," and the rise of the Eldrazi, and you've got a classic episode of WTP!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=OaOUFaMvPqQ">Walking the Planes at Pro Tour Oath of the Gatewatch, Episode 38: "Modern Love"</a>

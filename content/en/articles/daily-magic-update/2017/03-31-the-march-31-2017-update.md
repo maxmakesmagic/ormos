@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 5850dbdbfb001700473ef5b7096abb81949b17fd59d14b0eb8749fb3c72c392e
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/76nChQJGMP4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/x3RkQURV9wU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -84,6 +74,8 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on M
 
 For many, John Avon basic lands are the pinnacle of the basic land experience (yes, experience—some people are very serious about their basic lands). So it's about time TheMagicManSam reviewed Avon's work in another gorgeously edited video that covers his style, inspirations, and what makes him so popular.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=76nChQJGMP4">The Magic Art of John Avon: Light</a>
+
 # What to Watch This Weekend
 
 1.  [Grand Prix San Antonio](/en/articles/event-coverage/undated/grand-prix-san-antonio-2017) | [twitch.tv/magic](https://www.twitch.tv/magic) | 9:15 a.m. CT/7:15 a.m. PT/1:15 p.m. UTC
@@ -99,6 +91,8 @@ This article is beautiful in its simplicity. LSV ranks known teams for Grand Pri
 1.  [*Magic: The Gathering* *Amonkhet* Open House](https://www.youtube.com/watch?v=x3RkQURV9wU) | MTG Young Mage | The Rhino
 
 Saturday, April 15 is the *Amonkhet* Open House, where you can bring a friend to teach them to play *Magic* and get free cards, and the Rhino is excited. In this video, he tells you all about Open House and says he'll be there playing and teaching.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=x3RkQURV9wU">Magic The Gathering Amonkhet Open House</a>
 
 1.  [*Magic: The Gathering*'s Head Designer Has a Damn Hard Job](http://compete.kotaku.com/magic-the-gatherings-head-designer-has-a-damn-hard-job-1793792384) | Kotaku | JR Goldberg
 

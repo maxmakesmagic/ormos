@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2022-08-19 17:46:09+00'
   template: drupal
   sha256: bf6a230196f1fb5f1ddb1f5022252f5c04a7f59abf72993e9d963b516ae4e486
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/MElYVzrvWDw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Zac Hill talks to Craig Wescoe about the draft that started his Day 2 at Pro Tour Dragon's Maze.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=MElYVzrvWDw">Pro Tour Dragon's Maze - Draft Tech with Craig Wescoe</a>

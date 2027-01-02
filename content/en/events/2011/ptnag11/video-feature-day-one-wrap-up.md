@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-03 18:10:57+00'
   template: aspx
   sha256: 5b448df251a3743e954f6fd04a187ff5562b829b09e08acc178b87803cf51eac
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/HSQSmsN2sUs&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Pro Tour Statistician Rich Hagon and Historian Brian David-Marshall recap Day One in Nagoya, showing off a diverse Block Constructed metagame and discussing a few names at the top of the leaderboard.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=HSQSmsN2sUs">Pro Tour Nagoya: Day One Wrap-up</a>

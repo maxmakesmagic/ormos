@@ -58,44 +58,29 @@ archive_source:
   captured_at: '2016-08-26 02:45:28+00'
   template: drupal
   sha256: ccb04ea2abcbe16523ce593917d40dfafe84e86181a223ad12a34f721e1b129a
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/F-lsZ2ei_G4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/kE-yPd8nP8A
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/rqdNISqzEsk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/qJpgJIN4Q6A
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ZNq1dCmxV7g
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Hello friends! Welcome back to another installment of the Pro Tour Gauntlet, this time for [Pro Tour *Shadows over Innistrad*](/en/articles/event-coverage/undated/pro-tour-shadows-over-innistrad). For those of you who might have missed the first installment of the Pro Tour Gauntlet, you can check that out [here](/en/articles/magiconline/2016/02-10-running-the-pro-tour-gauntlet). As a brief recap, the Gauntlet lets you use some of the best decks to come out of the Pro Tour and pit them against other decks that did well.
 
 If you were able to watch the story unfold from Pro Tour *Shadows over Innistrad*, there were a plethora of new and interesting decks that made waves. Fortunately for us, there wasn't a single repeat deck in the Top 8 of the Pro Tour! Let's jump to our first deck, Steve Rubin's Green-White Tokens. In this video, I also give a further introduction to this awesome experience you can play on *Magic Online*.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=F-lsZ2ei_G4">Pro Tour Gauntlet with Kenji Egashira: Steve Rubin's Green White Tokens</a>
+
 Next up, Jon Finkel's [Seasons Past](https://web.archive.org/web/20160427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seasons+Past) deck!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=kE-yPd8nP8A">Pro Tour Gauntlet with Kenji Egashira: Jon Finkel's Seasons Past Control</a>
 
 How about Luis Scott-Vargas's Black-Green Aristocrats?
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=rqdNISqzEsk">Pro Tour Gauntlet with Kenji Egashira: Luis Scott-Vargas' Green-Black Aristocrats</a>
+
 A little Bant Company never hurt anyone (okay, maybe it has).
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qJpgJIN4Q6A">Pro Tour Gauntlet with Kenji Egashira: Andrea Mengucci's Bant Company</a>
+
 And finally, Brad Nelson's awesome ramp deck.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ZNq1dCmxV7g">Pro Tour Gauntlet with Kenji Egashira: Brad Nelson's Goggles Ramp</a>
 
 What decks will you play if you try the Pro Tour Gauntlet? Who knows! While you should definitely [read the accompanying article](/en/articles/magiconline/2016/04-26-pro-tour-gauntlet-shadows-over-innistrad) that details everything else about it, you could also just randomly join and see what it's like to pilot some of the top decks, blindly.
 

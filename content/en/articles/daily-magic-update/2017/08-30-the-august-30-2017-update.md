@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 747ad14f850d8f3319c42e3ce43605b9f96921400ba561334d7b694ca47c7456
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/pjQ3VG_2Xrs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -96,6 +91,8 @@ I know what that *Magic: The Gathering* part says! That's something. I also know
 1.  [An Invitation to Edit](https://www.youtube.com/watch?v=pjQ3VG_2Xrs&feature=youtu.be) | TheMagicManSam
 
 Everyone loves a good Invitational card story, and this video—this one has pretty much all of them.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=pjQ3VG_2Xrs">An Invitation to Edit | A History of the Magic Invitational</a>
 
 # What to Watch Tonight
 

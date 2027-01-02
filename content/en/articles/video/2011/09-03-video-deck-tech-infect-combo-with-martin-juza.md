@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: a5b019f806dd98db1d9cbb123737ea097cb208a5d142083f1f4c524458289867
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/9kLZYTa0jZY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -72,6 +67,8 @@ render_recovery:
   occurrences: 1
 ---
 Czech superstar Martin Juza shares his Modern deck with Rich Hagon. The deck hinges on getting an early infect creature on the board and then striking for all 10 poison damage in one swing thanks to Blazing Shoal.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=9kLZYTa0jZY">Pro Tour Philadelphia Deck Tech: Infect Combo with Martin Juza</a>
 
 <section class="archive-deck" data-deck id="martin_juza">
 <h2>Martin Juza</h2>

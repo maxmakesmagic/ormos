@@ -60,11 +60,8 @@ archive_source:
   captured_at: '2016-05-07 15:54:17+00'
   template: drupal
   sha256: 7714351827cd10a9e60526ae60826f5f2ab65978b88d590e363d294e419e1a77
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/KmMo-sA_YO0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Walking the Planes went to Pro Tour *Fate Reforged* and came back with a slew of jokes about everyone's favorite topic: math! If you just thought "huh?" we're not surprised. It's no secret that *Magic* is one of the most enjoyable ways to learn basic skills in mathematics, but the fun doesn't stop there. Watch Nathan troll the pros, learn about game design from Ian Duke, and behold as our Pro Tour champion takes his deck to infinity and beyond!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=KmMo-sA_YO0">Walking the Planes, Episode 31 at Pro Tour Fate Reforged: "Run the Numbers"</a>

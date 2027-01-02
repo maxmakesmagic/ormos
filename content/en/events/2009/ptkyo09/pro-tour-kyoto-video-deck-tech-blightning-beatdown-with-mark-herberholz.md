@@ -57,15 +57,10 @@ archive_source:
   captured_at: '2013-07-06 11:34:39+00'
   template: aspx
   sha256: 9f37752e4cb3eb6e675ef8f5b42cceefb0b1606ffc8a7c5de7a4d56e55baeb2d
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/NWeQBK-_xWg&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Pro Tour-Honolulu 2006 winner Mark Herberholz shares his version of Blightning Beatdown.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NWeQBK-_xWg">Pro Tour-Kyoto Deck Tech: Blightning Beatdown</a>
 
 A deck list will be posted after the event.

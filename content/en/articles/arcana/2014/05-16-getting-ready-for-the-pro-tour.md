@@ -76,12 +76,7 @@ archive_source:
   captured_at: '2014-05-27 06:26:48+00'
   template: aspx
   sha256: ee922382de59f39b381133810dcf35b6b6239f06211c8519f00c70a1b29031e7
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/r09m5S8Jwms
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 [Pro Tour *Journey into Nyx*](/en/events/2014/journeyintonyx14/pro-tour-journey-into-nyx-event-information)  
  Cobb Galleria Centre  
@@ -100,7 +95,7 @@ If you're within driving (or even flying) distance you should come out and watch
 
 Check out this awesome video from our friends Nate Holt & Shawn Kornhauser:
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=r09m5S8Jwms">Pro Tour Journey into Nyx Trailer</a>
 
 The live video webcast for Pro Tour *Journey into Nyx*[has started](/en/events/2014/ptjou14/chapins-journey-takes-him-to-pro-tour-title) and runs all three days.. The live video stream can be found at [wizards.com/webcast](/en/events/2004/webcast/magic-the-gathering-webcast-schedule) and [twitch.tv/magic](http://www.twitch.tv/magic), with a full replay of each day starting approximately one hour after the end of the day. Check out the schedule below to find the start time in your area (start times approximate):
 

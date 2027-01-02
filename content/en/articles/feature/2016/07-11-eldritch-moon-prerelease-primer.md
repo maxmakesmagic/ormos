@@ -74,22 +74,7 @@ archive_source:
   captured_at: '2024-05-18 03:03:40+00'
   template: contentful
   sha256: ac0735ee966edc1b28820282d470e2d16d9cbfe34eebdeb369f7cf28274c05e0
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/h59AWdzMznc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/31H-eWpGzCE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Tcg3XwPNJ7c
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Three words: Emrakul. Is. Here.
 
@@ -248,6 +233,12 @@ Ask your local store about Open Dueling at the Prerelease, and prepare to battle
 # Eldritch Mechanics
 
 From emerging creatures to escalating abilities, *Eldritch Moon* has a whole host of new abilities running around! You should definitely check out the [mechanics article](/en/articles/feature/2016/06-27-eldritch-moon-mechanics) to get a full sense of what's going on. Or, for a shorter bite-size version, check out these videos that cover them in depth:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=h59AWdzMznc">Eldritch Moon - Meld</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=31H-eWpGzCE">Eldritch Moon - Emerge</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Tcg3XwPNJ7c">Eldritch Moon - Escalate</a>
 
 # That's No Moon
 

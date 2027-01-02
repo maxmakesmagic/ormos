@@ -81,15 +81,10 @@ render_recovery:
   - Ravenous Trap
   - Threads of Disloyalty
   occurrences: 26
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Gxx4FMeWuEg&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
-Ben Stark shares his thoughts about the Scapeshift archetype in Extended, possibly the only one-card combo deck in the history of **Magic**. 
+Ben Stark shares his thoughts about the Scapeshift archetype in Extended, possibly the only one-card combo deck in the history of **Magic**.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Gxx4FMeWuEg">Worlds 2009 Deck Tech: Scapeshift with Ben Stark (Extended)</a>
 
 <section class="archive-deck" data-deck>
 <h2>Ben Stark</h2>

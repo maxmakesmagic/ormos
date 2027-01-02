@@ -49,13 +49,10 @@ archive_source:
   captured_at: '2022-09-30 20:51:19+00'
   template: drupal
   sha256: 4de62106d5e3a7b07be572083c29e20646477fdf4d7a89b0f6c6b778a042906e
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/1ItZFkcQqXQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
-Follow along as William Jensen breaks down his Black/White Midrange standard constructed deck. 
+Follow along as William Jensen breaks down his Black/White Midrange standard constructed deck.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=1ItZFkcQqXQ">Pro Tour Magic 2015: Deck Tech with William Jensen - "Black/White Midrange"</a>
 
 *   [Return to Pro Tour *Magic 2015* Coverage](/en/articles/event-coverage/undated/pro-tour-magic-2015-coverage-events)

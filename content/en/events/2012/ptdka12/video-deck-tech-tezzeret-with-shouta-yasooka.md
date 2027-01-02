@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 5fd51408928b1d8bb98f7cc86e0e6370a94887733f44ccb8fd5238e91fa98c5f
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/3wmyEczDtQk&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -87,9 +82,9 @@ render_recovery:
   - Phyrexian Crusader
   occurrences: 28
 ---
-Rich Hagon and Zac Hill break down the deckbuilding majesty of Japanese star Shouta Yasooka, looking at his Tezzeret build that he has modified over the last several months as new cards have entered the Standard environment. 
+Rich Hagon and Zac Hill break down the deckbuilding majesty of Japanese star Shouta Yasooka, looking at his Tezzeret build that he has modified over the last several months as new cards have entered the Standard environment.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=3wmyEczDtQk">Pro Tour Dark Ascension Deck Tech: Tezzeret with Shouta Yasooka</a>
 
 <section class="archive-deck" data-deck>
 <h2>Shouta Yasooka</h2>

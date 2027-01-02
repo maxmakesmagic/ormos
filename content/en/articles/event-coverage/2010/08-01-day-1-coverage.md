@@ -57,11 +57,6 @@ render_recovery:
   labels:
   - Grand Prix Trial winning deck lists
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/W_mSOc_rBmk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 *   *by Nate Price*
 
@@ -1235,7 +1230,7 @@ Public events will continue through Sunday, when a Pro Tour Qualifier feeding Pr
 
     *by Nate Price*
 
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=W_mSOc_rBmk">Legacy Deck Tech: Counterbalance with Paulo Vitor Damo da Rosa and Luis Scott-Vargas</a>
 
 * * *
 

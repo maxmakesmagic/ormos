@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2017-07-16 01:07:55+00'
   template: drupal
   sha256: 22c4209bf40c218741d2b36ea6976882319421275120c55e5bb662240dbed711
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/8SXEfzPd2q8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The Daily *Magic* Update is a roundup of everything *Magic* you should know on February 28, 2017. Today's Update is brought to you by a billionty previews today. That's an actual number. Probably.
 
@@ -111,6 +106,8 @@ Or he [might](https://twitter.com/samstod/status/836618740871524352).
 It might be among the most feared Commander cards, but it sure is going to turbo-charge some blue-white blink decks in Limited.
 
 But, also, bonus love song to their preview card.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8SXEfzPd2q8">E084 Bonus Song: Loving A Navigator</a>
 
 1.  [In Which I Troll Frank Karsten Just a Bit](https://twitter.com/karsten_frank/status/836657055306027010)
 

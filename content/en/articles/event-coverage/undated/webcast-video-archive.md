@@ -34,14 +34,9 @@ archive_source:
   captured_at: '2009-06-03 17:30:18+00'
   template: aspx
   sha256: 52318ccab0bb3827dace7de6409c04b43de529d4c810f3a8e57102ced5699b48
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ju_LZGBN5qU&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      &#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;        <b>2009 Pro Tour-Kyoto: Nassif's Called Shot Ultimatum</b>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=ju_LZGBN5qU">Gabriel Nassif's Called Shot</a>      &#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;        <b>2009 Pro Tour-Kyoto: Nassif's Called Shot Ultimatum</b>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 For additional videos, check out [**Magic: The Gathering** on Youtube.com](http://www.youtube.com/magicprotour).
 

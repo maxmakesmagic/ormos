@@ -69,12 +69,7 @@ archive_source:
   captured_at: '2014-04-26 01:08:52+00'
   template: aspx
   sha256: da3e5adc300ece1b61c063facb788c53d3026aab4b594341eec6c28b1a554cce
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/InbcWEh5Uhc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -86,7 +81,7 @@ Kathleen and Cam mope while Alex and Graham talk about the new cards from *Journ
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23fridaynightsmtg) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun)
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=InbcWEh5Uhc">Friday Nights: Hero's Path - The Apotheosis</a>
 
 Watch all the previous episodes on our [Friday Nights](http://www.youtube.com/watch?v=aWq6TUeAPjM&list=PL3rP64NRtmbjJFGumln1bvmYHaqhxYvlt) YouTube Playlist! 
 

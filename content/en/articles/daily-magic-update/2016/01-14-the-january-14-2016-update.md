@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: d30dab0bb5267c3697f5f2d52b341d5d47b50facd45326a5832f44cbb81fa5fd
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/mjMEI752GE0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/F7MHgVYVdng
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -86,11 +76,15 @@ Just in time for the *Oath of the Gatewatch* Prerelease, The Professor teaches a
 
 It's like school, but fun! (Stay in school, kids.)
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=mjMEI752GE0">MTG - How To Play Two-Headed Giant - An Introduction for Magic: The Gathering</a>
+
 # Two-Headed Giant/Prerelease Content Blowout
 
 1.  [How to Play Two-Headed Giant](https://www.youtube.com/watch?v=F7MHgVYVdng) | Wizards of the Coast
 
 Hey, I know those people! They work just down yonder from me. They also made a video about playing Two-Headed Giant. It's like there's some kind of emphasis on team play coming up for some reason.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=F7MHgVYVdng">How to Play Two-Headed Giant</a>
 
 1.  [*Oath of the Gatewatch* Prerelease—MTG Tips](https://www.youtube.com/watch?v=QLvd_Fyp_zs) | TOTALmtg
 

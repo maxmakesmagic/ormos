@@ -59,41 +59,6 @@ archive_source:
   template: contentful
   sha256: b0dc6698bc7e77cc8683c6701c6e445f6c655b509d8abea98872f54d54756e75
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/wtJmkisVhDY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/5vrt0W6rJFs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/PAWjFWssa_Y
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/hAJqT5w8mOc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/EwFrHCY72Y0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/GTnJAviOnwM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/WRHfb4MOI98
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:BeyondBasicsMagic@gmail.com
@@ -113,6 +78,8 @@ Whether you're a *Magic* veteran or coming in for the first time: welcome, and [
 But what is a Prerelease? How do you build a sealed deck?
 
 If you'd prefer to watch some of this information in video format, you can check out my episode of Good Morning *Magic* here:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wtJmkisVhDY">Let's Open Innistrad: Midnight Hunt!! What's Inside a Prerelease Pack? | Good Morning Magic | Primer</a>
 
 Otherwise, to read all about it, grab your closest Blazing Torch and continue onward!
 
@@ -222,6 +189,8 @@ Interested in more tips? Here are a few more things to keep in mind for deck bui
 
 To see all of them in a video, check out my episode of Good Morning *Magic* where I cover all of them:
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5vrt0W6rJFs">INNISTRAD SNEAK PEEK: Midnight Hunt Booster Fun! What Can you Open Where? | Good Morning Magic</a>
+
 Or if you'd rather read about them, let's dig in here.
 
 We have a few different frames—like the equinox frame, found on Werewolves and Warlocks:
@@ -241,6 +210,8 @@ Plus, the gorgeous eternal night basic lands—which you can find one of in ever
 Eternal night cards—both non-foil and traditional foil variants—also received a special gloss varnish on the pin-line of the frames, as well as the mana symbols on eternal night basic lands, to give these elements a subtle, elevated shine.
 
 There's also this great treatment on the pin-lines of these cards—to check out what they look like in person, watch this very quick 17-second video showing off both:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=PAWjFWssa_Y">Midnight Hunt PREVIEW: What ETERNAL NIGHT Cards Look Like in-Person! | Gisa | Innistrad</a>
 
 On top of that, we of course have borderless planeswalkers:
 
@@ -266,6 +237,8 @@ Some stores will even be offering remote Prerelease play opportunities using Spe
 
 And for more information on using SpellTable, you can also check out my video here:
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=hAJqT5w8mOc">Let's Play Spelltable! How I've Been Playing Paper Commander From Home! | Good Morning Magic</a>
+
 # Even More Innistrad
 
 While you're at your store to pick up Prerelease Packs, you can also buy other things—like Set and Collector Booster Boxes! Be sure to call ahead to preorder one, and while supplies last, you should be able to pick one up.
@@ -277,6 +250,12 @@ When you grab a box from your local game store, you can also grab one of these (
 # Set Mechanics
 
 Whether a returning mechanic like flashback or a new one like disturb, there's plenty to look at here in *Innistrad: Midnight Hunt*. Learn how the mechanics of the set work with these great videos:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=EwFrHCY72Y0">Daybound &amp; Nightbound | First Look: Innistrad: Midnight Hunt | Magic: The Gathering</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=GTnJAviOnwM">Disturb | First Look: Innistrad: Midnight Hunt | Magic: The Gathering</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=WRHfb4MOI98">Coven | First Look: Innistrad: Midnight Hunt | Magic: The Gathering</a>
 
 # On to Innistrad!
 

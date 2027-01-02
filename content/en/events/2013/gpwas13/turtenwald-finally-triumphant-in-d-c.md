@@ -256,31 +256,6 @@ render_recovery:
   - Dread
   - Children of Korlis
   occurrences: 726
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/O2JMt-EDYco&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/wEzaxOSs4bU&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Za_8ZkadHCw&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/Za_8ZkadHCw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/wEzaxOSs4bU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/6f/90/6f90a8c07666b012419b36b34b11370d9d0824284f22f325309899d039904031.jpg) 
 
@@ -329,10 +304,11 @@ But the name everyone will remember from this event is Owen Turtenwald, platinum
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div><div><img alt="What's being said about us..." src="http://luna/mtg/images/widgets/twitter/header.png"></div><div><a href="https://twitter.com/search?q=#gpdc">Tweets about #gpdc</a></div><div><a href="http://twitter.com/#search?q=%23gpdc"><img alt="Join the Conversation" src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png" title="Join the Conversation"></a></div></div><div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 
-  
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=O2JMt-EDYco">Grand Prix Washington D.C. Finals: Owen Turtenwald vs. Jared Boettcher (Legacy)</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wEzaxOSs4bU">Grand Prix Washington D.C. Semifinals (Legacy)</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Za_8ZkadHCw">Grand Prix Washington D.C. Top 8 Quarterfinals (Legacy)</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="http://www.ggslive.com/">&#10;        <div>&#10;          <img src="https://i.ormos.uk/3e/4d/3e4d9da9252ab3532757213da560e59aab9ae549969ace9e4f1a078d196e9224.png">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td> </td>&#10;    <td> Streaming video coverage of Grand Prix Washington D.C. provided by <a href="http://www.ggslive.com/">ggslive.com</a> with Rashad Miller, Marshall Sutcliffe, Ben Swartz, and Rusty Kubis. See full video archives at <a href="http://www.youtube.com/playlist?list=PLXvWVmmqyaqhiTbs40e_aDEqCH8CoxC7G">ggslive's YouTube channel</a>.</td>&#10;  </tr>&#10;</tbody></table>
 
@@ -1903,9 +1879,8 @@ The right tools always make the difference against combo decks.
 *   ### Quarterfinals - (20) Craig Wescoe vs. (10) Sam Black
 
     *by Event Coverage Staff*
-  
-  
-  
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Za_8ZkadHCw">Grand Prix Washington D.C. Top 8 Quarterfinals (Legacy)</a>
 
 * * *
 
@@ -2010,9 +1985,8 @@ The second Griselbrand the next turn found Emrakul, the Aeons Torn and sent Boet
 *   ### Semifinals - (10) Sam Black vs. (22) Owen Turtenwald
 
     *by Event Coverage Staff*
-  
-  
-  
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wEzaxOSs4bU">Grand Prix Washington D.C. Semifinals (Legacy)</a>
 
 * * *
 

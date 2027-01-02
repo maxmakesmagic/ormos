@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-01 21:50:21+00'
   template: aspx
   sha256: f1587fd4f1db67aaf7112894ee6447d01b7b6e83ea2342aa1c3a6ca1fd243725
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ImkR4ebbY9Q&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 On the Pro Tour for only 12 months, Brad Nelson talks about how the Pro Tour has changed his life. Oh, and he also talks about his 6-0 performance in Rise of the Eldrazi Booster Draft in San Juan. To see all of Brad's picks from this draft, [click here](https://web.archive.org/web/20100529000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=5_29_2010_1&player=2&pack=1&pick=1&showpick=false&alwaysshowpick=false).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ImkR4ebbY9Q">Pro Tour-San Juan Draft Tech: Drafting Green with Brad Nelson</a>

@@ -66,16 +66,13 @@ archive_source:
   captured_at: '2024-05-18 02:43:39+00'
   template: contentful
   sha256: 13f3bfb4e6c1e41137f13def0899a34eb074f904b270b8aed070fa2e141fbc7d
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/8f6BGOhg9N4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Good news, Planeswalker! Your adventures on Ixalan have led you to the once-lost city of Orazca. Incredible riches, unthinkable power, and a crazy little artifact called the Immortal Sun—all within your grasp. But finding something isn't the same as keeping it, and now the real fight begins. *Rivals of Ixalan* gives you even more tools to secure your discoveries once and for all. Let's dive in.
 
 # Time to Ascend
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8f6BGOhg9N4">Rivals of Ixalan Spotlight: Ascend</a>
 
 *Rivals of Ixalan* features one new keyword: ascend. Ascend unlocks different bonuses on different cards if you have the city's blessing. That's a fairly unusual description for a *Magic* ability, but then again, ascend is a fairly unusual ability. What is the city's blessing? How do you get it? Let's check out Dusk Charger.
 

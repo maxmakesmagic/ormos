@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 06:34:23+00'
   template: aspx
   sha256: 2be01befc242967082150cfc7ce25328e222136f9097d1ed5534da31e5bfee8b
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/x67peJRP0gM&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Prominent **Magic** artist John Avon talks about the full-art lands he created for Zendikar, showing off extra-large versions and the stories behind his artisitc visions. John is in San Juan all weekend meeting fans and signing cards. You can meet the game's top artistic talent at every Pro Tour.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=x67peJRP0gM">Pro Tour-San Juan: John Avon's Zendikar Lands</a>

@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-06 15:54:19+00'
   template: aspx
   sha256: d9274563de3722a18aaa9bb0ebc76084008b0f60cd8217ec4729fa9ae866d37c
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/T0MiChxECoc&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Sheldon Menery delves into the new *Return to Ravnica* set to spotlight five new guild leaders to consider for your Commander decks.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=T0MiChxECoc">Pro Tour Return to Ravnica: Command Zone with Sheldon Menery</a>

@@ -65,16 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 6
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/rWJxEtsGWlo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/1gsMJC-BOp8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 While there is still one more Pro Tour remaining in this current season, the PTQs for Pro Tour ***Magic** 2015* in Portland, Oregon, have come to a conclusion. That makes now the perfect time to get a jump on the 2014–15 Pro Tour season.
 
@@ -461,11 +451,15 @@ Edel has barely played another Modern deck ever since, even after the banning of
 
 "Jund was forced to evolve/change over the last years. A lot of bans targeted it: Punishing fire, [Bloodbraid Elf](https://web.archive.org/web/20140607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf), and finally [Deathrite Shaman](https://web.archive.org/web/20140607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman). The Shaman ban was the one that really changed the way Jund works. The busted draws of turn-two Liliana are over," said Edel. "Jund now is a midrange deck that is much more controlish than aggro. You will win more stabilizing and then winning than with aggressive draws. That's where [Courser of Kruphix](https://web.archive.org/web/20140607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) and Chandra, Pyromaster come in. Now Jund has more card advantage than it ever had, so you need to change your play style and mindset to a less aggressive one."
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=rWJxEtsGWlo">Pro Tour Born of the Gods Modern Deck Tech: Jund With Willy Edel</a>
+
 "My decklist from last [GP Minneapolis](https://web.archive.org/web/20140607000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpmin14/welcome#10) is a good start—the only change I can see is swapping [Jund Charm](https://web.archive.org/web/20140607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jund+Charm) for the sideboard [Slaughter Pact](https://web.archive.org/web/20140607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slaughter+Pact), but I like the surprise effect of [Jund Charm](https://web.archive.org/web/20140607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jund+Charm) too much to do it," advised Edel. "As for the sideboard, it needs to be reworked for your local meta. For PTQs, I'd run 4 [Fulminator Mage](https://web.archive.org/web/20140607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fulminator+Mage) for sure, at least one more [Ancient Grudge](https://web.archive.org/web/20140607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Grudge), and a [Batterskull](https://web.archive.org/web/20140607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull) there. Just take out whatever you think won't be necessary for your local field."
 
 <table><tbody><tr><td>&#10;			<div>&#10;			<div><a> <img alt="Fulminator Mage" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Fulminator%20Mage&amp;options="></a></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><a> <img alt="Ancient Grudge" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Ancient%20Grudge&amp;options="></a></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 I did a deck tech with Michael Hetrick at Pro Tour *Born of the Gods* for his [Living End](https://web.archive.org/web/20140607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End) deck—a deck he is still arming himself with for Modern battles.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=1gsMJC-BOp8">Pro Tour Born of the Gods Modern Deck Tech: Living End with Michael Hetrick</a>
 
 "I do not think [Living End](https://web.archive.org/web/20140607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End) is the best deck in the format or ever will be. I think Pod is the best deck, but I also think that you should play what you're comfortable/best with in this format," said Hetrick, who started out 9–0 at that Pro Tour. "[Living End](https://web.archive.org/web/20140607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End) is that deck for me, and as long as no one really cares about it or plays it, I will still be able to play it pretty fearlessly, especially since that also means that my opponents will frequently misplay because they don't have experience against the deck. It's definitely a gamble to play it, but you have to take some risks to do well in a big event or PTQ."
 

@@ -57,11 +57,8 @@ archive_source:
   captured_at: '2013-07-02 21:51:19+00'
   template: aspx
   sha256: eaf995e9cec6b04fc53b5a24e5922ceea016c89c0aad94e6259d4b5b877d08b2
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/5gFOHoFIRWE&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Pro Tour-Hollywood champion Charles Gindy shares his knowledge on 40-card decks, delving into several key picks from the second Booster Draft from Kyoto.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5gFOHoFIRWE">Pro Tour-Kyoto Draft Tech: Esper with Charles Gindy</a>

@@ -66,38 +66,15 @@ archive_source:
   captured_at: '2024-05-18 02:34:30+00'
   template: contentful
   sha256: ed39cbd94a13ef11cdaf7ac93494db7b75a0ddb2ae82b4ab631974189bbc557c
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/lssAiUNx62s?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/SkFWLq7AOaw?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/IW7UMzYgWUw?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/nagoGx3pwQo?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/10WTNd1jCA8?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Good news, Planeswalker! Even though tensions are ramping up, Ravnica hasn't descended into total chaos yet. A few months ago, *Guilds of Ravnica* gave us a look at five of the ten guilds, and *Ravnica Allegiance* rounds out the group by featuring Orzhov, Gruul, Simic, Azorius, and Rakdos. Even if your chosen guild has stepped out of the spotlight this time around, there are great cards in all colors, not to mention powerful artifacts and lands.
 
 Each guild has its own signature mechanic, and this article gives you a first look at how they play. Let's dive in!
 
 # The Cult of Rakdos and Spectacle
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lssAiUNx62s">Rakdos Mechanic Spotlight: Spectacle</a>
 
 Nobody makes it clear that the populace isn't going to control itself quite like the Cult of Rakdos. They are showmanship, violence, and anarchy blended into a chaotic smoothie. It's time to drink up, kids. The spectacle is here.
 
@@ -115,6 +92,8 @@ If the Rakdos love anything, it's ticket sales, so sharpen your knives and make 
 
 # The Orzhov Syndicate and Afterlife
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SkFWLq7AOaw">Orzhov Mechanic Spotlight: Afterlife</a>
+
 The Orzhov Syndicate has interests across Ravnica, from financial to spiritual, extending even into the afterlife. Just because someone's mortal form has diminished into disuse, the spirit within may be free . . . free to serve, that is. The new keyword *afterlife* gives some Orzhov creatures supernatural staying power.
 
 ![Tithe Taker](https://media.wizards.com/2018/rna/en_3s47NXBZ5o.png)
@@ -129,6 +108,8 @@ If the Orzhov love anything, it's advantage, so get your forces under contract a
 
 # The Simic Combine and Adapt
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=IW7UMzYgWUw">Simic Mechanic Spotlight: Adapt</a>
+
 Life is beautiful, and for the Simic, a reasonable starting point. Everything can be improved upon, engineered from paltry to perfection. Ravnica's a strange place these days, and the threats are unpredictable. If the Simic are to stay ahead of the curve, they need to constantly adapt.
 
 ![Zegana, Utopian Speaker](https://media.wizards.com/2018/rna/en_c13XxEU8aS.png)
@@ -142,6 +123,8 @@ If the Simic love anything, it's taking an advantage and making it even better. 
 ![Aeromunculus](https://media.wizards.com/2018/rna/en_JcBQQA4JB6.png)
 
 # The Gruul Clans and Riot
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=nagoGx3pwQo">Gruul Mechanic Spotlight: Riot</a>
 
 The Gruul Clans are a loosely affiliated group of rampaging conquerors. Not the sort you really want as neighbors. They're reacting to the icy political climate on Ravnica the best way they know how: rioting. The new keyword *riot* gives your creatures your choice of a size boost or a speed boost.
 
@@ -158,6 +141,8 @@ In some uncommon cases, a creature entering the battlefield could have two insta
 The Gruul don't care about stupid taglines. Just crush it.
 
 # The Azorius Senate and Addendum
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=10WTNd1jCA8">Azorius Mechanic Spotlight: Addendum</a>
 
 The Azorius Senate is centered on law and order. They want to control the populace, as it's quite clear the populace isn't going to control itself. One of their tools is legislation, and enforcing a proper time and place for most activities. But even the densest piece of jurisprudence can have addenda.
 

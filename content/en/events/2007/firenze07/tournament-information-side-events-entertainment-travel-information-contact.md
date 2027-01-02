@@ -52,11 +52,6 @@ archive_source:
   template: aspx
   sha256: a63572b1d105d1782006a9cf781ec20f005e3300935972d7a409eed44882c0f1
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: ' http://www.youtube.com/v/7kJjAfMF32g'
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:DCIeurope@hasbro.be
@@ -85,7 +80,7 @@ Grand Prix are the most exciting events the DCI offers. They're high-energy and 
  The main event is all about competition, but there are also plenty of other reasons to come. Grand Prix’s in Europe are true **Magic** events. Besides the main tournaments, there’s plenty of excitement throughout the weekend that you can enjoy… Side events, **Magic** artists on site to sign your **Magic** cards, gunslinging against the pro’s, and lots more…  
   
 
-<table><tbody><tr><td><b>Magic Impressions</b></td></tr><tr><td><li><a href="https://media.ormos.uk/94/96/94964529138f2ed8731ae80548821afcd2a9ae1778aa4ac3655d4529fb2ab64c.mp4">Download now!</a> (13.5 MB zip WMP)</li></td></tr></tbody></table>
+<table><tbody><tr><td><b>Magic Impressions</b></td></tr><tr><td><a class="youtube-video" href="https://www.youtube.com/watch?v=7kJjAfMF32g">Grand Prix-Amsterdam Impressions</a><li><a href="https://media.ormos.uk/94/96/94964529138f2ed8731ae80548821afcd2a9ae1778aa4ac3655d4529fb2ab64c.mp4">Download now!</a> (13.5 MB zip WMP)</li></td></tr></tbody></table>
 
 ### Tournament Format And Schedule [](<#GP Factsheet>)
 

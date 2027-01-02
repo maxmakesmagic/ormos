@@ -50,11 +50,6 @@ archive_source:
   template: drupal
   sha256: b8b4ed63da69f5b44540063b4cf2341579f60d99806333a3fc0d94b65898f8f1
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/i9WBIL4Rz0M
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -64,6 +59,8 @@ render_recovery:
   occurrences: 1
 ---
 Belgium National Team member Peter Vieren discusses his innovative Standard deck featuring Trading Post with Zac Hill.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=i9WBIL4Rz0M">World Magic Cup 2012 Deck Tech: Trading Post with Peter Vieren</a>
 
 <section class="archive-deck" data-deck id="peter_vieren">
 <h2>Peter Vieren</h2>

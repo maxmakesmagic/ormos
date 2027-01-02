@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2022-08-12 06:22:57+00'
   template: drupal
   sha256: 8c9d4f16b42d0583869afdb2d4018deb95c03441ea3c620ceef1889ebca99ef2
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/9R8FLpMTyIc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Master deckbuilder Patrick Chapin discusses his creation for the Standard portion of the 2011 World Championships, a deck that prominently features [Olivia Voldaren](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Olivia+Voldaren). A deck list will be posted at the end of the event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=9R8FLpMTyIc">Worlds 2011 Deck Tech: Grixis Control with Patrick Chapin (Standard)</a>

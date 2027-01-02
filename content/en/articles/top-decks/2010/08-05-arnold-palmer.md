@@ -287,11 +287,6 @@ render_recovery:
   - Negate
   - Qasali Pridemage
   occurrences: 473
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/0TNK1Jb5r9E&color1=0xb1b1b1&color2=0xd0d0d0&hl=en_US&feature=player_embedded&fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -748,6 +743,8 @@ This time the availability of Tarmogoyf and Knight of the Reliquary make green t
   
 
 The Grand Prix coverage had a great video interview with Christopher Gosselin, which you can see below.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=0TNK1Jb5r9E">Legacy Deck Tech: Doomsday with Chris Gosselin</a>
 
 This deck is one of the most unique, inventive, and apparently *effective* home-brews I have seen in some years. Basically you only need to resolve one spell to win the game. That can be Show and Tell (for Emrakul, the Aeons Torn, of course), or Doomsday.
 

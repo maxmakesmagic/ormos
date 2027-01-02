@@ -203,11 +203,6 @@ render_recovery:
   - Sulfuric Vortex
   - Unknown Cards
   occurrences: 170
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/yP-luOO5fLY&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;    <tbody><tr>&#10;      <td rowspan="7">&#10;        <img src="https://i.ormos.uk/a1/61/a161a2ef695b28d5d0a87298543b8fb9212534a8b7566ef048e8a363c2c1526a.jpg">&#10;      </td>&#10;      <td>&#10;        <b>Olivier Ruel</b>&#10;      </td>&#10;      <td rowspan="7">&#10;        <b>Magic</b>'s Road Warrior ... Has an amazing 25 Grand Prix Top 8s, including two in the month preceeding Worlds and his induction ... Second in lifetime Pro Points, trailing only Kai Budde ... Five Pro Tour Top 8s ... One of the game's top personalities ... Overcame language barrier to forge strong ties with Japanese <b>Magic</b> community ... Embodies &quot;Play the Game, See the World.&quot;</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Class of: <b>2008</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Hometown: <b>Lille, France</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Debut: <b>Pro Tour-Rome1998-99</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Lifetime Pro Points: <b>435</b></td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -686,6 +681,8 @@ Listed below are notable decklists from Olivier Ruel's Pro Tour career.
  
 
 ### Video
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=yP-luOO5fLY">2008 Magic Pro Tour Hall of Fame: Olivier Ruel</a>
 
 *   [Pro Tour Columbus 2004-05](https://media.ormos.uk/7a/a8/7aa8d22fdd1eefab54968eacfc0330908e4d6b00e30111d8bcfd46643852b621.mp4): Semifinals vs. Pierre Canali (73 MB WMP)
 *   [Pro Tour Columbus 2004-05](https://media.ormos.uk/39/db/39dbdabaa26b05125d5f79b1ed559c15f2063a88149b0254e81cea42512f3123.mp4): Quarterfinals vs. Masashi Oiso, Part I (44 MB WMP)

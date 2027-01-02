@@ -43,11 +43,6 @@ archive_source:
   template: aspx
   sha256: aaa2bb7b4a6ad6e191d1ea56384417afd2095e6d6ef61210c2db7f3858f15a9e
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/7kJjAfMF32g
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Chrome_Mox')
@@ -61,7 +56,7 @@ render_recovery:
 
 * * *
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      &#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>The Grand Prix Experience</b>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=7kJjAfMF32g">Grand Prix-Amsterdam Impressions</a>      &#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>The Grand Prix Experience</b>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Grand Prix are easily the biggest open events the DCI offers. They're high-energy and held around the world. Plus, no invitation is necessary – anyone can attend. No pro points? No problem. Playing a good game is all that matters, and with Pro Tour invitations down to 16th place and cash prizes all the way down to 64th place, one thing is certain: a Grand Prix is sure-fire great time. Plus each participant gets an alternate art Chrome Mox! 
 

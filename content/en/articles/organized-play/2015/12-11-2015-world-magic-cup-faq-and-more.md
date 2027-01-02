@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2016-04-16 19:21:43+00'
   template: drupal
   sha256: ceda4d089465eea89e5c4673031bf0b7ceeed29d583625c59fd771aa2bb9535d
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/kfym0LH1R7c
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 *Mike is currently in Barcelona, Spain, as part of the coverage team for the 2015 World* Magic *Cup, so we're rerunning his FAQ from last week.*
 
@@ -73,6 +68,8 @@ render_recovery:
 # 2015 World *Magic* Cup
 
 The 2015 World *Magic* Cup starts one week from now, and teams from over 70 countries are amped and ready for what is one of the most exciting spectacles for *Magic* each year. But what can *you* expect?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=kfym0LH1R7c">2015 World Magic Cup Trailer</a>
 
 # 2015 World *Magic* Cup Basics
 

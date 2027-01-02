@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 366381992a03581cf3d924e823ecd859895aeae951787e78819cc9799af353db
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/8HgBEzYWSiA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -92,6 +87,8 @@ If you're confused by the (Autumn) moniker above, it's because we've doubled up 
 1.  [The *Magic* Art of David Palumbo](https://www.youtube.com/watch?v=8HgBEzYWSiA&feature=youtu.be) | TheMagicManSam
 
 In which I continue sharing every MagicManSam video I find.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8HgBEzYWSiA">The Magic Art of David Palumbo</a>
 
 1.  [My Complete *Ixalan* Set Review for Constructed](https://www.channelfireball.com/articles/my-complete-ixalan-set-review-for-constructed/) | ChannelFireball | Joel Larsson
 

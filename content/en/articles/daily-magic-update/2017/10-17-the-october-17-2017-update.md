@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 711c392be5cfc5bcb0dc2df9d1b4244ee12cf405a5084518e13f6e9499890cdf
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/qxYAy9tI9gU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/X6NIv0p0VOA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -90,6 +80,8 @@ That title is pretty accurate, as Josh has upped the game of many a *Magic* vide
 
 [Sram's Expertise](https://web.archive.org/web/20171017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sram%27s+Expertise) was practically made to flip [Growing Rites of Itlimoc](https://web.archive.org/web/20171017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Growing+Rites+of+Itlimoc), so Raphaël Lévy shows off a deck built around flipping the neo-Cradle and throwing mana around like it grows on trees. Which, in this case, it kind of does.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qxYAy9tI9gU">[MTG] White-Green Rites | Deck Tech</a>
+
 1.  [From Becoming the Champ to Making the Best Deck Worse](http://manadeprived.com/becoming-champ-making-best-deck-worse/) | First Strike Podcast | Mana Deprived | Kar Yung Tom, Robert Lobardi, and Andy Peters
 
 The First Strikers (I'm calling them that now) visit with Canadian National Champion Kale Thompson to *not* talk about how his first name is the same as a disgusting vegetable. Missed opportunity, if you ask me.
@@ -97,6 +89,8 @@ The First Strikers (I'm calling them that now) visit with Canadian National Cham
 1.  [Jhoira vs Mairsil vs Inalla vs Lyzolda EDH / CMDR gameplay for *Magic: The Gathering*](https://www.youtube.com/watch?v=X6NIv0p0VOA) | MTG Muddstah
 
 MTG Muddstah has an interesting way of showing off Commander games—plus a soothing voice that scratches a long-held itch I didn't even know I had. It's just so soothing!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=X6NIv0p0VOA">Jhoira vs Mairsil vs Inalla vs Lyzolda EDH / CMDR game play for Magic: The Gathering</a>
 
 1.  [Eternal Weekend Preview](http://www.eternalcentral.com/so-many-insane-plays-podcast-episode-72-eternal-weekend-preview/) | So Many Insane Plays | Kevin Cron and Steve Menendian
 

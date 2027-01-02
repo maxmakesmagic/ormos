@@ -58,16 +58,11 @@ archive_source:
   captured_at: '2013-07-01 22:55:56+00'
   template: aspx
   sha256: c02ce9d01047783142ba6980bdf416d7b112310ee28dc62b3043395ac99a6ab3
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/WyQxenGvnro
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 After several months, we are excited to welcome [LoadingReadyRun](http://www.loadingreadyrun.com/) back to DailyMTG.com to continue their Friday Nights series. Talk about this series on Twitter with the [#FridayNights](https://twitter.com/search?q=%23FridayNights) hashtag and be sure to follow [@loadingreadyrun](http://www.twitter.com/loadingreadyrun)!
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=WyQxenGvnro">Friday Nights - The Return</a>
 
 View the first four episodes of Friday Nights on LoadingReadyRun's website:
 

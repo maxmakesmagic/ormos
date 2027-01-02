@@ -82,11 +82,6 @@ render_recovery:
   - Phyrexian Vatmother
   - Tempered Steel
   occurrences: 18
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/g_Bv3FHqiNA&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <section class="archive-deck" data-deck>
 <h2>Gaudenis Vidugiris's Mono-Black Infect</h2>
@@ -145,3 +140,5 @@ render_recovery:
   
 
 While most players were brewing up Big Red, giving Karn a whirl, or just settling on Tempered Steel as the consensus best deck, Gaudenis Vidugiris packed something much more unusual for [Pro Tour Nagoya](/en/events/2011/ptnag11/sharfman-masters-magic-weekend-nagoya): Mono-Black Infect. With a heavy removal package, scary infect creatures, and a few ways to pump them up, Gaudenis sported one of the eight highest Block Constructed records—a feat that helped propel him into the Top 8 of the tournament as well! Here's Gaudenis discussing his deck with commentator Rich Hagon:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=g_Bv3FHqiNA">Pro Tour Nagoya Deck Tech: Mono-Black Infect with Gaudenis Vidugiris</a>

@@ -66,31 +66,13 @@ archive_source:
   captured_at: '2024-05-18 02:44:34+00'
   template: contentful
   sha256: bd6d953146faf4772184b7503d4541c88e4d1dffb6b5e6833e38b49fe7039ad8
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/t3k2xzBPIZ0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/HPorR7D0m3Q
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/r7l8zD51XLM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/teAKtQmn9dQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Good news, Planeswalker! Your travels have brought you to Ixalan, a world of discovery—lush jungles, gorgeous waterways, and no small amount of treasure. Much of that treasure, not to mention unimaginable power, lies within Orazca, a lost city of gold. In fact, this would be a lovely vacation spot if it weren't for everyone constantly fighting to locate and control Orazca. Don't you worry, though. We're going to review everything you need to know to survive and thrive amidst this perilous paradise.
 
 # The Sun Empire (And Their Enraged Dinosaurs!)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=t3k2xzBPIZ0">Ixalan Spotlight: Enrage</a>
 
 The Warriors of the Sun Empire have learned to command terrifying Dinosaurs on the battlefield. Their signature mechanic is *enrage*, an ability word that encompasses abilities that trigger whenever the Dinosaurs with them are dealt damage. You do not want to make Dinosaurs angry.
 
@@ -99,6 +81,8 @@ The Warriors of the Sun Empire have learned to command terrifying Dinosaurs on t
 One reliable way to make sure your Dinosaur is dealt damage is to smash it into smaller opposing creatures. For most Dinosaurs, "smaller opposing creatures" is somewhat redundant. But the set also includes a few clever ways to enrage your Dinosaurs at will. Enrage abilities will trigger even if the Dinosaur is dealt lethal damage, but I would not recommend trying this. Dead Dinosaurs smash less often than live ones. In conclusion, *RAWR!*
 
 # The Brazen Coalition (And Their Raiding Pirates!)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=HPorR7D0m3Q">Ixalan Spotlight: Raid</a>
 
 If you're a Pirate in the Brazen Coalition, you seek to amass treasure. It's what you do. If you want to save fifteen percent or more on the amount of effort it takes to amass treasure, you attack those who already have it. The *raid* mechanic rewards ruthless aggression.
 
@@ -124,6 +108,8 @@ Similar to Merfolk, the Vampires in this set don't have a named keyword. Rather,
 
 # Let's Go Exploring!
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=r7l8zD51XLM">Ixalan Spotlight: Explore</a>
+
 There's a lot to discover on Ixalan, and the new keyword action *explore* helps you find new lands and strengthen your forces. Don't worry about getting your hands too dirty, though. It's your creatures that will be doing the exploring on your behalf.
 
 ![](http://media.wizards.com/2017/xln/en_gohG04WiSz.png)
@@ -147,6 +133,8 @@ Nothing about how Vehicles work has changed since their last appearance. I wrote
 *To activate the crew ability, tap any number of creatures you control with total power equal to or greater than the crew number. Because the crew ability doesn't use the tap symbol, you can tap any untapped creature you control, even one that just entered the battlefield. You can even tap an animated Vehicle to crew another Vehicle.*
 
 # Discovering a Whole New . . . Face
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=teAKtQmn9dQ">Ixalan Spotlight: Double-Faced Cards</a>
 
 *Ixalan* also marks the return of double-faced cards. But instead of showing a creature transforming into another version of itself, the double-faced cards of this set highlight the tales and tools of discovery.
 

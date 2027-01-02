@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2021-12-09 02:22:04+00'
   template: drupal
   sha256: 4eb28095a3e80c016f576fc695f089dd1f8420f914dd285c99df061422ef2007
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/XAVwgm7H7P0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 **What Is the *Magic Online* Weekly Announcements Blog?**
 
@@ -142,6 +137,8 @@ Prereleases aren't the only thing that's changing after the Wednesday, October 5
 * * *
 
 **Treasure Chests: A New Prize on *Magic Online***
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=XAVwgm7H7P0">Introducing Magic Online Treasure Chests</a>
 
 We recently released some [additional information](/en/articles/magiconline/2016/10-04-treasure-chest-information) on *Magic Online* Treasure Chests!
 

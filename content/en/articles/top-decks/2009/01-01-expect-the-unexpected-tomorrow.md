@@ -261,21 +261,6 @@ render_recovery:
   - Exalted Angel
   - Sphere of Law
   occurrences: 367
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/wQHWKXYu3RY&hl=en&fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/6SKKAUaMVWo&hl=en&fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/GR2TBa2L2LM&hl=en&fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 *Far and away my favorite article I wrote this year. This one was a whiz-bang smash hit among the readership, a solid intro to the Pro Tour complete with the "unexpected"—or at least unpreviewed—best deck running all over [Berlin](/en/events/2008/ptber08/lsv-elves-equals-champion), dominating, and ultimately taking first place. But hey! I did say to expect this to happen! Also it was my first Top Decks foray into video and people have liked that angle enough that I have continued to pursue it more or less every week. Promise to continue enjoying them and I promise to continue making them.* 
 
@@ -634,6 +619,8 @@ The most "out there" Affinity builds might play around Salvage Titan, running al
 
 I have been playing around with video recently, and decided to showcase some of the predicted decks for Pro Tour–Berlin visually. This video is a short walk-through going over some of the things we've discussed already, plus a little game play at the end.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wQHWKXYu3RY">Five With Flores: PT Berlin Preview - Extended Affinity</a>
+
 *Aside:* 
 
  ![Arcbound Worker](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Arcbound%20Worker&options=) 
@@ -724,6 +711,8 @@ I took out the rotating cards and added Wild Nacatl, Figure of Destiny... but wi
 
 This video walks us through the transition from my friend Daniel O'Mahoney-Schwartz's undefeated Zoo deck from Day One of Grand Prix–Philadelphia to the above. After a little history, strategy, and discussion, Zoo battles Affinity!
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=6SKKAUaMVWo">Five With Flores: PT Berlin Preview - Domain Zoo</a>
+
 ### All-In Red
 
 I didn't originally have plans to include All-In Red to this article because I think of it as an "out there" rogue strategy, but in my exploration of the format (largely on **Magic Online**), All-In Red was *by far* the most popular deck that other people were playing.
@@ -785,6 +774,8 @@ Early tournament players often loaded their decks with Dark Rituals and Mind Twi
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Rite of Flame" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Rite%20of%20Flame&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Blood Moon" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Blood%20Moon&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Many a black mage has used Vampiric Tutor and Entomb to set up the perfect fat creature to Reanimate into play... All-In Red does something similar, pushing all its resources into a single threat on the first or second turn; the only difference is that you don't bring a creature back from the graveyard, rather playing it directly from your grip after using mana acceleration to pay for it. A first-turn Deus of Calamity is nothing that can be ignored.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=GR2TBa2L2LM">Five With Flores: PT Berlin Preview - All-in Red</a>
 
 All-In Red seems to be one of the most fun decks in the format, mixing potentially devastating offensive capabilities with speed and surprise... but it has its holes as well.
 

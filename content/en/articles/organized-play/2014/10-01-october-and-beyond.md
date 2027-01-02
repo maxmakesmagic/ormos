@@ -48,12 +48,7 @@ archive_source:
   captured_at: '2014-12-03 12:15:43+00'
   template: drupal
   sha256: 264d0b210aec04ee811cdd5c18747413d6b709e7dbc1155d03d1669a2beb99a5
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/MaoN7moq3k4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 A new weekend approaches, and with it, two Grand Prix as well as a couple of other GP updates!
 
@@ -104,6 +99,8 @@ If you can't join everyone in Orlando for all the fun and excitement, you can fo
 After this week's Premier Play sampling of *Khans of Tarkir* Limited, I'll be saying aloha to you on Wednesday while on a plane to Honolulu, where the top players from all over the world—including what may be one of the greatest gatherings of Hall of Fame players—will be competing to win the first Pro Tour of the 2014–2015 Premier Play season.
 
 You can catch the trailer for Pro Tour *Khans of Tarkir* below.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=MaoN7moq3k4">Pro Tour Khans of Tarkir Trailer</a>
 
 A total of $250,000 is up for grabs next week, and the game's top players will all be competing for that, along with the glory, prestige, and more that comes with a win. You won't want to miss it!
 

@@ -178,11 +178,6 @@ render_recovery:
   - Ravenous Baloth
   - Thwart
   occurrences: 121
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/_viCSaLJvUA
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;    <tbody><tr>&#10;      <td rowspan="7">&#10;        <img src="https://i.ormos.uk/20/fa/20fa3b4b7d52a4f474650a5dd4635430122069c2c29367477ce4e8ac78d146ee.jpg">&#10;      </td>&#10;      <td>&#10;        <b>Zvi Mowshowitz</b>&#10;      </td>&#10;      <td rowspan="7">One of the game's most original and innovative thinkers ... Worked with deck think tanks The Mogg Squad and Godzilla to create format-defining decks ... Won Pro Tour-Tokyo 2001 with &quot;The Solution&quot; ... Writer for more than 10 years contributing to The Dojo, Mindripper, New Wave, The Sideboard, Brainburst, Starcitygames, and Magicthegathering.com.</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Class of: <b>2007</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Hometown: <b>New York, New York, USA</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Debut: <b>Pro Tour-Los Angeles 1998</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Career winnings: <b>$141,460 </b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Lifetime Pro Points: <b>236</b></td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -567,6 +562,8 @@ Listed below are notable decklists from Zvi Mowshowitz's Pro Tour career.
  
 
 ### Hall of Fame: Zvi Mowshowitz
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=_viCSaLJvUA">Hall of Fame Class of 2007: Zvi Mowshowitz</a>
 
 Members of the **Magic** community share their memories of Zvi Mowshowitz on his induction into the Pro Tour Hall of Fame.
 

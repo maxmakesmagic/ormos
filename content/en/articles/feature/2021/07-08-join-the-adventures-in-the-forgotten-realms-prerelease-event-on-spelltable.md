@@ -74,12 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:59:37+00'
   template: contentful
   sha256: 23a59f730dac0eb6021c34dc585a0e10de130b478a1e9c124bc918f80739bb6e
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/hAJqT5w8mOc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Stock up on iron rations, buy extra arrows ("do you sell hand crossbow bolts here?"), and don't forget those all-important crampons, because *Dungeons & Dragons: Adventures in the Forgotten Realms* Prerelease is almost here! July 16–18, join players from around the world to campaign through the new set that brings the D&D experience to *Magic: The Gathering*.
 
@@ -185,6 +180,8 @@ To get ready for the *Adventures in the Forgotten Realms* Prerelease event, foll
 First, watch the videos here from The Professor and our very own Gavin Verhey. Some of the specifics on joining the play queue will be a little different for the *Adventures in the Forgotten Realms* Prerelease event, but the tips will work to get your webcam ready.
 
 On Good Morning *Magic*, Gavin shows viewers how he's been playing Commander through SpellTable during the pandemic:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=hAJqT5w8mOc">Let's Play Spelltable! How I've Been Playing Paper Commander From Home! | Good Morning Magic</a>
 
 # How to Use Your Mobile Device Camera for SpellTable Beta
 

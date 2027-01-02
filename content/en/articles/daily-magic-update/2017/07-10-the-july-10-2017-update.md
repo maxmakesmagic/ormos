@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 47bbac93a0f54a61ff2df03e475af12e4b15a59cff21c133aa6e91713efe1114
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/BpTyYRLReCI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -78,6 +73,8 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on J
 1.  [Vintage Cube #25 – My Final Draft . . .](https://www.youtube.com/watch?v=BpTyYRLReCI) | Paul Cheon
 
 Not final as in "I will never draft again," but final as in "before starting to work at Wizards of the Coast and drafting all the time." We hope to get Paul streaming again in some official capacity, but we're going to let him figure out where the bathroom is first.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=BpTyYRLReCI">MTG - Vintage Cube #25 - My Final Draft..</a>
 
 1.  [*Magic: The Gathering* Reveal Their SDCC Exclusive](http://sknr.net/2017/07/07/magic-gathering-reveal-sdcc-exclusive/) | Skewed & Reviewed | Gareth
 

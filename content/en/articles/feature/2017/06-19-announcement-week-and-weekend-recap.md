@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2017-11-20 18:47:23+00'
   template: drupal
   sha256: 5c964a3f37923e7badd183127f554f57facc5b5a643ed8848dceb17d0af499cb
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Ygs0kHhczXo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 A lot happened in the past week, so much so that it's possible you missed something if you weren't glued to your computer screen for the literal last seven days.
 
@@ -85,7 +80,7 @@ This was the big one! We announced a slate of many, many products for our 25th a
 
 Check out [all of the text here](/en/articles/feature/2017/06-14-25th-anniversary-announcement-day), and there's also a fun video we shot just for this occasion.
 
-# 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Ygs0kHhczXo">Magic: The Gathering Announcements - June 2017</a>
 
 # Thursday
 

@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: a588142de193ae4cc5b85c84c3297729f440878b6f17426fc79c9884d21a2106
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/-4WPp4ZKzVE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/pJOwa_BWp0g
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -98,6 +88,8 @@ Well, this is something. Yes, it's an article by Luis Scott-Vargas about the "be
 
 Mostly I'm calling this out to call out Desert Bus for Hope, an annual fundraiser in support of Child's Play Charity with the LoadingReadyRun crew. As I write this they've "bused" (they play a game called *Desert Bus* during the entire event—because) about 46 hours—with about 90 yet to go. They've also raised more than $144,000. You can watch and donate at [desertbus.org](https://desertbus.org/), where they do some cool giveaways (including *Magic* items) now and then. If you want more detail on what Desert Bus for Hope is, check out [the article from Adam Styborski on TCGPlayer today.](http://magic.tcgplayer.com/db/article.asp?ID=13620&writer=Adam+Styborski&articledate=11-14-2016)
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=-4WPp4ZKzVE">DB10 - Beej Talks Layers in Magic the Gathering</a>
+
 # After Those, Read, Watch, or Listen to These
 
 1.  [The Method for Testing a New Deck](http://www.starcitygames.com/article/34029_How-To-Test-A-New-Deck.html) | StarCityGames.com | Jennifer Long
@@ -107,6 +99,8 @@ With the [Standard Showdown](/en/articles/feature/2016/11-14-announcing-standard
 1.  ["Stalwart Unity" *Commander 2016* Deck Tech and Upgrades featuring Kynaios and Tiro – MTG!](https://www.youtube.com/watch?v=pJOwa_BWp0g) | The Mana Source | Wedge
 
 Wedge has been running videos on updating all the new *Commander (2016 Edition)* decks, giving players multiple directions, options, hints, tips, and tricks. The video below is just one of three he's done so far (with two more yet to come). You can check out the others on [his videos page](https://www.youtube.com/user/TheManaSource/videos).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=pJOwa_BWp0g">“Stalwart Unity” Commander 2016 Deck Tech and Upgrades featuring Kynaios and Tiro – MTG!</a>
 
 1.  [Getting the Most Out of Your Commanders from *Commander 2016*](http://www.manaleak.com/mtguk/2016/11/getting-the-most-out-of-your-commanders-from-commander-2016/) | ManaLeak.com | Michael Glover, Kerry Meyerhoff, and Paul Palmer
 

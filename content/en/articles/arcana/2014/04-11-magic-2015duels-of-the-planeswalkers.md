@@ -74,12 +74,7 @@ archive_source:
   captured_at: '2014-06-14 17:38:03+00'
   template: aspx
   sha256: 8a8c39ed37d1c53fc8cb26898bac97deb85d266ffbbd34dc8d2ce568db0f946c
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/8BaSJwy6bJk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/a4/ab/a4ab5dffb8792f7c94c4e6b3a0757828a441076adf7f0bce6edf2809a4289f6b.jpg) 
 
@@ -98,3 +93,5 @@ Hunt Bigger Game this year with ***Magic** 2015—Duels of the Planeswalkers* an
 5.  **Single and Multiplayer:** Battle the AI or your friends with your fully customized decks.
 6.  **New Cards:** ***Magic** 2015—Duels of the Planeswalkers* will feature some of the hottest cards from ***Magic** 2015*.
 7.  **Launch Date:** Coming soon in 2014!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8BaSJwy6bJk">Magic 2015—Duels of the Planeswalkers Trailer (English ESRB)</a>

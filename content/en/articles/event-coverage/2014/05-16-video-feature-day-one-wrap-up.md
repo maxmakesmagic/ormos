@@ -41,11 +41,8 @@ archive_source:
   captured_at: '2022-05-28 23:23:06+00'
   template: drupal
   sha256: 5ba4115ccb0c89164a117860a9fd762531f4ee0d724de5c4add97f17af343f45
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/GCqQHYlzkXo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall and Rich Hagon recap the opening day at Pro Tour *Journey into Nyx*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=GCqQHYlzkXo">Pro Tour Journey into Nyx - Day 1 Wrap Up</a>

@@ -74,22 +74,7 @@ archive_source:
   captured_at: '2024-05-21 12:43:16+00'
   template: contentful
   sha256: ff09d6e0f66766250905a12ab521b00466ab3150a62caba1ad2e92ad9680170e
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/7pEkk3RA7Ms
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/gQVKSRY6lAU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/fxgqSmNVQew
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Good news, Planeswalker! In many *Magic* sets, you're battling over matters of life and death. Planar invasions, ancient evil, widespread genocide. . .it's exhausting. Time for a little R&R. Tucked away on the plane of Kylem is Valor's Reach, a stadium where mages from around the world (and, perhaps unbeknownst to the people there, beyond) come to hone their craft in front of adoring crowds. It's more sport than combat here, and showmanship is the name of the game. Especially beloved are the two-on-two contests, and *Battlebond* was made for Two-Headed Giant games. Grab a teammate and get ready to rumble.
 
@@ -115,6 +100,8 @@ From there, it's basically the *Magic* you know and love. Talk to your teammate;
 
 # Partner with . . .
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7pEkk3RA7Ms">Battlebond Spotlight: Partner with</a>
+
 The most celebrated duos at Valor's Reach can be found inside some *Battlebond* booster packs. Fighting out of the corner to my right, hailing from parts unknown, they are the undisputed champions of this article. . .Pir, Imaginative Rascal and Toothy, Imaginary Friend!
 
 ![Pir, Imaginative Rascal](https://media.wizards.com/2018/bbd/en_YmvDbM8FUd.png)![Toothy, Imaginary Friend](https://media.wizards.com/2018/bbd/en_32cZLzcr3k.png)
@@ -125,6 +112,8 @@ Second, each pair of partners can co-serve as a deck's commander. This is largel
 
 # Assist
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=gQVKSRY6lAU">Battlebond Spotlight: Assist</a>
+
 There aren't many things you have to do by yourself in the arena of Valor's Reach, but casting spells is generally one of them. At least, until the new *assist* ability. Here's Huddle Up.
 
 ![Huddle Up](https://media.wizards.com/2018/bbd/en_7zN5TVGevm.png)
@@ -134,6 +123,8 @@ As you cast a spell with assist, you choose another player. This can be your tea
 You don't choose the player until after you've revealed the card with assist and made all other required choices, including targets. So the other player will know what they're signing up for. If they don't want to pay, you can either foot the entire bill yourself, or choose to back up and not cast the spell at all.
 
 # Support
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=fxgqSmNVQew">Battlebond Spotlight: Support</a>
 
 Teamwork makes the dream work, so they say. And if the dream is bashing your foes, nothing works quite like making your team enormous. Originally seen in *Oath of the Gatewatch*, support spreads the +1/+1 counters around. Also originally seen in *Oath of the Gatewatch* was this returning raptor.
 

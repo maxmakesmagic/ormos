@@ -49,12 +49,7 @@ archive_source:
   captured_at: '2014-11-29 18:34:38+00'
   template: drupal
   sha256: efcaed72ee9492002887b885ff640d010df587d5758280418bb5e7778fe73d24
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/f7uJUZm35p8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 *Here in the United States, Thursday, November 27, is Thanksgiving, a national holiday. As such, DailyMTG is replaying some recent articles while we spend some time with friends and family. We’ll return Monday with our normal schedule.*
 
@@ -63,3 +58,5 @@ render_recovery:
 We've still got a bit of time until *Duel Decks: Anthology* releases on December 5, but we also know 'tis the season of planning ahead on presents. And while we've [long-since announced the product](/en/articles/arcana/2014/08-07-announcing-duel-decks-anthology), and it's far from a secret what cards are in each of the included Duel Decks, the entire package is just so…*cool*.
 
 So cool, in fact, that we couldn't wait to show it off to you. So if you're looking to get a sense of the contents within *Duel Decks: Anthology*, look no further.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=f7uJUZm35p8">Duel Decks Anthologies: Unboxing</a>

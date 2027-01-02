@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 06:19:29+00'
   template: aspx
   sha256: 39a85cf9abe75553ff0a6654473620455480a2a0811e2bba5b0ebd31e0072c10
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/mZUgmfe03Hs&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall and Rich Hagon recap an amazing Saturday in San Diego which saw Pro Tour superstar Luis Scott-Vargas become the first player to go 16-0 in the Swiss. Will he finish off the run to perfection Sunday? Tune in to the webcast and find out.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=mZUgmfe03Hs">Pro Tour-San Diego 2010: Day Two Wrap</a>

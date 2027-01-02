@@ -57,137 +57,7 @@ archive_source:
   captured_at: '2013-06-30 14:19:32+00'
   template: aspx
   sha256: dd88b4a6651cf554411adfd867e74f3f7030a5362384a18d20721092008a32ed
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ubrXIsWqsts
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/dfPlGMJE4m8
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/JnYHoXE7Avs
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/kLVDjNiNBZc
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/zZbTWKxCJro
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/UCFMo5Ksvhw
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/0Xb-wH70Yag
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/NY8ZJb8eH-A
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/pHRRXV5ZYMo
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/-l0lADyKNdw
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/qAfHhevk3mI
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/TjsKNjKQOas
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/2yF53oc8SrQ
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/laeVWw2Ic0o
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/9PguwBhwjZo
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/LG9rpV2dvxs
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Zj-RfCBeOeQ
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/hAReRiTZna0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Ise-z7eOKtc
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/kUToD0m0xEk
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/lxySSAw5HIo
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/PNOs9W5ojXI
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/xaFVD_GFLec
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/cC7w1pY4NP0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/jEPNSchRDGw
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/KVbPX77lv_s
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Experience Pro Tour-Yokohama as if you were here by watching all the Tournament Center video clips. New clips will be posted throughout the day, roughly corresponding with each new round.
 
@@ -199,84 +69,65 @@ Experience Pro Tour-Yokohama as if you were here by watching all the Tournament 
 
 ### Finals: Game 1
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ubrXIsWqsts">Pro Tour-Yokohama Finals: Game 1</a>
 
 ### Finals: Game 2
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=dfPlGMJE4m8">Pro Tour-Yokohama Finals: Game 2</a>
 
 ### Finals: Game 3
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=JnYHoXE7Avs">Pro Tour-Yokohama Finals: Game 3</a>
 
 ### Finals: Game 4
 
-  
- 
-
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=kLVDjNiNBZc">Pro Tour-Yokohama Finals: Game 4 and Awards Ceremony</a>
 
 ### News and Updates
 
 ### Friday, 10:46 a.m.: Episode 1 -- Welcome to Yokohama!
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=zZbTWKxCJro">Pro Tour-Yokohama 1: Introducing the Field</a>
 
 ### Friday, 12:22 p.m.: Episode 2 -- Round 2 in Depth
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=UCFMo5Ksvhw">Pro Tour-Yokohama 2: Round 2 in Depth</a>
 
 ### Friday, 5:25 p.m.: Episode 3 -- Looking at the Undefeateds
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=0Xb-wH70Yag">Pro Tour-Yokohama 3: Looking at the Undefeateds</a>
 
 ### Friday, 7:01 p.m.: Episode 4 -- Who's at the Top?
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NY8ZJb8eH-A">Pro Tour-Yokohama 4: Who's at the Top?</a>
 
 ### Friday, 8:09 p.m.: Episode 5 -- Day One Wrap
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=pHRRXV5ZYMo">Pro Tour-Yokohama 5: Day One Wrap</a>
 
 ### Saturday, 10:59 a.m.: Episode 6 -- Day Two Hype
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=-l0lADyKNdw">Pro Tour Yokohama 6: Day Two Hype</a>
 
 ### Saturday, 2:46 p.m.: Episode 7 -- The Future's in Sight
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qAfHhevk3mI">Pro Tour Yokohama 7: The Future's in Sight</a>
 
 ### Saturday: Future Sight Prerelease
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=TjsKNjKQOas">Future Sight Prerelease</a>
 
 ### Saturday, 6:35 p.m.: Episode 8 -- On the Brink of the Top 8
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=2yF53oc8SrQ">Pro Tour-Yokohama 8: On the Brink of the Top 8</a>
 
 ### Saturday, 8:15 p.m.: Episode 9 -- Day Two Wrap
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=laeVWw2Ic0o">Pro Tour-Yokohama 9: Day Two Wrap</a>
 
 ### Sunday, 8:20 p.m.: Episode 10 -- Day Three Wrap
 
-  
- 
-
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=9PguwBhwjZo">Pro Tour-Yokohama 10: Day Three Wrap</a>
 
 ### Deck Tech
 
@@ -284,56 +135,46 @@ Along with the regular updates, we'll be bringing you inside information on how 
 
 ### Blink Riders with Shaheen Soorani
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LG9rpV2dvxs">Yokohama Deck Tech: Blink Riders</a>
 
 ### Teferi Teachings with Luis Scott-Vargas
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Zj-RfCBeOeQ">Yokohama Deck Tech: Teferi Teachings</a>
 
 ### Mono-red with Raphael Levy
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=hAReRiTZna0">Yokohama Deck Tech: Mono-red</a>
 
 ### Red-white Slivers with Will Lowry
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Ise-z7eOKtc">Yokohama Deck Tech: Red-white Slivers</a>
 
 ### Blue-black Control with Mark Herberholz
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=kUToD0m0xEk">Yokohama Deck Tech: Blue-black Control</a>
 
 ### Angry Germit with Sebastian Thaler
 
-  
- 
-
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lxySSAw5HIo">Yokohama Deck Tech: Angry Germit</a>
 
 ### Japanese Language Video
 
 ### Friday, 1:38 p.m.: プロツアー横浜へようこそ！
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=PNOs9W5ojXI">Pro Tour-Yokohama: Japan Perspective</a>
 
 ### Friday, 3:28 p.m.: 土曜20時に開催されるウィザーズスペシャルイベントの秘密公開！
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=xaFVD_GFLec">Pro Tour Yokohama: Saturday Night Secret</a>
 
 ### Friday, 8:06 p.m.: Day One Wrap
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=cC7w1pY4NP0">Pro Tour-Yokohama: Day One Wrap</a>
 
 ### Saturday, 3:15 p.m.: Prerelease Excitement
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=jEPNSchRDGw">Pro Tour-Yokohama: Prerelease Excitement</a>
 
 ### Sunday: Day Three Wrap
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=KVbPX77lv_s">Pro Tour-Yokohama: Day Three Wrap</a>

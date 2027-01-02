@@ -58,13 +58,6 @@ archive_source:
   template: contentful
   sha256: dd2447410496617ed84dde7eb8ea1caf8be080f632fbce6edc49c24f782d7d33
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/6fkFWo89FZs
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:MTGAEarlyAccess@Wizards.com
@@ -72,27 +65,6 @@ render_recovery:
   labels:
   - MTGAEarlyAccess@Wizards.com
   occurrences: 2
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/YxO4r3rceg8
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/pQFSI1QUVPA
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/wT0mZbGZS3I
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
 ---
 **In this edition:**
 
@@ -184,6 +156,8 @@ Join the Fellowship—choose a bundle for your epic adventure there and back aga
 
 ## Prep for Prerelease with Early Access, June 15–16
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=6fkFWo89FZs">Join The Fellowship of Streamers with Early Access | The Lord of the Rings: Tales of Middle-earth™</a>
+
 Prerelease events at your local game store give you your first play experience with a new set in a fun environment. You can prepare for Prerelease June 15 by tuning into the Early Access events on Twitch and YouTube, beginning at 10 a.m. PT, to watch your favorite content creators play with the new cards for the first time! You'll see [the new cards](/en/articles/card-image-gallery/2023/05-30-the-lord-of-the-rings-tales-of-middle-earthtm-card-image-gallery) in action and learn more about the set's mechanics and gameplay, so don't miss it!
 
 ### Are You a *Magic* Content Creator?
@@ -202,9 +176,15 @@ Here's a look at the mechanics you'll find in the new set in action. If you have
 
 ### Amass Orcs Mechanic
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=YxO4r3rceg8">Amass Orcs - Mechanic | The Lord of the Rings: Tales of Middle-earth™</a>
+
 ### Hobbit Food Mechanic
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=pQFSI1QUVPA">Hobbit Food - Mechanic | The Lord of the Rings: Tales of Middle-earth™</a>
+
 ### The Ring Tempts You Mechanic
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wT0mZbGZS3I">The Ring Tempts You - Mechanic | The Lord of the Rings: Tales of Middle-earth™</a>
 
 Get ready, because *The Lord of the Rings: Tales of Middle-earth* launches on *MTG Arena* Tuesday, June 20! 
 

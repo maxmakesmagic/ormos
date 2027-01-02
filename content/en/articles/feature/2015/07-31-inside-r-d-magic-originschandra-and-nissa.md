@@ -58,17 +58,7 @@ archive_source:
   captured_at: '2016-04-27 09:08:22+00'
   template: drupal
   sha256: 817123eaec88b1fd8c5570df10ce7f0883d1585615a9ff4a00fcc9b28403ccc9
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/VtFLDnIIihI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/10HKH2vBA2Y
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Five Planeswalkers, five origin stories. *Magic Origins* chronicles the growth of five iconic Planeswalkers through the cards, and this edition of Inside R&D dives into the stories of the set, the Planeswalkers, and designing the cards that tell their tales.
 
@@ -78,7 +68,11 @@ Today, we conclude this season's Inside R&D segments with the origins of two Pla
 
 Chandra Nalaar's origins began on the artificer's plane of Kaledesh. A tragedy tied to her natural gifts led her Planeswalker's spark to ignite—taking her to Regatha, where she learned how to channel her gifts.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=VtFLDnIIihI">Magic: The Gathering - Inside R&amp;D Magic Origins: Chandra</a>
+
 Nissa Revane, the young seer from Zendikar, develops her abilities at home. Her journey to explore what darkness lies beneath the surface of her home plane leads to her spark's ignition—and to a land very different from her own.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=10HKH2vBA2Y">Magic: The Gathering - Inside R&amp;D Magic Origins: Nissa</a>
 
 * * *
 

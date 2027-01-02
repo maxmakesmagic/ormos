@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 20:15:49+00'
   template: aspx
   sha256: b3ae62b53dcde7c9124f1000ab69aebc8928aff0bf4e1cba538488cbbc764959
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/KtSvVVKGn6k&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Evan Erwin takes you around the Palazzo Dei Congressi on the final day of Swiss play, checking with Paul Rietzl on his affinity for Affinity, Brandon Scheel on his 6-0 draft strategy, Michael Jacob on his tournament finish, and more.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=KtSvVVKGn6k">Worlds 2009: Saturday at Worlds</a>

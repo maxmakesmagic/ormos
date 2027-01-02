@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2022-07-04 02:08:50+00'
   template: drupal
   sha256: 45f35355e175eea97e807ab3876d05bc1d7871e31fcca49ca6ceae762e17db66
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/jDL0kNvtThc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -72,7 +67,7 @@ Preparations for launch weekend vary from person to person. Kathleen struggles w
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23fridaynightsmtg) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun)
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=jDL0kNvtThc">Friday Nights - The Barrier</a>
 
 Watch all the previous episodes on our [Friday Nights](http://www.youtube.com/watch?v=aWq6TUeAPjMamp;list=PL3rP64NRtmbjJFGumln1bvmYHaqhxYvlt) YouTube Playlist! 
 

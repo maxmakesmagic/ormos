@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 08e6d9c3c270b53999857bfff03a9df27f93f6e9ec90571fa024f52fdb13ec3f
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/rWJxEtsGWlo?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -73,7 +68,7 @@ render_recovery:
 ---
 Brazilian player and #10 in the world, Willy Edel, talks to Zac Hill about his Jund deck for Pro Tour *Born of the Gods*.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=rWJxEtsGWlo">Pro Tour Born of the Gods Modern Deck Tech: Jund With Willy Edel</a>
 
 <section class="archive-deck" data-deck id="willy_edel_-_jund">
 <h2>Willy Edel - Jund</h2>

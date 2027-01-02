@@ -49,12 +49,7 @@ archive_source:
   captured_at: '2016-05-09 21:58:45+00'
   template: drupal
   sha256: c7a6233be35c2edf60b2794b6d4f173c38f7a5d4aedb13d0d7b5d11eb6739f6d
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/GopkHUg2XCY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The first thing we heard was the ding of the bell, long and deep from the heights of Thraben Cathedral. The chilling sound let us know exactly what we were getting into — Innistrad stands in disarray, its leadership and people decimated, and we had wandered into the middle of it.
 
@@ -77,6 +72,8 @@ With the clock running, we finally moved to the last puzzle: splotched ink scra
 **![](https://i.ormos.uk/aa/21/aa21f671a3a8bb1f8c4664867303b0e3e3a62a85667b9c8fa49a52ba656b61e5.jpg)**
 
 Avacyn herself was our reward, much to the joy of the villager alongside us. But it didn’t take long for that joy to turn to terror, as we heard the shattering of glass and the opening of another set of heavy wooden doors.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=GopkHUg2XCY">Shadows over Innistrad Trailer</a>
 
 We weren’t the only ones watching events unfold outside Thraben Cathedral. In front of a huge and quickly growing crowd, Avacyn marveled at the heights of her power, while we took in the wonder of the fallen angel herself.
 

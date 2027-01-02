@@ -91,16 +91,6 @@ render_recovery:
   - Serra Angel
   - Time Walk
   occurrences: 4
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/SgPEhrB7ebc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/Fn2BMbg5yLo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 display_title: <i>Un</i>-Seen
 ---
 <div class="drop-cap">
@@ -304,9 +294,9 @@ Art by [Heather Hudson](https://web.archive.org/web/20130812000000/http://gather
 >  When Bob from Accounting comes into play, roll a six-sided die. Put the die with the rolled result on Bob from Accounting.  
 >  1R,T: Instead of rolling a six-sided die, use the result on Bob from Accounting. Then reroll the die and put it back on Bob from Accounting.
 
-The reason this card never made it to *Unhinged* is two reasons. One, it involves dice. Two, it involves Bob from Accounting. That either makes you chuckle or makes you say, "Who's Bob from Accounting?" To help those of you in the latter group, watch this: 
+The reason this card never made it to *Unhinged* is two reasons. One, it involves dice. Two, it involves Bob from Accounting. That either makes you chuckle or makes you say, "Who's Bob from Accounting?" To help those of you in the latter group, watch this:
 
-[Watch the Bob from Accounting commercial](https://www.youtube.com/watch?v=SgPEhrB7ebc)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SgPEhrB7ebc">Watch the Bob from Accounting commercial</a>
 
 That is my all-time favorite **Magic** commercial and this card was meant to give a nod to it. By the time *Unhinged* rolled around, the commercial was very dated, which is why I didn't make a new card to go with the art. 
 
@@ -387,9 +377,9 @@ Art by [Daniel Gelon](https://web.archive.org/web/20130812000000/http://gatherer
 >  0/1  
 >  When Poodleboy comes into play, flip a coin. If you win the flip, remove Poodleboy from the game and search your library for a creature card. Put that creature card into play then shuffle your library. If you lose the flip, you're stuck with Poodleboy.
 
-This is another card referencing a **Magic** commercial. This one: 
+This is another card referencing a **Magic** commercial. This one:
 
-[Watch the second Magic commercial](https://www.youtube.com/watch?v=Fn2BMbg5yLo)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Fn2BMbg5yLo">Watch the second Magic commercial</a>
 
 This is from the same series as Bob from Accounting. The reason this didn't move over to *Unhinged*, other than the dated reference, was that everything about this card could actually be done in black border. I'm not saying that we would do it, but nothing about it really forces it to be silver border other than the commercial reference. 
 

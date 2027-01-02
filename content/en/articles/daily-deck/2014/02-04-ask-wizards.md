@@ -81,11 +81,6 @@ render_recovery:
   labels:
   - AskWizards@wizards.com
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/SfHuYo9Hw1Q
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 Ask Wizards is a weekly feature that allows you to ask us questions! If you'd like to submit your question please email it to AskWizards@wizards.com. We aren't able to answer every question we receive but if your question is good then it might show up in the coming weeks! 
 
@@ -101,8 +96,8 @@ Ask Wizards is a weekly feature that allows you to ask us questions! If you'd li
 
 Heliod wields Khrusor, the Sun Spear. Thassa carries Dekella, the one-time prize at the center of a maze (see [Part 1](/en/articles/feature/2013/11-13-the-sea-gods-labyrinth-part-1) and [Part 2](/en/articles/feature/2013/11-20-the-sea-gods-labyrinth-part-2) of an Uncharted Realms story about it). Erebos's powerful whip is named Mastix. The hammer that Purphoros wields is named Akmon. Nylea carries the bow, Ephixis. You can learn more about the weapons borne by the gods (and the gods themselves) in the "[Planeswalker's Guide to *Theros*, Part 1](/en/articles/makingmagic/2013/08-21-planeswalkers-guide-to-theros-part-1)."
 
-Of course, *Born of the Gods* releases this week, and you can learn more about Ephara, Karametra, Mogis, Phenax, and Xenagos with the "[The Gods of *Born of the Gods*](/en/articles/magic-story/2014/01-28-the-gods-of-born-of-the-gods)" and the set's trailer, as well. 
+Of course, *Born of the Gods* releases this week, and you can learn more about Ephara, Karametra, Mogis, Phenax, and Xenagos with the "[The Gods of *Born of the Gods*](/en/articles/magic-story/2014/01-28-the-gods-of-born-of-the-gods)" and the set's trailer, as well.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SfHuYo9Hw1Q">Born of the Gods English Trailer</a>
 
 The [Uncharted Realms column](https://web.archive.org/web/20140204000000/http://archive.wizards.com/Magic/magazine/archive.aspx?tag=uncharted%20realmsamp;description=uncharted%20realms) is going to continue to tell more stories set in Theros (the plane). And Part 1 of Jenna Helland's Theros eBook, *Godsend*, [releases April 22](/en/articles/arcana/2014/01-20-theros-ebook-godsend-by-jenna-helland).

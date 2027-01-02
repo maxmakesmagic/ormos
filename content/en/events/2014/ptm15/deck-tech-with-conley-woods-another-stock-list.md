@@ -49,13 +49,10 @@ archive_source:
   captured_at: '2022-09-29 20:55:46+00'
   template: drupal
   sha256: c8b3805379fe4e30bc4315740f4249471501e6a89a8eaba41dd06556cc40772b
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/aJDj0Eyd_YY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
-Follow along as Conley Woods breaks down his standard constructed deck, "Another Stock List". 
+Follow along as Conley Woods breaks down his standard constructed deck, "Another Stock List".
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=aJDj0Eyd_YY">Pro Tour Magic 2015: Deck Tech with Conley Woods - "Another Stock List"</a>
 
 *   [Return to Pro Tour *Magic 2015* Coverage](/en/articles/event-coverage/undated/pro-tour-magic-2015-coverage-events)

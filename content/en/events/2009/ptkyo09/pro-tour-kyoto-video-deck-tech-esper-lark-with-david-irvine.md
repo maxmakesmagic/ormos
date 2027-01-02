@@ -57,15 +57,10 @@ archive_source:
   captured_at: '2013-07-06 12:31:47+00'
   template: aspx
   sha256: 1f56487236ecca02a032a27698900a1a278d2d43ba1df7e5b2c8da3c899cbfcb
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/d6VBv3KuR3w&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Hot off his win at the Richmond $5k tournament last weekend, David Irvine shows off his Esper Lark deck.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=d6VBv3KuR3w">Pro Tour-Kyoto Deck Tech: Esper Lark</a>
 
 A deck list will be posted after the event.

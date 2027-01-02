@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 06:28:18+00'
   template: aspx
   sha256: 63171361002d77ac9db094d1fc38af1a7b7e4e5414f9a23e442c2d9798530917
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/r_eV703w1AQ&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Looking for a new archetype to draft in *Shards of Alara* Booster Draft? Check out Sebastian Thaler's take on a very fast blue-white build.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=r_eV703w1AQ">Pro Tour-Honolulu Draft Tech: Blue-white with Sebastian Thaler</a>

@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 4d0b4c652dd85cbd37eb7c44acbc4319677c6e032ee948570b1e65866ddab6b8
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/s4V2-riTyMM&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -90,10 +85,9 @@ render_recovery:
   - Wall of Denial
   occurrences: 30
 ---
-Last-Chance Qualifier Tom Martell shares the deck that earned him a spot in Pro Tour-San Juan. Building on what he learned from Grand Prix-Washington D.C. last week, Tom adjusted Next Level Bant to snag that coveted spot in the main event. 
+Last-Chance Qualifier Tom Martell shares the deck that earned him a spot in Pro Tour-San Juan. Building on what he learned from Grand Prix-Washington D.C. last week, Tom adjusted Next Level Bant to snag that coveted spot in the main event.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=s4V2-riTyMM">Pro Tour-San Juan Deck Tech: Next Level Bant with Tom Martell (Standard)</a>
 
 <section class="archive-deck" data-deck>
 <h2>Tom Martell</h2>

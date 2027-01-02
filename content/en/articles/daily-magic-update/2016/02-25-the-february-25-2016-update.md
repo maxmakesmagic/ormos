@@ -60,17 +60,7 @@ archive_source:
 render_recovery:
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/5r1_Nbwfx8I
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: http://player.twitch.tv/?video=v50222447&!autoplay
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/FhtwoA8SHS4?list=PLg97ZLTScSyUeh1nvInuB2X3Y2eDHz6fe
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 - code: deck_widget_requires_review
@@ -105,6 +95,8 @@ And, of course, if you're not going to Houston, all of this advice is perfectly 
 1.  [MTG—Build a Modern White Splash Merfolk Deck for *Magic: The Gathering*](https://www.youtube.com/watch?v=5r1_Nbwfx8I) | Tolarian Community College | The Professor
 
 Are Merfolk the answer to the Eldrazi menace in Modern? There's been some talk that they might be, and they've seen some measure of success, so The Professor explores our fishy friends with some very soothing music in the background.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5r1_Nbwfx8I">MTG - Build A Modern White Splash Merfolk Deck For Magic: The Gathering</a>
 
 1.  [Pros and Conspiracy](http://www.twitch.tv/magicmics/v/50222447) | Magic Mics | Reuben Bresler, Evan Erwin, and Erin Campbell
 
@@ -151,6 +143,8 @@ Just in case you didn't already get your daily dose of LSV wordplay.
 Jeremy of MTGHeadquarters wants to teach you all about *Magic Online* with a series of videos on a [growing playlist](https://www.youtube.com/playlist?list=PLg97ZLTScSyUeh1nvInuB2X3Y2eDHz6fe). There are four videos now but, I imagine, more on the way. The playlist is a touch out of order, but I'd recommend with starting on video No. 2 in the playlist (as of this writing) titled "How To Play *Magic: The Gathering* Online–MTGHeadQuarters." You can view it below.
 
 For more resources on *Magic Online*, especially for newer players, you can also check out our [*Magic Online* resources page](https://web.archive.org/web/20160225000000/http://magic.wizards.com/en/en/gameinfo/products/magiconline/resources).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=FhtwoA8SHS4&amp;list=PLg97ZLTScSyUeh1nvInuB2X3Y2eDHz6fe">How To Play Magic The Gathering Online -MTGHeadQuarters</a>
 
 1.  [MTG Pro Tutor](http://www.mtgprotutor.com/)
 

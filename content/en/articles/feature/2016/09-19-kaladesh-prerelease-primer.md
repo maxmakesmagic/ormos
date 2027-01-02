@@ -66,29 +66,11 @@ archive_source:
   captured_at: '2024-05-18 02:57:40+00'
   template: contentful
   sha256: e4d379f5e391668a17ee382fd5d4cb37a42745707696887a42420710d2c102c9
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/NRHvARONqzk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/aVa3g6BX0eI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/DtEzdPKcJrA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/zrI5LabLt4o
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to a world of invention.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NRHvARONqzk">Kaladesh Trailer</a>
 
 Kaladesh is a world like no other we've been to. It's a gorgeous plane where incredible craftsmanship is prized and wondrous artifacts are built and used. Artificers and Pilots in Vehicles casually cruise through the streets. Of all the planes in the Multiverse, it's got to be one of the best to take a vacation to right now.
 
@@ -237,6 +219,12 @@ Ask your local store about Open Dueling at the Prerelease, and prepare to battle
 # *Kaladesh* Mechanics
 
 Vehicles and energy and fabricate, oh my! *Kaladesh* has a whole host of new abilities running around! You should definitely [check out the mechanics article](/en/articles/feature/2016/09-02-kaladesh-mechanics) to get a full sense of what's going on—or, for a shorter bite-size version, check out these videos that cover the mechanics in depth:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=aVa3g6BX0eI">Kaladesh Spotlight - Vehicles</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=DtEzdPKcJrA">Kaladesh Spotlight - Energy</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=zrI5LabLt4o">Kaladesh Spotlight - Fabricate</a>
 
 # Welcome to *Kaladesh*
 

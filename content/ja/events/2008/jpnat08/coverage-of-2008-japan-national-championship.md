@@ -50,31 +50,6 @@ archive_source:
   template: aspx
   sha256: 2aa67dc0756652629275eb9f9d5c3e7dcc36ebd1f588cfe6b2c9f7757e054fcf
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/A4gMc-ewWR4&hl=en&fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/oOBn7o4m_rI&hl=en&fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/g5gnNJ2dt_4&hl=en&fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/lbH3vxBD4OA&hl=en&fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/FH1KHbFTN9k&hl=en&fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -415,29 +390,24 @@ render_recovery:
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;    </td><td>3rd Place Playoff</td>&#10;    <td> </td>&#10;    <td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>Watanabe Yuuya</td>&#10;    <td rowspan="2">&#10;    </td><td rowspan="2">Watanabe Yuuya, 3-0</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>Kurihara Shingou</td>&#10;  </tr>&#10;</tbody></table>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=A4gMc-ewWR4">マジック日本選手権2008決勝戦_File1</a>
 
-  
- **2008 Magic Japan National Championship Intro (in Japanese)** 
+**2008 Magic Japan National Championship Intro (in Japanese)**
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=oOBn7o4m_rI">マジック日本選手権2008決勝戦_File2</a>
 
-  
- **2008 Magic Japan National Championship Game 1 (in Japanese)** 
+**2008 Magic Japan National Championship Game 1 (in Japanese)**
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=g5gnNJ2dt_4">マジック日本選手権2008決勝戦_File3</a>
 
-  
- **2008 Magic Japan National Championship Game 2 (in Japanese)** 
+**2008 Magic Japan National Championship Game 2 (in Japanese)**
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lbH3vxBD4OA">マジック日本選手権2008決勝戦_File4</a>
 
-  
- **2008 Magic Japan National Championship Game 3 (in Japanese)** 
+**2008 Magic Japan National Championship Game 3 (in Japanese)**
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=FH1KHbFTN9k">マジック日本選手権2008決勝戦_File5</a>
 
-  
  **2008 Magic Japan National Championship Game 4 and Wrap-up (in Japanese)** 
 
   

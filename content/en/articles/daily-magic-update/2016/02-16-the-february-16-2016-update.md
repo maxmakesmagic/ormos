@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 1c44c56df22ae6b2a8b5c7fe80d331ebf1498820289a4627213794563ba869c6
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ucwEWc1tAKg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -100,6 +95,8 @@ I heard a lot of people talking about [Rishadan Port](https://web.archive.org/we
 (Also, dear Heliod, please do not take this as any kind of confirmation of anything. It's a joke)
 
 Back to the video!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ucwEWc1tAKg">Magic: The Gathering Lore Series: Mercadian Masques – Part 3 - FINAL!</a>
 
 # What People Are Talking About
 

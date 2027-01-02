@@ -50,16 +50,11 @@ archive_source:
   captured_at: '2013-06-30 21:17:34+00'
   template: aspx
   sha256: 49d5569f0b2f35ee1a58f693ba9a3153369dfc98bf3a01e34638b41a49a772e9
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/MeEIeSIeLwQ
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/d5/22/d522cae9d67b9db0d1666fa4df29d9055c828aaec86220f63662a1020fdec875.jpg)
 
-<table><tbody><tr><td>&#10;<div><b>VIDEO: TOURNAMENT CENTER</b></div></td></tr><tr><td><div>&#10;&#10;</div></td></tr><tr><td>&#10;<li><a href="/en/events/2007/ptval07/pro-tour-valencia-video">Valencia Video Archive</a></li>&#10;<li><a href="http://www.youtube.com/profile?user=wizardsmtg">Magic: The Gathering on YouTube</a></li>&#10;&#10;&#10;<hr>&#10;<div><b>TOP 8 DOWNLOADS</b></div>&#10;<li><a href="https://media.ormos.uk/77/8b/778b29b95f5a6fb99497e04cac00c216d8594d136495b171995f8a0790a017ae.mp4">Finals</a> (59 MB zip)</li>&#10;&#10;&#10;<li><a href="https://media.ormos.uk/46/01/460151b42a36a039f23742a4f015cf748d0148ce090acb0b495430abf0599089.mp4">Semifinals</a> (101 MB zip)</li>&#10;&#10;<li><a href="https://media.ormos.uk/3a/a2/3aa2ec2f503a098bedba98053b220acd136800f4b30ffa9ffe07d105c6e125c1.mp4">Quarterfinals</a> (134 MB zip)</li>&#10;&#10;<li><a href="https://media.ormos.uk/be/48/be486b45aee8cc1a754224a93ce7d6c2ba76dde46120c9f3ee691d9164bddc53.mp4">Prelude to the Top 8</a> (24 MB zip)</li>&#10;&#10;<div><b>En Español</b></div>&#10;<li><a href="https://media.ormos.uk/86/5e/865e5fdd9f44652dacff2b478d9f1f8f1640b9d2a84ecc4fb478cbe09353c210.mp4">Final</a> (107 MB zip)</li>&#10;&#10;</td></tr></tbody></table>
+<table><tbody><tr><td>&#10;<div><b>VIDEO: TOURNAMENT CENTER</b></div></td></tr><tr><td><div>&#10;&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=MeEIeSIeLwQ">Pro Tour-Valencia: Final Wrap-up</a></div></td></tr><tr><td>&#10;<li><a href="/en/events/2007/ptval07/pro-tour-valencia-video">Valencia Video Archive</a></li>&#10;<li><a href="http://www.youtube.com/profile?user=wizardsmtg">Magic: The Gathering on YouTube</a></li>&#10;&#10;&#10;<hr>&#10;<div><b>TOP 8 DOWNLOADS</b></div>&#10;<li><a href="https://media.ormos.uk/77/8b/778b29b95f5a6fb99497e04cac00c216d8594d136495b171995f8a0790a017ae.mp4">Finals</a> (59 MB zip)</li>&#10;&#10;&#10;<li><a href="https://media.ormos.uk/46/01/460151b42a36a039f23742a4f015cf748d0148ce090acb0b495430abf0599089.mp4">Semifinals</a> (101 MB zip)</li>&#10;&#10;<li><a href="https://media.ormos.uk/3a/a2/3aa2ec2f503a098bedba98053b220acd136800f4b30ffa9ffe07d105c6e125c1.mp4">Quarterfinals</a> (134 MB zip)</li>&#10;&#10;<li><a href="https://media.ormos.uk/be/48/be486b45aee8cc1a754224a93ce7d6c2ba76dde46120c9f3ee691d9164bddc53.mp4">Prelude to the Top 8</a> (24 MB zip)</li>&#10;&#10;<div><b>En Español</b></div>&#10;<li><a href="https://media.ormos.uk/86/5e/865e5fdd9f44652dacff2b478d9f1f8f1640b9d2a84ecc4fb478cbe09353c210.mp4">Final</a> (107 MB zip)</li>&#10;&#10;</td></tr></tbody></table>
 
   
   

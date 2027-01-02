@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 05:00:15+00'
   template: aspx
   sha256: b07dee44a3032ad6ee884f5873afea1eea1d62178fa67e027977637df8f7408a
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/uD8BFfMo3Lo&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Nine-time Pro Tour Top 8er Gabriel Nassif shows off his Block Constructed deck heavy on card advantage and counters, with Avenger of Zendikar as the finisher. A deck list will be added after the event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=uD8BFfMo3Lo">Pro Tour-San Juan Deck Tech: Blue-Green Control with Gabriel Nassif</a>

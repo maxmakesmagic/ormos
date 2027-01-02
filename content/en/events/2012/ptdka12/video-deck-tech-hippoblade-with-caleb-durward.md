@@ -84,15 +84,10 @@ render_recovery:
   - Revoke Existence
   - Sun Titan
   occurrences: 31
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ms4W-SobFAs&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
-Caleb Durward shows off his rogue build for the Standard rounds at Pro Tour *Dark Ascension* that uses Razor Hippogriff to ensure artifact recursion. 
+Caleb Durward shows off his rogue build for the Standard rounds at Pro Tour *Dark Ascension* that uses Razor Hippogriff to ensure artifact recursion.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ms4W-SobFAs">Pro Tour Dark Ascension Deck Tech: HippoBlade with Caleb Durward</a>
 
 <section class="archive-deck" data-deck>
 <h2>Caleb Durward</h2>

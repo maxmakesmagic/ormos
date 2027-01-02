@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 16c45a4c78d58e3d8edd0a0b1932ce4fed0f42b1b5cd4cb8fe22a037bd310319
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/SVBUJZyh9JE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -106,6 +101,8 @@ Yes, I could have resisted. But I didn't.
 1.  [EDH MTG Commander Breya vs Sliver Overlord](https://www.youtube.com/watch?v=SVBUJZyh9JE) | Brian Weissman
 
 Yes, that Brian Weissman, of The Deck fame. He creates 1v1 Commander videos, and his latest comes on the heels of [the latest bannings in the format](http://wizardsmtgo.tumblr.com/post/161023137579/commander-1v1-banned-update). Weissman is articulate, thoughtful, and deeply entrenched in the world of 1v1 Commander, so definitely check out his Breya video for a look under the hood of this digital format.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SVBUJZyh9JE">EDH MTG Commander Breya vs Sliver Hivelord</a>
 
 1.  [Did You Know Magic: Necropotence ft. TheMagicManSam](http://www.gatheringmagic.com/didyouknowmagic-05242017-did-you-know-magic-necropotence-ft-themagicmansam/) | Gathering Magic
 

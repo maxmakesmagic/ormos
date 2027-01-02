@@ -89,26 +89,6 @@ render_recovery:
   - Burn the Impure
   - Training Drone
   occurrences: 12
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/hsu8AaP7PTk&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/c8g23u_T3Qw&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/M6qiezIHRgA&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/4wdcwPdaqCk&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -171,10 +151,9 @@ Steven Sadin, columnist for [Limited Information](https://web.archive.org/web/20
 
 Finally. The kickoff to the 2011 Pro Tour season was finally here. Rich Hagon and I got down to the business of looking for the decks that were going to have a significant impact for Deck Techs and new emerging draft strategies that would come from the addition of *Mirrodin Besieged*, and the change in the order in which packs are drafted when a new set is released. Two of the Deck Techs were layups since they involved previewing the decks we would see in the Player of the year playoff between Brad Nelson and Guillaume Matignon on Saturday. Little did we know that we would also be seeing both decks in action on Sunday during the Top 8 with Guillaume's Tezzeret deck being played by Patrick Chapin and Brad's CawBlade being played by eventual winner Ben Stark and his quarterfinal opponent Tom Martell.
 
-For the Draft Tech we had to choose one player from the star studded top table at the end of the Day One Standard rounds. We had to choose between two of the players that would eventually make the Top 8 and we went with positioning Draft Tech host Rich Hagon behind Ben Stark—who is widely recognized as one of the best Limited players in the world. The results of that draft piece were pretty spectacular and serve as a great introduction to this new Limited format. 
+For the Draft Tech we had to choose one player from the star studded top table at the end of the Day One Standard rounds. We had to choose between two of the players that would eventually make the Top 8 and we went with positioning Draft Tech host Rich Hagon behind Ben Stark—who is widely recognized as one of the best Limited players in the world. The results of that draft piece were pretty spectacular and serve as a great introduction to this new Limited format.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=hsu8AaP7PTk">Pro Tour Paris Draft Tech: Mirrodin Besieged with Ben Stark</a>
 
 While Rich was positioned behind Stark I was recording the draft picks of Patrick Chapin for the awesome Draft Viewer that lets you see every decision that the players faced in every seat of the draft. Watching Patrick make his picks I was struck by the confidence he had with the format and the shift in card values he utilized due to picking up a pair of Ichor Wellsprings in the first pack. I made a note to pencil in Patrick for a Friday Draft Tech if he emerged from this draft still in contention—which seemed like a safe call to make.
 
@@ -186,10 +165,9 @@ While Rich was positioned behind Stark I was recording the draft picks of Patric
 
   
 
-The largest Day One field in Pro Tour history had been culled to the largest Day Two field after eight rounds of play. Once again Patrick Chapin was at table one and I promptly pulled up a chair and watched him go to work. Draft table one featured half the players who would make the Top 8 of the event as well as eventual 9th place finisher Eric Froelich. This is easily one of my favorite Draft Techs I have had the chance to do. We got to talk about not just the picks themselves but the implications of what you are passing and what you are receiving around the table. In addition it featured Patrick warping his draft strategy around Ichor Wellspring and talking about how he takes it over both Go for the Throat and Burn the Impure. 
+The largest Day One field in Pro Tour history had been culled to the largest Day Two field after eight rounds of play. Once again Patrick Chapin was at table one and I promptly pulled up a chair and watched him go to work. Draft table one featured half the players who would make the Top 8 of the event as well as eventual 9th place finisher Eric Froelich. This is easily one of my favorite Draft Techs I have had the chance to do. We got to talk about not just the picks themselves but the implications of what you are passing and what you are receiving around the table. In addition it featured Patrick warping his draft strategy around Ichor Wellspring and talking about how he takes it over both Go for the Throat and Burn the Impure.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=c8g23u_T3Qw">Pro Tour Paris 2011 Draft Tech: Mirrodin Besieged with Patrick Chapin</a>
 
 As this tournament came down the stretch it was obvious that it would be a potent Top 8 as there were abundant names scrumming in the Top 32 of the standings down the stretch. One of the things that might get lost from this event is how dominant CawBlade performed. There may have only been two copies of the deck in the Top 8—not including Nakada's version of the deck without much in the way of countermagic—but Eric Froehlich, Luis Scott-Vargas, Owen Turtenwald, and Erik Landriz all piloted the deck to a Top 16 finish as well. 
 
@@ -207,10 +185,9 @@ Brad felt good about his deck, which had both removal and bombs but Guillaume co
 
 With Brad up two games to none in Limited and on the verge of winning the title without it going back to Standard Matignon had to dig deep into his card pool for a red-white jank deck that featured a turn three Training Drone, which prompted me to joke in the booth that perhaps Matignon thought the format was some Iron Man variant where you could not play with the same cards twice. It proved to be just what he needed, though, as he quickly overran Nelson with a janky assortment of critters, spells, and Equipment. 
 
-In the sixth game of the best of seven series the critical fourth win went to Nelson notching another win in the tool belt of the CawBlade deck. 
+In the sixth game of the best of seven series the critical fourth win went to Nelson notching another win in the tool belt of the CawBlade deck.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=M6qiezIHRgA">Pro Tour Paris 2011: Player of the Year Showdown, Game 1</a>
 
 Meanwhile there was still the matter of a 2,200-person Grand Prix to be settled. While most of the other players in the Top 8 of the Pro Tour chose to take a day off from **Magic**, Paul Rietzl—facing what he deemed to be an unwinnable match-up in the quarterfinals decided to play and see if he could not get some sort of hedge against his looming ouster in the round of eight. 
 
@@ -232,10 +209,9 @@ As fast as that match went, the mirror between Ben Stark and Tom Martell took in
 
 There is no doubt that the two events took a toll on Rietzl—much like the three-hour quarterfinals took a toll on Stark—who looked exhausted by the end. Rich Hagon wondered if Rietzl regretted the decision to play in both events and when I put the question to the Boros player he emphatically said, "Hell no! I came here to play **Magic**."
 
-While Boros may have been favored in the match-up against Caw-Blade coming into the Finals I don't know if anyone will believe that after watching Ben Stark win his first Pro Tour title in four games that looked like he was in control the entire time. Combine the win with a second place finish at Grand Prix Atlanta and you have your 2011 Player of the Year leader with 33 points—half the total that Brad Nelson and Guillaume Matignon accrued en route to their historic tie. 
+While Boros may have been favored in the match-up against Caw-Blade coming into the Finals I don't know if anyone will believe that after watching Ben Stark win his first Pro Tour title in four games that looked like he was in control the entire time. Combine the win with a second place finish at Grand Prix Atlanta and you have your 2011 Player of the Year leader with 33 points—half the total that Brad Nelson and Guillaume Matignon accrued en route to their historic tie.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4wdcwPdaqCk">Pro Tour Paris 2011 Finals: Game 1 Highlights</a>
 
 As if this was not enough of an action-packed weekend—while this was all happening, none other than Kai Budde was making the Top 8 of the Grand Prix. Kai would fall to William Lowry in the Quarterfinals and William would go on to lose in the Finals against David Sharfman—making Forida 2 for 2 in trophies on the day. At that point I had traded my suit coat for a hoodie and my note cards for a Commander deck to play some **Magic** before a well deserved coverage dinner with an amazing team of people that make up the coverage team. 
 

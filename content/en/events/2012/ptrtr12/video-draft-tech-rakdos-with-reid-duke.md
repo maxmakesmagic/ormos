@@ -49,13 +49,10 @@ archive_source:
   captured_at: '2013-07-07 06:29:55+00'
   template: aspx
   sha256: 9895989dee3d4820306fc6aef4138cccf3364b3dfd21487d89775d6495876f36
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/B0mzhdmfoWc&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Reigning **Magic Online** World Champion Reid Duke walks through his *Return to Ravnica* Booster Draft deck that showcased a late-game strategy to pair with Rakdos's typical aggressive start.
 
 You can see all of Reid's picks, as well as every other pick at his draft table, in the [Draft Viewer](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=10_20_2012_1&player=8&pack=1&pick=1&showpick=false&alwaysshowpick=false).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=B0mzhdmfoWc">Pro Tour Return to Ravnica Draft Tech: Rakdos with Reid Duke</a>

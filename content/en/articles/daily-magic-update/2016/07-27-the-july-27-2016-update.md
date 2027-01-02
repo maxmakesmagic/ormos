@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: e90771e19826f60982c641a38d575a002b01b151e2c44a0dda2d5881a2cf74e8
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/PybBygGLOWY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -100,6 +95,8 @@ The article shifts the focus of the interview a bit from what the whole is reall
 1.  [5 Odd Creature Types in *Magic: The Gathering*](https://www.youtube.com/watch?v=PybBygGLOWY) | SeibenMTG
 
 For all of your trivia needs.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=PybBygGLOWY">5 Odd Creature Types in Magic: The Gathering</a>
 
 1.  [*Arena of the Planeswalkers: Shadows over Innistrad* Review](http://www.mtggoldfish.com/articles/arena-of-the-planeswalkers-shadows-over-innistrad-review) | MTGGoldfish | Brad Minnigh
 

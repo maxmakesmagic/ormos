@@ -65,14 +65,11 @@ archive_source:
   captured_at: '2024-07-11 09:43:58+00'
   template: contentful
   sha256: aa3be6e132e703ad48f43cf945a3cc9d42e0f859c9146275b0aee4b5ab75ee91
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/3zhn-nFnaOM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 For seventeen years, Hatsune Miku has been thrilling fans with her digital performances as a virtual singer. And now the world-famous digital superstar has added *Secret Lair* to her world tour! In the first of four amazing drops, Hatsune Miku brings her undeniable electricity to a set of cards featuring stunning art from Miku fans from around the world. Inspired by the cherry blossoms and lightning of a Japanese spring, these cards will stun your table in English or Japanese.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=3zhn-nFnaOM">【MV】Harmonize by Manbo-P feat. Hatsune Miku【Secret Lair Collab - Spring】</a>
 
 Art by Jehan Choo, Justyna Dura, Mandy Jurgens, Dani Pendergast, Yuko Shimizu, 出利/SYUTSURI
 

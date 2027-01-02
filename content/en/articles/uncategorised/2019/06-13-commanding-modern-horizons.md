@@ -57,37 +57,7 @@ archive_source:
   captured_at: '2022-10-09 03:24:33+00'
   template: drupal
   sha256: 3b29704ea58cfc2c574a4e8eaf0a8939d4e5fdc11a974e04c9d1c5fb35b3551f
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/98dVqC1U9T8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/dER3XEMDt58
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/gbsPnbwZYQg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/0xoYCslYgQk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Dtx2kUMiLwc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Lzn37gsjIhM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 It's fair to say that *Modern Horizons* is a *Magic* set like few others. Packed with both all-new cards and some of the most powerful options we've seen in years, *Modern Horizons* is poised to push the Modern format in exciting new directions.
 
@@ -185,6 +155,8 @@ Anyone playing Commander will spend a lot of time sifting through cards and find
 
 If you ever wanted [Grizzly Bears](https://web.archive.org/web/20190613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Bears) to be a shining example of an awesome card in Commander, [Ayula, Queen Among Bears](https://web.archive.org/web/20190613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ayula%2C+Queen+Among+Bears) is exactly what you need.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=98dVqC1U9T8">Ayula, Queen Among Bears Commander Deck Tech - Bear Tribal (MTG / Magic: The Gathering)</a>
+
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hogaak%2C+Arisen+Necropolis)](https://web.archive.org/web/20190613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hogaak%2C+Arisen+Necropolis)
 
 [Hogaak, Arisen Necropolis](https://web.archive.org/web/20190613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hogaak%2C+Arisen+Necropolis) cannot only be cast again from the command zone, but also your graveyard. This means after the first time you play it, you can let it go to the graveyard instead and avoid paying the commander tax every time you replay it. Just don't forget you need piles of creatures in play and maybe a sprinkling of cards to exile from the graveyard to make it work.
@@ -193,6 +165,8 @@ If you ever wanted [Grizzly Bears](https://web.archive.org/web/20190613000000/ht
 
 [Kess, Dissident Mage](https://web.archive.org/web/20190613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kess%2C+Dissident+Mage) isn't a new-to-Commander card, but as a powerful Wizard that can get back spells for you, Kess is a wonderful way to lead a powerful deck. While the Command Zone's breakdown is from when Kess first appeared, the strategies to use her remain timeless.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=dER3XEMDt58">Is Kess, Dissident Mage the Best Commander from C17? | The Command Zone 176 | Magic the Gathering</a>
+
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Morophon%2C+the+Boundless)](https://web.archive.org/web/20190613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morophon%2C+the+Boundless)
 
 Don't have a way to lead your favorite creature type in a Commander deck? You do now, thanks to [Morophon, the Boundless](https://web.archive.org/web/20190613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morophon%2C+the+Boundless). Pumping your favorite creature type is fine, but it's the "make your favorite type of creature easier to cast" ability that's the real gem. Given we have [Squirrel Nest](https://web.archive.org/web/20190613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squirrel+Nest) entering Modern and the new [Deep Forest Hermit](https://web.archive.org/web/20190613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Forest+Hermit) to play with, [Jason Alt's five-color Squirrel tribal deck around Morophon](https://www.coolstuffinc.com/a/jasonalt-05302019-morophon-lord-of-squirrels) seems a good place to start.
@@ -200,6 +174,8 @@ Don't have a way to lead your favorite creature type in a Commander deck? You do
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pashalik+Mons)](https://web.archive.org/web/20190613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pashalik+Mons)
 
 [Pashalik Mons](https://web.archive.org/web/20190613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pashalik+Mons) is the kind of commander that might be best served sitting "in the 99" cards of your deck. Pashalik turns every Goblin into either another two Goblins, a ping of damage, or even both. Adding him to the likes of [Krenko, Mob Boss](https://web.archive.org/web/20190613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krenko%2C+Mob+Boss) is a surefire way to dish out damage even if your Goblin horde is annihilated. A good Goblin Commander deck primer is a great way to get started making your green army come to life.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=gbsPnbwZYQg">GOBLIN TRIBAL! Krenko, Mob Boss EDH/Commander Deck Profile!</a>
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sisay%2C+Weatherlight+Captain)](https://web.archive.org/web/20190613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sisay%2C+Weatherlight+Captain)
 
@@ -213,6 +189,10 @@ Another commander that commands using all five colors, [Sisay, Weatherlight Capt
 
 [Urza, Lord High Artificer](https://web.archive.org/web/20190613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%2C+Lord+High+Artificer) is a card asking to be broken. It didn't take long for some experts to step up to the plate showing us how it's done.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=0xoYCslYgQk">Urza Lord High Artificer Commander Deck Tech</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Dtx2kUMiLwc">A Guide To Urza, Lord High Artificer Commander / EDH for Magic: The Gathering</a>
+
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yawgmoth%2C+Thran+Physician)](https://web.archive.org/web/20190613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%2C+Thran+Physician)
 
 Yawgmoth is one of *Magic*'s oldest villains, and now we get to see why in [Yawgmoth, Thran Physician](https://web.archive.org/web/20190613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%2C+Thran+Physician). There are so many ways to use all of Yawgmoth's abilities, it makes sense that [Eric Levine went all-in on a primer for using The Ineffable in Commander](https://www.channelfireball.com/articles/just-thran-this-out-there-yawgmoth-thran-physician-in-commander/).
@@ -220,5 +200,7 @@ Yawgmoth is one of *Magic*'s oldest villains, and now we get to see why in [Yawg
 # What's Next?
 
 Whether you enjoyed the Prerelease and need another round or are just dipping your feet into the waters of this powerful set, the release of *Modern Horizons* is an excellent place to get started powering up for Commander.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Lzn37gsjIhM">Modern Horizons Set Review l The Command Zone 269 l Magic: the Gathering EDH</a>
 
 What will you start building first?

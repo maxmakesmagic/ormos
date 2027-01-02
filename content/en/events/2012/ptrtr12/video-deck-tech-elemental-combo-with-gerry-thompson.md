@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-02-20 15:30:09+00'
   template: aspx
   sha256: 79c8b62860dd8b4af3c6d08d6cddcc3a431ab9b591aa9b742df861103089eedf
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/liDRTIqWE78&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Noted deck designer Gerry Thompson of Team Starcitygames.com (Blue) shows off the Modern deck his crew brewed up that features Nivmagus Elemental and turn-two kills. A complete decklist will be posted at the end of the event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=liDRTIqWE78">Pro Tour Return to Ravnica Deck Tech: Elemental Combo with Gerry Thompson</a>

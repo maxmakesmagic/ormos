@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 0197be71e28bb5f090482ff09d089a32aa85ff77c2bf64572fb0392c56eddc0a
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/MkIu2fpX9Ug
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/CnXn7R-9RDo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -83,6 +73,8 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on O
 1.  [Tolarian Tutor: Learn to Be a Better Aggro Player in *Magic: The Gathering*](https://www.youtube.com/watch?v=MkIu2fpX9Ug) | Tolarian Community College | The Professor
 
 Wait, there's more to aggro than turning creatures sideways and smashing face?!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=MkIu2fpX9Ug">Tolarian Tutor: Learn To Be A Better Aggro Player in Magic: The Gathering</a>
 
 # After That, Read, Watch, or Listen to These
 
@@ -103,6 +95,8 @@ So these two cover Worlds, hop on a plane, and are immediately back to the podca
 I don't normally post booster opening videos, but people don't normally open *Limited Edition (Beta)* [Black Lotus](https://web.archive.org/web/20171010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) on camera.
 
 Oh, and he also got some basic lands.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CnXn7R-9RDo">MTG Beta Booster 57 Opened! Beta Black Lotus pull! Retitled for easy finding!</a>
 
 # What to Watch Tonight
 

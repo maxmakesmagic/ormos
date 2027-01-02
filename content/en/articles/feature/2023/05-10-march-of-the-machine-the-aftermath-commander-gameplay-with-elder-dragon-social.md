@@ -60,11 +60,6 @@ archive_source:
   template: contentful
   sha256: 169bd1a932689ebb233db126ce406b9d6cf1c392c99d222754f0dd243ff997d2
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/sImiwohnUYg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: deck-list
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -82,6 +77,8 @@ Preorder *March of the Machine: The Aftermath* products before the global releas
 [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/God2e8cdO) [![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20230510000000/https://locator.wizards.com/)
 
 * * *
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=sImiwohnUYg">No Sparks Allowed – Aftermath Lore ft Rhystic Studies || Elder Dragon Social Club</a>
 
 Here are the four commanders and decklists piloted by each player:
 

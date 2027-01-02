@@ -74,12 +74,7 @@ archive_source:
   captured_at: '2022-08-15 03:58:13+00'
   template: drupal
   sha256: df77b2c2b073986b67fb1dc515b5f60aabc434eb1fce9362b2e54ccf9f8c0cd3
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/TglIDt6R2RE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -87,7 +82,7 @@ Walking the Planes is a semi-regular video series we produce with Shawn Kornhaus
 
 </div>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=TglIDt6R2RE">Walking the Planes, Episode 17: "He's Not That Good Anymore"</a>
 
 While they were here in the offices they filmed the intro and some pieces involving the community team from the Community Cup. I even made a cameo by accident. I knew they were standing outside my cube talking but I had no idea the camera was running until it was too late!
 

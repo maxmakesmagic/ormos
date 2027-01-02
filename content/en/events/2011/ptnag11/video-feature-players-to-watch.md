@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-01 03:26:54+00'
   template: aspx
   sha256: 7fe352701027953ee36e2d4f8ad883574cc20d5070fc86f6bdd1b47b8787dc44
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/B-Fth_z0A44&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall and Rich Hagon discuss the players they have their eyes on here at Pro Tour Nagoya.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=B-Fth_z0A44">Pro Tour Nagoya: Players to Watch</a>

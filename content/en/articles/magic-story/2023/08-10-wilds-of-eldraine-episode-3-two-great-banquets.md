@@ -73,13 +73,10 @@ archive_source:
   captured_at: '2024-05-18 01:18:11+00'
   template: contentful
   sha256: 127e3b51c4ad6b64371d03fa9b660d2d9153cb7a3db5d5ac6dd13788a40e48c5
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Gxojxs2Ub8E
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Gxojxs2Ub8E">#MTGEldraine Story - Two Great Banquets</a>
+
 * * *
 
 *Rowan,* 

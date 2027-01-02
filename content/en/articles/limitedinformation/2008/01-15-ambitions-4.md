@@ -75,21 +75,6 @@ archive_source:
   template: classic_asp
   sha256: c4cbbbc86004669cdbced4c696d99d025d6f3102e0367bac95c9a5d37146fcca
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/euqyOessgUQ
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/aTtrrT9IrFU
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/0rm-BB_tSbE
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Vivid_Creek')
@@ -307,6 +292,12 @@ The gears were turning as soon as the Pro Tour started video coverage in 2004. T
 </div>
 
 My goals for the walkthrough were simple: Discuss thoughts and plans as they occured while drafting / playing. Ideally there would be a sort of steam of consciousness, where the listener would simply follow along as ideas were being formed and implemented. A lofty goal perhaps, but the potential was thrilling. Although it turned out those aspirations were a bit high, the process was exceptionally instructive. But we'll get to that a little later.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=euqyOessgUQ">Limited Information: Lorwyn Draft Walkthrough, Pack 1</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=aTtrrT9IrFU">Limited Information: Lorwyn Draft Walkthrough, Pack 2</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=0rm-BB_tSbE">Limited Information: Lorwyn Draft Walkthrough, Pack 3</a>
 
 There were some individual card choices that were definitely judgment calls in the draft, but I like the way options were kept open as long as possible. Admittedly a lot of the cards fell into our lap, and there wasn't a *great* time to color-shift, but there were concentrated efforts to stay receptive. In particular, knowledge on how distasteful black-white was as a color combination contributed greatly to the odd-but-effective double splash note the deck ended on. A third pick Vivid Creek is fairly unusual, but given the circumstances it seemed like the right call, and it worked out. Here's the final deck. 
 

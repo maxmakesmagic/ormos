@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: e2c23b589459e5cd9f2c413f5011481e075ff6309a3f2a7353304e62bd06108a
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/CKxQl86Vg0Q?list=PLGsoeNcK9QA_hqD8SHUjcBDNNi0eVDfoj
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -106,6 +101,8 @@ Something weird, and chilly, is happening in Vintage these days—and it involve
 1.  [*Eternal Masters* Spoilers](https://www.youtube.com/watch?v=CKxQl86Vg0Q&list=PLGsoeNcK9QA_hqD8SHUjcBDNNi0eVDfoj) | The Mana Source | Wedge
 
 Having trouble parsing the full Card Image Gallery for *Eternal Masters*? Not sure what to pay attention to amidst all the noise? Wedge tells you what's important (and what blows his frickin' mind) with this playlist of videos breaking down all the *Eternal Masters* hype.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CKxQl86Vg0Q&amp;list=PLGsoeNcK9QA_hqD8SHUjcBDNNi0eVDfoj">Eternal Masters Spoilers: Natural Order, Mystical Tutor, Sinkhole, Brainstorm, and more – MTG!</a>
 
 # What to Watch This Weekend
 

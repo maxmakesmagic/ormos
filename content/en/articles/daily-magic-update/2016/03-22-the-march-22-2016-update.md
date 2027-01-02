@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 0f3395a72d5d5a266c79e7ee91da6171d51878bdcd5a5bbe9ae06aebbc7cac68
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/tSoRvOFfR30
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -80,6 +75,8 @@ Every day during preview season, you can look to this section for any previews y
 1.  [Triskaidekaphobia](https://www.youtube.com/watch?v=tSoRvOFfR30)
 
 Ladies and gentlemen, LoadingReadyRun.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=tSoRvOFfR30">Exclusive Shadows Over Innistrad Spoiler Card</a>
 
 1.  [Fevered Visions](http://brainstormbrewery.com/brainstorm-brewery-187-previews-baby/)
 

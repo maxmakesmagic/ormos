@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 501b778a7c8563749f50b092ba8ccfc081eeb1415c190bd03dd08ce0081f3035
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/euDk63l5CRk&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -83,7 +78,7 @@ render_recovery:
 ---
 Shahar Shenhar talks through Tomoharu Saito's 'Gruul Aggro' deck that he piloted at Pro Tour Gatecrash.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=euDk63l5CRk">Pro Tour Gatecrash Deck Tech - Gruul Aggro with Shahar Shenhar</a>
 
 <section class="archive-deck" data-deck>
 <h2>Shahar Shenhar</h2>

@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: ed4cb457611bcd6d4134105c0c3d8a25a7871c27d9f47f543324c707f4c74d0d
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/jh3vohtRsYU&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -87,10 +82,9 @@ render_recovery:
   - Vendilion Clique
   occurrences: 30
 ---
-A powerful deck in Standard, Splinter Twin gets even more options in the new Modern format. Josh Hakakian talks through his decision to play this potent combo deck at Pro Tour Philadelphia. 
+A powerful deck in Standard, Splinter Twin gets even more options in the new Modern format. Josh Hakakian talks through his decision to play this potent combo deck at Pro Tour Philadelphia.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=jh3vohtRsYU">Pro Tour Philadelphia Deck Tech: Splinter Twin with Josh Hakakian</a>
 
 <section class="archive-deck" data-deck>
 <h2>Joshua Hakakian</h2>

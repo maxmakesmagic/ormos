@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 62b0e96ed238faeb7c5ce35a7ab4067f6b33dccd79a861126749ef8afb9ac3e2
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/OHGCAIGQIv0?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -88,6 +83,8 @@ Vampire Commander just got a few fantastic new tools with *Commander (2017 Editi
 1.  [The Top 5 Best Modern *Ixalan* Cards](https://www.youtube.com/watch?v=OHGCAIGQIv0) | Tolarian Community College | The Professor
 
 Spoilers: Yes, his number 1 is [Opt](https://web.archive.org/web/20170919000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opt). If you're surprised at all, then enjoy your first video by The Professor!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=OHGCAIGQIv0">MTG - The Top 5 Best Modern Ixalan Cards for Magic: The Gathering</a>
 
 1.  [Wild Research: *Ixalan* Review](http://www.mtgmintcard.com/articles/writers/hapless-researcher/wild-research-ixalan-review) | MTG Mint Card | Hapless Researcher
 

@@ -48,14 +48,11 @@ archive_source:
   captured_at: '2015-01-11 07:36:30+00'
   template: drupal
   sha256: b76b6776d233fc522254ea1bcbf4d5ce0765e4b976d723210f1cef2a3fc1248a
-render_recovery:
-- code: unsupported_embedded_media
-  element: embed
-  target: http://www.youtube.com/v/P9f04sdNOWs
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
-Are you looking to become the best of the best? **Magic: The Gathering** premier-level tournaments are for you. From the open-invitation Grand Prix and Pro Tour Qualifiers to the invitation-only Pro Tour, World **Magic** Cup Qualifiers, and World **Magic** Cup, this is where the game's best players travel. 
+Are you looking to become the best of the best? **Magic: The Gathering** premier-level tournaments are for you. From the open-invitation Grand Prix and Pro Tour Qualifiers to the invitation-only Pro Tour, World **Magic** Cup Qualifiers, and World **Magic** Cup, this is where the game's best players travel.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=P9f04sdNOWs">An Introduction to Magic Grand Prix</a>
 
 **Introduction to Magic Grand Prix**
 

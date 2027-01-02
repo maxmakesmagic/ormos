@@ -67,11 +67,6 @@ archive_source:
   template: contentful
   sha256: 2ab1893a025798aacfe2e3f74fe668f49a6ed3135dffb05f1c9b5ba2c91420fa
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/mzBrfW7Ipzg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:BeyondBasicsMagic@gmail.com
@@ -85,6 +80,8 @@ You look up from your planeswalk to see a strange, yet inviting, world all aroun
 Knights of all sorts are passing by on their trusty steeds. You catch the glamers of Faeries just across the bridge. And somewhere, off in the distance, you even sniff the faint scent of gingerbread cookies.
 
 It's Camelot meets fairy tales. Welcome to the Plane of Eldraine!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=mzBrfW7Ipzg">Throne of Eldraine Official Trailer – Magic: The Gathering</a>
 
 I love any opportunity to go explore a new *Magic* world. Lots of new cards, new interactions, and new flavor to uncover. And with a set like *Throne of Eldraine* that has such rich and wonderful flavor built into its cards and interactions . . . well, that makes it all the sweeter!
 

@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:00:19+00'
   template: contentful
   sha256: 8bc580430f15caf2643114b334eccc82b0b1afcc213753282b3efc6d1381ea82
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/LC95B2XwweA
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
+render_recovery: []
 ---
 We're back, following our third and final Office Hours for the [*Commander Legends: Battle for Baldur's Gate* set](https://web.archive.org/web/20220617000000/https://magic.wizards.com/en/products/commander-legends-battle-baldurs-gate). We recently welcomed our final set of guests, Game Designer Ellie Rice, Senior Communications Manager Greg Tito, and Community Lead Brandy Camel to talk all things D&D, *Commander Legends: Battle for Baldur's Gate*, and social play. If you consider yourself a D&D fan and are curious what *Magic* and this set have to offer (or vice versa!), but missed the conversation, you're in the right place. We've got the recap below:
 
@@ -96,6 +89,8 @@ We're back, following our third and final Office Hours for the [*Commander Legen
 **Athena**: Alright. To kick us off, what is *Magic: The Gathering*?
 
 *   **Ellie**: Big question! To put it simply, it's a strategy card game that started way back in the dinosaur age of the '90s and has thousands of unique cards. Players get these cards, build decks, and compete against their friends. As the game has developed, there have been a variety of different ways to play, from very competitive two-player formats to more social group games. If you want to learn a little more on how to play *Magic*, you can check out this \[video\]:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LC95B2XwweA">Start Learning to Play Magic: The Gathering</a>
 
 **Athena**: Thank you! This weekend, we are releasing our newest *Magic: The Gathering* set, *Commander Legends: Battle for Baldur's Gate*. How does this relate to D&D?
 

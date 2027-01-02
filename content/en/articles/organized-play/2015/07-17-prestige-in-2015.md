@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2016-04-28 16:23:31+00'
   template: drupal
   sha256: 1fdce66e2a1ace21080f1ed12164e3450ecaec985fadd6720bfd665c34006553
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/OwUDLv52nrc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 It's *Magic Origins* Release Day, which means it's time to crack open some new boosters and flip some creatures into Planeswalkers. Meanwhile, I’m preparing to play in our company's Release Celebration Standard event today in what is expected to be the start of me casting [Jace, Vryn's Prodigy](https://web.archive.org/web/20150717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy) in many decks for the next year or so.
 
@@ -137,6 +132,8 @@ What's that? You're looking for a new episode of *Spellslingers*? And you'd like
 Sure.
 
 Here it is.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=OwUDLv52nrc">Day [9] vs. Chris Kluwe in Magic: The Gathering: Spellslingers</a>
 
 But that's not the only thing for you to watch in the next few days. Want some more details on some upcoming broadcasts?
 

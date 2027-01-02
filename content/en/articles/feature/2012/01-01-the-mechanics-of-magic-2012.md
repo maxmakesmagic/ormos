@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2021-11-29 14:06:24+00'
   template: drupal
   sha256: 2f8bc8d2d896fa908c2bc2dcd79054990518e23e283402fca24ec1dd9d9ba1e0
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/h3EYtRgvDnE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 une is going to be a busy month for **Magic**!
 
@@ -160,3 +155,5 @@ The cost to activate a loyalty ability is to add or remove a certain number of l
 Planeswalkers can be attacked. When you declare attacking creatures, you choose whether each one is attacking your opponent or a planeswalker that opponent controls. Your opponent can block as normal, regardless of what each creature is attacking. If a creature deals combat damage to a planeswalker, that many loyalty counters are removed from it.
 
 Other sources can deal damage to planeswalkers. If a spell or ability you control would deal damage to an opponent, you may have it deal that damage to a planeswalker that opponent controls instead. So while you can't target a planeswalker with a Shock, you can have a Shock that targets your opponent deal 2 damage to one of his or her planeswalkers instead of to the player. You can't split the damage from one source between a player and a planeswalker. Damage dealt to a planeswalker results in that many loyalty counters being removed from it.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=h3EYtRgvDnE">Gather Your Allies for Magic: The Gathering 2012</a>

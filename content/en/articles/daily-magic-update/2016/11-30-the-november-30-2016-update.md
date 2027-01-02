@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: f4ea54fb14ee9272ab73fc96ec281dd169fe9536a8ce979deab59053effac528
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Y2a5WmA3pEY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -88,6 +83,8 @@ Whether you're in beat 'em or join 'em mode, you should know all about Black-Gre
 1.  [A Father's Duty—Sidar Kondo of Jamuraa](https://www.youtube.com/watch?v=Y2a5WmA3pEY) | SeibenLore
 
 Seiben takes a look at one of the newest partner commanders with some of the juiciest lore in the set. He's [Gerrard](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=209157)'s adoptive dad. And Vuel's (also known as [Volrath](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=21328)) birth father. Basically, he was father to the antagonist *and* the protagonist of the *Weatherlight* Saga. Maybe he needed to work on his parenting skills a bit before all the flanking nonsense.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Y2a5WmA3pEY">A Father's Duty - Sidar Kondo of Jamuraa</a>
 
 1.  [*Commander 2016* Deck Testing—Kydele and Breya](http://collected.company/2016/11/29/commander-2016-deck-testing-kydele-breya-135/) | The Command Zone | Jimmy Wong and Josh Lee Kwai
 

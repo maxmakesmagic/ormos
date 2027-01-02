@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2022-01-19 08:52:19+00'
   template: drupal
   sha256: 7e64aef45fd61930103f03c491dcedd93c468b7e2e6bbeb5c7a5af373dd28c97
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/qBFctoILX_Q?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall talks with Andrew Baeckstrom about his Bant Planeswalkers Block deck.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qBFctoILX_Q">Pro Tour Journey into Nyx Deck Tech - Andrew Baeckstrom with Bant Planeswalkers</a>

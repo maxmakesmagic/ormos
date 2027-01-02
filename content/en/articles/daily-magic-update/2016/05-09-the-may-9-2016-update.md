@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 7e3254784db34e9fe3d8dc41bb6a93bef0fd768bf30205146d55fb30c3c205e2
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/VxMVz3ZLIJQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -88,6 +83,8 @@ Many of the usual suspects dominated [Grand Prix Tokyo](/en/articles/event-cover
 The Professor answers questions!
 
 Yeah, that's the gist of this video. It's pretty self-explanatory. At this point, I'm just typing words for the sake of typing words.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=VxMVz3ZLIJQ">MTG - The 136,755 subscriber Q&amp;A! The Professor talks Magic: The Gathering and more!</a>
 
 # After Those, Read, Watch, or Listen to These
 

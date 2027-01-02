@@ -65,27 +65,7 @@ archive_source:
   captured_at: '2022-10-08 17:46:20+00'
   template: drupal
   sha256: aa0adf41ccb6e53e078dbfe543285f6be8759d0f658e56b0aae28ef414a84472
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/wo6zQz8Lzz0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/yV3uVpEWnlY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/wbxU5R10bzI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/9GTRupUJF-Y
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 With the conclusion of [Pro Tour *Eldritch Moon*](/en/articles/event-coverage/undated/pro-tour-eldritch-moon), the 2015–16 season has come to a close. The Pro Tour not only determined a winner, but also the final 24 competitors that you'll see at the 2016 World Championship in just a few short weeks.
 
@@ -152,10 +132,18 @@ In the lead-up to the World Championship, we'll be featuring some short video pr
 
 The first of the videos features none other than Luis Scott-Vargas, the 2015–16 season's Outstanding Hall of Famer and one of North America's top Pro Points earners.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wo6zQz8Lzz0">2016 World Championship Profiles: Luis Scott-Vargas</a>
+
 Next up is Paulo Vitor Damo da Rosa, Latin America's Pro Points leader.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=yV3uVpEWnlY">2016 World Championship Profiles: Paulo Vitor Damo da Rosa</a>
 
 Yesterday's video highlights Steve Rubin, the [Pro Tour *Shadows over Innistrad*](/en/articles/event-coverage/undated/pro-tour-shadows-over-innistrad) Champion.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wbxU5R10bzI">2016 World Championship Profiles: Steve Rubin</a>
+
 And today's video takes a look at Niels Noorlander, this year's [*Magic Online* Champion](/en/articles/event-coverage/undated/2015-magic-online-championship).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=9GTRupUJF-Y">2016 World Championship Profiles: Niels Noorlander</a>
 
 The 2016 *Magic: The Gathering* World Championship takes place September 1–4 as part of *Magic* at PAX West in Seattle, Washington. You can tune in for live coverage on [twitch.tv/magic](http://twitch.tv/magic) to catch all the action.

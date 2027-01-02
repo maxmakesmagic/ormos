@@ -66,11 +66,6 @@ archive_source:
   template: drupal
   sha256: 4036c79b28fff3564e6f91e671784a1c166b20a7019ea9279e9d9ff62281c7e8
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/FL7bz__x-uc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -108,6 +103,8 @@ This one surprised me, and in a good way. I'm used to featuring SaffronOlive on 
 1.  [*Eternal Masters* Draft Guide: Best Commons and Uncommons in Each Color and Archetype!](https://www.youtube.com/watch?v=FL7bz__x-uc) | The Mana Source | Wedge
 
 With his hair starting to grow back, Wedge discusses the best commons and uncommons to draft in *Eternal Masters*. What does that have to do with his hair growing back? Absolutely nothing, but I'm already missing completely shaved Wedge.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=FL7bz__x-uc">MTG – Eternal Masters Draft Guide: Best Commons and Uncommons in Each Color and Archetype!</a>
 
 1.  [Is it worth it to buy *Eternal Masters* for *Magic: The Gathering*?](https://www.youtube.com/watch?v=2c_NwG604PY) | Tolarian Community College | The Professor
 

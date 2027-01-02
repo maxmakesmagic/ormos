@@ -57,11 +57,8 @@ archive_source:
   captured_at: '2013-07-06 12:27:46+00'
   template: aspx
   sha256: 95b19c439eba548f67a9df21447ec1ec8ea22002e83217083627d2c31c5cf910
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/pzPa8Ud1wo0&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 The red-hot Luis Scott-Vargas shares some of his drafting tips as *Conflux* joins the *Shards of Alara* draft scene.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=pzPa8Ud1wo0">Pro Tour-Kyoto Draft Tech: Esper with LSV</a>

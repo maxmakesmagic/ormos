@@ -238,11 +238,6 @@ render_recovery:
   - Cloudshift
   occurrences: 717
 - code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/bAu2w6PFr_s&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
   element: embed
   target: http://twitter.com/flash/twitter_badge.swf
   reason: The preview omitted this legacy embedded object.
@@ -260,10 +255,9 @@ And what a Day Two appearance it was! Maynard's Etched Champions, Shrapnel Blast
 
 The success of Jacob Maynard and Affinity shows that the Modern format is still wide open, and that no matter how good one deck is, there will always be something else out there that can take down the tournament. 
 
-Congratulations to Jacob Maynard and all of the GP Columbus Top 8 players! 
+Congratulations to Jacob Maynard and all of the GP Columbus Top 8 players!
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=bAu2w6PFr_s">Grand Prix Columbus Finals: Lucas Siow vs. Jacob Maynard (Modern)</a>
 
 * * *
 

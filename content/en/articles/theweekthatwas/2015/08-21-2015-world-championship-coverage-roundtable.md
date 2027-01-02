@@ -57,14 +57,11 @@ archive_source:
   captured_at: '2022-05-25 03:33:06+00'
   template: drupal
   sha256: f8cd90a174eadeb23039190296ec9fe45e78169492524ee198cfd3e59c2ed8fe
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/NofGxiuOoQ0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Last week, I wrote about two-time World Champion Shahar Shenhar as he embarks on a quest to win a third straight title at this event. Next week the event itself will be upon us, and I gathered together a cross-section of the massive team that covers events like Pro Tours, the World Championship, and the World *Magic* Cup to talk about what we can expect to see in the coverage that will begin next Thursday on [twitch.tv/magic](http://www.twitch.tv/magic) at 9:00 a.m. PST/4:00 p.m UTC.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NofGxiuOoQ0">2015 Magic World Championship Trailer</a>
 
 Participating in the discussion were Walking the Planes frontman Nate Holt; text coverage writers Adam Styborski and Chapman Sim; Pro Tour Hall of Famer pros and color commentators Randy Buehler and Luis Scott-Vargas; R&D member and color commentator Ian Duke; and fellow play-by-play man Marshall Sutcliffe.
 

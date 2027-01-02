@@ -250,16 +250,6 @@ render_recovery:
   - Spark Elemental
   - Opportunity
   occurrences: 284
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/J3hu87Ombdk&hl=en&fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/CJaNgiPzJq0&hl=en&fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/40/74/407472384a0e21b9bdf2b90c102cd836bbf801cf84894abf47b3dc830fcb3b5c.jpg) 
 
@@ -747,6 +737,8 @@ LSV's deck is near perfect for another reason .... Check out those Shattering Sp
 
 A video on just this topic:
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=J3hu87Ombdk">Five With Flores - SWOT Storm!</a>
+
 As you probably just saw, Storm is pretty quick. Not Elves quick, but it can easily do in a Zoo player inside of four turns. As for not being Elves-quick, check out the next deck in this shifting metagame:
 
 **Macey Rock** 
@@ -838,6 +830,8 @@ These Darkblasts do a number of things well. They suppress the fast Spark Elemen
 If I wanted to play some kind of The Rock at this point, Jacob's deck is where I would start.
 
 Want more? Here is a video on Jacob's Rock deck:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CJaNgiPzJq0">Five With Flores - Jacob's Aggro Rock</a>
 
 Successful as it was, the Jacob deck is subtly a great lens by which we can see the unchecked Opportunity that Storm had at Grand Prix–Los Angeles. Here is a deck that did very well, where Michael Jacob played a specific card specifically to kill a lot of Elves and keep them out of combo position. Is it "good against combo" then? Well, if the deck draws Darkblast in time, it can keep the Elves. However, a deck like Storm really benefitted from the fact that cards were chosen to stop Elves rather than stopping combo in general.
 

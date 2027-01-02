@@ -58,21 +58,6 @@ archive_source:
   template: drupal
   sha256: d09af0bbb4a8d6c4a233c45f191b4e29c7c1539f32c6c3781c45f86b4756a1a2
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/JmaPfNHV8IY?list=PL04lbfeNAaS-p9J3_P3phkedUSdnOqolG
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/SBvbfczB3Zc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/oQ61G-KW12k
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -88,6 +73,8 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on M
 1.  [Magic TV—Hélène Bergeot Talks Platinum Changes](https://www.youtube.com/watch?list=PL04lbfeNAaS-p9J3_P3phkedUSdnOqolG&v=JmaPfNHV8IY) | ChannelFireball
 
 Director of Global Organized Play Hélène Bergeot was at [Grand Prix New York](/en/articles/event-coverage/undated/grand-prix-new-york-city-2016), and joined the ChannelFireball crew on Magic TV to talk about the recent changes—and reversals—to the Pro Club. Mashi Scanlan and Luis Scott-Vargas spend roughly 20 minutes asking her about the decision, the reaction, making the World Championship a flagship event, and where we go from here.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=JmaPfNHV8IY&amp;list=PL04lbfeNAaS-p9J3_P3phkedUSdnOqolG">Magic TV - Helene Bergeot Talks Platinum Changes</a>
 
 # After That, Read, Watch, or Listen to These
 
@@ -115,9 +102,13 @@ In three words: very much so.
 
 Wait, that doesn't work. I mean, it does if you watch the video, but you probably haven't done that yet. Anyway, just watch.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SBvbfczB3Zc">MTG - Is it worth it to buy a Shadows Over Innistrad Gift Box? A Magic: The Gathering Review</a>
+
 1.  [MTG Lore: Siege of Thraben](https://www.youtube.com/watch?v=oQ61G-KW12k) | SeibenMTG
 
 What pivotal moment set the events of *Shadows over Innistrad* in motion? You have to go back to *Dark Ascension*, to the Siege of Thraben and the release of Avacyn. There Liliana's own schemes were finally realized. If you missed the original *Innistrad* block and want to catch up on one of the most important moments in the story of Avacyn, Seiben has got you covered.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=oQ61G-KW12k">MTG Lore: Siege of Thraben</a>
 
 # What to Watch Tonight
 

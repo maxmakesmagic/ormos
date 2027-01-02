@@ -63,16 +63,6 @@ render_recovery:
   target: https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FMagicTheGathering.ct%2Fposts%2F2065782566981635&width=500
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/7A5rx_JuNr4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/s2gzSVIgkEw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 The Daily *Magic* Update is a roundup of everything *Magic* you should know on March 1, 2017. Today's Update is brought to you by Liliana. There was much fretting over whether she would return, but *Wish Fulfillment* *Modern Masters 2017* is trying pretty hard not to let you down.
 
@@ -106,6 +96,8 @@ I don't know if you can read the article, but you can definitely read the image 
 
 You may or may not understand what he's saying, but you can certainly understand the image he shows off starting around the 1:40 min mark.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7A5rx_JuNr4">SPOILER EXCLUSIVO MODERN MASTERS 2017!! #MTGMM3</a>
+
 1.  > I'd like to thank [@wizards\_magic](https://twitter.com/wizards_magic) for letting me spoil this card that is very close to my heart and is in [#MTGMM3](https://twitter.com/hashtag/MTGMM3?src=hash) [#miracles](https://twitter.com/hashtag/miracles?src=hash) [#typecastforever](https://twitter.com/hashtag/typecastforever?src=hash) [pic.twitter.com/cZibMiIoBD](https://t.co/cZibMiIoBD)
     >
     > — Alexander Hayne (@InsayneHayne) [March 1, 2017](https://twitter.com/InsayneHayne/status/836819715393785857)
@@ -115,6 +107,8 @@ I can only give antagonistic cards to so many players. Some players actually hav
 1.  [Official MM2017 Spoiler Card - Ask Your Spirits](https://www.youtube.com/watch?v=s2gzSVIgkEw) | Loading Ready Run
 
 Fun fact—this is actually how we talk to LoadingReadyRun about upcoming projects.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=s2gzSVIgkEw">Official MM2017 Spoiler Card - Ask Your Spirits</a>
 
 1.  [Exclusive LR Modern Masters 2017 Edition Preview Cards!](http://lrcast.com/exclusive-lr-modern-masters-2017-edition-preview-cards/) | LRCast | Marshall Sutcliffe
 

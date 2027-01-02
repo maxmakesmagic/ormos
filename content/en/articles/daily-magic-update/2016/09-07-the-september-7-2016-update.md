@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 601997654eefd7d097309db0ae5ebfb238f6a9b88ab78bb7fe2b0a0d0ff033df
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/8QwZ7UTbH0k
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -80,6 +75,8 @@ Blake's taking a well-deserved vacation this week, so you're getting a handful o
 *   [Facebook Album](https://www.facebook.com/MagicTheGathering/photos/?tab=album&album_id=10157301718775307)—With a great trio of photographers (thanks Craig, Rob, and Ryan!) we have a fantastic photo album from this weekend. Go check it out!
 *   [YouTube Playlist: *Kaladesh*](https://www.youtube.com/playlist?list=PL3rP64NRtmbgtEkOd8hTpvQl5eVbIFOI0)—We streamed every panel of *Magic* and then recorded them to be posted to YouTube. This playlist should give you a fantastic look at the new set as well as what we did at PAX West this year.
 *   Don't have time to watch hours of panels from PAX West? Here's a 5-minute video that recaps and highlights some of the most notable moments from this weekend:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8QwZ7UTbH0k">Magic at Pax: Highlight Reel</a>
 
 # Today's Previews
 

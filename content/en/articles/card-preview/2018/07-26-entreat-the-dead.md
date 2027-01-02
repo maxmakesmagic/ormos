@@ -57,16 +57,13 @@ archive_source:
   captured_at: '2022-10-04 20:50:46+00'
   template: drupal
   sha256: 2a4c634ff66b5486bc37c98ae0cb2fd234f3d3761dc7a53100b25fd2c36c4a7d
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Bq6_VXbqpng?rel=0&start=6304
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 What I love most about the annual *Commander* products is how often they lead us to try out something we never would have otherwise. Look at this year's slate; we're sure to see twists on enchantments-matter cards, not to mention an entire deck built around a theme as wide open as "lands"—I can't wait to see what's cooked up around that. But as exciting as those new things are, I must admit I'm always a fan of *Magic* tapping back into old design space.
 
 Take miracles, for instance. Miracles, the signature mechanic of *Avacyn Restored*, were wildly fun during their run through Standard, and there can be no doubt they made for some extremely memorable play experiences.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Bq6_VXbqpng&amp;t=6304">Pro Tour Avacyn Restored Top 8 Finals</a>
 
 [Entreat the Angels](https://web.archive.org/web/20180726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entreat+the+Angels) and friends have gone on to be staples of the Commander format. I've certainly cast my share of [Temporal Mastery](https://web.archive.org/web/20180726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temporal+Mastery), and [Devastation Tide](https://web.archive.org/web/20180726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devastation+Tide) is a mainstay of many blue decks—not to mention the work [Terminus](https://web.archive.org/web/20180726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminus) does in a format where being tucked to the bottom of the library is a fate worse than death. But for all their glory, there's one thing miracles have never done.
 

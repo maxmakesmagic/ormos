@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-06-09 09:06:09+00'
   template: aspx
   sha256: bf8f125840bcbb449f6eac7a2e293e976d4356f529ffc27f59d57b78d8ced8a8
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/au-UxbfOUdk&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Swedish Pro Denniz Rachid went 3-0 in his pod, a pod which included Luis Scott-Vargas, Martin Juza and Hall of Famer Gabriel Nassif. Hear him talk about his draft with Brian David-Marshall.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=au-UxbfOUdk">Pro Tour Dragon's Maze Draft Tech with Denniz Rachid</a>

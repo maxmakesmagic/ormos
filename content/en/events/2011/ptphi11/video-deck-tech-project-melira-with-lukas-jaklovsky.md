@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 803e32361ab0150893d5318cdbc13ba2d0436fbf317311d18261d722829e0108
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/stbmiNbyPU8&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -101,10 +96,9 @@ render_recovery:
   - Tar Fiend
   occurrences: 40
 ---
-Lukas Jaklovsky shows off his combo deck anchored by Melira, Sylvok Outcast that allows a player to gain infinite life or deal infinite damage thanks to recurring Persist creatures. 
+Lukas Jaklovsky shows off his combo deck anchored by Melira, Sylvok Outcast that allows a player to gain infinite life or deal infinite damage thanks to recurring Persist creatures.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=stbmiNbyPU8">Pro Tour Philadelphia Deck Tech: Project Melira with Lukas Jaklovsky</a>
 
 <section class="archive-deck" data-deck>
 <h2>Lukas Jaklovsky</h2>

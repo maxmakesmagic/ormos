@@ -49,13 +49,10 @@ archive_source:
   captured_at: '2021-11-29 08:30:40+00'
   template: drupal
   sha256: d7f4b01bc7584294f5e931fecf739cf22930045f4e92293135be0b6bd8ecd841
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/bAkg_B8Nwt4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Jonathan Randle of the United Kingdom showcases his Faeries build for Extended. He went 6-0 with the deck to make it into the Top 8 of Worlds. A deck list will be added after the event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=bAkg_B8Nwt4">Worlds 2010 Deck Tech: Faeries with Jonathan Randle</a>
 
 *   [Complete coverage of the 2010 World Championships](https://web.archive.org/web/20101211000000/https://magic.wizards.com/node/340296)

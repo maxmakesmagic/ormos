@@ -79,14 +79,7 @@ archive_source:
   captured_at: '2022-11-09 18:53:27+00'
   template: drupal
   sha256: ec9dbccbc9061686f88a4250e730d65e06e991d507114fb445d9d6ed497d3f74
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/GHtKpHlujOA
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
+render_recovery: []
 ---
 # *Dominaria United*
 
@@ -171,3 +164,5 @@ Want in on the action before then? Check out our *Dominaria United* Early Access
 ![Dominaria United Early Access on Twitch.tv August 31](https://i.ormos.uk/6e/26/6e26e28d7ac58443d5e41e7ab1e4612f03623998d483a35f5d24ddbfe881599f.jpg)
 
 Oh and, Ajani? It looks like you have something in your eye . . . s. Hey, wait a second . . .
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=GHtKpHlujOA">Dominaria United - Official Teaser</a>

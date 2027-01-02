@@ -74,16 +74,13 @@ archive_source:
   captured_at: '2024-05-18 01:32:10+00'
   template: contentful
   sha256: ddbb7b238bc1218c630900df020a277f7989d398f3b8baf8bad38f53b5fe48ba
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/g0P8xyU1j_w
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 In August of 1993, a then unknown game called *Magic: The Gathering* went on sale in hobby and game stores mostly on the West Coast in the United States. Over the next nearly 30 years, it became a global phenomenon, a blueprint for an entire genre, and one of the most celebrated games of all time. And today, we're kicking off a celebration that will last more than a year.
 
 And if you're not the type who reads or watches to the end—don't be that person for just a bit. Like a good mix tape, this announcement is all rise, with the final item being something you don't want to miss.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=g0P8xyU1j_w">WeeklyMTG | Kicking Off Magic’s 30th Anniversary Celebration</a>
 
 As part of that celebration, we're launching promos, products, and partnerships over the next fourteen months to celebrate our favorite game every which way we know how. Today's announcement includes a ton of cool collectibles, partnerships, and, of course, cards, but even this isn't comprehensive. We'll be rolling out more cool ways to celebrate this year and as we approach our birthday in 2023. Because it's our birthday, and we'll party if we want to.
 

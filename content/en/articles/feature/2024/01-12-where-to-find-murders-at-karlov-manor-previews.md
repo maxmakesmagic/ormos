@@ -58,18 +58,13 @@ archive_source:
   captured_at: '2024-05-18 01:01:50+00'
   template: contentful
   sha256: ad5e14f58738b8189d51f67b9da261b8b8a01d03a076b2f599bb346cc18d3461
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/rlF0REuabuo
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - Track the Clues. Crack the Case. | Murders at Karlov Manor
-  occurrences: 1
+render_recovery: []
 ---
 A mystery's afoot on Ravnica! Uncover the clues to preview season for [*Murders at Karlov Manor*](https://web.archive.org/web/20240112000000/https://magic.wizards.com/en/products/murders-at-karlov-manor) right here. We've created this handy guide to help you collect evidence and piece together the puzzle of this intriguing release.
 
 On January 16, 2024, beginning at 9 a.m. PT (12 p.m. ET), debut for *Murders at Karlov Manor* kicks off on the [official *Magic: The Gathering* YouTube channel](https://www.youtube.com/channel/UC8ZGymAvfP97qJabgqUkz4A) and [twitch.tv/Magic](https://www.twitch.tv/magic), where you'll get a magnified look at the mechanics, artwork, and designs from this new set.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=rlF0REuabuo">Track the Clues. Crack the Case. | Murders at Karlov Manor | Magic: The Gathering</a>
 
 This page includes dates and outlets for card previews from the set, acting as a day-to-day guide to preview season. It will help you find the previews you're looking for and avoid engaging with previews if you choose.
 

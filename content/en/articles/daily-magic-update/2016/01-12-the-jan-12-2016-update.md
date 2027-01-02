@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: d694c38bc5d01683703533fdafebdb1a8b109f0fbd18cb55195534622b3a9a75
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/9i8CcGehexU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -84,6 +79,8 @@ When Luis-Scott Vargas reviews a set, the people listen. Even if what they're li
 1.  [The Top 5 Cards from *Oath of the Gatewatch* BEST for Modern for *Magic: The Gathering*](https://www.youtube.com/watch?v=9i8CcGehexU) | Tolarian Community College | The Professor
 
 The Professor's latest video tackles the best five cards for Modern from *Oath of the Gatewatch* and a nasty case of the [Kor Firewalker](https://web.archive.org/web/20160112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Firewalker)s. With [Pro Tour *Oath of the Gatewatch*](https://web.archive.org/web/20160112000000/http://magic.wizards.com/en/protour/ogw) featuring Modern, you might as well start brainstorming at a college. Even a community one.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=9i8CcGehexU">MTG - The Top 5 Cards from Oath of the Gatewatch BEST for Modern for Magic: The Gathering</a>
 
 1.  [Sleeper Hold](http://www.gatheringmagic.com/seanuy-011316-sleeper-hold/) | Gathering Magic | Sean Uy
 

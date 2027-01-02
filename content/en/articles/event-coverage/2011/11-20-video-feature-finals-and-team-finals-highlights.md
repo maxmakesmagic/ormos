@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2022-08-17 01:07:37+00'
   template: drupal
   sha256: 48372eca1f1a26e8612bd319c8c432e8ec88fe62602491845afa3b1dfe1480bc
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/LiQ4N8ktAsA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Check out full highlights of the World Championships Final between Jun'ya Iyanaga and Richard Bland, and the World Team Final between Japan and Norway.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LiQ4N8ktAsA">2011 Worlds Finals Highlights: Game 1</a>

@@ -74,14 +74,11 @@ archive_source:
   captured_at: '2024-05-18 02:15:04+00'
   template: contentful
   sha256: 9a1377832f324029c22c28f00a2333e08ca4166a8361911946b62e9bfb3d332d
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/_PyqKJ8GOLo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 It's that time of year again! Wizards of the Coast is proud to be raising funds for Extra Life, benefiting Seattle Children's Hospital—and you can help!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=_PyqKJ8GOLo">A NEW Secret Lair, Uncut Sheets, &amp; More: Magic for Extra Life! | Good Morning Magic w/ Mike Turian</a>
 
 As Gavin and Mike discussed today on Good Morning *Magic*, our goal this year is to raise the bar again and raise more than we ever have through a dedicated *Secret Lair* drop, Extra Life streams, auctions for uncut sheets, and more. Keep reading to see a recap of the full slate of this year's offerings.
 

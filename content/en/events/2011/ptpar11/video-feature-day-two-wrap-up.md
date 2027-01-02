@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-02-19 00:55:53+00'
   template: aspx
   sha256: e249d74bfd1115178e18871570b2cdf61ef8838046d1f322bff8d339845ed0cf
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/992dL9LWJ34&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshall set up the second half of Magic Weekend, focusing on the Top 8 of Pro Tour Paris and the Player of the Year Showdown match between Brad Nelson and Guillaume Matignon.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=992dL9LWJ34">Pro Tour Paris 2011: Day Two Wrap-up</a>

@@ -57,13 +57,10 @@ archive_source:
   captured_at: '2022-08-11 23:31:18+00'
   template: drupal
   sha256: 14ad0d78953844535380d471efc268dd6bf0d42f0605af36dcace41f21c88d12
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/o6VdG3f61XY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Canada National Champion and Pro Tour *Avacyn Restored* winner Alexander Hayne shares his draft strategy for the *Magic 2013* Booster Draft that kicked of the World *Magic* Cup.
 
 You can see the entire draft [here](https://web.archive.org/web/20120817000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=8_17_2012_1).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=o6VdG3f61XY">World Magic Cup 2012: Draft Tech with Alexander Hayne</a>

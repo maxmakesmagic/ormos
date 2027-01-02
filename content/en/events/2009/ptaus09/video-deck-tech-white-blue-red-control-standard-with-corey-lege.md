@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 3879aec248314eda428aa592f3529839b31557d7d135a1c706d23a28f29836a0
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/lQV_6aLlUuA&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -91,9 +86,9 @@ render_recovery:
   - Swerve
   occurrences: 29
 ---
-Corey Lege piloted this new Standard creation to a Top 8 finish in the Austin LCQ with a deck built as an answer to the Jund-heavy Standard environment. 
+Corey Lege piloted this new Standard creation to a Top 8 finish in the Austin LCQ with a deck built as an answer to the Jund-heavy Standard environment.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lQV_6aLlUuA">Pro Tour-Austin Deck Tech: Blue-white-red Control (Standard) with Corey Lege</a>
 
 <section class="archive-deck" data-deck>
 <h2>Corey Lege - Blue-white-red Control</h2>

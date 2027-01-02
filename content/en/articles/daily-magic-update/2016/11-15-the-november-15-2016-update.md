@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: a1c50f139081d53c0f024965f981388b4f7319d9469e02c7547c83aafe43cba6
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/MAmhth4ueaM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -96,6 +91,8 @@ The Command Zone continues their series of deck techs on the new *Commander (201
 1.  [Changing Times - Vial Smasher, the Fierce](https://www.youtube.com/watch?v=MAmhth4ueaM) | Seibenlore
 
 Time travel and *Commander (2016 Edition)* outline this lore review from Seiben on the new Commander with partner, Vial Smasher, the Fierce. Many, many vials were harmed in the making of this video.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=MAmhth4ueaM">Changing Times - Vial Smasher, the Fierce</a>
 
 # Streaming Today
 

@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2022-01-22 00:17:50+00'
   template: drupal
   sha256: 02660a9e6151133d7e27c3b56ca7f38a0c6853ee367a39aeb08683ade7303d4f
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/tTyL108Vf1Y
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -72,7 +67,7 @@ The LoadingReadyRun crew discuss the finer points of creature taxonomy before (a
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23FridayNightsMTG) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun)
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=tTyL108Vf1Y">Friday Nights: Hero's Path - The Trial</a>
 
 Watch all the previous episodes on our [Friday Nights](http://www.youtube.com/watch?v=aWq6TUeAPjMamp;list=PL3rP64NRtmbjJFGumln1bvmYHaqhxYvlt) YouTube Playlist! 
 

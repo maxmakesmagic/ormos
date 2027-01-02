@@ -41,11 +41,8 @@ archive_source:
   captured_at: '2014-09-01 10:23:57+00'
   template: drupal
   sha256: e13af57683b33fb7c13e8c71a9eda8d590daa3f03407fa81cab97dc2a3fe17b0
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/An-uSLyBuGM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 It's a conspiracy! Few things in life are as fun as multiplayer *Magic*. Most people play at home, conspiring with and against their friends in a rich metagame. But the great thing about *Magic* is that you can play it anywhere! Every week, physics teacher Jordan Burkey of the Abington Friends School transforms his lab into a battlefield. Only, it's the friendliest, most welcoming battlefield this side of the Multiverse.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=An-uSLyBuGM">Walking the Planes, Episode 25: "The Magic Club"</a>

@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 4c3e2390fc2534ed601ae7ecbf85d0cfde0250297a60e9d6b9eaaffa32ad1142
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/USue64POUuk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -88,6 +83,8 @@ Ross wants to inject new life into Standard. He wants to disrupt the metagame, a
 1.  [Deck Tech: Blue-Black Zombies 2.0](https://www.youtube.com/watch?v=USue64POUuk) | TCGPlayer | Steve Rubin
 
 Delirium isn't the only graveyard love that Standard has running around. Steve's deck aims to use [Cryptbreaker](https://web.archive.org/web/20161122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptbreaker) as the main fuel for victory, with [Prized Amalgam](https://web.archive.org/web/20161122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prized+Amalgam), [Scrapheap Scrounger](https://web.archive.org/web/20161122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger), and [Haunted Dead](https://web.archive.org/web/20161122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunted+Dead) acting as extra insurance.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=USue64POUuk">[MTG] Zombies 2.0 | Deck Tech</a>
 
 1.  [The Moist Curse](http://themanapool.com/podcast/episode-442/) | The Mana Pool | Chewie, Mike, Brian, and Dirk
 

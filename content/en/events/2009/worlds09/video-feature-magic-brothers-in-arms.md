@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 16:47:06+00'
   template: aspx
   sha256: 440ea5d89a907512d831dde87ccec8d4d8abd422a692276883c7bb4e8cfbada9
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/VcraRnFtWLE&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Brothers Antoine and Olivier Ruel and Brad Nelson and Corey Baumeister share their unique experiences as brothers traveling the world and playing Magic with your best friend. Antoine joined Olivier in the Magic Pro Tour Hall of Fame this year...will newcomers Brad and Corey be joining them in 10 years?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=VcraRnFtWLE">Worlds 2009: Magic Brothers in Arms</a>

@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-02-19 23:04:28+00'
   template: aspx
   sha256: 04d22f87595f52e58e730816cdb6580aacccc89972c0399aeea0b45b5fed30ad
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/seI_QMTkekg&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshall review some of the cards expected to make a splash this weekend in the debut of the new Extended format.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=seI_QMTkekg">Pro Tour-Amsterdam: Cards to Watch</a>

@@ -61,12 +61,7 @@ archive_source:
   captured_at: '2013-10-31 15:04:40+00'
   template: aspx
   sha256: 8adff4a0142430d556cdb0d03ee1ed7a24d61753276feeb243d7c4e7c2d421e2
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/YB31xGAqzPM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -74,6 +69,6 @@ Rich Hagon and Brian David-Marshall take a look back at the big stories from [Pr
 
 </div>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=YB31xGAqzPM">Friday Night Countdown: Pro Tour Theros</a>
 
 [![](https://i.ormos.uk/7a/93/7a935cf42e3294704f74d05e319512e455356aa1d9edfc6b0431b6db4de24590.png)](https://web.archive.org/web/20131102150611/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/commander13/productinfo) [![](https://i.ormos.uk/f4/78/f4781f917a6a30b39a3f22aa5b85a3cb819f19cd9d06698398950f3542f2da8e.png)](https://web.archive.org/web/20131022051752/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/commander2013/cig)

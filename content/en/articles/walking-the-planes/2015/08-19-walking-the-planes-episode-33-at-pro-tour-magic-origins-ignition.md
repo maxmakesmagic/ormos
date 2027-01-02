@@ -60,11 +60,8 @@ archive_source:
   captured_at: '2016-05-04 15:29:37+00'
   template: drupal
   sha256: 3fb4703fd92ab20a26068c7c72b0d8145cb61876c3f6d725638e6a2221317949
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/MV2-Pb4bYos
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Has it happened to you yet? Have you experienced the moment when your casual interest in *Magic* transformed into an absolutely crazy passion? Maybe it was a particularly fascinating card or deck that did it for you. Or maybe it happened that one night at a friend's house or Friday Night *Magic* when your whole plan finally came together. Perhaps you were confronted by a dark lord of black magic and your spark ignited in a time of great trauma, thereby transforming you into a Planeswalker. Though it happens in many ways, the result is the same: *Magic* is more than just a hobby.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=MV2-Pb4bYos">Walking the Planes Episode 33 at Pro Tour Magic Origins: "Ignition"</a>

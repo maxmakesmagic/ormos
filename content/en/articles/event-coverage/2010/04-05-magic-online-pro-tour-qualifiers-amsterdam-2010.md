@@ -41,13 +41,10 @@ archive_source:
   captured_at: '2013-06-30 08:27:33+00'
   template: aspx
   sha256: cdcb2acd89f6f71d7b9f48ccabf49a2409b8942a5eb762940bea516f10084f8f
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/757vBCUvN_U&hl=en_US&fs=1&hd=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=757vBCUvN_U">Magic Online: Pro Tour Qualifiers</a>
+
 *   ### Earn an invitation to the Magic: The Gathering Pro Tour!
 
 *   ### Compete in the Amsterdam Superdraft!

@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2014-02-18 21:34:38+00'
   template: aspx
   sha256: e5a0b98f46d96fdd16eecea70feedfb4e2f52aaa7dea6c5a1c3644a3f9a7d077
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/fiakR7NgtF0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -71,9 +66,7 @@ More people than ever are going to Grand Prix events. And you could be one of th
 
 </div>
 
-  
-
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=fiakR7NgtF0">An Introduction to Magic Grand Prix</a>
 
 And now that you know all about how to attend a Grand Prix, you might be interested in knowing that there are Grand Prix events in [Verona, Italy](/en/events/2012/verona13/grand-prix-verona-event-information), and [Rio de Janeiro](/en/events/2013/riodejaneiro13/grand-prix-rio-de-janeiro-event-information-2) this weekend. In fact, let's just take a look at the whole schedule for the rest of the year.
 

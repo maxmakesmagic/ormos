@@ -132,11 +132,6 @@ render_recovery:
   - Archangel of Thune
   - Fiendslayer Paladin
   occurrences: 133
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/k9fjceHt3rU?rel=0&start=1268
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -329,10 +324,9 @@ I'd look at playing white if you want an extra edge in the Black Devotion mirror
 
 This is technically the winningest splash from last week, as Lars Dam's win at the **Magic Online** Championship netted him a cool $25,000, plus invitations to next year's Championship *and* the World Championship, but that was a sixteen-player multi-format event. Adding red is mainly for the anti-control options, making this the best splash if you expect a lot of Sphinx's Revelations. 
 
-Rakdos's Return is by far the best answer to a Planeswalker, and one of the ways Esper fights Mono-Black is to slam Elspeth and force the Black deck to get two-for-oned. That works significantly less well when the response is to cast a Mind Twist that also deals enough damage to wipe out Elspeth, and just having Rakdos's Return (and Sire of Insanity) in the deck forces control decks to play completely differently. In fact, a game from the **Magic Online** Championship demonstrates that perfectly—a game I happened to cover along with Randy Buehler and Marshall Sutcliffe: 
+Rakdos's Return is by far the best answer to a Planeswalker, and one of the ways Esper fights Mono-Black is to slam Elspeth and force the Black deck to get two-for-oned. That works significantly less well when the response is to cast a Mind Twist that also deals enough damage to wipe out Elspeth, and just having Rakdos's Return (and Sire of Insanity) in the deck forces control decks to play completely differently. In fact, a game from the **Magic Online** Championship demonstrates that perfectly—a game I happened to cover along with Randy Buehler and Marshall Sutcliffe:
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=k9fjceHt3rU&amp;t=1268">2013 Magic Online Championship Semifinal: Lars Dam vs. Dmitriy Butakov (Standard)</a>
 
 In Game 3, Dmitriy Butakov, playing Esper, plays the game the way he does because of a constant fear of Sire of Insanity, and that gave Lars a huge edge. It was an interesting game, and I'd recommend taking a look to see what kind of edge you can get by having Sire or Return in your deck, even if you don't happen to draw one. 
 

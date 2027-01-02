@@ -57,21 +57,7 @@ archive_source:
   captured_at: '2024-05-20 07:04:44+00'
   template: contentful
   sha256: 8aa0bb75ad395c27322a600a41c56ad2f840b34d7b23826bbb22aa967db77707
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://youtube.com/embed/WtEbGCYClmg
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - Whiteboards and Naps (1 of 2)
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://youtube.com/embed/jXDB1R_n_sA
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - Whiteboards and Naps (1 of 2)
-  occurrences: 1
+render_recovery: []
 ---
 Hello, internet! My name is Alex Werner, and I've been a developer on the rule team of *Magic: The Gathering Arena* since September of 2021. I thought you all might enjoy a peek into the *MTG Arena* rules engine and into the job of those of us who make sure that hundreds of new *Magic* cards added each year work with the thousands of cards that already exist.
 
@@ -99,6 +85,8 @@ Instead, *MTG Arena*'s model is what I like to think of as "naps and whiteboards
 *   Destroy Grizzly Bears.
 *   Destroy Sanctuary Warden.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=WtEbGCYClmg">whiteboards and naps (1 of 2)</a>
+
 Then, the GRE goes off and takes a nap.
 
 While they're napping, the "CLIPS rules" leap into action. These are the little bits of code that make all the specific abilities of individual *Magic* cards work. They are in the CLIPS language, because this sort of flexibility is precisely what CLIPS is designed for.
@@ -118,6 +106,8 @@ And it does those things. The key here is that the GRE neither knows nor cares h
 Let's look at one more example, which will be more relevant to the story I'm telling. In addition to to-do lists while resolving spells or abilities, one of the things the GRE is constantly doing is assembling a list of available actions for a player who has priority.
 
 So, Player 1 has priority. The GRE writes on the whiteboard:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=jXDB1R_n_sA">whiteboard and naps (2 of 2)</a>
 
 ### AVAILABLE ACTIONS FOR PLAYER 1
 

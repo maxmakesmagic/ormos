@@ -63,11 +63,6 @@ render_recovery:
   target: https://www.youtube.com/embed/_xiH_jzUUWw
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/-25BhKZA5pE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -109,6 +104,8 @@ Can you defeat a pro-level Modern deck...with your Draft deck? In this puzzle, S
 The surest way to get your video featured on the Daily *Magic* Update? Include blue cards. Needs more [Mulldrifter](https://web.archive.org/web/20160202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter), though.
 
 Every week, CMDR Decks goes through a new Commander deck to showcase some ideas and concepts of what a deck featuring that Commander could look like. Even if [Melek, Izzet Paragon](https://web.archive.org/web/20160202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Melek%2C+Izzet+Paragon) isn't your cup of tea, they have a [whole host of videos on Commanders of all stripes and sizes](https://www.youtube.com/user/CMDRDecks/videos).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=-25BhKZA5pE">Andrew's Melek, Izzet Paragon CMDR Deck [EDH / Commander / Magic the Gathering]</a>
 
 # What People Are Talking About
 

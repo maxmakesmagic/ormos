@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-02-19 23:03:23+00'
   template: aspx
   sha256: e327f0100f35cb09ba2f8e335d89ab7003c70f583ce6b6638e2f3282f06c3595
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/lcJDErp0_pg&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Seven-time Pro Tour champion and Hall of Famer Kai Budde shares his White Weenie deck from the Extended rounds at Pro Tour-Amsterdam built by fellow **Magic** legend Gabriel Nassif. A deck list will be posted after the event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lcJDErp0_pg">Pro Tour-Amsterdam Deck Tech: White Weenie with Kai Budde</a>

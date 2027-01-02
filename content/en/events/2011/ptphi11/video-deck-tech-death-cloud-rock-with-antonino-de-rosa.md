@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 3bedaf220aeee08996bc448eb81604eca37080aaa2b2a1e7e1289f4c0d6c29a7
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/OvM6_GIDxDs&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -90,9 +85,9 @@ render_recovery:
   - Raven's Crime
   occurrences: 30
 ---
-Is the old adage "nothing beats Rock" good enough for the new Modern format? Antonino De Rosa and his 5-0 Constructed record sure thinks so. 
+Is the old adage "nothing beats Rock" good enough for the new Modern format? Antonino De Rosa and his 5-0 Constructed record sure thinks so.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=OvM6_GIDxDs">Pro Tour Philadelphia Deck Tech: Death Cloud Rock with Antonino De Rosa</a>
 
 <section class="archive-deck" data-deck>
 <h2>Antonino De Rosa</h2>

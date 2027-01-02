@@ -214,41 +214,6 @@ render_recovery:
   - Lynx
   - Spell Pierce
   occurrences: 559
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/-S0QFF_m03k&amp;hl=en_US&amp;fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Vdd4bY8cbyg&amp;hl=en_US&amp;fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/WakfXWvcWn8&amp;hl=en_US&amp;fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/59alg4y5EzA&amp;hl=en_US&amp;fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ekylBN29TQ0&amp;hl=en_US&amp;fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/mcG_AxYT10s&amp;hl=en_US&amp;fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/0TNK1Jb5r9E&amp;hl=en_US&amp;fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <ul>&#10;        <li>&#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#12">Feature Match Round 16</a>: <div>Ari Lax vs. Tom Martell</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#11">Video Feature</a>: Deck Tech <div>Video Feature: Deck Tech - Doomsday with Chris Gosselin</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Steve Sadin</i>&#10;          </div>&#10;          <a href="#10">Feature Match Round 15</a>: <div>Match Tom Martell vs. Alix Hatfield</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#9">Video Feature</a>: Deck Tech <div>Survival with Patrick Chapin</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#8">Feature Match Round 14</a>: <div>Craig Wescoe vs. Lou Christopher</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#7">Video Feature</a>: Deck Tech <div>Goblins with Steve Sadin</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Blake Rasmussen</i>&#10;          </div>&#10;          <a href="#6">Feature Match Round 13</a>: <div>Philip Yam vs. Eli Kassis</div><br></li>&#10;        <li>&#10;          &#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#5a">Video Feature</a>: Deck Tech <div>Aluren with Gerry Thompson and Cedric Phillips</div><br></li>&#10;        &#10;        <li>&#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#5">Feature Match Round 12</a>: <div>Carl Dillahay vs. Chris Gosselin</div><br></li>&#10;        <li>&#10;          &#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#4a">Video Feature</a>: Deck Tech <div>Eli Kassis with Land links</div><br></li>&#10;        &#10;        <li>&#10;          <div>&#10;            <i>by Blake Rasmussen</i>&#10;          </div>&#10;          <a href="#4">Sunday, 11:15 a.m.</a>: <div>Quick Hits: Judge Calls</div><br></li>&#10;        <li>&#10;          &#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#3a">Video Feature</a>: Deck Tech <div>Chris McDaniel with Hypergenesis</div><br></li>&#10;        &#10;        <li>&#10;          <div>&#10;            <i>by Blake Rasmussen</i>&#10;          </div>&#10;          <a href="#3">Feature Match Round 11</a>: <div>Tom Ross vs. Caleb Durward</div><br></li>&#10;        <li>&#10;          &#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#2a">Video Feature</a>: Deck Tech <div>UG Madness with Caleb Durward</div><br></li>&#10;        &#10;        <li>&#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#2">Feature Match Round 10</a>: <div>Ari Lax vs. Matt Sperling</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Event Coverage Staff</i>&#10;          </div>&#10;          <a href="#1a">Day 2 Metagame Breakdown</a>&#10;          <div>&#10;          <br>&#10;        </div></li>&#10;        <li>&#10;          <div>&#10;            <i>by Blake Rasmussen</i>&#10;          </div>&#10;          <a href="#1">Sunday, 8:45 a.m.</a>&#10;          <div>Day 1 Undefeated Decks</div>&#10;          <br>&#10;        </li>&#10;        <li>&#10;          <div>&#10;            <i>by Event Coverage Staff</i>&#10;          </div>&#10;          <a href="/en/events/2010/gpcol10/day-1-coverage">Day 1</a>: <div>Feature Matches and more!</div></li>&#10;        <li>&#10;          <div>&#10;            <i>by Event Coverage Staff</i>&#10;          </div>&#10;          <a href="/en/events/2010/columbus10/grand-prixcolumbus-event-information">Info</a>: Fact Sheet <br></li>&#10;      </ul>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
@@ -708,8 +673,7 @@ Ari Lax 1 – Matt Sperling 2
 
     *by Nate Price*
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=-S0QFF_m03k">Legacy Deck Tech: UG Madness with Caleb Durward</a>
 
 * * *
 
@@ -794,9 +758,7 @@ Caleb Durward – 2 Tom Ross – 0
 
     *by Nate Price*
 
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Vdd4bY8cbyg">Legacy Deck Tech: Hypergenesis with Chris McDaniel</a>
 
 * * *
 
@@ -842,9 +804,7 @@ Caleb Durward – 2 Tom Ross – 0
 
     *by Nate Price*
 
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=WakfXWvcWn8">Legacy Deck Tech: Land with Eli Kassis</a>
 
 * * *
 
@@ -892,9 +852,7 @@ Carl Dillahay 1 – Chris Gosselin 2
 
     *by Nate Price*
 
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=59alg4y5EzA">Legacy Deck Tech: Aluren with Gerry Thompson and Cedric Phillips</a>
 
 * * *
 
@@ -966,7 +924,7 @@ Philip Yam 2 – Eli Kassis 0
 
     *by Nate Price*
 
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ekylBN29TQ0">Legacy Deck Tech: Goblins with Steve Sadin</a>
 
 * * *
 
@@ -1019,7 +977,7 @@ Wescoe, meanwhile, managed to rid himself of the Null Rod, turning his Top back 
 
     *by Nate Price*
 
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=mcG_AxYT10s">Legacy Deck Tech: Survival with Patrick Chapin</a>
 
 * * *
 
@@ -1110,7 +1068,7 @@ The 5/6 Tarmogoyf from Martell, however, certainly could. Counterbalance (with s
 
     *by Nate Price*
 
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=0TNK1Jb5r9E">Legacy Deck Tech: Doomsday with Chris Gosselin</a>
 
 * * *
 

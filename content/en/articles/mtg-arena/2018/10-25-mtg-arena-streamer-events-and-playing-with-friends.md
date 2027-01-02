@@ -57,13 +57,10 @@ archive_source:
   captured_at: '2022-06-30 14:38:31+00'
   template: drupal
   sha256: 2cac9c150fcb5c1c8dc96e612259c452f43023ac60ced0069db64f898f8a80b1
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ge-wrhm6qXw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ge-wrhm6qXw">Magic: The Gathering Arena | Streamer Events Trailer</a>
+
 The past month of Open Beta has seen an incredible amount of creator content having fun, teaching, competing, and brewing in *Magic: The Gathering Arena*. Seriously, thank you. We want to promote our creators in new ways and celebrate them among the players. And we want to do that in a way unique to *Magic*.
 
 To accomplish just that, I'm excited to announce the start of custom events, built around creators in the community—**Streamer Events**.

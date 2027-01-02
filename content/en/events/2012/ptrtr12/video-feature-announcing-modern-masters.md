@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-09-17 16:33:35+00'
   template: aspx
   sha256: a175cd19e117eec424c3a51653f71c1e9b5f5e9fb889dc8314d3eaaac95779fd
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/mJ5iIxJdZPw&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Senior Director of Magic R&D Aaron Forsythe announces Modern Masters, a card set coming out on June 7, 2013 featuring reprinted cards from *Eighth Edition* up to *Alara Reborn*. More information will be available Monday, Oct. 22 on DailyMTG.com.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=mJ5iIxJdZPw">Pro Tour Return to Ravnica: Announcing Modern Masters</a>

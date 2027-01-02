@@ -63,11 +63,6 @@ render_recovery:
   target: https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FMagicTheGathering%2Fposts%2F10159048875620307&width=500
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/0T0tvPqpZ5w
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -105,6 +100,8 @@ All right, we did it. Previews over. It doesn't get any better than this card fo
 It's in German, but German and English share a common linguistic ancestry, so you've probably got this.
 
 (Or just check out the [convenient English tweet from Shibby](https://twitter.com/schibbbi/status/894564155319046148). For the record, the English name is Bloodforged Battle-Axe.)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=0T0tvPqpZ5w">Commander 2017 Spoilerkarte! [Deutsch]</a>
 
 1.  [*Commander 2017* – The Nazahn Strut](http://www.commanderinmtg.com/2017/08/07/e104-song-commander-2017-the-nazahn-strut.html) | Commanderin' | Phil DeLuca, Sean Whatson, and Shivam Bhatt
 

@@ -57,17 +57,7 @@ archive_source:
   captured_at: '2022-10-07 22:38:57+00'
   template: drupal
   sha256: 78da72631a9a08f7c9da7c430b5943b30a62fac78cd78fa3afd38c9ff32befcc
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/FYFyfGTvU4g
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/nWDkvRSkF00
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The Daily *Magic* Update is a roundup of everything *Magic* you should know on September 6, 2017. Today's Update is brought to you by [*Magic: The Gathering Arena*](https://twitter.com/wizards_magic/status/904826409616539648), which you can get a first look at tomorrow at 1 p.m. PT/4 p.m. ET/8 p.m. UTC.
 
@@ -78,6 +68,8 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on S
 While that was not actually my voice, that was an accurate representation of most of my interactions with Prof. One of us usually walks away in tears.
 
 The above might not be true, but the fact that I was going to give Prof Kopala was actually true. Best laid plans, and all that.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=FYFyfGTvU4g">MTG - Professor's Proudest Preview! Exclusive Ixalan Preview Cards for Magic: The Gathering</a>
 
 1.  > Exclusive Ixalan preview cards! Three uncommons, including one reprint from Avacyn Restored and two with the returning mechanic, Raid: [pic.twitter.com/wfL2EweHTo](https://t.co/wfL2EweHTo)
     >
@@ -100,6 +92,8 @@ Everyone loves a reprint, and this one is especially powerful for blue tempo and
 1.  [*Ixalan* Worldbuilding Panel](https://www.youtube.com/watch?v=nWDkvRSkF00&feature=youtu.be)
 
 If you missed the PAX West panel on *Ixalan*, you can stop frantically searching the internet! It's right here!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=nWDkvRSkF00">Ixalan Worldbuilding Panel</a>
 
 1.  [*Ixalan* Commander Review, Part I](https://www.hipstersofthecoast.com/2017/09/ixalan-commander-review-part/) | Hipsters of the Coast | Levi Byrne
 

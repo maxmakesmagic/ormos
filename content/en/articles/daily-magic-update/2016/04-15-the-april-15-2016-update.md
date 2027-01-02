@@ -66,11 +66,6 @@ archive_source:
   template: drupal
   sha256: 2939d7fd23c741c5fcee7da3a60cccd860430e2436d903eb1786a15fa864122d
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/g1z1jY7M5ao
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -100,6 +95,8 @@ A lot of great topics in this week's edition of The Girlfriend Bracket—Standar
 1.  [Crapshots Ep338—The Board](https://www.youtube.com/watch?v=g1z1jY7M5ao) | LoadingReadyRun
 
 If *Magic* were a nature documentary where Kavu roamed the [Badlands](https://web.archive.org/web/20160415000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Badlands) seeking prey.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=g1z1jY7M5ao">Crapshots Ep338 - The Board</a>
 
 # What to Watch This Weekend
 

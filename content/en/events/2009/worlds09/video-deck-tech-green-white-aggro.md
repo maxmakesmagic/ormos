@@ -80,15 +80,10 @@ render_recovery:
   - Luminarch Ascension
   - Wall of Reverence
   occurrences: 28
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Vj2beiO01q4&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
-Player of the Year contender Martin Juza talks up his Standard deck that got him to 5-1 on Day One of Worlds that features Emeria Angel, Baneslayer Angel, Knight of the Reliquary, and a few planeswalkers. 
+Player of the Year contender Martin Juza talks up his Standard deck that got him to 5-1 on Day One of Worlds that features Emeria Angel, Baneslayer Angel, Knight of the Reliquary, and a few planeswalkers.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Vj2beiO01q4">Worlds 2009 Deck Tech: Green-white Aggro with Martin Juza (Standard)</a>
 
 <section class="archive-deck" data-deck>
 <h2>Martin Juza</h2>

@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2021-10-21 18:04:03+00'
   template: drupal
   sha256: a0b5e30a64829b7c38b6f9773d5dfb59defd6f80be5c360a7b17a9cb7c81548d
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/MaoN7moq3k4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Let's start with some economics, because that's always a good way to engage the audience, right? Take a look at this:
 
@@ -141,6 +136,8 @@ Unless you had an incredibly good excuse, you were presumably camped in your loc
 # Three Days of Live Coverage
 
 Throughout the weekend, we'll keep you up to the minute with what's happening in Hawaii. For those of you eager to read about the exploits of your favorite players, and to get more decklists than humankind truly deserves, turn to our text team, featuring Blake Rasmussen, Nate Price, Mike Rosenberg, Nick Fang, Ray Walkinshaw, Marc Calderaro, and Corbin Hosler.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=MaoN7moq3k4">Pro Tour Khans of Tarkir Trailer</a>
 
 Meanwhile, I'll be hosting the video coverage at the Newsdesk, alongside Pro Tour Historian Brian David-Marshall, Hall of Famers Randy Buehler and Luis Scott-Vargas (if he doesn't make the Top 8), Limited Information host Marshall Sutcliffe, Pro Tour Honolulu Top 8 player Zac Hill, GGslive founder Rashad Miller, and our intrepid floor reporter Tim Willoughby. Our coverage begins on Friday morning with...
 

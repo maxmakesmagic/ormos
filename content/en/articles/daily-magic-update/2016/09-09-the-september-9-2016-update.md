@@ -63,11 +63,6 @@ render_recovery:
   target: https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FMagicTheGathering.ct%2Fposts%2F1960093670883859%3A0&width=500
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Q4OcRpyFvTU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -99,6 +94,8 @@ The card is called Acrobatic Maneuver, and it exiles a creature you control, the
 1.  [Official *Kaladesh* Spoiler Card—Baffling?](https://www.youtube.com/watch?v=Q4OcRpyFvTU) | LoadingReadyRun
 
 Dubious indeed.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Q4OcRpyFvTU">Official Kaladesh Spoiler Card - Baffling?</a>
 
 1.  [Fragments](http://www.gatheringmagic.com/alexullman-09092016-fragments/) | Gathering Magic | Alex Ullman
 

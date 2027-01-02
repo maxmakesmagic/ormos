@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2022-01-17 09:23:35+00'
   template: drupal
   sha256: d87407b6d52dc5a601617cf16cf9698d4a980caf70c9574cea8490f5c0660ae0
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/mOZxhPUjws4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -76,7 +71,7 @@ And make sure to watch for a very special guest!
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23fridaynightsmtg) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun)
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=mOZxhPUjws4">Friday Nights: Darkness</a>
 
 Watch all the previous episodes on our [Friday Nights](http://www.youtube.com/watch?v=aWq6TUeAPjMamp;list=PL3rP64NRtmbjJFGumln1bvmYHaqhxYvlt) YouTube Playlist! 
 

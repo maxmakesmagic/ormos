@@ -60,15 +60,12 @@ archive_source:
 render_recovery:
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/r8lR78ZeX0A
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: https://share.transistor.fm/e/d895284f?color=FFFFFF&background=30343C
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=r8lR78ZeX0A">#MTGEldraine Story - Pure of Heart</a>
+
 * * *
 
 There was a king who dwelled in Eldraine, a good king, who had at his side a good queen. Together they had four good children, and those who lived within the kingdom lived happily, knowing they would remain in good hands for generations to come.

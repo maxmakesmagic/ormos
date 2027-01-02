@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-03 16:54:33+00'
   template: aspx
   sha256: 5e7d673255a9982e05ca4f3e90956850419975b0c94ed6325c4b51bd7357c7b2
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/yMEugEzaryo&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshall recap Pro Tour Nagoya, including an interview with winner David Sharfman. The 21-year-old from Florida followed up his victory in the Grand Prix at Magic Weekend Paris with a Pro Tour win at Magic Weekend Nagoya.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=yMEugEzaryo">Pro Tour Nagoya: Day Three Wrap-up</a>

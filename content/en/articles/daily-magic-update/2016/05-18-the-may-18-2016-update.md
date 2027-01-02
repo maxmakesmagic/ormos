@@ -58,26 +58,6 @@ archive_source:
   template: drupal
   sha256: 81ddedec4473cca8e8ffc12b4e2245275243df0fc39ad3b5e620dd87256ebf9d
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/4xf0ZcuMLyY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/oPz14_-g1IU?list=PL3rP64NRtmbhGb6I6vTslqQKoLpfnrKry
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/LqKqlvevGO4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/vGG4-zG0HOo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -92,6 +72,8 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on M
 
 1.  [Opponents Are People Too](https://asymphonyofsnores.wordpress.com/2016/05/17/opponents-are-people-too/) | A Symphony of Snores | Steve Rubin
 2.  [Women in *Magic* Panel](https://www.youtube.com/watch?v=4xf0ZcuMLyY) | Meghan Wolff, April King, Morgan Wentworth, and Maria Bartholdi
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4xf0ZcuMLyY">Women in Magic Panel</a>
 
 Yesterday afternoon and evening was both a good and a bad time for inclusivity in *Magic*.
 
@@ -132,9 +114,13 @@ And if you have StarCityGames.com premium (i.e. not free), there are a few more 
 
 The Vintage Super League handed out some invitations last night—to the Vintage Super League. Confused? Well, it's actually the play-in rounds to get to the real Vintage Super League, if that helps. So if you missed last night's live broadcast, be sure to check out the video for more [Black Lotus](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) in one place than you could reasonably hope to see in real life basically ever.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=oPz14_-g1IU&amp;list=PL3rP64NRtmbhGb6I6vTslqQKoLpfnrKry">VSL S5 QT W3 Pregame</a>
+
 1.  [Four-Color Commanders and Organization 101](https://www.youtube.com/watch?v=LqKqlvevGO4) | The Command Zone | Josh Lee Kwai and Jimmy Wong
 
 Jimmy and Josh celebrate the good times that come after [Announcement Day](/en/articles/feature/2016/05-16-announcement-day), which included the news that *Magic: The Gathering—Commander (2016 Edition)* would include four-color commanders. They also talk organization—but, you know, four-color commanders.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LqKqlvevGO4">4-Color Commanders &amp; Organization 101 | The Command Zone 107</a>
 
 # Top 25
 
@@ -155,6 +141,8 @@ Fans on Tumblr have taken to Saheeli Rai, the Planeswalker we announced would be
 1.  [Windmillionaire REDEMPTION—MTG Game Show](https://www.youtube.com/watch?v=vGG4-zG0HOo)
 
 The introduction alone got me. Windmillionaire is a *Magic*-themed YouTube game show that has been gone for a little bit. But, in the meantime, they've upgraded the production value while keeping the fun. Worth checking out for something a little different. You can see their return to form here below.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=vGG4-zG0HOo">Windmillionaire REDEMPTION - MTG Gameshow</a>
 
 # Deck of the Day
 

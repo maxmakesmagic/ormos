@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: c0f719efb9c5e59c2f56b56887c4d7afcbbd0eff222ebc08e6282dbb6289779a
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/mG09c35fDiA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/hleFdlF6VNM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -108,9 +98,13 @@ Paulo Vitor Damo da Rosa takes us inside his head (and inside his room) and give
 
 I'm going to keep today's reactions to the news to a minimum, but there are also reactions from [The Mana Source](https://www.youtube.com/watch?v=NSu1Jf-rarU) and [Strictly Better MTG](https://www.youtube.com/watch?v=gYdC9EVQcLw) that you could check out if you're so inclined.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=mG09c35fDiA">FELIDAR GUARDIAN BANNED: PV Reacts</a>
+
 1.  [Sperling's Sick of It: *Amonket* Video Edition](https://www.youtube.com/watch?v=hleFdlF6VNM) | ChannelFireball | Matt Sperling
 
 Continuing on with the ChannelFireball-sponsored vlog content and the peeks into the living spaces of our pros, Matt Sperling has moved his popular Sick of It article to video form. If you were a fan of the article series, see how the video content stacks up.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=hleFdlF6VNM">Sperling's Sick of It: Amonket Video Edition</a>
 
 1.  [Some Initial Thoughts on Some *Amonkhet* Cards](http://www.mtgmintcard.com/articles/writers/chapman-sim/some-initial-thoughts-on-some-amonkhet-cards) | MTGMintCard | Chapman Sim
 

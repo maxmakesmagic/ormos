@@ -41,18 +41,15 @@ archive_source:
   captured_at: '2016-05-07 07:45:34+00'
   template: drupal
   sha256: 4b80895ea8937e0bb81f3d50cf130494b00f4aa230fa9323dfaab64d0f3bf631
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/BXsu9iWlDfk?list=UU8ZGymAvfP97qJabgqUkz4A
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 On Sunday of the 2014 Worlds Week coverage, *Modern Masters* (2015 Edition) was revealed!
 
 ![](https://i.ormos.uk/9a/8b/9a8b996516c41725c180ac7bcd9d93fa96b85424cdbf2ab9594eac0489af2c31.jpg)
 
 In case you missed the big announcement, you can catch a glimpse at what viewers of the stream saw yesterday—alongside a couple of peeks into the set—on our Youtube channel:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=BXsu9iWlDfk&amp;list=UU8ZGymAvfP97qJabgqUkz4A">World Magic Cup 2014: Modern Masters (2015 Edition) with Helene Bergeot and Ben Hayes</a>
 
 Alongside that announcement was the unveiling of the three "Grand Prix TBD"s that coincide on the same weekend, with the main event taking place on May 30 and 31. Those three Grand Prix are:
 

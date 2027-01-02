@@ -69,11 +69,8 @@ archive_source:
   captured_at: '2021-12-06 16:58:58+00'
   template: drupal
   sha256: 490a73e715b589df1476f1833e6f02cc010225ab422d6a4b5ec4e6cbe90a8d71
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/Cc0ZVLcugF8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Who do you turn to for advice on *Magic* strategy? Which friends point you in the right direction? If you know who your A team is, bringing them to a Team Grand Prix is an experience unlike anything else in gaming. As opposed to a normal *Magic* tournament, where discussing strategy with onlookers is strictly forbidden, at Team Grand Prix your teammates are indispensable collaborators for executing the game plan in three simultaneous matches. If you're "the man in the middle," the pressure's on you to lead the charge!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Cc0ZVLcugF8">Walking the Planes, Episode 29 at Grand Prix Nashville: "Middle Man"</a>

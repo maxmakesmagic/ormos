@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: fc3af006ab6254c8f5a6d744daa4dd7bb9f3d400a4df214af58edf86841ad088
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/uGO7q0N_qyk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -82,6 +77,8 @@ Threat assessment is always an important part of *Magic*, but in Commander, with
 # After That, Read, Watch, or Listen to These
 
 1.  [At the Multiverse – *Ixalan* Story Critique – A *Magic: The Gathering* Lore Review Podcast](https://www.youtube.com/watch?v=uGO7q0N_qyk) | YouTube | Tolarian Community College
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=uGO7q0N_qyk">At The Multiverse - Ixalan Story Critique - A Magic: The Gathering Lore Review Podcast</a>
 
 The Professor and Michelle, Librarian of the Loregyofs, dive deep into the *Ixalan* story arc to give it some Serious Literary Criticism. Topics include Jace's giggling, armor made of belts, Huatli's employment woes, and Nicol Bolas's personal spa. It's all very educational.
 

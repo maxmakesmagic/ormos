@@ -49,13 +49,10 @@ archive_source:
   captured_at: '2021-12-06 18:10:22+00'
   template: drupal
   sha256: bff6cdde7c1268b56474a1ae0ba6f3763b28fc3bd4ac735ae3080d7deeeb496b
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/gUXSmix9goA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon checks in again with another update from the *Magic Online* World Championship, showcasing *Masters Edition IV* Booster Draft decks. *Masters Edition IV* goes on sale on *Magic Online* on January 10, 2011.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=gUXSmix9goA">Worlds 2010: Magic Online Championship Day Two</a>
 
 *   [Complete coverage of the 2010 World Championships](https://web.archive.org/web/20101210000000/https://magic.wizards.com/node/340296)

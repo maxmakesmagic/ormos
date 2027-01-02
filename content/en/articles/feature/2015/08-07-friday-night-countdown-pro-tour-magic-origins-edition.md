@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2016-05-03 02:59:28+00'
   template: drupal
   sha256: 712174aacecbae8eb563c120e1e19f08a1a577e9d9b3849a335226985a666df4
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/iQLRyEGLeqQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall and Rich Hagon are back with another edition of Friday Night Countdown, featuring exclusive decks and stories from Pro Tour *Magic Origins*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=iQLRyEGLeqQ">Friday Night Countdown: Pro Tour Magic Origins</a>

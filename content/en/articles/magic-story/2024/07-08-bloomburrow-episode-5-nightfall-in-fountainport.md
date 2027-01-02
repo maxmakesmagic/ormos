@@ -65,17 +65,12 @@ render_recovery:
   occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/nl6IsqRjrg0?si=yHHwCz8F_4DQZBBW
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: https://share.transistor.fm/e/3554e1d3?color=065F46&background=A7F3D0
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=nl6IsqRjrg0">Episode 5: Nightfall in Fountainport | Bloomburrow Story</a>
+
 **Helga**
 
 Fountainport loomed over the largest pond in Valley. The graceful spire of water magically spouting from a carved lily above the throne room was visible long before Helga and the others reached the Tadpool Harbor District at the base. Each level was a work of art, three basins carved from soapstone and embellished with curved designs: flower petals, lapping waves, stylized frogfolk faces. Large portcullises beneath the city allowed animalfolk to stream into the docks, eager to join year-round celebrations encouraged or directly sponsored by King Glarb himself.

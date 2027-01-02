@@ -49,13 +49,10 @@ archive_source:
   captured_at: '2021-12-05 12:25:44+00'
   template: drupal
   sha256: 617d91a913efb1a46817aa523ecf626d67a22adeb5aa983e1a95c267b9015a22
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/LXAtTAmVw4g
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 United States National Champion Josh Utter-Leyton shows off his Legacy Elves build featuring Survival of the Fittest and the potent combination of Glimpse of Nature, Heritage Druid, and Nettle Sentinel. A deck list will be posted after the event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LXAtTAmVw4g">Worlds 2010 Deck Tech: Legacy Elves with Josh Utter-Leyton</a>
 
 *   [Complete coverage of the 2010 World Championships](https://web.archive.org/web/20101211000000/https://magic.wizards.com/node/340296)

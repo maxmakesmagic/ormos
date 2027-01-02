@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 1bf354651299da2e982daed249773aec8b7741bc4a08fb79ac0fcf35e0747e6d
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/wJDZXK6POzo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/nyAVFNMCI7U
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -87,6 +77,8 @@ We got our first look at new Standard with the traditional aggro-palooza as aggr
 1.  [Modern Studies 301: An Introduction to Naya Burn for *Magic: The Gathering*](https://www.youtube.com/watch?v=wJDZXK6POzo) | Tolarian Community College | The Professor
 
 Some people just want to watch the world burn—and now there's a video for those players!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wJDZXK6POzo">Modern Studies 301: An Introduction to Naya Burn for Magic: The Gathering</a>
 
 1.  [*Kaladesh* Prerelease Field Recordings](http://themanapool.com/podcast/episode-436/) | The Mana Pool | Chewie and the Dorks
 
@@ -113,6 +105,8 @@ Sargent reveals which *Kaladesh* cards make his Commander Cube cut. And, yes, [C
 1.  [GP London 2016 Announcement!](https://www.youtube.com/watch?v=nyAVFNMCI7U) | Windmill Slam | Denis Stranjak and Friends (and not so much friends anymore)
 
 Windmill Slam its taking its peculiar act to Grand Prix London this weekend, and Stranjak and a few of his closest friends acquaintances are here to announce what they'll be doing at the Grand Prix.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=nyAVFNMCI7U">GP London 2016 Announcement!</a>
 
 # What People Are Talking About
 

@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2016-05-03 21:42:49+00'
   template: drupal
   sha256: cf0c0ace3e63e1590d88943fb1e0be0dee9d035961637d15021eb62cec0d70f4
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/X2NzIjrAn6U
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Tonight we crown a Super League Champion!
 
@@ -78,6 +73,8 @@ Standard Super League decklists can be found [here](/en/articles/magiconline/201
 * * *
 
 Last week’s show had a lot of great *Magic*, including four different “win-and-in” matches. The best one was certainly the slug-fest between two of the Top 4 players from the previous weekend’s World Championships: Sam Black (5) and Owen Turtenwald (6). Check this out! Game 2 is particularly sweet:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=X2NzIjrAn6U">SSL S2 W3 Black v Turtenwald</a>
 
 Once all the dust settled, here were the final standings from the Group Stage:
 

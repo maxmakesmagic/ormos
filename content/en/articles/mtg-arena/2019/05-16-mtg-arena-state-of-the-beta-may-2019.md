@@ -57,14 +57,11 @@ archive_source:
   captured_at: '2022-11-09 15:08:50+00'
   template: drupal
   sha256: 07cee62d8a5d4dd6f4d5e225350de7c20bd5e22dd4848f17b519d56cf09333cb
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/3EtFT4F4wzY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the May 2019 State of the Beta! With the 0.15.00.00 game update, we've tagged in Digital Product Manager Lee Sharpe to talk about the cool new events (and rewards) coming to you in next week's update.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=3EtFT4F4wzY">MTG Arena | Developer Update: Chronicles &amp; Qualifiers</a>
 
 # Introducing *War of the Spark* Chronicles
 

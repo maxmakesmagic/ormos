@@ -49,14 +49,11 @@ archive_source:
   captured_at: '2022-01-21 05:45:19+00'
   template: drupal
   sha256: 43dd7918b3430f2c7b31fb1dd59590704b53f489b6b32d2a47e4b109680e8115
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/5ZMM4SjlzWw?list=PL3rP64NRtmbitahtAE8PTCa34WHTrA1jr
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 ![](http://wizards.com//mtg/images/magazine/events/protour_800.jpg)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5ZMM4SjlzWw&amp;list=PL3rP64NRtmbitahtAE8PTCa34WHTrA1jr">Pro Tour Theros - Theros Draft Round 1 - (2) Ben Stark vs. Hannes Kerem</a>
 
 *   [**Live Coverage of Pro Tour *Born of the Gods***](https://web.archive.org/web/20061222000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptbng14/welcome)
 
